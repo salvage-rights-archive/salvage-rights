@@ -1,0 +1,830 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN217%20BattleTech%20-%20Touring%20the%20Stars%20-%20Wynns%20Roost%20%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn217_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN217 BattleTech - Touring the Stars - Wynns Roost [2016].pdf
+
+TOURING THE STARS
+
+WYNN'S ROOST
+
+                                                                                                   A BATTLETECH SOURCEBOOKS COMPANION
+
+
+     BATTLETECHTM
+
+          TOURING THE STARS
+
+WYNN'S ROOSTTM
+
+Under License From                                                                                                                                               E-CAT35SN217
+
+                                                                             �
+
+                                             �2017 The Topps Company Inc. All rights Reserved. Touring the Stars: Wynn's Roost, Classic BattleTech, BattleTech,
+                                       BattleMech and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or
+
+                                           other countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                    STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                      SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall,
+Geoff Swift, Chris Wheeler.
+
+Special Thanks: A special thanks for all the playtesters,
+reviewers, and editors who made the System
+Generation rules possible.
+
+                                                           3
+
+
+                                                     Atlas
+
+WYNN'S ROOST
+
+Star Type (Recharge Time): K7V (198 hours)
+Position in System: 2 (of 8)
+Time to Jump Point: 3.70 days
+Number of Satellites: 1 (Santa Monica)
+Surface Gravity: 1.00
+Atm. Pressure: Standard (Tainted)
+Equatorial Temp: 34oC (High)
+Surface Water: 50 percent
+Recharging Station: None
+HPG Class: B (2787), None (3130)
+Highest Native Life: Amphibian
+Population: 92,700,000
+Socio-Industrial Levels: D-D-A-B-C (3025), C-C-A-
+
+  B-C (3130)
+Landmasses (Capital City): Oneland, Twoland,
+
+  Threeland, Wynnland, and Turnerland (Turnerville)
+
+   Wynn's Roost was a member of the Outworlds Alliance settled during           Inner Sphere and owed little loyalty to the meek Outworlds Alliance. As
+the Golden Years of the Star League. The Alliance occupied a relatively         the Succession Wars erupted, the outer provinces of the Alliance found
+peaceful region of the Periphery, much safer for citizens of the Inner          themselves suffering from their sudden independence. Some depended
+Sphere to settle than other nations, such as the Taurian Concordat.             on advanced technology to survive, though most were fairly habitable.
+Unlike some independent worlds of the Periphery, Wynn's Roost was               Many simply had tiny, temporary populations of miners and factory
+part of a developed region with existing industry and government.               workers and depended on trade with the Inner Sphere for everything from
+Sufficient Star League oversight, provided in part by the Sixty-first Royal     food to replacement parts. Without that commerce, the worlds became
+Jump Division, was present in case "the natives got restless." As a result,     impoverished and were unable to maintain technological civilization.
+the Outworlds Alliance received a significant share of Terran Hegemony          When their Inner Sphere corporate masters began diverting JumpShip
+settlers, though not so many as the Rim Worlds Republic. Settlers from          fleets to answer wartime calls, entire populations fled (if they were small
+the Federated Suns and Draconis Combine also colonized the passive              enough to be evacuated) or withered away for lack of support.
+Alliance, producing a polyglot mix of booming mining colonies and
+corporate satrapies nominally administered by the Alliance.                        Many of the better-populated outer province worlds hired mercenaries
+                                                                                despite objections from Alpheratz. The most desperate worlds soon
+   Settled by Turner Wynn of the Wynn Conglomerate, Wynn's Roost                launched covert raids on their neighbors to acquire the advanced
+was largely a typical post-Reunification War, mining-industrial colony          technology they needed to survive. When the Alliance central government
+of the Alliance. It existed to feed the Inner Sphere with rare materials        proved incapable of dealing with the escalating pirate raids, worlds began
+and consumer goods built with low-cost colonial labor working outside           to secede, both singly and in small clusters. Wynn's Roost took most of the
+the onerous regulations of the Great Houses. Wynn's Roost orbited               Traders Domain in its 2835 secession, but the new nation was short-lived.
+close to its medium-sized K7V primary and had a transit time just shy           The Domain worlds were too different and too fractious to cooperate; the
+of four days, making it an ideal administrative and industrial center.          Hegemony-loyal worlds hated the House-loyal worlds for the destruction
+Couriers and transports could complete their 198-hour recharges in              of the Hegemony, the Suns-settled worlds would not cooperate with the
+approximately the same time it took for DropShips to reach the planet,          Combine-settled worlds, and many planetary governors could not resist
+switch cargos, and return to the jump points. As the private domain of          the chance to be a pocket First Lord. By 2900, Wynn's Roost was alone
+Turner Wynn and the administrative center for several dozen worlds,             and rarely visited except for pirate raids from its neighbors, which were
+Wynn's Roost received more extensive development and better                     dwindling along with the JumpShips that they could not maintain.
+infrastructure than most of the Alliance's Traders Domain region. That
+development helped it survive the Succession Wars.                                 Gifted with bountiful water and arable land, Wynn's Roost was able
+                                                                                to survive. Its government, based on some of the finest managerial
+   During the Periphery Rebellion, Wynn's Roost--and most of the Traders        traditions of the Terran Hegemony, kept the planet politically stable
+Domain, Onverwacht Province, and Blommestein Province--remained                 and established recovery policies that gradually filled in the gaps in
+loyal to the Star League. Their populations almost entirely hailed from the     Roost's industry and infrastructure. Unburdened by the Outworlds'
+
+                                                                             4
+
+
+                                                                                                                                                               Atlas
+
+Omniss movement, Wynn's Roost faced no objections to building a                                                                                                                                                is dangerous to breathe unprotected. It does not require complicated
+militia and hiring mercenaries, paid well thanks to the world's rich ore                                                                                                                                       technology to filter Roost's air and water, nor much to protect humans
+deposits. Unfortunately, that same industry made the world a prime                                                                                                                                             from the high UV, but these factors make civilization more expensive.
+target for pirates, who periodically managed to overwhelm the Roost's                                                                                                                                          Star League genetic engineering produced crops that thrive on the
+defenders to steal industrial equipment and, in particularly vicious                                                                                                                                           UV levels and effortlessly filter or even exploit sulfur compounds, but
+moments, shatter whole cities to discourage future resistance. After the                                                                                                                                       food is only one aspect of keeping humans alive on Wynn's Roost.
+native pirates of the Outworlds Wastes died off, military forces fleeing                                                                                                                                       Compounding those serious problems, Roost's single large moon
+the Succession Wars replaced them. Only the decades-long efforts                                                                                                                                               masses approximately five percent as much as Roost itself and orbits
+of the Outworlds Alliance, Federated Suns, and Draconis Combine                                                                                                                                                quite closely to the planet, leaving both tidally locked to each other.
+eventually suppressed the pirate threat, though (to the greater benefit                                                                                                                                        Wynn's Roost thus has an annoyingly long seventy-seven-hour day.
+of the Wastes) their desultory pirate hunting prevented the birth of any
+of several possible Bandit Kingdoms. Thus, it took Wynn's Roost until                                                                                                                                             Today, Wynn's Roost has a thriving population. Decades of relative quiet
+the thirty-first century to reach an adequate standard of living for its                                                                                                                                       have allowed technology, albeit of a low level, to become widespread.
+population; at that time, most of its homegrown technology was only                                                                                                                                            Industry is sophisticated and prolific enough to give the population a
+equivalent to Terra in the late twentieth century. The planet did even                                                                                                                                         good standard of living. Archaic fission reactors provide stable, plentiful
+better in the late thirty-first and early thirty-second centuries, recovering                                                                                                                                  power and allow Wynn's Roost to spread believable, terrifying rumors
+some elements of twenty-first and twenty-second century technology.                                                                                                                                            amongst piracy-minded neighbors that it has fission weapons. (In fact,
+                                                                                                                                                                                                               such weapons have never been used by the Roost, if they even exist. There
+   There were other reasons for Roost's slow recovery: it is not an overly                                                                                                                                     are convincing test sites, though.) As of 3130, crude deuterium-burning
+pleasant planet. From orbit, it appears serenely blue, brown, white, and                                                                                                                                       reactors are slowly replacing the fission reactors. The replacement is
+green, much like Terra, with plentiful water and an oxygen-nitrogen                                                                                                                                            slow because the government hopes to recover modern protium-fusing
+atmosphere. However, the ultraviolet level on Roost's surface is quite                                                                                                                                         designs "soon," though "soon" has been "just another decade" for the
+dangerous to terrestrial life and has stalled the advance of Roost's native                                                                                                                                    past half-century. Infrastructure is also in good shape; no urban dweller
+animal life from its oceans. Further, to the olfactory joy of visitors, Wynn's                                                                                                                                 wants for electricity, fresh air, or fresh water, and transportation and
+Roost is richer in sulfur than Terra. Geological and biological action fills                                                                                                                                   telecommunication networks are well developed.
+the atmosphere and oceans with sulfur compounds in parts-per-million
+levels, primarily sulfur dioxide and hydrogen sulfide. Many smaller                                                                                                                                               With plentiful petroleum and thriving industry, the "Roosters" have
+bodies of water are highly acidic, while in many areas the atmosphere                                                                                                                                          developed a car culture for long-distance travel, though their compact,
+                                                                                                                                                                                                               tented cities favor cleaner mass transit. Most cities, based on pre-
+
+                                                                                                                                                                                                                                                                The Orrery
+
+                                                                           SPARKLING                                                                                         CLARKE'S                                                                                      RIME SEA
+                                                                                 SEA                                                                                            BATH
+                                                                                                                                                                                                                                                                                                                                                          PATHAK SEA
+                                                                                                                                                    KrestoverW Y N N L A N D
+
+                                                                                                                                                                                                Mount Victrix
+
+                                                                                                                                                         THE   Pollack                                                       HYPERION
+                                                                                                                                                    GUARDIANS                                                                    SEA
+                                                                                                                                                                                                                                                                           KRYTHON SEA
+                      NGE
+              IJILIE                           RICHESS                                                                  Poet's Landing                         Veryl's Cove                                                                                                                                                BITTER FIELDS
+                  RA                                     SEA                                              NORTHERN                                                                                                                                                                                               OUNTAINS
+                                                                           ERMUELE GR                                                                                                        ERHEAD                                                                                                             M                                                     Alicea
+                                            H A M H A R B O I L U T R O N               EENS                          STACK                                                           HAMM CHES                                                                 Langstone
+                                                                                                Chupikev                     S                                                                                                                                                                                                                                          DEEPEN
+                                                                                                                                                                                          REA                                                                                                                                                                                      I
+                                                                                     ANAN                            SCHOLAR'S WASTE
+                                                                             A R C HS E A                                                  Chilton                                                                                                                                           AVOLLU                                                                         SEA NG
+                                                                                                                                                                                                                                                     TURNERLAND
+                         D                                                                                                        Mount Layell                                                                               STONECURTAIN MOUNTAINS
+DESO SML AA LL       AN         Distraction                                                                                                                    CON                                                                                 Turnerville             RANGE
+       TION       E L BROK         Point                                                                     TWOLAND                                               STA
+              ON                                                                                                                           T                            NT
+                                                                                                                                                                                    THORPETT'S                                                                  FO          THENT  V THRINLAKE                  Crane Rock
+                                                                                                                                                                                      HAUNTS                                                                               R            H ARVE E R D T A A N T
+                                                                                                                                                                                        RoostFusion                                                                                                                                                EDGE
+                                                                                                                                                                                           Factory                                                                                           ST H S I W L AT                                        REEF
+                                                                                                                                                                                                                                                                                                 LS H
+                      EN                                                                                                    INS                                              SEA                                                                     Corporate                                                                                 Cape
+                         HILL                                                                                       OPANGA MOUNTA                                                                                                                     Records                                                                             Consequence
+                             S                                                                                                                                                                                                                        Facility
+
+                                GRAY HILLS                                                                                                                                                                                    Mount                     LAKE                                                    KOHA SEA
+                                                                                                                                                                                                                             Grimbor                 MELLENCA
+
+                                                                                                          LAMNET                                                             ISLE OF                                                                 Mellenca                        ALLIN
+                                                                                                          WOOD H                                                             MISTS                                                                                                    FLATS
+                                                                                                                    Mount Nebula
+                                                                                                                 S
+
+                                                                                                                     GOWER GAP                                                                                                                                                       PINNACLE MOUNTAINS
+                                                                                                                    S
+                                                                                                                                                                                                                                                                                                                TH
+                                                                                                                               Edifice                                                                                                                                                                             RE
+                                                                                                                           ACKS                                                                                                                                                                                        EL
+                                                                                                                        RN ST                                                                                  Turner's Toe                                                                                                AN
+                                                                                                                    OUTHE                                                                                                                                                                                                      D
+
+                                                                                                                                                                                                                                                                                                                Tollin
+
+                                                                                                                                                                             5
+
+
+Atlas
+
+planned industrial sites, are deliberately located by rivers or oceans to      duels with its battleships, though assorted non-combat trials have
+benefit from inexpensive water transport. Roost uses fairly standard           been considered (under Contingency Plan"Dance Off"). Mostly, Wynn's
+ship designs, but its watercraft require unusually high corrosion              Roost tries to avoid trading with the Alliance or otherwise attracting
+resistance. Its relatively small population struggles to support a diverse     its attention, and is very polite to any Clan representatives (the "Dyson
+aerospace industry, so it has few large aircraft models and no regular         Doctrine"). Nuclear weapons, if they exist, are explicitly banned from
+supersonic intercontinental flights.                                           use against Clan threats because of the likely response.
+
+   The world's cities and towns possess features common to planets                The Roost's Hegemony-pattern government is nominally a
+with breathable, but tainted, atmospheres. Buildings tend to be                representative democracy, but most governance is handled by the
+close together and many business districts have streets roofed over            professional executive branch. The legislature is primarily a rubber stamp
+to provide a sealed, filtered environment. Because of the widespread           for regulatory and tax adjustments proposed by the executive branch
+use of internal combustion ground vehicles, the "tenting" between              departments, and something of an ombudsman to the public. The
+buildings also often serves as elevated roads while pedestrians,               past century has seen several unusually popular planetary Presidents,
+bicyclists, and electrified public transports travel below. This may           a role that is normally filled by faceless bureaucrats elected for up to
+convey the impression of an underground city and, depending on                 two seven-year terms by the populace on the basis of their civil service
+local geography, the common spaces may be excavated tunnels                    exam results. President Annald Russolillo (3031-3044) stood out for
+rather than tented. Most housing is in the form of condominiums                educational reforms, attracting foreign educators to shore up the school
+and row houses to exploit economies of scale in air filtration systems;        systems, and hiring foreign technical specialists to help industry. His
+it is a mark of modest wealth on Wynn's Roost to have a standalone             success was secured based on the recognition that while Wynn's Roost
+home. Similarly, it is a mark of civic pride for
+a community to have large, tented Terran-                                                                    has little hard currency for interstellar trade,
+normal parks and other public spaces. (The                                                                   it can lavish domestically-produced material
+Roost's modest technology means these tend                                                                   wealth on skilled immigrants, granting them
+to resemble large greenhouses rather than                                                                    large homes, high wages in planetary scrip, and
+the clear domes of more advanced planets.)                                                                   personal servants. The flamboyant President
+Buildings are typically slightly overpressurized                                                             Tanala Dyson (3059-3072) faced the thorny
+and entrances will feature antechambers                                                                      diplomatic and military problem presented by
+to block external air intrusion, though high                                                                 Clan Snow Raven, and developed the "Dyson
+traffic entrances often use air curtains. The                                                                Doctrine" that has guided Wynn's Roost since
+slightly acidic rain of the planet is harmless to                                                            then. Current President Christopher Gowens
+humans but led to widespread use of tile and                                                                 is in his second of two possible terms (ending
+acid-resistant brick fa�ades. The "Roosters"                                                                 in 3135) and is both a charismatic speaker and
+have used the opportunity to decorate their                                                                  an outstanding economist who engineered
+public buildings with amazing mosaics. The                                                                   Roost's economic boom of the 3120s. His "New
+prosperity of the last three generations has seen the construction of                                        Russolillo Skills Program" established the trade
+more conventional glass fa�ade skyscrapers of the type found across            mission on New Avalon and is attracting record numbers of skilled
+the Inner Sphere, but the older tile-and-brick buildings make the cities       immigrants from the Golden Five Worlds.
+of Wynn's Roost distinctive and colorful.                                         Aside from unusual acidity in some bodies of water and tainted
+                                                                               air, Wynn's Roost is a typical planet. It has varied terrain ranging from
+   The planet exports little except minerals such as germanium,                arctic wastes to tropical islands and vast forests. Ecosystems, mostly
+platinum, rhenium, and rare earth elements. Being two billion                  ignored by human residents, are in flux as imported, advanced
+years old, the planet's uranium has a high fraction of U235 without            animals run wild against the cruder native insect, amphibian, and
+enrichment, which eased the native development of fission reactors. It         plant life. Many native creatures have no defenses against pigs, dogs,
+also imports a trickle of advanced goods, especially military supplies.        and rats. Imports not modified to survive the Roost's sulfuric air and
+Only a handful of traders visit annually, all from Federated Suns mineral      ultraviolet light tend to fare poorly, but many imports were adapted
+companies. Attracting further traffic is difficult without an HPG. Wynn's      to the planet during the Star League.
+Roost established a trade mission on New Avalon in the thirty-second              Visitors curious about the continental naming system should be
+century in hopes of bypassing that HPG gap.                                    unsurprised to find that the planet's major landmasses and capital
+                                                                               city were named by founder Turner Wynn. The continents Oneland,
+   The planet has a relatively out-sized conventional militia, primarily       Twoland, and Threeland were originally named for his wives, but
+consisting of locally-built primitive tanks, mechanized infantry, and          after the polygamous arrangement ended in a bitter divorce that
+some large oceanic gunboats deployed for fast responses to pirate              cost him tens of billions, he ordered the continents renamed. Wynn
+threats. It is barely able to support a wing of aerospace fighters and         refused to ever call his wives by name again, instead referring to them
+rarely affords more than a company of mercenary BattleMechs. The               numerically, and applied that same rule to the continents. Wynn has
+militia has put a great deal of thought into combating its Raven               been treated reasonably well in planetary histories, and the residents
+Alliance neighbors, but has thus far been ignored in return. It has a          seem disninclined to change the naming scheme. "They're easy to
+variety of contingency plans for challenging Clan opponents to trials          remember," is a common explanation.
+favoring "Rooster" strengths, such as the planet's hostile terrain or sea
+
+                                                                            6
+
+
+A Time of War Adventure Seeds
+
+WE WANT YOUR BULLDOZERS                                                                          ACID TEST OF BATTLE
+
+Recommended Group Size: 2-6 player characters                                                    Recommended Group Size: 2 to 8 player characters
+
+Recommended Group Type: Military, Covert Ops                                                     Recommended Group Type: Military, Pirates
+
+Recommended Skill Levels: Green-Regular (Key Skill levels of 2-4)                                Recommended Skill Levels: Green-Veteran (Key Skill
+                                                                                                    levels of 1-6)
+   During the painful, generation-long demise of the Star League, from the Periphery
+Rebellion to the Amaris Coup to the final conquest of the last free Hegemony world in               Two final insults led President Younger Wynn V to take
+the 2790s, the colonial region of the Outworlds Alliance suffered.                               the Traders Domain into the 2835 secession. First, the
+                                                                                                 Outworlds Alliance impounded at Alpheratz a mercenary
+   By 2820, the critical imports that kept many worlds in the region alive, or at least          force hired by Wynn's Roost. The mercenaries were
+technologically advanced, were gone and vital systems were failing. The Outworlds                eventually driven out of the Alliance by legal threats.
+Alliance did not have the resources to support its sprawling corporate outback. In
+response, Wynn's Roost - which took its duties as capital of the Traders Domain seriously -         Then, in 2833, a pirate group (suspected to be
+developed emergency programs to build vital equipment for the worlds in its district. It did     mercenaries hired by Onverwacht) struck at the fusion
+not have enough to spare for neighboring districts, who were desperate enough to launch          reactor facility that Wynn's Roost had so painstakingly
+pirate raids on Wynn's Roost. These raids, and the lack of Alliance support, led Wynn's          built over the past decade. Besides the sheer difficulty
+Roost to secede in 2835 with the rest of the Domain, with the new nation retaining the           of constructing the factory in its highly defensible
+name,"Traders Domain."The Domain itself would wither away in the next generation from            location, an entire new school was founded and a
+planetary depopulation, further secessions, and the Domain's own inability to contain the        cadre of technicians and engineers trained to build
+pirate problem ("No defense, no taxes," was a common rallying cry by secessionists).             the reactors. The resulting reactors were crude and
+                                                                                                 not fit for even Age of War combat vehicles, but they
+   A typical raid of the era was Ammon's attack on Wynn's Roost in 2822. Ammon was               were precious, transportable fusion reactors that
+a habitable but cold world with little industry except shut down germanium mines. It             could power desperate colonies throughout the
+needed the earthmoving equipment built by Wynn's Roost to continue to mine coal                  Traders Domain.
+and stay warm. One alternative--evacuating Ammon's 55,000 inhabitants to a warmer
+world--was unthinkable to the tenacious residents. Meanwhile, Wynn's Roost had no                   The novice pirates planned to execute a quick
+need for germanium but many needs for the newly-built earthmoving equipment, as its              combat drop into the factory's hellish terrain, and then
+Star League-era vehicles were all but dead.                                                      call in their spheroid DropShips for recovery once the
+                                                                                                 defenders were suppressed. Historically, the terrain--
+Complications: A few obstacles for players to tackle.                                            including particularly dense sulfuric fumes and acidic
+                                                                                                 waters--got the better of the pirates and they called
+Amateur Spies: Ammon was two jumps from Wynn's Roost. It knew the Roosters were                  in their DropShips early. One DropShip pilot panicked
+   building crude diesel-and-hydraulic earthmovers to replace their fusion-and-myomer            when they encountered hostile defenders on the
+   WorkMechs, and that the planet's militia was deployed trying to aid other Traders Domain      planned landing field (the factory's parking lot) and
+   planets. What Ammon didn't know was where the factories were or what defenses were            juked sideways into the factory. The factory--or rather,
+   left. The spy cell established by Ammon consisted of librarians and sheriff's deputies due    the flaming rubble the 11,300-ton pirate Mule reduced
+   to a lack of more skilled investigators, so it would be easy for Rooster police officers to   it to) also held the critical training school and the skilled
+   respond to a company alarmed by phone inquiries about its locations and security.             personnel taking shelter there.
+
+Save the Children...and Bulldozers?: The city of Turner's Toe was on a vaguely toe-shaped        Complications: A few obstacles for players to tackle.
+   peninsula on the northern coast of Threeland. It was popular because it enjoyed pleasant,
+   constant trade winds, and had warm, nonacidic waters on an excellent deep water harbor.       It Stings: To aid in its defense, the factory was located
+   Its spaceport warranted a small militia detachment, while its factories often had facilities     on an island in a dormant volcano's lake-filled
+   for employees such as daycare centers. When Ammon's militia-turned-pirates burst from            caldera. Like many lakes in volcanic regions of
+   the holds of an innocuous Mule, the Rooster militia rallied to stop them, only to find the       Wynn's Roost, the sulfurous waters were highly acidic
+   invaders looting earthmovers and wandering a factory filled with civilians.                      and uncomfortable for the factory's architects and
+                                                                                                    maintenance personnel. The terrain was difficult for
+   Tips: See Wynn's Roost Trace Tainted Atmosphere on p. 10. Wynn's Roost does not                  anything but infantry, while the water and heavy
+have a lethal atmosphere, but it can harm humans over long exposures. Also, this is an              fumes were difficult for anything but BattleMechs.
+excellent chance to play amateur pirates and give players a chance to experience the
+early Succession Wars' piracy that helped devastate Periphery economies.                         Patrol Boats: The defenders have spent a long time
+                                                                                                    considering how to defend the factory. It is not
+                                                                                                    fortified or underground, as the island's geology is
+                                                                                                    unsatisfactory for underground structures, but a
+                                                                                                    challenging number of missile-armed patrol boats rove
+                                                                                                    the sizable lake, and tanks reinforce the site's infantry.
+
+                                                                                                    Tips: Recommended maps included River Delta/
+                                                                                                 Drainage Basin #1 and #2, and Large Lakes #1 and #2
+                                                                                                 (MS4, MSC1). Treat elevation changes as sheer cliffs
+                                                                                                 (see p. 39, TO) and see the Terrain rules on p. 10 for
+                                                                                                 environmental suggestions.
+
+7
+
+
+Rules Annex
+
+   The following section is designed to assist both players and               to charge its K-F drive while in system (using only its jump sail).
+gamemasters in using this series to create games and/or campaigns             Particularly large and/or unstable stars can be prone to odd lighting
+based on Wynn's Roost. The following rules primarily rely on the              effects that can affect combat, such as glares and solar flares. Rules
+players' understanding of the core game rules found in Total Warfare          for Glare and Solar Flare effects may be found in Tactical Operations
+(TW), Tactical Operations (TO), and A Time of War (AToW) but additional       (see p. 58, TO).
+references may be made to Strategic Operations (SO) and other
+rulebooks.                                                                       Position in System indicates how many orbital positions away from
+                                                                              the star the world orbits; an "orbital position" may be held by other
+   Players and gamemasters alike should realize that these rules are          planets or asteroid belts.
+substantially less rigid than core rules. Players creating tracks and
+scenarios using the material in this annex are encouraged to accept,             The Time to Jump Point indicates how many days' worth of travel
+modify, or even completely ignore these guidelines if they prove              DropShips accelerating (at 1 G, the same acceleration produced by
+too cumbersome.                                                               gravity on Terra) would take to travel from the system's standard zenith
+                                                                              or nadir jump points to the world. This transit time includes a mid-point
+USING PLANETARY DATA                                                          turnover and 1-G deceleration rate as well, which are standard transit
+                                                                              rates to and from most worlds. Longer distances between the world and
+   The world featured in this product was presented with a block of           its local jump point mean longer transit times for incoming vessels and
+basic planetary data. This data provides key details that players can use     thus more time for local defenders to arrange defenses once they realize
+to further tailor their game play, reflecting the unique features of the      there are inbound attackers.
+world. The following rules identify the core rules that apply, based on
+the indicated world data.                                                     NUMBER OF SATELLITES
+                                                                                 This line indicates how many natural satellites (moons) the world
+   Across the Ages: It should also be noted that many of the worlds
+presented in this series will have data that actually changes greatly         has (and their names, if applicable). Many orbital facilities may be
+over time--as in the case of Lone Star, which radically changes               found in the LaGrange Points (regions where the gravitational forces
+between 2822, 2825, and beyond. Players and gamemasters should                between the planet and its moon or moons cancel each other out),
+thus account for the time period their games are set in when using            and some of these same points (specifically, places near the L-1 points)
+worlds that have such variable data values.                                   are occasionally used as "pirate points" by daring raiders who wish to
+                                                                              radically cut down transit times and local defense preparations.
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT                                                               In night combat situations, worlds with one or more moons or
+                                                                              rings may produce lighting effects caused by solar reflections off
+   These lines are most pertinent to the advanced aerospace aspects           the lunar surfaces (depending, of course, on lunar phases), while
+of gameplay defined in Strategic Operations, and will generally have no       worlds without any moons at all may present equally distracting
+impact on games that focus entirely on ground combat.                         effects. To reflect these possible effects as applicable, see the
+                                                                              Full Moon Night, Moonless Night, or Pitch Black rules, on p. 58 of
+   Star Type identifies the color, size, and stability of the world's         Tactical Operations.
+primary star, as well as how long an arriving JumpShip requires
+
+                                                                           8
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                    HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct effect on the performance of virtually        the planet, indicating its ability to transmit signals to other systems
+                                                                                nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds           and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran         forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are            by most civilized realms, even in the post-Clan Invasion eras.) Class A
+significantly lighter. The full effects of gravity on combat may be found       stations reflect major interstellar communications hubs, while Class B
+on p. 55 of Tactical Operations.                                                stations usually send transmissions in massive bundles less frequently.
+                                                                                Although any HPG can send an emergency signal to a nearby system
+ATMOSPHERIC PRESSURE                                                            within hours of an attacking force's discovery, many raiders target worlds
+   This detail describes the relative density and breathability of the          with Class B stations (or no stations at all), in the hopes that their arrival
+                                                                                will raise the alarm among nearby systems more slowly. Assault forces,
+local atmosphere, and can have a profound impact on game play if the            meanwhile, may target Class A worlds in an effect to secure a realm's
+atmosphere is anything but "Standard (Breathable)". Thinner or Thicker          communications hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay and
+may even have an impact on weather conditions. Likewise, atmospheres               Native Life describes (in very basic terms) the highest level of native-
+classified as Tainted or Toxic can affect how various combat units'             born life forms the world has. More life-barren worlds in the Inner
+function and suffer damage in game play. For rules covering Atmospheric         Sphere may be host only to microbes or plants, while more evolved
+Pressure, see pp. 54-55 of Tactical Operations for pressure variations, and     planets often host their own species of animal life up to and including
+p. 56 of Tactical Operations for Tainted and Toxic Atmosphere effects.          mammals. Though this rarely impacts a planetary campaign, it cannot
+                                                                                be ignored that many local creatures can pose a threat--or a boon--
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                        to raiders and invaders in some circumstances, ranging from being a
+   A world's Equatorial Temperature helps define whether the world can          source for local food in the event of supply shortage, or a hazard to
+                                                                                establishing secure perimeters while operating outside of vehicular
+be broadly classified as hot, warm, or cold by indicating the temperate         protection. This detail, however, does not cover introduced species the
+(in degrees Celsius) it averages at the equator--typically the warmest          human population may have imported to the world, so while a target
+region on the planet's surface. Temperatures at the north and south             world may be host only to native-born trees, horses originally raised on
+pole of most worlds may average as much as 30 degrees colder than               Terra may yet make an appearance.
+at the world's equator, but it is always important to know that local
+conditions such as weather and terrain can vary these averages                     Population defines the number of humans estimated to be living on
+somewhat. Nevertheless, the equatorial temperature helps players                world. Worlds with particularly high populations--those numbering in
+gauge whether much of the world will likely be arctic, tropical, desert,        the billions--are often highly developed, with many major cities. Sparsely
+and so forth. If gameplay falls in regions where temperatures are               populated worlds--with populations in the millions or less--are less likely
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature            to have major cities than they are small towns or even tiny outposts and
+rules (see p. 62, TO), will apply.                                              domed arcologies. As a more densely populated world often raises the
+                                                                                threat of local armed resistance or merely more eyes to spot incoming
+   Surface Water reflects the percentage of the world's surface that is         invaders and more voices to raise an alarm, raiders tend to target less
+covered in water, and essentially defines whether the world might be            populace worlds, while invaders often attempt to secure the greater
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky         manpower and infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or         SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,                The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,                broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy               series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.            in this code versus "D"s and "F"s will generally denote a world that is
+                                                                                more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                                  than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                    role-playing aspects of game play, an in-depth explanation of this code
+                                                                                structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                        LANDMASSES AND CAPITAL CITIES
+                                                                                   The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which       identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations          listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of          located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these           speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot            other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             9
+
+
+Optional Rules
+
+                                       The following additional special rules are intended to provide
+                                    further flavor to games set on the world featured in this product.
+                                    For the most part, these rules may be considered advanced and
+                                    optional, as they primarily reflect conditions and/or features
+                                    unique to this one planet or planetary system.
+
+                           WYNN'S ROOST TERRAIN
+
+                                       Wynn's Roost possesses terrain typical of other inhabited
+                                    worlds. The various terrain tables found on p. 263, TO are
+                                    reasonable representations of the planet.
+
+                                       In areas plagued by higher volcanic activity, it may be worth
+                                    modifying the terrain by substituting hazardous liquid pools for
+                                    water (see p. 49, TO; class 1 recommended), though elsewhere the
+                                    water is not particularly dangerous, even to unprotected humans.
+                                    In the vicinity of such waters, the atmosphere is often sufficiently
+                                    tainted to use the tainted (poisonous) atmosphere rules (see p.
+                                    56, TO), though in other locations it is a long-term nuisance as
+                                    discussed below.
+
+                           WYNN'S ROOST
+                           TRACE TAINTED ATMOSPHERE
+
+                                       In most areas of Wynn's Roost, the atmospheric sulfur
+                                    compounds are a mild nuisance, though that can fluctuate
+                                    suddenly depending on the weather and volcanic activity. These
+                                    traces do not rise to the level of tainted atmosphere (see p. 56,
+                                    TO) and are thus irrelevant to a Total Warfare or Alpha Strike game.
+                                    It is comparable to a trace-level tainted atmosphere (see p. 238,
+                                    AToW).
+
+                                       However, it is incorrect to dismiss the sulfur compounds as
+                                    merely a bad smell that causes "no permanent harm." First, the
+                                    atmosphere threatens characters unprotected by respirators
+                                    with a 1S/1C attack once per two hours of exposure. (At the
+                                    gamemaster's discretion, an exercising character--one who
+                                    is hiking, running, or swimming during most of an exposure
+                                    period--risks such damage every 15 minutes.)
+
+                                       Second, long-term exposure of six days or more may cause
+                                    permanent lung, eye, and skin injuries represented by a disease
+                                    (see p. 247, AToW) with slight effects (-1 to BOD or RFL, or Poor
+                                    Vision Trait, at the gamemaster's discretion). This damage will not
+                                    heal on its own, instead representing permanent lung, skin, or eye
+                                    damage. Over a period of years, lung or skin cancers may develop,
+                                    the latter exacerbated by the high ultraviolet light on the surface
+                                    of Wynn's Roost.
+
+                                       It is thus a point of etiquette on Wynn's Roost that one does
+                                    not hold open exterior doors to flood a building with exterior
+                                    atmosphere (or challenge its filters and air curtains). Another
+                                    point of etiquette is based on the fact that long-time residents of
+                                    the planet do not have burned out senses of smell, but seem quite
+                                    adroit at separating the flatulent smell of the local atmosphere
+                                    from actual gastrointestinal emissions. The 2820 Ammon pirate
+                                    spy ring was broken because one of the spies who otherwise
+                                    blended in with the Roosters attempted to repeatedly blame
+                                    building leaks for his own gaseous leakage. A native Rooster
+                                    would have realized it was a hopeless excuse to make.
+
+              10
+
+
+                                                                                                                                                                                                                                                                              11
+
+                                                                                                                                                    WYNN'S ROOST
+
+                                                                                                                                                                                                                                                                The Orrery
+
+                                                                           SPARKLING                                                                                         CLARKE'S                                                                                      RIME SEA
+                                                                                 SEA                                                                                            BATH
+                                                                                                                                                                                                                                                                                                                                                          PATHAK SEA
+                                                                                                                                                    KrestoverW Y N N L A N D
+
+                                                                                                                                                                                                Mount Victrix
+
+                                                                                                                                                         THE   Pollack                                                       HYPERION
+                                                                                                                                                    GUARDIANS                                                                    SEA
+                                                                                                                                                                                                                                                                           KRYTHON SEA
+                      NGE
+              IJILIE                           RICHESS                                                                  Poet's Landing                         Veryl's Cove                                                                                                                                                BITTER FIELDS
+                  RA                                     SEA                                              NORTHERN                                                                                                                                                                                               OUNTAINS
+                                                                           ERMUELE GR                                                                                                        ERHEAD                                                                                                             M                                                     Alicea
+                                            H A M H A R B O I L U T R O N               EENS                          STACK                                                           HAMM CHES                                                                 Langstone
+                                                                                                Chupikev                     S                                                                                                                                                                                                                                          DEEPEN
+                                                                                                                                                                                          REA                                                                                                                                                                                      I
+                                                                                     ANAN                            SCHOLAR'S WASTE
+                                                                             A R C HS E A                                                  Chilton                                                                                                                                           AVOLLU                                                                         SEA NG
+                                                                                                                                                                                                                                                     TURNERLAND
+                         D                                                                                                        Mount Layell                                                                               STONECURTAIN MOUNTAINS
+DESO SML AA LL       AN         Distraction                                                                                                                    CON                                                                                 Turnerville             RANGE
+       TION       E L BROK         Point                                                                     TWOLAND                                               STA
+              ON                                                                                                                           T                            NT
+                                                                                                                                                                                    THORPETT'S                                                                  FO          THENT  V THRINLAKE                  Crane Rock
+                                                                                                                                                                                      HAUNTS                                                                               R            H ARVE E R D T A A N T
+                                                                                                                                                                                        RoostFusion                                                                                                                                                EDGE
+                                                                                                                                                                                           Factory                                                                                           ST H S I W L AT                                        REEF
+                                                                                                                                                                                                                                                                                                 LS H
+                      EN                                                                                                    INS                                              SEA                                                                     Corporate                                                                                 Cape
+                         HILL                                                                                       OPANGA MOUNTA                                                                                                                     Records                                                                             Consequence
+                             S                                                                                                                                                                                                                        Facility
+
+                                GRAY HILLS                                                                                                                                                                                    Mount                     LAKE                                                    KOHA SEA
+                                                                                                                                                                                                                             Grimbor                 MELLENCA
+
+                                                                                                          LAMNET                                                             ISLE OF                                                                 Mellenca                        ALLIN
+                                                                                                          WOOD H                                                             MISTS                                                                                                    FLATS
+                                                                                                                    Mount Nebula
+                                                                                                                 S
+
+                                                                                                                     GOWER GAP                                                                                                                                                       PINNACLE MOUNTAINS
+                                                                                                                    S
+                                                                                                                                                                                                                                                                                                                TH
+                                                                                                                               Edifice                                                                                                                                                                             RE
+                                                                                                                           ACKS                                                                                                                                                                                        EL
+                                                                                                                        RN ST                                                                                  Turner's Toe                                                                                                AN
+                                                                                                                    OUTHE                                                                                                                                                                                                      D
+
+                                                                                                                                                                                                                                                                                                                Tollin
+
+
+                                                                         A01
+
+              1                                                     B01  B06                                              3
+
+                                                 C01                                         D06                                                                               C06
+                                                                                         D04
+                                            D01                     D03                                                                                              D06  SPA
+                                                                                 C06
+                                                                              C03
+
+                          E01                    E02                                     F04          E05  E06                                             E06                 E07
+                                                                              E04
+                     F01                    F02                     F03                                         F05                              F06                 F07
+
+                          G01                    G02                     IJILIE             NGE                      G05                                   G06ERMUELE GR       G07
+                                                                             RA                                                                                         EENS
+                                                                                         H04                         RICHESSG04
+                                                                              G03                                              SEA                                              Chupikev
+                                            H02                     OH03                                                                                             H07
+                                                                                                                  H A M H A R B O I L U T R O N                R C H EA AN
+                                                                                                                H05                              H06         AS
+
+                                                      DESO SML AA LLN E L A N DJ03                                   Distraction
+                                                             TION                                                       Point
+
+                                                 I02                                     J04          I04            I05                                   I06                 I07
+
+                                                                                 BROK       EN                  J05                              J06                 J07
+                                                                                               HILL
+                                                                              I03                  S
+
+              N                                                                          L03          K04            GRAY HILLS                            K06                 K07
+                                                                              K03                                    K05
+
+                                                                         2                                      L05                              L06                 L07  L08
+
+KEY KEY                   WATER                                                                       M03            M05                                   M06  M08
+                          DESERT
+          PLAINS          ARCTIC                                                                                N03                              N06  N08
+
+      Plains
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                      O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                                P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                             SEA                                                                                                                                                                         N18
+                                                          HYPERI
+
+                                                                                                                      Turne
+                                                                                                                                            Cor
+                                                                                                                                               Re
+                                                                                                                                                  Fa
+
+                                                                                                                                                             Mount
+                                                                                                                                                                Grimbo
+
+                                                                                                                                                                         Mel
+                                                                   TO N E C U F16 H16 R TA I N M O U N TA I N S J16 L16 N16
+     7                                                                                                      S O18                                                                                                                                  P01
+
+                                                                                      G15                         I15                     K15                                                                         M15  Turner's Toe       O13
+
+                                                                   F15                    HA REACHES  H15         THORPETT'S       J15                                                      L15                                          N13
+                                                                                       MMERH                         HAUNTS
+                   BATH   E16                                                         EAD
+               CLARKE'S                                                                                                     RoostFusion
+                          E14                                                         G14                                      FactoryI14 K14                                                                         M13
+                   W Krestover Y N N L A N D
+               D16                         Mount Victrix                                                                    SEA                ISLE OF
+                                                                                                                                                  MISTS
+               D14                                                 F14                                H14                          J14                                                      L13
+                                                                                                                                                    6
+          C16                                             Pollack                                                      TANT
+                                                                                                                    NS
+          C13             E13                                                         G13                         COI13                   K13
+
+A01  B16                                                                Veryl's Cove
+
+     B11       D13                                                 F13                                H13                          J13
+
+          C11             E12                                                         G12                         I12                     K12
+
+                                                          THE                                                                                                                               L13
+                                                             GUARDIANS
+               D11                                                 F12                                H12                          J12                                                      L12
+
+                                                                                                                                                                                                                      M13
+
+                          E11                                                         G11                         I11           D         K11                                                                         M11
+
+                                                                                                                                N            NS                               Mount Nebula     GOWER GAP     Edifice                   N13
+                                                                   M O F11 H11 J11 U N T A N G A T H E R A N I S                                                                            L11
+                                                                                                                                                                                                                           TAC K S N11
+
+     5                                                                                                                          LA                                                                                                                 P01
+                                                                                                                                       T
+                                                                                      G10 I10 O P K10 OU O13 M10 O08
+                                                                        Poet's Landing                            Mount Layell                                                                            S
+
+                                                                   F10       NORTHERN STACKS          H10                       O  J10                                                      L10                                          N08
+                                                                                             SCHOLAR'S WASTE
+                          E11                                                                                                   W               WOODS
+                                                                                                         Chilton                             MNETH
+                          E09                                                         G09                         I09                     K09                                                                         M08
+                                                                                                                                             LA
+               D11                                                                                                              T
+
+               D09RKLING                                           F09                                H09                          J09                                                      L08
+                     SEA
+          C11
+
+          C08             E08                                                         G08                         I08                     K08
+
+A01  B11                                                                                              v                                                                                     4
+
+     B06       D08                                                 F08                                    A NH08                   J08
+                                                                                                                A
+
+
+                                                       E01                            Alicea
+
+0110                                                   E24                            G24                    SEA                 I24                                                       K24                                         M23
+                                                                                                          PE
+                                 D01
+                                                                                                       DEE
+                                 D24                        F24                                               H24                                     J24                                               L23
+                                                                                                                       10
+                            C01
+
+                            C23                        E23                            G23                                        I23                                                       K23
+
+      A01  B01                             PATHAK SEA
+
+           B21                   D23                        F23                                               H23                              J23
+
+                            C21                        E22                            G22                                        I22                                                       K22
+
+                                                                                                                                                         Cape                                           L23
+                                                                                                                                                            Consequence
+                                 D21                        F22                                               H22                                     J22                                               L22
+
+                                                                                                                                 Crane Rock                                                                                            M23                 T
+                                                                                                                                     EDGE                                                                                                             HR
+                                                       E21                            G21                                                REEFI21                                           K21                                         M21       EE
+                                                                                                                                                                                                                                            LA
+                                                                                      BITTER FIELDS                                                                                                                                    ND   N23
+                                                                                           MOUNTAINS
+                                                            F21                                               H21                              J21                       KOHA SEA                       L21                                 N21
+
+           9                                                                                                                                                                                                                                                  O23  P01
+
+                                                                                      G20                                        I20                                                       K20          PINNAC L E M O U N TA I N S 8  M20  Tollin            O18
+
+                                                            F20                                               H20                              J20                                                      L20                                 N18
+
+                                                       E21                                            AVOLLUTURNERLAND
+
+                                                       E19                            G19                                        I19  HIL A LS T H                                         K19                                         M18
+
+                                 D21                        ION                                                                                DANT SW                      ARV                  FLATS
+                                                                                                                                                                         EST                  ALLIN
+                                 D19                        F19K R Y T H O N S E A A                          H19                                     J19                                               L18
+                                                                                                                                      H V E R THRINTAKE
+                            C21  RIME SEA                                                                               RANGE            LA
+
+                            C18                        E18                            G18                                        I18                                                       K18
+
+      A01  B21  The Orrery                                                                                                       RTHENT
+
+           B16                   D18                        F18                            Langstone          H18                     FO       J18
+
+                            C16                        E17                            G17                                        I17                                                       K17
+
+                                                                                                                                                                                 MELLENCA               L18
+
+                                 D16                        F17                                               H17                                     J17                LAKE                           L17
+
+                                                                                                                        erville                rporate                                        llenca                                   M18
+                                                                                                                                                  ecords
+                                                       E16                            G16                                        I16                 acility                               K16                                         M16
+
+                                                                                                                                                                         t  or
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901                      1001          1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902                      1002          1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903                  N PP1003+6 +6     1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904                      1004          1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905                      1005        +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                                 P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                            1507
+  0108  0208  0308  0408     0508  P
+  0109  0209  0309                                                                                                                                                                      O03
+                                               P                                P                                                                                                       O23
+
++0                                                                                                                                                                                P01 +0
+                                                                                                                                                                                 N
+                                                                           H02                              J03        ING       K03                     M03
+                                         F01                               H01                              J02                  K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                                        L03                     N03
+                                                        G25                                                                                         L02                     N01
+                                                                                                            J01
+                                                                           H25                                                   K01                     M25
+                                                                                         I25
+                                                                                                                                                    L01                     N23
+                                                                                                            J25
+                                                                                                                                 K25
+
+                                                                                                                                                    L25

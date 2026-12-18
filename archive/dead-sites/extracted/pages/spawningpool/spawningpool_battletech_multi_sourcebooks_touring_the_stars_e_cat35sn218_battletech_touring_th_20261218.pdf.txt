@@ -1,0 +1,915 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN218%20Battletech%20-%20Touring%20The%20Stars%20-%20Old%20Kentucky%20%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn218_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN218 Battletech - Touring The Stars - Old Kentucky [2016].pdf
+
+TOURING THE STARS
+
+OLD KENTUCKY
+
+                                                                                                 A BATTLETECH SOURCEBOOKS COMPANION
+
+
+     BATTLETECHTM
+
+          TOURING THE STARS
+
+OLD KENTUCKYTM
+
+Under License From                                                                                                                                               E-CAT35SN218
+
+                                                                             �
+
+                                             �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Old Kentucky, Classic BattleTech, BattleTech,
+                                       BattleMech and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or
+
+                                           other countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger ongoing campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather,
+and flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your
+game experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                             STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian               SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall, David
+Kerber, Josh Perian, Geoff Swift, Chris Wheeler.
+
+Special Thanks: An extra special thanks to
+Herb for putting up with my continuity headaches,
+and turning the Touring the Stars drafts into
+something presentable.
+
+                                                    3
+
+
+                                            Atlas
+
+OLD KENTUCKY
+
+Star Type (Recharge Time): G3V (184 hours)
+Position in System: 4 (of 6)
+Time to Jump Point: 8.53 days
+Number of Satellites: 2 (Foster, Rowan)
+Surface Gravity: 1.1
+Atm. Pressure: Thick (Breathable)
+Equatorial Temp: 45�C (Very Hot)
+Surface Water: 56 percent
+Recharging Station: None
+HPG Class: B
+Highest Native Life: Mammal
+Population: 1,103,000,000
+Socio-Industrial Levels: B-C-C-B-C
+Landmasses (Capital City): Argos, Dargo
+
+  (Lexington), Nugget
+
+   Old Kentucky was a very early colony of the Terran Alliance, with         to raw colonial planets. By 2246, Old Kentucky had sunk into abject
+the first scientific teams landing in 2133 and colonization beginning        poverty and was even facing famine. Agriculture should not have
+in 2138. The colony, distant by the standards of the era, was entirely       been hindered by the Declaration, but the planetary government
+settled by citizens of the United States of America. At that time, the       had seized the many Terran-owned farms and handed them to
+Alliance had not centralized power. Rather, the Osaka Agreement              government supporters who were much better political ideologues
+meant that voting power in the Terran Alliance Parliament was                than agronomists. Local leaders avoided an overthrow for several
+determined by a formula weighted in favor of population and wealth.          years by directing blame toward the United States and "its masters
+In 2138, America was the third most populous nation after China              in Geneva," but entrenched interests paralyzed the government from
+and India, thanks to the fragmentation of former third-place holder          launching the required reforms.
+Indonesia, and was second richest behind China.
+                                                                                Silviu Capreanu ended the deadlock. A third generation colonist,
+   America could thus afford to settle planets without the need              he had the family and native credentials that mattered in the post-
+to share them with other nations, and did not need Alliance                  independence political environment despite having no roots in
+administrators to handle issues with rival nations. Such was the case        Terran America. His family had immigrated to Old Kentucky from the
+with Old Kentucky.                                                           Terran nation of Romania, a point raised ineffectually by opponents.
+                                                                             His method for ending the political deadlock was to court an alliance
+   Ironically, Old Kentucky was as much a demonstration of its settlers'     with Sarna.
+rejection of the United States as it was a demonstration of America's
+dismissal of "that trade alliance of convenience." Recent historical            The Supremacy was, in fact, very generous with Old Kentucky,
+research has found that the colony's obscure name is a statement by          rather than immediately asserting its usual dictatorial rule. Just a
+the settlers that they were not founding a new, improved version of          few years earlier, the world had been one of the wealthiest and most
+their home province, but rather attempting to recreate the old ways          developed in the region, and little of its industry and infrastructure
+that (they imagined) existed before the "current demagogues and              had been ruined by independence. The Supremacy was essentially
+populists ran the nation into the ground."                                   gaining that industry at firesale prices, so any growth would mean
+                                                                             significant profits.
+   Like many colonies, the Demarcation Declaration devastated Old
+Kentucky because the colonists had spent more time talking about                After the Old Kentucky senate ratified the alliance, Capreanu was
+independence than preparing for it. Most local industries were               appointed as the "ambassador" to the Supremacy. He oversaw the
+heavily dependent on components from Terra and a significant share           establishment of a few Supremacy institutions on Old Kentucky,
+of the population had received welfare in various forms, especially          specifically a better interstellar business bureau, a trade delegation,
+"colonial development stipends" meant to lure comfortable Terrans            and a medical relief organization. As hoped, Capreanu and his
+
+                                                                          4
+
+
+                                                                                                                                            Atlas
+
+Sarn backers were able to buy up the destitute industries of Old                                                                                                            During the Star League era, the population sought the untapped
+Kentucky and revive them with relatively inexpensive shipments of                                                                                                        mineral wealth of the lands outside the arctic and antarctic regions,
+new tools and parts. This made them wealthy, but more importantly                                                                                                        building sealed cities to survive the blistering heat. The good centuries
+began re-employing large numbers of Old Kentuckians, who loved                                                                                                           halted abruptly in the 2780s as the FWL Navy bombarded the planet,
+Capreanu as a result. The world's health care system was revived                                                                                                         using precision orbital fire to gut its major industrial centers and leave
+on the efficient, inexpensive Supremacy model. The better business                                                                                                       millions of citizens to swelter to death in the powerless equatorial
+bureau was used to eliminate the rampant corruption in Old                                                                                                               cities. Old Kentucky had the dubious honor of being the target of the
+Kentucky's private sector. With these successes, Capreanu breezed                                                                                                        only gigaton-range nuclear device used in anger (aor ever used at all)
+into the planetary presidency in 2248 and firmly wedded the world                                                                                                        in 2787, when the Free Worlds eliminated a vast equatorial wind farm.
+to the Supremacy.                                                                                                                                                        The weapon failed to cow the Confederation as hoped, but it paved
+                                                                                                                                                                         the way for a bluff that scattered the planetary militia ahead of the
+   Old Kentucky found itself welcoming waves of immigrants seeking                                                                                                       League's 2788 conquest (see The Bomber Comes at Midnight, p. 8).
+its new prosperity. The culture and loyalty of the planet fundamentally
+changed in the last decades of the twenty-third century such that it was                                                                                                    Unlike its fiery resistance five hundred years earlier, Old Kentucky was
+utterly loyal to the Sarna Supremacy. (And utterly loyal to Capreanu,                                                                                                    a sullen, mostly quiet occupied world of the League. The Maskirovka
+who died in office in 2297 at the age of 103. To this day, statues and                                                                                                   was eventually able to generate a substantial resistance force to aid the
+paintings of him are common across the planet.)                                                                                                                          2888 Capellan liberation. The liberated world was a shadow of its Star
+                                                                                                                                                                         League-era self, but its now-primitive industries were again numerous
+   Because of that loyalty, Old Kentuckian troop levies were found                                                                                                       and its polar infrastructure had mostly been rebuilt.
+on all fronts of the Capellan-Supremacy War (2305-2309). Its militias
+and guerillas fought rabidly against the Capellan Commonality and                                                                                                           The modest prosperity of the early thirtieth century was not to
+Free Worlds League troops who arrived to "liberate" Old Kentucky                                                                                                         last. Repeated Free Worlds raids robbed Old Kentucky of critical
+from the "tyrannical" Supremacy. The planet also steadily bled its                                                                                                       factory equipment and infrastructure such as fusion plants faster
+occupiers with smaller acts of defiance, ranging from poisoned food                                                                                                      than the world could rebuild them. Confederation leaders were less
+handed out by children to roadside bombs. On the other hand, that                                                                                                        interested in the world's prosperity than lining their own pockets,
+loyalty meant Old Kentucky scarcely grumbled at Sarna's decision                                                                                                         which engendered a culture of corruption and strangled numerous
+to join the Capellan Confederation. Its leaders had spoken. The new                                                                                                      reconstruction opportunities.
+social order of Norman Aris erased the last vestiges of the original
+planetary culture.                                                                                                                                                          During the Fourth Succession War, the planetary diem secretly
+                                                                                                                                                                         negotiated with the Federated Suns for fear of the Free Worlds League.
+
+                                                      Padutropolis                                                                                                                                                                                                                                                                     Deereye
+
+                                                                                                                                                                                                                         Booneport
+
+                                                        Maskirovka                                                                John Churchill                                                                         Bettytown                                                                                                PAL  ACHIAN MOUNTAINS
+                                                      Training Facility                                                                Downs                                                                                                                                                                                           McCoyville
+
+                                                                                                                    Jurdanville                                                                                                                                                                                               AP
+
+                                                                         Jessamine                                                                                                                 RANGE                 NYQUIELD IS ST                                                                                  OLD
+                                                                                                                                                                                                 ES                         F
+                                                                                                                                                           Swantropolis                                                                                                                                                  NUGGET
+
+Nationsboro                                                                                                                                 NORTH BOWLING                       BUREN
+                                                                                                                                                   BAYS                              BAT
+  HERRINGTON
+        MAIN                                                                                                                                                                                     Weatherby
+
+                                                                                                                                                                                                                                                                                                                                    Hatfieldtown
+
+                                                                                                                                                                                  TURKEYNECK SANDS                             OF ARGO              BLUEBO  WOOD                                                                  MINER'S SANDS
+                                                                                                                                                                                                                         GULF                       WATERS  JUN FORD
+                                                                                                                                                                                 BARREN                                                                                                                                                        Sand Cave
+                                                                                                                                                                                  JUNGLE                                              Stone Castle               GLE                                                                            Junction
+                                                                                                                                                                                                                                                                           Crowville                                              M O O N C S O H I N E
+                                                                                                                  Snellen                                                             Clarkxiang                                                                                                                      S                 VE
+BUSHMILL                                                                                        DIAMOND                                                           PRETTY SARO   (O'Connor Tong HQ)                       BOURBONSPLASH PEAKS                                                                       RAIT
+                                                                                                                                                                                                                                                                                                              ANSE ST         J U L E P J U N G L E Elmerville
+                                                                                                 W I N D S H I E L D P I S L A N D E A K S                 BOWLING                                                          ARGOS
+                               CUMBERLAND                                                                                                                     MAIN                                                                            AKES                                       Yihuqiaoxiang
+                                     MAIN                                                                      Knob Creek                                                                                                                SILVERL
+          Huntspoint                                                                                       Armament Range                                                                        "Fist of Kenyon"                                      Mount Craig             Fort Elias Liao (Knox)                                  RAN'L STRAITS
+                   SQUATCHOLM                                                                                                                                                                    Detonation Site                                                                  Duchy Regional
+                                                                                                     LORIX                                                                                                                                            Maskirovka                  Training Center
+                                                                                                     ISLES                                                                                                                                          Training Facility
+                                                                                                                                                                                                 M A R I K M A D E B AY  CORNDRIED                                               PEAKS                                                             STORMFLIN
+                                                                                             RAINDRENCH                                                                                                                    DESERT                                               H                                                                              T
+                                                                                                                                                                                                                                                                     BOURBONS            GOLDEN
+                                                                                                                                                                                                                                                                          PLAS            DESERT                         HORSEHEAD     Companiatronics   Fort Stormhold
+                                                                                                                                                                                                                                                                                                                           ISLAND            Factory
+                                                                                                                                                                                                                                                                                                                                                                             NOLIN
+            Maskirovka                                                                                                                                                                                                   BRANCH JUNGLE                                     Tianshui                                                    Xingtai BURGO                         MAIN
+          Training Facility                                                                                                                                                                                                                         Mount Spears                                                                                            O COA
+                                                                                                                                                                                                                                                                             BEAM
+                                                                                                                                                                                                                                                    Jialuoxiang                  JUNGLE                                                      COJ F S U FEE T
+                                                                                                                                                                                                                                                      P O B LU E GI RN AT S S                                                                       T
+
+                                                                                                                                                                                                                                                                                                                                                NGLE REE
+
+                                                                                     Wilsonville
+
+          PALM                                                           CUMBERLAND                                                                                                                                                                                                                                                                                                     Z A R E L DAN D
+              ER COAS                                                         BAY                                                                                                                                                                                                                                                                                                          SOU
+                      T                                                                                                                                                                                                                                                                                                                                                                              James
+                Covington                                                            Henry Churchill         SOUTH BOWLING                                                                                                                                                                                                                                      DAR                                 Station
+                                                                                          Downs                      BAYS
+                   DARGO                                                                                                                                                                                                                                                                                                                                                             Y HILLS
+                                                                               Nanxiang           Loretto    Fort                                                                                                                                                                                                                                                        GO      VERL
+                                         Maytropolis                     (Rostakov Tong HQ)                 Belfry
+                                                                                                                                                                                                 Haixi                                                                                                                                                   Corvetta
+                                                                                                              Lexington
+
+                                                                                     THUND        Olmstead                                                                      Silviu Capreanu
+                                                                                                                                                                                   Monument
+                                                                                     M O U N TA I N S Kitts E R                                                                                                                                                                                                                                                              WA
+                                                                                                                                                                         Cadillaca
+                                                                                     Vanceboro
+
+                                                                                                            Corbin
+
+                                                                                                                                                                         Mount                                                                                                                                                                                           Harrodtropolis
+                                                                                                                                                                         Wutai
+
+                                                                                                                                                           5
+
+
+Atlas
+
+The planetary government was so cooperative that the AFFS needed              The hot waters of the tropical and temperate latitudes produce near-
+few garrison troops to pacify the world. The Suns brought all manner of       continuous cloud cover that only disappears over the dry continental
+well-meaning medical, technical, and economic aid to the planet, but          interiors. The pressure helps to suppress the evaporation of water,
+its wholesale removal of Confederation economic regulation, castes,           but precipitation is still extreme in some areas. The oceans near the
+and leadership caused a profound economic collapse for the first              equator are hot enough to regularly generate "hypercanes," hurricanes
+decade of Suns control. This cemented local ire against the Federated         with near-supersonic winds. These are understandably devastating in
+Commonwealth even though the remainder of the occupation was a                the hot, dense air but usually falter short of the polar lands.
+period of rapid economic growth and even more rapid improvement
+in standards of living. Even a successful FWLM raid in 3039 was blamed           Native biochemistry is obviously more temperature tolerant
+on the the Commonwealth's negligence.                                         than terrestrial life, at least in the "middle latitudes" (between sixty
+                                                                              degrees north and south latitude.) Plants and animals necessarily
+   Barrett's Fusiliers easily recovered the enriched world for the            endure temperatures exceeding 60�C with little diurnal and
+Confederation during 3057's Operation GUERRERO. The new                       seasonal variation thanks to the thick atmosphere and low tilt.
+government installed by Chancellor Sun-
+Tzu Liao made a loud point of rounding                                                                        The unusual high-temperature proteins
+up members of the former pro-Davion                                                                           of such life are not compatible with
+government but was light-handed with                                                                          terrestrial transplants. Native life in
+foreign investments. Later, the Jihad largely                                                                 the "polar lands" (the land beyond the
+ignored Old Kentucky except for a minor                                                                       middle latitudes) is more compatible with
+raid by the Forty-eighth Division because the                                                                 terrestrial life and vice versa. Despite this
+world produced little in the way of militarily-                                                               compatibility, the initial settlers stripped
+useful goods. Its few exports were primarily                                                                  the polar lands of native life and reseeded
+advanced myomer bionics and some Star                                                                         them with terrestrial ecosystems. Because
+League-era medicines. (Confederation                                                                          Old Kentuckians had little affinity for the
+propaganda created a story that the Blakist                                                                   manmade ecosystem, they have never
+raid targeted a bionics and "animated                                                                         bothered with strong environmental laws.
+love doll" manufacturer, and looted both                                                                      Instead, cities and their suburbs tend to
+products, and the story has entered Capellan                                                                  sprawl, and since agriculture is nearly
+Jihad lore as absolute truth.)                                                                                impossible in lands closer to the equator,
+                                                                                                              little arable polar land is left to wilderness.
+   Since the Jihad, Capellan control over Old
+Kentucky has tightened somewhat. Typical                                                                         Due to the hostility of the middle
+Capellan corruption has brought Tongs                                                                         latitudes, humanity has crowded onto
+and their urban violence to the world while                                                                   the polar lands, which are a mix of island
+freedom of expression has dwindled, but                                                                       continents and archipelagos. With a
+Old Kentucky is otherwise a good example                                                                      twenty percent greater diameter and
+of a "middle class" planet of the Inner Sphere.                                                               proportionally less water coverage, Old
+Standards of living are reasonably high, and                                                                  Kentucky has nearly twice the dry land
+advanced, late Age of War technology is                                                                       as Terra. The polar lands are almost a
+widely available. The government ensures                                                                      planet's worth of land by themselves, one
+almost all of the population is fed, housed,                                                                  of the factors that brought the United
+and clothed, and that adequate healthcare                                                                     States to Old Kentucky (the others being
+is available, though full-time recipients of such aid have found                                              the moderate climate of the polar lands,
+themselves in the revived servitor caste to be assigned to tasks as the       plentiful fresh water, and mineral riches). Most of the polar lands are
+government wills.                                                             lush with greenery and pleasantly warm. There are no ice caps, and
+                                                                              only the tallest mountains have permanent snow packs. In the polar
+   Old Kentucky has interesting environmental extremes. It is one of          lands, the sun is perpetually low on the horizon, which means some
+the hottest inhabitable worlds known to humanity. The pole-to-pole            valleys never see direct sunlight and the poles are in perpetual
+average temperature is 45�C, compared to Terra's 22�C. The dense              twilight, but there is never a polar night or day due to the lack of tilt.
+atmosphere, over two bars with a Terran-like oxygen partial pressure,            Communities founded closer to the middle latitudes tend to be
+is responsible for much of the warmth. A runaway greenhouse effect            located at progressively higher altitudes, which offer lower temperatures.
+is only avoided because two large moons stabilize the planet's tilt at        For example, the capital of Lexington is on a high plateau (1700 to 2300
+nearly zero degrees, leaving it with no seasons but producing relatively      meters) at 66 degrees south latitude, where temperatures average
+broad, cool arctic regions. Its largest landmasses are located around the     20�C and the air is thin enough to let the city cool down at night. Some
+equator. They consist mostly of stifling deserts but also have relatively     ten million humans crowd into the metropolis and its suburbs. Unlike
+high albedo and limited thermal mass. Another important factor                other settlements on Old Kentucky, Lexington is compact and built
+controlling Old Kentucky's greenhouse effect is the presence of clouds.       up--or rather, down into the ground due to the plateau's small size. It is
+
+                                                                           6
+
+
+Atlas
+
+hemmed in partly by the cliffs and mountains (collectively, the"Thunder      humidity while cleaning out overgrowth and the human-hunting
+Mountains") north of the urban area. They earn their name for the            pseudo-gorillas ("sasquatches" in the local parlance) simplifies
+titanic thunderstorms formed by warm, humid winds from the Bowling           paperwork compared to other means of disposal. (The sasquatches
+Ocean that collide against their flanks. The Thunder Mountains are an        apparently appreciate the large manmade shelters and are
+important barrier against the hypercanes that survive cooler waters          militantly reluctant to leave).
+to reach Lexington's latitude perhaps once a century, but the city still
+favors underground construction. "Core piercers" are buildings that             Fort Elias Liao (Fort Knox from 2147 to 3023) is the CCAF's
+reach up to one hundred floors below ground. These are interlinked into      jungle combat training center and sits near the planetary equator.
+a continuous underground metropolis. Aboveground buildings are as            Temperatures at the base average 55�C and sasquatches thrive in
+sturdy as military bunkers and only mildly more attractive.                  the natural bounty of the surrounding jungle. The CCAF considers
+                                                                             them to be excellent training realism aids and, to keep populations
+   As of 3130 humanity has reestablished several permanent                   up, currently bans attacks on their camps and young. In addition to
+communities at the equator. In some cases, the sturdy Star League-           sasquatches, the region around the base has particularly tortuous
+era arcologies have been refurbished and repopulated, duties                 terrain from the region's extreme rainfall, including a number of
+which the current government considers perfect for criminals and             kilometers-deep gorges, carnivorous and poisonous plants, and
+servitors with violent records. Losing such workers to heat and              various animal predators.
+
+                                                                          7
+
+
+A Time of War Adventure Seeds
+
+THE BOMBER COMES AT MIDNIGHT                                        THE MOUSE THAT ROARED
+
+Recommended Group Size: 2-4 player characters                       Recommended Group Size: 2 to 8 player characters
+
+Recommended Group Type: Military, Covert Ops                        Recommended Group Type: Military, Guerrillas, Covert Ops
+
+Recommended Skill Levels: Green-Elite (Key Skill levels             Recommended Skill Levels: Regular-Elite (Key Skill levels of 4-8)
+   of 2-8)
+                                                                       Old Kentucky's population sullenly accepted its new Marik masters for several
+   In 2787, the Free Worlds League indelibly scarred the Old        generations, but the small FWLM garrison and large population was an opportunity
+Kentuckian population by dropping a two hundred-gigaton             the Maskirovka spent decades attempting to exploit. By the time the CCAF returned
+weapon on an equatorial wind farm. This two hundred-ton             to Old Kentucky in 2888, the resulting guerrilla organization had grown so large
+weapon only killed a few dozen maintenance workers and              and sophisticated that it had life insurance and a dental plan. When it finally acted,
+idled several automated electrolytic titanium refineries            a regiment of uniformed guerrillas was able to seize almost the entire pro-Marik
+that depended on the farm's gigawatts, but it terrified the         legislature and the pplanetary headquarters of SAFE (which was deeply surprised
+populace. Ironically, the League considered the weapon an           to find guerrillas existed on the quiet world).
+expensive failure; it required a modified DropShip for the
+delivery since the result could easily have been replicated            Not all battles during the liberation were so easy. In 2888, House armies had not
+with far less trouble by using several dozen warheads of            reached their Succession Wars nadir, so the FWLM had garrisoned the world with
+typical yield.                                                      two battalions of BattleMechs and several regiments of conventional forces. They
+                                                                    were able to field an effective response to the CCAF troops.
+   The FWLM was not willing to admit its super-weapon was
+a boondoggle or a cause for escalating the First Succession         Complications: A few obstacles for players to tackle.
+War yet further. Instead, it turned loose the incompetent Marik
+intelligence agency, SAFE, on Old Kentucky with the supposed        They Mostly Come At Night: A Marik mining corporation has been working a
+mission of finding new targets for non-existent super-bombs.           germanium source near the abandoned Fort Knox in terrain unsuitable for
+The SAFE personnel were given specifications of the bombing            almost anything but infantry. The corporation is not interested in leaving without
+DropShip's appearance (quite similar to a Union-class vessel)          its wealth of germanium and has a substantial security force. Also, the natives
+and preferred targets, such as military bases. Naturally, the          seem to hold a grudge against any of the puny little alien invaders.
+Maskirovka personnel guarding Old Kentucky had little trouble
+capturing several of these SAFE scouts, thanks to a double          Prince Imprisoned in the Tower: The guerrillas have infiltrators in the FWLM
+agent on Atreus that the FWLM had been playing.                        garrison, including a lover of the garrison commander. The commander had been
+                                                                       miffed to find her handsome local was sharing her work noteputer's files with
+   When the FWLM arrived to invade Old Kentucky in 2788, it            other locals. The infiltrator is a hero of the resistance and needs to be rescued (or
+had quite a few Union-class DropShips painted to resemble              tried and jailed in the face of resistance attempts to free him).
+"super bombers." The militia's reaction was predictable; it
+scattered from all large bases, which made them easy for the           Tips: ATOW rules for sasquatches are found on p. 11. Total Warfare scenarios
+FWLM to defeat piecemeal and drive the Eighth Liao Lancers          should refer to the "Bomber Comes at Midnight" tips for environmental conditions.
+off-world.
+
+Complications: A few obstacles for players to tackle.
+
+If It Walks Like a Duck and Quacks Like a Duck: Unlike SAFE
+   and the Old Kentucky militia, the Maskirovka and CCAF are
+   able to read DropShip recognition files and might realize
+   that the FWLM was not returning with a dozen super
+   bombers. The FWLM invasion force could be defeated at its
+   spaceheads by a competent military response.
+
+But It's a Dry Heat: Besides titanium refineries, Old Kentucky
+   has huge zinc-lead mines in the equatorial deserts that
+   produce a bounty of germanium. A few CCAF defenders
+   have been ordered to make a last stand in the hopes
+   some 50,000 tons of germanium can be pilfered away by a
+   hastily-arranged extraction mission.
+
+   Tips: For Total Warfare scenarios, this is an opportunity
+to use the Planetary Conditions rules found on pp. 29-69 of
+Tactical Operations. Old Kentucky has a high atmospheric
+pressure (see p. 54, TO), high gravity (see p. 55, TO), occasional
+extreme temperatures (see p. 62, TO), and--depending on
+the terrain--blowing sand (see p. 62, TO), extreme rain (see
+p. 59, TO), and jungle (see p. 31, TO). Hypercanes are best
+represented as Tornado F1-F3 (see p. 61, TO) in their outlying
+areas and Tornado F4+ (see p. 62, TO) in their stronger regions.
+
+                                                                    8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                   between the planet and its moon or moons cancel each other out),
+gamemasters in using this series to create games and/or campaigns                 and some of these same points (specifically, places near the L-1 points)
+based on the world described herein. The following rules use the core             are occasionally used as "pirate points" by daring raiders who wish to
+game rules found in Total Warfare (TW), Tactical Operations (TO), and A           radically cut down transit times and local defense preparations.
+Time of War (AToW) but additional references may be made to Strategic
+Operations (SO) and other rulebooks.                                                 In night combat situations, worlds with one or more moons or rings
+                                                                                  may produce lighting effects caused by solar reflections off the lunar
+   Players and gamemasters alike should realize that these rules are              surfaces (depending, of course, on lunar phases), while worlds without
+substantially less rigid than core rules. Players creating tracks and             any moons at all may present equally distracting effects. To reflect
+scenarios using the material in this annex are encouraged to accept,              these possible effects as applicable, see the Full Moon Night, Moonless
+modify, or even completely ignore these guidelines if they prove                  Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+too cumbersome.
+
+USING PLANETARY DATA
+
+   The world featured in this product was presented with a block of
+basic planetary data. This data provides key details that players can use
+to further tailor their game play, reflecting the unique features of the
+world. The following rules identify the core rules that apply, based on
+the indicated world data.
+
+   Across the Ages: It should also be noted that many of the worlds
+presented in this series will have data that actually changes greatly
+over time--as in the case of Lone Star, which radically changes
+between 2822, 2825, and beyond. Players and gamemasters should
+thus account for the time period their games are set in when using
+worlds that have such variable data values.
+
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT
+
+   These lines are most pertinent to the advanced aerospace aspects
+of gameplay defined in Strategic Operations, and will generally have no
+impact on games that focus entirely on ground combat.
+
+   Star Type identifies the color, size, and stability of the world's primary
+star, as well as how long an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail). Particularly large and/
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for Glare and Solar Flare
+effects may be found in Tactical Operations (see p. 58, TO).
+
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other
+planets or asteroid belts.
+
+   The Time to Jump Point indicates how many days' worth of travel
+DropShips accelerating (at 1 G, the same acceleration produced by
+gravity on Terra) would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1-G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.
+
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world
+
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+
+                                                                               9
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                 HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct effect on the performance of virtually     the planet, indicating its ability to transmit signals to other systems
+                                                                             nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds        and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran      forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are         by most civilized realms, even in the post-Clan Invasion eras.) Class A
+significantly lighter. The full effects of gravity on combat may be found    stations reflect major interstellar communications hubs, while Class B
+on p. 55 of Tactical Operations.                                             stations usually send transmissions in massive bundles less frequently.
+                                                                             Although any HPG can send an emergency signal to a nearby system
+ATMOSPHERIC PRESSURE                                                         within hours of an attacking force's discovery, many raiders target worlds
+   This detail describes the relative density and breathability of the       with Class B stations (or no stations at all), in the hopes that their arrival
+                                                                             will raise the alarm among nearby systems more slowly. Assault forces,
+local atmosphere, and can have a profound impact on game play if the         meanwhile, may target Class A worlds in an effect to secure a realm's
+atmosphere is anything but "Standard (Breathable)". Thinner or Thicker       communications hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay and
+may even have an impact on weather conditions. Likewise, atmospheres            Native Life describes (in very basic terms) the highest level of native-
+classified as Tainted or Toxic can affect how various combat units'          born life forms the world has. More life-barren worlds in the Inner
+function and suffer damage in game play. For rules covering Atmospheric      Sphere may be host only to microbes or plants, while more evolved
+Pressure, see pp. 54-55 of Tactical Operations for pressure variations, and  planets often host their own species of animal life up to and including
+p. 56 of Tactical Operations for Tainted and Toxic Atmosphere effects.       mammals. Though this rarely impacts a planetary campaign, it cannot
+                                                                             be ignored that many local creatures can pose a threat--or a boon--
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     to raiders and invaders in some circumstances, ranging from being a
+   A world's Equatorial Temperature helps define whether the world can       source for local food in the event of supply shortage, or a hazard to
+                                                                             establishing secure perimeters while operating outside of vehicular
+be broadly classified as hot, warm, or cold by indicating the temperate      protection. This detail, however, does not cover introduced species the
+(in degrees Celsius) it averages at the equator--typically the warmest       human population may have imported to the world, so while a target
+region on the planet's surface. Temperatures at the north and south          world may be host only to native-born trees, horses originally raised on
+pole of most worlds may average as much as 30 degrees colder than            Terra may yet make an appearance.
+at the world's equator, but it is always important to know that local
+conditions such as weather and terrain can vary these averages                  Population defines the number of humans estimated to be living on
+somewhat. Nevertheless, the equatorial temperature helps players             world. Worlds with particularly high populations--those numbering in
+gauge whether much of the world will likely be arctic, tropical, desert,     the billions--are often highly developed, with many major cities. Sparsely
+and so forth. If gameplay falls in regions where temperatures are            populated worlds--with populations in the millions or less--are less likely
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature         to have major cities than they are small towns or even tiny outposts and
+rules (see p. 62, TO), will apply.                                           domed arcologies. As a more densely populated world often raises the
+                                                                             threat of local armed resistance or merely more eyes to spot incoming
+   Surface Water reflects the percentage of the world's surface that is      invaders and more voices to raise an alarm, raiders tend to target less
+covered in water, and essentially defines whether the world might be         populace worlds, while invaders often attempt to secure the greater
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      manpower and infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or      SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,             The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,             broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy            series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.         in this code versus "D"s and "F"s will generally denote a world that is
+                                                                             more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                               than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                 role-playing aspects of game play, an in-depth explanation of this code
+                                                                             structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                     LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which    identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations       listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of       located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these        speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot         other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             10
+
+
+Optional Rules
+
+   The following additional special rules are intended to provide              have an "us versus them" attitude, even developing alliances of packs
+further flavor to games set on the world featured in this product. For         against some badly behaved packs or, of course, humans. Away from
+the most part, these rules may be considered advanced and optional,            human habitation (i.e., places where humans and sasquatches fight),
+as they primarily reflect conditions and/or features unique to this one        scientists and wilderness workers are able to get along quite well with
+planet or planetary system.                                                    sasquatches, who are easily amazed and entranced by the midget
+                                                                               visitors and their magical tools. It should be noted that sasquatches
+OLD KENTUCKIAN SASQUATCHES                                                     have trouble distinguishing human groups ("all magic dwarfs are in the
+                                                                               same pack"), and thus scientists who thought they had a good rapport
+   These gorilla-like omnivores are native to the hotter regions of Old        with a pack may be suddenly attacked by the pack if other humans
+Kentucky. Sasquatches are tall, long-limbed, knuckle-walking pseudo-           (such as soldiers) have hurt a pack member.
+primates with brown fur (exact coloration varying by individual). Their
+hands and feet are an unusual, radial splay of digits, often described as         Sasquatches do not dwell solely in jungles, though the most famous
+"five thumbs and no fingers." Their hands and feet provide good grip           tribes are near Fort Knox. They are found in other middle latitude
+on jungle mud and jungle tree branches, and their hands are quite              environments, from seashores to deserts. Old Kentuckians enjoy
+dexterous. There is little visible difference between the genders unless       teasing children, visitors, and fools with tales of the "yeti," a species
+a female is pregnant or nursing, the latter causing swelling in pseudo-        of sasquatch that can tolerate less than 20�C and prowls the woods,
+mammary glands, or if a male is "stimulated." The high temperatures            garbage dumps, and sewers of the polar lands.
+and frequent rains of the middle latitude jungles do not bother them,
+though they must shelter from hypercanes.                                      Mass: 250 kg
+
+   There is little gender segregation in most activities. Rather,              STR BOD DEX RFL INT WIL EDG
+sasquatches seem to take up roles in their packs (of 10 to 50) based on
+personal preference. Those males and females who stay in the pack's            14            10       8  6           6  4               2
+nest to raise children will tend to gather fruits and vegetables near the
+nest, while others hunt. Some seem to have a knack for tool and trap           Size Class (Modifier): Medium (+0)
+making and concentrate on that. Some packs have females who act as
+full-time wet nurses for a pack's cubs.                                        BAR (M/B/E/X): 1/0/0/0 (Furred Hide)
+
+   Sasquatches are not the most intelligent animal in the Inner Sphere,        Damage (AP/BD): 0M/3 (Unarmed)
+though they are close. They have a limited language (sounds and
+gestures) able to convey location, threat identification, and numeracy,        Move (W/R/S): 6/12/18
+and adequate for dealing with pack socialization. Humans have been
+able to use some of it, and have taught a variety of human sign language       Traits: Animal Cognition, Pack Hunter (2-6), Tool User, Patient
+gestures to the sasquatches. They have some notion of trade. Tribal
+wet-nurses and toolmakers, for example, often get food in exchange             Skills: Animal Language (+3), AniMelee (+6), Climbing (+2), Perception
+for their work. Some packs that worked with human scientists have
+been able to use and sustain fires, but have never mastered making it          (+4), Swimming (+2), Tracking (+2)
+themselves with primitive tools.
+                                                                               Note: These stats apply to the sasquatch pack hunters. Other pack
+   Regarding tools, sasquatches produce crude wooden tools and early           members may possess different skills.
+Paleolithic stone tools (similar to Oldowan Industry cutters, scrapers,
+and hammers.) They do use thrown stones (some very well), but not              OLD KENTUCKY TERRAIN
+thrown spears. Their traps tend to be disguised pit traps or falling
+rock/log traps. They will improve their nests' weather resistance with            The inhabited areas of Old Kentucky tend to comprise conventional
+branches and leaves, but weaving vines or shaping wood for shelter is          terrain. The random terrain tables on p. 263 of Total Warfare provide a
+beyond their grasp. They can use simple human tools like knives and            reasonable representation for most of the polar lands, which are warm
+axes, and are able to pull weapon triggers. They like colorful objects         and temperate by Terran standards.
+and will paint smears of fruits on walls, but such art is entirely random
+and non-representative, cruder than neopithecanthropus art.                       Old Kentucky's high-pressure atmosphere and 1.1 G high-gravity
+                                                                               apply regardless of the local region, and are simulated by the
+   Diets vary between packs depending on local food sources, but               appropriate rules found in Tactical Operations (see p. 54 and 55, TO). The
+sasquatches prefer easy food--the easier to hunt and gather, the               Fort Knox/Elias Liao jungle training center exemplifies a particularly
+better. If they kill a dangerous animal, it was probably because it was a      extreme form of terrain, and is reflected in the Fort Knox Mapsheets
+threat or harmed a pack mate.                                                  Table presented here.
+
+   Packs are led by a mated alpha couple, but are otherwise fairly                                    MAPSHEETS TABLES
+egalitarian and peaceful. Most in-pack fights are brief beatings and
+wrestling matches and deliberately avoid the use of the sasquatch's            FORT KNOX  2d6 Result                           Map*
+fearsome teeth, and alphas tend to break up serious conflicts. Conflict                    1          Woodland (MS6, MSC2)
+resolution behaviors akin to Terra's bonobo chimpanzees have been                          2          Heavy Forest #1 (MS4, MSC1)
+observed--sasquatches do not like to fight packmates. Packs do                             3          Heavy Forest #2 (MS4, MSC1)
+                                                                                           4          Box Canyon (MS6, MSC2)**
+                                                                                           5          Desert Sinkhole #1 (MS3, MSC1)**
+                                                                                           6          River Valley (MS2, MSC1, HPLR)**
+
+                                                                               *Treat all woods hexes as jungle hexes
+                                                                               **Apply heavy jungle terrain on all clear hexes; replace any existing woods with ultra-heavy jungle
+
+                                                                           11
+
+
+                                                                                                                                                                                                                                                                                                                                                                                         12
+
+                                                                                                                                            OLD KENTUCKY
+
+                                                      Padutropolis                                                                                                                                                                                                                                                                     Deereye
+
+                                                                                                                                                                                                                         Booneport
+
+                                                        Maskirovka                                                                John Churchill                                                                         Bettytown                                                                                                PAL  ACHIAN MOUNTAINS
+                                                      Training Facility                                                                Downs                                                                                                                                                                                           McCoyville
+
+                                                                                                                    Jurdanville                                                                                                                                                                                               AP
+
+                                                                         Jessamine                                                                                                                 RANGE                 NYQUIELD IS ST                                                                                  OLD
+                                                                                                                                                                                                 ES                         F
+                                                                                                                                                           Swantropolis                                                                                                                                                  NUGGET
+
+Nationsboro                                                                                                                                 NORTH BOWLING                       BUREN
+                                                                                                                                                   BAYS                              BAT
+  HERRINGTON
+        MAIN                                                                                                                                                                                     Weatherby
+
+                                                                                                                                                                                                                                                                                                                                    Hatfieldtown
+
+                                                                                                                                                                                  TURKEYNECK SANDS                             OF ARGO              BLUEBO  WOOD                                                                  MINER'S SANDS
+                                                                                                                                                                                                                         GULF                       WATERS  JUN FORD
+                                                                                                                                                                                 BARREN                                                                                                                                                        Sand Cave
+                                                                                                                                                                                  JUNGLE                                              Stone Castle               GLE                                                                            Junction
+                                                                                                                                                                                                                                                                           Crowville                                              M O O N C S O H I N E
+                                                                                                                  Snellen                                                             Clarkxiang                                                                                                                      S                 VE
+BUSHMILL                                                                                        DIAMOND                                                           PRETTY SARO   (O'Connor Tong HQ)                       BOURBONSPLASH PEAKS                                                                       RAIT
+                                                                                                                                                                                                                                                                                                              ANSE ST         J U L E P J U N G L E Elmerville
+                                                                                                 W I N D S H I E L D P I S L A N D E A K S                 BOWLING                                                          ARGOS
+                               CUMBERLAND                                                                                                                     MAIN                                                                            AKES                                       Yihuqiaoxiang
+                                     MAIN                                                                      Knob Creek                                                                                                                SILVERL
+          Huntspoint                                                                                       Armament Range                                                                        "Fist of Kenyon"                                      Mount Craig             Fort Elias Liao (Knox)                                  RAN'L STRAITS
+                   SQUATCHOLM                                                                                                                                                                    Detonation Site                                                                  Duchy Regional
+                                                                                                     LORIX                                                                                                                                            Maskirovka                  Training Center
+                                                                                                     ISLES                                                                                                                                          Training Facility
+                                                                                                                                                                                                 M A R I K M A D E B AY  CORNDRIED                                               PEAKS                                                             STORMFLIN
+                                                                                             RAINDRENCH                                                                                                                    DESERT                                               H                                                                              T
+                                                                                                                                                                                                                                                                     BOURBONS            GOLDEN
+                                                                                                                                                                                                                                                                          PLAS            DESERT                         HORSEHEAD     Companiatronics   Fort Stormhold
+                                                                                                                                                                                                                                                                                                                           ISLAND            Factory
+                                                                                                                                                                                                                                                                                                                                                                             NOLIN
+            Maskirovka                                                                                                                                                                                                   BRANCH JUNGLE                                     Tianshui                                                    Xingtai BURGO                         MAIN
+          Training Facility                                                                                                                                                                                                                         Mount Spears                                                                                            O COA
+                                                                                                                                                                                                                                                                             BEAM
+                                                                                                                                                                                                                                                    Jialuoxiang                  JUNGLE                                                      COJ F S U FEE T
+                                                                                                                                                                                                                                                                                                                                                    T
+                                                                                                                                                                                                                                                      P O B LU E GI RN AT S S
+                                                                                                                                                                                                                                                                                                                                                NGLE REE
+
+                                                                                     Wilsonville
+
+          PALM                                                           CUMBERLAND                                                                                                                                                                                                                                                                                                     Z A R E L DAN D
+              ER COAS                                                         BAY                                                                                                                                                                                                                                                                                                          SOU
+                      T                                                                                                                                                                                                                                                                                                                                                                              James
+                Covington                                                            Henry Churchill         SOUTH BOWLING                                                                                                                                                                                                                                      DAR                                 Station
+                                                                                          Downs                      BAYS
+                   DARGO                                                                                                                                                                                                                                                                                                                                                             Y HILLS
+                                                                               Nanxiang           Loretto    Fort                                                                                                                                                                                                                                                        GO      VERL
+                                         Maytropolis                     (Rostakov Tong HQ)                 Belfry
+                                                                                                                                                                                                 Haixi                                                                                                                                                   Corvetta
+                                                                                                              Lexington
+
+                                                                                     THUND        Olmstead                                                                      Silviu Capreanu
+                                                                                                                                                                                   Monument
+                                                                                     M O U N TA I N S Kitts E R                                                                                                                                                                                                                                                              WA
+                                                                                                                                                                         Cadillaca
+                                                                                     Vanceboro
+
+                                                                                                            Corbin
+
+                                                                                                                                                                         Mount                                                                                                                                                                                           Harrodtropolis
+                                                                                                                                                                         Wutai
+
+
+                                                                       A01B01B06                                       3                                       P
+
+              1
+
+                                                 C01                           C03  C06                                                                   C06
+
+                                                                                                                                                            Mas
+                                                                                                                                                          Trainin
+
+                                            D01       D03                                D04  D06                                               D06
+
+                          E01               NationsboroE02                     E04                 E05  E06                           E06                 E07
+
+                                              HERRINGTON                                                                                        F07
+                                                    MAIN
+                     F01                    F02       F03                                F04                 F05            F06
+
+                          BUSHMILL
+                          G01                    G02                           G03                 G04            G05                 G06                 G07
+
+                                            H02       H03  Huntspoint                    H04                 H05            H06       CUMBER    H07
+                                                                    SQUATCHOLM                                                              MAI
+
+                                                 I02                           I03                 I04            I05                 I06                 I07
+
+                                                      J03                                J04                 J05            J06                 J07
+                                                                                    Maskirovka
+              N                                                                  Training FacilityK03K04          K05                 K06                 K07
+
+                                                           2 PALM                        L03                 L05            L06                 L07  L08
+                                                                               ER COAS
+KEY KEY                   WATER                                                       T            M03            M05                 M06  M08
+                          DESERT                                                  Covington
+          PLAINS          ARCTIC                                                                             N03            N06  N08
+                                                                           DARGO
+      Plains
+                                                                                                            Maytropolis
+          FOREST
+                                                                                                                    P01
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                   O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+       A01B06B11                                                                                               B11A01B16
+
+5 Padutropolis                                                                                                                       7
+
+             C08  C11                                                                                     C11                 C13  C16
+                                                                                                              John Churchill
+skirovka                                                                                                           Downs
+ng Facility
+                                                                                                Jurdanville
+
+                       Jessamine
+
+D08                    D09  D11                                                                 D11            D13                      D14  D16
+                                                                                                                                   Swantropolis
+
+                                                                                                          NORTH BOWLING
+                                                                                                                 BAYS
+
+             E08                  E09  E11                                    E11                         E12                 E13                  E14  E16                           B
+
+F08                    F09                  F10                     F11                         F12            F13                      F14                  F15              TURKEYF16
+
+             G08                  G09                                   SnellenG10G11                     G12                 G13       PRETTY SAROG14            G15        BARREN
+                                                                                                                                                                              JUNGLE
+                                                      DIAMOND
+                                                                                                                                                                                  Clark
+                                                       W I N D S H I E L D P I S L A N D E A K S                                                                            (O'Conno
+
+LANDH08                H09                  H10                      Knob CreekH11              H12            H13                      H14                  H15            H16
+N                                                                Armament Range
+
+             I08                  I09              I10     LORIX              I11                         I12                 I13                 I14             I15
+                                                           ISLES
+                                                                                                               J13            BOWLING   J14                                 J16
+                                                   RAINDRENCH                                                                    MAIN
+J08                    J09                  J10                     J11                  J12                                                                 J15
+
+             K08                  K09              K10                        K11                         K12                 K13                 K14             K15
+
+                                            Wilsonville
+
+                  CUMBERLAND
+
+                       BAY
+
+                       L08                  L10Henry Churchill      L11        SOUTH BOWLINGL12      L13                                L13                  L15            L16
+                                                 Downs                                 BAYS
+
+                                                             Loretto           Fort
+                                                                              Belfry
+4 6 Nanxiang
+
+                       (Rostakov Tong HQ)                                     Lexington
+
+                                  M08       THUND  M10   Olmstead             M11   M13                                                           M13                  Silviu CapreanuM15
+                                                                                                                                                                          Monument
+                                       M O U N TA I N S Kitts E R
+                                                                                                                                                                Cadillaca
+                                            Vanceboro
+                                                                                                                                                                Mount
+                                            N08               N11        N13Corbin                                                                           N13Wutai       N16       N18
+
+                                                   O08   O13                                                                                                      O13  O18
+
+                                                         P01                                                                                                      P01
+
+
+                                                                                                                                                                                                     0110
+
+                                      A01    B16  B21                                                                                                                B21A01 B01
+                                                                                                                                                                     Deereye
+                                                   9
+
+                             Booneport
+
+                             C16                        C18  C21                                                                                            C21                  C23  C01
+                                                                                                                                                                     ACHIAN MOUNTAINS
+                                  Bettytown                                                                                                                     PAL     McCoyville
+
+                             NYQUIELD IS ST                                                                                                            OLD  AP
+                                F
+            RANGED16                         D18                  D19  D21                                                                        D21                D23                   D24  D01
+          ES                                                                                                                                           NUGGET
+UREN
+    BAT   Weatherby
+
+E16                          E17                        E18                 E19    E21                                      AITS                            E22  Hatfieldtown    E23                      E24  E01
+                                                                                                                       E21 A N S E S T G21 I21 R
+YNECK SANDS                        OF ARGO                        BLUEBO    WOOD                                                                                MINER'S SANDS
+                             GULF                                 WATERS    JUN FORD
+N                                                                                                                                                                            Sand Cave
+E                                         Stone Castle            F19            GLE    F20                   F21                                                             JunctionF23  F24
+           F17                               F18                                                                                                  F22
+kxiang                                                                                     Crowville                                                            M O O N C S O H I N E
+or Tong HQ)                                                                                                                                                           VE
+G16                          G17  BOURBONSPLASH PEAKS   G18                 G19                     G20                                                     G22                  G23                      G24
+                                                                                                                                                            J U L E P J U N G L E Elmerville
+                                     ARGOS
+                                                                                                    Yihuqiaoxiang
+
+          H17"Fist of Kenyon"                H18                     Mount CraigH19     H20  Fort Elias Liao (Knox)H21                            H22                RAN'L STRAITSH23      H24
+             Detonation Site                                                                    Duchy Regional
+                                                                    Maskirovka                  Training Center
+                                                                  Training Facility
+I16  M A R I K M A D E B AY       CORNDRIED                                                    PEAKS                                                        I22                            STORMFLIN      I24
+                                    DESERT                                                    H                                                                                                        T
+                             I17                        I18                 I19    BOURBONS         I20       GOLDEN                                                             I23
+                                                                                        PLAS                   DESERT
+                                             SILV                                                                                                 HORSEHEAD          Companiatronics            Fort Stormh
+                                                                                                                                                    ISLAND                 Factory
+                                             ERLA
+                                                                                            Tianshui
+          J17                                J18   KES            J19Mount Spears       J20                   J21                                 J22                J23Xingtai BURGO      J24
+                                                                                                                                                                                             O COA
+                             BRANCH JUNGLE                                              BEAM
+                                                                                            JUNGLE                                                                            COJ F S U FEE T
+                                                                  Jialuoxiang                                                                                                        T                    K24
+K16                          K17                        K18                 K19                     K20                                  L23                K22                  K23
+                                                                                                                                     L22                                         NGLE REE
+
+          L17      8 P O B LU E GI RN AT S SL18                   L18                   L20                              K21                                         10                    L23   DA
+
+          Haixi                                                                                               L21                                                                               Corvetta
+
+M16  M18                                                                    M18                     M20                      M23                                                                          M23
+                                                                                                                         M21
+                                                                                        N18
+                                                                                                                 N23
+                                                                                                              N21
+
+                                                                                                    O18  O23
+
+                                                                                                    P01
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901                   1001          1101                  1201  1301                        1401                                   1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902                   1002          1102                  1202  1302                        1402                                   1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903                  P1003+6 +6     1103                  1203  1303                        1403                                   1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904                   1004          1104                  1204  1304                        1404                                   1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905                   1005        +61105                  1205  1305                        1405                                   1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                              P                              1306                        1406                                   1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                                 1507
+  0108  0208  0308  0408     0508  P                                                                           P
+  0109  0209  0309                                                                                                                                                                                                           O03
+                                               P                                P                                                                                                                                            O23
+
++0                                                                                                                                                                                                                         +0
+                                                                                                                                                                                                                          N
+
+                                                                           H02                              J03hold           K03                        S James O U              M03                     Harrodtropolis
+                                                                           H01                              J02               K02                      ZAR ND                     M01
+                                                                                         I02                    NOLIN
+                                                        G01                              I01                        MAIN                         L03ELDA                                             N03
+                                                        G25                                                                                      L02                                                 N01
+                                                                                                            J01                                                  Station
+                                                                           H25                                                K01                                                 M25
+                                                                                         I25                                                                             VERLY HIL
+                                                                                                                                                 L01                   LS                            N23
+                                                                                                            J25
+                                                                                                                              K25                                                 WA
+
+                                                                                                                                                 L25RGO                                                                            P01
+
+                                         F01
+                                         F25

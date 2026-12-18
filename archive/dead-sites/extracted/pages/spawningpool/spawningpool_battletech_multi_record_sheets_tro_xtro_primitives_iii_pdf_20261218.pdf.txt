@@ -1,0 +1,1803 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Primitives%20III.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_primitives_iii_pdf_20261218.pdf
+TITLE: XTRO Primitives III.pdf
+
+Glenn Gibson (order #4067576)  6
+
+
+INTRODUCTION
+
+                 1                   As we continue to dig into the history of the Terran Hegemony and the Age of War, we are continually amazed by the facts that
+                               we uncover. In this, the dawn of the "modern" era, many of the very concepts and "standard operating procedures" that we all have
+Glenn Gibson (order #4067576)  come to accept as a given had yet come into play, just as had many of the technologies we have similarly taken for granted. This was
+                               an age of wild advancement, led as always by the Terran Hegemony, but increasingly not exclusively so. The nations that we now
+                               know as the Successor States were birthed and then matured during the Age of War, and while they never eclipsed Terra, they did
+                               come close, in the process laying the foundations for the centuries to come.
+
+                                     In this third volume, you will find the history of some of the most iconic military units fielded during the Age of War (and
+                               beyond), such as the first BattleMechs designed and built by the Capellan Confederation, as well as the prototype Bellerophon,
+                               the Terran Hegemony's second (and failed) BattleMech design. You will also find the Liberty-class JumpShip, which revolutionized
+                               interstellar travel. And, of course, a host of other designs that served the various different nations as they fought to advance into the
+                               modern era and unite to form the Star League.
+
+                                     Just as this is not the first work in this series, it is certainly not the last. Every day that our researchers pour through the Age of
+                               War archives, they uncover bits of information that shed a new light upon the history of Homo Stellaris. And as we do so, we uncover
+                               more and more of our own story. This is who we are.
+
+                                     --Dr. Saga Brest, 28 October 3079
+
+                               How to Use this Book
+                                     The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Primitives, Volume 3 provide players with
+
+                               a sampling of designs from the period of time covered by the Age of War and the rise of the First Star League. While the focus of
+                               the designs featured in this book is historical, many of the designs have modern counterparts detailed in other Technical Readouts.
+
+                                     The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their
+                               construction can be found in TechManual. However, the primitive nature of these designs also utilized the RetroTech construction
+                               rules found in Jihad Secrets: The Blake Documents, supplemented by the Experimental-level rules presented in Tactical Operations.
+
+                               Developer's Addendum
+                                     Astute readers may notice that several of the designs that will appear in this and other volumes of the XTR: Primitives mini-
+
+                               series have appeared in previous Record Sheets books such as Record Sheets: 3075. This redundancy is intentional, both as a means
+                               of correcting minor errors in the original Primitive units' stats (where conflict arises, the Primitives XTRs supersede) and as a means of
+                               providing a clearer and more focused treatment of the primitive machines that were contemporaries during the Age of War.
+
+                                                                                                                                                                                                                                                 6
+
+
+INTRODUCTION                                                                                                                                                                      Illustrations
+                                                                                                                                                                                         Doug Chaffee
+                                           Credits                                                                                                                                       Duane Loose
+                                                                                                                                                                                         Justin Nelson
+                                                             Project Development
+                                                                    Herbert A. Beas II                                                                                            Record Sheets
+                                                                    Development Assistance                                                                                               Joel Bancroft-Connors
+                                                                          Randall N. Bills                                                                                               "BV Smasha!" Sebastian Brocks
+                                                                          Brent Evans                                                                                                    Christopher "Chunga" Smith
+                                                                                                                                                                                         "Techno Wizard" Jason Tighe
+                                                             BattleTech Line Developer
+                                                                    Herbert A. Beas II                                                                                            BattleTech Logo Design
+                                                                    Assistant Line Developer                                                                                             Shane Hartley, Steve Walker
+                                                                           Ben H. Rome                                                                                                   and Matt Heerdt
+
+                                                             Primary Writing                                                                                               Factchecking/Playtesting: Joel Bancroft-Connors, Joshua
+                                                                    Christoffer "Bones" Trossen                                                                      "NCKestrel" Franklin, William "Mad Capellan" Gauthier, Keith "Xotl"
+                                                                                                                                                                     Hann, Johannes "jymset" Heidler, Daniel "DarkISI" Isberner, Chris
+                                                             Art Direction                                                                                           "Alexander Knight" Marti, Luke "Jellico" Robertson, Chris "Chunga"
+                                                                    Brent Evans                                                                                      Smith, Peter Smith, Chris Wheeler, Patrick Wynne.
+
+                                                             Production Staff                                                                                              Special Thanks: ... to carbon, really such a handy element.
+                                                                    Cover Design and Layout
+                                                                          Ray Arrastia
+                                                                    Evolved Faction Logos Design
+                                                                          Jason Vargas
+
+                                                                                                                     �2012 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                                                     Reserved. Experimental Technical Readout:
+                               Under License From                                                                    Primitives Volume 2, Classic BattleTech,
+                                                                                                                     BattleTech, BattleMech, 'Mech and the
+                                                                                                                  �  Topps logo are registered trademarks and/or
+                                                                                                                     trademarks of The Topps Company, Inc., in the
+                                                                                                                     United States and/or other countries. Catalyst  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                                                     Game Labs and the Catalyst Game Labs logo
+                                                                                                                     are trademarks of InMediaRes Productions, LLC.
+
+                                                                                                                            CAT35XT004
+
+                 2                                                                                                                                                                                                                        6
+
+Glenn Gibson (order #4067576)
+
+
+   WAM-B Firebee
+
+Field Testing Summation: Original Firebee Primitive Chassis           Type: Firebee
+Producer/Site: Confederation Defense Corporation, Boardwalk           Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Kristophe Ovtcharov                             Tonnage: 35
+Prototype Introduction Date: 2472
+Non-Production Equipment Analysis:                                    Equipment                    Standard               Mass
+                                                                      Internal Structure:        210 Primitive             3.5
+      Primitive Armor                                                 Engine:                                               9
+      Primitive Cockpit                                                                                 5
+      Primitive Engine                                                      Walking MP:                 8                   0
+                                                                            Running MP:                 0
+Overview                                                                    Jumping MP:                10                   5
+      The Capellan Confederation was the last of the Inner            Heat Sinks:                       3                  6.5
+                                                                      Gyro: Standard               Primitive     Armor
+Sphere powers to move into the BattleMech age, debuting the           Cockpit:                         69        Value
+'Mech that would ultimately come to be known as the Firebee in        Armor Factor (Primitive):     Internal        8
+2472--some ten years after it originally acquired the technical                                    Structure        8
+specifications for the BattleMech (which included preliminary               Head                        3           3
+design concepts for the Free Worlds League's Icarus). During that           Center Torso               11           7
+decade, the Confederation seemingly focused the efforts of its              Center Torso (rear)                     2
+entire economy and scientific community upon developing the                 R/L Torso                   8           7
+industrial infrastructure required to mass-produce thousands of             R/L Torso (rear)                        9
+high-tech BattleMech components.                                            R/L Arm                     6
+                                                                            R/L Leg                     8
+      Meanwhile, Chancellor Jasmine Liao ordered Tikonov's
+Laryutin Design Bureau to develop the Confederation's first           Weapons and Ammo           Location  Critical  Tonnage
+BattleMech. Working from design requirements for a light attack       LRM 5                          RA       1           2
+BattleMech capable of defeating enemy armor formations and            Ammo (LRM) 24                  RA       1           1
+also overwhelming heavy 'Mechs with sheer numbers, the                SRM 2                          RT       1           1
+Laryutin team built a handful of "Weapon Armed 'Mech-Alpha," or       SRM 2                          LT       1           1
+WAM-A, prototypes in 2472. Relying solely upon proven missile         Ammo (SRM) 50                  LT       2           2
+weapons--as much a measure to reduce engineering problems             SRM 2                          LA       1           2
+as it was a way to speed the manufacturing process--the WAM-A
+could engage targets at all range brackets and reliably knock out     Notes: Features the following Design Quirks: Difficult to Maintain,
+or kill most conventional armor opponents. However, the 'Mech               Extended Torso Twist, Non-Standard Parts, Poor Workmanship,
+was only capable of moderate sustained speeds and had difficulty            Weak Legs, Obsolete/2524
+in outpacing many of its simulated targets.
+
+      In response, the Laryutin team strengthened the base frame
+and installed a larger power plant, in the process adding five tons
+to the 'Mech's mass. While the team stripped some armor from the
+'Mech's legs and torso in order to make this change, the result was
+an increase in top sustained speed of more than thirty percent,
+which was considered more than enough to pursue and overtake
+retreating enemy formations. This WAM-B was immediately placed
+into production at the Confederation Defense Corporation on
+Boardwalk--an immense state-owned manufacturing complex
+constructed specifically to mass-produce BattleMechs. Less than
+a year later, the 'Mech received its more common name when a
+filmographer dubbed it "Fire-B" after watching it launch a volley of
+inferno missiles at a target; from that point on, the 'Mech became
+officially known as the FRB-1E Firebee. It continued to serve the
+Capellan military in this configuration until the FRB-2E Firebee
+began to replace it in the early twenty-sixth century.
+
+3
+
+Glenn Gibson (order #4067576)                                                                                                              6
+
+
+   EFT-2 Eisenfaust
+
+
+Field Testing Summation: Original Eisenfaust Primitive Chassis          Type: Eisenfaust                                         Weapons and Ammo  Location  Critical  Tonnage
+Producer/Site: Coventry Defense Conglomerate, Coventry                  Technology Base: Inner Sphere                            AC/10                 RT       7          12
+Supervising Engineer: Ranomi Ndereba                                    Tonnage: 45                                              Ammo (AC) 10          RT       1           1
+Prototype Introduction Date: 2471                                                                                                Large Laser           LA       2           5
+Non-Production Equipment Analysis:                                      Equipment                                          Mass  2 Medium Lasers       CT       2           2
+                                                                        Internal Structure                                  4.5
+      Primitive Armor                                                   Engine:                      Standard               3.5  Notes: Features the following Design Quirks: Bad Reputation,
+      Primitive Cockpit                                                                            110 Primitive                       Improved Cooling Jacket (Large Laser), Poor Performance,
+      Primitive Engine                                                        Walking MP:                                    0         Prototype, Obsolete/2472
+                                                                              Running MP:                 2
+Overview                                                                      Jumping MP:                 3                  5
+      The age of the BattleMech was, in many different ways, an         Heat Sinks:                       0                  10
+                                                                        Gyro:                            10       Armor
+exciting time throughout the Inner Sphere. New technologies were        Cockpit:                          2       Value
+developing, and with them came revolutionary ideas and entirely         Armor Factor (Primitive):                    9
+new schools of thought--in industry, technology, academia and,                                          107         15
+of course, the military. The Lyran Commonwealth found itself in a             Head                    Internal       5
+unique position in the latter half of the twenty-fifth century. As the        Center Torso           Structure      12
+second nation to develop the BattleMech, it was not constrained               Center Torso (rear)                    5
+by the doctrinal "rut" the Terran Hegemony found itself in when its           R/L Torso                   3         10
+military clamored for one new 'Mech design after another to fill the          R/L Torso (rear)           14         12
+same tactical role. The Commonwealth could instead pursue new                 R/L Arm
+concepts and new ideas freely, but it also had to ensure that it was          R/L Leg                    11
+not being left behind the BattleMech-fueled arms race sweeping
+across the Inner Sphere.                                                                                  7
+                                                                                                         11
+      In 2469, the LCAF commissioned Coventry Defense
+Conglomerate to design and construct a prototype medium-
+class BattleMech specifically for extended siege and defensive
+operations, one that would carry the heavy class-10 autocannon.
+Originally based upon a simple concept forwarded by a working
+group within the LCAF, the Lyran bureaucracy soon transformed
+that basic request into a bloated project requirement that clearly
+could never see fruition. The company nonetheless took the LCAF's
+money and by 2471 had produced the first (and only) proof-of-
+concept prototype Eisenfaust--an under-armored, underpowered
+and poorly maneuverable BattleMech. The LCAF quickly put an end
+to the project, though its general concept nonetheless seemed to
+percolate through the Lyran High Command and resurface every
+decade or so.
+
+      That's precisely what happened in 2512, when the LCAF
+again asked for the 'Mech. This time utilizing far more modern
+technology and construction techniques, the resulting EFT-4J
+Eisenfaust (which debuted three years later) was still considered
+lackluster. Though mounting fifty percent better armor protection
+and likewise claiming a sixty percent greater top speed, extended
+combat trials with eight operational prototypes proved that
+cheaper and more readily available conventional tanks could still
+better fill the Eisenfaust's role.
+
+      The Eisenfaust project finally died there (in some ways its
+original concept did finally came to fruition with the UrbanMech
+a century and a half later), though all eight prototypes apparently
+served for several decades longer within the Coventry security
+force until finally scrapped.
+
+4
+
+Glenn Gibson (order #4067576)                                                                                                                                                                    6
+
+
+   DV-1S Dervish
+
+Field Testing Summation: Original Dervish Primitive Chassis            Type: Dervish
+Producer/Site: Various                                                 Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Victoria Merck-Staufstadt                        Tonnage: 55
+Prototype Introduction Date: 2520
+Non-Production Equipment Analysis:                                     Equipment                    Standard               Mass
+                                                                       Internal Structure:        265 Primitive             5.5
+      Primitive Armor                                                  Engine:                                               14
+      Primitive Cockpit                                                                                  4
+      Primitive Engine                                                       Walking MP:                 6                   0
+                                                                             Running MP:                 3                   3
+Overview                                                                     Jumping MP:                10                   5
+      By the beginning of the second decade of the twenty-             Heat Sinks:                                           10
+                                                                       Gyro: Standard               Primitive     Armor
+sixth century, the BattleMech had been in service with every           Cockpit:                        107        Value
+major Inner Sphere and Periphery power for over five decades,          Armor Factor (Primitive):                     8
+with each of those nations having advanced their own states of                                       Internal       20
+the art beyond the "primitive" level common to the Age of War.               Head                   Structure        3
+While front-line units in each nation had been transferring their            Center Torso                           13
+outdated, "primitive" 'Mechs to militia and reserve units as they            Center Torso (rear)         3           3
+placed modern designs into service, there were simply not enough             R/L Torso                  18           9
+to assign to each of the second-line regiments requesting them--             R/L Torso (rear)                       13
+especially as many of the 'Mechs were reaching, or were long past,           R/L Arm                    13
+the end of their serviceable lives. Recognizing there was a market           R/L Leg
+for low-tech militia BattleMechs, particularly within the surrounding                                    9
+Lyran Commonwealth, Coventry Defense Conglomerate moved to                                              13
+fill that need.
+                                                                       Weapons and Ammo           Location  Critical  Tonnage
+      Coventry's Dervish was designed from the ground up as a          SRM 2                          RA       1           1
+simple-to-operate and easy-to-maintain BattleMech. The 'Mech           Ammo (SRM) 50                  RA       1           1
+relied upon proven short and long-range missile launchers,             LRM 10                         RT       2           5
+ensuring that militia technicians--many of whom had no                 Ammo (LRM) 12                  RT       1           1
+experience maintaining energy weapons--and logisticians would          Jump Jet                       CT       1          .5
+have little difficulty keeping them operational. Coventry Defense      LRM 10                         LT       2           5
+Conglomerate likewise utilized as many commonly available              Ammo (LRM) 12                  LT       1           1
+systems as possible to ensure the ease of maintenance. In fact, their  SRM 2                          LA       1           1
+only truly "modern" design feature was the inclusion of jump jets.     Ammo (SRM) 50                  LA       1           1
+                                                                       Jump Jet                       RL       1          .5
+      The Dervish gained an almost immediate acceptance within         Jump Jet                       LL       1          .5
+Lyran militia regiments across the nation, with Coventry Defense
+Conglomerate selling the Dervish to budget-conscious buyers            Notes: Features the following Design Quirks: Easy to Maintain,
+for decades. After learning that virtual copies of the Dervish were          Obsolete/2520
+being manufactured within the Draconis Combine, the company
+went on to license Dervish production to several other companies
+throughout the Inner Sphere during the mid-2500s, ultimately
+ensuring that the 'Mech would see service within every major Inner
+Sphere (and eventually Periphery) power.
+
+      With the dawn of the Star League, First Lord Ian Cameron
+asked Coventry Defense Conglomerate to revisit the Dervish, this
+time utilizing more modern technologies. Thousands of League-
+subsidized Dervish refits were performed for the Star League
+member-states during the years leading up to the Reunification
+War even as new Dervishes poured off of production lines in each
+member-state, ensuring the 'Mech would have a truly lengthy
+service history.
+
+5
+
+Glenn Gibson (order #4067576)                                                                                                          6
+
+
+   BEL-1X Bellerophon
+
+
+Field Testing Summation: Primitive Bellerophon Prototype                Type: Bellerophon
+Producer/Site: Defiance Industries, Hesperus II                         Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Ishiara                                           Tonnage: 60
+Prototype Introduction Date: 2442
+Non-Production Equipment Analysis:                                      Equipment                    Standard               Mass
+                                                                        Internal Structure:        290 Primitive              6
+      Primitive Armor                                                   Engine:
+      Primitive Cockpit                                                                                   4                 17.5
+      Primitive Engine                                                        Walking MP:                 6
+                                                                              Running MP:                 0                   4
+Overview                                                                      Jumping MP:                14                   3
+      The Mackie, of course, ushered in a new era of military           Heat Sinks:                                           5
+                                                                        Gyro:                           123         11.5
+technology and initiated an interstellar arms race unlike any           Cockpit:                      Internal     Armor
+seen before--both across the Inner Sphere as well as throughout         Armor Factor (Primitive):    Structure     Value
+the Terran Hegemony. Where dozens of Hegemony military                                                                8
+contractors, including five of the largest manufacturers of military          Head                        3          20
+vehicles, had worked together to produce the Mackie, they were                Center Torso               20           7
+all now in direct competition with each other for future contracts.           Center Torso (rear)                    12
+                                                                              R Torso                    14           6
+      Defiance Industries, having worked for years in partnership             R Torso (rear)                         12
+with Skobel MechWorks of Terra on the Mackie project, began                   R/L Arm                    10          14
+working on its own BattleMech design shortly after the prototype              R/L Leg                    14
+Mackies took their first steps. Calling its 'Mech "the baby"in-house,
+the design they would eventually dub Bellerophon was in many            Weapons and Ammo           Location  Critical  Tonnage
+ways a scaled-down copy of the Mackie.                                  2 Large Laser                  RA       4          10
+                                                                        Ammo (SRM) 25                  LT       1           1
+      Like its parent design, the"baby"carried its primary weapons      SRM 4                          LA       1           2
+within its arms. Two "large" class lasers constituted the 'Mech's main
+offensive power, backed up by a single four-tube short-range            Notes: Features the following Design Quirks: Cowl, EM Interference,
+missile launcher. While this new design carried approximately                 Prototype, Unbalanced, Obsolete/2456
+sixty percent of the armor of the Mackie, it was capable of about
+a twenty percent greater top speed, which its designers hoped
+would make the 'Mech attractive to the Hegemony Armed Forces.
+
+      Unfortunately, the Bellerophon suffered from a number
+of design flaws, including several inherent within the early
+Mackie prototype that Defiance Industries' engineers had used
+as a basis for their design. From the very beginning, the Mackie
+was poorly balanced, with pilots having difficulty keeping
+the 'Mech upright during even moderate maneuvers until a
+combination of gyroscope upgrades and adjustments to internal
+mass distribution cleared the problems. Those problems were
+amplified in the Bellerophon due to the placement of both lasers
+in the right arm, with only the missile rack to offset the imbalance
+in the left. Despite their best efforts, the Bellerophon's designers
+could never fully solve the 'Mech's worst flaws, at least without a
+complete ground-up redesign.
+
+      Defiance Industries constructed at least four operational
+prototype Bellerophons, which the HAF ultimately did not accept for
+production. The final disposition of these prototypes is unknown.
+
+6
+
+Glenn Gibson (order #4067576)                                                                                                                6
+
+
+   TDR-1C Thunderbolt
+
+
+Field Testing Summation: Original Thunderbolt Primitive Chassis          Type: Thunderbolt
+Producer/Site: Earthwerks, Ltd., Tikonov                                 Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Sarkia Menendez                                    Tonnage: 65
+Prototype Introduction Date: 2491
+Non-Production Equipment Analysis:                                       Equipment                    Standard               Mass
+                                                                         Internal Structure:        235 Primitive             6.5
+      Primitive Armor                                                    Engine:                                               11
+      Primitive Cockpit                                                                                    3
+      Primitive Engine                                                         Walking MP:                 5                   0
+                                                                               Running MP:                 0                   3
+Overview                                                                       Jumping MP:                10                   5
+      In the closing years of the twenty-fifth century, the Capellan     Heat Sinks:                                           19
+                                                                         Gyro:                           203        Armor
+Confederation found itself significantly lagging behind the rest of      Cockpit:                      Internal     Value
+the Inner Sphere in military technology. It was the last Inner Sphere    Armor Factor (Primitive):    Structure        9
+power to develop the BattleMech and its heavy industries were still                                                   30
+struggling to meet the combined production quality and quantity                Head                        3          10
+demands placed upon them by its nation's armed forces.                         Center Torso               21          24
+                                                                               Center Torso (rear)                     6
+      Victor Rezende, CEO of Tikonov-based Earthwerks, Ltd.,                   R/L Torso                  15          20
+stepped up and convinced Chancellor Hendrik Liao that his company              R/L Torso (rear)                       27
+could exceed the Confederation's production requirements. Though               R/L Arm                    10
+Earthwerks had to date only produced BattleMechs designed by other             R/L Leg                    15
+entities, its production capacity had been hampered significantly by
+a ponderous bureaucracy designed by Chancellor Jasmine Liao to           Weapons and Ammo           Location  Critical  Tonnage
+prevent military conspiracy. Rezende knew that his company could         Large Laser                    RA       2           5
+do much better if only given the chance.                                 LRM 15                         RT       3           7
+                                                                         SRM 2                          RT       1           1
+      As Rezende finalized his agreement with Chancellor Hendrik,        Ammo (LRM) 8                   RT       1           1
+Earthwerks built a 'Mech assembly factory on Tikonov and absorbed        Ammo (LRM) 8                   CT       1           1
+the Kanayeva Design Bureau (which had created numerous military          Ammo (SRM) 50                  CT       1           1
+vehicle designs for the Confederation's nationalized factories). The     3 Medium Lasers                LT       3           3
+company's first BattleMech, the Thunderbolt, reached prototype           2 Machine Guns                 LA       2           1
+stage in record time, and after a similarly brief testing and            Ammo (MG) 100                  LA       1          .5
+evaluation phase quickly transitioned into full production.
+                                                                         Notes: Features the following Design Quirks: Difficult to Maintain,
+      The Thunderbolt, both on paper and in actuality, was an                  Multi-Trac, Poor Workmanship, Obsolete/2509
+impressive BattleMech. Though some dubbed its weapons array
+"eclectic", the Thunderbolt ultimately proved to be the first effective
+multi-role 'Mech. Its array of laser and missile weapons could
+engage targets at all ranges, and proved especially effective at
+eliminating opposing infantry and other soft targets that its peers
+often found difficult to handle. At the same time it carried almost
+as much armor as the Mackie--still the gauge by which all other
+'Mechs were judged. Together, these qualities made it as ideal a
+'Mech for planetary assault campaigns as for defensive operations.
+
+      Earthwerks did indeed exceed the Confederation's
+production expectations, though minor engineering and
+metallurgical defects--many of the same that impacted other
+early Capellan 'Mechs--limited their serviceable lives more so
+than other nations' designs. Few of these original Thunderbolts
+remained in Capellan service until the end of the Age of War. By
+that time the more modern--and far more successful--TDR-5S had
+debuted, ultimately becoming one of the Star League's primary
+heavy 'Mechs after Earthwerks expanded production into several
+nations, especially the Free Worlds League.
+
+7
+
+Glenn Gibson (order #4067576)                                                                                                                 6
+
+
+   LGB-0C Longbow
+
+
+Field Testing Summation: Original Longbow Primitive Chassis           Type: Longbow
+Producer/Site: Lockenburg-Holly Industries, Emris IV                  Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Dante Aligheri Mikonos                          Tonnage: 85
+Prototype Introduction Date: 2480
+Non-Production Equipment Analysis:                                    Equipment                    Standard               Mass
+                                                                      Internal Structure:        310 Primitive             8.5
+      Primitive Armor                                                 Engine:                                             20.5
+      Primitive Cockpit                                                                                 3
+      Primitive Engine                                                      Walking MP:                 5                   5
+                                                                            Running MP:                 0                   4
+Overview                                                                    Jumping MP:                15                   5
+      By the final quarter of the twenty-fifth century, the Free      Heat Sinks:                                         13.5
+                                                                      Gyro:                           144        Armor
+Worlds League had acquired the BattleMech and had advanced            Cockpit:                      Internal     Value
+its own industrial state of the art to the point that each new        Armor Factor (Primitive):    Structure        9
+BattleMech design no longer required a coordinated national                                                        21
+effort. Locally produced clones of the Mackie and Banshee had filled        Head                        3          10
+the ranks of the Free Worlds League Military, while the Hector was          Center Torso               27          18
+fast becoming the League's front-line 'Mech. But the FWLM leaders           Center Torso (rear)                     7
+noted two roles within its burgeoning BattleMech corps that had             R/L Torso                  18           9
+yet to be adequately filled: reconnaissance and fire support.               R/L Torso (rear)                       18
+                                                                            R/L Arm                    14
+      While the Helleckson Corporation focused on filling the first         R/L Leg                    18
+role with its Trooper design, Lockenburg-Holly Industries focused
+on the latter. Taking inspiration from the Terran Hegemony's          Weapons and Ammo           Location  Critical  Tonnage
+successful Archer, Lockenburg-Holly's chief engineer scaled the       LRM 20                         RA       5          10
+'Mech up by fifteen tons, making this new Longbow a true assault      Medium Laser                   RT       1           1
+BattleMech. They further mounted its missile launchers within         Ammo (LRM) 18                  RT       3           3
+the 'Mech's iconic barrel arms, allowing for much wider firing arcs   Medium Laser                   LT       1           1
+than the Archer--even directly behind the 'Mech, which gave it the    Ammo (LRM) 18                  LT       3           3
+ability to truly engage in a fighting withdrawal.                     LRM 20                         LA       5          10
+                                                                      Small Laser                    H        1          .5
+      In testing, and in actual combat, the Longbow gave the
+FWLM everything it needed in a fire support BattleMech. Though        Notes: Features the following Design Quirks: Cramped Cockpit,
+complaints about the 'Mech's relatively light armor continued to            Extended Torso-Twist, Improved Communications,
+filter in from the field, the Longbow proved its abilities time and         Searchlight (RT), Weak Legs, Obsolete/2506
+again as pairs, or entire lances, of these 'Mechs could eliminate
+even the heaviest of 'Mechs in just a few salvos. The 'Mech remained
+popular with Leaguers, and feared by opponents, throughout the
+rest of the century, and was the only native Free Worlds' 'Mech to
+receive a complete upgrade in the early twenty-sixth century--in
+the process gaining ten missile tubes and a much-needed boost
+to its top speed, now in excess of sixty kph.
+
+      The Longbow would go on to be the Free Worlds League's
+longest-enduring BattleMech design, due solely to the interstellar
+agreements that would pave the way to forming the Star
+League. Expanded trade policies soon gave way to the first truly
+Inner Sphere-wide corporations. StarCorps Industries, formed
+from the merger of a number of Terran, Free Worlds League
+and Capellan interests, including Lockenburg-Holly Industries,
+quickly dominated business in the Inner Sphere--producing
+both the FWL's Longbow and the Terran Hegemony's Warhammer
+throughout the Inner Sphere.
+
+8
+
+Glenn Gibson (order #4067576)                                                                                                        6
+
+
+   Carter Medical Emergency Response Vehicle
+
+Field Testing Summation: Common Primitive                                       Type: Carter MERV                                Weapons and Ammo  Location                    Tonnage
+      Mobile Medical Vehicle                                                    Movement Type: Wheeled (Medium)                  None
+                                                                                Equipment Rating: D/C-X-X/D
+Producer/Site: Dortmein Wagons, Ltd., Arcturus                                  Mass: 25 tons                                    Crew: 15 (3 officers, 12 enlisted/non-rated)
+Supervising Engineer: Minka Albrecht
+Prototype Introduction Date: 2341                                                                                                Cargo:
+Non-Production Equipment Analysis:
+                                                                                Equipment                                  Mass  2 tons            1 Door (rear)
+      Primitive Combat Vehicle                                                  Chassis:                                     6
+                                                                                Engine/Controls:          ICE               8.5  Notes: Features Off-Road Chassis and Control Modification, MASH
+Overview                                                                                                   5                           Equipment (2 theaters) and 4 Paramedic Equipment (1 ton). Features
+      The sooner a battlefield casualty could be treated by a doctor, the             Type                 8                 0         the following Design Quirks: Easy to Maintain, Gas Hog, Obsolete/2580
+                                                                                      Cruise MP:           0                 1
+better chance that casualty had of surviving his or her wounds. This was              Flank MP:        1,176 km              0
+a fact long recognized, and which resulted in more and more military            Heat Sinks:                                  2
+personnel trained as medics even as hospitals and dedicated trauma              Fuel:                      52     Armor
+specialists were brought closer to the front lines. The classic Mobile Army     Turret:                Internal   Value
+Surgical Hospital, or MASH--really a low-tech hospital housed within a          Armor Factor (BAR 6):  Structure    14
+tent city that could be erected and disassembled in days or hours--gave                                           14/14
+way to air-transportable modular constructs, which gave way to VTOL air               Front:               3        10
+ambulances and fixed-wing air hospitals by the Age of War. And those soon             R/L Side:           3/3
+were replaced by dedicated hospital DropShips, supplemented by highly                 Rear:                3
+mobile medical vehicles that could drive right up to the front lines to treat
+the wounded.
+
+      Oftentimes still referred to as a MASH, vehicles like the Carter Medical
+Emergency Response Vehicle were found in every major military as well
+as within emergency services organizations throughout the Inner Sphere.
+Designed to work in groups of two to twelve vehicles, each relied upon
+a small staff of trained medical responders supplemented by the best
+technological innovations available to help them evaluate, treat and
+monitor patients with all manner of injuries or illnesses. The Carter MERV
+was a long vehicle featuring an expanding"pop-out"design, which allowed
+a fairly large interior floor plan while sited in place and also provided a
+compact footprint on the move.
+
+      Apart from the "command section"--really the driver's compartment
+with an additional workspace for the MERV manager--the Carter MERV was
+divided into four interior compartments. Triage and treatment of "walking
+wounded"took place in the rear compartment, which could carry up to two
+tons of cargo or approximately twenty unequipped personnel. The center
+of the vehicle served as its "emergency room," where serious cases could
+be evaluated and either cared for by the vehicle's paramedics in the four
+treatment beds or moved to one of the two operating theaters, one each
+to the fore and aft of the center section. Once stabilized, patients could
+be evacuated to better-equipped field hospitals or, if necessary, could be
+transported within the MERV, attended to by the vehicle's medical staff,
+who had a complete suite of medical imaging and monitoring equipment
+at their disposal to aid them.
+
+9
+
+Glenn Gibson (order #4067576)                                                                                                                                                                                 6
+
+
+    KVN-2 Korvin
+
+
+Field Testing Summation: Primitive Korvin Tank                                Type: KVN-2 Korvin                                        Weapons and Ammo  Location  Tonnage
+Producer/Site: New Hessen ArmorWorks, New Hessen                              Technology Base: Inner Sphere (Primitive)                 Large Laser         Turret       5
+Supervising Engineer: Wu Han                                                  Movement Type: Tracked (Medium)                           LRM 5               Turret       2
+Prototype Introduction Date: 2367                                             Equipment Rating: D/C-X-X/E                               Machine Gun         Front       .5
+Non-Production Equipment Analysis:                                            Mass: 50 tons                                             Ammo (LRM) 24       Body         1
+                                                                                                                                        Ammo (MG) 200       Body         1
+      Primitive Combat Vehicle                                                Equipment                                           Mass  Advanced FCS        Body         1
+                                                                              Chassis:                                             7.5
+Overview                                                                      Engine/Controls:        Fusion                        19  Crew: 8 (2 officers, 2 enlisted/non-rated, 4 gunners)
+      The Capellan Confederation's Korvin tank was the typical"product"of                                5                              Notes: Features the following Design Quirks: Easy to Maintain, Hard to Pilot,
+                                                                                    Type                 8                          8
+the pre-Age of War chaos. As the seat of humanity, the Terran Hegemony was          Cruise MP:           8                          1         Obsolete/2612
+the clear leader technologically, economically and politically. Meanwhile,          Flank MP:                                       4
+the many smaller powers throughout the Inner Sphere struggled with each       Heat Sinks:               105              Armor
+other before they ultimately united with their neighbors and formed the       Turret:                Internal            Value
+remaining five great nations (which themselves would later come together      Armor Factor (BAR 6):  Structure             22
+to become the Star League).                                                                                              22/22
+                                                                                    Front:               5                 17
+      It was in this era that designs like the Korvin tank were born. The           R/L Side:           5/5                22
+TIkonov Grand Union had sparred with the neighboring Terran Hegemony                Rear:                5
+many times throughout the previous decades and, despite suffering                   Turret:              5
+numerous defeats, managed to reverse-engineer several of the Hegemony's
+technological advancements salvaged from the battlefield. This led directly
+to the design and deployment of Tikonov's first fusion-powered battle
+tank--the Hessen heavy tank.
+
+      Relying upon a single heavy "large-class" laser, supported by a long-
+range missile launcher, the Hessen could easily defeat the armor of almost
+every other tank it might expect to encounter--be it of Terran or other
+origin. In turn, the Hessen was both speedy and protected by relatively
+heavy armor, while a machine gun capable of shredding opposing infantry
+covered the tank's fore.
+
+      The Hessen was the foundation of the Tikonov military for decades,
+serving its nation well in its battles against the Terrans and the Federated
+Suns as well as at home in putting down civil unrest fueled by raging
+inflation and unemployment. After Franco Liao united the disparate states
+within the so-called Capellan Zone and formed the Capellan Confederation,
+Tikonov's Hessen quickly became the new Confederation's primary tank.
+This second model, renamed after explorer and philosopher Alana Korvin
+DeVall (and given the designation KVN-2 to indicate it was a follow-on to
+the original Hessen), featured a lighter and more powerful fusion engine,
+which increased its top speed by some thirty percent. Production of this
+Korvin expanded onto Sian with the formation of Wu Industries, where
+the tank (including the KVN-3 model, which debuted in 2430) remained in
+production for some two and a half centuries.
+
+10
+
+Glenn Gibson (order #4067576)                                                                                                                                                                                          6
+
+
+    Alacorn Heavy Tank
+
+
+Field Testing Summation: Original Alacorn Heavy Tank Prototypes                 Type: Alacorn Mk. I Heavy Tank                                                Type: Alacorn Mk. II Heavy Tank
+Producer/Site: Corben Motors, New Earth                                         Technology Base: Inner Sphere                                                 Technology Base: Inner Sphere
+Supervising Engineer: Teremar Olmin                                             Tonnage: 95 tons                                                              Tonnage: 95 tons
+Prototype Introduction Date: 2561                                               Movement Type: Tracked                                                        Movement Type: Tracked
+Non-Production Equipment Analysis:
+                                                                                Equipment              Standard            Mass                               Equipment              Standard            Mass
+      Prototype Ferro-Fibrous Armor                                             Internal Structure        285               9.5                               Internal Structure        285               9.5
+                                                                                Engine:                                      25                               Engine:                                      25
+Overview                                                                                                Fusion                                                                        Fusion
+      In the years immediately preceding the official formation of the Star           Type:                3                 0                                      Type:                3                 0
+                                                                                      Cruise MP:           5                 5                                      Cruise MP:           5                 5
+League, even as Director-General Ian Cameron continued to negotiate with              Flank MP:            10                4                                      Flank MP:            10               4.5
+the leaders of the other five Inner Sphere nations to create the greatest       Heat Sinks:                                10.5                               Heat Sinks:                                  6
+alliance Humanity had ever seen, the Terran Hegemony fought bitterly to         Control Equipment:        188     Armor                                       Control Equipment:        107     Armor
+remain the clear technological leader within the Human Sphere. As such,         Turret:                Internal   Value                                       Turret:                Internal   Value
+the Hegemony Armed Forces maintained a policy of open competitions,             Armor Factor (Ferro):  Structure    40                                        Armor Factor (Ferro):  Structure    23
+making it easy for defense contractors willing to spend their own R&D                                             40/40                                                                         23/23
+money to submit design proposals. Corben Motors took advantage of this                Front                10       28                                              Front                10       15
+program with the Alacorn heavy tank in 2559. The design they submitted,               R/L Side           10/10      40                                              R/L Side           10/10      23
+employing the principle of"overkill", came in two models--each mounting               Rear                                                                          Rear
+three heavy autocannon in its turret. The Mk. I Alacorn was the most                  Turret               10                                                       Turret               10
+promising option--its three class-10 autocannon gave it more firepower                                     10                                                                            10
+than any tank in service (and most 'Mechs, for that matter) while its more
+than ten tons of Ferro-Fibrous armor likewise provided better protection        Weapons and Ammo       Location   Tonnage                                     Weapons and Ammo       Location   Tonnage
+than any standard tank in service. The Mk. II was interesting because it        3 AC/10                  Turret       36                                      3 AC/20                  Turret       42
+carried three of the devastating class-20 autocannon, though its short          Ammo (AC) 50             Body          5                                      Ammo (AC) 15             Body          3
+range, insufficient three-ton ammunition bin and mere six tons of armor
+all but ensured the HAF did not look long at the design. The evaluators         Notes: Features the following Design Quirks: Difficult to Maintain, Improved  Notes: Features the following Design Quirks: Difficult to Maintain, Improved
+put the Mk. I through a full series of combat trials, but ultimately rejected         Communications, Poor Performance, Trailer Hitch, Obsolete/2587                Communications, Poor Performance, Trailer Hitch, Obsolete/2587
+the tank. Though it possessed superior firepower, its revolutionary armor
+proved brittle and easily defeated, no matter the adjustments Corben's
+engineers made to the armor forging process over the course of three
+years of evaluations.
+
+      The HAF passed on the Alacorn, but the company revisited the design
+a decade later, this time investing in the use of an extralight fusion engine.
+It took Corben's engineering team almost five years to properly integrate
+the new engine, debuting the Mk. III and IV for approval. The new SLDF
+accepted both for production, but commissioned only a few hundred of
+each--not enough for Corben Motors to recover from the massive R&D
+and pre-production costs. The company fell into bankruptcy as a result,
+but was bought out by New Earth Trading Company, which delivered the
+Mk. IIIs and IVs to the SLDF. The SLDF later passed on its upgraded Mk.
+V--really just a Mk. III mounting now-perfected Ferro-Fibrous armor, but
+NETC soon rolled out what is now known as the standard Alacorn Mk. VI--
+mounting three of the still-experimental, but massively powerful Gauss
+rifles--in 2587.
+
+11
+
+Glenn Gibson (order #4067576)                                                                                                                                                                                                               6
+
+
+    Caravan Heavy Transport
+
+Field Testing Summation: Common Primitive Cargo Aircraft                  Type: Caravan Heavy Transport
+Producer/Site: Morrison-O'Connor-Marquand Corporation                     Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Phillip Farnsworth                                  Movement Type: Fixed Wing (Large)
+Prototype Introduction Date: 2346                                         Equipment Rating: D/C-X-X/C
+Non-Production Equipment Analysis:                                        Mass: 200 tons
+
+      Primitive Conventional Transport Aircraft                           Equipment                        ICE               Mass
+                                                                          Chassis:                           4                30
+Overview                                                                  Engine/Controls:                   6                90
+      During the twenty-third and twenty-fourth centuries, air                                               4
+                                                                                Type                         0                 0
+transport and space transport were still two different concepts                 Safe Thrust:               464                13
+serviced by two very different kinds of dedicated cargo haulers.                Maximum Thrust:            184                 7
+While spacecraft, such as short-range shuttles and much heavier           Structural Integrity:           Armor
+DropShips, could be used for relatively short-haul cross-planet           Heat Sinks:                     Value
+transport missions, most of these "hops" could be done just as            Fuel:                             48
+easily--and far less expensively--by conventional atmospheric             Armor Factor (BAR 6):           48/48
+aircraft. The Caravan Heavy Transport was just one example, albeit                                          40
+one of the largest, of this breed of conventional transport that                Nose:
+dominated the skies of every major world before and during the                  R/L Wing:
+Age of War.                                                                     Aft:
+
+      The Caravan was designed to carry massive amounts of                Weapons and Ammo Location Tonnage Heat SRV               MRV  LRV  ERV
+cargo across a planet. With a standard cargo capacity of some sixty       None
+metric tons, plus an additional thirteen ton fuel capacity, it could
+carry palletized supplies or heavy war materiel with ease, at least       Crew: 3 (3 enlisted/non-rated)
+as long as there was a dedicated airfield with a long runway at
+the destination. Additionally it sported a massive seven tons of          Cargo:
+armor protection, though this was as much due to the need for a
+tremendously strong structure to carry such a heavy load as it was        60 tons                4 Doors (2 Front & 2 Rear)
+to provide protection for military cargoes.
+                                                                          Notes: Features the following Design Quirks: Atmospheric Flyer, Easy to Maintain, Fragile Fuel Tank, Gas
+      The Caravan was an unquestionable success, with more than                 Hog, No Ejection System, Obsolete/2490
+ninety percent sold to civilian and government operators. To keep
+up with demand, the Morrison-O'Connor-Marquand Corporation
+built primary factories on six different worlds, and final assembly
+facilities on dozens more, organizing a tremendous fleet of
+DropShips and JumpShips to transport the thousands of partially
+constructed Caravans from their factories to final assembly on their
+destination worlds.
+
+      The Caravan, and designs like it, dominated air cargo
+transport throughout most of the Age of War, until advances in
+spacecraft design and construction brought the cost of purchase
+and operation down to more reasonable levels, allowing the more
+flexible intra-atmospheric shuttles and DropShips to begin taking
+on those additional roles. The Caravan, and other super-heavy
+cargo aircraft like it, faded into obscurity by the final decades of the
+twenty-fifth century, replaced almost entirely by drop-shuttles and
+DropShips. Conventional aircraft, whether they haul passengers or
+cargo, of course remain in wide use throughout the stars, though
+no single design since has ever quite managed to capture the
+popularity of the Caravan and its ilk.
+
+12
+
+Glenn Gibson (order #4067576)                                                                                                                                                       6
+
+
+    Vendetta Medium Fighter
+
+Field Testing Summation: Primitive Conventional Fighter                  Type: Vendetta Medium Fighter
+Producer/Site: European Aerospace Consortium, Terra                      Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Arcturus Godeau                                    Equipment Rating: D/D-X-X/E
+Prototype Introduction Date: 2328                                        Mass: 60
+Non-Production Equipment Analysis:
+                                                                         Equipment               Fixed Wing (Medium)            Mass
+      Primitive Conventional Fighter                                     Chassis:                                                 9
+                                                                         Engine/Controls:                Fusion
+Overview                                                                                                     5                  17.5
+      The development of the large-class laser in the early twenty-            Type                          8
+                                                                               Safe Thrust:                  3                   15
+fourth century, in conjunction with the further miniaturization of             Maximum Thrust:              15                    5
+compact fusion engines, revolutionized combat vehicle design.            Structural Integrity:                                   3.5
+The weapon could penetrate nearly any type of armor in common            Heat Sinks:                       250
+use without the need to carry what was often a too-limited supply        Fuel:                              55
+of dangerously high explosive ammunition. Though it would be             Armor Factor (BAR 10):           Armor
+some time before the price of coupling the weapon with a fusion                                           Value
+power plant would be economical, it also took Hegemony weapons                 Nose:                        15
+designers some time to "perfect" the design and operational                    Wings:                     15/15
+concepts needed to best employ the weapon.                                     Aft:                         10
+
+      After commissioning several lackluster fighter designs             Weapons and Ammo Location Tonnage Heat SRV                      MRV  LRV  ERV
+that mounted this weapon, the Hegemony Armed Forces finally                                                                                8
+received a design proposal that seemed to answer the needs of            Large Laser             Nose               5           8     8    -  -    -
+the Hegemony's air forces. The XKA 44, later dubbed Vendetta,                                                                              -
+was a combination air superiority and ground-attack conventional         Small Laser             Nose               .5          1     3    -  -    -
+fighter. Though it was neither the fastest nor most nimble fighter                                                                         -
+in service, it was without a doubt the most capable and most             Medium Laser            RW                 1           3     5    -  -    -
+powerful fighter ever fielded to that point. At sixty tons, it was also
+the heaviest common fighter yet flown.                                   Medium Laser            LW                 1           3     5       -    -
+
+      Unlike most fighters in service at the time, the Vendetta          6 External Stores Hardpoints Body          1.5         -     -       -    -
+carried an arsenal of exclusively energy weapons. One large, one
+small and two medium lasers gave it the ability to take almost any       Advanced FCS            Body               1           -     -       -    -
+target it might encounter out of the skies in just one salvo, or to
+deliver a one hundred and fifty meter-long zone of destruction to        Crew: 8 (2 officers, 2 enlisted/non-rated, 4 gunners)
+ground targets in a strafing run. It could also carry a combination
+of ordnance and/or additional fuel on its six external hardpoints,       Notes: Features Armored Chassis. Features the following Design Quirks: Atmospheric Flyer, Cramped
+though except for the rarest of long-range missions the Vendetta's             Cockpit, Difficult Ejection, Variable Range Targeting, Weak Undercarriage, Obsolete/2580
+five-ton fuel capacity was more than sufficient.
+
+      The Hegemony Armed Forces quickly made the Vendetta its
+standard front-line fighter, commissioning tens of thousands for
+production on a number of different worlds. Supplemented by a
+series of different interceptors and bombers through the years, but
+never truly superseded, the Vendetta served the Terran Hegemony
+well for nearly a century--and even longer within opposing armed
+forces that developed their own clones of the Vendetta. Only after
+more powerful and agile aerospace fighters, piloted by crews of
+just one or two, debuted was the Vendetta replaced in front-line
+service, though it and its clones continued to serve ably in militia
+and other conventional units for many years longer.
+
+13
+
+Glenn Gibson (order #4067576)                                                                                                                                               6
+
+
+    Czar DropShip
+
+Field Testing Summation: Early Military DropShip                              Name: Czar-class DropShip                                                    Weapons                     Capital Attack Values (Standard)
+Producer/Site: Deimos Clipperships, Mars                                      Type: Civilian Spheroid                                                                               Short Medium Long Extreme Class
+Supervising Engineer: Calgary von Wong                                        Use: Combat Transport                                                        Arc (Heat) Type Heat
+Prototype Introduction Date: 2462                                             Tech: Inner Sphere
+Non-Production Equipment Analysis:                                            Introduced: 2468                                                             Nose (28 heat)
+                                                                              Mass: 6,400 tons
+      Prototype DropShip K-F Boom                                                                                                                          2 Large Lasers       28  4 (36) 2 (16) --  --  Laser
+
+                                                                                                                                                           4 Medium Lasers
+
+                                                                                                                                                           FL/FR (28 heat)
+
+                                                                                                                                                           2 Large Lasers       28  4 (36) 2 (16) --  --  Laser
+
+                                                                                                                                                           4 Medium Lasers
+
+Overview                                                                      Dimensions                                                                   AL/AR Aft (28 heat)
+      In the early centuries of space travel, JumpShips carried cargo               Length: 82 meters
+                                                                                    Width: 82 meters                                                       2 Large Lasers       28  4 (36) 2 (16) --  --  Laser
+and passenger spacecraft--classes of ships known as DropShuttles and                Height: 99 meters
+DropShips--in internal cargo bays as they jumped from system to system.                                                                                    4 Medium Lasers
+There was almost no standardization of design in this early age of space
+travel, though most DropShips tended to mass on the low end. There were,                                                                                   Aft (28 heat)
+of course, exceptions to the rule, but the majority of ships in use looked
+more like overgrown shuttles than mass cargo carriers.                                                                                                     2 Large Lasers       28  4 (36) 2 (16) --  --  Laser
+
+      That trend began to change in the twenty-fifth century as large                                                                                      4 Medium Lasers
+DropShips designed specifically to move cargoes between planets and
+system transfer stations began to enter service. Deimos Clipperships of       Fuel: 150 tons (4,500)
+Mars entered that arena in 2422 with the debut of the Clippership IV. Though  Tons/Burn-Day: 3.37
+a small ship by today's standards, its four thousand ton cargo capacity       Safe Thrust: 3
+made it a very popular throughout the Terran Hegemony, and brought the        Maximum Thrust: 5
+company into partnership with Blue Nose Interstellar Technologies, a fellow   Heat Sinks: 112
+Martian company that looked toward nothing more than revolutionizing          Structural Integrity: 7
+interstellar transportation.
+                                                                              Armor
+      Deimos Clipperships built the DCS Nimbus III, a modified Clippership          Nose: 98
+IV, which made the first hyperspace jump by an externally mounted                   Sides: 74
+DropShip in 2458 on the BNS Olympus. Within a decade, the company                   Aft: 50
+began producing the Clippership V, a model IV with the additional docking
+ring and K-F boom necessary for hyperspace travel. In response to an HAF      Cargo                                     1 Door
+Request for Proposals, they also debuted the Czar-class DropShip. Based             Bay 1: Small Craft (1)              1 Door
+on the proven Clippership IV hull, it included relatively heavy self-defense        Bay 2: Infantry (18 foot platoons)  1 Door
+armaments and further split the top cargo deck into three personnel                 Bay 3: Infantry (18 foot platoons)  2 Doors
+decks that provided berthing, recreation, and dining space for more than            Bay 4: Cargo (1,900 tons)           2 Doors
+a thousand personnel. Up to four full standard infantry battalions could be         Bay 5: Cargo (1,901 tons)
+carried on this ship (as well as some 3,800 tons of cargo). Alternately, the
+berthing space and cargo decks could be reconfigured to carry a far more      Life Boats: 10
+comfortable battalion of armor and mechanized infantry (the development       Escape Pods: 4
+of dedicated combat vehicle cubicles with crew berthing space was still       Crew: 9 Officers, 35 Enlisted/Non-rated, 10 Gunners, 1,013 Bay Personnel
+many decades away).
+                                                                              Ammunition: None.
+      The HAF began buying the Czar in 2468, and soon made it the
+standard combat transport for its designated invasion regiments, mating       Notes: Mounts 25 tons of primitive DropShip armor. Features the following
+it with three other Czars and a Liberty Jumpship to transport an assault            Design Quirks: Atmospheric Flight instability, Difficult to Maintain,
+brigade. It served the HAF, and later the SLDF, for nearly three centuries--        Docking Arms, Improved Targeting (Short Range), Sensor Ghosts,
+including a number that were converted to carry four lances of BattleMechs          Obsolete/2740
+and a company of light armor--until replaced in service by larger dedicated
+troop and cargo ships. Decommissioned SLDF Czars nonetheless remained
+in civilian service for many years longer, with a handful of ancient models
+reportedly still operating on deep space transport routes.
+
+14
+
+Glenn Gibson (order #4067576)                                                                                                                                                                                            6
+
+
+Liberty JumpShip
+
+Field Testing Summation: Early Common JumpShip                                   Name: Liberty-class JumpShip  Cargo                            2 Doors
+Producer/Site: Blue Nose Interstellar Technologies, Mars                         Type: JumpShip                      Bay 1: Small Craft (2)     2 Doors
+Supervising Engineer: Dr. Eunice Wernstrom                                       Use: Interstellar Transport         Bay 2: Cargo (566.5 tons)
+Prototype Introduction Date: 2461                                                Tech: Inner Sphere
+Non-Production Equipment Analysis:                                               Introduced: 2469              DropShip Capacity: 4
+                                                                                 Mass: 203,000 tons            Grav Decks: 1 45-meter diameter
+      Prototype JumpShip Docking Collars                                         Sail Diameter: 1,650 meters   Life Boats: 5
+                                                                                 Fuel: 300 tons (1,500)        Escape Pods: 4
+Overview                                                                         Tons/Burn-Day: 39.52          Crew: 7 Officers, 38 Enlisted/Non-rated, 22 Steerage Passengers, 10 Bay
+      Interstellar transport during the early twenty-fifth century still relied  Station-Keeping Thrust: 0.1
+                                                                                 Sail Integrity: 4                   Personnel
+entirely upon JumpShips with massive bays that could carry anywhere              KF Drive Integrity: 5
+from a few small to a dozen or more large DropShips internally. The cost of      Heat Sinks: 114               Notes: Mounts 60 tons of standard armor; crew quarters assigned as
+building what amounted to a hollowed-out cylinder surrounding a jump             Structural Integrity: 1             Enlisted/Non-Rated (7 tons per crewman, for officers) or Steerage-
+core was tremendous, though, as were the costs to maintain and repair                                                class (Enlisted/Non-Rated, 5 tons per crewman). Features the following
+these extremely fragile constructs. While researchers had long theorized         Armor (Capital)                     Design Quirks: Difficult to Maintain, Docking Arms, Obsolete/2570
+that a jump field could be extended well beyond the hull of a JumpShip,                Nose: 6
+allowing for the external carriage of cargo, their best efforts had only               Fore-Sides: 6           Weapons             Capital Attack Values (Standard)  Class
+resulted in the development of more compact jump cores with a greater                  Aft-Sides: 6            Arc (Heat) Type  Heat Short Medium Long Extreme
+range.                                                                                 Aft: 6                  None
+
+      Working with a number of independent aerospace manufacturers
+and in conjunction with Mars University's Department of Theoretical
+Physics, Blue Nose Interstellar Technologies of Mars finally made the
+breakthrough necessary to marry an external DropShip with a JumpShip,
+in the process significantly dropping the price of jump operations while
+also creating a much more resilient JumpShip--the needle-like thin ships
+we are all familiar with today. The first modern JumpShip, the BNS Olympus,
+with its externally coupled DropShip, the DCS Nimbus III, made its historic
+jump across the Terran system in 2458 with an approving Terran Hegemony
+admiralty observing.
+
+      Eleven years later Blue Nose debuted their first dozen Liberty-class
+JumpShips to the Terran Hegemony public. Within a month, the company
+had sold out their next ten years of planned production, and had signed
+contracts to provide the docking collars and K-F booms that seven other
+JumpShip and eleven DropShip manufacturers would need to construct
+their own modern models. With the profits from their JumpShip and
+component pre-orders, the company invested in expansion, constructing
+the largest Martian shipyard (the second largest in the Terran system at
+the time) and merging with six of their partner companies to form Blue
+Nose Clipperships--a conglomerate that became an exclusive supplier
+of JumpShips and WarShips to the Hegemony Armed Forces in the early
+twenty-fifth century.
+
+      The Liberty itself, of course, became the template for all follow-on
+JumpShip designs for centuries to come. Its single grav deck proved too
+small for its almost seventy crew and passengers, prompting a redesign
+that also incorporated a small hydroponic garden and other such amenities
+now considered standard. Likewise, increased automation and better
+technologies allowed a decrease in crew while also expanding their
+cramped quarters to the standard. The last new Liberty was delivered on
+New Year's Eve 2550, having seen more than two dozen major design
+upgrades during its production history.
+
+         15                                                                                                                                                                                  6
+
+Glenn Gibson (order #4067576)
+
+
+Game Rules
+
+                               Design Quirks                                                                                    Introduction of "Modern" Tech
+                                     Every prototype and primitive unit described in this Experimental Technical Readout          "Modern"technology--which utilizes
+
+                               has one or more listed positive and/or negative Design Quirks (see p. 193, SO). These        the standard construction rules for BattleM-
+                               quirks are included to give each design a unique flavor based upon its history and use       echs, combat vehicles and aerospace units
+                               in this era before and during the earliest years of the Star League. Use of these quirks is  as found in the Tech Manual--debuted in
+                               optional and should be agreed upon by all players before play begins.                        each of the major Inner Sphere and Periph-
+                                                                                                                            ery powers in the years listed below.
+
+                               Primitive Aerospace Unit Construction                                                        Year Realm
+                                     Primitive aerospace fighters, small craft, and DropShips are built using the standard  2470 Terran Hegemony
+                                                                                                                            2475 Federated Suns
+                               Aerospace Unit Construction rules (see pp. 180-199, TM), with the changes described
+                               below (based on Primitive BattleMech Construction rules found in Jihad Secrets: The                  & Lyran Commonwealth
+                               Blake Documents). All of these aerospace units designed and constructed prior to the         2487 Draconis Combine
+                               introduction of "modern" technology in each of the major Inner Sphere and Periphery          2501 Free Worlds League
+                               powers will adhere to these construction rules.                                              2503 Rim Worlds Republic
+                                                                                                                            2504 Capellan Confederation
+                                                                                                                            2505 Taurian Concordat
+
+                               Primitive Aerospace Fighter Construction
+                                     Primitive aerospace fighters are constructed using the rules found on p. 146, of Jihad Secrets: The Blake Documents.
+
+                               Primitive Small Craft and DropShip Construction
+                                     Step 3: Add Armor
+                                     Primitive small craft and DropShip armor is identical to the armor used by primitive BattleMechs (see p. 145, The Blake
+
+                               Documents), and is mounted using the standard limits (see pp. 190-191, TM).
+
+                               Prototype DropShip and JumpShip Equipment
+                                     Until the dual developments of the DropShip K-F Boom and the JumpShip Docking Hardpoint in the mid-twenty-fifth century,
+
+                               JumpShips carried their DropShips within internal bays that significantly limited both the number of ships and the maximum total
+                               tonnage they could carry. The development of the K-F Boom technologies allowed JumpShip designers to discard the inefficient
+                               internal bays and instead mount one or more DropShips--of much greater mass than previously possible--on external docking
+                               points and carry them through a hyperspace jump. This technology revolutionized interstellar transport, quickly becoming the
+                               standard while at the same time drastically slashing transport costs--JumpShips could be built smaller and more economically
+                               while massive DropShips that could carry more cargo tonnage than ever before became the norm.
+
+                16                                                                                                                                                        6
+
+Glenn Gibson (order #4067576)
+
+
+    Game Rules
+
+                                                    Prototype DropShip K-F Boom
+                                                          Every modern DropShip--one capable of completing a hyperspace jump while docked with a JumpShip--is built with an
+
+                                                    integral K-F Boom, a device that extends the JumpShip's K-F field beyond its own hull to encompass the DropShip. DropShips
+                                                    constructed without a K-F Boom could be later retrofitted with the K-F Boom systems, though at a significant cost and only at a
+                                                    dedicated shipyard (in fact, hundreds of refit services emerged during the latter twenty-fifth century throughout the Inner Sphere
+                                                    an Periphery, many legit but some not, specifically to "modernize" older DropShips).
+
+                                                          For game purposes, the standard K-F Boom is an integral part of a DropShip's Docking Collar (see p.238, TM). The Prototype K-F
+                                                    Boom becomes available in 2462 and is superseded by the Standard K-F Boom in 2470. The Prototype K-F Boom has no mass (its
+                                                    systems, like that of the Docking Collar, are integrated into the DropShip's structure), but has a cost of 1,000,000 C-Bills.
+
+                                                          DropShips built before the development of the K-F Boom may be retrofitted to incorporate a K-F Boom (as well as a number of
+                                                    additional minor upgrades, such as the standardization of the Docking Collar). This is a Class E Refit (see p. 188, SO) that requires a
+                                                    total of 30 days to complete at a cost of 12 million C-Bills.
+
+                                                    Prototype JumpShip Docking Hardpoint
+                                                          JumpShip design radically changed after the introduction of the DropShip K-F Boom. The elimination of tremendous internal
+
+                                                    cargo bays was the most obvious, but by and far the incorporation of the myriad of the systems needed to incorporate a DropShip's
+                                                    K-F Boom into the parent JumpShip's K-F Drive is the most important. Unfortunately for existing JumpShip operators, the sheer
+                                                    complexity of the support systems required for a K-F Drive to make a jump with an externally docked DropShip meant their extant
+                                                    ships could not be retrofitted with the systems needed. New JumpShip construction simply exploded in the last half of the twenty-
+                                                    fifth century, leading to the near-extinction of the "primitive" JumpShip by the beginning of the next century.
+
+                                                          For game purposes, the systems required to connect a DropShip's K-F Boom to the JumpShip's K-F Drive are an integral part of
+                                                    the Docking Hardpoint (see p. 304, TM) and have no additional mass (all of these sub-systems are integrated into the JumpShip's
+                                                    K-F Drive, structure, and the Docking Hardpoint). The Prototype JumpShip Docking Hardpoint becomes available in 2461 and is
+                                                    superseded by the standard Docking Hardpoint in 2470. The cost of the Prototype JumpShip Docking Hardpoint is 2,500,000 C-Bills.
+
+                                                    Prototype Ferro-Fibrous Armor
+                                                          Prototype Ferro-Fibrous Armor becomes available in 2557 and is superseded by standard Ferro-Fibrous Armor in 2571.
+
+                                                    Prototype Ferro-Fibrous Armor occupies two additional critical slots within BattleMechs and costs three times as much as usual.
+
+17
+
+Glenn Gibson (order #4067576)                                                                                                                                                                6
+
+
+                                                                                                                                        (8)
+
+                                                                                                             (7)                             (7)
+
+Firebee WAM-B
+
+                                                      35
+
+         5                                            Inner Sphere
+
+         8                                            (Primitive)
+
+                                                Era:  Age of War
+
+1 SRM 2     RT 2                                2/Msl -- 3  69                                          (7)       (8) (7)
+1 SRM 2     LT 2                                [M,C,S]     69                                     (9)
+1 LRM 5     RA 2                                2/Msl -- 3  14 21                                                                                   (9)
+1 SRM 2     LA 2                                [M,C,S]     69                                                      (3)
+                                                1/Msl 6 7
+                                                [M,C,S]
+                                                2/Msl -- 3
+                                                [M,C,S]
+
+                                                                                                   (2)                                                       (2)
+
+                            Shoulder                  Life Support             Shoulder                           (8)                                (8)
+                            Upper Arm Actuator        Sensors                  Upper Arm Actuator
+                            Lower Arm Actuator        Primitive Cockpit        Lower Arm Actuator  (6)                                                  (6)
+                            Hand Actuator             Roll Again               LRM 5                                              (11)
+                            SRM 2                     Sensors                  Ammo (LRM 5) 24                                                    (8)
+                            Roll Again                Life Support             Roll Again               (8)                                  10 (10)
+                            Roll Again                                                                                                       Single
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Gyro                     Roll Again
+                            Roll Again                Gyro                     Roll Again
+                                                      Gyro                     Roll Again
+                            SRM 2
+                            Ammo (SRM 2) 50           Gyro                     Heat Sink
+                            Ammo (SRM 2) 50           Primitive Fusion Engine  Heat Sink
+                            Roll Again                Primitive Fusion Engine  SRM 2
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Roll Again               Roll Again
+                            Roll Again                Roll Again               Roll Again
+                            Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                                                                               Roll Again
+                            Hip                                                Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                                 Hip
+                            Foot Actuator                                      Upper Leg Actuator
+                            Roll Again                                         Lower Leg Actuator
+                            Roll Again                                         Foot Actuator
+                                                                               Roll Again
+                   2012                                                        Roll Again
+
+Glenn Gibson (order #4067576)                                                                                                                                     6
+
+
+                                                                                                                                          (9)
+
+                                                                                                                (12)                           (12)
+
+Eisenfaust EFT-2                                         45
+
+            2                                            Inner Sphere
+            3
+                                                        (Primitive)
+                                 Era:                    Age of War
+
+2 Medium Laser  CT 3                            5 [DE] -- 3 6 9
+1 AC/10         RT 3                                    -- 5 10 15
+1 Large Laser   LA 8                            10
+                                                [DB,S]
+                                                                                                          (10)                                                 (10)
+                                                8 [DE] -- 5 10 15                                    (12)             (15)                                      (12)
+                                                                                                                        (5)
+
+                                                                                                     (5)                                                       (5)
+
+                            Shoulder                    Life Support             Shoulder                           (11)                               (11)
+                            Upper Arm Actuator          Sensors                  Upper Arm Actuator
+                            Lower Arm Actuator          Primitive Cockpit        Lower Arm Actuator  (7)                                                  (7)
+                            Large Laser                 Roll Again               Hand Actuator                                      (14)
+                            Large Laser                 Sensors                  Roll Again                                                         (11)
+                            Roll Again                  Life Support             Roll Again               (11)                                 10 (10)
+                            Roll Again                                                                                                         Single
+                            Roll Again                  Primitive Fusion Engine  Roll Again
+                            Roll Again                  Primitive Fusion Engine  Roll Again
+                            Roll Again                  Primitive Fusion Engine  Roll Again
+                            Roll Again                  Gyro                     Roll Again
+                            Roll Again                  Gyro                     Roll Again
+                                                        Gyro                     Roll Again
+                            Heat Sink
+                            Heat Sink                   Gyro                     AC/10
+                            Roll Again                  Primitive Fusion Engine  AC/10
+                            Roll Again                  Primitive Fusion Engine  AC/10
+                            Roll Again                  Primitive Fusion Engine  AC/10
+                            Roll Again                  Medium Laser             AC/10
+                            Roll Again                  Medium Laser             AC/10
+                            Roll Again
+                            Roll Again                                           AC/10
+                            Roll Again                                           Ammo (AC/10) 10
+                            Roll Again                                           Roll Again
+                            Roll Again                                           Roll Again
+                                                                                 Roll Again
+                            Hip                                                  Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                                   Hip
+                            Foot Actuator                                        Upper Leg Actuator
+                            Heat Sink                                            Lower Leg Actuator
+                            Heat Sink                                            Foot Actuator
+                                                                                 Heat Sink
+                   2012                                                          Heat Sink
+
+Glenn Gibson (order #4067576)                                                                                                                                         6
+
+
+                                                                                                                                        (8)
+
+                                                                                                             (13)                            (13)
+
+Dervish DV-1S                                         55
+
+            4                                          Inner Sphere
+            6
+            3                                         (Primitive)
+
+                                                Era:  Age of War
+
+1 LRM 10  RT 4                                  1/Msl 6 7   14 21                                       (9)        (20)                                      (9)
+1 LRM 10  LT 4                                  [M,C,S]     14 21                                  (13)              (3)                                      (13)
+1 SRM 2   RA 2                                  1/Msl 6 7   69
+1 SRM 2   LA 2                                  [M,C,S]     69
+                                                2/Msl -- 3
+                                                [M,C,S]
+                                                2/Msl -- 3
+                                                [M,C,S]
+
+                                                                                                   (3)                                                       (3)
+
+                            Shoulder                  Life Support             Shoulder                           (13)                               (13)
+                            Upper Arm Actuator        Sensors                  Upper Arm Actuator
+                            Lower Arm Actuator        Primitive Cockpit        Lower Arm Actuator  (9)                                                  (9)
+                            SRM 2                     Roll Again               SRM 2                                              (18)
+                            Ammo (SRM 2) 50           Sensors                  Ammo (SRM 2) 50                                                    (13)
+                            Roll Again                Life Support             Roll Again               (13)                                 10 (10)
+                            Roll Again                                                                                                       Single
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Gyro                     Roll Again
+                            Roll Again                Gyro                     Roll Again
+                                                      Gyro                     Roll Again
+                            LRM 10
+                            LRM 10                    Gyro                     LRM 10
+                            Ammo (LRM 10) 12          Primitive Fusion Engine  LRM 10
+                            Roll Again                Primitive Fusion Engine  Ammo (LRM 10) 12
+                            Roll Again                Primitive Fusion Engine  Roll Again
+                            Roll Again                Jump Jet                 Roll Again
+                            Roll Again                Roll Again               Roll Again
+                            Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                            Roll Again                                         Roll Again
+                                                                               Roll Again
+                            Hip                                                Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                                 Hip
+                            Foot Actuator                                      Upper Leg Actuator
+                            Jump Jet                                           Lower Leg Actuator
+                            Roll Again                                         Foot Actuator
+                                                                               Jump Jet
+                   2012                                                        Roll Again
+
+Glenn Gibson (order #4067576)                                                                                                                                       6
+
+
+                                                                                                                                  (8)
+
+                                                                                                        (12)                           (12)
+
+Bellerophon BEL-1X                               60
+
+            4                                    Inner Sphere
+            6
+                                                (Primitive)
+                                 Era:            Age of War
+
+2 Large Laser  RA 8                             8 [DE] -- 5  10 15
+1 SRM 4        LA 3                             2/Msl -- 3   69
+                                                [M,C,S]
+                                                                                                  (12)                                                  (12)
+                                                                                             (14)             (20)                                       (14)
+                                                                                                                (7)
+
+                                                                                             (6)                                                        (6)
+
+                            Shoulder            Life Support             Shoulder                           (14)                               (14)
+                            Upper Arm Actuator  Sensors                  Upper Arm Actuator
+                            Lower Arm Actuator  Primitive Cockpit        Large Laser         (10)                                                 (10)
+                            SRM 4               Roll Again               Large Laser                                        (20)
+                            Roll Again          Sensors                  Large Laser                                                        (14)
+                            Roll Again          Life Support             Large Laser              (14)                                 14 (14)
+                            Roll Again                                                                                                 Single
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Gyro                     Roll Again
+                            Roll Again          Gyro                     Roll Again
+                                                Gyro                     Roll Again
+                            Ammo (SRM 4) 25
+                            Roll Again          Gyro                     Heat Sink
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Roll Again               Roll Again
+                            Roll Again          Roll Again               Roll Again
+                            Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                                                                         Roll Again
+                            Hip                                          Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                           Hip
+                            Foot Actuator                                Upper Leg Actuator
+                            Heat Sink                                    Lower Leg Actuator
+                            Roll Again                                   Foot Actuator
+                                                                         Heat Sink
+                   2012                                                  Roll Again
+
+Glenn Gibson (order #4067576)                                                                                                                                  6
+
+
+                                                                                                                                         (9)
+
+                                                                                                               (24)                           (24)
+
+Thunderbolt TDR-1C                                      65
+
+            3                                           Inner Sphere
+            5
+                                                       (Primitive)
+                                 Era:                   Age of War
+
+1 LRM 15        RT 5  1/Msl 6 7                                  14 21
+1 SRM 2         RT 2  [M,C,S]                                    69
+3 Medium Laser  LT 3                                             69
+1 Large Laser   RA 8  2/Msl -- 3                                 10 15                                   (20)        (30)                                      (20)
+2 Machine Gun   LA 0  [M,C,S]                                    23                                 (27)               (10)                                     (27)
+
+                                                    5 [DE] -- 3
+                                                    8 [DE] -- 5
+                                                       --1
+                                                    2
+                      [DB,AI]
+
+                                                                                                    (6)                                                        (6)
+
+                            Shoulder                   Life Support             Shoulder                           (15)                               (15)
+                            Upper Arm Actuator         Sensors                  Upper Arm Actuator
+                            Lower Arm Actuator         Primitive Cockpit        Lower Arm Actuator  (10)                                                 (10)
+                            Hand Actuator              Roll Again               Hand Actuator                                      (21)
+                            Machine Gun                Sensors                  Large Laser                                                        (15)
+                            Machine Gun                Life Support             Large Laser              (15)                                 10 (10)
+                            Ammo (Machine Gun) 100                                                                                            Single
+                            Roll Again                 Primitive Fusion Engine  Roll Again
+                            Roll Again                 Primitive Fusion Engine  Roll Again
+                            Roll Again                 Primitive Fusion Engine  Roll Again
+                            Roll Again                 Gyro                     Roll Again
+                            Roll Again                 Gyro                     Roll Again
+                                                       Gyro                     Roll Again
+                            Medium Laser
+                            Medium Laser               Gyro                     LRM 15
+                            Medium Laser               Primitive Fusion Engine  LRM 15
+                            Roll Again                 Primitive Fusion Engine  LRM 15
+                            Roll Again                 Primitive Fusion Engine  SRM 2
+                            Roll Again                 Ammo (LRM 15) 8          Ammo (LRM 15) 8
+                            Roll Again                 Ammo (SRM 2) 50          Roll Again
+                            Roll Again
+                            Roll Again                                          Roll Again
+                            Roll Again                                          Roll Again
+                            Roll Again                                          Roll Again
+                            Roll Again                                          Roll Again
+                                                                                Roll Again
+                            Hip                                                 Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                                  Hip
+                            Foot Actuator                                       Upper Leg Actuator
+                            Heat Sink                                           Lower Leg Actuator
+                            Roll Again                                          Foot Actuator
+                                                                                Roll Again
+                   2012                                                         Roll Again
+
+Glenn Gibson (order #4067576)                                                                                                                                         6
+
+
+                                                                                                                                  (9)
+
+                                                                                                       (18)                            (18)
+
+Longbow LGB-0C                                   85
+
+            3                                    Inner Sphere
+            5
+                                                (Primitive)
+                                 Era:            Age of War
+
+1 Small Laser   HD 1                            3 [DE] -- 1  23                                   (9)        (21)                                       (9)
+1 Medium Laser  RT 3                            5 [DE] -- 3  69                              (18)              (10)                                      (18)
+1 Medium Laser  LT 3                            5 [DE] -- 3  69
+1 LRM 20        RA 6                            1/Msl 6 7    14 21
+1 LRM 20        LA 6                            [M,C,S]      14 21
+                                                1/Msl 6 7
+                                                [M,C,S]
+
+                                                                                             (7)                                                        (7)
+
+                            Shoulder            Life Support             Shoulder                           (18)                               (18)
+                            Upper Arm Actuator  Sensors                  Upper Arm Actuator
+                            LRM 20              Primitive Cockpit        LRM 20              (14)                                                 (14)
+                            LRM 20              Small Laser              LRM 20                                             (27)
+                            LRM 20              Sensors                  LRM 20                                                             (18)
+                            LRM 20              Life Support             LRM 20                   (18)                                 15 (15)
+                            LRM 20                                                                                                     Single
+                            Roll Again          Primitive Fusion Engine  LRM 20
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Primitive Fusion Engine  Roll Again
+                            Roll Again          Gyro                     Roll Again
+                            Roll Again          Gyro                     Roll Again
+                                                Gyro                     Roll Again
+                            Medium Laser
+                            Ammo (LRM 20) 6     Gyro                     Medium Laser
+                            Ammo (LRM 20) 6     Primitive Fusion Engine  Ammo (LRM 20) 6
+                            Ammo (LRM 20) 6     Primitive Fusion Engine  Ammo (LRM 20) 6
+                            Roll Again          Primitive Fusion Engine  Ammo (LRM 20) 6
+                            Roll Again          Heat Sink                Roll Again
+                            Roll Again          Roll Again               Roll Again
+                            Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                            Roll Again                                   Roll Again
+                                                                         Roll Again
+                            Hip                                          Roll Again
+                            Upper Leg Actuator
+                            Lower Leg Actuator                           Hip
+                            Foot Actuator                                Upper Leg Actuator
+                            Heat Sink                                    Lower Leg Actuator
+                            Roll Again                                   Foot Actuator
+                                                                         Heat Sink
+                   2012                                                  Roll Again
+
+Glenn Gibson (order #4067576)                                                                                                                                  6
+
+
+                                                     BAR: 6                    (14)
+
+                                                                  O      OO OO O O
+                                                                                  O
+                                                                  O            O              O
+Carter MERV                                                       O            O              OO
+                                                                   O           O
+                                                                O                 O
+                                       25                                            O           O
+                                                     (14) O                                      O
+      5                                Inner Sphere                      O        O           O
+                                       Age of War             O
+      8                          Era:                              O                                O
+
+         Wheeled                                                         O                 O
+
+      I.C.E.                                                                                        O
+
+                                                                                                       O
+
+                                                                                                 O
+
+1 MASH (2 theaters)              BD [E] -- -- -- --
+4 Paramedic Equipment            BD [E] -- -- -- --
+
+Chassis Modifications: Off-Road                      O                                                  O (14)
+                                                            O
+                                                            O                                    O
+                                                                                                 O
+                                                        O
+                                                                                                      O
+
+                                                     O                   O  O     O     O     O  O
+
+                                                                      O        O           O
+
+                                                                               (10)
+
+2012
+
+2012
+
+Glenn Gibson (order #4067576)                                                                                   6
+
+
+                                                      BAR: 6                (22)
+
+                                                            OO                 O       O     OO O
+                                                                     O            O       O
+
+Korvin KVN-2                                                   OO              O       O          O
+                                                                 O                O       O     O
+
+                                     50                     O                  O     O       O       O  O
+                                                            O            O        O       O
+      5                              Inner Sphere                     O                         O
+                                     Age of War                                O       O
+                               Era:                                               O    O
+
+      8                                                     O    O       O     O             O  O       O
+
+         Tracked                                            O               (22)                     O
+
+      Fusion Engine                                   (22)  O                                        O
+
+                                                              O                                    O
+                                                            O                                        O
+
+                                                              O                                    O
+
+1 Advanced Fire Control        BD [E] -- --    ----         O                                        O
+1 Machine Gun                  FR 2 -- 1       23
+                                                              O               OOO                    O     (22)
+1 Large Laser                         [DB,AI]  10 15               O        OOOOO OOO           O
+1 LRM 5                                        14 21                        O OO O
+                               T 8 [DE] -- 5                O               OO OO                      O
+                               T 1/Msl 6 7                         O                            O
+                                                                              O OO
+                                     [M,C,S]                O                                          O
+                                                                                                  O
+                                                                  O
+
+                                                               OOOOOO
+                                                                 OOOOOO
+                                                                    OOOOO
+
+Ammo: (LRM 5) 24, (Machine Gun) 200                                         (17)
+                 2012
+
+2012
+
+Glenn Gibson (order #4067576)                                                                                    6
+
+
+                                                                            (40)
+
+                                                                      O OOOOO            O
+                                                                         OO O O O O OOO
+                                                                      O     OOOO         O
+                                                                         O OOOOO O
+Alacorn Mk. I                                                         O O OOOO O
+                                                                      OO    OOO OO
+           3                                   95                       OO  OOO OO
+           5                                                       OO       OOO        OO
+                                               Inner Sphere           OO OO O OO
+              Tracked Era:                 (Experimental)             OOO              OOO
+           XL Fusion Engine                                        O OO                OO O
+                                               Star League           OO                      OO
+
+                                                             (40)  O  O                  O  O
+
+                                                                   OO       (40)         OO
+                                                                        O                O
+                                                                   O                     O
+                                                                   O                        O
+3 AC/10                        T  10 -- 5  10 15                   O                        O
+                                  [DB,S]
+                                                                      O                  O
+                                                                   O        OOOO OO      O       (40)
+Chassis Modifications: Limited Amphibious
+                                                                   O O O OOO OOO O O
+                                                                   O        OOO OOO O    O
+                                                                            O OOO OOO    OO
+                                                                   OO       OOO OOOO
+                                                                   OO         OOO OOO  OO
+                                                                     O                     O
+                                                                   OO                    OO
+
+                                                                      OO O O O OO O O O
+                                                                        O OO O O O OO O
+
+                                                                      O O O OO O O O O
+
+Ammo: (AC/10) 50                                                            (28)
+                 2012
+
+         2012
+
+Glenn Gibson (order #4067576)                                                                          6
+
+
+                                                                                (23)
+
+                                                                      O      O O O O OO OO O
+                                                                        O    O        O OO
+                                                                        O    O        O
+Alacorn Mk. II                                                               OO O O O O O
+                                               95                     O      O O OO      O
+           3                                                           O        OO              O
+           5                                   Inner Sphere                               O
+                                           (Experimental)                 O  O O OO
+              Tracked Era:                                             O                           O
+           XL Fusion Engine                    Star League              O
+                                                                   O
+                                                             (23)       O                 O
+                                                                   O         (23) OO
+                                                                     O                    O
+                                                                        O
+
+3 AC/20                        T  20 -- 3  69                      O                               O
+                                  [DB,S]
+                                                                   O                             O
+Chassis Modifications: Limited Amphibious                          O           OOOO              O    (23)
+                                                                                 OOOO     O
+                                                                          O                      O
+                                                                   O         OOOO         O
+                                                                                 OOOO            O
+                                                                          O                    O
+                                                                   O         OOOO
+                                                                                 OOO
+                                                                      O
+
+                                                                      OOO             OO
+                                                                      OOO             OO
+                                                                      OOO             OO
+
+Ammo: (AC/20) 15                                                                (15)
+                 2012
+
+         2012
+
+Glenn Gibson (order #4067576)                                                                               6
+
+
+FIXED WING SUPPORT VEHICLE RECORD SHEET
+
+Caravan Heavy Transport                                  BAR: 6                           O
+                                                                                          O
+                  4                        200                                          OO
+                  6                                                                     OO
+                                           Inner Sphere                                   OO
+                                 Era:  (Experimental)                                     OO
+
+                                           Age of War            1 (48)                      O     O
+                                                                              O         OOO        OO
+Cargo:                                                                        O         O          OO O
+Cargo Space - 60 tons (1 door)                                                          OO         OOOO O
+                                                                         OO             O
+                                                                      OOO               OO            O OOO O
+                                                                      OO                                         OO
+                                                                                                                 O
+
+                                                                                                4
+
+Fuel: 464 Points                                                 1 (48) O O             OOO             O            1 (48)
+                                                                                    OO  O OO            O
+                                                                                                        OO
+                                                                                  OO O    OO            OO O
+                                                                               OOO      OOO             OOO
+                                                                            O OO O                      O OO O
+                                                                          O O OO          OOOOO         O O OO
+                                                                       OO OO OO         O OO            OO OO OO
+                                                                       O OO OO                             O OO OO
+                                                                  OO O OO OO              OO            OO O OO OO
+                                                                    OO OO O O           OOOOOO             OO OO O O
+                                                                  O OO OO O                             O OO OO O
+                                                                                             OO
+                                                                                        OO O
+
+                                                                                             OO
+                                                                                                O
+
+                                                                                          OO
+                                                                                             OO
+                                                                                             O
+
+                                                                                                1 (40)
+
+2012
+
+Glenn Gibson (order #4067576)                                                                                                6
+
+
+     FIXED WING SUPPORT VEHICLE RECORD SHEET
+
+     Vendetta Medium Fighter                                  BAR: 10                             O
+                                                                                                       O
+                       3                        60                             2 (15)
+                       5                                                                             O
+                                                Inner Sphere                                   OO
+                                      Era:  (Experimental)
+
+                                                Age of War
+
+1 Large Laser [DE]             N8    88     ----                                                       O          O
+1 Small Laser [DE]             N1    3--    ----                                                 OO               OO
+3 External Stores Hardpoint          ----   ----
+[E]                            LW 0  5--    ----                                                    O                     O
+1 Medium Laser [DE] LW 3             ----   ----                                       O                                  O
+3 External Stores Hardpoint          5--    ----
+[E]                            RW 0  ----   ----
+1 Medium Laser [DE] RW 3
+1 Advanced Fire Control
+[E]                            A  0                                                                       3
+
+Fuel: 250 Points                                                       2 (15)               O  OO                 O             2 (15)
+                                                                        O                   O  OO                      O
+                                                                        O      OO O            OO
+                                                                        O      O OO                               O
+                                                                                 O               OO               O          O
+                                                                                 O                  O                        OO O
+                                                                                 O                     O          O OO
+                                                                                 O                                O          O
+                                                                                                                  O          O
+
+                                                                                                          1 (10)
+
+     2012
+
+Glenn Gibson (order #4067576)                                                                                                           6
+
+
+                                                                                             10 (98)
+
+        Czar                         Era:  6,400
+                                           Inner Sphere
+                          3
+                          5                Age of War/Star League
+
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+Standard Scale                                                                   O                          O
+                                     (1-6) (7-12) (13-20) (21-25)                O                          O
+Bay                                  Loc Ht SRV MRV LRV ERV                      O                          O
+                                                                   8 (74)        O                          O
+2 Large Laser                        N 28 4 (36)2 (16) -- --                     O                          O                   8 (74)
+                                                                                 O                          O            5 (50)
+                                                                                 O                          O
+4 Medium Laser N                                                                 O                          O
+                                                                                 O                          O
+2 Large Laser                FL/FR 28 4 (36)2 (16) -- --                         O                          O
+                                                                                 O                          O
+4 Medium Laser FL/FR                                                             O                          O
+                                                                                 O                          O
+2 Large Laser AL/AR 28 4 (36)2 (16) -- --                                        O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+4 Medium Laser AL/AR                                                             O                          O
+                                                                                 O OOOOOOOO                 O
+2 Large Laser                        A 28 4 (36)2 (16) -- --                     O OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO O
+                                                                                 O OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO O
+4 Medium Laser A                                                                 O OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO O
+                                                                                 O                          O
+Cargo:                                                                           O                       7  O
+                                                                                 O                          O
+                                                                                 O                          O
+Bay 1: Small Craft - 1 unit (2 recovery open) (1 door)                           O                          O
+                                                                                 O                          O
+Bay 2: Infantry Bay - 18 tons (1 door)                                           O                          O
+                                                                                 O                          O
+Bay 3: Infantry Bay - 18 tons (1 door)                                           O                          O
+                                                                                 O                          O
+Bay 4: Cargo Space - 1,900 tons (2 doors)                                        O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+Bay 5: Cargo Space - 1,901 tons (2 doors)                                        O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO O
+                                                                                 O OOOOOOOOOOOOOOOOOOOO     O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+                                                                                 O                          O
+Fuel: 4,500
+
+                                                                           54            0
+                                                                           1013
+                                                                           0             0
+                                                                                 10/4
+
+                                                                                             112 (112)               28  28
+                                                                                             Single
+
+                                                                                                                     28  28
+
+                                                                                                                     28  28
+
+                               2012                                                                                                     6
+Glenn Gibson (order #4067576)
+
+
+                                                                                                                     TM                            ARMOR DIAGRAM
+
+                                                                                                                            Nose Damage Threshold             Capital Scale
+                                                                                                                                    (Total Armor)
+                               JUMPSHIP RECORD SHEET                                                                                       1 (6)
+
+ JUMPSHIP DATA                          Tonnage: 203,000                    Fore-Left Damage                                                                Fore-Right Damage
+                                        Tech Base:Inner Sphere          Threshold (Total Armor)                                                          Threshold (Total Armor)
+Type:LIBERTY
+                                                        (Primitive)                   1 (6)                                                                            1 (6)
+  Name:                                 Era: Star League
+  Thrust:
+                                        Launch Rate:2/turn
+    Station-Keeping Only
+
+  DropShip Capacity: 4
+  Fighters/Small Craft: 0 / 2
+
+Weapons & Equipment Inventory
+
+Capital Scale                           (1-12) (13-24) (25-40) (41-50)
+
+Bay                            Loc Ht SRV MRV LRV ERV
+
+None
+
+Grav Decks:                                                                                                              Structural
+Grav Deck #1: 45-meter                                                                                                    Integrity:
+
+Cargo:                                                                                                                          1
+Bay 1: Small Craft (2) (2 Doors)
+Bay 2: Cargo (566.5 tons) (2 Doors)                                                                                      K-F Drive
+                                                                                                                         Integrity:
+
+                                                                                                                               5
+
+                                                                                                                      Sail Integrity:
+                                                                                                                               4
+
+                                                                                                                     Docking Collars:
+                                                                                                                               4
+
+                                                                             Aft-Left Damage                                                                 Aft-Right Damage
+                                                                        Threshold (Total Armor)                                                          Threshold (Total Armor)
+
+                                                                                      1 (6)                                                                            1 (6)
+
+Fuel: 300                                                                                                                                          Aft Damage Threshold
+                                                                                                                                                         (Total Armor)
+ VELOCITY RECORD                                                                                                                                                1 (6)
+
+                                                                            CREW DATA                                CRITICAL DAMAGE
+
+                                                                        Gunnery Skill:           Piloting Skill:     Avionics +1 +2 +5 Life                              +2
+                                                                                                                                                         Support
+
+                                                                            Hits Taken 1 2 3 4 5 6                   CIC               +2 +4 D
+
+                                                                            Modifier +1 +2 +3 +4 +5 Incp.
+
+                                                                        Crew:           55       Marines:         0  Sensors +1 +2 +5
+                                                                                                                     Thrusters
+                                                                        Passengers: 22           Elementals: 0
+                                                                                                                         Left +1 +2 +3 D
+                                                                        Other:          0        Battle Armor: 0
+
+                                                                            Life Boats/Escape Pods: 5 / 4
+
+                                                                                                                     Right +1 +2 +3 D
+
+Turn #              1                2  3   4   5                       6       7          8     9         10        Engine -1 -2 -3 -4 -5 D
+Thrust
+Velocity                                                                                                             HEAT DATA
+Effective Velocity
+                                                                                                                     Heat Sinks:       Heat Generation Per Arc
+Turn #                                                                                                                                 Nose:
+Thrust              11         12       13  14  15                      16      17      18       19        20            114                                      0
+Velocity                                                                                                                Single
+Effective Velocity                                                                                                                     Left/Right Fore:      0/0
+
+                                                                                                                                       Left/Right Broadside  0/0
+
+                                                                                                                                       Left/Right Aft:       0/0
+
+                                                                                                                                       Aft:                       0
+
+2012
+
+Glenn Gibson (order #4067576)                                                                                                                                                     6

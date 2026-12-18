@@ -1,0 +1,1845 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2016.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_16_pdf_20261218.pdf
+TITLE: Terra Post 16.pdf
+
+Ausgabe 16
+                                                                                     Verkaufspreis 2,50 EUR
+
+Terra Post
+                                               Vereinszeitung der MechForce Germany
+
+
+
+
+                          Vorwort
+
+Hallo BattleTech - Fans!
+
+   Auch dieses Jahr f�ngt wie so �blich mit einer Jahreshauptversammlung des Vereins an. Hier habt
+ihr wie immer die Chance, Informationen aus erster Hand zu bekommen und die Zukunft eures Vereins
+mitzubestimmen. Auf der Hauptversammlung werden Arbeitskreise gegr�ndet und die Ziele f�r das n�chste
+Jarh festgelegt. Nur hier habt ihr die Chance durch Abstimmungen zu bestimmen, wof�r in der n�chsten Zeit
+Geld ausgegeben werden wird. Letztes Jahr konnten wir euch vorab das Technical Readout 3067 besorgen,
+vielleicht schaffen wir es auch dieses Jahr, eine kleine �berraschung zu besorgen. Die Einladung findet ihr in
+dieser Ausgabe - wir hoffen auf zahlreiches Erscheinen.
+
+   2003 steht in meinen Augen ganz in der Kombination von MechWarrior: Dark Age mit Classic BattleTech.
+In der Erweiterung Fire for Effect werden einige der bekannten alten Maschinen auftauchen, der Zeus hat
+beispielsweise als Promo schon Premiere gefeiert. Aber auch von der anderen Seite aus wird viel getan. Die
+Miniature Rules sind gerade erschienen und die Record Sheets f�r Jupiter, TundraWolf und IndustrialMechs
+lassen bestimmt auch nicht mehr lange auf sich warten. Lasst uns hoffen, dass damit die Verst�ndigung
+zwischen beiden im Augenblick noch etwas voeinander entfernten Lagern besser wird und wir zusammen ein
+geniales Spieluniversum nutzen k�nnen.
+
+   Ansonsten bietet euch diese Terra Post hoffentlich wie immer Spa� am Spiel. Kurzgeschichten sind wie
+immer dabei, weiterhin versuche ich genau wie auf der Website eine Mischung zwischen Classic BattleTech
+und MechWarrior: Dark Age zu bieten, wobei auch hier immer gilt: Je mehr Material ihr bieten k�nnt, desto
+mehr kann ich euch pr�sentieren.
+
+Christian Waidner
+
+                               www.mechforce.de
+
+                   News - Forum - Downloads - Links - und mehr...
+
+TerraPost 16                                                       3
+
+
+                               Inhaltsverzeichnis
+
+Interna                                               Infos
+    Vorwort
+    Impressum                           3             Dark Age Spieltipps       14
+    Vereinsadressen
+   Adressen der Akademien               4             BattleTech Kleinode       17
+   Akademieabsolventen
+    Spielcenter der MechForce           5             Interview mit Blaine Lee Pardoe 24
+    Einladung zur JHV
+    Chapterliste                        6
+    Chapterrangliste
+    Mitgliedsantrag                     8             Fiction
+
+News & Reviews                          8             RiStar 3                  12
+    MW4 Black Knight
+    Kombirezi Dark Age                  26            Murphy's Rules            18
+    Newsticker
+                                        27
+Regeln
+    BT Capture the Flag                 31            Mechs & BattleArmor
+
+                                        35            Annihilator               32
+
+                                                      Officer                   33
+
+                                        11
+                                        15
+                                        23
+
+                                        19
+
+Verleger: MechForce Germany e.V.            Impressum
+
+Adresse der Redaktion (Chefredakteur):                   Alle Artikel au�er den hier aufgef�hrten wurden von
+Christian Waidner                                        Christian Waidner verfa�t. Ein gro�es Dankesch�n an
+Wiesbadener Str. 51                                      alle weiteren Mitarbeiter. Im einzelnen sind dies:
+55252 Mainz-Kastel
+Tel.: 06134/188703                                       MW4 Black Knight, Interview mit Blaine Lee Pardoe,
+email: cwaidner@mechforce.de                                 RiStar 3 - Michael Wandrei
+
+Layout:                                                  BT Capture the Flag - unbekannt (gefunden im
+Susanne Neubecker                                            Internet)
+
+                                                         BattleTech Kleinode - Markus Kerlin
+                                                         Murphy's Rules - Peter Heid
+                                                         Annihilator, Officer - Wolfgang Rudolph
+
+Versand:                                              � MechForce Germany 2003
+Markus Kerlin
+
+Die Zeitschrift Terra Post dient der MechForce
+Germany e.V. als Informationsorgan. Sie wird an
+die ordentlichen Mitglieder des Vereins ausgegeben
+und �ber den Vereinsbeitrag gedeckt. Nichtmitglieder
+k�nnen die Ausgaben der Vereinszeitschrift k�uflich
+erwerben. Der St�ckpreis dieser Ausgabe betr�gt
+2,50.
+
+4                                                                               TerraPost 16
+
+
+                               Anschrift des Vereins
+
+                                  MechForce Germany e.V.
+                                     Steilshooper Str. 101
+                                       22305 Hamburg
+
+                                 email: info@mechforce.de
+                               homepage: www.mechforce.de
+
+Vorsitzender:                  Vereinsadressen
+Christian Waidner
+Wiesbadener Str. 51                               Projektleiter:
+55252 Mainz-Kastel                                Markus Kerlin
+Tel.: 06134/188703                                Cesar-Klein-Ring 22
+email: cwaidner@mechforce.de                      22309 Hamburg
+                                                  Tel.: 040/6323350
+Mitgliederbetreuer:                               email: mkerlin@mechforce.de
+Roger Witte
+Hasloher Kehre 14                                 �ffentlichkeitsarbeit:
+22417 Hamburg                                     Bj�rn Drewes
+Tel.: 040/5378006                                 Schwalbenplatz 19
+email: rwitte@mechforce.de                        22307 Hamburg
+                                                  email: bdrewes@mechforce.de
+Finanzen:
+Jens Mohrmann
+Tannenweg 3
+27232 Sulingen
+Tel.: 04271/952623
+email: jmohrmann@mechforce.de
+
+TerraPost 16                                                                   5
+
+
+                           Adressen der Akademien
+
+Wolfs Dragoner                                   Norbert Schmetz
+                                                 Bahrenfelder Steindamm 53
+Christian Waidner                                22761 Hamburg
+Wiesbadener Str. 51                              Tel.: 040/8509180
+55252 Mainz-Kastel                               email: madman_6424@bigfoot.de
+Tel.: 06190/4452
+email: cwaidner@gmx.net                          Kell Hounds
+
+Haus Steiner                                     Daniel Albrecht
+                                                 B�lowstr. 19
+Michael Rieck                                    24105 Kiel
+Rottes 63                                        Tel.: 0431/8866620
+41564 Kaarst                                     email: cjf@kelsor.de
+email: michael.gerhard.ulrich.rieck@t-online.de
+
+Haus Davion                                      Oliver Senkel
+                                                 Lendsburger Landstr. 41
+Dustin Bracker                                   24113 Kiel
+Fritz-Schumacher Str. 83                         Tel.: 0431/6476434
+22844 Norderstedt
+Tel.: 040/5229211                                S�ldnerakademie
+email: padre-gerom@gmx.de
+                                                 Andre F�ssel
+Leonhard Bracker                                 Herman L�ns Str. 2
+Fritz-Schumacher Str. 83                         22926 Ahrensburg
+22844 Norderstedt                                Tel.: 04102/56308
+Tel.: 040/5229211                                email: hunchiic@hivesnest.de
+
+Haus Liao                                        Norbert Schmetz
+                                                 Bahrenfelder Steindamm 53
+Markus Klein                                     22761 Hamburg
+Amerner Weg 37b                                  Tel.: 040/8509180
+41751 Viersen                                    email: madman_6424@bigfoot.de
+Tel.: 02162/560925
+email: biokleinhazard@aol.com                    Peripherie
+
+Haus Marik                                       Bj�rn Drewes
+                                                 Schwalbenplatz 19
+Roger Witte                                      22307 Hamburg
+Hasloher Kehre 14                                email: drewes@bigfoot.de
+22417 Hamburg
+Tel.: 040/53780006                               Malte Tombers
+email: novacats@t-online.de                      Forbacher Stra�e 8
+                                                 22049 Hamburg
+Gray Death Legion                                Tel.: 040/69793230
+                                                 email: mtombers@gemstar-ebook.de
+Markus Kerlin
+Cesar-Klein-Ring 22                              Tauruskonkordat
+22309 Hamburg                                    Marco Nikolay
+Tel.: 040/6323350                                Schlachtenstr. 17
+email: graydeath-legion@kerlin.de                24837 Schleswig
+homepage: www.kerlin.de
+
+6                                                                                  TerraPost 16
+
+
+Tel.: 04621/949635                 Clan Ice Hellion
+email: jarlaxle_baenre@web.de
+                                   Michael Wandrei
+Alexander Eppler                   Sch�tzenwall 51
+Gl�cksburger Str. 50               24114 Kiel
+24943 Flensburg                    Tel.: 0431/6613242
+Tel.: 0461/1602097                 email: tankster@babylon6.de
+email: alex.eppler@foni.net
+                                   Clan Jade Falcon
+Clan Blood Spirit
+                                   Daniel Albrecht
+Olaf Heins                         B�lowstr. 19
+Klosterbergenstr. 39               24105 Kiel
+21465 Reinbek                      Tel.: 0431/8866620
+Tel.: 040/7229722                  email: cjf@kelsor.de
+Fax.: 040/72811058
+email: akademie@bloodspirit.de     Clan Nova Cat
+homepage: www.bloodspirit.de
+                                   Robert Witte
+Clan Diamond Shark                 Hasloher Kehre 14
+                                   22417 Hamburg
+Jens Brouwer                       Tel.: 040/53780006
+L�tjenburger Weg 29                email: novacats@t-online.de
+22846 Norderstedt
+Tel.: 040/5217392                  Clan Smoke Jaguar
+email: theodorekurita@hotmail.com
+                                   Michael Rieck
+Rene Thomschke                     Rottes 63
+Hinrick-Thie�-Str. 50b             41564 Kaarst
+22844 Norderstedt                  email: michael.gerhard.ulrich.rieck@t-online.de
+Tel.: 040/53530438
+                                   Clan Snow Raven
+Clan Ghost Bear
+                                   Christian Schreiber
+Bj�rn Drewes                       Theodor-Storm-Str. 40
+Schwalbenplatz 19                  28201 Bremen
+22307 Hamburg                      Tel.: 0421/5967955
+email: drewes@bigfoot.de           email: clanschneerabe@aol.com
+
+Malte Tombers                      Andreas Dommen
+Forbacher Stra�e 8                 Auf dem Goldberge 7
+22049 Hamburg                      27777 Ganderkesee
+Tel.: 040/69793230                 Tel.: 04222/400821
+email: mtombers@gemstar-ebook.de   Fax.: 04222/400822
+                                   email: webmaster@clan-snow-raven.de
+Clan Hell's Horses
+                                   Clan Star Adder
+Falk Kalamorz
+Am Kummel 21                       Stefan Pawlicki
+37431 Bad Lauterberg               Moltkestra�e 93
+Tel.: 05524/2886                   45138 Essen
+email: fk.desaster@gmx.net         Tel.: 0201/282168
+                                   email: pawlicki@gmx.de
+TerraPost 16
+                                                                                            7
+
+
+   Die Akademie-Absolventen
+
+   Jedes Mitglied der MechForce kann sich durch        praktischen Teil, wo die spielerischen F�higkeiten
+eine Akademiepr�fung einen h�heren Offiziersrang       zum tragen kommen. Das h�rt sich alles schlimmer
+verdienen und damit, als zus�tzlichen Ansporn, eine    an, als es wirklich ist, fragt einfach mal nach. Spa�
+schwerere Maschine oder mehr Konfigurationen           macht die Sache auf jeden Fall.
+f�r seinen OmniMech bekommen. Wie das geht
+- man entscheidet sich einfach f�r eine Zeitschiene       Sollte �brigens eure Akademie zu weit entfernt
+und kontaktiert den jeweiligen Akademieleiter.         sein, oder noch garnicht existieren, mu� man auch
+Nach Terminabsprache wird dann die Pr�fung             nicht verzweifeln. Einfach mal beim AK-Leiter, der
+durchgef�hrt, bestehend aus einem theoretischen        Wolfs Dragoner Akademie, nachfragen, wie man die
+Teil, in dem Hintergrundwissen gefragt ist, und einem  Sache l�sen kann.
+
+Seit der letzten Ausgabe gab es leider keine neuen Absolventen
+
+              Spielcenter der MechForce Germany
+
+    Die MechForce Germany arbeitet aktiv an der bundesweiten Einrichtung von sogenannten BattleTech -
+Spielcentern. Diese Orte sollen BattleTech - Spielern (auch Nichtmitgliedern) die M�glichkeit bieten, einmal
+au�erhalb des sonstigen privaten Rahmens BattleTech zu spielen oder einfach nur in aller Ruhe Neuigkeiten
+auszutauschen. Alle hier gelisteten Treffs finden regelm��ig statt, kosten keinen Eintritt o.�. und haben alles
+ben�tigte Spielmaterial vorr�tig. Oft finden auch Turniere statt oder es werden Einf�hrungsrunden veranstaltet.
+Schaut einfach mal vorbei, es lohnt sich bestimmt.
+
+   Weitere Spielkontakte k�nnen euch auch die Akademieleiter vermitteln. Fragt' einfach mal nach.
+
+Das Drachenei                    Sonntag ab 15 Uhr eine Solaris   Gandalph/Kiel
+L�becker Strasse 127             VII Liga in statt.               Schlo�str. 16 - 18
+22087 Hamburg                                                     24103 Kiel
+Tel: 040 - 227 86 28             Kontaktperson:                   Homepage: www.gandalph.de
+Homepage: www.drachenei.de       Dirk Zelwis
+                                 030 / 453 19 77                  Termin: einmal im Monat am
+Termin: jeder letzte Freitag im  email: DZelwis@01019freenet.de   Samtag findet (genauer Termin
+Monat momentan eine                                               immer rechtzeitig im Board) von
+Kampagne: Liao und St. Ives um   Gazometer A                      11:00 - 16:00 eine Battletech
+3060                             Gugglgasse 10                    Session statt
+Tuniere: entsprechend der        1110 Wien
+Aush�nge entnehmen.              TOP 3/5/1                        Kontaktperson:
+                                 �sterreich                       Michael Wandrei
+Kontaktperson:                                                    email: tankster@babylon6.de
+Markus Kerlin                    Termin: jeden ersten Sonntag im  und
+email: mkerlin@mechforce.de      Monat, 12 Uhr                    Daniel Albrecht
+                                 Kontaktperson:                   Tel. 0431/8866620
+JFH "Die Burg"                   Johann Haderer                   eMail : SC@Kelsor.de
+Friedrich-Wilhelm-Platz 11       Pater-Theresius-Siedlung 18
+12161 Berlin                     A-2433 Margarethen am Moos       BT-Treff Hannover
+Homepage:                        Tel.: (+43)2230/3656             Studentenwohnheim
+www.nexus.phantasia.org          email: jhaderer@hotmail.com      Dorotheenstra�e ,,Silo",
+                                                                  Dorotheenstra�e 5-7
+Termin: Hier findet jeden 2ten                                    30419 Hannover
+
+8                                                                 TerraPost 16
+
+
+(im flachen Verwaltungsgeb�ude,       Staralm (Pizzatreff)                email: cpt.ultra@gmx.net
+1. Stock, ausgeschildert ab           Ludwigstr. 20
+Eingang)                              87600 Kaufbeuren                    Gamers Guide
+                                                                          Stifstra�e 21
+Termin: Einmal im Monat,              Programm: Hier findet jeden         44135 Dortmund
+jeweils 3. Sonntag im Monat,          Sonntag ab 14:00 Uhr und jeden
+treffen sich hier Battletechspieler,  Mittwoch ab 18:00 Uhr Battletech    Programm: Hier findet jeden
+um ein wenig zu zocken.               auf die einzig wahre harte Tour:    Freitag ab 17Uhr was statt?
+Unter Anderem haben wir ein           nach Solaris VII Regeln. Sonntags   Nat�rlich BattleTech!!
+Einzelrankingsystem, zu dem           Ligaspiele, Mittwochs:
+Gefechte auch au�erhalb des           Gestampfe, Teamk�mpfe usw.          Kontaktperson:
+Treffs statt finden k�nnen, und       Kein Verein, keine                  Alexander Sch�lling
+spielen eine gr��ere Kampagne.        Verpflichtungen, einfach mal        Neckarstr. 10
+Jeder BT-Spieler, und jeder, der es   vorbeikucken. Information dazu      58097 Hagen
+werden will, kann vorbeigucken.       findet ihr unter www.solarisvii.de  Tel.: 0177/5787175
+Material ist in ausreichender                                             email: schoelling@operamail.com
+Menge vorhanden.                      Kontaktperson:
+                                      Mike und weitere durchschnittlich   WTB von 1861
+Kontaktperson:                        20 BT-Fans                          Kneesestr.7
+Michael Brockhaus                     email: Mike_Mage@hotmail.com        22041 Hamburg
+Quantelholz 33                                                            Tel.: Mo 19:00 bis 21:00 040 - 68
+30419 Hannover                        Haus der Fantasie                   54 82
+email: sc_michael@battletech-         Borgweg 14
+hannover.de                           22303 Hamburg                       Programm: Regelm��ig wird
+Homepage: www.battletech-             Tel/Fax.: 040 - 279 20 85           hier BattleTech und andere
+hannover.de                           Homepage: www.hdf-hh.de             Strategiespiele veranstaltet.
+                                                                          Gespielt wird fast jeden Montag
+Spieletreffs                          Programm: Hier findet regelm��ig    ab 19:15 bis open end (vorher
+                                      BT statt. Im speziellen zahlreiche  anrufen ob jemand da ist , Volker
+Auenland                              Szenarien. Siehe einfach auf die    Simon oder Jens Koopmann).
+Gutenbergstr. 38                      HP bzw. in den Aushang.             Anmerkung : Der WTB ist
+44139 Dortmund                                                            ein Verein und erfordert eine
+Tel.: 0231-529855                     Kontaktperson:                      Mitgliedschaft bei regelm��iger
+FAX: 0231-529859                      Camo vom HDF                        Nutzung der R�umlichkeiten.
+email: mail@auenland.de                                                   Aber man mu� nicht sofort
+                                      Jukuz Aschaffenburg                 Mitglied werden , erstmal ist
+Programm: Hier findet regelm��ig      Kirchhofweg 2, Gruppenraum 1        jeder neuer Spieler Gast und
+ein w�chentlicher Donnerstags-        63741 Aschaffenburg                 kann durch pers�nlichen Kontakt
+Treff statt. Jeden Donnerstag ca.                                         sp�ter sich entscheiden, ob er die
+ab 15 Uhr finden sich nach und        Programm: Hier findet jeden         Leistungen des Vereins weiter in
+nach immer mehr BT-Spieler ein        Donnerstag ab 18 Uhr bis 24         Anspruch nehmen m�chte.
+und w�rfeln bis wir um 20 Uhr         Uhr+ i.d.R. eine 3062er
+den Laden schlie�en. Also schaut      Kampagne statt                      Kontaktpersonen:
+mal vorbei...                                                             Volker Simon oder Jens
+                                      Kontaktperson:                      Koopmann
+Kontaktperson:                        Michael Kullmann                    Telefon: siehe oben
+Andr� Bronswijk vom Auenland          Kinzigstr. 16
+                                      63741 Aschaffenburg                 Ladenlokal neben dem Games-
+                                      Tel.: 06021/920561                  In (wird immer ausgeschildert)
+
+TerraPost 16                                                              9
+
+
+Karlsstrasse 43 (Innenhof)         Ausreichend Kartenmaterial         oder:
+80333 M�nchen                      und Platz ist vorhanden, alles     Merlin's Spiel und Freizeit II
+                                   andere mu� mitgebracht werden.     Spritzengasse 4
+Programm: Wir sind eine            Der Treff findet im Rahmen         55116 Mainz
+Spielerkreis von ca. 30 Personen   des Wittener Spielecaf�s statt.
+(darunter auch Frauen!). Unser     Turniere mit Preisen gibt es auch  Programm: jeden Dienstag ab 18
+Treffen findet jeden 2. Samstag    regelm��ig.                        Uhr MechWarrior Tuesday mit
+eines Monats statt (Beginn 10.00                                      Szenarioclub, Turnieren oder Just-
+Uhr, bis ca. 19.00 Uhr). Es gibt   Kontaktperson:                     For-Fun-Games.
+ein Liga-System (2 Ligen) und      Holger Schmidt
+eine Kampagne. Der Eintritt        email: HolgerSchmidt@knuut.de      Kontakt: Christian Waidner
+kostet 11,-DM, darin enthalten                                        email: cwaidner@mechforce.de
+sind 6,-DM Verzehrguthaben.        Mystery Land
+Figuren und Datenbl�tter werden    Leibnizstr.17
+gestellt, falls jemand keine       10625 Berlin-Charlottenburg
+eigenen Figuren hat.               (Direkt Ecke Schillerstra�e)
+                                   (030) 31800-235
+Kontaktperson:
+Holger Rogozinski                  Programm: Hallo Alle zusammen
+email: H-Rogo@t-online.de          Wir bieten als Rollenspiel-
+                                   Internetladen auch die
+BurningHands                       M�glichkeit BT bei uns zu
+Goethestr. 51                      Spielen.
+19053 Schwerin                     Es besteht eine kleine Gruppe die
+Tel: 0385/5812980                  alle 4 Wochen BT spielt.
+80333 M�nchen                      Jeder der gerne BT spielt ist
+                                   willkommen und eingeladen mal
+Programm: Spieler: ca. 15          reinzuschauen.
+Wann?: Samstags ab 12.00 Uhr       Wir haben eine selbstgebaute
+Die Jungs spielen hier zwar eher   Karte (styropor) die mit
+unregelm��ig, aber Samstags sind   Hexagonfelder ausgestattet ist.
+meistens welche hier.
+Au�erdem h�ngt auch eine Liste     Kontaktpersonen:
+mit den Spielern aus.              Tox
+                                   email: tox@mystery-island.de
+Kontaktperson:                     oder tox@snafu.de
+Nico Beier (Hells Horses, Black    homepage: www.mystery-
+Watch und IS)                      island.de
+email: BurningHands@gmx.de
+                                   Merlin's Spiel und Freizeit I
+Haus der Jugend                    De-Laspee-Str. 1
+Nordstr. 15                        65183 Wiesbaden
+58452 Witten
+                                   Programm: Jeden Donnerstag ab
+Programm: Ab November              18 Uhr MechWarrior Thursday
+findet im Haus der Jugend jeden    mit Szenarioclub, Turnieren oder
+ersten Sonntag im Monat ein        Just-For-Fun-Games
+Battletechspieler-Treff statt, in
+der Zeit von 15.00 bis 20.00 Uhr.  Kontakt: Oliver Gro�
+
+10                                                                    TerraPost 16
+
+
+              MW4 Black Knight
+
+   ACHTUNG SPOILER. Wer sich die Vorfreude              man steht bei Steiner unter Vertrag. Und wenn man
+nicht nehmen lassen will sollte nicht weiterlesen.      sich schon damit abgefunden hat, wechselt man
+                                                        durch Verrat pl�tzlich die Seiten. Man scheint hier
+   Beim Add On ,,Black Knight" f�r Mechwarrior          bei Mechcommander 2 gelernt zu haben, bei dem
+4 ,,Vengeance" schl�pft man in die Rolle eines          man auch durch politische Intrigen gezwungen wird
+Lanzenf�hrers der ,,Black Knight" Legion, einer         sich immer f�r eine andere Seite zu entscheiden. Der
+bisher unbekannten S�ldnereinheit. Der Spieler          Grundgedanke k�nnte einen guten Roman hergeben.
+beginnt mit seiner Lanze zun�chst auf einem             Ein anscheinend loyaler Sohn der Verreinigten
+Mond, wo er Piraten jagt. Kaum ist dieser Auftrag       Sonnen wird machtgierig und nur eine S�ldnereinheit
+abgeschlossen , heuert eine Major Dupres die Einheit    die zum Volk steht anstatt zu den grossen H�usern
+an, um auf Kentares gegen Ian Dresari, den Helden       kann ihn aufhalten.
+aus MW4 zu k�mpfen. Dieser ist mittlerweile durch
+seine Macht korrumpiert worden und unterdr�ckt das         Leider sind mir nur 3 neue Mechs aufgefallen:
+Kentarische Volk. (MW4 ,,Black Knight" geht davon       Wolfhound, Sunder und Black Knight.
+aus das man am Ende von MW 4 ,,Vengeance" den
+Weg gew�hlt hat in der Joanna stirbt.) Nach einige         Alles in allem kann man MW4 ,,Black Knight"
+Missionen auf Kentares jedoch wird die Legion           nur empfehlen.
+
+verraten, Steiner f�llt ihnen in den R�cken, weil Ian
+einen Handel mit ihnen eingegangen ist, sie helfen
+ihm die Legion zu vernichten, er h�lt sich aus dem
+B�rgerkrieg heraus. Der Lanzenf�hrer den man spielt
+wird schon wie bei ,,Vengeance" gezwungen die
+Kontrolle �ber die Gesamteinheit zu �bernehmen,
+da er der h�chstrangige �berlebende des Steiner
+Hinterhalts ist. Nun mu� die Legion zun�chst
+Ian ausschalten, und kann sich dann um Dupres
+k�mmern, die mittlerweile auf einen vulkan Mond
+geflohen ist. Wo es zum Showdown kommt.
+
+   Mechwarrior ,,Black Knight" schliesst relativ
+perfekt dort an, wo ,,Vengeance" aufh�rte. Ian ist
+Herzog von Kentares. Er hat sich f�r die Macht
+und gegen das Volk entschieden. Beide Seiten des
+B�rgerkriegs bekommen hier ihr Fett weg. Nach den
+Piraten, welche nur eine Einspielphase darstellen, ist
+zuerst Haus Davion jenes gegen das man k�mpft,
+denkt man doch Ian k�mpft in seinem Namen und
+
+TerraPost 16                                            11
+
+
+    RiStar Teil 3
+
+Landungsschiff ,,Vision der Br�derlichkeit" im            Computer: Goshawk AP-117291 ! Bereit zum
+Anflug auf Delios                                            Hochfahren.
+
+   Harlem war noch nicht in seinem Mech ange-             Harlem: Goshawk hochfahren, Waffensysteme
+schnallt, er wu�te nicht welchen Sinn das haben              aktivieren.
+sollte, sein Trin�rStern geh�rte nur zur Reserve. Der
+SternCommodore mit Kommando �ber die ,,Vision             Computer: Codesequenz erforderlich!
+der Br�derlichkeit" w�rde in einer gesicherten Lan-       Harlem: Isolation nutzt nur dem der keine Zukunft
+dezone hinuntergehen und Harlem's Leute mu�ten
+darauf warten hinzugezogen zu werden, falls es               sieht.
+�berhaupt dazu kam. Harlem's Einheit war aber nicht       Computer: Codesequenz best�tigt, Willkommen an
+die einzige die zur�ckblieb. �in Elementarstern,
+genetisch gez�chtete Clan Infanteristen war ebenfalls        Bord, SternCaptain Harlem.
+zur�ck gelassen worden und durch den Befehlsstern
+der Galaxie ersetzt. F�r die Dauer dieser Mission            Der Mech erwachte zum Leben. Ein Mech der
+war SternCommander Kalen seinem verst�rkten Tri-          Clans war ,,einfacher" zu entwenden wie einer der
+n�rStern angegliedert.                                    Inneren Sph�re, wenn Harlem Berichten Glauben
+                                                          schenken durfte, immerhin brauchte man bei Clan-
+Kalen: Es ist eine Schande zur�ckgelassen zu              mechs nur das Computermodul austauschen das die
+   werden.                                                Gehirnstr�mungen und Daten des Piloten speicherte,
+                                                          was daran lag das Clanner Mechs nicht als ihr Eigen-
+Jerome : SternCaptain, so sehr ich hasse es zu sagen,     tum sahen, sie geh�rten der gesamten Kriegerkaste.
+   unser Elementarfreund hier hat recht.                  Aber Harlem sah diesen Goshawk als seinen Mech
+                                                          an, immerhin hatte er ihn durch den Positionstest
+Harlem: Ich wei� was sie empfinden meine Herren           geleitet. Alle Sterne gaben ihren Statusbericht ab,
+   SternCommander , Aber man hat uns nicht beige-         Jerome Campbell war der erste., dann Barnes und
+   bracht Befehlen zu widersprechen, FRAPOS?              dann Kalen. Trin�rStern Blutkralle war einsatzbereit.
+
+Jerome: POS!                                              SternCommodore Mc Fadden: SternCaptain! Die
+Kalen:POS!                                                   ,,Vision der Br�derlichkeit" setzt in wenigen
+Barnes:POS!                                                  Minuten auf, ich soll ihnen von SternColonel
+Harlem : Nun steigen sie in ihre Mechs oder Ele-             Darrin Keller mitteilen, das sie sich nicht allzu
+                                                             sehr auf einen Einsatz freuen sollten. Der Kampf
+   mentarr�stungen ! Falls wir gebraucht werden ,            verl�uft sehr gut.
+   wollen wir Einsatzbereit sein!
+                                                          Harlem: Ich danke ihnen f�r ihr Mitgef�hl,
+   Die SternCommander begaben sich zu ihren Ster-            SternCommodore! Mein Trin�rStern wird einen
+nen und instruierten sie, Jerome Campbell komman-            Verteidgungsperimeter um ihr Schiff errichten.
+dierte den ScoutStern Beta, er selber f�hrte eine seiner
+drei Vipern, die von 2 Mist Lynx unterst�tzt wurden,      SternCommodore Mc Fadden: Tun sie was sie nicht
+Barnes kommandierte den Jagdstern, 2 Nova's , 2              lassen k�nnen. Sie erwarten doch nicht wirklich
+Nobori Nin und eine der beiden Sprungf�higen Stoo-           das man uns angreifen wird, FRANEG?
+ping Hawk's, Harlems Befehlskampfstern enthielt die
+letzte Viper, 3 Goshawks und den zweiten Stooping         Harlem: POS, ich rechne mit allem, diese Novakatzen
+Hawk. Der Elementarstern unterst�tzte im Einsatzfall         sollte man nicht untersch�tzen, sie haben die
+den Jagdstern, Barnes hatte als einziger Erfahrungen         Hellions beim Gro�en Widerspruchstest gegen
+im gemischten Waffeneinsatz, seine erste Einheit war         die Innere Sph�re besiegt, und das obwohl
+eine Gefechts Nova, eine gemischter Elementar und            ihre Khane nach Clantradition eigentlich schon
+Mech Einheit , etwa in der Gr��e eines Bin�rsterns,          Solahma waren! Und ihre neuer Khan Santin West
+Harlem war sich sicher w�rden sie in eine Lage gera-         ... ein nicht zu untersch�tzender Elementar!
+ten die es erforderte w�rde sich das auszahlen.
+                                                          SternCommodore Mc Fadden: Sie machen sich
+                                                             l�cherlich, deswegen wird man sie nie f�r einen
+                                                             Blutnamen vorschlagen. Alleine die Tatsache das
+
+12                                                        TerraPost 16
+
+
+   sie so entschieden gegen unsere Isolation sind.     wollte nicht in eine Falle gehen.
+   Nein SternCommander .. ihre Zukunft sieht nicht
+   rosig aus.                                             Wenig sp�ter meldete SternCommander Barnes
+                                                       die Landezone als gesichert, und Jerome Campbell
+   Der SternCommodore sprach aus was Harlem            vermeldete das sein Stern keine Einheiten im n�heren
+schon seit Beginn dieses Feldzuges bef�rchtete.. Man   Umkreis entdeckt hatte. Harlem befahl den Scouts
+wollte ihn aufs Abstellgleis schieben. Er hatte sich   sich wieder zum Landungsschiff zu begeben, als
+�ffentlich gegen die Isolationspolitik ausgesprochen,  ein L�mpchen an seinem Kommunikationssystem
+kurz nachdem er SternCaptain wurde, seitdem verlief    aufleuchtete. Darrin Keller rief ihn!
+seine Karriere im Sand. Darrin Kellers Befehle waren
+nur ein weiterer Schlag in sein Gesicht und kein tak-  Harlem: SternColonel Darrin Keller! Was kann ich
+tischer Zug.                                              f�r sie tun?
+
+   Harlem: Wir werden sehen!                           Darrin Keller: Sparen sie sich die Floskeln,
+                                                          SternCaptain, Anna Boques Trin�rStern wurde
+   Damit beendete er den Kontakt zum                      von �berlegenen Kr�ften eingekreist! Du wirst sie
+SternCommodore. Die ,,Vision der Br�derlichkeit"          entsetzen! Dein Stern ist als einziges schnell genug
+setzte bebend auf. Und wenig sp�ter �ffnete sich          um sie zu erreichen. Sollte sie noch leben wird sie
+schon das Hangartor.                                      den Oberbefehl haben, ansonsten wirst du die
+                                                          Einheiten dort hinaus man�vrieren. Ich �berspiele
+Harlem: Kampfstern! Landezone sichern! Scoutstern         dir die Daten, sie werden als Navigationspunkt
+   ausschw�rmen und die Gegend untersuchen.               Gamma angezeigt.
+
+                                                       Harlem: Es wird mir eine Ehre sein!
+
+   Seine Befehle wurden schnell befolgt. Irgendwie        Harlem beendet die Verbindung, sofort nachdem
+rechnete Harlem damit, da� an Darrin Kellers           er die Daten hatte, dann aktivierte er einen Kanal zum
+sch�nem Plan so einiges schiefgehen w�rde. Und er      Rest seiner Einheit.
+
+                                                       Harlem: Trin�rStern Blutkralle! Unsere Zeit
+                                                       scheint gekommen, Anna Boques Einheit wurde
+                                                       von �berlegen Kr�ften eingekreist. Wir werden sie
+                                                       entsetzen! Elementare aufsitzen. Alle Einheiten
+                                                       passen sich an die H�chstgeschwindigkeit der
+                                                       langsamsten Maschine an. Ich will das wir
+                                                       gemeinsam ankommen.. Ich wei� dies ist nicht
+                                                       Clangerecht, aber an diesem Feldzug ist nichts
+                                                       wie man es bisher kannte!
+
+                                                       Es wurde Zeit auszur�cken!
+
+                                                       --- to be continued --
+
+TerraPost 16                                                                       13
+
+
+    Dark Age Spieltipps
+
+   MechWarrior Dark Age ist nun zwar schon eine          Wenn das Gel�nde vor Spielbeginn bekannt ist,
+Weile erschienen, aber ich dachte mir, ich k�nnte           passt eure Einheitenwahl an. Ein sehr bewaldetes
+trotzdem mal ein paar allgemeine Anf�ngertipps              Gel�nde ist optimal f�r Kettenfahrzeuge und die
+geben. Vielleicht findet der eine oder andere hier ja       Spezialfertigkeit ,,Tarnung". Auf freiem Gel�nde
+noch etwas, um sein Spiel zu verbessern.                    sind Hoverbikes und ,,Ausweichen" recht
+                                                            n�tzlich. Ist viel Wasser vorhanden, kann man
+Armeeaufstellung                                            auch bedenkenlos Mechs mit eher schlechtem
+                                                            Hitzerad einsetzen.
+Die Wahl der richtigen Einheiten ist bei MWDA
+   wie bei vielen anderen                                Taktiken
+   Tabletops sehr wichtig.
+   Wer sich planlos 300                                  Formationen sind sinnvoll. Zu nahezu jedem
+   Punkte zusammensucht,                                    Panzer gibt es relativ billige Infanteristen mit
+   kommt meistens nicht                                     gleicher Reichweite, die die Treffsicherheit des
+   sehr weit mit seiner Order of the Five Pillars           Hauptangreifers deutlich erh�hen k�nnen.
+   Armee. �berlegt euch,
+   wie ihr den Gegner angreifen wollt und w�hlt          Mechs mit hoher Verteidigung und Spezialpanzerung
+   danach eure Einheiten aus.                               sind schwer zu vernichten. Man kann sie
+                                                            aber mit anst�ndiger Chance erst rammen
+Wichtig ist die Reichweitenplanung. Wer                     (Spezialpanzerung z�hlt nicht) und dann gefangen
+   beispielsweise nur auf Dragon's Fury-Einheiten           nehmen. Eine Formation aus 3 Infanterieeinheiten
+   setzt, ist auf 12" Reichweite limitiert. Der             mit Angriff 6 (bsp. Swordsworn Purifier) hat
+   Gegner wird sicherlich versuchen, euch mit               immerhin einen Angriff von
+   Langstreckeneinheiten auf Distanz anzugreifen.           10 und nimmt einen leicht
+                                                            angeschlagenen schweren
+Passt auf, dass ihr Einheiten besitzt, die Vorst��e         Mech schon mal mit.
+   schneller gegnerischer Einheiten verhindern
+   k�nnen. Hat euer Gegner bsp. Hoverbikes, macht        Au�erdem sollte man die Hitze
+   es keinen Sinn diese mit einem Joust anzugreifen.        nicht untersch�tzen. Clan Wyld's Jokers
+   Der Joust macht nur Energieschaden und davon             Battle Armor mit Flammern ist
+   kommt bei Infantrieeinheiten wie den Hoverbikes          auch f�r solche Mechs nicht einfach zu ignorieren.
+   nur 1 Punkt an. Besser geeignet sind hier Condor,        Das ist manchmal besser, als teure Panzer zu
+   JES oder SM1 mit Support.                                verwenden, da diese auch mehrmals schie�en
+                                                            m�ssen.
+Armeen ohne Infanterie sind meist deutlich unterlegen
+   (siehe Taktiken). Investiert ruhig 50 Punkte oder     Einheiten mit hoher Minimalreichweite m�ssen
+   auch mehr in Infanterie.                                 gesch�tzt werden. Es bringt nicht, einen Behemoth
+                                                            II mit 4" Minimalreichweite alleine aufs Feld
+Extrem punktstarke Einheiten machen oft nur in              zu stellen. Der Gegner wird dann vielleicht eine
+   Gefechten von mehr als 300 Punkten Sinn. Vor             seiner Fu�truppen auf ihn ansetzen und basen.
+   allem, wenn diese Einheiten auch noch sehr               Selbst die schlechteste Einheit kann dann vom
+   spezialisiert sind, wie bsp. das Catapult mit seinen     Behemoth nicht mehr getroffen werden.
+   Fernwaffen.
+                                                         Immer gut kommt Hoverbike-Jojo: Eine starke
+Setzt auf Formationen. Infanterie in Formationen ist        gegnerische Einheit mit einem Hover basen
+   extrem kampfstark und auch ein gut unterst�tzter         und eine eigene durchschlagsstarke Einheit in
+   Panzer hat mehr Durchschlagskraft.                       Reichweite platzieren (bsp. Schmitt, Marksman
+                                                            oder Behemoth). In einer der n�chsten Runden
+Achtet darauf, dass man angriffsschwache Einheiten          dann mit dem Hover l�sen (problemlos), mit dem
+   wie z.B. die JES II Missile Carrier durch billige        Panzer zuschlagen und den Gegner mit einem
+   Einheiten mit gleicher Reichweite gut unterst�tzen       anderen Hoverbike wieder basen. Das solange
+   kann.                                                    wiederholen, bis Gegner entnervt aufgibt.
+
+Verbraucht die 300 Punkte m�glichst komplett, da ihr
+   sonst Nachteile bei der Endabrechnung habt.
+
+14                                                       TerraPost 16
+
+
+Denkt an das Zeitlimit bei offiziellen Spielen. Ihr    Wenn Wasser da ist, stellt eure Mechs rein. Dann
+   m�sst oft �berhaupt nicht viele gegnerische            kann man in aller Ruhe jede Runde feuern, ohne
+   Einheiten vernichten, ihr d�rft nur selbst wenig       auch nur einen Punkt Hitze aufzubauen.
+   verlieren. Dann die Endzone des Gegners aufs
+   Korn nehmen und den Rest der Zeit au�er
+   Reichweite halten, Gegner basen usw.
+
+              Kombirezi Ghost War und A Call to Arms
+
+   Mit Ghost War und A Call to Arms sind nun die       die Stackpole-typisch wieder mit sehr viel Intrigen
+ersten zwei Romane der neuen MechWarrior: Dark         und eher wenigen gro�en K�mpfen garniert ist. Da
+Age Reihe erschienen. Ich will in diesem Artikel kurz  Dunne als Ghost Knight doch etwas herumkommt
+auf beide eingehen, wobei auch sicher der eine oder    und auch gute Beziehungen zu alten Bekannten
+andere Spoiler dabeisein wird.                         unterh�lt (Victor Steiner-Davion taucht auch auf),
+                                                       erf�hrt der Leser einige Details zur Republik und
+   Die Zukunft der BattleTech-Romane sah lange         der Organisation der Pr�fekturen. Allerdings liegen
+Zeit d�ster aus. Stackpole, meiner Meinung nach        auch f�r die Republik die Ursachen der Katastrophe
+einer der besten Autoren der Reihe, stieg aus und      noch fast v�llig im dunkeln, so dass der Leser nach
+mit Finale und dem Erscheinen von MechWarrior:         dem Buch allerh�chstens ein paar Vermutungen zum
+Dark Age schien das Ende der Reihe
+besiegelt. Recht schnell wurde aber                                      Hintergrund hat.
+klar, dass dem doch nicht ganz so
+ist. Wizkids handelte mit Michael                                            A Call to Arms von Loren
+A. Stackpole wieder einen Deal aus                                       Coleman liest sich ebenfalls sehr
+und die erste Kurzgeschichte zu Dark                                     fl�ssig. Hier wird wird die Geschichte
+Age erschien schon vor dem Release                                       von Raul Ortega beschrieben, der
+des Spiels. Zu diesem Zeitpunkt                                          nach vergeigter Akademiepr�fung
+wurde auch klar, dass es eine neue                                       sein Leben als Zollbeamter am
+Romanserie geben wird, zu der                                            Raumhafen von Achernar verbringt.
+auch schon bekannte Autoren wie                                          Eines der Hightlights ist die Ankunft
+Stackpole und Coleman ihren Teil                                         eines Dropships mit Tassa Kay (die
+beisteuern. Das Ergebnis habe ich                                        �brigens mit roten Haaren, gr�nen
+nun vor mir.                                                             Augen usw. einer gewissen Natasha
+                                                                         Kerensky sehr �hnlich sieht), die ihren
+   Ghost War beginnt mit der                                             pers�nlichen Ryoken II mitbringt. Im
+Geschichte eines Trupps Arbeiter,                                        Hintergrund des Dark Age ist dies
+die mit ihren ForestryMechs im                                           etwas so besonderes, dass sich sogar
+Wald aufr�umen. Man erf�hrt                                              Zollbeamte mit dieser gef�hrlichen
+so einiges �ber ihre Schwierigkeiten mit lokalen                         Fracht befassen m�ssen.
+Umweltsch�tzern und ihre Theorien �ber den Ausfall        Kompliziert wird die Geschichte erst, als sich im
+des HPG-Netzes. Die Schwierigkeiten wachsen            Orbit um Achernar ein Sprungschiff der Steel Wolves
+recht schnell zu richtigen Problemen heran und man     materialisiert, die den Davion-treuen Swordsworn
+erkennt, dass mehr dahintersteckt. Genau wie hinter    auf dem Planeten den noch funktionierenden
+der Hauptperson, die nicht einfach nur ein einfacher   Hyperpulse-Generator streitig machen wollen.
+Arbeiter, sondern Mason Dunne, ein Ghost Knight        Letzterer ist �brigens einer von dreien, die in der
+auf geheimer Mission ist. Aus seiner Perspektive       Pr�fektur �berhaupt noch in Betrieb sind.
+erleben wir die sehr gut geschriebene Geschichte
+                                                          Generell k�nnte man beide Stories auch problemlos
+
+TerraPost 16                                           15
+
+
+in der alten Classic-Reihe ansiedeln, w�ren da nicht   Figuren der Limited-Edition dabei, der f�r Spieler
+die neuen Fraktionen und die selteneren BattleMechs.   von MechWarrior: Dark Age nicht uninteressant sein
+Politik und Intrigen sind die gleichen, die Probleme   sollte.
+und Ambitionen im Prinzip auch noch die selben. Aus
+meiner Sicht k�nnen sich hier auch die Fans der alten     Ich w�rde f�r beide Romane eine Kaufempfehlung
+Reihe zu Hause f�hlen. Selbst das Layout der B�cher    aussprechen, obwohl ich bei A Call to Arms noch kein
+ist gleich.                                            Drittel gelesen habe.
+
+   Nett ist die Aufmachung von Ghost War mit
+gepr�gtem Cover (der Tundra Wolf sieht schon
+genial aus) und farbigem Mini-Technical-Readout.
+Au�erdem ist ein Gutschein f�r maximal zwei
+
+16                                                     TerraPost 16
+
+
+              BattleTechs Kleinode
+
+   Eine Reihe von Beitr�gen �ber Produkte des             Produkte war.
+BattleTech Universums, welche durch ihre Qualit�t            Das Schrapnell hat einen
+herausstechen.
+                                                          Umfang von 216 Seiten und ist
+   Hiermit starte ich die von mir initiierte Reihe        DIN A5 gro� mit einem Softcover.
+�ber Kleinode aus BattleTech. Wer ebenfalls gerne         Die saubere Gliederung des Buches
+sein ,,Lieblings"-Produkt vorstellen mag, soll einen      wird durch einige wenige Zeich-
+entsprechenden Text am besten per Mail an mich            nungen erg�nzt. Der Preis belief
+(mkerlin@mechforce.de) senden.                            sich auf 25 DM und ist somit nicht
+                                                          ganz billig gewesen.
+   Ich starte die Reihe nicht, wie mancher erwarten
+mag mit den Housebooks, sondern mit einem Buch,              In dem Buch sind bis auf das
+was mir schon in der Fr�hzeit meines Einstieges bei       Interview alle anderen Texte aus dem FASA Produkt
+BattleTech ans Herz gewachsen ist, dem Schrapnell.        in �bersetzter Form enthalten. Das Buch sollte eigent-
+                                                          lich noch gut �ber den Handel erh�ltlich sein.
+   Schrapnell (engl- Shrapnel) mit dem Untertitel
+,,Fragmente aus der Inneren Sph�re" ist eigentlich           Die Autoren der Kurzgeschichten sind: Ken St.
+,,nur" ein Buch, in dem eine Reihe von �lteren Kurz-      Andre, Elizabeth Danforth, Tara Gallagher, Wil-
+geschichten ver�ffentlicht wurden, sei es �ber die        liam H. Keith, James Lanigan, Mark O`Green, Bear
+Gray Death Legion, Black Widow oder auch aus              Peters, Susan Putney, Michael A. Stackpole. Also mit
+Solaris.                                                  ein paar sehr bekannten Namen aus der Anfangszeit
+                                                          von BattleTech. Die Qualit�t der Geschichten ist zum
+                         1988 erschien vom FASA das       Teil recht unterschiedlich, aber hier gilt das, was im
+                     Produkt im Sourcebook Format,        Vorwort angesprochen wird, dass die Geschichten aus
+                     sprich nicht als Buch. Die Produkt-  der Fr�hzeit von BattleTech (zum Teil 1984-1986)
+                     nummer von 8611 zeigt schon, dass    stammen und somit nicht immer ganz stimmig zu
+                     es eines der ersten Produkte von     sp�teren Produkten sind.
+                     FASA war.
+                                                             Das was meiner Meinung nach dieses Produkt,
+                         Diese Version enthielt wie auch  vor allem die FASA Version mit ihren Bildern, zu
+                     die Housebooks sehr viele farbige    einem Kleinod machen l�sst, ist die Stimmung, die
+                     Bilder, von sehr bekannten bis hin   diese Kurzgeschichten verbreiten. Sie geben einem
+zu nie wiedergesehenen. Auf jeder Seite ist im Schnitt    das Gef�hl zumindestens einen kurzen Augenblick in
+ein Bild zu sehen. Das Original enth�lt im Gegensatz      die Welt Anfang des 3000 zu sein und diese auch rich-
+zur deutschen Version noch ein Interview mit Nata-        tig zu verstehen. Es geht hier nicht um die gro�e Poli-
+sha Kerensky.                                             tik, wie es die Romane tun, sondern um den kleinen
+   Der Preis vom Shrapnel lag in Deutschland bei          MechKrieger, Infanterist oder einfach die Frau eines
+45 DM. Dies macht es definitiv zu einem der teueren       MechKriegers mit all ihren kleinen und gr��eren
+Produkte, da 45 DM Anfang der 90ziger eine Menge          Problemen. Es vermittelt kurz den Eindruck wie es
+Geld war.                                                 ist, wenn man in einen Jahrhunderte alten Mech sitzt
+   Shrapnel ist mittlerweile ein recht seltenes Pro-      der noch nach dem Angstschwei� der vielen vorigen
+dukt auf dem Markt, weil die Masse der K�ufer eher        Generationen von MechKriegern riecht.
+die deutsche Variante bevorzugen. Meiner Einsch�t-
+zung nach stellt es mit einer der seltensten Produkte        Schrapnell ist eigentlich jedem zu empfehlen, sei
+in Deutschland von FASA da.                               es einem BattleTech Neuling oder einem Veteranen.
+                                                          Da viele Produkte aus der Fr�hzeit nicht mehr erh�lt-
+   Das deutsche Pendant kam zum ersten Mal 1997           lich sind, stellt Schrapnell eine gute Verbindung zu
+im Rahmen von Phoenix Press heraus, einer Buch-           den fr�hen Tagen unseres Lieblingsuniversums da.
+reihe von Fanpro, von der Schrapnell eines der ersten
+
+TerraPost 16                                              17
+
+
+    Die vierzig kleinen BattleTech-Murphy-Gesetze
+
+Murphys Gesetz (Grundlagen!!):                             Sonnenschein konzipiert.
+Wenn etwas schief gehen kann, dann wird es auch         9. Du fliegst im entscheidendem Moment immer ein
+schief gehen.
+                                                           ,g' zu viel.
+Aus diesem allgemeing�ltigen Naturgesetz lassen         10.Egal was du tust: Der Kampfsch�tze hat immer
+sich nun folgende S�tze f�r BattleTech ableiten:
+                                                           Zeit zum Zur�ckschie�en.
+Allgemeing�ltige Gesetze f�r den kleinen
+                                                        Allgemeine Gesetze f�r den kleinen
+MechKampf:
+                                                        S�ldner:
+1. Dein Mech ist viel zu komplex, um fehlerfrei zu
+   funktionieren.                                       1. Du wirst bei der einzigen S�ldnertruppe anheuern,
+                                                           die keinen Auftrag bekommt.
+2. Was du auch tust, dein Gegner wird immer
+   einen schwereren, besseren, schnelleren oder         2. Bekommst du einen Auftrag, wird es ein
+   effektiveren Mech f�hren.                               Himmelfahrtskommando sein.
+
+3. Habt ihr zwei gleichstarke Mechs, wird deine         3. Jedenfalls wird er schlecht bezahlt.
+   Hauptwaffe nicht funktionieren.                      4. Dein Traum von ,Wolfs Dragoner' oder den ,Kell
+
+4. Funktioniert sie, wirst du nicht treffen und            Hounds' wird sich bald ausgetr�umt haben... Die
+   unn�tigerweise hei� laufen.                             einzige Truppe, die dich haben will, wird ,Wilde
+                                                           Trinker' hei�en.
+5. Triffst du, dann n�tzt auch das nichts, da die       5. Man wird dich im Zweifelsfall immer als Puffer
+   eintreffenden Verst�rkungen nie f�r dich sind.          f�r wichtigere Haustruppen verwenden.
+                                                        6. Du wirst deine Basis auf dem einzigen Planeten
+6. Hast du einen �berlegenen Mech, dann wird in            der Inneren Sph�re haben, auf dem man S�ldner
+   dem gegnerischen Cockpit ein As sitzen.                 hasst.
+                                                        7. Deine Ausr�stung ist nicht nur veraltet, sondern
+7. Du erzielst nie Kopftreffer - deine Gegner schon.       ein Witz.
+8. Eigentlich kannst du treffen soviel du willst, dein  8. Wenn du gegen Haustruppen k�mpfst, werden es
+                                                           die ,Schwerter des Lichts' sein.
+   Gegner wird immer durch einen �berraschenden         9. Wenn du gegen S�ldner k�mpfst, werden es
+   Kritischen Treffer gewinnen.                            ,Wolfs Dragoner' sein.
+9. Vergiss CASE.                                        10.Minderwertige Gegner k�mpfen immer nur gegen
+10.Wenn du etwas piepsen h�rst, von dem du nicht           die anderen.
+   wei�t, was es ist - steig aus!
+                                                        Allgemeing�ltige Gesetze f�r den kleinen
+Allgemeing�ltige Gesetze f�r den kleinen
+                                                        Kolonisten:
+J�gerkampf:
+                                                        1. Du kommst nie da an, wo du willst. Fehlspr�nge
+1. Die Treibstoffanzeige bewegt sich immer zu              sind Normalit�t. Zumindest bei dir.
+   schnell nach unten.
+                                                        2. Hast du deinen Planeten einmal besiedelt, wirst du
+2. Sie geht nur dann nicht nach unten, wenn sie            bemerken, dass dein neues Zuhause direkt an der
+   kaputt ist.                                             Frontlinie verl�uft.
+
+3. MechJockeys werden dich niemals ernst nehmen.        3. Tut es das nicht, tauchen wilde unbekannte Tiere
+4. Dein Fl�chenbombardement trifft eigentlich nur          auf und fangen an, deine kleine Kolonistengruppe
+                                                           zu jagen und zu fressen.
+   die eigenen Stellungen.
+5. Die anderen J�ger sind immer schneller und es        4. Sollte es dir wider Erwarten doch gelingen,
+                                                           eine bl�hende Kolonie aufzubauen, wirst du zu
+   gibt mehr davon.                                        sp�t erkennen, dass dein Wohnsitz �ber einer
+6. Runter kommst du immer...                               tektonisch aktiven Zone erbaut wurde.
+7. Bei wichtigen Eins�tzen ist das Wetter immer
+                                                        5. Zu allem �berfluss wird man dir einen gef�rchteten
+   miserabel.
+8. Die HighTech, die in deinem J�ger eingebaut
+
+   ist, wurde f�r den Einsatz bei strahlendem
+
+18                                                      TerraPost 16
+
+
+   Steuereintreiber schicken.
+6. Die Regierung wir entweder kein Verst�ndnis
+
+   haben oder zu sp�t reagieren.
+7. Au�er deiner Kolonistengruppe wird niemand
+
+   deinen Planeten ansteuern wollen oder dort
+   siedeln wollen.
+8. Trinkwasser vergeht - Hitze bleibt.
+9. Sicher, du wirst vielleicht hochmoderne
+   Jagdwaffen f�r die Nahrungsbeschaffung haben
+   - aber du hast vermutlich die Feuerzeuge
+   vergessen.
+10.Wenn es dir ein f�r alle mal reicht, du deine Zelte
+   abbrichst und in der Peripherie eine neue Kolonie
+   aufbaust, wird es nicht lange dauern, bis die erste
+   Piratenhorde vorbei fliegt und deine Kolonie als
+   Basis ausw�hlt...
+
+Generelle Schlussfolgerung:
+Murphy war Optimist!
+
+              BattleTech Capture the Flag
+
+Einleitung                                              Regeln der Stufe 1, also der Battletech-Grundbox und
+                                                        Battlepack 4. Nachfolgekrieg, spielbar.
+
+   Bei Capture the Flag ist es nicht das Hauptziel die  Spielfeld
+gegnerischen Einheiten so kunstvoll wie m�glich zu
+zerkleinern, sondern die Flagge der anderen Seite so       Optimal l��t sich das Spiel auf zwei gleichen
+oft wie es geht zu stehlen und in die eigene Basis zu   Karten mit jeweils 4 Battlemechs pro Seite spielen.
+transportieren. Dabei darf man aber nicht vergessen     Bei gr��eren Spielfeldern sollten proportional auch
+seine eigene Flagge gut zu sch�tzen, ist diese n�mlich  mehr Battlemechs eingesetzt werden. Die beiden
+nicht in der Basis, wenn man mit der gegnerischen       Karten werden so ausgelegt, da� sie von der Mitte aus
+zur�ck kommt, gibt es keinen Punkt. Dazu werden         gesehen zu jeder Heimatseite hin ein symmetrisches
+zwei Teams (blau und rot) gebildet und jedes erh�lt     Spielfeld ergeben, also eine wird um 180 Grad
+eine Basis mit einer Flagge in ihrer Teamfarbe darin.   gedreht an die andere Karte angelegt.
+Das Team mit den meisten Punkte am Ende, oder
+welches als erstes das vorher festgelegte Punktelimit      Jegliche Handlungen die zu einer Ver�nderung der
+(in der Regel sind das 5-10) erreicht, hat gewonnen.    Gel�ndemerkmale f�hren sind untersagt, zu schnell
+Es ist also eine Spielvariante, die ihre Essenz mehr    wird sonst eine der Seiten benachteiligt.
+aus der Geschwindigkeit, als aus purer Zerst�hrung
+bezieht.                                                Battlemechs
+
+Grundregeln                                             Ein Battlemech gilt als zerst�hrt, wenn :
+                                                        er das Spielfeld (egal auf welche Art und Weise und
+   Es gelten die Regeln der Stufe 1 und 2, soweit
+sie nicht durch irgendeine untenstehende au�er Kraft       wo) verl��t,
+gesetzt wurden. Optional k�nnen auch die Regeln         beide Beine, Pilot oder Kopf verliert,
+der Stufe 3 mit Verwendung finden, dies ist aber        sein Reaktor drei kritische Treffer hinnehmen mu�te,
+jedem selbst �berlassen. Das Spiel ist auch nur mit     sein Gyroskop zwei kritische Treffer hinnehmen
+
+                                                           mu�te.
+
+TerraPost 16                                            19
+
+
+Ein verloren gegangener Battlemech wird in der         Grundregeln f�r die Flaggen
+   Bewegungsphase der 3. darauffolgenden Runde
+   durch einen exakt gleichen Mech im neuwertigen      1. Die Flagge nimmt immer den niedrigsten
+   Zustand ersetzt. Dieser betritt das Spielfeld �ber     m�glichen Level ihres Hexfeldes ein.
+   seine Heimatseite.
+                                                       2. Gelangt die Flagge bei einem Verlust oder Ablegen
+Eigene Mechs und Hexfelder mit eigenen Mechs              in ein Feld, welches von keinem Battlemech
+   darin d�rfen beschossen werden.                        betreten (z. Bsp. : halbe Hexfelder), bzw. verlassen
+                                                          (z. Bsp. : einzelnes Wasserhex mit Tiefe -4) werden
+   Bei der Auswahl der Battlemechs sollten                kann oder gar au�erhalb des Spielfeldes, wird sie
+gleichstarke Teams gebildet werden. Die                   automatisch in die Heimatbasis zur�ckgesetzt.
+Mechkriegerdaten (Piloten- und Bordsch�tzenwert)
+sind dabei f�r alle gleich (z. Bsp.: 4/3). Wer nur     3. Die Flagge wird nach einem Verlust auf dem
+mit der Grundbox arbeitet gibt jedem Team die             Spielfeld am Anfang der 4. darauffolgenden
+gleichen Tonnagepunkte, alle anderen orientieren          Runde (also noch vor der Bewegungsphase)
+sich am besten am BattleValue (Gefechtsst�rke) der        automatisch in die Heimatbasis zur�ckgesetzt,
+einzelnen Mechs. Mit dieser Methode lassen sich           wenn bis zum Ende der Bewegungsphase der
+sehr ausgewogene Teams zusammenstellen, wobei             3. Runde kein gegnerischer Battlemech, der die
+�bersch�ssige Punkte zur Steigerung der Pilotenwerte      Flagge aufnehmen kann, dieses Feld (in welcher
+genutzt werden k�nnen. Die Umrechnungstabelle im          Art und Weise auch immer) betreten hat.
+Battletech Regelwerk auf Seite 144 leistet dabei
+gute Hilfe, man beachte aber, da� die �berschriften    4. Das Blockieren des Heimathexfeldes der eigenen
+(Pilotenwert sowie Sch�tzenwert) versehentlich            Flagge ist untersagt, solange sie sich in der
+vertauscht abgedruckt wurden. Die Anzahl der              Heimatbasis befindet. F�r die umliegenden Felder
+BattleValue Punkte w�hlt man lieber nicht zu hoch,        und bei Flaggenverlust gilt die Einschr�ngkungen
+ein Spiel mit ausschlieslich langsammen schweren          nicht.
+oder �berschweren Battlemechs wird es an Dynamik
+fehlen. Ich halte die unten genannten Punkteanzahlen   5. Die Flagge kann pro Bewegungsphase mehrmals
+f�r eine Lanze oder Stern pro Seite als ausreichend.      entwendet werden.
+
+   Technologiestufe Battle Value (Gefechtsst�rke)      Regeln f�r das Capture`n
+   3025 (Level 1) 3400 - 3800
+   3050 (Level 2) 3500 - 5200                          1. Die Flagge kann nur von Battlemechs entwendet,
+   Clan (Level 2) 8000 - 10000                            transportiert und zur�ckgebracht werden.
+
+Flaggenregeln                                          2. Die Flagge kann nur von Battlemechs entwendet
+                                                          und transportiert werden, welche �ber mindestens
+   Auf den Spielpl�nen werden vor Spielbeginn die         eine freie Hand und alle Aktivatoren im
+Positionen der beiden Flaggen festgelegt und durch        unbesch�digten Zustand in diesem Arm verf�gen.
+Marker gekennzeichnet. Die Felder m��en dazu
+absolut identisch sein (gleiche Hexfeldnummer)         3. Beendet ein Battlemech seine Bewegung (welcher
+und so ausgew�hlt werden, da� sie wenigstens von          Art auch immer) in dem Hexfeld mit der
+drei Seiten zug�nglich sind. Die Entfernung von           gegnerischen Flagge oder wird die Flagge in sein
+der Heimatseite sollte minimal 2 und maximal 5            Feld bef�rdert und setzt er in der n�chsten Runde
+Hexfelder bei einem breitformatigem Spielplan (2          seine Bewegung (welcher Art auch immer) von
+Gel�ndekarten mit der Breitseite aneinander) und          dort aus fort ist er, solange er die Bedingungen
+mindestens 3 und maximal 7 Hexfelder bei einer            unter Punkt 2 erf�llt und in den Phasen dazwischen
+l�nglichen Spielfeldauslegung (2 Gel�ndekarten mit        nicht st�rzte, automatisch im Besitz der Flagge.
+der Schmalseite aneinander) betragen.
+
+20                                                     TerraPost 16
+
+
+4. Die Flagge kann nur duch weitere folgenden              1-2 linkes forderes Feld
+   Bewegungsformen (neben Punkt 3) entwendet               3-4 mittleres forderes Feld
+   oder zur�ckgesetzt werden : Gehen - zus�tzlicher        5-6 rechtes forderes Feld
+   aufzuwendender Bewegungspunkt = 0 BP ,Laufen
+   - zus�tzlicher aufzuwendender Bewegungspunkt         10. Bei einem Strurz oder einer Besch�digung des
+   = 1 BP.                                                 Armes (so da� Punkt 2 nicht mehr erf�llt wird)
+                                                           verliert ein Battlemech die Flagge automatisch.
+                                                           Die Flagge landet daraufhin in einem der
+                                                           umliegenden Felder, welches von der Ausrichtung
+                                                           des Battlemechs vor dem Sturz bzw. Besch�digung
+                                                           abh�ngig ist und anhand der Tabelle ,,Ausrichtung
+                                                           nach einem Sturz" mit 1W6 ermittelt wird.
+
+                                                        11. Landet die Flagge bei Verlust oder Ablegen in
+                                                           einem Feld mit einem Mech zu dessen Seite
+                                                           die Flagge geh�rt, wird sie umgehend in die
+                                                           Heimatbasis zur�ckgesetzt.
+
+5. Jeder Battlemech, der sich durch ein Feld mit einer  12. Die Flagge kann durch �bergehen oder �berlaufen
+   gegnerischen Flagge bewegt und Punkt 2 erf�llt,         eines eigenen Battlemechs umgehend in die
+   nimmt die Flagge automatisch auf. Er mu� dabei          Heimatbasis zur�ckgesetzt werden. Das Beenden
+   auch Punkt 4 beachten.                                  der Bewegung (welcher Art auch immer) in dem
+                                                           Hexfeld ist ebenfalls g�ltig. Punkt 2 hat bei dieser
+6. Es mu� jedesmal eindeutig notiert werden,               Aktion keine Wirkung, Punkt 4 nur, wenn die
+   in welcher Hand ein Battlemech die Flagge               Bewegung nach Erreichen des Feldes fortgesetzt
+   transportiert.                                          wird.
+
+6. Mit dem flaggetragendem Arm d�rfen keine             Reparaturfelder
+   Kampfhandlungen durchgef�hrt werden..
+                                                           Auf dem Spielplan k�nnen mehrere Reparaturfelder
+8. Die Flagge kann von der einen Hand in die andere     eingesetzt und durch Marker vor Spielbeginn
+   Hand des transportierenden Battlemechs wechseln,     festgelegt werden. Es empfiehlt sich ein Einsatz von
+   solange Punkt 2 gegeben ist. Die Kosten f�r diese    zwei Reparaturfelder pro Seite, welche nur durch die
+   Aktion betragen 1 BP.                                eigenen Einheiten benutzt werden k�nnen. Diese
+                                                        sollten sich bei einem breitformatigem Spielplan
+9. Sobald die Flagge in einem Staffelverfahren          (2 Gel�ndekarten mit der Breitseite aneinander)
+   von mehreren Battlemechs transportiert werden        maximal 5 Hexfelder von der Heimatseite entfernt
+   soll, wird die Flagge erst in der aktuellen          befinden und bei einer l�nglichen Spielfeldauslegung
+   Bewegungsphase in eines der drei frontalen           (2 Gel�ndekarten mit der Schmalseite aneinander) 7
+   Schu�felder abgelegt und in der darauffolgenden      Hexfelder. Zwei weitere f�r beide Seiten nutzbare
+   Runde in der Bewegungsphase von einem anderen        werden in der Mitte des Spielfeldes postiert.
+   Battlemech aufgenommen. Das betreffende Feld
+   wird mit einem 1W6-Wurf ermittelt :                  Grundregeln f�r Reparaturfelder
+
+                                                        1. Battlemechs auf Reparaturfeldern k�nnen nicht
+                                                           angegriffen werden.
+
+                                                        2. Battlemechs auf Reparaturfeldern gelten als
+                                                           abgeschaltet und k�nnen daher auch selber nicht
+
+TerraPost 16                                            21
+
+
+   angreifen.                                          sind besch�digt, am Torso fehlt ihm einiges an
+                                                       Panzerung und zudem hat er kaum noch Munition.
+3. Das Durchgehen, Durchlaufen oder Durchspringen      Da er mommentan als Basedefender nichts zu
+   eines Reparaturfeldes hat keine Auswirkungen..      tun hat, alle anderen Mechs sind gerade auf der
+                                                       gegen�berliegenden Kartenseite, entscheidet sich
+4. Es gelten immer nur volle Runden, um eine           Mike seinen Atlas reparieren zu lassen. Er braucht 5
+   Reparatur auszuf�hren..                             Runden nach dem Betreten des Reparaturfeldes, um
+                                                       den Atlas wieder vollkommen herzustellen.
+5. Auf Grund des Punktes 2 verlieren flaggetragende    - In der ersten Runde wird die Munition aufgef�llt.
+   Battlemechs am Anfang der 4. Runde ihrer            - In der zweiten Runde wird nur die Panzerung am
+   Verweildauer auf einem Reparaturfeld
+   automatisch die Flagge. Bis dahin bleibt die           Torso repariert, da die anderen Zonen nicht die
+   Flagge bei diesem Battlemech. Die Flagge wird          Bedingungen erf�llen.
+   vor der Bewegungsphase der 4. Runde umgehend        - In der dritten Runde wird die interne Struktur seines
+   in die Heimatbasis zur�ckgesetzt.                      rechten Beines und der Fu�aktivator repariert,
+                                                          sowie gleichzeitig auch die Panzerung am Bein
+6. Verl��t der flaggetragende Battlemech in der           wiederhergestellt, denn er hat die Wartezeit bis
+   Bewegungsphase der 3. Runde das Reparaturfeld          zur zweiten Runde schon erf�llt.
+   ist er auch weiterhin im Besitz der Flagge.         - In der vierten Runde geschieht nichts.
+                                                       - In der f�nften Runde wird der komplette rechte Arm
+Reparaturablauf                                           mit allem ersetzt.
+                                                       - In der sechsten Runde kann er in der Bewegungsphase
+Runde Auswirkung                                          das Reparaturfeld verlassen und wieder in das
+                                                          Gefecht eingreifen.
+1. auff�llen jeglicher Munition
+                                                       Anm. des Redakteurs: Ich habe diese Regeln vor
+2. ersetzen aller Panzerungspunkte, vorausgesetzt         l�ngerer Zeit im Internet gefunden, kann sie aber
+   interne Struktur der betreffenden Zone ist             leider keinem Autor zuordnen. Wenn mir jemand
+   unbesch�digt                                           den Autor nennen kann, werde ich dies gerne in
+                                                          der n�chsten Ausgabe ver�ffentlichen.
+
+3. ersetzen aller internen Strukturpunkte + Reparatur
+   aller Aktivatoren, vorausgesetzt betreffenden
+   Zone ist �berhaupt vorhanden
+
+4. Reparatur aller Ausr�stungsgegenst�nde, au�er
+   Reaktor und Gyroskop, vorausgesetzt betreffenden
+   Zone ist �berhaupt vorhanden
+
+5. Reparatur aller zerst�rten Zonen, au�er Reaktor
+   und Gyroskop
+
+6. Reparatur von Reaktor und Gyroskop
+
+    Beispiel :
+
+   Mike`s Atlas sieht b�se mitgenommen aus. Der
+Mech hat seinen kompletten rechten Arm verloren,
+sein rechtes Bein hat keine Panzerung mehr
+und die interne Struktur sowie der Fu�aktivator
+
+22                                                     TerraPost 16
+
+
+                       BattleTech Newsticker
+
+WizKids / FanPro / Heyne
+
+Fire for Effect, die erste Erweiterung f�r MechWarrior: Dark Age erscheint
+am 26. Februar 2003 in Deutschland. FfE bringt Truppentransporter,
+Artillerieeinheiten und mit der Republik der Sph�re eine komplett
+neue Fraktion. Zus�tzlich gibt es noch ein Wiedersehen mit bekannten
+S�ldnereinheiten wie den Kell Hounds oder Wolf's Dragoons.
+
+Classic BattleTech Miniature Rules - Tabletop-Regeln f�r Classic BattleTech - eigentlich f�r Dezember 2002
+   angek�ndigt
+
+Classic BattleTech Record Sheets I - Die MechWarrior: Dark Age Einheiten f�r CBT - auch f�r Dezember
+   2002 angek�ndigt
+
+MechWarrior Companion - Zusatzregeln f�r das Rollenspiel - Januar 2003
+St�rme des Schicksals - Roman von Loren Coleman - Januar 2003
+CBT Map Set Compilation - �berarbeitete Karten der Map Sets 2-4 - Februar 2003
+A Call to Arms - Roman f�r MW:DA von Loren Coleman - Gerade erschienen
+MWDA Fraktionenw�rfel - 26. Februar 2003
+MWDA Fire for Effect - 26. Februar 2003
+Field Manual: Updates - Bringt alle Field Manuals auf dem aktuellen Stand - Februar 2003
+The Ruins of Power - 3. MWDA Roman von Robert Vardeman - 1. April 2003
+Field Manual: Mercenaries (rev.) - �berarbeitung des S�ldnerbuches - Mai 2003
+Hardware Handbuch 3067 - endlich die �bersetzung - Fr�hjahr 2003
+A guide to covert ops - Geheimdienstoperationen f�r das RPG - Juli 2003
+Technical Readout: Phoenix - Die Reseen in einem Tech Readout - Juli 2003
+Operation Risiko - Roman von Blaine Lee Pardoe - August 2003
+Combat Operations - Gro�kampagnenunerst�tzung f�r CBT - August 2003
+Map Set 8 - 9 neue Karten f�r BattleTech - September 2003
+Finale - Der letzte Classic-Roman - Oktober 2003
+Guide to planetology - Planeteninfos f�r's Rollenspiel - Oktober 2003
+
+Ral Partha / Ironwind Metals
+
+Von Ironwind Metals wird es dieses Jahr Miniaturen f�r
+AeroTech geben. Den Anfang macht die Leviathan, von der das
+erste Modell an den Sieger des Trials of Retribution geht.
+Weiterhin wird es einen Bausatz f�r ein gr��eres Modell eines
+Leopard geben.
+www.ralparthaeurope.co.uk
+www.ironwindmetals.com
+www.lordsofthebattlefield.com
+
+Microsoft
+
+In vielen Foren wird schon �ber MechWarrior 5 diskutiert,
+allerdings gibt es noch keine offiziellen Verlautbarungen dazu.
+
+TerraPost 16  23
+
+
+RCW Enterprises
+
+Rick veranstaltet im Moment eine Umfrage, welches Programm als n�chstes programmiert werden soll.
+Schaut mal auf seiner Website vorbei.
+www.heavymetalpro.com
+
+Joyride Studios
+
+Die Produzenten zahlreicher Serien von Actionfiguren bringen unter Lizenz von Wizkids Action-Mech-Figuren
+f�r MechWarrior: Dark Age heraus. In der ersten Serie der ca. 20cm gro�en Figuren befinden sich der Forestry
+Mech, der Jupiter, die MadCat und der Legionnaire. Inzwischen sind die Figuren in den USA erh�ltlich, in
+Deutschland wird es sie wohl nur als teuren Import geben.
+www.joyridestudios.com
+
+    Kurzinterview mit Blaine Lee Pardoe
+
+Michael Wandrei hat mit dem Autor Blaine Lee            Beide werden von der Motivation, die Familie zu
+   Pardoe ein email-Interview gef�hrt, das ich hier        sch�tzen, angetrieben.
+   �bersetzt pr�sentiere
+                                                        MW: In Highlander Gambit scheint es, als ob du
+Michael Wandrei: Deine ersten BattleTech-Romane            Victor als einen kleinen machthungrigen Jungen
+   handelten von Loren Jaffray und den Northwind           darstellen willst. In den Archer Christifori B�chern
+   Highlanders. Deine aktuellen Romane erz�hlen            wird er als das kleinere beider �bel dargestellt.
+   von Archer Christifori. Warum der Wechsel?              Wie erkl�rst du diese Ansichten?
+
+Blaine Lee Pardoe: Ich denke, dass das BattleTech-      BLP: Einerseits war Victor deutlich j�nger. Truppen
+   Universum zu gro� ist, um sich auf eine Handvoll        nach Northwind zu senden war nicht durchdacht,
+   Charaktere festzulegen. Davon abgesehen                 sondern impulsiv. Je �lter Victor wird, desto mehr
+   habe ich schon LANGE vor Christifori meinen             schaut er auf die Konsequenzen. Er hat nun einen
+   Blickpunkt gewechselt. Ich schrieb Romane �ber          mehr strategischen Blick.
+   die Peripherie, die Geisterb�ren und Clan Smoke
+   Jaguar. Wenn ich weiterhin Romane �ber die           MW: Wird es MechWarrior: Dark Age Romane von
+   Northwind Highlanders schreiben w�rde, g�be es          Dir geben?
+   Beschwerden der Fans, glaube mir.
+                                                        BLP: MWDA rocks. Meiner Meinung nach schl�gt
+MW: Archer Christifori und Loren Jaffray - wie             es Classic BattleTech um l�ngen, da es besser
+   w�rdest du die Unterschiede zwischen den beiden         visualisiert und leichter spielbar ist. Ich zweifle
+   erkl�ren?                                               jedoch daran, dass ich daf�r Romane schreiben
+                                                           werde. Ich w�rde gerne, glaube aber nicht, dass
+BLP: Zum einen das Alter. Archer ist �lter, hat Erfah-     sich Wizkids an mich wendet. Es gab viel b�ses
+   rung. Er war schon hier und da, hat seinen Dienst       Blut nach dem Zerfall von FASA und dem
+   f�r K�nig und Vaterland geleistet. Er wurde jetzt       Wechsel zu Wizkids. Ich w�re bereit, das zu
+   wieder in den Kampf gezogen, weil jemand den            vergessen, zweifle aber an den anderen. Aber wer
+   Kampf zu ihm brachte.                                   wei�? Vielleicht wenn die Fans darauf dr�ngen...
+
+Loren wurde auf eine unm�gliche Mission geschickt       MW: Warner Doles hat im Forum von
+   und fand seine Wurzeln. Er ist deutlich j�nger und      ClassicBattleTech.com eine Umfrage zu neuem
+   macht starke Ver�nderungen durch - wie bsp. der         Classic-Material gestartet, dazu z�hlen auch
+   Weg vom Todeskommando zum Highlander.
+
+24                                                      TerraPost 16
+
+
+   Romane. W�rdest du neue Classic-Romane
+   schreiben, wenn du gefragt w�rdest?
+BLP: Ich glaube nicht, dass es neue Classic-Romane
+   geben wird. Das ist ein Traum der Fans. Ich
+   bin mir nicht sicher, ob ich jetzt auf diesen Zug
+   aufspringen will. Ich muss abwarten, wer daran
+   beteiligt ist.
+
+MW: Eine Frage, die ich den Romanautoren gerne
+   stelle: Hast Du jemals Classic BattleTech
+   gespielt?
+
+BLP: Ja. Ich habe gerade vor ein paar Wochen
+   mal wieder bei Titan Games in Battle Creek,
+   Minnesota gespielt. Ich spiele, aber nicht viel.
+   Zu viele Fans wollen erz�hlen, dass sie einen der
+   Romanautoren vom Tisch gefegt haben. Ich bin
+   ein gr��eres Ziel auf dem Schlachtfeld, als ein
+   rosa angemalter BattleMaster.
+
+MW: Wirst Du weitere MechWarrior-Romane
+   schreiben?
+
+BLP: Im Moment werde ich keine weiteren
+   BattleTech/MechWarrior-Romand schreiben.
+
+MW: F�r welche anderen Serien, abgesehen von
+   BattleTech, hast Du Romane geschrieben?
+
+BLP:Ich habe �ber die Jahre f�r sechs verschiedene
+   Spielefirmen geschrieben. Mein gr��ter Erfolg
+   war Cubicle Warfare - ein Buch �ber B�ropolitik.
+   Ich hatte Gastspiele im FastCompany Magazin,
+   im O'Reily Report, Good Day NY, der G. Gordon
+   Liddy Show und anderen als Konsequenz aus dem
+   Buch. Ich war sogar auf der Bestseller-Liste der
+   Washington Post. BattleTech schreibe ich, weil
+   ich das Spiel mag.
+
+TerraPost 16                                          25
+
+
+    Einladung zur Jahreshauptversammlung 2003
+
+   Ein Jahr ist vergangen und die n�chste           pers�nlich auszuquetschen, oder einfach nur ein paar
+Jahreshauptversammlung der MechForce Germany        nette Worte mit alten Bekannten wechseln kann.
+steht an. Diesmal haben wir es geschafft, den
+VEranstaltungsort etwas zentraler zu halten und        Weitere Informationen werde ich auf unserer
+haben uns f�r Mainz entschieden.                    Vereinshomepage (www.mechforce.de) zur Verf�gung
+                                                    stellen, speziell sind dies eine Anfahrtsskizze oder
+   Jedes ordentliche Mitglied der MechForce         Erweiterungen des Rahmenprogramms.
+Germany e.V. ist dazu aufgerufen, sich am 5. April
+2003 im                                                Wir versuchen nat�rlich auch dieses Jahr wieder ein
+                                                    kleines Special f�r alle Teilnehmen zu organisieren,
+           Neustadtzentrum Mainz                    nachdem das bisher immer gut angekommen ist.
+              im Jugendzentrum
+                 Goethestr. 7                          Im Namen des Vorstandes w�rde ich mich �ber
+                  55118 Mainz                       ein zahlreiches Erscheinen sowie einen konstruktiven
+                                                    Dialog freuen.
+
+   einzufinden. Ab 11 Uhr wird jemand vor Ort
+sein, die JHV beginnt um 12 Uhr. WICHTIG: Um
+an den Abstimmungen teilnehmen zu k�nnen, wird
+der Mitgliedsausweis ben�tigt! Nichtteilnehmende
+Mitglieder haben die M�glichkeit, ihr Stimmrecht
+schriftlich einem anderen Mitglied zu �bertragen.
+
+   Interessierte Nichtmitglieder k�nnen ebenfalls
+gerne an der Veranstaltung teilnehmen.
+
+Tagesordnung:
+
+-Begr��ung, �berblick u.�.
+-T�tigkeits- und Finanzbericht
+-Entlastung des Vorstandes und Bericht der
+
+   Kassenpr�fer
+-Ernennung neuer Arbeitskreismitglieder sowie
+
+   Gr�ndung und Aufl�sung von Arbeitskreisen
+-Vereinsprogramm 2003
+-Sonstiges
+
+   Auf der JHV wird zuerst einmal der Bericht
+des Vorstandes und der Arbeitskreise abgegeben,
+sowie ein �berblick �ber die Finanzen des Vereins
+erm�glicht.
+
+   Weiterhin ist nat�rlich das Programm f�r das
+aktuelle Jahr ein zentrales Thema. Dies bedeutet,
+dass ihr entscheiden k�nnt und sollt, was wir 2003
+angehen.
+
+   Nach der eigentlichen JHV ist erfahrungsgem��
+immer noch Zeit, um interessante Themen in den
+Arbeitskreisen zu diskutieren, den Vorstand einmal
+
+26                                                  TerraPost 16
+
+
+                     Chapter der MechForce Germany
+
+    Innere Sph�re 3031           email: tmatz1234@aol.com         Amerner Weg 37b
+                                 website: http://                 41751 Viersen
+ComStar                          www.gbstormbringers.de           Tel.: 02162/560925
+                                                                  email: biokleinhazard@aol.com
+1. Armee V-kappa                 Drachent�ter
+103rd Division IV-nu "Wisdom of  3.Avalon Husaren                 Marik
+Light"                           Farion, Georg
+III-alpha "The Roadrunners"      Grasiger Weg 29                  1. Sturmfalken von Heide
+G�nther, Guido                   89340 Leipheim                   Eiserne Wache; Zweites Batallion
+Bewerungstr. 17                  Tel.: 08221/273586               Eppler, Alexander
+45276 Essen                      email: Georg.Farion@t-online.de  Norderstra�e 10
+Tel.: 0201/504405                                                 25746 Heide
+email: overburn@cityweb.de       Kurita                           Tel.: 0171/4793881
+                                                                  email: talamar@gmx.net
+"Madness with Method"            8th Sword of Light, The Jade
+2. Division, II-pi               Dragon                           Steiner
+Gehlert, Tim                     1st Battalion, 1st Company
+Chemnitzerstr. 13                "Silent Caracals"                32te Lyranische Garde
+25355 Barmstedt                  Neumann, Thomas                  "Killing Shadows"
+Tel.: 04123/1820                 H�gelstr. 64                     Drewes, Bj�rn
+email: t.gehlert@sh-home.de      45968 Gladbeck                   Steilshooper Str. 101
+                                 Tel.: 02043/73770                22305 Hamburg
+Die Pr�torianer                  email: t.neumann@ob.kamp.net     Tel.: 040/69794036
+CCCXII Einsatzregiment                                            email: drewes@bigfoot.de
+Brouwer, Jens                    Bloody Ghosts
+L�tjenburger Weg 29              8. Schwert des Lichts            15. Lyranische Garde
+22846 Norderstedt                3. Bataillon                     J�ger, Frank
+Tel.: 040/5217392                von M�ller, Alexander            Karlsruher Str. 77a
+email:                           Uhlandstra�e 68                  45478 M�lheim a.d. Ruhr
+theodorekurita@hotmail.com       10717 Berlin                     Tel.: 0208/592504
+                                 Tel.: 030/8618553                email: frank.jaeger@cityweb.de
+Return to Serenity               email: freakjr@team-gamestar.de
+6th Army V-Kappa,                                                 Hanover Regulars
+102nd Division, IV, III-Nu       Liao                             Brockhaus, Michael
+Peters, Martin                                                    Quantelholz 33
+Dorotheenstra�e 5A - 381         Todeskommandos                   30419 Hannover
+30419 Hannover                   Golz, Andreas                    Tel.: 0511/792083
+Tel.: 0170/1832144               Senftenberger Ring 52a           email: hanoverregulars@battletech-
+email: inccubus_mp@yahoo.de      13435 Berlin                     hannover.de
+                                 Tel.: 030/40372205               website: http://www.battletech-
+Davion                           email: andragon@lycos.de         hannover.de/chapter/
+
+1. Davion Claymores              3. Konf�derations Reserve        Kell Hounds
+Matz, Thorsten                   Kavallerie
+Arnulfstr. 14                    2. Battalion 3. Kompanie         Smiling Rats,
+66954 Pirmasens                  "Die schwarzen Schafe"           1st `Mech Battalion, 2nd
+Tel.: 06331/94654                Klein, Markus                    Company
+
+TerraPost 16                                                                                27
+
+
+�hler, Martin                  email: rollo.witte@t-online.de  Wiebadener Str. 51
+Krummlachstra�e 37                                             55252 Mainz-Kastel
+67059 Ludwigshafen             "Doompatrons"                   Tel.: 06134/188703
+Tel.: 0621/622121              Leichte Eridani Reiterei        email: cwaidner@mechforce.de
+email: martin.oehler@gmx.net   151th Light Horses
+                               Senkel, Oliver                  Shark Bait IV-phi
+2tes Mechbataillon             Rendsburger Landstra�e 41       2nd Army V-Mu, 301st Division,
+"Howling Pack"                 24113 Kiel                      Focht Gladiators
+F�ssel, Andre                  Tel.: 0431/6476434              Peters, Martin
+Lossiusstr.10                  email: ler@kelsor.de            Dorotheenstra�e 5A - 381
+21337 L�neburg                 website: http://www.kelsor.de/  30419 Hannover
+Tel.: 04131/247785             Thor/TESMenue.html              Tel.: 0170/1832144
+email: HiveOne@t-online.de                                     email: inccubus_mp@yahoo.de
+                               McCarron�s Armored Cavalry
+Wolf`s Dragoons                Barton�s Regiment               Davion
+                               3. Battalion
+Delta Regiment,                3. Kompanie "Das dreckige       "The Steel Beasts"
+Charlie Battalion              Dutzend"                        Davion Assault Guards RCT,
+"Tenkterer Tribe"              Bredau, Thomas                  2nd Bat.
+Niederwipper, Mark             Am Sudfelde 12                  Kalamorz, Falk
+R�hlingerstra�e 1              31592 Stolzenau                 Am Kummel 21
+65623 Mudershausen             Tel.: 05761/865                 37431 Bad Lauterberg
+Tel.: 06430/7305               email: thomas.bredau@gmx.net    Tel.: 05524/2886
+email: Commander.3025@web.de                                   email: fk.desaster@gmx.net
+                               MechWarrior Gewerkschaft
+andere S�ldner                 Schauer, Sven                   The Sword
+                               Fraenkelstra�e 13               2nd New Ivaarsen Chasseurs
+"Hamburg Husaren"              20307 Hamburg                   Bracker, Dustin
+Kerlin, Markus                 Tel.: 0173/7098480              Fritz-Schumacher Str. 83
+Cesar-Klein-Ring 22            email: s.schauer@mc-dialog.de   22844 Norderstedt
+22309 Hamburg                                                  Tel.: 040/5229211
+Tel.: 040/6323350              Periphery
+email: hamburg-                                                Timbiqui Defenders
+husaren@kerlin.de              Drunken Master                  2nd Crucis Lanciers; 3.Bat.
+website: http://www.kerlin.de  Taurian Guard Hell's Heart      Rudolph, Wolfgang
+                               Regiment                        Mozartstra�e 10
+Binsfeld Lightning Guards      Gehrlein, Alexander             6406 Bernburg
+Conzen, Lutz                   Gr�tzingerstra�e 22             Tel.: 03471/624048
+Hubertushof 1                  76227 Karlsruhe-Durlach         email: wolfgangjrudolph@web.de
+52388 N�rvenich                Tel.: 0178/4373909
+Tel.: 02421/770798             email: ghostbeartcr@web.de      Kurita
+email: baltasart@aol.com
+                                       Innere Sph�re           Ryuken-San
+Northwind Highlanders              Aktuelle Zeitschiene        "Strength Of The Dragon"
+McCormacks Fussiliers                                          3. Battalion
+1st Battalion                  ComStar                         3. Kompanie
+Witte, Roger                                                   "Takashi�s Castle"
+Hasloher Kehre 14              "Der Erste Kreis"               Madlowski, Oliver
+22417 Hamburg                  Waidner, Christian              Ostlandstra�e 11a
+Tel.: 040/5378006                                              30952 Ronnenberg
+
+28                                                                                    TerraPost 16
+
+
+Tel.: 05109/525225              website: http://www.kerlin.de    Tel.: 04131/247785
+email: paladin@online.de                                         email: HiveOne@t-online.de
+                                "Creeping Death"
+11. legion Wega / 1. Battalion  Creeping Death Kompanie          Legion of doom
+,,Dragon Rats"                  Conzen, Lutz                     J�ger, Frank
+Albrecht, Daniel                Hubertushof 1                    Karlsruher Str. 77a
+B�lowstr. 19                    52388 N�rvenich                  45478 M�lheim a.d. Ruhr
+24105 Kiel                      Tel.: 02421/770798               Tel.: 0208/592504
+Tel.: 0431/8866620              email: baltasart@aol.com         email: frank.jaeger@cityweb.de
+email: kurita@kelsor.de
+website: http://www.kelsor.de/  Kell Hounds                      "Desperado", 4th Company
+CC/ChapterMenue.html                                             17th Recognition RKG
+                                Smiling Rats,                    "Camacho�s Caballeros"
+Liao                            The Wild Hunters, 2nd Battalion  Albrecht, Daniel
+                                �hler, Martin                    B�lowstra�e 19
+Kriegerhaus Ma-Tsu Kai          Krummlachstra�e 37               24105 Kiel
+Klein, Markus                   67059 Ludwigshafen               Tel.: 0431/8866620
+Amerner Weg 37b                 Tel.: 0621/622121                email: cc@kelsor.de
+41751 Viersen                   email: martin.oehler@gmx.net     website: http://www.kelsor.de/
+Tel.: 02162/560925                                               Thor/TESMenue.html
+email: biokleinhazard@aol.com   1. Regiment,
+                                2. Battalion,                    Sturmkrieger
+Todeskommandos                  "Wild Dogs"                      Liebscher, Karsten
+Gallone, Alexandro              J�rgensen, Arne                  M�rikeweg 68
+Senftenberger Ring 71           Gerlingweg 43                    18146 Rostock
+13435 Berlin                    25335 Elmshorn                   Tel.: 0381/695440
+Tel.: 030/4031301               Tel.: 04121/5640                 email: ensignphelankell@gmx.de
+                                email: j�rgensen-
+Marik                           arne@t-online.de                              Clan
+
+1st Marik Legionaires           Wolf`s Dragoons                  Blood Spirit
+"The Eagles of Atreus"
+Dierking, Peter                 Outreacher Husaren               Beta Galaxy,
+von Graffen Str. 12             Epsilon Regiment, 3. Battalion   79th Blood Hussars
+20537 Hamburg                   Pelka, Oliver                    Heins, Olaf
+Tel.: 040/2205351               G�nzburgerstra�e 70              Klosterbergenstr. 39
+email: 9910@01019freenet.de     89340 Leipheim                   21465 Reinbek
+                                Tel.: 0171/2739012               Tel.: 040/7229722
+Gray Death Legion               email: Oliver.Pelka@addcom.de    email: chapter@bloodspirit.de
+                                                                 website: http://
+"Death Bringer"                 andere S�ldner                   www.bloodspirit.de
+2nd BattleMech Battalion
+Kerlin, Markus                  "Jaffrays Hussars"               Diamond Shark
+Cesar-Klein-Ring 22             Northwind Highlanders,
+22309 Hamburg                   Northwind Hussars                Flashing Ivory
+Tel.: 040/6323350               F�ssel, Andre                    27th Cluster, Alpha Galaxy
+email: graydeath-               Lossiusstr.10                    Thomschke, Rene
+legion@kerlin.de                21337 L�neburg                   Hinrick-Thie�-Str. 50b
+                                                                 22844 Norderstedt
+TerraPost 16
+                                                                 29
+
+
+Tel.: 040/53530438               Tel.: 05126/8139                Tel.: 040/2205351
+                                                                 email: 9910@01019freenet.de
+Ghost Bear                       Stone(d) Cold Bears             website: home.t-online.de/
+                                 68th Striker Cluster            ~novacats
+Cave Bears                       Auer, Reinhard
+2. Angriffscluster               Gr�tzingerstra�e 22             Smoke Jaguar Renegades
+Omega Galaxy                     76227 Karlsruhe-Durlach
+von M�ller, Alexander            Tel.: 0174/6004757              1st Renegade Cluster, Alpha
+Uhlandstra�e 68                  email: GhostBearTCR@web.de         Galaxy
+10717 Berlin
+Tel.: 030/8618553                Hell`s Horses                   ,,The Scourge of Edo"
+email: freakjr@team-gamestar.de                                  Klein, Markus
+                                 Hell's Inferno                  Amerner Weg 37b
+"The Black Bears"                Omega Keshik                    41751 Viersen
+50th Striker Cluster             Kalamorz, Falk                  Tel.: 02162/560925
+Alpha Galaxy                     Am Kummel 21                    email: biokleinhazard@aol.com
+Drewes, Bj�rn                    37431 Bad Lauterberg
+Steilshooper Str. 101            Tel.: 05524/2886                Snow Raven
+22305 Hamburg                    email: fk.desaster@gmx.net
+Tel.: 040/69794036                                               100. Battle Cluster,
+email: drewes@bigfoot.de         Jade Falcon                     Gamma Garrison Galaxy,
+                                                                 "The Ghost Raven"
+"Stormbringers"                  Bloodclaw                       Schreiber, Christian
+Matz, Thorsten                   5th BattleCluster               Theodor Storm Stra�e 40
+Arnulfstr. 14                    Senkel, Oliver                  28201 Bremen
+66954 Pirmasens                  Rendsburger Landstr. 41         Tel.: 0421/5967955
+Tel.: 06331/94654                24113 Kiel                      email: clanschneerabe@aol.com
+email: tmatz1234@aol.com         Tel.: 0179/5117926
+website: http://                 email: shooter.senkel@web.de    5th Raven Stoop Cluster,
+www.gbstormbringers.de           website: http://www.kelsor.de/  Beta Galaxy,
+                                 Thor/TESMenue.html              "The Wind Riders"
+"Black Claws"                                                    Nottelmann, Mirko
+Brockhaus, Michael               Jadefalcon Command Cluster      Moorkamp 3
+Quantelholz 33                   ,,Turkina Keshik"               25436 Uetersen
+30419 Hannover                   Wandrei, Michael                Tel.: 04122/7922
+Tel.: 0511/792083                Sch�tzenwall 51
+email: blackclaws@battletech-    24114 Kiel                      Steel Viper
+hannover.de                      Tel.: 0431/6613242
+website: http://www.battletech-  email: cjf@kelsor.de            "Triasch Keshik"
+hannover.de/chapter/             website: http://                Alpha Galaxy
+                                 www.turkinakeshik.de.vu         Tolkmit, Holger
+Delta Galaxy                                                     Hundsteinweg 8
+"The Blitzkrieg"                 Nova Cat                        12107 Berlin
+115th Striker Cluster                                            Tel.: 030/7417468
+(The Rolling Wave)               489th Assault Cluster
+3. Trinary "BigFoot"             "The Third Eye"                 Wolf
+Rass, Markus                     Dierking, Peter
+Bischofskamp 20                  von Graffen Str. 12             Smiling Rats,
+31191 Algermissen                20537 Hamburg                   Alpha Galaxy; 1st Wolf Assault
+                                                                 Cluster
+
+30                                                               TerraPost 16
+
+
+�hler, Martin                  Tel.: 02043/47319               Grasiger Weg 29
+Krummlachstra�e 37                                             89340 Leipheim
+67059 Ludwigshafen             1. Grauw�lfe                    Tel.: 08221/273586
+Tel.: 0621/622121              J�ger, Frank                    email: Georg.Farion@t-online.de
+email: martin.oehler@gmx.net   Karlsruher Str. 77a
+                               45478 M�lheim a.d. Ruhr         Wolf-in-exile
+,,The Reivers"                 Tel.: 0208/592504
+Alpha Galaxy                   email: frank.jaeger@cityweb.de  "The Talon"
+4th Striker Cluster                                            F�ssel, Andre
+Schmetz, Norbert               Beta Galaxy, ,,The Wolf         Lossiusstr.10
+Bahrenfelder Steindamm 53      Marauders"                      21337 L�neburg
+22761 Hamburg                  16th Wolf Guard Battle Cluster  Tel.: 04131/247785
+Tel.: 040/8509180              ,,The Golden Marauders", 4th    email: HiveOne@t-online.de
+email: madman_6424@bigfoot.de  Trinary
+website: http://www.kerlin.de  Peters, Martin
+                               Dorotheenstra�e 5A - 381
+279th Battle Cluster           30419 Hannover
+Trinary First                  Tel.: 0170/1832144
+Alpha First Star               email: inccubus_mp@yahoo.de
+,,Hot Iron"
+Kruber, Franek                 Klauen Kerensky`s
+Berlinerstr. 13                Gamma Galaxy, Beta Cluster
+45968 Gladbeck                 Farion, Georg
+
+              Chapterrangliste Innere Sph�re 3031
+
+Rank                           Chaptername                     Spiele  Punkte
+                                                                  2       20
+1. 32te Lyrannische Garde; ,,Killing Shadows"                             -5
+                                                                          -5
+2. MechWarrior Gewerkschaft                                    1
+
+      Return to Serenity                                       1
+
+                    Chapterrangliste IS Aktuell
+
+Hier haben noch keine K�mpfe stattgefunden.
+
+Rank                           Chapterrangliste Clan           Spiele  Punkte
+  1.                                                              1       10
+                                      Chaptername                 1       10
+  2.                                                              2        5
+  3.  The Golden Marauders                                        2      -10
+      Flashing Ivory
+      The Black Bears
+      Blood Hussars
+
+TerraPost 16                                                                   31
+
+
+    Neue Mechs
+
+Typ: ANH-4AC20                                               Bemerkenswerte Mechs und Mechkrieger
+Einsatzgebiet: Nahfeuerunterst�tzungsmech                        Heinrich M�ller ist der Pilot dieses Annihilators.
+Erstes Baujahr: 3053                                             Er ist einer der Waisen, welche die Dragoner nach dem
+
+Masse: 100t                                                  4.Nachfolgekrieg adoptierten und stammt urspr�nglich aus
+Rumpf: Star League MN-01 Standard                            dem Lyranischen Commonwealth.
+Reaktor: 300GM XL Fusion
+Reisegeschwindigkeit: 32,4 km/h                                  Direkt nach Ende seiner Ausbildung bei den
+H�chstgeschwindigkeit: 54 km/h                               Dragoner gelang es ihm einen Platz beim Zeta Bataillon
+Sprungd�sen: keine                                           zubekommen. Mit seinen fast zwanzig Dienstjahren geh�rt
+Sprungreichweite: 0m                                         er inzwischen zum Urgestein des Bataillons.
+Panzerung: Starshield Special-b Standard
+Bewaffnung:                                                  Einsatz
+1 Pontiac 100 Autocannon/20                                      Trotz seiner offensichtlichen konstruktiven M�ngeln
+1 Deathgiver Autocannon/20
+1 Defiance `Mech Hunter Autocannon/20                        befindet sich dieser Annihilator seit �ber 10 Jahren im Ein-
+1 Imperator Zeta-a Autocannon/20                             satz bei den Dragonern. Er und sein Pilot haben bis jetzt
+Hersteller: Inst-Zug Zeta-Bataillon                          jedes Gefecht �berlebt.
+Hauptherstellungsort: Outreach
+Funksystem: Garret T-19G
+Ortungs-/Zielerfassungssystem: Wasat Aggressor Type 5
+
+�bersicht
+    Bei dem Annihilator mit vier der gr�ssten Autokanonen
+
+handelt es sich vermutlich um ein Einzelst�ck. Er steht
+beim ber�hmt-ber�chtigten Zeta-Bataillon im Dienst.
+Nach Aussage von Wolfs Dragonern geht dieser Mech
+auf eine Wette zweier Dragoner-Techs zur�ck, ob es
+m�glich sei vier! Autokanonen der 20er Klasse in einen
+Mech einzubauen. Zuf�llig bekam ein Mechkrieger des
+Bataillons dies mit, als bei seinem Annihilator nach
+schweren Gefechtssch�den eine General�berholung
+anstand. Er bestand darauf, das sein Mech auf diese
+Konfiguration umgebaut wurde.
+
+M�glichkeiten
+    Die DragonerTechs machten sich an die Arbeit.
+    Bald zeigte sich, das ein gr�sserer Reaktor, aus
+
+der neuen Marauder II-Serie, mit mehr internen
+W�rmetauschern eingebaut werden musste. Dabei
+stellte man das W�rmetauschersystem gleich auf
+Doppeltechnologie um. Der extraleichte Reaktor bringt
+auch eine Geschwindigkeitserh�hung um 33%. Die
+Autokanonen stammen aus einem Beutewaffenpool der
+Dragoner, nur so ist zu erkl�ren das jede von einem anderen
+Hersteller ist. Die mittelschweren Laser wurden entfernt
+um Platz und Gewicht f�r die schweren Autokanonen
+zu schaffen. Auch wurde die Panzerung an den Beinen
+verst�rkt, da nur dort und im Kopf die Munitionskammern
+eingebaut werden konnten.
+
+32                                                           TerraPost 16
+
+
+Typ: Officer Mk. II UtilityMech                      Material sch�tzt den Piloten an Bord zuverl�ssig vor
+Einsatzgebiet: Polizeimech                           Steinen, Molotov-Cocktails und auch den nicht ganz so
+Erstes Baujahr: 3025                                 harmlosen Waffen Aufst�ndischer.
+
+Masse: 6 Tonnen                           Sightlock      Ein aus einem gro�en Tank gespeister Wasserwerfer,
+Rumpf: Vandelay Typ 23-O                             der auch �ber einen Adapter an eventuell vorhandene
+Antrieb: Martinson 45 ICE                            Hydranten angeschlossen werden kann, stellt die
+Reisegeschwindigkeit: 32,4 km/h                      Hauptwaffe des Officers dar; unterst�tzt von einem leichten
+H�chstgeschwindigkeit: 54 km/h                       Maschinengewehr, welches mit solch unterschiedlichen
+Sprungd�sen: Keine                                   Munitionsarten wie Gel- oder auch Gummigeschossen
+Sprungreichweite: 0 Meter                            best�ckt werden kann. Die Waffe mit der gr��ten
+Panzerung: ProTec Mk. XI Spezial                     Reichweite an Bord des Officers ist jedoch zweifelsohne
+Bewaffnung:                                          der KSR-Werfer, welcher meist Raketen mit Tr�nengas an
+1 Vulcan Wasserwerfer                                Bord verfeuert.
+1 leichtes ScatterGun-Maschinengewehr                Anmerkung der Redaktion:
+1 Bical KSR-Lafette
+Hersteller: Vandelay Mechanics                           Der Officer wurde mit den Regeln f�r Lite-Mechs
+Hauptherstellungsort: Tawas                          erstellt, welche man auf www.mechforce.de downloaden
+Funksystem: Basix 100                                kann.
+Ortungs-/Zielerfassungssystem: BlazeFire
+                                                                                                             33
+�bersicht:
+    Der Officer ist einer der
+
+bekanntesten UtilityMechs
+der in der Inneren Sph�re von
+Polizei und - leicht abgewandelt
+- Feuerwehr eingesetzt
+wird. Vandelay Mechanics
+entwickelte das Original
+3025 f�r den Dienst in Tawas
+planetaren Ordnungskr�ften,
+ein modifiziertes Modell zur
+Brandbek�mpfung stand nur
+drei Jahre zur Verf�gung.
+Bereits zwei Jahre sp�ter, im
+Jahre 3030, wurde der Officer
+in vielen Teilen der Inneren
+Sph�re in Lizenz gefertigt
+und eingesetzt. 3035 stellte
+Vandelay die hochgelobte Mk
+II-Version vor, welche unter
+anderem verbesserte Kontrollen
+und st�rkere Aktivatoren
+und Myomermuskeln als das
+Original aufweist.
+
+    M�glichkeiten:
+    Das Basismodell ist f�r
+Eins�tze bei Demonstrationen
+konzipiert. Zur Beseitigung
+von Barrikaden besitzt er zwei
+voll modellierte dreifingrige
+H�nde und eine mittelstarke
+Panzerung aus feuerfesten
+
+TerraPost 16
+
+
+{|}~ �                                                                                                                                    ����� ����
+
+���������� ������ �����                                                                                                       Type: Annihilator ANH-4AC20
+                                                                                                                              Mass: 100 tons
+
+                                                               Left                    Right                                  Movement Points: Tech, Config. & Level:
+                                                              Torso REAR Torso
+Status: VALIDATED                                                                                                             Walking: 3       Inner Sphere
+                                                                                                                              Running: 5       Biped 'Mech
+����� �������                                                  (9)       Center         (9)                                   Jumping: 0       Level 2 / 3050
+
+                              Head                                       Torso
+
+                                                               �         (10)          �
+
+            Left        (9)                  Right             �         ��            �                                      Weapons Inventory:        (hexes)
+
+            Torso                            Torso             � ��� �                                                        Qty Type         Loc Ht Dmg Min Sht Med Lng
+� (24) � � � � � � (24) � � � � �
+��� � � � � � �� ���                                                     �                          Total Armor               1 Autocannon/20  RA 7 20 - 3 6 9
+
+                                                                     �           �
+
+�           �                                �          �            �           �                  Pts = 213                 1 Autocannon/20  LA 7 20 - 3 6 9
+���         �                                     �     ���
+              �         ��                     �                     �   �       �                                            1 Autocannon/20  RT 7 20 - 3 6 9
+                 �   ���                     �
+�� �                    ��                      � ��
+�           �                                �          �
+� � �� � � � �� � �                                                   �          � Left                       Right
+��          �           ��                   �          ��                                                                    1 Autocannon/20  LT 7 20 - 3 6 9
+   �        ��� � � ��                                  �               ���                Torso Head Torso
+              � �� �
+   ��                   �                               ��                                 (21)               (21)
+��          �� � � ��                                      ��                                       ��
+                  �                          �                                      �   �                            ��
+                        �                                                                           �
+                    �               �                                               �         �               �       �
+��                � ��� �                               ��                            �      ��             ��       �
+                                                                                    �                                  �
+                                                                                        ��          ��           ��
+                     �              �                                               �      ��� � � � ���               �
+                                                                                      �                              �
+                   ���                                                              � � �� � �
+            � � � � � Right Arm                                                       � � �� � �� � �
+                                                                                    �        � �� �                   �       Ammo Type:       Rounds:  BV:
+Left Arm                                                                                      �� � ��
+                                                                                    �         �� � � ��              �
+            � ��� �                                                                                    �
+(22)        ��                               ��         (22)                        �         �     ��      �         �       Autocannon/20    25       100
+                                                                                                      �
+                                                                                    �            �         �          �
+            � ��� �                                                              �            �� � � ��                 �
+                                                                                   �                                  �
+            ��                               ��                �� ��             �                  �                   �     Total Heat Sinks: 10 Double (20)
+            � Center �                                                                           �� ��
+                                                                                                    �
+            � � Torso � �                                                        Left        � �� �� �               Right
+                                                                                                       �                      ����������
+                                                               ����                           �            �
+            �                                �                                   Arm         �� ��                      Arm
+            � � (28) � �                                                                       ���
+                                                                                 (17)        �                �         (17)  Auto Eject:            Weapon Heat:
+            �                                �                                                � Center �                                       Disabled (28)
+            ��                               ��                �� ��                         �                �                   Operational
+                                               �                                               �    Torso  �
+Left Leg      �                              � � Right Leg                                   �               �
+            ��                                                                                �            �
+      (28)                                              (28)                                 � (31) �
+            �                                �                                                �            �
+            ��                               ��                                     Left �                    � Right
+                                                                                              �            �
+            �                                �                                      Leg      �               �       Leg             ������� ����
+            ��                               ��                                                �           �
+              �                                �                                    (21)     �               �       (21)     Name: _____________________________________
+                                                               Damage                          �           �                  Gunnery Skill: ________ Piloting Skill: ________
+            ��                               ��                                              �                �
+                                                                                              �            �                           Hits Taken 1 2 3 4 5 6
+                                                               Transfer                      �                �               Consciousness # 3 5 7 10 11 Dead
+
+                                                               Diagram Internal Structure (152 Pts)
+
+            Left Arm                            �������� ��� ����� Right Arm
+
+          1, Shoulder                                                            1, Shoulder
+
+       2,   Upper Arm Actuator                        Head                          2,     Upper Arm Actuator                     ���� �����
+            Autocannon/20                                                                  Autocannon/20
+1-3 4,3,    Autocannon/20                            1, Life Support         1-3 4,3,      Autocannon/20                      30 Shutdown
+            Autocannon/20                            2, Sensors                            Autocannon/20                      29
+       5,   Autocannon/20                            3, Cockpit                     5,     Autocannon/20                      28 Ammo Explosion, avoid on 8+
+       6,                                                                           6,                                        27
+                                                                                                                              26 Shutdown, avoid on 10+
+       1,   Autocannon/20                            4, Ammo (AC/20) 5              1,     Autocannon/20                      25 -5 Movement Points
+       2,   Autocannon/20                            5, Sensors                     2,     Autocannon/20                      24 +4 Modifier to Fire
+            Autocannon/20                            6, Life Support                       Autocannon/20                      23 Ammo Explosion, avoid on 6+
+4-6 4,3,    Autocannon/20                                                    4-6 4,3,      Autocannon/20                      22 Shutdown, avoid on 8+
+            Autocannon/20                             Center Torso                         Autocannon/20                      21
+       5,   Autocannon/20                                                           5,     Autocannon/20                      20 -4 Movement Points
+       6,                                            1, XL Engine                   6,                                        19 Ammo Explosion, avoid on 4+
+                                                                                                                              18 Shutdown, avoid on 6+
+           Left Torso                               2,  XL Engine                 Right Torso                                 17 +3 Modifier to Fire
+                                                        XL Engine                                                             16
+          1, XL Engine                       1-3 4,3,   Gyro                     1, XL Engine                                 15 -3 Movement Points
+                                                                                                                              14 Shutdown, avoid on 4+
+          2, XL Engine                               5, Gyro                     2, XL Engine                                 13 +2 Modifier to Fire
+                                                                                                                              12
+1-3 4,3,    XL Engine                               6,  Gyro                 1-3 4,3,      XL Engine                          11
+            Autocannon/20 #2                                                               Autocannon/20                      10 -2 Movement Points
+       5,   Autocannon/20 #2                        1,  Gyro                        5,     Autocannon/20                      9
+       6,   Autocannon/20 #2                        2,  XL Engine                   6,     Autocannon/20                      8 +1 Modifier to Fire
+                                                        XL Engine                                                             7
+       1,   Autocannon/20 #2                 4-6 4,3,   XL Engine                   1,     Autocannon/20                      6
+                                                                                                                              5 -1 Movement Points
+          2, Autocannon/20 #2                        5, Autocannon/20 (Cont) 2, Autocannon/20                                 4
+                                                                                                                              3
+4-6 4, Autocannon/20 #2 3, Autocannon/20 #2          6, Autocannon/20 (Cont)#2 3, Autocannon/20                               2
+                                                                                                                              1
+                                                                           4-6 4, Autocannon/20                               0
+
+          5, Autocannon/20 #2                        Engine Hits � � �           5, Autocannon/20
+          6, Autocannon/20 #2                           Gyro Hits � �            6, Autocannon/20
+
+            Left Leg                                 Sensor Hits � �                    Right Leg
+
+          1, Hip                                     Life Support �              1, Hip
+
+          2, Upper Leg Actuator                   Battle Value: 1.265            2, Upper Leg Actuator
+          3, Lower Leg Actuator                                                  3, Lower Leg Actuator
+
+          4, Foot Actuator                      Weapon Value: 1.737 / 1.737 4, Foot Actuator
+
+          5, Ammo (AC/20) 5                       Cost, C-Bills: 22.250.000      5, Ammo (AC/20) 5
+
+          6, Ammo (AC/20) 5                                                      6, Ammo (AC/20) 5
+
+            Printed by ���������� ���. Copyright 2002 WizKids, LLC. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, LLC.
+                                                                      Permission to photocopy for personal use.
+
+
+                                                        Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte ofzieller           Der Jahresmitgliedsbeitrag betr�gt 24  zzgl. einer einmaligen Aufnahmegeb�hr in
+                                   H�he von 6 . Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende eines Jahres
+                                   automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns
+                                   eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige Mitgliedsbeitrag
+                                   bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als ofzieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031  Aktuelle Zeitschiene IS Zeitschiene Clan
+
+Schlie�e dich mit Freunden zu      � Davion             � Davion                                 � Wolf
+
+einer Einheit zusammen und         � Kurita             � Kurita                                 � Wolf-in-exile
+
+trage Gefechte gegen andere        � Steiner            � Steiner                                � Jade Falcon
+
+Chapter aus, oder versuche in den  � Marik              � Marik                                  � Ghost Bear
+
+Arenen von Solaris VII alleine     � Liao               � Liao                                   � Smoke Jaguar
+
+dein Gl�ck.                        � St. Yves Compact   � St. Yves Commonality                   Renegades
+
+Weiterhin kannst du Akademien      � ComStar            � ComStar                                � Diamond Shark
+
+besuchen, um dein Wissen und       � Wolf`s Dragoons    � Wolf`s Dragoons                        � Nova Cats
+
+deine        Fertigkeiten  zu      � Kell Hounds        � Kell Hounds                            ( Star League )
+
+verbessern.                        � Gray Death Legion  � Gray Death Legion                      � Snow Raven
+
+Egal f�r was du dich entscheidest  � andere S�ldnereinheit � andere S�ldnereinheit � Fire Mandrill
+
+- MechForce wants you!             � Banditen           � Rasalhague                             � Goliath Scorpion
+
+                                   � Peripherie         � Banditen                               � Hell Horses
+
+Die Mitgliedschaft enth�lt:                             � Peripherie                             � Coyote
+�Mitgliedsausweis
+�Hauszertikat                                           � Word Of Blake                          � Cloud Cobra
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-                                                                � Star Adder
+
+  schrift                                                                                        � Ice Hellion
+�Regelerl�uterungen
+�Spielhilfen & News                                                                              � Blood Spirit
+�die M�glichkeit, an Blood-
+                                                                                                 � Steel Viper
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-    Meine Hauptzeitschiene: __________________________________________
+
+  Cons                             Unterschrift:
+�10% Preisnachla� auf nicht
+                                   (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+  preisgebundene BT-Artikel
+                                               MechForce Germany e. V. - Steilshooper Str. 101 - 22305 Hamburg
+                                                     Website: www.mechforce.de - email: info@mechforce.de
+                                                       Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024

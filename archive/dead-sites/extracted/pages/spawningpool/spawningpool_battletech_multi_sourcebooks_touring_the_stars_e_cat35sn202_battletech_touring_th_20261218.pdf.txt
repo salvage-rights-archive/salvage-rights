@@ -1,0 +1,819 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN202%20Battletech%20-%20Touring%20The%20Stars%20-%20Benet%20III%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn202_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN202 Battletech - Touring The Stars - Benet III [OEF][2016].pdf
+
+TOURING THE STARS
+
+  BENET III
+
+                                                                                      A BATTLETECH SOURCEBOOKS COMPANION
+
+
+BATTLETECHTM
+
+ TOURING THE STARS
+
+BENET III TM
+
+Under License From                                                                                                                                                    E-CAT35SN202
+
+                                                                             �
+
+                                      �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Benet III, Classic BattleTech, BattleTech, BattleMech and
+                                       'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                               STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                 SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Patrick Wynne
+Editing: Herbert A. Beas II
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall, Geoff
+Swift, Chris Wheeler
+
+Special Thanks: Susan, Karon, Bernard, Simon, Milly,
+Alice, and the street kids for keeping me sane.
+
+                                                      3
+
+
+                                            Atlas
+
+BENET III
+
+Star Type (Recharge Time): M5V (206 hours)
+Position in System: 3 (of 8)
+Time to Jump Point: 2.45 days
+Number of Satellites: None
+Surface Gravity: 0.65
+Atm. Pressure: High (Tainted)
+Equatorial Temperature: 28 �C (Arid)
+Surface Water: 60%
+Recharging Station: None
+HPG Class: B
+Highest Native Life: Reptiles
+Population: 681,035,000 (3096)
+Socio-Industrial Levels: B-B-A-B-D
+Landmasses (Capital City): Sierra (Donner)
+
+                                            BENET III
+
+   First surveyed in 2239, the Benet system was initially written off            were completely uninhabited, being barely able to support a meager
+as unsuitable for colonization. According to legend, the system                  amount of native life, let alone human enclaves. Automated harvesters
+was named for an unrequited love by the survey mission captain,                  crisscrossed these islands, collecting the chemically rich biological
+who took his own life after filing the official paperwork to register            byproducts of what animal life was found there, and periodic transports
+the name. Although originally pronounced in the French fashion,                  brought the results back to Sierra for processing.
+over the subsequent centuries the name shifted to have a hard
+consonantal ending.                                                                 The primary hindrance to more widespread settlement of Sierra's
+                                                                                 interior was the dangerous and unpredictable gasses that spew forth
+   Despite the assessment, the first colonists arrived nearly two                both from the northern range volcanoes as well as many fissures
+decades after the system's survey. These first settlers were employees           amid the badlands' rough terrain. Frequent seismic activity made
+of an industrial conglomerate drawn to the planet's potential mineral            it difficult to predict when and where an outgassing would occur,
+wealth, rather than one or more of Terra's coherent ethnic groups. As            but the deeper into the badlands and closer to the active volcanoes
+a result, the populace was never dominated by any one culture and                one went, the greater the chances. In the foothills surrounding
+any traditions that grew up over the years were generally localized              the volcanoes, the air was so permeated by poisonous gas that
+and small-scale in nature. Planetfall for the initial batch of settlers--all     rebreathers were necessary; even people living near the southern
+employees of various mining and manufacturing corporations and                   end of the badlands tended to keep rebreathers on their persons at
+their families--saw the establishment in 2261 of a small community               all times. Today, evidence of this difficult environment is apparent
+that would grow into the city of Morningside, later to function as the           in the number of ghost towns--some quite large--that dotted this
+planet's first capital.                                                          region, most having been abandoned during the Succession Wars
+                                                                                 as it became more and more difficult to maintain the technology
+   To the early colonists, it was obvious how Benet would likely                 necessary to safely live under threat of wandering gas clouds.
+have gone ignored indefinitely, were it not for its abundant mineral
+deposits. Sierra, the sole continental landmass, is volcanic in origin,             Sierra was divided into four administrative districts. Gakken County,
+with a string of still-active volcanoes stretching across the northern           covering the majority of the continent, was largely uninhabited, with
+reaches. Surrounding the peaks and extending most of the way                     only the narrow northern coast amenable to settlement. Beaux Pawl
+south into Sierra's interior is a wide swath of badlands that made the           was the largest town in the county, but mostly served to support the
+central regions of the continent unsuitable for large settlements, so            research facilities and military bases sprinkled across the badlands. The
+the majority of Benet's population resided along the southern coastal            town was also home to the planet's main orbital tracking station (which
+regions, with smaller communities scattered along the shores of                  unfortunately made it the focus of a number of attacks throughout the
+the Northern Sea. The Scitte Isles, located far off in the Eastern Sea,          Succession Wars). The station doubled as an astronomical research
+
+                                                                              4
+
+
+                                                                                                                Atlas
+
+facility and produced many prestigious award winners from its staff.                                                                      of the region. Donner became the capital after a severe gas eruption
+Traffic at the small Beaux Pawl spaceport mainly brought in necessities                                                                   during the Third Succession War forced the evacuation of Morningside.
+bound for the bases with only a trickle of outbound mineral shipments.                                                                    The establishment of Donner as the capital also coincided with the
+                                                                                                                                          rise of the Ducrimmon-Davions as Benet's ruling family. A purely
+   Kehl County, in the southwest, was the most heavily populated                                                                          administrative city, Donner possessed very little in the way of nightlife
+region on Benet and home to the majority of the planet's industrial                                                                       or cultural vibrancy to speak of. Extending for a hundred kilometers
+facilities. Johnston Industries operated the largest of these complexes                                                                   around Donner stood four of the planet's seven spaceports, three
+in the foothills around Martine. During the FedCom Civil War, the                                                                         of which were devoted almost entirely to Benet's food distribution
+forests of western Kehl saw intense action between the Forty-first                                                                        network. The lack of adequate agricultural output to sustain the
+Avalon Hussars and the Fifth Donegal Guards. A number of military                                                                         planet's population necessitated a massive amount of off-world
+bases throughout the region not only provided protection for the                                                                          imports and extensive rail lines to facilitate food distribution across the
+valuable factories but also functioned as high-capacity supply depots                                                                     continent, at least until the JumpShip shortages of the Succession Wars
+for several large-scale operations conducted by various ruling powers,                                                                    forced the world into an expensive agricultural independence.
+dating all the way back to Operation SMOTHER in the 2720s. The
+massive Martine and Rohan spaceports handled more traffic than                                                                               More than anything else in its history, Benet III became known
+the other five spaceports on Benet put together, mostly outbound                                                                          for the so-called "Death Mists" that eventually rendered the planet
+shipping from Johnston and other manufacturers, as well as raw                                                                            uninhabitable. Since the mid-3050s, the frequency and intensity
+mineral exports.                                                                                                                          of large-scale gas venting in the badlands had been on an increase.
+                                                                                                                                          Scientists grew especially alarmed in the early 3080s, when two of
+   Marquis County, a narrow strip of land surrounding the city of                                                                         the most devastating outgassings on record forced the evacuation of
+Marquis Falls, was the location of what passed for a resort area on                                                                       nearly a million inhabitants from northern Kehl County. Even with the
+Benet. The richest inhabitants of the planet, including all of the senior                                                                 aid of local militia and the Twelfth Vegan Rangers, the death toll from
+management at Johnston Industries, owned extensive estates in this                                                                        these events climbed to the tens of thousands. Despite this tragedy,
+county, particularly in the exclusive Hylene Isles just off the coast.                                                                    many in the corporate community derided the scientists' warnings
+Several resort towns dotted the coast and spearfishing in the crystal-                                                                    as "alarmist fear-mongering". A study commissioned by Johnston
+blue waters was a popular activity. While Benet did not get much in the                                                                   Industries in 3086 concluded that the recent outgassings fell well
+way of tourist trade, the Marquis shore was a popular destination for                                                                     within Benet's historical parameters, and claimed the deaths were due
+corporate visitors and high-ranking military staff.                                                                                       to inadequate government services and poor leadership, rather than
+                                                                                                                                          any danger from the planet itself.
+   The fourth district, the Donner Administrative District, became
+home to the planetary capital city of Donner, which lay in the heart
+
+                                                         Fanshaw                                    Beaux Pawl
+
+Terminus Station           RA                                                                                   XOCCHEL RIVER
+                    IER
+       WESTERN    S                                                                                                            Chunchucmil
+            SEA
+                      Mount Miasma                                          GAKKEN                                                                   EASTERN          SCITTE
+                         (Volcano)                                          COUNTY                                                                      SEA           ISLES
+                              ANGRY MOUNTAINS
+
+                                              Mount Kauhu
+                                                 (Volcano)
+
+                                                  IRON             OUNTAIN                A BADLANDS
+                                                               S  M                     R
+
+                  Firebase Rosslyn                                             AURO A                           Morningside                                   SCITTE
+                                                                                               RR                               Verlanta                      ISLES
+
+                                                  Waupaca                                 IE
+                                                                                        S
+                                           Rohan              WADDI RIVER                                                                   OCTOBER
+                                                  KEHL                        LAKE                                                            ISLES
+                                                                            TORMENT
+                                                        DISTR
+                               Fort McCoy                      ICT
+                  MARQUIS COUNTY
+
+                           Marquis Falls                          Martine
+                  I S LH Y L EE NS E
+                                                                                Keener
+                                                                                          DONNER
+
+                                                                                    ADMINISTRATIVE
+                                                                                         DISTRICT
+
+                                                                                    Donner
+
+                                                                                                                               5
+
+
+Atlas
+
+   By early 3093, nearly the entire northern half of Kehl County had          the body count crept higher. An almost constant stream of DropShips
+been abandoned, though government officials still maintained that             traveled from surface to orbit, ferrying a pitiful few evacuees to safety.
+the evacuations were temporary and that people would eventually               Commercial JumpShips, contracted or even coerced by Jerome
+be able to return to their homes and businesses. Behind the scenes,           Sandoval, supplemented the efforts of the military, but could only help
+however, officials were growing increasingly worried about the                a small part of the planet's population.
+situation. Records later released to the public (during lawsuits against
+Johnston Industries) indicate that the corporation was beginning                 In the second week of July, nearly a month after the crisis began, Duke
+to shift its assets to facilities on other worlds such as Addicks, while      Tancred himself arrived in system to observe the rescue efforts. Many
+continuing to downplay the local danger to the public.                        on the ground, subjected to whisperings that Johnston executives
+                                                                              and the Duke had conspired to keep the severity of the looming crisis
+   The crisis reached its critical point nearly a year later, when a week     hidden from the public, greeted his arrival angrily. Sandoval's own
+of nearly non-stop seismic activity opened up thousands of gas vents          actions only made things worse. Four days after his arrival, JumpShips
+across the continent. As prevailing winds
+carried most of the noxious fumes southwards,                                                                 from the Draconis Combine arrived at Benet.
+the northern coast was spared the worst of the                                                                Broadcasting their friendly intent, troops
+event, although several hundred people--                                                                      from the Fifth Ghost and the Seventh Sword
+mostly elderly or those already ill--lost their                                                               of Light had come to assist in the evacuation
+lives in and around Beaux Pawl.                                                                               effort. Whether from desperation or failure to
+                                                                                                              read the mood of the people, Duke Sandoval
+   For the inhabitants of Sierra's southern                                                                   accepted the offer of aid and Combine
+regions, however, the death toll was much                                                                     DropShips began landing to take in evacuees.
+higher. Without little to no warning, massive                                                                 The citizenry, driven by rumors that the
+clouds of poisonous gas swept down from                                                                       Combine was stepping in to claim Benet once
+the badlands and across the towns of Kehl                                                                     the existing populace evacuated, reacted
+County. Millions found themselves helpless,                                                                   badly and violence broke out. For the next
+without rebreathers or shelter from the gas.                                                                  three days, the Combine's aid workers found
+Everyone else on Benet hunkered down in                                                                       themselves trapped in their own DropShips
+shelters to wait out the clouds, convinced by                                                                 by angry mobs and even some militia forces.
+years of denials and media manipulation that                                                                  To their credit, the Robinson Rangers and
+the crisis would be temporary.                                                                                DMM troops stayed clear of the ruckus and
+                                                                                                              continued evacuating outlying communities.
+   In the initial days of the disaster, most                                                                  Eventually, Tancred was forced to rescind his
+of Marquis County and the Donner                                              acceptance of Combine aid and the Kuritan ships lifted off without a
+Administrative District were spared. Messages were sent out via HPG           single refugee on board. After broadcasting words of encouragement
+to nearby worlds and to both Robinson and New Avalon requesting               and resolution to the remaining people on the planet, Tancred Sandoval
+assistance. In the meantime, local militia forces did what they could to      retreated to Robinson to discuss the situation with his cousin. The talks
+help the trapped populace by ensuring that everyone had adequate              from their meetings would eventually give rise to what became known,
+supplies to see them through the crisis. Despite their efforts, the death     unofficially, as the Sandoval Civil War just a few months later.
+toll continued to rise. A number of Succession War-era shelters that             The futile evacuation proceeded for the next four months, with
+had seen little subsequent maintenance suffered catastrophic failures,        Benet's atmosphere worsening each day. By the time the final refugee
+condemning tens of thousands more to an agonizing, choking death.             transport lifted off from Mount Sheppard spaceport outside Donner,
+When, after the first week, DropShips arrived at the Martine and              millions had died, and not all from the gas clouds. Increasing tensions
+Rohan spaceports, many were shocked to learn that rescue hadn't               as the continuing evacuation efforts dragged on led to many violent
+come. Instead, Johnston Industries was relocating as much of its              outbursts that had to be controlled by the forces on the ground. A
+operations as possible to other systems. More than one firefight broke        little more than ten percent of the pre-crisis population survived
+out between local militia forces and mercenary-reinforced corporate           the Death Mists. Environmental scientists delivered even more bad
+security troops escorting the DropShips. Though separated in their            news in a series of conferences dedicated to the disaster in 3096: the
+isolated shelters, the people of Benet began to clamor for someone            concentration of poisonous elements in Benet's atmosphere had
+to blame for their situation. Local radio channels were swamped with          reached a tipping point and it would be centuries--if ever--before
+accusations and recriminations, most directed at Johnston executives          the environment returned to normal. At the conclusion of the
+and the politicians who had supported them.                                   conferences, the March government on Robinson declared Benet
+                                                                              abandoned and off-limits; ComStar officially removed the system
+   Twelve days after the beginning of what had come to be called the          from its maps shortly thereafter.
+"Death Mist", the first help arrived. Under orders from Jerome Sandoval,         The first governor of the Benet III colony was Hamish McClaugherty
+elements of the First Robinson Rangers and the Robinson DMM arrived           of Robinson, whose family maintained a prominent position in
+to provide assistance and transport to evacuate the planet. The process       the planet's administration until the end of its habitation. Jessika
+went smoothly--though slowly--at first. Three days into the effort,           McClaughtery, a direct descendant of Hamish's younger brother, was
+a surge of seismic activity in the Aurora Badlands of northern Kehl           the last mayor of Donner and made a point of being on the final shuttle
+County unleashed a new round of gas venting, causing the populace             of the evacuation.
+and their rescuers to seek shelter together to ride it out. Over the next
+two weeks, this pattern was repeated several times and every time
+
+                                                                           6
+
+
+                a Time of War Adventure Seeds
+
+PILLAGE, PLUNDER, PILFER "IT'S A FINDERS KEEPERS KIND OF WORLD."
+
+Recommended Group Size: 4-6 players
+Recommended Group Type: Military, mercenary, special ops, covert ops
+Recommended Skill Levels: Regular to Veteran (Key Skill levels 3-5)
+
+   Inspired by the chaos surrounding Benet III's evacuation, unscrupulous parties have elected to plunder the world's abandoned cities and factories.
+Johnston Industries' extensive facilities in Kehl County offer a tempting target for the boldest scavengers.
+Complications: A few obstacles for players to tackle.
+A Nasty Surprise: The folks running Johnston Industries are no idiots; they fully expected that someone might raid their abandoned factories in the hopes
+
+   of finding something useful or profitable. That's why they've left a number of little "surprises" for anyone who tries. These surprises can range from simple
+   booby traps, such as machinery rigged with explosives or other deterrents, to mercenaries contracted to stay behind as long as possible and protect the
+   factories from pillage. Considering Johnston's extensive contacts in the government, an AFFS protective force would not be out of the question.
+Everybody Wants Something: The potential riches to be gained from raiding the Johnston factories would be irresistible to many different parties, not
+   just the one that hired the players. Before they can abscond with any treasures, the players will have to contend with other scavenging NPC groups.
+   The potential for mayhem and accidental disaster while engaging in combat in a factory setting should keep the players on their toes.
+It'll Be Our Little Secret: Johnston Industries is ostensibly a responsible corporation, but who knows just what secret projects they had going on in their
+   Benet facilities? What better place to hide something they didn't want anyone to know about than a crap-hole planet like Benet III? It would be just
+   the players' luck to stumble across some hidden project deep within the bowels of the factory, something that Johnston would do anything to ensure
+   never came to light. Forbidden bioweapons? HPG research to circumvent ComStar's stranglehold? Technological horrors inspired by the hated and
+   feared Manei Domini? Whatever it is, it can't be good.
+   Tips: It's up to the gamemaster to decide what is left in the abandoned Johnston factories, or even just how abandoned they really are. The chaos of
+the planetary evacuation can offer a great many wrinkles to this mission. Perhaps the players stumble across a group of citizens hiding out in the factory
+because they couldn't get to an evac shuttle in time. Do the players help them or continue with their mission? How will the players transport any loot
+they find away from the factory without alerting whatever authorities remain on planet? What will they do if their employer double-crosses them once
+they deliver the goods and tries to leave them on a world that will soon be uninhabitable?
+
+                                                 7
+
+
+                a Time of War Adventure Seeds
+
+ACTION SCIENCE! "NERDS, GUNS, POLITICS, AND POISONOUS AIR. WHAT COULD POSSIBLY GO WRONG?"
+
+Recommended Group Size: 4-6 players
+Recommended Group Type: Military, mercenary
+Recommended Skill Levels: Green to Veteran (Key Skill levels 1-5)
+
+   Increasing seismic activity on Benet over the past several years has been cause for concern among the scientific community. The players are hired
+to provide protection for an expedition to the Northern Range to investigate the danger to the planet, unaware that there may be a more immediate
+danger stalking them.
+Complications: A few obstacles for players to tackle.
+Local Troubles: While the badlands of Sierra are largely uninhabited, there do exist several small communities who live their lives unencumbered by
+
+   social conformity. These people do not take kindly to any intrusions into their domain and have little fear of any show of force less than a full-on military
+   operation. The meager protection provided to the expedition by the players is certainly not enough to deter attack. Though the players may have a
+   better armed and better-trained force, the natives of the badlands have more experience with the region and a large enough reserve of combatants
+   to balance out any advantages.
+Sin After Sin: The purpose of the expedition may be to gain knowledge regarding the planet's troubles, but human nature doesn't take a back seat to
+   scientific progress. Conflicts, whether based on personal or professional friction, have a habit of coming out when least desirable. As security for the
+   expedition, the players may have to deal with the consequences of such interpersonal conflicts. How will they handle it if one of the lead scientists
+   turns up dead in his quarters one night? Who killed him and why?
+Cross-Purposes: Not everyone believes in the ecological danger facing Benet III. Some powerful people will stop at nothing to prevent the truth from
+   coming out. The players may have even been approached--as a group or individually--beforehand by agents of these powerful interests with an
+   offer to enrich their own pockets by ensuring that any unwelcome findings made by the expedition never make it back to the public. How will the
+   players handle not knowing whom they can trust, even amongst themselves? Conversely, the expedition's sponsors may have been well aware of the
+   political and corporate opposition to their goals and tasked the players with ferreting out anyone who would try to block the truth from coming out.
+   Tips: Isolating the players and NPCs in a hostile environment and then throwing complications into the mix can provide some interesting storytelling
+and roleplaying opportunities. Do not hesitate to make the atmosphere of Benet III into an adversary for the players; as they get deeper and deeper
+into the badlands the air quality will become increasingly poisonous and their lives will depend upon both their equipment and trust in their comrades.
+
+                                                 8
+
+
+                                Rules Annex
+
+                                MAPSHEET TABLES
+
+GAKKEN COUNTY  2D6 Result              Map                                            MARQUIS COUNTY  2D6 Result            Map
+                    2           Desert Hills (MSC1)                                                        2       Rolling Hills #1 (MSC1)
+                    3      Desert Sinkhole #1 (MSC1)                                                       3       Rolling Hills #2 (MSC1)
+                    4          Box Canyon (MSC2)                                                           4
+                    5            City Ruins (MSC1)                                                         5         Woodland (MSC2)
+                    6          Box Canyon (MSC2)                                                           6       City Suburbs (MSC2)
+                    7      Desert Mountain #1 (MSC1)                                                       7         River Valley (MSC1)
+                    8      Desert Mountain #2 (MSC1)                                                       8       Rolling Hills #1 (MSC1)
+                    9       Deep Canyon #2 (MSC2)                                                          9      Open Terrain #2 (MSC2)
+                   10           Desert Hills (MSC1)                                                       10      Open Terrain #1 (MSC2)
+                    11        Rolling Hills #2 (MSC1)                                                      11
+                    12           CityTech* (MSC1)                                                          12        BattleTech (MSC1)
+                                                                                                                   River Delta #1 (MSC1)
+                                                                                                                   Rolling Hills #2 (MSC1)
+
+*Place Light and Medium buildings of varying heights in each clear non-paved hex.
+
+               2D6 Result  Map                                                                        2D6 Result  Map
+
+               2           Desert Hills (MSC1)                                                        2           Rolling Hills #1 (MSC1)
+
+KEHL COUNTY    3           Box Canyon (MSC2)                                          DONNER COUNTY   3           CityTech* (MSC1)
+
+               4           BattleTech (MSC1)                                                          4           CityTech* (MSC1)
+
+               5           City Hills Residential #1 (MSC1)                                           5           City Street Grid Parks (MSC1)
+
+               6           Open Terrain #2 (MSC2)                                                     6           City Downtown* (MSC2)
+
+               7           Open Terrain #1 (MSC1)                                                     7           Rolling Hills #2 (MSC1)
+
+               8           Desert Hills (MSC1)                                                        8           City Residential* (MSC2)
+
+               9           Rolling Hills #1 (MSC1)                                                    9           Rolling Hills #2 (MSC1)
+
+               10          Desert Hills (MSC1)                                                        10          Scattered Woods (MSC1)
+
+               11          Rolling Hills #2 (MSC1)                                                    11          Open Terrain #2 (MSC2)
+
+               12          CityTech* (MSC1)                                                           12          CityTech* (MSC1)
+
+*Place Light and Medium buildings of varying heights in each clear non-paved hex.     *Place Light and Medium buildings of varying heights in each clear non-paved hex.
+
+   The following section is designed to assist both players and                       drive while in system (using only its jump sail). Particularly large and/
+gamemasters with guidelines and reference tables for using Objectives                 or unstable stars can be prone to odd lighting effects that can affect
+to create games and/or campaign based on the target systems,                          combat, such as glares and solar flares. Rules for Glare and Solar Flare
+factories, or cities described herein. The following rules primarily rely             effects may be found in Tactical Operations (see p. 58, TO).
+on the players' understanding of the core game rules found in Total
+Warfare (TW) and Tactical Operations (TO), but additional references                     Position in System indicates how many orbital positions away from
+may be made to Strategic Operations (SO).                                             the star the world orbits; an "orbital position" may be held by other
+                                                                                      planets or asteroid belts.
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and                    The Time to Jump Point indicates how many days' worth of travel
+scenarios using the material in this annex are encouraged to accept,                  DropShips accelerating (at 1 G, the same acceleration produced by
+modify, or even completely ignore these guidelines if they prove                      gravity on Terra) would take to travel from the system's standard zenith
+too cumbersome.                                                                       or nadir jump points to the world. This transit time includes a mid-point
+                                                                                      turnover and 1-G deceleration rate as well, which are standard transit
+USING PLANETARY DATA                                                                  rates to and from most worlds. Longer distances between the world
+   The planet in this supplement is presented with a block of basic                   and its local jump point mean longer transit times for incoming vessels
+                                                                                      and thus more time for local defenders to arrange defenses once they
+planetary data. This data provides key details that players can use to                realize there are inbound attackers.
+further tailor their game play, reflecting the unique features of the
+world. The following information identifies the core rules that apply,                NUMBER OF SATELLITES
+based on the indicated world data.                                                       This line indicates how many natural satellites (moons) the world
+
+STAR TYPE, POSITION IN SYSTEM,                                                        has (and their names, if applicable). Many orbital facilities may be
+TIME TO JUMP POINT                                                                    found in the LaGrange Points (regions where the gravitational forces
+                                                                                      between the planet and its moon or moons cancel each other out),
+   These lines are most pertinent to the advanced aerospace aspects                   and some of these same points (specifically, places near the L-1 points)
+of gameplay defined in Strategic Operations, and will generally have no               are occasionally used as "pirate points" by daring raiders who wish
+impact on games that focus entirely on ground combat.                                 to radically cut down transit times and local defense preparations.
+                                                                                      In night combat situations, worlds with one or more moons or rings
+   Star Type identifies the color, size, and stability of the world's primary         may produce lighting effects caused by solar reflections off the lunar
+star, as well as how long an arriving JumpShip requires to charge its K-F
+
+                                                                                   9
+
+
+Rules Annex
+
+surfaces (depending, of course, on lunar phases), while worlds without       be blown to the locals, but more significant invasions often begin by
+any moons at all may present equally distracting effects. To reflect         seizing the local recharge stations instead, to secure effective strategic
+these possible effects as applicable, see the Full Moon Night, Moonless      control over the jump point.
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+                                                                                HPG Class defines the presence of a local hyperpulse generator on
+SURFACE GRAVITY                                                              the planet, indicating its ability to transmit signals to other systems
+   Surface Gravity has a distinct affect on the performance of virtually     nearby. Such stations are always located on the planetary surface,
+                                                                             and are largely considered inviolate by all but the most serious attack
+all combat units in game play. Values higher than 1.00 reflect worlds        forces. (Attacking an HPG is still considered a crime against humanity
+where units are significantly heavier than they are under normal Terran      by most civilized realms.) Class A stations reflect major interstellar
+gravity, while values lower than 1.00 reflect worlds where units are         communications hubs, while Class B stations usually send transmissions
+significantly lighter. The full effects of gravity on combat may be found    in massive bundles less frequently. Although any HPG can send an
+on p. 55 of Tactical Operations.                                             emergency signal to a nearby system within hours of an attacking
+                                                                             force's discovery, many raiders target worlds with Class B stations (or
+ATMOSPHERIC PRESSURE                                                         no stations at all), in the hopes that their arrival will raise the alarm
+   This detail describes the relative density and breathability of the       among nearby systems more slowly. Assault forces, meanwhile, may
+                                                                             target Class A worlds in an effect to secure a realm's communications
+local atmosphere, and can have a profound impact on game play if the         hub and disrupt responses to a border-wide campaign.
+atmosphere is anything but "Standard (Breathable)." Thinner or Thicker
+atmospheres can affect the use of several unit types in gameplay                Native Life describes (in very basic terms) the highest level of native-
+and may even have an impact on weather conditions. Likewise,                 born life forms the world has. More life-barren worlds in the Inner
+atmospheres classified as Tainted or Toxic can affect how various            Sphere may be host only to microbes or plants, while more evolved
+combat units' function and suffer damage in game play. For rules             planets often host their own species of animal life up to and including
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations          mammals. Though this rarely impacts a planetary campaign, it cannot
+for pressure variations, and p. 56 of Tactical Operations for Tainted and    be ignored that many local creatures can pose a threat--or a boon--
+Toxic Atmosphere effects.                                                    to raiders and invaders in some circumstances, ranging from being a
+                                                                             source for local food in the event of supply shortage, or a hazard to
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     establishing secure perimeters while operating outside of vehicular
+   A world's Equatorial Temperature helps define whether the world can       protection. This detail, however, does not cover introduced species the
+                                                                             human population may have imported to the world, so while a target
+be broadly classified as hot, warm, or cold by indicating the temperate      world may be host only to native-born trees, horses originally raised on
+(in degrees Celsius) it averages at the equator--typically the warmest       Terra may yet make an appearance.
+region on the planet's surface. Temperatures at the north and south
+pole of most worlds may average as much as 30 degrees colder than               Population defines the number of humans estimated to be
+at the world's equator, but it is always important to know that local        living on world. Worlds with particularly high populations--those
+conditions such as weather and terrain can vary these averages               numbering in the billions--are often highly developed, with many
+somewhat. Nevertheless, the equatorial temperature helps players             major cities. Sparsely populated worlds--with populations in the
+gauge whether much of the world will likely be arctic, tropical, desert,     millions or less--are less likely to have major cities than they are
+and so forth. If gameplay falls in regions where temperatures are            small towns or even tiny outposts and domed arcologies. As a more
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature         densely populated world often raises the threat of local armed
+rules (see p. 62, TO), will apply.                                           resistance or merely more eyes to spot incoming invaders and more
+                                                                             voices to raise an alarm, raiders tend to target lower populace worlds,
+   Surface Water reflects the percentage of the world's surface that is      while invaders often attempt to secure the greater manpower and
+covered in water, and essentially defines whether the world might be         infrastructure reflected in high population worlds.
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky
+islands. Worlds with low Surface Water values (50 percent or less)           SOCIO-INDUSTRIAL LEVELS
+will rarely see much rainfall or snowfall weather effects, and water or         The world's Socio-Industrial Level is a five-letter code used to
+woods features on terrain maps may instead be considered sinkholes,
+craters, and rough terrain instead to reflect the lack of significant water  broadly define the world's level of wealth and development using a
+sources and vegetation. Worlds with higher Surface Water values,             series of classic A-F letter grades. The more "A"s and "B"s that appear
+meanwhile, will much more likely have active, precipitation-heavy            in this code versus "D"s and "F"s will generally denote a world that is
+weather patterns, and support more water and woods terrain features.         more self-sufficient, technological sophisticated, and resource wealthy
+                                                                             than the average. As many of these factors can be used to enhance
+RECHARGING STATION, HPG CLASS,                                               role-playing aspects of game play, an in-depth explanation of this code
+NATIVE LIFE, AND POPULATIONS                                                 structure may be found on pp. 366-373 of A Time of War.
+
+   These details describe other noteworthy features of a target system       LANDMASSES AND CAPITAL CITIES
+that could affect campaigns to greater or lesser degree.                        The major landmasses (continents, regions, and/or island chains)
+
+   Recharging Stations describes whether a system has any space              identified on each world are then listed, with the planetary capital city
+station capable of recharging a JumpShip's KF drive (and, if so, at which    listed (in parentheses) beside the name of the landmass where it is
+of the two standard Jump Points they are located). Recharging stations       located. Traveling between landmasses often requires the use of high-
+are often small and fairly unarmed, but also act as spaceborne hubs of       speed rails (overland), aerospace transit (via DropShips, airships, and
+trade and communication to the local world. Raiders often avoid these        other aerospace craft), or seagoing vessels.
+stations by taking non-standard jump points, so their arrival cannot
+
+                                                                             10
+
+
+                          Optional Rules
+
+   The following additional special rules are intended to provide further          BENET III TERRAIN
+flavor to games set on the world featured in this supplement. For the                 Benet III's Sierra supercontinent is broadly divided into
+most part, these rules may be considered advanced and optional, as
+they primarily reflect conditions and/or features unique to this one               four counties. The dominant terrain features of these
+planet or planetary system.                                                        counties are reflected by the various mapsheet tables
+                                                                                   presented here. Remember that for any scenarios set on
+DEATH MISTS                                                                        Benet III, the planet's volcanism and geysers create an ever-
+   Benet III has become famous for the so-called "Death Mists" that                present hazard of toxic and sometimes caustic chemical
+                                                                                   taints in the local atmosphere. These effects are covered by
+caused the planet's complete abandonment in the mid-3090s. The                     the Death Mists rules on this page.
+atmosphere pre-3094 should be considered Tainted (Poisonous),
+although the farther one gets from the volcanic peaks in the northern                 Eruptions: As an added option, scenarios set in the
+reaches of Gakken County, the more breathable it becomes. Down                     Gakken County region--where the planet's geology is most
+south, in Marquis County and the Donner Administrative District,                   unstable--may feature volcanic or chemical eruptions
+the air is breathable without external support, and thus the Tainted               that take place right where the action is. To reflect these
+atmosphere condition will no longer apply. Player groups operating                 effects, the players may consider using the rules for Magma
+in the badlands or deeper into Gakken can be subjected to random                   and Hazardous Chemical eruptions found in Tactical
+venting of deadly gasses. So close to the source, these gasses are                 Operations (see pp. 36-38, and p. 49, TO, respectively). The
+considered Caustic rather than Poisonous (see p. 56, TO) with effects              rules for geysers (see p. 48, TO), may also prove handy. If
+levels that vary from Tainted to Toxic, depending upon the location                the Hazardous Liquid Pools Table is used to randomly
+and time period (as determined by the gamemaster or via random roll).              determine the severity of a chemical-outgassing eruption,
+                                                                                   apply a +3 modifier to the 1D6 roll, and treat any modified
+   Post-3094, after the runaway outgassing of Death Mists, all of Benet            result of 6 or more as Deadly.
+III's atmosphere is considered to have a Toxic (Poisonous) atmosphere,
+with Caustic effects added for any scenarios set within 20 kilometers of        RAPIER FISH
+a volcano or other gas vent.                                                       The largest aquatic animal on Benet III, the rapier fish inhabits the
+
+   The rules for Tainted and Toxic atmospheres are found in Tactical            warm coastal waters off Marquis County and sport fishing for this
+Operations (see pp. 56-57, TO).                                                 creature was a favorite pastime of the rich and well-to-do. Covered in
+                                                                                a bony carapace and possessing a thin, sharpened snout for offensive
+SCREE RAT                                                                       purposes, the rapier fish was a deadly hunter of smaller species but
+   The Benetian scree rat, despite its name, is a lizard-like creature          usually was not aggressive towards humans unless provoked. The
+                                                                                favorite prey of the rapier fish was the colored kettlefish, which it
+quite a bit larger than the average rat. Native to the badlands of central      would spear on its namesake feature and then draw into its mouth
+Sierra, this creature is well adapted to life among the region's rocks and      using a muscular ridge that undulated along the sides of the spike.
+rough terrain. As an ambush predator, the scree rat's scaly, rock-like          Rapier fish rapiers were considered the best tool to use in the popular
+skin allows it to hide among the post-glacial talus and await its prey.         Benetian sport of spearfishing and a good quality one could fetch high
+It is adept at scrambling at great speed across the badlands' uneven            prices on the open market. The status of the rapier fish following the
+surfaces. Scree rats hunt in packs, and have little fear of humans; many        atmospheric catastrophe is unknown.
+intruders into a scree rat domain have found themselves on the wrong
+end of a horrifying assault by half a dozen or more these creatures             Mass: 80 kg
+suddenly emerging from cracks in the ground and surrounding rocks.
+                                                                                STR BOD DEX RFL INT WIL EDG
+   The scree rat's resistance to the poison gasses so common in its
+home territory has made its blood desirable as a folk remedy to treat
+those who have been exposed to the toxic air. It is believed, however,
+that not even the scree rat survived the Death Mists.
+
+                                                                                3  5         5  7  2                  2  5
+
+Mass: 30 kg                                                                     Size Class (Modifier): Medium (0)
+                                                                                BAR (M/B/E/X): Bony carapace 3/2/1/2
+STR BOD DEX RFL INT WIL EDG                                                     Damage (AP/BD): 2M/3
+2  4         3  10  2  4  4                                                     Move (W/R/S): 17/36 (Swimming)
+                                                                                Traits: Armor (+3)
+Size Class (Modifier): Small (-1)                                               Skills: AniMelee (+3), Swimming (+6)
+BAR (M/B/E/X): Scaly hide 2/2/1/1
+Damage (AP/BD): 1M/2
+Move (W/R/S): 10/20/40
+Traits: Aggressive, Armor (+2), Camouflage (+1), Pack Hunter (6-10),
+
+    Poison Resistance (+2)
+Skills: AniMelee (+2), Climbing (+4), Running (+4)
+
+                                                                            11
+
+
+                                                                                                                                                                              12
+
+                                                                                                                BENET III
+
+                                                         Fanshaw                                    Beaux Pawl
+
+Terminus Station           RA                                                                                   XOCCHEL RIVER
+                    IER
+       WESTERN    S                                                                                                            Chunchucmil
+            SEA
+                      Mount Miasma                                          GAKKEN                                                                   EASTERN          SCITTE
+                         (Volcano)                                          COUNTY                                                                      SEA           ISLES
+                              ANGRY MOUNTAINS
+
+                                              Mount Kauhu
+                                                 (Volcano)
+
+                                                  IRON             OUNTAIN                A BADLANDS
+                                                               S  M                     R
+
+                  Firebase Rosslyn                                             AURO A                           Morningside                                   SCITTE
+                                                                                               RR                               Verlanta                      ISLES
+
+                                                  Waupaca                                 IE
+                                                                                        S
+                                           Rohan              WADDI RIVER                                                                   OCTOBER
+                                                                              LAKE                                                            ISLES
+                                                  KEHL                      TORMENT
+                                                        DISTR
+                               Fort McCoy                      ICT
+
+                  MARQUIS COUNTY
+
+                           Marquis Falls                          Martine
+                  I S LH Y L EE NS E
+                                                                                Keener
+
+                                                                                          DONNER
+                                                                                    ADMINISTRATIVE
+
+                                                                                         DISTRICT
+
+                                                                                    Donner
+
+
+                                                              A01
+
+              1                                       B01     B06                                          3
+
+                                                 C01               C03  C06                                                                   C06
+
+                                            D01       D03                    D04  D06                                               D06
+
+                                            Terminus Station
+
+                          E01                    E02               E04                 E05  E06                        IERE06                 E07
+                                                                                                                     S
+                     F01                    F02       F03                    F04                 F05            F06                 F07
+                                                                                                                                            Mount Miasm
+                          G01                    G02               G03                 G04            G05                                      (Volcano)G06G07
+
+                                            H02       H03WESTERN             H04                 H05                                           ANGRH06H07
+                                                           SEA
+                                                                                                                                             Firebase Ros
+                                                 I02               I03                 I04            I05                 I06                 I07
+                                                                                                                                           Fort McCoy
+                                                      J03                    J04                 J05            J06                 J07
+                                                                                                                        MARQUIS COUNTY
+              N                                                    K03                 K04            K05                 K06                 K07
+                                                                                                                               Marquis Falls
+KEY KEY 2                                                                    L03                 L05            L06                 L07  L08
+                                                                                                                    I S LH Y L EE NS E
+PLAINS                    WATER                                                        M03            M05                 M06  M08
+                          DESERT                                                                         P01
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                            N03            N06  N08
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                       O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                                                                                  OCTOBER                                                             N18
+                                                                                                                                     ISLES
+                                                          F16                     H16                                    J16                                      L16                                 N16
+
+     7                                                                                                                                                                                                             O18  P01
+
+                                                                       G15                        I15                                       K15                                  M15                               O13
+
+                                                          F15                     H15                                    J15                                      L15                                 N13
+
+                                E16                       Chunchucmil
+
+                                E14                                    G14                        I14                                       K14                        Verlanta  M13
+
+                           D16                                                                       Morningside
+
+                           D14                            F14                     H14                                    J14                                      L13
+
+          C16                        R I V E XO CC H E L
+                                     R
+          C13                   E13                                    G13                        I13                                       K13
+
+A01  B16                                                                                                                                                          6
+
+     B11                   D13                            F13                     H13                                    J13
+
+          C11  Beaux Pawl       E12                                    G12                  SIE   I12                                       K12
+                                                                                        RR
+                                                                                                                                                                  L13
+                                                                                    AU R O R A A
+                           D11                            F12                     H12                                    J12                                      L12
+                                                                                  BADLANDS
+                                                                                                                                                                                 M13
+                                                                                                                                LAKE                                             Keener
+                                E11                                    G11                                                          TORMENTI11K11                                M11
+                                                                                                                                                                                          DISTRICT
+                                                                                                                                                                                      ADMINISTRATIVE  N13
+
+                                                          F11                     H11                                    J11                                      L11              DONNER             N11
+
+     5                                                                                                                                                                                                     Donner  O13  P01
+
+                                                                       G10                        I10                                       K10                                  M10                               O08
+
+                                                          F10          GAKKEN     H10                                    J10                                      L10                                 N08
+                                                                          COUNTY
+                                                                                                                                                                       Martine
+                                E11                                               T A I M O U NIRON
+                                                                                  NS
+                                E09                                    G09                        I09                                       K09                                  M08
+                                                                                                                                  WADDI RIVER
+                           D11                                                                                           Waupaca
+                                                                                                                                         K E H T R I C T L D I S
+               Fanshaw     D09                            F09                     H09                                    J09                                      L08
+
+          C11      RA                m a
+
+          C08                   E08        RY MOUNTAINS                G08                        I08                                       K08
+
+A01  B11                                                   Mount Kauhu                                                            Rohan                           4
+                                                              (Volcano)
+     B06                   D08                            F08                     H08                             sslyn  J08
+
+
+                          E01
+
+0110                      E24                 G24       I24                                K24       M23
+
+                     D01
+
+                     D24       F24                 H24                                J24       L23
+
+                C01
+
+                C23       E23                 G23       I23                                K23
+
+      A01  B01                      SCITTE                                                      10
+                                       ISLES
+           B21       D23       F23                 H23                                J23
+
+                C21       E22                 G22       I22                                K22
+
+                                                                                                L23
+
+                     D21       F22                 H22                                J22       L22
+
+                                                                                                     M23
+
+                          E21                 G21       I21                                K21       M21
+
+                                                                                                          N23
+
+                               F21                 H21                                J21       L21       N21
+
+           9                                                                                                   O23  P01
+
+                                              G20       I20                                K20       M20       O18
+                                        SEA
+                               F20  EASTERN        H20                                J20       L20       N18
+
+                          E21                                               SCITTE
+                                                                               ISLES
+                          E19                 G19       I19                                K19       M18
+
+                     D21
+
+                     D19       F19                 H19                                J19       L18
+
+                C21
+
+                C18       E18                 G18       I18                                K18
+
+      A01  B21                                                                                  8
+
+           B16       D18       F18                 H18                                J18
+
+                C16       E17                 G17       I17                                K17
+
+                                                                                                L18
+
+                     D16       F17                 H17                                J17       L17
+
+                                                                                                     M18
+
+                          E16                 G16       I16                                K16       M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                         O03
+                                               P                                P                                                                                          O23
+
++0                                                                                                                                                                   P01 +0
+                                                                                                                                                                    N
+                                                                           H02                              J03     K03                     M03
+                                         F01                               H01                              J02     K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                           L03                     N03
+                                                        G25                                                                            L02                     N01
+                                                                                                            J01
+                                                                           H25                                      K01                     M25
+                                                                                         I25
+                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                    K25
+
+                                                                                                                                       L25

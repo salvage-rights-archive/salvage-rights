@@ -1,0 +1,510 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Szenarios/ChaosCampaign_Download_ed55.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_szenarios_chaoscampaign_download_ed55_pdf_20261218.pdf
+TITLE: ChaosCampaign_Download_ed55.pdf
+
+TM
+                                                     TM
+
+KRIEGSKASSEN-KAMPAGNENSYSTEM
+
+
+                                                                                   BATTLETECHTM
+
+                                                                                                                                                                                                                                                                                              TM
+
+                                                                                   CREDITS
+                                                                                   Writing: Ben Rome, Paul Sjardijn
+                                                                                   BattleTech Line Developer: Herb Beas
+                                                                                   Cover Design and Layout: Matt Heerdt
+                                                                                   Art: Klaus Scherwinski
+                                                                                   �bersetzung: Daniel Mayer
+
+Unter Lizenz von                                                                        �2015 The Topps Company, Inc. All Rights Reserved. Classic BattleTech, BattleTech, 'Mech, BattleMech, MechWarrior and Topps logo are
+                                                                                    registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/ or other countries. No part of this work may be
+                                                                                �   reproduced, stored in a retrieval system, or transmitted in any form or by any means, without the prior permission in writing of the Copyright
+                                                                                   Owner, nor be otherwise circulated in any form other than that in which it is published. Catalyst Game Labs and the Catalyst Game Labs logo are
+
+                                                                                                                                            trademarks of InMediaRes Productions, LLC.
+                                                                                           �2015 Deutsche Ausgabe Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Reche vorbehalten.
+
+
+  CHAOS
+CAMPAIGN
+
+Die in diesem Abschnitt pr�sentierten Informationen k�nnen verwendet
+werden, um Szenarien f�r BattleTech-Spiele zu erschaffen, die w�hrend des
+Jihads oder in anderen Zeitaltern stattfinden. Die Spieler brauchen das Regel-
+werk Total Warfare, das bei Ulisses-Spiele erh�ltlich ist, um spielen zu k�nnen.
+Au�erdem verwenden viele Optionalregeln Regelerweiterungen aus den
+Zusatzb�chern TechManual, Tactical Operations und Strategic Operations.
+
+   Vollst�ndige Datenbl�tter f�r alle BattleMechs, Fahrzeuge und Luft-/
+Raumeinheiten, die die Spieler verwenden k�nnen, um Szenarien nachzu-
+bilden, findest du in den fertig ausgef�llten Datenb�gen-PDFs, die du unter
+www.ulisses-ebooks.de erwerben kannst, darunter Datenb�gen 3039, 3050
+und Datenb�gen 3039 komplett (alle zuvor ver�ffentlichen Da-
+tenb�gen-Sammlungen von FASA und FanPro k�nnen
+ebenfalls verwendet werden). Illustrationen und
+Spielwerte f�r die meisten dieser Einheiten findest
+du in den verschiedenen BattleTech-Hardwarehand-
+b�chern, die Ulisses-Spiele ver�ffentlicht hat.
+
+   Spieler und Spielleiter k�nnen die Softwarepakete
+HeavyMetal Pro, HeavyMetal Vee, HeavyMetal Lite und HeavyMetal
+Plus verwenden (verf�gbar bei RCW Enterprises), um ihre eigenen Battle-
+Tech-Datenb�gen auszudrucken. Das Paket HeavyMetal Aero erm�glicht
+es den Spielern, ihre eigenen Luft-/Raum-Datenb�gen auszudrucken,
+w�hrend das Paket HeavyMetal Battle Armor es m�glich macht, Daten-
+b�gen f�r Gefechtsr�stungen auszudrucken. Spielleiter und Spieler
+k�nnen mit dem Programm HeavyMetal Map auch ihre eigenen
+Karten erstellen.
+
+   Wie immer sind die folgenden Regeln dazu gedacht, beste-
+hende Regeln zu erg�nzen. Sie machen das Spiel vielseitiger
+und k�nnen es so verbessern, doch sollten sie keinen unfairen
+Vorteil erzeugen. Somit sollten sich Spielleiter und Spieler
+darauf einigen, welche Erg�nzungsregeln im Spiel verwendet
+werden sollen. Gleicherma�en sollten die Spieler sich nicht scheu-
+en, alle Regeln, die f�r ihre Kampagne und / oder ihr Zeitalter nicht
+angemessen erscheinen. All diese Regeln gelten als Erweitert und d�rfen
+im Turnierspiel nicht verwendet werden.
+
+   Kartengel�nde: Wenn eine Gel�ndeart wie Urban, Waldgel�nde oder
+Gebirge in diesen Regeln erw�hnt wird, dann ist das ein Verweis auf die
+Gel�ndespezifischen Kartentabellen (siehe Seite 263, TW). Wenn eine
+Regel beispielsweise von Besiedeltem Gel�nde spricht, dann ist von den
+Karten in Tabelle 7: Besiedelt auf Seite 263 in Total Warfare die Rede.
+
+   Wenn es in einem Pfad nicht anderweitig angegeben ist, dann ent-
+scheiden die beteiligten Spieler wie viele Karten im Spiel eingesetzt
+werden sollen. Grunds�tzlich empfiehlt es sich allerdings, dass die Spieler
+ein Verh�ltnis von einer Karte auf vier Einheiten verwenden.
+
+   Begrifflichkeiten: Die folgenden Regeln verwenden den Begriff
+Einheit, wie er in TW benutzt wird, und zwar als Beschreibung einer
+einzelnen Schlachtfeld-Einheit wie einem Mech oder einem Fahrzeug.
+Streitmacht beschreibt eine gro�e Gefechtsformation, wie beispielswei-
+se ein Regiment.
+
+   Arten von Szenarien: Wenn diese Regeln einen Szenariotyp wie
+Durchbruch, Verteidigung oder Katz und Maus die Rede ist, dann sind
+die verschiednen Szenarioarten, die unter Szenariotyp beschrieben
+sind (siehe Seite 258, TW). Wenn eine Regel beispielsweise erw�hnt,
+dass das Durchbruch-Szenario verwendet werden soll, meint dies das
+Szenario auf Seite 261 in Total Warfare.
+
+                                                                     1
+
+
+WIE DU CHAOS CAMPAIGN VERWENDEST                                                  Generische Zuf�llige Zuteilungstabellen findest du auf Seite 267-271 im
+                                                                                  Total Warfare. Andere Zuteilungstabellen, die in aktuellen oder �lteren
+Die Regeln von Chaos Campaign bieten einen offenen Kampagnenrahmen,               Ver�ffentlichungen erscheinen, sind ebenfalls in Ordnung, solange alle
+der es Spielleitern und Spielern erlaubt, eine Vielzahl von ver�ffentlichten      Spieler zustimmen, sie zu verwenden.
+Pfaden zu verwenden, um ihre eigenen einzigartigen Spielerfahrung
+mit ihren eigenen Streitm�chten zu erschaffen. Jeder Pfad, der nach dem           Gr��e der Spieler-Streitmacht
+Regelsystem der Chaos Campaign verwendet werden kann (in diesem PDF zur           Auch wenn diese Kampagne vor allem f�r Streitm�chte von Kompa-
+Chaos Campaign findest du keine Pfade) liefert eine Hintergrundgeschichte,        nie-Gr��e oder kleiner ausgelegt ist, sollten Streitm�chte jeder Gr��e
+die in die allgemeine Handlung der Kampagne passt. Gleicherma�en ist              und Zusammensetzung sie gleicherma�en herausfordernd finden. Der
+jeder Pfad als grunds�tzlicher Rahmen ausgelegt, der Spielleiter und Spieler      Basis-Streitmachtsgr��en-Multiplikator, den du verwendest, wenn du
+dabei unterst�tzen soll, die gegnerischen Streitm�chte zu erstellen und           die Unterst�tzungspunkte berechnest, die die Streitmacht eines Spielers
+andere spezielle Auswirkungen auf das Schlachtfeld zu erstellen, die f�r den      zwischen den Pfaden aus ihrer Kriegskasse erh�lt (siehe Seite 4), passt
+Pfad spezifisch sind. Wenn die Spielergruppen au�erdem das Kriegskasse-           sich Streitm�chten beliebiger Gr��e an. Jede Art von Streitmacht - Haus,
+Punktesystem verwenden, k�nnen sie sich f�r die Richtung entscheiden, die         Clan, Piraten, Konzernsicherheit oder individuelle Spieler-Streitmacht -
+die Kampagne einschlagen soll.                                                    kann an Pfad-Kampagnen teilnehmen.
+
+   Weil die Spielergruppe zwischen den Pfaden entscheidet, welchen Weg               Wenn die Spieler beispielsweise entscheiden, eine Haus-Streitmacht zu
+sie einschlagen wollen, kann die Kampagne oft wiederholt werden, mit              verwenden, dann kann diese Streitmacht von ihrer Hauptarmee abgetrennt
+unterschiedlichen Pfaden, Streitkr�ften und sogar Ergebnissen. Spielleiter        werden, um als Eingreiftruppe zu dienen. Ein Clan-Spieler kann Truppen
+und Spieler entscheiden, wie viele Details sie ausarbeiten wollen und             von seinen Standard-Kommandos abl�sen, um die Clanwache bei der
+k�nnen weitere Szenarien erschaffen, um Unterkampagnen innerhalb                  Informationsbeschaffung zu unterst�tzen. Letztlich entscheiden Spielleiter
+des Rahmens zu erstellen. Letztlich entscheiden die Spieler, welchen Weg,         und Spieler die Details. Wenn die Spieler die Herkunft ihrer Streitmacht er-
+welches Spiel und wie viele Details sie verwenden wollen.                         mittelt haben, muss der Spielleiter nur ein bisschen Zeit damit verbringen,
+                                                                                  die verschiedenen Elemente anzupassen, um jeden Pfad auf die Kampagne
+PFADE                                                                             der Spieler zuzuschneiden, beispielsweise auf das Setting, die Identit�t der
+Pfade, die du mit den Regeln der Chaos Campaign verwenden kannst,                 gegnerischen Streitm�chte und sogar den Zeitrahmen.
+findest du in einer Reihe von ver�ffentlichten BattleTech-Quellenb�chern,
+wie beispielsweise Blake Ascending, Jihad Hot Spots: 3074, Starterbook: Wolf      Gegnerische Streitm�chte
+and Blake, im nur als PDF erschienenen Jihad Turning Points: Luthien und          Die meisten Pfade listen die Streitm�chte der Spieler und der Opposition
+viele mehr.                                                                       als Prozentsatz auf, nicht als spezifische Zusammenstellung. Das erlaubt
+                                                                                  individuellen Kampagnen Flexibilit�t und h�lt die Pfade in der Geschichte
+   Jeder Pfad verf�gt �ber eine voll ausgearbeitete Geschichte, die auf           fair und ausgewogen.
+ein einzelnes Ereignis zentriert ist, aber mit der Gelegenheit f�r zus�tzli-
+che Unterereignisse, die Spieler und Spielleiter f�r notwendig erachten.             Wenn du den Prozentsatz der Spielergruppe ermittelst, sollte die einge-
+Zus�tzliche Regeln erlauben es, dass jedes Ereignis als eigenst�ndiges            setzte Streitmacht einen Prozentsatz der Gesamtstreitmacht darstellen, die
+Szenario oder als Teil einer vollen und flexiblen Minikampagne verwendet          die Spieler zur Verf�gung haben. Die Gesamtstreitmacht der Spieler um-
+werden kann. Zusammen beschreiben die hier vorgestellten Pfade das                fasst alle Einheiten, die den Spielern zur Verf�gung stehen, egal ob es sich
+erste Jahr des Jihad.                                                             um Mechs, Fahrzeuge, Flugzeuge, Gefechtsr�stungen oder Infanteriez�ge
+                                                                                  handelt. Nicht eingerechnet werden Unterst�tzungstruppen, die von
+   Der Abschnitt zum Kriegskasse-Punktesystem (siehe Seite 4) beschreibt          einem Auftraggeber zugeteilt oder nach den Szenarioregeln gew�hrt
+detailliert, wie viele Kriegskasse-Punkte ein Pfad kostet, zus�tzliche Boni,      werden, es sei denn, es ist anders angegeben. Bei allen Pfaden basieren
+die eingerechnet werden k�nnen, um die Schwierigkeit zu erh�hen (was              diese Prozents�tze auf diesem Gesamtvorrat, wenn ermittelt wird, wie
+dann auch mehr Kriegskasse-Punkte gibt) und optionale Missionsziele, die          gro� die Streitmacht sein darf, die die Spieler in das Szenario bringen.
+den Spielern zus�tzliche KP bringen, wenn sie erreicht werden. Boni wer-          Die aufgef�hrten Prozents�tze, die die Spieler einsetzen d�rfen, ist der
+den nur aufgerechnet, wenn die Bonus-Option auf den Pfad angerechnet              maximale Anteil der Gesamtstreitmacht der Spieler, die in einem Szenario
+wird und die Spieler zumindest einen Teilsieg erzielen.                           angewendet werden k�nnen. Die Spieler d�rfen, wenn sie es wollen, we-
+                                                                                  niger Truppen verwenden.
+   Der Abschnitt Zus�tzliche Aufh�nger beschreibt m�gliche Neben-
+handlungen und Abenteuer neben dem Hauptereignis. Diese Aufh�nger                    Der Spielleiter sollte die Gr��e der gegnerischen Streitmacht anhand
+k�nnen Ideen f�r zus�tzliche Szenarien liefern, die einem Pfad so viele           der Streitmacht verwenden, die die Spieler im Einsatz haben, niemals ab-
+oder wenige Details verleihen k�nnen wie gew�nscht. Der Abschnitt                 h�ngig von der Gesamtstreitmacht, die die Spieler zur Verf�gung haben.
+Auswirkungen beschreibt zus�tzliche Geschehnisse und das Endergebnis
+des Pfads. Der Abschnitt N�chster Pfad beschreibt die n�chsten Pfade, aus         Zuteilung von Einheiten
+denen die Spieler ausw�hlen k�nnen.                                               Die spezifischen Bauweisen und Modelle der meisten Einheiten, die eine
+                                                                                  Streitmacht verwenden kann - auch wenn es sich um Unterst�tzungs-
+Die Pfade verwenden                                                               truppen aus dem Szenario oder um die gegnerische Streitmacht handelt
+Chaos Campaign beschreibt das Hauptereignis f�r jeden Pfad mit einer              - k�nnen mit den entsprechenden Zuf�lligen Zuteilungstabellen ermit-
+kurzen narrativen Einf�hrung, dem Spielaufbau (mit Unterabschnitten f�r           telt werden. Spieler, die keinen Zugriff auf diese Quellen haben, k�nnen
+jeden Regelsatz) und Spezialregeln.                                               als Alternative auch die normalen Zuf�lligen Zuteilungstabellen auf Sei-
+                                                                                  te 267-271 in Total Warfare verwenden.
+   Jeder Pfad definiert die Streitmacht, mit der es die Spieler zu tun haben,
+basierend auf einem Prozentsatz der Gesamtstreitmacht der Spieler. Dieser                  Bei der Aufstellung der Streitmacht f�r ,,Another Day, Another
+Prozentsatz muss auf die entsprechenden Zahlen im System angerechnet                       C-Bill" (auf Seite 140 in Blake Ascending) ermitteln die Spieler,
+werden, das der Spielleiter verwendet, um f�r Gleichgewicht zwischen den                   dass ihre Gesamtstreitmacht aus zw�lf Mechs besteht, die
+Streitm�chten zu sorgen. Der Spielleiter sollte einfach das System verwen-                 einen Kampfwert von insgesamt 20.000 haben (ohne die
+den, mit dem er sich wohlf�hlt, wie dem Kampfwert (siehe Seite 203, TM)                    Pilotenwerte einzurechnen) und 10 Millionen C-Noten wert
+oder ein Gleichgewicht basierend auf Tonnage, C-Noten oder anderem.                        sind. Der Spielleiter beschlie�t, den Kampfwert als Standard
+Wir empfehlen auch die Verwendung der Zuf�lligen Zuteilungstabellen,                       zum Erstellen der Streitmacht der Spieler zu verwenden,
+die wir in verschiedenen Quellenb�chern ver�ffentlichen, um bei der                        so dass die Spieler nicht mehr als Kampfwert 5000 f�r ihre
+Zuteilung der Einheiten zu helfen, doch sollte sich kein Spielleiter von                   Einheiten ausw�hlen d�rfen.
+diesen Tabellen einschr�nken lassen. Detailliertere Empfehlungen und
+Richtlinien zur Auswahl von Streitm�chten k�nnen im Pfad erw�hnt sein.
+
+                                                                               2
+
+
+            Wenn der Spielleiter stattdessen beschlie�t, den Zahlenwert                   Torso-Zonen oder vier und/oder mehr Pilotentreffer bedeuten
+         zu verwenden, dann d�rfen die Spieler bis zu drei Einheiten                      auch Verheerenden Schaden f�r den Mech, ebenso wie der
+         aus ihrer Gesamtstreitmacht ausw�hlen. Wenn der Spielleiter                      Verlust aller Waffen durch Schaden oder Munitionsverlust. Wenn
+         stattdessen C-Noten als Standard verwendet, dann darf der                        alle Waffen eines Mechs zerst�rt werden und er sich nicht l�nger
+         Gesamtwert der Streitmacht der Spieler 2,5 Millionen C-Noten                     bewegen kann, dann gilt der Mech als zerst�rt. Der Pilot eines
+         nicht �bersteigen. Sobald die Streitmacht der Spieler ermittelt                  zerst�rten Mechs kann seine Einheit normal verlassen.
+         worden ist, bestimmt der Spielleiter die Zusammensetzung                    �� Mit der Ausnahme von Infanterie gelten alle Waffen einer Einheit
+         der Angreifer-Streitmacht. Wenn er f�r die Spieler das KW-                       als zerst�rt, wenn sie alle Waffen verliert, die eine Reichweite
+         System verwendet hat, dann muss er ebenfalls den KW f�r                          von �ber f�nf Hexfeldern haben oder sie nicht mehr dazu in
+         die angreifende Streitmacht verwenden. Der Pfad gibt an,                         der Lage ist, mehr als 5 Punkte kombinierten Waffenschaden zu
+         dass der Angreifer 75% des Verteidigers (der Streitmacht der                     verursachen.
+         Spieler) nicht �bersteigen darf. Somit darf die gegnerische                 �� Ein ProtoMech hat dann Verheerenden Schaden erlitten, wenn
+         Streitmacht nicht �ber 3750 KW liegen (oder so nah an diesem                     er alle Waffen durch Schaden oder Munitionsverlust verliert oder
+         Wert, wie m�glich ist). Weil der Spielleiter bei der Auswahl                     wenn der Pilot vier oder mehr Treffer erleidet. Ein ProtoMech-
+         der Spielerstreitmacht keine Pilotenwerte eingerechnet hat,                      Strahl wird erst dann beginnen, sich zur�ckzuziehen, wenn drei
+         spielen diese Faktoren bei die Berechnung der Angreifer-                         oder mehr der ProtoMechs, aus denen er besteht, Verheerenden
+         Streitmacht ebenfalls keine Rolle. Der Spielleiter sieht, dass die               Schaden erlitten haben oder zerst�rt worden sind. Dann muss sich
+         51. Panzers eine Veteranen-Einheit sind und weist somit jeder                    der ganze Strahl zur�ckziehen.
+         angreifenden Einheit die Veteranen-Fertigkeit zu, anhand der                �� Ein Fahrzeug hat dann Verheerenden Schaden erlitten, wenn es all
+         Tabelle Durchschnittsfertigkeiten auf Seite 40 in Total Warfare.                 seine Panzerung in einer Zone verliert oder wenn all seine Waffen
+                                                                                          zerst�rt worden sind.
+Karten                                                                               �� Eine Luft-/Raumeinheit hat dann Verheerenden Schaden erlitten,
+Wenn es im Pfad nicht anders angegeben ist, verwende eine Zahl                            wenn sie einen Kritischen Treffer an Reaktor oder Treibstofftank
+von Gel�ndekarten gleich der Zahl der Unterstreitm�chte (der Basis-                       erlitten hat, wenn all ihre Waffen zerst�rt worden sind, wenn
+Streitmachtsgr��e), die die Spieler im Einsatz haben. Dies wird bewerk-                   die Einheit mehr als die H�lfte der anf�nglichen Strukturellen
+stelligt, indem du berechnest, wie viele Lanzen, Sterne oder andere                       Integrit�t verloren hat, oder wenn ihr Pilot / ihre Besatzung vier
+Unterstreitm�chte die Spieler erstellen k�nnen, wenn sie ihre bevorzugte                  oder mehr Treffer eingesteckt hat.
+Organisationsform w�hlen. Br�che werden aufgerundet. F�r diese                       �� Ein Infanteriezug hat dann Verheerenden Schaden erlitten,
+Berechnung ist ein Zug als �quivalent einer Lanze.                                        wenn er 21 oder mehr Soldaten verloren hat (16 oder mehr bei
+                                                                                          Sprungtruppen). Wenn Infanterie-Trupps eingesetzt werden, dann
+         Du beschlie�t, in ,,Another Day, Another C-Bill" 10 Mechs                        hat der Trupp dann Verheerenden Schaden erlitten, wenn er die
+         einzusetzen. Du ziehst es vor, deine Streitmacht in Lanzen                       H�lfte oder mehr seiner Mitglieder verloren hat.
+         zu organisieren. Also betr�gt deine Basis-Streitmachtsgr��e                 �� Eine Gefechtsr�stungs-Einheit (Strahl oder Trupp) hat dann
+         2,5, aufgerundet zu 3. Das bedeutet, dass die Spieler drei                       Verheerenden Schaden erlitten, wenn sie die H�lfte oder mehr
+         Gel�ndekarten f�r den Pfad verwenden. H�tte der Spieler seine                    ihrer Mitglieder verloren hat.
+         Streitmacht nach Sternen organisiert, dann w�rde seine Basis-               �� Fahrzeuge und BattleMechs, die immobilisiert werden - normaler-
+         Streitmachtsgr��e bei 2 liegen. Somit h�tte er f�r den Pfad nur                  weise durch Sch�den an Antrieb, Beinen oder Gyroskop - werden
+         zwei Gel�ndekarten verwendet.                                                    stillgelegt und normalerweise verlassen (auch wenn die Besatzung
+                                                                                          der Gnade des Schlachtfelds �berlassen ist, wenn sie ihre Einheit
+KAMPAGNEN-SPEZIALREGELN                                                                   verl�sst). Nur eine Besatzung, die sehr fanatisch ist oder sich in ver-
+Der Abschnitt Spezialregeln in jedem Pfad beschreibt welche                               zweifelten Umst�nden befindet, wird weiterk�mpfen. Au�erdem
+Spezialregeln, wenn �berhaupt, f�r den Pfad gelten. Der Spielleiter kann                  werden nur Befehle von ganz oben ein immobilisiertes Element
+zus�tzlich zu den Spezialregeln, die f�r den Pfad aufgelistet werden, belie-              dazu bringen, sich nicht aus dem Kampf zur�ckzuziehen.
+bige der folgenden Regeln verwenden, wenn er der Meinung ist, dass sie
+der Kampagne Flair und Tiefe verleihen k�nnten.                                  Bergung
+                                                                                 Bergung bedeutet, zerst�rte Einheiten oder solche, die Verheerenden
+Streitmachts-Spezialf�higkeiten                                                  Schaden erlitten haben und am Ende eines Pfades auf dem Schlachtfeld
+Wenn die Spieler eine bestehende Streitmacht verwenden wollen, die               verblieben sind, an sich zu nehmen. In verkn�pften Szenarien darf die
+bereits in einem Feldhandbuch ver�ffentlicht worden ist, dann k�nnen sie         Bergung nur am Ende der Mini-Kampagne stattfinden.
+f�r die Dauer der Kampagne die Spezialf�higkeit der Streitmacht (soweit
+vorhanden) verwenden, wenn der Spielleiter dies erlaubt.                            Im Allgemeinen und wenn es die Spezialregeln eines Pfads nicht anders
+                                                                                 sagen, dann k�nnen Spieler, die in einem Pfad zumindest einen Teilsieg
+Erzwungener R�ckzug                                                              erzielen, alles Bergungsgut auf dem Schlachtfeld in Bereichen beanspru-
+Wenn es nicht anderweitig angegeben ist, dann verwenden Einheiten,               chen, in denen ihre Einheiten gek�mpft haben. Spieler d�rfen nach einer
+die unter dem Einfluss von Erzwungenem R�ckzug stehen, die Regeln auf            Schlacht, an der sie nicht teilgenommen haben, kein Bergungsgut f�r sich
+Seite 258 in Total Warfare.                                                      beanspruchen.
+
+Verheerender Schaden                                                                Bergungsgut darf zum halben normalen Listenpreis der Einheit verkauft
+Wenn es im Abschnitt Spezialregeln nicht angegeben ist, dann ist                 werden. Alternativ k�nnen Fahrzeuge, Mechs und andere geborgene
+Verheerender Schaden wie folgt definiert:                                        Einheiten mit dem Kriegskasse-System repariert werden, oder indem du
+                                                                                 Unterst�tzungspunkte in C-Noten umwandelst und die entsprechenden
+    �� Ein Mech hat dann Verheerenden Schaden erlitten, wenn ein                 Regeln verwendest, um solche Reparaturen vorzunehmen, indem du die
+         Seitentorso zerst�rt ist, der Mech zwei kritische Reaktortreffer,       Kosten in C-Noten f�r alle reparierten oder ersetzten Ausr�stungsteile
+         einen Gyroskop- und einen Reaktortreffer erlitten hat oder seine        begleichst.
+         Sensoren nicht mehr verwenden kann. Schaden an der Internen
+         Struktur in drei oder mehr Gliedern und / oder zwei oder mehr              Wenn die Spieler an detaillierteren Bergungsregeln interessiert sind,
+                                                                                 finden sie sie beginnend auf Seite 191 in Strategic Operations.
+
+                                                                              3
+
+
+KRIEGSKASSE-                           EINF�HRUNGSREGELN-
+                                       AUSR�STUNGSTABELLE
+PUNKTESYSTEM
+                                       AK/2, AK/5, AK/10, AK/20
+Das Kriegskasse-Punktesystem ist       Beil
+eine Abstraktion der Belohnungen       Cockpit (Standard)
+und Gelegenheiten, die im Kampf        Flammer, Flammer (Fahrzeug)
+entstehen. Die Kriegskasse ist mehr    Gyroskop (Standard)
+als nur ein rein finanzielles Konzept  Interne Struktur (Standard)
+und stellt auch Faktoren wie           KSR-2, KSR-4, KSR-6
+Bekanntheit, Kontakte und das Gl�ck    Laser - leicht, mittelschwer, schwer
+dar, zur rechten Zeit am rechten Ort   LSR-5, LSR-10, LSR-15, LSR-20
+zu sein. Sie stellt Gelegenheiten      Maschinengewehr
+dar, egal ob diese daraus bestehen,    Panzerung (Standard)
+an einem bestimmten Gefecht            PPK
+teilzunehmen, unter bestimmten         Reaktor (Standard)
+Umweltmodifikatoren zu k�mpfen         Sprungd�sen (Standard)
+oder einen BattleMech zu erwerben.     W�rmetauscher (Standard)
+
+   Anmerkung: Die Kriegskasse-         AUSR�STUNGSWERT-
+Bezeichnung findest du auch                    TABELLE
+im {Field Manual: Mercenaries,
+Revised}, wo sie zur Erstellung einer  Standardregeln-  Technologieniveau-
+S�ldner-Streitmacht verwendet            Prozentsatz        Modifikator
+wird. Dieses System hat allerdings                                F
+keine Auswirkungen auf das             15 oder weniger            D
+Kriegskasse-Punktesystem.                  16 bis 45              C
+                                           46 bis 65              B
+WIE MAN LOSLEGT                            66 bis 85              A
+Unabh�ngig davon, wie die
+Gruppe an den Tisch kommt, die           86 und mehr
+Streitmacht der Spieler beginnt
+die Chaos Campaign auf jeden Fall
+mit 1000 Kriegskasse-Punkten.
+
+Kriegskasse und Pfade                        TECHNOLOGIEWERT-
+
+Jeder Pfad hat Kriegskasse-Kosten,     MODIFIKATORTABELLE
+die den Transport, weitere anfal-
+lende Kosten, die Verbindungen         Ausr�stungswert  Technologiewert-
+und die Reputation abbilden, die                           Modifikator
+
+notwendig sind, um an diesem                 A                   2.0
+
+Pfad teilzunehmen.                           B                   1.5
+
+Diese Kosten werden im                       C                   1.25
+
+Kriegskasse-Abschnitt jedes                  D                   1.0
+
+Pfades aufgef�hrt und m�ssen F .5
+vor Beginn des Pfads beglichen
+werden. Au�erdem haben alle Clan-Front 2.0
+
+Pfade Missionsziele mit einem          Clan-Garnision            1.5
+
+Kriegskasse-Punktewert, der in
+
+Klammern angegeben ist. Die
+
+Spieler erhalten (oder verlieren, wenn der KP-Wert negativ ist) diese
+
+Punkte, wenn sie das Missionsziel erf�llen.
+
+Zu guter Letzt beinhaltet jeder Pfad eine Reihe von optionalen Boni
+
+mit einem angegeben KP-Wert, der in Klammern steht. Spieler erhalten
+
+diese Punkte, wenn sie sich entscheiden, sich diesen Umgebungs-
+
+oder operativen Situationen aussetzen. Alle Spieler k�nnen sich
+
+entscheiden, alle, keine oder einige der aufgef�hrten Boni zu
+
+verwenden.
+
+Die Spieler erhalten nur dann KP aus den optionalen Boni, wenn
+
+sie mindestens einen Teilsieg f�r den Pfad erzielen.
+
+All diese Punkte gehen direkt in die Kriegskasse. Zwischen den
+
+Pfaden k�nnen die Spieler ihre KP verwenden, um die Erfahrung
+
+ihrer Soldaten zu verbessern, Reparaturen und Wiederbewaffnungen
+
+vorzunehmen und andere Gruppenf�higkeiten und Ausr�stungsteile
+
+zu erwerben. Alle KP-Ausgaben m�ssen vor Beginn des n�chsten Pfads
+
+vorgenommen werden. Die Spieler d�rfen w�hrend eines Pfades keine KP
+
+aufwenden, selbst wenn dieser in eine Minikampagne aufgeteilt worden
+
+ist. Vergiss nicht, dass der n�chste Pfad ebenfalls aus der Kriegskasse be-
+
+zahlt werden muss.
+
+                                                                       4
+
+
+Kriegskasse-Schulden                                                           AKTIVIT�TENKOSTEN-TABELLE F�R UP1
+Wenn die Spieler nicht ausreichend KP haben, um die Pfade zu erwerben,
+die ihnen zur Verf�gung stehen, dann k�nnen sie Kriegskasse-Schulden           Aktivit�t                                                                Kosten in UP
+machen, um am n�chsten Szenario teilzunehmen. Es ist Spielern NICHT
+erlaubt, Dienste und Ausr�stung mit Kriegskasse-Schulden zu erwerben.          Reparatur Mech oder Luft-/Raumj�ger*                                     = Tonnage
+Wenn die Spieler w�hrend eines Pfades KP sammeln, k�nnen sie diese
+Punkte verwenden, um die Schulden abzubezahlen, bis die Kriegskasse            Reparatur Fahrzeug*                                                      = Tonnage/2
+wieder einen positiven Wert hat. Wenn nach diesem Szenario immer
+noch Schulden �brig sind, m�ssen die Spieler Einheiten verkaufen, bis          Rekonfiguration von OmniMech, OmniFahrzeug oder OmniJ�ger = Tonnage/4
+die Streitmacht das n�chste Szenario erwerben kann. Spieler d�rfen
+nicht zweimal in Folge Kriegskasse-Schulden machen.                            Kauf Mech (Einsteigerregeln)                                             = Tonnage x 10
+
+   Wenn eine Streitmacht so gro�e Schulden hat, dass sie den neuen             Kauf Mech (Standardregeln)                                               = Tonnage x 20
+Pfad nicht bezahlen kann, dann kann der Spielleiter entscheiden, dass
+sie zu angeschlagen ist, um noch zusammenh�ngend zu k�mpfen. Die               Kauf ProtoMech-Strahl                                                    = Tonnage x 5
+Streitmacht wird dann f�r den Rest der Geschichte "zur Ruhe gesetzt",
+doch kann sie f�r zuk�nftige Geschichten zur�ckgebracht werden,                Kauf Fahrzeug (Einsteigerregeln)                                         = Tonnage x 5
+wenn sich Spielleiter und Spieler darauf einigen. Eine weitere Option
+ist es, dass die Streitmacht viel Zeit damit verbringt, Reparaturen und        Kauf Fahrzeug (Standardregeln)                                           = Tonnage x 10
+Umbauten vorzunehmen, so dass sie einen Pfad lang aussetzt, um die
+erforderlichen Arbeiten auszuf�hren. Wenn sich der Spielleiter f�r diese       Kauf Gefechtsr�stungen                                                   = Anzahl R�stungen x 50
+Herangehensweise entscheidet, dann d�rfen die Spieler sp�ter zur aktu-
+ellen Kampagne dazu sto�en, Daf�r w�hle einen Pfad aus den Optionen,           Wiederbewaffnung pro Einheit (Einsteigerregeln-Munition)                 = 5
+die unter N�chster Pfad aufgelistet sind, den die Spieler ausgef�hrt h�t-
+ten. Au�erdem w�hlt der Spielleiter einen der optionalen Boni aus, die         Wiederbewaffnung pro Einheit (Standardregeln-Munition)                   = 10
+im Kriegskasse-Abschnitt angegeben sind, und rechnet sie in den Pfad
+ein, doch erhalten die Spieler die Bonus-KP nicht. Wenn die Spieler oder       Wiederbewaffnung pro Einheit (Fortschrittliche/Experimentelle Munition)  = 50
+Spielleiter zus�tzliche Optionen ausw�hlen, erhalten die Spieler f�r diese
+die ganz normalen KP.                                                          *Spieler k�nnen nur Mechs, Fahrzeuge und Luft-/Raumj�ger reparieren, die nicht Vollst�n-
+                                                                                  dig zerst�rt worden sind (siehe Seite 175, SO)
+Kriegskasse-Punkte zwischen den Pfaden
+Um die Kriegskasse-Punkte zwischen den Pfaden zu verwenden, m�ssen             AKTIVIT�TENKOSTEN-TABELLE F�R UP2
+die Spieler sie in Unterst�tzungspunkte (UP) umwandeln. Dazu ermittle
+zuerst den Basis-Streitmachtsgr��en-Modifikator. Dieser Modifikator            Aktivit�t                                                                Kosten in UP
+bleibt f�r die ganze Kampagne konstant, selbst wenn die Gr��e der
+Streitmacht der Spieler zunimmt oder abnimmt. Um den Modifikator zu            Neuen MechKrieger anwerben*                                              = 3
+erhalten, sollten die Spieler berechnen, wie viele Unterstreitm�chte sie
+mit ihrer bevorzugten Organisationsmethode erstellen k�nnen (Lanzen,           Neuen Luft-/Raumpiloten anwerben*                                        = 3
+Sterne oder Level II). Br�che werden aufgerundet.
+                                                                               Neue Fahrzeugbesatzung anwerben*                                         = 6
+         Eine Spieler-Streitmacht besteht aus dreizehn Mechs und soll
+         in Sternen organisiert werden. Der Basis-Streitmachtsgr��en-          Neue Gefechtsr�stungstrupp/-strahl anwerben                              = 10
+         Modifikator liegt bei 3 (5 Einheiten pro Stern, 2,6 Sterne in der
+         Streitmacht, aufgerundet). Eine Spieler-Streitmacht von drei-         Neuen Fu�infanteriezug anwerben                                          = 100
+         zehn Mechs und zw�lf Gefechtsr�stungs-Strahlen h�tte einen
+         Basis-Streitmachtsgr��en-Modifikator von 5.                           Neuen Motorisierten Infanteriezug anwerben                               = 200
+
+Als n�chstes ermittle den Technologiewert-Modifikator der Streitmacht ab-      Neuen Sprunginfanteriezug anwerben                                       = 300
+h�ngig von der Technologiewert-Modifikatortabelle. Der Technologiewert
+ist der Prozentsatz der Mech-, Fahrzeug- und J�ger-Tonnage einer               *Nicht mit Waffen, Fahrzeugen oder Ausr�stung ausgestattet. Diese m�ssen einzeln
+Streitmacht mit fortschrittlicher Technologie, im Gegensatz zu Einheiten,         erworben werden.
+die nur mit der grundlegenden "Einsteigertechnologie" konstruiert ist, die
+w�hrend des Gro�teils der Nachfolgekriege verbreitet war.                      FERTIGKEITSVERBESSERUNGSTABELLE
+
+   Eine Einheit verwendet dann die "Einsteigerregeln", wenn ihre               Aktivit�t                                                                Kosten in UP
+Ausr�stung nur Gegenst�nde beinhaltet, die in der Einsteigerregeln-            Point Cost
+Ausr�stungstabelle auf Seite 4 aufgef�hrt ist. Wenn die Einheit                                                                                             = 10
+Gegenst�nde beinhaltet, die nicht in der Einsteigerregeln-Ausr�stungs-            MechKrieger/ProtMech Sch�tzenfertigkeit                                    = 8
+tabelle aufgelistet sind - unabh�ngig ob es sich um Technologie der               MechKrieger/ProtoMech Pilotenfertigkeit                                    = 8
+Clans oder der Inneren Sph�re handelt - (inklusive aller Einheiten mit            Luft-/Raumpilot Sch�tzenfertigkeit                                        = 10
+Fortschrittlicher / Experimenteller Ausr�stung), dann wird zur Berechnung         Luft-/Raumpilot Pilotenfertigkeit                                         = 10
+des Technologiewerts davon ausgegangen, dass sie �ber fortschrittliche            Fahrzeug-/Hilfsfahrzeugsbesatzung Sch�tzenfertigkeit                       = 5
+Technologie verf�gt.                                                              Fahrzeug-/Hilfsfahrzeugsbesatzung Pilotenfertigkeit                       = 10
+                                                                                  Landungsschiff-/Sprungschiffbesatzung Sch�tzenfertigkeit                  = 12
+   Um den Technologiewert einer Streitmacht zu berechnen, ermittle                Landungsschiff-/Sprungschiffbesatzung Pilotenfertigkeit                    = 8
+den Prozentsatz der Gesamtzahl von Gefechtseinheiten der Streitmacht              Gefechtsr�stungstrupp/-Strahl Sch�tzenfertigkeit                          = 10
+(ohne konventionelle Infanterie), die fortschrittliche Technologie                Infanteriezug Sch�tzenfertigkeit
+verwendet.
+                                                                                  Einheiten, die Clan-Technologie verwenden, haben einen Wert gleich
+                                                                               ihrem doppelten TW-Prozentwert. Wenn du also den Prozentsatz der
+                                                                               Einheiten berechnet hast, die fortschrittliche Clan-Technologie ver-
+                                                                               wenden, verdopple das Ergebnis und addiere es zum Prozentsatz von
+                                                                               Einheiten mit fortschrittlicher Nicht-Clan-Technologie, um den allgemei-
+                                                                               nen Technologiewert der Streitmacht zu erhalten.
+
+                                                                                        Ein S�ldnerkommando besteht aus vier Mechs nach
+                                                                                        Einsteigerregeln, sechs Mechs aus der Inneren Sph�re, die
+                                                                                        fortschrittliche Technologie verwenden und zwei Clan-
+                                                                                        Mechs mit fortschrittlicher Technologie. Die Prozents�tze f�r
+
+                                                                            5
+
+
+         diese Einheiten in der Streitmacht werden wie folgt berech-            Unterst�tzungspunkte k�nnen auch in C-Noten umgerechnet werden,
+         net: Einheiten aus der Inneren Sph�re mit fortschrittlicher         um andere Komponenten zu erwerben, die nicht von diesen Regeln
+         Technologie = (6 � 12) x 100 = 50 Prozent. Clan-Einheiten mit       abgedeckt sind, wie Landungsschiffe, Sprungschiffe, Hilfsfahrzeuge und
+         fortschrittlicher Technologie = (2 � 12) x 100 = 16,67 x 2 = 33,33  ihre zugeh�rige Besatzung.
+         Prozent. Addiert betr�gt der Gesamtprozentsatz von Einheiten
+         mit fortschrittlicher Technologie 83,33 Prozent (abgerundet auf     Fertigkeitsverbesserung
+         83 Prozent). Bei 83% liegt der Technologiewert der Einheit bei B.   Zwischen den Szenarien k�nnen Soldaten, die am letzten Szenario teil-
+                                                                             genommen haben, ihre Fertigkeiten verbessern. Wer nicht am letzten
+Wenn die Spieler nicht die Zeit aufwenden wollen, die genauen                Szenario teilgenommen hat, kann seine Fertigkeiten ebenfalls verbes-
+Ausr�stungswerte einer Streitmacht zu ermitteln, k�nnen sie f�r die          sern, allerdings f�r die doppelten Kosten in Unterst�tzungspunkten.
+Ermittlung der Unterst�tzungspunkte einfach von einem Wert von
+D ausgehen. Am Ende multipliziere die verf�gbaren KP mit dem                    Personal kann jede Fertigkeit nur um einen Wert auf einmal verbessern.
+Basis-Streitmachtsg-Gr��enmodifikator und dann anhand der Technolo-          Beispielsweise kann ein MechKrieger seinen Sch�tzen- oder Piloten-Wert
+giewert-Modifikatortabelle (siehe Seite 4), um zu bestimmen, wie viele       um eine Stufe verbessern, doch darf er keine der beiden Fertigkeiten
+Unterst�tzungspunkte die Spieler zur Verf�gung haben.                        um zwei oder mehr Stufen verbessern. Zur Fertigkeitsverbesserung
+                                                                             zwischen den Szenarien verwende die Fertigkeits-Verbesserungstabelle
+         Eine S�ldner-Streitmacht mit einem Wert von B hat einen Basis-      rechts. Wenn du das BattleTech-Rollenspiel verwendest, ignoriere die
+         Streitmachtsgr��en-Modifikator von 5. Du m�chtest 100 KP            Fertigkeits-Verbesserungstabelle und konvertiere die Unterst�tzungs-
+         in Unterst�tzungspunkte umwandeln. Multipliziere 100 mit 5          punkte stattdessen in Erfahrungspunkte. Jeder Unterst�tzungspunkt
+         und dann mit 1,5. Du erh�ltst also 750 Unterst�tzungspunkte.        entspricht 1 Erfahrungspunkt. Verteile nach Ma�gabe des Spielleiters
+                                                                             die Erfahrungspunkte auf die Soldaten. Dann verwende die Fertigkeits-
+Wenn gew�nscht k�nnen die Spieler diese Punkte dann in C-Noten               verbesserungs-Tabelle im Regelwerk des BattleTech-Rollenspiels, um die
+umrechnen, um ein detaillierteres System der Buchhaltung und Unter-          Charaktere zu verbessern.
+st�tzung zu erhalten. Das Kriegskasse-System ist als einfache und schnelle
+Methode f�r die Spieler gedacht, ihre Logistik im Auge zu behalten. Es soll  DAS ENDE DER KAMPAGNE
+nicht alle M�glichkeiten abdecken, die im BattleTech-Universum existie-      Sobald eine Spielergruppe die Kampagne beendet hat, k�nnen sie den
+ren. Spieler, die daran interessiert sind, Einheiten oder M�glichkeiten zu   Anweisungen folgen, die im letzten Nachwirkungen-Abschnitt beschrie-
+verwenden, die nicht vom Kriegskasse-System abgedeckt sind, sollten          ben sind. Jetzt m�ssen sie nur noch auf die n�chste Kampagne warten!
+ihre Unterst�tzungspunkte in C-Noten umrechnen und die verschiede-
+nen Regeln zu verwenden, die das Ausma� von Detail abdecken, das sie            Alternativ kann der Spielleiter zus�tzliche Szenarien oder Geschichten
+w�nschen.                                                                    erschaffen, die auf Informationen basieren, die w�hrend der Kampagne
+                                                                             erlangt wurden und mit den Spielern da weitermachen. Wenn sie dann
+   Wenn du Unterst�tzungspunkte in C-Noten umrechnest, multipliziere         bereit sind, k�nnen sie mit der n�chsten Geschichte weitermachen.
+die Unterst�tzungspunkte mit 10.000. Gleicherma�en k�nnen C-Noten            Jeder Handlungsbogen kann als eigenst�ndige Kampagne gespielt
+in Unterst�tzungspunkte umgerechnet werden (teile die Gesamtzahl             werden, doch der echte Spa� beginnt, wenn die Spieler eine Reihe von
+der C-Noten durch 10.000). Die Spieler k�nnen wiederum Unterst�t-            Handlungsb�gen spielen, wenn zuk�nftiges Material ver�ffentlicht wird.
+zungspunkte in KP umrechnen, indem sie einfach die Gesamtzahl der            Spielleiter und Spieler k�nnen nach Belieben Handlungsb�gen aneinan-
+Unterst�tzungspunkte durch den Technologiewert-Modifikator und dann          der h�ngen, solange sie nur Spa� haben.
+durch den Basis-Streitmachtsgr��en-Modifikator zu teilen.
+                                                                             KRIEGSKASSE-KAMPAGNENDATENBOGEN
+EINKAUFEN                                                                    Zwar k�nnen die Spieler ihre Kampagne auf beliebige Art und Weise
+Die Spieler k�nnen Unterst�tzungspunkte verwenden, um Reparatu-              verwalten, doch kann auch einfach der Kampagnen-Datenbogen auf
+ren vorzunehmen und neue Einheiten oder Soldaten zu kaufen. Wenn             der folgenden Seite verwendet werden, um genau zu notieren, welche
+du Einheiten reparieren oder erwerben willst, verwenden die Aktivi-          Optionalregeln w�hrend eines Pfades verwendet werden. Der Bogen
+t�tenkosten-Tabelle f�r UP 1 auf Seite 5. F�r Personal verwende die          erlaubt es den Spielern auch, den Schaden zu verwalten, der in einem
+Aktivit�tenkosten-Tabelle f�r UP 2 (ebenfalls auf Seite 5). Alle neuen       Pfad erlitten worden ist, die Missionsziele, die erf�llt worden sind, er-
+Soldaten werden als Unerfahren gewertet.                                     beutetes Bergungsgut und so weiter. Um den Spielern dabei zu helfen,
+                                                                             zu verstehen, wie genau dieser Bogen verwendet wird, haben wir einen
+                                                                             Beispielbogen aus {Starterbook: Wolf and Blake} aufgenommen.
+
+6
+
+
+ Pfadname:                      Start-KP:     Pfadname:          KRIEGSKASSE-
+ Datum/Dauer:                   Pfadkosten:   Datum/Dauer:        KAMPAGNEN-
+ Einheit:                                     Einheit:            DATENBOGEN
+ Fraktion:                                    Fraktion:
+                                                                                     Start-KP:
+Genutzte Optionen:                           Genutzte Optionen:                       Pfadkosten:
+
+Erreichte Ziele / Erlangte KP:               Erreichte Ziele / Erlangte KP:
+
+Reparaturkosten:                 End-KP:     Reparaturkosten:                  End-KP:
+
+   Pfadname:                    Start-KP:      Pfadname:                     Start-KP:
+   Datum/Dauer:                 Pfadkosten:    Datum/Dauer:                  Pfadkosten:
+   Einheit:                                    Einheit:
+   Fraktion:                                   Fraktion:
+ Genutzte Optionen:                          Genutzte Optionen:
+
+Erreichte Ziele / Erlangte KP:               Erreichte Ziele / Erlangte KP:
+
+Reparaturkosten:                             Reparaturkosten:
+
+                                End-KP:                                      End-KP:
+
+�2015 The Topps Company, Inc. All Rights Reserved. Classic BattleTech, BattleTech, 'Mech, BattleMech, MechWarrior and Topps logo are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/ or
+other countries. No part of this work may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, without the prior permission in writing of the Copyright Owner, nor be otherwise circulated in any form other
+than that in which it is published. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+�2015 Deutsche Ausgabe Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Reche vorbehalten.

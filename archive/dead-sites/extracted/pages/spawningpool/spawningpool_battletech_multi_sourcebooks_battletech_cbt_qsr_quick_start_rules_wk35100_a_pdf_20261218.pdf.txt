@@ -1,0 +1,1536 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20CBT%20QSR%20-%20Quick%20Start%20Rules%20%7BWK35100-a%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_cbt_qsr_quick_start_rules_wk35100_a_pdf_20261218.pdf
+TITLE: BattleTech - CBT QSR - Quick Start Rules {WK35100-a}.pdf
+
+35100A
+
+
+
+
+   It is the 31st century, a time of endless wars that rage across                                                                                    INTRODUCTION
+human-occupied space. As star empires clash, these epic wars
+are won and lost by BattleMechs�, 30-foot-tall humanoid metal
+titans bristling with lasers, autocannons and dozens of other
+lethal weapons; enough firepower to level entire city blocks.
+Your elite force of MechWarriors� drives these juggernauts
+into battle, proudly holding your faction's flag high, intent on
+expanding the power and glory of your realm. At their beck and
+call are the support units of armored vehicles and power armored
+infantry, wielded by a MechWarrior's skillful command to aid
+him in ultimate victory. Will they become legends, or forgotten
+casualties? Only your skill and luck will determine their fate!
+
+    QUICK-START RULES                                                  of each unit on the mapsheet and keep track of its movement
+                                                                       during the game.
+   We have specially designed these quick-start rules to hurtle
+you onto the battlefields of the 31st century in minutes, with         RECORD SHEETS
+everything you need to play--including a map and unit                     The 'Mech, vehicle and infantry record sheets are used to keep track
+counters--provided. All you need is your imagination and two
+six-sided dice!                                                        of the damage done to each unit during combat as well as display a
+                                                                       units weapon and movement stats (see Record Sheets, p. 14).
+GREEN, VETERAN AND ELITE
+   These quick-start rules appear in three easily absorbed sections:   MAPSHEETS
+                                                                          In Classic BattleTech, games are played on 22-by-17 inch
+Green (blue, the section you're reading right now), Veteran (yellow)
+and Elite (red). These sections provide an easy-to-understand          mapsheets divided into six-sided areas called hexes, which
+progression from the basics to adding more units and rules to          regulate movement and combat between various units.
+increase a player's enjoyment of the game. At the end of each section  Mapsheets can be filled with woods, rivers, lakes, mountains and
+is a Training scenario that will have players immediately jumping      more. For ease of play, the mapsheet included in the quick-start
+into the fun of the BattleTech game system, implementing what the      rules only contains light and heavy woods terrain.
+players have learned to that point in the quick-start rules.
+                                                                       DICE
+   Note: The Green section is an introduction to the 'Mech rules          In Classic BattleTech you will use two six-sided dice. If the situation
+as presented in the Classic BattleTech Introductory Rulebook, while
+the Veteran and Elite sections are an introduction to the rules for    requires you to roll one die, the rules indicate this in shorthand as
+additional units and concepts as presented in Classic BattleTech       1D6. Unless otherwise noted, the abbreviation 2D6 means that you
+Total Warfare.                                                         should roll both dice and add the results together.
+
+   Green: For newcomers to Classic BattleTech, read through this       TRAINING SCENARIOS
+section once (it won't take long), then play the Green Training           Classic BattleTech is a game for two or more players. For
+scenario. Your first Training scenario will be a quick 'Mech vs.
+'Mech game, but the basics described in the Green section of           simplicity's sake, the Green Training scenario is just for two
+how to move, fire weapons and take damage apply across the             players, with each player controlling a single 'Mech. Each 'Mech,
+board, with specific exceptions for vehicles and infantry noted in     vehicle or infantry trooper is considered a unit. In the Veteran
+the Veteran and Elite sections, respectively.                          and Elite Training scenarios, if additional players are available,
+                                                                       they should divide evenly between two teams, with each player
+   Remember, you don't need to read any other section of these         taking charge of one unit. If additional players are not available,
+quick-start rules before you jump right into a game!                   the Veteran and Elite Training scenarios are designed to help
+                                                                       players go from controlling a single unit to the fun of controlling
+   Veteran: Once you've gotten the basics of movement and              multiple units in a game.
+combat down, and a 'Mech training scenario under your belt, the
+Veteran section introduces vehicles, as well as some advanced             In the various Training scenarios provided in these rules, your
+weapon rules. Once you've read this section--which builds on           only goal is to destroy the other team. The last team with at least
+your existing knowledge from the Green section--you can jump           one surviving unit left on the board wins. As you become more
+into the Veteran Training scenario.                                    familiar with these rules, you can begin to operate more than one
+                                                                       unit at a time, come up with your own game objectives, or you
+   Elite: Now that you're familiar with the first two sections,        can move on to the challenge and excitement of the complete
+the Elite section introduces infantry. The Elite Training Scenario     'Mech rules of the Classic BattleTech Introductory Box Set, or on to
+unleashes the full combined-arms aspect of Classic BattleTech!         the complete rules (including vehicles, infantry and more) in the
+                                                                       Classic BattleTech Total Warfare rulebook!
+PLAYING PIECES
+   Classic BattleTech Quick-Start Rules contains several playing
+
+pieces you can cut out, representing your infantry, vehicles and
+BattleMechs. These playing pieces are used to show the position
+
+                                                                                                                                                   3
+
+
+     SEQUENCE OF PLAY                                                    END PHASE
+                                                                            Players repeat all the steps given above until one team meets its
+   A Classic BattleTech game consists of a series of turns. During
+each turn, all units on the map have an opportunity to move and          victory conditions for the scenario. Under normal circumstances,
+fire their weapons. Each turn consists of several smaller segments       the team with the last surviving unit(s) left on the map wins. If
+of time, called phases. During each phase, players may take one          the last units from each team are destroyed simultaneously in the
+type of action, such as movement or combat. Remember that the            same turn, the game is a draw.
+word unit is used to denote any type of unit: 'Mech, vehicle or
+infantry.                                                                           MOVEMENT
+
+   Each turn includes the following phases, performed in the                Classic BattleTech units change position and location on
+following order:                                                         the mapsheet by performing any one of several movements.
+                                                                         During the Movement Phase of each turn, players must choose a
+   Initiative Phase                                                      movement mode for each unit they intend to move in that turn.
+   Movement Phase                                                        For `Mechs, the choices are walking or running.
+   Weapon Attack Phase
+   End Phase                                                                When it is a player's turn to move a unit, the player must
+                                                                         announce its movement mode or that the unit is staying still. The
+INITIATIVE PHASE                                                         player always chooses how a unit moves, within the limits set by
+   One player from each side rolls 2D6 and adds the results              the rules.
+
+together to determine his team's Initiative. The team with the           MOVEMENT BASICS
+higher result has Initiative throughout the turn. Re-roll all ties.         As shown on the Movement Cost Tables on p. 22, a unit must
+
+MOVEMENT PHASE                                                           spend 1 movement point (MP) to enter a hex. The type of terrain
+   The team that lost Initiative chooses one unit and moves it           within a hex adds more MP costs, as shown under the MP Cost Per
+                                                                         Hex/Terrain Type column of the table. 'Mechs can also take one
+first.                                                                   other movement action, a facing change, at the MP cost shown
+   The team that won Initiative then moves one unit.                     on the table.
+   Movement alternates between sides until all units have been
+                                                                            The controlling player always starts with a base cost of 1 MP for
+moved. Each time a player must move a unit, he may designate             a unit to enter a new hex. The player then consults the Movement
+movement for any unit that has not been destroyed, even if the           Cost Table and adds any MP required, based on the type of hex
+move is to simply stand still.                                           being entered and/or the action being taken. Such additional
+                                                                         modifiers are cumulative. For example, a unit entering a Clear hex
+WEAPON ATTACK PHASE                                                      only spends the base 1 MP for entering a new hex. However, a unit
+   The team that lost Initiative chooses a unit to declare fire first.   entering a heavy woods hex and making a one-hexside facing
+                                                                         change spends 4 MP (the base 1 MP for entering a new hex, +2
+The controlling player must declare any attacks he plans to make         MP for heavy woods and +1 MP for the facing change).
+using his unit's weapons, specifying which weapons he will fire
+and at what target(s).                                                      The forest and terrain areas on a Classic BattleTech mapsheet
+                                                                         represent a mixture of terrain found on habitable worlds of the
+   The team that won Initiative then chooses a unit to declare fire.
+The player controlling the firing unit declares any attacks he plans     1 3 1 Inner Sphere. The symbols below designate each type of terrain
+to make using that unit's weapons, as described above.
+                                                                         as found on the mapsheet in these quick-start rules.
+   The act of declaring attacks alternates between players until all
+fire has been declared. Each time a player must declare an attack,       Clear
+he may do so for any unit that has not been destroyed, even if the          Clear terrain represents
+declaration is to make no attack.
+                                                                         fields, meadows and other
+Resolving Weapons Fire                                                   grasslands. The ground is firm
+   Players resolve weapons fire one unit at a time. The order in
+                                                                         2 and may be gently rolling,
+which each unit's attacks are resolved is up to that unit's controlling
+player. All weapon attacks by one unit should be resolved before         but its level does not change
+those of the next unit in order for the players to more easily track     significantly from one side of
+which weapons have fired.                                                the hex to the other.
+
+Determining Damage                                                       2 If a hex is not clearly marked
+   Damage from weapon attacks takes effect next. Players record
+                                                                         as containing another terrain type, assume it is clear.
+damage as attacks are resolved, but this damage does not affect
+the unit's ability to attack during this phase. This means a unit may    Light Woods
+make its declared attacks in the same phase even if that unit or its        Light woods terrain is covered with sparse trees up to twelve
+weapons are destroyed. At the end of the phase, all damage takes
+effect immediately.                                                      meters tall. Most units cannot cross this terrain as easily as clear
+                                                                         terrain. Unless the wood is relatively large (i.e., covers numerous
+                                                                         hexes), units may have line of sight through light woods. (See
+                                                                         Intervening Terrain p. 6, in Combat.)
+
+
+3 Heavy Woods                                                                  In the Facing Change diagram at bottom left, a player wants
+   Heavily wooded terrain is thickly covered with twelve-meter tall         to move his BattleMech from Hex A to Hex B. However, the
+trees, making movement through these areas very difficult. Light            BattleMech is currently facing Hex C, and so cannot legally move
+woods often border heavy woods. It is difficult to see through              to Hex B. If the BattleMech changes its facing, as shown in Figure
+heavy woods. (See Intervening Terrain p. 6, in Combat.)                     2, it can legally move into Hex B. This facing change costs 1 MP.
+
+MOVEMENT DIRECTION                                                             If the player wanted to move the BattleMech into Hex D
+                                                                            (without going backward), the BattleMech would have to
+A unit can move forward                                                     make a two-hexside facing change, at a cost of 2 MP.
+
+into the hex it is facing or                                               MOVEMENT MODES
+
+backward into the hex                                                    At the beginning of each unit's movement, a player must select
+                                                                      one of the following movement modes. A unit may not combine
+directly to its rear. It cannot                                       movement modes during a turn.
+
+move into any other hex                                               STANDING STILL
+                                                                         If the player declares that a unit will stand still, the unit stays in
+unless it first changes its
+                                                                      the hex in which it started the turn. It may expend no MP during
+facing (see Facing, below).                                           that turn. It does not move, not even to change facing. Standing
+                                                                      still gives no penalty to weapons fire and allows attackers to fire
+The diagram above shows                                               on the unit without target movement modifiers.
+
+the two hexes that a unit                                             WALKING
+                                                                         If the player declares that a 'Mech will walk, the 'Mech may
+may enter without changing
+                                                                      expend a number of MP up to its Walking MP rating. A walking
+its facing.                      � MOVEMENT DIRECTION DIAGRAM �       'Mech suffers a +1 modifier to its to-hit number when making
+                                                                      attacks. As a moving target, a walking 'Mech may also be harder
+Backward Movement                                                     to hit. These combat effects appear on the Attack Modifier Table
+                                                                      found on p. 21 and are further explained under Firing Weapons,
+During the course of its movement, a unit can move forward            p. 7.
+
+and backward (that is, it can make both moves within the same         RUNNING
+                                                                         A 'Mech can move further in a turn when running than it can
+Movement Phase) and can change direction in any manner the                                                                                          GREEN
+                                                                      walking. The player may spend up to the 'Mech's Running MP
+player chooses, as long as the unit possesses the required number     rating each turn. A running 'Mech suffers a +2 to-hit modifier
+                                                                      when making attacks, but its speed may make it a more difficult
+of MP. However, if a 'Mech declares at the beginning of its turn      target to hit. These combat effects appear on the Attack Modifier
+                                                                      Table found on p. 21 and are further explained under Firing
+that it will use running movement (see Running, at right), it cannot  Weapons, p. 7.
+
+move backward at any time during that turn.                              No 'Mech can move backward while running.
+
+              FACING                                                              STACKING
+
+   Every hex on the map has six edges, called hexsides. In Classic       During the Movement Phase, a unit may move through hexes
+BattleTech, every unit must face one of those six hexsides. A         occupied by other friendly units. A unit may not, however, move
+BattleMech is considered to be facing the way its feet are pointing;  through a hex occupied by an enemy unit, nor may it end its
+for ease of use, the counters provided with these quick-start rules   movement in a hex occupied by another unit.
+have their front facing clearly marked with an arrow.
+
+   A unit's facing affects movement (see below) and combat (see
+Combat, at right), and can only be voluntarily changed during the
+Movement Phase.
+
+FACING CHANGE
+   Changing a unit's facing costs 1 MP per hexside changed,
+
+regardless of the terrain type in the hex. For example, a 180-
+degree turn costs a unit 3 MP.
+
+� FIGURE 1 �                     � FIGURE 2 �                                      COMBAT
+
+                                                                         After all players complete the Movement Phase of a turn, units
+                                                                      engage in combat. Units make weapon attacks using armaments
+                                                                      such as missiles, lasers, autocannons and so on.
+
+             FACING CHANGE DIAGRAMS
+
+                                                                                                                                                 5
+
+
+   In Classic BattleTech, weapons inflict damage on the armor that                           � LINE OF SIGHT DIAGRAM �
+protects every unit. When an attack or series of attacks destroys
+all of a location's Armor Points (the circles on the record sheet),                LOS to the 'Mech in Hex D passes directly between a clear
+any remaining damage affects the next location inward as shown                  hex and a light woods hex. The target player chooses for the
+on the Damage Transfer Diagram on the 'Mech quick-start record                  light woods to affect the LOS. This choice does not block LOS,
+sheets.                                                                         however, because the heavy woods in the target hex are not
+                                                                                intervening, and therefore have no effect.
+   For one unit to fire at another, the attacking unit must have a
+valid line of sight to the target, and the target must be within the               The LOS to the 'Mechs in hexes E and F are blocked because
+range and firing arc of the weapons the attacking player wishes                 there is at least one hex of light and heavy woods intervening.
+to use. The attacking player then calculates the likelihood of a
+shot hitting the target based on range to the target, target and                   You can use the diagram to practice finding LOS with the
+attacker movement, intervening terrain and other factors.                       other 'Mechs. Try to determine how many targets each 'Mech
+                                                                                can see, and compare your results to the correct results that
+ATTACK DECLARATION                                                              follow: Hex B has four targets, Hex C has three targets, Hex
+   As described in Sequence of Play (see p. 4), all attacks are declared        D has five targets, Hex E has three targets and Hex F has two
+                                                                                targets.
+before any are resolved. Only attacks declared during weapon
+attack declaration are resolved in the Weapon Attack Phase. All           WEAPON ATTACKS
+declared attacks must be resolved, even if the intended target is            During the Weapon Attack Phase, players use their units'
+destroyed before all attacks against it have been made (though
+an attack may be aborted if the Modified To-Hit Number is greater         armaments to attempt to inflict damage on targets. Players should
+than 12; see Modified To-Hit Number, p. 7). Likewise, players may         not consider the list below a hard-and-fast set of rules for exactly
+not make attacks they have not declared, even if the opportunity          how to resolve weapon attacks, but instead as a way to lay the
+presents itself during play.                                              framework, from which the specific rules in the rest of this section
+                                                                          can easily build a full understanding of how to resolve combat in
+LINE OF SIGHT                                                             these quick-start rules.
+   In order to attack a target, a clear line of sight (LOS) must exist
+                                                                             The rough order of such actions is as follows:
+between the target and the attacker. A straight line running from            � An attacking unit fires a weapon at an enemy target unit;
+the center of the attacking unit's hex to the center of the target           � If the weapon hits, it inflicts a certain amount of damage;
+unit's hex defines the LOS between two units. Any hexes through              � The attacker rolls a hit location;
+which this line passes lie along the LOS, even if the line barely            � The targeted player marks off in that location a number of
+crosses a given corner of a hex.                                          armor circles equal to the amount of damage inflicted;
+                                                                             � If a location is destroyed and damage from the attacking
+   If the LOS passes exactly between two hexes, the player                weapon remains, that damage is transferred to the next location
+controlling the targeted unit decides which of the two hexes lie          inward;
+along the LOS. The chosen hexside is used for all attacks between            � This procedure repeats until all weapons fire is resolved.
+those two units for the remainder of the turn.                               Players fire each weapon on a unit individually, and can fire as
+                                                                          many or as few of their unit's weapons at the target as they wish,
+   The hexes containing the attacking and target units are not            within the restrictions described on the following pages. Unless
+considered when determining LOS, and they never interfere with            otherwise stated, each weapon may be fired only once per turn.
+LOS.                                                                      Each weapon only gets one to-hit roll per turn.
+
+Intervening Terrain
+   Terrain along the LOS between the attacker and the target that
+
+actually lies within the LOS (not including the hexes occupied by
+the attacker and target) is called intervening terrain. Intervening
+terrain has the following effects on LOS.
+
+   Light Woods: Three or more hexes of intervening light woods
+block LOS. One hex of intervening light woods combined with
+one or more hexes of intervening heavy woods also block LOS.
+
+   Heavy Woods: Two or more hexes of intervening heavy woods
+block LOS. One hex of intervening heavy woods combined with
+one or more hexes of intervening light woods also block LOS.
+
+   Other Units: Intervening units have no effect on LOS or
+attacks.
+
+         The 'Mech in the LOS Diagram, at top right, on the Open
+      Terrain #2 map illustrates some of the principles governing line
+      of sight. The 'Mech in Hex A wants to make an attack this turn.
+      Checking LOS for the 'Mech in Hex A to the other 'Mechs shown,
+      we find the following conditions.
+
+         'Mech A has clear LOS to the 'Mechs in hexes B and C, as there
+      is no intervening terrain.
+
+
+   If the attack hits the target, the attacking player determines the                MODIFIED TO-HIT NUMBER
+damage location and the target player records the result on the                         The modified to-hit number equals the base to-hit number plus
+damaged unit's record sheet.
+                                                                                     all applicable modifiers for range, movement, terrain and other
+Ammunition Expenditure                                                               factors discussed in To-Hit Modifiers.
+   If the weapon fired uses ammunition--noted on the record
+                                                                                        If the modified to-hit number is greater than 12, the shot
+sheet under Ammo Type--the player marks off one shot of                              automatically misses. If a player determines that his unit's declared
+ammunition in the Data section of the appropriate record sheet,                      attack will automatically miss, he can choose not to make the
+next to the appropriate type of ammunition. When a weapon is                         attack, thereby avoiding a waste of ammunition (if applicable). He
+out of ammunition, it can no longer be fired.                                        may not switch his attack to another target.
+
+                                     To-Hit Modifier                                    If the modified to-hit number is 2 or less, the shot automatically
+                                                                                     hits.
+Weapons Inventory                       +0 +2 +4
+                              Dmg Sht Med Lng                                        TO-HIT MODIFIERS
+Qty Type                 Loc                                                            The base to-hit number may be modified by several factors,
+
+1 Autocannon 10 RA              10 5 10 15                                           including range, terrain and movement. All modifiers are
+                                                                                     cumulative.
+1 Large Laser            LA     8    5 10 15
+                                                                                     Range Modifier
+1 Small Laser            LT     3    1 2 3                                              The farther away the target is from the firing unit, the more
+
+Ammo Type                     Shots                                                  difficult it is to hit. The range to the target, which is the distance
+Autocannon 10                  10                                                    between the target and the attacking unit, determines the range
+                                                                                     modifier for an attack. To determine range, find the shortest path
+FIRING ARC                                                                           to the target and count the hexes between target and attacker,
+                                                                                     starting with the hex adjacent to the attacker's hex along the line
+If an attacking unit has LOS to its                                                  of sight and including the target's hex. This total number of hexes
+                                                                                     between attacker and target (including the target's hex) is the
+intended target, the attacking                   Firing Arc                          range.                                                                     GREEN
+
+player can then check                Firing Arc              Firing Arc                 The ranges for each unit's weapons appear in the Weapons
+the firing arc of his                                                                Inventory section of the appropriate record sheet. Find the
+                                                                                     distance to the target in the row for the appropriate weapon, and
+unit's weapons to Firing Arc                     Firing Arc              Firing Arc  determine if the unit's current range is short, medium, long or
+                                                                                     out of range. A shot at short range requires no to-hit modifier. A
+see which weapons                    Firing Arc              Firing Arc              medium-range shot has a +2 to-hit modifier, while a shot at long
+can hit the target, as                                                               range has a +4 modifier.
+
+shown on the Firing                                                                     Weapons cannot hit a target at a distance greater than the
+                                                                                     weapon's long range.
+Arc diagram.
+                                                                                     Attacker Movement
+Note that the firing                                                                    A moving attacker must constantly adjust his aim to
+
+arc extends from the                                                                 compensate for his movement, so an attacking unit's to-hit
+                                                                                     number is modified by its own movement using the values in the
+firing unit to the edge                                                              Attack Modifiers Table found on p. 21. The attacker movement
+                                                                                     modifier is based on the movement mode the attacking unit
+of the playing area.                                                                 used in the turn, regardless of actual MP expended or distance
+                                                                                     moved.
+The maximum ranges
+                                                                                     Target Movement
+for different weapons appear                                                            A moving target is harder to hit, and so an attacking unit's to-hit
+
+on each record sheet.           � FIRING ARC DIAGRAM �                               number is modified by its target's movement using the values in
+                                                                                     the Attack Modifiers Table found on p. 21. The target movement
+FIRING WEAPONS                                                                       modifiers are based on the hexes entered rather than the number
+   After a player has determined that a target lies within LOS                       of Movement Points spent. If the target moved backward and
+                                                                                     forward in the turn (regardless of facing changes), base the
+and has determined the firing arc of his weapons, the unit may                       movement modifier on the number of hexes moved from the hex
+make a weapon attack. The player counts the range in hexes                           in which the unit last reversed its movement. For example, if the
+to the target to find the base to-hit number for the attack. For                     target moved backward three hexes and then forward two hexes,
+each weapon he fires, the player determines if the shot is more                      the target movement modifier would be based only on the final
+or less difficult than normal by factoring in terrain, movement,                     two hexes of movement, resulting in a Target Movement Modifier
+specific weapon effects and other conditions. These factors                          of 0.
+add modifiers to the base to-hit number, creating a modified
+to-hit number. The more difficult the shot because of distance,
+concealment by terrain or movement, the higher the modified
+to-hit number. The player then rolls 2D6 to see if the attack hits
+the target. If the result is equal to or greater than the modified
+to-hit number, the attack hits.
+
+BASE TO-HIT NUMBER
+   The base to-hit number for a weapon attack is 4.
+
+                                                                                                                                                             7
+
+
+The Target Movement diagram (at
+
+right) of units on the Open Terrain #1
+
+map illustrates the to-hit modifiers
+
+discussed so far. The Cicada has
+
+used its Walking movement of 8
+
+MP to move from Hex A to Hex B.
+
+Though it expended 7 MP in the
+
+move, it actually traveled five hexes,
+
+as shown. The Hunchback had to
+
+run to get from Hex C to Hex D facing
+
+the Cicada. It spent a total of 5 MP                                                                                                Enforcer
+
+but only traveled two hexes. Finally,                                          Hunchback
+
+the Enforcer remained standing in                                                      � TARGET MOVEMENT DIAGRAM �
+
+Hex E.                                      Cicada                     TO-HIT ROLL
+                                                                          Once the player has determined all the modifiers for the attack,
+The Cicada is firing two medium
+                                                                       he makes a to-hit roll. For each weapon attack, the player rolls
+lasers at the Enforcer. The target is four                             2D6. If the result is equal to or greater than the modified to-hit
+                                                                       number, the attack succeeds.
+hexes away, which is in the medium
+                                                                          Players choose the order in which they resolve the to-hit rolls
+range for the lasers, adding a Range                                   for all their unit's announced attacks.
+
+Modifier of +2. The Cicada used Walking                                HIT LOCATION
+                                                                          When an attack hits its target, the firing player must determine
+movement this turn, so the Attacker
+                                                                       precisely where the attack struck.
+Movement Modifier is +1. The target
+                                                                       Determining Hit Location
+did not move. The Base To-Hit Number                                      To determine the exact location of a hit, the player rolls 2D6 and
+
+is 4, so the Modified To-Hit Number is 7                               consults the appropriate Hit Location Table found on each unit's
+                                                                       record sheet.
+(4 (Base To-Hit) + 2 (Range) + 1 (Attacker
+                                                                       DAMAGE
+Movement) +0 (Target Movement) = 7).                                      Each attack that hits the target does damage. Every weapon
+
+The Hunchback is attacking the Cicada with its AC/20.                  does a specific amount of damage, defined as Damage Value
+                                                                       (or Damage Value grouping), which appears under the Weapons
+The Hunchback used Running movement this turn, so it must              Inventory of each record sheet.
+
+add an Attacker Movement Modifier of +2 to its to-hit number.          RECORDING DAMAGE
+                                                                          Follow the step-by-step procedure outlined in Damage Resolution
+The target traveled five hexes, creating a +2 Target Movement
+                                                                       on the following page to determine the effects of damage.
+Modifier. The range to the target is two hexes, which is in            Torso Destruction
+
+short range for the AC/20. The Modified To-Hit Number for the             If a 'Mech's right or left torso has all of its Armor Points (circles)
+                                                                       destroyed, the corresponding arm is blown off immediately and
+Hunchback's AC/20 is 8 (4 (Base To-Hit Number) + 0 (Range) +2
+
+(Attacker Movement) + 2 (Target Movement) = 8).
+
+The Enforcer is firing its large laser at the Hunchback.
+
+The range to the target is four hexes, which is short range for
+
+that weapon. The Enforcer did not move, and so no attacker
+
+movement modifier is applied. The Hunchback spent 5
+
+Running MP, but only traveled two hexes, and so no target
+
+movement modifier applies. The Modified To-Hit Number
+
+for the large laser attack is 4 (4 (Base To-Hit) + 0 (Range) + 0
+
+(Attacker Movement) + 0 (Target Movement) = 4).
+
+Terrain Modifiers
+   Terrain can affect the probability of a successful shot by forcing
+
+the attacker to account for intervening land features. Special
+terrain modifiers appear below.
+
+   Light Woods: Add a +1 terrain modifier if the target occupies a
+light woods hex. In addition, modify the to-hit number by +1 per
+hex of light woods intervening between the attacker and the target.
+(The woods must be intervening as defined in Line of Sight, p. 6.)
+
+   Heavy Woods: Add a +2 terrain modifier if the target occupies
+a heavy woods hex. In addition, modify the to-hit number by +2
+per hex of heavy woods intervening between the attacker and its
+target. (The woods must be intervening as defined in Line of Sight,
+p. 6.) If more than one heavy woods hex intervenes, the woods
+hexes block LOS.
+
+Multiple Targets
+   A unit cannot declare weapon attacks against more than one
+
+target in the same turn.
+
+
+can sustain no further damage. The corresponding leg is not                    DESTROYING A UNIT                                                            GREEN
+damaged. If the center torso is destroyed, the entire 'Mech is                    A �Mech is considered destroyed and out of the game if its head
+destroyed (see Destroying a Unit, at right).
+                                                                               or center torso is destroyed.
+Leg Destruction                                                                   Destroyed units are removed from the map at the end of the
+   If one or both of a 'Mech's legs is destroyed, it cannot move
+                                                                               phase in which they were destroyed, and have no further effect
+or make any facing changes for the rest of the game. It may fire               on game play.
+weapons normally until it is completely destroyed, however (see
+Destroying a Unit, at right).                                                                 GREEN
+                                                                                    TRAINING SCENARIO
+DAMAGE RESOLUTION
+   To apply damage from an attack, begin with the amount of                       This training scenario recreates one of the many "greenhorn"
+                                                                               simulator programs used to train burgeoning MechWarriors
+damage inflicted and the hit location, and start at Step 1. Answer             throughout the Inner Sphere.
+both questions yes or no, and follow the instructions.
+                                                                               GAME SET-UP
+   1. Does the location have armor?                                               Lay out the map provided with these rules.
+   Yes: Check off one armor circle on the Armor Diagram in the
+appropriate location for every point of damage taken, until all damage         DEFENDER
+is applied or all armor in the location is destroyed. Go to Step 2.               The HBK-4G Hunchback in the Record Sheets section is the
+   No: Proceed to Step 2.
+                                                                               defender. Cut out the appropriate counter and record sheet for
+   2. Is there damage remaining?                                               use in the game.
+   Yes: Damage transfers to the armor of the next location inward
+(see Damage Transfer Diagram on each �Mech record sheet). Go to                Deployment
+Step 1 to allocate remaining damage.                                              The defending player sets up first, placing his unit anywhere
+   No: Attack is finished.
+                                                                               within 3 hexes of the south edge (short end) of the mapsheet.
+TRANSFERRING DAMAGE
+   BattleMechs can survive the destruction of any body section                 ATTACKER
+                                                                                  The ENF-4R Enforcer in the Record Sheet section is the attacker.
+except the head or center torso. If a section is destroyed and the
+same location takes another hit, or excess damage remains from                 Cut out the appropriate counter and record sheet for use in the
+the shot that destroyed the location, that damage transfers to                 game.
+(affects) the armor of the next location inward.
+                                                                               Deployment
+   This principle is illustrated on the Damage Transfer Diagram on each           The attacking player may place his unit on any of the hexes
+�Mech record sheet. Damage to a missing arm or leg transfers to the
+torso on the same side (left leg or arm damage is transferred to the left      along the north edge (short end) of the mapsheet.
+torso, right arm or leg damage to the right torso). Additional damage
+to a destroyed side torso location transfers to the center torso. Damage       VICTORY CONDITIONS
+from a destroyed head or center torso does not transfer.                          Victory belongs to the first side to destroy the enemy unit.
+
+         A Hunchback's left arm is hit by an attack from an AC/10              SPECIAL RULES
+      (Damage Value 10), a large laser (Damage Value 8), and small                If a unit exits the map for any reason, that unit is considered
+      laser (Damage Value 3). Before this turn, the BattleMech still
+      had its full Armor Value of 16 in that arm.                              destroyed; in this case, unless the opponent's unit is destroyed in
+                                                                               the same turn, that means automatic victory for the opponent.
+         The AC/10 reduces the Armor Value by 10, so the player fills in
+      ten circles. The laser hit does 8 points of damage, but since the        CLASSIC BATTLETECH INTRODUCTORY BOX SET
+      Hunchback's remaining Armor Value in the left arm is 6, that                Once players have tackled the Green Training Scenario, they are
+      leaves 2 points of damage that the hit location cannot absorb;
+      the left arm is completely destroyed.                                    more than welcome to move on to the Veteran and Elite sections
+                                                                               of this rule set, which introduce the basics of vehicles and infantry.
+         The remaining 2 points of damage from the large laser                 However, the Green section of the Quick-Start Rules are tailor-
+      transfer to the armor of the next location inward, which is the          made to introduce players to the more complete rules of 'Mech
+      left torso. The player fills in two circles on the left torso location,  play as detailed in the Classic BattleTech Introductory Box Set; for
+      leaving 18 circles out of the original 20. The small laser hit           example, players may be reading these Quick-Start Rules from the
+      reduces the left torso's Armor Value by 3, so three more circles         box set itself. If players are interested in moving on to the fuller
+      are filled in, leaving 15 circles out of the original 20.                'Mech rules for Classic BattleTech, they can either purchase the
+                                                                               Classic BattleTech Introductory Box Set, or if that is not available, an
+         In a subsequent turn, if the AC/10 and large laser both strike        introductory rulebook for Classic BattleTech can be downloaded
+      the left torso, it will be destroyed, leaving 3 points of damage to      for free at www.classicbattletech.com/leap.
+      transfer to the center torso.
+
+                                                                                                                                                         9
+
+
+   BattleMechs reign supreme on the battlefield, but Combat            other weapons, however, have additional effects to enhance the
+Vehicles can hold their own in battle. The following Veteran           capabilities--and hence a player's enjoyment--of a given unit.
+section introduces rules for using Combat Vehicles in a BattleTech
+game. This section also contains rules for advanced weapons that          Once a player has determined the to-hit modifiers for terrain,
+have additional battlefield effects during a game.                     target and attacker movement and so on, he or she then
+                                                                       determines if the weapon also has additional special effects.
+      COMBAT VEHICLES
+                                                                          To fire a weapon at a target, the player should determine if
+   Use the following rules for Combat Vehicles.                        the weapon in question has additional to-hit modifiers, or other
+                                                                       special rules that might affect the way it is fired or interacts with
+MOVEMENT                                                               the target, before making the final to-hit roll. Look on the unit's
+   Combat Vehicles use the standard rules for movement, with the       record sheet to verify what weapon is being fired and then consult
+                                                                       the letter designation(s) after the numerical value in the Damage
+following clarifications and exceptions.                               Value column. The type of weapon determines what additional
+                                                                       effects the weapon may have beyond "point and fire."
+Movement Basics
+   Vehicles, like 'Mechs, can also take one other movement                Below is short list of abbreviations that apply to the units
+                                                                       in these quick-start rules--specifically the Hermes II, Cicada,
+action--a facing change--at the MP cost shown on the Movement          Rommel Tank (Gauss Variant) and Saladin (Ultra variant)--along
+Cost Tables on p. 22.                                                  with the description of the weapons' effects. Weapons may fall
+                                                                       under multiple types, so make sure to verify the various effects
+Facing                                                                 of each weapon.
+   A vehicle is considered to be facing in the direction of its front
+                                                                             �C: Cluster. Cluster weapons roll on the Cluster Hits Table to
+side. For ease of use, the counters provided with these quick-start                determine damage, with each type of weapon dividing
+rules have their front facing clearly marked with an arrow.                        its damage into different Damage Value groupings. The
+                                                                                   groupings are then assigned separate hit locations (see
+   A unit's facing affects movement and combat, and can only be                    Cluster Hits, p. 11).
+voluntarily changed during the Movement Phase.
+                                                                             �P: Pulse Weapon. Apply a -2 to-hit modifier to all weapon
+Movement Modes                                                                     attacks.
+   A vehicle uses all the same rules as a `Mech for movement
+                                                                             �R: Rapid-Fire (Multi-Firing) Weapon. Rapid-fire weapons
+modes, with the only difference being terminology. Generally                       use the following rules:
+speaking, units with legs walk or run, while units without legs                    o Rapid-fire weapons may fire more than one shot in
+cruise or flank. Each unit's record sheet will indicate which type of                    a single Weapon Attack Phase. The number after "R"
+movement it can make.                                                                    in the Damage column of the appropriate record
+                                                                                         sheets indicates the total number of rapid-fire
+   A vehicle uses cruising or flanking in place of walking or                            shots that can be made; for example, an R2 weapon
+running, but beyond that all the same rules apply for movement                           may fire one or two shots in a single turn.
+modes as described in the Green section, p. 5.                                     o When using the rapid-fire option, the weapon
+                                                                                         consumes ammo equal to the shots fired, times the
+Backward Movement                                                                        single-shot ammo cost.
+   As with a running 'Mech, if a vehicle declares at the beginning                 o Each time a rapid-fire weapon fires more than a
+                                                                                         single shot in a single turn, the weapon may jam,
+of its turn that it will use Flanking movement, it cannot move                           making it useless for the rest of the game; the shots
+backward at any time during that turn.                                                   are still fired, however. When firing two shots, if the
+                                                                                         to-hit roll result is a 2, the weapon is useless for the
+COMBAT                                                                                   rest of the game.
+   Combat Vehicles use the standard rules for combat, including                    o Rapid-fire weapons deliver damage as cluster
+                                                                                         weapons, resolved using the appropriate column
+the same firing arc as for a 'Mech.                                                      of the Cluster Hits Table (see Cluster Hits, p. 11). Each
+                                                                                         Damage Value grouping is based on the single-
+DESTROYING A UNIT                                                                        shot damage of the rapid-fire weapon (abbreviated
+   A vehicle is considered destroyed and out of the game if any of                       as "Sht" under the Damage Value column on the
+                                                                                         appropriate record sheet).
+its sections are destroyed.                                                        o A rapid-fire weapon is only a cluster weapon, and
+                                                                                         so the attacker rolls on the Cluster Hits Table when
+    ADVANCED WEAPONS                                                                     making an attack that fires more than a single shot;
+                                                                                         on the appropriate record sheet this is annotated
+   Many weapons in BattleTech follow a simple point-and-shoot                            as R/C.
+principle, such as all the weapons mounted on the Hunchback
+and Enforcer 'Mechs used in the Green Training scenario. In other            �V: Variable Damage. Damage declines over range, assigned
+words, beyond range and Damage Value, the weapon itself                            in order of short to long (for example, V10/8/5 = 10
+does not provide any additional effects during the game. Many                      damage points at short range, 8 at medium, 5 at long).
+
+
+      �AI: Anti-Infantry. Anti-infantry weapons deliver special                           VETERAN
+            damage to conventional infantry in place of standard
+            damage (see the Damage to Conventional Infantry, p. 13).
+            o This weapon type only applies when using infantry
+                  and so is only used in the Elite Training scenario;
+                  it is noted here simply to avoid confusion, as the
+                  weapon type annotation appears on 'Mech record
+                  sheets used at this stage.
+
+Cluster Hits
+   If a weapon includes a "C" in its Type column on a unit's record
+
+sheet, it is a cluster weapon. In these quick-start rules, the only
+cluster weapon is the Ultra ACs if they are rapid-fired, meaning
+two shots are fired in a single turn.
+
+   On a successful attack by a rapid-fire weapon that fires two
+shots, the player rolls 2D6 and compares the result to the Cluster
+Hits Table on p. 21. The result is the actual number of individual
+shots that hit the target: one or two. Having determined the
+number of shots, the player rolls a separate hit location for each
+shot: one roll if only one shot struck the target, or two hit location
+rolls if both shots struck the target (provided the target has
+different locations).
+
+             VETERAN
+    TRAINING SCENARIO
+
+   This training scenario recreates one of the many "veteran"
+simulator programs used to train more advanced MechWarrior
+officers throughout the Inner Sphere.
+
+GAME SET-UP
+   Lay out the map provided with these rules.
+
+DEFENDER
+   The HER-5SA Hermes II and Saladin Assault Hover Tank in the
+
+Record Sheets section are the defenders. Cut out the appropriate
+counters and record sheets for use in the game.
+
+Deployment
+   The defending player(s) set up first, placing their units anywhere
+
+within 3 hexes of the south edge (short end) of the mapsheet.
+
+ATTACKER
+   The CDA-3MA Cicada and Rommel Tank in the Record Sheets
+
+section are the attackers. Cut out the appropriate counters and
+record sheets for use in the game.
+
+Deployment
+   The attacking player(s) may place their units on any of the hexes
+
+along the north edge (short end) of the map.
+
+VICTORY CONDITIONS
+   Victory belongs to the first side to destroy all the enemy units.
+
+SPECIAL RULES
+   If a unit exits the map for any reason, that unit is considered to
+
+be destroyed.
+
+                                                                                        11
+
+
+   Though many stellar empires regularly include infantry as part       as shown on the Attack Modifiers Table on p. 21, all non-infantry
+of integrated 'Mech and vehicle forces, the strength of infantry        units must modify their to-hit numbers by +1 for attacks against
+reveals itself most in defensive operations. The following Elite        battle armor units to account for the spread-out formation and
+section introduces the rules for using infantry in a game of            tactics of battle-armored infantry.
+BattleTech.
+                                                                        Battle Armor Attacks
+   Terminology: BattleTech uses two different types of infantry,           When the controlling player of an attacking battle armor unit
+conventional and battle armor. Conventional infantry represents a
+myriad of infantry types, with different means of transportation--      announces a weapon attack, all troopers in that unit fire the same
+foot, motorized, jump and so on--different weapons and so forth.        weapon at the same target.
+Battle armor infantry troops wear powered suits of armor equipped
+with various weapons, making them much more lethal.                        Players should use all range and line of sight restrictions,
+                                                                        modifiers and so on. All weapon attacks against units in the same
+           MOVEMENT                                                     hex as the battle armor unit are considered to be at Range 1.
+
+   Infantry units use the standard rules for movement, with the            When a battle armor unit attacks, roll 2D6 and consult the
+following clarifications and exceptions.                                appropriate column of the Cluster Hits Table on p. 21, based on the
+                                                                        number of troopers in the unit, to determine how many troopers
+MOVEMENT MODES                                                          scored a hit. A single-trooper unit always hits on a successful to-
+   Infantry do not have movement modes.                                 hit roll. Each trooper whose fire hits the target inflicts normal
+                                                                        damage for the weapon.
+FACING
+   Infantry units have no facing.                                          Determine a hit location separately for each hit. If the target
+                                                                        is a conventional infantry platoon, its controlling player simply
+MOVEMENT DIRECTION                                                      applies the damage.
+   Because infantry units have no facing, they may enter any of
+                                                                        Conventional Infantry Attacks
+the six hexes surrounding the hex they occupy.                             While conventional infantry use the same range modifiers
+
+STACKING                                                                as 'Mechs and vehicles, unlike non-infantry units, infantry can
+   If the enemy unit located in a hex is infantry, a 'Mech can enter    attack another unit in the same hex. The Conventional Infantry
+                                                                        Range Modifier Table on each conventional infantry record sheet
+that hex; if the enemy unit is any other unit type ('Mech or vehicle),  shows the to-hit modifiers for each platoon type at 0 range; for
+then a 'Mech cannot enter the hex per standard rules. A 'Mech can       convenience, the table also lists the range to-hit modifiers out to
+end its movement in the same hex as an infantry unit.                   their maximum range in hexes.
+
+             COMBAT                                                        The amount of damage that a standard infantry platoon can inflict
+                                                                        is based on its current number of troopers and the type of weapons
+   Infantry units use the standard rules for combat, with the           with which it is armed, as shown on the Maximum Weapon Damage
+following clarifications and exceptions.                                Per Number of Troopers table on each conventional infantry record
+                                                                        sheet. After making a successful attack, the controlling player
+FIRING ARC                                                              cross-references the current number of active troopers in the unit
+   Infantry do not have firing arc restrictions.                        to the appropriate column of the Maximum Weapon Damage Per
+                                                                        Number of Troopers Table on each conventional infantry record
+FIRING WEAPONS                                                          sheet to determine the actual damage dealt to the target. Finally,
+   Infantry are the only units that may make an attack against a        the controlling player divides the damage into as many 2-point
+                                                                        Damage Value groupings as possible and rolls that number of
+unit in the same hex, in which case the range is considered 1.          separate hit locations. If a single damage point remains, roll that
+                                                                        separate hit location by itself. If the target is a conventional infantry
+Attacker Movement                                                       platoon, the attacking player simply applies the damage.
+   Attacker movement modifiers do not apply to infantry units
+                                                                        HIT LOCATION
+when they attack.                                                          Infantry units do not have hit locations.
+
+Attacks Against Battle Armor                                            RECORDING DAMAGE
+   When any type of infantry attacks a battle armor unit, the attack       Hits against infantry (battle armor and conventional) use the
+
+targets the unit as a whole, though individual troopers take the        following rules for recording damage.
+damage. A single member of a battle armor unit cannot be the
+target of an attack; the trooper damaged by a successful attack         Damage to Battle Armor
+is determined randomly. Use all standard modifiers. In addition,           On a successful attack against a battle armor unit, roll 1D6 for
+
+                                                                        each Damage Value grouping to determine which battle-armored
+                                                                        troopers are hit. Each grouping strikes a different, randomly
+                                                                        determined trooper. Re-roll if the unit does not have that number
+                                                                        of troopers or if the result indicates a trooper destroyed in the
+                                                                        current or a previous phase. Any excess damage from a single
+                                                                        damage grouping is wasted.
+
+
+   Armor Value: Each trooper in a battle armor unit has a damage                        ELITE                                                  ELITE
+capacity consisting of the unit's Armor Value +1 (representing the          TRAINING SCENARIO
+soldier inside ; on a battle armor record sheet, this is represented
+by a shaded armor circle). A battle-armored trooper is destroyed           This training scenario recreates one of the many advanced
+only after taking damage equal to its full damage capacity. Even        simulator programs used to train MechWarriors on the verge of
+if all of a trooper's "armor" has been destroyed, leaving only the      graduation throughout the Inner Sphere.
++1 representing the soldier, that trooper still operates at full
+capacity.                                                               GAME SET-UP
+                                                                           Lay out the map provided with these rules.
+Damage to Conventional Infantry
+   Unlike other units, conventional infantry are spread across          DEFENDER
+                                                                           The HER-5SA Hermes II, Rommel (Gauss Variant), one Infiltrator
+a hex, with each man finding maximum protection using the
+terrain. This means that damage from a single weapon does               Mk II battle armor squad and one Machine Gun (Motorized)
+not magically transfer from one trooper to the next; that is, the       Platoon conventional infantry in the Record Sheets section are the
+infantry unit does not simply take damage equal to the weapon's         defenders. Cut out the appropriate counters and record sheets for
+Damage Value. Instead, the damage from a single weapon to a             use in the game.
+conventional infantry unit depends on the type and size of the
+weapon fired.                                                           Deployment
+                                                                           The defending players set up first, placing their units anywhere
+   Once a non-conventional infantry unit has made a successful
+attack against a conventional infantry unit, consult the Number of      within 3 hexes of the south edge (short end) of the mapsheet.
+Conventional Troopers Hit column on the Non-Infantry Weapon
+Damage Against Infantry Table (p. 22) and compare it to the type        ATTACKER
+and damage value of each weapon that successfully strikes the              The CDA-3MA Cicada, Saladin (Ultra Variant), one Infiltrator
+target to determine how many troops have been eliminated. Use
+the maximum damage potential for cluster weapons, instead of            Mk II battle armor squad and one Rifle, Energy (Motorized)
+rolling on the Cluster Hits Table for damage.                           Platoon conventional infantry in the Record Sheets section are the
+                                                                        attackers. Cut out the appropriate counters and record sheets for
+   Burst-Fire Weapons: When a conventional infantry platoon             use in the game.
+takes a hit from any burst-fire weapon (noted as an AI--Anti-
+Infantry--weapon on the record sheet), the attacking player rolls       Deployment
+for damage based on the type of weapon used. See the Burst-                The attacking players may place their units on any of the hexes
+Fire Weapon Damage Vs. Conventional Infantry Table (p. 22). Add
+the die roll result for each hit to create a running total. This total  along the north edge (short end) of the map.
+represents the damage inflicted on the unit.
+                                                                        VICTORY CONDITIONS
+   As damage is taken, mark off the boxes indicating troopers              The first side to destroy all the enemy units is the winner.
+on the platoon's record sheet, left to right, one for each damage
+point inflicted.                                                        SPECIAL RULES
+                                                                           If a unit exits the map for any reason, that unit is considered
+   Clear Terrain: Conventional infantry hit while in clear terrain
+suffer twice the normal damage. This includes damage received           destroyed.
+from infantry and burst-fire weapons, as well as other non-
+conventional infantry-mounted weapons.                                     ALTERING SCENARIOS
+
+   Damage from Other Infantry Units: Damage done by one                    Now that players have tackled the full quick-start rules, they are
+infantry unit to another always equals the standard damage              free to mix and match forces. For example, players can deploy just
+inflicted. As damage is taken, mark off the boxes indicating            two 'Mechs on a side, or two 'Mechs with one vehicle, or the whole
+troopers on the platoon's record sheet, left to right, one for each     nine yards with all the forces provided in these rules (including
+damage point inflicted.                                                 the additional infantry record sheets not used in the Elite Training
+                                                                        scenario).
+DESTROYING A UNIT
+   Conventional infantry platoons are considered destroyed when            Regardless of how players choose their forces, in order to
+                                                                        make the games as balanced and fun as possible, players should
+all squares in the unit row have been marked off. Battle armor          maintain the same number of units of different types in a game.
+units are destroyed when all circles in each unit member's row          For example, if one side deploys one 'Mech, one vehicle and one
+have been marked off.                                                   infantry unit, the other side should deploy the same .
+
+                                                                                                                                               13
+
+
+                       RECORD SHEETS
+
+   The 'Mech, vehicle and infantry record sheets are used to keep track of the damage done to each unit during
+combat. Record sheets also show the capabilities of each unit, including its movement speeds and weapons. We
+have included special quick-start record sheets in these rules, complete with hit location tables where appropriate
+for ease of reference.
+
+   Players can visit www.classicbattletech.com to download additional quick-start version record sheets (along with
+appropriate cut-outs) to play additional `Mechs with these quick-start rules.
+
+   On pages 21 and 22 are a few other important tables, to which you can refer during game play; the top and bottom
+of each page are identical, allowing each player to have an identical set of tables for reference..
+
+   Just as these rules introduce players to the fun of the Classic BattleTech rules as presented in Total Warfare, players
+can also find vast enjoyment in creating their own unique designs of 'Mechs, vehicles, infantry and so on, using the
+various construction rules presented in Classic BattleTech TechManual.
+
+
+                                                                       TM
+
+                                                                                                ARMOR DIAGRAM
+
+                                                                       Left Torso  Head (9)  Right Torso
+                                                                             (17)            (17)
+
+                       BATTLEMECH                    RECORD  SHEET
+
+'MECH DATA
+
+Type: ENF-4R Enforcer
+
+Movement Points:            Tonnage: 50
+ Walking: 4                 Base To-Hit: 4
+ Running: 6
+
+Weapons Inventory                   To-Hit Modifier
+                                      +0 +2 +4
+Qty Type               Loc
+                            Dmg Sht Med Lng
+
+1 Autocannon 10 RA          10 5 10 15
+
+1 Large Laser          LA   8      5 10 15
+
+1 Small Laser          LT   3      1 2 3                                Left Arm   Center    Right Arm
+                                                                          (14)     Torso        (14)
+Ammo Type                   Shots                                                   (23)
+Autocannon 10                10                                        Left Leg                Right Leg
+                                                                         (20)                     (20)
+'MECH HIT LOCATIONS
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11
+
+6 Right Torso               12                               Damage    �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                             Transfer         are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                               Diagram                Permission to photocopy for personal use.
+
+Cut along dotted line
+
+                                                                       TM
+
+                                                                                                ARMOR DIAGRAM
+
+                                                                       Left Torso  Head (9)  Right Torso
+                                                                             (20)            (20)
+
+                       BATTLEMECH                    RECORD  SHEET
+
+'MECH DATA
+
+Type: HBK-4G Hunchback
+
+Movement Points:            Tonnage: 50
+
+Walking: 4                  Base To-Hit: 4
+Running: 6
+
+Weapons Inventory                   To-Hit Modifier
+
+Qty Type               Loc            +0 +2 +4
+                            Dmg Sht Med Lng
+
+1 Autocannon 20 RT          20 3 6 9
+
+1 Medium Laser LA           5      3 6 9
+
+1 Medium Laser RA           5      3 6 9                                           Center
+                                                                                   Torso
+1 Small Laser          H    3      1 2 3                                Left Arm    (26)     Right Arm
+                                                                          (16)                  (16)
+Ammo Type                   Shots
+Autocannon 20                10                                        Left Leg                Right Leg
+                                                                         (20)                     (20)
+'MECH HIT LOCATIONS
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11
+
+6 Right Torso               12                               Damage    �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                             Transfer         are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                               Diagram                Permission to photocopy for personal use.
+
+
+                                                                         TM
+
+                                                                                                  ARMOR DIAGRAM
+
+                                                                         Left Torso  Head (9)  Right Torso
+                                                                               (15)            (15)
+
+          BATTLEMECH                                   RECORD  SHEET
+
+'MECH DATA
+
+Type: Cicada CDA-3MA
+
+Movement Points:            Tonnage: 40
+ Walking: 8                 Base To-Hit: 4
+ Running: 12
+
+Weapons Inventory                   To-Hit Modifier
+                                      +0 +2 +4
+Qty Type               Loc
+                            Dmg Sht Med Lng
+
+1 Medium Laser RA           5      3  6 9
+                                      6 9
+1 Medium Laser LA           5      3  13 15                               Left Arm   Center    Right Arm
+                                      2 3                                   (12)     Torso        (12)
+1 Snub-Nose PPC RT 10/8/5 (V) 9                                                       (17)
+                                                                         Left Leg                Right Leg
+1 Small Pulse Laser CT 3 (P, AI) 1                                         (20)                     (20)
+
+'MECH HIT LOCATIONS
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11
+
+6 Right Torso               12                                 Damage    �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                               Transfer         are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                                 Diagram                Permission to photocopy for personal use.
+
+Cut along dotted line
+
+                                                                         TM
+
+                                                                                                  ARMOR DIAGRAM
+
+                                                                         Left Torso  Head (9)  Right Torso
+                                                                               (14)            (14)
+
+                       BATTLEMECH                      RECORD  SHEET
+
+'MECH DATA
+
+Type: Hermes II HER-5SA
+
+Movement Points             Tonnage: 40
+ Walking: 6                 Base To-Hit: 4
+ Running: 9
+
+Weapons Inventory                     To-Hit Modifier
+
+Qty Type               Loc               +0 +2 +4
+                              Dmg Sht Med Lng
+1 Large Pulse Laser RA
+                              9 (P) 3 7 10
+1 Flamer               LA     2 (AI) 1 2 3
+                             5/Sht, 6 13 20
+1 Ultra AC/5           RT   R2 (R/C)                                                 Center
+                                                                                     Torso
+Ammo Type                   Shots                                         Left Arm    (16)     Right Arm
+Ultra AC/5                   20                                             (11)                  (11)
+
+'MECH HIT LOCATIONS                                                      Left Leg                Right Leg
+                                                                           (19)                     (19)
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11
+
+6 Right Torso               12                                 Damage    �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                               Transfer         are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                                 Diagram                Permission to photocopy for personal use.
+
+
+                                                                                   TM
+
+                                                                                                          ARMOR DIAGRAM
+
+                                                                                                                            Front (40)
+
+                       Comabt Vehicle RECORD SHEET                                                                                            Left Side (39)                       Right Side (39)
+
+VEHICLE DATA                                         COMBAT VEHICLE HIT LOCATIONS
+
+Type: Rommel Tank           Tonnage: 65              2D6 Location  2D6 Location    2D6  Location
+                            Base To-Hit: 4                                               Turret
+   Movement Points:                                  2  Rear       6  Front        10    Turret
+    Crusing: 4                                                                            Rear
+    Flanking: 6                                      3  Front      7  Front        11
+
+                                                     4  Front      8  Front        12                                                                           Turret
+                                                                                                                                                                 (40)
+                                                     5 Right Side  9 Left Side
+                                                                                                                                                              Rear (26)
+Weapons Inventory                   To-Hit Modifier  Every time an attack strikes this location (regardless of the attack's Damage Value),
+                                      +0 +2 +4       subtract 1 from the target unit's Cruising MP (refigure the Flank MP by multiplying
+Qty Type               Loc                           Cruising MP by 1.5 and rounding up). All modifiers are cumulative and are applied
+                            Dmg Sht Med Lng          during the End Phase of a turn. If a unit's Cruising MP is reduced to 0, it cannot move
+1 Autocannon/20 T                                    for the rest of the game.
+                             20 3 6 9
+
+1 Small Laser          F    3      1 2 3
+
+Ammo Type                   Shots
+Autocannon/20                20
+
+                       �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+Cut along dotted line
+
+                                                                                   TM
+
+                                                                                                          ARMOR DIAGRAM
+
+                                                                                                                            Front (17)
+
+                       Comabt Vehicle RECORD SHEET                                                                                            Left Side (5)                        Right Side (5)
+
+VEHICLE DATA                                         COMBAT VEHICLE HIT LOCATIONS
+
+Type: Saladin Assault Hover Tank
+
+Movement Points:            Tonnage: 35              2D6 Location  2D6 Location    2D6  Location
+ Crusing: 8                 Base To-Hit: 4                                               Turret
+ Flanking: 12                                        2  Rear       6  Front        10    Turret
+                                                                                          Rear
+                                                     3  Front      7  Front        11
+
+                                                     4  Front      8  Front        12
+
+                                                     5 Right Side  9 Left Side
+
+Weapons Inventory                   To-Hit Modifier  Every time an attack strikes this location (regardless of the attack's Damage Value),
+                                      +0 +2 +4       subtract 1 from the target unit's Cruising MP (refigure the Flank MP by multiplying
+Qty Type               Loc                           Cruising MP by 1.5 and rounding up). All modifiers are cumulative and are applied
+                            Dmg Sht Med Lng          during the End Phase of a turn. If a unit's Cruising MP is reduced to 0, it cannot move
+1 Autocannon/20 F                                    for the rest of the game.
+                             20 3 6 9
+
+Ammo Type                   Shots
+Autocannon/20                15
+
+                                                                                                                                                              Rear (5)
+
+                       �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+
+                                                                                      TM
+
+                                                                                                             ARMOR DIAGRAM
+
+                                                                                                                               Front (42)
+
+                       Comabt Vehicle RECORD SHEET                                                                                               Left Side (40)                    Right Side (40)
+
+VEHICLE DATA                                            COMBAT VEHICLE HIT LOCATIONS
+
+Type: Rommel Tank (Guass Variant)
+
+Movement Points:            Tonnage: 65                 2D6 Location  2D6 Location    2D6  Location
+ Crusing: 4                 Base To-Hit: 4                                                  Turret
+ Flanking: 6                                            2  Rear       6  Front        10    Turret
+                                                                                             Rear
+                                                        3  Front      7  Front        11
+
+                                                        4  Front      8  Front        12                                                                           Turret
+                                                                                                                                                                    (40)
+                                                        5 Right Side  9 Left Side
+                                                                                                                                                                 Rear (26)
+Weapons Inventory                   To-Hit Modifier     Every time an attack strikes this location (regardless of the attack's Damage Value),
+                                      +0 +2 +4          subtract 1 from the target unit's Cruising MP (refigure the Flank MP by multiplying
+Qty Type               Loc                              Cruising MP by 1.5 and rounding up). All modifiers are cumulative and are applied
+                            Dmg Sht Med Lng             during the End Phase of a turn. If a unit's Cruising MP is reduced to 0, it cannot move
+1 Gauss Rifle          T                                for the rest of the game.
+                             15 7 15 22
+
+2 Medium Laser T            5         3 6 9
+
+2 Machine Gun          T 2 (AI) 1 2 3
+
+2 Machine Gun          F 2 (AI) 1 2 3
+
+1 Machine Gun          R 2 (AI) 1 2 3
+
+Ammo Type                   Shots
+Gauss Rifle                  16
+Machine Gun                  100
+
+                       �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+Cut along dotted line
+
+                                                                                      TM
+
+                                                                                                             ARMOR DIAGRAM
+
+                                                                                                                               Front (15)
+
+                       Comabt Vehicle RECORD SHEET                                                                                               Left Side (8)                     Right Side (8)
+
+VEHICLE DATA                                            COMBAT VEHICLE HIT LOCATIONS
+
+Type: Saladin (Ultra Variant)
+
+Movement Points:            Tonnage: 35                 2D6 Location  2D6 Location    2D6  Location
+ Crusing: 8                 Base To-Hit: 4                                                  Turret
+ Flanking: 12                                           2  Rear       6  Front        10    Turret
+                                                                                             Rear
+                                                        3  Front      7  Front        11
+
+                                                        4  Front      8  Front        12
+
+                                                        5 Right Side  9 Left Side
+
+Weapons Inventory                      To-Hit Modifier  Every time an attack strikes this location (regardless of the attack's Damage Value),
+                                         +0 +2 +4       subtract 1 from the target unit's Cruising MP (refigure the Flank MP by multiplying
+Qty Type               Loc                              Cruising MP by 1.5 and rounding up). All modifiers are cumulative and are applied
+                              Dmg Sht Med Lng           during the End Phase of a turn. If a unit's Cruising MP is reduced to 0, it cannot move
+1 Ultra AC/20          F                                for the rest of the game.
+                            20/Sht, 3 7 10
+
+                            R2 (R/C)
+
+Ammo Type                   Shots                                                                                                                                Rear (5)
+Ultra AC/20                  10
+
+                       �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+
+                                                  TM                                                                                                                                                                                      TM
+
+Battle Armor RECORD SHEET                                                                                                                                     Conventional Infantry RECORD SHEET
+
+BATTLE ARMOR DATA                                                                                                                                             CONVENTIONAL INFANTRY DATA
+
+Type: Infiltrator Mk II                                                                                                                                       Type: Rifle, Energy (Motorized) Platoon
+
+Movement Points: 3       Base To-Hit: 4                                                                                                                       Movement Points: 3  Base To-Hit: 4
+
+Weapons Inventory                To-Hit Modifier                                                                                                              Weapon Type Range in Hexes (To-Hit Modifier)
+Qty Type                           +0 +2 +4                                                                                                                                           0 1 2 3 4 5 6 7 89
+ 1 Magshot Guass Rifle
+                         Dmg Sht Med Lng                                                                                                                      Rifle, Energy  -2 0 0 +2 +2 +4 +4 -- -- --
+
+                         2  3 6 9                                                                                                      Cut along dotted line  Maximum Weapon Damage* per Number of Troopers
+
+                                                                                                                                                              28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+                                                                                                                                                              8 8 7 7 7 6 6 6 6 5 5 5 4 4 4 4 3 3 3 3 2 2 2 1 1 1 1 0
+
+                                                                                                                                                                       *Damage is always applied in 2-point Damage Value groupings.
+
+                                                                                                                                                              28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+
+�2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of                                                                                 �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of
+    WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.                                                                                  WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+Cut along dotted line                                                                                                                                                                                                                     TM
+
+                                                                                                                                   TM
+
+Battle Armor RECORD SHEET                                                                                                                                     Conventional Infantry RECORD SHEET
+
+BATTLE ARMOR DATA                                                                                                                                             CONVENTIONAL INFANTRY DATA
+
+Type: Infiltrator Mk II                                                                                                                                       Type: Machine Gun (Motorized) Platoon
+
+Movement Points: 3       Base To-Hit: 4                                                                                                                       Movement Points: 3  Base To-Hit: 4
+
+Weapons Inventory                To-Hit Modifier                                                                                                              Weapon Type Range in Hexes (To-Hit Modifier)
+Qty Type                           +0 +2 +4                                                                                                                                           0 1 2 3 4 5 6 7 89
+ 1 Magshot Guass Rifle
+                         Dmg Sht Med Lng                                                                                                                      Machine Gun -2 0 +2 +4 -- -- -- -- -- --
+
+                         2  3 6 9                                                                                                                             Maximum Weapon Damage* per Number of Troopers
+
+                                                                                                                                       Cut along dotted line  28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+                                                                                                                                                              16 15 15 14 13 13 12 12 11 11 10 10 9 8 8 7 7 6 6 5 4 4 3 3 2 2 1 1
+
+                                                                                                                                                                       *Damage is always applied in 2-point Damage Value groupings.
+
+                                                                                                                                                              28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+
+�2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of                                                                                 �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of
+    WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.                                                                                  WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+
+                                                  TM                                                                                                                                                                                    TM
+
+Battle Armor RECORD SHEET                                                                                                                                   Conventional Infantry RECORD SHEET
+
+BATTLE ARMOR DATA                                                                                                                                           CONVENTIONAL INFANTRY DATA
+
+Type: Infiltrator Mk II                                                                                                                                     Type: Rifle, Energy (Motorized) Platoon
+
+Movement Points: 3       Base To-Hit: 4                                                                                                                     Movement Points: 3  Base To-Hit: 4
+
+Weapons Inventory                To-Hit Modifier                                                                                                            Weapon Type Range in Hexes (To-Hit Modifier)
+Qty Type                           +0 +2 +4                                                                                                                                         0 1 2 3 4 5 6 7 89
+ 1 Magshot Guass Rifle
+                         Dmg Sht Med Lng                                                                                                                    Rifle, Energy  -2 0 0 +2 +2 +4 +4 -- -- --
+
+                         2  3 6 9                                                                                                    Cut along dotted line  Maximum Weapon Damage* per Number of Troopers
+
+                                                                                                                                                            28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+                                                                                                                                                            8 8 7 7 7 6 6 6 6 5 5 5 4 4 4 4 3 3 3 3 2 2 2 1 1 1 1 0
+
+                                                                                                                                                                     *Damage is always applied in 2-point Damage Value groupings.
+
+                                                                                                                                                            28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+
+�2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of                                                                               �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of
+    WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.                                                                                WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+Cut along dotted line                                                                                                                                                                                                                   TM
+
+                                                                                                                                 TM
+
+Battle Armor RECORD SHEET                                                                                                                                   Conventional Infantry RECORD SHEET
+
+BATTLE ARMOR DATA                                                                                                                                           CONVENTIONAL INFANTRY DATA
+
+Type: Infiltrator Mk II                                                                                                                                     Type: Machine Gun (Motorized) Platoon
+
+Movement Points: 3       Base To-Hit: 4                                                                                                                     Movement Points: 3  Base To-Hit: 4
+
+Weapons Inventory                To-Hit Modifier                                                                                                            Weapon Type Range in Hexes (To-Hit Modifier)
+Qty Type                           +0 +2 +4                                                                                                                                         0 1 2 3 4 5 6 7 89
+ 1 Magshot Guass Rifle
+                         Dmg Sht Med Lng                                                                                                                    Machine Gun -2 0 +2 +4 -- -- -- -- -- --
+
+                         2  3 6 9                                                                                                                           Maximum Weapon Damage* per Number of Troopers
+
+                                                                                                                                     Cut along dotted line  28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+                                                                                                                                                            16 15 15 14 13 13 12 12 11 11 10 10 9 8 8 7 7 6 6 5 4 4 3 3 2 2 1 1
+
+                                                                                                                                                                     *Damage is always applied in 2-point Damage Value groupings.
+
+                                                                                                                                                            28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+
+�2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of                                                                               �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of
+    WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.                                                                                WizKids, Inc. All Rights Reserved. Permission to photocopy for personal use.
+
+
+                       ATTACK MODIFIERS TABLE (ALL UNITS)
+
+All Weapon Attacks           Modifier                 All Weapon Attacks              Modifier
+
+Attacker                                              Target                             0       CLUSTER HITS TABLE
+                                                                                        +1
+Movement (all modifiers are cumulative)*                 Movement                       +2
+                                                                                        +3
+       Stationary            None                                Moved 0-2              +4       Die Roll
+                                                                    hexes               +5
+                                                                                        +6       (2D6) 2      3  4
+                                                                 Moved 3-4
+       Walked                +1                                     hexes                    +1  2         1  1  2
+
+       Ran                   +2                                  Moved 5-6                       3         1  1  2
+                                                                    hexes
+Terrain                                                                                          4         1  1  2
+                                                                 Moved 7-9
+       Light Woods           +1 per intervening hex;                hexes                        5         1  2  2
+                                  +1 if target in
+                                   Light Woods                 Moved 10-17                       6         1  2  2
+                                                                    hexes
+                             +2 per intervening hex;                                             7         1  2  3
+                                  +2 if target in              Moved 18-24
+       Heavy Woods                Heavy Woods                       hexes                        8         2  2  3
+
+                                                                 Moved 25+                       9         2  2  3
+                                                                    hexes
+Range                                                                                            10        2  3  3
+                                                         Battle armor infantry unit
+       Short                 None                                                                11        2  3  4
+                                                               (only applies to non-
+       Medium                +2                                infantry attackers)               12        2  3  4
+
+       Long                  +4
+
+*Does not apply to infantry
+
+Cut along dotted line
+
+                       ATTACK MODIFIERS TABLE (ALL UNITS)
+
+All Weapon Attacks           Modifier                 All Weapon Attacks              Modifier
+
+Attacker                                              Target                             0       CLUSTER HITS TABLE
+                                                                                        +1
+Movement (all modifiers are cumulative)*                 Movement                       +2
+                                                                                        +3
+       Stationary            None                                Moved 0-2              +4       Die Roll
+                                                                    hexes               +5
+                                                                                        +6       (2D6) 2      3  4
+                                                                 Moved 3-4
+       Walked                +1                                     hexes                    +1  2         1  1  2
+
+       Ran                   +2                                  Moved 5-6                       3         1  1  2
+                                                                    hexes
+Terrain                                                                                          4         1  1  2
+                                                                 Moved 7-9
+       Light Woods           +1 per intervening hex;                hexes                        5         1  2  2
+                                  +1 if target in
+                                   Light Woods                 Moved 10-17                       6         1  2  2
+                                                                    hexes
+                             +2 per intervening hex;                                             7         1  2  3
+                                  +2 if target in              Moved 18-24
+       Heavy Woods                Heavy Woods                       hexes                        8         2  2  3
+
+                                                                 Moved 25+                       9         2  2  3
+                                                                    hexes
+Range                                                                                            10        2  3  3
+                                                         Battle armor infantry unit
+       Short                 None                                                                11        2  3  4
+                                                               (only applies to non-
+       Medium                +2                                infantry attackers)               12        2  3  4
+
+       Long                  +4
+
+*Does not apply to infantry
+
+
+'MECH AND VEHICLE MOVEMENT                                                    NON-INFANTRY WEAPON DAMAGE
+             COST TABLE                                                            AGAINST INFANTRY TABLE
+
+Movement Action/Terrain Type MP Cost Per Hex/Terrain Cost                     Weapon Type              Number of Conventional Troops Hit
+
+Cost to Enter Any Hex                          1                              Direct Fire [DB/DE]
+                                                                              (Ballistic or Energy)
+Terrain Cost When Entering New Hex                                                                     Damage Value/10
+
+Clear                                   +0                                    Cluster [C] (Ballistic)  Damage Value/10 + 1
+
+Light Woods                             +1                                    Pulse* [P]               Damage Value/10 + 2
+
+Heavy Woods                             +2                                    Anti-Infantry [AI]       See Burst-Fire Weapons Table
+
+Movement Action                                                               *Except Small Pulse Laser, which is treated as a Burst-Fire Weapon.
+                                                                              Round all fractions up.
+Facing Change                       1/hexside
+
+Note: Hover and Wheeled Vehicles cannot enter light woods hexes; no vehicles
+   can enter heavy woods hexes.
+
+INFANTRY MOVEMENT COST TABLE                                                  BURST-FIRE WEAPON DAMAGE VS.
+                                                                              CONVENTIONAL INFANTRY TABLE
+
+                                                                              Weapon                   Damage Vs. Conventional Infantry
+
+Movement Action/Terrain Type  MP Cost Per Hex/Terrain Cost                    Small Pulse Laser        2D6
+
+Cost to Enter Any Hex (regardless of terrain)     1                           Machine Gun              2D6
+
+Movement Action                                                               Flamer                   4D6
+
+Facing Change: Infantry have no facing
+
+Cut along dotted line
+
+'MECH AND VEHICLE MOVEMENT                                                    NON-INFANTRY WEAPON DAMAGE
+             COST TABLE                                                            AGAINST INFANTRY TABLE
+
+Movement Action/Terrain Type MP Cost Per Hex/Terrain Cost                     Weapon Type              Number of Conventional Troops Hit
+
+Cost to Enter Any Hex                          1                              Direct Fire [DB/DE]
+                                                                              (Ballistic or Energy)
+Terrain Cost When Entering New Hex                                                                     Damage Value/10
+
+Clear                                   +0                                    Cluster [C] (Ballistic)  Damage Value/10 + 1
+
+Light Woods                             +1                                    Pulse* [P]               Damage Value/10 + 2
+
+Heavy Woods                             +2                                    Anti-Infantry [AI]       See Burst-Fire Weapons Table
+
+Movement Action                                                               *Except Small Pulse Laser, which is treated as a Burst-Fire Weapon.
+                                                                              Round all fractions up.
+Facing Change                       1/hexside
+
+Note: Hover and Wheeled Vehicles cannot enter light woods hexes; no vehicles
+   can enter heavy woods hexes.
+
+INFANTRY MOVEMENT COST TABLE                                                  BURST-FIRE WEAPON DAMAGE VS.
+                                                                              CONVENTIONAL INFANTRY TABLE
+
+                                                                              Weapon                   Damage Vs. Conventional Infantry
+
+Movement Action/Terrain Type  MP Cost Per Hex/Terrain Cost                    Small Pulse Laser        2D6
+
+Cost to Enter Any Hex (regardless of terrain)     1                           Machine Gun              2D6
+
+Movement Action                                                               Flamer                   4D6
+
+Facing Change: Infantry have no facing
+
+
+              CICADA  ENFORCER  HERMES II  HUNCHBACK  SALADIN  ROMMEL     SALADIN          ROMMEL        INFANTRY  BATTLE ARMOR  INFANTRY  BATTLE ARMOR
+               REAR     REAR      REAR        REAR     REAR     REAR   (ULTRA VARIANT)  (GAUSS VARIANT)
+
+                                                                            REAR             REAR
+
+              CICADA  ENFORCER  HERMES II  HUNCHBACK  SALADIN  ROMMEL     SALADIN          ROMMEL        INFANTRY  BATTLE ARMOR  INFANTRY  BATTLE ARMOR
+              FRONT     FRONT     FRONT       FRONT    FRONT    FRONT  (ULTRA VARIANT)  (GAUSS VARIANT)
+
+                                                                           FRONT            FRONT
+
+CUT HERE
+   FOLD HERE
+
+
+CLASSIC BATTLETECH TOTAL WARFARETM                                                                                                                                          35101
+
+   The product of more than twenty years of gaming experience, Total WarfareTM pres-        IRON WIND METALS
+ents the rules of the Classic BattleTech� game system as never before. For the first time,
+all the rules for various units that have a direct impact on the deadly battlefields of
+the thirty-first century appear in a unified rules set: from BattleMechs to ProtoMechs,
+Combat Vehicles to Support Vehicles, infantry to aerospace fighters and DropShips.
+Interwoven and meticulously updated, Total Warfare provides the most detailed and
+comprehensive rules set published to date for BattleTech--the perfect companion for
+standard tournament play. Stock Number: 35101
+
+TECHNICAL READOUT: 3058 UPGRADETM
+
+                                                             The ultimate guide-
+                                                          books to the weaponry
+                                                          and war machines of
+                                                          the 31st century,
+                                                          BattleTech Techni-
+                                                          cal Readouts provide
+                                                          descriptions of the
+                                                          BattleMechs, Combat
+                                                          and Support Vehicles,
+                                                          aerospace fighters and
+                                                          ships of the BattleTech
+                                                          universe. Each fully
+                                                          illustrated entry in these
+                                                          indispensable reference
+
+books  contains  complete  BattleTech  game  statistics.
+
+Classic BattleTech Technical Readout: 3058 Upgrade features long-lost
+
+Star League designs updated to the current era, including notable MechWar-
+
+riors/crews, as well as new variants and more. Stock Number: 35015
+
+                                             MAP SET                                     Iron Wind Metals produces a complete line of metal miniatures
+                                                                                      for almost any type of Classic BattleTech play; including miniatures
+                                             COMPLATION 1TM                           for the 'Mechs, vehicles and battle armor presented
+                                                                                      in Technical Readout: 3058 Upgrade.
+                                                Classic BattleTech Map Set
+                                             Compilation #1 contain nu-                  If you would like to play these quick-start rules using metal miniatures,
+                                             merous 24 full-color, 17" x              the four 'Mechs can be ordered from Iron Wind Metals, through your
+                                             22" playing maps, providing              local game store, using the following product code: 10-027 $29.95
+                                             a plethora of choices when               Beginner Set 7 (contains one each: Enforcer, Hunchback, Hermes II,
+                                             playing any type of Classic              Cicada). Additional vehicle and infantry miniatures, coinciding with those
+                                             BattleTech game, with each               units found in these quick-start rules, can also be ordered.
+                                             terrain hex clearly marked
+                                             on the map. Each map also                   For more information, visit www.ironwindmetals.com.
+                                             comes with a blank hex-grid
+                                             on the back, allowing play-
+                                             ers to generate their own
+                                             maps.
+                                             Stock Number: 10977
+
+                          TO LEARN MORE ABOUT THE EXCITING WORLD OF
+                     CLASSIC BATTLETECH, VISIT WWW.CLASSICBATTLETECH.COM
+
+                                       Visit your local game store to purchase the Classic BattleTech items you're looking for; if they do not have
+                                   an item, order it through them (feel free to let the store know about www.fanprogames.com, where they
+                                   can find a complete list of distributors used by FanPro LLC). Players can also send a request letter to Studio 2
+                                   Publishing, 1828 Midpark Rd., Suite I, Knoxville, TN 37921, or call our sales team at 262-740-2504 to receive a
+                                   catalog of products available through direct mail order.
+
+       �2006 WizKids, Inc. All Rights Reserved. Classic BattleTech, BattleTech, BattleMech, 'Mech, MechWarrior, and WK Games
+                are registered trademarks and/or trademarks of WizKids, Inc. in the United States and/or other countries.

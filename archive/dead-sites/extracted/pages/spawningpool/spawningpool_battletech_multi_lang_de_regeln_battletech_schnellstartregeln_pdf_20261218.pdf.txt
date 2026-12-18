@@ -1,0 +1,669 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Regeln/Battletech-Schnellstartregeln.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_regeln_battletech_schnellstartregeln_pdf_20261218.pdf
+TITLE: Battletech-Schnellstartregeln.pdf
+
+RARA
+
+      Haus Kurita nutzt seinen Vorteil gegen eine verteidigende Haus Steiner Streitmacht.
+
+  Wir schreiben das 31. Jahrhundert.
+    Eine Zeit endloser Kriege, die auf
+          allen von der Menschheit
+        besiedelten Planeten toben.
+
+Wo die Sternenreiche aufeinanderprallen, werden die Schlachten von
+BATTLEMECHS gewonnen oder verloren; 12 Meter gro�e, humanoide
+Metalltitanen, strotzend vor Lasern, Autokanonen und dutzender anderer t�d-
+lichen Waffen; genug Feuerkraft, um einen ganzen H�userblock einzuebnen.
+
+Deine Eliteeinheit aus MECHKRIEGERN steuert diese Giganten in den Kampf,
+die Flagge deiner Nation stolz erhoben, um die Macht und den Ruhm Deines
+Reiches zu vermehren. Unterst�tzungseinheiten aus gepanzerten Fahrzeu-
+gen und Infanterie in Gefechtsr�stungen h�ren auf ihre Befehle, um ihnen
+im Kampf beizustehen und zum ultimativen Sieg zu verhelfen.
+
+Werden sie zu Legenden oder zu namenlosen Opfern?
+
+                Nur Geschick und Gl�ck werden �ber
+                         ihr Schicksal entscheiden!
+
+
+1                                 Inhalt der Box
+
+                     Die BattleTech Einsteigerbox enth�lt alles, was du zum Spielen ben�-
+
+                     tigst. Zus�tzlich bietet sie einen ersten Einblick in das BattleTech-Univer-
+
+                     sum. Bevor du dich in die Schnellstartregeln vertiefst, findest du hier einen
+
+                     kurzen �berblick �ber den Inhalt dieser Box und wie diese Teile ineinan-
+
+                     dergreifen.
+
+                 3   BattleTech Schnellstartregeln                                                  einleitung
+                     Diese h�ltst Du gerade in Deiner Hand. Sie zeigen Dir innerhalb weniger
+      4           5  Minuten, wie Du BattleMechs bewegst, ihre Waffen abfeuerst und so die             schnellstartregeln
+         6  6
+                      `Mechs Deiner Freunde in die Luft jagst.
+   7              2
+                     Datenbl�tter Heft
+                     Dieses 32-seitige Heft enth�lt 5 Schnellstart-Datenbl�tter (in Verbindung
+                     mit den Schnellstart-Tabellen auf einer Seite) sowie 24 Seiten mit vollst�n-
+                     digen Datenbl�ttern, welche zusammen mit dem BattleTech Einsteiger-
+
+                      Regelbuch verwendet werden.
+
+                     Plastikminiaturen
+                     Die Plastikminiaturen aus dieser Box k�nnen sofort verwendet werden.
+                     Schaue nur auf die Illustrationen auf den Schnellstart-Datenbl�ttern und
+
+                      finde die passende Miniatur!
+
+                     BattleTech Einsteiger-Regelbuch
+                     Sobald Du mit den Grundlagen der Bewegungs- und Kampfregeln ver-
+                     traut bist, erkl�rt Dir das Einsteiger-Regelbuch viele weitere Regeln f�r die
+
+                      Bewegung und Gefechte, welche den Spa� im Spiel vergr��ern.
+
+                     Die Innere Sph�re auf einen Blick
+                     Eindrucksvolle Bilder in Verbindung mit einem kurzen geschichtlichen
+                     �berblick, Dossiers �ber die Reiche der Gro�en H�user sowie die Hard-
+                     waredaten f�r die in dieser Box enthaltenen `Mechs verschaffen Dir einen
+
+                      ersten Einblick in das BattleTech Universum.
+
+                     BattleTech Bemalanleitung und Taktiktipps
+                     Der Spielspass wird durch die Benutzung bemalter Plastikminiaturen deut-
+                     lich erh�ht. Die Taktiktipps zeigen Dir, wie Du die Regeln zur erfolgreichen
+
+                      Eroberung der Schlachtfelder einsetzt.
+
+                     Gel�ndekarten
+                     Die Gel�ndekarten repr�sentieren die Schlachtfelder des 31. Jahrhunderts.
+
+                      Auf diesen finden die Gefechte eines BattleTech-Spiels statt.
+
+                     Tabellen-Karten
+                     In Verbindung mit dem Einsteiger-Regelbuch (die Tabellen auf den Karten
+                     finden sich auch in dem Regelbuch) dienen die zwei identischen Papp-
+                     Karten w�hrend des Spiels als schnell greifbare Referenz f�r Dich und
+
+                      Deine Gegner.
+
+                     Poster der Inneren Sph�re
+                     Zur Veranschaulichung des Die Innere Sph�re auf einen Blick zeigt dieses
+                     Poster die Welten und die sie beherrschenden Nationen, die dieses dyna-
+                     mische, lebendige Universum bev�lkern.
+
+                          W�rfel
+
+            8 Zwei sechsseitige W�rfel
+
+                                                                                                    3
+
+
+    Schnellstartregeln                                                           Spielablauf
+
+Diese Schnellstartregeln wurden extra darauf ausgelegt, Dich           BattleTech ist ein rundenbasiertes Spiel. In jeder Runde haben alle
+innerhalb weniger Minuten auf die Schlachtfelder des 31. Jahrhun-      Einheiten auf dem Feld die M�glichkeit, sich zu bewegen und ihre
+derts zu werfen! Lies diese Regeln einmal durch (das dauert nicht      Waffen abzufeuern. Jede Runde besteht aus mehreren kleine-
+lange) und spiele dann sofort das Anf�nger-Trainingsszenario. In       ren Abschnitten, Phasen genannt. In jeder dieser Phasen k�nnen
+diesem kannst Du dann direkt das anwenden, was Du gerade gele-         Spieler eine bestimmte Art von Aktion ausf�hren, wie Bewegen
+sen hast.                                                              oder Schie�en.
+
+Spielfiguren                                                              Jede Runde enth�lt die folgenden Phasen, die in der angegebe-
+                                                                       nen Reihenfolge ausgef�hrt werden.
+Die BattleTech Einsteigerbox enth�lt 24 Plastik-`Mechs. Diese Spiel-
+figuren werden ben�tigt, um die Position, Ausrichtung und Bewe-           Initiativephase
+gung Deiner `Mechs auf den Gel�ndekarten darzustellen.                    Bewegungsphase
+                                                                          Waffeneinsatzphase
+   Das Anf�nger-Trainingsszenario am Ende dieser Regeln zeigt Dir,        Endphase
+welche Plastikminiaturen den jeweiligen Datenbl�ttern entspre-
+chen.                                                                  InitiativEphase
+
+   Einheiten: Der Begriff ,,Einheit" steht in diesen Schnellstartre-   Ein Spieler jeder Seite w�rfelt mit 2W6 und z�hlt die
+geln immer f�r einen `Mech                                             erzielten Augenzahlen zusammen, um auf diese Weise
+                                                                       die Initiative seiner Seite zu bestimmen. Die Seite mit dem
+Schnellstart-Datenbl�tter                                              h�heren Ergebnis verf�gt in dieser Runde �ber die Initiative. Bei
+                                                                       einem gleichen Ergebnis wird erneut gew�rfelt.
+Datenbl�tter werden dazu genutzt, um die Sch�den zu notieren,
+die ein �Mech im Kampf davontr�gt. Zus�tzlich sind dort die Waffen     Bewegungsphase
+und die Geschwindigkeit des �Mechs aufgef�hrt.
+                                                                       Das Team, welches die Initiative verloren hat, w�hlt eine Einheit
+   Die 5 Datenbl�tter (zusammen mit einer Seite Schnellstart-Tabel-    und bewegt diese zuerst.
+len) im vorderen Teil des Datenblatt-Heftes sind die ,,Schnellstart"-
+Versionen, welche zu diesen Schnellstartregeln geh�ren. Von den           Danach bewegt das Team, das die Initiative gewonnen hat, eine
+normalen Datenbl�ttern sind sie einfach dadurch zu unterschei-         Einheit.
+den, dass sie nur eine halbe Seite einnehmen.
+                                                                          Die Bewegung wechselt zwischen den Seiten hin und her, bis alle
+   Wie bei den Plastikminiaturen gibt das Anf�nger-Trainingsszena-     Einheiten bewegt wurden. Jedes Mal, wenn ein Spieler eine Einheit
+rio an, welche Datenbl�tter verwendet werden.                          bewegen muss, kann er frei w�hlen, welche Einheit er bewegt, so
+                                                                       lange sie noch nicht zerst�rt wurde, selbst wenn die einzige Bewe-
+Karten                                                                 gung diejenige ist, dass diese Einheit stehen bleibt.
+
+Bei BattleTech wird auf ca. 56 mal 44 cm gro�en Karten gespielt,       Waffeneinsatzphase
+die in sechsseitige Bereiche unterteilte sind, die Hexe (Kurzform
+f�r ,,Hexagone") genannte werden und die Bewegung sowie den            Das Team, welches die Initiative verloren hat, sucht sich als erstes
+Kampf zwischen Einheiten regeln. Karten k�nnen Fl�sse, Berge,          eine Einheit aus, f�r die er das Waffenfeuer ank�ndigt. Der Spieler
+W�lder, Seen und mehr enthalten.                                       muss jeden Angriff, den er mit den Waffen seiner Einheit durchf�h-
+                                                                       ren will, ansagen. Dabei legt er fest, welche Waffen er auf welches
+W�rfel                                                                 Ziel/welche Ziele abfeuert.
+
+Bei BattleTech werden zwei sechsseitige W�rfel                            Dann sucht sich das Team, welches die Initiative gewonnen hat,
+(2W6) benutzt. Falls die Situation es erfordert,                       eine Einheit aus und k�ndigt das Waffenfeuer dieser Einheit, wie
+dass nur einer benutzt wird, dann wird das in den                      oben beschrieben, an.
+Regeln mit 1W6 angezeigt. Solange es nicht anders
+erw�hnt wird, bedeutet 2W6 immer, dass Du beide W�rfel wirfst             Die Ansagen wechseln zwischen den Teams hin und her, bis
+und ihre Augenzahlen addierst.                                         s�mtliches Waffenfeuer angek�ndigt wurde. Jedes Mal, wenn ein
+                                                                       Spieler an der Reihe ist, kann er sich eine seiner Einheiten aussu-
+   Zur Vereinfachung wird an jeder Stelle der Regeln, welche einen     chen, welche noch nicht zerst�rt wurde. Selbst, wenn seine einzige
+W�rfelwurf erfordern, an der betreffenden Stelle ein W�rfelzeichen     Ansage die ist, dass die Einheit nicht feuert.
+dargestellt.
+                                                                       Waffenfeuer ausf�hren
+   Anmerkung: In diesen Schnellstartregeln m�ssen die Spieler nie
+mit 1W6 w�rfeln.                                                       Die Spieler f�hren ihre Angriffe nacheinander aus. Die Reihenfolge,
+                                                                       in der jede Einheit angreift, ist dem jeweiligen Spieler �berlassen.
+                                                                       Dennoch sollte jede Einheit ihr gesamtes Waffenfeuer abgeschlos-
+                                                                       sen haben, bevor zur n�chsten Einheit �bergegangen wird, da es
+                                                                       dadurch einfacher ist, sich zu merken, welche Waffen bereits gefeu-
+                                                                       ert haben.
+
+
+Abhandlung der Sch�den                                                zus�tzlich zu den in der Tabelle dargestellten BP-Kosten noch eine                           einleitung
+                                                                      weitere Bewegung durchf�hren, die Ausrichtungs�nderung.
+Die Wirkung des Schadens, der durch das Waffenfeuer verursacht                                                                                 schnellstartregeln
+worden ist, tritt ein, nachdem alle Einheiten geschossen haben. Die      Der Spieler beginnt mit den Basiskosten von einem BP beim
+Spieler tragen die Sch�den aber ein, w�hrend die Angriffe ausge-      Betreten eines Hexes. Dann schaut er in der Bewegungskostenta-
+f�hrt werden. Der erhaltene Schaden beeintr�chtigt jedoch nicht       belle nach und addiert die BP dazu, die beim Betreten des Gel�nde-
+die eigenen Angriffe der getroffenen Einheit in dieser Phase. Das     typs oder der Bewegung anfallen. Alle anfallen Modifikatoren sind
+bedeutet, dass eine Einheit ihre angesagten Angriffe durchf�hren      dabei kumulativ. Zum Beispiel verbraucht eine Einheit, die ein offe-
+kann, selbst wenn die jeweilige Waffe oder sogar die gesamte Ein-     nes Hex betritt, einen BP um ein neues Hex zu betreten. Wenn das
+heit zerst�rt wurde. Am Ende der Phase tritt die Wirkung des Scha-    Hex dagegen einen dichten Wald beinhaltet, kostet es 3 BP (1 f�r
+dens dann sofort ein.                                                 ein offenes Feld, +2 f�r den dichten Wald).
+
+Endphase                                                                 Die Wald- und Gel�ndegebiete auf den BattleTech-Karten repr�-
+                                                                      sentieren einen Mix aus Gel�nde, welches auf den bewohnba-
+Die Spieler wiederholen die oben aufgef�hrten Schritte so lange, bis  ren Welten der Inneren Sph�re vorkommt. Die Symbole auf dem
+eine Seite seine Siegbedingungen f�r diese Szenario erreicht hat.     Kartenausschnitt zeigen, welche Gel�ndearten es auf den in den
+Normalerweise gewinnt das Team, das die letzten �berlebenden Ein-
+heiten auf dem Feld hat. Wenn die letzten Einheiten beider Seiten      Schnellstartregeln verwendeten Karten gibt.
+gleichzeitig zerst�rt werden, endet das Gefecht unentschieden.
+                                                                      Offen
+Anmerkung
+                                                                      Offenes Terrain stellt Felder, Wiesen und anderes Grasland dar. Der
+Beachte, dass die in den zur Veranschaulichung der Regeln ver-        Boden ist stabil und kann leicht wellig sein, aber seine H�he �ndert
+wendeten Diagrammen benutzen Bilder einen generischen �Mech           sich nicht merklich von einem Ende zum anderen.
+darstellen. Die Spieler sollten sich durch ein Bild eines speziellen
+�Mechs in einem Beispiel nicht irritieren lassen, wenn die Spielda-      Wenn ein Feld nicht klar mit einem anderem Gel�ndetyp mar-
+ten nicht zu dem Bild passen.
+                                                                       kiert ist, gehe davon aus, dass es sich um ein offenes Feld handelt.
+            Bewegung
+                                                                      Lichter Wald
+Die Einheiten in BattleTech wechseln ihre Ausrichtung und Position
+auf der Karte, indem sie eine von mehreren Bewegungsarten aus-        Terrain, das mit einem lichten Wald markiert ist, ist mit einzelnen bis
+f�hren. W�hrend der Bewegungsphase muss ein Spieler f�r jede          zu zw�lf Meter hohen B�umen bewachsen. Die meisten Einheiten
+Einheit, die er bewegen will, eine Bewegungsart ausw�hlen. F�r        k�nnen solches Terrain nicht so einfach wie offenes Gel�nde pas-
+�Mechs sind diese Gehen oder Rennen.                                  sieren. So lange der Wald nicht relativ gro� ist (beispielsweise meh-
+                                                                      rere Felder bedeckt), k�nnen Einheiten eine Sichtlinie durch einen
+   Wenn ein Spieler an der Reihe ist, eine Einheit zu bewegen, dann
+muss der Spieler ank�ndigen, welche Bewegungsart verwendet             lichten Wald haben (siehe Sichthindernisse auf Seite 7 unter Kampf)
+wird oder dass die Einheit stehen bleibt. Innerhalb der von den
+Regeln gesetzten Grenzen darf der Spieler seine Einheit dann frei     Dichter Wald
+bewegen.
+                                                                      Diese Gel�ndeart ist dicht mit zw�lf Meter hohen B�umen bewach-
+Grundlagen der Bewegung                                               sen, welche die Bewegung in diesem Gebiet stark erschweren.
+                                                                      An dichte W�lder grenzen oft lichte W�lder. Es ist schwierig durch
+Wie auf der Bewegungskostentabelle auf Seite 7 des Datenbl�tter       einen dichten Wald hindurch zu sehen. (siehe Sichthindernisse auf
+Heftes gezeigt, kostet das Betreten eines Hexfeldes immer 1 Bewe-     Seite 7 unter Kampf.)
+gungspunkt (BP). Die Art des Terrains im jeweiligen Hex kann wei-
+tere BP-Kosten hinzuaddieren, wie es aus der Spalte ,,BP-Kosten pro   BEWEGUNGSRICHTUNG
+Hex-/Gel�ndetyp" der Tabelle zu entnehmen ist. 'Mechs k�nnen
+                                                                      Eine Einheit kann das direkt vor oder hinter ihr liegende Hex betre-
+                                                                      ten. Es kann kein anderes Hex betreten werden, ohne vorher die
+                                                                      Ausrichtung der Einheit zu �ndern (siehe Ausrichtung, unten). Das
+                                                                      Diagramm weiter oben zeigt die beiden Hexfelder, die eine Einheit
+                                                                      betreten kann ohne vorher die Ausrichtung zu �ndern.
+
+                                                                                bewegung
+                                                                                 erlaubt
+
+    21                                                                bewegung            bewegung
+3                                                                        nicht               nicht
+
+                                                                       erlaubt             erlaubt
+
+                                                                      bewegung            bewegung
+                                                                         nicht               nicht
+
+                                                                       erlaubt             erlaubt
+
+                                                                                bewegung
+                                                                                 erlaubt
+
+                                                                      � bewegungsrichtungsdiagramm �
+
+                                                                                                                                               5
+
+
+R�ckw�rtsbewegung                                                            BEWEGUNGSARTEN
+
+Im Verlauf der Bewegung kann eine Einheit sich vorw�rts und r�ck-      Bevor der Spieler seine Einheit bewegt, muss er eine der folgenden
+w�rts bewegen (das hei�t, sie kann beide Bewegungen in dersel-         Bewegungsarten ausw�hlen. Die Bewegungsarten k�nnen von
+ben Bewegungsphase machen) und kann, wie der Spieler will, die         einer Einheit nicht innerhalb eines Zuges kombiniert werden.
+Richtung �ndern, sofern sie �ber die ben�tigten BP verf�gt. K�n-
+digt der Mech aber am Anfang seines Zuges an, sich rennend zu          STEHEN BLEIBEN
+bewegen (siehe Rennen, weiter unten), kann er sich zu keinem Zeit-
+punkt dieses Zuges r�ckw�rts bewegen.                                  Erkl�rt der Spieler, dass eine Einheit stehen bleibt, verbleibt die Ein-
+                                                                       heit in dem Feld, in dem sie den Zug begonnen hat. Sie kann keine
+          AUSRICHTUNG                                                  BP ausgeben. Sie bewegt sich nicht, auch nicht um nur die Ausrich-
+                                                                       tung zu �ndern. Stehen bleiben gibt keinen Malus auf eigenes Waf-
+Jedes Hex auf der Karte hat sechs Kanten, genannt Hexseiten. In        fenfeuer und erlaubt Angreifern, ohne Ziel-Bewegungs-Modifikator
+BattleTech muss jede Einheit auf eine Hexseite ausgerichtet sein. Ein  auf die Einheit zu feuern.
+BattleMech ist auf die Seite ausgerichtet, auf die seine F��e zeigen.
+                                                                       GEHEN
+   Die Ausrichtung einer Einheit beeinflusst die Bewegung (siehe
+unten) und den Kampf (siehe Kampf, rechts) und kann nur in der         Erkl�rt der Spieler, dass ein �Mech gehen wird, darf der `Mech
+Bewegungsphase freiwillig ge�ndert werden.                             Bewegungspunkte in H�he seiner Bewegungsrate f�r Gehen ver-
+                                                                       brauchen (Gehen BP). Ein gehender Mech erleidet beim Angreifen
+Richtungs�nderung                                                      einen +1 Modifikator auf seine Zielzahl. Als ein sich bewegendes
+                                                                       Ziel kann ein gehender Mech aber auch schwerer zu treffen sein.
+Die Ausrichtung einer Einheit zu �ndern kostet 1 BP je ge�nderter      Dieser Effekt wird in der Angriffsmodifikatoren Tabelle auf S. 6 des
+Hexseite, ungeachtet der Gel�ndeart des Hexfeldes. Eine 180-Grad       Datenbl�tter Heftes dargestellt und wird n�her im Kapitel Waffen
+Wendung kostet eine Einheit zum Beispiel 3 BP.                         Abfeuern, S. 9 erkl�rt.
+
+b                     b                                                RENNEN
+              c                      c
+                                                                       Ein �Mech kann sich in einem Zug rennend weiter bewegen als im
+a                a                                                     Gehen. Er kann Bewegungspunkte bis zur H�he seiner Rennend
+              d                      d                                 BP ausgeben. Ein rennender Mech erleidet beim Angreifen einen
+                                                                       +2 Modifikator auf seine Zielzahl, daf�r kann ihn seine Geschwin-
+� abbildung 1 �  � abbildung 2 �                                       digkeit zu einem schwieriger zu treffenden Ziel machen. Dieser
+                                                                       Effekt wird in der Angriffsmodifikatoren Tabelle auf S. 6 des Daten-
+ausrichtungs�nderungsdiagramme                                         bl�tter Heftes dargestellt und wird n�her im Kapitel Waffen Abfeu-
+                                                                       ern, S. 9 erkl�rt.
+Im Ausrichtungs�nderungsdiagramm(Abbildung 1) m�chte
+ein Spieler seinen BattleMech von Hex A nach Hex B bewe-                  Ein rennender Mech kann sich nicht r�ckw�rts bewegen.
+gen. Allerdings ist der Mech im Moment auf das Hex C ausge-
+richtet, und kann so nicht direkt das Hex B betreten. Wenn der               BESETZTE FELDER
+Mech, wie in Abbildung 2 gezeigt, seine Ausrichtung �ndert,
+kann er legal Hex B betreten. Diese Richtungs�nderung kostet           In der Bewegungsphase kann eine Einheit Hexfelder, die von einer
+1BP. Wenn der Spieler seinen BattleMech in das Hex D bewegen           befreundeten Einheit besetzt sind, durchqueren. Sie kann aller-
+wollte (ohne r�ckw�rts zu gehen), m�sste der BattleMech seine          dings weder Hexfelder durchqueren, in denen feindliche Einheit
+Ausrichtung um 2 Hexseiten �ndern, was 2 BP kosten w�rde.              stehen, noch ihren Zug in einem Feld beenden, das von einer ande-
+                                                                       ren Einheit besetzt ist.
+
+                                                                                                                                     DFDF
+
+                                                                       COM-2D Commando, Zweites Allianz-Flugregiment (Au�enweltallianz)
+
+
+               KAMPF                                                        Lichte W�lder: Drei oder mehr Hexfelder lichter Wald blockieren                        einleitung
+                                                                         die Sichtlinie. Ein Hexfeld lichter Wald kombiniert mit einem Hex-
+Nachdem alle Spieler die Bewegungsphase beendet haben, begin-            feld dichtem Wald blockiert ebenfalls die Sichtlinie.                 schnellstartregeln
+nen die Einheiten, sich zu beschie�en. Sie f�hren Attacken mit ihrer
+Bewaffnung wie Raketen, Autokanonen oder Lasern durch.                      Dichte W�lder: Zwei oder mehr Hexfelder dichter Wald blockie-
+                                                                         ren die Sichtlinie. Ein Hexfeld dichter Wald kombiniert mit einem
+   In BattleTech verursachen Waffen Sch�den an der Panzerung, die        Hexfeld lichtem Wald blockiert ebenfalls die Sichtlinie.
+jede Einheit sch�tzt. Wenn ein Angriff, oder eine Serie von Angrif-
+fen alle Panzerpunkte (die Kreise auf dem Datenblatt) einer Zone            Andere Einheiten: Andere Einheiten haben keinen Effekt auf die
+zerst�rt, werden die �brigen Schadenspunkte in die n�chst innere         Sichtlinie oder Angriffe.
+Zone weitergeleitet, wie auf dem Schadenstransferdiagramm auf
+den �Mech Schnellstart-Datenbl�ttern gezeigt.                                Das Sichtlinien-Diagramm unten auf der Karte ,,Offenes
+                                                                             Gel�nde #2" illustriert einige Prinzipien der Sichtlinienbestim-
+   Damit eine Einheit eine andere beschie�en kann, muss die                  mung. Der �Mech in Hexfeld A m�chte in dieser Runde einen
+angreifende Einheit eine g�ltige Sichtlinie zum Ziel haben und das           Angriff ausf�hren. Wenn wir die Sichtlinie des �Mechs in Hex-
+Ziel muss sich innerhalb der Reichweite und des Feuerbereiches               feld A zu den anderen �Mechs betrachten, finden wir die fol-
+der Waffen befinden, die der angreifende Spieler einsetzen will. Der         gende Situation vor.
+angreifende Spieler berechnet die Wahrscheinlichkeit eines Treffers          �Mech A hat freie Sichtlinien zu den �Mechs in den Hexfeldern B
+in Abh�ngigkeit von der Entfernung zum Ziel, der Bewegung des                und C, da dort kein Gel�nde im Weg ist.
+Angreifers und des Ziels, dem dazwischenlegenden Gel�nde und                 Die Sichtlinie zu dem �Mech in Hexfeld D verl�uft genau zwi-
+weiteren Faktoren.                                                           schen einem freien Hexfeld und einem lichten Wald. Der ver-
+                                                                             teidigende Spieler w�hlt den lichten Wald als in der Sichtlinie
+ANGRIFFSERKL�RUNG                                                            liegend. Diese Wahl blockiert aber nicht die Sichtlinie, da der
+                                                                             dichte Wald in dem Ziel Hexfeld diese nicht beeinflusst.
+Wie in Spielablauf (siehe S. 4) beschrieben, werden erst alle Angriffe       Die Sichtlinien zu den �Mechs in den Hexfeldern E und F sind
+angesagt, bevor der erste ausgef�hrt wird. In der Waffeneinsatz-             blockiert, da jeweils mindestens ein lichter und ein dichter
+phase werden nur Angriffe ausgef�hrt, die vorher in der Angriffser-          Wald dazwischen liegen.
+kl�rungsphase deklariert wurden. Alle deklarierten Angriffe m�ssen           Du kannst das Diagramm zum �ben der Sichtlinien-Bestim-
+durchgef�hrt werden, auch wenn das designierte Ziel bereits zer-             mung nutzen. Versuche herauszufinden, wie viele Ziele jeder
+st�rt wurde (allerdings kann ein Angriff abgebrochen werden,                 Mech sehen kann, und vergleiche deine Ergebnisse mit den fol-
+wenn der modifizierte Trefferwurf gr��er als 12 ist (siehe modi-             genden, korrekten Ergebnissen: Hex B hat vier Ziele, Hex C hat
+fizierter Trefferwurf, S. 9). Ebenfalls kann ein Spieler keine Angriffe      drei Ziele, Hex D hat f�nf Ziele, Hex E hat drei Ziele und Hex F
+durchf�hren, die er vorher nicht angek�ndigt hat, auch wenn sich             hat zwei Ziele.
+im Spiel die M�glichkeit ergeben sollte.
+                                                                                           � SICHTLINIEN-DIAGRAMM �
+SICHTLINIE
+
+Um einen Angriff zu erkl�ren, muss zwischen dem Angreifer und
+seinem Ziel eine freie Sichtlinie bestehen. Die Sichtlinie zwischen
+zwei Einheiten wird durch eine gerade Linie von der Mitte des Hex-
+felds des Angreifers zur Mitte des Hexfeldes des Verteidigers darge-
+stellt. Jedes Hex, das dabei von der Linie geschnitten wird, liegt in
+der Sichtlinie, selbst wenn sie nur knapp eine Ecke schneidet.
+
+   Verl�uft die Sichtlinie genau zwischen zwei Hexfeldern, entschei-
+det der angegriffene Spieler, welches der beiden Hexfelder in der
+Sichtlinie liegt. Die gew�hlte Seite wird f�r den Rest der Runde f�r
+alle Angriffe zwischen diesen beiden Einheiten genutzt.
+
+   Die Hexfelder, welche durch angreifende und verteidigende Ein-
+heit besetzt sind, beeinflussen die Sichtlinie nicht und sie behin-
+dern auch nie die Sichtlinie.
+
+Sichthindernisse
+
+Wenn sich Gel�nde in der Sichtlinie zwischen Angreifer und Vertei-
+diger befindet, welches tats�chlich von dieser Sichtlinie geschnit-
+ten wird (ausgenommen den beiden Hexen mit dem Angreifer und
+dem Ziel), so spricht man von einem Sichthindernis. Sichthinder-
+nisse haben die folgenden Auswirkungen:
+
+                                                                                                                                               7
+
+
+WAFFENEINSATZ                                                        Munitionsverbrauch
+
+W�hrend der Waffeneinsatzphase nutzen die Spieler die Bewaff-           Wenn die abgefeuerte Waffe munitionsabh�ngig ist (auf dem
+nung ihrer Einheiten f�r den Versuch, dem Ziel Schaden zu zuf�-      Datenblatt unter ,,Munition" vermerkt), muss der Spieler auf dem
+gen. Die unten stehende Liste sollte nicht als Patentrezept f�r die  jeweiligen Datenblatt unter ,,�Mechdaten" einen Schuss Munition
+Durchf�hrung von Angriffen verstanden werden, sondern eher als       abstreichen. Wenn f�r eine Waffe keine Munition mehr vorhanden
+Rahmenwerk, durch das die spezifischen Regeln des Kampfablaufes      ist, kann sie nicht mehr eingesetzt werden.
+im Rest dieses Abschnitts der Schnellstartregeln einfacher zu ver-
+stehen sind.
+
+   Die grobe Reihenfolge solcher Aktionen ist folgenderma�en:
+
+� Eine angreifende Einheit feuert eine Waffe auf eine gegnerische
+
+Einheit.
+
+� Trifft die Waffe, verursacht sie eine bestimmte Menge an Schaden.
+
+� Der Angreifer w�rfelt eine Trefferzone aus.
+
+� Der verteidigende Spieler streicht in dieser Zone eine Anzahl an
+
+Panzerungskreisen aus, die gleich dem verursachten Schaden ist.
+
+� Wird eine Zone zerst�rt, bevor der Schaden vollst�ndig verteilt
+
+ist, wird der restliche Schaden zur n�chst inneren Zone                                                        Schussfelder
+
+   transferiert.                                                              SCHUSS-                          Hat eine angreifende Einheit eine
+                                                                                                               Sichtlinie zu ihrem beabsichtig-
+� Dies wird wiederholt, bis das gesamte Waffenfeuer                           FELD                             ten Ziel, �berpr�ft der angreifende
+                                                                                                               Spieler die Schussfelder der Waffen
+                                                                     SCHUSS-        SCHUSS-                    seiner Einheit, um festzustellen, mit
+                                                                                                               welchen Waffen das Ziel getroffen
+abgehandelt ist.                                                     FELD              FELD                    werden kann (siehe Schussfelder-
+                                                                                                               Diagramm). Die Schussfelder einer
+                                                          SCHUSS-             SCHUSS-        SCHUSS-           Einheit reichen jeweils vom Feld der
+                                                                                                               Einheit selbst bis zu den Spielfeld-
+                                                          FELD                FELD                       FELD  r�ndern. Die Maximalreichweiten
+                                                                                                               der jeweiligen Waffensysteme sind
+Jede Waffe wird einzeln abgefeuert, und es k�nnen                    SCHUSS-        SCHUSS-                    auf den Datenbl�ttern vermerkt.
+
+beliebig viele oder wenig Waffen einer Einheit auf ein               FELD              FELD
+
+Ziel abgefeuert werden, solange die auf den n�chsten
+
+Seiten beschriebenen Regeln eingehalten werden. Wenn
+
+nicht anders beschrieben, kann jede Waffe nur einmal
+
+pro Runde abgefeuert werden. F�r jede Waffe darf nur
+
+ein Angriffswurf je Runde durchgef�hrt werden.
+
+Wenn der Angriff trifft, w�rfelt der angreifende Spie-
+
+ler eine Trefferzone, und der verteidigende Spieler mar-
+
+kiert den Schaden auf dem Datenblatt der entsprechen-
+
+den Einheit.                                              � SCHUSSFELDER-DIAGRAMM �
+
+                  FLFL
+
+                                                DRG-1N Dragon Zweite Schwerter des Lichts (Haus Kurita)
+
+
+Waffen abfeuern                                                         Entfernungsmodifikator                                                                      einleitung
+
+Nachdem ein Spieler �berpr�ft hat, ob eine Sichtlinie zum Ziel          Je weiter das Ziel von der angreifenden Einheit entfernt ist, umso      schnellstartregeln
+besteht und in welchem Schussfeld seiner Waffen es sich befin-          schwieriger ist es zu treffen. Der Entfernungsmodifikator ergibt sich
+det, kann er seine Einheit einen Angriff ausf�hren lassen. Der          aus der Entfernung des Angreifers zum Ziel. Um die Entfernung zu
+angreifende Spieler z�hlt die Hexfelder von seiner Einheit bis zu       bestimmen, muss zun�chst der k�rzeste Weg zwischen Angreifer
+ihrem Ziel, um den Entfernungsmodifikator festzulegen. F�r jede         und Ziel gefunden werden. Anschlie�end werden die Hexfelder,
+Waffe wird �berpr�ft, ob der Schuss durch Faktoren wie Gel�nde,         angefangen beim Hexfeld neben dem Angreifer bis einschlie�lich
+Bewegung, spezielle Waffeneigenschaften usw. erleichtert oder           des Hexfeldes des Zieles, entlang der Sichtlinie gez�hlt. Die Zahl der
+erschwert wird. All diese Faktoren werden zum Basistrefferwurf          Hexe entspricht der Entfernung.
+addiert - das Ergebnis ist der modifizierte Trefferwurf. Je schwieri-
+ger der Schuss aufgrund von Deckung durch Gel�nde oder Bewe-               Die Reichweiten der einzelnen Waffen sind unter ,,Bewaffnung"
+gung ist, desto h�her wird auch der modifizierte Trefferwurf. Der       auf den jeweiligen Datenbl�ttern aufgef�hrt. In dieser Tabelle wird
+Spieler w�rfelt mit 2W6, um zu sehen, ob der Angriff trifft. Wenn       in der Spalte der betreffenden Waffe festgestellt, ob die Entfernung
+das Ergebnis gleich oder h�her dem modifizierten Trefferwurf ist,       nah, mittel oder weit ist. Ein Angriff erh�lt auf nahe Entfernung
+hat der Angriff getroffen.                                              keinen Modifikator, auf mittlere Entfernung einen Modifikator von
+                                                                        +2, und auf weite Entfernung einen Modifikator von +4.
+Basistrefferwurf
+                                                                           Eine Waffe kann kein Ziel treffen, das sich au�erhalb ihrer Maxi-
+Der Basistrefferwurf f�r einen Angriff betr�gt 4.                       malreichweite befindet.
+
+Modifizierter Trefferwurf                                               Bewegung des Angreifers
+
+Der modifizierte Trefferwurf wird aus dem Basistrefferwurf zuz�g-       Ein sich bewegender Angreifer muss beim Zielen seine eigene
+lich s�mtlicher Modifikatoren wie Entfernung, Bewegung, Gel�nde         Bewegung ausgleichen. Daher wird die Zielzahl durch die Bewe-
+und andere Modifikatoren berechnet. Diese Modifikatoren sind            gung des Angreifers modifiziert. Die entsprechenden Modifikato-
+unter Treffermodifikatoren erl�utert (siehe unten).                     ren stehen in der Tabelle auf Seite 7 des Datenbl�tter-Heftes. Der
+                                                                        Bewegungsmodifikator des Angreifers basiert nur auf der Bewe-
+   Ist der modifizierte Trefferwurf h�her als 12, verfehlt der Angriff  gungsart des Angreifers und wird nicht von den verbrauchten BP
+sein Ziel automatisch. Wenn ein Spieler bemerkt, dass der Angriff,      oder den zur�ckgelegten Feldern beeinflusst.
+den er angesagt hat, automatisch verfehlen w�rde, darf er den
+Angriff zur�cknehmen, um dadurch ggf. Munition zu sparen. Er darf       Bewegung des Ziels
+die entsprechende Waffe jedoch nicht auf ein anderes Ziel abfeuern.
+                                                                        Ein sich bewegendes Ziel ist schwieriger zu treffen. Daher wird die
+   Betr�gt der modifizierte Trefferwurf 2 oder weniger, ist der         Zielzahl auch durch die Bewegung des Ziels modifiziert. Die ent-
+Angriff automatisch erfolgreich.                                        sprechenden Modifikatoren stehen in der Tabelle auf Seite 7 des
+                                                                        Datenbl�tter-Heftes. Der Bewegungsmodifikator basiert auf der
+Treffermodifikatoren                                                    Anzahl der betretenen Hexfelder und nicht auf der Zahl der tats�ch-
+                                                                        lich verbrauchten Bewegungspunkte. Falls sich eine Einheit inner-
+Der Basistrefferwurf kann durch verschiedene Faktoren modifiziert       halb einer Runde vorw�rts und r�ckw�rts bewegt hat (Ausrich-
+werden, darunter Entfernung, Gel�nde und Bewegung. Alle Modifi-
+katoren sind kumulativ.
+
+                                                                        DFDF
+
+CDA-2A Cicada, Planetare Miliz Capella (Haus Liao)
+
+                                                                                                                                                9
+
+
+tungs�nderungen nicht mitgerechnet), z�hlen nur die Hexfelder              back betr�gt damit 8 (4 (Basistrefferwurf) + 0 (nahe Entfernung)
+ab dem Feld, in dem die letzte Richtungs�nderung durchgef�hrt              + 2 (Bewegung des Angreifers) + 2 (Bewegung des Ziels) = 8).
+wurde. Wenn sich das Ziel beispielsweise drei Hexfelder zur�ck und
+dann zwei Hexfelder nach vorne bewegt hat, gelten nur die zwei                Der Enforcer feuert seinen schweren Laser auf den Hunch-
+zuletzt zur�ckgelegten Hexfelder f�r den Bewegungsmodifikator              back. Die Entfernung zum Ziel betr�gt 4 Felder, das bedeutet f�r
+des Ziels, der in diesem Fall 0 betr�gt.                                   den schweren Laser nahe Entfernung. Da sich der Enforcer nicht
+                                                                           bewegt hat, erh�lt er auch keinen Bewegungsmodifikator f�r
+   Das Diagramm (unten) veranschaulicht anhand von beispiel-               eigene Bewegung. Der Hunchback hat zwar 5 BP aufgewendet,
+   haft auf die Karte ,,Offenes Gel�nde #1" gesetzten Einheiten die        sich aber nur 2 Felder bewegt. Deshalb entf�llt der Modifikator
+   bisher besprochenen Treffermodifikatoren. Die Cicada hat ihre           f�r die Bewegung des Ziels. Der modifizierte Trefferwurf f�r den
+   Gehbewegung von 8 Feldern genutzt, um von Feld A nach Feld B            schweren Laser des Enforcer betr�gt damit 4 (4 (Basistrefferwurf)
+   zu gelangen. Obwohl die Cicada daf�r 7 BP aufgewendet hat, hat          + 0 (nahe Entfernung) + 0 (Bewegung des Angreifers) + 0 (Bewe-
+   sie sich tats�chlich nur 5 Felder bewegt, wie in der Abbildung dar-     gung des Ziels) = 4).
+   gestellt (sie hat 2 Ausrichtungs�nderungen gemacht). Der Hun-
+   chback musste laufen, um von Feld C nach Feld D zu gelangen          Gel�ndemodifikatoren
+   und der Cicada frontal gegen�ber zu stehen. Dazu ben�tigte er 5
+   BP, hat sich aber tats�chlich nur 2 Felder weit bewegt (3 Ausrich-   Das Gel�nde kann die Trefferwahrscheinlichkeit eines Schusses
+   tungs�nderungen). Der Enforcer in Feld E hat sich nicht bewegt.      beeinflussen, indem es den Angreifer zwingt, etwaige Sichthin-
+                                                                        dernisse zu ber�cksichtigen. Im Folgenden werden die einzelnen
+      Die Cicada feuert mit zwei mittelschweren Lasern auf den          Gel�ndemodifikatoren vorgestellt.
+   Enforcer. Das Ziel ist 4 Felder entfernt, das entspricht mittlerer
+   Entfernung f�r die M-Laser und bedeutet einen Entfernungsmo-            Lichter Wald: Wenn das Ziel sich in einem Feld mit lichtem Wald
+   difikator von +2. Die Cicada ist in dieser Runde gegangen, damit     befindet, wird +1 zum Trefferwurf hinzugez�hlt. Zus�tzlich wird
+   betr�gt der Bewegungsmodifikator des Angreifers +1. Das Ziel         der Trefferwurf f�r jedes Feld mit lichtem Wald, das sich zwischen
+   selbst hat sich nicht bewegt. Der Basistrefferwurf betr�gt 4, also   Angreifer und Ziel befindet, mit +1 modifiziert (Der Wald muss ein
+   liegt der modifizierte Trefferwurf bei 7 (4 (Basistrefferwurf) + 2   Sichthindernis darstellen, wie unter Sichtlinien auf S.7 erl�utert).
+   (mittlere Entfernung) + 1 (Bewegung des Angreifers) + 0 (Bewe-
+   gung des Ziels) = 7).                                                   Dichter Wald: Wenn das Ziel sich in einem Feld mit dichtem
+                                                                        Wald befindet, wird +2 zum Trefferwurf hinzugez�hlt. Zus�tzlich
+      Der Hunchback attackiert die Cicada mit seiner AK/20. Das Ziel    wird die Zielzahl f�r jedes Feld mit dichtem Wald, das sich zwischen
+   ist 2 Felder entfernt, was f�r die AK/20 nahe Entfernung bedeu-      Angreifer und Ziel befindet, mit +2 modifiziert (Der Wald muss ein
+   tet. Der Hunchback ist in dieser Runde gerannt und erh�lt damit      Sichthindernis darstellen, wie unter Sichtlinien auf S.7 erl�utert).
+   einen Bewegungsmodifikator von +2. Die Cicada hat sich 5 Felder      Wenn sich mehr als ein Feld mit dichtem Wald zwischen Angrei-
+   bewegt, was einen Modifikator f�r die Bewegung des Ziels von +2      fer und Ziel befindet, ist die Schusslinie blockiert. Das gleiche gilt,
+   bedeutet. Der modifizierte Trefferwurf f�r die AK/20 des Hunch-      wenn sich ein Hex mit dichtem und ein Hex mit lichtem Wald in der
+                                                                        Sichtlinie befinden.
+
+              +1 Ziel-
+            Bewegung
+
+                              +2 Ziel-
+                            Bewegung
+
+  +0 Ziel-
+Bewegung
+
+CICADA        +0 Ziel-                                                  ENFORCER
+            Bewegung
+                                                                            +0 Ziel-
+                                                                          Bewegung
+
+                        HUNCHBACK
+
+            � Ziel-Bewegungs- Diagramm �
+
+
+Mehrere Ziele                                                          1. Verf�gt die Trefferzone �ber Panzerung?                                                   einleitung
+
+Eine Einheit kann nicht auf mehr als ein Ziel innerhalb einer Runde       Ja: Auf dem Panzerungsdiagramm wird f�r jeden erlittenen              schnellstartregeln
+feuern.                                                                Schadenspunkt ein Panzerpunkt (-kreis) abgestrichen, bis entwe-
+                                                                       der der gesamte Schaden eingetragen wurde oder die gesamte
+Trefferwurf                                                            Panzerung in der entsprechenden Trefferzone zerst�rt ist. Fahre mit
+                                                                       Schritt 2 fort.
+Sobald ein Spieler alle Modifikatoren f�r den Angriff
+bestimmt hat, f�hrt der Spieler einen Trefferwurf                         Nein: Fahre mit Schritt 2 fort.
+durch. Der angreifende Spieler w�rfelt dabei f�r jede einge-
+setzte Waffe separat mit 2W6. Wenn das Ergebnis gleich oder h�her      2. Sind noch Schadenspunkte �brig?
+dem modifizierten Trefferwurf ist, ist der Angriff erfolgreich.
+                                                                          Ja: Die �brig gebliebene Schadenspunkte werden zur Panzerung
+   Die Reihenfolge, in der die angesagten Angriffe einer Einheit aus-  der n�chsten, zentraler gelegenen Trefferzone weitergeleitet (Siehe
+gef�hrt werden, wird vom angreifenden Spieler bestimmt.                Schadenstransferdiagramm auf jedem �Mech Datenblatt). Fahre mit
+                                                                       Schritt 1 fort, um den �brig gebliebenen Schaden zuzuordnen.
+Trefferzone
+                                                                          Nein: Der Angriff ist beendet.
+F�r jeden erfolgreichen Angriff muss der angreifende Spieler die
+genaue Trefferzone des Angriffs bestimmen.                             SCHADENSWEITERLEITUNG
+
+Bestimmung der Trefferzone                                             BattleMechs k�nnen die Zerst�rung jeder Trefferzone, mit Aus-
+                                                                       nahme des Kopfes oder der Torso-Mitte, �berstehen. Ist eine Tref-
+Um die Trefferzone zu bestimmen, w�rfelt der                           ferzone zerst�rt und dieselbe Trefferzone wird nochmals getroffen,
+angreifende Spieler mit 2W6 und schl�gt das Ergeb-                     oder es sind noch nicht zugeordnete Schadenspunkte von dem
+nis auf der Trefferzonentabelle nach, die auf dem Daten-               Treffer, der die Trefferzone zerst�rt hat, �brig, so werden diese zur
+blatt jeder Einheit zu finden ist.                                     n�chsten zentraler gelegenen Trefferzone weitergeleitet.
+
+Schaden                                                                   Dieses Prinzip wird auf dem Schadenstransferdiagramm auf jedem
+                                                                       �Mech Datenblatt dargestellt. Schaden f�r zerst�rte Arme oder zer-
+Jeder erfolgreiche Angriff verursacht Schaden. Jede Waffe verur-       st�rte Beine wird zum Seitentorso der entsprechenden Seite wei-
+sacht einen bestimmten Schaden, den sogenannten Schadenswert.          tergeleitet (Sch�den vom linken Arm oder Bein werden zum linken
+Dieser Schadenswert ist auf jedem Datenblatt unter ,,Bewaffnung"       Torso weitergeleitet, Sch�den am rechten Arm oder Bein zum rech-
+zu finden.                                                             ten Torso). Verbliebener Schaden an einem zerst�rten Seitentorso
+                                                                       wird zur Torso-Mitte weitergeleitet. Schaden von einem zerst�rten
+Festhalten von Schaden                                                 Kopf oder einer zerst�rten Torso-Mitte werden nicht weitergeleitet.
+
+Die genaue Wirkung der eingetretenen Sch�den wird mit Hilfe               Der linke Arm eines Hunchback's wird von einer AK/10 (Schadens-
+einer schrittweisen Prozedur bestimmt, die unter Schadensermitt-          wert 10), einem Schweren Laser (Schadenswert 8), und einem
+lung im Folgenden beschrieben ist.                                        Leichten Laser (Schadenswert 3) getroffen. Vor dieser Runde hatte
+                                                                          der BattleMech noch seinen vollen Panzerwert von 16 Punkten an
+   Anmerkung: Wenn eine Trefferzone zerst�rt ist, sind auch alle          diesem Arm.
+Waffen und sonstigen Ausr�stungsgegenst�nde in dieser Zone
+zerst�rt.                                                                    Die AK/10 verringert den Panzerwert um 10 Punkte, also
+                                                                          streicht der Spieler 10 Kreise aus. Der Treffer des Schwere Laser
+Zerst�rung einer Torsozone                                                verursacht 8 Punkte schaden, da der Hunchback aber nur noch
+                                                                          6 Punkte Panzerung am linken Arm �brig hat, verbleiben 2 Scha-
+Wenn alle Panzerungspunkte (Kreise) des rechten oder linken               denspunkte , die diese Trefferzone nicht absorbieren kann; der
+Torsos eines Mechs zerst�rt sind, so f�llt der zugeh�rige Arm sofort      linke Arm ist somit zerst�rt.
+ab und kann somit keinen weiteren Schaden mehr aufnehmen. Das
+zugeh�rige Bein ist hiervon nicht betroffen. Wird der Torso-Mitte            Die beiden �brigen Schadenspunkte des Schweren Lasers
+zerst�rt, so gilt der gesamte �Mech als zerst�rt (siehe auch unter        werden nun zur n�chsten zentraler gelegenen Trefferzone wei-
+Zerst�ren einer Einheit, nebenstehend).                                   tergeleitet. Dies ist der linke Torso. Der Spieler streicht 2 Kreise
+                                                                          am linken Torso aus. Von den urspr�nglichen 20 Panzerpunkten
+Zerst�rung eines Beins                                                    bleiben also noch 18 �brig. Der Treffer des Leichten Lasers verrin-
+                                                                          gert den Panzerwert des linken Torsos um weitere 3 Punkte, also
+Werden ein oder beide Beine eines �Mechs zerst�rt, so kann sich           werden 3 weitere Kreise ausgestrichen. Der Panzerwert des linken
+dieser f�r den Rest des Spiels weder bewegen noch seine Ausrich-          Torsos betr�gt somit 15 von urspr�nglich 20 Punkten.
+tung ver�ndern. Der Mech kann jedoch weiterhin so lange seine
+Waffen abfeuern, bis er komplett zerst�rt ist (siehe auch unter Zer-         Wenn in einer folgenden Runde die AK/10 und der Schwere
+st�ren einer Einheit, nebenstehend).                                      Laser wiederum den linken Torso treffen, so ist dieser zerst�rt und
+                                                                          3 Punkte Schaden werden zum Torso-Mitte weitergeleitet.
+Schadensermittlung
+                                                                       Zerst�ren einer Einheit
+Um den Schaden eines Angriffs richtig zu platzieren, beginnt man
+mit der Anzahl der durch den Angriff verursachten Schadenspunkte       Ein Mech gilt als zerst�rt, wenn sein Kopf oder sein Torso-Mitte zer-
+sowie der Trefferzone bei Punkt 1. Beantworte jede Fragen einfach      st�rt ist.
+mit Ja oder Nein und folge dann den jeweiligen Anweisungen.
+                                                                          Zerst�rte Einheiten werden am Ende der Phase, in der sie zerst�rt
+                                                                       wurden, von der Karte genommen und haben keine weiteren Aus-
+                                                                       wirkungen auf das Spiel.
+
+                                                                                                                                                11
+
+
+    Anf�nger Trainings
+             Szenario
+
+Dieses �bungsszenario stellt eines der vielen Simulatorprogramme
+f�r ,,Gr�nschn�bel" nach, die in der gesamten Inneren Sph�re f�r
+angehende MechKrieger verwendet werden.
+
+SPIELAUFBAU
+
+Lege die Karte ,,Offenes Gel�nde #2" aus.
+
+VERTEIDIGER
+
+Der HBK-4G Hunchback unten auf der ersten Seite des Datenblatt
+Heftes ist der Verteidiger. Die Spieler sollten die Datenbl�tter vor
+Benutzung kopieren und dann halbieren. Die Illustration auf dem
+Datenblatt dient als Hilfe, um die richtige Plastikminiatur f�r den
+Hunchback zu finden.
+
+Aufstellung
+
+Der Verteidiger stellt zuerst auf und platziert seine Einheit innerhalb
+von 3 Feldern Entfernung des s�dlichen Randes (kurze Seite) der
+Karte.
+
+ANGREIFER
+
+Der ENF-4R Enforcer oben auf der ersten Seite des Datenblatt
+Heftes ist der Angreifer. Die Spieler sollten die Datenbl�tter vor
+Benutzung kopieren und dann halbieren. Die Illustration auf dem
+Datenblatt dient als Hilfe, um die richtige Plastikminiatur f�r den
+Enforcer zu finden.
+
+Aufstellung
+
+Der Angreifer stellt seine Einheit auf einem beliebigen Hex entlang
+der Nordkante (kurze Seite) der Karte auf.
+
+SIEGESBEDINGUNGEN
+
+Sieger ist diejenige Seite, die es schafft, die gegnerische Einheit zu
+zerst�ren.
+
+SONDERREGELN
+
+Wenn eine Einheit aus irgendeinem Grund die Karte verl�sst, so gilt
+diese Einheit als zerst�rt. In diesem Fall ist der Gegner automatisch
+der Sieger, falls dieser nicht in derselben Runde zerst�rt wurde.
+
+BATTLETECH einsteiger-regelbuch
+
+Obwohl die Spieler das Anf�nger-Trainingsszenario so h�ufig spie-
+len k�nne, wie sie wollen, sind sie schon nach einem Spiel nach den
+Schnellstartregeln bereit, sich den vollst�ndigeren �Mechregeln
+zuzuwenden, wie sie im BattleTech Einsteiger-Regelbuch erkl�rt sind.
+
+                                                                         RARA

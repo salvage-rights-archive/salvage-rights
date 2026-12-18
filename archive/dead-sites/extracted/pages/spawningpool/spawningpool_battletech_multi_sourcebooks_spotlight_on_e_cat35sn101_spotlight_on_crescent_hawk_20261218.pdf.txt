@@ -1,0 +1,935 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN101_Spotlight%20On%20-%20Crescent%20Hawks.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn101_spotlight_on_crescent_hawk_20261218.pdf
+TITLE: E-CAT35SN101_Spotlight On - Crescent Hawks.pdf
+
+Spotlight On:
+
+CRESCENT HAWKS
+
+
+   Crescent Hawks
+
+Introduction                                                                                                             Credits
+
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just                               Development
+as talented--and just as deadly--that you have never heard of. Or worse, you have not heard                        Joshua C. Perian � Ray Arrastia
+enough. Sure, the glory hounds who make the evening tri-vid news are movers and shakers,
+and can change national borders whenever they want, but they're not the only ones. For every                                    Writing
+Eridani Light Horse brigade, there is a mercenary crew with a storied battlefield history just as                            Lance Scarinci
+spectacular. These are the unit commands that have gone largely unnoticed in the long, bloody
+history of the Inner Sphere, their stories untold or nearly forgotten. Take a closer look at the                                 Editing
+battles and events that have shaped the human sphere, and you'll find even two-bit troops like                             Herbert A. Beas II
+Wilson's Hussars have made a difference.
+                                                                                                                    BattleTech Line Developer
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                           Randall Bills
+
+How to Use This Book                                                                                                 Graphic Design & Layout
+                                                                                                                              Ray Arrastia
+  Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,                           AS/SBF/ACS Data
+and beyond.                                                                                                         Joshua Franklin � Chris Marti
+
+  The background information contained in the Unit History section gives players the unit's                          Factchecking/Playtesting: David
+history, notable events, tactics, traditions, organization, unique goals, and traits to create an                 Kerber, Geoff Swift, Chris Wheeler
+unlimited number of BattleTech games for play, while the Personalities section details some
+of the unit's more famous, interesting, or notorious members. Each character entry includes                          Special Thanks: Johannes Heidler,
+additional gameplay and scenario-building material, as well as special abilities that set these                   for encouraging me; Joshua Perian,
+warriors apart from the rank and file. The Personnel Roster offers a complete vehicle listing for                 for having faith in me; Ray Arrastia,
+the outfit at particular points in BattleTech history. The Personnel Roster can be used to create                 for lowering the ladder and letting me
+stand-alone games, to weave into an existing game, or as part of a larger ongoing campaign.                       into the clubhouse; and everybody at
+                                                                                                                  Infocom software, who created The
+  The Mission Tracks section presents key battles that occurred in the unit's history, though they                Crescent Hawk's Inception and gave
+are not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign                      me my first introduction to BattleTech,
+games should use the Warchest Points (WP) listed in brackets. Each Mission Track contains                         way back in April of 1989. This one is
+information for use in gameplay such as terrain suggestions, weather, and special conditions                      especially for them!
+rules. Each track also contains a list of optional features that can be used to enhance your game
+experience. For the best results, all players should agree whether or not to use these options
+before play.
+
+  Lastly, Special Command Abilities (Campaign Operations p. 83 or Alpha Strike Companion p. 44)
+and Formation Abilities (CO p. 60 or Alpha Strike Companion p. 147) for unit is listed, along with
+corresponding Alpha Strike cards and unique record sheets (if applicable). Special Command Abilities,
+Special Pilot Abilities, and Formations can be used both in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                               E-CAT35SN101
+
+�  �2016 The Topps Company Inc. All rights Reserved. Spotlight On: Crescent Hawks,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+Crescent Hawks
+
+Unit History                                                                  During the FedCom years, Jason Youngblood developed a close
+and Description                                                             alliance with the Kell Hounds, with whom his father served in their
+                                                                            early years. By the time of the Clan Invasion, the Hawks were Hounds
+  Kell, Allard and Brahe, Bradley, O'Bannon, and Wilson. Famed              in all but name, conducting operations as much on the mercenaries'
+MechWarrior families are common among the Kell Hounds, but                  behalf as for the Steiners. In 3049, while probing The Rock in search
+only one has become synonymous with the daring, cunning, and                of the now-missing Phelan Kell, the Hawks met a new enemy, one
+skill necessary to become a legend unto itself: Youngblood. And             from which they barely escaped: Clan Wolf. Fleeing the Wolves, the
+any discussion of Youngbloods must inevitably lead to the Crescent          Hawks regrouped with the Kell Hounds on Verthandi, but would
+Hawks. It could even be said that the unit and the family are one           later remain behind as the Hounds moved on, spending the better
+and the same, with the reigning Youngblood often referred to as             part of a year gathering intel on these strange, powerful foes.
+the Crescent Hawk.
+                                                                              While the lords of the Inner Sphere convened on Outreach, the
+  Appearing on the scene in the early thirty-first century, Jeremiah        Crescent Hawks tested the Jade Falcons and the Wolves, probing,
+Youngblood turned heads with his skills as a Land-Air 'Mech pilot           observing. Jason gained deep insight into Clan equipment and
+and his dashing, daredevil charm. Hotheaded, brash, and utterly             combat doctrine, and began delivering crash courses to FedCom
+devoid of fear, Jeremiah caught the eye of Archon Katrina Steiner,          commands sent to the Clan front. He was with Morgan Kell when
+who formed a crack commando team around him--the original                   Hanse Davion's entreaty to take the Hounds to Luthien arrived. If
+Crescent Hawks. Answerable only to the archon, the Hawks executed           such men as Morgan and Jaime Wolf could set aside their hatred of
+a number of missions which even today remain classified. Jeremiah           the Dragon for the greater good, then Jason Youngblood could, too.
+remained in Katrina's confidence for years, his roguish smile a fixture
+in her court, but the two had a falling out around 3020, when Katrina         The Hawks' anti-Clan experience was sorely tested on Black
+disbanded the Hawks and sent Jeremiah to the sleepy world of Chara          Luthien, where many veteran Hawks fell. The tides of battle swept
+III (Pacifica) in search of a rumored Star League depot. Jeremiah           Jason to the line held by the Dragon's Claws, and for a moment
+caused a minor scene by pulling his young son Jason right out of his        The Crescent Hawk fought shoulder to shoulder with the Dragon.
+classes at a Nagelring prep school to board the DropShip to Pacifica.       After the battle, Takashi Kurita himself pinned the Bushido Blade on
+                                                                            Jason Youngblood's lapel, a gesture that officially ended the blood
+  It took nearly a decade, but Jeremiah unearthed the depot.                feud between Jason and House Kurita. Jason gave the medal to his
+Unfortunately, a Kuritan (or possibly ComStar) agent tipped off the         father, who laughed and remarked on Takashi's political acumen. "He
+Combine, and the Second Sword of Light raided Pacifica in force.            removed an enemy, and all it cost him was a few words and a circle
+Jeremiah was captured and shipped to Dieron for interrogation.              of gold." The medal has since served to remind the Hawks that the
+Jason Youngblood, now eighteen, led a successful revolt on Pacifica         business of war need not be one of hatred, for today's enemy could
+by reforming the Crescent Hawks with the aid of Rex Pearce, his             be tomorrow's ally--or employer.
+father's friend and former XO. Jason's search for his father led him
+to discover the depot Jeremiah had found, and recover the elder               The family LAM took heavy damage at Luthien, and with the
+Youngblood's Phoenix Hawk LAM. After driving House Kurita from              LexaTech factory destroyed by the Nova Cats, parts would not be
+the planet once more, a grateful Katrina Steiner outfitted the reborn       forthcoming. The Crescent Hawks officially disbanded, but survivors
+Crescent Hawks with 'Mechs from the depot, and charged Jason                who were absorbed into the Kell Hounds kept their traditions alive.
+with rescuing his father from Combine captivity.                            During this time of the Hawks' dormancy, the Hounds memorialized
+                                                                            the company by maintaining a Phoenix Hawk at all times with the
+  During the initial chaos of the Fourth Succession War, Jason              unit's hawk's head logo. His anger at the Dragon quenched, Jason
+traveled to Dieron and freed his father from a Combine prison               focused his skills on battling the Inner Sphere's new enemy. Returning
+camp. The evident mistreatment Jeremiah suffered during his harsh           to Pacifica, he trained Commonwealth, Combine and Rasalhague
+captivity prompted Jason to swear a blood feud against House                troops in anti-Clan tactics for nearly a decade, and even served as an
+Kurita, and for the next two decades his Crescent Hawks waged               advisor to Victor Steiner-Davion during Operation Bulldog.
+war against the Dragon at every opportunity. During the War of
+3039, the Hawks cut across the Rasalhague Republic, on a mission              The Crescent Hawks slept, but in time, the cries of war once
+to scout DCMS troop movements in the Pesht and Alshain districts.           again called for them to awaken. At the height of the Word of Blake
+On Thessalonika and Itabaiana, the Hawks smashed infrastructure             Jihad, Chandrasekhar Kurita enlisted Colonel Akira Brahe of the Kell
+and supply depots in a series of minor raids. But the crowning              Hounds to send him a force for recon and special operations. There
+achievement was when they raided Irece and sacked the LexaTech              was only one choice. Jason Youngblood considered himself too old
+LAM factory, carrying off enough parts to keep the family Phoenix           for such a mission, but passed the torch to his own son, Jeremiah II.
+Hawk running for another decade. An enormous hawk's head, spray-            Jeremiah led the reborn Hawks at Odessa, rooting out the location
+painted on the side of the main factory building, let House Kurita          of the Word's hidden Gabriel facilities. Other victories followed as the
+know who had shamed its defenders that day.                                 Hawks supported Devlin Stone's drive on Terra--such as supporting
+                                                                            General Thomas Hogarth's capture of Gacrux, where their Fertile
+                                                                            Crescent maneuver shattered a Level III of unseasoned Protectorate
+                                                                            Militia troops.
+
+                                                                         2
+
+
+Crescent Hawks
+
+  Clashing with elements of the elite Forty-seventh Shadow                     scything motion behind the enemy while the support units pound
+Division, while under a side contract with Oriente, Jeremiah brought           their opposite flank, have shattered many a heavier force. The Hawks
+down a Blakist Pwwka. Recognizing it as a new type of LAM, he                  will exploit whatever advantage they can, be it terrain, weather, or
+hastily sent the wreckage to his father on Arc-Royal, out from                 the enemy commander's psyche.
+under the nose of House Halas' own salvage crews. Although this
+act technically was no breach of contract, it soured relations with            Force Composition
+the Duchy, and the Hawks returned to Lyran and Coalition employ.
+When the Jihad burned out, the surviving Hawks returned to their                 As the first duty of the Crescent Hawks is typically that of a light,
+Kell Hounds den. Painting their machines red and black, they waited            mobile strike force, 'Mech choices lean toward highly maneuverable
+until the universe called them to war again, an event that did not             machines, usually of Lyran pedigree. Heavies must not only
+occur for the rest of Jeremiah's lifetime.                                     provide additional firepower, but also be mobile enough to keep
+                                                                               up; Lieutenant Rodney Klatt's Awesome, during the Jihad, was the
+  It was half a century before a new Crescent Hawk took wing. Sensing          heaviest 'Mech the Hawks ever deployed, and its lack of mobility
+that the fall of the HPG network would birth a terrible war, Colonel           stymied more than one grand plan in those days. 'Mech variants
+Evan Kell reconstituted the Hawks in 3136. Captain Jezebel Youngblood,         with ammo independence are preferred, but the punch of a Gauss
+fiery and proud, commanded this new incarnation. Her first mission,            rifle or heavy autocannon has its place. Still, pilots are expected to
+harassing the Jade Falcons on Dustball, was a resounding success,              husband their ammunition, as the Hawks travel light. In the field, the
+killing Star Colonel Rooker Mehta, and disrupting Clan operations for          Hawks paint their machines to match the local environs whenever
+nearly a month. Though the Hawks tangled with the Wolves and the               possible, as terrain is often their greatest ally. But sometimes, the
+Free Worlds League states in the years since, it was the Falcons who           choice to intimidate an enemy calls for them to don their parade
+became their new nemesis--especially after the near annihilation               colors of gray and blue with yellow highlights. In such cases, morale
+of the Kell Hounds. Some have heard an echo of Jason's feud with               is often boosted among allied forces or the local populace; when a
+the Combine in Jezebel's single-minded hatred, while others see a              legend is so boldly on your side, victory must be assured.
+disturbing shadow of Malvina's own madness. Regardless, Jezebel
+Youngblood has proven that she is the Crescent Hawk exemplar of a                Traditionally a company-sized unit, the Hawks augment their
+new generation, a dangerous adversary to those who stand in her way.           strength by pairing a lance of aerospace fighters with each ground
+                                                                               lance. Unlike their ground-bound counterparts, heavy fighters
+  In this age where death once again hunts all who would be                    dominate these Crimson Hawks flights, the red-winged craft
+warriors, it is good to know that some will endure with their                  serving as both the coup de grace for offensive operations, and as
+identities intact. Other mercenary forces may be larger or heavier,            cover fire in the event that things go sour. Heavily drilled in ground
+but few compare to the Crescent Hawks in skill or status. Time will            attacks, each pilot must be able to bullseye a 'Mech at flank speed,
+show if they can survive the current crisis, but history is on their side.     regardless of terrain. During the Clan Invasion, Lieutenant Avery
+When a new age dawns, it is likely a Hawk will still fly in its skies.         Karlson became renowned for consistently striking the head off
+                                                                               enemy 'Mechs with his Slayer's autocannon--a feat unmatched by
+Traditions and Tactics                                                         any other Hawks pilot since.
+
+  As all units with such a colorful history do, the Crescent Hawks have          Transport had always been provided by the Hawks' employers
+developed their own set of traditions over the years. Never short of           until near the end of the Jihad, when Jeremiah Youngblood captured
+volunteers, several filters have been put into place to weed out the           a Word of Blake Tramp JumpShip by landing his father's refurbished
+duds; a Kell Hounds background is a plus, but not a guarantee of               Phoenix Hawk LAM on the hull and threatening to blast open the
+acceptance. All MechWarrior recruits must take the Citadel Challenge,          bridge unless the crew surrendered. Rechristened Crimson Glory, this
+a recreation of Jason Youngblood's harrowing ordeal on Pacifica. If            ship has carried the Hawks' three Leopard-class DropShips ever since.
+their performance fails to impress, walking papers are served. To date,        The flexibility of using three Leopards has outweighed the logistical
+only a single warrior has defeated the scenario, but some have learned         advantages of a single Union, and the Hawks always resist attempts
+that the ideal solution against overwhelming odds isn't always to              to stuff them into one.
+fight. The test effectively screens recruits for adaptability, tactical
+acumen, and practicality, but it is still not the final test. In the end,      Uniforms and Insignia
+only the blessing of a Youngblood makes a Crescent Hawk, and only
+one candidate in twenty earns such an honor.                                     The Hawks' dress uniform is utilitarian gray, with blue epaulets. Rank
+                                                                               insignia appears on the collar, a single gold bar for MechWarriors and
+  In his day, Jason Youngblood trained his Hawks to win by                     pilots, a bar with a ruby for Lance commanders, and an enameled
+outsmarting the enemy, rather than overpowering him, and that                  gold hawk's head for the captain. One warrior is chosen to wear
+axiom carries on to the present day. Whether it's hiding 'Mechs inside         the Youngblood's Bushido Blade. This is usually the most seasoned
+shipping containers, or crawling along the bottom of a shallow                 warrior, who acts as the Hawks' conscience. The fighter pilot with the
+riverbed for days to appear behind enemy lines, innovative tactics             most kills wears the Crimson Eagle, a half cape of red feathers similar
+have won more battles for the Hawks than brute force. Battlefield              to Jade Falcon ceremonial garb. Pilots keep meticulous track of kills
+tactics such as the Fertile Crescent, where faster units sweep in a            in order to gain the honor, and it often switches owners after a battle.
+
+                                                                            3
+
+
+Crescent Hawks
+
+Personalities                                                             OLIVAR GRANGE
+                                                                          Title/Rank: MechWarrior Sergeant
+JEREMIAH YOUNGBLOOD                                                       Born: 3013
+Title/Rank: Hauptmann
+Born: 2981                                                                  Grange hailed from a line of MechWarriors so long that he often
+                                                                          claimed his ancient Terran ancestors fought the dinosaurs in steam-
+  Though a legend among the Kell Hounds, Jeremiah remains a               powered 'Mechs--telling such stories with the utmost seriousness,
+man swathed in a great deal of mystery. He does not appear on             nary cracking a smile. An old soul, the Outback native lived a hard
+the rolls of any academy, yet his skill was unparalleled. Anecdotal       life on the Taurian border before joining Jason's Hawks in the 3030s.
+evidence suggests he knew Katrina Steiner during her time in the          Grange never questioned an order; he simply carried them out,
+Periphery, and that he joined the nascent Kell Hounds at her behest.      whipping the whiners under his command into line behind him.
+After the Hounds disbanded, Katrina brought Jeremiah to Tharkad           Few knew Grange's inner self, but occasionally (reportedly, when
+to lead her personal commando unit. Rumors scorched the tabloids,         he was in his cups) he would emote about missed opportunities
+but no relationship between Jeremiah and the archon was ever              and a certain baron's daughter. That this mystery girl apparently
+confirmed--or denied. His ordeal on Dieron broke something in             "communed with animals and floated on the wind like a snowflake"
+Jeremiah. Nerve damage ensured he would never pilot a BattleMech          was among many of the claims he made, which his subordinates
+again, so he relinquished command of the Hawks to Jason and               took at face value--typically to avoid the bloody lips and broken
+returned to Tharkad to serve as one of the archon's bodyguards.           noses that otherwise became the norm.
+Jeremiah died of a stroke in 3055, and had his ashes placed near
+Katrina's tomb that he might guard her eternally.                         JEREMIAH YOUNGBLOOD II
+                                                                          Title/Rank: Captain
+JASON YOUNGBLOOD                                                          Born: 3052
+Title/Rank: Captain
+Born: 3010                                                                  Bold as his namesake yet cunning as his father, Jeremiah was the
+Special Abilities: Natural Aptitude/Tactics                               commander the Hawks needed to survive the Jihad. Growing up a
+                                                                          Kell Hound, Jeremiah knew that fate might someday demand he
+  As Jeremiah Youngblood's only son, Jason felt his father's shadow       live up to his name. When his father and Akira Brahe called on him,
+early in life. A sideways thinker from childhood, Jason's grasp of        Jeremiah almost refused for fear he would tarnish the family legacy,
+unorthodox tactics led him to staggering victories over the Combine       but encouraged by his mother, and by fellow Hound Rodney Klatt,
+and Clans alike. Jason never rushed into a battle, nor lost his head,     Jeremiah rose to be the most dynamic commander the Hawks have
+even when pursuing his personal vendetta against House Kurita.            ever seen. Leading almost recklessly from the cockpit of his PHX-
+He was a calculating thinker, who often appeared cold to outsiders,       7K, Jeremiah felt only the rush of victory, until defeats at Callison
+but his fellow Hawks recognized that this aloofness stemmed from          and Muphrid in 3075 subdued him. The loss of half his command at
+necessity, as the idea of ordering friends to death or capture grated     Muphrid sent Jeremiah into a depression, but he emerged stronger,
+on his soul. Mellowing after Luthien, Jason spent his days training       rebuilding and leading the Hawks with a tempered hand. By the
+new MechWarriors and tinkering with his damaged Phoenix Hawk              end of the Jihad he had seen enough war, and retired to Arc-Royal.
+LAM, hoping to see it fly again. Speculation about his anonymous
+mother ran from a Marik noble to a Clanswoman from Wolf's                 RODNEY KLATT
+Dragoons. Jason dismissed such foolishness, saying only that she          Title/Rank: Lieutenant
+was a private person and he respected her right to remain unknown.        Born: 3047
+
+REX PEARCE                                                                  Every unit has a square peg, and for many years, Lieutenant
+Title/Rank: Leutnant/Lieutenant                                           Rodney Klatt was the Crescent Hawks'. Gruff, unimaginative,
+Born: 2982                                                                tactically unoriginal and with a love of plodding machinery, Klatt
+                                                                          was everything a typical Hawk was not. What he did best in his day
+  Friend and confidant to two generations of Crescent Hawks               was rein in Jeremiah, acting as the practical voice that grounded
+captains, Rex provided a cool head to Jeremiah's brashness, and           Jeremiah's wilder plans, turning the impossible into something
+seasoned wisdom to Jason. Never comfortable in the Lyran social           workable. In the field, Klatt often tried to act as Jeremiah's
+hierarchy, Rex languished in the Lyran Regulars until a paperwork         bodyguard--a duty made difficult by the combination of his
+error transferred him to the Tenth Lyran Guards under Katrina             lumbering Awesome and the speed with which Jeremiah would flit
+Steiner. A steady thinker, Rex saw angles others might not have           around the battle. Scowling and serious, Klatt alienated many of his
+considered; his careful planning and insights into human behavior         comrades, who exacerbated his frustration by making him the butt
+allowed the Hawks to lure opponents into their talons. Dismayed at        of any and all practical jokes. Klatt's greatest (and some would say
+Jason's bloodhound focus on House Kurita, Rex retired after the War       only) joy was his family. His wife Mari served as his chief tech, and
+of 3039, beginning a decade-long estrangement that only ended             their two young daughters, dubbed the "Baby Hawks," were doted
+after Luthien.                                                            on by the entire unit.
+
+                                                                       4
+
+
+Crescent Hawks
+
+DARIAN BROOKS-HOLDER                                                                DEVILJACK CALLAHAN
+Title/Rank: Lieutenant                                                              Title/Rank: Scout/None
+Born: 3018                                                                          Born: 3101
+
+  During the Clan Invasion and Jihad, Darian Brooks-Holder served with                No matter what world the Hawks find themselves on, DevilJack
+the Hawks' air assets, rising to command over the Crimson Hawks from                knows a guy, or he knows a guy who knows a guy. This wastrel of a
+the seat of her Lucifer, a winged menace to the company's enemies. She              warrior washed up on Arc-Royal in 3130, and promptly found himself
+was also one of the few Hawks to have served under two Youngbloods,                 on the wrong side of an Exiled Wolf merchant. DevilJack, however,
+first as a young hotshot when recruited by Jason, and later--after years            knew a guy. Instead of jail time, he managed to get himself assigned
+of seasoning in the Kell Hounds--under Jeremiah, following the death                to "community service" as a janitor for the Kell Hounds' 'Mech bays. It
+of Lieutenant Schiller at Arcturus in 3073. A master of nape-of-the-earth           was there that fate passed him on to Jezebel Youngblood. As a scout,
+flying, Darian often pushed the limits of safety by flying below tree lines         DevilJack visits worlds well in advance of the Hawks' main force,
+to close on her target, and it's said that the visible scrapes on her fighter's     sniffing out intel, supplies, and potential allies to help make their
+belly evoked winces from pilots and MechWarriors alike. As something of             mission easier. And, if his own pockets get lined in the process, well...
+a "grand dame" in Jeremiah's Hawks, she gave counsel on both military               so be it. Being outside the Hawks' regular military structure, DevilJack
+and familial matters. Living for the void and never having children of her          is Jezebel's "deniable asset," and the Crescent Hawks' commander has
+own, the Hawks were her family. She was killed in 3077, defending the               left him to languish in the occasional jail after his ambitions got the
+Hawks'DropShips over Summer, destroying three Spectral OmniFighters                 better of him, claiming that "he's safer in there."
+before ramming her crippled Lucifer into an Assault Triumph.
+                                                                                    ALISE GOGOL
+CHAYLYNN                                                                            Title/Rank: MechWarrior
+Title/Rank: MechWarrior                                                             Born: 3118
+Born: 3055                                                                          Special Abilities: Sixth Sense
+
+  Chaylynn had high hopes of being a MechWarrior, but a sub-par                       In her own words, Alise knows things. When she was three years
+showing in her Trial of Position left the Exiled Wolf warrior driving               old, she predicted her mother's death in a train crash, after which
+an Epona hovertank instead. Dispirited and disgusted with herself,                  her father sent her to an orphanage. Children and adults shunned
+she soon flushed out of the Clan's touman altogether, and wandered                  the strange, gloomy child, who retreated into simulators for comfort.
+Arc-Royal for a time trying to find a new passion. But she could not                Her incredible sim talents caught the eye of a recruiter, who
+quell her MechWarrior's heart. After learning that the Youngbloods                  encouraged her to attend Sanglamore Academy on Skye. Awkward,
+were recruiting for a reformed Crescent Hawks company, she attended                 but unquestionably skilled, Alise made no friends at Sanglamore,
+an open Citadel Challenge, and remains the only participant to have                 embarrassing her bullies in the simulators, or unsettling them with
+defeated the entire enemy force to achieve full victory. Even her                   uncanny predictions of injury. Flunking out, she wandered to Arc-
+former superiors in Clan Wolf-in-Exile were impressed, but Jason and                Royal, where she met and idolized Jezebel Youngblood, who treats
+Jeremiah had already scooped her up. Even as a Hawk, Chaylynn never                 her like both an unwanted sibling and a pet. Alise's 'Mech is festooned
+quite outgrew the bitterness that followed her original failures, and               with fetishes and charms, the value of which only she knows. Silent
+was often easily offended and prone to bickering with the other                     and moody, she often appears bloody and scratched up, even when
+Hawks. Most of her comrades shrugged this off as another example                    battles have been few and far between.
+of "the Clan way," but Rodney Klatt especially hated her poor attitude.
+                                                                                    POLONIUS ALLARD
+JEZEBEL YOUNGBLOOD                                                                  Title/Rank: Lieutenant
+Title/Rank: Captain                                                                 Born: 3115
+Born: 3112
+                                                                                      Another famous name attached to the Hawks, Allard cares little
+  Granddaughter of Jeremiah II, the young firebrand who leads                       for expectations. He does as he will, and history and legacy be
+today's Hawks spent as much time on disciplinary probation as she                   damned. The rumor mill claims Pol won his Scourge in a contest
+did in combat during her stint with the Kell Hounds. The Youngblood                 with a Wolf Clan Star Captain, the details of which are rather
+name instilled a cockiness in Jezebel that rubbed her superior officers             prurient. He has only a rakish smile for those who enquire further.
+the wrong way, especially given her ability to back up this bravado                 Flippant responses are a trademark of his; it's said one can never
+in the field. Colonel Evan Kell granted Jezebel command of the                      get a straight answer from Polonius Allard. War seems to be the
+reconstituted Hawks as a chance to either succeed and temper her                    only business he takes seriously.
+leadership capabilities, or fail and break her reckless spirit once and
+for all. Though her new Hawks have felt the Falcons' wrath, Jezebel has               Pol's levity disappears once seated in his 'Mech, and he takes on
+dragged them through by sheer force of will. She now commands the                   mannerisms more becoming an Allard. He prefers bold strikes that
+most hardened force the Crescent Hawks have ever fielded. As the last               throw enemies off balance, hammering them until they break. Pol
+living Youngblood, she worries about her ability to carry on the name.              nurses a personal hatred for Clan Hell's Horses over the death of a girl
+Every lover she has taken has died, and Jezebel is now reportedly                   he once rejected. A holo of this girl sits in his cockpit, but he never
+looking to Clan science to preserve her family's legacy.                            shares her name.
+
+                                                                                 5
+
+
+Crescent Hawks
+
+Personnel Roster                                                        Air Company ("Crimson Hawks")
+                                                                           Lieutenant Darian Brooks-Holder, Elite, Lucifer
+Succession Wars Era                                                        Pilot Klaus Meinhardt, Veteran, Lucifer II
+                                                                           Sergeant Taylor Burkitts Howard, Veteran, Eisensturm
+CRESCENT HAWKS (3039)                                                      Pilot Alison Foy, Regular, Chippewa
+  Command Lance                                                            Sergeant Mika Dorf, Veteran, Dagger
+     Captain Jason Youngblood, Veteran, PHX-HK2 Phoenix Hawk LAM           Pilot Delmer "Broken Hoof" Ketchum, Green, Dagger
+     MechWarrior Stacy Drumm, Regular, Griffin
+     MechWarrior Olivar Grange, Veteran, Valkyrie                     Dark Age Era
+     MechWarrior Lee Colbrook, Regular, Dervish
+                                                                      CRESCENT HAWKS (3144)
+  Pursuit Lance                                                         Command Lance
+     Lieutenant Rex Pearce, Veteran, COM-1D Commando                       Captain Jezebel Youngblood, Elite, Phoenix Hawk
+     MechWarrior Deuteronomy "Dewey" Mancini, Regular, Jenner              MechWarrior "Black" Barton Deckert, Elite, Gauntlet
+     MechWarrior Olaf Gunnarsson, Veteran, Wolfhound                       MechWarrior Bailey Lawrence Redgrave III, Regular, Gyrfalcon
+     MechWarrior Liesel Van Brundt, Green, Locust                          MechWarrior Isla, Veteran, Mad Cat III
+
+  Striker Lance                                                         Pursuit Lance
+     Lieutenant Sonja Hinchcliff, Elite, Thunderbolt                       Lieutenant Yasmine Takagi, Veteran, Havoc
+     MechWarrior Ned Barenborg, Veteran, Crusader                          MechWarrior Romulus Halstead-Kell, Veteran, Gambit
+     MechWarrior Hobart Benson, Green, Dragon                              MechWarrior Markus "Sweetbottom" Lorde, Veteran, Jaguar
+     MechWarrior Nix Chang, Veteran, Warhammer                             MechWarrior Alise Gogol, Green, Stiletto
+
+  Air Company ("Crimson Hawks")                                         Striker Lance
+     Lieutenant Hosni Glover, Elite, Lucifer                               Lieutenant, Polonius Allard, Veteran, Scourge
+     Pilot Darian Brook-Holder, Veteran, Lucifer                           MechWarrior Duma Graus, Elite, Vulture Mk IV
+     Sergeant Chynna N'gomo, Regular, Corsair                              MechWarrior Kress, Veteran, Mangonel
+     Pilot Lancaster Fredericks, Green, Corsair                            MechWarrior Cherie Devereaux, Regular, Verfolger
+     Sergeant Avery Karlson, Elite, Slayer
+     Pilot Roma Washington, Green, Shilone                              Air Company ("Crimson Hawks")
+                                                                           Lieutenant Thomas "Divebomb" Engelson, Elite, Lucifer III
+Jihad Era                                                                  Pilot Piper Scheuder, Regular, Morgenstern
+                                                                           Sergeant Claramond Hertz, Veteran, Picaroon
+CRESCENT HAWKS (3076)                                                      Pilot Simon Jung, Green, Picaroon
+  Command Lance                                                            Sergeant Rock Ramirez, Veteran, Sternensturm
+     Captain Jeremiah Youngblood II, Veteran, PHX-7K Phoenix Hawk          Pilot Oda Brodbeck, Veteran, Sternensturm
+     MechWarrior Benjamin Nagel, Veteran, Hellspawn
+     MechWarrior Isold Pleasance, Regular, Starslayer                            M
+     MechWarrior Chaylynn, Veteran, Mad Cat
+                                                                                        Crescent Hawks (All Eras)
+  Pursuit Lance
+     Lieutenant Flavia Wilson, Veteran, Spector                       M   M
+     MechWarrior Klytus Spencer, Elite, Talon
+     MechWarrior Terry Duchamp, Regular, Cougar                           Crimson Hawks
+     MechWarrior California Jacobs, Regular, Arctic Fox
+
+  Striker Lance
+     Lieutenant Rodney Klatt, Veteran, Awesome
+     MechWarrior Beckett Frakes, Regular, Falconer
+     MechWarrior Sasha Hind, Veteran, Warhammer
+     MechWarrior Sayer, Green, Lynx
+
+                                                                      LH
+
+                                                                   6
+
+
+Crescent Hawks
+
+Going Through Hell                                                                                    Hellhome Canyon
+                                                                                                      Kiyev, Free Worlds League
+  Although it fell outside Oriente's borders, the world of Kiyev maintained a mutual defense          27 February 3078
+agreement with the Duchy. When elements of the Forty-seventh Shadow Division were
+spotted on-planet in 3076, Thomas Halas (then still going by the name Thomas Marik) sent a               "The Fusiliers' vanguard is engaging
+battalion from the Third Fusiliers to investigate, backed up by the Crescent Hawks. The Manei         our stragglers. Should we turn and
+Domini initially proved unwilling to engage, but after rooting out the Blakist's DropShips,           fight?"
+Captain Jeremiah Youngblood convinced the Fusiliers to herd the enemy into Hellhome
+Canyon, where his Hawks waited.                                                                          "No. We can make a stand once we
+                                                                                                      make the canyons. Numbers won't
+Game Setup                                                                                            matter in there."
+
+  Use the River Delta/Drainage Basin #1 and #2 maps. Treat all water hexes as clear terrain              "I think someone already has that
+at sub-level 3.                                                                                       idea, Precentor. There's movement on
+                                                                                                      the ridges."
+Attacker
+  The attacking force consists of elements from the Forty-seventh Shadow Division, equal to              "Of course there is. Acolyte Maxim,
+                                                                                                      hop up there and look around. Be
+100 percent of the defending players'. This force should include at least one Pwwka LAM. The          careful."
+attacker enters from the western map edge on turn 1. All attacking units are of Veteran skill level.
+                                                                                                         "Contact! 'Mechs atop the ridges!
+Defender                                                                                              Not...Fusiliers...like mercenaries."
+  The defender is the 3076 Crescent Hawks Company (see p. 6). The defending force deploys
+                                                                                                         "Maxim, get back down here.
+first, within the canyons, and may place up to ten 10-point minefields on the map before the          Maxim?"
+start of play (see pp. 207-208, TO).
+                                                                                                         "Maxim is down, Precentor!"
+Warchest                                                                                                 "Down? Can anyone confirm?"
+                                                                                                         "Confirmed down. A P-Hawk pushed
+  Track Cost: 400 WP                                                                                  her off a cliff, into the guns of an
+                                                                                                      Awesome. Or was it a Warhammer? I
+Optional Bonuses                                                                                      think it was a Warhammer."
+  +300 See You, See Me: Use Double-Blind Rules (see p. 220, TO).                                         "Blake be damned. Apollyon will
+                                                                                                      scalp me. Get someone else on the
+Objectives                                                                                            high ground."
+                                                                                                         "The mercenaries hold the peaks, sir.
+  The following Objective rewards apply to the Crescent Hawks player.                                 Every time we get up, they are waiting
+                                                                                                      to knock us down again."
+  Goodnight, Precentor: Destroy or cripple as many Blakist units as possible by the end of               "And their heavies are in the
+turn 15. (Reward: +15 WP per unit)                                                                    canyons, waiting to shoot? Fine. Send
+                                                                                                      the Zombies into the canyons. We'll
+  New Birds, Old Tricks: Defeat the Pwwka LAM without completely destroying it (Reward:               take them from the ground up."
++200 WP)                                                                                                 *Muffled thumps*
+                                                                                                         "Och, mines! Zauriel, tell the
+Special Rules                                                                                         Zombies to clear them."
+                                                                                                         "There are no more Zombies,
+  There are no special rules in play during this Track. Rules for using Land-Air BattleMechs          Precentor. Inferno missiles--"
+may be found in Interstellar Operations.                                                                 "Incoming! Enemy aerospace from
+                                                                                                      the northwest!"
+Aftermath                                                                                                "Is there anything they don't have?
+                                                                                                      Damn it, they are just frails! Take them
+  The Manei Domini badly underestimated the Crescent Hawks, and paid the price. Though                apart already!"
+the Hawks suffered thirty percent casualties, they completely annihilated the small Blakist              *Burst of static*
+group, and salvaged a Pwwka LAM in the process. The Hawks temporarily denied the canyons                 "Precentor? Precentor..?"
+to the Fusiliers, claiming their mines made it unsafe, and used the time to drag the LAM
+wreckage to their DropShips in secret. The exiled Captain-General on Oriente expressed                   --Transmission picked up by
+outrage when he found out, but as the Hawks didn't claim any further salvage due them, no             amateur radio operators on the edge
+breach of contract was filed.
+                                                                                                      of Hellhome Canyon, Kiyev
+
+7
+
+
+Crescent Hawks
+
+Tempest Born                                                                                    Site B-22M
+                                                                                                Jarrett Sound, Borghese
+  Desperate to disrupt Clan Jade Falcon's rampage through the Lyran Commonwealth,               Jade Falcon OZ
+Roderick Steiner hired the Crescent Hawks to stage deep raids against Falcon supply lines.      13 July 3141
+The munitions factory on Borghese made a fine target. At the time, the Third Falcon Talon
+was on-planet, preparing for a second wave of attacks into Lyran territory, refreshing their       Rain smacked the cockpit canopy
+supplies from the contents of the facilities once held by Clan Wolf.                            like small arms fire. Powerful winds
+                                                                                                rocked the seventy ton avatar of Jade
+  Star Captain Lena, of the Hazen Blood House commanded the Third Talon's Alpha Beak.           Falcon supremacy like a child's swing.
+A ristar favored by Khan Malvina, she was renowned as the most beautiful woman in Clan          Nature's fury was not to be trifled
+Jade Falcon, with skills as a MechWarrior that matched her vanity. When she heard that the      with, yet here came Jezebel and her
+Crescent Hawks had slipped onto Borghese, she guessed the munitions factory was their           whelps, defying both the Clan and
+target and laid in wait, determined to humiliate Jezebel, whom she saw as a rival. As the two   the elements to do battle.
+forces clashed, however, a freak hurricane--the strongest storm to ravage Jarrett Sound in
+years--came blasting through the region. And Jezebel Youngblood knew how to use a storm...         Lena smiled. Falcons were always
+                                                                                                stronger than Hawks. Pity Jezebel
+Game Setup                                                                                      Youngblood lacked the vision to
+                                                                                                recognize that. Pity she had scorned
+  Use two maps from the Light Urban Terrain table (see p. 263, TW). The defending player        Lena's offer. "We could have been
+must then place 5 light, 3 medium, and 1 hardened building on the northern mapsheet, to         great together, Jez," Lena said as she
+represent the depot.                                                                            fixed her reticule on the incoming
+                                                                                                Phoenix Hawk.
+Attacker
+  The attacking force consists of the ground elements from the 3145 Crescent Hawks company
+
+(see p. 6). Due to the severe weather at the time, the Hawks' aerospace assets cannot be used.
+The attacker deploys on the southern mapsheet.
+
+Defender
+  The defending force consists of Alpha Beak, from the Third Falcon Talon of Clan Jade Falcon's Gamma Galaxy. The Jade Falcon force should
+
+equal 75 percent of the Attacker, and is considered to be of Veteran quality. The defender's force deploys on the northern mapsheet.
+
+Warchest
+
+  Track Cost: 400 WP
+
+Optional Bonuses
+  +100 They Have a Cave Troll: The Falcon force equals 100 percent of the attacker's
+
+Objectives
+
+  The following Objective rewards apply to the Crescent Hawks player.
+
+  Good Enough is Good Enough: Destroy light buildings. (Reward: +30 WP per light building)
+  Burn Them All!: Destroy the entire depot. (Reward: +300 WP)
+  Fistful of Feathers: Destroy all Jade Falcon 'Mechs (Reward: +300 WP)
+
+Special Rules
+
+  This scenario takes place in a hurricane. Use the Wind Storm rules (see p. 61, TO).
+
+Aftermath
+
+  Sweeping past the Falcon defenders, the Hawks blasted holes in the roofs and walls of every warehouse and factory building, and let
+the hurricane do the rest. Several warehouses exploded, scorching those Clan 'Mechs that had wandered too close. Trapped in the cockpit
+of her Grand Summoner, Star Captain Lena burned for nearly a minute before Elementals extracted her. Suffering third degree burns over
+most of her body and losing both eyes, the great beauty of Clan Jade Falcon would never be so again. Three months later, Lena emerged
+from her barometric chamber a malformed cyborg, her vanity replaced with a hate that knew no bounds. Khan Malvina gave her leeway to
+hunt the Crescent Hawks across all known space--and beyond if need be.
+
+8
+
+
+                           Crescent Hawks
+
+                       TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                                             Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+
+Formation                              STRATEGIC BATTLEFORCE FORMATION
+
+Crescent Hawks (3039)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Crimson Hawks (3039)
+                       BM  2  5  1   5   3   4  6  3   103 IF2
+Units
+                       AF  2  5  --  --  --  4  6  3   58 BOMB4,FUEL20,PNT2
+Command Lance
+Pursuit Lance          Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Striker Lance
+                       BM  2  5  3   5   2 12 2 3 2 3  36 IF1
+Formation
+                       BM  1  7  1   7   3   7330 4    24 RCN
+Crescent Hawks (3076)
+Crimson Hawks (3076)   BM  3  4  0   4   1 15 4 4 3 3  43 IF1
+
+Units                  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Command Lance          BM  2  6  2   6   2   2  6  3   131 ECM, IF1, OMNI3, MHQ2
+Pursuit Lance
+Striker Lance          AF  2  5  --  --  --  4  6  3   72 BOMB4,FUEL20,PNT1
+
+Formation              Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Crescent Hawks (3144)  BM  2  6  3   6   2 12 5 5 3 3  46 ECM,IF1,MHQ1,OMNI1
+Crimson Hawks (3144)
+                       BM  1  7  1   7   3   8442 3    33 ECM,OMNI2,RCN
+Units
+                       BM  3  4  1   4   1 16 6 6 4 4  52 MHQ1
+Command Lance
+Pursuit Lance          Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Striker Lance
+                       BM  2  7  1   7   3   1  6  3   129 IF1, MHQ1, OMNI1, RCN
+Combat Team
+                       AF  2  5  --  --  --  4  6  3   67 BOMB3,FUEL16
+Crescent Hawks (3039)
+Crescent Hawks (3076)  Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Crescent Hawks (3144)
+Air Company (3039)     BM  2  7  2   7   3 12 4 4 4 3  45 IF1,LPRB,MHQ1,OMNI1,RCN
+Air Company (3076)
+Air Company (3144)     BM  1  8  1   8   3   9441 3    33 BH,ECM,RCN
+
+                       BM  3  5  1   5   1 15 6 6 3 3  51
+
+                                  ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+
+                       Type Size Move JUMP T. Move TMM Arm S M L Skill PV Combat Team Specials
+
+                       BM  2  5  1   5   3 11 3 3 3 3  34 IF2
+
+                       BM  2  6  2   6   4 12 5 5 3 3  44 ECM, IF1, OMNI3, MHQ2
+
+                       BM  2  7  1   7   3 12 5 5 3 3  43 IF1, MHQ1, OMNI1, RCN
+
+                       AF  2  5  --  5   2   8221 3    19 BOMB1,FUEL20
+
+                       AF  2  5  --  5   2   8331 3    24 BOMB1,FUEL20
+
+                       AF  1  5  --  5   2   9221 3    22 BOMB1,FUEL16
+
+                                         9
+
+
+            Crescent Hawks (3039)
+                  Command Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Command Lance (CO p. 63, ACS p. 153)
+Jason Youngblood (Phoenix Hawk LAM) Special Pilot Abilities: Prior to the beginning of play, assign two SPAs to Captain
+
+     Jason Youngblood from among the following: Combat Intuition, Demoralizer, Speed Demon (affects jump Move)
+BV: 3,141 (Not adjusted for Skill Ratings, Phoenix Hawk LAM not included)
+PV: 119 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3039)
+                    Pursuit Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Pursuit Lance (CO p. 65, ACS p. 152)
+BV: 2,814 (Not adjusted for Skill Ratings)
+PV: 77 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3039)
+                    Striker Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Battle Lance (CO p. 62, ACS p. 150)
+BV: 5,076 (Not adjusted for Skill Ratings)
+PV: 153 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3039)
+      Air Company ("Crimson Hawks")
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Strike Squadron (CO p. 68, ACS p. 155)
+BV: 7,556 (Not adjusted for Skill Ratings)
+PV: 190 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this squadron only.
+
+
+            Crescent Hawks (3076)
+                  Command Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Command Lance (CO p. 63, ACS p. 153)
+BV: 6,706 (Not adjusted for Skill Ratings)
+PV: 160 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3076)
+                    Pursuit Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Sweep (Pursuit) Lance (CO p. 65, ACS p. 152)
+BV: 4,826 (Not adjusted for Skill Ratings)
+PV: 114 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3076)
+                    Striker Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Battle Lance (CO p. 62, ACS p. 150)
+BV: 7,238 (Not adjusted for Skill Ratings)
+PV: 167 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3076)
+      Air Company ("Crimson Hawks")
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Strike Squadron (CO p. 68, ACS p. 155)
+BV: 10,760 (Not adjusted for Skill Ratings)
+PV: 248 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this squadron only.
+
+
+            Crescent Hawks (3144)
+                  Command Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Command Lance (CO p. 63, ACS p. 153)
+BV: 7,854 (Not adjusted for Skill Ratings)
+PV: 167 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3144)
+                    Pursuit Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Pursuit Lance (CO p. 65, ACS p. 152)
+Alise Gogol (Stiletto) Special Pilot Abilities: Lucky (1)
+BV: 4,994 (Not adjusted for Skill Ratings)
+PV: 117 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3144)
+                    Striker Lance
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: Striker Lance (CO p. 66, ACS p. 151)
+BV: 7,362 (Not adjusted for Skill Ratings)
+PV: 180 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            Crescent Hawks (3144)
+      Air Company ("Crimson Hawks")
+
+Special Command Abilities: Off-Map Movement, Overrun Combat, Tactical Specialization (Attack)
+Formation: None
+BV: 9,404 (Not adjusted for Skill Ratings)
+PV: 233 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crescent Hawks company.
+Formation Bonus Abilities apply to this squadron only.
+
+
+                                                                                                                      TM
+
+                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                      Left Torso       Head (6)  Right Torso
+                                                                                                                                              (18)               (18)
+
+             LAND-AIR BATTLEMECH RECORD SHEET
+
+  LAM DATA                                                                WARRIOR DATA
+
+Type: PHX-HK2 PHOENIX HAWK LAM                                            Name:
+
+Tonnage: 50            Tech Base: Inner Sphere (Advanced)                 BattleMech         Piloting Skill:
+                                      Star League                         Gunnery Skill:     Piloting Skill:
+Movement Points:                                                          Aerospace
+                                                                          Gunnery Skill:
+BattleMech Mode        AirMech Mode             Fighter Mode
+                                                Safe Thrust: 5
+Walking:     5         Cruising: 15             Max Thrust: 8                   Hits Taken 1 2 3 4 5 6
+                                                                          Consciousness# 3 5 7 10 11 Dead
+Running:     8         Flank:               23
+
+Jumping:     5
+
+Weapons & Equipment Inventory (hexes)                                                                                     Left Arm                      Center                     Right Arm
+                                                                                                                              (10)                       Torso                         (10)
+Qty Type               Loc Ht Dmg Min Sht Med Lng Aero                                                                                                    (23)
+                                                                                                                          Left                                                            Right
+1 Large Laser          RT 8 8 [DE] -- 5 10 15 8 (M)                                                                       Leg                           Center                             Leg
+1 Medium Laser         RA 3 5 [DE] -- 3 6 9 5 (S)                                                                         (15)                           Torso                            (15)
+1 Machine Gun          RA 0 2 -- 1 2 3 2 (S)                                                                                                           Rear (5)
+
+1 Medium Laser                   [DB,AI]
+1 Machine Gun          LA 3 5 [DE] -- 3 6 9 5 (S)
+                       LA 0 2 -- 1 2 3 2 (S)
+
+                                 [DB,AI]
+
+Fuel: 80
+
+                                                                                                  A
+
+                                                                          Advanced F                          B
+
+                                                                          Movement
+
+                                                                          Compass                                              Left                                  Right
+                                                                                                                          Torso Rear                             Torso Rear
+                                                                                          E                   C
+                                                                                                                               (4)                                    (4)
+
+CRITICAL HIT TABLE                                                                                     D                                                                           Heat
+                                                                                                                                                                                   Scale
+                                                 Head                                                                     INTERNAL STRUCTURE DIAGRAM
+                                                                                                                                                                                   Overflow
+      Left Arm                                  1. Life Support                 Right Arm                                                        Head
+                                                2. Sensors                                                                Left Torso (12)                        Right Torso (12)
+       1. Shoulder                              3. Cockpit                       1. Shoulder
+       2. Upper Arm Actuator                    4. Avionics                      2. Upper Arm Actuator                                                                             30*
+                                                5. Sensors                                                                                                                         29
+1-3 4. Hand Actuator 3. Lower Arm Actuator      6. Life Support           1-3 4. Hand Actuator 3. Lower Arm Actuator                                                               28*
+                                                                                                                                                                                   27
+       5. Medium Laser                            Center Torso                   5. Medium Laser                                                                                   26*
+       6. Machine Gun                                                            6. Machine Gun                                                                                    25*
+                                                   1. Fusion Engine                                                                                                                24*
+       1.  Roll Again                              2. Fusion Engine              1.       Roll Again                      Left                      Center            Right        23*
+       2.  Roll Again                                                            2.       Roll Again                      Arm                       Torso              Arm         22*
+           Roll Again                       1-3 4. Gyro 3. Fusion Engine                  Roll Again                       (8)                       (16)                          21
+4-6 4.3.   Roll Again                                                     4-6 4.3.        Roll Again                                                                     (8)       20*
+           Roll Again                              5. Gyro                                Roll Again                            Left                                               19*
+       5.  Roll Again                              6. Gyro                       5.       Roll Again                            Leg                              Right             18*
+       6.                                                                        6.                                             (12)                              Leg              17*
+                                                                                                                                                                 (12)              16
+      Left Torso                                   1.  Gyro                     Right Torso                                                                                        15*
+                                                   2.  Fusion Engine                                                                                                               14*
+       1. Landing Gear                                 Fusion Engine             1. Landing Gear                                                                                   13*
+       2. Avionics                          4-6 4.3.   Fusion Engine             2. Avionics                                                                                       12
+                                                       Landing Gear                                                                                                                11
+1-3 4. Jump Jet 3. Heat Sink                       5.  Jump Jet           1-3 4. Jump Jet 3. Heat Sink                                                                             10*
+                                                   6.
+       5. Jump Jet                                                               5. Jump Jet                                                                                        9
+       6. Ammo (MG) 200                                                          6. Large Laser                           HEAT DATA                                                 8 *
+                                                                                                                                                                                    7
+                                                      Avionics                                                            Heat        Effects                    Heat Sinks:        6
+                                                  Engine Hits                                                             Level*                                       12           5 *
+       1.  Roll Again                                                            1.       Large Laser                     30 Shutdown                                               4
+       2.  Roll Again                                Gyro Hits                   2.       Roll Again                      28 Ammo Exp. avoid on 8+                   Single         3
+           Roll Again                            Sensor Hits                              Roll Again                      26 Shutdown, avoid on 10+                                 2
+4-6 4.3.   Roll Again                           Landing Gear              4-6 4.3.        Roll Again                      25 -5 Movement Points                  (AirMech +3)       1
+           Roll Again                            Life Support                             Roll Again                                                                                0
+       5.  Roll Again                                                            5.       Roll Again                                  /Rand. Movement 10+
+       6.                                       Structural Integrity             6.                                       24 +4 Modifier to Fire
+                                                                                                                          23 Ammo Exp. avoid on 6+
+                                                                                                                          22 Shutdown, avoid on 8+
+                                                                                                                          20 -4 Movement Points
+                                                                                                                                      /Rand . Movement 8+
+                                                                                                                          19 Ammo Exp. avoid on 4+
+                                                                                                                          18 Shutdown, avoid on 6+
+ Left Leg                                                                  Right Leg                                      17 +3 Modifier to Fire
+                                                                                                                          15 -3 Movement Points
+1. Hip                                                                    1. Hip                                                      /Rand. Movement 7+
+2. Upper Leg Actuator                                                     2. Upper Leg Actuator                           14 Shutdown, avoid on 4+
+3. Lower Leg Actuator                                                     3. Lower Leg Actuator                           13 +2 Modifier to Fire
+4. Foot Actuator                                                          4. Foot Actuator                                10 -2 Movement Points
+5. Roll Again                                                             5. Roll Again                                               /Rand. Movement 6+
+6. Roll Again                                                             6. Roll Again                                   8 +1 Modifier to Fire
+                                                Damage Transfer                                                           5 -1 Movement Points
+                                                     Diagram                                                                          /Rand. Movement 5+
+
+� 20106 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                (9)
+
+                                                                                            (24)                            (24)
+
+                                                                              OOO           OOOOO           O        OOOOO         OO O
+                                                                                                 OOO       OO
+                                                                              OOO                         OOO                      OO O
+                                                                             OO O           OOOOO         OOO                      OOO
+                                                                             OO O                  OO                               OOO
+                                                                            OO                      OO    OOOOO OOO                 OO
+                                                                            O OO                     OO                              OO O
+Awesome AWS-9Q Klatt                                                       O OO                           OOOOO       OOOOO
+                                                                           OOO                 OOO        OOOOO       OO             OO O
+3                                   80                                                         OO                    OO               OO O
+                                                                           OOO                                O      OO
+5                        Era:       Inner Sphere                                                          OOOOO      OOO              OO O
+                                                                                                          OOOOO      OO
+                                    Jihad
+
+0
+
+                                                                                                  OOO     OOOOO OOO
+
+                                                                                                 O OO                OOO
+
+1 Small Pulse Laser  HD 2 3 [P,AI]  1   23                                                     O OO                  OO O
+1 C3 Slave                                                                                    O OO                    OO O
+1 PPC                CT  [E]            12 18                                                                          OO O
+1 PPC                                   12 18                                                   O
+1 PPC                RT 10 10 [DE] 3 6  12 18                                  (26)          OO                            O               (26)
+1 PPC                                   12 18                              (34)                                          OO                   (34)
+                     LT 10 10 [DE] 3 6                                                        O           (31)
+                                                                                           OO                (19)           O
+                     RA 10 10 [DE] 3 6                                                                                    OO
+                                                                                             O
+                     LA 10 10 [DE] 3 6                                                    OO                                 O
+                                                                                                                           O OO
+                                                                                            O                                O OO
+                                                                                         OO O
+                                                                                       OO O                                   O OO
+
+                                                                                      OO O                OOO                      O OO
+
+                                                                                     OOO
+
+                                                                                            OOO O         OOO        O OOO
+                                                                                                          OOO
+                         1,805                                                              OO O                     O OO
+                                                                                            OOO             O            OOO
+                                                                                                          OOO
+                                                                                                          OOO
+
+                                                                           (10)                           OOO                              (10)
+
+     Shoulder                       Life Support       Shoulder                          O    (17)          O     OOO       O      (17)
+     Upper Arm Actuator             Sensors            Upper Arm Actuator              O                   OO        OO       O      (13)
+     Lower Arm Actuator             Cockpit            Lower Arm Actuator                       OOO       OOO
+     Double Heat Sink               Small Pulse Laser  Double Heat Sink                 O         OO      OOO     OOO       O
+     Double Heat Sink               Sensors            Double Heat Sink               O                   OOO     OO          O
+     Double Heat Sink               Life Support       Double Heat Sink                         OOO       OOO     O
+     Double Heat Sink                                  Double Heat Sink                 O       OO                O          O
+     Double Heat Sink               Fusion Engine      Double Heat Sink               O                     O    O             O
+     Double Heat Sink               Fusion Engine      Double Heat Sink                              O    OOO
+     PPC                            Fusion Engine      PPC                             O             O    OOO   O            O
+     PPC                            Gyro               PPC                           O                O   OOO   OO             O
+     PPC                            Gyro               PPC                                                OOO
+                                    Gyro                                               O               O             O        O
+     Double Heat Sink                                  Double Heat Sink              O               OO   (25)   OO             O
+     Double Heat Sink               Gyro               Double Heat Sink                           O               OO
+     Double Heat Sink               Fusion Engine      Double Heat Sink               O           OO                          O
+     Double Heat Sink               Fusion Engine      Double Heat Sink             O            OO                OO           O
+     Double Heat Sink               Fusion Engine      Double Heat Sink    (13) O               OO                  OO
+     Double Heat Sink               C3 Slave           Double Heat Sink                        OO                    OO        O
+     Double Heat Sink               Roll Again         Double Heat Sink         (17)          OO
+     Double Heat Sink                                  Double Heat Sink                      OO                       OO    (17)
+     Double Heat Sink                                  Double Heat Sink                     OO                         OO
+     PPC                                               PPC                                  OO                          OO
+     PPC                                               PPC                                   O
+     PPC                                               PPC                                                               O
+
+     Hip                                               Hip                                                           19 (38)
+     Upper Leg Actuator                                Upper Leg Actuator                                            Double
+     Lower Leg Actuator                                Lower Leg Actuator
+     Foot Actuator                                     Foot Actuator                                                 OO
+     Roll Again                                        Roll Again                                                    OO
+     Roll Again                                        Roll Again                                                    OO
+                                                                                                                     OO
+22001161                                                                                                             OO
+                                                                                                                     OO
+                                                                                                                     OO
+                                                                                                                     OO
+                                                                                                                     OO
+                                                                                                                     O

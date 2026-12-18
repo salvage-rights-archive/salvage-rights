@@ -1,0 +1,2057 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Core%20Rulebooks/BattleTech%20-%20Chaos%20Campaign%20Succession%20Wars.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_core_rulebooks_battletech_chaos_campaign_succession_wars_pdf_20261218.pdf
+TITLE: BattleTech - Chaos Campaign Succession Wars.pdf
+
+CHAOS CAMPAIGN: SUCCESSION WARS
+
+ INTRODUCTION
+
+        Any able commander can win a single battle, but only         TABLE OF CONTENTS
+  true leaders with skill, guts, and vision can win a war. Do you
+  think you have what it takes to change the course of the           HOW TO USE THIS MODULE. P. 03
+  Succession Wars and add your name to the annals of history?        WARCHEST POINT SYSTEM. . P. 04
+                                                                     PLANETARY ASSAULT MINI-
+        Building off of the BattleTech Beginner Box and BattleTech:
+  A Game of Armored Combat, Chaos Campaign: Succession                   CAMPAIGN. . . . . . . . . . . . . P. 10
+  Wars provides rules for selecting a force and embarking on         UNIVERSE EXPANSION . . . . . P. 20
+  a planetary assault mini-campaign, as well as tools to create      RULES EXPANSION. . . . . . . . P. 26
+  campaigns of your own.
+
+        The scenarios included with those boxed sets are
+  intended as one-off battles with no impact on the next
+  encounter. This module introduces Chaos Campaign play,
+  which offers consequences between individual missions, a
+  reason to chase down specific objectives while preserving
+  your troops, and ways to improve your force as you progress.
+
+        Note: The first time an important term is used, it is
+  bolded. Exceptionally important parts of a sentence may also
+  be bolded for ease of reference.
+
+ WHAT'S NEEDED?
+
+             These rules assume the player owns BattleTech:
+  A Game of Armored Combat (CAT3500D). They also draw
+  on material from the Beginner Box (CAT35020), Map Pack:
+  Grasslands (CAT35150) and Record Sheets: Succession Wars
+  (E-CAT35RS220), but the module can be used without those
+  products. However, each is a logical enhancement to the A
+  Game of Armored Combat boxed set, and they are the first
+  products we'd recommend purchasing as you step into the
+  BattleTech experience.
+
+             At the end of this module, we've included guidance
+  on using other rulebooks and sourcebooks which introduce
+  new unit types, eras of play, and additional tracks.
+
+2
+
+                           Introduction
+
+
+INTRODUCTION
+
+SCENARIOS VS.                                                        Gamemaster: The Chaos Campaign system assumes               Rules
+CHAOS CAMPAIGN                                                  that one individual will take on the role of the gamemaster         Expansion
+                                                                (GM), while one or more other individuals be the player
+     The Beginner Box and A Game of Armored Combat include      group. It's the GM's job to read through the next track          Universe
+scenarios. These are ready-made set pieces in which the         selected by the players, to set up the OpFor, and to provide        Expansion
+Attacker, the Defender, the mapsheets, and the objectives       the limited information available to the players at the start
+are completely detailed. Players simply grab the needed         of a track, which they can use to select their forces. The GM    Planetary Assault
+materials, set up as indicated, and start playing.              controls the OpFor during the track, executing all movement          Mini-Campaign
+                                                                and attacks against the players. The GM must pay the track
+     However, there are many different ways that a game         cost for each track, and collects and spends Warchest Points     Warchest
+of BattleTech can unfold on the table. The Chaos Campaign       just like the players. As a result, it is not possible for one      Point System
+system embraces that flexibility, allowing players to become    player alone to play through a Chaos Campaign.
+the masters of their games. You choose the maps, you select
+your forces, and you determine which battles to fight: in            Some groups may wish to rotate the role of GM among
+effect, you become the battlefield commander. In doing so,      the various players from track to track. One or more players
+you'll take your enjoyment of BattleTech to a whole new level.  may also need to assist the GM during the course of the
+                                                                game if the OpFor consists of a high number of units.
+HOW TO USE
+THIS MODULE                                                          Player vs. Player: With some minor adjustments, tracks
+                                                                can be fought between two competing player forces without
+     Chaos Campaign play organizes each distinct battle as      the presence of a GM. In that case, one group will serve as
+a track. Players sculpt their campaign by playing through       Attacker and another as Defender; however, both groups
+a series of tracks, with their success or failure in achieving  must each pay the full track cost when using this method.
+a track's objectives influencing the subsequent tracks          Despite the lack of a GM, one player will need to read through
+available to them. Each track provides a general framework      the next track fully, determine what each side can know, and
+to help gamemasters and players create the Attacking            trigger any events during gameplay as necessary, such as
+and Defending forces and add battlefield conditions and         minefields. The individual fulfilling this role should not have
+objectives.                                                     overall command of his or her side, if possible, and this role
+                                                                should alternate between sides from track to track. One way
+     Players choose the campaign's direction with the           to ensure a fair game is for the player fulfilling this role to
+Warchest Point System, or Warchest. Warchest Points             not take part in force selection; after sharing the information
+(WPs) allow players to repair damaged units, upgrade their      each side can know, the other players can select their force
+'Mechs and pilots, and most importantly, gain access to their   without input from the individual who has already read the
+next track to continue the campaign. The Warchest system is     track in full.
+explained in further detail below.
+                                                                                                                                                Introduction
+       Terminology: These rules use the following
+terminology:
+
+     %% Unit: Whenever the term unit is used, it refers to a
+          single game piece; i.e., a BattleMech.
+
+     %% Force: The term force refers to the total collection
+          of units that a given side has available.
+
+     %% OpFor: The opposing force (OpFor) will square off
+          against the players' force.
+
+        COMMON INNER SPHERE MILITARY
+                              ORGANIZATION
+
+Most Inner Sphere militaries organize their 'Mechs in lances of four, led by a Lieutenant.
+Three lances form a company (twelve 'Mechs), led by a Captain.
+Three companies form a battalion (thirty-six 'Mechs), led by a Major.
+Three battalions form a regiment (108 'Mechs), led by a Colonel.
+
+Each Successor State has its own names for those ranks, based on their nation's cultural and historical background.
+
+                                                                                                                                             3
+
+                                                                SCENARIOS VS. CHAOS CAMPAIGN
+
+
+        CHAOS CAMPAIGN: SUCCESSION WARS
+
+WARCHEST POINT SYSTEM
+
+        The Warchest Point System is an abstraction of the              As a loose guideline, it is recommended that players
+  rewards and opportunities that arise out of combat. More         select one lance of light and medium 'Mechs, one lance of
+  than just money, Warchest Points (WP) account for abstract       medium and heavy 'Mechs, and one lance of heavy and
+  factors such as renown, contacts, and being in the right place   assault 'Mechs. Players should select units they believe will
+  at the right time. Warchest Points represent opportunities,      work well together. For a good, balanced starting force,
+  whether to participate in a particular battle, get signed on     players may want use the 12 'Mechs suggested in the Example
+  a particular contract, find and pay for transport, or acquire a  Starting Company sidebar.
+  BattleMech. They also shape the battlefield environment of
+  a track, allowing players to take on a greater challenge for a        Players should not worry about grouping their 12 'Mechs
+  greater reward.                                                  into strictly organized lances. Many tracks call for the players
+                                                                   to deploy only a portion of their entire force, and players
+  GETTING STARTED                                                  will often want to select a variety of individual 'Mechs to
+                                                                   accomplish their objectives.
+        Both sides begin Chaos Campaign: Succession Wars with
+  1,000 Warchest Points.                                                OpFor Selection: Just as the players select 12 'Mechs
+                                                                   to comprise their starting force, for this campaign the GM
+        Next, the player group selects 12 'Mechs of their choice.  must select a starting OpFor. The OpFor roster is subject to
+  These units are the players' starting force, and do not need to  the same costs for repair, rearming, and recruitment as the
+  be purchased with WP. These 'Mechs can be of any size and        players (see Time Between Tracks, p. 8). The OpFor should
+  variant, because the Chaos Campaign system bases the OpFor       match the tonnage of the players' starting force, and cannot
+  on the players' force. Players who select many light units will  exceed it in numbers. If a Track allows, this OpFor may claim
+  likely face light units in return. Likewise, players who select  and use Salvage.
+  all assault-weight 'Mechs can expect to see many of those
+  among the enemy force!                                                Gunnery and Piloting: Each starting MechWarrior has a
+                                                                   Gunnery Skill rating of 3 and a Piloting Skill rating of 4.
+4
+
+                           GETTING STARTED
+
+
+WARCHEST POINT SYSTEM
+
+     Larger Than A Company: While this campaign is                            EXAMPLE                                      Rules
+designed with a company-sized force in mind, forces of            STARTING COMPANY                                            Expansion
+any size can be used. The GM will then need to consult the
+Converting Warchest Points section (see p. 8) to adjust Warchest       These 'Mechs are all chosen from A Game of          Universe
+spending during the time between each track.                      Armored Combat. Their configurations complement             Expansion
+                                                                  each other, and the lance title gives you an indication
+     Factions: The plot of most tracks--including this            of how to use them. Note that it's perfectly acceptable  Planetary Assault
+campaign--assumes that the players are a mercenary                to pick individual 'Mechs for a given track; you do not      Mini-Campaign
+force. With some modifications to the story, the player force     take penalties for mixing up parts of different lances.
+might also be House, pirate, or even corporate security. For
+example, if the players decide to use a House force, they may          Battle Lance
+have been detached from their parent command and sent                  AWS-8Q Awesome
+on assignment. Ultimately it is for the GM and the players to          BLR-1G BattleMaster
+decide the details.                                                    CPLT-C1 Catapult
+                                                                       TDR-5S Thunderbolt
+     Players should not worry about a given faction's access to
+the 'Mechs they want to play with. After centuries of combat,          Striker Lance
+most BattleMechs have been captured, ransomed, or salvaged             TDR-5SE Thunderbolt
+by every major House. Mercenary units can be even more                 GRF-1S Griffin
+eclectic, given the diverse background of their MechWarriors.          SHD-2H Shadow Hawk
+                                                                       WVR-6M Wolverine
+     However, for those who really wish to embrace a faction-
+specific play, consult the Master Unit List sidebar (p. 26).           Pursuit Lance
+                                                                       WVR-6R Wolverine
+TRACKS                                                                 LCT-1E Locust
+                                                                       COM-2D Commando
+     Each track lists the following (review page 16):                  COM-3A Commando
+%% Situation: Describes the in-universe circumstances of the
+
+     conflict.
+%% Game Setup: Details the type and number of mapsheets
+
+     to be used when creating the playing area. This section
+     will also describe how the Attacker and Defender forces
+     are to be built and then deployed on the playing area,
+
+                                                                                                                           Warchest
+                                                                                                                              Point System m
+
+                                                                                                                           Introduction
+
+                                                                                                 5
+
+                                                                  TRACKS
+
+
+WARCHEST POINT SYSTEM
+
+                                                                                      Using percentages creates compatibility with most any
+                                                                                 balancing method the players want to use, and keeps the
+                                                                                 tracks playable regardless of how heavy or light their unit
+                                                                                 may be. It also creates flexibility in the number of units the
+                                                                                 players choose to deploy.
+
+                                                                                      Note that the percentage indicated in a track is the
+                                                                                 maximum fraction of the players' total force that they can
+                                                                                 deploy in that scenario; they may elect to take a smaller force.
+                                                                                 And unless the track indicates otherwise, the OpFor is always
+                                                                                 calculated using the tonnage of forces the players will field,
+                                                                                 it is never based off of the total force the players possess. In
+                                                                                 addition, the OpFor cannot consist of a greater number of
+                                                                                 'Mechs than the players will field.
+
+           including which sides of that area are considered the        EXAMPLE       The players are beginning a new campaign with
+           home edge for the Attacker and Defender. Note that                    the Meeting Engagement track, which allows them to
+           the players' role can change from track to track, shifting            field up to 33 percent of their total force. The players
+           between Attacker and Defender.                                        determine that their force comprises twelve 'Mechs
+     %% Warchest: Includes two sections:                                         totaling 580 tons. As tonnage must be used to balance
+     %% Track Cost: Each track has a WP cost, which covers the                   the sides, 33% of their 580 tons may be fielded, equal
+           in-universe transportation, incidental costs, connections,            to 191.4 tons, which rounds to 190 tons. They decide to
+           and reputation required to be able to participate in that             use three 'Mechs, a Griffin, a Wolverine and a Catapult,
+           track. It must be paid by both sides before beginning                 with a combined mass of 175 tons.
+           the track.
+     %% Options: Tracks may have a set of Options with a WP                           The Defender in this track will be played by the
+           value listed before each. Players may elect to subject                GM; the Defender can also field up to 33 percent of
+           themselves to the listed Planetary Conditions or                      their total force. The chooses to send in a Trebuchet,
+           operational situations. A player may elect to use all,                a Hunchback and his own Catapult, a total of 165
+           none or some of the listed Options to try to claim more               tons. The composition of the GM's force would have
+           WP. However, WP bonuses only accrue if the Option                     allowed him to field four different 'Mechs which would
+           is applied to the track and at least one Objective is                 have met the 33% cut off, but remember that he must
+           completed.                                                            field the same number of 'Mechs as the players--in
+     %% Objectives: All tracks have Objectives with a WP value                   this case, three.
+           listed in brackets at the end of each description. Players
+           gain (or lose, if the WP value is negative) those points if                  PILOT CARDS
+           that objective is achieved or occurs (if negative).
+     %% Special Rules: indicates which Special Rules are in play                      The Pilot Cards from the Beginner Box and A
+           for that track; these do not confer a WP bonus to the                 Game of Armored Combat add fantastic diversity
+           players.                                                              and immersion to any game. While the Piloting and
+     %% Next Track: indicates the next track options for the                     Gunnery Skills of those cards can be incorporated to
+           players to choose.                                                    Chaos Campaign games, the Special Pilot Abilities
+                                                                                 (SPAs) attached to each card are more difficult to work
+    GAME SETUP AND BALANCE                                                       into this campaign. One SPA in a light BattleMech
+                                                                                 could be far more powerful in an assault BattleMech,
+           Each track will stipulate how much of the Attacker's and              and vice versa.
+     Defender's total forces can be fielded in the track, rounding
+     fractions normally. This percentage must be applied to                           As such, there are no hard rules for how to use
+     whatever system the GM uses to balance forces; this module                  them in this module. Instead, it's a great opportunity
+     assumes tonnage will be used to balance the forces.                         for players to get a feel for how changes and additions
+                                                                                 in a track or scenario can powerfully affect a game.
+6                                                                                And those skills will enable them to adapt elements,
+                                                                                 such as the Pilot Cards, as they desire while building
+                           GAME SETUP AND BALANCE                                their own games.
+
+
+WARCHEST POINT SYSTEM
+
+MAPSHEETS                                                               Similarly, if both sides mutually agree that the track's   Rules
+     Unless otherwise described in a track, use one mapsheet       objectives have been completed or that no further                  Expansion
+                                                                   advantage remains by playing on, they may choose to end
+per lance of the players' force, rounding up. However, many        the game without requiring all remaining units to exit via
+tracks will provide guidelines for mapsheet usage, including       their home edges. In addition to saving playing time, this
+a minimum number of mapsheets to use.                              reflects the tone of the Succession Wars, an era in which
+                                                                   prudent battlefield commanders would withdraw and allow
+     If you prefer, you can randomize which mapsheets are          their opponents to do the same once it was clear no further
+used by rolling on the Random Terrain Tables (see below).          purpose would be served by continuing the battle.
+Reroll results that cannot be used, such as opposite sides
+of the same mapsheet or mapsheets from collections the                  Note that a game which ends by mutual agreement does
+playing group does not yet possess.                                not entitle either side to claim salvage, as neither can claim
+                                                                   to hold the field (see Salvage, p. 12).
+     More Mapsheets = More Time: Players should be aware
+that the more mapsheets they employ, the longer their game         RANDOM TERRAIN                                                  Universe
+will take. More turns will be spent crossing terrain, tracking                 TABLES                                                 Expansion
+down their targets, and getting into the thick of combat.
+                                                                                           PLAINS
+ENTERING THE PLAYING AREA
+     If a track's Game Setup requires a force to "enter through    2d6 Roll  Map           Source
+                                                                        2
+their home edge in Initiative order," the loser of the Initiative       3    Grassland #1 Beginner Box
+roll for the first turn moves a unit onto the playing area first,       4
+then the winner moves a unit, and so on.                                5    Grassland #2 A Game of Armored Combat                 Planetary Assault
+                                                                        6                                                              Mini-Campaign
+     Units entering the mapsheet in this way must pay                   7    Grassland #3 A Game of Armored Combat
+Movement Points (MP) for the first whole hex they enter--1              8
+MP if it is a Clear hex, 2 MP if it contains Light Woods, and so        9    Desert #2     A Game of Armored Combat
+on. They do not need to pay additional MP if their desired             10
+entry hex is above or below Level 0; assume that the unit is           11    Desert #3     A Game of Armored Combat
+entering the hex from another hex of the same Level.                   12
+                                                                             Grassland #1 Beginner Box
+     Any number of units may use the same entry hex,
+provided they each end up in their own hex at the end                        Grassland #2 A Game of Armored Combat
+of their movement. Unless the Game Setup indicates
+otherwise, any whole hex along a force's home edge is an                     Open Terrain #2 Map Pack: Grasslands                  Warchest
+eligible entry hex.                                                                                                                   Point System m
+                                                                             Open Terrain #3 Map Pack: Grasslands
+DEPLOYING PRIOR TO INITIATIVE
+     If a track's Game Setup requires a force to "deploy prior to            Desert #1     Beginner Box
+
+Initiative," that side's units must be placed on the map before              Forward Base Map Pack: Grasslands
+Initiative is rolled. This often occurs when the Defenders have
+taken up positions on the playing area and face an assault                                 FOREST
+from the Attacking side.
+                                                                   2d6 Roll  Map           Source                                    Introduction
+     If the Game Setup does not indicate any restrictions for           2
+deployment, the force may place its units anywhere on the               3    Woodland      Map Pack: Grasslands
+playing area. Players will usually want to take up an ideal             4
+position when this option presents itself.                              5    Streams       Map Pack: Grasslands
+                                                                        6
+     In certain tracks, only a portion of one side's units will         7    Foothills #1  Map Pack: Grasslands
+deploy prior to Initiative, with the rest entering the playing          8
+area as described above.                                                9    Foothills #2  Map Pack: Grasslands
+                                                                       10
+RETREAT AND                                                            11    Rolling Hills #1 Map Pack: Grasslands
+ENDING THE GAME
+                                                                       12    Rolling Hills #2 Map Pack: Grasslands
+     Any unit may voluntarily withdraw from play by simply
+spending MP to reach and exit through its home edge; a                       Rolling Hills #3 Map Pack: Grasslands
+unit doing so is removed from play but is not considered
+destroyed. This allows players to preserve their remaining                   Woodland      Map Pack: Grasslands
+units once an objective has been achieved or hopelessly lost,
+without continuing to risk 'Mech or MechWarrior.                             Streams       Map Pack: Grasslands
+
+                                                                             Lakes         Map Pack: Grasslands
+                                                                             River         Map Pack: Grasslands
+                                                                             CommCenter
+
+                                                                                                                                  7
+
+                                                                                           MAPSHEETS
+
+
+         WARCHEST POINT SYSTEM
+
+EXAMPLE  TIME BETWEEN TRACKS                                              REPAIRS, PURCHASING,
+                                                                          AND OTHER EXPENSES
+              What happens between tracks can be just as important
+         to a campaign as the games played during the tracks                   Support Points can be used directly to effect repairs, and
+         themselves. During the time between tracks, players may          purchase new units or personnel, as shown on the SP Activity
+         use WP to improve their personnel, repair and rearm, and         Cost Table below.
+         purchase new equipment. All expenditures of WPs must occur
+         before selecting the next track. WPs may not be spent during          Repairs: Spending SP to repair a 'Mech's armor or internal
+         gameplay of a track.                                             structure restores all such damage across the entire 'Mech.
+                                                                          The exception is if a player spends SP to repair a 'Mech's armor,
+              When spending WPs between tracks, keep in mind that         and one or more locations still have damage to their internal
+         the next track must also be bought with Warchest Points--        structure. In that case, all armor is replenished except in the
+         overspending on upgrades may leave a force with nowhere          locations with internal damage; those locations do not regain
+         to go!                                                           any armor. This may be necessary if WP or SP is running low,
+                                                                          but means that the player will have to eventually pay SP to
+         CONVERTING                                                       repair the 'Mech's internal structure, and then again pay the
+         WARCHEST POINTS                                                  full SP cost to repair the 'Mech's entire armor. When paying
+                                                                          Support Points to repair a unit's internal structure, all critical
+              In order to use WPs between tracks, they must be            hits are repaired and all internal structure is replenished,
+         converted into Support Points (SP). To convert WP into SP,       even on missing locations. (Hint: Whether repairing armor
+         multiply the number of WP to be converted by the players'        or internal structure, remember that it's all or nothing;
+         Base Force Size Multiplier. The Base Force Size Modifier is      sometimes it may be worth it to choose to not repair a unit
+         calculated by determining how many base units can be made        that has taken very minor damage.)
+         out of a player's starting force. This module breaks forces up
+         into lances of four 'Mechs, and fractions are rounded up. This        Ammunition & Purchased Units: Newly-purchased units
+         modifier may change throughout the campaign as a force           come with a full complement of ammunition.
+         expands or decreases in numbers.
+                                                                               New MechWarriors: Newly hired MechWarriors are of
+              The reverse method can be used to convert SP back to        Regular quality, with a Gunnery Skill of 4 and Piloting Skill of
+         WP--divide the number of SP to be converted by the Base          5. Note that these MechWarriors are of slightly lesser quality
+         Force Size Modifier. This may be useful to turn SP gained from   than those the players start with--good reason to keep your
+         selling assets into WP to be used for purchasing new tracks.     initial MechWarriors alive and healthy!
+
+              Note: SP cannot be carried over between tracks; unspent     DESTROYED VS. TRULY DESTROYED
+         SP can be converted back into WP as described above.                  A unit may be considered "destroyed" during a game,
+
+                   Paul started with nine 'Mechs. Because his force       as described in the A Game of Armored Combat (AGoAC)
+             is organized into lances of four 'Mechs, his Base Force      Rulebook (see p. 35). However, there are instances when a unit
+             Size Modifier would be 9/4 = 2.25, which rounds up to        "destroyed"in terms of a particular game is not truly destroyed
+             3. After his first track, he wants to convert 150 Warchest   in terms of a campaign. In other words, it may be possible
+             Points into Support Points; multiplying by his Base Force    for a unit considered destroyed during gameplay to return to
+             Size Modifier of 3, he receives 450 Support Points.          operational status through repairs between tracks.
+
+                   After completing another track, Paul salvaged four          A 'Mech is only truly destroyed when its center torso
+             new 'Mechs, giving him 13 total units. Recalculating his     internal structure is eliminated. In that instance, as noted
+             Base Force Size Modifier, he divides his current number      on the SP Unit Activity Cost Table, it cannot be repaired.
+             of units, 13, by 4, giving him a modifier of 3.25, rounded   All other damage sufficient to consider a unit "destroyed"
+             up to 4.                                                     during gameplay can be repaired between tracks, including
+                                                                          a completely destroyed head location (however, in that case,
+                   Paul decides to convert 150 Warchest Points into       a new MechWarrior will need to be hired).
+             Support Points to repair and re-arm his new units. With
+             a Base Force Size Modifier of 4 (13 units divided by lances
+             of 4 is 3.25, rounded up is 4), his 150 Warchest Points are
+             converted into 600 Support Points.
+
+8
+
+                           TIME BETWEEN TRACKS
+
+
+WARCHEST POINT SYSTEM
+
+SP ACTIVITY COST                                                       SKILL ADVANCEMENT
+              TABLE                                                                     TABLE
+
+Activity                             Support Point Cost                Activity                       Support Point Cost
+Repair 'Mech's Entire Armor*         = Tonnage                         MechWarrior Gunnery Skill -1   = 200
+Repair 'Mech's Entire Internal                                         MechWarrior Piloting Skill -1  = 150
+Structure**                          = Tonnage x 2                     Special Pilot Ability          = Point Cost x 100
+Purchase 'Mech
+Selling a 'Mech***                   = Tonnage x 10                    WARCHEST DEBT                                                       Rules
+Re-arm Unit (per ton of ammunition)  = Tonnage x 5                                                                                            Expansion
+Hire a new MechWarrior****           = 5                                    If the players do not have enough WPs to purchase
+Heal MechWarrior                     = 30                              any of the next tracks available to them, they may go into
+                                     = 100 per Wound box               Warchest Debt in order to participate in the next track.
+                                                                       Players may not purchase services and equipment or improve
+* Armor is restored only to locations which do not have internal       their MechWarriors with Warchest Debt; the option may only          Universe
+  structure damage.                                                    be used to cover a track's cost.                                       Expansion
+
+** 'Mechs whose center torso internal structure has been reduced to 0       Any WPs gained during that track are used to pay off the
+  cannot be repaired.                                                  Debt until the Warchest regains a positive balance.
+
+*** A 'Mech must be fully repaired before it can be sold.                   Players may not go in to Warchest Debt to pay for two
+**** Does not come with their own 'Mech; a new 'Mech has to be         tracks in a row. If a force is already in Debt and still cannot
+                                                                       pay for the next track, there are three options.
+  purchased or salvaged separately.
+                                                                       %% Sell Assets: The first option is to sell assets until the force
+SKILL ADVANCEMENT                                                           can purchase its next track. Note that repairs while in        Planetary Assault
+                                                                            Debt are not permitted, so only units that are already             Mini-Campaign
+     Between tracks, personnel who participated in the last                 completely undamaged may be sold.
+track may improve their Gunnery or Piloting Skills by paying                                                                               Warchest
+the Support Point Costs on the Skill Advancement Table.                %% Retire: Secondly, the GM and players may decide that                Point System m
+Personnel who did not participate in the last track may also                the force is now retired, and the campaign ends. This
+improve their skills, but at three times the listed cost in SP.             may be the appropriate response if selling off assets          Introduction
+                                                                            would reduce the force to such a degree that future
+     Personnel may only improve each skill set one rating                   tracks are not likely to be fun for the player. Keeping it
+at a time between tracks. For example, a MechWarrior can                    fun must always be the goal.
+improve either their Gunnery or their Piloting Skill by one
+rating, or improve both their Gunnery and Piloting by one              %% Skip A Track: The third option is to have the force "skip"
+rating, but they may not advance either skill by two or more                a track. This is only possible while you are in Debt. The
+ratings in between tracks.                                                  force instead spends its time repairing and refitting,
+                                                                            and arranging for access to an upcoming track. Only
+     Hint: Improving the skills of MechWarriors is a key way                repairs may be executed; no additional activities may
+to enhance both a player's unit and their chances of success,               be performed during a skipped track, even if there are
+and should be prioritized.                                                  WP available. The players then pick a track from the
+                                                                            "Next Track" section of the track they could not afford to
+     Special Pilot Abilities: A player may purchase any                     advance beyond. The GM must select one of the Options
+Special Pilot Abilities shown on any MechWarrior Cards from                 listed in the Warchest section (if Playing With Two
+the Beginner Box or A Game of Armored Combat. If they do,                   Sides, and there is more than one objective, randomly
+they will not be able to advance either the Gunnery or the                  determine an Option) and apply it to the new track, but
+Piloting Skill of that MechWarrior between two particular                   the players will not receive the bonus WPs from it. If
+tracks. The MechWarrior receiving a Special Pilot Ability                   additional Options are selected, the players will receive
+must have participated in the preceding track. Remember, as                 WPs for those as normal. The option to skip a track may
+described in the Pilot Card sidebar, SPAs can be problematic                only be taken once; if the force skips a track, plays a
+in this campaign. Any such purchases should be made                         following track, and afterward again cannot afford a
+carefully and with the consent of the entire playing group.                 subsequent track, they must either sell assets or retire.
+
+                                                                                                                              9
+
+                                                                       SKILL ADVANCEMENT
+
+
+        CHAOS CAMPAIGN: SUCCESSION WARS
+
+PLANETARY ASSAULT
+      MINI-CAMPAIGN
+
+     This campaign focuses on a single planetary assault,      PLANETARY CONDITIONS
+in which the players attempt to seize control of a planet.
+The conquest of the planet is pursued through a series of           The A Game of Armored Combat scenario rules include two
+engagements, the nature of which will change depending         planetary conditions: Full Moon Night and Strong Gale. Those
+on who wins each one. As the campaign rages on, attrition      rules are below, along with four new ones, excerpted from the
+will become a key factor in permitting or denying victory, so  BattleMech Manual. Various conditions are listed under the
+players should consider carefully how many units they choose   Options section for each track.
+to commit to each fight.
+                                                               MUD
+     Remember that the forces fielded in each track must            MP Modifier: A hex covered in mud adds +1 MP cost
+match in tonnage, though the Defender's force cannot
+outnumber that of the Attacker.                                per hex.
+                                                                    PSRs: Entering a mud hex forces a Piloting Skill Roll. All
+
+                                                               PSRs made in a hex with mud (including the PSR made when
+                                                               entering one) apply a +1 Target Number modifier.
+
+10
+
+                            PLANETARY CONDITIONS
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+ICE                                                               CRIPPLING DAMAGE                                                Rules
+     If applied to water hexes, the hex is presumed to be                                                                            Expansion
+                                                                       Any 'Mech that suffers crippling damage must withdraw
+frozen solid, and cannot be broken or melted through during       from the map. Crippling damage is defined as one or more        Universe
+the battle.                                                       of the following:                                                  Expansion
+
+     MP Modifier: A hex covered in ice adds +1 MP cost per        %% Four or more points of damage to the MechWarrior             Planetary Assault
+hex.                                                              %% The destruction of all sensor critical slots                     Mini-Campaign
+                                                                  %% One gyro and one engine critical hit
+     PSRs: Entering an ice hex forces a Piloting Skill Roll. All  %% Two engine critical hits
+PSRs made in a hex with ice (including the PSR made when          %% A side torso location is destroyed
+entering one) apply a +3 Target Number modifier.                  %% Internal structure damage in either three or more limbs
+
+LIGHT FOG                                                              or two or more torso locations (torso internal structure
+     MP Modifier: Apply a +1 MP cost per hex.                          damage does not count towards crippling damage if
+                                                                       that location still has front armor)
+FULL MOON NIGHT                                                   %% The loss of all weapons. This is triggered if a 'Mech loses
+     MP Modifier: +1 MP cost per hex.                                  all weapons (either through damage or ammunition
+     Attack Target Number Modifier: +2 to all weapon                   depletion) with a range greater than five hexes and if
+                                                                       it can no longer cause more than 5 points of combined
+attacks. Reduce this by 1 for every 20 points of heat on the           weapons damage. This does not apply if the 'Mech did
+target 'Mech's heat scale (minimum of 0).                              not start with the ability to do 5 or more damage, or the
+                                                                       ability to do damage at a range greater than five hexes;
+MODERATE RAINFALL                                                      in this case the 'Mech can never trigger this condition.
+     Attack Target Number Modifier: +1 to all weapon
+                                                                       If using these rules, when all of a 'Mech's weapons
+attacks.                                                          are destroyed and it can no longer move, the 'Mech is
+     Mud: Moderate rainfall creates all modifiers and effects     considered destroyed. This is in addition to the regular rules
+                                                                  for determining whether a 'Mech is destroyed.
+of mud in any clear, Depth 0 water hex on the playing area.
+                                                                                                                                  Warchest
+STRONG GALE                                                                                                                          Point System
+     Attack Target Number Modifier: +2 to all attacks of
+                                                                                                                                       Introduction
+the missile (M) type, and +1 to all attacks of the direct-fire
+ballistic (DB) type.
+
+     PSRs: Apply a +1 Target Number modifier to all Piloting
+Skill Rolls.
+
+CAMPAIGN
+SPECIAL RULES
+
+     The Special Rules section of each track indicates which
+rules, if any, apply in that track.
+
+FORCED WITHDRAWAL
+
+     Most forces will not fight to the last man. Instead, once
+they have taken significant amounts of damage, they will
+begin to retreat. The forced withdrawal rules help simulate
+this situation.
+
+     Under forced withdrawal, 'Mechs must retreat from the
+battlefield when rendered useless or in imminent danger of
+destruction (see Crippling Damage, below). A 'Mech making
+a forced withdrawal must always move toward its home map
+edge. However, the 'Mech need not spend Running MP, and
+may retreat moving backward.
+
+     Withdrawing 'Mechs may still attack an enemy 'Mech
+that closes within range of a weapon or physical attack.
+
+                                                                                                                                   11
+
+                                                                  CAMPAIGN SPECIAL RULES
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+SALVAGE                                                              DROP TIMES
+                                                                          The time it takes for a dropped force to arrive on the
+     Salvage is the taking of destroyed/crippled equipment
+still remaining on the battlefield at the end of a track. If the     battlefield must be determined before the game begins,
+players hold the field at the end of the track as described          either by instructions given in the track or by the agreement
+under the track's rules, and if they have completed at least         of all players. The time prior to arrival may be a fixed rate
+one Objective, they may claim all battlefield salvage, unless        (e.g., "all dropped 'Mechs arrive on Turn 5"), variable (e.g., "all
+taking salvage is prohibited by the Special Rules section of         dropped 'Mechs arrive at 1D6 turns into the battle"), or some
+a track. Note that a game which ends by mutual agreement             combination of the two (e.g., "Alpha Lance arrives on Turn 2,
+of both sides does not entitle either side to claim salvage, as      but Beta Lance does not arrive for 1D6-1 turns after this").
+neither can claim to hold the field. But sometimes it is better      If the players cannot or do not wish to choose one of these
+to preserve your force, than to lose three 'Mechs capturing          methods, by default the dropped units will arrive on Turn 3.
+two wrecks.                                                          In all instances, though, the time of the arrival of dropped
+                                                                     units is not secret.
+     'Mechs that are salvaged may be repaired using the
+Warchest system; remember that they must be fully repaired           ARRIVAL
+before being sold.                                                        At the start of a turn in which dropped 'Mechs arrive on
+
+DROPPING 'MECHS                                                      the field, the controller of each arriving 'Mech must secretly
+(SIMPLIFIED)                                                         nominate a hex anywhere on the playing area in which the
+                                                                     'Mech will land. This can be done by writing the information
+     BattleMechs, being exceptionally versatile and resilient        on a piece of paper and turning it face down on the table. If a
+combat units, are capable of being dropped directly onto             'Mech is prohibited from entering a specific hex type, that hex
+the battlefield, using special disposable equipment to               cannot be chosen as the target, with one notable exception:
+plummet from DropShips high up in the atmosphere or                  a player can intentionally try to violate the stacking rules (see
+even in orbit. The sudden appearance of many tons of                 Stacking, p. 10, A Game of Armored Combat (AGoAC) Rulebook).
+'Mech directly on top of an enemy position and seemingly
+out of nowhere has turned the tide of many battles. These                 At the end of the Movement Phase, after all non-
+rules are excerpted from the Special Case Rules section of           dropping troops have moved, a Piloting Skill Roll (see p. 40,
+the BattleMech Manual.                                               AGoAC Rulebook) is made for each dropping 'Mech in any
+                                                                     order the player controlling the 'Mechs chooses. If more than
+     Players may choose to keep some or all of their force in        one player is dropping 'Mechs this turn, stagger the order
+reserve at the start of the battle, if the track permits this or if  by their Initiative, as in standard movement. Before each
+all players agree.                                                   roll, the player must reveal the nominated target hex for
+
+12
+
+                            CRIPPLING DAMAGE
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+the landing (if both opponents have troops arriving in the          use the Displacement rules to determine the effects (see p.        Rules
+same turn, alternate reveals as per standard movement). A           40, AGoAC Rulebook); in this case, the movement direction of          Expansion
+successful roll indicates the 'Mech lands in the target hex at      the dropping 'Mech for any displacement that might occur
+the end of the Movement Phase with any facing desired. If           is traced from the hex that 'Mech originally aimed to land in.     Universe
+a roll fails, resolve that drop completely before moving on         This is automatically treated as an accidental fall from above        Expansion
+to the next 'Mech.                                                  (see p. 44, AGoAC Rulebook).
+                                                                                                                                       Planetary Assault
+     A dropping 'Mech may not move or make attacks in the           BATTLEFIELD SUPPORT                                                    Mini-Campaign
+turn that it landed, but may act normally on the following
+turn. Attacks made against dropping 'Mechs apply a +3                    Artillery, minefields, and aerospace fighters--and            Warchest
+modifier for target movement.                                       their effect on the battlefield--are pivotal elements of              Point System
+                                                                    BattleTech fiction. The following rules bring minefields into
+     Flak: All Type F (flak) attacks apply a -2 Target Number       this campaign; these rules are excerpted from the Battlefield
+modifier when made against dropping 'Mechs.                         Support rules of the BattleMech Manual.
+
+     Minefields: If the 'Mech lands in a hex that contains a        MINEFIELD SUPPORT (SIMPLIFIED)
+minefield (see p. 14), treat the dropping 'Mech as though it             Light Density Target Number: 9
+entered the hex along the ground.                                        Medium Density Target Number: 8
+                                                                         Heavy Density Target Number: 7
+     Planetary Conditions: Any Piloting Skill Roll modifiers             At the start of a track calling for minefields, the players
+resulting from in-play Planetary Conditions (see p. 10) are
+applied to the Piloting Skill Roll made for landing.                must write down the mapsheet hex number which contains
+                                                                    each minefield selection. The player can designate any full
+     Stacking: Per the stacking rules (see p. 10, AGoAC             hex anywhere on the playing area, except water hexes.
+Rulebook), only one 'Mech can occupy a given hex at the end
+of the Movement Phase. If a 'Mech violates the stacking rules            The maximum number of minefield Damage Value
+when it lands, use the Displacement rules to determine the          groupings that can be placed in a single hex by either side is
+effects (see p. 40, AGoAC Rulebook); randomly determine the         6 (see the Battlefield Support Table below). However, both
+direction to displace any 'Mechs (if there are multiple 'Mechs      sides can have a minefield in the same hex. In other words,
+displaced, randomly determine the displacement direction for        a player could only place a single Heavy Density minefield in
+each one). This is not considered an accidental fall from above.    a hex, but could instead place three Light Density fields, or a
+If a 'Mech cannot be displaced (for example, all the adjacent       Light and a Medium Density field. In all those instances, two
+hexes are prohibited terrain), the 'Mech is destroyed.              sets of each combination could be present in a given hex,
+                                                                    one for each side of the game.
+FAILED LANDINGS
+     A 'Mech that fails the Piloting Skill Roll for its drop will        During each Movement Phase, a minefield's controlling
+                                                                    player secretly tracks if any unit enters a hex with a minefield.
+at the very least be damaged, and may even be destroyed.            When a unit--either enemy or friendly--enters a minefield
+     Location: If a 'Mech fails its landing, roll a number of D6
+                                                                    6          2                                                       Introduction
+equal to the difference between the roll result and the Target
+Number for the Piloting Skill Roll; this is the number of hexes        TARGET
+the unit scatters. To determine the direction of the scatter,             HEX
+roll one die and compare it to the Scatter Diagram (see right).
+The dropping 'Mech will land in that direction a number of             � scatter diagram �
+hexes as determined above.
+                                                                                                                           13
+     If the scatter result would take the 'Mech completely
+out of the playing area, it does not land and is considered                FAILED LANDINGS
+destroyed for purposes of determining victory in the cur-
+rent track.
+
+     Damage: A 'Mech which fails its landing takes damage
+as though it had fallen a number of levels equal to the
+difference between the roll result and the Target Number
+for the Piloting Skill Roll (see Falling, p. 42, AGoAC Rulebook).
+For example, if a 'Mech with a modified Piloting Skill Target
+Number of 6 or higher rolled a 3, the 'Mech would suffer
+damage as if from a fall of 3 levels. A PSR for landing that fails
+by more than 7 means the 'Mech is automatically destroyed.
+
+     Stacking: Per the stacking rules (see p. 10, AGoAC
+Rulebook), only one 'Mech can be in a single hex at the end
+of the Movement Phase. If a 'Mech violates the stacking rules
+when it scatters and enters a hex after a failed landing roll,
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+hex, any player controlling a minefield in that hex immediately    BATTLEFIELD SUPPORT
+announces the presence of any minefields there and rolls                              TABLE
+against the listed Target Number(s). In all instances, each
+minefield is resolved separately.                                  Support Type        Target   Damage    Damage
+                                                                                      Number      Value     Type
+     Displacement (see p. 40, AGoAC Rulebook) can also trigger     Minefield Support
+a minefield; if a unit enters a minefield hex along the ground        Light Density        9   Groupings       AE
+for any reason, the minefield's controlling player must imme-         Medium Density       8                   AE
+diately announce its presence and make an attack roll. Units          Heavy Density        7          2        AE
+expending Jumping MPs only trigger a minefield if they end                                            4
+their movement in a minefield hex.                                                                    6
+
+     Target Number Modifiers: No modifiers are applied to
+the Target Numbers list above and shown on the Battlefield
+Support Table. Players simply roll 2D6, comparing the result
+against the corresponding Target Number to determine
+whether the attack is successful.
+
+     Successful Attack: If the attack succeeds, roll on the front
+column of the Kick Location Table for each Damage Value
+grouping.
+
+     If a minefield is triggered and inflicts damage against a
+target, reduce the minefield's total Damage Value groupings
+by 1; if a minefield's Damage Value groupings are reduced to
+0, it has no further effect on play.
+
+     Unsuccessful Attack: If the attack fails, the minefield
+stays active. Players may agree to place a counter to designate
+that the hex contains a minefield; or, if both players agree,
+they can decide to not place counters in such instances to
+create a "fog-of-war" aesthetic.
+
+     Area-Effect Damage Type: Minefields are an Area-Effect
+(AE) Damage Type attack. AE attacks damage every target in
+their area of effect.
+
+     Damage Value Groupings: If an attack is successful,
+all Damage Value groupings are applied, but a separate hit
+location roll is made for each grouping. Each Damage Value
+grouping noted on the Battlefield Support Table consists of
+5 damage. For example, the Heavy Density minefield has six
+Damage Value groupings, so it would apply a total of 30 points
+of damage, in six Damage Value groupings of 5 damage each.
+The minefield's number of Damage Value groupings is then
+reduced by 1 as described above.
+
+     Dropping 'Mechs: If a minefield is present in a hex in
+which a dropping 'Mech lands (see p. 14), treat the dropping
+'Mech as though it entered the hex along the ground.
+
+                  MAKE IT
+               YOUR OWN
+
+              The very nature of this module is about each
+         player group crafting the type of game they wish
+         to play. As such, players are encouraged to change
+         rules that do not suit their particular campaign or
+         circumstance, provided that this happens with the
+         agreement of all involved.
+
+14
+
+                            BATTLEFIELD SUPPORT
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+STRATEGY FOR THE CAMPAIGN
+
+     When playing through this campaign, keep the                  The Attacker has a decent chance of obtaining access       Rules
+following in mind to set appropriate expectations, and to     to the final Assault after just two tracks, but could find         Expansion
+increase your ability to grab victory:                        that they've pushed too hard, and now lack the means to
+                                                              dislodge the Defender. They'll only gain access to salvage
+     This campaign is not meant to be endless. The players    after the third track, and need to be wise about what
+should be down to shreds and angry thoughts past the          forces they deploy in their first two fights.
+first Counterattack.
+                                                                   Meanwhile, the Defender needs to make the Attacker
+     The Attacker will have to stretch to get to their third  pay for every meter of ground they gain, ideally forcing
+track, and if they lose that track, they will only have       a rout when the first Assault fails. Preservation of forces
+salvage from the Breakthrough track to try to succeed in      and shrewd deployment in the first and second tracks
+a Counterattack after the Assault fails.                      (trading units for terrain, effectively) can give the Defender
+                                                              a possible edge. A strategy focused on salvage can be
+     The Assault track also rewards (or punishes)             extremely beneficial for the Defender.
+deployment choices made prior to this track. If the
+Attacker overcommitted early, they are unlikely to have                                                                       Universe
+fresh units to seal the deal.                                                                                                    Expansion
+
+Attacker Wins           Meeting                                  Defender Wins                                                Planetary Assault
+                     Engagement                                                                                                   Mini-Campaign
+
+                          Track
+
+Breakthrough         A                                        D     Pursuit
+      Track                                                          Track
+                  Counterattack                                                                                               Warchest
+               D        Track                                    A                                                               Point System
+        A                                                               D
+
+Assault           D                                           A  Defense                                                                             Introduction
+
+Track                                                            Track
+
+                                                          � campaign flowchart �
+
+FLOWCHART
+     The Campaign Flowchart helps illustrate the progress of the campaign based on which side wins
+
+each track. If the Attacker wins, the next track played is identified by the red arrows marked "A". If the
+Defender wins, the next track played is identified using the blue arrows marked "D". This is also listed
+under Next Track in the description of each track.
+
+                                                                                                                                                 15
+
+                                                                                                      STRATEGY FOR THE CAMPAIGN
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+MEETING ENGAGEMENT
+
+SITUATION
+
+     And now, again, a battle is joined.
+     Some believe that you get the true measure of your enemy when you first face them in combat. This is true enough to be said, and
+true enough to be repeated, but it is not a whole truth.
+     Surely, the first time your weapon strikes out at those who face you, you do not merely test the manufacture of their armor. The flesh
+and bone beneath it all might give sooner than the metal.
+     But you cannot know the measure of your enemy until you bring them close to death.
+     Let us see, then, who has come to face us.
+
+GAME SETUP                                                         FORCED WITHDRAWAL
+                                                                        Both forces must adhere to the Forced Withdrawal rules
+     In the initial confrontation between two forces, it is rare
+for either to have an immediate tactical advantage. Each side      (see p. 11).
+selects an equal number of mapsheets for this first fight,
+requiring an even number to be used (two, four, and so on).        NEXT TRACK
+
+     The Defender selects their home edge first; the Attacker's         Neither side may claim salvage at the conclusion of this
+home edge is the opposite.                                         track. Neither side may spend WP to repair, replace, or rearm
+                                                                   units following this track.
+ATTACKER
+     The Attacker may field up to 33% of their total force.             Attacker Won: Breakthrough (p. 17)
+     The Attacker enters through their home edge in Initiative          Defender Won: Pursuit (p. 20)
+
+order.
+
+DEFENDER
+     The Defender may field up to 33% of their total force.
+     The Defender enters through their home edge in Initiative
+
+order.
+
+WARCHEST
+
+     Track Cost: 100
+     Options
+     +100 Witching Hour: Use the Full Moon Night
+Planetary Condition (see p. 11).
+     +100 Mined Out (Attacker only): Recon teams
+have managed to place a number of Light Density
+conventional minefields equal to the number of 'Mechs
+the Defender has deployed. (See Minefield Support, p. 14).
+The Defender places these minefields prior to rolling Initiative.
+
+OBJECTIVES
+
+     Make their Acquaintance: The first team that destroys or
+cripples (see p. 12) at least 50% of the units of the opposing
+force wins. Units which voluntarily withdraw from the map
+count toward the 50% objective. [200]
+
+SPECIAL RULES
+
+     The following special rules are in effect for this track:
+
+16
+
+                            MEETING ENGAGEMENT
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+BREAKTHROUGH                                                                                                                                  Rules
+                                                                                                                                                 Expansion
+
+SITUATION                                                                                                                                     Universe
+                                                                                                                                                 Expansion
+     Initial resistance has been cast aside, and on we march. Haste is of the utmost concern, but discipline is the crucial virtue. It would
+be all too easy to push too far now and find ourselves overextended.
+
+     Balance in all things is the only path to victory; our strategy must reflect this. Our own flaws are now our enemy as much as the
+weaponry arrayed before us.
+
+GAME SETUP                                                              +100 Cold Hearts: All Water hexes, regardless of Depth,               Planetary Assault
+                                                                   must be treated as Ice. This bonus is only available if there are              Mini-Campaign
+     The first engagement is over, and the Attacker has won        more than 10 Water hexes within the playing area.
+a distinct advantage.                                                                                                                         Warchest
+                                                                   OBJECTIVES                                                                    Point System
+     The Attacker chooses the mapsheets used for this track,
+selecting one for each full lance they will field, and places           Push Through: If the Attacker moves at least half the                 Introduction
+them in any legal configuration.                                   number of units with which they began the track off the
+                                                                   Defender's home edge, the Attacker wins the track. If the
+     The Defender selects their home edge first; the Attacker's    Defender cripples or destroys half of the Attacker's starting
+home edge is the opposite.                                         units before this occurs, the Defender wins the track. [200]
+
+ATTACKER                                                                Hold the Field: If all units on one side are destroyed or
+     The Attacker may field up to 75% of their total force.        withdraw from the playing area, the other side successfully
+                                                                   holds the field. [100]
+Units fielded during the prior track are available for use, but
+may not be repaired between tracks.                                SPECIAL RULES
+
+     The Attacker enters through their home edge in Initiative          The following special rules are in effect for this track:
+order after the Defender deploys their entire force.
+                                                                   FORCED WITHDRAWAL
+DEFENDER                                                                Both forces must adhere to the Forced Withdrawal rules
+     The Defender may field up to 60% of their total force.
+                                                                   (see p. 11).
+Units fielded during the prior track are available for use, but
+may not be repaired between tracks.                                NEXT TRACK
+
+     The Defender deploys their entire force prior to Initiative.       If a side holds the playing area when the track ends,
+                                                                   that side may salvage any destroyed units. Both sides may
+WARCHEST                                                           spend WP after this track as detailed in Time Between Tracks
+                                                                   (see p. 8).
+     Track Cost: 300
+     Options                                                            Attacker Won: Assault (p. 18)
+     �-100 Getting a Grip: (Attacker only) The Attacker                 Defender Won: Counterattack (p. 19)
+may automatically win Initiative a number of times equal
+to the number of full lances they deployed at the start of
+this track. The Attacker may use this ability after Initiative
+has been rolled.
+
+                                                                                                               17
+
+                                                                   BREAKTHROUGH
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+ASSAULT
+
+SITUATION
+
+     At last, the final confrontation is before us. Our prior success has led us here, the longed-for decisive moment. It is now that our
+enemy is the most dangerous, when we have left nothing for them to lose. They cannot fall further.
+
+     So let us see who wants victory more.
+
+GAME SETUP                                                          OBJECTIVES
+
+     Building upon prior success, the Attacker is ready to inflict       Conquer: The Attacker must cripple or destroy all of the
+a final, fatal blow to the Defender. The Defenders' backs are to    Defender's units, without the Defender destroying more than
+the wall now; can they turn it around?                              50% of the Attacker's deployed force. If the Attacker loses
+                                                                    more than 50% of their total deployed force, the Defender
+     The Defender chooses the mapsheets used for this track,        wins. [600]
+selecting one for each full lance they will field, and places
+them in any legal configuration.                                         Hold the Field: If one side's entire deployed force is
+                                                                    crippled or destroyed, the other side successfully holds the
+     The Defender selects their home edge first; the Attacker's     field. [100]
+home edge is the opposite.
+
+ATTACKER                                                            SPECIAL RULES
+     The Attacker consists of up to 100% of the attacking
+                                                                         There are no special rules in effect for this track.
+player's total available force. Units fielded during the prior
+track are available for use, but units that were salvaged           NEXT TRACK
+following the track immediately prior to this one (if any) are
+not available for use.                                              If a side holds the playing area when the
+
+     The Attacker enters through their home edge in                 track ends, that side may salvage any destroyed
+Initiative order after the Defender deploys their
+entire force.                                                       units. Both sides may spend WP after this track as
+
+DEFENDER                                                            detailed in Time Between Tracks (see p. 8).
+     The Defender may field up
+                                                                    Attacker Won: None. The Attacker
+to 100% of their total force. Units
+fielded during the prior track are not                              has won the campaign!
+available for use, nor are any units
+that were salvaged following the                                    Defender                                                   Won:
+track immediately prior to this one.
+                                                                    Counterattack (p. 19)
+     The Defender deploys their
+entire force prior to Initiative.
+
+WARCHEST
+
+     Track Cost: 300
+     Options
+     +150 Fog of Uncertainty
+(Attacker Only): Use the Light Fog
+Planetary Condition (see p. 11).
+     -200 More Mines: (Defender Only) During setup,
+the Defender may secretly place a number of Medium
+Density minefields (see Minefields, p. 14) equal to the
+number of defending units that will be deployed.
+
+18
+
+                            ASSAULT
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+                                                                                                                                      Rules
+                                                                                                                                         Expansion
+
+COUNTERATTACK                                                                                                                         Universe
+                                                                                                                                         Expansion
+
+SITUATION                                                                                                                             Planetary Assault
+                                                                                                                                          Mini-Campaign
+     Our mistakes have led us to this battle, where we seek to undo them. We should take comfort that our success has purchased this
+opportunity. We still breathe, and we still have an opportunity to turn back our enemy. A moment of true equilibrium, and we must
+disrupt their momentum while maintaining ours.
+
+GAME SETUP                                                                The Defender enters through their home edge in              Warchest
+                                                                     Initiative order.                                                   Point System
+     Despite earlier setbacks, the combatants face a battle
+where the tide may turn back in their favor, or for it to turn       WARCHEST                                                         Introduction
+against them.
+                                                                          Track Cost: 100
+     Roll for Initiative. Each side picks an equal number of              Options
+mapsheets for play, and places them, one at a time, in any                No options are available for purchase with this track.
+legal configuration, in Initiative order. The winner of the
+Initiative roll places second.                                       OBJECTIVES
+
+     Each side then rolls for Initiative again. The winner of this        Hold the Field: If one side's entire deployed force is
+Initiative roll selects their force home edge first; the Attacker's  crippled or destroyed, the other side successfully holds the
+home edge is the opposite of the Defender's. This Initiative         field. [100]
+roll is also used for the first turn.
+
+ATTACKER                                                             SPECIAL RULES
+     The Attacker consists of up to 50% of the player's total
+                                                                          There are no special rules in effect for this track.
+force. Units fielded during the prior track are available for use,
+as are any units that were salvaged following the prior track.       NEXT TRACK
+
+     The Attacker enters through their home edge in Initiative            If a side holds the playing area when the track ends,
+order.                                                               that side may salvage any destroyed units. Both sides may
+                                                                     spend WP after this track as detailed in Time Between Tracks
+DEFENDER                                                             (see p. 8).
+     The Defender consists of up to 50% of the player's
+                                                                          Attacker Won: Breakthrough (p. 17)
+total surviving force. Units fielded during the prior track               Defender Won: Pursuit (p. 20)
+are available for use, as are any units that were salvaged
+following the prior track.
+
+                                                                                                                   19
+
+                                                                     COUNTERATTACK
+
+
+           PLANETARY ASSAULT MINI-CAMPAIGN
+
+ PURSUIT
+
+  SITUATION
+
+         An early misstep by the invaders led to their rout. They doubted our resolve, and now we must
+   make their retreat painful and bloody. It is foolish to consider them defeated, but if we succeed
+   now, we may draw them into the sights of even fiercer defenses.
+
+   GAME SETUP
+
+         The tide has turned in the defenders' favor. The invaders flee, with the defenders in close
+   pursuit. Will they break as they run, or will they turn this campaign around?
+
+         The Defender chooses the mapsheets used for this track, selecting one for each full lance
+   they will field, and places them so that the short edges connect.
+
+         The Defender selects their home edge first, but must pick one of the two short sides of
+   the playing area; the Attacker's home edge is the opposite of the Defender's.
+
+    ATTACKER
+         The Attacker consists of up to 75% of the attacking player's total force.
+
+   Units fielded during the prior track are available for use.
+         The Attacker enters through the Defender's home edge in Initiative
+
+   order.
+
+    DEFENDER
+         The Defender consists of up to 75% of the defending player's total surviving force.
+
+   Units fielded during the prior track are available for use, as are any units that were salvaged
+   following the prior track.
+
+         The Defender enters through their home edge 3 turns after the Attacker deploys, in
+   Initiative order.
+
+   WARCHEST
+
+         Track Cost: 300
+         Options
+         +200 Lamentations (Defender Only): Use the Moderate Rainfall Planetary Condition
+   (see p. 11).
+
+   OBJECTIVES
+
+         Close the Noose: (Defender Only) Cripple or destroy at least 50% of the Attacker's units.
+   [300]
+
+         Hold the Field: If all units on one side are destroyed or withdraw from the playing area,
+   the other side successfully holds the field. Note: This objective varies from previous tracks;
+   crippled units in this track must withdrawal from the map or be destroyed. [100]
+
+   SPECIAL RULES
+
+         The following special rules are in effect for this track:
+
+    FORCED WITHDRAWAL
+         Both sides must adhere to the Forced Withdrawal rules (see p. 11).
+
+   NEXT TRACK
+
+         If a side holds the playing area when the track ends, that side may salvage any destroyed
+   units. Both sides may spend WP after this track as detailed in Time Between Tracks (see p. 8).
+
+         Attacker Won: Counterattack (p. 19)
+         Defender Won: Defense (p. 21)
+
+20
+
+                             PURSUIT
+
+
+PLANETARY ASSAULT MINI-CAMPAIGN
+
+DEFENSE
+
+SITUATION
+
+     They undoubtedly regret coming here now, but they do not yet realize that they have traveled light-years to their graves. We will
+end them in today's conflict, but despite their earlier failures, this will not be an easy task.
+
+     We must succeed, but cannot underestimate our foe.
+
+GAME SETUP                                                         SPECIAL RULES                                                        Rules
+                                                                                                                                           Expansion
+     After a successful chase, the Attacker's forces have been          There are no special rules in effect for this track.
+lured into one of the Defender's prepared positions. Will the                                                                           Universe
+hammer strike the anvil, or will it break upon its foe?            NEXT TRACK                                                              Expansion
+
+     The Defender chooses the mapsheets used for this track,            If a side holds the playing area when the track ends,
+selecting one for each full lance they will field, and places      that side may salvage any destroyed units. Both sides may
+them in any legal configuration.                                   spend WP after this track as detailed in Time Between Tracks
+                                                                   (see p. 8).
+     The Defender selects their home edge first; the Attacker's
+home edge is the opposite.                                              Attacker Won: Counterattack (p. 19)
+                                                                        Defender Won: None. The Defender has won this
+ATTACKER                                                           campaign!
+     The Attacker consists of up to 100% of the attacking
+                                                                                                                                        Planetary Assault
+player's total force. Units fielded during the prior track                                                                                  Mini-Campaign
+are available for use, as are any units that were salvaged
+following the prior track.
+
+     The Attacker's force enters through its home edge in
+Initiative order after the Defender has deployed its entire
+force.
+
+DEFENDER                                                                                                                                Warchest
+     The Defender consists of up to 100% of the defending                                                                                  Point System
+
+player's total surviving force. Units fielded during the prior
+track are available for use. Units that were salvaged following
+the prior track are not available for use.
+
+     The Defender deploys their entire force prior to Initiative.
+
+WARCHEST                                                                                                                                Introduction
+
+     Track Cost: 300
+     Options
+     +200 Stormbreaker (Defender Only): Use the Strong
+Gale Planetary Condition (see p. 11).
+     -200 Even More Mines (Defender Only): During setup,
+the Defender may secretly place a number of Heavy Density
+conventional minefields (see Minefields, p. 14) equal to the
+number of defending and attacking units that are deployed.
+
+OBJECTIVES
+
+     Defeat: The Defender must cripple or destroy all of
+the Attacker's units without losing more than 50% of their
+original number of units. The Attacker wins if the Defender
+loses more than 50% of their units. [600]
+
+     Hold the Field: If one side's entire deployed force is
+crippled or destroyed, the other side successfully holds the
+field. [100]
+
+                                                                                                    21
+
+                                                                   DEFENSE
+
+
+CHAOS CAMPAIGN: SUCCESSION WARS
+
+UN I V E R S E                                                   E X P A N S I ON
+
+     The tracks above, as well as the scenarios in the Beginner        GARRISON (DEFENSE)
+Box and A Game of Armored Combat, demonstrate how                          A force on a garrison assignment may guard anything
+different mapsheets and 'Mechs create variety, fun, and
+enjoyment in each game. As players delve deeper into the              from a facility to a whole planet, defending against hostile
+Technical Readout, Record Sheets, and Map Pack series, that           raiders or an all-out invasion. Assigning lesser units to
+variety will only increase. But these expansions are just one         garrison duty on interior worlds frees up more elite troops
+part of the BattleTech experience--the other is the setting           for offensive action. On border worlds where combat is a
+itself. The depth of the BattleTech universe offers numerous          real threat, garrison forces maintain a fairly strict order of
+canonical events and locales to center a track or scenario            readiness.
+around.
+                                                                       CADRE (DEFENSE)
+MISSION TYPES                                                              Cadre, or training, duty is possibly the lightest duty of
+
+     Whether part of a House, mercenary or even a Clan force,         all. A force on cadre assignment generally trains corporate
+MechWarriors may take part in a myriad of mission types               security personnel or a local planetary militia in combat
+throughout their career.                                              tactics. Cadre duty is often combined with a garrison
+                                                                      assignment.
+
+                                                                 RELIEF DUTY (DEFENSE)
+                                                                      Relief duty generally entails reinforcing friendly military
+
+                                                                 forces that are often in danger of being overrun. Such
+                                                                 assignments usually mean dropping into a war zone to
+                                                                 face an enemy command that may or may not have already
+                                                                 smashed those the reinforcements came to assist.
+
+                                                                 DEFENSIVE CAMPAIGN (DEFENSE)
+                                                                      Unlike a garrison assignment, forces employed in
+
+                                                                 defensive campaigns are expected to engage an active
+                                                                 enemy and fight delaying actions until relief forces can be
+                                                                 deployed.
+
+                                                                 RIOT DUTY (DEFENSE)
+                                                                      The most unsavory of all defensive missions, riot
+
+                                                                 duty involves using heavy assets against civilians. Under
+                                                                 the Ares Conventions, such action is only allowed if the
+                                                                 civilian targets are engaged in activity that is demonstrably
+                                                                 harmful to a legal, internationally recognized government
+                                                                 or civil authority. Furthermore, the Conventions require riot-
+                                                                 control troops to use the minimum force necessary. For these
+                                                                 reasons, this duty can easily spiral out of control, leaving
+                                                                 those carrying it out open to severe military and civilian
+                                                                 legal actions.
+
+                                                                 SECURITY DUTY (DEFENSE, COVERT)
+                                                                      Security duty, also called "bodyguard" or "watchdog"
+
+                                                                 duty, is a specialized form of garrison duty that involves
+                                                                 protecting a specific prison, object or place from attack
+                                                                 and/or capture. Corporations and planetary governments
+                                                                 frequently employ forces for security duty.
+
+                                                                      Forces that specialize in covert operations may find
+                                                                 their skills put to the test during covert security duty, which
+                                                                 generally implies a higher-priority individual or object to
+                                                                 defend, while operating in uncontrolled areas under false
+                                                                 pretenses.
+
+22
+
+                             MISSION TYPES
+
+
+UNIVERSE EXPANSION
+
+                                                                                                                                                Rules
+                                                                                                                                                   Expansion
+
+                                                                                                                                                Universe
+                                                                                                                                                   Expansion
+
+OBJECTIVE RAID (RAID)                                            the target incognito to gather information in a more passive                   Planetary Assault
+     Objective raids consist of crossing enemy lines to          manner than a direct recon raid.                                                   Mini-Campaign
+
+destroy a specific target, then pulling out. The target may      DIVERSIONARY RAID (RAID, COVERT)                                               Warchest
+be a military or corporate installation, a specific piece of          Typically staged just prior to a major assault or raid, a                    Point System
+equipment, or certain military command personnel--
+anything or anyone that might be considered a viable             divisionary raid requires the force to draw as many enemy                      Introduction
+military objective.                                              troops as possible from the primary assault objective. This
+                                                                 involves hitting hard and moving fast, typically with little to
+EXTRACTION (RAID)                                                no battlefield support close at hand.
+     Extraction raids, commonly known as "smash-and-grabs,"
+                                                                      As with the covert reconnaissance raid, the covert
+are nearly identical to objective raids. In an extraction raid,  diversionary raid differs from the standard in style, but not
+however, the force must capture its target. Understandably,      in function. During a covert diversionary mission, the force
+extraction raids that target people often become                 must avoid capture at any cost for the length of the operation
+complicated if the target resists and can result in severe       and make the defenders believe some other faction is
+legal action. Such risks are acceptable, however, because the    responsible for the raid.
+extractions of key enemy leaders can cripple an opposing
+force, especially if the extraction occurs immediately prior     PLANETARY ASSAULT (ASSAULT)
+to a major raid or assault by or against the enemy.                   Forces involved in a planetary assault generally fall into
+
+RECONNAISSANCE (RAID, COVERT)                                    two categories: front-line and supporting. The front-line
+     Reconnaissance duty involves infiltrating an enemy          forces are in the thick of the fighting from the outset and
+                                                                 often enter the fray through combat drops into the teeth of
+world and testing the preparations, wiliness to engage           the enemy. Supporting duty still involves heavy fighting, but
+and overall expertise of the defending forces. Typically,        often in the role of helping to grind down an enemy force
+reconnaissance raids are staged before a planetary assault       across weeks, if not months.
+or major raid, but must not alert the enemy that an attack
+is imminent. Therefore, recon forces must be able to move        PIRATE HUNTING (ASSAULT)
+quickly, avoid detection and operate in small detachments.            Pirate-hunting duty is self-explanatory. Such missions
+
+     Covert reconnaissance raids stress infiltration over        can be very dangerous, with months of fruitless searching
+engagement, and may even require the force to travel to          suddenly broken by desperate pirates using every dirty trick
+                                                                 in the book to survive.
+
+                                                                                                                                              23
+
+                                                                                                             MISSION TYPES
+
+
+UNIVERSE EXPANSION
+
+GUERRILLA WARFARE                                                    "SPOTLIGHT ON" &
+(ASSAULT, COVERT)                                                 "TOURING THE STARS"
+
+     Guerrilla warfare is one of the most challenging and              When you're ready to step beyond the basics
+dangerous missions a force can be assigned. Incorporating         provided in this module and embark on a campaign
+elements of a planetary assault, cadre duty, reconnaissance       of your own in the expanse of the BattleTech universe,
+and objective raids, these missions demand that commands          the "Spotlight On" and "Touring the Stars" series of
+operate behind enemy lines without support for extended           PDFs offer a focused, helping hand to build tracks,
+periods (often denied by their own governments). Forces           recruit new forces, and seek new battlefields.
+harass the enemy by identifying and destroying vital targets,
+while training local allies (most often civilians) in the art of       For those not quite ready to fire up their own
+guerrilla fighting.                                               force, "Spotlight On" PDFs delve into various combat
+                                                                  commands in the Inner Sphere, providing a history of
+ESPIONAGE AND SABOTAGE (COVERT)                                   the unit, pilot personalities, a force roster, and several
+     A variant on the standard guerilla warfare mission and       ready-made tracks.
+
+similar to terrorism campaigns, espionage/sabotage duty                Meanwhile, the "Touring the Stars" PDFs allow
+requires a command to engage civilian and administrative          players to dive deep into a single world, offering a
+objectives rather than military targets with an eye towards       large swath of details for any type of campaign you
+crippling the enemy's infrastructure.                             want to run on that world.
+
+     While falling short of outright assassination and            Spotlight On:
+terrorism, espionage and sabotage can carry severe penalties
+if the force involved is apprehended.                                             TOURING THE STARS
+
+OBSERVATION AND                                                   UNENDING FAITH
+MOLE-HUNTING (COVERT)
+                                                                                  HALL
+     Observation duty is essentially a long-term
+reconnaissance raid against an enemy objective, where the                                                                                         A BATTLETECH SOURCEBOOKS COMPANION
+command is expected to infiltrate and gather information
+on a subject or suspected activity without being detected.
+The observation mission differs from other missions due to
+a surprising lack of combat, with the focus on intelligence
+gathering over battlefield victory.
+
+     The mole-hunting mission resembles the observation
+mission, except that the command must infiltrate a certain
+portion of an operation (corporation, military command,
+planetary government and so on) to root out possible spies
+within the organization. Once located, enemy agents could
+be eliminated or merely reported by the unit to its superiors.
+
+24
+
+                             MISSION TYPES
+
+
+                                                                                                                                                                                                                        Tarazed                 Avon Luthien Chatham                           Shimonoseki
+
+                                                                             La Grave Domain                                         Maule
+                                   UNIVERSE EXPANSION Graceland Ballynure                                                                         Setubal
+       New Exford                                                                             Carse
+                                                                                                                                                                                         Kanowit
+                                    Pandora                                                                                  Nox                                           Kiamba                       Baruun Urt Braunton
+                                                                                                               Diosd                 Utrecht Eguilles Krenice                               Tanh Linh
+                                                                             Orkney Quarell                                                Mannedorf
+                                                                Crimond                                               Altenmarkt                                                                                                                                   Leiston
+
+                  Kandersteg                                                                         Lothan                                                                Dumaring                                                             Bicester
+
+                                                                                                                                                                                                          Xinyang                                              Yumesta         Corsica Nueva
+
+Hamilton                                                                     Tomans                            Ramsau                           Toffen                               Babuyan
+
+                                                                                             Jabuka                               Rubigen                          Meilen                                                                       Omagh
+
+                                                                  Rasalgethi                                       Tukayyid                       Najha Kiesen Odabasi                            Paracale              Dyfed
+
+                     Summit                         Borghese                 Fort Loudon              Ueda                                                  Chandler                 Ogano                                                                     Yardley         Philadelphia
+
+                               Grunwald                                                                                    Dehgolan             Pilkhua                   Darius                          Sakai
+
+umbres                                                                                                                                                    Numki                   Arkab                                 Dover
+
+                  Lyndon                    Surcin                  Kelenfold                       Karbala                 Shirotori                                                                                                                                                         Iijima
+                                                                                          Meacham                                                                  DEVIL IN THE DETAILS
+                                                                                                                                           Caldrea                                                                                                                 Silkeborg
+                     CAMPAIGN BUILDING:
+                                                                    Blue Diamond                                                                                                    Baldur
+                                                                                                               Grumium                                    Sulafat Playing theTokPDloaneSthaiburkyawAa sPseaacuoclkt mini-campaign from this
+                     AN EXAArctuM rus PLE                                                                                                                                                                                                                               Havdhem
+                     Odessa
+
+                                   Garrison                                        Fatima      Al Hillah                                                           moduOltehowithout specific details aboOustmtuhs Seaawr orld under attack
+
+                              With       the  previous            unMiovrneinrgssiededetailOsreisntesminCdam,latnhne            following                                                                                                                                                                            Osh
+
+                           Ginestra                                                                                                              Trolloc                                                                             Mersa Matruh                                       Koumi
+        Pherkad                                                                                                                                           Prime    is still perfectly enjoyable. However, after the players delve
+                     is an example of how playeGrsancshaornen take the rich background
+                                                    Leganes                                                                                                                                                                                                    Tamsalu
+
+                                    Lucianca                                                                                                                       morAeix-dla-eCheappelllye intAowatnho e BattleTech universe, and after reviewing
+                     material of the BaAtptolsetiTcaech univDealrkesiteh and use it to flesh out
+                 Crevedia                                                                             Port Moseby                                                                                                                                                       Minowa
+
+                                                                                                    Sakhalin                      Buckminster                      the previous Mission Types, theHyelsdingefocrside that this ofTfaetsnunsoive Togura
+               HillerodtheKirocgkeangmen es.BrTeuhkeislenisn't    abSoymuintgtconhanging the                  game          mechanics,
+                                                                                                                                                            Graims        actually       part     of   a            Cadiz            War    fare    campFaalsitgerbno       launched               by
+                                                                                               Accrington           Aubisson
+                                                                                                                                                                                                           Guerrilla
+                     or how a track, or scenarioA, uilsdhopusleayePdha.lanInstead, this is about                                                                                           Kajikazawa                                                                                                        Kawabe
+                                                                                                                                                                                                                                                    Vanern
+                           Porrima                     Carstairs                                                                                                   House OKsuumriita (Draconis CombSinaaere)moaan a House Steiner (Lyran
+                     bringing additional excitemeEnagtletshoameach gaSmhioneohathrough thSehimosuwa
+Aur                                                                                                                                                                                                    Fukuroi Benjamin                                                                            Shaul Khala
+                     Veckholm                                                                                                                                      Commonwealth) world. The players looAknnaaptolisthe VfarlemeieraMap of
+                                            Kirkcaldy             Yed Prior Corridan IV
+                     use of a vibrant, ongoing universe--and thiCseebaxlraai mplTesuskuhdeows
+                                                                                                                                                                                                                                                                   Apriki
+o V Mesa Verde                                                                                                                                                     the Inner SphSeutramea3025 PDF and deciMdoenisttrholat this scenLajurgiaorn takes
+                                                        Alexandria
+                     how players can bring the BYeadtPtolseteTreiorch universe to life through
+                                    Edasich                                                                              Alnasi                                                                                         Hagiwawa
+
+                 Svinngarn                                                         Baxter                   New Wessex                                             plMaincaekucohin the world of Summer; see map exKcoepinrgpCth.ian                                                                          Rules
+                     each and everyEagtoan me they play.                                                                                                                                                                                                                                                         Expansion
+egarde Enkoping                                                 Freedom               Kimball II                   Vega                    Altais Rukbat                   While           House       Kurita           Uwmiijilril  disavow        any        knowledge                of    Arlington
+                                                                            Marfik
+                                 Whittington                                                   Konstance         Eltanin                                                                                                                                                                      the
+
+                                                                                                                                           Alya                                                                                                                                Irurzun
+                                             Nekkar                                                                                                                players' activities--asKitanlphoated under Guerrilla Warfare, no
+        Halmyre Deans Laurieston                                       Izar                Komephoros                       Kaus Borealis Shitara                     Algedi                                                                                                Donenac                    Marlowe's Rif
+
+                                                                             Ryde                                                                                                                  Waddesdon                                        such
+                                            Zebeneschamali                                  Balkan Kessel                                                          governmSehnimtonwita ill            publicly         condone                                actions--perhaps
+Bjornlunda                                                                                                                 Kaus Australis
+                                                                                                                                                                                                                                                               Reisling's Planet
+                                                                                                                             Kaus Media                          Datbihh eir foPirecdmeonits inserted on-world for such guerrilla work anHdarpster New Ab
+                                     Chaffee                      Carnwath                     Alrakis
+
+         Furillo                                                             La Blon                                                                                      Albalii                                       Junction                    Ludwig                     Galtor III                       Bergma
+
+otat                                                   Glengarry                               Dromini VI                            Ascella                       possesseCshikcheibyu identifiers that could link theCmussabr ack to HousDeeshler
+
+                                     Gladius                                       Unukalhai                        Moore                                          KuritaA.shio                                         New                                                                                Wapakonet
+
+          Trent Canonbie                                                           Alphecca                                             Kuzuu                                                                                                                  New Mendham              Marduk
+
+                                              Seginus Kochab                                                                                                                                           Kurhah                                                                                              McComb
+                                                                             Skondia                                                                                              Shinonoi                                                                                                                    Universe
+                                                                                                            Sabik                                                          Such an incident mTiagnnhil t ultimately lead to a small-scale                                                                        Expansion
+idsfoss                             Laiaka                                                                            Lambrecht                                                                                                                                             Tripoli                                           Lim
+                                                                             Skye
+                                                                                                                                                                                                                                                    Matar
+                                                                                                        Atria                                                                 Yance I                                                                                   Paris
+                                                                                    Alkalurops                                          Kervil                     war between the twLoapGidarIeI at HouHsoemsa.m
+                                            Alkaid
+                                                                Zebebelgenubi                                         Dyev                                                           Halstead
+                 Hesperus II                                                                          Ko                                                  Telos IV Biham             Station
+                                                                                   Nusakan                                                                                                                                                                     Scheat                                 Royal
+Arganda                                                    Syrma                                          Imbros III                                                                                                                 Sadalbari
+                                                                                                                                                            Nashira                    Sadachbia                                                                                Breed
+                                    Carsphairn                                                Lyons                                Pike IV                         INTAnEchRa STSkaEt LLAR TRAVProEserLpina
+                   Caledonia                                   Galatea
+                                                                                                                                                                                                                                                                                        Dobson New Ivaarsen
+borg Lamon                                                              Summer Menkent                                       Athenry                               Al Na'ir                        Cylene               Fellanin II                            Klathandu IV
+
+                                    Vindemiatrix Alcor Mizar                                              Yorii    Asta                 Styx Deneb Algedi InMurtchhiseon BaMtatrklaebTech universe, interstellar travel is
+
+                     Algorab                                                 Haddings         Zollikofen            Altair Dieron  Nirasaki               Pokharaaccomplished by huge spaceDcavridaft called JumpShips. These Lucerne
+                                                                                               Muphrid
+        Fianna                           Gacrux     Cor Caroli                                                                                                                              Galatia III                                                                                 Le Blanc
+
+                                                                    Alioth               Chara Thorin              Rigel                Saffel Quentin              Helen Towne             instantly        jumMparaup                  to     30  lightyeXahorssa     VwII ith     a  single                Planetary Assault
+                                                                                                                   Kentarus                                                                                                                                                                                       Mini-Campaign
+                  New Kyoto                                                   Lipton                                                  Fomalhaut                    vessels can
+        Rahne                                          Alchiba Milton                               New Earth                                                                     Ozawa                                                                   Raman                      Doneval II
+                                   Zaniah                                                                                                                          Errai                                                                                                                                     Rocheste
+                                                                                                                                                                                                             Mallory's World
+                                              Phecda                         Denebola Zavijava                        Terra             Northwind                  charge. Subsequent to the transition, smalleClrovisships called
+
+                  Solaris                                  Wyatt                                    Alulua                      Caph                                          Addicks                                                                     Olancha
+
+                                     Shiloh                                  Zosma                  Australis      Sirius            Bryant Small DDernoebpShAnipkasa wRiolnledl isconnect froCamrtagiot, and begin their trip toward
+                                                                                                                      Keid
+                                                  Wing                               Oliver                                                       World            Kaitos                                               Elbar               Kentares IV                        Exeter                      Robinson
+                     Rochelle            Alhena                                                                                                                                                        New
+                                                                    Marcus                     Graham IV Procyon New Home Epsilon                         Ingress  a  nearby           pTylbaalnt et.                   DropShips               are       incapable            of    making
+        Uhuru                                                                                                                                                      Ruchbah Hean                        TRhhodeess eIII
+                                              Chertan Dubhe Callison Castor                                                          Indi Sheratan
+                                                                                                                                                                   theBajsualtmp                                        Schedar                                             foCrhottraavLeaylolivnerg
+                                                                                                                                                                                       themRsieo lveMs,irabchut         are          insWteayacrdossopJtoihmnsoinzdealde
+                     Alkes Kalidasa                                   Devil's Rock         Pollux            Carver V Epsilon Eridani Kaw                          ich                                                                                                                                          Carn
+                                              Dieudonne Bordon                                                                                 Fletcher                           Tigress
+                                                                                                                                                                   within         a  star   system,          and        (usEudawallrdys)        landing          on     a   planet.
+Concord                                                                                                   Outreach                                                                                           Caselton
+                                                                                                                                                                                                                                                        Avawatz
+                 Amity New Hope                     Remulac Connaught                      Talitha                                          Woodstock       Nopah Achernar Angol                                                                                                          Cholame
+                                                                                                                                                                                                                                                                        Rosamond
+                                                                                                                                Terra Firma                           HamaTl his campaign seTiktosnoavside thLeogasntdraaletegic details of landing                                                    Blandinsville
+                                                                                                                                                Acamar
+                                              Savannah Nathan                                                  Capolla                                                                                                                                                                             Corydon    Warchest
+                                                                                                                                                                                                                                                                                                                 Point System
+Danais                                                                                                                                                      Bharat
+                                                                                   Van Diemen IV                                                                 Azahan Yaarnmgtzeed Afolrerscchea on a hostile world. WMahrleittlee a force sufficient
+                            Tania Borealis                                                            Hall Chisholm Nanking                                                                                                                                    Barstow
+
+urant                                                                        Acubens                                                                                                                   Mira
+
+                                                                                                                                                                                                                                            Goderich
+                                   Adhafera            Alphard                                                                              Arboris                to conNqeuw eHerssaenworlMdeswartiimll rarelyTagwoas unnoticed, it Biesecpheor ssible tNoew Valencia
+
+                   Stewart                                                         Irian Wasat                     Hsien           Zurich                  Slocum          Kansu                                                                               Wroxeter              Batavia
+                              PLANET DETAILS: SUMTallM TreesERAldebaran                                                                           Genoa
+          Helm                                             Miaplacidus                                                                                             lAalgnoldBuachslamu all raidiAnlmgacfhorce on almoSasntilaecvery world in the Inner
+
+                     Merak                                                                    Berenson                     Saiph                                                                          Chesterton                                                                                   Acoma
+                                                                                                                                                                   Sphere--often without the enemListyowenl oticing until shortly
+
+                                                                                                                                                                                               Demeter
+ania Australis                                      Marik                                                                    New                            Ningpo                                                                                                 Bristol      Flushing
+                              Noble Ruler: Duke Genovese Hayne
+                                                                                    Augustine                                Canton         Liao
+
+                     Bedeque                                                                          Menkalinan                                            PozbnaenforeHtahlloeranraV iders landU.laEn vBaetanr then, the human poMpanutelnaotion oMf arkesan
+                              Star Type (Recharge Time): M4V (205 hours)
+                                                                                                                                                                                           Algot
+         Bainsville           Position in System: 1Avsetllaneda Hamilton                                                  Zion          Gan Singh         Pleione  moNsetw                        concentrated                       in   Farwell         por  tion     of  the      sur  faVecrsea,illes
+                                                                                                                                                                              wAraogornlds is
+                                         Angell II                                                                                                                                          Menkar Valexa Goshen                         a small           Amiga McHenry
+
+                           LancTaismtere to Jump Point: 2.56 days                              Bernardo               Kyrkbacken                  Shensi           lHeunaavn ing whoJloenacthoanntinents as possibElveerelatt nding zones. Tiskilwa                                                             Straw
+
+asalas                        Number of SateAlbliatdeasn: 1 (Niflheim)                                                                                                St. AnFdroe r mFooocshotwgames, is acceptable to gMluosksegsonover tShceuddeerxact                                                        Introduction
+                           ArieSl urface Gravity: 1.03
+                                                                                                     Ibstock               Asuncion               Styk
+
+ashburn Keystone                                                             Holt                                                                                                        Foot Fall Ashkum                                                               Reinhardstein                      Chebanse
+                                                                                                                                                          Tsitsang details by which tBwello forces find themselves in opposition.
+                                            Oceana                                                                                                                                                                                   Tecumseh
+                               Atm. Pressure: Standard (Breathable)                                                         Suzano
+
+                                    Asellus Australis                                       Park Place                                                                       Shipka                                                         Beten Kaitos
+n Dickinson                   EquatoAsreilalulsTBeomreapliserature: 42� CLin(gTropical)                                                                            BWueti if tNheew mechHaignhsipsiremsAxatorne of intereEsmterstoon players, the
+                                                                                                               Ventabren                Second Try
+                                                                    Sorunda
+                  DrusibackSenurface Water: 77 percent                                                                                                    Palos                     Macao                                                                                                                       Freisla
+                                                                                                                                                                   aZdauvraaknced rulebook Strategic Operations covers many of
+nlaard                                              Lungdo                   Gomeisa                Ohrensen                             Yunnah
+                               RSeopchhiea'srgWionrldg Station: Nadir
+                                                                                                                                Elnath                                               Mandate                                   Acala                                                 Talcott
+
+New Olympia                   HPG Class Type: A McKenna                                    Second Chance                                                           thMoenskeib details.                    Moravian                                            Smolensk
+
+                                               Nova Roma                                                              Phact                 Ulan Bator                                Matsu                                                                                                            Gravensteen
+                                                                                                                                  Corey
+                              Highest Native Life: PlanNtesw Delos                                                                                                        Sakhalin
+Harsefeld u Wazan                                                                                                                                                                          Remshield
+                              PKoyepinunilsaantion: 2,561Fu,0e0nt0es,000
+                                                                                                                   Old Kentucky                   Quemoy                  Kaifeng Heligoland                            Perkasie                                                                              Dirk's G
+
+                   Tiber                    Emris IV                                                                         Chamdo                                                                          Lee                         Orbisonia             Kathil                Meinhof
+                              Socio-Industrial Levels: B-B-A-B-FHassad
+                                                                                                                 Tsinghai                                                                Tsingtao
+
+                                            Semenyih                         Vanra                        Campertown Raballa Bora Sarna                                   Truth                                                      Gallitzin                                          Salem Dol
+                              Warmed despite its cool sun by the grace of its rapidly thinning CoLuepsashlleasttered many of the shipbuilding facilities that had made
+                     Avior                                                                            Ingersoll                                             Sarmaxa               Minnacora                Cammal                                   Monongahela
+                                                                                                                                                                                                 Ares
+                              ozone layer, Summer is a rocky, moCstalrybbonairsren planet that none- BSaunmdomraer so vital. As part of tRheanLdyarran Commonwealth this world                                                                                                                                                   M
+        Harmony                               Kiyev Matheran
+                                                                                                     Bithinia                               Capella                                  New                                             Andro
+                              theless drew in colonists eager to exploit its deposits of crude thrived even in the days NwohReentutrhne LestradeSsahgealnd the planetary
+                               Elektrougli                                                                  Propus                                                                                                                                               Novaya Zemlya                             Victoria
+
+                               oil and radioactive metals. Infertile soil, largely incapable of                            throne in tGheeifcearpital city of Curitiba, on the LestNraecdreomcoontinent.                                 Bethel
+ulus Muscida                                               Daneshmand
+                                                                                               Eom                                                                                                           Monhegan
+                                                                                                                 Masterson                                                Relevow Capricorn III
+                                                    Salur                    Les Halles
+                               growing sufficient edible crops to support the local population, The LCeostrdraiadgers feAllldferrotaminegrGaceei-Faufter the death of Aldo Lestrade IVDaniels
+                                                           Calloway VI                     Boardwalk           Kashilla                                                           Brighton Nashuar                      Alcyone                                                Kluane
+
+meron                      DalyirmKihteudnaagricLuolteucrhaelsendeavors and forced the people of Summer in the late 3020s. That event ultimately led to the ascension of
+
+                                                                                         Jasmine Exedor Kurragin                                 Overton                                                                                        Stein's Folly
+                               to relMyaornitgtuheesir neighbors Ffolertcfoheord, trading on their vast wealth the HayOnevadnynasty, which has long dominated SummerA'srrmeamxaain- Redfield
+                                                                                                                                                                                    Taga
+
+                              Jionufquueelss to pay their way. During tAhneegSatsaarkLieague era, Summer's                 ing  continentG, tlahsegopwolar         Vestallas                whSetr.eIvaesnumber  Shoreham                       Quittacas
+                                                       Oriente                                                              Preston
+                                                                                              Calpaca                                                       landmass of Aberdale,                                                                                              Fortymile
+
+                              importance grew when germaniumShdueepnoWsiatns were discovered in of commercial refineries collectively control moSrceittuhaaten twWeneteykapaug                                                                                                                 Sekulmun
+                                    Shenwan Fujidera                                                         Krin                                                  Milos               Kittery
+                               the Balise Mountains of the Wessler continent,PeblulatItIhe Amaris percent oHfepxlaarneetarHyairnloccome.                                                                                             Royalston             Wappingers
+                                                                                                                                                                                                  Gurnet
+                                                    Milnerton                                                                                                             Denbar
+                           Dalton                                                                                     Sian                                                                                                                                                         Ogilvie                                       W
+                                                                             Ipswich                                                                                                            Spica
+amlann                                                                                                Bentley                                    New Westin                                                  Mentasta Haappajarvi
+
+bor Iknogoro Goodna Frondas Imalda Hustaing Indicass Maladar St. Loris Carmacks Beid Corella Atlas                                                                                                                                                                                      Kigamboni 5
+                   Chilung
+                                                                                     Cronulla                                                                                       Ambergrist                                                                 Narellan 2
+                                         Mansu-ri Kwamashu                                                     Fronde Castrovia                      Decus Purvo                                  Tantara
+
+                  Vikindu                                                                  Kujari       Altorra                         Carmen                                                            CAWaM rlocPk AIGN BUILDING                                                               Mordialloc
+
+
+CHAOS CAMPAIGN: SUCCESSION WARS
+
+RU L E S                              E X P A N S I ON
+
+                                                               This section adds the rules and technologies from those
+                                                         books to the Chaos Campaign system players experienced
+                                                         in this module, and discusses additional products to expand
+                                                         their games.
+
+     Cover Artist: Les Dorscheid      CORE GAME RULES
+First Publication: BattleTech Manual
+
+                 Year: 1987
+
+     The next logical expansions to consider for your
+BattleTech games are the BattleMech Manual (CAT35010),
+which includes rules for advanced equipment and terrain,
+as well as 'Mech quirks and simplified rules for artillery,
+aerospace support, minefields, and a variety of other
+battlefield options. Total Warfare (CAT35001V) brings
+combined-arms warfare to your table and includes rules for
+ProtoMechs, vehicles, standard infantry and battle armor,
+aerospace fighters and DropShips. Tactical Operations
+(CAT35003V) adds a wide variety of rules, including
+alien terrain, full artillery and minefield use, more exotic
+weaponry, and more complex Building rules, including how
+to build forts.
+
+         MASTER UNIT LIST
+
+                The BattleTech Master Unit List (MUL), can be accessed at www.MasterUnitList.info. This ever-growing and free
+           to use database enables players to build setting-accurate forces by identifying the 'Mechs, vehicles, fighters, and infantry
+           elements covered by the last thirty-five years of Technical Readouts and other sources.
+
+                Players can browse unit types simply by clicking "Units," and entering information into the various filter tabs. These
+           filters, and the results returned by a search, include:
+
+           %% Basic data: weight ranges, BattleTech Battle Values from Total Warfare, the unit's year of in-universe introduction, and
+                costs in C-bills--the dominant unit of currency used in the BattleTech setting;
+
+           %% Technology bases: including Inner Sphere, Clan, Mixed, and Primitive;
+           %% BattleTech rules level: introductory, standard, advanced, and experimental;
+           %% Unit Type: e.g. BattleMech, ProtoMech, Combat Vehicle, and so forth;
+           %% Source: the original BattleTech book or product the unit appears in, as well as the Record Sheet product containing
+
+                its record sheet;
+           %% Faction: Lyran, Federated Suns, Draconis Combine, and more;
+           %% Unit Sub-Types: VTOL, OmniMech, etc.;
+           %% Production and Availability Eras: from the Age of War through the Dark Age setting.
+
+                By clicking on the name of a listed unit, the user can view more stats for it, including links to images of the unit
+           courtesy of CamoSpecs Online, and online ordering options to obtain the appropriate miniature via Iron Wind Metals.
+
+                Armed with this tool, players can access the broad selection of playable units and begin building custom armies
+           suitable for any era or faction in the official BattleTech canon.
+
+26
+
+                             MASTER UNIT LIST
+
+
+                      RULES EXPANSION
+
+                                      READY-MADE TRACKS                                                                            Rules
+                                                                                                                                      Expansion
+     Players who enjoyed this module and want more ready-made tracks--as opposed to creating their own--should
+seek out the Turning Points and Operational Turning Points series of PDFs. Turning Points detail single, intense clashes           Universe
+and often bear the name of an Era in their title to help clarify the time period in which they are set, while Operational             Expansion
+Turning Points explore larger, more robust campaigns. The lists below divide the two groups of products, and organizes
+them alphabetically, by Era (discussed in further detail on p. 3 of the BattleTech Primer included in the A Game of Armored        Planetary Assault
+Combat boxed set).                                                                                                                     Mini-Campaign
+
+     Note that Turning Points and Operational Turning Points set in Eras other than the Succession Wars may require                Warchest
+additional rules from the BattleMech Manual, Total Warfare, and beyond. For players' first forays, we'd suggest sticking to           Point System
+the Succession Wars Era Turning Points--skipping those marked "(Clan)" for now--and starting with Historical Turning
+Points: Mallory's World.
+
+Modification Guidelines: Entries in the Turning Points series will require some modifications to ensure their playability
+for a group which only possesses A Game of Armored Combat, Map Pack: Grasslands and Record Sheets: Succession Wars.
+
+%% Mapsheets: Instead of using the Mapsheet tables included in the Turning Points document, use the Random Terrain
+     Tables on page 7.
+
+%% Non-'Mech Units: Ignore any rules that refer to non-'Mech Units. It's up to the players to choose the forces used
+     in each track. (The full rules for vehicles are in Total Warfare, and most Succession War Era vehicles are included in
+     Record Sheets: 3039 Unabridged, available in PDF from the Catalyst Game Labs store.)
+
+%% BattleMech Assignment Tables: If a Random Assignment Table in a Turning Points document indicates a BattleMech
+     not found in Record Sheets: Succession Wars, players may substitute a 'Mech of the same tonnage which they do
+     possess.
+
+%% Warchest Options: Players should only select Warchest Options if they have access to the rulebook containing
+     the related rules for those Options. For example, the first track in Historical Turning Points: Mallory's World, Princely
+     Rescue, includes three Options. The first is for artillery, which the players should not select unless they possess Tactical
+     Operations, which includes artillery rules. The second options simply shifts the ratio of forces, so that can easily be
+     chosen. The last option deals with Minefields. In this instance, even though the rule as written in the track points to
+     TO, this PDF contains rules for Minefields that easily allow the use of this option, if the players choose.
+
+     Even with these guidelines, players will likely need to decide for themselves how to resolve situations where they
+don't have the rules or Units specified by a track. Don't let the minutiae drag a game to a standstill--make some quick
+calls based upon the guidelines above and get back to the fun of tossing dice!
+
+TURNING POINTS                             OPERATIONAL TURNING                                                                     Introduction
+                                                       POINTS
+   Star League Era       Jihad Era
+       New Dallas        Arcturus                    Succession Wars Era
+                          Atreaus                    Death to Mercenaries
+Succession Wars Era        Dieron                    REVIVAL Trials (Clan)
+          Galtor        Hesperus II           Widowmaker Absorption (Clan)
+                          Luthien
+    Mallory's World    New Avalon                      Clan Invasion Era
+         Misery                        TM Falcon Incursion
+                            Sian
+        Orbisonia         Tharkad                       The Red Corsair
+     Tokasha (Clan)       Tortuga
+  War of 3039: Vega                                      Dark Age Era
+                      Dark Age Era                       Fronc Reaches
+  Clan Invasion Era   Epsilon Eridani
+       Glengarry
+         Luzerne            Irian
+                            Liao
+FedCom Civil War Era        Vega
+         Antallos
+
+                                       A bAttletech historicAl sourcebooks compAnion                                               27
+
+                                                        READY-MADE TRACKS
+
+
+         RULES EXPANSION
+
+         INCORPORATING                                                            COMMON CLAN
+         ADVANCED TECHNOLOGY                                                   MILITARY TERMS
+
+              Everything in A Game of Armored Combat and the Beginner              The Clans organize their 'Mechs into Stars of five,
+         Box is considered "introductory rules" and "introductory            led by a Point Commander.
+         technology." The BattleMech Manual and Total Warfare
+         introduce "standard rules" and "standard technology," while               Three Stars form a Trinary (15 units), led by a Star
+         other books, such as Tactical Operations, contain "advanced         Captain.
+         rules" and "advanced technology."
+                                                                                   Three to five Trinaries form a Cluster (45-75 units),
+              Units that contain standard and advanced technologies          led by a Star Colonel.
+         are often more effective, but also require more support.
+         This is reflected in their higher cost of maintenance; players            Three to five Clusters form a Galaxy (135-375
+         should use the Advanced SP Activity Table (see p. 30) when           units), led by a Galaxy Commander.
+         employing such units.
+                                                                         universe. Players interested in using units or possibilities not
+              Clan Tech: The indicated SP costs for all activities are   covered by the Warchest system are encouraged to convert
+         doubled for Clan-tech units and personnel, unless the force     Support Points to C-bills, and use the detailed rulesets found
+         is from a Clan faction.                                         in the advanced rulebooks Strategic Operations and Interstellar
+                                                                         Operations to provide the level of detail they desire.
+              Tonnage vs. Battle Value: While balancing by tonnage
+         works well during the Succession Wars, the inclusion of              When converting SPs to C-bills, multiply the SP by 10,000.
+         advanced technologies into the game renders such balancing      Likewise, C-bills can be converted to Support Points, which
+         obsolete, as it can generate unbalanced forces. Players are     can in turn be converted to Warchest Points by dividing SPs
+         encouraged to use Battle Value instead. The MUL displays        by the Base Player Force Size Modifier divided by the Tech
+         Battle Values; Total Warfare builds scenarios based off of BV;  Rating Modifier.
+         and finally, the TechManual includes the full rules for how to
+         generate a unit's Battle Value.                                 EXPANDED FORCED WITHDRAWAL
+                                                                              The following Forced Withdrawal rules include those
+         EQUIPMENT/TECHNOLOGY RATING
+              Forces fielding advanced technology also tend to require   found previously in this module, but now incorporate
+                                                                         all additional unit types players may encounter from the
+         a stronger supply train. A force comprised entirely from units  expanded books noted above.
+         from A Game of Armored Combat and the Beginner Box has a
+         Technology Rating of F. Players fielding more advanced units         A force subject to the Forced Withdrawal rule must
+         will need to calculate their Technology Rating Modifier.        retreat a crippled unit from the battlefield. This condition is
+                                                                         achieved when both sides agree that a unit is crippled, or if
+              First, determine the percentage of the force's total       the conditions listed under Crippling Damage, below, are met.
+         number of combat units (excluding conventional infantry)
+         that use standard rules/technology or above. Units that use          A unit making a forced withdrawal must move toward its
+         Clan technology are worth double their percentage. This         force's home edge. However, a unit need not spend Running/
+         value is the force's Equipment Rating, as shown below in the    Flanking/Maximum Thrust MP; it can move backward if the
+         Equipment Rating Table. Then, using this rating, consult the    controlling player wishes, provided that it ends up closer to
+         Technology Rating Modifier Table. This modifier must be used    its home edge each Movement Phase. Additionally, a unit
+         when multiplying the Support Points gained when converting      equipped with speed enhancing technology such as MASC
+         Warchest Points to Support Points (see p. 8).                   or Superchargers need not engage that system when forced
+                                                                         to withdraw.
+              Note that the Warchest system is intended to provide a
+         quick and easy way for players to track logistics, rather than
+         attempt to encompass all possibilities within the BattleTech
+
+EXAMPLE       A mercenary command consists of four introductory rules 'Mechs, six standard rules Inner Sphere 'Mechs and two
+         standard rules Clan 'Mechs. The percentages of these units in the force are computed as follows:
+
+              Inner Sphere Standard Rules units = (6 / 12) x 100 = 50 percent Clan Standard Rules units = (2 / 12) x 100 = 16.67 x 2 = 33.33
+         percent Added together, the total percentage of units with Standard Rules Inner Sphere/Clan technology is thus 83.33 percent
+         (rounding down to 83 percent).
+
+              At 83% this unit's Tech Rating is B. A Tech Rating B unit uses a 1.75 modifier when calculating how many Support Points are
+         gained from converting Warchest Points. If 100 WP in a company-sized force would generate 300 SP, they generate 1.75 times
+         as much for a Tech Rating B company, or 525 SP.
+
+28
+
+                             INCORPORATING ADVANCED TECH
+
+
+RULES EXPANSION
+
+     A withdrawing unit cannot choose to move adjacent to         than 5 points of combined weapons damage, either as a         Rules
+an enemy unit, though that may sometimes be impossible to         result of damage, or because the required ammunition             Expansion
+avoid. Charge and DFA attacks are only permitted if the hex       ran out. Units that begin the track with either of those
+the target occupies is closer to the home edge than the one       conditions are never considered to have all of their weapons
+in which the withdrawing unit started the Movement Phase.         destroyed, but may still be crippled from other conditions,
+                                                                  as listed above.
+     Withdrawing units may fire on enemy units. Physical
+attacks are likewise permitted, if the above movement rules            Immobilization: When using Forced Withdrawal rules,
+are obeyed.                                                       Vehicles, ProtoMechs and BattleMechs that are immobilized
+                                                                  are shut down in the End Phase of the turn where this
+CRIPPLING DAMAGE:                                                 occurs. Surrender flares are deployed by such units to
+                                                                  signal their capitulation to other units on the battlefield.
+     A BattleMech or OmniMech is considered Crippled              Immobilization can result from motive damage, or engine
+when:                                                             destruction in the case of vehicles. 'Mechs that only have 1
+                                                                  leg left, or that have taken enough gyro damage to render
+     %% A side torso location is destroyed;                       it inoperable are likewise considered immobile for Forced
+     %% It has taken two engine critical hits;                    Withdrawal purposes.
+     %% It has taken one gyro and one engine critical hit;
+     %% It has taken enough sensor critical hits to render                                                                      Universe
+                                                                                                                                   Expansion
+          them inoperable;
+     %% It has internal structure damage in three of more                                                                       Planetary Assault
+                                                                                                                                    Mini-Campaign
+          limbs and/or two or more torsos;
+     %% Its MechWarrior has taken four or more pilot hits;                                                                      Warchest
+     %% All its weapons are considered destroyed.                                                                                  Point System
+
+     A ProtoMech Point will not begin to withdraw until three                                                                   Introduction
+or more of its component ProtoMechs are either crippled or
+destroyed, at which point the entire Point must withdraw. A
+ProtoMech is considered crippled when:
+
+     %% Its ProtoMechWarrior has taken four or more pilot
+          hits;
+
+     %% All its weapons are considered destroyed, or if the
+          pilot suffers four or more hits.
+
+     A vehicle is considered crippled when:
+     %% It loses all of its armor in a single location;
+     %% All its weapons are considered destroyed.
+
+     An aerospace unit is considered crippled when:
+     %% It suffers one critical hit to its engine or fuel tank;
+     %% The unit loses more than half its original Structural
+
+          Integrity;
+     %% All of its weapons are destroyed; or if its pilot / crew
+
+          suffers four or more hits.
+
+     An infantry platoon is considered crippled if it loses
+75% or more troops. If deploying infantry squads, a squad is
+considered crippled if it loses 5 or more troops.
+
+     A battle-armor unit (Level II, Point or squad) is
+considered crippled if it loses half or more of its members.
+
+     All Weapons Destroyed: All of a unit's weapons are
+considered destroyed if it loses all weapons with a range
+greater than five hexes and if it can no longer cause more
+
+                                                                                                                                             29
+
+                                                                  INCORPORATING ADVANCED TECH
+
+
+                                     RULES EXPANSION
+
+EQUIPMENT RATING                                                                        TECHNOLOGY RATING
+               TABLE                                                                         MODIFIER TABLE
+
+Standard Rules                       Equipment Rating                                   Equipment Rating   Technolog Rating
+  Percentage                                                                                                     Modifier
+    15 or less                                  F                                                  A                 2.0
+     16 to 45                                   D                                                  B                1.75
+     46 to 65                                   C                                                  C                 1.5
+     66 to 85                                   B                                                  D                1.25
+    86 and up                                   A                                                  F                 1.0
+                                                                                           Clan Frontline            2.0
+                                                                                          Clan Secondline            1.5
+
+ADVANCED SP UNIT ACTIVITY COST TABLE
+
+                                               Activity                                                    Support Point Cost
+                            Repair 'Mech or Aerospace Fighter's Entire Armor                                       Tonnage
+                                                                                                                  Tonnage/2
+                                        Repair Vehicle's Entire Armor
+                                               Repair ProtoMech                                                  Tonnage x 5
+                                              Repair Battle Armor                                              No. of suits x 2.5
+
+                                 Repair Armor on DropShip or JumpShip                                            Tonnage x 2
+                             Rearm Unit (Introductory Rules ammo, per ton)                                              5
+                                                                                                                       10
+                               Rearm Unit (Standard Rules ammo, per ton)                                               50
+                           Rearm Unit (Advanced/Experimental Rules ammo)
+NOTE: Armor is restored only to locations which do not have internal structure damage.
+
+                                               Activity                                                    Support Point Cost
+                     Repair 'Mech or Aerospace Fighter's Entire Internal Structure                               Tonnage x 2
+                                                                                                                   Tonnage
+                                 Repair Vehicle's Entire Internal Structure                                      Tonnage x 5
+                      Repair DropShip or JumpShip's Entire Internal Structure/SI                                  Tonnage/4
+
+                        Reconfigure OmniMech, OmniVehicle, or OmniFighter
+NOTE: 'Mechs can only be repaired and only if the Center Torso was not reduced to 0.
+
+                                               Activity                                                    Support Point Cost
+                                    Purchase 'Mech (Introductory Rules)                                          Tonnage x 10
+                                                                                                                 Tonnage x 20
+                                      Purchase 'Mech (Standard Rules)                                            Tonnage x 5
+                               Purchase ProtoMech Point (Clan force only)                                        Tonnage x 5
+                                                                                                                 Tonnage x 10
+                                   Purchase Vehicle (Introductory Rules)                                       No. of suits x 50
+                                     Purchase Vehicle (Standard Rules)
+                                            Purchase Battle Armor
+
+NOTE: New units come with a full complement of ammunition, but do not include a crew/pilot/MechWarrior.
+
+30
+
+                             TABLES
+
+
+RULES EXPANSION
+
+ADVANCED SP UNIT ACTIVITY COST TABLE (CONTINUED)
+
+Activity                                                          Support Point Cost
+
+Hire New MechWarrior                                              30
+
+Hire New Aerospace pilot                                          30
+
+Hire New Vehicle crew                                             60
+
+Acquire New ProtoMech pilot (Clan force only)                     50
+
+Hire New Battle Armor squad/Point                                 25                                                                                            Rules
+                                                                                                                                                                   Expansion
+Hire New Foot Infantry platoon                                    10
+
+Hire New Motorized Infantry platoon                               20
+
+Hire New Jump Infantry platoon                                    30
+
+NOTE: Infantry platoons come with their equipment; 'Mechs, Fighters, ProtoMechs, vehicles and Battle Armor must be purchased or salvaged and assigned to hired
+   personnel. Newly hired personnel are considered Green.
+
+                             Activity                             Support Point Cost                                                                            Universe
+                           Heal MechWarrior                          100 per Wound box                                                                             Expansion
+Heal Vehicle crew (Commander hit, Driver hit critical hits only)              250
+                         Heal Aerospace pilot                         50 per Wound box                                                                          Planetary Assault
+                                                                                                                                                                    Mini-Campaign
+             Heal DropShip/Jumpship/WarShip crew                  100 per member beneath
+                                                                  vessel's crew compliment
+                         Heal Infantry Platoon
+                                                                       20 per individual
+
+SKILL ADVANCEMENT TABLE
+
+MechWarrior Gunnery Skill                                         200
+
+ProtoMech Gunnery Skill                                           400                                                                                           Warchest
+                                                                                                                                                                   Point System
+MechWarrior Piloting Skill                                        150
+
+Aerospace/Aircraft Pilot Gunnery Skill                            200
+
+Aerospace/Aircraft Pilot Piloting Skill                           150
+
+Vehicle/Support Vehicle Crew Gunnery Skill                        100
+
+Vehicle/Support Vehicle Crew Driving Skill                        50
+
+DropShip/JumpShip Crew Gunnery Skill                              1,000                                                                                         Introduction
+
+DropShip/JumpShip Crew Piloting Skill                             1,500
+
+Battle Armor Squad/Point Gunnery Skill                            800
+
+Infantry Platoon Gunnery Skill                                    500
+
+NOTE: When advancing a skill between tracks, the personnel must have actively participated in the track immediately prior to the advancement. Those
+  who were idle or just hired may advance their skills at triple the Support Point Cost.
+
+                                                                                                 31
+
+                                                                  TABLES
+
+
+                                     RULES EXPANSION
+
+                                     RANDOM ASSIGNMENT TABLES
+
+2D6 Roll                                    LIGHT         Tons  2D6 Roll       MEDIUM          Tons
+     2                               'Mech                  35       2    'Mech                  50
+     3                               JR7-F Jenner           35       3    TBT-5N Trebuchet       40
+     4                               FS-9A Firestarter      20       4    HER-2S Hermes II       50
+     5                               LCT-1E Locust          35       5    CN9-A Centurion        45
+     6                               PNT-9R Panther         30       6    BJ-1 Blackjack         55
+     7                               JVN-10N Javelin        25       7    SHD-2H Shadow Hawk    55
+     8                               COM-2D Commando       35        8    GRF-1N Griffin        55
+     9                               JR7-D Jenner          20        9    WVR-6R Wolverine      45
+    10                               LCT-1V Locust         25       10    VND-1R Vindicator     50
+    11                               COM-3A Commando       35       11    ENF-4R Enforcer       55
+    12                               FS-9H Firestarter     30       12    DV-6M Dervish         50
+                                     SDR-5V Spider                        HBK-4G Hunchback
+                                                                                               Tons
+2D6 Roll                                    HEAVY         Tons  2D6 Roll       ASSAULT           90
+     2                               'Mech                  65       2    'Mech                  80
+     3                               JM6-S JagerMech        65       3    CP-10-Z Cyclops       100
+     4                               CPLT-C1 Catapult       75       4    AWS-8T Awesome         80
+     5                               ON1-VA Orion           60       5    AS7-D Atlas            80
+     6                               QKD-5A Quickdraw       60       6    VTR-9B Victor          85
+     7                               DRG-1N Dragon         65        7    ZEU-6S Zeus           80
+     8                               TDR-5S Thunderbolt    75        8    BLR-1G BattleMaster   85
+     9                               ON1-K Orion           60        9    AWS-8Q Awesome        100
+    10                               DRG-1G Grand Dragon   65       10    STK-3F Stalker        95
+    11                               TDR-5SE Thunderbolt   70       11    AS7-D Atlas           95
+    12                               GRH-5H Grasshopper    65       12    BNC-3E Banshee
+                                     CPLT-K2 Catapult                     BNC-3S Banshee
+
+                                                          CREDITS
+
+Chaos Campaign System Original Design                                                BattleTech Line Editor
+      Ben Rome & Paul Sjardijn                                                           Aaron Cahall
+                                                                                            Cover Art
+        Writing & Development                                                           Florian Mellies
+   Randall N. Bills & Paul Sjardijn                                                        Interior Art
+
+       BattleTech Line Developer                                Ken Fairclough, Mark Hayden, Alex Iglesias, Mike Jackson,
+              Brent Evans                                         Michael Komarck, Marco Mazzoni, Klaus Scherwinski,
+                                                                   Anthony Scroggins, Steve Venters, Franz Vohwinkel
+         Assistant Line Developer                                                            Layout
+              Ray Arrastia                                                               David Kerber
+
+                                     Proofing Joshua Franklin, Mary Kaempen, Geoff Swift
+
+32
+
+                             TABLES
+
+
+Track Title:                   Starting WP:                   Track Title:     WARCHEST CAMPAIGN
+ Date/Duration:                  Track Cost:                   Date/Duration:        RECORD SHEET
+ Force Name:                                             +/-   Force Name:
+ Faction:                                                      Faction:                                      Starting WP:
+ Options Used                                                  Options Used                                     Track Cost:
+                                                                                                                                        +/-
+
+Objectives Gained/WP Earned               +/-                 Objectives Gained/WP Earned  +/-
+
+  Downtime Costs                          +/-                 Downtime Costs                                         +/-
+
+Track Title:                        Final WP:                 Track Title:                      Final WP:
+ Date/Duration:                                                Date/Duration:
+ Force Name:                   Starting WP:                    Force Name:                 Starting WP:
+ Faction:                        Track Cost:                   Faction:                      Track Cost:
+ Options Used                                            +/-   Options Used                                          +/-
+
+Objectives Gained/WP Earned               +/-                 Objectives Gained/WP Earned  +/-
+
+Downtime Costs                            +/-                 Downtime Costs                                    +/-
+               CAMPAIGN NOTES                                                              Final WP:
+                               Final WP:
+
+          � 2019 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc.
+All rights reserved.Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

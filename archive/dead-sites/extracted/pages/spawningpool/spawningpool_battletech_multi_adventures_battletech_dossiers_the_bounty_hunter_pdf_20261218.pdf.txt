@@ -1,0 +1,2037 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Adventures/BattleTech%20-%20Dossiers%20-%20The%20Bounty%20Hunter.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_adventures_battletech_dossiers_the_bounty_hunter_pdf_20261218.pdf
+TITLE: BattleTech - Dossiers - The Bounty Hunter.pdf
+
+Jihad Plot Supplement
+
+
+        Dossiers The Bounty Hunter
+
+                   TO: Precentor-Martial Victor Steiner-Davion
+                   FROM: Precentor Hanna Aedalus
+                   DATE: 11 July 3068
+                   SUBJECT: The Bounty Hunter
+
+  Precentor,
+
+    Attached is the report you requested concerning the Bounty Hunter. We have
+collated the material from a wide variety of sources, including some of the
+diminishing contacts we retain with other intelligence agencies.
+
+    As you know, the Bounty Hunter is more than a lone mercenary, but a warrior
+who relies on a network of talented associates, the extent of which is not fully
+understood. While every indication we have establishes that the exact composition
+of the Hunter's combat retinue varies between assignments, we feel confident that
+the attached dossiers identify those individuals who most likely made up his party
+at the time of Duke Kai Allard-Liao's abduction on St. Ives.
+
+    Once more, I feel that I must reiterate that we have actually been unable to
+confirm the Bounty Hunter's involvement in the aforementioned event. It remains my
+considered opinion that--given recent events--the attack may have been perpetrated by
+the Death Commandos, the Maskirovka, or even the MIIO under the Hunter's colors. I
+would not even rule out the chance that other bounty hunters were involved, although
+we have few obvious candidates who have previously demonstrated the competencies
+necessary to infiltrate, capture and extract an unwilling Kai Allard-Liao.
+
+Credits                                          Unit design and Record Sheets: Ray Arrastia, Joel Bancroft-Connors, Johannes Heidler
+                                                 Factchecking/Playtesting: Joshua Franklin, Keith Hann, Chris Wheeler.
+Project Development: Herbert A. Beas II
+                                                 Special Thanks: To Brent Evans for starting and pushing the concept. To Herb Beas for
+BattleTech Line Developer: Herbert A. Beas II    putting together a mighty fine RPG. To Iron Wind Metals for giving us such wonderful
+                                                 toys to play with.
+Writing: Mike Miller, Paul Sjardijn
+                                                 �2012 The Topps Company Inc. All Rights Reserved. BattleTech Dossiers: The Bounty Hunter,
+Product Editing: Herbert A. Beas II              Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered trademarks and/or
+                                                 trademarks of The Topps Company Inc. in the United States and/or other countries. Catalyst
+Production Staff                                 Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+Art Direction: Brent Evans
+Cover Design and Layout: Ray Arrastia
+Original Illustrations: Ray Arrastia
+Miniatures Painting & Photography: Ray Arrastia
+
+STAR LEAGUE ERA CLAN INVASION ERA  JIHAD ERA
+
+                                                                                                                                             �
+
+SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+
+                                                 1
+
+
+Dossiers The Bounty Hunter
+
+                 How To use this PDF                                                  If you enjoy using miniatures in your games, be sure to check out Iron
+                                                                                   Wind Metals' companion products: The Bounty Hunter Lance Pack and The
+                             Dossiers: The Bounty Hunter provides players with     Bounty Hunter Companions Lance Pack.
+                         the character sheets of a small independent lance of
+                      MechWarriors, as well as record sheets for their Battle-
+                   Mechs. Along with the provided background material,
+            players can use the Bounty Hunter in their own campaign,
+either as the opposition, allies, or as ready-for-use player characters.
+   The Unit Profile section includes a brief background on each of the
+MechWarriors, as well as Design Quirk suggestions for use with the op-
+tional Design Quirk rules as found in Strategic Operations pp. 193-199.
+These Design Quirks are optional, and can affect the difficulty level of
+the Missions.
+   The Missions section provides Tracks for a mini-campaign using the
+Bounty Hunter, using rules found in Chaos Campaign Rulebook and A
+Time Of War. The Chaos Campaign Rulebook can be found here, while
+an abbreviated Quick Start version of A Time of War can be found here.
+   The Record Sheets section provides character sheets and record
+sheets for the MechWarriors and their BattleMechs. To convert a char-
+acter's relevant Gunnery or Piloting Skill in A Time of War over to Total
+Warfare, simply subtract the character's Skill Level from the Skill's Base
+Target Number (TN) as listed in the Skills block of the Character Sheet.
+For example, Chris Sante's Piloting Skill Level of 5 in A Time of War
+would have a Total Warfare Piloting Skill Rating of 3; Base TN 8 - 5 = 3.
+
+                                                                                2
+
+
+Dossiers Indirect Acquisition
+
+                           Ensemble Hills                                         One of his screens blinked with new text. "ARE YOU SURE?"
+                           Perkasie, Federated Suns                               Walt had grown to know him too well. Travers had doubted himself
+                           11 January 3068                                     ever since taking on this last contract. The target had played to his ego;
+                                                                               it was one of the biggest fish he had ever sought out. In the MechWarrior
+                       The wind pushed the long strands of Halen's grass       game, Kai Allard-Liao was the biggest of all. But maybe he had become
+               around, and the red leaves roiled like the sea under the        too old for this. Maybe he should have retired on the spot; let it be Walt's
+setting sun. Massive Lopez gazelles lazily moved out of the path of the        first contract.
+approaching metal giants, as if unaware of the deadly potential each              But he knew he couldn't.
+one possessed.                                                                    In a way, Travers knew that this was what he had signed on for, un-
+   It was another beautiful day on Perkasie, the kind that encouraged          knowingly, at a fire with three friends on a far away world. It would be
+the locals to go for long walks in their skin-suits and filter masks--pre-     perhaps a century or more before the light from Benjamin's sun on that
+cautions that were always needed against the ever-present Karpov               day would reach this Feddie planet--and right now, he almost felt like
+spores. The spores were barely distinguishable from normal fibers, but         that day was indeed that long ago.
+when inhaled they could cause lung fibrosis and pleural plagues. Ex-              They had changed the Inner Sphere that night, though he did not un-
+posed human skin would develop tiny, calloused "warts" wherever the            derstand it at the time.
+spores penetrated. In the rare cases that the spores actually grew, the           And soon he would again. Or die trying. Michi would approve, he
+visible effects were even worse.                                               thought. And Oscar would, too.
+   Perkasie's planetary economy did not benefit from tourism.                     But first he had to deal with the means to that end.
+   The Bounty Hunter watched as Calvin's Cuirassiers ventured from their          Travers slapped the switch down, activating his BattleMech without
+base. Situated on one of the taller rises of the En-
+semble Hills, the base was an ancient collection                                                       responding to Walt's missive. Indicators flashed
+of walls and buildings known only by their to-                                                             green, multi-ton weapon systems powered up,
+tal lack of involvement in any battle, ever.                                                                   and artificial muscles tensed, ready to pull
+   The aging Cuirassiers' BattleMechs                                                                              huge armor-clad limbs forward.
+were heading straight for a lance of                                                                                      The short company that had passed
+pirates that was assaulting the lo-                                                                                       him stirred, suddenly aware that
+cal water purification plant. An                                                                                              what their sensors had taken
+Ostroc struggled with a nas-                                                                                                     nearby boulder was somehow
+ty--and, likely, very old--                                                                                                          now equipped with a fusion
+limp, but its hindered                                                                                                                  engine and particle can-
+gait did not slow the                                                                                                                    nons. As the Marauder
+rest of its company, an-                                                                                                                 reared itself up, his reti-
+chored as it was by sev-                                                                                                                 cule showed gold on the
+eral heavies that could                                                                                                                  Ostroc, and with a gentle
+not top sixty-four kph                                                                                                                   caress of the firing studs,
+unless they were thrown                                                                                                                  he speared the Cuirassier
+from a DropShip.                                                                                                                         'Mech with one hyper-
+   "Looks like their Cata-                                                                                                               sonic metal slug and two
+pult is still down with a                                                                                                                 electric-blue particle
+busted hip, huh, Calvin?                                                                                                                  beams. A combination
+Too bad. Wonder what                                                                                                                      of experience, tech-
+happened to those ac-                                                                                                                     nology and raw talent
+tuators you ordered."                                                                                                                     conspired against the
+   Vic Travers spoke to no                                                                                                                ancient Ostroc's right
+one in particular. This both-                                                                                                           hip, and its leg separated
+ered him. He knew himself well                                                                                                      from the severely mangled
+enough to recognize it as a sign of                                                                                              assembly. The heavy collapsed
+nervousness.                                                                                                                 in mid-turn.
+   I have been in the business for for-                                                                                      Travers throttled forward, thunder-
+ty years. Longer than most. Longer than                                                                               ing towards the rest of the company. The
+any, really.                                                                                                      camouflage tarp had torn completely away
+   The Cuirassiers passed his position without                                                                from his BattleMech, exposing a hide of strik-
+showing any sign that they were aware that they                                                           ing green and trademark credit symbols--the
+were marching right by a hundred-ton assault 'Mech.
+   Travers sighed. His hand hovered over the engine switch that would                                  second component of his deadly message.
+bring his Marauder II up to full power.                                           Travers keyed his comm. system to broadcast his words on all chan-
+   Am I too old for this? he pondered.                                         nels, and with icy intent issued the last element.
+                                                                                  "I am the Bounty Hunter. I am here for your commander. Flee, and live.
+                                                                               Stand with him, and die."
+
+                                                                            3
+
+
+Dossiers                                                                            History
+
+                              The following is not intended as a comprehen-         and exceptional MechWarriors often attracted bounties from their ene-
+                           sive description of all the activities attributed to     mies among other nations, this caused many to begin reviling The Boun-
+                         the Bounty Hunter persona, either the current one,         ty Hunter (who had once been seen as something of a folk hero), as a
+                       or past ones.                                                mere profit-driven mercenary. This was amplified even further when this
+                       Stories of an exemplary mercenary identifying him-           Bounty Hunter began accepting contracts to take out prominent gen-
+               self as "The Bounty Hunter" date back until the 2920s, when          erals, scientists, engineers, businessmen and others who no longer--or
+a masked warrior, piloting a green Warhammer, gained fame and fortune               even never--had piloted a BattleMech. It was during this time that the
+by cashing in several bounties on notorious MechWarriors. His identify              trademark green Bounty Hunter 'Mech began displaying credit symbols
+was never confirmed, but he proved his mettle by defeating some of                  as well, an act that further incensed his former admirers.
+the best warriors of his time, raking in the bounties that often followed
+the Succession Wars' most deadly combatants. Few of Hunter's targets                   In one particularly notorious example, the Bounty Hunter was trav-
+survived their encounter with him. One unconfirmed, but prevalent,                  eling towards the Draconis Combine in 2998, to collect the bounty on
+story describes this individual delivering the bodies of the twenty-nine            two AFFS generals he had killed on Markesan (with great loss of life to
+suspects of a major bank heist on El Giza to authorities on Andurien. The           all around them). While on Le Blanc, the Hunter contracted with a new
+bounties on this band, exceptionally high for the times, suggested that             mercenary company to transport the slain generals--along with a cargo
+the contract may have originated from House Humphreys, and the first                of captured AFFS 'Mechs--into Combine space, reportedly promising to
+Bounty Hunter purportedly retired immediately afterward.                            broker a lucrative contract between the mercenaries and the DCMS in
+   In 2957, another masked individual (who some sources even suggest                turn. But as soon as the mercenaries successfully snuck the Hunter and
+may have been female) turned up in the Principality of Regulus wearing a            his retinue past the pursuing AFFS forces, the Hunter and his team killed
+full Star League-era MechWarrior combat suit and piloting a green Warham-           off the entire mercenary command, and absconded with their BattleM-
+mer. Claiming to be"The Bounty Hunter", this warrior delivered the bodies of        echs and their DropShip.
+a band of pirates who had been particularly successful at evading Principal-
+ity authorities, while plaguing the local trade routes and industries.                 For the next twenty years, the Hunter seemed to make sport playing
+   Thus began what many now believe to be the Bounty Hunter's legacy,               Houses against each other, always raising the stakes as he took out no-
+an apparently hereditary tradition that passes down the mask and the                bles, officers, elite MechWarriors and planetary leaders with vicious glee,
+mantle of the Hunter from one elite warrior to the next. The means of               before crossing borders between assignments. There are some who sug-
+this inheritance is not fully understood, but the legacy is not necessar-           gest that this focus on playing upon the ambitions of the nobility indi-
+ily based on familial ties. Some have claimed that its descent involves             cates yet another change in the Hunter's legacy.
+the actual "sale" of the persona from the current Hunter to his subse-
+quent heir, along with access to key contacts, resources, and a manu-
+script known as "The Tradition"--a rumored document that contains
+tradecraft knowledge for both bounty hunters and MechWarriors alike.
+   The amount of confirmed and unconfirmed incidents involving The
+Bounty Hunter dramatically increase after 2957, making it difficult to keep
+track of this warrior legacy. This may be intentional. While some of these
+events are known to be examples of copycats attempting to cash in on the
+Bounty Hunter's reputation and anonymity, they only proved how the Hunt-
+er's reputation alone had grown so extremely marketable. One example of
+this is the "Hunter's Bounty"--a second, higher bounty that is paid should
+the warrior who delivers the kill be confirmed as the real Bounty Hunter.
+   From what can be gleaned, the "second" Bounty Hunter generally
+worked alone, taking contracts for several years across the Inner Sphere
+and parts of the Periphery. His (or her) travels are not entirely random,
+but heavily biased towards chasing some of the highest bounties of
+the time. Frequently, this Hunter delivered his targets dead. During this
+time, the Bounty Hunter also used a variety of BattleMechs, including a
+Grasshopper, a Griffin, and the aforementioned Warhammer.
+   By the 2980s, the Hunter began to employ backup on an increasingly
+frequent basis, typically when tracking the most fearsome (and most lu-
+crative) bounties. Initially, this support was apparently ad hoc in nature,
+possibly involving freelancers on one-off contracts or associations. By
+the 2990s, this team grew substantially more static, with between four
+and six compatriots active accompanying the Hunter, each using the
+same four to six 'Mechs, and all using the same green paint scheme.
+   This change in operations led some to believe that this was, again, a
+completely new Bounty Hunter. Indeed, at this time, the Hunter's choice
+of targets also shifted from those accused of some form of crime, to
+merely those warriors whose bounties were particularly high. As heroes
+
+                                                                                 4
+
+
+Dossiers                                                                         History
+
+                              The infamous Natasha Kerensky of Wolf's Dra-          By the years prior to the Clan Invasion, the Bounty Hunter's activities
+                           goons encountered the Bounty Hunter three             had grown few and far between, but he soon became active again against
+                         times. The first, on Nova Roma in 3014, had both        the Clans when they charged against the Inner Sphere in the 3050s. This
+                       MechWarriors tasked with hunting down Janos               was uncharacteristic of the Hunter's most recent work, as there remained
+                    Marik's loyalists--until the Hunter led Kerensky into        many steep bounties to be found elsewhere in the Inner Sphere. Though
+               a loyalist ambush, salvaging her Marauder and the other           some observers simply presumed the mantle had passed to a new owner
+'Mechs of her lance. Some say Kerensky acquired the Bounty Hunter's              again, other theories suggested that Travers craved the challenge of mea-
+Warhammer that day, despite being left for dead by the treacherous               suring himself against the might of the Clans, and the fact that Smoke
+Hunter. She swore vengeance, but would not have any opportunity until            Jaguar marks dominated his bounties further indicated that Travers' old
+3024, on Le Blanc. Full details of this engagement are not understood,           Combine heritage factored into his motives as well.
+but reportedly, this time Michael Hasek-Davion led Kerensky into a trap
+laid by the Bounty Hunter. (This could have been part of some ploy to               While it is clear that several of his companions didn't survive, the
+achieve a contract with the Wolf's Dragoons, by using a captured Keren-          Bounty Hunter succeeded in defeating the Clans in several duels dur-
+sky as leverage, but this theory--like so many about the Bounty Hunter           ing this time, especially when using the Mad Cat he captured from Clan
+and his dealings, remains unconfirmed.) The ambush failed, but not be-           Smoke Jaguar.
+fore the Hunter killed two of Kerensky's MechWarriors out of spite.
+   The final encounter took place only three years later, on Benet III, when        Whatever his reasons, these acts made the Bounty Hunter a hero to
+both Kerensky and the Bounty Hunter both found themselves stranded               the Inner Sphere once more--and one of the few who could stand up
+on a hostile world. Against the expectations of many, the two enemies            to the onslaught brought by the children of Kerensky. Yet almost as sud-
+joined forces and left the world together. The Hunter apparently survived        denly as he returned to the fight, the Hunter vanished again in 3051 after
+his alliance with the Black Widow, despite her blood vendetta against him,       a mission on Rasalhague. It is presumed Travers was severely injured at
+but for a short time, the Hunter vanished from the public scene.                 this time, and possibly contemplated retirement.
+   The Hunter's activities after Benet III are unconfirmed until a series
+of actions took place within the Draconis Combine. Here, it is believed             In 3064, the Bounty Hunter returned, this time taking his missions in
+that the actual identity of the Bounty Hunter may have been Michi No-            both the Chaos March and parts of the Lyran Alliance. Initially, many ob-
+ketsuna, who used the Hunter's mantle and assets either for personal             servers believed that this Hunter could not be Travers, but a new succes-
+vengeance after the events on Misery, or to fulfill a contract from an           sor to the legacy. This impression was further reinforced when reports
+unknown employer. Later evidence has made it clear that this Hunter              placed both the Hunter's trademark Mad Cat and his Marauder II in dif-
+then passed on the legacy to Vic Travers by 3031, possibly 3030. Initially,      ferent locations at roughly the same times, suggesting at least one "new"
+Travers acted as if on retainer to the Combine, but by the start of the War      Bounty Hunter--and perhaps even a second successor--was now in
+of 3039, he--and thus, the Bounty Hunter--once again sought out the              play. This speculation, however, ended when some intelligence reports
+highest bounties and contracts available.                                        placed Travers on Tikoniv "incognito", just prior to the Bounty Hunter's
+                                                                                 publicized capture of General Nadine Killson.
+
+                                                                              5
+
+
+Dossiers                                                                         Unit Profile
+
+Vic Travers
+
+Rank/Position:Bounty Hunter                                                         In at least one instance, Travers has also used persuasion to prompt
+Born:3004 (64 in 3068)                                                           an early retirement for another rival bounty hunter band in 3044. This
+Affiliation:Bounty Hunter                                                        affair, which occurred relatively publicly (possibly as a condition of the
+Home Planet:Annapolis                                                            deal), had Travers "buying off" his competitors, delivering some or all of
+'Mech:Mad Cat Bounty Hunter 2, Marauder II Bounty Hunter                         the payment while clad in his armor. The Cursorial Hunt group cashed
+                                                                                 out immediately, and all of its members retired. Some did return to the
+MechWarrior Profile                                                              mercenary trade a few years later, but none ever engaged specifically in
+   Arguably the most famous MechWarrior in existence, only a very few            bounty hunting again.
+
+know the Bounty Hunter's true name. This generation's Hunter currently              Travers was fairly active during the FedCom Civil War, following a
+goes by the name "Vic Travers". It is most likely an alias, but one that has     presumed retirement period between 3051 and 3064 during which he
+seen consistent use since 3028. Images of this man exist--but none               evaded the public eye (and that of most intel organizations). He was also
+show him outside his trademark armor or 'Mechs. Believed to be well in           difficult to locate subsequent to the end of the Civil War, leading some to
+to his sixties, he is beginning to show his age.                                 believe he had retired a second time.
+
+   Travers managed to stay off the radar until Michi Noketsuna, the (al-         Mad Cat Bounty Hunter 2
+leged) previous Bounty Hunter, leveraged him as a resource. Noketsuna               There are indications that the famed Mad Cat the Bounty Hunter captured
+himself likely assumed the identify and attendant equipment of the
+Bounty Hunter from the Wolf's Dragoons, who had acquired them from               from Clan Smoke Jaguar has been disposed of, as he has been witnessed
+the prior Bounty Hunter in 3027. It is unclear what became of this man,          exclusively using the GM-sourced Marauder II for the last few years. Very re-
+although some rumors claim that either the Dragoons killed him, or he            cently, it seems Travers has once again deployed a Mad Cat in a modified
+met with both Noketsuna and Travers at some point early in their career          configuration, but this one does not display any of the wear- and damage-
+and arranged for his own retirement.                                             related problems the Bounty Hunter's pre-Jihad Mad Cat, suggesting this is
+                                                                                 either a new OmniMech, or a major overhaul of his prior one.
+   Noketsuna's tenure as the Bounty Hunter was brief, but it appears
+that he used the Hunter's technology and persona as a vehicle for                Marauder II Bounty Hunter
+vengeance. Travers' approach as Bounty Hunter appears to be more                    The Hunter's Marauder II continues to be maintained in excellent con-
+pragmatic. The majority of the jobs we know of have been relatively
+low-key, relying on subterfuge and clandestine operations to come to             dition. It was presumed that GM was initially making the hybrid 'Mech
+fruition. While the Bounty Hunter is routinely well informed, Travers re-        available to the Bounty Hunter both as a test bed and as advertising for
+lies on intelligence gathering more than most. A lot of this freelance           a mass-produced version. If this is true, GM has yet to demonstrate the
+intel work focuses on blackmail and possibly connections with the lo-            ability to produce the various Clan technologies required for even mod-
+cal organized crime syndicates. This is a bit of a departure from prior          est production rates.
+Bounty Hunters, but it should be noted that Michi Noketsuna made
+use of similar means to gain access to his targets. This suggests that           Marauder Bounty Hunter 3015
+Travers was Noketsuna's primary intelligence gatherer, and also indi-               Natasha Kerensky's former Marauder was customized in 3015, subse-
+cates that Travers has organized crime connections that likely predate
+his tenure among the Hunter's companions.                                        quent to some heavy damage it sustained during a Periphery mission. Its
+                                                                                 ancient Vlar 300 engine was beyond repair, and replaced with a 225-rat-
+   The majority of Travers' contracts as the Bounty Hunter include the           ed reactor instead. Jump jets were included to compensate for the loss
+standard "dead or alive" capture terms, but while many of his targets            of mobility, and its GM Whirlwind was replaced with a third Hellstar PPC.
+have indeed died, most have been brought in alive. This may actually be          The third particle cannon, along with three additional Mk II lasers, rely
+more of a marketing strategy than actual mercy; many potential custom-           heavily on the use of Star League-era double heat sinks recovered from
+ers consider it greater challenge to capture a target alive, and a proven        a lostech cache found during the same mission. All these improvements
+track record of that level of competency is highly prized.                       still allowed the armor shell to be improved by three tons.
+
+   We also have strong indications that Travers has been actively en-               Marauder Bounty Hunter 3044
+gaged in eliminating his competition. This is sometimes achieved with               The Hunter's Marauder was upgraded again in 3044, shortly after Trav-
+violence, such as his rather public and brutal execution of Isabella "the        ers managed to acquire an M-7 Gauss rifle and a 225 XL fusion engine.
+Hyena" Cygnus (who had taken to advertising herself as the "new Bounty           The Gauss rifle's mass and bulk forced the removal of two lasers and
+Hunter") in 3047. It is also presumed Travers violently eliminated the           three heat sinks, along with the dorsal HellStar to make room for the
+Meticulous Pursuit mercenary team. Other examples suggest Travers'               large weapon and its sixteen slugs. ER PPCs replaced the remaining two
+involvement with little tangible evidence.                                       particle cannons in the arms.
+
+                                                                              6
+
+
+Dossiers                                                                    Unit Profile
+
+Walt      Urizeman
+
+                with "spit and chewing gum" (including Clan equipment ever-starved
+                for spare parts). Unfortunately, this man was not noted for being an ex-
+                ceptional MechWarrior. His own ride was irreparably shot out from un-
+                der him during Operation Birddog, and it was shortly thereafter that he
+                turned up as the personal technician to the Bounty Hunter.
+
+                   Walt is not simply a masterful technician. He has apparently excelled
+                at "field" operations under the Vic Travers' tutelage, serving as a flexible
+                and personable contact for the diverse range of government, mercenary,
+                criminal, and noble individuals with whom the Bounty Hunter deals. In
+                such capacity, Travers appears to place a high level of trust and authority
+                in Walt. With rumors of extensive hands-on training by Travers, it appears
+                that Walt is being groomed as Travers' replacement, and his combat skills
+                have come a long way.
+
+                   Currently, Walt serves as the second-in-command of the Hunter's or-
+                ganization both by formal rank (which the Hunters do not often formal-
+                ize) and seniority. He is the longest-serving member with the current
+                Bounty Hunter.
+
+                Cauldron-Born A
+                   Urizeman's Cauldron-Born is kept in exceptional condition but has no
+
+                other particular quirks. It is currently fitted in the 'Mech's standard Alpha
+                Configuration.
+
+Rank/Position:Bounty Hunter's Chief Tech
+Born:3029 (39 in 3068)
+Affiliation:Bounty Hunter
+Home Planet:Torrence
+'Mech:Cauldron-Born Configuration A-Urizeman
+
+MechWarrior Profile
+   The individual sometimes known as "Walt Urizeman" was born on Tor-
+
+rence, one of the Federated Suns'"Golden Five" worlds. His family seems
+to have been relatively poor by Torrance standards, but this would mean
+"Walt's" family was better off than some ninety percent of the Inner
+Sphere. It also granted Walt an exceptional technical education, which
+he took to the stars with the Armed Forces of the Federated Common-
+wealth as a BattleMech technician. After his five-year tour ended in 3055,
+Walt took a questionably salvaged Clan 'Mech into mercenary service.
+His tours with a couple of mercenary outfits were brief but cemented his
+reputation as a technician able to keep mauled BattleMechs in action
+
+                                             7
+
+
+Dossiers                                                                  Unit Profile
+
+Christina  "Chris" Sante
+
+             way through the Civil War, she left in disgust and eventually drifted to
+             Solaris VII, where she began working as a BattleMech technician. There,
+             her expertise in electronics and cynicism endeared her to local orga-
+             nized crime syndicates, who employed her to subtly sabotage 'Mechs
+             and to build and install electronic surveillance equipment. Sante's pro-
+             fessionalism and skill impressed the Yakuza, and it is through them that
+             the Bounty Hunter became aware of her talents.
+
+                Sante is a very skilled BattleMech pilot, partly due to her familiarity
+             with the DI computer software, and an adequate gunner. She often as-
+             sists Walt and Sandy in surveillance operations, typically by providing
+             electronic overwatch, but has enough field craft to physically tail individ-
+             uals. Unlike Walt, Sante is not overly adept at direct personal interactions,
+             but can stick to a story and bluff her way out of trouble (as she often did
+             when sabotaging the 'Mechs of the stables for whom she worked). She
+             is often underestimated--as a moderately attractive woman of mixed
+             African descent, youthful appearance, and a bright smile, few suspect
+             this young woman with a disarming interest in technology to be Civil
+             War veteran and lethal mercenary.
+
+             PHX-4L Phoenix Hawk (Sante)
+                Sante's Phoenix Hawk has the following Vehicle Quirk: Easy to Pilot (see
+
+             p. 193, SO). The Large Laser has been replaced with a Clan model, and a
+             TAG unit has been added to the center torso.
+
+Rank/Position:MechWarrior / Bounty Hunter Specialist
+Born:3037 (31 in 3068)
+Affiliation:Bounty Hunter
+Home Planet:Terra
+'Mech:PHX-4L Phoenix Hawk (Sante)
+
+MechWarrior Profile
+   "Chris" Sante is another of the Bounty Hunter's well-educated tech-
+
+nical experts. Her parents reportedly worked for the Aldis Corporation
+of Terra and oversaw military sales to the Federated Suns. Though born
+and educated on Terra in the sunny California province, she spent much
+of her youth in the Federated Suns (nee Commonwealth), and elected
+to settle in the Suns when the Word of Blake seized Terra and restricted
+military exports, thus ruining her parents' modest fortune. Sante had
+only just joined the AFFS as a MechWarrior when the FedCom Civil War
+erupted, leaving her caught in the middle of a fratricidal conflict at a
+time when her own loyalties were in conflict. After her tour ended, mid-
+
+                                             8
+
+
+Dossiers                                                                        Unit Profile
+
+Alexander  "Sandy" Romanov
+
+                  Andurien and Magistracy of Canopus as a junior MechWarrior before the
+                  insane paranoia of the Romano Chancellery drove him to the mercenary
+                  trade, where his lack of a personal BattleMech forced him to start as a ve-
+                  hicle gunner. He eventually recovered his MechWarrior status when he
+                  brought down an enemy 'Mech in salvageable condition and appealed
+                  to claim his kill.
+
+                     Romanov is a solid pilot and an outstanding gunner. Over the course
+                  his career, he has quietly become one of the greatest 'Mech aces in the
+                  Inner Sphere. This career is little known thanks to his scattered employ-
+                  ment with various mercenary commands, and his apparent lack of inter-
+                  est in publicity. It was this combination of low-key demeanor and skill
+                  that led Vic Travers to hire him. Under the Bounty Hunter's command,
+                  Romanov now serves as an anchor unit in the Hunter's lance, and a "di-
+                  rect action specialist" to back-up the team's more cerebral members
+                  when outside of their 'Mechs.
+
+                     During his career, Romanov suffered severe burns to his arms that ne-
+                  cessitated the use of myomer prosthetics to replace both of them from
+                  the elbow down. The prosthetics are of exceptional quality, virtually in-
+                  distinguishable from real muscle.
+
+                  SHD-2H Shadow Hawk (Romanov)
+                     Sandy's Shadow Hawk has the following Vehicle Quirk: Improved Life
+
+                  Support (see p. 195, SO). It is equipped with a Heavy and Light PPC, dou-
+                  ble-strength heat sinks, as well as a TAG unit. Its jump jet range has been
+                  increased to 150 meters.
+
+Rank/Position:MechWarrior / Bounty Hunter Specialist
+Born:3015 (53 in 3068)
+Affiliation:Bounty Hunter
+Home Planet:Ovan
+'Mech:SHD-2H Shadow Hawk (Romanov)
+
+MechWarrior Profile
+   MechWarrior "Sandy" Romanov is the veteran's veteran, or at least he
+
+acts like it: phlegmatic, laconic, gruff, and cynical, his hair in a perpetual
+military cut and a glare that can unnerve most adults. The "veteran" can
+and will disappear in favor of any number of other attitudes that allow
+Sandy to blend into a crowd when tailing a bounty, but always comes
+back out when off duty.
+
+   Romanov's military career stretches over four decades. As a scout in
+the "youth auxiliary" of a Capellan planetary militia, he was humiliated
+by his realm's crushing defeat in the Fourth Succession War, though he
+personally never saw combat. He later joined the CCAF, where his excep-
+tional test scores guaranteed him a MechWarrior's slot in Romano Liao's
+rebuilding military. He participated in the conflict against the Duchy of
+
+                                             9
+
+
+Dossiers                                                                     Unit Profile
+
+Robert  "Bob" Farrell
+
+                   circumstances drew him back into piloting BattleMechs in the arenas. Vic
+                   Travers reportedly hired him at Chris Sante's suggestion, as Farrell had
+                   previously aided her in some of her organized crime escapades.
+
+                      Farrell does not have Walt's gregarious personality, but is a skilled in-
+                   vestigator with some formal (if incomplete) detective training. He has an
+                   eye for detail that served him well as a scout 'Mech pilot and as an inves-
+                   tigator for Travers. While not as tech-savvy as Sante, he is very adept at
+                   pulling useful data out of electronic files once he has them. In his modi-
+                   fied JVN-11D, Farrell generally avoids direct combat and instead serves
+                   as a scout and spotter for the rest of the Hunter's lance.
+
+                      Unlike the other members of the lance, Bob has a family. His wife is
+                   settled in the wilderness of Solaris VII, where she raises their young son.
+
+                   JVN-11D Javelin
+                      Farrell's Javelin has the following Vehicle Quirks: Improved Commu-
+
+                   nications (see p. 195 SO) and Unbalanced (see p. 199, SO). Its medium
+                   pulse lasers have been replaced with medium X-pulse lasers, and the C3
+                   slave is replaced by a Clan Active Probe.
+
+Rank/Position:MechWarrior / Specialist
+Born:3032 (36 in 3068)
+Affiliation:Bounty Hunter
+Home Planet:Claybrooke
+'Mech:JVN-11D Javelin (Farrell)
+
+MechWarrior Profile
+   "Bob" Farrell has years of experience in First Free Worlds League Le-
+
+gionnaires, where he excelled as a scout in and out of his 'Mech. Dur-
+ing Operation Guerrero, he often parked his 'Mech in the wilderness to
+investigate the towns and cities of various Sarna March worlds on foot
+(or in appropriated civilian vehicles), so he could blend into the local
+populace.
+
+   Farrell departed FWLM service at the end of his tour over a matter of
+personal guilt. During Guerrero, he misidentified an organized outing of
+khaki-clad junior forest rangers as a March Militia infantry unit that was
+subsequently shelled. Though absolved of this mistake at his court mar-
+tial, Farrell never forgave himself, and eventually traveled to Solaris VII
+where he worked as a bitter (and rather clich�d) private detective until
+
+                                            10
+
+
+Dossiers                                                                           Missions
+
+Don't Make It Personal
+
+Situation                                                                          Defender
+Water Purification Plant 51                                                           The Defender consists of a combined arms mercenary force known as
+Perkasie, Federated Suns
+11 January 3068                                                                    Lowdon's LongToms. (Despite the name, they actually lack artillery sup-
+                                                                                   port.) This force must include at least one lance of BattleMechs (to a max-
+   Elite MechWarriors can be difficult to employ, especially outside of            imum of 8 'Mechs), one lance of vehicles, and one company of infantry.
+House Regiments. Their exceptional skills are marketable, and provide              More of each unit type may be added, but they must never have more
+excellent leverage. They will never want for a job--as long as they have           vehicles than 'Mechs. All of the LongToms' technology must be Introduc-
+a 'Mech--and they know it. This arrogance frequently manifests itself in           tory. The LongToms must use the Regular-rated experience column of p.
+the form of the excessive input they often exercise in any given assign-           273, TW when randomly determining skills, or simply assign 4 Gunnery
+ment, and their role in them. Elite MechWarriors often have difficulty             and 5 Piloting/Driving/Anti-Mech Skill to each unit.
+taking orders (or even advice) from those above them in the chain of
+command, especially when those "superiors" are of lesser skills.                   Warchest
+                                                                                   Track Cost: 250 WP
+   A greater problem employers can expect when working with elite                  Optional Bonuses:
+MechWarriors is that they are frequently difficult to deploy together in
+small formations, where their inflated self-esteem and competitive na-                The listed Warchest Points (WPs) are awarded if at least one Objective
+ture makes them disinclined to cooperate with others who might ex-                 is completed with the following optional rules (all bonuses cumulative):
+ceed them.
+                                                                                      Take Five: Use only three of the Hunter's companion 'Mechs. (Re-
+   At the same time, the results can be quite devastating when a small             ward: X WP, where X is equal to the 2 times tonnage of the 'Mech not
+force of exemplary MechWarriors does find a way to put their egos aside            participating)
+and cooperate--as the mercenaries defending Water Purification Plant
+51 discovered.                                                                     Objectives
+                                                                                      1. In One Piece. The objective is a distraction. All Hunter 'Mechs must
+Game Setup
+   The Attacker sets up half the maps during this mission, using a mini-           survive. (Reward: 300 WP)
+                                                                                      2. Credible Threat. This does not work as a distraction if the defenders
+mum of two maps (and a maximum of four) placed in any legal con-
+figuration. Consider using the Flatlands, Hills, Mountain, and Badlands            do not need to call for reinforcements. Destroy, cripple, or force all oppo-
+Tables (see p. 263, TW). Hexpacks may be used as well, with maps modi-             nents to retreat using the Forced Withdrawal rules. (Reward: 300 WP)
+fied to better match rolling hill terrain.
+                                                                                   Special Rules
+   The Defender should use the same type of maps as the Attacker. One                 The following rules are in effect for this track:
+of the maps must hold a significant body of water, either a river that
+passes across the map, or a lake with at least five adjacent hexes of wa-          Forced Withdrawal
+ter to represent an underwater spring. On this map, five buildings must               The Attacker and Defender both are under Forced Withdrawal (see p.
+be placed. Consider using the Cities and Roads Hexpack. One of the
+five buildings must be at least three hexes large, and must be adjacent            258, TW).
+to the lake or river; this is the water purification plant. The other build-
+ings can be no more than 2 hexes from another building. All buildings              Wait, Who do They Work for?!
+are considered to be Light with a CF of 15, and can be no larger than                 All of the Bounty Hunter's associates' 'Mechs are painted a distinctive
+two hexes.
+                                                                                   green with the Hunter's trademark credit symbols on them. The Hunter's
+   The Defender must place his maps first, and must deploy all units on            reputation is a powerful weapon in its own right, and to a lesser degree,
+the map with the water purification plant. All Defender units must be              it extends to his companions as well.
+within at least five hexes of the target buildings. Infantry can start inside
+the buildings. The Defender must pick a side of the mapsheets that is ad-             Every time the Defender loses a 'Mech, or has one forced to withdraw, roll
+jacent to the map he is on; this is the Defender's Home Side. The side of          2d6. Apply a -1 modifier to the roll for each Defending 'Mech that has been
+the mapsheets opposite of the Defender's Home is the Attacker's Home.              destroyed, crippled, or forced to withdraw at that point. On a modified result
+                                                                                   of 2 or less, the entire Defending force becomes demoralized and must re-
+   The Attacker must deploy from his Home Side on Turn 1.                          treat as if all units have met the conditions for Forced Withdrawal.
+
+Attacker                                                                              This roll must be made in whatever phase in which a Defending 'Mech
+   The Attacker consists of the Bounty Hunter's four companions in their           is either destroyed or meets the conditions for Forced Withdrawal. There
+                                                                                   are no modifiers applied for any vehicles or infantry that are destroyed
+respective BattleMechs. Note that Walk Urizeman's Cauldron Born may                or forced to withdraw.
+be equipped in any legal configuration using technology available in
+3068, including the one in this Dossier.                                           Aftermath
+                                                                                      The attack succeeded in causing a rout among the defending mercenar-
+
+                                                                                   ies. Additional reinforcements were called in the form of Calvin's Cuirassiers.
+
+                                                                               11
+
+
+Dossiers                                                                     Missions
+
+I Have a Question
+
+Situation                                                                    Objectives
+Ensemble Hills                                                                  1. Survive. The information is critical, but not worth dying for. (Re-
+Perkasie, Federated Suns
+11 January 3068                                                              ward: 700 WP)
+                                                                                2. Capture Calvin. Hector Calvin's `Mech must be captured. He has
+   The first step to the ultimate goal of the current bounty is information
+gathering. Hector Calvin, commander of a severely indebted mercenary         ordered his troops to fight claiming that all ten of them can bring down
+company, has the information that's required. Calvin's Cuirassiers have      the Bounty Hunter. He will shut down if his `Mech is disabled, hoping that
+been engaged in a long-term garrison contract on Perkasie for almost a       the rest of his company will finish the job. This objective fails if Calvin
+year now, with four more to go.                                              dies. (Reward: 500 WP)
+
+   The Hunter's plan relied on using his companions to hit a nearby Wa-      Special Rules
+ter Purification Plant to provoke the Cuirassiers into engaging the "pi-        The following rules are in effect for this track:
+rates". It had succeeded, allowing him to ambush the company himself,
+taking out an Ostroc in the first exchange. Ten more 'Mechs remain.          Forced Withdrawal
+                                                                                The Attacker and Defender both are under Forced Withdrawal (see p.
+Game Setup
+   The Attacker sets up all maps during this mission, using a minimum of     258, TW).
+
+two mapsheets (and a maximum of four) placed in any legal configura-         It's the Goddamn Bounty Hunter!
+tion. Consider using the Flatlands, Hills, Mountain, and Badlands Tables        The Bounty Hunter's reputation is a powerful weapon in its own right,
+(see p. 263, TW). Hexpacks may be used as well, with maps modified to
+better match rolling hill terrain.                                           and his 'Mechs are known across the Inner Sphere.
+                                                                                Every time the Defender loses a 'Mech, or has one forced to withdraw,
+   The Defender must deploy all units once the Attacker has set up the
+maps. All Defending 'Mechs must be within at least three hexes of an-        roll 2d6. Apply a -1 modifier to the roll for each Defending 'Mech that
+other friendly 'Mech, but none can be placed in adjacent hexes. All De-      has been destroyed, crippled, or forced to withdraw at that point. On a
+fending 'Mechs must be on the same mapsheet. Finally, the Defender           modified result of 3 or less, the entire Defending force becomes demor-
+must pick one side of the mapsheet adjacent to the Defenders' map to         alized and must retreat as if all units have met the conditions for Forced
+serve as the Attacker's home side. The side of the entire map opposite       Withdrawal.
+of he Attacker's home is the Defender's home side. (In this way, the De-
+fender must traverse at least 1 mapsheet to reach his home side.)               This roll must be made in whatever phase in which a Defending 'Mech
+                                                                             is either destroyed or meets the conditions for Forced Withdrawal. There
+   The Attacker must deploy within 9 hexes of any of the Defender's `Mechs.  are no modifiers applied for any vehicles or infantry that are destroyed
+                                                                             or forced to withdraw.
+Attacker
+   The Attacker consists of the Bounty Hunter in his Marauder II. Addi-      Reinforcements
+                                                                                The Bounty Hunter's companions are en-route to support him, and
+tionally, his four companions are nearby on a diversionary raid, and may
+join combat following the rules defined below under Reinforcements.          will arrive in the Movement Phase 12 turns after the start of the scenario.
+                                                                             They have not been repaired since the first Track. If the first Track was
+Defender                                                                     skipped, assign an amount of damage to each 'Mech equal to the 'Mech's
+   The Defender consists of 10 BattleMechs from the Calvin's Cuirassiers.    tonnage time 1.5 (rounding all fractions up). Distribute this damage in
+                                                                             5-point clusters. For example, the Walt's Cauldron Born would suffer 98
+You can use any Mercenary or Periphery Random Assignment Table,              points of damage, distributed in 19 clusters of 5 damage points each,
+such as the one found on p. 268 of Total Warfare. The Cuirassiers have       and 1 final cluster of 3 damage points
+two heavy 'Mechs, five medium 'Mechs and three light 'Mechs in their
+command. Randomly determine their skills using the rules found on p.            Roll any critical hits normally, but if any damage or critical hits would
+271 of Total Warfare, using the Regular Experience Rating column.            destroy or cripple the 'Mech, roll the damage location over again. If the
+                                                                             unit suffers damage that reduces its movement (such as a critical hit to
+   Hector Calvin operates one of the heavy `Mechs, and has a 3 Gunnery       the hip), add 6 turns to its arrival time for every walking MP it has been
+Skill, 5 piloting Skill. The Bounty Hunter knows which `Mech Hector is in.   reduced below 5. For example, if Walt's Cauldron Born takes a critical hit
+                                                                             to its hip, reducing it to 2 Walking MPs, Walt will arrive 12 + 18 turns after
+Warchest                                                                     the start of the scenario.
+Track Cost: 500 WP
+Optional Bonuses:                                                            Aftermath
+                                                                                By the time the rest of the Hunter's companions showed, the remains
+   The listed Warchest Points (WPs) are awarded if at least one Objective
+is completed with the following optional rules (all bonuses cumulative):     of the Cuirassiers were already retreating to their base--and an ex-
+                                                                             tremely nervous mercenary captain was facing a man wearing the Inner
+   +200 I've got this: Use only the Bounty Hunter                            Sphere's second-most-infamous battlesuit.
+
+          12
+
+
+Dossiers                                                                     Missions
+
+Means To An End
+
+Mission Briefing                                                             Objectives
+   In order to have a chance at taking down his prey, the Hunter decides        Capture the Target--Alive! Without the leverage, it is not likely
+
+he needs some leverage. In this, the Duke's young daughter, Melissa          that the Hunter can capture Duke Allard-Liao without a bloodbath.
+Allard-Liao, will make a perfect hostage, one that will surely force Kai     Likewise, if Melissa dies during the capture attempt, the Hunters will
+Allard-Liao to expose himself to capture.                                    have failed because Duke Allard-Liao will certainly not rest until he's
+                                                                             avenged her slaying.
+   Fortunately, Hector Calvin's son was one of Melissa's childhood friends.
+Hector provided the information required to find Fernando Calvin, who           Time Waits for No One. Any plan that requires months to execute is
+in turn, provided the information pinpointing Melissa's safe house in        doomed to failure. The Hunters must work very swiftly.
+Tian-tan, St. Ives. To prevent either one from warning his targets, the
+Hunter kept both Calvins detained on his modified Mule-class DropShip,       Mission Success Conditions
+Le Blanc.                                                                       Successfully capture Melissa Allard-Liao, alive and with minimal injury.
+
+Assets                                                                       Deny the opposition clues as to who has affected the capture.
+   The assets available for this mission are the Bounty Hunter's custom
+
+power armor, all personal weapons and equipment, and some black
+market contacts to acquire additional gear. No gear with Availability D
+or higher may be acquired within the mission's timeframe. The Hunters'
+'Mechs are technically available, but only as a last resort; the Bounty
+Hunter does not want to expose them until his group is ready to move
+on Duke Allard-Liao himself.
+
+Opposition
+   Melissa Allard-Liao is a teenage girl in high
+
+school. Her parents have attempted to give her a
+relatively normal life by having her attend school
+under an assumed identity. School officials have minimal
+awareness of this, presuming her to be the daughter of a
+wealthy industrialist, and tolerating the insertion of bodyguards
+only as a result of significant "donations". It is clear the girl resents
+this arrangement, which she feels also led to her father's subsequent
+estrangement of her older brother, David. Regardless of these factors,
+four bodyguards are within Melissa's vicinity at any given time, and her
+total detail numbers twelve bodyguards, and six surveillance personnel.
+
+Tactical Analysis
+   A frontal assault may place the target at risk. A precision approach is
+
+more likely to succeed, but will require careful observation. This is
+risky as the target's defensive team is specifically monitoring for any
+signs that the girl in its charge is being cased, raising the risk that
+careful surveillance may be readily countered or at least discov-
+ered. It is also possible the opposition will figure out why Hector
+Calvin and his son have recently vanished.
+
+   Of course, one tactical advantage is that her protectors are
+strongly disinclined towards hurting the target. Unlike more
+military objectives, killing Melissa rather than letting her
+fall into enemy hands will not be an option for her pro-
+tection detail.
+
+          13
+
+
+Dossiers                                                                     Missions
+
+GM-Only Section
+
+Enemies                                                                      Objectives
+   The bodyguards are highly trained Maskirovka operatives with years           The security detail's initial reaction when faced with overwhelming oppo-
+
+of experience protecting a human. Use the Soldier Template (p.337,           sition will be to flee with Melissa using one or two of their number, while any
+AToW) as a guideline for their capabilities. They are well equipped, but     remaining guards buy time--with their lives if necessary. This may provide
+all of their gear will focus on concealment while "in the field", to avoid   a vulnerability depending on the flight route taken, or any vehicles used to
+raising any undue alarm. At the safe house, substantially more firepower     escape. (The safe house is an inconvenient place to access by any form of
+is within reach.                                                             aircraft, thanks to the sheer number of taller structures nearby.)
+
+   The surveillance crew commands a web of monitoring equipment                 Conversely, these guards may attempt to directly engage any threat
+largely clustered around the safe house, and (albeit to a much lesser        they perceive as minimal, in the hopes of capturing or killing their attack-
+extent), at Melissa's high school. They are likewise very experienced in     ers without splitting their strength. In such a case, the defenders could
+personal combat, but equipped with light side arms only. They routinely      possibly be outflanked, enabling the Hunters to either defeat them di-
+communicate with the bodyguard detail, keeping them up to speed on           rectly, or to extract Melissa while too many of her guards are distracted.
+local conditions relevant to security, such as weather, traffic conditions,
+and other anomalies in day-to-day life that could indicate potential            Additional weaknesses exist whenever Melissa leaves her safe house.
+hostilities. The commander of the entire detail is among the four body-
+guards who work the "day shift".                                             Additional Difficulty
+                                                                                If additional challenge is needed, enhance the amount of security
+Local Conditions
+   St. Ives is a highly developed and advanced world that has                around Melissa. It is conceivable that the Maskirovka figured out why
+                                                                             Hector Calvin got hit, especially after the subsequent disappearance
+been a prominent in Capellan politics for centuries. The                     of his son. It is also possible they have other reasons to improve her
+description of El Dorado (p.374, AToW) can be used as a
+general guideline concerning the kinds of technologies                         security detail. For a real challenge, consider adding a Death Com-
+and improvements that may be found on St. Ives. (Players                         mando or two to the detail. An example of the kind of skill set and
+with access to CAT35204 Handbook: House Liao will find                             capabilities a Death Commando might have can be found in the
+a full description of St. Ives on p. 81 of that book.)                               Dossiers: Jason Zaklan PDF. Such additional assets may be mak-
+                                                                                       ing their way to the site when the attack begins, or even de-
+   Many of St. Ives'key military industries are located                                  ployed nearby as a ready reserve in case the regular security
+underground, making them difficult targets for                                             team is overwhelmed.
+any invaders and raiders. It is a well-defended
+world that has largely recovered from the                                                       Aftermath
+strains of the recent civil war that merged                                                          Melissa was captured and sedated subsequent to a
+the former St. Ives Compact back in to the                                                          swift, brutal attack on the safe house. The guards on
+Capellan Confederation.                                                                                site were terminated, leaving no survivors. The safe
+                                                                                                         house was destroyed to complicate any investi-
+   The safe house is a hardened                                                                            gation, and some clues suggesting Free World
+building that resembles a stand-                                                                             League involvement were left behind as a red
+alone villa with adequate housing                                                                               herring. The Maskirovka quickly dismissed
+for Melissa, her caretakers (butler,                                                                              these leads as fake, but put minimal re-
+cleaner, cook, landscaper) and                                                                                      sources on the trail just in case. Mean-
+four bodyguards.                                                                                                      while the bulk of their considerable re-
+The building                                                                                                            sources were put into action tracking
+stands in                                                                                                                  down the real culprits.
+a wealthy                                                                                                                             What they did not ex-
+part of Tian-                                                                                                                            pect was that, on the
+tan, the                                                                                                                                      very same day, the
+capital city.                                                                                                                                    Bounty Hunter
+                                                                                                                                                  struck again...
+
+          14
+
+
+                    Dossiers                                                 Missions
+
+You'll Accept My Offer
+
+Situation                                                                    Aftermath
+Li-ning Grove                                                                   To the surprise of thirty-five Lancer MechWarriors, Kai Allard-Liao did
+St. Ives, Capellan Confederation
+25 June 3068                                                                 not defeat the Bounty Hunter. Communications flowed between the
+                                                                             two 'Mechs throughout their epic duel, but no one knew what was said.
+   A green Mad Cat adorned with credit symbols stood in the path of a        Cuffed and bound, the armor-clad Bounty Hunter deposited the Inner
+battalion of the First St. Ives Lancers.                                     Sphere's second-best MechWarrior in the cockpit of his savaged Mad Cat
+                                                                             before limping towards his DropShip.
+   "Kai Allard-Liao. I am the Bounty Hunter. I have your daughter. Face me
+in single combat. Whether you win, or lose, my men will release her. Flee,      The St. Ives Lancers followed, maintaining half a kilometer range from
+or send your MechWarriors at me, and she will die, instantly. Should you     the Hunter as he slowly advanced to its destination. The entire regiment
+lose, I will take you with me. If I am impeded in any way in my task, your   surrounded the Hunter's DropShip as it lifted off, and the First St. Ives Air
+daughter dies. What say you? You have five seconds."                         Lancers shadowed the vessel towards its JumpShip.
+
+   Five seconds later, a Ryoken in gray and ivory livery advanced. "It will     Not a single shot was fired; all were bound by their captive Duke's
+be as you say, Bounty Hunter."                                               order to hold their fire until his daughter was found. And all believed
+                                                                             him when he had vowed to return to St. Ives, prior to his duel with the
+Game Setup                                                                   Bounty Hunter.
+   The Attacker sets up all maps during this mission, using a minimum
+                                                                                Two hours after the JumpShip left the St. Ives system, Melissa Allard-
+of two maps, and a maximum of four maps. Consider using the Hill, and        Liao was found unharmed. She had been kept sedated for the extent of
+Wooded Terrain Tables (see p. 263, TW). Alternatively, use a Hexpack to      her abduction.
+modify maps to better match this guideline.
+
+   The Defender selects his starting edge. The Attacker will enter the
+map from the opposite side of the Defender. Both sides will move on to
+the map in initiative order.
+
+Attacker
+   The attacker consists of the Bounty Hunter. He is in his Mad Cat Boun-
+
+ty Hunter 2, although he may elect any other legal configuration using
+equipment available in 3068.
+
+Defender
+   The Defender consists of Kai Allard-Liao. He is in his Ryoken B.
+
+WarChest
+Track Cost: 500 WP
+
+Objectives
+   1. Get him. Capture Kai Allard-Liao alive. This is achieved by disabling
+
+his 'Mech without killing him. (Reward: +2,000 WP)
+
+Special Rules
+  The following rules are in effect for this track:
+
+Forced Withdrawal
+   The Attacker is under Forced Withdrawal (see p. 258, TW).
+
+                                                                     15
+
+
+                                                TM
+
+                                                                             The
+                                                                   Bounty Hunter
+
+ PERSONAL DATA             Weight: 94 kg               Player:
+Name: Vic Travers          Eyes: Brown                 Affiliation: Bounty Hunter
+Height: 182 cm                                         Extra:
+Hair: Black
+
+ATTRIBUTES                                       COMBAT DATA
+                                                Condition Monitor
+Attribute   Score       Link        XP          Standard Damage:
+
+STR         4           0                       Fatigue Damage:
+BOD
+RFL         5           0
+DEX
+INT         5           0
+WIL
+CHA         5           0                       Stun:                              Unconscious:
+EDG
+            7           0                       Movement (Meters per Turn)
+
+            7           0                       Walk:                   10         Climb:           5
+
+            6           0
+
+            4           0                       Run/Evade: 20                      Crawl:           3
+
+                                                Sprint:                 40         Swim:            11
+
+ TRAITS (PERSONAL)                              Personal Armor (Loc)         Armor Type             BAR (M/B/E/X)
+Trait                                                                   ( Torso ): Cooling Suit      (1 /1 / 1/ 1)
+Alternate ID            TP Page Ref. XP         Main
+Connections              2 p. 108
+Extra Income             8 p. 111               Helmet                  ( Head ): Neurohelmet, Combat ( 2 / 3 / 2 / 1 )
+Good Vision              6 p. 116
+Marksman SPA             1 p. 118               +1 to perception; encum(bering; may be s)e:aled in hostile environments((1 ho/ur a/ir sup/ply))
+Sharpshooter SPA         2 p. 220
+Sniper SPA               1 p. 221               Boots                   ( Feet ): Plasteel Boots (4 /6 / 4 / 4 )
+                        1.5 p. 221
+                                                Weapon Skill AP/BD Range Ammo Notes
+                                                Martial Arts +4 0 / 1 ( Melee ) N/A
+
+                                                2 Pistols               +4 3B / 6 ( 5 /15/38/70) 3  Range Mods:
+
+                                                (Sternsnacht Claymore)      / (///)                 +0/-3/-6/-11
+
+                                                Knife                   +2 1M/ 1 ( /Me/lee/ ) N/A
+
+ SKILLS                 Lvl Links TN/C XP       Skill                              Lvl Links TN/C XP
+
+Skill                   +6 CHA      8//CB       Protocol/Draconis Combine          +4 WIL+CHA       9//CA
+                        +3 INT                  Protocol/Federated Suns            +1 WIL+CHA
+Acting                  +5 INT      8/CB        Protocol/Lyran Alliance            +1 WIL+CHA       9/CA
+Appraisal                                       Protocol/Mercenaries
+Career/Soldier                      7//SB       Protocol/Yakuza                                     9//CA
+Demolitions                                     Security Systems/Electronic
+Communications          +3 DEX+INT 9/CA         Sensor Operations                  +4 WIL+CHA 9/CA
+Computers                                       Small Arms
+Disguise                                     /  Stealth                                                 /
+Driving/Ground Vehicle                          Strategy
+Forgery                 +3 INT 7/SB             Streetwise/Lyran Alliance          +6 WIL+CHA 9/CA
+Gunnery/BattleSuit                              Streetwise/Federated Suns
+Gunnery/'Mech           +3 INT      8//CB       Streetwise/Draconis Combine        +4 DEX+INT       9//CA
+Interrogation           +5 CHA                  Swimming                           +2 INT+WIL
+Investigation           +3 RFL+DEX  7/SB        Tactics/Land                       +6 DEX           8/SA
+Language/English                                Technician/Electronic
+Language/Japanese                   8//SA       Technician/Jets                                     7//SB
+Leadership                                      Technician/Mechanics
+Martial Arts            +3 DEX+INT 8/SA         Technician/Myomer                  +4 RFL+INT 8/SA
+MedTech                                         Technician/Nuclear
+Melee Weapons                                /  Technician/Weapons                                      /
+Navigation/Ground                               Training
+Negotiation             +3 RFL+DEX 8/SA         Tracking/Urban                     +4 INT+WIL 9/CA
+Perception
+Piloting/BattleSuit     +8 RFL+DEX  8//SA                                          +2 CHA           8//CB
+Piloting/'Mech          +5 WIL+CHA                                                 +3 CHA
+                        +5 INT+WIL  9/CA                                           +6 CHA           8/CB
+
+                                    9//CA                                                           8//CB
+
+                        +5 CHA      8//SA                                          +1 STR           7//SB
+                        +4 CHA                                                     +6 INT+WIL
+                        +4 WIL+CHA  8/SA                                           +1 DEX+INT       9/CA
+                        +4 RFL+DEX                                                 +2 DEX+INT
+                        +3 INT      8//SA                                          +3 DEX+INT       9//CA
+
+                                    8/SA                                                            9/CA
+
+                                    7//SB                                                           9//CA
+
+                        +3 DEX      7//SB                                          +2 DEX+INT       9//CA
+                        +4 INT                                                     +1 DEX+INT
+                        +5 CHA      7/SB                                           +2 DEX+INT       9/CA
+
+                                    8//CB                                                           9//CA
+
+                        +5 INT 7/SB                                                +3 INT+WIL 9/CA
+
+                                             /                                                          /
+
+                        +4 RFL+DEX 8/SA                                            +4 INT+WIL 8/SA
+
+                        +8 RFL+DEX 8//SA                                                            /
+
+� 20120 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                TM
+
+                                                                   Walt Urizeman
+
+ PERSONAL DATA             Weight: 73 kg               Player:
+Name: Walt Urizeman                                    Affiliation: Bounty Hunter
+Height: 178 cm             Eyes:    Blue               Extra:
+Hair: Brown
+
+ ATTRIBUTES  Score      Link        XP           COMBAT DATA
+                                                Condition Monitor
+Attribute       4       0                       Standard Damage:
+                5
+STR             6       0                       Fatigue Damage:
+BOD             6
+RFL             7       0
+DEX             5
+INT             6       0                       Stun:                              Unconscious:
+WIL             4
+CHA                     0                       Movement (Meters per Turn)
+EDG
+                        0                       Walk:            10:               Climb:                 5
+
+                        0
+
+                        0                       Run/Evade: 20                      Crawl:                 3
+
+                                                Sprint:          40                Swim:                  10
+
+ TRAITS (PERSONAL)                              Personal Armor (Loc)     Armor Type                       BAR (M/B/E/X)
+Trait                                                         ( Torso  ): Cooling Vest                     (1 /2 / 0/ 1)
+Alternate ID            TP Page Ref. XP         Main                   ):Neurohelmet, Standard
+Connections             2 p. 108                                       ): Plasteel Boots                   (4 /4 / 3/ 2)
+Extra Income            6 p. 111                Helmet        ( Head   ):
+Fast Learner            4 p. 116                                                                           (4 /6 / 4/ 4)
+Gregarious              3 p. 117                Boots         ( Feet                                       ( / / / )
+Tech Empathy            1 p. 118
+                        3 p. 125                              (
+
+                                                Weapon Skill AP/BD Range Ammo Notes
+                                                Martial Arts +3 0 / 1 ( Melee ) N/A
+
+                                                Blazer Rifle  +4 5E / 4 ( 65 /220/485/1180) 10 PPS
+
+                                                Pistol (Sternsnacht Claymore) +4 3B / 6 ( 5 /15/38/70) 3  Range Mods: +0/-3/-6/-11
+
+                                                Knife         +2 1M/ 1 ( /Me/lee/ ) N/A
+
+ SKILLS                 Lvl Links TN/C XP       Skill                              Lvl Links TN/C XP
+
+Skill                   +4 CHA      8//CB       Piloting/'Mech                     +4 RFL+DEX             8//SA
+                        +1 INT                  Protocol/Draconis Combine          +2 WIL+CHA
+Acting                  +3 INT      8/CB        Protocol/Federated Suns            +2 WIL+CHA             9/CA
+Appraisal                                       Protocol/Lyran Alliance
+Career/Soldier                      7//SB       Protocol/Mercenaries                                      9//CA
+Demolitions                                     Protocol/Yakuza
+Communications          +2 DEX+INT 9/CA         Security Systems/Electronic        +2 WIL+CHA 9/CA
+Computers                                       Sensor Operations
+Disguise                                     /  Small Arms                                              /
+Driving/Ground Vehicle                          Stealth
+Forgery                 +3 INT 7/SB             Strategy                           +2 WIL+CHA 9/CA
+Gunnery/BattleSuit                              Streetwise/Lyran Alliance
+Gunnery/'Mech           +3 INT      8//CB       Streetwise/Federated Suns          +2 WIL+CHA             9//CA
+Interrogation           +4 CHA                  Survival/Desert                    +3 DEX+INT
+Investigation           +2 RFL+DEX  7/SB        Swimming                           +1 INT+WIL             9/CA
+Language/English                                Tactics/Land
+Language/German                     8//SA       Technician/Electronic                                     8//SA
+Language/Japanese                               Technician/Jets
+Leadership              +2 DEX+INT 8/SA         Technician/Mechanics               +4 DEX 7/SB
+Martial Arts                                    Technician/Myomer
+MedTech                                      /  Technician/Nuclear                                      /
+Melee Weapons                                   Technician/Weapons
+Navigation/Ground       +1 RFL + DEX 8/SA       Training                           +3 RFL+INT 8/SA
+Negotiation                                     Tracking/Urban
+Perception              +4 RFL + DEX 8//SA                                         +5 INT+WIL             9//CA
+Piloting/BattleSuit                                                                +3 CHA
+                        +4 WIL+CHA 9/CA                                            +3 CHA                 8/CB
+
+                        +4 INT+WIL 9//CA                                                                  8//CB
+
+                        +4 CHA      8//SA                                          +2 BOD+INT             9//CA
+                        +2 CHA                                                     +1 STR
+                        +2 CHA      8/SA                                           +5 INT+WIL             7/SB
+                        +3 WIL+CHA                                                 +3 DEX+INT
+                        +4 RFL+DEX  8//SA                                          +2 DEX+INT             9//CA
+
+                                    8/SA                                                                  9/CA
+
+                                    8//SA                                                                 9//CA
+
+                        +1 INT      7//SB                                          +6 DEX+INT             9//CA
+                        +2 DEX                                                     +4 DEX+INT
+                        +2 INT      7/SB                                           +4 DEX+INT             9/CA
+
+                                    7//SB                                                                 9//CA
+
+                        +6 CHA      8/CB                                           +4 DEX+INT 9/CA
+                        +5 INT
+                                    7//SB                                                               /
+
+                                                                                   +1 INT+WIL 9/CA
+
+                        +2 RFL+DEX 8//SA                                           +2 INT+WIL 8//SA
+
+� 20120 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                    TM
+
+                                                                          Chris Sante
+
+ PERSONAL DATA             Weight: 64 kg                   Player:
+Name: Chris Sante          Eyes: Brown                     Affiliation: Bounty Hunter
+Height: 175 cm                                             Extra:
+Hair: Black
+
+ATTRIBUTES                                           COMBAT DATA
+                                                    Condition Monitor
+Attribute     Score     Link          XP            Standard Damage:
+
+STR           4         0                           Fatigue Damage:
+BOD
+RFL           5         0
+DEX
+INT           6         0
+WIL
+CHA           7         +1                          Stun:                              Unconscious:
+EDG
+              8         +1                          Movement (Meters per Turn)
+
+              5         0                           Walk:         10                   Climb:         5
+
+              4         0
+
+              5         0                           Run/Evade: 20                      Crawl:         3
+
+                                                    Sprint:       40                   Swim:          11
+
+TRAITS (PERSONAL)                                   Personal Armor (Loc)       Armor Type             BAR (M/B/E/X)
+                                                             ( Torso         ): Cooling Vest           (1 /2 / 0/ 1)
+Trait                   TP Page Ref. XP             Main                     ):Neurohelmet, Standard
+                                                                             ): Plasteel Boots         (4 /4 / 3/ 2)
+Alternate ID            2 p. 108                    Helmet   ( Head          ):
+                                                                                                       (4 /6 / 4/ 4)
+Fast Learner            3 p. 117                    Boots    ( Feet                                    ( / / / )
+
+Fit                     2 p. 110                             (
+
+Natural Aptitude (Computer) 5 p. 121                Weapon Skill AP/BD Range Ammo Notes
+                                                    Martial Arts +3 0 / 1 ( Melee ) N/A
+                                                    Nakjima Laser Pistol +3 5E / 2 ( 20 / 30 /100/250) 1 PPS
+                                                    Mini Stunstick +2 OE / 3D ( /Me/lee/ ) 1 PPS
+
+                                                                                 / (///)
+
+ SKILLS                    Lvl Links TN/C XP        Skill                              Lvl Links TN/C XP
+
+Skill                   +2 (+1) CHA 8//CB           Perception                         +5 INT 7//SB
+Acting (Deception)         +3 INT 7/SB              Piloting/'Mech                     +7 RFL+DEX 8/SA
+Career/Soldier                                   /  Protocol/Terra
+Demolitions                +1 DEX+INT 9/CA          Protocol/Federated Suns                                  /
+Communications             +4 INT 7//SB                                                +2 WIL+CHA 9/CA
+Computers                  +8 DEX+INT 9//CA                                            +1 WIL+CHA 9//CA
+Disguise
+Driving/Ground Vehicle     +1 CHA 7//SB             Protocol/Lyran Alliance            +1 WIL+CHA 9//CA
+Forgery                    +2 RFL+DEX 8/SA
+Gunnery/'Mech                                       Protocol/Yakuza                    +2 WIL+CHA 9//CA
+Interrogation                                    /  Security Systems/Electronic        +6 DEX+INT 9/CA
+Investigation              +3 DEX+INT 8/SA          Sensor Operations
+Language/English           +5 RFL+DEX 8//SA         Small Arms                                               /
+Language/Spanish                                                                       +5 INT+WIL 8/SA
+Language/Japanese          +1 WIL+CHA 9//CA                                            +3 DEX 7//SB
+Martial Arts               +1 INT+WIL 9/CA
+MedTech                                             Stealth                            +3 RFL+INT 8//SA
+Melee Weapons                                    /  Streetwise/Lyran Alliance          +1 CHA 8/CB
+Navigation/Ground          +4 CHA 8/SA              Survival/Woods
+Negotiation                +1 CHA 8//SA             Swimming                                                 /
+                           +2 CHA 8//SA                                                +1 BOD+INT 9/CA
+                                                                                       +1 STR 7//SB
+                           +3 RFL 7//SB
+                           +1 INT 7/SB              Tactics/Land                       +2 INT+WIL 9//CA
+
+                                                 /  Technician/Electronic              +6 DEX+INT 9//CA
+                           +2 DEX 7/SB              Technician/Mechanics               +2 DEX+INT 9/CA
+                           +2 INT 7//SB             Technician/Weapons
+                                                    Tracking/Urban                                           /
+                           +6 CHA 8//CB                                                +2 DEX+INT 9/CA
+                                                                                       +2 INT+WIL 8//SA
+
+                                                                                                      /
+
+� 20120 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                 TM
+
+                                                                      Sandy Romanov
+
+ PERSONAL DATA             Weight: 86 kg                Player:
+Name: Sandy Romanov                                     Affiliation: Bounty Hunter
+Height: 185 cm             Eyes:          Blue          Extra:
+Hair: Blonde-Gray
+
+ATTRIBUTES                                        COMBAT DATA
+                                                 Condition Monitor
+Attribute        Score  Link              XP     Standard Damage:
+
+STR                  6  0                        Fatigue Damage:
+BOD
+RFL                  6  0
+DEX
+INT                  7  +1
+WIL
+CHA                  7  +1                       Stun:                              Unconscious:
+EDG
+                     4  0                        Movement (Meters per Turn)
+
+                     7  0                        Walk:                    12        Climb:                   8
+
+                     4  0
+
+                     5  0                        Run/Evade: 25                      Crawl:                   3
+
+                                                 Sprint:                  50        Swim:                    14
+
+TRAITS (PERSONAL)                                Personal Armor (Loc)            Armor Type                  BAR (M/B/E/X)
+                                                               ( Torso ): Cooling Vest                        (1 /2 / 0/ 1)
+Trait                   TP Page Ref. XP          Main
+
+Combat Sense            4 p. 110                 Helmet        ( Head ):Neurohelmet, Standard ( 4 / 4 / 3 / 2 )
+                                                 Boots         ( Feet ): Plasteel Boots (4 /6 / 4 / 4 )
+Fit                     2 p. 117                 Hands         ( Hands ): Type V Prosthetic ( / / / )
+
+Lost Limb (Hand)        -4 p. 121
+
+Lost Limb (Hand)        -4 p. 121                Weapon Skill AP/BD Range Ammo Notes
+
+Natural Aptitude (Gunnery/'Mech) 3 p.121         Martial Arts +6 1 //2 ( MMeeleleee )) NN//A AP +1 from Prosthetics
+
+Pain Resistance         3 p. 121                 Sniper Rifle  +6         5B//4  ( 45/150/340/700)    5          p. 266
+                                                                                   ( / / / )
+Prosthetic (Type V)     5 p. 119                 Sunbeam Laser Pistol +6  4E/4 ( 15/30/65/200 )       4 PPS      --
+                                                                              / (///)
+Prosthetic (Type V)     5 p. 119                 M&G Flechette Pistol +6  1B/4BS ( 2 / 5 / 10 / 20 )  15 Needler; Burst: 5; Recoil: -2
+
+                                                 Vibrodagger +4           6M//2 (( M/ e/lee/ ))       1 PPS
+
+ SKILLS                 Lvl Links TN/C XP        Skill                              Lvl Links TN/C XP
+
+Skill                   +2 RFL            7//SB  Melee Weapons                      +4 DEX                   7//SB
+                        +3 RFL                   Navigation/Ground                  +2 INT
+Acrobatics/Free-Fall    +2 CHA            7/SB   Negotiation                        +1 CHA                   7/SB
+Acrobatics/Gymnastics                            Perception
+Acting                                    8//CB  Piloting/Aerospace                                          8//CB
+Art (Storytelling)                               Piloting/Air Vehicle
+Career/Soldier          +4 DEX+INT 9/CA          Piloting/BattleSuit                +5 INT 7/SB
+Climbing                                         Piloting/'Mech
+Demolitions                                  /   Protocol/Capellan Confed.                               /
+Communications                                   Protocol/Federated Suns
+Computers               +6 INT 7/SB              Protocol/Lyran Alliance            +1 RFL+DEX 8/SA
+Disguise                                         Running
+Driving/Ground Vehicle  +2 DEX            7//SB  Security Systems/Mech.             +3 RFL+DEX               8//SA
+Driving/Sea Vehicle     +4 DEX+INT               Sensor Operations                  +2 RFL+DEX
+Forgery                 +3 INT            9/CA   Small Arms                         +5 RFL+DEX               8/SA
+Gunnery/Aerospace                                Stealth
+Gunnery/Ground Vehicle                    7//SB  Streetwise/Capellan Confed.                                 8//SA
+Gunnery/'Mech                                    Survival/Woods
+Interrogation           +1 INT            8//CB  Swimming                           +2 WIL+CHA               9//CA
+Investigation           +2 CHA                   Tactics/Land                       +1 WIL+CHA
+Language/Mandarin       +4 RFL+DEX        7/SB   Technician/Mechanics               +1 WIL+CHA               9/CA
+Language/Russian                                 Technician/Weapons
+Language/English                          8//SA  Tracking/Wilds                                              9//CA
+Martial Arts
+MedTech                 +1 RFL+DEX        8//SA                                     +3 RFL                   7//SB
+                        +3 DEX+INT                                                  +3 DEX+INT
+                        +2 RFL+DEX        8/SA                                      +4 INT+WIL               9/CA
+
+                                          8//SA                                                              8//SA
+
+                         +6 RFL+DEX 8/SA                                            +6 DEX 7/SB
+
+                        +10 RFL+DEX 8//SA                                           +3 RFL+INT 8//SA
+
+                        +4 WIL+CHA        9//CA                                     +2 CHA                   8//CB
+                        +1 INT+WIL                                                  +1 BOD+INT
+                        +3 CHA            9/CA                                      +2 STR                   9/CA
+
+                                          8//SA                                                              7//SB
+
+                        +4 CHA            8//SA                                     +2 INT+WIL               9//CA
+                        +2 CHA                                                      +2 DEX+INT
+                        +6 RFL+DEX        8/SA                                      +2 DEX+INT               9/CA
+
+                                          8//SA                                                              9//CA
+
+                        +2 INT            7/SB                                      +2 INT+WIL 8/SA
+
+                                            /                                                            /
+
+� 20120 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                     TM
+
+                                                                             Bob Farrell
+
+ PERSONAL DATA             Weight: 75 kg                    Player:
+Name: Bob Farrell          Eyes: Hazel                      Affiliation: Bounty Hunter
+Height: 183 cm                                              Extra:
+Hair: Black
+
+ATTRIBUTES                                            COMBAT DATA
+                                                     Condition Monitor
+Attribute     Score     Link                  XP     Standard Damage:
+
+STR           5         0                            Fatigue Damage:
+BOD
+RFL           5         0
+DEX
+INT           7         +1
+WIL
+CHA           6         0                            Stun:                              Unconscious:
+EDG
+              7         +1                           Movement (Meters per Turn)
+
+              4         0                            Walk:           12                 Climb:                      10
+
+              5         0
+
+              3         -1                           Run/Evade: 26                      Crawl:                      3
+
+                                                     Sprint:         52                 Swim:                       15
+
+TRAITS (PERSONAL)                                    Personal Armor (Loc)               Armor Type                  BAR (M/B/E/X)
+                                                                  ( Torso             ): Cooling Vest                (1 /2 / 0/ 1)
+Trait                   TP Page Ref. XP              Main                             ):Neurohelmet, Standard
+                                                                                      ): Plasteel Boots              (4 /4 / 3/ 2)
+Alternate ID            2 p. 108                     Helmet       ( Head              ):
+                                                                                                                     (4 /6 / 4/ 4)
+Good Vision             1 p. 118                     Boots        ( Feet                                             ( / / / )
+
+Natural Aptitude (Sensor Operation) 3 p. 121                      (
+
+Patient                 1 p. 121                     Weapon Skill AP/BD Range Ammo                                  Notes
+
+                                                     Martial Arts +3 0/2/ (( MMeeleleee ) ) NN//A                         p. 267
+                                                                                                                             --
+                                                     Starfire ER Laser Rifle +4 4E/4  (85/285/625/1300)      6 PPS
+                                                                                        ( / / / )             10          p. 269
+                                                                                  /
+                                                     Auto-Pistol  +4 3B/4             ( 5 / 20 / 45 / 105 )  1 PPS
+                                                                         /              ( / / / )
+                                                     Sonic Stunner +4 0S/4D                                  N/A
+                                                                  +3 1M/1/            ( 2 / 5 / 7 / 10 )
+                                                     Knife                             (( M/ el/ee / ) )
+
+ SKILLS                 Lvl Links TN/C XP            Skill                              Lvl Links TN/C XP
+
+Skill                   +3 RFL                7//SB  Piloting/Air Vehicle               +2 RFL+DEX                  8//SA
+                        +2 CHA                       Piloting/'Mech                     +5 RFL+DEX
+Acrobatics/Gymnastics   +3 INT                8/CB   Protocol/Capellan Confed.          +2 WIL+CHA                  8/SA
+Acting                                               Protocol/FWL
+Career/Soldier                                7//SB  Protocol/Lyran Alliance                                        9//CA
+Climbing                                             Running
+Demolitions             +4 DEX 7/SB                  Security Systems/Electronic        +2 WIL+CHA 9/CA
+Communications                                       Security Systems/Mech.
+Computers                                    /       Sensor Operations                                       /
+Disguise                                             Small Arms
+Driving/Ground Vehicle  +3 DEX+INT 9/CA              Stealth                            +1 WIL+CHA 9/CA
+Gunnery/Ground Vehicle                               Streetwise/Capellan Confed.
+Gunnery/'Mech           +4 INT                7//SB  Streetwise/FWL                     +4 RFL                      7//SB
+Interrogation           +2 INT                       Streetwise/Lyran Alliance          +3 DEX+INT
+Investigation           +2 CHA                8/CB   Survival/Woods                     +3 DEX+INT                  9/CA
+Language/English                                     Survival/Desert
+Language/German                               7//SB  Swimming                                                       9//CA
+Language/Mandarin                                    Tactics/Land
+Language/Russian        +2 RFL+DEX            8//SA  Technician/Mechanics               +8 INT+WIL                  8//SA
+Martial Arts            +2 RFL+DEX                   Technician/Electronics             +4 DEX
+MedTech                 +6 RFL+DEX            8/SA   Tracking/Wilds                     +6 RFL+INT                  7/SB
+Melee Weapons                                        Tracking/Urban
+Navigation/Ground                             8//SA                                                                 8//SA
+Negotiation
+Perception              +2 WIL+CHA            9//CA                                     +3 CHA                      8//CB
+                        +7 INT+WIL                                                      +3 CHA
+                        +4 CHA                9/CA                                      +3 CHA                      8/CB
+
+                                              8//SA                                                                 8//CB
+
+                        +3 CHA                8/SA                                      +3 BOD+INT 9/CA
+                        +2 CHA
+                                              8//SA                                     +3 BOD+INT 9//CA
+
+                        +2 CHA                8//SA                                     +3 STR                      7//SB
+                        +3 RFL                                                          +3 INT+WIL
+                        +3 INT                8/SB                                      +2 DEX+INT                  9/CA
+
+                                              7//SB                                                                 9//CA
+
+                        +3 DEX                7//SB                                     +2 DEX+INT                  9//CA
+                        +6 INT                                                          +4 INT+WIL
+                        +1 CHA                7/SB                                      +4 INT+WIL                  8/SA
+
+                                              8//CB                                                                 8//SA
+
+                        +8 INT                7/SB                                                                  /
+
+                                                /
+
+� 20120 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                         (8)
+
+                                                                                              (10)                            (10)
+
+Javelin JVN-11D Farrell
+
+6                                          30
+
+9                              Era:        Mixed Tech (I.S.)
+                                       (Experimental)
+6
+                                           Jihad
+
+1 Active Probe (Clan) RT --      [E]   ------5                                           (8)        (15)                                      (8)
+2 ER Medium Laser RT 5         5 [DE]  -- 4 8 12                                    (12)              (5)                                      (12)
+1 Medium X-Pulse Laser RT 6    6 [P]   --369
+1 ER Medium Laser LT 5         5 [DE]  -- 4 8 12
+1 Medium X-Pulse Laser LT 6    6 [P]   --369
+1 Targeting Computer LT --             --------
+                                 [E]
+
+BV: 1,155                                                                           (4)                                                       (4)
+
+         Shoulder                      Life Support           Shoulder                              (7)                               (7)
+         Upper Arm Actuator            Sensors                Upper Arm Actuator
+         Lower Arm Actuator            Cockpit                Lower Arm Actuator    (5)                                                  (5)
+         Hand Actuator                 Roll Again             Hand Actuator                                        (10)
+         Double Heat Sink              Sensors                Double Heat Sink                                                     (7)
+         Double Heat Sink              Life Support           Double Heat Sink           (7)
+         Double Heat Sink                                                                                                     11 (22)
+         Endo Steel                    XL Fusion Engine       Double Heat Sink                                                Double
+         Endo Steel                    XL Fusion Engine       Endo Steel
+         Endo Steel                    XL Fusion Engine       Endo Steel
+         Endo Steel                    Gyro                   Endo Steel
+         Endo Steel                    Gyro                   Endo Steel
+                                       Gyro                   Endo Steel
+         XL Fusion Engine
+         XL Fusion Engine              Gyro                   XL Fusion Engine
+         XL Fusion Engine              XL Fusion Engine       XL Fusion Engine
+         Double Heat Sink              XL Fusion Engine       XL Fusion Engine
+         Double Heat Sink              XL Fusion Engine       Double Heat Sink
+         Double Heat Sink              Jump Jet               Double Heat Sink
+         Medium X-Pulse Laser          Jump Jet               Double Heat Sink
+         ER Medium Laser
+         Targeting Computer                                   Medium X-Pulse Laser
+         Targeting Computer                                   ER Medium Laser
+         Endo Steel                                           ER Medium Laser
+         Endo Steel                                           Active Probe (Clan)
+                                                              Endo Steel
+         Hip                                                  Endo Steel
+         Upper Leg Actuator
+         Lower Leg Actuator                                   Hip
+         Foot Actuator                                        Upper Leg Actuator
+         Jump Jet                                             Lower Leg Actuator
+         Jump Jet                                             Foot Actuator
+                                                              Jump Jet
+2012                                                          Jump Jet
+
+
+                                                                                                                          (6)
+
+                                                                                                (18)                           (18)
+
+Phoenix Hawk PXH-4L Sante
+
+                                      45
+
+               6                      Mixed Tech (I.S.)
+
+               9                      (Experimental)
+
+               6             Era:     Jihad
+
+1 TAG             CT 0 0 [S] -- 5 9 15
+
+1 Guardian ECM Suite RT --   [E]      ------6
+
+1 ER Large Laser (Clan) RA 12 10 [DE] -- 8 15 25                                          (10)                                                 (10)
+                                                                                     (15)                                                       (15)
+1 ER Medium Laser RA 5 5 [DE] -- 4 8 12                                                               (23)
+                                                                                                        (5)
+1 Machine Gun     RA 0       2        --123
+                             [DB,AI]
+
+1 ER Medium Laser LA 5 5 [DE] -- 4 8 12
+
+1 Machine Gun     LA 0       2        --123
+                             [DB,AI]
+
+Note: If playing under Advanced Rules, treat head
+       as having a Full-Head Ejection System.
+
+   BV: 1,559
+
+                                                                                     (4)                                                       (4)
+
+         Shoulder                     Life Support            Shoulder                               (11)                              (11)
+         Upper Arm Actuator           Sensors                 Upper Arm Actuator
+         Lower Arm Actuator           Cockpit                 Lower Arm Actuator     (7)                                                  (7)
+         Hand Actuator                Roll Again              Hand Actuator                                         (14)
+         ER Medium Laser              Sensors                 ER Large Laser (Clan)                                                 (11)
+         Machine Gun                  Life Support            ER Medium Laser             (11)
+         Endo Steel                                                                                                            11 (22)
+         Endo Steel                   Fusion Engine           Machine Gun                                                      Double
+         Endo Steel                   Fusion Engine           Endo Steel
+         Stealth                      Fusion Engine           Endo Steel
+         Stealth                      Gyro                    Stealth
+         Roll Again                   Gyro                    Stealth
+                                      Gyro                    Roll Again
+         Double Heat Sink
+         Double Heat Sink             Gyro                    Jump Jet
+         Double Heat Sink             Fusion Engine           Jump Jet
+         Jump Jet                     Fusion Engine           Jump Jet
+         Jump Jet                     Fusion Engine           Guardian ECM Suite
+         Jump Jet                     Ammo (Machine Gun) 100  Guardian ECM Suite
+         Endo Steel                   TAG                     Endo Steel
+         Endo Steel
+         Endo Steel                                           Endo Steel
+         Endo Steel                                           Endo Steel
+         Stealth                                              Endo Steel
+         Stealth                                              Endo Steel
+                                                              Stealth
+         Hip                                                  Stealth
+         Upper Leg Actuator
+         Lower Leg Actuator                                   Hip
+         Foot Actuator                                        Upper Leg Actuator
+         Stealth                                              Lower Leg Actuator
+         Stealth                                              Foot Actuator
+                                                              Stealth
+2012                                                          Stealth
+
+
+                                                                                                                       (9)
+
+                                                                                             (17)                           (17)
+
+Ryoken B                                    55
+
+            6                               Clan
+            9
+                                      Era:  Succession Wars
+
+6 ER Medium Laser RA 5 7 [DE] -- 5 10 15
+
+1 Ultra AC/20  LA/LT 7 20/Sht -- 4 8 12
+                              [DB,R/C]
+                                                                                       (18)                                                 (18)
+                                                                                  (25)             (25)                                      (25)
+                                                                                                     (10)
+
+BV: 2,281                                                                         (9)                                                       (9)
+
+         Shoulder                           Life Support      Shoulder                            (13)                              (13)
+         Upper Arm Actuator                 Sensors           Upper Arm Actuator
+         Ultra AC/20                        Cockpit           Lower Arm Actuator  (9)                                                  (9)
+         Ultra AC/20                        Roll Again        Hand Actuator                                      (18)
+         Ultra AC/20                        Sensors           ER Medium Laser                                                    (13)
+         Ultra AC/20                        Life Support      ER Medium Laser          (13)
+         Ultra AC/20                                          ER Medium Laser                                               13 (26)
+         Ultra AC/20                        XL Fusion Engine  ER Medium Laser                                               Double
+         Ultra AC/20                        XL Fusion Engine  ER Medium Laser
+         Ultra AC/20                        XL Fusion Engine  ER Medium Laser
+         Roll Again                         Gyro              Roll Again
+         Roll Again                         Gyro              Roll Again
+                                            Gyro
+                              (CASE)                          XL Fusion Engine
+         XL Fusion Engine                   Gyro              XL Fusion Engine
+         XL Fusion Engine                   XL Fusion Engine  Double Heat Sink
+         Ammo (Ultra AC/20) 5               XL Fusion Engine  Double Heat Sink
+         Ammo (Ultra AC/20) 5               XL Fusion Engine  Double Heat Sink
+         Endo Steel                         Endo Steel        Double Heat Sink
+         Ferro-Fibrous                      Ferro-Fibrous     Double Heat Sink
+         Ferro-Fibrous                                        Double Heat Sink
+         Ferro-Fibrous                                        Endo Steel
+         Roll Again                                           Ferro-Fibrous
+         Roll Again                                           Ferro-Fibrous
+         Roll Again                                           Ferro-Fibrous
+         Roll Again
+                                                              Hip
+         Hip                                                  Upper Leg Actuator
+         Upper Leg Actuator                                   Lower Leg Actuator
+         Lower Leg Actuator                                   Foot Actuator
+         Foot Actuator                                        Endo Steel
+         Endo Steel                                           Endo Steel
+         Endo Steel
+
+2012
+
+
+                                                                                                           (9)
+
+                                                                                 (18)                           (18)
+
+Shadow Hawk SHD-5H Sandy
+
+                                   55
+
+             5                     Inner Sphere
+
+             8               Era:  Jihad
+
+             5
+
+1 TAG           HD 0 0 [S] -- 5 9 15                                       (16)                                                 (16)
+1 Heavy PPC     LT 15 15 [DE] 3 6 12 18                               (16)                                                       (16)
+1 Light PPC     RA 5 5 [DE] 3 6 12 18
+
+                                                                                       (23)
+                                                                                         (8)
+
+BV: 1,517                                                             (6)                                                       (6)
+
+         Shoulder                  Life Support   Shoulder                            (13)                              (13)
+         Upper Arm Actuator        Sensors        Upper Arm Actuator
+         Lower Arm Actuator        Cockpit        Lower Arm Actuator  (9)                                                  (9)
+         Hand Actuator             TAG            Hand Actuator                                      (18)
+         Roll Again                Sensors        Light PPC                                                          (13)
+         Roll Again                Life Support   Light PPC                (13)
+         Roll Again                               Roll Again                                                    12 (24)
+         Roll Again                Fusion Engine  Roll Again                                                    Double
+         Roll Again                Fusion Engine  Roll Again
+         Roll Again                Fusion Engine  Roll Again
+         Roll Again                Gyro           Roll Again
+         Roll Again                Gyro           Roll Again
+                                   Gyro
+         Jump Jet                                 Double Heat Sink
+         Jump Jet                  Gyro           Double Heat Sink
+         Heavy PPC                 Fusion Engine  Double Heat Sink
+         Heavy PPC                 Fusion Engine  Jump Jet
+         Heavy PPC                 Fusion Engine  Jump Jet
+         Heavy PPC                 Jump Jet       Roll Again
+         Roll Again                Roll Again     Roll Again
+         Roll Again                               Roll Again
+         Roll Again                               Roll Again
+         Roll Again                               Roll Again
+         Roll Again                               Roll Again
+         Roll Again                               Roll Again
+
+         Hip                                      Hip
+         Upper Leg Actuator                       Upper Leg Actuator
+         Lower Leg Actuator                       Lower Leg Actuator
+         Foot Actuator                            Foot Actuator
+         Roll Again                               Roll Again
+         Roll Again                               Roll Again
+
+2012
+
+
+                                                                                                                          (9)
+
+                                                                                                (22)                           (22)
+
+Cauldron-Born A
+
+                  5                            65
+
+                  8                   Era:     Clan
+
+                                               Clan Invasion
+
+1 Ultra AC/20        RT 7 20/Sht -- 4 8 12
+                                  [DB,R/C]
+
+1 ER Medium Laser LT 5 7 [DE] -- 5 10 15                                                  (17)                                                  (17)
+                                                                                     (19)                                                        (19)
+2 ER Medium Laser(R) LT 5 7 [DE] -- 5 10 15                                                           (32)
+                                                                                                        (9)
+1 ER Large Laser     RA 12 10 [DE] -- 8 15 25
+
+1 Machine Gun        RA 0             2        --123
+                                      [DB,AI]
+
+1 Medium Pulse Laser RA 4 7 [P] -- 4 8 12
+
+1 ER Large Laser     LA 12 10 [DE] -- 8 15 25
+
+1 Flamer             LA 3             2        --123
+                           [DE,H,AI]
+
+1 Machine Gun        LA 0             2        --123
+                                      [DB,AI]
+
+BV: 2,429
+
+                                                                                     (8)                                                        (8)
+
+         Shoulder                              Life Support      Shoulder                            (15)                              (15)
+         Upper Arm Actuator                    Sensors           Upper Arm Actuator
+         ER Large Laser                        Cockpit           ER Large Laser      (10)                                                 (10)
+         Flamer                                Ferro-Fibrous     Medium Pulse Laser                                 (21)
+         Machine Gun                           Sensors           Machine Gun                                                        (15)
+         Ferro-Fibrous                         Life Support      Ferro-Fibrous            (15)
+         Ferro-Fibrous                                           Ferro-Fibrous                                                 13 (26)
+         Roll Again                            XL Fusion Engine  Roll Again                                                    Double
+         Roll Again                            XL Fusion Engine  Roll Again
+         Roll Again                            XL Fusion Engine  Roll Again
+         Roll Again                            Gyro              Roll Again
+         Roll Again                            Gyro              Roll Again
+                                               Gyro
+                              (CASE)                             XL Fusion Engine
+         XL Fusion Engine                      Gyro              XL Fusion Engine
+         XL Fusion Engine                      XL Fusion Engine  Ultra AC/20
+         ER Medium Laser                       XL Fusion Engine  Ultra AC/20
+         ER Medium Laser (R)                   XL Fusion Engine  Ultra AC/20
+         ER Medium Laser (R)                   Endo Steel        Ultra AC/20
+         Ammo (Ultra AC/20) 5                  Ferro-Fibrous     Ultra AC/20
+         Ammo (Ultra AC/20) 5                                    Ultra AC/20
+         Ammo (Ultra AC/20) 5                                    Ultra AC/20
+         Ammo (Machine Gun) 200                                  Ultra AC/20
+         Endo Steel                                              Endo Steel
+         Ferro-Fibrous                                           Roll Again
+         Roll Again
+                                                                 Hip
+         Hip                                                     Upper Leg Actuator
+         Upper Leg Actuator                                      Lower Leg Actuator
+         Lower Leg Actuator                                      Foot Actuator
+         Foot Actuator                                           Endo Steel
+         Endo Steel                                              Endo Steel
+         Endo Steel
+
+2012
+
+
+                                                                                                             (9)
+
+                                                                                   (24)                           (24)
+
+Marauder Bounty Hunter 3015
+
+                                   75
+
+                3                  Inner Sphere
+
+                5            Era:  Succession Wars
+
+                3
+
+1 Medium Laser     CT 3 5 [DE] -- 3 6 9                                      (24)        (36)                                      (24)
+1 Medium Laser     RT 3 5 [DE] -- 3 6 9                                 (32)               (10)                                     (32)
+1 PPC              RT 10 10 [DE] 3 6 12 18
+1 Medium Laser     LT 3 5 [DE] -- 3 6 9
+1 Medium Laser     RA 3 5 [DE] -- 3 6 9
+1 PPC              RA 10 10 [DE] 3 6 12 18
+1 Medium Laser     LA 3 5 [DE] -- 3 6 9
+1 PPC              LA 10 10 [DE] 3 6 12 18
+
+BV: 1,919                                                               (8)                                                        (8)
+
+         Shoulder                  Life Support     Shoulder                            (16)                              (16)
+         Upper Arm Actuator        Sensors          Upper Arm Actuator
+         Double Heat Sink          Cockpit          Double Heat Sink    (12)                                                 (12)
+         Double Heat Sink          Roll Again       Double Heat Sink                                   (23)
+         Double Heat Sink          Sensors          Double Heat Sink                                                   (16)
+         Double Heat Sink          Life Support     Double Heat Sink         (16)
+         Double Heat Sink                           Double Heat Sink                                              18 (36)
+         Double Heat Sink          Fusion Engine    Double Heat Sink                                              Double
+         PPC                       Fusion Engine    PPC
+         PPC                       Fusion Engine    PPC
+         PPC                       Gyro             PPC
+         Medium Laser              Gyro             Medium Laser
+                                   Gyro
+         Double Heat Sink                           Double Heat Sink
+         Double Heat Sink          Gyro             Double Heat Sink
+         Double Heat Sink          Fusion Engine    Double Heat Sink
+         Double Heat Sink          Fusion Engine    Double Heat Sink
+         Double Heat Sink          Fusion Engine    Double Heat Sink
+         Double Heat Sink          Jump Jet         Double Heat Sink
+         Double Heat Sink          Medium Laser     PPC
+         Double Heat Sink                           PPC
+         Double Heat Sink                           PPC
+         Medium Laser                               Medium Laser
+         Roll Again                                 Roll Again
+         Roll Again                                 Roll Again
+
+         Hip                                        Hip
+         Upper Leg Actuator                         Upper Leg Actuator
+         Lower Leg Actuator                         Lower Leg Actuator
+         Foot Actuator                              Foot Actuator
+         Jump Jet                                   Jump Jet
+         Roll Again                                 Roll Again
+
+2012
+
+
+                                                                                                                (9)
+
+                                                                                      (24)                           (24)
+
+Marauder Bounty Hunter 3044
+
+                                     75
+
+                3                    Inner Sphere
+
+                5            Era:    Succession Wars
+
+                3
+
+1 Medium Laser     HD 3 5 [DE] -- 3 6 9
+1 Gauss Rifle
+                   RT 1        15    2 7 15 22
+1 ER PPC                     [DB,X]
+1 Medium Laser                                                                  (24)                                                  (24)
+1 ER PPC           RA 15 10 [DE] -- 7 14 23                                (32)             (36)                                       (32)
+1 Medium Laser                                                                                (10)
+                   RA 3 5 [DE] -- 3 6 9
+
+                   LA 15 10 [DE] -- 7 14 23
+
+                   LA 3 5 [DE] -- 3 6 9
+
+BV: 2,103                                                                  (8)                                                        (8)
+
+         Shoulder                    Life Support      Shoulder                            (16)                              (16)
+         Upper Arm Actuator          Sensors           Upper Arm Actuator
+         Double Heat Sink            Cockpit           Double Heat Sink    (12)                                                 (12)
+         Double Heat Sink            Medium Laser      Double Heat Sink                                   (23)
+         Double Heat Sink            Sensors           Double Heat Sink                                                   (16)
+         ER PPC                      Life Support      Double Heat Sink         (16)
+         ER PPC                                        Double Heat Sink                                              15 (30)
+         ER PPC                      XL Fusion Engine  Double Heat Sink                                              Double
+         Medium Laser                XL Fusion Engine  ER PPC
+         Roll Again                  XL Fusion Engine  ER PPC
+         Roll Again                  Gyro              ER PPC
+         Roll Again                  Gyro              Medium Laser
+                                     Gyro
+         XL Fusion Engine                              XL Fusion Engine
+         XL Fusion Engine            Gyro              XL Fusion Engine
+         XL Fusion Engine            XL Fusion Engine  XL Fusion Engine
+         Double Heat Sink            XL Fusion Engine  Gauss Rifle
+         Double Heat Sink            XL Fusion Engine  Gauss Rifle
+         Double Heat Sink            Jump Jet          Gauss Rifle
+         Double Heat Sink            Roll Again        Gauss Rifle
+         Double Heat Sink                              Gauss Rifle
+         Double Heat Sink                              Gauss Rifle
+         Double Heat Sink                              Gauss Rifle
+         Double Heat Sink                              Ammo (Gauss) 8
+         Double Heat Sink                              Ammo (Gauss) 8
+
+         Hip                                           Hip
+         Upper Leg Actuator                            Upper Leg Actuator
+         Lower Leg Actuator                            Lower Leg Actuator
+         Foot Actuator                                 Foot Actuator
+         Jump Jet                                      Jump Jet
+         Roll Again                                    Roll Again
+
+2012
+
+
+                                                                                                                (9)
+
+                                                                                      (25)                           (25)
+
+Mad Cat Bounty Hunter
+
+                5                    75
+
+                8            Era:    Clan
+
+                                     Clan Invasion
+
+1 Light TAG        CT 0       0 [S]  --369
+                               [E]   ------6
+1 ECM Suite        RT --     7 [P]   -- 4 8 12
+                               [E]   --------
+1 Medium Pulse Laser RT 4      [E]   ------5                                    (24)                                                  (24)
+                             7 [P]   -- 4 8 12                             (32)                                                        (32)
+1 Targeting Computer RT --   10 [P]  -- 6 14 20                                             (36)
+                             7 [P]   -- 4 8 12                                                (9)
+1 Active Probe     LT --     10 [P]  -- 6 14 20
+                             7 [P]   -- 4 8 12
+1 Medium Pulse Laser LT 4
+
+1 Large Pulse Laser RA 10
+
+1 Medium Pulse Laser RA 4
+
+1 Large Pulse Laser LA 10
+
+1 Medium Pulse Laser LA 4
+
+BV: 2,829                                                                  (7)                                                        (7)
+
+         Shoulder                    Life Support      Shoulder                            (16)                              (16)
+         Upper Arm Actuator          Sensors           Upper Arm Actuator
+         Lower Arm Actuator          Cockpit           Lower Arm Actuator  (12)                                                 (12)
+         Large Pulse Laser           Ferro-Fibrous     Large Pulse Laser                                  (23)
+         Large Pulse Laser           Sensors           Large Pulse Laser                                                  (16)
+         Medium Pulse Laser          Life Support      Medium Pulse Laser       (16)
+         Ferro-Fibrous                                 Ferro-Fibrous                                                 16 (32)
+         Roll Again                  XL Fusion Engine  Roll Again                                                    Double
+         Roll Again                  XL Fusion Engine  Roll Again
+         Roll Again                  XL Fusion Engine  Roll Again
+         Roll Again                  Gyro              Roll Again
+         Roll Again                  Gyro              Roll Again
+                                     Gyro
+         XL Fusion Engine                              XL Fusion Engine
+         XL Fusion Engine            Gyro              XL Fusion Engine
+         Double Heat Sink            XL Fusion Engine  Medium Pulse Laser
+         Double Heat Sink            XL Fusion Engine  ECM Suite
+         Medium Pulse Laser          XL Fusion Engine  Targeting Computer
+         Active Probe                Light TAG         Targeting Computer
+         Endo Steel                  Endo Steel        Targeting Computer
+         Ferro-Fibrous                                 Targeting Computer
+         Ferro-Fibrous                                 Endo Steel
+         Roll Again                                    Ferro-Fibrous
+         Roll Again                                    Ferro-Fibrous
+         Roll Again                                    Roll Again
+
+         Hip                                           Hip
+         Upper Leg Actuator                            Upper Leg Actuator
+         Lower Leg Actuator                            Lower Leg Actuator
+         Foot Actuator                                 Foot Actuator
+         Endo Steel                                    Endo Steel
+         Endo Steel                                    Endo Steel
+
+2012
+
+
+                                                                                                                               (9)
+
+                                                                                                     (25)                           (25)
+
+Mad Cat Bounty Hunter 2
+
+                                              75
+
+                  5                           Clan
+
+                  8                           (Experimental)
+
+                  3                   Era:    Jihad
+
+1 AP Gauss Rifle     RT 1                3    --369
+                                      [DB,X]
+
+1 ER Small Laser     RT 2 5 [DE] -- 2 4 6                                                      (24)                                                  (24)
+                                                                                          (32)                                                        (32)
+3 Streak SRM 4       RT 3             2/Msl   -- 4 8 12                                                    (36)
+                                      [M,C]                                                                  (9)
+
+1 AP Gauss Rifle     LT 1                3    --369
+                                      [DB,X]
+
+3 SRM 4              LT 3 2/Msl -- 3 6 9
+                                   [M,C,S]
+
+2 ER Medium Laser RA 5 7 [DE] -- 5 10 15
+
+1 Large Pulse Laser LA 10 10 [P] -- 6 14 20
+
+1 Targeting Computer LA --            [E]     --------
+
+BV: 2,799                                                                                 (7)                                                        (7)
+
+                           (CASE)             Life Support      Shoulder                                  (16)                              (16)
+         Shoulder                             Sensors           Upper Arm Actuator
+         Upper Arm Actuator                   Cockpit           Lower Arm Actuator        (12)                                                 (12)
+         Lower Arm Actuator                   Ferro-Fibrous     ER Medium Laser                                          (23)
+         Large Pulse Laser                    Sensors           ER Medium Laser                                                          (16)
+         Large Pulse Laser                    Life Support      Ferro-Fibrous
+         Ammo (SRM 4) 25                                                                                                            15 (30)
+         Targeting Computer                   XL Fusion Engine  Roll Again                                                          Double
+         Targeting Computer                   XL Fusion Engine  Roll Again
+         Ferro-Fibrous                        XL Fusion Engine  Roll Again
+         Roll Again                           Gyro              Roll Again
+         Roll Again                           Gyro              Roll Again
+         Roll Again                           Gyro              Roll Again
+
+                              (CASE)          Gyro                                (CASE)  (16)
+         XL Fusion Engine                     XL Fusion Engine
+         XL Fusion Engine                     XL Fusion Engine  XL Fusion Engine
+         Jump Jet                             XL Fusion Engine  XL Fusion Engine
+         SRM 4                                Jump Jet          Jump Jet
+         SRM 4                                Endo Steel
+         SRM 4                                                  Streak SRM 4
+         AP Gauss Rifle                                         Streak SRM 4
+         Ammo (AP Gauss) 40
+         Coolant Pod                                            Streak SRM 4
+         Endo Steel
+         Ferro-Fibrous                                          ER Small Laser
+         Ferro-Fibrous                                          AP Gauss Rifle
+                                                                Ammo (Streak SRM 4) 25
+         Hip                                                    Endo Steel
+         Upper Leg Actuator                                     Ferro-Fibrous
+         Lower Leg Actuator                                     Ferro-Fibrous
+         Foot Actuator
+         Endo Steel                                             Hip
+         Endo Steel                                             Upper Leg Actuator
+                                                                Lower Leg Actuator
+2012                                                            Foot Actuator
+                                                                Endo Steel
+                                                                Endo Steel
+
+
+                                                                                                                   (9)
+
+                                                                                         (31)                           (31)
+
+Marauder II Bounty Hunter
+
+               3                     100
+
+               5             Era:    Clan
+
+                                     Civil War
+
+               3
+
+1 Gauss Rifle     RT 1         15    2 7 15 22
+                             [DB,X]
+
+1 Targeting Computer LT --   [E]     --------                                      (34)                                                  (34)
+                                                                              (42)                                                        (42)
+1 ER PPC          RA 15 15 [DE] -- 7 14 23                                                     (46)
+                                                                                                 (16)
+2 Medium Pulse Laser RA 4 7 [P] -- 4 8 12
+
+1 ER PPC          LA 15 15 [DE] -- 7 14 23
+
+2 Medium Pulse Laser LA 4 7 [P] -- 4 8 12
+
+BV: 3,767                                                                     (11)                                                       (11)
+
+         Shoulder                    Life Support   Shoulder                                  (21)                              (21)
+         Upper Arm Actuator          Sensors        Upper Arm Actuator
+         Double Heat Sink            Cockpit        Double Heat Sink          (17)                                                 (17)
+         Double Heat Sink            Roll Again     Double Heat Sink                                         (31)
+         Double Heat Sink            Sensors        Double Heat Sink                                                         (21)
+         Double Heat Sink            Life Support   Double Heat Sink
+         ER PPC                                                                                                         17 (34)
+         ER PPC                      Fusion Engine  ER PPC                                                              Double
+         Medium Pulse Laser          Fusion Engine  ER PPC
+         Medium Pulse Laser          Fusion Engine  Medium Pulse Laser
+         Ferro-Fibrous               Gyro           Medium Pulse Laser
+         Ferro-Fibrous               Gyro           Ferro-Fibrous
+                                     Gyro           Ferro-Fibrous
+         Jump Jet
+         Targeting Computer          Gyro                             (CASE)  (21)
+         Targeting Computer          Fusion Engine
+         Targeting Computer          Fusion Engine  Double Heat Sink
+         Targeting Computer          Fusion Engine  Double Heat Sink
+         Targeting Computer          Jump Jet       Jump Jet
+         Targeting Computer          Endo Steel
+         Targeting Computer                         Gauss Rifle
+         Endo Steel                                 Gauss Rifle
+         Endo Steel
+         Endo Steel                                 Gauss Rifle
+         Endo Steel
+                                                    Gauss Rifle
+         Hip                                        Gauss Rifle
+         Upper Leg Actuator                         Gauss Rifle
+         Lower Leg Actuator                         Ammo (Gauss) 8
+         Foot Actuator                              Ammo (Gauss) 8
+         Endo Steel                                 Ferro-Fibrous
+         Endo Steel
+                                                    Hip
+2012                                                Upper Leg Actuator
+                                                    Lower Leg Actuator
+                                                    Foot Actuator
+                                                    Ferro-Fibrous
+                                                    Ferro-Fibrous

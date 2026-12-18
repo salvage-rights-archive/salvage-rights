@@ -1,0 +1,825 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN208%20Battletech%20-%20Touring%20The%20Stars%20-%20Inglesmond%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn208_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN208 Battletech - Touring The Stars - Inglesmond [OEF][2016].pdf
+
+TOURING THE STARS
+
+INGLESMOND
+
+                                                                                           A BATTLETECH SOURCEBOOKS COMPANION
+
+
+    BATTLETECHTM
+
+         TOURING THE STARS
+
+INGLESMONDTM
+
+Under License From                                                                                                                                                  E-CAT35SN208
+
+                                                                             �
+
+                                       �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Inglesmond, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                  SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Geoff Swift, Chris Wheeler.
+
+Special Thanks: An extra special thanks to Herb
+for putting up with my continuity headaches,
+and turning the Touring the Stars drafts into
+something presentable.
+
+                                                       3
+
+
+                                                 Atlas
+
+INGLESMOND
+
+Star Type: G7V (188 hours)
+Position in System: 2 (of 7)
+Time to Jump Point: 6.57 days
+Number of Moons: 1 (Martim Vaz)
+Surface Gravity: 0.92
+Atm. Pressure: Standard (Breathable)
+Average Temp: 22 oC (see text)
+Surface Water: 70 percent
+Recharging Station: Zenith, Nadir (2787);
+
+  None (3150)
+HPG Class: A (2787); None (3150)
+Highest Native Life: None
+Population: 4,270,000,000 (2787); 12,000 (3150)
+Socio-Industrial Levels: A-A-A-A-A (2787);
+
+  F-F-B-F-C (3150)
+Landmasses (Capital City): Para, Ceara
+
+  (Doosamontana [3150]), Amazonas, Catarina
+  (Novas Brasilia [2787]), Ionus, Sergipe
+
+   Located close to Terra, Inglesmond was discovered in the first waves          Inglesmond is an unusual world, though far from the oddest
+of interstellar exploration but ignored for centuries. It had plenty of       discovered by humanity. It has a circular orbit of 0.83 AU around its
+water, but also an inhospitably reducing atmosphere of nitrogen,              bright primary, creating a local year only 290 Terran days long. This
+methane, and carbon dioxide. The Terran Alliance began terraforming           produces somewhat short seasons, which are particularly extreme due
+the planet in the late twenty-third century, when Projects Aphrodite          to the planet's axial tilt of nearly seventy degrees. Its large moon, which
+and Lowell wound down. Inglesmond wasn't a particular priority for            follows an equatorial orbit, is apparently the product of a massive
+the Alliance and had no colonies lined up for it, but the planetary           impact that occurred in Inglesmond's youth and is the obvious cause
+engineering corporations had enormous lobbying clout with the                 of this extreme tilt, and also its stability against the interference of the
+government and even more highly-paid personnel to keep employed.              system's other gravitational sources.
+Eventually, a British group expressed interest in settling this world and
+planned a colonial expedition to take place around 2350 when the                 This has made it possible for Inglesmond to retain a stable--if
+terraformers estimated their work would be sufficiently complete.             bizarre--climate. The poles spend a quarter of the year each aimed
+                                                                              almost directly at the sun, giving a large area of the planet continuous
+   The Terran Hegemony happened first. In 2349, Michael Cameron               illumination for the summer, when they become quite hot. Summer
+selected Inglesmond (then-named "New Britain") as a trial world               averages around forty degrees Celsius in the polar zones, and some
+for a program aimed at defusing regional patriotism on Terra itself.          polar island interiors exceed eighty degrees. During the winter, each
+New Britain was gifted as a "custom-made paradise" to Brazilian               pole falls mostly into darkness, where the region chills to freezing.
+settlers, as part of a propaganda effort meant to convince them               Polar sea ice development is limited in winter, however, due to the
+that the Hegemony was of great benefit to Brazil. The overarching             enormous thermal mass of the oceans. But it is the equator where
+goal was to secure the loyalty of those who continued to espouse              the climate is oddest. Spending over half the year barely illuminated
+devout patriotism to their increasingly defunct Terran nation-states,         and at high obliquity to the sun, while the other half of the year falls
+and gradually wean them from such impulses via settlements on                 directly under the sun and provides a normal twenty-one-hour day/
+far-flung worlds. Polling showed the project was quite successful             night cycle, the equator thus experiences continually cool or cold
+at securing the Brazilians' favor, so Cameron would continue these            temperatures. For this reason, Inglesmond's single permanent ice "cap"
+efforts with other worlds such as Brownsville, Lone Star, and New             is actually an ice "belt" that stretches around its equator.
+Dallas. Meanwhile, the Lusophone Brazilian settlers had developed
+the slang name, "English World" for New Britain, a name that was                 Moderating the polar temperature extremes is their extensive water
+erroneously immortalized as "Inglesmond" by English-speaking                  coverage. Both poles only possess scattered islands, while three of
+Hegemony bureaucrats.                                                         Inglesmond's five continents (Ceara, Amazonas, and Catarina--ranked
+                                                                              largest to smallest) are in the middle latitudes of the northern and
+
+                                                                           4
+
+
+                                                                                                                                                                                                           Atlas
+
+southern hemispheres. The largest continent, Para, and smallest                                                                                                                                               settled down to be a quiet, loyal, and industrious member of the
+continent, Sergipe, form a belt of land around the equator that serves                                                                                                                                        Hegemony for over four centuries.
+to anchor the planetary ice belt. There are two large oceanic passages
+across the equator, both of which stay ice-free year round due largely                                                                                                                                           If Inglesmond could be said to have an economic niche, it was
+to warm water currents coming off the poles. The ice-free northern and                                                                                                                                        one focused on civilian production. Like most worlds, its economy
+southern edges of Para and Sergipe are prone to severe flooding during                                                                                                                                        was dominated by domestic planetary activities, but also enjoyed
+spring and fall, when the equator is most brightly lit. Today's remnant                                                                                                                                       a healthy trade balance exporting high-value goods that made
+human population lives entirely on Ceara in the northern hemisphere,                                                                                                                                          best use of JumpShips' and DropShips' small cargo capacities: from
+at about sixty degrees latitude, where seasonal temperature swings                                                                                                                                            medicines, electronics, and jewelry (as this world was rich in heavy
+are tolerable and there is some nighttime or dusk during the summer.                                                                                                                                          metals), to exotic materials like high-boron alloys. Inglesmond
+                                                                                                                                                                                                              manufactured few noteworthy military products, but its large
+   The middle latitude continents have thriving, terrestrial-derived                                                                                                                                          civilian shipyards churned out common merchant JumpShips and
+ecosystems that do well in the moderate climate of those regions. Many                                                                                                                                        DropShip classes. The world was advanced, wealthy, mineral-rich,
+of the imported flora and fauna were slightly genetically "tweaked" to                                                                                                                                        and even had bountiful farms.
+adapt to long days and nights, especially the plant life. Today, as it was
+in the Star League's heyday, Inglesmond's middle latitude lands run the                                                                                                                                          The world's large population concentrated on the temperate
+gamut of terrestrial biomes, from rainforests to deserts and swamps.                                                                                                                                          middle latitude continents, which were (and are) thick with forests
+The deep ocean ecosystems are also in good shape and prospering,                                                                                                                                              and grasslands. Aesthetically, few of its cities were particularly
+and the world has one of the largest known populations of cetacean                                                                                                                                            distinctive; they were built at the height of the Hegemony and drew
+species in the Inner Sphere--even larger than Terra's. Coral reefs and                                                                                                                                        upon architectural influences from across the Inner Sphere. There was,
+coastal ecosystems are still young despite vigorous seeding efforts                                                                                                                                           however, a minority who favored the mobile aquatic cities that could
+from the planet's populated days, but--as with the rest of the world--                                                                                                                                        migrate between hemispheres to avoid the planet's seasonal extremes,
+these reefs have been doing well without human interference.                                                                                                                                                  and the planet hosted several waterborne arcologies, including at
+                                                                                                                                                                                                              least one Atlantis class floating city--perhaps the largest oceanic
+   Despite an unusual environment, Inglesmond thrived. It was settled                                                                                                                                         habitat structure ever built in the Hegemony. Apart from these sailing
+by colonists from wealthy Brazil; surrounded by the most developed,                                                                                                                                           arcologies, Inglesmond's transportation was typical: fusion-powered
+industrialized, and wealthiest colonies in human space; and by                                                                                                                                                aircraft for long-ranged travel, high-speed trains, automated highways,
+2349 there was a large body of experience in managing its colonial                                                                                                                                            and light rail in dense urban areas, while the abundant waters lent
+development, which helped drive its economic growth. Inglesmond                                                                                                                                               themselves to bulk freight shipping.
+
+                                                                                                                                                                                                                                                                                                               Barreirinhas
+
+                                                                                    Mutagua                                                                                                                                                                                                                    MONTANHAS A
+                                                                                (formerly Muitas �guas)                                                                                                                                                                                                                VERMELH
+                                                                                                                                                                                                                                                                                                                            ADAS
+                                                                                                                                                                  BAIDANSIA                                                                                                                                                                                              S�o Lu�s
+                                                                                                                                                              (formerly Ba�a da �nsia)
+
+                                                      Rio Ruidoso                                                                                                                                                                                                                         Novas Brasilia                                                                 INA
+
+                                       Tef�                                                           Ponsperanz                 EARA                              Praispentes                                                                                       MAR       DO  NORTE  TAR                                                                                      O
+                                                             Forte Bosque                            (formerly Ponto Esperan�a)                               (formerly Praia dos Serpentes)                                                                                              C A Boa Partida C E
+                                                                                                                                    Doosmontana                                                                                                                MONTANHAS RIJO
+                                              Poleiro de Alicea            MAR  MURADA C                                         (formerly Montanha do Deus)                                                                                                                                                                                                                          AN
+
+                          S Juta�                                                                                                     Penscam                                                                                                 Ponto dos Anjos                             Viseu                                                                                           O  SERENO
+                    NA                                                                                                            (formerly Penhascos�o)
+              ZO                                                                                                                                                                              O CORREDO
+Carutapera M A                                                                                                                                                S�o Geraldo                                      R
+     A
+                                                                           ILHA DOS                                               Penscoho                                                                                                                                                                MONTANHAS ACIMA
+                           Nhamunda                                        BALEIAS                                                  (formerly Penhascosinho)
+                                                                                                                                                                                                                                                                                          PARA
+                                                                                      S�o Tom�  D O I S M S A A N R T D O E S
+
+                                                                                                                 ILHABELA                                     Cidade Fenda                    AS           Cidade Murcego                                                          LAGOS BRILHANTES
+
+                                                                                                                                                                ION                             �gua Doce                                                                                                                                                        Filipe                   Primeira Luz
+
+                                                                                                ILHA DAS ABELHAS                                                                                                                                                                          MON                                                                            BA�A FILIPE
+                                                                                                                                                                                                                                                                                              TANHA
+                                                                                                                                                                                                                                                                                   Anzol              S BAIXO
+
+                                                                                                                                 VASTO OCEANO                                                                                                    Telha                                                                                                                                                  Cidade das Ondas
+
+                                                                                                                                                                                                                           SERGIPE
+
+                                                                                                                                                                                                           5
+
+
+Atlas
+
+   Inglesmond's planetary government followed the Hegemony                   both to both a militia to deter further Combine adventurism and
+norm, but by the twenty-eighth century, local nobles dominated the           also to feed the SLDF. Inglesmond dutifully took up contracts for its
+planetary legislature's upper house, creating an atypically conservative     new masters and its taxes shifted to Kerensky's puppet "Hegemony-
+and elitist theme in local politics. Thanks to immigration, the primary      in-Exile" government quickly after their liberation. Supporting the
+language of the local population was Star League Standard English.           SLDF meant a significant militarization of the planet, which this
+Descendants of the original Brazilian settlers remained a distinct part      industrialized world accomplished quickly. Its surviving militia units
+of the planet's society, but by the 2700s, they were merely one part         were tasked with deterring Kuritan aggression as the Combine
+of a much larger whole. Their Portuguese language survived as a              occupied nearby worlds like Telos IV, Imbros III, and Styx as soon as
+secondary tongue and for this reason Inglesmond became a significant         Amaris and Kerensky left.
+source of Portuguese literature and media during the Star League era.
+The Brazilian cultural love of football also survived here and some             When the Civil War ended and the High Council was dissolved,
+the Hegemony's dominant football teams and players hailed from               Inglesmond--largely untouched despite years of conflict around
+this world, winning Hegemony (and Star League) championships an              it--looked to its own needs at first, waiting for the Terran Hegemony
+average of once per decade.                                                  to reorganize its war-battered member worlds. By 2782, however,
+                                                                             the planetary leadership recognized that the Hegemony was in a
+   While the cities were "Hegemony Generic," many of Inglesmond's            moribund state and began attempting to re-organize the nation on
+government buildings and, eventually, homes of the wealthy and               its own, as did a number of well-off Hegemony worlds. Unfortu-
+famous developed a "neo-baroque" interior decoration style. This             nately, the "unofficial" nature of these efforts was poorly received.
+evolved into the gaudier, wide-
+spread "Cameron Baroque" or                                                                                                 Empire-building was rampant
+"Star League Baroque" during                                                                                                amongst novice Hegemony
+the twenty-eighth century,                                                                                                  administrators, nobles, and
+but the "original" neo-baroque                                                                                              planetary governments to the
+is still used as a mark of class                                                                                            point that pragmatic efforts to
+by those who want to show                                                                                                   restore the Terran realm found
+some reserve and refinement                                                                                                 no traction. With the departure
+in their wealth.                                                                                                            of the SLDF, Inglesmond ac-
+                                                                                                                            cepted that a graceful recovery
+   During the Star League                                                                                                   was out of the question, and
+Civil War, Inglesmond was                                                                                                   shifted to wartime mobiliza-
+ambivalent. Like most of the                                                                                                tion. With a few like-minded
+Hegemony, its few voters                                                                                                    worlds in the Hegemony's Lone
+favored Stefan Amaris, being                                                                                                Star District, it would simply
+disgusted with Richard                                                                                                      have to defend itself and its fel-
+Cameron's incompetence                                                                                                      low worlds against the circling
+and the manner in which his                                                                                                 House vultures until Terra was
+policies were endangering                                                                                                   on its feet again.
+the Hegemony as metropole
+of the Star League. However,                                                                                                   The First Succession War
+Inglesmond evinced a mercenary attitude toward Amaris: when the                                                             still came as a shock to the
+SLDF and Houses refused to recognize the new Emperor, their support          people of Inglesmond. Most had anticipated the defection of a few
+began to wane. After seeing some of Amaris' brutality toward less            Hegemony planets to the nearest Houses, but the accelerating, naked
+cooperative worlds, the people of Inglesmond generally kept their            land grab that heralded the war was unanticipated. When House
+collective head down and cooperated with the Terran government               Kurita's forces inevitably entered the region in the early months of
+until the SLDF arrived in 2773. The SLDF found the world still under         2786, Inglesmond's defenders, a mix of SLDF veterans and cutting-
+a nominal Amaris government, but garrisoned by mercenaries and               edge war machines, bled the Combine invaders badly on nearby
+soldiers from the Draconis Combine. The SLDF drove those forces off          Deneb, Algedi, Kervil, and Styx.
+Inglesmond with no casualties, but before Kerensky's troops could deal          Two things turned the tide against Inglesmond, however. First,
+with the pro-Amaris government, most of politicians in high offices          the Combine managed a devastating raid against the planet's LTV
+resigned abruptly to well-paid retirements. This was a contingency plan      Aerospace shipyards in 2787, destroying millions of tons of partially
+by the planetary government in case the SLDF won; it was suspected           built WarShips and a pair of WarShips borrowed from nearby Dieron.
+the newly retired politicians might return to office in a stage-managed      Second, the Combine (and all the Houses) willingly used far more
+counterrevolution if Amaris eventually defeated the SLDF.                    weapons of mass destruction than even the "brutal" Amaris did during
+                                                                             Star League Civil War.
+   While some have derided Inglesmond as "spineless" during the Civil           When driven back to Inglesmond, the defenders openly courted
+War, that was because its people considered themselves loyal to the          Houses Steiner and Davion with offers of allegiance in exchange
+Hegemony itself, rather than its contending leaders. As an example           for surcease from the Kuritans. Though constrained by their own
+of its loyalty, by 2776 it was entirely willing to stress its economy        strategic concerns, the Lyrans and the Suns managed to send a
+
+                                                                          6
+
+
+Atlas
+
+regiment of mixed troops each as "exploratory forces", but their arrival           Salvagers returned to Inglesmond several times throughout the First,
+only turned the Siege of Inglesmond into a four-way debacle. In the             Second, and Third Succession Wars. The callous lostech scavengers
+course of the fighting, all three of the House combatants resorted to           often hunted down survivors who approached their ships because
+nuclear scorched earth tactics, desperate to deny such a wealthy and            the native presence endangered the legal claims for salvage. Lyran
+industrialized Hegemony world to the others.                                    intelligence forces later found a DCMS recovery operation in 2803 had
+                                                                                deployed nuclear weapons against four large survivor communities
+   The Combine finally claimed nominal suzerainty over Inglesmond by            rather than deal with the complications they posed. ComStar
+2789, but abandoned the nuclear winter-shrouded wasteland in 2799               recertified Inglesmond as uninhabited in a publicly announced visit
+when no useful salvage could be found amid the radioactive craters              in 2822, and again after a secret expedition in 2912. Because of these
+of its industrial complexes. After a perfunctory search for survivors in        surveys' mixed results, Inglesmond is sometimes shown as inhabited
+2801, ComStar struck this world off its maps.                                   on 2822 maps and sometimes not.
+
+   Unlike many terraformed worlds that died during the Succession                  Today, the planet is occupied by several dozen feuding hunter-
+Wars, the planetary engineering on Inglesmond was thorough. The                 gatherer tribes that often arm themselves with metal implements
+planet proved easier to work with than Mars or Venus because it                 salvaged from ruins. The most powerful tribe, an inbred group of
+receives illumination similar to Terra. There was also little in the way of     several clans, rules from a decrepit Castle Brian that still manages to
+native life to overcome beyond some microbes, the atmosphere had                produce some geothermal electricity and distilled water. This Castle
+a good partial pressure of nitrogen, and liquid water was bountiful.            Brian is located within a massive granite mountain, earning the
+Effort was put toward sequestering the major oxygen sinks, like iron            name "Doosamontana" from its inhabitants - probably a corruption
+in the oceans, so continuous artificial atmospheric processing was not          of Star League-era Portuguese for "God Mountain." The modern
+required after the late twenty-fourth century. Amazingly, Inglesmond's          inhabitants were discovered by Coalition scouts during the Jihad,
+ecosystem, climate, and ozone layer have all bounced back to their              when evaluating the world as a secret staging base for the attack
+antebellum norms despite the deployment of an estimated eleven                  on Terra, but the First Succession War bioweapons still lingered in
+gigatons of nuclear weaponry during the early years of the First                the environment in mutated forms and the Coalition had no time
+Succession War. It has helped greatly, of course, that the planet has           to develop adequate countermeasures. The Republic of the Sphere
+been free of humans for three centuries. The ecosystem is thus doing            treats Inglesmond as a "planetary nature preserve" rather than an
+well, and is maintaining oxygen levels while natural greenhouse effects         inhabited system, and allows remote study of the natives by a multi-
+remain at stable levels. This native environment could last almost              national team of researchers.
+indefinitely without maintenance
+
+                                                                             7
+
+
+A Time of War Adventure Seeds
+
+SHOOTING STARS                                                                       RUMBLE IN THE RUBBLE
+
+Recommended Group Size: 2-6 player characters                                        Recommended Group Size: 2 to 8 player characters
+
+Recommended Group Type: Military, Covert Ops                                         Recommended Group Type: Military, Salvage Experts
+
+Recommended Skill Levels: Green-Elite (Key Skill levels of 2-8)                      Recommended Skill Levels: Green-Regular (Key Skill levels of
+                                                                                        1-4)
+   After several humiliating setbacks in the Hegemony's Lone Star district
+between 2786 and 2787--some at the hands of Inglesmond's militia--the                   By 2803, about a million survivors from the 2788-2789
+Draconis Combine re-evaluated the strategic capabilities of this overlooked          nuclear scouring had congregated on the continent of
+world. Between its wealth, heavy industry, and political stability, the Kuritans     Amazonas. They had been overlooked by ComStar in its 2801
+quickly determined that Inglesmond could raise several brigades of truly             rescue operation because of the survivors' strict radio silence
+formidable militia in just a few years, and potentially support them with            procedures, and because they were not on the continents of
+WarShips emerging from their own still-upgrading shipyards. As the DCMS              Ceara or Catarina, where most of the pre-war population had
+faced the imminent pressure of two giant foes in the Lyran Commonwealth and          lived and died. Amazonas had mostly been a nature reserve
+Federated Suns, ignoring this world for much longer put the very real chance of      with few nuclear targets like factories, cities, radio emitters,
+a resurgent Terran Hegemony (or at least a portion of it) at the Dragon's back.      and campfires that caught the eye of House gunners. Its
+                                                                                     ecosystems had bounced back from the nuclear winter, and
+   By late 2787, Inglesmond had yet to fully mobilize and remained dependent         the invaders had favored modern, pure-fusion weapons
+on a few key facilities. With the fall of Dieron in December of 2786, the planet     that produced little fallout. Strict quarantine procedures for
+was struggling to complete the first batch of WarShip hulls its upgraded LTV         newly arrived refugees kept bioweapons from getting loose
+Aerospace yards were building, but it was still making progress. Meanwhile, the      on Amazonas.
+Combine found itself entrenched in an all-out war against the Davions while
+holding the Steiners at bay. Even with its resources strained, the Dragon could         Left alone for eleven years, Inglesmond's Amazonas
+no longer afford to ignore this secondary threat. Best to strike soon.               survivors had re-established agriculture, a functioning
+                                                                                     telecommunications network (by fiberoptic lines), and were
+   Because the Combine's navy was mostly tied up fighting the Houses, the plan       building towns with decent materials and infrastructure. The
+to break Inglesmond's naval yards and naval defenses rested on a diversionary        survivors were apparently quite industrious.
+attack at Lone Star (which had been largely overlooked to this point), and
+then sending a small group of converted DropShips into the system via the               In 2803, orbital surveys by Draconis Combine salvage teams
+Inglesmond-Martim Vaz L1 pirate point. Some of the DropShips would engage            (investigating a world ComStar declared dead in 2801) noted
+the battle station there with nuclear-tipped Barracudas, drawing the defenders'      the survivor communities, who thought they had missed
+attention, while other DropShips and dispersed fighters carrying Alamos would        some undamaged towns. Plus they would get the honor of
+race toward the shipyards orbiting Martim Vaz. No one was expected to return,        informing the Combine that the world was still inhabited and
+so it was acceptable for the fighters to make a one-way, non-stop burn toward        useful. When they found survivors, the salvagers assumed that
+the shipyard; they had fuel for that.                                                anyone on the battered planet would welcome any aid from
+                                                                                     the stars.
+Complications: A few obstacles for players to tackle.
+                                                                                     Complications: A few obstacles for players to tackle.
+Why Aren't Those Shooting?: The heavy use of nuclear weapons at the
+   pirate point startled Inglesmond's defenders, who had only seen them used         How Many BattleMechs?: As it turned out, part of the reason
+   tactically on other Lone Star district worlds, and thus drew the available           that the survivors had settled Amazonas where they did
+   aerospace defenders to deal with those berserk "pocket WarShips."The militia         was an Inglesmond militia base had escaped destruction.
+   was, however, aware some invading forces were headed for the moon, but               The wilderness training facility had not only included
+   their leadership ordered all attention be given to the nuclear threat. It was a      functioning power plants, machine shops, clinic, and food
+   close decision.                                                                      stores, but also an intact militia 'Mech battalion. Not all of
+                                                                                        that battalion was functioning in 2802 for lack of parts, but
+Counterfactual Speculative Histories: The 2787 destruction of Inglesmond's              the operable 'Mechs were late SLDF models.
+   shipyard and its subsequent nuclear bombardment the following year have
+   long been popular topics for the Inner Sphere's "speculative wargamers" and       It's the Only Way To Be Sure: After the first militia attacks
+   "counterfactual historians" because the battle itself could easily have turned       destroyed the salvagers' small BattleMech guard detail and
+   out differently. And if it did, the course of the Succession Wars might have         their WorkMechs, the Kuritan response had been to retreat
+   gone differently, as within another few years Inglesmond would have been             to orbit and improvise aerial freefall casings and altimeter
+   unassailable, at least in the sense that the Houses could not spare enough           fuses for the fusion demolition charges normally used to
+   troops from their titanic conflicts to deal with a Hegemony rump state that          excavate Castles Brian. However, the civilian smallcraft
+   had a small fleet and some of the Hegemony's industry.                               pressed into the role of bombers took obvious and
+                                                                                        suspicious routes toward the four cities. A more alert militia
+   Tips: This is an opportunity to use or avoid nuclear weapons in a naval              might have halted this attack.
+conflict; the fighters headed for the shipyards are unlikely to use their few
+Alamos against defenders, while the DropShips at the pirate point will use their        Tips: This scenario is an opportunity to host battles in a
+Santa Anas profligately against WarShips that might survive them. Rules for          post-apocalyptic wasteland, albeit one free of the usual
+nuclear weapons are found in Jihad Hotspots: 3070 (see p. 130, JHS3070). Rules       cinematic fallout and biohazard threats. Inglesmond is
+for L1 pirate points are found in Strategic Operations (see pp. 87-89, and pp. 134-  rebuilding a civilization, but the barbarian hordes threaten
+135, SO), and offer the opportunity for the battle to hinge on a misjump.            all that work.
+
+8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                      Position in System indicates how many orbital positions away from
+gamemasters in using this series to create games and/or campaigns                 the star the world orbits; an "orbital position" may be held by other
+based on the worlds described herein. The following rules primarily               planets or asteroid belts.
+rely on the players' understanding of the core game rules found in
+Total Warfare (TW), Tactical Operations (TO), and A Time of War (AToW)               The Time to Jump Point indicates how many days' worth of travel
+but additional references may be made to Strategic Operations (SO) and            DropShips accelerating (at 1 G, the same acceleration produced by
+other rulebooks.                                                                  gravity on Terra) would take to travel from the system's standard zenith
+                                                                                  or nadir jump points to the world. This transit time includes a mid-point
+   Players and gamemasters alike should realize that these rules are              turnover and 1-G deceleration rate as well, which are standard transit
+substantially less rigid than core rules. Players creating tracks and             rates to and from most worlds. Longer distances between the world
+scenarios using the material in this annex are encouraged to accept,              and its local jump point mean longer transit times for incoming vessels
+modify, or even completely ignore these guidelines if they prove                  and thus more time for local defenders to arrange defenses once they
+too cumbersome.                                                                   realize there are inbound attackers.
+
+USING PLANETARY DATA                                                              NUMBER OF SATELLITES
+                                                                                     This line indicates how many natural satellites (moons) the world
+   The world featured in this product was presented with a block of
+basic planetary data. This data provides key details that players can use         has (and their names, if applicable). Many orbital facilities may be
+to further tailor their game play, reflecting the unique features of the          found in the LaGrange Points (regions where the gravitational forces
+world. The following rules identify the core rules that apply, based on           between the planet and its moon or moons cancel each other out),
+the indicated world data.                                                         and some of these same points (specifically, places near the L-1 points)
+                                                                                  are occasionally used as "pirate points" by daring raiders who wish to
+   Across the Ages: It should also be noted that many of the worlds               radically cut down transit times and local defense preparations.
+presented in this series will have data that actually changes greatly
+over time--as in the case of Lone Star, which radically changes                      In night combat situations, worlds with one or more moons or rings
+between 2822, 2825, and beyond. Players and gamemasters should                    may produce lighting effects caused by solar reflections off the lunar
+thus account for the time period their games are set in when using                surfaces (depending, of course, on lunar phases), while worlds without
+worlds that have such variable data values.                                       any moons at all may present equally distracting effects. To reflect
+                                                                                  these possible effects as applicable, see the Full Moon Night, Moonless
+STAR TYPE, POSITION IN SYSTEM,                                                    Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+TIME TO JUMP POINT
+                                                                                  SURFACE GRAVITY
+   These lines are most pertinent to the advanced aerospace aspects                  Surface Gravity has a distinct effect on the performance of virtually
+of gameplay defined in Strategic Operations, and will generally have no
+impact on games that focus entirely on ground combat.                             all combat units in game play. Values higher than 1.00 reflect worlds
+                                                                                  where units are significantly heavier than they are under normal Terran
+   Star Type identifies the color, size, and stability of the world's primary     gravity, while values lower than 1.00 reflect worlds where units are
+star, as well as how long an arriving JumpShip requires to charge its K-F         significantly lighter. The full effects of gravity on combat may be found
+drive while in system (using only its jump sail). Particularly large and/         on p. 55 of Tactical Operations.
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for Glare and Solar Flare          ATMOSPHERIC PRESSURE
+effects may be found in Tactical Operations (see p. 58, TO).                         This detail describes the relative density and breathability of the
+
+                                                                                  local atmosphere, and can have a profound impact on game play if the
+                                                                                  atmosphere is anything but "Standard (Breathable)". Thinner or Thicker
+                                                                                  atmospheres can affect the use of several unit types in gameplay
+                                                                                  and may even have an impact on weather conditions. Likewise,
+                                                                                  atmospheres classified as Tainted or Toxic can affect how various
+                                                                                  combat units' function and suffer damage in game play. For rules
+                                                                                  covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+                                                                                  for pressure variations, and p. 56 of Tactical Operations for Tainted and
+                                                                                  Toxic Atmosphere effects.
+
+                                                                                  EQUATORIAL TEMPERATURE AND SURFACE WATER
+                                                                                     A world's Equatorial Temperature helps define whether the world can
+
+                                                                                  be broadly classified as hot, warm, or cold by indicating the temperate
+                                                                                  (in degrees Celsius) it averages at the equator--typically the warmest
+                                                                                  region on the planet's surface. Temperatures at the north and south
+                                                                                  pole of most worlds may average as much as 30 degrees colder than
+                                                                                  at the world's equator, but it is always important to know that local
+                                                                                  conditions such as weather and terrain can vary these averages
+
+                                                                               9
+
+
+Rules Annex
+
+somewhat. Nevertheless, the equatorial temperature helps players             human population may have imported to the world, so while a target
+gauge whether much of the world will likely be arctic, tropical, desert,     world may be host only to native-born trees, horses originally raised on
+and so forth. If gameplay falls in regions where temperatures are            Terra may yet make an appearance.
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature
+rules (see p. 62, TO), will apply.                                              Population defines the number of humans estimated to be living on
+                                                                             world. Worlds with particularly high populations--those numbering
+   Surface Water reflects the percentage of the world's surface that is      in the billions--are often highly developed, with many major cities.
+covered in water, and essentially defines whether the world might be         Sparsely populated worlds--with populations in the millions or
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      less--are less likely to have major cities than they are small towns
+islands. Worlds with low Surface Water values (50 percent or less)           or even tiny outposts and domed arcologies. As a more densely
+will rarely see much rainfall or snowfall weather effects, and water or      populated world often raises the threat of local armed resistance or
+woods features on terrain maps may instead be considered sinkholes,          merely more eyes to spot incoming invaders and more voices to raise
+craters, and rough terrain instead to reflect the lack of significant water  an alarm, raiders tend to target less populace worlds, while invaders
+sources and vegetation. Worlds with higher Surface Water values,             often attempt to secure the greater manpower and infrastructure
+meanwhile, will much more likely have active, precipitation-heavy            reflected in high population worlds.
+weather patterns, and support more water and woods terrain features.
+                                                                             SOCIO-INDUSTRIAL LEVELS
+RECHARGING STATION, HPG CLASS,                                                  The world's Socio-Industrial Level is a five-letter code used to
+NATIVE LIFE, AND POPULATIONS
+                                                                             broadly define the world's level of wealth and development using a
+   These details describe other noteworthy features of a target system       series of classic A-F letter grades. The more "A"s and "B"s that appear
+that could affect campaigns to greater or lesser degree.                     in this code versus "D"s and "F"s will generally denote a world that is
+                                                                             more self-sufficient, technological sophisticated, and resource wealthy
+   Recharging Stations describes whether a system has any space              than the average. As many of these factors can be used to enhance
+station capable of recharging a JumpShip's KF drive (and, if so, at which    role-playing aspects of game play, an in-depth explanation of this code
+of the two standard Jump Points they are located). Recharging stations       structure may be found on pp. 366-373 of A Time of War.
+are often small and fairly unarmed, but also act as spaceborne hubs of
+trade and communication to the local world. Raiders often avoid these        LANDMASSES AND CAPITAL CITIES
+stations by taking non-standard jump points, so their arrival cannot            The major landmasses (continents, regions, and/or island chains)
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic   identified on each world are then listed, with the planetary capital city
+control over the jump point.                                                 listed (in parentheses) beside the name of the landmass where it is
+                                                                             located. Traveling between landmasses often requires the use of high-
+   HPG Class defines the presence of a local hyperpulse generator on         speed rails (overland), aerospace transit (via DropShips, airships, and
+the planet, indicating its ability to transmit signals to other systems      other aerospace craft), or seagoing vessels.
+nearby. Such stations are always located on the planetary surface,
+and are largely considered inviolate by all but the most serious attack
+forces. (Attacking an HPG is still considered a crime against humanity
+by most civilized realms, even in the post-Clan Invasion eras.) Class A
+stations reflect major interstellar communications hubs, while Class B
+stations usually send transmissions in massive bundles less frequently.
+Although any HPG can send an emergency signal to a nearby system
+within hours of an attacking force's discovery, many raiders target
+worlds with Class B stations (or no stations at all), in the hopes that
+their arrival will raise the alarm among nearby systems more slowly.
+Assault forces, meanwhile, may target Class A worlds in an effect to
+secure a realm's communications hub and disrupt responses to a
+border-wide campaign.
+
+   Native Life describes (in very basic terms) the highest level of native-
+born life forms the world has. More life-barren worlds in the Inner
+Sphere may be host only to microbes or plants, while more evolved
+planets often host their own species of animal life up to and including
+mammals. Though this rarely impacts a planetary campaign, it cannot
+be ignored that many local creatures can pose a threat--or a boon--
+to raiders and invaders in some circumstances, ranging from being a
+source for local food in the event of supply shortage, or a hazard to
+establishing secure perimeters while operating outside of vehicular
+protection. This detail, however, does not cover introduced species the
+
+                                                                             10
+
+
+optional Rules
+
+   The following additional special rules are intended to provide                  The whales are opportunistic, pack-hunting predators that are
+further flavor to games set on the world featured in this product. For          equally happy consuming fish, squid, and krill, so long as they acquire
+the most part, these rules may be considered advanced and optional,             the enormous amounts of calories needed. Their cooperative hunting
+as they primarily reflect conditions and/or features unique to this one         behaviors include "bubble herding" schools of fish. Cibolan whales, like
+planet or planetary system.                                                     their terrestrial counterparts, primarily depend upon sonar, though
+                                                                                their vision is decent. They dive and remain submerged as long as
+CIBOLAN WHALE                                                                   Terran cachalots to hunt seafloor pray, but their nitrogen-affixing
+                                                                                bone marrow spares them decompression sickness experienced by
+   This oceanic behemoth is an immigrant from El Dorado and                     terrestrial deep-diving mammals.
+apparently was named in reference to another "lost city." By 2694,
+Inglesmond's oceans had been filled with many of Terra's cetacean                  They organize into pods of five to ten whales. When not hunting
+species, some recovered from extinction by fossil DNA extraction, and           (which takes up about fifty percent of their waking time), Cibolan
+it was a source of pride to the population that they were helping to            whales will rest on the surface in close formation to conserve calories,
+undo the damage of pre-homo stellaris humans on the home world.                 often "gossiping" (as El Doradan xenobiologists refer to the continuous
+However, not everyone on Inglesmond was sensitive to the nuances                barking and grunting in a resting pod).
+of this honor and some, such as the Baron Brance von Liddleschitte,
+thought the goal was simply to have as many whale-like entities as                 An unusual attribute of the Cibolan whales is their apparent
+possible. He was quite stubborn and sufficiently connected to force             immortality. They reach adulthood within twenty years, when they
+the Terran Hegemony, Inglesmond, and Federated Suns governments                 are merely some twenty meters long and forty tons, but continuously
+to authorize the import. Finding public scorn rather than accolades             grow slowly thereafter. They are highly resistant to disease and cancer,
+for his charitable work, Baron Liddleschitte abandoned plans for                and severe injuries up to and including amputations will regenerate
+further imports and retired to the Grand Canal of Mars, which had               over weeks and months. This means Cibolans generally only die due
+a much more understanding demographic than the "unwashed                        to mishap or predation. The eldest known Cibolan is on El Dorado and
+plebeians" of Inglesmond.                                                       is 920 years old based on growth rings in its lost teeth, which means
+                                                                                it was an adult before humans arrived on that old colony. Such a
+   Ironically, the ungrateful people of Inglesmond almost immediately           methuselah is about forty meters long and 300 tons.
+came to love the imported Cibola whales. Until puberty (when they
+begin a growth spurt that takes them from ten to over fifty tons), the          STR BOD DEX RFL INT WIL EDG
+xeno-mammals were able to move on land in the manner of terrestrial
+pinnipeds and often play in ways that humans find adorably clumsy.              40  700  3  4  6  4  6
+Their faces are relatively mobile and convey emotions by expression;
+their long-jawed "dog grin" is easily understood by humans. The                 Mass: 100,000 kg (adult)
+Cibola whales are bright and friendly animals; although they are                Size Class (Modifier): Monstrous (+6)
+predators, they avoid attacking humans and many of the terrestrial              BAR (M/B/E/X): 6/5/5/5 (Thick Hide)
+cetacean "immigrants" on Inglesmond, which they have been known                 Damage (AP/BD): 6M/160
+to play with and even assist in a manner similar to the Terran dolphin.         Move (W/R/S): 30/40 (Swimming)
+The famous Rafael Case in 2697, when an imported Cibola whale                   Traits: Fast Learner, Hardy, Fit
+towed a disabled sailboat (occupied by the Rafael family) several               Skills: AniMelee (+3), Perception (+6), Tracking (+4)
+hundred kilometers to an inhabited island, started Inglesmond's                 Note: Juvenile Cibolan whales weigh only 10,000 kg, and may move
+appreciation for the giants. Sometime in the thirty-first century, the          on land at their swimming "Cruise" rate. Juvenile whales reduce the STR
+Inglesmond population of the whales exceeded the population on                  and BOD of adults by a factor of 10, reduce their size to Monstrous
+their home world.                                                               (+5), reduce all BAR values by 2 points, and possess a damage AP/BD
+                                                                                of 4M/16.
+   Cibolan whales are bright animals, but their curiosity, expressiveness,
+and playfulness have led to incorrect exaggerations of that intelligence.       INGLESMOND TERRAIN
+While communicating to some degree among their kind (the Cibolan
+whale "song" is unmusical barks, grunts, and rumbles) and apparently               Inglesmond has a wide range of terrain like any inhabited planet.
+possessing fantastic long-term memories, they do not quite seem to              The random map tables found on p. 263 of Total Warfare is a reasonable
+equal terrestrial gray parrots or bottlenose dolphins. They do recognize        representation of most of the world's terrain. For scenarios set in and
+individuals of other species even after decades of separation, and              around the survivor community located in Amazonas, the Wooded
+pods of Cibolan whales are able to communicate among each other                 Terrain Table is recommended.
+to spread warnings of threats (whalers, predators, weather). Their
+infrasonic rumbles are relayed across oceans in mere days if sufficient
+numbers of pods are present.
+
+                                                                            11
+
+
+                                                                                                                                                                                                                                                                                                                    12
+
+                                                                                                                                                                                              INGLESMOND
+
+                                                                                                                                                                                                                                                                                                               Barreirinhas
+
+                                                                                    Mutagua                                                                                                                                                                                                                    MONTANHAS A
+                                                                                (formerly Muitas �guas)                                                                                                                                                                                                                VERMELH
+                                                                                                                                                                                                                                                                                                                            ADAS
+                                                                                                                                                                  BAIDANSIA                                                                                                                                                                                              S�o Lu�s
+                                                                                                                                                              (formerly Ba�a da �nsia)
+
+                                                      Rio Ruidoso                                                                                                                                                                                                                         Novas Brasilia                                                                 INA
+
+                                       Tef�                                                           Ponsperanz                 EARA                              Praispentes                                                                                       MAR       DO  NORTE  TAR                                                                                      O
+                                                             Forte Bosque                            (formerly Ponto Esperan�a)                               (formerly Praia dos Serpentes)                                                                                              C A Boa Partida C E
+                                                                                                                                    Doosmontana                                                                                                                MONTANHAS RIJO
+                                              Poleiro de Alicea            MAR  MURADA C                                         (formerly Montanha do Deus)                                                                                                                                                                                                                          AN
+
+                          S Juta�                                                                                                     Penscam                                                                                                 Ponto dos Anjos                             Viseu                                                                                           O  SERENO
+                    NA                                                                                                            (formerly Penhascos�o)
+              ZO                                                                                                                                                                              O CORREDO
+Carutapera M A                                                                                                                                                S�o Geraldo                                      R
+     A
+                                                                           ILHA DOS                                               Penscoho                                                                                                                                                                MONTANHAS ACIMA
+                           Nhamunda                                        BALEIAS                                                  (formerly Penhascosinho)
+                                                                                                                                                                                                                                                                                          PARA
+                                                                                      S�o Tom�  D O I S M S A A N R T D O E S
+
+                                                                                                                 ILHABELA                                     Cidade Fenda                    AS           Cidade Murcego                                                          LAGOS BRILHANTES
+
+                                                                                                                                                                ION                             �gua Doce                                                                                                                                                        Filipe                   Primeira Luz
+
+                                                                                                ILHA DAS ABELHAS                                                                                                                                                                          MON                                                                            BA�A FILIPE
+                                                                                                                                                                                                                                                                                              TANHA
+                                                                                                                                                                                                                                                                                   Anzol              S BAIXO
+
+                                                                                                                                 VASTO OCEANO                                                                                                    Telha                                                                                                                                                  Cidade das Ondas
+
+                                                                                                                                                                                                                           SERGIPE
+
+
+                                                           A01
+
+              1                                       B01  B06                                                               3
+
+                                                 C01            C03  C06                                                                                        C06
+
+                                            D01       D03                 D04  D06                                                                    D06
+
+                          E01                    E02            E04                 E05  E06                                                                                   (formE06E07
+
+                     F01                    F02                                                      Rio RuidosoF03F04F05         F06                                              (F07
+
+                          G01                                                         Tef�G02G03G04                     G05            MAR MURAG06              G07
+                                                                                                            Forte Bosque
+                                            H02       H03                 H04                 H05                                 H06          ILHA DOSH07
+                                                                                             Poleiro de Alicea                                  BALEIAS
+
+                                                                         S Juta�                                                                             S�o Tom�
+                                                                   NA
+                                                             ZO
+                                               Carutapera M A
+                                                    A
+
+                                                                          Nhamunda
+
+                                                 I02            I03                 I04            I05                                      I06                 I07
+
+                                                      J03                 J04                 J05                                 J06                 J07
+
+              N                                                 K03                 K04            K05                                      K06                 K07
+
+KEY KEY 2                                                                 L03                 L05                                 L06                 L07  L08
+
+PLAINS                    WATER                                                     M03            M05                                      M06  M08
+                          DESERT
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                         N03                                 N06  N08
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                    O03                       O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                                     P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+A01                                                                                                                             A01
+
+B06  B11                                                                5                                                       B11  B16                                       7
+
+          C08        C11                                                                                                C11               C13  C16
+
+D08                        D09  D11                                                                           D11               D13                 D14  D16
+
+ Mutagua
+
+merly Muitas �guas)
+
+          E08                                                                                      BAIDANSIA
+                                                                                               (formerly Ba�a da �nsia)
+                                     E09  E11                                             E11                           E12               E13                 E14  E16
+
+F08  Ponsperanz            F09  EARA           F10                                   PraispentesF11           F12               F13                 F14                 F15              F16
+
+ (formerly Ponto Esperan�a)        Doosmontana                                  (formerly Praia dos Serpentes)
+
+ADA C                           (formerly Montanha do Deus)
+
+                                     Penscam                                                                                                                  Ponto dos Anjos
+
+          G08                    (formerly Penhascos�o)G09            G10                 G11                           G12               G13                 G14              G15
+
+                                                                                S�o Geraldo
+
+H08                                         PenscohoH09H10                      H11                 H12                 O CORREDOH13                H14                 H15              H16
+                                                                                                                                         R
+                                              (formerly Penhascosinho)
+          I08                        I09                              I10                 I11                           I12               I13                 I14              I15  MONTANHAS
+          D O I S M S A A N R T D O E S
+                                                                                Cidade Fenda                       AS                                         Cidade Murcego
+                           ILHABELA
+                                                                                  ION                                �gua Doce
+
+J08                       J09                  J10                              J11                 J12                         J13                 J14                 J15              J16
+
+     ILHA DAS ABELHAS
+
+          K08                        K09                     K10                          K11                           K12               K13                 K14              K15
+
+4 VASTO OCEANO 6          L08                  L10                              L11                 L12            L13                              L13                 L15                         TL16
+
+                                                                                                                                                                              SERG
+
+                                     M08                     M10                          M11  M13                                                            M13              M15
+
+                                               N08                              N11  N13                                                                                N13              N16  N18
+
+                                                             O08           O13                                                                                                 O13  O18
+
+                                                                        P01                                                                                                    P01
+
+
+                                                  E01                                   Viseu O S E                                             Primeira Lu
+
+0110                                              E24                                   G24               I24                                                                           K24                 M23
+
+                                   D01                                     EAN
+
+                                   D24                                 F24                           H24                                        J24                                                 L23
+
+                C01                                                        C
+
+                C23                               E23                                   G23               I23                                                                           K23
+
+                                                  NA                   O                                                                                     BA�A FILIPE
+
+      A01  B01                          S�o Lu�s                                                                                                                                                    10
+
+           B21                     D23                                 F23                           H23                                        J23
+
+                C21  Barreirinhas                      MONTANHE22      RI  Boa Partida  G22               MONTANHAS ACIMAI22                                                            K22
+                                            AS AVERM
+                                   ELHADAS                                                                   PARA                               Filipe                                              L23
+
+                                   D21                 Novas Brasilia  F22TA                         H22                                        J22                                                 L22
+
+                                                                                                                                                              O N T B A I XO A N H A S                      M23
+                                                                                                                                                             M
+                                                  E21                      A            G21                              I21  LAGOS BRILHANTES                                          K21                 M21
+
+                                                                           C                                                                                                                                     N23
+
+                                                                       F21                           H21                                        J21                                                 L21          N21
+
+           9                                                                                                                                                                                                          O23  P01
+
+                                                                                        G20               I20                                                                           K20                 M20       O18
+
+                                                                       F20                           H20                                        J20                                                 L20          N18
+
+                                                  E21
+
+                                                  E19                                   G19                              I19                                                            K19                 M18
+
+                                   D21
+
+                                   D19                                 F19                           H19                                        J19                       Anzol                     L18
+
+                C21                                                    MAR DO NORTE
+
+                C18                               E18                                   G18               I18                                                                           K18
+
+      A01  B21                                                                                                                                                                                      GIPE 8
+
+           B16                     D18                                 F18                           H18                                        J18
+
+                C16                               E17                                   G17                              I17                                                            K17
+
+                                                                                                                                                                                                    L18
+
+                                   D16                                 F17                           H17                                        J17                                                 L17
+
+                                                                                                                              RIJO                                                           Telha          M18
+
+                                                  E16                                   G16               I16                                                                           K16                 M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101                                             1201                  1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102                                             1202                  1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103                                             1203                  1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104                                             1204                  1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105                                             1205                  1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                                                                         1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                              1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                                                                        O03
+                                               P                                P                                                                                                                                         O23
+
++0                                                                                                                                                                                                                  P01 +0
+                                                                                                                                                                                                                   N
+                                                  ERENO                    H02                              J03                                                    K03                     M03
+                                         F01                               H01                              J02                                                    K02                     M01
+                                         F25                                                                  uzI02
+                                                                                                                                                   Cidade das OndasG01I01             L03                     N03
+                                                        G25                                                                                                                           L02                     N01
+                                                                                                            J01
+                                                                           H25                                                                                     K01                     M25
+                                                                                         I25
+                                                                                                                                                                                      L01                     N23
+                                                                                                            J25
+                                                                                                                                                                   K25
+
+                                                                                                                                                                                      L25

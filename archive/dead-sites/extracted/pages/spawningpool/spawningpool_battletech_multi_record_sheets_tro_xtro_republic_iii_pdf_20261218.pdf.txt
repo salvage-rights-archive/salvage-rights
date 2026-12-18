@@ -1,0 +1,2195 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Republic%20III.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_republic_iii_pdf_20261218.pdf
+TITLE: XTRO Republic III.pdf
+
+INTRODUCTION
+
+                                                                      TO: Paladin Janella Lakewood
+                                                                      FROM: Ghost Knight Richard Martinez
+                                                                      Date: 28 January 3150
+
+                                                                         With the Fortress walls coming down, militaries are in active readiness everywhere. Per your request, my team has continued collating technical
+                                                                  information, specifically examining any new and experimental units that were not covered by the recent 3145 and 3150 readouts.
+
+                                                                         If I may be candid, I believe the RISC experiments were a mistake.
+                                                                         Covertly testing such equipment in the field so quickly might have seemed like a good idea in theory. But in practice I fear it has caused far
+                                                                  more harm than good. At best, it has prompted those powers who managed to salvage RISC equipment to waste their time, resources, and efforts
+                                                                  to progress the technologies. At worst, it has leaked some of our most recent technological advances--no matter how limited they are--to our
+                                                                  nearest enemies.
+                                                                         Thankfully, no one was ever able to completely ascertain the true source of the RISC gear; one of the few successes of the program.
+                                                                  Regardless, the damage is done. I have included a number of reports on some of the equipment's performance and appended a brief overview
+                                                                  of its construction data.
+                                                                         Of greater concern are reports coming in from the Clans, although it is difficult to be completely certain of their veracity. Never ones to stand still
+                                                                  while the maelstrom of war swirls around them, the Clans have clearly been making advancements of their own. Some indications we have received
+                                                                  even suggest a shocking link between Word of Blake and Clan technology that may have started long ago. Meanwhile, the first new WarShip hull since
+                                                                  the Jihad appears to be nearing completion as we speak. While we hope that the full extent of the Clans' experimental projects shown here is not just
+                                                                  the tip of a new technological nightmare, the imminent prospect of facing upgraded Clan WarShips is far more immediate. Assuming these reports
+                                                                  are accurate, our own fleet reserve would be hard pressed to survive against even one upgraded ship, let alone revitalized and expanded Clan navies.
+                                                                         Still, forewarned is fore-armed. As our walls come down, may our forces burst forth fully informed of the dangers they may face, from any of
+                                                                  our potential enemies.
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                         The 'Mechs, combat vehicles, battle armor and aerospace craft described in Experimental Technical Readout: Republic III provide players with a
+                                                                  sampling of the current developments of the Republic and her enemies. The designs featured in this book reflect production units, prototypes and
+                                                                  "one-off" refits.
+
+                                                                         The rules for using 'Mechs, vehicles, battle armor and DropShips in BattleTech game play can be found in Total Warfare, while the rules for their
+                                                                  construction can be found in TechManual. However, the nature of these designs also draws upon the Experimental-level rules presented in Tactical
+                                                                  Operations, Jihad: Final Reckoning and a number of special rules that will appear in the upcoming Interstellar Operations rulebook. As a result, while
+                                                                  their use is entirely appropriate to the nature of 3145-era games, few of the units featured in this volume are considered tournament legal, and their
+                                                                  use in introductory games is discouraged.
+
+                                                                         [Editor's Note: The final version of Interstellar Operations is not yet available at the time of this writing, but players eager to use the advanced Dark
+                                                                  Age-era gear featured in the units within these pages may purchase a special, reduced-price Beta version of IO wherever BattleTech digital products are sold!]
+
+1
+
+
+   INTRODUCTION
+
+   CREDITS                                                                                     Art Direction
+                                                                                                      Brent Evans
+         Project Development                                                                          Assistant Art Director
+                Ray Arrastia                                                                                  Ray Arrastia
+                Johannes Heidler
+                Development Assistance                                                         Production Staff
+                       Herbert A. Beas II                                                             Cover Design and Layout
+                                                                                                             Ray Arrastia
+         BattleTech Line Developer                                                                    Illustrations
+                Randall Bills                                                                                Doug Chaffee
+                Assistant Line Developer                                                                     Stephen Huda
+                       Ben H. Rome                                                                           Duane Loose
+                Products Developer                                                                           Justin Nelson
+                       Ray Arrastia                                                                          Matt Plog
+                                                                                                             David White
+         Primary Writing                                                                              Record Sheets
+                Herbert A. Beas II                                                                           Ray Arrastia
+                William Gauthier                                                                             Sebastian Brocks
+                Johannes Heidler                                                                             Craig Gulledge
+                Luke Robertson                                                                               Johannes Heidler
+                Lance Scarinci                                                                               David Allen Kerber
+                Mike Timbers
+                Chris Wheeler                                                                  Factchecking/Playtesting: Aaron Cahall, Joel Bancroft-Connors, Brian Bunch, William Gauthier,
+                Matthew Wilsbacher                                                       Keith Hann, Johannes Heidler, Jan Prowell, Luke Robertson, Lance Scarinci, Geoff Swift, Mike Timbers,
+                Editing:                                                                 Chris Wheeler, Matthew Wilsbacher, Patrick Wynn.
+                       Herbert A. Beas II
+                                                                                               Dedicated to: Herb Beas, with Happy Birthday wishes from us all! May this serve as a reminder of
+                                                                                         your influence and importance. This book is filled with gadgets and units that--if not directly out of the
+                                                                                         MW DA game--all interconnect in some way with the stories and visions you have given us.
+
+                                                                                         �2015 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Republic Volume III, Classic BattleTech,
+                                                                                         BattleTech, BattleMech, 'Mech and the
+                                                                                      �  Topps logo are registered trademarks and/or
+                                                                                         trademarks of The Topps Company, Inc., in the
+                                                                                         United States and/or other countries. Catalyst  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Game Labs and the Catalyst Game Labs logo
+                                                                                         are trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT026
+
+2
+
+
+   Notos
+
+Field Testing Summation: Production Wheeled QuadVee Chassis                    Type: Notos                                                                        Weapons and Ammo Location      Critical  Tonnage
+Producer/Site: Csesztreg Industriplex Alpha Annex, Csesztreg                   Technology Base: Clan (Advanced)
+Supervising Technician: Technician Factor Matthew                              Tonnage: 60                                                                        Primary Weapons Configuration     2           4
+Project Start Date: 3145                                                       Battle Value: 2,335                                                                                                  1           1
+Non-Production or Recently Introduced Equipment Analysis:                                                                                                         2 Medium Pulse Lasers      RT     1           2
+                                                                                                                                                                                                    2           4
+      Wheeled QuadVee                                                                                                                                             Supercharger               RT     2           2
+
+Overview                                                                                                                                                          Medium Pulse Laser         CT
+      If nothing else, the Notos underscores that Clan Hell's Horses has not
+                                                                               Equipment                                                   Mass                   2 Medium Pulse Lasers      LT
+yet abandoned the QuadVee concept they began working on just over              Internal Structure:                                            3
+fifteen years ago. Once more this machine is the brainchild of the Horses'     QuadVee Conversion Eqpt:              Endo Steel               6                   Targeting Computer         LT
+Technician Factor Matthew, whose first QuadVee prototype, the Boreas,          Engine:                                                      9.5
+ushered in a line of these hybrid 'Mech-tanks to mixed reviews.                                                        300 XL                                     Alternate Configuration A
+                                                                                      Walking MP:                         5                   0
+      In a society best known for rewarding only the best, it often boggles           Running MP:                         8                   3                   HAG 20                     RT  6         10
+the mind to see how lackluster units manage to survive, especially now                Jumping MP:                         0                   4
+that war has again returned to the Inner Sphere on every front. But not only          Wheeled Cruise MP:                  6                 12.5                  Ammo (HAG) 12              CT  2         2
+has the QuadVee survived, the Notos demonstrates that the concept is fast             Wheeled Flank MP:                   9      Armor
+evolving into something that could be more than just a gimmick used to         Heat Sinks (Laser):                               Value                            2 ER Small Lasers          LT  2         1
+trick unsuspecting opponents.                                                  Gyro:                                   10 [20]      8
+                                                                               Cockpit:                                            30                             Battle Value: 1,528
+      Named for the Greek god of the south wind--following the Clan            Armor Factor:                             200       10
+custom of naming combat vehicles after various mythological deities--                                                 Internal     21                             Alternate Configuration B
+the Notos is a unique departure among the QuadVees seen to date. Built                Head                            Structure     7
+from the ground up as a final production machine, it has a sleeker, more              Center Torso                                 24                             LRM 15                     RT  2         3.5
+"finished" look than the others of its kin, and is as reconfigurable as any           Center Torso (rear)                 3        24
+OmniMech. But it excels is in its vehicular mode, where it actually gains             R/L Torso                           20                                      Ammo (LRM) 16              RT  2         2
+mobility over its quad 'Mech form by using wheels in place of track units.            R/L Torso (rear)
+                                                                                      R/L Front Legs                      14                                      2 ER Medium Lasers         CT  2         2
+      MechWarriors who fail to appreciate the nuances of vehicle combat               R/L Rear Legs
+would be surprised to face a Notos in battle. Its 'Mech-mode speed is typical                                             14                                      LRM 15                     LT  2         3.5
+of most Clan heavyweights, but after a quick transformation the Notos                                                     14
+becomes twenty percent faster and gains the ability to dart behind lower                                                                                          Ammo (LRM) 16              LT  2         3.5
+cover. If the firefight is happening on pavement--such as inside an urban
+environment or on the tarmac of a spaceport--the Notos becomes even                                                                                               Battle Value: 1,877
+faster, matching speeds typically found in hovercraft and scout 'Mechs.
+                                                                                                                                                                  Alternate Configuration C
+      This speed-boosting feature has already secured the Notos a place
+in several of the Horses' Ranger and Cavalry Clusters, though we estimate                                                                                         Imp. Heavy Medium Laser RT     2         1
+that only twenty or so of these machines have actually rolled off the Horses'
+factory lines.                                                                                                                                                    SRM 6                      RT  1         1.5
+
+                                                                                                                                                                  Ammo (SRM) 15              RT  1         1
+
+                                                                                                                                                                  Anti-Personnel Gauss Rifle RT  1         .5
+
+                                                                                                                                                                  ECM Suite                  RT  1         1
+
+                                                                                                                                                                  SRM 6                      CT  1         1.5
+
+                                                                               Weight and Space Allocation                                                        Ammo (AP Gauss) 40         CT  1         1
+
+                                                                               Location                    Fixed                 Spaces Remaining                 Imp. Heavy Medium Laser LT     2         1
+                                                                                                                                           0
+                                                                               Head             QuadVee Cockpit                            2                      SRM 6                      LT  1         1.5
+                                                                                                                                           6
+                                                                               Center Torso                None                                                   Ammo (SRM) 15              LT  1         1
+                                                                                                                                           7
+                                                                               Right Torso                 2 Engine                                               Anti-Personnel Gauss Rifle LT  1         .5
+                                                                                                                                           0
+                                                                                                4 Endo Steel                                                      Active Probe               LT  1         1
+                                                                                                                                           0
+                                                                               Left Torso                  2 Engine                                               Light TAG                  LT  1         .5
+                                                                                                                                           0
+                                                                                                3 Endo Steel                                                      Battle Value: 1,632
+                                                                                                                                           0
+                                                                               Right Front Leg             Wheels
+
+                                                                                                Conversion Equipment                                              Alternate Configuration D
+
+                                                                               Left Front Leg              Wheels                                                 2 Laser Heat Sinks         RT  4         2
+
+                                                                                                Conversion Equipment                                              2 ER Large Lasers          CT  2         8
+
+                                                                               Right Rear Leg              Wheels                                                 Targeting Computer         LT  2         2
+
+                                                                                                Conversion Equipment                                              Laser Heat Sink            LT  2         1
+
+                                                                               Left Rear Leg               Wheels                                                 Battle Value: 1,865
+
+                                                                                                Conversion Equipment
+
+                                                                               Notes: *Wheels take up 1 critical slot in each leg. Features the following Design
+                                                                               Quirks: No Ejection System, Non-Standard Parts.
+
+                                                                               Fixed Equipment  Location Critical Tonnage
+                                                                               Wheels
+                                                                                                            *        4           9
+
+3
+
+
+      Notos
+
+4
+
+
+   Parash 3
+
+Field Testing Summation: Production Parash Hybrid Refit                Type: Parash 3
+Producer/Site: Unknown                                                 Technology Base: Mixed Clan (Experimental)
+Supervising Technician: Unknown                                        Tonnage: 35
+Project Start Date: ca. 3083                                           Battle Value: 1,753
+Non-Production or Recently Introduced Equipment Analysis:
+                                                                       Equipment                   245 XL                   Mass
+      Interface Cockpit                                                Internal Structure:            7                      3.5
+                                                                       Engine:                       11                       6
+Overview                                                                                              7
+      [The appearance of the Ryoken III--later in this report--              Walking MP:                                      0
+                                                                             Running MP:           10 [20]                    0
+thoroughly shocked me. How could any tie exist between the Word,             Jumping MP:                                      4
+gone for more than sixty years, and the Wolves? I researched older     Heat Sinks:                   112                      7
+reports in an effort to find some clues, and stumbled upon a lead      Gyro (None):               Internal         Armor
+in Hoft's 3085 readout. Johnson cross-checked Crow's findings and      Cockpit (Interface, IS):   Structure        Value
+supplied the following.--RM]                                           Armor Factor:                                  9
+                                                                                                      3              16
+      Investigation of combat data on the Parash suggests that the           Head                    11               5
+secret to the Clan interface cockpit has been hidden in plain sight          Center Torso                            10
+for decades. It seems that there was a good reason why the Hell's            Center Torso (rear)      8               3
+Horses fielded a scout 'Mech that looked so much like a ProtoMech.           R/L Torso                               12
+                                                                             R/L Torso (rear)         6              16
+      As early as 3086, a holovid of a skirmish on Hermagor                  R/L Arm                  8
+between the 888th Mechanized Assault Cluster and the Dominion's              R/L Leg
+Eighteenth Battle Cluster clearly showed a Parash with a different
+head assembly from the basic model. This machine moved                 Weapons and Ammo Location             Critical  Tonnage
+extraordinarily smoothly, projecting the organic fluidity usually                                               2           6
+associated with ProtoMechs, thus contributing to some of the early     Large Pulse Laser          RA            2           2
+misidentifications. But, evidently, the Parash was tailor-made to                                               3           2
+support the radical new piloting option from the beginning. [This      Angel ECM Suite            CT            1           1
+would be a feasible explanation for the Horses designing yet another                                            2           1
+light `Mech, despite already producing new Vixens and Locust IICs at   Bloodhound Active Probe (IS) CT          1          .5
+the time.--RM]                                                                                                  1          .5
+                                                                       TAG                        LA            1          .5
+      The vid footage also supported the hypothesis that the Parash                                             2           1
+was an EI-driven 'Mech. When hit in the torso by autocannon fire,      Jump Jets                  RL
+the Parash's left hand clutched at the impact area--as a human
+might instinctively do for a physical wound. The 'Mech then quickly    Jump Jet                   RT
+rebalanced, jettisoned its main weapon and fled, in truly atypical
+Clan behavior. The amalgamation of machine and pilot could have        Jump Jet                   CT
+created a drive for self-preservation, which may be the reason why
+no salvage--and with it, further intel reports--was ever recovered     Jump Jet                   LT
+in all these years.
+                                                                       Jump Jets                  LL
+      Of course, the non-confrontational use of the machine may
+have been entirely conducive to its role as scout. Another incidental  Notes: Features the following Design Quirks: Jettison-Capable
+report of a successful anti-pirate action--this one on Nyserta in            Weapon (Large Pulse Laser), Narrow/Low Profile, Non-
+3094--showed a Parash easily discovering a lurking SRM carrier               Standard Parts.
+that was blocking sensor data with its ECM, and tagging it for quick
+destruction by artillery. Given that the 'Mech appeared otherwise
+unmodified, the mass saved by removal of its three-ton gyroscope
+could have enabled the inclusion of an updated sensor package.
+
+      [These snippets give us a very strong sense of the "when"; the
+"how" of a Word project's sudden adaptation by a distanced Clan
+remains unsolved.--RM]
+
+5
+
+
+   Goshawk II RISC
+
+Field Testing Summation: Customized Goshawk II Hybrid Refit                    Type: Goshawk II RISC                                      Weapons and Ammo Location         Critical  Tonnage
+Producer/Site: Republic Institute of Strategic Combat Proving                  Technology Base: Mixed Clan (Experimental)                                                      2           5
+Egalit� / Sandhurst, Terra                                     Ground          Tonnage: 45                                                Streak LRM 10     RA                 1           1
+Supervising Technician: Harold `Harvey' Nova Cat                               Battle Value: 1,886                                                                             1           2
+Project Start Date: 3136                                                                                                                  Ammo (Streak) 12  RA                 3           4
+Non-Production or Recently Introduced Equipment Analysis:                                                                                                                      1           3
+                                                                                                                                          Emergency Coolant System (IS) CT     1           1
+      RISC Emergency Coolant System                                                                                                                                            3         1.5
+      XXL Engine                                                                                                                          Improved Heavy Large Laser LT        1          .5
+                                                                                                                                                                               3         1.5
+                                                                               Equipment                                            Mass  Plasma Cannon     LA
+                                                                               Internal Structure:                                   2.5
+                                                                               Engine:                    Endo Steel                 7.5  Ammo (Plasma) 10  LA
+                                                                                                           315 XXL
+                                                                                     Walking MP:               7                      1   Jump Jets         RT
+                                                                                     Running MP:               11                     4
+                                                                                     Jumping MP:               7                      3   Jump Jet          CT
+                                                                               Heat Sinks:                  11 [22]                  7.5
+Overview                                                                       Gyro:                                       Armor          Jump Jets         LT
+      The operational shortcomings of the Goshawk II 4 led RISC engineers      Cockpit:                       144          Value
+                                                                               Armor Factor (Ferro):       Internal           9           Notes: Features the following Design Quirks: Combat Computer, Cooling
+to utilize the 'Mech as a test chassis for their new emergency coolant                                     Structure         20                 System Flaws, Prototype.
+system. Developed shortly after Clan Sea Fox won the production rights               Head                                     7
+and began to market the Goshawk II Sphere-wide, the model was rapidly                Center Torso              3             16
+purchased by RAF procurement officers. By the time MechWarriors in the               Center Torso (rear)       14             6
+field determined it suffered from potentially crippling heat problems, the           R/L Torso                               12
+first full shipment of Goshawk II 4s had already been paid for and issued            R/L Torso (rear)          11            20
+to units throughout the Republic. Reassigned to veterans serving on the              R/L Arm
+Capellan front, the 'Mech has proven an effective raider in hands steady             R/L Leg                   7
+enough to avoid redlining its temperamental cooling systems.                                                   11
+
+      RISC technicians immediately ran into trouble installing the ECS in
+the first test unit. When redesigning the Goshawk II to accept an XXL fusion
+engine, Sea Fox scientists had stripped out the existing coolant system
+for an advanced proprietary design intended to more evenly distribute
+the increased heat output from the bulky new reactor. Several months
+passed before RISC was able to get the special computer controlling the
+Goshawk's heat exchangers to properly interface with the emergency
+coolant release systems.
+
+      The removal of one of the 'Mech's heat sinks, along with a ton of
+plasma ammo, to make room for the new system actually exacerbated heat
+problems, but the tight confines of the Goshawk II's interior left engineers
+with no other options save gutting the unit and rebuilding it from scratch.
+
+      RISC converted four Goshawk IIs in 3136, which were immediately
+issued to strike teams for field testing outside the Fortress. While the ECS
+had performed well in controlled testing, live fire trials proved disastrous.
+Three of the test units were destroyed within three months, two from
+catastrophic failure of their own coolant system. After-action reports
+revealed that normally cautious pilots became cocky as the ECS initially
+countered massive heat-spikes with relative ease. Encouraged to stay in the
+thick of the fighting by low temperature readouts, the MechWarriors were
+caught unaware when the increased strain on the Goshawk's sinks resulted
+in explosive rupturing of the 'Mech's coolant lines. RISC shelved further
+development of the emergency coolant system shortly after. Thanks to the
+use of Sea Fox component codes stamped on the ECS, the remains of a
+destroyed test unit uncovered by the media were assumed to be prototype
+developed by the 'Mech's original manufacturer and were never traced
+back to the RAF.
+
+6
+
+
+   OSP-36 Osprey
+
+Field Testing Summation: Production Osprey Refit                                 Type: Osprey
+Producer/Site: Skobel MechWorks, Terra                                           Technology Base: Inner Sphere (Advanced)
+Supervising Technician: Joely Wallis                                             Tonnage: 55
+Project Start Date: 3139                                                         Battle Value: 1,450
+Non-Production or Recently Introduced Equipment Analysis:
+                                                                                 Equipment                  Endo Steel              Mass
+      Advanced Point Defense System                                              Internal Structure:          220 XL                  3
+      Radical Heat Sink System                                                   Engine:                         4                    5
+                                                                                                                 6
+Overview                                                                               Walking MP:               4                    0
+      The deployment of the Advanced Point Defense System (APDS) to the                Running MP:            10 [20]                 3
+                                                                                       Jumping MP:                                    3
+RAF armory has been atypical in that it took a relatively long to be installed   Heat Sinks:                    176                   11
+on a line BattleMech. Instead, the Aegis battle armor has been protecting        Gyro:                       Internal      Armor
+the Ares tripod since its introduction, and soon afterward, the Padilla Anti-    Cockpit:                    Structure     Value
+Missile Tank was deployed in battle support of the late-3130s false flag raids.  Armor Factor:                                9
+But a concurrent Jackalope test bed never gained production readiness.                                           3           30
+[How several specimens were then deployed on the mercenary circuit in former           Head                      18           5
+Republic prefectures remains a mystery. VCI feigned innocence when queried             Center Torso                          22
+and the identified units' destruction ranked high among objectives of covert           Center Torso (rear)       13           4
+operations outside of the Fortress walls.--RM]                                         R/L Torso                             16
+                                                                                       R/L Torso (rear)          9           24
+      The RAF only finally introduced an APDS-equipped BattleMech into                 R/L Arm                   13
+their lines at the start of the last decade, choosing to accept the Osprey for         R/L Leg
+adaptation as such a bodyguard unit. With its robust arsenal, it was deemed
+combat-effective even when almost fifteen percent of its total mass was          Weapons and Ammo           Location  Critical  Tonnage
+devoted to dual advanced point defense systems. The needed mass was              ER Medium Laser                RA       1           1
+gained by replacing its Gauss rifle with an ER PPC and a radical heat sink       APDS                           RA       2           3
+system. The astounding success of this variant is only marred by a flaw          Ammo (APDS) 12                 RA       1           1
+in the tertiary weaponry. Moving the ER medium lasers to the arm tips,           ER PPC                         RT       3           7
+in order to free the physical space for the underwing APDS, should have          Radical Heat Sink System       RT       3           4
+been a cosmetic technicality, especially when the OSP-15/25 refits already       MML 7                          LT       4         4.5
+did so without a hitch. It is possible that the heavier defense systems are      Ammo (MML) 34/28               LT       2           2
+overtaxing the wing mounts, as the medium lasers seem to aim off-target          CASE                           LT       1          .5
+from time to time. Since the OSP-36's main role is a defensive one, this glitch  ER Medium Laser                LA       1           1
+has not yet been followed up on and techs are left to reset the O/P 1078 in      APDS                           LA       2           3
+the hope that the problem will fix itself.                                       Ammo (APDS) 12                 LA       1           1
+                                                                                 Jump Jet                       RT       1          .5
+      In RAF ranks, APDS-equipped Ospreys have only seen action on               Jump Jets                      CT       2           1
+Epsilon Eridani. Outside of the former Fortress walls, they were deployed        Jump Jet                       LT       1          .5
+only with Stone's Covenant in significant numbers and got a chance to
+shine on Acamar. When the forces tasked with taking the city of Huss broke       Notes: Features the following Design Quirks: Inaccurate Weapon (ER
+through the Osz Forest, they ran into a retreating company of Canopian                 Medium Lasers), No/Minimal Arms.
+Lancers. Accepting their doom, the defending BattleMechs sought to sell
+themselves dearly, deliberately targeting lance leaders. At one stage, the
+Covenant battalion commander's Gallant ran into a Shen Yi that unloaded
+its MRMs. Two close and alert Ospreys immediately engaged an accurate
+APDS crossfire--the last missile detonated harmlessly mere meters from a
+very alarmed commander's canopy.
+
+      When lifting off for Ningpo, the Covenant relayed back their praise
+for Skobel's newest creation.
+
+7
+
+
+   Ryoken III-XP (Skinwalker)
+
+Field Testing Summation: Prototype Hybrid Chassis                               Type: Skinwalker                                                  Weapons and Ammo Location      Critical  Tonnage
+Producer/Site: Kali-Yama Weapon Industries / Kalidasa (presumed)                Inner Sphere Designation: Ryoken III-XP
+Supervising Technician: Unknown                                                 Technology Base: Mixed Clan (Experimental)                        Primary Weapons Configuration     3           6
+Project Start Date: ca. early 3140s                                             Tonnage: 55                                                                                         2           2
+Non-Production or Recently Introduced Equipment Analysis:                       Battle Value: 3,013                                               ER Large Pulse Laser       RA     1         1.5
+                                                                                                                                                                                    2           1
+      Interface Cockpit                                                                                                                           ER Medium Pulse Laser      RA     2           2
+                                                                                                                                                                                    1         1.5
+Overview                                                                                                                                          SRM 6                      RT     2           1
+      This OmniMech is a warning of what may come. As the Fortress walls                                                                                                            3           6
+                                                                                                                                                  Double Heat Sink           RT     2           2
+have dropped, our enemies now train their sights on our gates. We have
+two, possibly three, hostile Clans at our door, and they have not been idle.    Equipment                                                Mass     Ammo (SRM) 30              CT
+                                                                                Internal Structure:                                         3
+      With the success of the latest generation of Mad Cats and Vultures,       Engine:                            Endo Steel                     SRM 6                      LT
+it's only logical that other beloved OmniMechs get their due. Dubbed the                                             330 XL               12.5
+Ryoken III, this beast seems an odd choice for the Wolves over one of their            Walking MP:                    6 (7)                       Double Heat Sink           LT
+homegrown designs, and suggests a possible Snow Raven link. [One Clan                  Running MP:                    9 (11)                1
+fielding it is bad enough; two I don't want to think about.--RM]                       Jumping MP:                      0                   0     ER Large Pulse Laser       LA
+                                                                                Heat Sinks:                          11 [22]                4
+      The Wolves are breaking a lot of rules with this upgrade. The Clans       Gyro (None):                                              11.5    ER Medium Pulse Laser      LA
+have avoided triple strength myomers for a century, but it seems Khan           Cockpit (Interface):                   161     Armor
+Ward is embracing his Spheroid side. Physical combat is still frowned upon      Armor Factor (Lamellor):            Internal   Value              Alternate Configuration A
+among the Clan, but the speed benefits of heated TSM have caught on.                                                Structure     9
+This new Ryoken III can run down all but the fastest scouts, while shredding           Head                                      24               ER Large Laser             RA  1         4
+larger foes almost as an afterthought.                                                 Center Torso                     3         6
+                                                                                       Center Torso (rear)              18       21               2 ER Medium Lasers         RA  2         2
+      Only a few prototypes have been encountered to date, in multiple                 R/L Torso                                  5
+configurations--suggesting the Wolves are still experimenting. Most                    R/L Torso (rear)                 13       16               Double Heat Sink           RA  2         1
+configurations mimic traditional Ryoken payloads, using proven equipment               R/L Arm                                   19
+to ease MechWarriors into their new ride, but a headhunter variant                     R/L Leg                          9                         3 ER Small Lasers          RT  3         1.5
+mounting TSEMP was spotted on Wyatt. Another radical variant pairs                                                      13
+a bombast laser and Clan rotary autocannon with a 'Mech-sized lance,                                                                              Radical Heat Sink System CT    3         4
+making full use of its myomers. We suspect, however, that hardliners within
+the Clan will prevail upon their kin to remove such "wasteful" weaponry                                                                           3 ER Small Lasers          LT  3         1.5
+from whatever production versions of this machine may follow.
+                                                                                                                                                  ER Large Laser             LA  1         4
+      The most distressing report comes from Kalidasa, where a raid by
+Remnant troops to test the Wolves' state of readiness first encountered the                                                                       2 ER Medium Lasers         LA  2         2
+Ryoken III-XP in 3148. The new 'Mech's speed and Ferro-Lamellor armor gave
+Captain Gyles fits, until a lucky shot from his Marauder's PPC crippled the                                                                       Targeting Computer         LA  3         3
+Ryoken's engine. The 'Mech's cockpit disgorged not a half-naked, cooling
+jacket-clad MechWarrior, but an armored trooper who immediately opened                                                                            Battle Value: 3,777
+fire with AP weapons before fading into the smoke. Examination of Gyles'
+battleROM confirmed a terrifying prospect: these OmniMechs are using an                                                                           Alternate Configuration B
+interface cockpit similar to the "Machina Domini" system deployed by the
+Word of Blake at the end of their Jihad.                                                                                                          3 Imp. Heavy Medium Lasers RA  6         3
+
+      [Devlin Stone himself has demanded to know where the Wolves got this      Weight and Space Allocation                                       Ammo (Ultra) 15            RT  3         3
+technology. The Parash theory only yields tentative answers, and Republic
+intelligence has made capturing an intact Ryoken III-XP a high priority. --RM]  Location                    Fixed              Spaces Remaining   CASE II                    RT  1         .5
+                                                                                                                                         0
+                                                                                Head         Interface Cockpit                           3        Imp. Heavy Medium Laser CT     2         1
+                                                                                                                                         4
+                                                                                Center Torso 3 Triple-Strength Myomer                             ECM Suite                  CT  1         1
+                                                                                                                                         3
+                                                                                Right Torso                 2 XL Engine                           Imp. Heavy Medium Laser LT     2         1
+                                                                                                                                         5
+                                                                                             6 Ferro-Lamellor                            6        Supercharger               LT  1         1.5
+                                                                                                                                         0
+                                                                                Left Torso                  2 XL Engine                  0        Ultra AC/20                LA  8         12
+
+                                                                                                            7 Endo Steel                          Battle Value: 3,613
+
+                                                                                Right Arm    3 Triple-Strength Myomer                             Alternate Configuration C
+
+                                                                                Left Arm     2 Ferro-Lamellor                                     TSEMP Cannon (IS)          RA  5         6
+
+                                                                                Right Leg    2 Ferro-Lamellor                                     3 ER Medium Lasers         RT  3         3
+
+                                                                                Left Leg     2 Ferro-Lamellor                                     Targeting Computer         CT  3         3
+
+                                                                                Notes: Features the following Design Quirks: Non-Standard Parts.  3 ER Medium Lasers         LT  3         3
+
+                                                                                                                                                  ATM 9                      LA  4         5
+
+                                                                                                                                                  Ammo (ATM) 21              LA  3         3
+
+                                                                                                                                                  Battle Value: 4,387
+
+                                                                                                                                                  Alternate Configuration D
+
+                                                                                                                                                  ER Medium Laser            RA  1         1
+
+                                                                                                                                                  Lance (IS)                 RA  3         3
+
+                                                                                                                                                  Bombast Laser (IS)         RT  3         7
+
+                                                                                                                                                  2 ER Micro Lasers          CT  2         .5
+
+                                                                                                                                                  2 ER Small Lasers          LT  2         1
+
+                                                                                                                                                  Rotary AC/2                LA  4         8
+
+                                                                                                                                                  Ammo (RAC) 90              LA  2         2
+
+                                                                                                                                                  CASE II                    LA  1         .5
+
+                                                                                                                                                  Battle Value: 2,483
+
+8
+
+
+      Ryoken III-XP (Skinwalker)
+
+9
+
+
+    LMT-2D Lament
+
+Field Testing Summation: Production Lament Variant                               Type: Lament                                             Weapons and Ammo          Location  Critical  Tonnage
+Producer/Site: Skobel MechWorks, Terra                                           Technology Base: Inner Sphere (Advanced)                 Heavy PPC                     RA       4          10
+Supervising Technician: Charles Potts                                            Tonnage: 65                                              ER Medium Laser               RT       1           1
+Project Start Date: 3147                                                         Battle Value: 2,044                                      Radical Heat Sink System      RT       3           4
+Non-Production or Recently Introduced Equipment Analysis:                                                                                 Drone Command Console         H        1           2
+                                                                                 Equipment                    Endo Steel            Mass  ER Medium Laser               LT       1           1
+      Drone Command Console                                                      Internal Structure:            325 XL               3.5  Angel ECM Suite               LT       2           2
+      Radical Heat Sink System                                                   Engine:                           5                  12  Heavy PPC                     LA       4          10
+                                                                                                                   8
+Overview                                                                               Walking MP:                 0                  2   Notes: Features the following Design Quirks: Multi-Track, Protected
+      Solaris VII's arenas have been the Inner Sphere's technological                  Running MP:              12 [24]               2         Actuators, Difficult to Maintain, Non-Standard Parts.
+                                                                                       Jumping MP:                 XL                 3
+proving ground for nearly a century, and neither HPG failures nor Clan           Heat Sinks:                                        12.5
+Wolf's occupation have done much to change this. Even though the RISC            Gyro:                            211      Armor
+program ultimately proved a failure, the RAF continued to see the merit of       Cockpit:                      Internal    Value
+clandestinely testing cutting edge gear in live-fire actions beyond the Wall.    Armor Factor (Light Ferro):   Structure      9
+The plan was audacious; through front companies, bribes, and the judicious                                                   33
+use of Ghost Knights as combatants, the Republic surreptitiously maintains             Head                        3          9
+complete control of any of its proprietary equipment.                                  Center Torso                21        22
+                                                                                       Center Torso (rear)                    8
+      The latest project's test case, the Drone Command Console, surpassed             R/L Torso                   15        20
+all expectations. In 3146, it was tested in an off-circuit tag team tournament,        R/L Torso (rear)                      30
+both by utilizing an Andurien front company and Ghosts posing as "free                 R/L Arm                     10
+agents". Both of the test units--a modified Phoenix Hawk and a similarly               R/L Leg                     15
+modified Watchman--performed extremely well, directing their connected
+drone 'Mechs to reckless attacks that shocked their opponents. In due time,
+the Drone Command Console was deemed ready for production. Skobel
+was quick to seize the opportunity to integrate the system into the most
+prevalent model of the Lament.
+
+      In order to install the new electronics, including the ostensibly
+requisite Angel ECM suite, Skobel's engineers had to make difficult choices.
+The least odious compromise called for most of the weight savings to come
+at the expense of heat sinks, though this necessitated a greater reliance on
+the Radical Heat Sink System. Tests demonstrated a failure rate comparable
+to the LMT-2R, which was deemed "acceptable enough." MechWarriors are
+still actively discouraged from "button mashing" outside of the direst of
+circumstances.
+
+      Drawbacks aside, Colonel Kogara's interest in this 'Mech's unique
+capabilities led Stone's Fury to requisition the bulk of the initial production
+run. Training scenarios have been based on the Solaris VII experiences and
+are geared toward the LMT-2D bringing small drones like the Celerity into
+a close support role for accompanying conventional forces. For the most
+part, these scenarios have shown promise, though battle armor troops are
+balking at using the OmniMech drone for rapid, targeted deployment, with
+"suicidal" still being a common remark.
+
+      The tightened restrictions on already-limited drone deployment
+outside of the Prefecture in the early 3140s have meant that this newest
+Lament has not seen action beyond the Wall as of yet. This is likely to change
+in the near future.
+
+10
+
+
+    TRK-4V Triskelion
+
+Field Testing Summation: Prototype Hybrid Tripod Chassis                   service. Equally satisfying to the Triskelion's performance was the
+Producer/Site: Rhodes Foundry / Devil's Rock                               intercepted chatter from the raid. More than a few Capellans
+Supervising Technician: Liza Viertel                                       reported an oddly configured 'Mech "dancing with unnerving
+Project Start Date: 3146                                                   grace" across the battlefield. We can only hope that all our foes are
+Non-Production or Recently Introduced Equipment Analysis:                  just as rattled by these unique machines.
+
+      Tripod
+
+Overview                                                                   Type: Triskelion
+      Successful raids across the Wall have proven the value of the        Technology Base: Mixed Inner Sphere (Advanced)
+                                                                           Tonnage: 75
+Ares and Poseidon and their three-legged locomotion to RAF. The            Battle Value: 2,837
+bizarre configuration lends a surprising level of maneuverability
+to these otherwise plodding behemoths. It was only a matter of             Equipment                  Endo-Composite           Mass
+time before our commanders were salivating at the concept of a             Internal Structure:            375 XL (C)            6.5
+comparatively smaller, faster Tripod. After a brief series of meetings,    Engine:                             5               19.5
+RAF Procurement returned to Terra anticipating a ground-breaking                                               8
+new machine. The Rhodes Foundry team left the meetings with                      Walking MP:                   0                 5
+parameters for the first heavy Tripod BattleMech and carte blanche               Running MP:                15 [30]              4
+selecting construction materials and armament.                                   Jumping MP:                                     4
+                                                                           Heat Sinks (C):                    259              13.5
+      [This is exactly the kind of thing that I was talking about before!  Gyro:                           Internal   Armor
+Even with the best efforts at misdirection at our disposal, testing        Cockpit:                        Structure  Value
+enhanced equipment in what amounts to a cesspool of Inner Sphere           Armor Factor (Ferro, C):                      9
+intrigue now operating under Clan control--even if it's only in the off-                                       3        35
+circuit Games--just boggles my mind. I can't believe such a project              Head                          23       10
+was approved, let alone got this far! -RM]                                       Center Torso                           24
+                                                                                 Center Torso (rear)           16        8
+      Not surprisingly the project's greatest hurdle proved to be the            R/L Torso                              24
+specialized chassis. Engineers had enormous difficulty synching                  R/L Torso (rear)              12       31
+the unnatural limb arrangement to a more nimble gait. Field                      R/L Arm                       16
+testing revealed numerous flaws in the prototypes: some simply                   R/C/L Leg
+proved too ungainly on uneven terrain. On at least one occasion,
+the prototype tripped on its own legs as the test pilots attempted         Weapons and Ammo           Location  Critical   Tonnage
+to bring it up to full speed. A stable configuration was developed         2 ER Medium Lasers (C)         RA       2            2
+only after appreciable delays and numerous injuries.                       LRM 15 (C)                     RT       2          3.5
+                                                                           Artemis V FCS (C)              RT       2          1.5
+      Now that the major gremlins have been purged from the                Ammo (LRM) 16                  RT       2            2
+Republic's newest Tripod, the first handmade Triskelions are               CASE II                        RT       1            1
+moving off Devil's Rock. Lacking a dedicated line of its own,              Targeting Computer             H        1            1
+plans are being drawn up to add on to the Rhodes Foundry Mars              Guardian ECM Suite             CT       2          1.5
+facility. Given that this new manufacturing center hasn't even             LRM 15 (C)                     LT       2          3.5
+broken ground, it will be some time before production meets                Artemis V FCS (C)              LT       2          1.5
+satisfactory levels. Even then the Triskelion's superheavy brethren        Ammo (LRM) 16                  LT       2            2
+may take priority.                                                         CASE II                        LT       1            1
+                                                                           2 ER Medium Lasers (C)         LA       2            2
+      The small number of available Triskelions have been assigned
+to the Sixteenth Hastati Sentinels for training and final field trials.    Notes: Features the following Design Quirks: Distracting, Difficult
+As of this report, they've only been on one foray beyond the Wall,               Ejection, Prototype.
+first taking hostile fire as part of a larger force raiding Ruchbah in
+late 3148. The new 'Mechs performed admirably, each claiming
+several destroyed or disabled 'Mechs and combat vehicles of the
+First Liao Guards. The only consistent complaint from the crews
+was spotty functionality of the Artemis V FCS. Rhode's techs are
+already working to diagnose the issue before more examples enter
+
+11
+
+
+    UABM-2R Lich
+
+Field Testing Summation: Production Hybrid Chassis                             Type: Lich                                                Weapons and Ammo             Location  Critical  Tonnage
+Producer/Site: RAF Manufacturing Center Providence / Terra                     Technology Base: Mixed Inner Sphere (Advanced)            ER Large Laser (C)               RT       1           4
+Supervising Technician: Dr. Christopher Chapman                                Tonnage: 90                                               Light Gauss Rifle                RT       5          12
+Project Start Date: 3140                                                       Battle Value: 1,719                                       CASE II                          RT       1           1
+Non-Production or Recently Introduced Equipment Analysis:                                                                                HarJel II Repair System (C)      RT       1           2
+                                                                               Equipment                  Endo-Composite           Mass  Angel ECM Suite                  H        2           2
+      HarJel II Repair Systems                                                 Internal Structure:              270 XL               7   Drone Operating System           CT       1         9.5
+                                                                               Engine:                             3                7.5  HarJel II Repair System (C)      CT       1           2
+Overview                                                                                                           5                     ER Large Laser (C)               LT       1           4
+      Running increasingly low on qualified MechWarriors, the Word of                Walking MP:                   0                 0   Light Gauss Rifle                LT       5          12
+                                                                                     Running MP:                10 [20]              3   CASE II                          LT       1           1
+Blake turned to robotic drone BattleMechs to boost ground defenses in                Jumping MP:                                     2   HarJel II Repair System (C)      LT       1           2
+the Terran system. While the Revenant was the most common of the drones        Heat Sinks:                        272                17  Ammo (Light Gauss) 16           RFL       1           1
+encountered during the fighting for Terra, Luna and Mars, the heavyweight      Gyro:                           Internal   Armor          Ammo (Light Gauss) 16           LFL       1           1
+Lich was deployed in limited numbers alongside it. Where the lighter           Cockpit (Small, Drone):         Structure  Value
+Revenant was designed to counter enemy infantry, the Lich was built to         Armor Factor:                                 9           Notes: Features the following Design Quirks: Modular Weapons, Difficult
+counter 'Mechs. After the enactment of the Fortress protocols, and the                                             3        41                 to Maintain.
+successful redevelopment and deployment of the Revenant, the Providence              Head                          29       12
+facilities adapted the Lich for Republic use.                                        Center Torso                           29
+                                                                                     Center Torso (rear)           19        8
+      Acting like the Revenant's bigger, meaner brother, the new Lich has            R/L Torso                              34
+several advantages over its original incarnation. Despite the newly-produced         R/L Torso (rear)              19       34
+drone Revenants being less susceptible to hostile countermeasures, they              R/L Front Leg                 19
+can occasionally be immobilized by newer ECM. As such, the Lich builds on            R/L Rear Leg
+the lessons learned with the Zephyr, and mounts an Angel ECM to counter
+enemy suites. CASE II systems in each torso redirect damage from exploding
+Gauss capacitor banks away from the delicate XL engine shielding, while
+extra armor makes it slightly more resilient than its predecessor. HarJel II
+repair systems in all three torso segments further adds to this resiliency,
+quickly "healing" the damage from lighter hits, and lessening the impact
+of larger ones. Unfortunately, the extended up-time in the field is offset by
+increased maintenance difficulty when off it.
+
+      Theorists have postulated that it would be possible to regenerate
+the Lich's armor by subjecting it to many low caliber hits, which would
+trigger the HarJel systems to repair more armor than was damaged.
+However, given the need to withdraw the unit from combat, the
+difficulty in targeting specific areas without damaging others, and the
+time required, these claims have been dismissed.
+
+      These refinements are not without detriments. Material requirements
+mean the Lich costs nearly eight times as much as the Revenant. Given that
+one function of the drones was to be a cheap replacement for manned
+units, the project has failed in that regard. Scarce Clan-spec components
+could hinder the project further, but the usage of modular mounting
+systems mitigates this problem by allowing for quicker-than-normal
+replacement or exchange of equipment and facilitating field refits if Clan
+weapons are unavailable.
+
+12
+
+
+    Padilla Anti-Missile Tank
+
+Field Testing Summation: Production Padilla Refit                              Type: Padilla                                   Weapons and Ammo    Location  Tonnage
+Producer/Site: Aldis Industries / Terra                                        Technology Base: Inner Sphere (Advanced)        Gauss Rifle           Turret      15
+Supervising Technician: Captain Roderick Smith                                 Movement Type: Wheeled                          Ammo (Gauss) 16       Body         2
+Project Start Date: 3134                                                       Tonnage: 55                                     Targeting Computer    Body         4
+Non-Production or Recently Introduced Equipment Analysis:                      Battle Value: 1,155                             2 APDS                Turret       6
+                                                                                                                               Ammo (APDS) 24        Body         2
+      Advanced Point Defense System                                            Equipment                                 Mass  Guardian ECM Suite    Body       1.5
+                                                                               Internal Structure:                        5.5
+Overview                                                                       Engine:                       145           6
+      With the Aegis battle armor proving the utility of the Advanced Point                             Light Fusion
+                                                                                     Type:                                 0
+Defense System, RAF High Command wanted to move ahead with the                       Cruise MP:               3            3
+original RISC version meant for use on vehicles and BattleMechs. RISC's              Flank MP:                5            0
+development of the system was greatly facilitated by research feedback         Heat Sinks:                    10           0
+from the battle armor APDS mounted on the Aegis suit, and thus was             Control Equipment:                         2.5
+deemed production-ready in record time. RAF officers overseeing the            Lift Equipment:               120          7.5
+project encouraged a joint venture of the Republic's manufacturers for         Power Amplifier:            Armor
+development and production of a vehicle yielding better performance            Turret:                      Value
+than the Aegis while also offering defensive fire support.                     Armor Factor (Stealth):
+                                                                                                              28
+      Aldis Industries on Terra got the nod with its modified Padilla Tube           Front                  25/25
+Artillery Tank. An AMS-equipped variant of the Thumper Padilla sported               Front R/L Side
+above-average success rates with its point defense system, and it was                Rear                     20
+hoped that performance could be duplicated via the advanced version. The             Turret                   22
+missiles and traditional MainFire Point Defense AMS were thus removed in
+favor of two McArthur III APDS mounts, now manufactured by Blankenburg.
+The early part of the collaboration was smooth and uneventful, until a
+member of the design team offhandedly remarked, "It wouldn't be hard to
+tweak the Padilla like the Betelgeuse folks did with the Regulator II." Aldis
+engineers quickly seized on the idea of an entirely new tank offering direct
+fire support, as the new defensive system would stipulate deployment on
+the front lines.
+
+      Using the Regulator II as a template, the AMS Padilla's Thumper
+artillery piece was pulled for a more direct M-7 Gauss rifle, mated to an
+enhanced targeting system. While radically altering the combat profile, this
+change required little actual modification to the turret. The underlying idea
+that sparked this new developmental trajectory was the replacement of
+the Padilla's standard armor with stealth material, powered by the existing
+Guardian ECM suite. The tank's level of protection was not improved, but
+Aldis was confident that deployment alongside high-profile targets would,
+along with the stealth armor, keep the tank out of hostile crosshairs.
+
+      Thin armor concerns aside, the performance of the advanced
+point defense system and the Padilla Anti-Missile Tank as a whole
+was sufficiently impressive in the eyes of RAF higher-ups to approve
+production in 3136. After first being tested in false flag operations,
+Principes Guard armor companies pounced on the chance to field the
+advanced vehicle, often running fire support lances consisting of paired
+Padillas and JES III Missile Carriers.
+
+13
+
+
+    Clan Interface Armor
+
+Field Testing Summation: Production Interface Armor                                Type: Clan Interface Armor
+      Hybrid Chassis                                                               Manufacturer: Unknown
+
+Producer/Site: Unknown                                                                   Primary Factory: Unknown
+Supervising Technician: Unknown                                                    Equipment Rating: F/X-X-X-F
+Project Start Date: early 3080s
+Non-Production or Recently Introduced Equipment Analysis:                          Tech Base: Mixed Clan (Experimental)
+                                                                                   Chassis Type: Humanoid
+      BattleMech Neural-Interface Unit                                             Weight Class: PA(L)
+                                                                                   Maximum Weight: 200 kg
+Overview                                                                           Battle Value:
+      [The following is extrapolated data and conjecture, but it will have to do
+                                                                                         7
+until we get more evidence from the field. --RM]                                   Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+      The Word of Blake's "Machina Domini" program was in its infancy              Notes: Features the following Design Quirk: Non-Standard Parts.
+
+when the Regulans razed Gibson. Only a handful of prototypes escaped               Equipment                                        Slots  Mass
+that world's fate, and the Republic went to great lengths to ensure their          Chassis:                                                130 kg
+destruction. This tech was a secret that needed to die with the Word, but          Motive System:                       3
+rumor has kept it alive in the shadows for decades. It is rumor no more.                                                0                  50 kg
+In a sick bit of irony, the Master's machines now serve the very enemy he                Ground MP:                                         0 kg
+sought to eradicate.                                                                     Jump MP:               Armored Glove
+                                                                                   Manipulators:                Armored Glove               0 kg
+      Aggressive Clan MechWarriors used Enhanced Imaging neural                          Right Arm:                                         0 kg
+implants for years before the Smoke Jaguars expanded it for their                        Left Arm:                 Standard                50 kg
+ProtoMech experiment. The Word developed a similar Vehicular Direct-               Armor:                       2 + 1 (Trooper)
+Neural Interface separately, and by using captured ProtoMechs as a basis,                Armor Value:
+created their experimental Interface Armor, mating man and 'Mech like
+never before. Though superficially different, the Clan version appears             Weapons and Equipment           Location     Slots      Mass
+functionally identical. What we're left to address is, have the Clans adapted      Mission Equipment                   RA    (Capacity)    30 kg
+their EI implants into full VDNI, or have they simply modified an Interface        Anti-Personnel Weapon Mount         RA                   5 kg
+Cockpit to work with existing EI technology?                                       Mission Equipment                   LA         1        30 kg
+                                                                                   Anti-Personnel Weapon Mount         LA         1         5 kg
+      Archive data on WoB Interface Armor reveals a secondary function             Neural-Interface Unit (IS)        Body         1        100 kg
+of anti-infantry terror tactics. The Clan version seems geared toward                                                             1
+MechWarrior survival, indicating the Clans have finally put a price on the                                                        2
+value of life. Modular slots accommodating an assortment of mission-
+specific gear also suggest roles of scouting and infiltration--shunned duties
+among the Clans, which could be why this armor has gone unnoticed for so
+long. Nobody closely monitors solahma, or the "incompetent" Clan Watch.
+
+      Clan Hell's Horses appears to be the originator of this horror, which
+we now believe debuted on the Parash. The Clans have always been slow to
+adopt change, and doubly slow for such radical technologies, but the last
+decade of war may have provided the necessary impetus, especially with
+the likes of Malvina Hazen upping the ante of accepted doctrine. The best
+confirmed sighting was on Kalidasa, where an ejected Wolf warrior killed
+several ground troops before escaping. [The Wolves had decades to Trial for
+this technology when they shared a border with the Horses, and Lord knows
+the Sea Foxes have their fingers in every pie. The Ravens are too poor, and
+the Bears too hidebound, but once the Jade Falcons start deploying interface
+BattleMechs, we may as well call it a day. With this technology in play, fighting
+the Clans will become a nightmare all over again. --RM]
+
+14
+
+
+    Aegis Point Defense Suit
+
+
+Field Testing Summation: Production Angerona Refit                               Type: Aegis                                                           Weapons and Equipment        Location     Slots    Mass
+Producer/Site: Rhodes Foundry Ltd., Devil's Rock                                 Manufacturer: Rhodes Foundry Ltd.                                     BA APDS (18)                     RA    (Capacity)  380 kg
+Supervising Technician: Olivia Messiaen                                                                                                                Anti-Personnel Weapon Mount      LA
+Project Start Date: 3132                                                               Primary Factory: Devil's Rock                                                                               2       5 kg
+Non-Production or Recently Introduced Equipment Analysis:                        Equipment Rating: E/X-X-X-E                                                                                       1
+
+      Advanced Point Defense System                                              Tech Base: Inner Sphere (Advanced)
+                                                                                 Chassis Type: Humanoid
+Overview                                                                         Weight Class: Medium
+      [RISC's technological output has generally fallen somewhere between        Maximum Weight: 1,000 kg
+                                                                                 Battle Value:
+"failure" and "lunacy" and many do not realize that the increasingly common
+advanced point defense system originated from the institute. All it takes to           35
+make the jump from dangerous pipe dream to production item, after all, is a      Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+perceived need and a financial backer. --RM]                                     Notes: Features the following Design Quirk: Improved Communications.
+
+      As the Rhodes Project neared fruition in the early 3130s, one aspect       Equipment                                Slots  Mass
+of our new super weapon became apparent: for all the improved firepower,         Chassis:                                        175 kg
+armor thickness and psychological impact, the Colossus superheavies              Motive System:                3
+were huge, nigh-unmissable targets. An Ares could outshoot any and all                                         0                 80 kg
+challengers in a direct-fire match-up, but existing point defense systems              Ground MP:                                 0 kg
+were ineffectual against indirect missile bombardment.                                 Jump MP:      Basic Manipulator
+                                                                                 Manipulators:       Basic Manipulator            0 kg
+       A tech involved in fine-tuning the Ares' Omni capabilities chanced              Right Arm:    Improved Stealth 5           0 kg
+upon a routine report on the Advanced Point Defense System. In a detailed              Left Arm:                                 360 kg
+analysis, she convinced Rhodes that it could be adapted to battle armor use,     Armor:               6 + 1 (Trooper)
+turning the armored troopers into protectors rather than direct combatants.            Armor Value:
+With mechanized deployment on the Ares itself, the accompanying squad
+could independently engage incoming flights of missiles.
+
+      A two-tiered project at Devil's Rock first focused on creating a compact
+APDS to fit on battle armor. In the meantime, an unaffiliated source was
+selected to provide a proven, functional chassis for the basic suit itself.
+StarCorps--suppliers of the Angerona--became an obvious candidate, if
+only for the fact that the Republic had a long and solid partnership with
+the company. This made the ordering of a whole batch of stripped-down
+Angerona suits hardly worth a second glance from anyone. On Devil's Rock,
+these skeletal chassis would then be refit with the new APDS. The resulting
+armor, while nearly identical in appearance, was so radically different in role
+and performance that it was aptly renamed Aegis.
+
+      The Aegis earned its laurels during the false-flag actions of the
+3130s, but its mettle was also tested during actions against the resurgent
+Com Guard. Two squads formed part of the escort for an Ares while
+approaching a First Division stronghold. Threat indicators squealed as a
+flight of Thunderbolt missiles arced from behind a nearby embankment.
+Nearly the whole volley was weeded out by the ADPS, with the colossal
+'Mech only taking a single missile hit to its left leg. 'Mech and battle
+armor alike turned their attention to the source, uncovering a Level II of
+Thunderbolt-20-equipped gun trailers. The Aegis troopers concentrated
+on swatting frantically launched missiles while the Ares made short work
+of the trailers themselves. Within moments, the would-be ambushers were
+twisted wrecks. The superheavy and its escort continued to their original
+destination none the worse for the encounter.
+
+15
+
+
+    Grenadier II Battle Armor
+
+Field Testing Summation: Production Grenadier Mk. II Hybrid Suit                      Mobile, well-protected and a great weapons platform, the Grenadier  Type: Grenadier Mk. II
+Producer/Site: General Motors, Talcott                                          II has become a standard support battle suit of the Federated Suns        Manufacturer: GM
+Supervising Technician: Michael Lumbers                                         despite the maintenance issues. The ultimate success of its Clan tech
+Project Start Date: 3137                                                        armor plating has even led to a ground-up revamp of the Cavalier with           Primary Factory: Talcott
+Non-Production or Recently Introduced Equipment Analysis:                       the same compounds.                                                       Equipment Rating: F/X-X-X-E
+
+      Battle Armor Tube Artillery (Configuration D)                                                                                                       Tech Base: Mixed Inner Sphere (Experimental--Configuration D)
+                                                                                                                                                          Chassis Type: Humanoid
+Overview                                                                                                                                                  Weight Class: Heavy
+      The AFFS has proven stubbornly resistant to fielding heavy battle                                                                                   Maximum Weight: 1,500 kg
+                                                                                                                                                          Battle Value:
+armor, preferring instead the higher mobility of mediums or the greater
+power of assault suits. The Grenadier II may be the battlesuit that changes                                                                                     73 (Configuration A)
+that, although it is still an uncommon sight outside of a few elite commands                                                                                    71 (Configuration B)
+thanks to its high procurement and support costs. The RAF also fields                                                                                           73 (Configuration C)
+several examples of this suit, having acquired them clandestinely via                                                                                           59 (Configuration D)
+Republic-friendly agencies in the Federated Suns.                                                                                                         Swarm/Leg Attack/Mechanized/AP: No/No/Yes/No
+                                                                                                                                                          Notes: Features the following Design Quirk: Difficult to Maintain.
+      While the reputation for complexity does the Mk. II no favors, and
+even those personnel trained on Clan technology find the suit a challenge                                                                                 Equipment                                         Slots  Mass
+to maintain, that same advanced gear is the key to the suit's battlefield                                                                                 Chassis:                                                 300 kg
+performance. The mating of Clan and Sphere systems produced a suit                                                                                        Motive System:                        2
+that has firepower equal to the assault-weight Grenadier, but in a tougher,                                                                                                                     0                  80 kg
+lighter package.                                                                                                                                                Ground MP:                                          0 kg
+                                                                                                                                                                Jump MP:              Basic Manipulator
+      The new Grenadier II has been in constant use since its debut. The                                                                                  Manipulators:                       None                  0 kg
+First Davion Guards had just received Mk. IIs when they were sent to aid                                                                                        Right Arm:                                          0 kg
+the Republic, pairing the suits with Ziblers from the Eighteenth Shubuta                                                                                        Left Arm:            Standard Stealth (C) 4        420 kg
+Recon Regiment. Matched with the dual C3 Master variant of the Maxim                                                                                      Armor:                       12 + 1 (Trooper)
+for command and control, these Zibler and Grenadier II companies were                                                                                           Armor Value:
+used as quick reaction forces against the Senate rebels. Again and again,
+they frustrated Connor Rhys-Monroe's troops attempting to cross the                                                                                       Weapons and Equipment           Location     Slots       Mass
+Marne and envelop the First's flanks. The targeting data provided by the                                                                                                                            (Capacity)     10 kg
+swift hovercraft allowed Grenadiers to make pinpoint LRM attacks at long                                                                                  Modular Weapon Mount            LA                       205 kg
+range, devastating the rebel troops.                                                                                                                                                                    1 (1)      250 kg
+                                                                                                                                                          A) Small Laser (60)             --             1         175 kg
+      Although grateful for the gift of the Grenadier IIs and the First Davion                                                                                                                           1         55 kg
+Guard's assistance, the RAF was careful to keep one configuration to itself.                                                                              B) Battle Armor C3 System       --             1         10 kg
+Impatient for deliveries of the Centaur, Grenadier II commanders mated                                                                                                                                   1         460 kg
+the new Battle Armor Artillery to the Davion battlesuit. The Republic later                                                                               C) Flamer (60)                  --                       407 kg
+exploited this capability to help mask covert raids outside the Fortress by                                                                                                                             1 (5)      500 kg
+using Mk. IIs on raids where the foe would be allowed to observe their                                                                                    D) Firedrake Support Needler (60) --           4         620 kg
+attackers. Seeing what appeared to be Davion troops helped divert                                                                                                                                        5
+suspicion of Republic involvement, with counterattacks targeting the                                                                                      Modular Weapon Mount            Body           3
+Suns instead. This stratagem only changed when the pact between Julian                                                                                                                                   5
+Davion and the Republic was renewed in 3146. Having self-supporting                                                                                       A) SRM 4 (8 Shots) (C)          --
+artillery deployed by battle armor also added to the Capellans' confusion
+on Marlette.                                                                                                                                              B) LRM 4 (8 Shots) (C)          --
+
+                                                                                                                                                          C) Medium Laser (30)            --
+
+                                                                                                                                                          D) BA Tube Artillery (8 Shots) --
+
+16
+
+
+Leviathan III
+
+Field Testing Summation: Production Leviathan III Hull                             Tech: Clan (Advanced)                                                   Weapons:               Capital Attack Values (Standard)
+Producer/Site: Alshain Naval Yards                                                 Introduced: 3150
+Supervising Technician: Scientist General Gwendolyn (Agassiz)                      Mass: 2,400,000 tons                                                    Arc (Heat) Type       Short Medium Long Extreme Class
+Project Start Date: late 3130s?                                                    Length: 1623 meters
+Non-Production or Recently Introduced Equipment Analysis:                          Sail Diameter: 1560 meters                                              Nose (2,519 Heat)
+                                                                                   Fuel: 15,000 tons (37,500 points)
+      Clan PPC Capacitors                                                          Tons/Burn-day: 39.52                                                    10 ER Large Lasers, 17 (170) 17 (170) 10 (100) 10 (100) Laser
+                                                                                   Safe Thrust: 3
+Overview                                                                           Maximum Thrust: 5                                                       10 ER Medium Lasers
+      The Rasalhague Dominion navy took two lessons away from the                  Sail Integrity: 9
+                                                                                   KF Drive Integrity: 46                                                  5 Large Pulse Lasers, 9 (85)  9 (85) 5 (50) -- Pulse Laser
+Jihad: WarShips are incredibly expensive, inefficient, and easily destroyed        Heat Sinks: 10,000 (20,000)
+by lighter craft--but when orbital supremacy absolutely, positively needs          Structural Integrity: 150                                               5 Medium Pulse Lasers
+to be achieved, there is no substitute for a heavy battleship. With Leviathan-     Battle Value: 395,896
+class battleships present at Luthien, Dieron, and Terra, the Dominion's                                                                                    8 Gauss Rifles      12 (120) 12 (120) 12 (120) --        AC
+assaults succeeded. When facing heavy opposition without such assets--as
+over New Earth--their assaults failed. The implication was clear.                                                                                          (600 rounds)
+
+      The expansion of the Dominion's aerospace sibkos after Gray                                                                                          5 ATM 12            12 (120) 8 (80) 4 (40) 4 (40) ATM
+Monday was not unexpected, and when Aesir production ramped up,
+most intelligence agencies felt the Dominion was merely expanding its                                                                                      (500 rounds)
+DropShip navy. That changed late last year when the DMI acquired an
+internal Dominion report on a huge ship taking shape in the Alshain Naval                                                                                  5 LRM 20+Artemis V 8 (80)     8 (80) 8 (80) -- LRM
+Yards. Though this vessel has yet to launch, the following is an extrapolation
+of the monster based on the reports, tentatively dubbed Leviathan III.                                                                                     (504 rounds)
+
+      Based on the Leviathan-class hull, the Dominion looks to have                                                                                        5 AMS (1,008 rounds)2 (15)    --  --      -- AMS
+incorporated the lessons of the Second Combine-Dominion War. The
+Leviathan III seems to feature twenty docking collars instead of fighter                                                                                   5 Laser AMS           2 (15)  --  --      -- AMS
+launch doors. This would shift the responsibility for supplying the aerospace
+complement onto the DropShips being transported. It is presumed that this                                                                                  2 Heavy N-Gauss       60      60  60      60 Capital Gauss
+ship mounts a modified version of the Leviathan II's armament, optimized
+for fighting at extreme ranges, but defensive weaponry appears to be part                                                                                  (200 rounds)
+of the project as well, in order to prevent enemy fighters from getting
+within nuclear attack range.                                                                                                                               3 NAC/20 (300 rounds) 60      60  60      -- Capital AC
+
+      Implications of a new Leviathan derivative are dire. The battleship          Armor                                                                   4 Heavy NPPC          60      60  60      60 Capital PPC
+seems designed mainly as a transport for DropShip Stars, a role that could               Fore: 1,000
+be served by JumpShips. But the mere fact mere fact that the Dominion                    Fore-Sides: 1,000                                                 12 NL55               66      66  66      66 Capital Laser
+is turning its focus back toward such monolithic craft--and is likely to                 Aft-Sides: 1,000
+succeed in the endeavor--bodes ill for the Republic, as the pacts once                   Aft: 1,000                                                        2 AR10                *       *   *       * Capital Missile
+forged between us and the Bears have been forgotten. Carrying eight Aesirs
+would give this vessel a total aerospace fighter complement equal to that                                                                                  (25 KW, 50 WS, 100 B)
+of the fearsome Rasalhague. No one knows what the remaining collars will
+carry; even if the ship is serviced by trios of Aqueducts and Mammoths, it                                                                                 FR/FL (2,319 Heat)
+could still accommodate another full assault DropShip Star.
+                                                                                                                                                           10 ER Medium Lasers 7 (70)    7 (70) --   -- Laser
+      Fear of sabotage over the last decade has seen security at Clan
+shipyards improved so that access is nearly impossible, but ongoing probes                                                                                 5 Med. Pulse Lasers 4 (35)    4 (35) --   -- Pulse Laser
+by the DMI have revealed rumors of further construction at Quatre Belle.
+Should the impetus behind a Leviathan III be the resumption of the joint Bear-                                                                             6 ATM 12            14 (144) 10 (96) 5 (48) 5 (48) ATM
+Raven WarShip construction, the combination of the Dominion's production
+base with the Alliance's intrinsic naval know-how could well prove invincible.     Cargo                                                                   (600 rounds)
+                                                                                         Bay 1: Fighter Bay (60)
+      [I don't think I really need to point out that if the Dominion and even the        Bay 2: ARTS Small Craft Bay (10)  5 Doors                         6 LRM 20+Artemis V 10 (96) 10 (96) 10 (96) -- LRM
+Alliance are getting new--and huge--WarShips into service, we can only meet              Bay 3: Cargo (51,459 tons)        2 Doors
+them on a diplomatic playing field. The Republic needs to get on that, and drive                                           12 Doors                        (600 rounds)
+a wedge between inter-Clan relationships immediately. --RM]
+                                                                                                                                                           5 AMS                 2 (15)  --  --      -- AMS
+    17
+                                                                                                                                                           (1,008 rounds)
+
+                                                                                                                                                           5 Laser AMS           2 (15)  --  --      -- AMS
+
+                                                                                   DropShip Capacity: 20                                                   3 NAC/20 (300 rounds) 60      60  60      -- Capital AC
+                                                                                   Grav Decks: 8 (six 95-, two 185-meter diameter)
+                                                                                   Escape Pods: 150                                                        4 Heavy NPPC          60      60  60      60 Capital PPC
+                                                                                   Life Boats: 150
+                                                                                   Crew: 170 officers, 484 enlisted/non-rated, 216 gunners, 225 Elemental  12 NL55               66      66  66      66 Capital Laser
+
+                                                                                         troopers (45 points), 120 bay personnel                           2 AR10                *       *   *       * Capital Missile
+
+                                                                                                                                                           (25 KW, 50 WS, 100 B)
+
+                                                                                                                                                           RBS/LBS (2,563 Heat)
+
+                                                                                                                                                           10 ER Large Lasers 10 (100) 10 (100) 10 (100) 10 (100) Laser
+
+                                                                                                                                                           5 ER PPC+Capacitors10 (100) 10 (100) 10 (100) -- PPC
+
+                                                                                                                                                           5 Large Pulse Lasers, 9 (85)  9 (85) 5 (50) -- Pulse Laser
+
+                                                                                   Notes: Equipped with 5,373 tons of Lamellor Ferro-carbide armor, a      5 Medium Pulse Lasers
+                                                                                         lithium-fusion battery system, and HPG.
+                                                                                                                                                           9 ATM 12            22 (216) 14 (144) 7 (72) 7 (72) ATM
+
+                                                                                                                                                           (900 rounds)
+
+                                                                                                                                                           9 LRM 20+Artemis V 14 (144) 14 (144) 14 (144) -- LRM
+
+                                                                                                                                                           (900 rounds)
+
+                                                                                                                                                           2 Heavy N-Gauss       60      60  60      60 Capital Gauss
+
+                                                                                                                                                           (200 rounds)
+
+                                                                                                                                                           12 NL55               66      66  66      66 Capital Laser
+
+                                                                                                                                                           12 NL55               66      66  66      66 Capital Laser
+
+                                                                                                                                                           3 Stingray          11 (105) 11 (105) --  -- Capital Missile
+
+                                                                                                                                                           (150 missiles)
+
+                                                                                                                                                           3 Stingray          11 (105) 11 (105) --  -- Capital Missile
+
+                                                                                                                                                           (150 missiles)
+
+
+                    Leviathan III
+
+Weapons:               Capital Attack Values (Standard)    Weapons:          Capital Attack Values (Standard)            Weapons:               Capital Attack Values (Standard)
+
+Arc (Heat) Type     Short Medium Long Extreme Class        Arc (Heat) Type   Short Medium Long Extreme Class             Arc (Heat) Type  Short Medium Long Extreme Class
+
+AR/AL (1,489 Heat)                                         Aft (1,163 Heat)                                              Aft (Continued)
+
+10 ER Medium Lasers 7 (70)   7 (70) --  -- Laser           10 ER Large Lasers 10 (100) 10 (100) 10 (100) 10 (100) Laser  5 AMS            2 (15)  --  --                       -- AMS
+
+5 Med. Pulse Lasers, 4 (35)  4 (35) --  -- Pulse Laser     5 Large Pulse Lasers 9 (85)  9 (85) 5 (50) -- Pulse Laser     (1,008 rounds)
+
+6 ATM 12            14 (144) 10 (96) 5 (48) 5 (48) ATM     5 Medium Pulse Lasers                                         5 Laser AMS      2 (15)  --  --                       -- AMS
+
+(600 rounds)                                               8 Gauss Rifles    12 (120) 12 (120) 12 (120) --     AC        4 Heavy NPPC     60      60  60                       60 Capital PPC
+
+6 LRM 20+Artemis V 10 (96) 10 (96) 10 (96) -- LRM          (600 rounds)                                                  2 AR10           *       *                         *  * Capital Missile
+
+(600 rounds)                                               5 ATM 12          12 (120) 8 (80) 4 (40) 4 (40) ATM           (25 KW, 50 WS, 100 B)
+
+5 AMS               2 (15)   --  --     -- AMS             (500 rounds)
+
+(1,008 rounds)                                             5 LRM 20+Artemis V 8 (80)    8 (80) 8 (80) -- LRM             * By Missile Type (Heat factored as Killer Whale)
+                                                                                                                          Only against missiles.
+5 Laser AMS         2 (15)   --  --     -- AMS             (504 rounds)
+
+3 NAC/20 (300 rounds) 60     60  60     -- Capital AC
+
+12 NL55             66       66  66     66 Capital Laser
+
+2 AR10              *        *   *      * Capital Missile
+
+(25 KW, 50 WS, 100 B)
+
+18
+
+
+                                                                                                                                           TM
+
+                                                                                                                                                               ARMOR DIAGRAM
+
+                                                                                                                                                                                 Head (8)
+
+                        QUADVEE RECORD SHEET
+
+'MECH DATA                                                                          WARRIOR DATA                                            Left                                           Right
+Type: Notos Prime                                                                                                                          Torso                                           Torso
+                                                                                  Pilot:                                                   (21)                                            (21)
+
+Tonnage: 60 Tech Base: Clan (Advanced)                                            Gunnery Skill:       Piloting Skill:
+
+Movement Points:        Era: Dark Age                                                    Hits Taken 1 2 3 4 5 6                                                 Center
+                                                                                  Consciousness# 3 5 7 10 11 Dead                                               Torso
+BattleMech Mode         Vehicle Mode                                                                                                                             (30)
+
+Walking:    5                                    Cruising: 6
+Running:    8 [10]
+                                                 Flank:      9                    Gunner:
+
+Weapons & Equipment Inventory (hexes)                                              Gunnery Skill:         Piloting Skill:
+
+Qty Type                Loc Ht Dmg Min Sht Med Lng                                       Hits Taken 1  2 3 4 56
+                                                                                  Consciousness# 3     5 7 10 11 Dead
+
+                                                                                                                                               Left       Left            Right               Right
+                                                                                                                                           Front Leg   Rear Leg         Rear Leg           Front Leg
+
+                                                                                                                                              (24)        (24)             (24)               (24)
+
+BV: 2,335                                                                                                                                       Left                                           Right
+                                                                                                                                           Torso Rear                                      Torso Rear
+
+                                                                                                                                                 (7)                                             (7)
+
+CRITICAL HIT TABLE                                      Head                                                                                                     Center Torso Rear (10)           Heat
+                                                                                                                                                                                                  Scale
+      Left Front Leg                                     1. Life Support                                                                   INTERNAL STRUCTURE DIAGRAM
+                                                         2. Sensors
+      1. Hip                                             3. Cockpit (Pilot)                                                                 Left             Head                          Right  Overflow
+      2. Upper Leg Actuator                              4. Cockpit (Gunner)                                                               Torso                                           Torso
+      3. Lower Leg Actuator                              5. Sensors                                                                        (14)                                            (14)    30*
+      4. Foot Actuator                                   6. Life Support
+      5. Conversion Gear                                                                    Right Front Leg                                                                                       29
+      6. Wheels                                         Center Torso
+                                                                                           1. Hip                                                                                                 28*
+                                                         1. XL Fusion Engine               2. Upper Leg Actuator
+                                                         2. XL Fusion Engine               3. Lower Leg Actuator                                                                                  27
+                                                                                           4. Foot Actuator
+                                                 1-3 4. Gyro 3. XL Fusion Engine           5. Conversion Gear                                   Left                          Right               26*
+                                                                                           6. Wheels                                       Front Leg                       Front Leg              25*
+                                                         5. Gyro                                                                                                                                  24*
+                                                         6. Gyro                                                                               (14)          Center           (14)                23*
+                                                                                                                                                             Torso                                22*
+                                                                                                                                              Left            (20)              Right             21
+                                                                                                                                           Rear Leg                          Rear Leg             20*
+       Left Torso                                        1.     Gyro                             Right Torso                                                                                      19*
+                                                         2.     XL Fusion Engine                                                              (14)                              (14)
+        1. XL Fusion Engine                                     XL Fusion Engine                  1. XL Fusion Engine
+        2. XL Fusion Engine                      4-6 4. 3.      XL Fusion Engine                  2. XL Fusion Engine                                                                             18*
+                                                                Medium Pulse Laser
+1-3 4. Medium Pulse Laser 3. Medium Pulse Laser          5.     Roll Again                1-3 4. Medium Pulse Laser 3. Medium Pulse Laser                                                         17*
+                                                         6.
+        5. Targeting Computer                                                                     5. Supercharger                                                                                 16
+        6. Targeting Computer                             Engine Hits                             6. Endo Steel                            HEAT DATA                                              15*
+                                                             Gyro Hits                                                                                                                            14*
+                                                                                                                                           Heat                    Laser Heat Sinks:              13*
+                                                         Sensor Hits                                                                       Level*                                                 12
+        1.  Endo Steel                                   Life Support                             1.  Endo Steel                                       Effects             10 (20)                11
+        2.  Endo Steel                                                                            2.  Endo Steel                             30                                                   10*
+            Endo Steel                                                                                Endo Steel                             28    Shutdown                Laser
+4-6 4. 3.   Roll Again                                                                    4-6 4. 3.   Roll Again                             26                                                    9
+            Roll Again                                                                                Roll Again                             25    Ammo Exp. avoid on 8+                           8 *
+        5.  Roll Again                                                                            5.  Roll Again                             24                                                    7
+        6.                                                                                        6.                                         23    Shutdown, avoid on 10+                          6
+                                                                                                                                             22                                                    5 *
+                                                                                                                                             20    -5 Movement Points                              4
+                                                                                                                                             19                                                    3
+                                                                                                                                             18    +4 Modifier to Fire                             2
+                                                                                                                                             17                                                    1
+                                                                                                                                             15    Ammo Exp. avoid on 6+                           0
+                                                                                                                                             14
+                                                                                                                                             13    Shutdown, avoid on 8+
+                                                                                                                                             10
+                                                                                                                                              8    -4 Movement Points
+                                                                                                                                              5
+ Left Rear Leg                                                                              Right Rear Leg                                         Ammo Exp. avoid on 4+
+
+1. Hip                                                                                     1. Hip                                                  Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                      2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                      3. Lower Leg Actuator                                   +3 Modifier to Fire
+4. Foot Actuator                                                                           4. Foot Actuator
+5. Conversion Gear                                                                         5. Conversion Gear                                      -3 Movement Points
+6. Wheels                                                                                  6. Wheels
+                                                                                                                                                   Shutdown, avoid on 4+
+
+                                                                                                                                                   +2 Modifier to Fire
+
+                                                                                                                                                   -2 Movement Points
+
+                                                                Damage Transfer                                                                    +1 Modifier to Fire
+                                                                      Diagram
+                                                                                                                                                   -1 Movement Points
+
+� 2015 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                    TM
+
+                                                                                                                                        ARMOR DIAGRAM
+
+                                                                                                                                                          Head (8)
+
+                                         QUADVEE RECORD SHEET
+
+'MECH DATA                                                                  WARRIOR DATA                             Left                                           Right
+Type: Notos A                                                                                                       Torso                                           Torso
+                                                                            Pilot:                                  (21)                                            (21)
+
+  Tonnage: 60           Tech Base: Clan (Advanced)                          Gunnery Skill:      Piloting Skill:
+                                Era: Dark Age
+Movement Points:                                                                 Hits Taken 1 2 3 4 5 6                                  Center
+  BattleMech Mode                        Vehicle Mode                     Consciousness# 3 5 7 10 11 Dead                                Torso
+      Walking: 5                                                                                                                          (30)
+      Running: 8                         Cruising: 6
+
+                                         Flank:        9                    Gunner:
+
+Weapons & Equipment Inventory (hexes)                                      Gunnery Skill:          Piloting Skill:
+
+Qty Type                Loc Ht Dmg Min Sht Med Lng                               Hits Taken 1   2 3 4 56
+                                                                          Consciousness# 3      5 7 10 11 Dead
+
+                                                                                                                        Left       Left            Right               Right
+                                                                                                                    Front Leg   Rear Leg         Rear Leg           Front Leg
+
+                                                                                                                       (24)        (24)             (24)               (24)
+
+BV:1,528                                                                                                                 Left                                           Right
+                                                                                                                    Torso Rear                                      Torso Rear
+
+                                                                                                                          (7)                                             (7)
+
+CRITICAL HIT TABLE                              Head                                                                                      Center Torso Rear (10)           Heat
+                                                                                                                                                                           Scale
+      Left Front Leg                             1. Life Support                                                    INTERNAL STRUCTURE DIAGRAM
+                                                 2. Sensors
+      1. Hip                                     3. Cockpit (Pilot)                                                  Left             Head                          Right  Overflow
+      2. Upper Leg Actuator                      4. Cockpit (Gunner)                                                Torso                                           Torso
+      3. Lower Leg Actuator                      5. Sensors                                                         (14)                                            (14)    30*
+      4. Foot Actuator                           6. Life Support
+      5. Conversion Gear                                                              Right Front Leg                                                                      29
+      6. Wheels                                 Center Torso
+                                                                                     1. Hip                                                                                28*
+                                                 1. XL Fusion Engine                 2. Upper Leg Actuator
+                                                 2. XL Fusion Engine                 3. Lower Leg Actuator                                                                 27
+                                                                                     4. Foot Actuator
+                                         1-3 4. Gyro 3. XL Fusion Engine             5. Conversion Gear                  Left                          Right               26*
+                                                                                     6. Wheels                      Front Leg                       Front Leg              25*
+                                                 5. Gyro                                                                                                                   24*
+                                                 6. Gyro                                                                (14)          Center           (14)                23*
+                                                                                                                                      Torso                                22*
+                                                                                                                       Left            (20)              Right             21
+                                                                                                                    Rear Leg                          Rear Leg             20*
+       Left Torso                                1.       Gyro                             Right Torso (CASE)                                                              19*
+                                                 2.       XL Fusion Engine                                             (14)                              (14)
+        1. XL Fusion Engine                               XL Fusion Engine                  1. XL Fusion Engine
+        2. XL Fusion Engine              4-6 4. 3.        XL Fusion Engine                  2. XL Fusion Engine                                                            18*
+                                                          Ammo (HAG/20) 6
+1-3 4. ER Small Laser 3. ER Small Laser          5.       Ammo (HAG/20) 6           1-3 4. HAG/20 3. HAG/20                                                                17*
+                                                 6.
+        5. Endo Steel                                                                       5. HAG/20                                                                      16
+        6. Endo Steel                             Engine Hits                               6. HAG/20               HEAT DATA                                              15*
+                                                     Gyro Hits                                                                                                             14*
+                                                                                                                    Heat                    Laser Heat Sinks:              13*
+                                                 Sensor Hits                                                        Level*                                                 12
+        1.  Endo Steel                           Life Support                               1.  HAG/20                          Effects             10 (20)                11
+        2.  Roll Again                                                                      2.  HAG/20                30                                                   10*
+            Roll Again                                                                          Endo Steel            28    Shutdown                Laser
+4-6 4. 3.   Roll Again                                                              4-6 4. 3.   Endo Steel            26                                                    9
+            Roll Again                                                                          Endo Steel            25    Ammo Exp. avoid on 8+                           8 *
+        5.  Roll Again                                                                      5.  Endo Steel            24                                                    7
+        6.                                                                                  6.                        23    Shutdown, avoid on 10+                          6
+                                                                                                                      22                                                    5 *
+                                                                                                                      20    -5 Movement Points                              4
+                                                                                                                      19                                                    3
+                                                                                                                      18    +4 Modifier to Fire                             2
+                                                                                                                      17                                                    1
+                                                                                                                      15    Ammo Exp. avoid on 6+                           0
+                                                                                                                      14
+                                                                                                                      13    Shutdown, avoid on 8+
+                                                                                                                      10
+                                                                                                                       8    -4 Movement Points
+                                                                                                                       5
+ Left Rear Leg                                                                        Right Rear Leg                        Ammo Exp. avoid on 4+
+
+1. Hip                                                                               1. Hip                                 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                3. Lower Leg Actuator                  +3 Modifier to Fire
+4. Foot Actuator                                                                     4. Foot Actuator
+5. Conversion Gear                                                                   5. Conversion Gear                     -3 Movement Points
+6. Wheels                                                                            6. Wheels
+                                                                                                                            Shutdown, avoid on 4+
+
+                                                                                                                            +2 Modifier to Fire
+
+                                                                                                                            -2 Movement Points
+
+                                                          Damage Transfer                                                   +1 Modifier to Fire
+                                                                Diagram
+                                                                                                                            -1 Movement Points
+
+� 2015 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                       TM
+
+                                                                                                                           ARMOR DIAGRAM
+
+                                                                                                                                             Head (8)
+
+                        QUADVEE RECORD SHEET
+
+'MECH DATA                                                    WARRIOR DATA                              Left                                           Right
+Type: Notos B                                                                                          Torso                                           Torso
+                                                              Pilot:                                   (21)                                            (21)
+
+  Tonnage: 60           Tech Base: Clan (Advanced)            Gunnery Skill:       Piloting Skill:
+                                Era: Dark Age
+Movement Points:                                                     Hits Taken 1 2 3 4 5 6                                 Center
+  BattleMech Mode       Vehicle Mode                          Consciousness# 3 5 7 10 11 Dead                               Torso
+      Walking: 5                                                                                                             (30)
+      Running: 8        Cruising: 6
+
+                        Flank:           9                    Gunner:
+
+Weapons & Equipment Inventory (hexes)                          Gunnery Skill:         Piloting Skill:
+
+Qty Type                Loc Ht Dmg Min Sht Med Lng                   Hits Taken 1  2 3 4 56
+                                                              Consciousness# 3     5 7 10 11 Dead
+
+                                                                                                           Left       Left            Right               Right
+                                                                                                       Front Leg   Rear Leg         Rear Leg           Front Leg
+
+                                                                                                          (24)        (24)             (24)               (24)
+
+BV:1,877                                                                                                    Left                                           Right
+                                                                                                       Torso Rear                                      Torso Rear
+
+                                                                                                             (7)                                             (7)
+
+CRITICAL HIT TABLE                  Head                                                                                     Center Torso Rear (10)           Heat
+                                                                                                                                                              Scale
+      Left Front Leg                 1. Life Support                                                   INTERNAL STRUCTURE DIAGRAM
+                                     2. Sensors
+      1. Hip                         3. Cockpit (Pilot)                                                 Left             Head                          Right  Overflow
+      2. Upper Leg Actuator          4. Cockpit (Gunner)                                               Torso                                           Torso
+      3. Lower Leg Actuator          5. Sensors                                                        (14)                                            (14)    30*
+      4. Foot Actuator               6. Life Support
+      5. Conversion Gear                                                Right Front Leg                                                                       29
+      6. Wheels                     Center Torso
+                                                                       1. Hip                                                                                 28*
+                                     1. XL Fusion Engine               2. Upper Leg Actuator
+                                     2. XL Fusion Engine               3. Lower Leg Actuator                                                                  27
+                                                                       4. Foot Actuator
+                             1-3 4. Gyro 3. XL Fusion Engine           5. Conversion Gear                   Left                          Right               26*
+                                                                       6. Wheels                       Front Leg                       Front Leg              25*
+                                     5. Gyro                                                                                                                  24*
+                                     6. Gyro                                                               (14)          Center           (14)                23*
+                                                                                                                         Torso                                22*
+                                                                                                          Left            (20)              Right             21
+                                                                                                       Rear Leg                          Rear Leg             20*
+       Left Torso (CASE)             1.     Gyro                             Right Torso (CASE)                                                               19*
+                                     2.     XL Fusion Engine                                              (14)                              (14)
+        1. XL Fusion Engine                 XL Fusion Engine                  1. XL Fusion Engine
+        2. XL Fusion Engine  4-6 4. 3.      XL Fusion Engine                  2. XL Fusion Engine                                                             18*
+                                            ER Medium Laser
+1-3 4. LRM 15 3. LRM 15              5.     ER Medium Laser           1-3 4. LRM 15 3. LRM 15                                                                 17*
+                                     6.
+        5. Ammo (LRM 15) 8                                                    5. Ammo (LRM 15) 8                                                              16
+        6. Ammo (LRM 15) 8       Engine Hits                                  6. Ammo (LRM 15) 8       HEAT DATA                                              15*
+                                    Gyro Hits                                                                                                                 14*
+                                                                                                       Heat                    Laser Heat Sinks:              13*
+                                Sensor Hits                                                            Level*                                                 12
+        1.  Endo Steel          Life Support                                  1.  Endo Steel                       Effects             10 (20)                11
+        2.  Endo Steel                                                        2.  Endo Steel             30                                                   10*
+            Endo Steel                                                            Endo Steel             28    Shutdown                Laser
+4-6 4. 3.   Roll Again                                                4-6 4. 3.   Endo Steel             26                                                    9
+            Roll Again                                                            Roll Again             25    Ammo Exp. avoid on 8+                           8 *
+        5.  Roll Again                                                        5.  Roll Again             24                                                    7
+        6.                                                                    6.                         23    Shutdown, avoid on 10+                          6
+                                                                                                         22                                                    5 *
+                                                                                                         20    -5 Movement Points                              4
+                                                                                                         19                                                    3
+                                                                                                         18    +4 Modifier to Fire                             2
+                                                                                                         17                                                    1
+                                                                                                         15    Ammo Exp. avoid on 6+                           0
+                                                                                                         14
+                                                                                                         13    Shutdown, avoid on 8+
+                                                                                                         10
+                                                                                                          8    -4 Movement Points
+                                                                                                          5
+ Left Rear Leg                                                          Right Rear Leg                         Ammo Exp. avoid on 4+
+
+1. Hip                                                                 1. Hip                                  Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                  2. Upper Leg Actuator
+3. Lower Leg Actuator                                                  3. Lower Leg Actuator                   +3 Modifier to Fire
+4. Foot Actuator                                                       4. Foot Actuator
+5. Conversion Gear                                                     5. Conversion Gear                      -3 Movement Points
+6. Wheels                                                              6. Wheels
+                                                                                                               Shutdown, avoid on 4+
+
+                                                                                                               +2 Modifier to Fire
+
+                                                                                                               -2 Movement Points
+
+                                                    Damage Transfer                                            +1 Modifier to Fire
+                                                          Diagram
+                                                                                                               -1 Movement Points
+
+� 2015 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                       TM
+
+                                                                                                                                           ARMOR DIAGRAM
+
+                                                                                                                                                             Head (8)
+
+                   QUADVEE RECORD SHEET
+
+'MECH DATA                                                            WARRIOR DATA                                      Left                                           Right
+Type: Notos C                                                                                                          Torso                                           Torso
+                                                                      Pilot:                                           (21)                                            (21)
+
+  Tonnage: 60      Tech Base: Clan (Advanced)                         Gunnery Skill:       Piloting Skill:
+                           Era: Dark Age
+Movement Points:                                                             Hits Taken 1 2 3 4 5 6                                         Center
+  BattleMech Mode  Vehicle Mode                                       Consciousness# 3 5 7 10 11 Dead                                       Torso
+      Walking: 5                                                                                                                             (30)
+      Running: 8             Cruising: 6
+
+                             Flank:              9                    Gunner:
+
+Weapons & Equipment Inventory (hexes)                                  Gunnery Skill:         Piloting Skill:
+
+Qty Type           Loc Ht Dmg Min Sht Med Lng                                Hits Taken 1  2 3 4 56
+                                                                      Consciousness# 3     5 7 10 11 Dead
+
+                                                                                                                           Left       Left            Right               Right
+                                                                                                                       Front Leg   Rear Leg         Rear Leg           Front Leg
+
+                                                                                                                          (24)        (24)             (24)               (24)
+
+BV:1,632                                                                                                                    Left                                           Right
+                                                                                                                       Torso Rear                                      Torso Rear
+
+                                                                                                                             (7)                                             (7)
+
+CRITICAL HIT TABLE                          Head                                                                                             Center Torso Rear (10)           Heat
+                                                                                                                                                                              Scale
+      Left Front Leg                         1. Life Support                                                           INTERNAL STRUCTURE DIAGRAM
+                                             2. Sensors
+      1. Hip                                 3. Cockpit (Pilot)                                                         Left             Head                          Right  Overflow
+      2. Upper Leg Actuator                  4. Cockpit (Gunner)                                                       Torso                                           Torso
+      3. Lower Leg Actuator                  5. Sensors                                                                (14)                                            (14)    30*
+      4. Foot Actuator                       6. Life Support
+      5. Conversion Gear                                                        Right Front Leg                                                                               29
+      6. Wheels                             Center Torso
+                                                                               1. Hip                                                                                         28*
+                                             1. XL Fusion Engine               2. Upper Leg Actuator
+                                             2. XL Fusion Engine               3. Lower Leg Actuator                                                                          27
+                                                                               4. Foot Actuator
+                                     1-3 4. Gyro 3. XL Fusion Engine           5. Conversion Gear                           Left                          Right               26*
+                                                                               6. Wheels                               Front Leg                       Front Leg              25*
+                                             5. Gyro                                                                                                                          24*
+                                             6. Gyro                                                                       (14)          Center           (14)                23*
+                                                                                                                                         Torso                                22*
+                                                                                                                          Left            (20)              Right             21
+                                                                                                                       Rear Leg                          Rear Leg             20*
+      Left Torso (CASE)                      1.     Gyro                       Right Torso (CASE)                                                                             19*
+                                             2.     XL Fusion Engine                                                      (14)                              (14)
+     1. XL Fusion Engine                            XL Fusion Engine
+     2. XL Fusion Engine             4-6 4. 3.      XL Fusion Engine           1. XL Fusion Engine                                                                            18*
+     3. Improved Heavy Medium Laser                 SRM 6
+     4. Improved Heavy Medium Laser          5.     Ammo (AP Gauss) 40         2. XL Fusion Engine                                                                            17*
+     5. SRM 6                                6.
+1-3  6. AP Gauss Rifle                                                        1-3 4. 3.   Improved Heavy Medium Laser                                                         16
+                                                                                          Improved Heavy Medium Laser  HEAT DATA                                              15*
+                                                                                                                                                                              14*
+                                      Engine Hits                              5. SRM 6                                                                                       13*
+                                         Gyro Hits                                                                                                                            12
+                                                                               6. AP Gauss Rifle                       Heat                    Laser Heat Sinks:              11
+                                     Sensor Hits                                                                       Level*                                                 10*
+        1.  Ammo (SRM 6) 15          Life Support                                     1.  Ammo (SRM 6) 15                          Effects             10 (20)
+        2.  Active Probe                                                              2.  ECM Suite                      30                                                    9
+            Light TAG                                                                     Endo Steel                     28    Shutdown                Laser                   8 *
+4-6 4. 3.   Endo Steel                                                        4-6 4. 3.   Endo Steel                     26                                                    7
+            Endo Steel                                                                    Endo Steel                     25    Ammo Exp. avoid on 8+                           6
+        5.  Endo Steel                                                                5.  Endo Steel                     24                                                    5 *
+        6.                                                                            6.                                 23    Shutdown, avoid on 10+                          4
+                                                                                                                         22                                                    3
+                                                                                                                         20    -5 Movement Points                              2
+                                                                                                                         19                                                    1
+                                                                                                                         18    +4 Modifier to Fire                             0
+                                                                                                                         17
+                                                                                                                         15    Ammo Exp. avoid on 6+
+                                                                                                                         14
+                                                                                                                         13    Shutdown, avoid on 8+
+                                                                                                                         10
+                                                                                                                          8    -4 Movement Points
+                                                                                                                          5
+      Left Rear Leg                                                             Right Rear Leg                                 Ammo Exp. avoid on 4+
+
+     1. Hip                                                                    1. Hip                                          Shutdown, avoid on 6+
+     2. Upper Leg Actuator                                                     2. Upper Leg Actuator
+     3. Lower Leg Actuator                                                     3. Lower Leg Actuator                           +3 Modifier to Fire
+     4. Foot Actuator                                                          4. Foot Actuator
+     5. Conversion Gear                                                        5. Conversion Gear                              -3 Movement Points
+     6. Wheels                                                                 6. Wheels
+                                                                                                                               Shutdown, avoid on 4+
+
+                                                                                                                               +2 Modifier to Fire
+
+                                                                                                                               -2 Movement Points
+
+                                                    Damage Transfer                                                            +1 Modifier to Fire
+                                                          Diagram
+                                                                                                                               -1 Movement Points
+
+� 2015 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                               TM
+
+                                                                                                                                                   ARMOR DIAGRAM
+
+                                                                                                                                                                     Head (8)
+
+                        QUADVEE RECORD SHEET
+
+'MECH DATA                                                                  WARRIOR DATA                                        Left                                           Right
+Type: Notos D                                                                                                                  Torso                                           Torso
+                                                                            Pilot:                                             (21)                                            (21)
+
+  Tonnage: 60           Tech Base: Clan (Advanced)                          Gunnery Skill:       Piloting Skill:
+                                Era: Dark Age
+Movement Points:                                                                   Hits Taken 1 2 3 4 5 6                                           Center
+  BattleMech Mode       Vehicle Mode                                        Consciousness# 3 5 7 10 11 Dead                                         Torso
+      Walking: 5                                                                                                                                     (30)
+      Running: 8                           Cruising: 6
+
+                                           Flank:      9                    Gunner:
+
+Weapons & Equipment Inventory (hexes)                                        Gunnery Skill:         Piloting Skill:
+
+Qty Type                Loc Ht Dmg Min Sht Med Lng                                 Hits Taken 1  2 3 4 56
+                                                                            Consciousness# 3     5 7 10 11 Dead
+
+                                                                                                                                   Left       Left            Right               Right
+                                                                                                                               Front Leg   Rear Leg         Rear Leg           Front Leg
+
+                                                                                                                                  (24)        (24)             (24)               (24)
+
+BV:1,865                                                                                                                            Left                                           Right
+                                                                                                                               Torso Rear                                      Torso Rear
+
+                                                                                                                                     (7)                                             (7)
+
+CRITICAL HIT TABLE                                Head                                                                                               Center Torso Rear (10)           Heat
+                                                                                                                                                                                      Scale
+      Left Front Leg                               1. Life Support                                                             INTERNAL STRUCTURE DIAGRAM
+                                                   2. Sensors
+      1. Hip                                       3. Cockpit (Pilot)                                                           Left             Head                          Right  Overflow
+      2. Upper Leg Actuator                        4. Cockpit (Gunner)                                                         Torso                                           Torso
+      3. Lower Leg Actuator                        5. Sensors                                                                  (14)                                            (14)    30*
+      4. Foot Actuator                             6. Life Support
+      5. Conversion Gear                                                              Right Front Leg                                                                                 29
+      6. Wheels                                   Center Torso
+                                                                                     1. Hip                                                                                           28*
+                                                   1. XL Fusion Engine               2. Upper Leg Actuator
+                                                   2. XL Fusion Engine               3. Lower Leg Actuator                                                                            27
+                                                                                     4. Foot Actuator
+                                           1-3 4. Gyro 3. XL Fusion Engine           5. Conversion Gear                             Left                          Right               26*
+                                                                                     6. Wheels                                 Front Leg                       Front Leg              25*
+                                                   5. Gyro                                                                                                                            24*
+                                                   6. Gyro                                                                         (14)          Center           (14)                23*
+                                                                                                                                                 Torso                                22*
+                                                                                                                                  Left            (20)              Right             21
+                                                                                                                               Rear Leg                          Rear Leg             20*
+       Left Torso                                  1.     Gyro                             Right Torso                                                                                19*
+                                                   2.     XL Fusion Engine                                                        (14)                              (14)
+        1. XL Fusion Engine                               XL Fusion Engine                  1. XL Fusion Engine
+        2. XL Fusion Engine                4-6 4. 3.      XL Fusion Engine                  2. XL Fusion Engine                                                                       18*
+                                                          ER Large Laser
+1-3 4. Laser Heat Sink 3. Laser Heat Sink          5.     ER Large Laser            1-3 4. Laser Heat Sink 3. Laser Heat Sink                                                         17*
+                                                   6.
+        5. Targeting Computer                                                               5. Laser Heat Sink                                                                        16
+        6. Targeting Computer                       Engine Hits                             6. Laser Heat Sink                 HEAT DATA                                              15*
+                                                       Gyro Hits                                                                                                                      14*
+                                                                                                                               Heat                    Laser Heat Sinks:              13*
+                                                   Sensor Hits                                                                 Level*                                                 12
+        1.  Endo Steel                             Life Support                             1.  Endo Steel                                 Effects             13 (26)                11
+        2.  Endo Steel                                                                      2.  Endo Steel                       30                                                   10*
+            Endo Steel                                                                          Endo Steel                       28    Shutdown                Laser
+4-6 4. 3.   Roll Again                                                              4-6 4. 3.   Roll Again                       26                                                    9
+            Roll Again                                                                          Roll Again                       25    Ammo Exp. avoid on 8+                           8 *
+        5.  Roll Again                                                                      5.  Roll Again                       24                                                    7
+        6.                                                                                  6.                                   23    Shutdown, avoid on 10+                          6
+                                                                                                                                 22                                                    5 *
+                                                                                                                                 20    -5 Movement Points                              4
+                                                                                                                                 19                                                    3
+                                                                                                                                 18    +4 Modifier to Fire                             2
+                                                                                                                                 17                                                    1
+                                                                                                                                 15    Ammo Exp. avoid on 6+                           0
+                                                                                                                                 14
+                                                                                                                                 13    Shutdown, avoid on 8+
+                                                                                                                                 10
+                                                                                                                                  8    -4 Movement Points
+                                                                                                                                  5
+ Left Rear Leg                                                                        Right Rear Leg                                   Ammo Exp. avoid on 4+
+
+1. Hip                                                                               1. Hip                                            Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                3. Lower Leg Actuator                             +3 Modifier to Fire
+4. Foot Actuator                                                                     4. Foot Actuator
+5. Conversion Gear                                                                   5. Conversion Gear                                -3 Movement Points
+6. Wheels                                                                            6. Wheels
+                                                                                                                                       Shutdown, avoid on 4+
+
+                                                                                                                                       +2 Modifier to Fire
+
+                                                                                                                                       -2 Movement Points
+
+                                                          Damage Transfer                                                              +1 Modifier to Fire
+                                                                Diagram
+                                                                                                                                       -1 Movement Points
+
+� 2015 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   OOO O                        OOO O
+
+       OO O                        OO O
+
+   OO OO           OOOO         OO OO
+     OO O           OOO           OO O
+                      OO
+   OO OO                        OO OO
+
+     OOO        OO OO             OOO
+   OO OO           OO OO        OO OO
+
+   O OO         OO OO O OO
+
+         O         OO OO O
+
+                OO OO
+                   OO OO
+   OO O OO OO O OO
+   OO O OO OO O OO
+   O        O OO OO O O
+   OO       O OO OO O
+   OO O                                OO
+                   O O OO
+   O      OO                 OO
+   OO OO                     OO O
+     OO                      O         OO
+                                         O
+   OO OO                     OO
+             O                  O OO
+OO                           OO        OO
+   O OO
+OO        OO                 OO          O
+                                       OO
+OO           O                  O
+          OO                 OO        OO
+O                                      O
+OO        OO                 OO
+          O                  O         OO
+   O                                       O
+          OO                 OO
+OO           O                  O        OO
+OO
+   O      OO                 OO          OO
+                                           O
+OO OO O                   OO O
+              OOO            OOO OO
+O                                        O
+
+              O    OO        O
+              O         O      O
+              O                   O
+           O         O            O
+         OO          OO
+         O                   OO
+                        O           O
+                O         O
+                             O
+                   OO
+                        O
+
+                     O
+
+      OOOO       O   OOOO
+      OOOO     OO    OOOO
+      OOOO           OOOO
+      OOOO   OOOO    OOOO
+      OOO    OOOO    OOO
+             OOOO
+       OO O          OOO
+                OOO
+             OOOO
+             OOOO
+             OOOO
+
+                 OO
+
+      OOO O          OOO     O
+
+      O   O          O       O
+      OO              OO
+   O      O          O       O
+      OO              OO
+   O      O          O       O
+     OO               OO
+   O                            O
+         O            O
+   O      O          O       O
+      OO              OO
+   O      O          O          O
+      OO              OO
+   O      O          O          O
+      OO              OO
+   O      O          O          O
+      OO              OO
+   O                            O
+
+                             O
+                             O
+                             O
+                             O
+                             O
+                             O
+                             O
+                             O
+                             O
+                             O
+
+
+              (Stealth)
+
+   OO      OOO           OOO O
+     O        OOO
+     O        OOO
+     O     OOO           OO
+        O     OO         OO
+       O      OO
+              OO               O
+ O                          O
+ O            OO               O
+              OO
+        O  O             O        O
+O                        O        O
+           O                O
+     O
+O                              O     O
+
+  O                               O  O
+  O
+                                  O
+    O                          O
+
+O                                 O
+
+O               OOO                 O
+     O        OOO O            O
+     O                         O
+                OO OO
+  O           O OO O             O
+     O        OO OO            O
+
+O               O OO                O
+   O                             O
+
+OO OO OO O
+O OO O OO O
+
+  O OO OO O
+
+
+Clan Interface Armor Era: Dark Age
+
+      3
+
+Armored Glove (2)          [E]                    -- ------
+                                                  -- ------
+BattleMech Neural Interface Unit (IS) (Body) [E]  -- ------
+                                                  -- ------
+Mission Equipment Storage  [E]
+
+Mission Equipment Storage  [E]
+
+                                                             BV: 7/7
+
+Clan Interface Armor Era: Dark Age
+
+      3
+
+Armored Glove (2)          [E]                    -- ------
+                                                  -- ------
+BattleMech Neural Interface Unit (IS) (Body) [E]  -- ------
+                                                  -- ------
+Mission Equipment Storage  [E]
+
+Mission Equipment Storage  [E]
+
+                                                             BV: 7/7
+
+Clan Interface Armor Era: Dark Age
+
+      3
+
+Armored Glove (2)          [E]                    -- ------
+                                                  -- ------
+BattleMech Neural Interface Unit (IS) (Body) [E]  -- ------
+                                                  -- ------
+Mission Equipment Storage  [E]
+
+Mission Equipment Storage  [E]
+
+                                                             BV: 7/7
+
+Clan Interface Armor Era: Dark Age
+
+      3
+
+Armored Glove (2)          [E]                    -- ------
+                                                  -- ------
+BattleMech Neural Interface Unit (IS) (Body) [E]  -- ------
+                                                  -- ------
+Mission Equipment Storage  [E]
+
+Mission Equipment Storage  [E]
+
+                                                             BV: 7/7
+
+Clan Interface Armor Era: Dark Age
+
+      3
+
+Armored Glove (2)          [E]                    -- ------
+                                                  -- ------
+BattleMech Neural Interface Unit (IS) (Body) [E]  -- ------
+                                                  -- ------
+Mission Equipment Storage  [E]
+
+Mission Equipment Storage  [E]
+
+                                                             BV: 7/7
+
+2015
+
+
+Aegis                                    Era: Dark Age
+
+       3
+
+Basic Manipulator (2)  [E]               -- ------
+                                         -- ----3
+RISC Advanced Point Defense System [PD]
+
+Armor: BA Stealth (Improved) (+1/+2/+3)
+
+                                                        BV: 179/35
+
+Aegis                                    Era: Dark Age
+
+       3
+
+Basic Manipulator (2)  [E]               -- ------
+                                         -- ----3
+RISC Advanced Point Defense System [PD]
+
+Armor: BA Stealth (Improved) (+1/+2/+3)
+
+                                                        BV: 179/35
+
+Aegis                                    Era: Dark Age
+
+       3
+
+Basic Manipulator (2)  [E]               -- ------
+                                         -- ----3
+RISC Advanced Point Defense System [PD]
+
+Armor: BA Stealth (Improved) (+1/+2/+3)
+
+                                                        BV: 179/35
+
+Aegis                                    Era: Dark Age
+
+       3
+
+Basic Manipulator (2)  [E]               -- ------
+                                         -- ----3
+RISC Advanced Point Defense System [PD]
+
+Armor: BA Stealth (Improved) (+1/+2/+3)
+
+                                                        BV: 179/35
+
+Aegis                                    Era: Dark Age
+
+       3
+
+Basic Manipulator (2)  [E]               -- ------
+                                         -- ----3
+RISC Advanced Point Defense System [PD]
+
+Armor: BA Stealth (Improved) (+1/+2/+3)                 BV: 179/35
+
+   2015
+
+
+Grenadier II A                Era: Dark Age
+
+             2
+
+Basic Manipulator     [E] -- -- -- --
+
+Small Laser           3 [DE] -- 1 2 3
+
+SRM 4 (Clan) (Body)   2/Msl [M,C,S] -- 3 6 9
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                              BV: 377/73
+
+Grenadier II A                Era: Dark Age
+
+             2
+
+Basic Manipulator     [E] -- -- -- --
+
+Small Laser           3 [DE] -- 1 2 3
+
+SRM 4 (Clan) (Body)   2/Msl [M,C,S] -- 3 6 9
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                              BV: 377/73
+
+Grenadier II A                Era: Dark Age
+
+             2
+
+Basic Manipulator     [E] -- -- -- --
+
+Small Laser           3 [DE] -- 1 2 3
+
+SRM 4 (Clan) (Body)   2/Msl [M,C,S] -- 3 6 9
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                              BV: 377/73
+
+Grenadier II A                Era: Dark Age
+
+             2
+
+Basic Manipulator     [E] -- -- -- --
+
+Small Laser           3 [DE] -- 1 2 3
+
+SRM 4 (Clan) (Body)   2/Msl [M,C,S] -- 3 6 9
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                              BV: 377/73
+
+Grenadier II A                Era: Dark Age
+
+             2
+
+Basic Manipulator     [E] -- -- -- --
+
+Small Laser           3 [DE] -- 1 2 3
+
+SRM 4 (Clan) (Body)   2/Msl [M,C,S] -- 3 6 9
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                              BV: 377/73
+
+2015
+
+
+Grenadier II B                Era: Dark Age
+
+      2
+
+Basic Manipulator     [E] -- -- -- --
+BC3                   [E] -- -- -- --
+
+LRM 4 (Clan) (Body)   1/Msl [M,C,S] -- 7 14 21
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 370/71
+
+Grenadier II B                Era: Dark Age
+
+      2
+
+Basic Manipulator     [E] -- -- -- --
+BC3                   [E] -- -- -- --
+
+LRM 4 (Clan) (Body)   1/Msl [M,C,S] -- 7 14 21
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 370/71
+
+Grenadier II B                Era: Dark Age
+
+      2
+
+Basic Manipulator     [E] -- -- -- --
+BC3                   [E] -- -- -- --
+
+LRM 4 (Clan) (Body)   1/Msl [M,C,S] -- 7 14 21
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 370/71
+
+Grenadier II B                Era: Dark Age
+
+      2
+
+Basic Manipulator     [E] -- -- -- --
+BC3                   [E] -- -- -- --
+
+LRM 4 (Clan) (Body)   1/Msl [M,C,S] -- 7 14 21
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 370/71
+
+Grenadier II B                Era: Dark Age
+
+      2
+
+Basic Manipulator     [E] -- -- -- --
+BC3                   [E] -- -- -- --
+
+LRM 4 (Clan) (Body)   1/Msl [M,C,S] -- 7 14 21
+
+Ammo O O O O O O O O
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 370/71
+
+2015
+
+
+       Grenadier II C           Era: Dark Age
+
+                2           [E] -- -- -- --
+                       2 [DE,H,AI] -- 1 2 3
+Basic Manipulator
+Flamer                   5 [DE] -- 3 6 9
+Medium Laser (Body)
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                               BV: 382/73
+
+       Grenadier II C           Era: Dark Age
+
+                2           [E] -- -- -- --
+                       2 [DE,H,AI] -- 1 2 3
+Basic Manipulator
+Flamer                   5 [DE] -- 3 6 9
+Medium Laser (Body)
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                               BV: 382/73
+
+       Grenadier II C           Era: Dark Age
+
+                2           [E] -- -- -- --
+                       2 [DE,H,AI] -- 1 2 3
+Basic Manipulator
+Flamer                   5 [DE] -- 3 6 9
+Medium Laser (Body)
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                               BV: 382/73
+
+       Grenadier II C           Era: Dark Age
+
+                2           [E] -- -- -- --
+                       2 [DE,H,AI] -- 1 2 3
+Basic Manipulator
+Flamer                   5 [DE] -- 3 6 9
+Medium Laser (Body)
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                               BV: 382/73
+
+       Grenadier II C           Era: Dark Age
+
+                2           [E] -- -- -- --
+                       2 [DE,H,AI] -- 1 2 3
+Basic Manipulator
+Flamer                   5 [DE] -- 3 6 9
+Medium Laser (Body)
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                               BV: 382/73
+
+2015
+
+
+Grenadier II D                Era: Dark Age
+
+      2
+
+BA Tube Artillery (Body)  3[AE,S,F] -- 2 -- --
+  Ammo O O O O O O O O
+                              [E] -- -- -- --
+Basic Manipulator         1 [DB,AI] -- 1 2 3
+Firedrake Needler
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 309/59
+
+Grenadier II D                Era: Dark Age
+
+      2
+
+BA Tube Artillery (Body)  3[AE,S,F] -- 2 -- --
+  Ammo O O O O O O O O
+                              [E] -- -- -- --
+Basic Manipulator         1 [DB,AI] -- 1 2 3
+Firedrake Needler
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 309/59
+
+Grenadier II D                Era: Dark Age
+
+      2
+
+BA Tube Artillery (Body)  3[AE,S,F] -- 2 -- --
+  Ammo O O O O O O O O
+                              [E] -- -- -- --
+Basic Manipulator         1 [DB,AI] -- 1 2 3
+Firedrake Needler
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 309/59
+
+Grenadier II D                Era: Dark Age
+
+      2
+
+BA Tube Artillery (Body)  3[AE,S,F] -- 2 -- --
+  Ammo O O O O O O O O
+                              [E] -- -- -- --
+Basic Manipulator         1 [DB,AI] -- 1 2 3
+Firedrake Needler
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 309/59
+
+Grenadier II D                Era: Dark Age
+
+      2
+
+BA Tube Artillery (Body)  3[AE,S,F] -- 2 -- --
+  Ammo O O O O O O O O
+                              [E] -- -- -- --
+Basic Manipulator         1 [DB,AI] -- 1 2 3
+Firedrake Needler
+
+Armor: BA Stealth (+1/+1/+2)
+
+                                                BV: 309/59
+
+2015

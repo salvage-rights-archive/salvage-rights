@@ -1,0 +1,887 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN219%20Battletech%20-%20Touring%20The%20Stars%20-%20Mizar%20%5B2017%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn219_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN219 Battletech - Touring The Stars - Mizar [2017].pdf
+
+TOURING THE STARS
+
+    MIZAR
+
+                                                                                       A BATTLETECH SOURCEBOOKS COMPANION
+
+
+BATTLETECHTM
+
+TOURING THE STARS
+
+  MIZAR TM
+
+Under License From                                                                                                                                                  E-CAT35SN219
+
+                                                                             �
+
+                                        �2017 The Topps Company Inc. All rights Reserved. Touring the Stars: Mizar, Classic BattleTech, BattleTech, BattleMech and
+                                       'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger ongoing campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather,
+and flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your
+game experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                    STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                      SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall, David
+Kerber, Joshua C. Perian, Geoff Swift, Chris Wheeler.
+
+Special Thanks: A special thanks to the Kepler
+Space Observatory. You are a planet-finding monster
+giving us extra-solar planets almost as fast as the first
+BattleTech writers.
+
+                                                           3
+
+
+                                                  Atlas
+
+MIZAR
+
+Star Type (Recharge Time): A2V/A2V (728 hours)
+Position in System: 6 (of 6)
+Time to Jump Point: 75.15 days
+Number of Satellites: None
+Surface Gravity: 0.92
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 30oC (Hot)
+Surface Water: 84 percent
+Recharging Station: Nadir
+HPG Class: B
+Highest Native Life: Mammal
+Population: 5,456,000,000
+Socio-Industrial Levels: B/B/B/B/A
+Landmasses (Capital City): Majestica, Paradasia,
+
+  Solasia (New Venice Beach), Wunderlund,
+  Utopian Isles
+
+   Mizar was dubbed "the miracle planet" when Western Alliance                  year, the four stars are in the same half of the sky, allowing Mizar to
+telescopes resolved it in 2065. The blue-and-white speck had water,             experience some night in its 28-hour rotation. When Mizar moves
+oxygen, chlorophyll, and habitable temperatures. This habitability was          between the two binaries, Mizarians still refer to the area only lit by
+miraculous because it orbited Mizar A, a close binary of twin A2V stars,        Mizar B as "night" because Mizar B only delivers about half a Watt per
+and life in the presence of one A2V was improbable enough. A-class              square meter versus approximately 1,000 Watts from Mizar A. Mizar B's
+stars create ferocious solar winds that threaten to strip planetary             illumination is similar to moderate indoor artificial lighting, allowing
+atmospheres; of Mizar A's six planets, only Mizar retains an atmosphere,        humans to use color vision but banishing any other stars from the
+thanks to its anomalously strong magnetic field. Futhermore, the                dark blue "night" sky. The gentle, blueish lighting is beloved by
+system was actually a quaternary: Mizar B, a binary of an A5V and A7V,          landscape artists.
+orbited Mizar A at 350 AUs once every 2,100 years. Quaternary systems
+are not conducive to planet formation, let alone habitability.                     Regarding artistry and landscapes, Mizar was not merely inhabitable,
+                                                                                it was beautiful. Among the thousands of worlds settled by humanity,
+   A further complication is that A2V stars only have about 500 million-        one of them had to be the most beautiful, and Mizar is arguably that
+year lifespans, which give little time for an orbiting planet to reach          world. The active tectonics and young geography created breathtaking
+habitability (Terra required four billion years). But in 400 million years,     mountain ranges. The convoluted coastlines not only produced
+Mizar had developed an oxygen atmosphere and an advanced (and                   spectacular, sandy beaches, but also guaranteed good precipitation to
+beautiful) ecosystem. This youth gave Mizar a hotter interior than              most of the continental interiors to support all manner of forests and
+Terra, despite a smaller diameter (11,100km) and larger metallic core           grasslands. The vibrant reds, purples, and blues of Mizarian deciduous
+that sped cooling. Volcanism, quakes, and tsunamis are more common              forests in the planet's long autumn drew even more interstellar tourists
+than on Terra detract from the world's winning qualities. On the other          than its beaches. Even terrain considered ugly on most worlds--
+hand, the torrent of ultraviolet radiation has produced a very strong           swamps, deserts, volcanoes--took an attractive form on Mizar. Some
+ozone layer such that sunscreen is rarely required.                             early xenobiologists joked that Mizar sent its graceful species through
+                                                                                gyms and groomers before releasing them into nature. The planet's
+   That sunlight is sometimes unusual. Mizar A's stars, located 7               analog to corals produce mounds of transparent, crystalline polymers
+AU from the planet, appear only a quarter of the diameter of Sol as             that include siliceous and organic contaminants: the famous Mizarian
+seen from Terra and are always close to each other in Mizar's skies.            "plastic crystals," which look like pearls and gemstones but carve
+Sunsets are more yellow than Terra's, but to human eyes the suns                as easily as soapstone. The world's geothermal activity supports a
+look as white as any other sun. Distant Mizar B appears like a pair             multitude of hot spring resorts.
+of close, eye-searing pinpricks. For about half of Mizar's 3,029-day
+
+                                                                             4
+
+
+                                                                                                                Atlas
+
+   Mizar's climate is warm, but not extreme. The continents are mainly                                                Colonists from the Terran nation of France established NouveauParis
+cluster in temperate latitudes where they enjoy pleasant warmth for                                                across the "Alay River" (a corruption of the "New L.A. River") from the
+most of the year. The world's 25-degree tilt and long years produce                                                original colony's New Venice Beach. The twin cities have long been
+cool, rainy winters, but ice and snow are rare in most lands. A similar                                            administered under a single metropolitan government, seated in
+cool climate is present year-round in the polar islands, which proved                                              NouveauParis, but the planetary government resides in New Venice
+popular for cold-seekers. Lacking moons and having distant primaries,                                              Beach. Off-world writers are often uncertain which name to use for the
+tides on Mizar are negligible.                                                                                     planetary capital, though Mizarians universally use New Venice Beach
+                                                                                                                   because the parliament building is there.
+   After explorers' initial reports were released in 2120, Terrans
+clamored to settle the world, but the multiple jumps required to reach                                                The system's long transit time slowed development, as Mizar could
+Mizar and the very long transit to the planet strained the capabilities                                            not competitively export most goods and imports were expensive.
+of early twenty-second century JumpShips. The first formal colony was                                              The European colonists of the late twenty-second century brought a
+established in 2153, four decades after the first permanent scientific                                             multitude of items needed for independence, such as light industrial
+base. (A number of explorers settled with their families beginning in                                              equipment that could be maintained without Terran support. After
+2127, leading to millennial celebrations in 3127.)                                                                 the Demarcation Declaration, Mizar became an integral part of the
+                                                                                                                   local interstellar economy, and its handful of exports helped many
+   The first colony was a joint effort of the old Terran nations of China                                          neighboring worlds recover from Terra's brutal weaning. This also led
+and the United States. Both nations strove to develop the world at                                                 the European-settled continents of Mizar (Wunderland and part of
+the behest of their wealthiest citizens, who were attracted to Mizar                                               Solasia) to ally with the Federation of Skye at its foundation in 2299.
+for its natural beauty. The long round-trip from Terra, including 150                                              Despite close ties with the European colony, the Sino-American
+days of round-trip in-system, made settlement questionable. Settlers                                               continents (Majestica, Paradasia, and the balance of Solasia) preferred
+attempted to bypass this latter obstacle by jumping to the Mizar L1                                                independence and diplomatic ties with Terra.
+jump point, but early JumpShip navigational systems struggled to
+pinpoint the L1 jump point of a planet and its binary star (Mizar A's                                                 This divided governance meant Mizar quickly fell to the Hegemony's
+components are in a twenty-day elliptical orbit). After the TASS W.                                                Third Campaign of Persuasion in 2334. Konrad McKenna worked
+Buffett fatally misjumped in 2167, the Alliance banned further civilian                                            with the Sino-American continents to land HAF troops at welcoming
+use of the system's non-standard points. Eventually, the original colony                                           spaceports, then moved across the planet. Mizar's conquest set Skye
+sold entire continents to avoid bankruptcy, which led to settlement by                                             and the Hegemony on a collision course that would end unexpectedly
+several European groups in the 2170s.                                                                              at Syrma in 2338.
+
+MEIMOUNT
+
+          AINS
+         Enclave
+        d'Artiste
+
+                                                                        SEA OF                                                                                  AIREBY
+                                                                      ELEGANCE
+                                                                                                                                                                                   Idyllbreeze
+PEARLGLITTER                                                                                                                                                                                                         N RIDGE
+      BAY                                                                                                                                                                         PARA
+
+NouveauParis                                                                                                      Victory                                                                             DA           M  I G U  Glory Abode
+                                                                                                                Conditions                                                                                      SIA
+       New Venice                                        Hauteur  Heavenglow                                    Industries                                              Beholder
+          Beach                                          Heights     Springs
+                                                                                                                          EDENAY PEAKS
+   SOL                                 ACH                                                                                                                                         S W E E T WAT E R
+                                          LIBUENA BE                                                                                        Eileden                                   SOUND
+Doubledawn                             MA                                                            CA                                  Trading Co.                                                  Felicity
+    Resort                                                                                       TI               G U L F O F E N T I C E M Headquarters E N T
+                   ASIA                     CO V ER E Y  Pulchritude                        E S Sandparty Park                                                                                                                               SEA OF
+                                            DEL           (Volcano)                     A J GULF OF                            SEA OF                                                                                                      SPLENDOR
+                           Appolonius                                                M ALLURE                                   GRACE
+
+                                                                                        Angelpalette                                                                                                                                                 Quiet Time
+                                                                                NOBLESSE RANGE                                                                                                                                                         Resort
+                                                                                Cloudten Village
+                                                                                                                                                                                   Biringan
+                                                                                     (Mobile)
+                                                                                                                                                                                   UTOPIAN                           Laxaria    SPARKLIN
+                                                                                                                                                                                                                                 SHORES G
+
+                                                                                                                                                                         Taured                       S A I LO R 'SI S L E S Flame Soak
+
+                     SEA OF                                                                                                                                             HY-BRASIL                     PLAYGROUND                Springs
+                   SPLENDOR
+                                                                                                                                                                                                                     Firespire
+
+                                                                                                                                                                                                                     Peak
+
+                                                                                                                                                                JEWELED                               ST. BRENDAN    (Volcano)
+                                                                                                                                                                STRAITS
+
+                                                                                                                WUNDERLUND
+
+                                                                                                                   Sch�nheit
+
+                                                                                                                   Richtig Coole
+                                                                                                                    Urlaubsort
+
+                                                                                                                5
+
+
+Atlas
+
+   Following the Syrma Ambush and the Hegemony's retreat, the                 with seventeen other jointly-ruled worlds. Seeking to court the
+Federation of Skye liberated the European continents by making use of         favor of the House Lords, the SLDF liberated shared worlds early in
+the Hegemony's own strategy of sneaking troops onto the planet with           Operation CHIEFTAN, including Mizar in 2772. Essentially undamaged,
+collaborators' aid. Skye forces arranged an armistice with Hegemony           Mizar contributed dutifully to the SLDF war effort, though it was no
+field commanders that left the Sino-American continents in Hegemony           military-industrial titan. Its only military factory, which produced SL-25
+hands. In 2341, the Hegemony grudgingly ratified the subsequent joint         Samurais, was destroyed in a 2774 raid.
+rule treaty both because the newborn Lyran Commonwealth, founded
+in 2341, was an unassessed threat, and because the treaty specified              When the Civil War ended, Mizar's government launched an
+that the Hegemony received control over two thirds of Mizar's land            advertising campaign to restart its interstellar tourist industry.
+area and nearly ninety percent of its oceans. The European continents         By 2781 the campaign was a ridiculed failure which convinced
+were the smaller part of the planet, even if they had held the larger         Mizarians the Hegemony was not recovering. The half-Lyran
+share of the population.                                                      world joined the Lyran Commonwealth in 2783, even before the
+                                                                              SLDF Exodus.
+   Because the Hegemony held a dominating share of Mizar's
+surface area, the planet was often marked as a Terran Hegemony                   The Succession Wars also handled Mizar lightly. Its tourism
+world on pre-Succession Wars maps. However, it was actually the               industry and scenery were not primary targets in the same way
+first jointly administered world of the Hegemony, though it hardly            as BattleMech factories. Nonetheless, the collapse of interstellar
+set a pattern. Beginning in the                                               trade and travel following the early Succession Wars gutted Mizar's
+late twenty-fourth century, the
+Hegemony offered terraforming                                                                                              economy and forced it to develop
+services to the Great Houses,                                                                                              industrial independence of
+improving borderline worlds                                                                                                the sort it had lacked for four
+in exchange for some mineral                                                                                               centuries. The countless millions
+rights and a say in planetary                                                                                              of tourists Mizar welcomed
+governance. This joint ownership                                                                                           annually under the Star League
+style eventually encompassed                                                                                               dwindled to a trickle of hyper-
+over one hundred systems, but                                                                                              wealthy individuals who could
+differed from Mizar.                                                                                                       still travel to the world. Since the
+                                                                                                                           2760s, the majority of Mizar's
+   The Age of War ignored                                                                                                  tourism trade has come from
+Mizar. The world was a major                                                                                               intercontinental, rather than
+trade port because of the joint                                                                                            interstellar, visitors.
+administration and trading
+loopholes, such as the lack of                                                                                                Centuries of near-peace on
+import duties on intercontinental                                                                                          Mizar ended with the conquest
+trade. Lyran and Hegemony                                                                                                  of the world by the Free Worlds
+merchants would simply move                                                                                                League in 3067. It was liberated
+freight across the planet to avoid duties usually incurred during                                                          briefly by the Lyran Alliance
+interstellar trade. The discovery of the Brandt Recoil Effect greatly                                                      in 3069, and then lost again
+increased the safety of jump travel, even at "pirate" points, opening         to the Word of Blake Protectorate in 3072. Blakists acted with
+Mizar's L1 point approximately 0.2 AU from the planet. This led to a          unusual callousness, killing people in the streets for "wanton use of
+twenty-fifth century trade surge, and the large trading firms using           technology" such as robotic bartenders. Stone's Coalition liberated
+Mizar started the modern infatuation with the world's beauty.                 Mizar but found it reluctant to join the nascent Republic of the
+Many moved headquarters to Mizar's beauty spots and competed                  Sphere - unlike many ex-Hegemony worlds, Mizar had not been
+to produce the most stunning architecture. Lower level company                roughly handled by the Great Houses over the centuries. A narrow
+executives counted the world a plum assignment and eagerly settled            vote and Tharkad's approval turned Mizar over to the Republic in
+there with their families.                                                    3080. Opinion of the Republic has since soured and most Mizarians
+                                                                              give Republic representatives a "cold shoulder treatment," often
+   These endorsements and the formation of the Star League created            shutting them out of better clubs and parties.
+a boom in colonization. Most of the new settlers were from the                   As might be expected on a world where residents cherish the
+Hegemony or Commonwealth, but other wealthy colonists came from               natural beauty of their planet, zoning laws strictly constrain urban
+around the Inner Sphere. Mizar's tourist industry thrived during the          growth and large regions are protected parkland. Accordingly, cities
+Star League to a degree not seen before or since. By the fall of the Star     are highly built up and rural estates are fantastically expensive.
+League, the world's population exceeded four billion.                         Aside from a few failed artistic experiments, the soaring skyscrapers
+                                                                              that house the population and their businesses are architectural
+   The Amaris Coup caused little damage to Mizar, which had been              masterpieces covering the gamut of architectural styles used
+entirely stripped of its SLDF garrison on the theory that the small           in human history. A common feature of residential towers are
+Lyran garrison would help protect it. Amaris seized the planet along          balconies and large window areas for every residence. The active
+
+                                                                           6
+
+
+                                      Atlas
+
+nature of Mizar means those buildings require
+substantial quake and tsunami hardening.
+Visitors may not realize it, but some of those
+attractive towers hold the numerous factories
+and workshops that give Mizarians their current
+high standard of living.
+
+   Overland transport favors train lines, which
+have a smaller footprint than roads and
+integrate with the high-capacity metropolitan
+rail networks. Mizar kept its rail grid and
+cities fusion-powered throughout its history
+to minimize pollution. Fusion-powered jets
+provide intercontinental passenger transport,
+while fusion freighters do the same for cargo.
+Mizar's roads are usually populated by fuel cell
+or battery-powered vehicles because the young
+planet has a dearth of fossil fuels. Those roads
+are designed to allow universal use of double
+stacked freight containers; however, freight
+transportation is primarily conducted by rail.
+Instead, this highway architecture has led to
+a proliferation of double decker recreational
+vehicles, some of the largest, most luxurious
+and ludicrous in the Inner Sphere. Mizar is also
+one of the few worlds with a residential mobile
+aerial structure, a small aerial town that slowly
+tours the scenic interiors of the continents.
+The large, warm oceans have longer unbroken
+stretches than Terra, such as in the southern
+trade wind latitudes. These are a warmer version
+of Terra's "roaring forties" and "furious fifties,"
+giving consistently strong winds that lead some
+merchants to use sails instead of fusion. And, of
+course, Mizarians love recreational sailboats.
+
+   Mizar retains a reputation for being a "party
+planet" occupied by vapid, fashion-obsessed
+people, but the Succession Wars drove the world
+to look after itself. The current culture favors
+relaxing and self-indulgence after completing
+a day's work; the populace scoffs at those who
+let their duties suffer in favor of fire lizards
+or surfing. The excellent education system
+supports an advanced industrial base, which
+creates a good standard of living. Mizar produces
+plenty of food, and the young world is rich in
+minerals. The healthcare system is excellent and
+its gerontology clinics rival Terra's, giving an
+average lifespan of 150 years.
+
+                                                  7
+
+
+A Time of War Adventure Seeds
+
+THE BAR TAB                                                               RESPECT THE TOASTER, WORSHIP THE TOASTER
+
+Recommended Group Size: 2-4 player characters                             Recommended Group Size: 2 to 8 player characters
+
+Recommended Group Type: Military, Security, Covert Ops                    Recommended Group Type: Military, Guerrillas, Covert Ops
+
+Recommended Skill Levels: Green-Elite (Key Skill levels of 2-8)           Recommended Skill Levels: Regular-Elite (Key Skill levels of 4-8)
+
+   Though a world better known for producing fearsome social                 Jerome Blake sbore witness as the Star League fell apart and the Great Houses
+climbers rather than fearsome warriors, Mizar sometimes surprises         began to destroy each other with the greatest weapons ever invented by man. In
+the rest of the Inner Sphere. Lord Duc Savallo, Earl of New Lundun        his journal, he speculated about the inappropriate use of science for war. From
+on Tamarind, was one such surprised individual. Lord Savallo took         this, Blake concluded humanity must better respect science and technology. Upon
+a break from savage First Succession War battles along the League-        his death, Blake's apprentice Conrad Toyama locked himself in a room with Blake's
+Confederation border to vacation on Mizar. He arrived with the            journal and emerged with a "slightly clarified" version. It is an exaggeration to say
+expectation of mingling with the familiar Lyran nobility, perhaps         that Toyama's editorial work mandated toasters be worshipped, but his version of
+participating in some `Mech Soccer (quite the craze in 2807) with         Blake's words demanded a variety of rituals that made adherents stop and give
+his AWS-8Q Awesome, and encountering no issues with customs               praise to the technology that made interstellar civilization possible.
+that his wealth and family name could not resolve.
+                                                                             However, all religions have worshippers who take the inspirational bits entirely
+   Instead, the Mizarian government was implacable in the face of         out of context and choose to browbeat the non-believers. In the case of the
+the Earl's bribes, favors, pressure, and threats. It remained (and still  particular faction of Word of Blake occupiers, those are the adherents to object not
+is) the model of a Terran Hegemony government: a professional civil       just to military technologies, but some civilian ones as well. Among those that some
+service with a long-serving, professional legislature and executive.      extremists targeted were artificial intelligences (Mizarians did like a chatty, adept
+His entire traveling party required medical screening and some            robotic bartender) and genetic engineering (Mizarians did like a long, beautiful life,
+expensive vaccinations against bioweapons then making the                 and those Terran Belters had some interesting ideas for Mizar's gerontology clinics).
+rounds in the Inner Sphere, as if they were diseased commoners
+or some such. The screening revealed an embarrassing "private                Mizarians felt it was rather rude for the Blakist militia, which occupied the
+condition" that was shared between three female attendants,               world in the 3070s, to use their blazers so wantonly on bystanders near a source
+the Earl's husband, and (patient zero) a handsome manservant.             of outrage. Perhaps something should be done about that. Something worse
+Half the party did not have passports and were banned from                even than withholding tickets to the Studio 69 New Year's Ball.
+leaving the spaceport until visas were issued. The Mizarian militia
+impounded the unauthorized foreign assault `Mech. Earl Savallo            Complications: A few obstacles for players to tackle.
+ran up a fantastic bar tab and catering bill entertaining his party in
+the spaceport hotel ("Three-star, feh!") while waiting for the visas.     Incompatible Systems: Mizar is one of the few worlds to escape severe damage
+When the caterers proved unsympathetic to Savallo's truthful                 in the Succession Wars, so its computer network is a 950-year old pile of archaic
+explanation about delinquent payments (his Andurien bank                     protocols and high-speed hardware vastly in advance of what ComStar tricked
+had just been nuked) and he had an awkward public "emotional                 the Inner Sphere into rebuilding with. This means there are no back doors for
+destabilization" brought on by overuse of battle drugs that did              the small Protectorate militia to easily monitor the rallies and planning of 5.5
+nearly 100,000 Kroner of damage to hotel property, Mizarian                  billion Mizarians. What happened would be a complete surprise.
+authorities had the gall to arrest him.
+                                                                          Take One For the Team: Breath of Blake is a remodeled bar and dance club on
+Complications: A few obstacles for players to tackle.                        the glittering plastic crystal beaches near New Venice Beach. As the name
+                                                                             suggests, it has made a point of catering to Protectorate militia. The owner
+A Can of Whoop Ass: In the heady days before the Succession                  saw his sister and mother killed by a Blakist who was outraged that a sports
+   Wars gutted militaries and their factories, nobles such as Earl           bar was showing Solaris VII `Mech duels. The owner has been good friends
+   Savallo could muster house guards described in terms like, "a             with the Mizarian underground, but only allows ardent Blakists in the club.
+   company of AWS-8Q Awesomes with their own Union."
+                                                                             Tips: This is an opportunity to run an ATOW campaign in the midst of the
+A Bejeweled Tin of Buttocks Thrashing: Mizar also surprises               Good Life and Beautiful People, who can be just as vicious as any other human
+   visitors with its large and capable militia. Often taken for           when threatened.
+   strutting martinets infatuated with their own gorgeous dress
+   uniforms, the Mizarian militia is actually quite competent -
+   unlike the LCAF garrison, the militia has strictly merit-based
+   promotions and in 2807 still had ex-SLDF equipment and
+   personnel. The militia's heavy aerospace detachment keeps
+   the L1 pirate point under close watch. On the other hand,
+   those regiments could not protect the entire world, let alone
+   non-strategic targets like Fourty-Seventh Bank of Mizar, which
+   held the debt of certain foreign nobles.
+
+   Tips: For invasion campaigns, Strategic Operations' hyperspace
+jump rules (see p. 87, SO) and advanced sensor rules (see p. 117,
+SO) may be helpful, while the high-speed closing engagements
+(see p. 74, SO) may resolve the burn toward Mizar quite quickly.
+
+                                                                          8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                     the L-1 points) are occasionally used as "pirate points" by daring
+gamemasters in using this series to create games and/or campaigns                   raiders who wish to radically cut down transit times and local
+based on the world described herein. The following rules use the core               defense preparations.
+game rules found in Total Warfare (TW), Tactical Operations (TO), and A
+Time of War (AToW) but additional references may be made to Strategic                  In night combat situations, worlds with one or more moons or rings
+Operations (SO) and other rulebooks.                                                may produce lighting effects caused by solar reflections off the lunar
+                                                                                    surfaces (depending, of course, on lunar phases), while worlds without
+   Players and gamemasters alike should realize that these rules are                any moons at all may present equally distracting effects. To reflect
+substantially less rigid than core rules. Players creating tracks and scenarios     these possible effects as applicable, see the Full Moon Night, Moonless
+using the material in this annex are encouraged to accept, modify, or even          Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+completely ignore these guidelines if they prove too cumbersome.
+                                                                                    SURFACE GRAVITY
+USING PLANETARY DATA                                                                   Surface Gravity has a distinct effect on the performance of virtually
+
+   The world featured in this product was presented with a block of                 all combat units in game play. Values higher than 1.00 reflect worlds
+basic planetary data. This data provides key details that players can use           where units are significantly heavier than they are under normal Terran
+to further tailor their game play, reflecting the unique features of the            gravity, while values lower than 1.00 reflect worlds where units are
+world. The following rules identify the core rules that apply, based on             significantly lighter. The full effects of gravity on combat may be found
+the indicated world data.                                                           on p. 55 of Tactical Operations.
+
+   Across the Ages: It should also be noted that many of the worlds                 ATMOSPHERIC PRESSURE
+presented in this series will have data that actually changes greatly                  This detail describes the relative density and breathability of the
+over time--as in the case of Lone Star, which radically changes
+between 2822, 2825, and beyond. Players and gamemasters should                      local atmosphere, and can have a profound impact on game play if the
+thus account for the time period their games are set in when using                  atmosphere is anything but "Standard (Breathable)". Thinner or Thicker
+worlds that have such variable data values.                                         atmospheres can affect the use of several unit types in gameplay
+                                                                                    and may even have an impact on weather conditions. Likewise,
+STAR TYPE, POSITION IN SYSTEM,                                                      atmospheres classified as Tainted or Toxic can affect how various
+TIME TO JUMP POINT                                                                  combat units' function and suffer damage in game play. For rules
+                                                                                    covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+   These lines are most pertinent to the advanced aerospace aspects                 for pressure variations, and p. 56 of Tactical Operations for Tainted and
+of gameplay defined in Strategic Operations, and will generally have no             Toxic Atmosphere effects.
+impact on games that focus entirely on ground combat.
+                                                                                    EQUATORIAL TEMPERATURE AND SURFACE WATER
+   Star Type identifies the color, size, and stability of the world's primary          A world's Equatorial Temperature helps define whether the world can
+star, as well as how long an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail). Particularly large and/           be broadly classified as hot, warm, or cold by indicating the temperate
+or unstable stars can be prone to odd lighting effects that can affect              (in degrees Celsius) it averages at the equator--typically the warmest
+combat, such as glares and solar flares. Rules for Glare and Solar Flare            region on the planet's surface. Temperatures at the north and south
+effects may be found in Tactical Operations (see p. 58, TO).                        pole of most worlds may average as much as 30 degrees colder than
+                                                                                    at the world's equator, but it is always important to know that local
+   Position in System indicates how many orbital positions away from                conditions such as weather and terrain can vary these averages
+the star the world orbits; an "orbital position" may be held by other               somewhat. Nevertheless, the equatorial temperature helps players
+planets or asteroid belts.                                                          gauge whether much of the world will likely be arctic, tropical, desert,
+                                                                                    and so forth. If gameplay falls in regions where temperatures are
+   The Time to Jump Point indicates how many days' worth of travel                  extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature
+DropShips accelerating (at 1 G, the same acceleration produced by                   rules (see p. 62, TO), will apply.
+gravity on Terra) would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point              Surface Water reflects the percentage of the world's surface that
+turnover and 1-G deceleration rate as well, which are standard transit              is covered in water, and essentially defines whether the world might
+rates to and from most worlds. Longer distances between the world                   be covered in vast, lifeless wastelands, lush forests, or miniscule,
+and its local jump point mean longer transit times for incoming vessels             rocky islands. Worlds with low Surface Water values (50 percent or
+and thus more time for local defenders to arrange defenses once they                less) will rarely see much rainfall or snowfall weather effects, and
+realize there are inbound attackers.                                                water or woods features on terrain maps may instead be considered
+                                                                                    sinkholes, craters, and rough terrain instead to reflect the lack of
+NUMBER OF SATELLITES                                                                significant water sources and vegetation. Worlds with higher
+   This line indicates how many natural satellites (moons) the world                Surface Water values, meanwhile, will much more likely have active,
+                                                                                    precipitation-heavy weather patterns, and support more water and
+has (and their names, if applicable). Many orbital facilities may                   woods terrain features.
+be found in the LaGrange Points (regions where the gravitational
+forces between the planet and its moon or moons cancel each
+other out), and some of these same points (specifically, places near
+
+                                                                                 9
+
+
+Rules Annex
+
+RECHARGING STATION, HPG CLASS,                                                  populations--those numbering in the billions--are often highly
+NATIVE LIFE, AND POPULATIONS                                                    developed, with many major cities. Sparsely populated worlds--with
+                                                                                populations in the millions or less--are less likely to have major
+   These details describe other noteworthy features of a target system          cities than they are small towns or even tiny outposts and domed
+that could affect campaigns to greater or lesser degree.                        arcologies. As a more densely populated world often raises the threat
+                                                                                of local armed resistance or merely more eyes to spot incoming
+   Recharging Stations describes whether a system has any space                 invaders and more voices to raise an alarm, raiders tend to target less
+station capable of recharging a JumpShip's KF drive (and, if so, at which       populace worlds, while invaders often attempt to secure the greater
+of the two standard Jump Points they are located). Recharging stations          manpower and infrastructure reflected in high population worlds.
+are often small and fairly unarmed, but also act as spaceborne hubs of
+trade and communication to the local world. Raiders often avoid these           SOCIO-INDUSTRIAL LEVELS
+stations by taking non-standard jump points, so their arrival cannot               The world's Socio-Industrial Level is a five-letter code used to
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic      broadly define the world's level of wealth and development using a
+control over the jump point.                                                    series of classic A-F letter grades. The more "A"s and "B"s that appear
+                                                                                in this code versus "D"s and "F"s will generally denote a world that is
+   HPG Class defines the presence of a local hyperpulse generator on            more self-sufficient, technological sophisticated, and resource wealthy
+the planet, indicating its ability to transmit signals to other systems         than the average. As many of these factors can be used to enhance
+nearby. Such stations are always located on the planetary surface,              role-playing aspects of game play, an in-depth explanation of this code
+and are largely considered inviolate by all but the most serious attack         structure may be found on pp. 366-373 of A Time of War.
+forces. (Attacking an HPG is still considered a crime against humanity
+by most civilized realms, even in the post-Clan Invasion eras.) Class A         LANDMASSES AND CAPITAL CITIES
+stations reflect major interstellar communications hubs, while Class B             The major landmasses (continents, regions, and/or island chains)
+stations usually send transmissions in massive bundles less frequently.
+Although any HPG can send an emergency signal to a nearby system                identified on each world are then listed, with the planetary capital city
+within hours of an attacking force's discovery, many raiders target worlds      listed (in parentheses) beside the name of the landmass where it is
+with Class B stations (or no stations at all), in the hopes that their arrival  located. Traveling between landmasses often requires the use of high-
+will raise the alarm among nearby systems more slowly. Assault forces,          speed rails (overland), aerospace transit (via DropShips, airships, and
+meanwhile, may target Class A worlds in an effect to secure a realm's           other aerospace craft), or seagoing vessels.
+communications hub and disrupt
+responses to a border-wide campaign.
+
+   Native Life describes (in very basic
+terms) the highest level of native-born
+life forms the world has. More life-
+barren worlds in the Inner Sphere may
+be host only to microbes or plants,
+while more evolved planets often host
+their own species of animal life up to
+and including mammals. Though this
+rarely impacts a planetary campaign,
+it cannot be ignored that many local
+creatures can pose a threat--or a
+boon--to raiders and invaders in
+some circumstances, ranging from
+being a source for local food in the
+event of supply shortage, or a hazard
+to establishing secure perimeters
+while operating outside of vehicular
+protection. This detail, however, does
+not cover introduced species the
+human population may have imported
+to the world, so while a target world
+may be host only to native-born trees,
+horses originally raised on Terra may
+yet make an appearance.
+
+   Population defines the number of
+humans estimated to be living on
+world. Worlds with particularly high
+
+                                                                                10
+
+
+Optional Rules
+
+   The following additional special rules are intended to provide                        For example:
+further flavor to games set on the world featured in this product. For                        1. Mizar A's two stars have a proximity limit of 103.29
+the most part, these rules may be considered advanced and optional,                                 billion kilometers;
+as they primarily reflect conditions and/or features unique to this one                       1. And have a combined luminosity 63 times that of
+planet or planetary system.                                                                         Terra's Sol
+                                                                                              1. Stars with 63 times Sol's luminosity are similar to A0V
+CLOSE BINARIES AND JUMP TRAVEL                                                                      stars, which have a proximity limit of 48.56 billion
+                                                                                                    kilometers and 161-hour recharge time
+   The Hyperspace Travel rules (pp. 86-89, SO) assume a single star is                        1. 103.29 � 48.56 = 2.127. (2.127)^2 = 4.52
+present. For systems with multiple stars where the additional stars are                       1. 4.52 x 161 hours = 727.72 hours, rounded up 728 hours
+located at more than four times the proximity limit of the heavier star,
+the Strategic Operations rules are sufficient. For example, the two stars                Which means Mizar A, despite being 63 times brighter than
+of Mizar B have no effective influence on jumps to and from Mizar A's                 Sol, actually has the longest recharge time in the Inner Sphere.
+zenith and nadir points, nor does Mizar B influence recharge times at                 This is because a single star of 5 solar masses is much brighter
+Mizar A.                                                                              than two stars of a total of 5 solar masses.
+
+   On the other hand stars located within less than a quarter of the                 In some close binary systems, the recharge time may be reduced
+proximity limit of the heavier star) may be treated as a single star              by maneuvering closer to the stars with a JumpShip's station-keeping
+for game play purposes. They will have a single, basically spherical              engine. Strategic Operations (pp. 258-259) provides guidance for such
+proximity limit as addressed by Strategic Operations.                             in-system maneuvering. However, for stars of F6V-class or brighter, the
+                                                                                  benefits are limited or not worth the wasted time.
+   The radius of a proximity limit is solely determined by the mass of
+the close stars. Add their mass together and compare them to the                         For example, the proximity limits of Mizar A are nearly 700AU
+mass of individual stars on the Proximity Point Distance Table (p. 86,                from the twin stars, and it takes weeks to get closer (e.g., 75.15 days
+SO). Players interested in close multiple star systems should consult                 to reach Mizar, which is 7AU from Mizar A). It is faster to recharge by
+the Primary Generation Table and Primary Solar Stats Table (pp. 99-101,               solar sail at the jump point than to leave the points; faster yet to use
+Campaign Operations).                                                                 Mizar's recharge station or fusion engine recharging (p. 87, SO); and
+                                                                                      fastest to use Mizar's L1 jump point some 0.2AU from the planet.
+       For example, the two stars of Mizar A are both A2V stars. A quick
+    internet search reveals the two stars of Mizar A are each 2.5 solar           MIZAR TERRAIN
+    masses, totaling 5 solar masses. (Had this been a more fictional                 The inhabited areas of Mizar have terrain as diverse as any found
+    system than Mizar, common astronomical reference websites list
+    the mass of stars by stellar type. A2V stars, for example, average            on Terra. The general mapsheet table (p. 263, TW) is a reasonable
+    2.19 solar masses.) A single star of 5 solar masses is about a B6V            representation ofmost of the world's terrain.
+    star, which has a transit time of 75.15 days. For the next step, it
+    is useful to note the radius of the proximity limit (103.29 billion
+    kilometers for the case of a B6V).
+
+   Similarly, recharge times are determined by adding up the
+luminosities of the multiple stars and comparing to a single main
+sequence star of similar luminosity. However, this luminosity-equivalent
+single star will be dimmer than the proximity limit-equivalent star, and
+thus recharge times will be longer. (Stellar luminosity increases much
+faster than mass in single stars.) As noted in Strategic Operations, p. 125,
+the recharge time will be multiplied by the inverse square of distance.
+The steps are:
+
+      1. Note the proximity limit radius of the single proximity limit-
+            equivalent star
+
+      2. Add up the luminosities of the multiple, close stars
+      3. Find a main sequence star of equivalent luminosity, and note
+
+            its recharge time and proximity limit
+      4. Divide the proximity limit in step 1 by the proximity limit in
+
+            step 3, and square the result
+      5. Multiple the result of step 4 by the recharge time in step 3
+
+                                                                              11
+
+
+                                                                                                                                                                                                                              12
+
+                                                                                                                MIZAR
+
+MEIMOUNT
+
+          AINS
+         Enclave
+        d'Artiste
+
+                                                                        SEA OF                                                                                  AIREBY
+                                                                      ELEGANCE
+                                                                                                                                                                                   Idyllbreeze
+PEARLGLITTER                                                                                                                                                                                                         N RIDGE
+      BAY                                                                                                                                                                         PARA
+
+NouveauParis                                                                                                      Victory                                                                             DA           M  I G U  Glory Abode
+                                                                                                                Conditions                                                                                      SIA
+       New Venice                                        Hauteur  Heavenglow                                    Industries                                              Beholder
+          Beach                                          Heights     Springs
+                                                                                                                          EDENAY PEAKS
+   SOL                                 ACH                                                                                                                                         S W E E T WAT E R
+                                          LIBUENA BE                                                                                        Eileden                                   SOUND
+Doubledawn                             MA                                                            CA                                  Trading Co.                                                  Felicity
+    Resort                                                                                       TI               G U L F O F E N T I C E M Headquarters E N T
+                   ASIA                     CO V ER E Y  Pulchritude                        E S Sandparty Park                                                                                                                               SEA OF
+                                            DEL           (Volcano)                     A J GULF OF                            SEA OF                                                                                                      SPLENDOR
+                           Appolonius                                                M ALLURE                                   GRACE
+
+                                                                                        Angelpalette                                                                                                                                                 Quiet Time
+                                                                                NOBLESSE RANGE                                                                                                                                                         Resort
+                                                                                Cloudten Village
+                                                                                                                                                                                   Biringan
+                                                                                     (Mobile)
+                                                                                                                                                                                   UTOPIAN                           Laxaria    SPARKLIN
+                                                                                                                                                                                                                                 SHORES G
+
+                                                                                                                                                                         Taured                       S A I LO R 'SI S L E S Flame Soak
+
+                     SEA OF                                                                                                                                             HY-BRASIL                     PLAYGROUND                Springs
+                   SPLENDOR
+                                                                                                                                                                                                                     Firespire
+
+                                                                                                                                                                                                                     Peak
+
+                                                                                                                                                                JEWELED                               ST. BRENDAN    (Volcano)
+                                                                                                                                                                STRAITS
+
+                                                                                                                WUNDERLUND
+
+                                                                                                                Sch�nheit
+
+                                                                                                                Richtig Coole
+                                                                                                                 Urlaubsort
+
+
+                                                                       A01
+
+              1                                                             NT                                                                3
+                                                                       B01 B06 M D03 F03 H03 J03 O U
+                                                 C01                                                  C03  C06                                                                         C06
+
+                                            D01       MEI                                                       D04  D06                                                     D06
+
+                                                                AINS
+
+                                                               Enclave
+                                                              d'Artiste
+
+                          E01                    E02                                                  E04                 E05  E06                                 E06                 E07
+
+                     F01                    F02                                                                 F04                 F05                  F06                 F07       EL
+
+                                                                                                    PEARLGLITTER
+                                                                                                          BAY
+
+                                                      NouveauParis                                                        G04
+                          G01                    G02                                                  G03                                G05                       G06                 G07
+                                                                                                                                                                                  Heavenglo
+                                                             New Venice                                                                                            Hauteur           Springs
+                                                                Beach                                                                                              Heights
+                                                                                                                                                         ACH
+                                                         SOL                                                                                LIBUENA BE
+                                            H02                                                                 H04                 H05  MA              H06                 H07
+                                                      Doubledawn
+                                                          Resort                                                     ASIA                     CO V ER E Y               Pulchritude
+                                                                                                                                              DEL                        (Volcano)
+                                                                                                                             Appolonius
+                                                 I02                                                  I03                 I04            I05                       I06                 I07
+
+                                                                                                                J04                 J05            J06                       J07
+
+              N                                                                                       K03                 K04            K05                       K06                 K07
+
+KEY KEY 2                                                                                                       L03                   SEA OFL05    L06                       L07  L08
+                                                                                                                                    SPLENDOR
+PLAINS                    WATER                                                                                           M03            M05                       M06  M08
+                          DESERT                                                                                                                       P01
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                                                               N03            N06        N08
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                                          O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                                                                                               6                                  N18
+
+                         F16                         H16                       J16                                                          L16      WUNDERLU                     N16
+
+     7                                               EDENAY PEAKS                                                                                                      Sch�nheit  Richtig Coole  O18  P01
+                                                                                                                                                                                     Urlaubsort
+                                                G15               EiledenI15                              K15                                    M15                                             O13
+                                                                     Trading Co.
+                         F15                         H15                                             J15                                    L15                                   N13
+                                                                      E N T I C E M E N T G U L F O F
+                    E16
+                                                                        Headquarters
+                    E14                         G14       I14                                             K14                                    M13
+                                                                      GRACE
+               D16                                                SEA OF
+
+               D14       F14                         H14                                             J14                                    L13
+
+          C16                 Victor y
+                                 Conditions
+          C13       E13             Industries  G13       I13                                             K13
+
+A01  B16
+
+     B11       D13       F13                         H13                                             J13
+
+          C11       E12                         G12  A    I12  Sandparty Park                             K12
+
+                                                     IC                         L F O LU R E F A L                                          L13
+                                                                               GU
+               D11       F12                         H12                       J12                                                          L12
+
+                                                          ST                                                                                     M13
+
+                    E11                         G11       I11                                             K11                                    M11
+
+                                                          JE                                                                                                                      N13
+
+                         F11                         H11                       J11                        Angelpalette                      L11                                   N11
+
+     5                                                                         MA                              NOBLESSE RANGE                                                                    O13  P01
+
+                                                G10       I10                                                             Cloudten VillageK10    M10                                             O08
+                                                                                                                             (Mobile)
+                         F10                         H10                       J10                                                          L10                                   N08
+
+                    E11
+
+                    E09                         G09       I09                                             K09                                    M08
+
+               D11          LEGANCE
+                         SEA OF
+               D09       F09                         H09                       J09                                                          L08
+                                                                 o w
+          C11
+                                                                       4
+          C08       E08                         G08       I08                                             K08
+
+A01  B11
+
+     B06       D08       F08                         H08                                             J08
+
+
+                          E01
+
+0110                      E24                                            G24                             I24                                       K24                                             M23
+
+                     D01                                                                                 SEA OF
+                                                                                                            SPLENDOR
+                     D24          F24                                                        H24                         J24                                              L23
+
+                C01
+
+                C23       E23                                            G23                                        I23                            K23
+
+      A01  B01                                                                                                                                                                10
+
+           B21       D23          F23                                                        H23                         J23
+
+                C21       E22                                            G22                             I22                                 K22
+
+                                                                                                                                                                          L23
+
+                     D21          F22                                                               H22                  J22                                                L22
+
+                                                                                                                                             SHORES     S Flame Soak                               M23
+                                                                                                                                           RKLING
+                          E21                                            G21                                        I21                            K21        Springs                              M21
+                                                                                                                                                                   Firespire
+                                                   I G U  N Glory Abode                                                                 SPA                                                             N23
+
+                                  F21                                                               H21                  J21                 Laxaria                        L21Peak                     N21
+                                                                                                                                                                                 (Volcano)
+           9                           RIDGE                                                                                                                                                                 O23  P01
+
+                                                                         G20                             I20                                       K20                                             M20       O18
+                                                                                                                                                     S ISLE
+                                  F20             M                    ASIA                  H20                         J20                                                L20                         N18
+
+                          E21                                                                                                                                    YGROUND         ST. BRENDAN
+                                                                                                                                                              PLA LOR'S
+                          E19                                            G19                             I19                                       K19                                             M18
+                                                                                                                                                              AI
+                     D21                                                           Felicity                                             P I A N O
+
+                     D19          F19Idyllbreeze  RAD                                        H19                         J19  Biringan                                    L18
+
+                C21                                                                S W E E T WAT E R
+                                                                                      SOUND
+                C18       E18                                            G18                             I18                                       K18
+
+      A01  B21                                                                                                                                                                8
+
+           B16       D18          F18             PA                                                H18                  J18            UT
+
+                C16       E17                                            G17                                        I17                      K17      Taured  HY-BRASIL
+
+                                                                         Beholder                                                                                           L18
+
+                     D16          F17                                                        H17                         J17                                                L17  JEWELED      UND
+                                                                                                                                                                                    STRAITS
+                          AIREBY                                                                                                                                                                   M18
+
+                          E16                                            G16                             I16                                       K16                                             M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901               1001          1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902               1002          1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903              P1003+6 +6     1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904               1004          1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905               1005        +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                          P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                     1507
+  0108  0208  0308  0408     0508  P                                                                       P
+  0109  0209  0309                                                                                                                                                               O03
+                                               P                                P                                                                                                O23
+
++0                                                                                                                                                                         P01 +0
+                                                                                                                                                                          N
+                                                                           H02                              J03Quiet Time K03                     M03
+                                         F01                               H01                              J02Resort     K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                                 L03                     N03
+                                                        G25                                                                                  L02                     N01
+                                                                                                            J01
+                                                                           H25                                            K01                     M25
+                                                                                         I25
+                                                                                                                                             L01                     N23
+                                                                                                            J25
+                                                                                                                          K25
+
+                                                                                                                                             L25

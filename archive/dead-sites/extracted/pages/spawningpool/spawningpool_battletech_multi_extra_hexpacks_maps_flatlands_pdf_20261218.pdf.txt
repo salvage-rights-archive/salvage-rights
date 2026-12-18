@@ -1,0 +1,1986 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/hexpacks%20%26%20maps/Flatlands.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_hexpacks_maps_flatlands_pdf_20261218.pdf
+TITLE: Flatlands.pdf
+
+A total warfare map supplement
+
+
+BATTLETECH                                         MAPPACK: Flatlands Terrain set
+
+                                       TW, p. 263                                        Option 3
+
+     Flatlands                                                                   If your printer is capable of printing tabloid-sized sheets, use the above
+                                                                              method but print the two Tabloid-sized tiles (pp. 9-20) instead. As noted
+   Terrain Table                                                              above, any maps produced using this method are compatable with each
+                                                                              other, but they are a fraction smaller than previously produced BattleTech
+1D6 Mapsheet                                                                  Hex Maps and will not line up with them.
+
+1  Open Terrain #1
+
+2  Open Terrain #2
+
+3  Desert Hills
+
+4  City Ruins                                                                 0101              0301               0501                0701                                                       0901                1101                1301              1501     0101                0301                0501                0701                                                       0901                1101                1301             1501
+                                                                              0102                                                                                                                0902                1102                1302              1502     0102                                                                                                                   0902                1102                1302             1502
+                                                                              0103     0201              0401                0601                                                       0801      0903      1001      1103      1201      1303     1401     1503     0103      0201                0401                0601                                                       0801      0903      1001      1103      1201      1303      1401   1503
+                                                                              0104                                                                                                      0802      0904      1002      1104      1202      1304     1402     1504     0104      0202                                                                                               0802      0904      1002      1104      1202      1304      1402   1504
+                                                                              0105     0202     0302               0502                0702                                             0803      0905      1003      1105      1203      1305     1403     1505     0105      0203      0302                0502                0702                                             0803      0905      1003      1105      1203      1305      1403   1505
+                                                                              0106                                                                                                      0804      0906      1004      1106      1204      1306     1404     1506     0106      0204                                                                                               0804      0906      1004      1106      1204      1306      1404   1506
+5  CityTech Map                                                               0107     0203              0402                0602                                                       0805      0907      1005      1107      1205      1307     1405     1507     0107      0205                0402                0602                                                       0805      0907      1005      1107      1205      1307      1405   1507
+                                                                              0108                                                                                                      0806      0908      1006      1108      1206      1308     1406     1508     0108      0206                                                                                               0806      0908      1006      1108      1206      1308      1406   LIGHT
+                                                                              0109     0204     0303               0503                0703                                             0807      0909      1007      1109      1207      1309     1407     1509     0109      0207      0303                0503                0703                                             0807      0909      1007      1109      1207      LIGHT     1407   1508
+                                                                              0110     LIGHT                                                                                            0808      0910      1008      1110      1208      1310     1408     1510     0110      0208                                                                                               0808      0910      1008      LIGHT     1208      1309      1408   LIGHT
+                                                                              0111     0205              0403                0603                                                       0809      LIGHT     LIGHT     LIGHT     1209      1311     1409     1511     0111      0209                0403                0603                                                       0809      0911      1009      1110      HEAVY     LIGHT     HEAVY  1509
+                                                                              0112     LIGHT                                                                                            0810      0911      1009      1111      1210      1312     1410     1512     0112      0210                HEAVY                                                                          0810      0912      1010      1111      1209      1310      1409   1510
+6  Scattered Woods                                                            0113     0206     0304               0504                0704                                             0811      LIGHT     HEAVY     LIGHT     HEAVY     1313     1411     1513     0113      0211      0304      0404      LIGHT     0604      0704                                             0811      0913      1011      1112      LIGHT     1311      LIGHT  1511
+                                                                              0114     HEAVY                                                                                            0812      0912      1010      1112      1211      1314     1412     1514     0114      LIGHT     0305                0504      LIGHT     0705                                             0812      0914      1012      1113      1210      1312      1410   1512
+                                                                              0115     0207              0404                0604                                                       0813      0913      HEAVY     LIGHT     1212      1315     1413     1515     0115      0212                0405                0605                                                       0813      LIGHT     1013      1114      1211      1313      1411   1513
+                                                                              0116                                                                                                      0814      0914      1011      1113      1213      1316     1414     1516     0116      LIGHT                         LIGHT                                                                LIGHT     0915      1014      1115      1212      1314      1412   1514
+                                                                              0117     0208     0305               0505                0705                                             0815      0915      1012      1114      1214      1317     1415     1517     0117      0213                          0505                                                                 0814      LIGHT     LIGHT     1116      1213      1315      1413   1515
+                                                                                                                   HEAVY               0706                                             0816      0916      1013      1115      1215               1416                        0214                                                                                               HEAVY     0916      1015      1117      1214      1316      1414   1516
+                                                                                       0209     HEAVY    LIGHT     0506      0605      0707                                             0817      0917      1014      1116      1216               1417                        0215      0306                0506                0706                                             0815      0917      1016                1215      1317      1415   1517
+                                                                                                0306     0405                0606                                                                           1015      1117      1217                                           0216                                                                                               0816                1017                1216                1416
+                                                                                       0210                        0507                                                                                     1016                                                               0217                0406                0606                                                       0817                                    1217                1417
+                                                                                                LIGHT    LIGHT                                                                                              1017
+                                                                                       0211     0307     0406
+
+                                                                                       0212                                                                                                                                                                                              0307                0507                0707
+
+                                                                                       0213              0407                0607                                                                                                                                                                  0407                0607
+
+                                                                                       0214     0308               0508                0708                                                                                                                                              0308                0508                0708
+                                                                                       LIGHT
+  Print Your Battlefield!                                                              0215              0408                0608                                                                                                                                                                  0408                0608
+                                                                                       HEAVY
+   BattleTech MapPacks bring back BattleTech's classic map sheets                      0216     0309               0509                0709                                                                                                                                              0309                0509                0709
+in printable form. Using the original map sheet art, and sized for
+compatibility with the original printed sheets and newer Hex Packs                     0217              0409                0609                                                                                                                                                                  0409                0609
+alike, you can now store and print as many sheets as needed for your
+BattleTech games.                                                                               0310               0510                0710                                                                                                                                              0310                0510                0710
+
+   Use these sheets in conjunction with the random terrain tables found                                  0410                0610                                                                                                                                                                  0410                0610
+in Total Warfare, or any time you need a quick map, but transporting
+physical terrain is impractical. Mount them on poster board or                                  0311               0511                0711                                                                                                                                              0311                0511                0711
+cardboard for longevity, or cut them up to mix and match your own
+unique battlefields.                                                                                     0411                0611                                                                                                                                                                  0411                0611
+
+   This PDF provides you with Full-Sized Maps (18"x22") as well as Tabloid                      0312               0512                0712                                                                                                                                              0312                0512                0712
+(11"x17") and Letter (8.5"x11") tiles to choose from.                                                                                                                                                                                                                                    LIGHT               HEAVY
+                                                                                                         0412                0612                                                                                                                                                        0313      HEAVY     0513      LIGHT     0713
+    Option 1 (Preferred)                                                                                                                                                                                                                                                                           0412      HEAVY     0612
+                                                                                                0313               0513                0713                                                                                                                                              0314      LIGHT     0514                0714
+   If you have access to an oversize or poster printer, printing the Full-                                                                                                                                                                                                                         0413                LIGHT     HEAVY
+Sized Map whole is the simplest option. Otherwise, printing tiles will                                   0413                0613                                                                                                                                                        0315                0515      0613      0715
+be necessary.                                                                                                                                                                                                                                                                                      0414                          LIGHT
+                                                                                                0314               0514                0714                                                                                                                                              0316                0516      LIGHT     0716
+   Print the Full-Sized Maps (pp. 3-8) in Adobe Reader using the Poster Size                                                                                                                                                                                                                       0415                0614
+option. Use the default Tile Scale and Overlap (Tile Scale 100%, Overlap                                 0414                0614
+0.005 in) and select the Cut Marks box. This will produce six sheets of map                                                                                                                                                                                                                                            LIGHT
+segments marked for proper cutting and joining. Trim the sheets along the                       0315               0515                0715                                                                                                                                                                            0615
+cut marks provided and tape them together with clear tape.
+                                                                                                         0415                0615
+           Option 2
+                                                                                                LIGHT              0516                0716
+   This method is simpler and uses less paper and ink. However, please                          0316
+note that while any maps produced using this method are compatable
+with each other, they are a fraction smaller than previously produced Bat-                               0416                0616                                                                                                                                                                  0416                0616
+tleTech Hex Maps and will not line up with them.
+                                                                                                0317               0517                0717                                                                                                                                              0317                0517                0717
+   Print out the four Letter-sized tiles (pp. 21-44) using Adobe Reader.
+Set the size as Fit. Trim the white excess off the sheets and tape them                                  �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #1.                                                                                                             �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #2.
+together with clear tape.
+                                                                                                         0417                0617                                                                                                                                                                  0417                0617
+
+                                                                               0101             0301               0501                0701                                                        0901                1101                1301              1501    0101                0301                0501                0701                                                       0901                1101                1301             1501
+                                                                               0102                                                                                                                                                                          1502                                                                                                                                                                                    1502
+                                                                               0103     0201             0401                0601                                                        0801      0902      1001     LEVEL 1    1201      1302     1401     1503              0201                0401                0601                                                       0801                1001                1201                1401   1503
+                                                                               0104     0202                                                                                                                           1102                                  1504                                                                                                                                                                             1402   1504
+                                                                               0105     0203     0302               0502                0702                                             0802      0903     LEVEL 1             LEVEL 1    1303     1402     1505    0102                0302                0502                0702                                                       0902                1102                1302      1403   1505
+                                                                               0106     0204                                           ROUGH                                                                 1002     LEVEL 2    1202                        1506                                                                                                                                                                             1404   1506
+                                                                               0107     0205    LEVEL 1  LEVEL 1   LEVEL 1    0602      0703                                             0803      0904                1103                1304     1403    LEVEL 1  PAVEMENT     0202   PAVEMENT     0402      0503      0602      0703                                             0802      0903      1002      1103      1202      1303   1405   1507
+                                                                               0108     0206     0303     0402      0503               ROUGH                                                                LEVEL 1             LEVEL 1                      1507       0103   PAVEMENT     0303                                                                                                                                              1406   1508
+                                                                              LEVEL 1   0207                                 LEVEL 1    0704                                             0804      0905      1003     LEVEL 2    1203      1305     1404    LEVEL 1                                PAVEMENT    ROUGH      0603      0704                                             0803      0904      1003      1104      1203      1304   1407   1509
+                                                                               0109    LEVEL 1  LEVEL 2  LEVEL 2   LEVEL 2    0603     ROUGH                                                      LEVEL 1              1104                                  1508    PAVEMENT     0203   PAVEMENT     0403      0504   PAVEMENT                                                                                                               1408   1510
+                                                                              LEVEL 1   0208     0304     0403      0504                0705                                             0805               LEVEL 1             LEVEL 1    1306     1405    LEVEL 2     0104   PAVEMENT     0304                                    0705                                             0804      0905      1004   PAVEMENT     1204      1305   1409   1511
+                                                                               0110    LEVEL 1                               LEVEL 1                                                               0906      1004     LEVEL 2    1204     LEVEL 1  LEVEL 1   1509                                  PAVEMENT  PAVEMENT     0604   PAVEMENT                                                                          1105                       1410   1512
+                                                                               0111     0209    LEVEL 2  LEVEL 2   LEVEL 2   ROUGH      0706                                             0806     LEVEL 1              1105                                  1510    PAVEMENT     0204   PAVEMENT     0404      0505   PAVEMENT                                                      0805      0906      1005             PAVEMENT     1306   1411   1513
+                                                                               0112    LEVEL 1   0305     0404      0505      0604                                                      ROUGH               LEVEL 1             LEVEL 1    1307     1406     1511       0105   PAVEMENT     0305                                    0706                                          PAVEMENT                      PAVEMENT     1205   PAVEMENT  1412   1514
+                                                                               0113     0210                                 LEVEL 1    0707                                             0807      0907      1005     LEVEL 1    1205     LEVEL 2  LEVEL 2   1512                                  PAVEMENT  PAVEMENT     0605                                                              PAVEMENT  PAVEMENT     1106                       1413   1515
+                                                                               0114     0211    LEVEL 2  LEVEL 2   LEVEL 1   ROUGH                                                      ROUGH                          1106                                  1513       0106      0205   PAVEMENT     0405      0506   PAVEMENT     0707                                             0806      0907      1006             PAVEMENT     1307   1414   1516
+                                                                               0115     0212     0306     0405      0506      0605      0708                                             0808      0908     LEVEL 1              1206      1308     1407     1514              PAVEMENT     0306                                                                                    ROUGH                       PAVEMENT     1206   PAVEMENT  1415   1517
+                                                                               0116     0213                                           ROUGH                                                                 1006      1107               LEVEL 2  LEVEL 2   1515       0107                       PAVEMENT  PAVEMENT     0606      0708                                             0807      LIGHT  PAVEMENT     1107                       1416
+                                                                               0117     0214    LEVEL 1  LEVEL 1   LEVEL 1    0606      0709                                             0809      0909                         LEVEL 1                      1516                 0206   PAVEMENT     0406      0507                                                                ROUGH      0908      1007             PAVEMENT     1308   1417
+                                                                                        0215     0307     0406      0507               ROUGH                                                                 1007     LEVEL 1    1207      1309     1408     1517       0108      LIGHT     0307                          0607      0709                                             0808                       PAVEMENT     1207   PAVEMENT
+                                                                                        0216                                  0607      0710                                             0810      0910                1108               LEVEL 2  LEVEL 2                        0207             PAVEMENT  PAVEMENT            PAVEMENT                                         PAVEMENT  PAVEMENT  PAVEMENT     1108
+                                                                                        0217    LEVEL 1  LEVEL 1    0508               ROUGH                                                      LEVEL 1   LEVEL 1             LEVEL 2                                 0109             PAVEMENT     0407      0508      0608                                                       0809      0909      1008             PAVEMENT     1309
+                                                                                                 0308     0407                0608      0711                                             0811                1008     LEVEL 1    1208      1310     1409                          0208      0308                                    0710                                                                        PAVEMENT     1208   PAVEMENT
+                                                                                                                    0509                                                                           0911                1109               LEVEL 1  ROUGH                0110                          LIGHT     0509      0609                                                       0810   PAVEMENT  PAVEMENT     1109
+                                                                                                LEVEL 1  LEVEL 1              0609      0712                                             0812     LEVEL 1   LEVEL 1             LEVEL 2             1410                          0209      0309      0408             PAVEMENT     0711                                                       0910      1009             PAVEMENT     1310
+                                                                                                 0309     0408      0510                                                                ROUGH                1009     LEVEL 2    1209      1311    LEVEL 1              0111                                    0510                                                                 0811                       PAVEMENT     1209      LIGHT
+                                                                                                                             LEVEL 1    0713                                             0813      0912                1110               LEVEL 2   1411                          0210      0310      0409                0610      0712                                            ROUGH     ROUGH   PAVEMENT     1110                1311
+                                                                                                LEVEL 1  LEVEL 1   LEVEL 1    0610                                                      ROUGH     ROUGH     LEVEL 2             LEVEL 3            LEVEL 1              0112                                 PAVEMENT                                                                0812      0911      1010             PAVEMENT
+                                                                                                 0310     0409      0511                0714                                             0814      0913      1010     LEVEL 3    1210      1312     1412                          0211      0311      0410      0511      0611                                                                                  PAVEMENT     1210      1312
+                                                                                                                             LEVEL 1                                                              ROUGH                1111               LEVEL 2                                                                                                                                             ROUGH   PAVEMENT     1111
+                                                                                                 0311     0410     LEVEL 1    0611                                                       0815      0914     LEVEL 2             LEVEL 2             1413                          0212      0312   PAVEMENT     0512      0612                                                                 0912      1011             PAVEMENT
+                                                                                                                    0512                                                                                     1011     LEVEL 3    1211      1313                                                       0411                                                                                                      PAVEMENT     1211
+                                                                                                LEVEL 1  LEVEL 1              0612                                                       0816      0915                1112                         1414                                                                                                                                                 LIGHT     1112
+                                                                                                 0312     0411     LEVEL 1                                                              LEVEL 1             LEVEL 2             LEVEL 2    1314                                                    PAVEMENT                                                                                              1012                1212
+                                                                                                                    0513      0613                                                                 0916      1012     LEVEL 2    1212               1415                                              0412
+                                                                                                LEVEL 1  LEVEL 1                                                                         0817     LEVEL 1              1113                1315    LEVEL 1
+                                                                                                 0313     0412     LEVEL 1    0614                                                                          LEVEL 2             LEVEL 2   LEVEL 1                    0113                0313                0513                0713                                                       0913                 1113                1313
+                                                                                                                    0514                                                                           0917      1013     LEVEL 2    1213               1416             0114                                                                                                                   0914
+                                                                                                LEVEL 1  LEVEL 1                                                                                  LEVEL 1              1114                1316    LEVEL 1           0115      0213                PAVEMENT            0613                                                       0813      0915       1013     ROUGH      1213      1314
+                                                                                                 0314     0413                                                                                               1014                1214     LEVEL 1                    0116                             0413                                                                        0814      0916                 1114
+                                                                                                                                                                                                                       1115                         1417             0117                                                                                                         0815      0917      ROUGH               ROUGH      1315
+                                                                                                         LEVEL 1                                                                                             1015                1215      1317                                          0314                0514                0714                                             0816                 1014      LIGHT     1214
+                                                                                                          0414                                                                                                         1116               LEVEL 1                                                                                                                                 0817                           1115                1316
+                                                                                                                                                                                                            LEVEL 1             LEVEL 1                                                            PAVEMENT                                                                                           ROUGH                1215     ROUGH
+                                                                                                                                                                                                             1016     LEVEL 1    1216                                                                                                                                                                  1015      LIGHT               1317
+                                                                                                                                                                                                                       1117                                                       0214             0414                0614                                                                                      1116     ROUGH     ROUGH
+                                                                                                                                                                                                            LEVEL 1             LEVEL 1                                                                                                                                                               ROUGH                1216
+                                                                                                                                                                                                             1017     LEVEL 1    1217                                          PAVEMENT  PAVEMENT                                                                                                      1016     ROUGH
+                                                                                                                                                                                                                                                                                  0215                                                                                                                           1117     ROUGH
+                                                                                                0315               0515                0715                                                                                                                                              0315                0515                0715                                                                  1017                1217
+                                                                                                                                                                                                                                                                               PAVEMENT
+                                                                                                                                                                                                                                                                                  0216             PAVEMENT
+
+                                                                                                         0415                0615                                                                                                                                                 0217             0415                0615
+
+                                                                                                                                                                                                                                                                                         PAVEMENT            PAVEMENT
+
+                                                                                                0316               0516                0716                                                                                                                                              0316                0516                0716
+
+                                                                                                                                                                                                                                                                                                   PAVEMENT
+
+                                                                                                         0416                0616                                                                                                                                                                  0416                0616
+
+                                                                                                                                                                                                                                                                                         PAVEMENT
+
+                                                                                                0317               0517                0717                                                                                                                                              0317                0517                0717
+
+                                                                                                         �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Desert Hills.                                                                                                                     PAVEMENT
+                                                                                                                                                                                                                                                                                                   �2013 The Topps Company, Inc. All Rights Reserved. Map Name: City Ruins.
+
+                                                                                                         0417                0617                                                                                                                                                                  0417                0617
+
+                                                                                                                                       LEVEL 1
+
+                                                                              0101              0301               0501                0701                                                       0901                1101                1301               1501    0101                0301                0501                0701                                                       0901                 1101                1301            1501
+                                                                              0102                                                                                                                                                                           LIGHT   0102                                                                                                                                        LIGHT                               1502
+                                                                              0103     0201              0401                0601                                                       0801                1001                1201                 1401    1502    0103      0201                0401                0601                                                       0801                1001       1102      1201      1302     1401   1503
+                                                                              0104     0202                                                                                                                                                         LIGHT   HEAVY    0104                                                                                                                                        LIGHT                               1504
+                                                                              0105     0203     0302               0502                0702                                                       0902                1102                1302       1402    1503    0105      0202      0302                0502                0702                                                       0902                 1103      1202      1303     1402   1505
+                                                                              0106     0204     0303               0503                                                                           0903                1103                1303      LIGHT    LIGHT   0106                                                                                                                                       LEVEL 1   LEVEL 1                    1506
+                                                                              0107     0205              0402                LIGHT     HEAVY                                            LIGHT               1002                1202                 1403    1504    0107      0203                HEAVY               0602                                                       0802                1002       1104               LEVEL 1   1403   1507
+                                                                              0108     0206              0403                0602      0703                                             0802                1003                1203                                 0108                          0402                                                                                                         LEVEL 1    1203      1304            LIGHT
+                                                                              0109     0207                                                                                                                                                          1404    1505    0109      0204                                                                                                                              1105     LEVEL 1             1404   1508
+                                                                              0110     0208                                  0603                                                       LIGHT                                                                        0110                0303      HEAVY     0503       0603      0703                                             0803      0903      LIGHT                        LEVEL 1          1509
+                                                                              0111     0209                                                                                             0803                                                         1405    1506    LIGHT     0205                0403                                                                                                1003      1106      1204      LIGHT    1405   LIGHT
+                                                                              0112     0210                                                                                                                                                                          0111                0304      HEAVY     HEAVY     LEVEL 1   LEVEL 1                                          LEVEL 1    LIGHT                        LEVEL 1    1305     HEAVY  1510
+                                                                              0113     0211     0304               0504                0704                                                       0904                1104                1304       1406    1507    0112      0206                0404      0504       LIGHT     0704                                             0804      0904     LEVEL 1    1107                         1406   1511
+                                                                              0114     0212                                                                                                                                                                          0113      LIGHT     LIGHT                          0604                                                                           1004      LIGHT     1205      LIGHT    HEAVY  1512
+                                                                              0115     0213              0404                0604                                                       0804                1004                1204                 1407    1508    LIGHT     0207      0305      0405      LIGHT               LEVEL 2                                          LEVEL 2   LEVEL 1              1108                1306     1407   1513
+                                                                              0116     0214                                                                                                                                                        DEPTH 1           0114                                    0505      LEVEL 1    0705                                             0805      LIGHT    LEVEL 1    LIGHT     1206               LIGHT  1514
+                                                                              0117     0215     0305        0405      0505      0605      0705                                             0805      0905   PAVEMENT     1105      1205     1305   WATER     1509    0115      0208      LIGHT     0406                 LIGHT                                                                0905      LIGHT     1109                1307     1408   1515
+                                                                                       0216     0306                                                                                                           1005                                                  0116                0306                0506       0605     LEVEL 1                                          LEVEL 1              1005                1207               HEAVY  1516
+                                                                                       0217     0307        0406      0506   PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT    1306     1408    1510    0117      0209                                               0706                                             0806     LEVEL 1              1110                LIGHT    1409   LIGHT
+                                                                                                0308     PAVEMENT               0606      0706                                             0806      0906   PAVEMENT     1106      1206                                        LIGHT                                    0606                                                                 0906      LIGHT               1208      1308     HEAVY  1517
+                                                                                                0309               PAVEMENT                                                                                    1006                         1307     1409    1511              0210                                                                                                                    1006      1111                         1410
+                                                                                                0310        0407      0507   PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT     LIGHT  DEPTH 1                                                                                                                                                                          1209      LIGHT
+                                                                                                0311                            0607      0707                                             0807      0907   PAVEMENT     1107      1207   WATER      1410    1512              0211      0307      0407      0507      HEAVY     0707                                               0807      0907     LIGHT     1112                1309     1411
+                                                                                                0312        0408   PAVEMENT                                                                                    1007              DEPTH 1                                                 0308                          0607                                                                             1007               1210
+                                                                                                0313                  0508   PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT    WATER     1308     1411    1513              0212                          LIGHT               LIGHT                                             LIGHT     LIGHT    DEPTH 1    1113                1310     1412
+                                                                                                0314        0409                0608      0708                                             0808      0908   PAVEMENT     1108      1208   DEPTH 1                              LIGHT                         0508                0708                                               0808      0908    WATER                1211
+                                                                                                0315      DEPTH 1     0509                                                                                     1008                       WATER      1412    1514              0213                                                                                                         DEPTH 1     1008     1114                LIGHT    1413
+                                                                                                           WATER    DEPTH 1  PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT                    ROUGH                                  0408                0608                                                       DEPTH 1   WATER                LIGHT     1212      1311
+                                                                                                                     WATER      0609      0709                                             0809      0909   PAVEMENT     1109      1209     1309     1413    1515              0214                                                                                               WATER       0909     LIGHT     1115      LIGHT              1414
+                                                                                                            0410                                                                                               1009                                         LEVEL 1            LIGHT     0309                HEAVY               0709                                               0809                1009               1213      LIGHT    HEAVY
+                                                                                                            LIGHT     0510   PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT    1310     1414    1516              0215      LIGHT               0509                                                                            HEAVY               1116                1312     1415
+                                                                                                            0411    DEPTH 1     0610      0710                                             0810      0910   PAVEMENT     1110      1210             LIGHT   LEVEL 2                      0310                                                                                      HEAVY      0910      1010               1214               HEAVY
+                                                                                                                     WATER                                                                                     1010                         1311     1415    1517              0216                HEAVY      HEAVY      0609    DEPTH 1                                            0810                         1117                1313     1416
+                                                                                                            0412             PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT            HEAVY   LEVEL 3                      0311      0409        0510              WATER                                                       HEAVY     LIGHT               1215
+                                                                                                                      0511      0611      0711                                             0811      0911   PAVEMENT     1111      1211     1312     1416                      0217                                    DEPTH 1     0710                                             0811      0911      1011                        HEAVY     1417
+                                                                                                            0413                                                                                               1011                                LEVEL 2                               0312      HEAVY     DEPTH 1   WATER                                                                                               1216      1314
+                                                                                                                      LIGHT     LIGHT  PAVEMENT                                         PAVEMENT  PAVEMENT            PAVEMENT     1212     1313     1417                                          0410      WATER       0610     LIGHT                                             0812      0912     LIGHT
+                                                                                                            0414      0512      0612      0712                                             0812      0912   PAVEMENT     1112                                                            0313                  0511                0711                                                                 1012               1217      LIGHT
+                                                                                                                                                                                                               1012                1213     1314                                                                                                                                   HEAVY      0913                                   1315
+                                                                                                                      0513   PAVEMENT  PAVEMENT                                         PAVEMENT  PAVEMENT               1113                                                            0314      LIGHT               LIGHT                                                        0813               LIGHT
+                                                                                                                                0613      0713                                             0813      0913   PAVEMENT               1214     1315                                         LIGHT     0411                0611                                                                  HEAVY      1013                         LIGHT
+                                                                                                                      0514                                                                                     1013      1114                                                            0315                                                                                      HEAVY      0914                                   1316
+                                                                                                                                0614   PAVEMENT                                         PAVEMENT  PAVEMENT                                                                               LIGHT               DEPTH 1             0712                                               0814                1014
+                                                                                                                      0515                0714                                             0814      0914      1014      1115                                                            0316                WATER                                                                            0915                                   1317
+                                                                                                                                                                                                                                                                                                                                                                                   LIGHT                1015
+                                                                                                                                       PAVEMENT                                                      0915                                                                                0317                  0512                                                                 0815      0916
+                                                                                                                                          0715                                                                                                                                                                                                                                                          1016
+                                                                                                                                                                                                                                                                                                   LIGHT               0612                                                       DEPTH 1     0917
+                                                                                                                                                                                                                                                                                                   0412                                                                           WATER                 1017
+                                                                                                                                                                                                                                                                                                                                                                                    0816
+                                                                                                                                                                                                                                                                                                             DEPTH 1             0713                                             DEPTH 1
+                                                                                                                                                                                                                                                                                                             WATER                                                                WATER
+                                                                                                                                                                                                                                                                                                                                                                                    0817
+                                                                                                                                                                                                                                                                                                               0513
+
+                                                                                                                                                                                                                                                                                                   LIGHT               0613
+                                                                                                                                                                                                                                                                                                   0413
+
+                                                                                                                                                                                                                                                                                                             DEPTH 1             0714
+                                                                                                                                                                                                                                                                                                             WATER
+
+                                                                                                                                                                                                                                                                                                               0514
+
+                                                                                                         0415                0615                                                       0815                1015                 1215                                                              0414      DEPTH 1    LIGHT     LIGHT
+                                                                                                                                                                                        0816                1016                                                                                   0415      WATER       0614      0715
+                                                                                                                                                                                        0817                1017                 1216                                                                          0515
+                                                                                                                                                                                                                                ROUGH                                                                                  DEPTH 1   DEPTH 1
+                                                                                                                                                                                                                                 1217                                                                         LIGHT    WATER     WATER
+                                                                                                                                                                                                                                                                                                               0516      0615      0716
+
+                                                                                                0316               0516                0716                                                       0916                1116                 LIGHT
+                                                                                                0317                                                                                              0917                1117                 1316
+                                                                                                LIGHT    LIGHT               0616                                                                                                                                                                  HEAVY               0616
+                                                                                                         0416                                                                                                                              LIGHT                                                   0416
+                                                                                                                                                                                                                                           1317
+                                                                                                                   LIGHT                                                                                                                                                                                     HEAVY               LIGHT
+                                                                                                                                                                                                                                          LEVEL 1
+                                                                                                                   0517                0717                                                                                                                                                                  0517                0717
+
+                                                                                                                 LIGHT                                                                                                                                                                             HEAVY               LIGHT
+                                                                                                         �2013 The Topps Company, Inc. All Rights Reserved. Map Name: CityTech Map.                                                                                                                �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Scattered Woods.
+
+                                                                                                         0417                0617                                                                                                                                                                  0417                0617
+
+ 2 � 2013 The Topps Company Inc. All Rights Reserved. MapPack: Flatlands Terrain Set, BattleTech, BattleMech, and 'Mech are
+
+registered trademarks and/or trademarks of The Topps Company Inc. in the United States and/or other countries. Catalyst Game
+Labs and the Catalyst Game Labs logo are registered trademarks of InMediaRes Productions, LLC.
+
+
+0101         0301          0501         0701                                                             0901          1101          1301        1501
+0102                                                                                                     0902          1102          1302        1502
+0103  0201          0401          0601                                                             0801  0903   1001   1103   1201   1303  1401  1503
+0104                                                                                               0802  0904   1002   1104   1202   1304  1402  1504
+0105  0202   0302          0502         0702                                                       0803  0905   1003   1105   1203   1305  1403  1505
+0106                                                                                               0804  0906   1004   1106   1204   1306  1404  1506
+0107  0203          0402          0602                                                             0805  0907   1005   1107   1205   1307  1405  1507
+0108                                                                                               0806  0908   1006   1108   1206   1308  1406  1508
+0109  0204   0303          0503         0703                                                       0807  0909   1007   1109   1207   1309  1407  1509
+0110  LIGHT                                                                                        0808  0910   1008   1110   1208   1310  1408  1510
+0111  0205          0403          0603                                                             0809  LIGHT  LIGHT  LIGHT  1209   1311  1409  1511
+0112  LIGHT                                                                                        0810  0911   1009   1111   1210   1312  1410  1512
+0113  0206   0304          0504         0704                                                       0811  LIGHT  HEAVY  LIGHT  HEAVY  1313  1411  1513
+0114  HEAVY                                                                                        0812  0912   1010   1112   1211   1314  1412  1514
+0115  0207          0404          0604                                                             0813  0913   HEAVY  LIGHT  1212   1315  1413  1515
+0116                                                                                               0814  0914   1011   1113   1213   1316  1414  1516
+0117  0208   0305   LIGHT  0505   0605  0705                                                       0815  0915   1012   1114   1214   1317  1415  1517
+                    0405   HEAVY  0606  0706                                                       0816  0916   1013   1115   1215         1416
+      0209   HEAVY         0506         0707                                                       0817  0917   1014   1116   1216         1417
+             0306   LIGHT                                                                                       1015   1117   1217
+      0210          0406   0507                                                                                 1016
+             LIGHT                                                                                              1017
+      0211   0307
+
+      0212          0407          0607
+
+      0213   0308          0508         0708
+
+      0214          0408          0608
+      LIGHT
+      0215   0309          0509         0709
+      HEAVY
+      0216          0409          0609
+
+      0217   0310          0510         0710
+
+                    0410          0610
+
+             0311          0511         0711
+
+                    0411          0611
+
+             0312          0512         0712
+
+                    0412          0612
+
+             0313          0513         0713
+
+                    0413          0613
+
+             0314          0514         0714
+
+                    0414          0614
+
+             0315          0515         0715
+
+                    0415          0615
+
+             LIGHT         0516         0716
+             0316
+
+                    0416          0616
+
+             0317          0517         0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #1.
+
+                    0417          0617
+
+
+0101         0301          0501          0701                                                             0901          1101          1301          1501
+0102                                                                                                      0902          1102          1302          1502
+0103  0201          0401          0601                                                             0801   0903   1001   1103   1201   1303   1401   1503
+0104  0202                                                                                         0802   0904   1002   1104   1202   1304   1402   1504
+0105  0203   0302          0502          0702                                                      0803   0905   1003   1105   1203   1305   1403   1505
+0106  0204                                                                                         0804   0906   1004   1106   1204   1306   1404   1506
+0107  0205          0402          0602                                                             0805   0907   1005   1107   1205   1307   1405   1507
+0108  0206                                                                                         0806   0908   1006   1108   1206   1308   1406   LIGHT
+0109  0207   0303          0503          0703                                                      0807   0909   1007   1109   1207   LIGHT  1407   1508
+0110  0208                                                                                         0808   0910   1008   LIGHT  1208   1309   1408   LIGHT
+0111  0209   0304   0403   LIGHT  0603   0704                                                      0809   0911   1009   1110   HEAVY  LIGHT  HEAVY  1509
+0112  0210   0305   HEAVY  0504          0705                                                      0810   0912   1010   1111   1209   1310   1409   1510
+0113  0211          0404          0604                                                             0811   0913   1011   1112   LIGHT  1311   LIGHT  1511
+0114  LIGHT                LIGHT  LIGHT                                                            0812   0914   1012   1113   1210   1312   1410   1512
+0115  0212          0405   0505   0605                                                             0813   LIGHT  1013   1114   1211   1313   1411   1513
+0116  LIGHT                                                                                        LIGHT  0915   1014   1115   1212   1314   1412   1514
+0117  0213   0306          0506          0706                                                      0814   LIGHT  LIGHT  1116   1213   1315   1413   1515
+      0214                                                                                         HEAVY  0916   1015   1117   1214   1316   1414   1516
+      0215          0406          0606                                                             0815   0917   1016          1215   1317   1415   1517
+      0216                                                                                         0816          1017          1216          1416
+      0217   0307          0507          0707                                                      0817                        1217          1417
+
+                    0407          0607
+
+             0308          0508          0708
+
+                    0408          0608
+
+             0309          0509          0709
+
+                    0409          0609
+
+             0310          0510          0710
+
+                    0410          0610
+
+             0311          0511          0711
+
+                    0411          0611
+
+             0312   HEAVY  0512   LIGHT  0712
+             LIGHT  0412   HEAVY  0612
+             0313   LIGHT  0513          0713
+                    0413   HEAVY  LIGHT
+             0314          0514   0613   0714
+                    0414                 HEAVY
+             0315          0515   LIGHT  0715
+                    0415          0614   LIGHT
+             0316          0516          0716
+                                  LIGHT
+                                  0615
+
+                    0416          0616
+
+             0317          0517          0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #2.
+
+                    0417          0617
+
+
+ 0101             0301              0501              0701                                                       0901              1101              1301              1501
+ 0102                                                                                                                                                                  1502
+ 0103     0201             0401              0601                                                       0801     0902     1001    LEVEL 1   1201     1302     1401     1503
+ 0104     0202                                                                                                                     1102                                1504
+ 0105     0203     0302    LEVEL 1   0502     0602     0702                                             0802     0903    LEVEL 1           LEVEL 1   1303     1402     1505
+ 0106     0204              0402                      ROUGH                                                               1002    LEVEL 2   1202                       1506
+ 0107     0205    LEVEL 1           LEVEL 1  LEVEL 1   0703                                             0803     0904              1103              1304     1403    LEVEL 1
+ 0108     0206     0303    LEVEL 2   0503     0603    ROUGH                                                              LEVEL 1           LEVEL 1                     1507
+LEVEL 1   0207              0403                       0704                                             0804     0905     1003    LEVEL 2   1203     1305     1404    LEVEL 1
+ 0109    LEVEL 1  LEVEL 2           LEVEL 2  LEVEL 1  ROUGH                                                     LEVEL 1            1104                                1508
+LEVEL 1   0208     0304    LEVEL 2   0504    ROUGH     0705                                             0805             LEVEL 1           LEVEL 1   1306     1405    LEVEL 2
+ 0110    LEVEL 1            0404              0604                                                               0906     1004    LEVEL 2   1204    LEVEL 1  LEVEL 1   1509
+ 0111     0209    LEVEL 2           LEVEL 2  LEVEL 1   0706                                             0806    LEVEL 1            1105                                1510
+ 0112    LEVEL 1   0305    LEVEL 2   0505    ROUGH                                                     ROUGH             LEVEL 1           LEVEL 1   1307     1406     1511
+ 0113     0210              0405              0605     0707                                             0807     0907     1005    LEVEL 1   1205    LEVEL 2  LEVEL 2   1512
+ 0114     0211    LEVEL 2           LEVEL 1                                                            ROUGH                       1106                                1513
+ 0115     0212     0306    LEVEL 1   0506     0606     0708                                             0808     0908    LEVEL 1            1206     1308     1407     1514
+ 0116     0213              0406                      ROUGH                                                               1006     1107             LEVEL 2  LEVEL 2   1515
+ 0117     0214    LEVEL 1           LEVEL 1   0607     0709                                             0809     0909                      LEVEL 1                     1516
+          0215     0307    LEVEL 1   0507             ROUGH                                                               1007    LEVEL 1   1207     1309     1408     1517
+          0216              0407              0608     0710                                             0810     0910              1108             LEVEL 2  LEVEL 2
+          0217    LEVEL 1            0508             ROUGH                                                     LEVEL 1  LEVEL 1           LEVEL 2
+                   0308    LEVEL 1            0609     0711                                             0811              1008    LEVEL 1   1208     1310     1409
+                            0408     0509                                                                        0911              1109             LEVEL 1  ROUGH
+                  LEVEL 1                    LEVEL 1   0712                                             0812    LEVEL 1  LEVEL 1           LEVEL 2            1410
+                   0309    LEVEL 1   0510     0610                                                     ROUGH              1009    LEVEL 2   1209     1311    LEVEL 1
+                            0409                       0713                                             0813     0912              1110             LEVEL 2   1411
+                  LEVEL 1           LEVEL 1  LEVEL 1                                                   ROUGH    ROUGH    LEVEL 2           LEVEL 3           LEVEL 1
+                   0310     0410     0511     0611     0714                                             0814     0913     1010    LEVEL 3   1210     1312     1412
+                                                                                                                ROUGH              1111             LEVEL 2
+                   0311    LEVEL 1  LEVEL 1   0612                                                      0815     0914    LEVEL 2           LEVEL 2            1413
+                            0411     0512                                                                                 1011    LEVEL 3   1211     1313
+                  LEVEL 1                     0613                                                      0816     0915              1112                       1414
+                   0312    LEVEL 1  LEVEL 1                                                            LEVEL 1           LEVEL 2           LEVEL 2   1314
+                            0412     0513     0614                                                               0916     1012    LEVEL 2   1212              1415
+                  LEVEL 1                                                                               0817    LEVEL 1            1113              1315    LEVEL 1
+                   0313    LEVEL 1  LEVEL 1                                                                              LEVEL 2           LEVEL 2  LEVEL 1
+                            0413     0514                                                                        0917     1013    LEVEL 2   1213              1416
+                  LEVEL 1                                                                                       LEVEL 1            1114              1316    LEVEL 1
+                   0314    LEVEL 1                                                                                        1014              1214    LEVEL 1
+                            0414                                                                                                   1115                       1417
+                                                                                                                          1015              1215     1317
+                  0315              0515              0715                                                                         1116             LEVEL 1
+                                                                                                                         LEVEL 1           LEVEL 1
+                           0415              0615                                                                         1016    LEVEL 1   1216
+                                                                                                                                   1117
+                  0316              0516              0716                                                               LEVEL 1           LEVEL 1
+                                                                                                                          1017    LEVEL 1   1217
+                           0416              0616
+
+                  0317              0517              0717
+
+                           �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Desert Hills.
+
+                           0417              0617
+
+                                                      LEVEL 1
+
+
+0101                0301                0501                0701                                                  0901                1101                1301            1501
+                                                                                                                                                                          1502
+          0201                0401                0601                                                  0801                1001                1201                1401  1503
+                                                                                                                                                                    1402  1504
+0102                0302                0502                0702                                                  0902                1102                1302      1403  1505
+                                                                                                                                                                    1404  1506
+PAVEMENT     0202   PAVEMENT     0402      0503      0602      0703                                        0802      0903      1002      1103      1202      1303   1405  1507
+   0103   PAVEMENT     0303                                                                                                                                         1406  1508
+                              PAVEMENT    ROUGH      0603      0704                                        0803      0904      1003      1104      1203      1304   1407  1509
+PAVEMENT     0203   PAVEMENT     0403      0504   PAVEMENT                                                                                                          1408  1510
+   0104   PAVEMENT     0304                                    0705                                        0804      0905      1004   PAVEMENT     1204      1305   1409  1511
+                              PAVEMENT  PAVEMENT     0604   PAVEMENT                                                                     1105                       1410  1512
+PAVEMENT     0204   PAVEMENT     0404      0505   PAVEMENT                                                 0805      0906      1005             PAVEMENT     1306   1411  1513
+   0105   PAVEMENT     0305                                    0706                                     PAVEMENT                      PAVEMENT     1205   PAVEMENT  1412  1514
+                              PAVEMENT  PAVEMENT     0605                                                         PAVEMENT  PAVEMENT     1106                       1413  1515
+   0106      0205   PAVEMENT     0405      0506   PAVEMENT     0707                                        0806      0907      1006             PAVEMENT     1307   1414  1516
+          PAVEMENT     0306                                                                               ROUGH                       PAVEMENT     1206   PAVEMENT  1415  1517
+   0107                       PAVEMENT  PAVEMENT     0606      0708                                        0807      LIGHT  PAVEMENT     1107                       1416
+             0206   PAVEMENT     0406      0507                                                           ROUGH      0908      1007             PAVEMENT     1308   1417
+   0108      LIGHT     0307                          0607      0709                                        0808                       PAVEMENT     1207   PAVEMENT
+             0207             PAVEMENT  PAVEMENT            PAVEMENT                                    PAVEMENT  PAVEMENT  PAVEMENT     1108
+   0109             PAVEMENT     0407      0508      0608                                                  0809      0909      1008             PAVEMENT     1309
+             0208      0308                                    0710                                                                   PAVEMENT     1208   PAVEMENT
+   0110                          LIGHT     0509      0609                                                  0810   PAVEMENT  PAVEMENT     1109
+             0209      0309      0408             PAVEMENT     0711                                                  0910      1009             PAVEMENT     1310
+   0111                                    0510                                                            0811                       PAVEMENT     1209      LIGHT
+             0210      0310      0409                0610      0712                                       ROUGH     ROUGH   PAVEMENT     1110                1311
+   0112                                 PAVEMENT                                                           0812      0911      1010             PAVEMENT
+             0211      0311      0410      0511      0611                                                                             PAVEMENT     1210      1312
+                                                                                                                    ROUGH   PAVEMENT     1111
+             0212      0312   PAVEMENT     0512      0612                                                            0912      1011             PAVEMENT
+                                 0411                                                                                                 PAVEMENT     1211
+                                                                                                                               LIGHT     1112
+                              PAVEMENT                                                                                         1012                1212
+                                 0412
+
+0113                0313                0513                0713                                                  0913                 1113                1313
+0114                                                                                                              0914
+0115      0213                PAVEMENT            0613                                                  0813      0915       1013     ROUGH      1213      1314
+0116                             0413                                                                   0814      0916                 1114
+0117                                                                                                    0815      0917      ROUGH               ROUGH      1315
+                    0314                0514                0714                                        0816                 1014      LIGHT     1214
+                                                                                                        0817                           1115                1316
+                              PAVEMENT                                                                                      ROUGH                1215     ROUGH
+                                                                                                                             1015      LIGHT               1317
+             0214             0414                0614                                                                                 1116     ROUGH     ROUGH
+                                                                                                                            ROUGH                1216
+          PAVEMENT  PAVEMENT                                                                                                 1016     ROUGH
+             0215                                                                                                                      1117     ROUGH
+                    0315                0515                0715                                                             1017                1217
+          PAVEMENT
+             0216             PAVEMENT
+
+             0217             0415                0615
+
+                    PAVEMENT            PAVEMENT
+
+                    0316                0516                0716
+
+                              PAVEMENT
+
+                              0416                0616
+
+                    PAVEMENT
+
+                    0317                0517                0717
+
+                                   PAVEMENT
+
+                              �2013 The Topps Company, Inc. All Rights Reserved. Map Name: City Ruins.
+
+                              0417                0617
+
+
+0101        0301             0501                0701                                                    0901                1101                1301               1501
+0102                                                                                                                                                                LIGHT
+0103  0201         0401                0601                                                    0801                1001                1201                 1401    1502
+0104  0202                                                                                                                                                 LIGHT   HEAVY
+0105  0203  0302   0402      0502      LIGHT     0702                                          LIGHT     0902      1002      1102      1202      1302       1402    1503
+0106  0204  0303   0403      0503      0602                                                    0802      0903      1003      1103      1203      1303      LIGHT    LIGHT
+0107  0205                                       HEAVY                                                                                                      1403    1504
+0108  0206                             0603      0703                                          LIGHT
+0109  0207                                                                                     0803                                                         1404    1505
+0110  0208
+0111  0209  0304             0504                0704                                                    0904                1104                1304       1405    1506
+0112  0210
+0113  0211         0404                0604                                                    0804                1004                1204                 1406    1507
+0114  0212
+0115  0213  0305      0405      0505      0605      0705                                          0805      0905   PAVEMENT     1105      1205     1305     1407    1508
+0116  0214  0306                                                                                                      1005                                DEPTH 1
+0117  0215  0307      0406      0506   PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT    1306   WATER     1509
+      0216  0308   PAVEMENT               0606      0706                                          0806      0906   PAVEMENT     1106      1206
+      0217  0309             PAVEMENT                                                                                 1006                         1307     1408    1510
+            0310      0407      0507   PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT     LIGHT  DEPTH 1
+            0311                          0607      0707                                          0807      0907   PAVEMENT     1107      1207   WATER      1409    1511
+            0312      0408   PAVEMENT                                                                                 1007              DEPTH 1
+            0313                0508   PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT    WATER     1308     1410    1512
+            0314      0409                0608      0708                                          0808      0908   PAVEMENT     1108      1208   DEPTH 1
+            0315    DEPTH 1     0509                                                                                  1008                       WATER      1411    1513
+                     WATER    DEPTH 1  PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT
+                               WATER      0609      0709                                          0809      0909   PAVEMENT     1109      1209     1309     1412    1514
+                      0410                                                                                            1009                                         ROUGH
+                      LIGHT     0510   PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT    1310     1413    1515
+                      0411    DEPTH 1     0610      0710                                          0810      0910   PAVEMENT     1110      1210                     LEVEL 1
+                               WATER                                                                                  1010                         1311     1414    1516
+                      0412             PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT            LIGHT   LEVEL 2
+                                0511      0611      0711                                          0811      0911   PAVEMENT     1111      1211     1312     1415    1517
+                      0413                                                                                            1011                                 HEAVY   LEVEL 3
+                                LIGHT     LIGHT  PAVEMENT                                      PAVEMENT  PAVEMENT            PAVEMENT     1212     1313     1416
+                      0414      0512      0612      0712                                          0812      0912   PAVEMENT     1112                      LEVEL 2
+                                                                                                                      1012                1213     1314     1417
+                                0513   PAVEMENT  PAVEMENT                                      PAVEMENT  PAVEMENT               1113
+                                          0613      0713                                          0813      0913   PAVEMENT               1214     1315
+                                0514                                                                                  1013      1114
+                                          0614   PAVEMENT                                      PAVEMENT  PAVEMENT
+                                0515                0714                                          0814      0914      1014      1115
+
+                                                 PAVEMENT                                                   0915
+                                                    0715
+
+                   0415                0615                                                    0815                1015                 1215
+                                                                                               0816                1016
+            0316             0516                0716                                          0817      0916      1017      1116       1216      LIGHT
+            0317                                                                                         0917                1117      ROUGH      1316
+            LIGHT  LIGHT               0616                                                                                             1217
+                   0416                                                                                                                           LIGHT
+                                                                                                                                                  1317
+                             LIGHT
+                                                                                                                                                 LEVEL 1
+                             0517                0717
+
+                           LIGHT
+
+                   �2013 The Topps Company, Inc. All Rights Reserved. Map Name: CityTech Map.
+
+                   0417                0617
+
+
+0101          0301          0501              0701                                                           0901               1101              1301           1501
+0102                                                                                                                            LIGHT                            1502
+0103   0201          0401            0601                                                           0801              1001      1102     1201     1302    1401   1503
+0104                                                                                                                            LIGHT                            1504
+0105   0202   0302          0502              0702                                                           0902               1103     1202     1303    1402   1505
+0106                                                                                                                           LEVEL 1  LEVEL 1                  1506
+0107   0203          HEAVY           0602                                                           0802              1002      1104             LEVEL 1  1403   1507
+0108                 0402                                                                                                      LEVEL 1   1203     1304           LIGHT
+0109   0204                                                                                                                     1105    LEVEL 1           1404   1508
+0110          0303   HEAVY  0503      0603     0703                                                  0803     0903     LIGHT                     LEVEL 1         1509
+LIGHT  0205          0403                                                                                              1003     1106     1204     LIGHT   1405   LIGHT
+0111          0304   HEAVY  HEAVY    LEVEL 1  LEVEL 1                                               LEVEL 1   LIGHT                     LEVEL 1   1305    HEAVY  1510
+0112   0206          0404   0504      LIGHT    0704                                                  0804     0904    LEVEL 1   1107                      1406   1511
+0113   LIGHT  LIGHT                   0604                                                                             1004     LIGHT    1205     LIGHT   HEAVY  1512
+LIGHT  0207   0305   0405   LIGHT             LEVEL 2                                               LEVEL 2  LEVEL 1            1108              1306    1407   1513
+0114                        0505     LEVEL 1   0705                                                  0805     LIGHT   LEVEL 1   LIGHT    1206             LIGHT  1514
+0115   0208   LIGHT  0406             LIGHT                                                                   0905     LIGHT    1109              1307    1408   1515
+0116          0306          0506      0605    LEVEL 1                                               LEVEL 1            1005              1207             HEAVY  1516
+0117   0209                                    0706                                                  0806    LEVEL 1            1110              LIGHT   1409   LIGHT
+       LIGHT                          0606                                                                    0906     LIGHT             1208     1308    HEAVY  1517
+       0210                                                                                                            1006     1111                      1410
+                                                                                                                                         1209     LIGHT
+       0211   0307   0407   0507     HEAVY    0707                                                    0807     0907    LIGHT    1112              1309    1411
+              0308                   0607                                                                               1007             1210
+       0212                 LIGHT             LIGHT                                                  LIGHT    LIGHT   DEPTH 1   1113              1310    1412
+       LIGHT                0508              0708                                                    0808     0908   WATER              1211
+       0213                                                                                                  DEPTH 1    1008    1114              LIGHT   1413
+                     0408            0608                                                           DEPTH 1  WATER              LIGHT    1212     1311
+       0214                                                                                         WATER      0909    LIGHT    1115     LIGHT            1414
+       LIGHT  0309          HEAVY             0709                                                    0809              1009             1213     LIGHT   HEAVY
+       0215   LIGHT         0509                                                                              HEAVY             1116              1312    1415
+              0310                                                                                   HEAVY     0910     1010             1214             HEAVY
+       0216          HEAVY   HEAVY     0609   DEPTH 1                                                 0810                      1117              1313    1416
+              0311   0409     0510            WATER                                                           HEAVY    LIGHT             1215
+       0217                          DEPTH 1    0710                                                  0811     0911     1011                     HEAVY    1417
+              0312   HEAVY  DEPTH 1  WATER                                                                                               1216     1314
+                     0410   WATER      0610    LIGHT                                                  0812     0912    LIGHT
+              0313            0511              0711                                                                    1012             1217     LIGHT
+                                                                                                     HEAVY     0913                               1315
+              0314   LIGHT           LIGHT                                                            0813             LIGHT
+              LIGHT  0411            0611                                                                     HEAVY     1013                      LIGHT
+              0315                                                                                   HEAVY     0914                               1316
+              LIGHT         DEPTH 1           0712                                                    0814              1014
+              0316          WATER                                                                              0915                               1317
+                                                                                                     LIGHT              1015
+              0317            0512                                                                    0815     0916
+                                                                                                                        1016
+                     LIGHT           0612                                                           DEPTH 1    0917
+                     0412                                                                           WATER               1017
+                                                                                                      0816
+                            DEPTH 1           0713                                                  DEPTH 1
+                            WATER                                                                   WATER
+                                                                                                      0817
+                              0513
+
+                     LIGHT           0613
+                     0413
+
+                            DEPTH 1           0714
+                            WATER
+
+                              0514
+
+                     0414   DEPTH 1   LIGHT    LIGHT
+                     0415   WATER      0614     0715
+                              0515
+                                     DEPTH 1  DEPTH 1
+                             LIGHT   WATER    WATER
+                              0516     0615     0716
+
+                     HEAVY           0616
+                     0416
+
+                            HEAVY             LIGHT
+
+                            0517              0717
+
+                     HEAVY           LIGHT
+                     �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Scattered Woods.
+
+                     0417            0617
+
+
+0101  0201   0301   0401   0501   0601  0701  0801  0901  1001   1101  1201  1301  1401  1501
+0102                       0502   0602  0702  0802  0902  1002   1102  1202  1302  1402  1502
+0103  0202   0302   0402   0503   0603  0703  0803  0903  1003   1103  1203  1303  1403  1503
+0104                       0504   0604  0704  0804  0904  1004   1104  1204  1304  1404  1504
+0105  0203   0303   0403   0505   0605  0705  0805  0905  1005   1105  1205  1305  1405  1505
+0106                       HEAVY  0606  0706  0806  0906  1006   1106  1206  1306  1406  1506
+0107  0204   0304   0404   0506   0607  0707  0807  0907  1007   1107  1207  1307  1407  1507
+0108  LIGHT         LIGHT  0507   0608  0708  0808  0908  1008   1108  1208  1308  1408  1508
+0109  0205   0305   0405   0508   0609  0709  0809  0909  LIGHT  1109  1209  1309  1409  1509
+      LIGHT  HEAVY  LIGHT  0509                           1009
+      0206   0306   0406
+      HEAVY  LIGHT
+      0207   0307   0407
+
+      0208   0308   0408
+
+      0209   0309   0409
+
+
+0109         0309         0509        0709                                                               0909          1109          1309        1509
+0110                                                                                                                                 1310        1510
+0111  0209          0409        0609                                                               0809  0910   LIGHT  1110   1209   1311  1409  1511
+0112                                                                                               0810  LIGHT  1009   LIGHT  1210   1312  1410  1512
+0113  0210   0310         0510        0710                                                         0811  0911   HEAVY  1111   HEAVY  1313  1411  1513
+0114                                                                                               0812  LIGHT  1010   LIGHT  1211   1314  1412  1514
+0115  0211          0410        0610                                                               0813  0912   HEAVY  1112   1212   1315  1413  1515
+0116                                                                                               0814         1011   LIGHT  1213   1316  1414  1516
+0117  0212   0311         0511        0711                                                         0815  0913          1113   1214   1317  1415  1517
+                                                                                                   0816         1012          1215         1416
+      0213          0411        0611                                                               0817  0914          1114   1216         1417
+                                                                                                                1013          1217
+      0214   0312         0512        0712                                                               0915          1115
+      LIGHT                                                                                                     1014
+      0215          0412        0612                                                                     0916          1116
+      HEAVY                                                                                                     1015
+      0216   0313         0513        0713                                                               0917          1117
+                                                                                                                1016
+      0217          0413        0613
+                                                                                                                1017
+             0314         0514        0714
+
+                    0414        0614
+
+             0315         0515        0715
+
+                    0415        0615
+
+             LIGHT        0516        0716
+             0316
+
+                    0416        0616
+
+             0317         0517        0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #1.
+
+                    0417        0617
+
+
+0101  0201  0301  0401   0501   0601   0701  0801  0901  1001  1101   1201   1301   1401   1501
+0102  0202  0302  0402          0602   0702  0802  0902  1002  1102   1202   1302   1402
+0103  0203  0303  0403   0502   0603   0703  0803  0903  1003  1103   1203   1303   1403   1502
+0104  0204  0304  HEAVY         0604   0704  0804  0904  1004  1104   1204   1304   1404
+0105  0205  0305  0404   0503   LIGHT  0705  0805  0905  1005  1105   1205   1305   1405   1503
+0106  0206  0306  0405   LIGHT  0605   0706  0806  0906  1006  1106   1206   1306   1406
+0107  0207  0307  0406   0504   0606   0707  0807  0907  1007  1107   1207   1307   1407   1504
+0108  0208  0308  0407   LIGHT  0607   0708  0808  0908  1008  1108   1208   1308   1408
+0109  0209  0309  0408   0505   0608   0709  0809  0909  1009  1109   HEAVY  LIGHT  HEAVY  1505
+                  0409          0609                           LIGHT  1209   1309   1409
+                         0506                                                LIGHT         1506
+
+                         0507                                                              1507
+                                                                                           LIGHT
+                         0508                                                              1508
+                                                                                           LIGHT
+                         0509                                                              1509
+
+
+0109         0309          0509          0709                                                             0909          1109          1309          1509
+0110                                                                                                                    LIGHT         LIGHT         1510
+0111  0209          0409          0609                                                             0809   0910   1009   1110   HEAVY  1310   HEAVY  1511
+0112                                                                                                             1010   1111   1209   1311   1409   1512
+0113  0210   0310          0510          0710                                                      0810   0911   1011   1112   LIGHT  1312   LIGHT  1513
+0114                                                                                                             1012   1113   1210   1313   1410   1514
+0115  0211          0410          0610                                                             0811   0912   1013   1114   1211   1314   1411   1515
+0116  LIGHT                                                                                                      1014   1115   1212   1315   1412   1516
+0117  0212   0311          0511          0711                                                      0812   0913   LIGHT  1116   1213   1316   1413   1517
+      LIGHT                                                                                                      1015   1117   1214   1317   1414
+      0213          0411          0611                                                             0813   0914   1016          1215          1415
+                                                                                                   LIGHT  LIGHT  1017          1216          1416
+      0214   0312   HEAVY  0512   LIGHT  0712                                                      0814   0915                 1217          1417
+             LIGHT  0412   HEAVY  0612                                                             HEAVY  LIGHT
+      0215   0313   LIGHT  0513          0713                                                      0815   0916
+                    0413   HEAVY  LIGHT
+      0216   0314          0514   0613   0714                                                      0816   0917
+                    0414                 HEAVY
+      0217   0315          0515   LIGHT  0715                                                      0817
+                    0415          0614   LIGHT
+             0316          0516          0716
+                                  LIGHT
+                                  0615
+
+                    0416          0616
+
+             0317          0517          0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #2.
+
+                    0417          0617
+
+
+ 0101     0201     0301     0401     0501     0601     0701   0801   0901     1001     1101     1201     1301     1401     1501
+ 0102
+ 0103     0202     0302    LEVEL 1   0502     0602     0702   0802   0902    LEVEL 1  LEVEL 1  LEVEL 1   1302     1402     1502
+ 0104                       0402                      ROUGH                   1002     1102     1202
+ 0105     0203    LEVEL 1           LEVEL 1  LEVEL 1   0703   0803   0903                                1303     1403     1503
+ 0106              0303    LEVEL 2   0503     0603    ROUGH                  LEVEL 1  LEVEL 2  LEVEL 1
+ 0107     0204              0403                       0704   0804   0904     1003     1103     1203     1304     1404     1504
+ 0108             LEVEL 2           LEVEL 2  LEVEL 1  ROUGH
+LEVEL 1   0205     0304    LEVEL 2   0504    ROUGH     0705   0805   0905    LEVEL 1  LEVEL 2  LEVEL 1   1305     1405     1505
+ 0109                       0404              0604                  LEVEL 1   1004     1104     1204             LEVEL 1
+LEVEL 1   0206    LEVEL 2           LEVEL 2  LEVEL 1   0706   0806                                       1306              1506
+                   0305    LEVEL 2   0505    ROUGH           ROUGH   0906    LEVEL 1  LEVEL 2  LEVEL 1  LEVEL 1   1406    LEVEL 1
+          0207              0405              0605     0707   0807  LEVEL 1   1005     1105     1205             LEVEL 2
+         LEVEL 1  LEVEL 2           LEVEL 1                  ROUGH                                       1307              1507
+                   0306    LEVEL 1   0506     0606     0708   0808   0907    LEVEL 1  LEVEL 1   1206    LEVEL 2   1407    LEVEL 1
+          0208              0406                      ROUGH                   1006     1106                      LEVEL 2
+         LEVEL 1  LEVEL 1           LEVEL 1   0607     0709   0809   0908                      LEVEL 1   1308              1508
+                   0307    LEVEL 1   0507             ROUGH                   1007     1107     1207    LEVEL 2   1408    LEVEL 2
+          0209              0407              0608                   0909                                        LEVEL 2
+                  LEVEL 1            0508                                    LEVEL 1  LEVEL 1  LEVEL 2   1309              1509
+                   0308    LEVEL 1            0609                            1008     1108     1208    LEVEL 2   1409
+                            0408     0509
+                  LEVEL 1                                                    LEVEL 1  LEVEL 1  LEVEL 2
+                   0309    LEVEL 1                                            1009     1109     1209
+                            0409
+                  LEVEL 1                                                             LEVEL 2
+
+
+ 0109    LEVEL 1   0309    LEVEL 1   0509     0609     0709                                             0809     0909    LEVEL 1   1109    LEVEL 2   1309    LEVEL 2  1509
+LEVEL 1   0209              0409             LEVEL 1  ROUGH                                                               1009              1209              1409    1510
+                  LEVEL 1            0510              0710                                             0810     0910             LEVEL 2           LEVEL 2           1511
+ 0110    LEVEL 1   0310     0410              0610    ROUGH                                                              LEVEL 2   1110    LEVEL 3   1310    ROUGH    1512
+ 0111     0210                      LEVEL 1  LEVEL 1   0711                                             0811    LEVEL 1   1010              1210              1410    1513
+ 0112     0211     0311    LEVEL 1   0511                                                                        0911             LEVEL 3           LEVEL 1           1514
+ 0113     0212              0411              0611     0712                                             0812             LEVEL 2   1111    LEVEL 2   1311    LEVEL 1  1515
+ 0114     0213    LEVEL 1           LEVEL 1                                                            ROUGH    LEVEL 1   1011              1211              1411    1516
+ 0115     0214     0312    LEVEL 1   0512     0612     0713                                             0813     0912             LEVEL 3           LEVEL 2           1517
+ 0116     0215              0412                                                                       ROUGH             LEVEL 2   1112    LEVEL 2   1312    LEVEL 1
+ 0117     0216    LEVEL 1           LEVEL 1   0613     0714                                             0814    ROUGH     1012              1212              1412
+          0217     0313    LEVEL 1   0513                                                                        0913             LEVEL 2           LEVEL 2
+                            0413              0614                                                      0815             LEVEL 2   1113    LEVEL 2   1313     1413
+                  LEVEL 1           LEVEL 1                                                                     ROUGH     1013              1213
+                   0314    LEVEL 1   0514                                                               0816     0914             LEVEL 2            1314     1414
+                            0414                                                                       LEVEL 1            1014     1114     1214
+                                                                                                                 0915                                1315     1415
+                  0315              0515              0715                                              0817              1015     1115     1215
+                                                                                                                 0916                               LEVEL 1  LEVEL 1
+                           0415              0615                                                                        LEVEL 1   1116    LEVEL 1   1316     1416
+                                                                                                                LEVEL 1   1016              1216
+                  0316              0516              0716                                                       0917             LEVEL 1           LEVEL 1  LEVEL 1
+                                                                                                                         LEVEL 1   1117    LEVEL 1   1317     1417
+                           0416              0616                                                               LEVEL 1   1017              1217
+                                                                                                                                  LEVEL 1           LEVEL 1
+                  0317              0517              0717
+
+                           �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Desert Hills.
+
+                           0417              0617
+
+                                                      LEVEL 1
+
+
+0101                0301                0501                0701                0901                1101                1301            1501
+                                                                                                                                        1502
+          0201                0401                0601                0801                1001                1201                1401  1503
+                                                                                                                                  1402  1504
+0102                0302                0502                0702                0902                1102                1302      1403  1505
+                                                                                                                                  1404  1506
+PAVEMENT     0202   PAVEMENT     0402      0503      0602      0703      0802      0903      1002      1103      1202      1303   1405  1507
+   0103                0303                                    0704                                                               1406  1508
+          PAVEMENT            PAVEMENT    ROUGH      0603      0705      0803      0904      1003      1104      1203      1304   1407  1509
+PAVEMENT     0203   PAVEMENT     0403      0504   PAVEMENT  PAVEMENT                                                              1408
+   0104                0304                                    0706      0804      0905      1004   PAVEMENT     1204      1305   1409
+          PAVEMENT            PAVEMENT  PAVEMENT     0604      0707                                    1105
+PAVEMENT     0204   PAVEMENT     0404      0505   PAVEMENT     0708      0805      0906      1005             PAVEMENT     1306
+   0105                0305                                    0709   PAVEMENT  PAVEMENT  PAVEMENT  PAVEMENT     1205   PAVEMENT
+          PAVEMENT            PAVEMENT  PAVEMENT     0605   PAVEMENT                                   1106
+   0106      0205   PAVEMENT     0405      0506   PAVEMENT               0806      0907      1006             PAVEMENT     1307
+                       0306                                             ROUGH      LIGHT  PAVEMENT  PAVEMENT     1206   PAVEMENT
+   0107   PAVEMENT            PAVEMENT  PAVEMENT     0606                0807      0908                1107
+             0206   PAVEMENT     0406      0507                         ROUGH   PAVEMENT     1007             PAVEMENT     1308
+   0108                0307                          0607                0808      0909   PAVEMENT  PAVEMENT     1207   PAVEMENT
+             LIGHT            PAVEMENT  PAVEMENT                      PAVEMENT  PAVEMENT               1108
+   0109      0207   PAVEMENT     0407      0508      0608                0809                1008             PAVEMENT     1309
+                       0308                                                               PAVEMENT  PAVEMENT     1208   PAVEMENT
+             0208                LIGHT     0509      0609                                              1109
+                       0309      0408                                                        1009             PAVEMENT
+             0209                                                                                   PAVEMENT     1209
+                                 0409
+
+
+0109  0209      0309         0409      0509      0609      0709                                     PAVEMENT     0909   PAVEMENT     1109   PAVEMENT     1309   1409  1509
+0110  0210      0310                          PAVEMENT  PAVEMENT                                       0809                1009                1209             1410  1510
+0111  0211      0311         0410      0510                                                                   PAVEMENT            PAVEMENT            PAVEMENT  1411  1511
+0112  0212      0312                PAVEMENT     0610      0710                                        0810      0910   PAVEMENT     1110   PAVEMENT     1310   1412  1512
+0113                      PAVEMENT                                                                                         1010                1210             1413  1513
+0114                         0411      0511      0611      0711                                        0811     ROUGH             PAVEMENT               LIGHT  1414  1514
+0115                                                                                                  ROUGH      0911   PAVEMENT     1111   PAVEMENT     1311   1415  1515
+0116                      PAVEMENT     0512      0612      0712                                        0812                1011                1211             1416  1516
+0117                         0412                                                                               ROUGH             PAVEMENT               1312   1417  1517
+                                                                                                                 0912      LIGHT     1112      1212
+                                                                                                                           1012
+
+                0313                0513                0713                                                  0913                 1113                1313
+                                                                                                              0914
+      0213                PAVEMENT            0613                                                  0813      0915       1013     ROUGH      1213      1314
+                             0413                                                                   0814      0916                 1114
+                                                                                                    0815      0917      ROUGH               ROUGH      1315
+                0314                0514                0714                                        0816                 1014      LIGHT     1214
+                                                                                                    0817                           1115                1316
+                          PAVEMENT                                                                                      ROUGH                1215     ROUGH
+                                                                                                                         1015      LIGHT               1317
+         0214             0414                0614                                                                                 1116     ROUGH     ROUGH
+                                                                                                                        ROUGH                1216
+      PAVEMENT  PAVEMENT                                                                                                 1016     ROUGH
+         0215                                                                                                                      1117     ROUGH
+                0315                0515                0715                                                             1017                1217
+      PAVEMENT
+         0216             PAVEMENT
+
+         0217             0415                0615
+
+                PAVEMENT            PAVEMENT
+
+                0316                0516                0716
+
+                          PAVEMENT
+
+                          0416                0616
+
+                PAVEMENT
+
+                0317                0517                0717
+
+                               PAVEMENT
+
+                          �2013 The Topps Company, Inc. All Rights Reserved. Map Name: City Ruins.
+
+                          0417                0617
+
+
+0101        0301            0501                0701                0901                1101                1301              1501
+0102        0302                                                                                                              LIGHT
+0103  0201  0303  0401                0601                0801                1001                1201                 1401   1502
+0104  0202  0304                                                                                                      LIGHT   HEAVY
+0105  0203  0305  0402      0502      LIGHT     0702      LIGHT     0902      1002      1102      1202      1302       1402   1503
+0106  0204  0306  0403      0503      0602                0802      0903      1003      1103      1203      1303      LIGHT   LIGHT
+0107  0205  0307                                HEAVY                                                                  1403   1504
+0108  0206  0308                      0603      0703      LIGHT
+0109  0207  0309                                          0803                                                         1404   1505
+      0208
+      0209                  0504                0704                0904                1104                1304       1405   1506
+
+                  0404                0604                0804                1004                1204                 1406   1507
+
+                     0405      0505      0605      0705      0805      0905   PAVEMENT     1105      1205     1305     1407   1508
+                                                                                 1005                                DEPTH 1
+                     0406      0506   PAVEMENT  PAVEMENT  PAVEMENT  PAVEMENT            PAVEMENT  PAVEMENT    1306   WATER    1509
+                  PAVEMENT               0606      0706      0806      0906   PAVEMENT     1106      1206
+                            PAVEMENT                                             1006                         1307     1408
+                     0407      0507   PAVEMENT  PAVEMENT  PAVEMENT  PAVEMENT            PAVEMENT     LIGHT
+                                         0607      0707      0807      0907   PAVEMENT     1107      1207   DEPTH 1    1409
+                     0408   PAVEMENT                                             1007                       WATER
+                               0508   PAVEMENT  PAVEMENT  PAVEMENT  PAVEMENT            PAVEMENT   DEPTH 1    1308
+                     0409                0608      0708      0808      0908   PAVEMENT     1108     WATER
+                               0509                                              1008                1208   DEPTH 1
+                             DEPTH 1  PAVEMENT  PAVEMENT  PAVEMENT  PAVEMENT            PAVEMENT            WATER
+                              WATER      0609      0709      0809      0909   PAVEMENT     1109   PAVEMENT    1309
+                                                                                 1009                1209
+                                                PAVEMENT            PAVEMENT            PAVEMENT
+
+
+0109  0209  0309     0409     0509   PAVEMENT     0709                                         PAVEMENT     0909   PAVEMENT     1109   PAVEMENT  1309      1409     1509
+0110  0210  0310   DEPTH 1  DEPTH 1     0609                                                      0809                1009   PAVEMENT     1209   1310
+0111  0211  0311   WATER    WATER              PAVEMENT                                                  PAVEMENT                                1311      1410     1510
+0112  0212  0312                     PAVEMENT     0710                                         PAVEMENT     0910   PAVEMENT     1110   PAVEMENT  1312
+0113  0213  0313     0410     0510      0610                                                      0810                1010   PAVEMENT     1210   1313      1411     1511
+0114  0214  0314            DEPTH 1            PAVEMENT                                                  PAVEMENT                                1314
+0115  0215  0315    LIGHT   WATER    PAVEMENT     0711                                         PAVEMENT     0911   PAVEMENT     1111   PAVEMENT  1315      1412     1512
+0116  0216           0411               0611                                                      0811                1011   PAVEMENT     1211
+0117  0217                    0511             PAVEMENT                                                  PAVEMENT                                          1413     1513
+                     0412               LIGHT     0712                                         PAVEMENT     0912   PAVEMENT     1112      1212
+                             LIGHT      0612                                                      0812                1012                                 1414     1514
+                     0413     0512             PAVEMENT                                                  PAVEMENT               1113      1213             LIGHT   ROUGH
+                                     PAVEMENT     0713                                         PAVEMENT     0913   PAVEMENT                                1415     1515
+                     0414     0513      0613                                                      0813                1013      1114      1214            HEAVY    LEVEL 1
+                                               PAVEMENT                                                  PAVEMENT                                          1416     1516
+                              0514      0614      0714                                         PAVEMENT     0914      1014      1115                      LEVEL 2  LEVEL 2
+                                                                                                  0814                                                     1417     1517
+                              0515             PAVEMENT                                                     0915                                                   LEVEL 3
+                                                  0715
+
+                   0415              0615                                                      0815                1015                 1215
+                                                                                               0816                1016
+            0316            0516               0716                                            0817      0916      1017      1116       1216      LIGHT
+            0317                                                                                         0917                1117      ROUGH      1316
+            LIGHT  LIGHT             0616                                                                                               1217
+                   0416                                                                                                                           LIGHT
+                                                                                                                                                  1317
+                            LIGHT
+                                                                                                                                                 LEVEL 1
+                            0517               0717
+
+                           LIGHT
+
+                   �2013 The Topps Company, Inc. All Rights Reserved. Map Name: CityTech Map.
+
+                   0417              0617
+
+
+0101         0301          0501            0701              0901               1101              1301           1501
+0102                                                                                                             1502
+0103  0201   0302   0401   0502    0601             0801              1001      LIGHT    1201     1302    1401   1503
+0104  0202          HEAVY                                                       1102                             1504
+0105  0203   0303   0402   0503    0602    0702              0902                        1202     1303    1402   1505
+0106  0204          HEAVY  HEAVY                                                LIGHT   LEVEL 1                  1506
+0107  0205   0304   0403   0504    0603             0802              1002      1103             LEVEL 1  1403   1507
+0108  0206   LIGHT  HEAVY  LIGHT  LEVEL 1                                                1203     1304           LIGHT
+0109  LIGHT  0305   0404   0505    LIGHT    0703     0803     0903     LIGHT   LEVEL 1  LEVEL 1           1404   1508
+      0207   LIGHT                                                     1003     1104             LEVEL 1         1509
+      0208   0306   0405   0506    0604    LEVEL 1  LEVEL 1   LIGHT                      1204     LIGHT   1405   LIGHT
+      0209                        LEVEL 1   0704     0804     0904    LEVEL 1  LEVEL 1  LEVEL 1   1305    HEAVY
+             0307   0406   0507    LIGHT                               1004     1105                      1406
+                           LIGHT           LEVEL 2  LEVEL 2  LEVEL 1                     1205     LIGHT   HEAVY
+             0308   0407   0508    0605     0705     0805     LIGHT   LEVEL 1   1106              1306    1407
+                           HEAVY                              0905     LIGHT             1206             LIGHT
+             0309   0408   0509    0606    LEVEL 1  LEVEL 1            1005     1107              1307    1408
+             LIGHT  HEAVY  HEAVY            0706     0806    LEVEL 1                     1207             HEAVY
+                    0409          HEAVY                       0906     LIGHT    LIGHT             LIGHT   1409
+                                   0607                                1006     1108     1208     1308
+
+                                   0608      0707     0807     0907    LIGHT    LIGHT    1209     LIGHT
+                                                                        1007    1109              1309
+                                   0609     LIGHT    LIGHT    LIGHT
+                                             0708     0808     0908   DEPTH 1
+                                                                      WATER
+                                             0709   DEPTH 1  DEPTH 1    1008
+                                           DEPTH 1  WATER    WATER
+                                           WATER      0809     0909    LIGHT
+                                                                        1009
+                                                              HEAVY
+
+
+0109          0309          0509              0709                                                           0909          1109          1309          1509
+              LIGHT                                                                                          HEAVY         1110                        LIGHT
+0110   0209   0310   HEAVY   HEAVY     0609   DEPTH 1                                               DEPTH 1  0910   LIGHT  1111   1209   1310   HEAVY  1510
+LIGHT  LIGHT         0409     0510            WATER                                                 WATER    HEAVY  1009   1112   1210          1409
+0111   0210   0311                   DEPTH 1    0710                                                  0809   0911          1113   1211   LIGHT  HEAVY  1511
+                     HEAVY  DEPTH 1  WATER                                                                          1010   1114   1212   1311   1410
+0112   0211   0312   0410   WATER      0610    LIGHT                                                 HEAVY   0912   LIGHT  LIGHT  LIGHT                1512
+                              0511              0711                                                  0810          1011   1115   1213   LIGHT  1411
+0113   0212   0313                                                                                           0913   LIGHT  1116   1214   1312          1513
+LIGHT  LIGHT         LIGHT           LIGHT                                                            0811   HEAVY  1012   1117   1215          1412
+0114   0213   0314   0411            0611                                                                    0914   LIGHT         1216   1313          1514
+              LIGHT                                                                                   0812          1013          1217          1413
+0115   0214   0315          DEPTH 1           0712                                                           0915                        HEAVY         1515
+       LIGHT  LIGHT         WATER                                                                    HEAVY          1014                 1314   1414
+0116   0215   0316                                                                                    0813   0916                               HEAVY  1516
+                              0512                                                                                  1015                 LIGHT  1415   LIGHT
+0117   0216   0317                                                                                   HEAVY   0917                        1315   HEAVY  1517
+                     LIGHT           0612                                                             0814          1016                        1416
+       0217          0412                                                                                                                LIGHT
+                                                                                                     LIGHT          1017                 1316   1417
+                            DEPTH 1           0713                                                    0815
+                            WATER                                                                                                        1317
+                                                                                                    DEPTH 1
+                              0513                                                                  WATER
+                                                                                                      0816
+                     LIGHT           0613                                                           DEPTH 1
+                     0413                                                                           WATER
+                                                                                                      0817
+                            DEPTH 1           0714
+                            WATER
+
+                              0514
+
+                     0414   DEPTH 1   LIGHT    LIGHT
+                     0415   WATER      0614     0715
+                              0515
+                                     DEPTH 1  DEPTH 1
+                             LIGHT   WATER    WATER
+                              0516     0615     0716
+
+                     HEAVY           0616
+                     0416
+
+                            HEAVY             LIGHT
+
+                            0517              0717
+
+                     HEAVY           LIGHT
+                     �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Scattered Woods.
+
+                     0417            0617
+
+
+0101         0301          0501         0701
+
+      0201          0401          0601        080
+
+0102         0302          0502         0702
+
+      0202          0402          0602        080
+
+0103         0303          0503         0703
+
+      0203          0403          0603        080
+
+0104         0304          0504         0704
+
+      0204          0404          0604        080
+
+0105         0305          0505         0705
+
+      LIGHT         LIGHT
+
+      0205          0405          0605        080
+
+0106         HEAVY         HEAVY        0706
+             0306          0506
+
+      LIGHT         LIGHT
+
+      0206          0406          0606        080
+
+0107         LIGHT         0507         0707
+             0307
+
+      HEAVY
+
+      0207          0407          0607        080
+
+0108         0308          0508         0708
+
+      0208          0408          0608        080
+
+0109         0309          0509         0709
+
+      0209          0409          0609        080
+
+
+    0901         1101        1301        1501
+
+01        1001         1201        1401
+
+    0902         1102        1302        1502
+
+02        1002         1202        1402
+
+    0903         1103        1303        1503
+
+03        1003         1203        1403
+
+    0904         1104        1304        1504
+
+04        1004         1204        1404
+
+    0905         1105        1305        1505
+
+05        1005         1205        1405
+
+    0906         1106        1306        1506
+
+06        1006         1206        1406
+
+    0907         1107        1307        1507
+
+07        1007         1207        1407
+
+    0908         1108        1308        1508
+
+08        1008         1208        1408
+
+    0909         1109        1309        1509
+
+          LIGHT
+
+09        1009         1209        1409
+
+
+0109         0309         0509        0709
+
+      0209          0409        0609                                                               080
+
+0110         0310         0510        0710
+
+      0210          0410        0610                                                               081
+
+0111         0311         0511        0711
+
+      0211          0411        0611                                                               081
+
+0112         0312         0512        0712
+
+      0212          0412        0612                                                               081
+
+0113         0313         0513        0713
+
+      0213          0413        0613                                                               081
+
+0114         0314         0514        0714
+
+      0214          0414        0614                                                               081
+
+0115         0315         0515        0715
+
+      LIGHT
+
+      0215          0415        0615                                                               081
+
+0116         LIGHT        0516        0716
+             0316
+
+      HEAVY
+
+      0216          0416        0616                                                               081
+
+0117         0317         0517        0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #1.
+
+      0217          0417        0617                                                               081
+
+
+    0909          1109          1309        1509
+
+           LIGHT
+
+09         1009          1209         1409
+
+    0910          1110          1310        1510
+
+           HEAVY
+
+10         1010          1210         1410
+
+    LIGHT         LIGHT         1311        1511
+    0911          1111
+
+           HEAVY         HEAVY
+
+11         1011          1211         1411
+
+    LIGHT         LIGHT         1312        1512
+    0912          1112
+
+12         1012          1212         1412
+
+    0913          LIGHT         1313        1513
+                  1113
+
+13         1013          1213         1413
+
+    0914          1114          1314        1514
+
+14         1014          1214         1414
+
+    0915          1115          1315        1515
+
+15         1015          1215         1415
+
+    0916          1116          1316        1516
+
+16         1016          1216         1416
+
+    0917          1117          1317        1517
+
+17         1017          1217         1417
+
+
+0101        0301         0501          0701
+
+      0201        0401          0601         080
+
+0102        0302         0502          0702
+
+      0202        0402          0602         080
+
+0103        0303         0503          0703
+
+      0203        0403          0603         080
+
+0104        0304         LIGHT         0704
+                         0504
+
+                  HEAVY
+
+      0204        0404          0604         080
+
+0105        0305         LIGHT         0705
+                         0505
+
+                                LIGHT
+
+      0205        0405          0605         080
+
+0106        0306         0506          0706
+
+      0206        0406          0606         080
+
+0107        0307         0507          0707
+
+      0207        0407          0607         080
+
+0108        0308         0508          0708
+
+      0208        0408          0608         080
+
+0109        0309         0509          0709
+
+      0209        0409          0609         080
+
+
+    0901        1101          1301          1501
+
+01        1001         1201          1401
+
+    0902        1102          1302          1502
+
+02        1002         1202          1402
+
+    0903        1103          1303          1503
+
+03        1003         1203          1403
+
+    0904        1104          1304          1504
+
+04        1004         1204          1404
+
+    0905        1105          1305          1505
+
+05        1005         1205          1405
+
+    0906        1106          1306          1506
+
+06        1006         1206          1406
+
+    0907        1107          1307          1507
+
+07        1007         1207          1407
+
+    0908        1108          1308          LIGHT
+                                            1508
+
+08        1008         1208          1408
+
+    0909        1109          LIGHT         LIGHT
+                              1309          1509
+
+                       HEAVY         HEAVY
+
+09        1009         1209          1409
+
+                LIGHT         LIGHT
+
+
+0109         0309          0509          0709
+0110
+0111  0209          0409          0609                                                             080
+0112
+0113  0210   0310          0510          0710                                                      081
+0114
+0115  0211          0410          0610                                                             081
+0116  LIGHT
+0117  0212   0311          0511          0711                                                      081
+      LIGHT
+      0213          0411          0611                                                             081
+                                                                                                   LIGH
+      0214   0312   HEAVY  0512   LIGHT  0712                                                      081
+             LIGHT  0412   HEAVY  0612                                                             HEA
+      0215   0313   LIGHT  0513          0713                                                      081
+                    0413   HEAVY  LIGHT
+      0216   0314          0514   0613   0714                                                      081
+                    0414                 HEAVY
+      0217   0315          0515   LIGHT  0715                                                      081
+                    0415          0614   LIGHT
+             0316          0516          0716
+                                  LIGHT
+                                  0615
+
+                    0416          0616
+
+             0317          0517          0717
+
+                    �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #2.
+
+                    0417          0617
+
+
+                 0909   1009   1109   HEAVY  1309   HEAVY  1509
+                        1010   LIGHT  1209   LIGHT  1409   1510
+09                      1011   1110   LIGHT  1310   LIGHT  1511
+                        1012   1111   1210   1311   1410   1512
+                 0910   1013   1112   1211   1312   1411   1513
+                        1014   1113   1212   1313   1412   1514
+10                      LIGHT  1114   1213   1314   1413   1515
+                        1015   1115   1214   1315   1414   1516
+                 0911   1016   1116   1215   1316   1415   1517
+                        1017   1117   1216   1317   1416
+11                                    1217          1417
+
+                 0912
+
+12
+
+                 0913
+
+13
+
+                 0914
+ HT
+14
+
+                 LIGHT
+                 0915
+AVY
+15
+                 LIGHT
+                 0916
+
+16
+
+                 0917
+
+17
+
+
+ 0101     0201     0301     0401     0501     0601     0701   080
+ 0102
+ 0103     0202     0302    LEVEL 1   0502     0602     0702   080
+ 0104                       0402                      ROUGH
+ 0105     0203    LEVEL 1           LEVEL 1  LEVEL 1   0703   080
+ 0106              0303    LEVEL 2   0503     0603    ROUGH
+ 0107     0204              0403                       0704   080
+ 0108             LEVEL 2           LEVEL 2  LEVEL 1  ROUGH
+LEVEL 1   0205     0304    LEVEL 2   0504    ROUGH     0705   080
+ 0109                       0404              0604
+LEVEL 1   0206    LEVEL 2           LEVEL 2  LEVEL 1   0706   080
+                   0305    LEVEL 2   0505    ROUGH           ROU
+          0207              0405              0605     0707   080
+         LEVEL 1  LEVEL 2           LEVEL 1                  ROU
+                   0306    LEVEL 1   0506     0606     0708   080
+          0208              0406                      ROUGH
+         LEVEL 1  LEVEL 1           LEVEL 1   0607     0709   080
+                   0307    LEVEL 1   0507             ROUGH
+          0209              0407              0608
+                  LEVEL 1            0508
+                   0308    LEVEL 1            0609
+                            0408     0509
+                  LEVEL 1
+                   0309    LEVEL 1
+                            0409
+                  LEVEL 1
+
+
+ 01   0901     1001     1101     1201     1301     1401     1501
+
+ 02   0902    LEVEL 1  LEVEL 1  LEVEL 1   1302     1402     1502
+               1002     1102     1202
+ 03   0903                                1303     1403     1503
+              LEVEL 1  LEVEL 2  LEVEL 1
+ 04   0904     1003     1103     1203     1304     1404     1504
+
+ 05   0905    LEVEL 1  LEVEL 2  LEVEL 1   1305     1405     1505
+     LEVEL 1   1004     1104     1204             LEVEL 1
+ 06                                       1306              1506
+UGH   0906    LEVEL 1  LEVEL 2  LEVEL 1  LEVEL 1   1406    LEVEL 1
+ 07  LEVEL 1   1005     1105     1205             LEVEL 2
+UGH                                       1307              1507
+ 08   0907    LEVEL 1  LEVEL 1   1206    LEVEL 2   1407    LEVEL 1
+               1006     1106                      LEVEL 2
+ 09   0908                      LEVEL 1   1308              1508
+               1007     1107     1207    LEVEL 2   1408    LEVEL 2
+      0909                                        LEVEL 2
+              LEVEL 1  LEVEL 1  LEVEL 2   1309              1509
+               1008     1108     1208    LEVEL 2   1409
+
+              LEVEL 1  LEVEL 1  LEVEL 2
+               1009     1109     1209
+
+                       LEVEL 2
+
+
+ 0109    LEVEL 1   0309    LEVEL 1   0509     0609     0709                                             080
+LEVEL 1   0209              0409             LEVEL 1  ROUGH
+                  LEVEL 1            0510              0710                                             081
+ 0110    LEVEL 1   0310     0410              0610    ROUGH
+ 0111     0210                      LEVEL 1  LEVEL 1   0711                                             081
+ 0112     0211     0311    LEVEL 1   0511
+ 0113     0212              0411              0611     0712                                             081
+ 0114     0213    LEVEL 1           LEVEL 1                                                            ROU
+ 0115     0214     0312    LEVEL 1   0512     0612     0713                                             081
+ 0116     0215              0412                                                                       ROU
+ 0117     0216    LEVEL 1           LEVEL 1   0613     0714                                             081
+          0217     0313    LEVEL 1   0513
+                            0413              0614                                                      081
+                  LEVEL 1           LEVEL 1
+                   0314    LEVEL 1   0514                                                               081
+                            0414                                                                       LEVE
+
+                  0315              0515              0715                                              081
+
+                           0415              0615
+
+                  0316              0516              0716
+
+                           0416              0616
+
+                  0317              0517              0717
+
+                           �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Desert Hills.
+
+                           0417              0617
+
+                                                      LEVEL 1
+
+
+ 09    0909    LEVEL 1   1109    LEVEL 2   1309    LEVEL 2  1509
+                1009              1209              1409    1510
+ 10    0910             LEVEL 2           LEVEL 2           1511
+               LEVEL 2   1110    LEVEL 3   1310    ROUGH    1512
+ 11   LEVEL 1   1010              1210              1410    1513
+       0911             LEVEL 3           LEVEL 1           1514
+ 12            LEVEL 2   1111    LEVEL 2   1311    LEVEL 1  1515
+UGH   LEVEL 1   1011              1211              1411    1516
+ 13    0912             LEVEL 3           LEVEL 2           1517
+UGH            LEVEL 2   1112    LEVEL 2   1312    LEVEL 1
+ 14   ROUGH     1012              1212              1412
+       0913             LEVEL 2           LEVEL 2
+ 15            LEVEL 2   1113    LEVEL 2   1313     1413
+      ROUGH     1013              1213
+ 16    0914             LEVEL 2            1314     1414
+EL 1            1014     1114     1214
+ 17    0915                                1315     1415
+                1015     1115     1215
+       0916                               LEVEL 1  LEVEL 1
+               LEVEL 1   1116    LEVEL 1   1316     1416
+      LEVEL 1   1016              1216
+       0917             LEVEL 1           LEVEL 1  LEVEL 1
+               LEVEL 1   1117    LEVEL 1   1317     1417
+      LEVEL 1   1017              1217
+                        LEVEL 1           LEVEL 1
+
+
+0101                0301                0501                0701
+
+          0201                0401                0601                080
+
+0102                0302                0502                0702
+
+PAVEMENT     0202   PAVEMENT     0402      0503      0602      0703      080
+   0103                0303                                    0704
+          PAVEMENT            PAVEMENT    ROUGH      0603      0705      080
+PAVEMENT     0203   PAVEMENT     0403      0504   PAVEMENT  PAVEMENT
+   0104                0304                                    0706      080
+          PAVEMENT            PAVEMENT  PAVEMENT     0604      0707
+PAVEMENT     0204   PAVEMENT     0404      0505   PAVEMENT     0708      080
+   0105                0305                                           PAVEM
+          PAVEMENT            PAVEMENT  PAVEMENT     0605
+   0106      0205   PAVEMENT     0405      0506   PAVEMENT               080
+                       0306                                             ROU
+   0107   PAVEMENT            PAVEMENT  PAVEMENT     0606                080
+             0206   PAVEMENT     0406      0507                         ROU
+   0108                0307                          0607                080
+             LIGHT            PAVEMENT  PAVEMENT
+             0207   PAVEMENT     0407      0508      0608
+                       0308
+             0208                LIGHT
+                                 0408
+
+0109                0309                0509                   0709
+                                                            PAVEMENT
+          0209                0409                0609                PAVEM
+                                                                         080
+
+
+      0901                1101                1301            1501
+                                                              1502
+01              1001                1201                1401  1503
+                                                        1402  1504
+      0902                1102                1302      1403  1505
+                                                        1404  1506
+02              1002                1202                1405  1507
+                                                        1406  1508
+      0903                1103                1303      1407  1509
+                                                        1408
+03              1003                1203                1409
+
+      0904                1104                1304
+
+ 04      0905      1004   PAVEMENT     1204      1305
+                             1105
+ 05      0906      1005             PAVEMENT     1306
+                          PAVEMENT     1205
+MENT  PAVEMENT  PAVEMENT     1106             PAVEMENT
+ 06      0907      1006             PAVEMENT     1307
+                          PAVEMENT     1206
+UGH      LIGHT  PAVEMENT     1107             PAVEMENT
+ 07      0908      1007             PAVEMENT     1308
+                          PAVEMENT     1207
+UGH   PAVEMENT  PAVEMENT     1108             PAVEMENT
+ 08      0909      1008             PAVEMENT     1309
+                          PAVEMENT     1208
+MENT  PAVEMENT  PAVEMENT     1109             PAVEMENT
+ 09                1009             PAVEMENT
+                          PAVEMENT     1209
+
+
+0109  0209      0309         0409      0509      0609      0709                                     PAVEM
+0110  0210      0310                          PAVEMENT  PAVEMENT                                       080
+0111  0211      0311         0410      0510
+0112                      PAVEMENT  PAVEMENT     0610      0710                                        081
+0113
+0114                         0411      0511      0611      0711                                        081
+0115
+0116            0312                0512                0712
+0117
+      0212                PAVEMENT            0612                                                  ROU
+                             0412                                                                    081
+
+                0313                0513                0713
+
+                          PAVEMENT
+
+      0213                0413                0613                                                  081
+
+                0314                0514                0714
+
+                          PAVEMENT
+
+         0214             0414                0614                                                  081
+                                                                                                    081
+      PAVEMENT  PAVEMENT                                                                            081
+         0215                                                                                       081
+                0315                0515                0715
+      PAVEMENT
+         0216             PAVEMENT
+
+         0217             0415                0615
+
+                PAVEMENT            PAVEMENT
+
+                0316                0516                0716
+
+                          PAVEMENT
+
+                          0416                0616
+
+                PAVEMENT
+
+                0317                0517                0717
+
+                               PAVEMENT
+
+                          �2013 The Topps Company, Inc. All Rights Reserved. Map Name: City Ruins.
+
+                          0417                0617
+
+
+MENT     0909   PAVEMENT     1109   PAVEMENT     1309   1409  1509
+ 09                1009                1209             1410  1510
+      PAVEMENT            PAVEMENT            PAVEMENT  1411  1511
+ 10      0910   PAVEMENT     1110   PAVEMENT     1310   1412  1512
+                   1010                1210             1413  1513
+ 11     ROUGH             PAVEMENT               LIGHT  1414  1514
+UGH      0911   PAVEMENT     1111   PAVEMENT     1311   1415  1515
+ 12                1011                1211             1416  1516
+        ROUGH             PAVEMENT               1312   1417  1517
+         0912      LIGHT     1112      1212
+                   1012
+
+      0913                1113                1313
+
+13              1013                1213
+
+      0914                ROUGH               1314
+                           1114
+
+                ROUGH               ROUGH
+
+14              1014                1214
+
+      0915                LIGHT               1315
+                          1115
+
+                ROUGH
+
+15              1015                1215
+
+      0916                LIGHT               1316
+                          1116
+
+                ROUGH               ROUGH
+
+16              1016                1216
+
+      0917                ROUGH               ROUGH
+                           1117                1317
+
+                                    ROUGH
+
+17              1017                1217
+
+                                              ROUGH
+
+
+0101        0301            0501                0701
+0102        0302
+0103  0201  0303  0401                0601                080
+0104  0202  0304
+0105  0203  0305  0402      0502      LIGHT     0702      LIGH
+0106  0204  0306  0403      0503      0602                080
+0107  0205  0307                                HEAVY
+0108  0206  0308                      0603      0703      LIGH
+0109  0207  0309                                          080
+      0208
+      0209                  0504                0704
+
+                  0404                0604                080
+
+                            0505                0705
+
+                     0405      0506      0605   PAVEMENT     080
+                                                   0706
+                     0406   PAVEMENT  PAVEMENT            PAVEM
+                  PAVEMENT     0507      0606   PAVEMENT     080
+                                                   0707
+                     0407   PAVEMENT  PAVEMENT            PAVEM
+                               0508      0607   PAVEMENT     080
+                     0408                          0708
+                               0509   PAVEMENT            PAVEM
+                     0409    DEPTH 1     0608   PAVEMENT     080
+                              WATER                0709
+                                      PAVEMENT            PAVEM
+                                         0609   PAVEMENT     080
+
+
+      0901                1101                1301              1501
+                                                                LIGHT
+01              1001                1201               1401     1502
+                                                                HEAVY
+      0902                1102                1302              1503
+                                                                LIGHT
+HT                                                     LIGHT    1504
+
+02              1002                1202               1402     1505
+
+      0903                1103                1303              1506
+
+HT                                                     LIGHT    1507
+
+03              1003                1203               1403     1508
+
+      0904                1104                1304              1509
+
+04              1004                1204               1404
+
+05       0905   PAVEMENT     1105      1205     1305     1405
+                   1005
+MENT  PAVEMENT            PAVEMENT  PAVEMENT    1306     1406
+06       0906   PAVEMENT     1106      1206
+                   1006                         1307     1407
+MENT  PAVEMENT            PAVEMENT     LIGHT           DEPTH 1
+07       0907   PAVEMENT     1107      1207   DEPTH 1  WATER
+                   1007                       WATER
+MENT  PAVEMENT            PAVEMENT   DEPTH 1    1308     1408
+08       0908   PAVEMENT     1108     WATER
+                   1008                1208   DEPTH 1    1409
+MENT  PAVEMENT            PAVEMENT            WATER
+09       0909   PAVEMENT     1109   PAVEMENT    1309
+                   1009                1209
+      PAVEMENT            PAVEMENT
+
+
+0109  0209  0309     0409     0509   PAVEMENT     0709                                         PAVEM
+0110  0210  0310   DEPTH 1  DEPTH 1     0609                                                      080
+0111  0211  0311   WATER    WATER              PAVEMENT
+0112  0212  0312                     PAVEMENT     0710                                         PAVEM
+0113  0213  0313     0410     0510      0610                                                      081
+0114  0214  0314            DEPTH 1            PAVEMENT
+0115  0215  0315    LIGHT   WATER    PAVEMENT     0711                                         PAVEM
+0116  0216           0411               0611                                                      081
+0117  0217                    0511             PAVEMENT
+                     0412               LIGHT     0712                                         PAVEM
+                             LIGHT      0612                                                      081
+                     0413     0512             PAVEMENT
+                                     PAVEMENT     0713                                         PAVEM
+                     0414     0513      0613                                                      081
+                                               PAVEMENT
+                              0514      0614      0714                                         PAVEM
+                                                                                                  081
+                              0515             PAVEMENT
+                                                  0715
+
+                   0415              0615                                                      081
+
+            0316            0516               0716
+            0317
+            LIGHT  LIGHT             0616                                                      081
+                   0416                                                                        081
+
+                            LIGHT
+
+                            0517               0717
+
+                           LIGHT
+
+                   �2013 The Topps Company, Inc. All Rights Reserved. Map Name: CityTech Map.
+
+                   0417              0617
+
+
+MENT     0909   PAVEMENT     1109   PAVEMENT  1309      1409     1509
+09                 1009   PAVEMENT     1209   1310
+      PAVEMENT                                1311      1410     1510
+MENT     0910   PAVEMENT     1110   PAVEMENT  1312
+10                 1010   PAVEMENT     1210   1313      1411     1511
+      PAVEMENT                                1314
+MENT     0911   PAVEMENT     1111   PAVEMENT            1412     1512
+11                 1011   PAVEMENT     1211
+      PAVEMENT                                          1413     1513
+MENT     0912   PAVEMENT     1112      1212
+12                 1012                                 1414     1514
+      PAVEMENT               1113      1213             LIGHT   ROUGH
+MENT     0913   PAVEMENT                                1415     1515
+13                 1013      1114      1214            HEAVY    LEVEL 1
+      PAVEMENT                                          1416     1516
+MENT     0914      1014                                LEVEL 2  LEVEL 2
+14                                                      1417     1517
+                                                                LEVEL 3
+      0915                1115                1315
+
+15              1015                1215
+
+      0916                1116                LIGHT
+                                              1316
+
+16              1016                1216
+
+      0917                1117                LIGHT
+                                              1317
+
+                                    ROUGH
+
+17              1017                1217
+
+                                              LEVEL 1
+
+
+0101  0201   0301   0401   0501    0601      0701     080
+0102  0202          HEAVY
+0103  0203   0302   0402   0502    0602      0702     080
+0104  0204          HEAVY
+0105  0205   0303   0403   0503    0603      0703     080
+0106  0206          HEAVY  HEAVY  LEVEL 1
+0107  LIGHT  0304   0404   0504    LIGHT   LEVEL 1  LEVE
+0108  0207   LIGHT         LIGHT             0704     080
+0109  0208   0305   0405   0505    0604
+      0209   LIGHT                LEVEL 1  LEVEL 2  LEVE
+             0306   0406   0506    LIGHT     0705     080
+
+             0307   0407   0507    0605    LEVEL 1  LEVE
+                           LIGHT             0706     080
+             0308   0408   0508    0606
+                    HEAVY  HEAVY             0707     080
+             0309   0409   0509   HEAVY
+             LIGHT         HEAVY   0607     LIGHT    LIGH
+                                             0708     080
+                                   0608             DEPT
+                                             0709   WAT
+                                   0609    DEPTH 1    080
+                                           WATER
+
+
+      0901               1101              1301           1501
+                                                          1502
+01             1001      LIGHT    1201     1302    1401   1503
+                         1102                             1504
+      0902                        1202     1303    1402   1505
+                         LIGHT   LEVEL 1                  1506
+02             1002      1103             LEVEL 1  1403   1507
+                                  1203     1304           LIGHT
+      0903              LEVEL 1  LEVEL 1           1404   1508
+                         1104             LEVEL 1         1509
+               LIGHT              1204     LIGHT   1405   LIGHT
+                        LEVEL 1  LEVEL 1   1305    HEAVY
+03             1003      1105                      1406
+                                  1205     LIGHT   HEAVY
+      LIGHT              1106              1306    1407
+      0904                        1206             LIGHT
+                         1107              1307    1408
+EL 1           LEVEL 1            1207             HEAVY
+                         LIGHT             LIGHT   1409
+04             1004      1108     1208     1308
+
+      LEVEL 1            LIGHT    1209     LIGHT
+                         1109              1309
+      LIGHT
+
+      0905
+
+               LEVEL 1
+
+EL 2           LIGHT
+
+05             1005
+
+      LEVEL 1
+       0906
+
+EL 1           LIGHT
+
+06             1006
+
+07      0907    LIGHT
+                 1007
+HT     LIGHT
+08      0908   DEPTH 1
+               WATER
+TH 1  DEPTH 1    1008
+TER   WATER
+09      0909    LIGHT
+                 1009
+       HEAVY
+
+
+0109          0309          0509              0709
+              LIGHT
+0110   0209   0310   HEAVY   HEAVY     0609   DEPTH 1                                               DEPT
+LIGHT  LIGHT         0409     0510            WATER                                                 WAT
+0111   0210   0311                   DEPTH 1    0710                                                  080
+                     HEAVY  DEPTH 1  WATER
+0112   0211   0312   0410   WATER      0610    LIGHT                                                 HEA
+                              0511              0711                                                  081
+0113   0212   0313
+LIGHT  LIGHT         LIGHT           LIGHT                                                            081
+0114   0213   0314   0411            0611
+              LIGHT                                                                                   081
+0115   0214   0315          DEPTH 1           0712
+       LIGHT  LIGHT         WATER                                                                    HEA
+0116   0215   0316                                                                                    081
+                              0512
+0117   0216   0317                                                                                   HEA
+                     LIGHT           0612                                                             081
+       0217          0412
+                                                                                                     LIGH
+                            DEPTH 1           0713                                                    081
+                            WATER
+                                                                                                    DEPT
+                              0513                                                                  WAT
+                                                                                                      081
+                     LIGHT           0613                                                           DEPT
+                     0413                                                                           WAT
+                                                                                                      081
+                            DEPTH 1           0714
+                            WATER
+
+                              0514
+
+                     0414   DEPTH 1   LIGHT    LIGHT
+                     0415   WATER      0614     0715
+                              0515
+                                     DEPTH 1  DEPTH 1
+                             LIGHT   WATER    WATER
+                              0516     0615     0716
+
+                     HEAVY           0616
+                     0416
+
+                            HEAVY             LIGHT
+
+                            0517              0717
+
+                     HEAVY           LIGHT
+                     �2013 The Topps Company, Inc. All Rights Reserved. Map Name: Scattered Woods.
+
+                     0417            0617
+
+
+TH 1  0909   LIGHT  1109   1209   1309   HEAVY  1509
+TER   HEAVY  1009   1110   1210          1409   LIGHT
+09    0910          1111   1211   1310   HEAVY  1510
+      HEAVY  1010   1112   1212          1410
+AVY   0911   LIGHT  1113   LIGHT  LIGHT         1511
+10           1011   1114   1213   1311   1411
+      0912   LIGHT  LIGHT  1214                 1512
+11           1012   1115   1215   LIGHT  1412
+      0913   LIGHT  1116   1216   1312          1513
+12    HEAVY  1013   1117   1217          1413
+      0914                        1313          1514
+AVY          1014                        1414
+13    0915                        HEAVY  HEAVY  1515
+             1015                 1314   1415
+AVY   0916                               HEAVY  1516
+14           1016                 LIGHT  1416   LIGHT
+      0917                        1315          1517
+ HT          1017                        1417
+15                                LIGHT
+                                  1316
+TH 1
+TER                               1317
+16
+TH 1
+TER
+17

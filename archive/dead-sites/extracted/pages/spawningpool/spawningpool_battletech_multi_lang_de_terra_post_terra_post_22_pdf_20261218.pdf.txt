@@ -1,0 +1,1637 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2022.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_22_pdf_20261218.pdf
+TITLE: Terra Post 22.pdf
+
+Ausgabe 22
+                                                                               Verkaufspreis 2,50 EUR
+
+Terra Post
+
+                                                         Vereinszeitung der MechForce Germany
+
+
+
+
+                                Vorwort
+
+Hallo MechForce Mitglieder,
+In der Hand h�lt ihr die erste TerraPost f�r das Mitgliedsjahr 2004. Also richtig fr�h. Daf�r
+wird die n�chste Ausgabe z�gig folgen. .. versprochen.
+Was erwartet Euch?
+Schwerpunkt Thema ist dieser Ausgabe das Chaptersystem, welches immer noch eine
+elementare St�tze jedes BattleTech Vereines ist.
+Ein Hinweis auf das 20j�hrige Jubil�um von Classic BattleTech darf nat�rlich nicht fehlen.
+Aber auch andere, halt die �blichen, Informationen in Sachen BattleTech sind vorhanden,
+wie man es halt von der TerraPost gewohnt ist.
+In Sachen BattleTech gab es wieder viel Bewegung seit der letzten Ausgabe. Neben dem
+erscheinen der deutschen Grundbox, sowie der ledergebundenen limitierten Ausgabe der
+Master Rules und dem House Steiner Buch, ist wohl das Highlight im Moment das endlich
+erschienen MekPack 2 f�r MW 4.
+Viele neue Sachen die man sich als Fan kaufen bzw. sogar kostenlos downloaden kann f�r
+unser gemeinsames Hobby.
+Die Redaktion der TerraPost freut sich immer wenn sie neue Beitr�ge zur Ver�ffentlichung
+erh�lt. Also immer her mit dem Material 
+Markus Kerlin
+
+                            www.mechforce.de
+
+                        News - Forum - Downloads - Links - und mehr...
+
+                                                           Terra Post 22
+                                                                 - 1 -
+
+
+                                 Inhaltsverzeichnis
+
+Interna                                   MechForce Kampagne
+
+         Vorwort                 1                     Alter Krieger          21
+
+         Impressum               2
+
+         Kontaktadressen         3        MechWarrior Konzept Szenarien
+
+         Vereinsnews             4                     MW-Konzept Ranking     19
+
+         Die Arena               17
+
+         Chapterranking 04 / 05  18       Chapter
+
+         Akademien               18                    Chapter - Wie gr�nden, 10
+
+         Chapterliste            20                    erhalten und pflegen?
+
+         Spielcenter             23                    Chapfterfightbericht   13
+
+         MechForce Shop          24
+
+         Mitgliedsantrag         28
+
+News & Reviews
+
+         Newsticker              5
+
+         Kommende BT Produkte 6
+
+         20 Jahre BattleTech     8
+
+Veranstaltungen
+
+         Cons und Turniere       7
+
+                                 Impressum
+
+Verleger: MechForce Germany e.V.          Alle Artikel au�er den hier aufgef�hrten
+                                          wurden von Markus Kerlin verfasst. Ein
+Adresse der Redaktion (Chefredakteur):    gro�es Dankesch�n an alle weiteren
+Markus Kerlin                             Mitarbeiter. Im einzelnen sind dies:
+Cesar-Klein-Ring 22
+22309 Hamburg                             Chapterfightbericht - Alexander Eppler
+
+Layout:
+Susanne Neubecker
+
+Versand:
+Markus Kerlin
+
+Die Zeitschrift Terra Post dient der      � MechForce Germany 2004
+MechForce Germany e.V. als
+Informationsorgan. Sie wird an
+ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag
+gedeckt. Nichtmitgliedern k�nnen die
+Ausgaben der Vereinszeitschrift k�uflich
+erwerben. Der St�ckpreis dieser Ausgabe
+betr�gt 2,50.
+
+                                        Terra Post 22
+                                              - 2 -
+
+
+Kontaktadressen
+
+   MechForce Germany e.V.
+         Litzowstrasse 17
+          22041 Hamburg
+
+   email: info@mechforce.de
+homepage: www.mechforce.de
+
+                Vorstand                                                  Arbeitskreise
+
+Vorsitzender:                                                Arbeitskreise sind Strukturen innerhalb der MechForce, die
+Der Vorsitzender ist Repr�sentant der Vereins nach           konzentriert ein bestimmtes Thema behandeln und dieses
+au�en, vor allem gegen�ber den offiziellen                   versuchen f�r den Verein zu erschlie�en. MechForce
+Rechteinhabern wie Wizkids oder FanPro.                      Mitglieder k�nnen jederzeit in einen Arbeitskreis ein- und
+Jens Mohrmann                                                austreten. Eine Mitarbeit w�re z.B. wenn man h�ufiger auf
+Tannenweg 3                                                  Cons Szenarien und Turniere anbietet, wodurch man
+27232 Sulingen                                               automatisch ein Mitglied des Arbeitskreises Cons und
+Tel.: 04271/952623                                           Turniere wird, oder man arbeitet an der Terra Post mit in
+email: jmohrmann@mechforce.de                                dem man Beitr�ge einsendet, wodurch man automatisch
+                                                             Mitglied f�r den Arbeitskreis Zeitschrift wird. Arbeitskreise
+Mitgliederbetreuer:                                          k�nnen nur auf der Jahreshauptversammlung er�ffnet
+Der Mitgliederbetreuer ist f�r Kontakte zu den Mitgliedern   bzw. geschlossen werden. Die Arbeitskreisleiter werden
+innerhalb des Vereins zust�ndig. Dazu geh�rt die F�hrung     durch den zust�ndigen Vorstand bestimmt.
+der Mitgliederdatenbank und auch z.B. das Zuteilen neuer
+Mechs. Wenn ihr Fragen zur Mitgliedschaft habt, wendet       AK Homepage - Hier k�mmert man sich, wie unschwer zu
+Euch zuerst einmal an ihn.                                   erraten ist, um die Vereinshomepage.
+Ingolf Tews                                                  Leiter: Christian Waidner, Mainz-Kastel, Tel.:
+Litzowstr. 17                                                06134/188703, email: cwaidner@mechforce.de
+22041 Hamburg
+Tel.: 040/2278628                                            AK Zeitschrift - Der AK ist zust�ndig f�r alle Arbeiten im
+email: itews@mechforce.de                                    Zusammenhang mit der Vereinszeitschrift.
+                                                             Leiter: Markus Kerlin, Hamburg, Tel.: 040/6323350, email:
+Gesch�ftsf�hrer:                                             mkerlin@mechforce.de
+Der Gesch�ftsf�hrer ist f�r alle Geldfl�sse innerhalb des
+Vereins zust�ndig. Beispielsweise kontrolliert er den        AK Chapter & Ranking - Zust�ndig f�r die Chapter der
+Eingang der Mitgliedsbeitr�ge, den Versand der Ausweise      MechForce und die Ranglisten des Ranking-Systems.
+oder die Ausgaben der Projekte.                              Leiter: Ingolf Tews, Hamburg, Tel.: 040/2278628, email:
+Volker Simon                                                 itews@mechforce.de
+Friedrich-Ebert-Str. 37
+22459 Hamburg                                                AK Cons & Turniere - Zust�ndig f�r Cons und Turniere.
+Tel.: 040/584075                                             Projekt MW-Konzept Szenarien, unter der Leitung von
+email: vsimon@mechforce.de                                   Sven Bossmann, ist dem AK untergeordnet
+                                                             Leiter: Henning Schramm, 22083 Hamburg, Tel.:
+Projektleiter:                                               040/20006112, email: hschramm@mechforce.de
+Der Projektleiter ist f�r den Spielbetrieb in der MechForce
+zust�ndig. Er kann beispielsweise neue Spielkonzepte         AK Akademien & Spielcenter - Verantwortlich f�r die
+erarbeiten und den Mitgliedern pr�sentieren.                 Errichtung von Spielzentren, sowie Organisation der
+Markus Kerlin                                                Akademien.
+Cesar-Klein-Ring 22                                          Leiter: Marco Nikolay, Schleswig, Tel.: 0160/99640938,
+22309 Hamburg                                                email: mnikolay@mechforce.de
+Tel.: 040/6323350
+email: mkerlin@mechforce.de                                  AK Technik & Design - Wer selbst gerne Mechs bastelt
+                                                             oder wilde Fahrzeuge kreiert ist hier richtig.
+�ffentlichkeitsarbeit                                        Leiter: unbesetzt
+Der Vorstandsposten f�r �ffentlichkeitsarbeit umfasst alle
+Au�enkontakte, die nicht vom Vorsitzenden abgedeckt          AK Computer - Der AK ist zust�ndig f�r Computerspiele
+werden. Dazu geh�ren beispielsweise Kontakte zu              jeglicher Art mit Bezug zu BattleTech.
+Spielefirmen oder potenziellen Werbepartnern. Er ist auch    Leiter: unbesetzt
+f�r die Erstellung von Werbematerialien wie Poster und
+Aufkleber zust�ndig.                                         AK MechWarrior: Dark Age - Dieser Arbeitskreis
+Henning Schramm                                              k�mmert sich um MW: Dark Age.
+Adolf-Sch�nfelder-Str. 63                                    Leiter: Roger Witte, Hamburg, Tel.: 040/53780006, email:
+22083 Hamburg                                                novacats@t-online.de
+Tel.: 040/20006112
+email: hschramm@mechforce.de
+
+Terra Post 22
+      - 3 -
+
+
+                             Vereinsnews
+
+MechForce Logo Illustration
+
+Die meisten d�rften ja die Illustrationen von    Dringend Gesucht              MechForce Termine
+Franz Vohwinkel die wir im MechForce Shop auf
+                                                                                     05.03.2005
+der Homepage zum Verkauf anbieten kennen.         Arbeitskreisleiter           JHV 2005, Hamburg
+Eine Illustration unseres Vereinslogo im         f�r den Arbeitskreis
+                                                                                     28.-29.05.05
+hochwertiger Digitaldruck direkt ab Datei auf    Computer.                      NordCon, Hamburg
+
+einem etwas schwereren, rein wei�em DIN A4         Helfer f�r          angeboten. Eine Grafik
+Papier von Franz signiert und numeriert (auf 50  Conventions           mit Jens Mohrmann
+Exemplare) wurde schon von uns auf der JHV
+
+2001 angeboten. Jetzt wird noch der Restbestand dieses Druckes
+
+kostet 7 Euro zzgl. Porto und Versand. Bitte hierzu
+
+(jmohrmann@mechforce.de) Kontakt aufnehmen.
+
+MechForce MechKrieger Handbuch
+Mit der heutigen TP k�nnt ihr das Handbuch bestellen. Das
+MechKrieger Handbuch ist ein Din A6 gro�es und 44 Seiten
+starkes Heft das sich an MechForce Mitglieder richtet die
+alle Daten immer zusammengefasst haben wollen. In
+diesem Heft k�nnt ihr auf entsprechend vorbereitete Seiten
+alle eure Daten, sei es MechForce, Chapter, MW-Konzept,
+Cons, Turniere oder �hnlichem notieren. Erg�nzt wird es
+durch Produktchecklisten, BattleTech Cocktail Rezepte,
+Fun-Szenario, Ausweichtabelle f�r MW-Konzept Charaktere
+und manch anderem. Also kurz gesagt ein mu� f�r jedes
+aktives Mitglied. 
+Das Heft ist geheftet und gefalzt mit einem 160g Deckblatt
+in gr�ner Farbe. Eine Schutzfolie sollte das Handbuch auch
+vor h�ufigen benutzen sch�tzen. Das Heft k�nnt ihr f�r 2
+Euro exkl. Porto und Versand bei Jens Mohrmann
+(jmohrmann@mechforce.de) bestellen.
+
+MechForce Con 2004
+Ist mit geringerer Zahl an Teilnehmer als erwartet durchgef�hrt worden. Einige
+organisatorische Probleme sind beim ersten regul�ren MechForce Con aufgetaucht, die man
+h�tte vermeiden k�nnen. Trotzdem bestand der Wunsch bei den meisten Teilnehmer auf
+einen n�chsten MechForce Con und es wurde sogar gefragt, ob wir nicht zwei Cons im Jahr
+machen wollen.
+Sieger im BattleTech Open (und somit MechForce Meister 2004) Sven Bossmann
+Sieger im Bloodname Turnier: Stefan Murillo
+Stefan erh�lt den Bloodname "Yeh" vom Clan Goliath Scorpion.
+Einen umfangreicheren Bericht zum Con gibt es in der n�chsten TP.
+
+Neuer Arbeitskreisleiter f�r Spielcenter und Akademien
+Marco Nikolay, der bisherige Stellvertreter, ist nach dem Weggang von Michael Wandrei
+neuer Leiter des Arbeitskreises Spielcenter und Akademien.
+Kontakt: Waldemarsweg 14, 24837 Schleswig, Tel.: 0160/99640938, email:
+mnikolay@mechforce.de
+
+                             Terra Post 22
+                                   - 4 -
+
+
+                       BattleTech Newsticker
+
+Aus Platzmangel nur die neusten Nachrichten f�r Classic BattleTech, Computer und
+Sonstiges. Romane und MechWarrior: Dark Age folgen mit der n�chsten Ausgabe der TP.
+
+Classic BattleTech
+    Der Guide to Covert Ops ist erschienen und bietet neben umfassenden Spielmaterial f�r
+    MW 3rd Ed. auch viele Informationen, unter anderem auch �ber Wolfnet, ClanWatch und
+    Mimir (FRR-Geheimdienst).
+    Auf der Spiel in Essen erschien dann auch endlich die deutsche Grundbox f�r Classic
+    Auch die deutsche BattleTech Meisterschaft wurde ja bekanntlich seit der letzten TP
+    ausgespielt. Deutscher Meister 2004 wurde Torsten H�rter.
+    Auf www.BattleCorps.com gibt es auch f�r Nichtmitglieder mehr Inhalt. Neben Isolation's
+    Weight, einer Geschichte �ber die Highlander, gibt es auch das passende Szenario dazu.
+    Mitglieder k�nnen schon seit einer Weile mit "All alone in the Dust" ein zweites Szenario
+    abrufen. Ein weiteres Szenario namens "Kings and Pawns" erschien aufgrund der Erfolge
+    der ersteren.
+    Auf www.ClassicBattleTech.com gibt es neues in Form von Wallpaper aus dem Buch
+    Interstellar Players und im Downloadbereich das Cover von Mercenary Supplemental.
+    Seit sp�testens 11.11 ist das House Steiner Buch im Handel erh�ltlich. Euch erwartet
+    reichlich Hintergrundmaterial zu einem der f�nf Nachfolgestaaten.
+    BattleTech Auf BattleCorps.com wird im Forum das lange erwartete Sourcebook Dawn of
+    the Jihad f�r den Juli 2005 angek�ndigt. Endlich wird die L�cke zwischen dem FedCom-
+    B�rgerkrieg und MW: Dark Age gef�llt..
+    Ral Partha Europe versorgt uns weiterhin mit viel Zinn. Der Oktober brachte unter andere
+    weder einige Panzer, namentlich Harasser, Enyo, Striker und Demolisher.
+    Rick Raisley hat ein nettes Freeware-Tool fertiggestellt, mit dem ihr Artilleriefeuer
+    simulieren k�nnt. Zu finden auf http://www.heavymetalpro.com/HMArty.htm
+    Desweiteren findet ihr auf der Homepage von Rick f�r Heavy Metal Pro jetzt alle
+    Datenfiles mit allen Einheiten noch einmal in �berarbeiteter Form. Insbesondere sind die
+    Fraktionsinfos aktualisiert und die Daten neu verpackt worden.
+    Der n�chste Teil der Heavy Metal Serie, HM Battle Armor, kann �ber die Website von
+    Rick Raisley vorbestellt werden. Auslieferungstermin wird der 13.12. sein, das sollte auch
+    in Deutschland daf�r sorgen, dass das Paket rechtzeitig zu Weihnachten ankommt.
+    Desweiteren hat Rick auf seiner Website eine Umfrage gestartet, in der er euch zur
+    Abstimmung �ber das n�chste Programm bittet. Zur Auswahl stehen Heavy Metal Pro 6,
+    Heavy Metal Map und Heavy Metal Support Vehicle.
+    Im Downloadbereich der MechForce Homepage findet ihr endlich ein komplettes Archiv
+    mit allen Mechs aus dem Project Phoenix f�r das Drawing Board.
+
+Am Rande mal was nicht ganz unwichtiges:
+    www.ClassicBattleTech.com hat seit einiger Zeit mit ,,Paul" einen neuen Webmaster.
+    Jason Knight hat nach erfolgreicher Arbeit die Site verlassen.
+
+Computerspiele
+    Endlich ist es da: MekPak 2 bringt euch wie schon der erste Teil als inoffizielles Mod f�r
+    MechWarrior 4 einen ganzen Satz neuer Mechs, unter anderem mit Rifleman,
+    BattleMaster und vielen anderen alten Bekannten.
+    Mehr dazu auf http://www.mektek.net/
+    Es gibt ja eine ganze Reihe Petitionen bez�glich MW 5.
+    Auf http://www.petitiononline.com/PCMECH/petition.html findet ihr jetzt eine sauber
+    aufgemachte, die anscheinend mit viel M�he bekannt gemacht wird und entsprechend
+
+                                                           Terra Post 22
+                                                                 - 5 -
+
+
+    weit im Umlauf befindet. Ob sie mehr Wirkung erzielt als die bisherigen sei mal
+    dahingestellt.
+    F�r Mechwarrior4 Mercenaries gibt es jetzt eine Solaris7 Liga. In dieser Ladder League
+    geht es darum, innerhalb 1 Saison (4 Wochen) den Titel "Champion von Solaris" zu
+    erringen. Gespielt wird nach Punkten, die Punkte beeinflussen die Mechklasse usw.
+    Mehr Infos dazu findet ihr auf: http://www.warrior-net.de/solaris/
+    Nach einer neuen Version folgten zwei Updates direkt hintereinander. V1.13 von
+    BattleMech 3D bringt wieder einige Neuerungen wie flexible Wasserh�hen eine Preview
+    des gew�hlten Modells sowie einige Bugfixes und Verbesserungen.
+    http://www.free.pages.at/schroedt/
+
+Sonstiges
+    Ein kleiner Hinweis f�r die Trading Card Fans. Auf www.rpgm.de unter ,,alte Downloads"
+    findet ihr die BattleTech TCG Regeln auf deutsch �bersetzt, sowie noch das eine oder
+    andere nette Detail.
+    Auch BrickCommander, der Verr�ckte mit Mechs aus Legosteinen , geht mit der Zeit
+    und pr�sentiert neben zahlreiche der Oldstylesmechs einige sehr fette Maschinen und
+    Fahrzeuge f�r Falcon's Prey. Freut euch auf Nacon, Centurion, BlackHawk, Mjolnir und
+    andere.
+    http://go.to/LegoMC
+
+                Kommende BattleTech Produkte
+
+Mercenaries Supplemental, Ein Band �ber die eher weniger bekannten S�ldnereinheiten, erschienen
+Der Himmel schweigt, MechWarrior-Roman von Martin DelRio, erschienen
+Historicals: War of 3039, Ein Hintergrundband �ber den Krieg von 3039, November 2004
+Map Pack Solaris VII, Eine Sammlung aller Solaris Karten, Dezember 2004
+Classic BattleTech Map Set Compilation 2, 22 verschiedene Karten aus alten Sets und Boxen,
+Dezember 2004
+Combat Equipment, Noch mehr Ausr�stung f�r das RPG, Januar 2005
+Technical Readout 3055 Upgrade, Neuauflage des TR 3055, Januar 2005
+Interstellar Players, Wer gibt wirklich den Ton an in der Inneren Sph�re, 1. Quartal 2005
+Mercenaries Supplemental II, Der zweite Teil der S�ldnererweiterung, 1. Quartal 2005
+Clangr�nder: Traum, 2. Teil der Clangr�nder-Saga von Randall Bills, 1. Quartal 2005
+Handbook: House Marik, Die "Neuauflage" des legend�ren Hausbuches, 2. Quartal 2005
+Historical: Operation Klondike, Ein Szenarioband rund um die Befreiung der Pentagon-Welten, 2.
+Quartal 2005
+Dawn of the Jihad, Das lange erwartete Quellenbuch �ber den Jihad, 3. Quartal 2005
+Handbook: House Davion, Alles Wissenswerte �ber die Vereinigten Sonnen, 3. Quartal 2005
+A Guide to the BattleTech Universe, Ein Rundumschlag �ber die Geschichte des BattleTech-
+Universums, ?
+�ber dem Gesetz, Der neue Roman von Michael Diel, Januar 2005
+Schatten der Wahrheit, Teil 2 der Trilogie von DelRio, erschienen
+Clangr�nder: Bande, Der letzte Teil der Story von Randall Bills, Mitte 2005
+The Scorpion Jar, MWDA-Roman von Jason M. Hardy, Dezember 2004
+Das Schwert und der Dolch, Neuauflage des lange vergriffenen Romans von Ardath Mayhar,
+Dezember 2004
+Den Toten dienen, Der Abschluss der Trilogie, Februar 2005
+Sword of Sedition, MWDA-Roman von Loren Coleman, April 2005
+Daughter of the Dragon, Neuer Dark Age Roman, Juni 2005
+
+                                                           Terra Post 22
+                                                                 - 6 -
+
+
+Cons und Turniere
+
+Habt ihr Fragen zu diesen Cons und Turnieren bzw. ben�tigt ihr Hilfen und Material f�r
+Veranstaltungen, wendet Euch einfach an Henning. (hschramm@mechforce.de).
+Es werden immer Leute zur Ausrichtung von Veranstaltungen gesucht!
+
+Deutsche Classic BattleTech Meisterschaft 2004:
+Ist erfolgreich beendet worden. Deutscher Meister 2004 wurde Torsten H�rter. von der
+BattleTech Spielegemeinschaft.
+
+Wichtige Veranstaltungshinweise:
+
+Datum: 11.2.2005 bis 13.2.2005
+Convention: Adventure Convention
+Ort: Eidelstedter B�rgerhaus, Alte Elbgaustrasse 5, Hamburg
+Kontakt: http://www.sdnv.de
+Eintritt: 3 bis 5 Euro
+Info: Pen & Paper, Table Top, Trading Cards und live Angebot. Das Spielen ist nonstop nur der
+Einlass zu bestimmten Zeiten.
+
+Datum: 28. und 29.05.2005
+Convention: NordCon
+Ort: Hamburg-Haus, Hamburg
+Kontakt: www.nordcon.de
+Eintritt: noch nicht bekannt
+Info: Gr��ter unabh�ngiger Con Europaweit. Seit 1999 mit Beteiligung der MechForce.
+
+Datum: 11.6.2005 bis 11.6.2005 durchgehend ge�ffnet
+Convention: Play Day
+Ort: Fritz-Hen�ler-Haus/Haus der Jugend, Geschwister-Scholl-Str 33-37, Dortmund
+Kontakt: http://playday.info
+Eintritt: Besucher 2,-, Spieler FREI, Spielgruppe Mitglieder FREI
+Info: - Warhammer / 40K- Confrontation- Bloodbowl- Mechwarrior Darkage- Battetech- Armalion-
+Fearless- Starship Troopers- Klassische Brettspiele (Sieder von Catan, Civilization, Axis & Allies,
+Shogun usw...) Biete dein Lieblingsspiel an! Werde Spielleiter und erhalte kostenlosen Eintritt!!!
+
+Datum: 9.7.2005 bis 10.7.2005
+Convention: FeenCon 2005
+Ort: Stadthalle Bad Godesberg, Koblenzer Stra�e 80, 53177 Bonn, Bad Godesberg
+Kontakt: http://www.feencon.de
+Eintritt: Ein Tag: 5 Euro Beide Tage: 9 Euro
+Info: Diesmal mit: Rollenspielen, gro�es Vampire LARP, TableTops, KoSins und TCG aller Art,
+Zahlreichen Workshops, Vortr�ge, Lesungen, Gewandungswettbewerb, Durchgehend ge�ffneter
+K�che, mit Rollenspiel- & Ambientezelte in gro�en Au�engel�nde, Mittelaltermusik, Tombola, Bring &
+Buy, Filmnacht, Gro�e Versteigerung, Brettspielen, Turnieren, St�nden vieler Vereine, Verlage und
+H�ndler, K�nstlern, Autoren, �bernachtungsm�glichkeit im Untergeschoss der Halle Gastgeschenk an
+Besucher (solange Vorrat reicht) Biete dein Lieblingsspiel oder ein Workshop an! Werde Spielleiter
+und erhalte kostenlosen Eintritt !!!
+
+Datum: 19.11.2005 bis 20.11.2005                                                      Fantasy und
+Convention: 15 DreieichCon                                                            zum gr��ten
+Ort: B�rgerhaus Dreieich-Sprendlingen, Dreieich-Sprendlingen, Baden-W�rtemberg
+Kontakt: http://dreieichcon.de/
+Info: Rollenspieler, Trading Card Gamer, Table Toper und allen anderen Fans von
+Science Fiction. �ber 1000 Besucher j�hrlich haben das Dreieicher Rollenspieltreffen
+Genretreff Deutschlands s�dlich der Mainlinie gemacht.
+
+                                  Terra Post 22
+                                        - 7 -
+
+
+                 20 Jahre BattleTech
+
+,,Finstere Zeiten sind �ber den             eine eigene Spielidee auf den Markt zu
+
+Menschenraum gekommen, das Ergebnis         bringen. Es sollte die gewohnte
+
+von �ber zwei Jahrhunderten bitteren und    schematische Spielstruktur eines CoSims
+
+endlosen Krieges. Wo einmal ein             sowohl  beinhalten       als    auch
+
+vereinigter Sternenbund regierte, streiten  beschleunigen, und durch seine
+
+sich  nun  f�nf  zersplitterte              Darstellung mit Hilfe von Figuren einen
+
+Nachfolgerstaaten um die Vorherrschaft.     besonderen Reiz entwickeln. Hinzu kam
+
+Jedes der H�user sucht in diesen Kriegen    der rollenspezifische Effekt durch die
+
+die anderen zu bezwingen, aber keines       Konzentration der Kampfkraft auf wenige
+
+von ihnen kann ohne fremde Hilfe siegen,    Einheiten indem man gezwungen war
+
+und keines ist vertrauensw�rdig genug,      Panzerplatten, auf einem Datenbogen, zu
+
+um als Verb�ndeter zu dienen."              zerst�ren bevor es m�glich war den
+
+                                            Gegner komplett auszuschalten.
+
+   Mit diesen Zeilen, im Original              So entstand mehr oder weniger das
+erschienen in der BattleDroid Grundbox      uns heute bekannte Classic BattleTech.
+von 1984, begann das BattleTech
+Universum. Zu �berraschung der                 Zusammen mit den aus der Zeit gerade
+Verantwortlichen entwickelte sich aus
+diesem Spiel, was ein Erg�nzungsprodukt     popul�ren Mecha Mangas wie Gundam
+im Zeitalter der Mecha Filme und Comics
+sein sollte, eine Produktreihe um ein       oder Macross als Designvorlage wurde
+Science Fiction Universum das neben Star
+Wars und                                    eine Box zusammengestellt mit
+Star Trek zu
+den gr��ten                                 Regelwerk, ein wenig Hintergrund, zweier
+und
+popul�rsten                                                     Spielkarten und
+weltweit
+gez�hlt                                                                     zweier
+werden darf.
+                                                                Plastikbaus�tze
+
+                                                                (Shadow Hawk,
+
+                                                                Griffen). Unter
+
+                                                                dem         Namen
+
+                                                                BattleDroids kam
+
+                                                                dann die Box auf
+
+                                                                den Markt und
+
+   BattleTech                                                   verkaufte sich
+erschien in
+einer Zeit wo                                                   innerhalb weniger
+Rollenspiele
+und CoSims                                                      Monate weltweit.
+den
+Fantasymarkt dominierten. TradingCards                                                    Pl�tzlich
+und TableTop, in seiner heutigen Form,                                      flatterte ein Brief
+gab es noch nicht. Reine Fantasyl�den       von George Lucas ins Haus mit dem
+waren Mangelware und beim                   Verweis, das der Name BattleDroids ein
+B�cherh�ndler erhielt man ganz wenige       rechtlich gesch�tzter Begriff aus dem Star
+Produkte. Vom Internet sprach damals        Wars Universum ist und er entsprechend
+noch keiner und die ersten deutschen        zu �ndern sei. Diesem kam FASA dann
+Cons waren auch noch nicht in Aussicht.     beschleunigt nach und die Folgeauflage
+Kurz gesagt, es war die Zeit der Pioniere   der Box, welche nur leicht �berarbeitet
+der deutschen Fantasyszene.                 war, erschien entsprechend unter dem
+                                            Begriff BattleTech, wohl in Anlehnung an
+                                            RoboTech.
+
+   In dieser Zeit entschied FASA, eine         In der Folge entstand eines der
+kleine amerikanische Firma die sich durch   erfolgreichsten Spielsysteme des
+recht erfolgreiche Erg�nzungen zu           Fantasymarktes, dessen Potential selbst
+anderen Universen bekannt gemacht hat,      bei FASA erst sehr sp�t nach seiner
+
+                                Terra Post 22
+                                      - 8 -
+
+
+Einf�hrung gesehen wurde. Mit dem                das dieses Jahr sein zwanzigste Jubil�um
+Erscheinen der Hausb�cher und den                feiert.
+ersten Romanen kam es dann zum
+endg�ltigen Durchbruch.
+
+Aufbauend auf diesem Erfolg                         Passend zum Jubil�um erschienen
+                                                 einige neue Produkte, darunter u.a. eine
+erschienen zahlreiche Produkte, gro�e            Hardcover-Ausgabe der Master Rules.
+                                                 Auch eine in Ledereinband, welche
+Fan-Organisationen wurden gegr�ndet              ausschlie�lich auf dem GenCon verkauft
+                                                 wurde.
+und Veranstaltungen organisiert, mit
+
+denen man Millionen von Menschen im
+
+Laufe der Jahre erreichte und sie zu einer
+
+Besch�ftigung mit dem Universum                  Und nun ein paar beeindruckende
+
+anregen konnte.                                  Fakten (von www.classicbattletech.com):
+
+In diesen zwanzig Jahren hat auch                Seit 1984 haben sch�tzungsweise 25
+
+BattleTech sich gewandelt. Von einem             Millionen Menschen BattleTech oder
+
+Spielsystem mit Zinnfiguren und                  Mechkrieger gespielt beziehungsweise
+
+Hexfeldern zu einem Universum mit einer          die Romane gelesen.
+
+eigenen      Fernsehserie,  langen               Bis heute wurden die Spiele der
+
+Romanreihe,      sehr       erfolgreichen        MechWarrior-Reihe mehr als 11
+
+Computerspielen und vielem anderen. Das          Millionen mal verkauft.
+
+hierbei das urspr�ngliche Spielsystem            Das BattleTech-Universum ist eines
+
+noch heute in fast unver�nderter Form,           der       erfolgreichsten,     jemals
+
+nur stark erweitert, existiert, d�rfte als eine  erschaffenen       Universen.       Es
+
+Besonderheit in diesem Genre und als             entstanden bis jetzt �ber 70 Romane,
+
+Qualit�tsbest�tigung gesehen werden.             die in mindestens 15 Sprachen
+
+                                                 �bersetzt wurden.
+
+   Seit dem Ende von FASA und der                Es jetzt sind �ber 350 andere Produkte
+�bernahme der Rechte durch WizKids,
+sowie dem Start von Mechwarrior: Dark            und Spielzeuge zu BattleTech
+Age, kam es zu erheblichen erkennbaren
+�nderungen in Sachen BattleTech. Wo zu           erschaffen worden. Einige davon (wie
+Anfang der 90ziger noch eine homogene
+Gruppe aus Hexfeldspieler bestand, findet        z.B. die Hauptregelwerke, die
+man heute heterogene Interessengruppen
+an Computer-, Classic BattleTech-,               Grundboxen                     oder
+Romane-, Rollenspiel- und MechWarrior
+Dark Age Fans. Jeder mit seinen ganz             Hardwarehandb�cher) waren seit
+eigenen Schw�chen und St�rken die
+unterschiedlichen W�nschen entspricht.           ihrem ersten Erscheinen fast
+
+                                                 andauernd im Druck (in durchaus
+
+                                                 verschiedenen Formen).
+
+                                                 Knapp Zehn Millionen Menschen
+
+                                                 haben das Virtuelle-Realit�tsspiel zu
+
+                                                 BattleTech gespielt.
+
+                                                 Mehr als 50.000 Webseiten wurden in
+
+                                                 den vergangenen Jahren von der
+
+   Diese Vielfalt sollte als eine St�rke,        riesigen, loyalen und gut verbundenen
+nicht eine Schw�che, des BattleTech�s
+erkannt und gef�rdert werden. Denn eines         Community erschaffen.
+verbindet alle Aspekte, das erfolgreichen
+BattleTech Universum als Basis f�r die           Mehr als 11 Millionen Dark Age
+Auseinandersetzung mit diesem Hobby
+                                                 Figuren sind momentan weltweit im
+
+                                                 Einsatz.
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 9 -
+
+
+       Chapter - Wie gr�nden, erhalten und f�rdern?
+
+Jedes Vereinsmitglied erh�lt bei seiner Anmeldung f�r die drei Zeitschienen der MechForce
+(IS Aktuell, Clan, IS 3031) je einen pers�nlichen BattleMech zugeteilt.
+Diese BattleMechs k�nnen im Rahmen der sogenannten Chapter eingesetzt werden.
+
+Ein Chapter ist eine Gruppe aus mindestens zwei Vereinsmitglieder die in der jeweiligen
+Zeitschiene der MechForce eine Einheit des BattleTech Universum repr�sentieren.
+Man kann als Vereinsmitglied nur jeweils ein Chapter auf jeder Zeitlinie (sprich IS 3031, IS
+Aktuell und Clan) beitreten bzw. gr�nden. Die Chapter und ihre Mitglieder werden in der
+Mitgliederdatenbank gef�hrt und vom Arbeitskreis Chapter und Ranking verwaltet.
+
+Aber warum sollte man ein Chapter gr�nden oder beitreten?
+In erster Linie um zu Spielen. Mitglied eines Chapters zu sein signalisiert automatisch das
+man Lust zum Spielen hat. Sprich andere Spieler wissen sofort, das sind Leute die
+jedenfalls ihre Mechs �ber die Platte schieben wollen.
+Des weiteren spielt man als Gruppe gegen eine andere Gruppe, was eine besondere
+Spielatmosph�re verursacht, die mit denen des konventionellen 1 zu 1 Gefecht nicht zu
+vergleichen ist. Dies wird dadurch verst�rkt, das man als Chapter eben auch eine Einheit
+repr�sentiert und somit einen Role Playing Effekt erzielt, der, richtig eingesetzt, ebenfalls
+sehr spielf�rdernd ist.
+Und zu guter letzt befindet man sich in Folge des Ranking auch in einem Wettbewerb mit
+anderen Chapter, was nat�rlich als Herausforderung gesehen werden kann.
+
+Wie gr�nde ich ein Chapter bzw. wie trete ich einem bei?
+Das letztere zu erst. 
+Einem Chapter beizutreten ist ganz einfach. Man sucht sich auf der Chapterliste (z.B. in
+dieser Terra Post) ein Chapter aus was dem eigenen Wunsch entspricht und spricht den
+Chapterf�hrer, dessen Kontaktadresse angegeben ist, einfach an. Wenn er dein Interesse
+positiv beantwortet, liegt der Restverwaltung bei ihm, den er mu� dann dem Arbeitskreisleiter
+Chapter und Ranking deinen Eintritt zum Chapter formlos mitteilen und damit bist du dann
+Mitglied des Chapters.
+
+Selbst ein Chapter zu gr�nden erfordert ein klein wenig mehr.
+Zuallererst ben�tigt man einen zweiten Mitspieler. Chapter in der MechForce sind
+mindestens zwei Mann stark. Mitspieler kann man z.B. finden indem man den
+Mitgliedsverwalter mal anschreibt und ihn in der Datenbank nach MechForce Mitglieder in
+der n�heren Umgebung suchen l��t. Eine andere M�glichkeit w�re ein schon existierende
+Chapter das drei oder mehr Mitglieder umfa�t anzusprechen ob nicht einer von den Spielern
+Lust h�tte ein Konkurrenz - Chapter zu gr�nden. So was hat f�r das andere Chapter den
+Vorteil das man eine gr��ere Auswahl an Gegner hat. Eine andere, sicher bekannte
+M�glichkeit , stellt sich durch das Werben ein, indem man andere BattleTech Spieler dazu
+animiert in die MechForce einzutreten.
+Dann mu� man das Chapter beim Arbeitskreisleiter Chapter und Ranking anmelden. In der
+Mitgliedermappe habt ihr dazu die Chapterregeln erhalten, die neueste Version gibt es auf
+der Homepage oder auf Anfrage beim Mitgliedsverwalter, in welcher die Formulare zur
+Anmeldung des Chapters f�r Innere Sph�re und Clan enthalten ist. Diese einfach Kopieren
+und ausgef�llt an den Mitgliedsverwalter senden.
+
+Bei dem Ausf�llen der Formulare sollte man in der Regel folgende Punkte ber�cksichtigen:
+Je nach Haus, Clan, S�ldner, usw. sollte man f�r die darzustellende Einheit die passende
+Gr��e w�hlen. Als goldene Regel hat sich folgende Gr��en durchgesetzt:
+a.) Staaten wie Haus Steiner, Davion, usw.: maximal Regiment Gr��e
+b.) Clans: maximal Cluster
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 10 -
+
+
+c.) S�ldner: maximal Bataillon
+Aber auch hier sollte man differenzieren.
+Wenn man z.B. vier Chapter in der MechForce hat die auf IS 3031 unbedingt Gray Death
+Legion spielen wollen, dann k�nnte es schnell sehr eng werden, wenn jedes Chapter ein
+Bataillon darstellen will. Hier w�re es empfehlenswert auf Kompanieebene runterzugehen.
+
+Als n�chster Punkt ist der Name zu ber�cksichtigen. Aus Stilgr�nden, und auch aus Tradition
+heraus, hat fast jede Einheit bei BattleTech einen Namen der die Einheitsnummer erg�nzt.
+Wenn dies mal nicht der Fall ist, ist die Kreativit�t der Chaptermitglieder gefragt.
+Als Beispiel mal die volle Bezeichnung meines alten Clan Chapters:
+
+                       ,,The Reivers", 4th Striker Cluster, Alpha Galaxy, Clan Wolf
+Fr�her hie� es noch
+
+                        ,,Red Death", 4th Striker Cluster, Delta Galaxy, Clan Wolf
+bevor durch die Ver�nderung im Hintergrund die Bezeichnung ge�ndert wurde und wir sie in
+der Chapterliste anpassen lie�en
+Wer nicht die umfangreiche Literatur zur Verf�gung hat um mal nachzuschauen welche
+Namen es f�r seine gew�nschte Einheit schon gibt, kann sich gerne an meine Person
+(mkerlin@mechforce.de) wenden. Nat�rlich l��t sich so was auch nachholen, wenn man
+schon als Chapter angemeldet ist.
+
+Alles andere d�rfe selbsterkl�rend sein. Hier geht es prim�r darum, zu entscheiden wer
+Chapterf�hrer und Stellvertreter ist, das sind dann immer die Leute die den ganzen
+Organisatorischen Krimskrams zu erledigen haben, und die Auflistung der Mitglieder.
+Zum Schlu� f�r jedes Chapter auf jeder Zeitlinie ein Formular ausf�llen und an den
+Mitgliedsverwalter senden und schon kann es mit den Chapterfights losgehen.
+
+Chapterfights (CF)
+Chapterfights sind K�mpfe zwischen zwei Chapter. Diese sind organisatorisch etwas
+komplizierter, weil einfach mehr Spieler anwesend sind, als normale BattleTech Spiele.
+Hierzu empfiehlt sich eine Art Checkliste zu erstellen, die zu dem sogenannten
+Chapterfightvertrag wird. In diesem werden vor dem Spiel alle Besonderheiten des CF notiert
+und abgekl�rt und von den Chapterf�hrer unterschrieben. So kann man sich beruhigt auf das
+wesentliche, das Spiel, konzentrieren und ist nicht mit �rgerlichen Diskussionen, die
+meistens unn�tigen Streit verursachen, besch�ftigt.
+Eine solche gute Checkliste mit entsprechenden Formular hat Christian Waidner schon in
+der Terra Post 5, als PDF Download auf der Homepage zu finden, ver�ffentlicht.
+
+Kleiner Tip am Rande: Viele dominierende Spieler �bernehmen sehr schnell die F�hrung
+anderer Mechs neben ihren eigenen, um die Chapterstrategie im Kampf am effektivsten
+umzusetzen. Man sollte dies m�glichst vermeiden, da es den Spa� der anderen Spieler stark
+mindert.
+
+Ist der CF erfolgreich, oder weniger erfolgreich, abgelaufen werden die Ergebnisse wie in
+den Chapterregeln beschrieben in das Formular eingetragen, von beiden CF F�hrer
+unterschrieben und an den Arbeitskreisleiter Chapter und Ranking gesendet.
+Hier empfiehlt sich immer drei Formulare zu haben. Eines f�r jeden CF F�hrer und eines
+zum Versand. Erfahrungsgem�� geht der Post das eine oder andere Formular gerne mal
+verloren, so da� man immer noch auf ein Original zur�ck greifen kann.
+WICHTIG: Das Chapterfightprotokoll ist innerhalb einer Woche nach Beendigung des
+Kampfes dem Arbeitskreisleiter zuzustellen.
+
+Ein Chapter erhalten
+Damit ist gemeint das ein Chapter aktiv und somit auch �ber einen l�ngeren Zeitraum
+existent ist. Die CF sind dazu ein wesentliches Element, das aber nur schwer t�glich
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 11 -
+
+
+umsetzen l��t. Die meisten Chapter spielen vielleicht ein CF pro Monat, eher weniger, da die
+Organisation desselben schon recht umfangreich ist.
+
+Was also in der Zeit dazwischen?
+Man darf nicht vergessen, das ein Chapter automatisch auch eine Spielegruppe ist die sich
+gerne auch so mal zum Daddeln treffen k�nnte. Hier besteht die M�glichkeit z.B. Strategien
+f�r den n�chsten Kampf zu trainieren, Mechs auszuprobieren und kennenzulernen, andere
+Systeme wie AeroTech oder BattleSpace zu spielen oder einfach so zum schnacken sich
+treffen. Dies belebt das Gemeinschaftsgef�hl und ist zumeist zwang loser als die
+stringenteren Chapterfights.
+Solchen Treffen sind eine tolle Gelegenheit, wenn entsprechend vorbereitet, auch
+Akademiepr�fungen zu machen, damit f�r den n�chsten Fight bessere Maschinen bereit
+stehen bzw. mehr Varianten zur Verf�gung sind.
+Gute Wirkung haben auch Sachen die die Identifikation f�rdern. Das f�ngt bei
+Chapterfightberichten und Kurzgeschichten f�r die Terra Post an, geht �ber eine eigene
+Homepage und endet bei eigenen Aufn�her, Plakate, Chapterzeitung, usw.
+
+Entscheidend ist, das regelm��ig was passiert. Das dies am besten aus dem gesamten
+Chapter kommt und nicht nur bei einer Person h�ngen bleibt ist w�nschenswert.
+
+Ein Chapter f�rdern
+Ein Chapter zu f�rdern bedeutet die M�glichkeiten desselben zu erweitern. Da gibt es einige
+Wege.
+Zum einen kann man mehr Mitglieder sich besorgen. Denn je mehr Leute man wird desto
+lustiger wird es zumeist auch. Man sollte nur bedenken das ab einer gewissen Gr��e, so bei
+6-7 Leuten aufw�rts, die Verwaltung eines Chapters anf�ngt in Arbeit auszuarten, sei es
+Kontakt zu pflegen, Chapterfights zu organisieren, usw. Sp�testens hier sollte man die
+Verantwortung und Arbeit auf mehrere Schulter verteilen, da ansonsten der aktive
+Verantwortliche vielleicht sehr schnell ,,ausgebrannt" ist.
+Man kann auch Gegnerchapter aufbauen. Je mehr Gegner in der Umgebung zur Verf�gung
+sind, desto mehr unterschiedliche K�mpfe gibt es. Nichts kann langweiliger sein, als gegen
+dasselbe Chapter zum 5.Mal anzutreten. Wenn also in deiner Umgebung genug Spieler
+existieren, sollte man sich �berlegen ein zweites Chapter zu gr�nden um einen oder mehr
+Gegner zu haben. Das bedeutet zum Beispiel, das ihr bei vier Leuten schon zwei Chapter
+h�ttet, bei sechs Leuten drei, usw.
+Also ein Ort mit zehn BattleTech Spieler k�nnte dann f�nf Chapter aufstellen. Das langt
+locker f�r zwei Jahre an Chapterfights, wenn man alle drei Zeitschienen nutzt, ohne das man
+gegen das gleiche Chapter auf einer Zeitschiene noch einmal antreten mu�.
+
+Gute Erfahrung haben wir in Hamburg mit den sogenannten Spielcenter gemacht. Dies sind
+zumeist �ffentlich zug�ngliche Orte, z.B. Fantasyl�den, Vereine, usw., in denen zu
+regelm��igen Zeiten BattleTech angeboten werden. Diese Angebote werden von aktiven
+Spielern organisiert, in dem sie Kampagnen, Szenarien, Turniere oder �hnliches f�r jeden
+zug�nglich, egal ob der MechForce Mitglied ist oder nicht, zur Verf�gung stellen. Bei
+entsprechender Bekanntmachung erreicht man damit eine ganze Reihe von Spielern die
+noch nicht in der MechForce sind und man kann gegen diese auch ,,simulierte" Chapterfights
+spielen, die zwar f�r uns keine G�ltigkeit haben aber vielleicht die einen oder anderen
+animieren ebenfalls ein Chapter zu gr�nden. Au�erdem macht es immer Spa� mal gegen
+neue Gegner anzutreten.
+
+So das waren meine paar Worte zu diesem doch sehr umfangreichen Bereich. Chapter und
+Chapterfights sind ein wichtiges Angebot der MechForce was gerne genutzt werden darf.
+Und wenn man das eine oder andere Ber�cksichtigt hat man auf lange Zeit sehr viel
+Spielspa�, was in den Terra Posts zu lesenden Chapterfight - Berichten gut nachvollziehbar
+ist.
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 12 -
+
+
+            Sturmfalken vs Davion Assault Guard
+
+              Chapterfight zwischen einem MechForce und einem Nice Dice Chapter
+
+Vorwort:
+So ich habe mich den mal wieder ran gemacht einen Fight der Sturmfalken nach langer Zeit
+in geschriebenen Worten wiederzugeben.
+Lange habe ich und der Chapterleiter der Davion Assault Guard an einen Termin gebastelt.
+Angefangen �ber einen Chapterfight zu verhandeln haben wir im M�rz 2004. Da die
+Sturmfalken jedoch in der Zwischenzeit diverse Chapterfight�s bestritten haben, war es
+schwer einen gemeinsamen Termin zu finden und wir z�gerten uns immer weiter hinaus.
+Aufgrund dessen, da� beide Parteien sich dann kurzfristig auf einen Termin einigen (Danke
+noch mal an die Davion Assault Guard f�r die lockere Terminplanung) konnten wir den
+Vereins�bergreifenden Chapterfight nun endlich abhalten.
+Tjoar, da ich bisher noch nie einen Chapterfight in dieser Gr��enordnung niedergeschrieben
+habe und auch eigentlich nicht der beste Autor bin, hoffe ich euch des ganze Ding
+einigerma�en deutlich r�ber zubringen. Die Sturmfalken treten in diesem Fight als
+Gastchapter f�r Haus Marik in der NiceDice an und hoffen diesem dort alle Ehre zu machen.
+
+Schlachtfeld:
+
+Canyon 1     Open Terrain 1  Standart Map
+
+Woodland     Canyon 2        Open Terrain 2
+
+             N
+
+          W            O
+
+                                                           S
+
+Die Seitenwahl haben die Sturmfalken gewonnen und entschieden sich daf�r von Westen
+auf das Schlachtfeld einzur�cken.
+
+Die Gegenpartei startete von der gegen�berliegenden Seite.
+
+Spielort/Spielzeit:
+Hamburg 11:00 Uhr bis ca. 22:30 Uhr den 11.07.2004
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 13 -
+
+
+Regelwerk:
+Beide Seiten stellten einen BV von ca. 12500. Es wurden ausschlie�lich mit 4/5 Piloten
+gespielt. Die Davion Heavy Guard verzichteten auf Tanks, da MechForce-Chapter �ber keine
+Tanks verf�gen. Es wurde nach Standart BattleTech-Regeln gespielt. Flowting-Crits wurden
+von beiden Chaptern vereinbart und wurden somit verwendet. Es war keine Sondermunition
+den Parteien erlaubt.
+
+Aufstellung der Parteien:
+
+Sturmfalken:
+Colonel Alexander E. Guillotine 4L
+Colonel Marco N. Trebuchet 5N
+Major Martin H. Rifleman 3N
+Leutnant Andreas K. Phoenix-Hawk 1
+Mechkrieger Jan L. Orion K
+Mechkrieger Martin S. Catapult C1
+Mechkrieger Krister W. Hunchback 4G
+Mechkrieger Unbekannt Phoenix-Hawk 1
+Mechkrieger ,,Unbekannt" Battlemaster 1S
+Mechkrieger ,,Unbekannt" Phoenix-Hawk 1
+Mechkrieger ,,Unbekannt" Assassin 21
+Mechkrieger ,,Unbekannt" Warhammer R
+Mechkrieger ,,Unbekannt" Locust 1E
+Mechkrieger ,,Unbekannt" Wolfhound 1
+
+Davion Assault Guard:
+Atlas 7-D; Locust-1M; Rifleman-3C; Cyclops-10Z; Hermes II-2M; Stalker-3F; Griffin-1N;
+Griffin-1N; Crusader-3R; Thunderbolt-5S; Catapult-C1; Vulcan-5T; Hunchback-4G
+
+Chapterfight:
+Die Sturmfalken r�ckten konzentriert auf der Woodland Karte rein. Der Warhammer besetzte
+schnell den Level 2 Berg mit Heavy Wood und wollte den Gegner unter Feuer nehmen. Die
+Davion r�ckten von Osten rein. Mit den Griffin sowie den Crusader und Thunderbold
+besetzten diese den ersten Canyonrand und standen geschickt in PC. Der Rest der Einheit
+f�hrte eine Kurve nach Nordwesten hinter die Waldfl�che der Open Terrain 1 Karte und
+wollten von dort in den einzigen Durchgang zwischen den beiden Gebirgen in unsere
+Stellung sich rein dr�cken. Um diesen ersten Angriff zu unterbinden zogen wir unseren
+Battlemaster; Hunchback; Guillotine; Locust und den Wolfhound ebenso zeitig durch den
+Durchgang und versuchten zeitgleich die W�lder geschickt zu besetzen, bzw. die hinteren
+Ebenen zu erobern. Der Locust stellte nach kurzen Schlagabtausch fest, da� er nicht viel
+ausrichten konnte und zog sich zur�ck. Ebenso wurde die Guillotine aufs �belste von den
+AK20 nach wenigen Sekunden entbeint und der Pilot verlie� seinen Mech. Der Hunchback
+mu�te seine AK20 einb��en in den gleichen Sekunden, und ging Ohnm�chtig zu Boden. Die
+Sturmfalken konnten durch indirektes LRM-Feuer und mit den letzten Kr�ften des
+Hunchback den Atlas des Gegners durch einen gl�cklichen Treffer die Munition sprengen,
+und der schwerste Mech auf dem Feld war Geschichte. Auch konnte der Locust der Davion
+gl�cklich gestellt werden und mu�te als er ein Bein verloren hatte sowie auf seine
+Munitionskammer gefallen ist aus der Schlacht ausscheiden. Die Davion Heavy Guard
+konnten somit den ersten Wald fast optimal erobern und standen nun fast vor den
+Durchbruch in unsere hinteren Linien.
+Nun wollten die Davion noch den Battlemaster zerlegen. Mit diesem taten Sie sich jedoch
+wesentlich schwerer und Ihr Vormarsch stockte ein wenig. Als der Wolfhound den Cyclop
+von hinten einen vollen Rock en Roll mit den Frontwaffen rein dr�ckte, explodierte dieser in
+einen Feuerwerk. Im gleichen Moment schaffte es der Battlemaster den Hunchback die AK
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 14 -
+
+
+20 Munition im R�ckentorso zu finden und schaltete somit auch diesen Mech effektiv aus.
+Leider waren die Minuten vorher zuviel konzentriertes Feuer auf ihn und er ging gek�pft und
+explodiert zu Boden und war damit f�r uns Geschichte. Nun war der Weg f�r den Gegner
+frei. Geschickter weise hatten die Davion auf den Canyon 2 die sichere Stellung am
+Westlichen Rand mit den beiden Griffin besetzt und hatten auch das Catapult in ihrer N�he.
+Unsere P-Hawk versuchten abwechselnd den Vormarsch am Zwischengang ein wenig
+schwerer zu machen und gleichzeitig die Griffin aus Ihrer Stellung raus zutreiben. Die Griffin
+konnten wir endlich raus treiben jedoch nicht den Vormarsch verhindern.
+Da unser Orion am Zwischengang nun Meter f�r Meter zur�ckweichen mu�te um nicht vom
+Gegner �berrollt zu werden, versuchte dieser sein Waffen optimal auszuspielen.
+Gl�cklicherweise r�ckten nun die Davion in das Waffenfeuer des Warhammer vor und beim
+Vormarsch wurde erst der Crusader so schwer besch�digt, da� dieser zu Boden ging und
+sich erst einige Sekunden sp�ter erholte. Auch der Stalker wurde, als er den Zwischengang
+durchquert hatte, in k�rzester Zeit so schwer besch�digt wurde, da� dieser sich zu seinen
+Landungsschiff zur�ckzog. Leider waren auch die Sturmfalken nicht ohne Verluste und
+mu�ten die Trebuchet mit einer Ammo-Explosion einb��en. In der Zwischenzeit wurde das
+Catapult der Sturmfalken vom Vulcan und Hermes zusammen erledigt und explodierte
+ebenso. Gl�cklicherweise traf ein Tritt von einen Sturmfalken P-Hawk und schaffte es den
+Vulcan sein Bein zu rauben. Kurze Zeit sp�ter war auch die H�fte vom zweiten Bein zerst�rt
+und der Mech war so gut wie ausgeschaltet. Aber nichts desto trotz stellten die Davion den
+Orion und schafften es diesen mit konzentrierten Feuer von 2 Lanzen nach einiger Zeit zu
+Boden zu zwingen. Der Orion war fast komplett entpanzert und hatte auch schon div. Interne
+Sch�den, da wurde er vom Thunderbold in den Kopf getreten, der auch schon zuvor
+entpanzert war.
+Die beiden Rifleman standen sich nun auch endlich gegen�ber und trugen ihr Duell
+gegenseitig aus. Dieses endete damit, da� sich der Rifleman der Sturmfalken aufgrund nicht
+mehr vorhandener Beinpanzerung auf sichere Stellungen zur�ckziehen mu�te und lieber aus
+sicheren Positionen den Gegner besch�ftigen sollte. In diesen Positionsz�gen wurde ein
+Schwerer Laser sowie ein Med-Laser bei dem Rifleman der Sturmfalken zerst�rt. Da die
+Sturmfalken den Locust und 2 P-Hawk gegen den Rifleman der Davion aufwarten konnten,
+hatte dieser auch bald keine Beinpanzerung mehr und seine Ammo-Vorr�te waren ebenso
+verbraucht. Alle Mechs die gelegentlich Zeit hatten versuchten das gegnerische Catapult der
+Davion in Feuer zu stellen. Dieses funktionierte auch gelegentlich und so mu�te des
+Catapult auch mit Beinsch�den zeitweise zu Boden gehen.
+Schlu�endlich konnten die Sturmfalken den Crusader k�pfen und so waren die Davion in
+einer sehr schlechten Position. Die Davion sammelten Ihre Truppen und packten den Vulcan
+bei den Armen und schleppten ihn vom Feld.
+
+Sturmfalken:
+Colonel Alexander E. Guillotine 4L <------- erbeutbar; ohne Beine
+Colonel Marco N. Trebuchet 5N <------------ gesprengt
+Major Martin H. Rifleman 3N <-------------- schwerste Panzersch�den
+Leutnant Andreas K. Phoenix-Hawk 1 <------- leichte Panzersch�den
+Mechkrieger Jan L. Orion K <--------------- gek�pft; schwerste Panzersch�den
+Mechkrieger Martin S. Catapult C1 <-------- gesprengt
+Mechkrieger Krister W. Hunchback 4G <------ gesprengt
+Mechkrieger Unbekannt Phoenix-Hawk 1 <----- mittlere Panzersch�den
+Mechkrieger ,,Unbekannt" Battlemaster 1S <-- gesprengt
+Mechkrieger ,,Unbekannt" Phoenix-Hawk 1 <--- leichte Panzersch�den
+Mechkrieger ,,Unbekannt" Assassin 21 <------ mittlere Panzersch�den
+Mechkrieger ,,Unbekannt" Warhammer R <------ leichte Panzersch�den
+Mechkrieger ,,Unbekannt" Locust 1E <-------- schwere Panzersch�den
+Mechkrieger ,,Unbekannt" Wolfhound 1 <------ leichte Panzersch�den
+
+Davion Assault Guard:
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 15 -
+
+
+Atlas 7-D <-------- gesprengt
+Locust-1M <-------- gesprengt
+Rifleman-3C <------ schwerste Panzersch�den; ohne Ammo
+Cyclops-10Z <------ gesprengt
+Hermes II-2M <----- schwerste Panzersch�den
+Stalker-3F <------- schwerste Panzersch�den; in der Schlacht R�ckzug
+Griffin-1N <------- schwere Panzersch�den
+Griffin-1N <------- mittlere Panzersch�den
+Crusader-3R <------ gek�pft; schwerste Panzersch�den; erbeutbar
+Thunderbolt-5S <--- mittlere Panzersch�den
+Catapult-C1 <------ schwerste Panzersch�den
+Vulcan-5T <-------- schwerste Panzersch�den; vom Feld geschleppt
+Hunchback-4G <----- gesprengt
+
+Schlusswort:
+Tjoar, wie zu erwarten war, stellten unsere Gegner weniger Mechs auf wie wir, aber daf�r die
+h�rteren Brocken. Wir hatten echt geschluckt als wir die Mechs unserer Gegen�ber auf der
+Platte gesehen haben und waren erst mal ratlos. Auch war der Anfang f�r uns nicht optimal
+gelaufen, bzw. sehr schlecht. Wir konnten aber auch unsere Gl�ckstreffer erzielen und
+schafften es den Gegner immer in Initiativenachteil aufgrund der Einheitenanzahl zu halten.
+Schlu�endlich entschieden sich die Davion f�r einen R�ckzug. Da wir einfach zu
+unbesch�digt waren zogen sie ab. Wir die Sturmfalken danken f�r einen sehr sch�nen und
+tollen vereins�bergreifenden Chapterfight und hatten einen sch�nen Battletech-Tag. Da wir
+selber ja bei dem Fight keine Verluste einfahren konnten, war es f�r uns nat�rlich sehr
+angenehm wenn unsere Gegen�ber die Munitionskammer bei unseren Mechs gefunden und
+diese gesprengt haben. Im Hinterkopf freut man sich als Chapterleiter dann schon, diesen
+Mech dann doch nicht verloren zu haben. Es tut mir daher f�r euch wesentlich mehr leid, da�
+wir ziemlich konzentriert bei euch reingehauen haben. Ich bedanke mich ebenso bei Henning
+Schramm f�r die Unterst�tzung an diesem Tag. Da meine eigenen Leute zu gro�en Teil ja
+keine Zeit hatten, war ich sehr froh �ber deine taktischen Ratschl�ge und dein K�nnen mit
+den W�rfeln (Leichter Laser auf Atlas und Ammo beim Flowting Critical). Ich hoffe ich habe
+die Schlacht in kurzen Worten einigerma�en genau wiedergegeben und auch verst�ndlich.
+14 VS 13 Mechs niederzuschreiben ist echt schon die absolute Grenze.
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 16 -
+
+
+                                      Die Arena
+
+Seit 02. 02. 2003 ist der Beta-Test f�r ein Online Einzelranking innerhalb der MechForce am
+laufen. Im entsprechenden Arena-Bereich innerhalb der Mitgliederbereiches auf der
+Vereinshomepage k�nnt ihr direkt online die Ergebnisse eurer Mechforce-K�mpfe
+auswerten. Im Moment betrifft dies nur einem Einzelranking. Weitere Ausbaustufen sind
+m�glich.
+
+                                      Das System funktioniert so, da� ihr den Kampf
+                                      wie gehabt gegeneinander austragt. Ob dies
+                                      offline oder online per MegaMek geschieht, ist
+                                      v�llig unerheblich. Wenn der Kampf beendet ist,
+                                      mu� ihn einer der beiden Kontrahenten
+                                      eintragen. Sobald sein Gegner ihm das
+                                      Ergebnis best�tigt, wird der Kampf in die
+                                      Rangliste aufgenommen.
+
+                                      Die Rangliste setzt sich derzeit wie beim
+                                      Fu�ball zusammen: Ein Sieg gibt 3 Punkte,
+                                      Unentschieden gibt 1 Punkt und Verlierer
+                                      erhalten nichts. Weitere Bedingung bei diesem
+                                      Ranglistensystem ist, da� ihr pro Saison nur
+                                      maximal 3x gegen den gleichen Gegner spielen
+                                      d�rft.
+
+                                                            Folgende Spielsysteme sind im Moment
+                                                            Ranking relevant: Standard IS 3031, Standard
+                                                            IS Aktuell, Standard Clan, Mixed Tech Clan vs
+                                                            IS, Solaris VII, MegaMek und MechWarrior Dark
+Age. Als n�chste Erweiterung ist geplant das Ranking nach Spielsystemen (Classic und Dark
+Age) zu trennen
+
+Aktueller Stand: Projekt ruht, da das Interesse bisher sehr gering war. In 1,5 Jahren wurden
+gerade einmal 14 Spiele eingetragen! Dies l��t nur auf einen geringen Bedarf schlie�en,
+was sehr verwundert, da eigentlich jedes Jahr nach einem Einzelranking gefragt wurde.
+
+Wenn Euch ein Einzelranking interessiert, dann nutzt es Bitte und gibt dem Ersteller,
+Christian Waidner, einen entsprechenden Feedback. Ansonsten wird das Angebot wegen
+geringen Interesse genauso den Weg in die Versenkung gehen, wie es bei der Solaris VII
+Liga passierte.
+
+Hier das aktuelle Ranking:
+
+        Vorname             Nachname  Siege      Unentschieden  Niederlagen  Spiele
+                                         3                 0           0        3
+Michael          Rieck                   3                 0           1        5
+                                         3                 1           2        5
+Markus           Kerlin                  2                 0           1        3
+                                         2                 0           2        4
+Alexander        Eppler                  1                 0           0        1
+                                         0                 1           0        1
+Sven             Bo�mann
+                                         0                 0           1        1
+Michael          Brockhaus               0                 0           1        1
+                                         0                 0           1        1
+Marco            Nikolay                 0                 0           1        1
+                                         0                 0           2        2
+Martin           Hartmud
+
+Bj�rn            Drewes
+Ingolf           Tews
+Henning          Schramm
+Michael Andr�    Arnemann
+Ren�             Wenzel
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 17 -
+
+
+      Chapterranking (Saison 04/05)
+
+Rank                                     Innere Sph�re 3031              Spiele           Punkte
+  1.                                                                        2                20
+                                              Chaptername                   2                20
+  2.  CCCXII Einsatzregiment; "Die Pr�torianer"                             1                10
+  3.  151.Light Horses; "Doompatrons"                                       2                 5
+  4.  214. Divison Comstar / 3. Armee / "Black Sheeps"                      1                -5
+      Eiserne Wache; Zweites Batallion; "Sturmfalken von Heide"             1                -5
+  8.  20th Arcturan Guards / 2nd Battalion; Hannover Regulars               1                -5
+      2. Deathcommandos; 1Reg.; 2.Batt; "Pride of the Cancellor"            2               -10
+      5th Brigade "Oriente Fussiliers
+      21st Century Lancers; Reg. Com. Lance; The Hells Lancers
+
+Rank                                   Innere Sph�re Aktuell             Spiele           Punkte
+  1.                                                                        2                20
+  2.                                          Chaptername                   1                10
+  3.  17.Aufkl�rungsregiment; "Desperados"                                  2                 5
+  4.  Bravehearts, 1st Agyll Lanciers Fed Com                               1                -5
+  5.  1st Marik Legionaires; "Eagle of Atreus"                              2               -10
+      The Prince�s Men 244. Division 7.Armee Com Star
+      Startroopers
+
+Rank                                                Clan                 Spiele           Punkte
+  1.                                                                        2                20
+  2.                                          Chaptername                   1                10
+  3.  Rho Galaxy; 5th Scorpion Cuirassiers; "The Scorpion's Deathsting"     1                -5
+  4.  2nd Wolf Legion; 352nd Assault Cluster; "Lone Wolves"                 2               -10
+      JadeFalcon Command Cluster; "Turkina Keshik"
+      "Dorsai's Peacemakers"
+
+      Akademien
+
+Ihr habt als MechForce Mitglieder die    Terra  aus einem schriftlichen Test
+M�glichkeit durch Pr�fungen an den              (Hintergrundwissen) und einer praktische
+Akademien einen h�heren Rang zu                 Pr�fung (Spielfertigkeiten) besteht.
+erhalten und damit, als zus�tzlicher            Sollte eine Akademie zu weit fern sein
+Ansporn, eine schwerere Maschine oder           oder noch gar nicht existieren, nimm
+mehr Konfigurationen f�r den OmniMech           einfach Kontakt mit dem Arbeitskreisleiter
+sich zu verdienen.                              f�r Akademien und Spielcenter, Michael
+Einfach dazu Kontakt mit dem jeweiligen         Wandrei, auf. Der findet sicher eine
+Akademieleiter aufnehmen und einen              L�sung.
+Termin f�r eine Pr�fung abmachen, die
+Keine neue Absolventen seit der letzten         Post
+
+Adressen:
+Haus Steiner: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Haus Davion: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Haus Marik: Roger Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Haus Kurita: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+ComStar: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Rasalhague: Michael Rehfeldt, Flintbeck, Tel.: 04347/909944, emali: krell@gmx.net
+St. Ives Compact: Alexander Eppler, Hamburg, Tel.: 0162/5727501, email: talamar@gmx.net
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 18 -
+
+
+Wolfs Dragoner: Christian Waidner, Mainz-Kastel, Tel.: 06134/188703, email:
+cwaidner@mechforce.de
+S�ldnerakademie: Andre F�ssel, L�neburg, Tel.: 04131/247785, email: hunchiic@hivesnest.de
+Gray Death Legion: Markus Kerlin, Hamburg, Tel.: 040/6323350, email: webmaster@kerlin.de
+Kell Hounds: Daniel Albrecht, Kiel, Tel.: 0431/8866620, email: kelsor@kelsor.de
+Peripherie: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Taurian Concordat: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+
+Clan Ghost Bear: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Clan Nova Cat: Robert Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Clan Blood Spirit: Olaf Heins, Reinbek, Tel.: 040/7229722, email: akademie@bloodspirit.de
+Clan Snow Raven: Andreas Dommen, Ganderkesee, Tel.: 04222/400821, email: webmaster@clan-
+snow-raven.de
+Clan Diamond Shark: Jens Brouwer, Norderstedt, Tel.: 040/5217392, email:
+theodorekurita@hotmail.com
+Clan Ice Hellion: Michael Rehfeldt, Flintbek, Tel.: 04347/909944, email: krell@gmx.net
+Clan Hell's Horses: Falk Kalamorz, G�ttingen, Tel.: 05524/2886, email: fk.desaster@gmx.net
+Clan Smoke Jaguar: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Clan Steel Viper: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+Clan Goliath Scorpion: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+            MechWarrior Konzept Ranking
+
+Im MechWarrior Konzept spielt ihr statt eines BattleMech einen Krieger.
+Dessen Werte k�nnt ihr bei MW-Konzept Szenarien verbessern und es
+besteht die M�glichkeiten erweiterte F�higkeiten zu erlernen. Regeln und
+Formulare des Systems findet ihr auf der Homepage.
+Verantwortlich f�r das MW-Konzept ist Sven Bossmann, Osterfeld 7, 31749
+Auetal/Borstel, svenbossi@web.de. Wenn Ihr also Fragen habt oder selbst
+ein Konzept Szenario veranstalten wollt, ist er euer Ansprechpartner.
+
+Ma�stab f�r das Ranking ist die Summe der gesammelten Erfahrungspunkte
+(EP�s).
+KIA = Killed in action (-> schon verstorbener Charakter)
+
+                       Ranking (Stand 11. 11. 2004)
+
+Rang  EP�s  IS / Clan  Charaktername                 Spielername             KIA
+  1.   77       IS         Herr Mess
+  2.   66       IS         Zeronimus                 Henning Schramm         -
+  3.   50       IS           Rainbow
+  4.   44       IS                                   Sven Bo�mann            -
+  5.   35       IS     Takeo Yamamoto
+  6.   34       IS     Endre Mosorske                Thomas Bredau           -
+  7.   32       IS
+  8.   30       IS         Headhunter                Jens Mohrmann           -
+       30       IS         Jason Vale
+ 10.   28       IS                                   Markus Kerlin           -
+                              Mr. Ice
+                               Tros                  Andreas Baumann         -
+
+                        Nathan Amaris                Michael Andre Arnemann  -
+
+                                                     Thomas B�sener          -
+
+                                                     Gerd R�hling            KIA
+
+                                                     Michael Brockhaus       -
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 19 -
+
+
+                             Alter Krieger
+
+Michael Paper lehnt ersch�pft an den Fu� seines Dachses. Dabei sieht er den Techs zu, wie
+sie die �berpr�fung seines BattleMechs vorbereiten. Sie sind zuverl�ssig und eigentlich mu�
+er sich keine Sorgen machen, aber Michael w�re nicht Michael wenn er sich nicht st�ndig
+Gedanken um die Einsatzbereitschaft seines Mechs machen w�rde.
+
+Sein Dachs und er sind ein eingeschworenes Team. Seit f�nfzehn Jahren durchstreifen sie
+gemeinsam die Innere Sph�re. Mal mit etwas mehr, ab und zu, so wie im Moment, mit
+weniger Gl�ck. Und so fragt er sich manchmal in einer ruhigen Minute, was er hier eigentlich
+macht. Lichtjahre von seiner Heimat entfernt die er das letzte Mal gesehen hatte, als er nicht
+einmal halb so alt war wie jetzt. Abgebrannt und ohne gro�es Verm�gen. Ein paar Credits
+hat er zwar beiseite gelegt, aber die meisten sind f�r die st�ndigen Reparaturen seiner Lisa,
+so nennt er seinen Mech liebevoll, draufgegangen. Keiner erwartet ihn. Nirgends hat er eine
+feste Beziehung wohin es ihn zieht, wenn er M�de des K�mpfen ist. Wenn es einfach Zeit
+ist, Lisa in ruhigere Gefilde und nicht immer in einen Sturm aus metallenen Geschossen und
+Energieblitzen zu f�hren.
+
+Mit einem leisen Seufzen kramt Michael eine Pfeife aus dem Beutel, den er mit nach unten
+genommen hat, klopft ihn kurz am Metall aus und fing an ihn mit neuem Pfeifenkraut zu
+stopfen. Das einzige Laster was er sich ab und zu g�nnt und nichts wird ihn davon
+abbringen, selbst die b�sen Blicke der Techs nicht, wenn er gerade mit einem offenen Feuer
+die Pfeife anz�ndet.
+
+Nach ein paar tiefen Z�gen entspannte Michael sich und die Ersch�pfung klingt nach und
+nach ab. Und so ging er langsam zum Besprechungsraum indem ihn sicher Leutnant Blick,
+sein Lanzenf�hrer und stellvertretender F�hrer der Red Lions, erwarten wird. Blick hat sich
+vor einigen Monaten in die Lions eingekauft und seinen eigenen Mech, einem wuchtigen
+Quickdraw, gleich mitgebracht. Bei den Red Lions, die gerade mal zehn BattleMechs
+umfassen, ein gewichtiges Argument um schlagartig Stellvertreter zu werden, zudem er auch
+noch einen Akademieabschlu� vorzuweisen hat. Alles Dinge die Michael nicht zur Verf�gung
+stehen. Er hat nur seine angeschlagene Lisa und seine langj�hrige Erfahrung, aber das z�hlt
+wenig.
+
+,,Sch�n das sie auch noch erscheinen, Unteroffizier" wird Michael vom Leutnant empfangen,
+als dieser sich dazu anschickte den erstbesten Platz zu belegen der noch frei war. ,,Dann
+k�nnen wir anfangen. Wie ihr ja alle sicher schon wi�t, hat der neue Kommandeur das
+Regiment zusammengezogen um die Donegals anzugreifen und ihre �berdehnten Fronten in
+Bedr�ngnis zu bringen. Unsere Aufgabe ist es in den n�chsten Tagen und Wochen durch
+aggressive Kampfpatrouillen den Gegner zu verwirren und Kr�fte zu binden." Leutnant Blick
+schaut seine vier Untergebene ernst an. Anders als �blich ist die Lanze f�nf Mechs stark.
+,,Denkt daran keine Risiken einzugehen und nicht die Munition zu verschwenden. Die
+Ersatzteillage ist bekannterweise sehr schlecht und Ersatzmechs sind auf diesem Planeten
+wohl nicht zu erwarten."
+
+Seine Lanzenmitglieder nickten alle bei diesen Worten, selbst Unteroffizier Michael, denn
+jeder ist sich den Zust�nden der Mechs bewu�t. Keiner ist ohne technische Probleme und
+Sch�den, das betrifft selbst den Mech des Leutnant. Einige Maschinen sind eigentlich gar
+nicht Kampff�hig. So dringt zum Beispiel durch die Abschirmung des Reaktors bei der
+Stinger von MechKriegerin Escher permanent in kleinen Dosen Strahlung durch. Wenn sie
+das nicht baldigst reparieren, wird Escher wegen Strahlensch�den nicht mehr K�mpfen
+k�nnen. Nicht ganz so schlimm, aber nicht viel besser sieht es bei den anderen auch aus.
+Nur der Vindicator von Michael und der Quickdraw sind zu 80% einsatzbereit und damit
+sollen sie gut ausger�stete Lyraner besiegen. Es wird schwer werden, denn wenn sie nicht
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 20 -
+
+
+erfolgreich sind, m�ssen sie wohl oder �bel die Mechs dem Haus Kurita zur Begleichung der
+Schulden �berlassen, was das Ende f�r die meisten bei den Lions bedeuten mag und ob sie
+dann noch von Sevren runter kommen ist noch eine ganz andere Frage.
+
+,,Heute Abend marschieren wir zum Vorposten Tango - Delta um die �bliche 2100 Patrouille
+zu �berfallen. Schnell zuschlagen und verschwinden ist angesagt. Keine langen Duelle.
+Feuerkonzentrierung auf die leichten Ziele und dann R�ckzug." Brick schaut kurz auf die
+Uhr. ,,Abmarsch in null vier hundert. Ruht Euch bis dahin aus. Fragen? Keine? Gut,
+Wegtreten."
+Michael steht m�hsam auf, da seine etwas �lteren Knochen nicht ganz mehr so geschmeidig
+sind wie die der Anderen. Mit dem Gedanken den Befehl in Sache Ruhen pflichtbewu�t
+nachzukommen bewegt er sich aus dem Raum in Richtung des Pools, um sich auf eine der
+irgendwoher besorgten Liegen zu schmei�en.
+
+Einige Stunden sp�ter haben die f�nf BattleMechs der Bravo Lanze den von Infanterie
+besetzten Vorposten Tango - Delta Vorposten hinter sich gelassen und gehen langsam und
+vorsichtig sichernd vor. Michael f�hlt sich gut, wie immer wenn er mit seiner Lisa unterwegs
+ist. Die leichten Schl�ge bei jedem Schritt, der Geruch der Jahrzehnte im Cockpit, die
+W�rme die alleine schon durch die Bewegung entsteht, das sachte Schwanken des Mechs
+l��t ihn Lebendig f�hlen und er f�hlt sich fast eins mit Lisa. Mit einem leichten Schauern
+�ffnet Michael die st�hlerne Hand und schlo� sie wieder. Eine leichte Verz�gerung ist das
+einzige was vom letzten Gefecht geblieben ist. Die Techs haben sich wirklich M�he
+gegeben. Ein weiterer Blick widmet sich dem Status seiner Ceres PPK, seiner Hauptwaffe.
+Die st�rkste Waffe �berhaupt in der Lanze. Er ist halt ein Pilot der gef�hrlichsten
+Kriegsmaschinen der Menschheit und das technische Wunder das damit verbunden ist �bt
+auf Michael fast immer noch die gleiche Faszination aus, die er als Kind erfahren hat als
+Michael zum ersten Mal auf den Mech seines Vaters gekrabbelt ist.
+
+Vorsichtig man�vriert der Vindicator um einen gr��eren Felsbrocken. Rechts und links
+gingen die anderen schon in Position um die Falle aufzustellen. Ja, Michael liebt dieses
+Leben. Der Kampf, die Macht, die Technik, die Herausforderung. Daf�r ist er hier und um
+nichts im Universum will er daf�r tauschen. Die Bildschirm flackert auf und eine Nachricht,
+die per Direkt�bertragung zwischen den Mechs ausgetauscht wird, sorgt daf�r das in
+Michael eine starke Spannung aufbaut und er alle Gedanken beiseite wischt. Auf die Monitor
+steht: ,,Sie kommen......"
+
+Chapter der MechForce Germany
+
+          Innere Sph�re 3031                    3. Konf�derations Reserve                      5th Brigade F�silliers of Oriente;
+                                                Kavallerie, 2. Battalion 3.                    2nd Bataillon, "Kerensky's
+                                    Comstar     Kompanie, "Die schwarzen Schafe"               Gatecrushers"
+Die Pr�torianer CCCXII                          Markus Klein, Viersen, Tel.:                   Ralf Belling, Aschendorf, Tel.:
+Einsatzregiment,                                02162/560925, email:                           049626553
+Jens Brouwer, Norderstedt, Tel.:                biokleinhazard@aol.com
+040/5217392, email:                                                                                                                 S�ldner
+theodorekurita@hotmail.com                      2. Deathcommandos; 1.Reg.;                     Northwind Highlanders,
+                                                2.Batt, "Pride of the Chancellor"              McCormacks Fussiliers, 1st
+Return to Serenity, 6th Army V-                 Marcel Evers, Hamburg, Tel.:                   Battalion
+Kappa, 102nd Division, IV, III-Nu               040/41451221, email:                           Roger Witte, Hamburg, Tel.:
+Martin Peters, Hannover, Tel.:                  mordian@gmx.de                                 040/53780006, email: novacats@t-
+0174/1612156, email:                                                                           online.de
+inccubus_mp@yahoo.de                                                                    Marik
+                                                1. Sturmfalken von Heide, Eiserne              "Doompatrons", Leichte Eridani
+3. Armee 214. Division Com Star,                Wache; Zweites Batallion                       Reiterei, 151th Light Horses
+"Black Sheeps"                                  Alexander Eppler, Heide, Tel.:                 Oliver Senkel, Kiel, Tel.:
+Rehfeldt Michael, Flintbek, Tel.:               0162/5727501, email:                           04321/939080, email:
+04347/908445, email:                            talamar@gmx.net, website:                      ilka.ulshofer@gmx.de:
+krell@gmx.net                                   http://www.brockhaus.sddb.de/chap              http://www.kelsor.de/Thor/TESMen
+                                                ter/index.html                                 ue.html
+                                          Liao
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 21 -
+
+
+McCarron�s Armored Cavalry,                    2nd Confederation Reserve                      "The Black Bears", 50th Striker
+Barton�s Regiment, 3. Battalion, 3.            Cavalry; 1.Reg.; 3.Batt., "Second              Cluster, Alpha Galaxy
+Kompanie "Das dreckige Dutzend"                Sight"                                         Bj�rn Drewes, Hamburg, Tel.:
+Thomas Bredau, Stolzenau, Tel.:                Marcel Evers, Hamburg, Tel.:                   040/69794036, email:
+05761/865, email:                              040/41451221, email:                           drewes@bigfoot.de
+thomas.bredau@gmx.net                          mordian@gmx.de
+                                                                                              "Black Claws"
+MechWarrior Gewerkschaft                                                               Marik  Michael Brockhaus, Hannover, Tel.:
+Olaf Heins, Reinbek, Tel.:                     1st Marik Legionnaires, "The                   0511/792083, email:
+040/7229722, email: ohc@gmx.de                 Eagles of Atreus"                              blackclaws@battletech-
+                                               Henning Schramm, Hamburg, Tel.:                hannover.de, website:
+Hell's Lancers,Reg.Com.Lance,                  040/20006112, email:                           http://www.battletech-
+21st Century Lancers                           HenningSchramm@web.de                          hannover/chapter/
+Jens Koopmann, Hamburg, Tel.:
+040/6772949, email:                                                                S�ldner                          Goliath Scorpions
+koopmann.jens@freenet.de                       "Desperados", 4th Company, 17th                ,,The Scorpions Death Sting", Rho-
+                                               Recognition RKG, "Camacho�s                    Galaxy 5th Scorpian K�rassiers
+                                      Steiner  Caballeros"                                    Marcel Evers, Hamburg, Tel.:
+32te Lyranische Garde, "Killing                Oliver Senkel, Kiel, Tel.:                     040/41451221, email:
+Shadows"                                       04321/939080, email:                           mordian@gmx.de
+Bj�rn Drewes, Hamburg, Tel.:                   ilka.ulshoefer@gmx.de, website:
+040/69794036, email:                           http://www.kelsor.de/Thor/TESMen                                             Jade Falcon
+drewes@bigfoot.de                              ue.html                                        Bloodclaw, 5th BattleCluster
+                                                                                              Oliver Senkel, Kiel, Tel.:
+Hanover Regulars                               Startroopers                                   04321/939080, email:
+Michael Brockhaus, Hannover, Tel.:             Jens Koopmann, Hamburg, Tel.:                  ilka.ulshoefer@gmx.de, website:
+0511/792083, email:                            040/6772949, email:                            http://www.kelsor.de/Thor/TESMen
+hanoverregulars@battletech-                    koopmann.jens@freenet.de                       ue.html
+hannover.de, website:
+http://www.battletech-                                                           Perpherie                                       Nova Cat
+hannover.de/chapter/                           1st Taurian Lancers, "Battlefield              XI Provisional Galaxy; 1st Garrison
+                                               Brethren"                                      Cluster, "Mystic Light"
+Innere Sph�re Aktuell                          Marco Nikolay, Schleswig, Tel.:                Roger Witte, Hamburg, Tel.:
+                                               04621/949635, email:                           040/53780006, email: novacats@t-
+                                    Comstar    Jarlaxle_Baenre@web.de                         online.de
+"Der Erste Kreis"
+Jens Mohrmann, Sulingen, Tel.:                                         Wolfs Dragoon�s                  Smoke Jaguar Renegades
+04271/952623, email:                           "Killing Shadows", Able Battalion;             1st Renegade Cluster, Alpha
+jmohrmann@mechforce.de                         Alpha Regiment                                 Galaxy, "The Scourge of Edo"
+                                               Bj�rn Drewes, Hamburg, Tel.:                   Markus Klein, Viersen, Tel.:
+Shark Bait IV-phi, 2nd Army V-Mu,              040/69794036, email:                           02162/560925, email:
+301st Division, Focht Gladiators               drewes@bigfoot.de                              biokleinhazard@aol.com
+Martin Peters, Dorotheenstra�e 5A
+- 381, 30419 Hannover, Tel.:                                               Word of Blake      Dorsai's Peacemaker
+0174/1612156, email:                           9th Division III-Gamma; III-Delta,             Jens Koopmann, Hamburg, Tel.:
+sharkbait@battletech-hannover.de,              "Enforcers of the True Vision"                 040/6772949, email:
+website: http://www.battletech-                Ralf Belling, Aschendorf, Tel.:                koopmann.jens@freenet.de
+hannover.de/chapter/                           049626553
+                                                                                                                              Steel Viper
+7. Armee, 244. Division, "Des                                      Clan                       Gamma Galaxy "Striking Serpent
+Prinzen Mannen"                                                                               Galaxy", 57th Striker Cluster "The
+Thorsten Christiansen, Kiel, Tel.:                                            Blood Spirit    Fangs of Death"
+0431/2478070, email:                           Beta Galaxy, 79th Blood Hussars                Marco Nikolay, Schleswig, Tel.:
+teewuher@gmx.de                                Olaf Heins, Reinbek, Tel.:                     04621/949635, email:
+                                               040/7229722, email:                            Jarlaxle_Baenre@web.de
+                                      Davion   chapter@bloodspirit.de, website:
+"The Steel Beasts", Davion Assault             http://www.bloodspirit.de                                                               Wolf
+Guards RCT, 2nd Bat.                                                                          Smiling Rats, Alpha Galaxy; 1st
+Falk Kalamorz Bad Lauterberg,                                                        Coyote   Wolf Assault Cluster
+Tel.: 05524/2886, email:                       Delta Galaxy; 34th Striker Cluster,            Martin �hler, Ludwigshafen, Tel.:
+fk.desaster@gmx.net                            "Rabid Coyotes"                                0621/622121, email:
+                                               Christian Blau, Papenburg, Tel.:               martin.oehler@gmx.net
+The Sword, 2nd New Ivaarsen                    049612202
+Chasseurs                                                                                                                   Wolf in exile
+Dustin Bracker, Norderstedt, Tel.:                                       Diamond Shark        Beta Galaxy, "The Wolf
+040/5229211, email: padre-                     Flashing Ivory, 27th Cluster, Alpha            Marauders", 16th Wolf Guard Battle
+gerom@gmx.de                                   Galaxy                                         Cluster, "The Golden Marauders",
+                                               Rene Thomschke, Norderstedt,                   4th Trinary
+                              Liao             Tel.: 040/53530438, email:                     Martin Peters, Hannover, Tel.:
+                                               Arcast01@gmx.de                                0174/1612156, email:
+Kriegerhaus Ma-Tsu Kai                                                                        inccubus_mp@yahoo.de
+Markus Klein, Viersen, Tel.:                                                 Ghost Bears
+02162/560925, email:
+biokleinhazard@aol.com
+
+_________________________________________________________________________________
+                                                           Terra Post 22
+                                                                 - 22 -
+
+
+                                      Spielcenter
+
+Spielcenter sind Orte an denen ihr BattleTech spielen, Neuigkeiten austauschen und neue Leute
+kennenlernen k�nnt. Der Zugang hierzu ist grunds�tzlich kostenlos und ben�tigt nur im Einzelfall
+zeitliche Absprachen.
+
+Das Drachenei                         Kontakt: Andr� Bronswijk vom          Haus der Jugend
+L�becker Strasse 127, 22087           Auenland                              Nordstr. 15, 58452 Witten
+Hamburg, Tel: 040 - 227 86 28,                                              Programm: Ab November findet im
+Homepage: www.drachenei.de            Battletech Treff Braunschweig         Haus der Jugend jeden ersten
+Programm: Regelm��ig finden           Jugendzentrum M�hle, an der           Sonntag im Monat ein
+hier Turniere, Kampagnen und          Neustadtm�hle 3, im Gruppenraum       Battletechspieler-Treff statt, in der
+Szenarien statt. Bitte Aushang        2, in 38100 Braunschweig              Zeit von 15.00 bis 20.00 Uhr.
+beachten oder einen der               Programm: 1x die Woche wird           Ausreichend Kartenmaterial und
+Ladenmitarbeiter ansprechen.          Battletech gespielt. Abwechseld       Platz ist vorhanden, alles andere
+Kontakt: Markus Kerlin, email:        Mo.& Di. ab 18.30 Uhr                 mu� mitgebracht werden. Der Treff
+mkerlin@mechforce.de                  Kontakt: Jan F. Rehse, email:         findet im Rahmen des Wittener
+                                      jan_f_rehse@yahoo.de                  Spielecaf�s statt. Turniere mit
+                                                                            Preisen gibt es auch regelm��ig.
+Atlantis                              Jukuz Aschaffenburg                   Kontakt: Holger Schmidt, email:
+Litzowstra�e 17, 22041 Hamburg        Kirchhofweg 2, Gruppenraum 1,         HolgerSchmidt@knuut.de
+Programm: Spielfl�chen und            63741 Aschaffenburg
+Spielm�glichkeiten zu MW:DA und       Programm: Hier findet jeden           Mystery Land
+Classic Battletech. Einfach           Donnerstag ab 18 Uhr bis 24 Uhr+      Leibnizstr.17, 10625 Berlin-
+Mitarbeiter ansprechen bzw.           i.d.R. eine 3062er Kampagne statt     Charlottenburg (Direkt Ecke
+Aushang beachten.                     Kontakt: Michael Kullmann,            Schillerstra�e), (030) 31800-235
+Kontakt: Ingolf Tews, email:          Kinzigstr. 16, 63741 Aschaffenburg,   Programm: Hallo Alle zusammen.
+info@atlantis-hamburg.de              Tel.: 06021/920561, email:            Wir bieten als Rollenspiel-
+                                      cpt.ultra@gmx.net                     Internetladen auch die M�glichkeit
+Fantasy-Reich Magictreff                                                    BT bei uns zu Spielen. Es besteht
+Europaplatz (Ostseehalle)             WTB von 1861                          eine kleine Gruppe die alle 4
+Termin: Wir treffen uns jeden 2.                                            Wochen BT spielt. Jeder der gerne
+Samstag im Monat ab 12:00 Uhr. 1.     Kneesestr.7, 22041 Hamburg, Tel.:     BT spielt ist willkommen und
+Termin 8.5.2004                                                             eingeladen mal reinzuschauen. Wir
+Kontakt: Michael Wandrei, email:      Mo 19:00 bis 21:00 040 - 68 54 82     haben eine selbstgebaute Karte
+tankster22@gmx.de                                                           (styropor) die mit Hexagonfelder
+                                      Programm: Regelm��ig wird hier        ausgestattet ist.
+                                                                            Kontakt: Tox, email: tox@mystery-
+                                      BattleTech       und  andere          island.de oder tox@snafu.de,
+                                                                            homepage: www.mystery-island.de
+                                      Strategiespiele       veranstaltet.
+
+BT-Treff Hannover                     Gespielt wird fast jeden Montag ab
+
+Studentenwohnheim                     19:15 bis open end (vorher anrufen
+
+Dorotheenstra�e             "Silo",   ob jemand da ist , Volker Simon
+
+Dorotheenstra�e 5-7, 30419            oder Jens Koopmann).
+
+Hannover,        (im        flachen   Anmerkung : Der WTB ist ein
+
+Verwaltungsgeb�ude, 1. Stock,         Verein und erfordert eine
+
+ausgeschildert ab Eingang)            Mitgliedschaft bei regelm��iger       BattleTechTreff in Bremen
+
+Termin: Einmal im Monat, jeweils      Nutzung der R�umlichkeiten. Aber      B�rgerhaus Mahndorf
+
+3. Sonntag im Monat, treffen sich     man mu� nicht sofort Mitglied         Wann: alle 14 Tage Sonntags ab
+
+hier Battletechspieler, um ein wenig  werden , erstmal ist jeder neuer      15.00. Rythmus bitte unten in der
+
+zu zocken. Unter Anderem haben        Spieler Gast und kann durch           Kontaktadresse erfragen, u.U kann
+
+wir ein Einzelrankingsystem, zu       pers�nlichen Kontakt sp�ter sich      man auch bei jemandem von uns
+
+dem Gefechte auch au�erhalb des       entscheiden, ob er die Leistungen     mitfahren
+
+Treffs statt finden k�nnen, und       des Vereins weiter in Anspruch        Programm: Auch wir geben
+
+spielen eine gr��ere Kampagne.        nehmen m�chte.                        Einf�hrungsrunden,         spielen
+
+Jeder BT-Spieler, und jeder, der es   Kontakt: Volker Simon oder Jens       Mechwarrior und quasi jede
+
+werden will, kann vorbeigucken.       Koopmann, Telefon: siehe oben,        Zeitschiene ist bei uns vertreten.
+
+Material ist in ausreichender Menge   email: battletech@vsimon.de           Kontakt: Markus Hohmann, email:
+
+vorhanden.                                                                  Info@erste-Hofgarde
+
+Kontakt: Michael Brockhaus,           Ladenlokal neben dem Games-In
+                                      (wird immer ausgeschildert)
+Quantelholz 33, 30419 Hannover,       Karlsstrasse 43 (Innenhof), 80333     Cafe Untouchables
+                                      M�nchen                               Schulgasse 7, A-1180 Wien
+email:      sc_michael@battletech-    Programm: Wir sind eine               Zu erreichen mit U6 Station
+                                      Spielerkreis von ca. 30 Personen      W�hringerstrasse/Volksoper
+hannover.de,          Homepage:       (darunter auch Frauen!). Unser        Programm: Jeden Sonntag von
+                                      Treffen findet jeden 2. Samstag       17:00 bis ? Hier findet ihr
+www.battletech-hannover.de            eines Monats statt (Beginn 10.00      Spielm�glichkeiten zu Classic
+                                      Uhr, bis ca. 19.00 Uhr). Es gibt ein  BattleTech.
+Auenland                              Liga-System (2 Ligen) und eine        Kontakt: Johann Haderer, email:
+Gutenbergstr. 38, 44139 Dortmund,     Kampagne. Der Eintritt kostet 11,-    jhaderer@hotmail.com
+Tel.: 0231-529855, FAX: 0231-         DM, darin enthalten sind 6,-DM
+529859, email: mail@auenland.de       Verzehrguthaben. Figuren und          Spieleland Hamburg
+Programm: Hier findet regelm��ig      Datenbl�tter werden gestellt, falls   Dammtorstr.12, 20354 Hamburg,
+ein w�chentlicher Donnerstags-        jemand keine eigenen Figuren hat.     Wann: Jeden dritten Do. im Monat
+Treff statt. Jeden Donnerstag ca.     Kontakt: Holger Rogozinski, email:    findet ein CBT Treffen von 16:00 -
+ab 15 Uhr finden sich nach und        H-Rogo@t-online.de                    22:00 Uhr statt. Kontakt: Marcel
+nach immer mehr BT-Spieler ein                                              Evers, email: Mordian@gmx.de
+und w�rfeln bis wir um 20 Uhr den
+Laden schlie�en. Also schaut mal
+vorbei...
+
+                                      Terra Post 22
+                                           - 23 -
+
+
+                                      MechForce Shop
+
+In folgenden L�den erh�lt man gegen unaufgeforderte Vorlage des MechForce Ausweises einen Rabatt von 10%
+gegen alle nicht preisgebundenen BattleTech Artikeln (sprich so ziemlich alles was nicht deutsches Schriftwerk
+ist).
+
+Fantasy En'Counter Essen                              L�becker Stra�e 127, 22087 Hamburg, Tel.: 040
+Rellinghauser Str. 104, 45128 Essen, Tel.: 0201       2278628, email: webmaster@drachenei.de,
+786877, email: fanen@fanen.com, Homepage:             Homepage: www.drachenei.de
+www.fanen.com
+                                                      Spieleland Hamburg
+Atlantis
+Litzowstra�e 17, 22041 Hamburg, Tel.: 040             Dammtorstr.12, 20354 Hamburg, Tel.: 040
+60081286, email: info@atlantis-hamburg.de ,
+Homepage: www.atlantis-hamburg.de                     35713997,    Homepage:   www.spieleland-
+
+Das Drachenei                                         hamburg.org
+
+                                                      MechKontor.de (reiner Onlineh�ndler)
+                                                      Michael Kunze, email: webmaster@mechkontor.de,
+                                                      Homepage: www.mechkontor.de
+
+Generell kann man immer versuchen mit fast jeden H�ndler dar�ber zu sprechen ob man als MechForce Mitglied
+10% Rabatt erh�lt. Wenn er diesem zustimmt wird sowohl in der Terra Post wie auch auf der Homepage auf ihn
+verwiesen.
+In so einem Fall bitte die Information an den AK Leiter Zeitschrift weiterleiten.
+
+Folgende Produkte von der MechForce Germany e.V. sind erh�ltlich:
+
+Record Sheets der MechForce Germany e.V.
+
+Folgende RS k�nnen bei Bj�rn Drewes ( bjoern.drewes@web.de ) bestellt werden:
+
+1101: BattleSpace Record Sheet Band 1: Warships 3057               EUR 6,50
+
+1301: BattleMech Record Sheet Band 1: Member Mechs                 EUR 7,00
+
+1302: BattleMech Record Sheet Band 2: Nachschub                    EUR 7,00
+
+Porto und Verpackung (B�chersendung)                               EUR 0,80
+
+MechForce Mitglieder Zahlen f�r 1101 1,50 und 1301, sowie 1302 je 2,00 Euro weniger. Band 1101 nur solange
+
+der Vorrat reicht.
+
+MechForce Merchandising
+Seit August 2004 findet ihr im Online-Shop auf der Homepage Merchandising Fanartikel. Die Artikel sind
+bedruckt mit unserem Vereinsloge bzw. Schriftzug.
+Aktuelle Auswahl: T-Shirt, Sweetshirt, Aufkleber, Schl�sselband, Baseballcap und Kaffeetasse.
+
+MechForce Mech
+Erh�ltlich ist der BattleMech im Fantasyladen Atlantis (Litzowstra�e 17, 22041 Hamburg) bzw. per Versand von
+Volker Simon (siehe unter Vorstand).
+Preis:
+
+      Direktabholung (im Atlantis) = 2,50 Euro
+      Versand (bei Volker) = 4,00 Euro (inklusive Porto und Verpackung)
+Wichtig: Jedes MechForce Mitglied erh�lt maximal eine Figur, solange der Vorrat reicht.
+
+MechForce Logo Illustration
+Das ist ein hochwertiger Digitaldruck des Vereinslogo direkt ab Datei auf einem etwas schwereren, rein wei�em
+DIN A4 Papier. Hinzu kommt das es vom Designer Franz Vohwinkel signiert und auf 50 Exemplare numeriert
+(und somit limitiert) ist.
+Preis 7 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+MechForce MechKrieger Handbuch
+44seitiges DIN A6 Heft, speziell f�r MechForce Mitglieder. Hier habt ihr alle relevanten Daten in einem Heft
+zusammen gefa�t und somit immer parat.
+Preis 2 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+                                          Terra Post 22
+                                               - 24 -
+
+
+
+
+                                                            Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte offizieller         Der Jahresmitgliedsbeitrag betr�gt 24  zzgl. einer einmaligen Aufnahmegeb�hr in
+                                   H�he von 6 . Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende eines Jahres
+                                   automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns
+                                   eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige Mitgliedsbeitrag
+                                   bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als offizieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031      Aktuelle Zeitschiene IS              Zeitschiene Clan
+                                   � Davion                 � Davion                             � Wolf
+Schlie�e dich mit Freunden zu      � Kurita                 � Kurita                             � Wolf-in-exile
+                                   � Steiner                � Steiner                            � Jade Falcon
+einer Einheit zusammen und         � Marik                  � Marik                              � Ghost Bear
+                                   � Liao                   � Liao                               � Smoke Jaguar
+trage Gefechte gegen andere        � St. Yves Compact       � St. Yves Commonality
+                                   � ComStar                � ComStar                               Renegades
+Chapter aus, oder versuche in den  � Wolf`s Dragoons        � Wolf`s Dragoons                    � Diamond Shark
+                                   � Kell Hounds            � Kell Hounds                        � Nova Cats
+Arenen von Solaris VII alleine     � Gray Death Legion      � Gray Death Legion
+                                   � andere S�ldnereinheit  � andere S�ldnereinheit                 ( Star League )
+dein Gl�ck.                        � Banditen               � Rasalhague                         � Snow Raven
+                                   � Peripherie             � Banditen                           � Fire Mandrill
+Weiterhin kannst du Akademien                               � Peripherie                         � Goliath Scorpion
+                                                            � Word Of Blake                      � Hell Horses
+besuchen, um dein Wissen und                                                                     � Coyote
+                                                                                                 � Cloud Cobra
+deine        Fertigkeiten  zu                                                                    � Star Adder
+                                                                                                 � Ice Hellion
+verbessern.                                                                                      � Blood Spirit
+                                                                                                 � Steel Viper
+Egal f�r was du dich entscheidest
+
+- MechForce wants you!
+
+Die Mitgliedschaft enth�lt:        Meine Hauptzeitschiene: __________________________________________
+�Mitgliedsausweis
+�Hauszertifikat                    Unterschrift:
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-  (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+
+  schrift                          MechForce Germany e. V. - Litzowstr. 17 - 22041 Hamburg
+�Regelerl�uterungen                 Website: www.mechforce.de - email: info@mechforce.de
+�Spielhilfen & News
+�die M�glichkeit, an Blood-            Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024
+
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-
+
+  Cons
+�10% Preisnachla� auf nicht
+
+  preisgebundene BT-Artikel

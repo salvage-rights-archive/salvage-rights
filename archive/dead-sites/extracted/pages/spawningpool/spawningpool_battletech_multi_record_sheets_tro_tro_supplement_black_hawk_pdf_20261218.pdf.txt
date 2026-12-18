@@ -1,0 +1,100 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/TRO%20Supplement%20-%20Black%20Hawk.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_tro_supplement_black_hawk_pdf_20261218.pdf
+TITLE: TRO Supplement - Black Hawk.pdf
+
+BLACK HAWK
+
+                                                                            A BATTLECORPS EXCLUSIVE TRO SUPPLEMENT
+
+
+           Black Hawk                                            the small gains they do provide.
+
+Type/Model: Black Hawk                                           DEPLOYMENT
+Mass: 50 tons                                                      Nearly every Inner Sphere power--and even some Clans--
+Chassis: Type 3 Standard Endo Steel
+Power Plant: Fusion 250 Extralight                               fields the Black Hawk today. It is also an especially popular de-
+Walking Speed: 54 kph                                            sign amongst corporate security forces and smaller mercenary
+Maximum Speed: 86 kph                                            units, who can enjoy the benefits of superior Clan technology
+Jump Jets: GrandThrust Mk 3                                      without paying the often prohibitive costs associated with
+                                                                 purchasing and maintaining OmniMech machines.
+   Jump Capacity: 150 meters
+Armor Type: Standard YM17                                          The Oriente Protectorate has been a major purchaser of the
+Armament:                                                        Black Hawk 2 variant, with their first shipment arriving in 3112
+                                                                 just prior to an Andurien assault on Mansu-ri. The design per-
+  4 Streak SRM 4                                                 formed so successfully against the Andurien Cavalry in that
+  2 Series 7K ER Large Laser                                     battle that Captain-General Marik ordered several more full
+Manufacturer: Manufacturing Plant SFF-IT5                        runs from the Foxes.
+   Primary Factory: CSF Kraken Mobile Production Facility
+Communications System: Garret T11-A                              VARIANTS
+Targeting & Tracking System: Spar 3C Tight Band                    With the success of this design, the Sea Foxes have intro-
+
+OVERVIEW                                                         duced at least one variant configuration for sale. The Black
+  Realizing what a potential goldmine the project could be,      Hawk 2 replaces the shorter-range punch of the Streak SRMs
+                                                                 for the versatility and improved accuracy offered by a pair of
+Clan Diamond Shark in the mid 3080s acquired full rights to      six-tube ATM launchers. First seen in a Wolf's Dragoons striker
+the Hell's Horses' Black Hawk, which reworked a venerable        company during action against the Jade Falcons on Esteros in
+OmniMech design to function as a fixed-equipment variant         3096, this variant has subsequently been offered for sale to a
+that could be more easily produced with the facilities at hand   wider customer base across the Inner Sphere.
+in their new Occupation Zone. By the end of the decade, the
+Sharks were offering the design for sale to all comers.            Rumors of special Clan-only variants being produced by
+                                                                 other Sea Fox Khanates are as yet unconfirmed.
+  The very first Diamond Shark direct sales were to the Repub-
+lic of the Sphere and cost one high-ranking officer his career.  NOTABLE WARRIORS
+General Eric Claxton of the RAF Procurement Division was           Captain Mercedes Kowalski: Commander of the infamous
+forced to resign when the first shipment of Black Hawks, mar-
+keted as "multi-functional and versatile" war machines, turned   Howler Monkeys company, Captain Kowalski led the defense
+out not to be the OmniMech version he had thought he was         against the Fourth Andurien Cavalry on Mansu-ri. Backed by
+purchasing. A much more careful reading of the contracts with    two full lances of Black Hawks, she was able to stall the An-
+the Shark Mako Fleet revealed the General's oversight and that   durien advance long enough for reinforcements to arrive.
+initial batch was relegated to training and planetary militia    Though the Protectorate was victorious that day, Captain
+units. Interestingly enough, however, the design thrived in      Kowalski didn't survive and was posthumously granted a mi-
+those environments and several more orders have since been       nor noble title by Captain-General Marik.
+placed, this time with full knowledge of what was being or-
+dered. Nearly every Standing Guard unit now has at least one       MechWarrior Jason Tuna: As a new recruit to the Kaus
+Black Hawk among its `Mech forces.                               Media Planetary Militia, young Tuna was assigned to a Black
+                                                                 Hawk he nicknamed "Claire," after a young woman whom he
+CAPABILITIES                                                     loved from afar. His trial by fire came just four months later
+  Given that the Nova OmniMech design was showing its            when a band of pirates operating out of the Draconis Combine
+                                                                 struck at Kaus Media and Tuna's militia unit defended the city
+age by the time of the original Clan invasion, the Horses did    of Grand Moraine. His actions in facing off against the pirate
+not have to downgrade much when they transformed it into         leader in single combat won the day for the militia but it is
+the fixed-equipment Black Hawk. Since taking over produc-        unknown if he also won the girl.
+tion, the Sea Foxes (n�e Diamond Sharks) have continued this
+trend by not only using lower-quality weapons systems but
+also installing cheaper electronics. The communications array
+is barely an improvement over the best that the Inner Sphere
+powers have to offer and the superior Clan targeting systems
+have been replaced by devices of lesser quality. Still, for all
+their flaws, these systems are often salvaged from crippled
+Black Hawks for installation on other Inner Sphere `Mechs for
+
+
+                                                                                                    3
+
+Type: Black Hawk             Endo Steel        Mass  Weapons and Ammo  Location  Critical  Tonnage
+Technology Base: Clan        250 XL            2.5   ER Large Laser        RT       1          4.0
+Tonnage: 50                  5                 6.5   ER Large Laser        LT       1          4.0
+Battle Value: 2,183          8                       2 Streak SRM 4        RA       2          4.0
+                             5                 2.5   2 Streak SRM 4        LA       2          4.0
+Equipment                    14 [28]           4.0   Ammo (Streak) 50      RT       2          2.0
+Internal Structure:                            3.0   Ammo (Streak) 50      LT       2          2.0
+Engine:                                        3.0
+                                  136          8.5                                                                              BATTLECORPS STABLE ROSTER
+        Walking MP:          Internal
+        Running MP:          Structure  Armor
+        Jumping MP:                     Value
+Heat Sinks:                       3
+Gyro:                             16      9
+Cockpit:                          6       19
+Armor Factor:                     12
+                                  5       14
+        Head                      8
+        Center Torso              12      13
+        Center Torso (rear)               19
+        R/L Torso
+        R/L Torso (rear)
+        R/L Arm
+        R/L Leg
+
+                                                                                                    BATTLECORPS TRO SUPPLEMENT

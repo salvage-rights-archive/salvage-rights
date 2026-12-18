@@ -1,0 +1,110 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Core%20Rulebooks/errata/TacOps-Landing-Modifiers.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_core_rulebooks_errata_tacops_landing_modifiers_pdf_20261218.pdf
+TITLE: TacOps-Landing-Modifiers.pdf
+
+Base Terrain Type   Landing Modifier  Notes
+Gravel Piles                 +3       Reference: p. 31
+Rough                        +3
+Ultra Rough                  +5       Reference: p. 37
+Light Woods                  +4       Unit Destroyed
+Heavy Woods                  +5
+Ultra-Heavy Woods            +7       Double all damage from failed landing
+Light Jungle                 +4       Unit Destroyed
+Heavy Jungle                 +5       If landing intersect the base, Unit Destroyed. If
+Ultra-Heavy Jungle           +7       landing intersects top, normal falling damage +1 level
+Magma Crust                  +2       per hex of runway distance remaining
+Magma, Liquid                 *
+Planted Fields               +2       Check for Bridge Collapse (p. 176, TW)
+Tundra                       +2       Check for Bridge Collapse (p. 176, TW)
+Sand                         +2       Check for Bridge Collapse (p. 176, TW)
+Water
+                             +2
+   Depth 0                   +3
+   Depth 1                   +3
+   Depth 2-15                +3
+   Depth 16+
+Level Changes                +2
+   Half Levels               +3
+   1 Level                   +4
+   2 Level                    *
+   3+ Level
+                              *
+Sheer Cliffs
+                             +3
+Rubble                       +5
+Ultra Rubble
+Buildings                    +1
+
+   Tent                      +2
+   Hangar                    +3
+                             +3
+       Light                 +4
+       Medium
+       Heavy                 +2
+       Hardened              +3
+   Standard                  +4
+       Light                 +0
+       Medium
+       Heavy                 +2
+   Fence                     +3
+   Wall                      +4
+       Light                 +5
+       Medium
+       Heavy                 +0
+       Hardened              +0
+   Bridge                    +0
+       Light
+       Medium
+       Heavy
+
+
+       Hardened                    +0     Check for Bridge Collapse (p. 176, TW)
+       Rail                        +0     Check for Bridge Collapse (p. 176, TW)
+   Gun Emplacement
+       Light                       +2     Unit Destroyed
+       Medium                      +3     Unit Destroyed
+       Heavy                       +4     Unit Destroyed
+       Hardened                    +5     Unit Destroyed
+   Fortress                               Reference: See p. 31
+       Medium                      +6     Double all damage from failed landing
+       Heavy                        *
+       Hardened                     *     Ice Hexes count as 1/2 a hex for distance travelled. If
+   Castles Brian                          all hexes are ice, this doubles the required number of
+       Heavy                        *     hexes
+       Hardened                     *
+                                   +7     Triple Damage from entering the pool
+Heavy Industrial Zone                     Ice Hexes count as 1/2 a hex for distance travelled. If
+                                   +1     all hexes are ice, this doubles the required number of
+Terrain Modification Sub-Table            hexes
+                                As Table
+Black Ice                       As Table  Takes 5 points damage per hex whether roll succeeds
+                                          or fails
+Bug Storm                         N/A
+Deep Snow                          +0     Takes 5 points damage per hex whether roll succeeds
+Extreme Depths                     +0     or fails
+Fire                               +3
+Geyser
+Hazardous Liquid Pools             +1
+
+Ice                             As Table
+                                   +2
+Mud                                +0
+Rail
+                                   +0
+Rapids                             +1
+                                   +2
+Road                            As Table
+   Paved
+                                As Table
+   Gravel                       As Table
+
+   Dirt                            +2
+Paved                           As Table
+Smoke
+                                   +0
+   Light Smoke
+   Heavy Smoke
+Swamp
+Thin Snow
+Torrent

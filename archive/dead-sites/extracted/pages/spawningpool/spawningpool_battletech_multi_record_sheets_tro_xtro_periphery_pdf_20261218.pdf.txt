@@ -1,0 +1,1938 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Periphery.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_periphery_pdf_20261218.pdf
+TITLE: XTRO Periphery.pdf
+
+INTRODUCTION
+
+                                                                     Dear Member,
+
+                                                                     Welcome to another exciting issue of FrontierTech. As a Platinum Client you already know the value of your membership in our
+                                                              exclusive organization. You've tried out some of the newest and most exciting military innovations in the Inner Sphere. You've seen
+                                                              combat firsthand in a way that most people only dream of. You've toured some exotic locales and enjoyed our renowned five-star
+                                                              service along the way. We know the experience you've had so far is second to none, which is why we're so excited to tell you about
+                                                              the changes in this month's issue.
+
+                                                                     First off, let us assure you that FrontierTech is still your number one source for exclusive adventure. Our income-qualified
+                                                              opportunities ensure discriminating clientele from around the Inner Sphere, and give you once-in-a-lifetime excitement. No one
+                                                              else offers you the opportunity to truly live.
+
+                                                                     But what if we could give you more?
+                                                                     What if we said you could experience the best adventure vacations available and make money at the same time?
+                                                                     In the pages that follow, you will be treated to the most exciting MWFAD � opportunities to be found in the Periphery states.
+                                                              Long known for their adventurous and carefree lifestyle, the Periphery is one of the most exciting markets in the budding post-
+                                                              Jihad economy. While the military juggernaut that was the Word of Blake crumbles to dust, and the rest of the Inner Sphere is busy
+                                                              bickering over what to do with its remnants, the Periphery continues to innovate. Some of the region's brightest minds are behind
+                                                              the designs you'll find in these pages.
+                                                                     Although we would love to offer MWFAD� packages for all of these designs, circumstances do not always permit that option.
+                                                              In the past, these avant-garde designs would have languished in mediocrity or quietly slipped into the unknown. Instead, we're
+                                                              excited to tell you about an opportunity to make your mark in the defense industry like never before.
+                                                                     Beginning with this month's issue, FrontierTech (thanks to our exclusive partnership with Inter-Planetary Investments) now
+                                                              offers some exciting financial opportunities. IPI has a proven track record in speculative brokerage services, venture capital
+                                                              opportunities, and other esoteric investment opportunities. The average IPI client is earning twenty-eight percent on their
+                                                              investment, and some of their most illustrious risk-takers are earning over 200 percent. That's right, 200 percent!
+                                                                     Now, you have the opportunity to get in on the ground floor of what is sure to become the venture capital opportunity of the
+                                                              century. That's right; thanks to our partnership with IPI, you can now sponsor your very own 'Mech design. Of course, other options
+                                                              are available as well--from combat vehicle, to prototype WarShip--we have it all.
+                                                                     For the discerning investor, a number of different investment packages are available. Each and every one has been thoroughly
+                                                              reviewed and categorized by IPI. Your account manager has all the details. We hope you will be just as excited about this tremendous
+                                                              opportunity as we are. And as CEO of FronteirTech, Inc., I can honestly say that there has never been an opportunity like this, but
+                                                              don't take my word for it. Here's what renowned investment guru Darien Laurent had to say about these opportunities:
+
+                                                                     "FrontierTech and IPI have put together a truly remarkable investment product that I'm proud to recommend to my friends and clients."
+
+                                                                     Friends, I can't say it any better than that. Now without further ado, I'm proud to present this issue of FrontierTech.
+
+                                                                           Cornelius MacGilicutty
+                                                                           CEO, FrontierTech, Inc.
+                                                                           20 March 3082
+
+1
+
+
+   INTRODUCTION
+
+   How to Use this Book
+
+         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Periphery provide players with a sampling of the various
+   custom designs that have appeared along the militarized borders of the Major Periphery States. The designs featured in this book reflect limited-run
+   prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+   can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+   Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+   Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the
+   capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   Credits                                                                               Production Staff                                                          Factchecking/Playtesting: Joel Bancroft-
+                                                                                                                                                            Connors, Roland M. Boshnack, Johannes Heidler, Luke
+         Project Development                                                                   Cover Design and Layout                                      Robertson, Peter Smith, Patrick Wynne.
+                Herbert A. Beas II
+                Development Assistance                                                                Ray Arrastia                                                 Special Thanks: Go to Herb for providing
+                       Randall N. Bills                                                        Illustrations                                                this fun playground. Joel Bancroft-Connors and
+                       Jason Schmetzer                                                                                                                      the factchecking & playtesting teams (they really
+                                                                                                      Doug Chaffee                                          are incredible). The other XTR authors for their
+         BattleTech Line Developer                                                                    Seth Kurbound                                         wonderful contributions to this series. Last, but
+                Herbert A. Beas II                                                                    Chris Lewis                                           certainly not least, to my family and friends for their
+                Assistant Line Developer                                                              Duane Loose                                           support and encouragement
+                        Ben H. Rome                                                                   Franz Vohwinkel
+                                                                                               Record Sheets
+         Primary Writing                                                                              Joel Bancroft-Connors
+                Joel Steverson                                                                        "BV Smasha!" Sebastian Brocks
+                Writing Assistance:                                                                   Johannes "jymset" Heidler
+                       Herbert A. Beas II                                                             Christopher "Chunga" Smith
+                                                                                                      "Techno Wizard" Jason Tighe
+         Art Direction                                                                         BattleTech Logo Design
+                Brent Evans                                                                           Shane Hartley, Steve Walker
+
+                                                                                                      and Matt Heerdt
+
+                                                                                         �2011 The Topps Company, Inc. All Rights      STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Periphery, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks
+                                                                                         of The Topps Company, Inc., in the United
+                                                                                         States and/or other countries. Catalyst Game  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Labs and the Catalyst Game Labs logo are
+                                                                                         trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT010
+
+2
+
+
+   ABS-3MC Anubis
+
+Field Testing Summation: Prototype Anubis Refit                              MechWarrior-for-a-Day programs featuring this exciting
+Producer/Site: Detroit Consolidated MechWorks / Detroit                design have yet to begin, but post-Jihad pre-orders are sold out
+Supervising Technician: Commander Sheryl Wilson                        and less than a dozen pre-order opportunities remain. Clients with
+Project Start Date: 3075                                               Trinity Alliance affiliations will receive preferential consideration
+Non-Production Equipment Analysis:                                     when booking packages. Due to the current state of unrest,
+                                                                       additional background checks are required. Contact your account
+      Enhanced LRM 5s                                                  manager today!
+      Angel ECM Suite
+
+Overview                                                               Type: Anubis
+      Introduced almost fifteen years ago, the Anubis surprised        Technology Base: Inner Sphere (Experimental)
+                                                                       Tonnage: 30
+many of FrontierTech's analysts. Few expected the insular Capellan     Battle Value: 1,074
+Confederation would ever deign to share their stealth armor
+technology with anyone outside their borders. Those same               Equipment                     Mass                      1.5
+analysts also failed to predict that the Capellans would give Detroit  Internal Structure:        Endo Steel                    6
+Consolidated MechWorks the opportunity to prototype new                Engine:
+designs for both Confederation and Canopian use. (Most of those                                     240 XL                      0
+analysts are now out of work.) Information gleaned by our new                Walking MP:               8                        3
+team reveals that DCM temporarily retooled their Anubis assembly             Running MP:               12                       3
+line to complete a production run of twelve ABS-3MC variants with            Jumping MP:               0                       5.5
+upgraded weaponry and electronics.                                     Heat Sinks:                                   Armor
+                                                                       Gyro:                        10 [20]          Value
+      The 3MC reduces the Anubis' usual long-range firepower           Cockpit:                                         9
+by half, but uses enhanced LRM launchers in place of the Sian/         Armor Factor (Stealth):         88              11
+Ceres Jaguars found on the stock 3L version. The NLRMs mitigate                                    Internal             4
+minimum range problems that have plagued Inner Sphere LRMs                   Head                  Structure            9
+for centuries, but are not apparent from visual inspection, as both          Center Torso                               3
+the 3L and 3MC both use five launch tubes in each torso.                     Center Torso (rear)        3               8
+                                                                             R/L Torso                 10              12
+      The 3L's Diverse Optics small laser in the left arm has been           R/L Torso (rear)
+upgraded to a medium-class laser, and an identical unit is housed            R/L Arm                    7
+in the 'Mech's right arm. This, combined with the enhanced LRMs,             R/L Leg
+gives the 3MC an ideal engagement range of 120 meters. This                                             5
+added firepower only increases the 3MC's heat curve by nine                                            7
+percent over the 3L version, while still retaining the 3L's visual
+profile. The final touch was the replacement of the 3L's Guardian      Weapons and Ammo           Location  Critical  Tonnage
+ECM with a prototype Angel suite (also provided by Ceres Metals).      ER Medium Laser                RA       1           1
+The most advanced ECM system in current testing, the Angel can         Enhanced LRM-5                 RT       2           3
+even confound the targeting system of Streak missile launchers,        Angel ECM Suite                CT       2           2
+while enhancing the capabilities of the 3MC's stealth armor.           Enhanced LRM-5                 LT       2           3
+                                                                       Ammo (NLRM) 24                 LT       1           1
+      Since the 3MC's introduction last year, rumors have circulated   ER Medium Laser                LA       1           1
+that Magistracy scientists are attempting another variant that takes
+stealth warfare a step farther, perhaps replacing its Hellespont       Notes: Features the following Design Quirks: Prototype, Exposed
+Stealth armor with a functional prototype of the Chameleon             Actuators, Extended Torso Twist
+LPS and Null Signature System that made the Star League-era
+Exterminators so fearsome. This, of course, may all be disinformation
+and propaganda generated by Capellan and Canopian sources, as
+not even the Word of Blake has managed to duplicate those feats
+of Star League engineering en masse.
+
+3
+
+
+   TBT-XK7 Trebuchet
+
+Field Testing Summation: Prototype TBT-5S Refit                         Type: Trebuchet
+Producer/Site: Vandenburg Mechanized Industries / Pinard                Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Kiersten Askelson                               Tonnage: 50
+Project Start Date: 15 September 3074                                   Battle Value: 1,559
+Non-Production Equipment Analysis:
+                                                                        Equipment                     Mass                      2.5
+      Chain Whip                                                        Internal Structure:        Endo Steel                   6.5
+      Modular Armor                                                     Engine:
+                                                                                                     250 XL                      0
+Overview                                                                      Walking MP:               5*                       3
+      In late 3074, the threat of an imminent FedSuns assault on              Running MP:               8*                       3
+                                                                              Jumping MP:               5*                     10.5
+New Vandenburg spurred VMI to ship many important projects              Heat Sinks:                                   Armor
+off world--among them the Enhanced Survivability Initiative (ESI).      Gyro:                        10 [20]          Value
+                                                                        Cockpit:                                         9
+      Hidden in plain sight as an upgrade to the Thunderbolt            Armor Factor:                  168             24
+production line on Pinard, the factory retooling gave VMI a sandbox                                 Internal             7
+for retrofitting armor on existing designs. After successfully testing        Head                  Structure          19
+their fabrication techniques on multiple chassis, the TBT-5S was              Center Torso                               5
+selected for the next phase of the project; owing primarily to                Center Torso (rear)       3               16
+the destruction of ATC's Perdition facilities in 3075 and VMI's               R/L Torso                 16              24
+unexpected ability to cheaply procure two lances of the 'Mechs.               R/L Torso (rear)
+                                                                              R/L Arm                   12
+      Four years of development followed as project leader Kiersten           R/L Leg
+Askelson and her team tried to marry every piece of experimental                                         8
+equipment they could acquire to the 'Mechs. By 3079, the project                                        12
+was in shambles. Disparate weapon selection overloaded the
+TBT-5S's targeting system. High-yield energy weapons created            Weapons and Ammo Location       Critical      Tonnage
+heat-management disasters--including the accidental death of                                               2               3
+one MechWarrior. Ultimately, Askelson scrapped four of the test         Chain Whip                 RA      1               2
+machines and refocused her team on a new goal.                                                             2             4.5
+                                                                        Medium Pulse Laser         RT      1               1
+      The result was the first prototype TBT-XK7 in mid-3081. The                                          1               1
+remaining three TBT test beds were completed (with the same             Streak SRM 6               RT      1               1
+configuration) earlier this year and FrontierTech has secured an                                           0               0
+agreement with VMI to put you in the MechWarrior's seat during          Modular Armor              RT      1               1
+the live-fire trials that will be conducted in the coming months.                                          1               1
+(Standard waivers and terms apply.)                                     Modular Armor              CT      3               2
+                                                                                                           2             4.5
+      The XK7 refit is extensive and time consuming, but this           ER Flamer                  LT      1               1
+Taurian Trebuchet comes out as one tough close-range brawler.                                             3/3              0
+Eight heat sinks are removed from the TBT-5S, but the remaining         Cosmetic Weapon (ER Flamer) LT     2               1
+ten are upgraded to double-strength freezers, freeing up enough                                            1              .5
+space to equip the 'Mech with an XL fusion engine and triple-           Ammo (Streak) 15           LT      2               1
+strength myomer. For its offensive punch, TBT-XK7 features twin
+Streak SRM-6 racks, while a mixture of extended-range lasers, pulse     Modular Armor              LT
+lasers, and flamers give the design solid backup weaponry. A robust
+shield bolted to the left arm adds additional protection. Askelson      Small Shield               LA
+deviates from traditional melee weapons equipping the design
+with an erratic chain whip. While popular on game worlds, this          Streak SRM 6               LA
+weapon has yet to prove its usefulness on a traditional battlefield.
+                                                                        ER Medium Laser            LA
+
+                                                                        Triple-Strength Myomer RT/LT
+
+                                                                        Jump Jets                  RL
+
+                                                                        Jump Jet                   CT
+
+                                                                        Jump Jets                  LL
+
+Notes: *MP with modular armor is 4/6/4. MP with modular armor and active TSM is 5/8/4. MP without modular armor
+is 5/8/5. MP without modular armor and active TSM is 6/9/5; Modular Armor provides an additional 10 points to these
+locations, decreases Walk MP by 1, and applies a +1 Piloting Skill target modifier; Features the following Design Quirks:
+Prototype, Non-Standard Parts, Fast Reload, Jettison-Capable Weapon (Chain Whip)
+
+4
+
+
+   AS7-00 Atlas Jurn
+
+Field Testing Summation: Custom Atlas Refit                              Type: Atlas Jurn
+Producer/Site: Lushann Industrials Limited / Lushann                     Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Preceptor Anton Jurn                             Tonnage: 100
+Project Start Date: 3079                                                 Battle Value: 2,052
+Non-Production Equipment Analysis:
+                                                                         Equipment                    Mass                        10
+      Hyper-Velocity AC/10                                               Internal Structure:                                     9.5
+      Armored Components                                                 Engine:                     300 XL
+      Cockpit Command Console                                                                            3                        6
+                                                                               Walking MP:               5                        3
+Overview                                                                       Running MP:               0                        4
+      The grandson of Uriah Jurn (of Alliance Borderers fame), Anton           Jumping MP:                                        19
+                                                                         Heat Sinks:                 16 [32]           Armor
+Jurn has been instrumental in the development of this unique Atlas       Gyro:                                         Value
+refit. The BattleMech is currently undergoing live combat trials, and    Cockpit (Armored):            304                9
+Jurn hopes to attract investors to partner with Lushann Industrials      Armor Factor:              Internal             47
+to begin limited assembly of the design within the year. Already,                                   Structure            14
+he has accrued enough investors to begin assembly of a second                  Head                                      32
+chassis. (Interested parties may contact their FrontierTech account            Center Torso              3               10
+manager for a prospectus.)                                                     Center Torso (rear)     31                34
+                                                                               R/L Torso                                 41
+      Most of Jurn's modifications swap out the Atlas' larger                  R/L Torso (rear)        21
+weapons for smaller, lighter versions. Custom power couplers and               R/L Arm
+connector plates, retooled mounting brackets, heat shielding, and              R/L Leg                 17
+the like are required for each, but according to Jurn, most of the                                     21
+refit is easy to assemble.
+                                                                         Weapons and Ammo           Location   Critical  Tonnage
+      Jurn started with a stripped-down AS7-K chassis. Where the         Light PPC                      RA        2           3
+'Mech mounted a Dragon's Fire Gauss rifle, Jurn's design carries         Hyper-Velocity AC/10           RT        6          14
+an experimental hyper-velocity autocannon, and where the                 Snub-Nose PPC                  RT        2           6
+Shiugunga LRM rack once resided, a salvaged heavy Thunderbolt            Remote Sensor Dispenser        RL        1          .5
+launcher now takes its place. This single-tube launcher in place         Cockpit Command
+of the rapid-cycling five-tube system marks one of two visually                                         H         1           4
+significant changes. The other--a Lords Light 5 Snub-Nose PPC,              Console (Armored)           CT        2         1.5
+placed above the HVAC--takes up the space once used for CASE             Beagle Active Probe            LL        1          .5
+in the 7-K. Two Lords Light 4 Light PPCs now replace the Victory         Remote Sensor Dispenser        LT        3          11
+lasers in the arms. The reduced damage and range are offset by           Thunderbolt 15                 LT        2           2
+significantly lowering this BattleMech's heat output. Ammunition         Ammo (Thunderbolt) 8           LT        2           2
+for the weapons is now stored in a CASE II-protected compartment         Ammo (HVAC) 16                 LT        1           1
+in the left torso (another upgrade over the 7-K model). Jurn             CASE II                        LA        2           3
+preserved the existing ammo feed routing, but the feed                   Light PPC
+mechanisms have been retooled. Another simple modification
+installs a Beagle active probe in the center torso, at the expense of    Notes: Features the following Design Quirks: Prototype, Non-
+the rear-firing pulse lasers.                                            Standard Parts, Command BattleMech, Distracting
+
+      In upgrading his Atlas to double-strength freezers, Jurn removed
+the four sinks from the 7-K's legs only to place an equal number of
+freezers in the arms to compensate. While the arms already had
+cooling system connectors, the entire system had to be rerouted to
+accommodate the change; a lengthy endeavor. This modification
+freed up space to install remote sensor dispensers in each leg--an
+unusual choice, but potentially useful nevertheless. Finally, a cockpit
+command console and additional armoring for both the console and
+the cockpit itself, makes for a roomier, and better-protected command
+center ideal for advanced tactical leadership in the field.
+
+5
+
+
+RCL-Z1 Dig Lord Armed Mining 'Mech
+
+Field Testing Summation: Custom RCL-4 Refit                               Type: Dig Lord Armed MiningMech
+Producer/Site: Unknown Refit Facility / Erod's Escape                     Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Shaun Mulanax                                     Tonnage: 65
+Project Start Date: Early 3079                                            Battle Value: 698
+Non-Production Equipment Analysis:
+                                                                          Equipment                        Mass
+      Medium Vibroblade
+      Heavy Rifle                                                         Internal Structure:         IndustrialMech           13
+      Actuator Enhancement System
+      Shoulder Turret                                                     Engine:                     195 Fuel Cell            10
+
+Overview                                                                         Walking MP:               3
+      Since their split with the Taurian Concordat, the Calderon
+                                                                                 Running MP:               5
+Protectorate has suffered from a dearth of military hardware.
+Lacking any heavy industry or significant factories they have been               Jumping MP:               0
+forced to import, acquire, or improvise most of their 'Mech assets.
+While other realms embraced RetroTech to fill their ranks during          Heat Sinks:                      7                   6
+the downturns of the Jihad, the Protectorate has diversified and
+created a number of paramilitary units--including several lances          Gyro:                                                2
+of armed IndustrialMechs under the guidance of Shaun Mulanax.
+                                                                          Cockpit (Industrial):                                3
+      A former subaltern in the TDF, Mulanax is known better today for
+his technical reputation; his MechWarrior days only an afterthought.      Armor Factor (Heavy Industrial): 128                 8
+A master tinker, he is renowned for unorthodox repairs and refits,
+quirky solutions, and jury-rigged genius. Among technicians in the               Head                 Internal          Armor
+Protectorate, this thirty-year-old wunderkind has attained near                  Center Torso         Structure         Value
+celebrity status. Mulanax has capitalized on his fame and actively               Center Torso (rear)
+trades tech gear through an extensive network of associates.                     R/L Torso                 3               9
+                                                                                 R/L Torso (rear)        21               16
+      The armed Dig Lord is his latest project. This ponderous,                  R/L Arm                                   5
+militarized MiningMech is well-armed against the pirates and brigands            R/L Leg                 15               14
+that plague the Periphery, and should comport itself well against                                                          3
+softer targets. (Engaging dedicated BattleMechs, however, is strongly                                    10               16
+discouraged and will void the insurance clause of your contract.)                                        15               16
+
+      A five-tube multi-missile launcher, with variable ordinance         Weapons and Ammo Location              Critical  Tonnage
+options, and a heavy rifle are this Dig Lord's primary weapons.                                                     2           5
+For the MML, Mulanax eschewed the standard ammunition                     Medium Vibroblade           RA            3           2
+management system in favor of one he personally designed. The                                                       3           3
+revolutionary system virtually eliminates the chance of a misfeed         Actuator Enhancement SystemRA             2           2
+and can cycle between bins nearly a second faster than standard                                                     3           8
+MML launchers. The shoulder mount used by the heavy rifle is also         MML 5                       RT            1           1
+a Mulanax creation, and will certainly surprise unwary opponents                                                    2           2
+with its 300-degree field of fire. Unfortunately, Mulanax's design        Ammo (MML) 24/20            RT
+lacks a fire control system, leaving his Dig Lord with "iron sights"
+point-and-shoot targeting.                                                Heavy Rifle*                LT
+
+      For close combat, the Dig Lord comes equipped with an               BattleMech Turret (Shoulder) LT
+actuator-enhanced vibroblade, which delivers devastating melee
+power in a sleek and efficient package. Eight tons of heavy industrial    Ammo (Rifle) 12             LT
+plates provide armor protection equivalent to most light BattleMechs.
+                                                                          Notes: *Mounted in a BattleMech Shoulder Turret; Features no Fire
+      Due to the volatile situation in the Protectorate, clients booking  Control; Features the following Design Quirks: Prototype, Protected
+a Dig Lord adventure must accept FrontierTech's standard substitution     Actuators, Jettison-Capable Weapon (Medium Vibroblade).
+clause allowing for another of Mulanax's creations to be selected in the
+event that this one-of-a-kind machine is unavailable. A substitution
+credit will, of course, be applied to your next adventure.
+
+    6
+
+
+   Saladin Ifrit
+
+Field Testing Summation: Custom Saladin Refit                                     Type: Saladin Ifrit                                 Weapons and Ammo    Location  Tonnage
+Producer/Site: Trondel Refit & Repair Facility / Fronc                            Technology Base: Inner Sphere (Experimental)        Snub-Nose PPC         Front        6
+Supervising Technician: Dante de Laurent                                          Movement Type: Hover (Jump)                         Targeting Computer    Body         2
+Project Start Date: 3077                                                          Tonnage: 35                                         Jump Jets             Body       4.5
+Non-Production Equipment Analysis:                                                Battle Value: 955
+
+      Vehicular Jump Jets                                                         Equipment                                     Mass  Notes: Features the following Design Quirks: Prototype, Hard to Pilot,
+                                                                                  Internal Structure:                            3.5  Non-Standard Parts, Rumble Seat
+Overview                                                                          Engine:                                        7.5
+      The Fronc Cuirassiers (n�e Derek's Devils) came to the Fronc Reaches                                      140
+                                                                                        Type:                  Fusion             0
+about fifteen years ago. After losing Detroit, Fronc lacked any significant             Cruise MP:                                2
+military industry and one of the Cuirassiers first assignments was to                   Flank MP:                 9              3.5
+safeguard the construction of refit and repair facilities necessary to keep the         Jump MP:                 14               0
+Reaches'fledgling military in fighting shape. The Trondel facility was the first  Heat Sinks:                     9               0
+to be completed and opened for business, under the supervision of Dante           Control Equipment:             10               6
+de Laurent, with a two-month backlog of work. A shrewd improviser, de             Lift Equipment:
+Laurent has proven time and again his unorthodox strategies and technical         Power Amplifier:              119
+brilliance get units battle-ready with a minimum of downtime. Although            Turret:                      Armor
+most militaries would eschew his methodology, it is quite welcome in the          Armor Factor (Heavy Ferro):  Value
+Reaches.
+                                                                                        Front                    40
+      The Saladin Ifrit is unique among de Laurent's many customizations                R/L Side                 30
+for its use of vehicular jump jets (last seen in the Inner Sphere on the SLDF's         Rear                     19
+Kanga hover tanks). Rebuilt from the wreckage of a LB-X Saladin variant
+and a Hiryo WiGE, de Laurent replaced the Saladin's destroyed Norse-Storm
+autocannon with the Hiyro's Lords Light 2b Snub-Nose PPC. He then used
+the remaining weight savings to install a targeting computer and the
+vehicular jump jet system that provides the Ifrit an amazing jumping range
+of 270 meters. The resulting vehicle lacks the raw firepower of the Saladin,
+but has greater battlefield endurance due to its lack of ammo-dependency
+and shocking mobility.
+
+      Where or how de Laurent acquired the knowledge to build and
+configure the elaborate computerized guidance systems to stabilize this
+tank's flight remains a mystery--especially as we have it on good authority
+that even the Clans found the process so daunting after decades of
+research! If he has acquired a full (or partial) copy of the New Dallas Memory
+Core, that could explain the Ifrit and many of this master tech's more
+experimental refits, but de Laurent denies this. Citing his work as merely
+"inspired", all of de Laurent's custom designs are one-off creations. As such,
+it is unlikely for any of them to enter full-scale production, particularly in
+the factory-starved Fronc Reaches.
+
+      Due to the unique nature of this vehicle and the volatile conditions
+on Fronc, opportunities to pilot this unique tank cannot be guaranteed.
+FrontierTech reserves the right to substitute another of de Laurent's
+creations should the Ifrit be destroyed or otherwise rendered unavailable.
+
+7
+
+
+   Danai Arrow
+
+Field Testing Summation: Prototype Danai Refit                                   Type: Danai Arrow                                   Equipment                 112      Mass
+Producer/Site: Detroit Consolidated Vehicle Works / Detroit                      Technology Base: Inner Sphere (Experimental)        Armor Factor (Stealth):  Armor       7
+Supervising Technician: Sagira Tabatabai                                         Movement Type: Wheeled                                                       Value
+Project Start Date: 3075                                                         Tonnage: 45                                               Front
+Non-Production Equipment Analysis:                                               Battle Value: 855                                         R/L Side             31
+                                                                                                                                           Rear                 19
+      Vehicular Stealth Armor                                                    Equipment                                     Mass        Turret               16
+                                                                                 Internal Structure:                            4.5                             27
+Overview                                                                         Engine:                                         9
+      The Blakists assaults on Detroit left DCVW with some heavily damaged                             160                           Weapons and Ammo         Location        Tonnage
+                                                                                       Type:          Fusion                     0   4 Magshot Gauss Rifles     Turret             2
+vehicles, among them a great deal of factory-fresh Danais that were                    Cruise MP:                               2.5  Ammo (Magshot) 50          Body               1
+caught in the crossfire. What began as a project simply aimed at cobbling              Flank MP:         4                       0   Arrow IV Artillery         Front             15
+together functional units from this salvage ultimately led to a prototype        Heat Sinks:             6                       0   Ammo (Arrow) 10            Body               2
+refit of the chassis. The new variant, a brainchild of DCVW's resident R&D       Control Equipment:     10                       .5  Guardian ECM Suite         Body             1.5
+manager Sagira Tabatabai, substitutes an Arrow IV launcher and two tons          Lift Eq uipment:
+of ammunition for its Bithinian Ballistics Thumper. This change reduces the      Power Amplifier:                                    Notes: Features the following Design Quirks: Prototype, Sensor Ghosts, Trailer
+Danai's operational support range, but provides more flexible deployment         Turret:                                             Hitch
+roles thanks to a variety of special munitions available for the Arrow IV. Four
+Magshot Gauss rifles also replace the turret-mounted Firmir lasers, for a
+better defensive posture against conventional and armored infantry. Four
+prototypes were produced with this configuration and four and a half tons
+of Maximilian 43 armor.
+
+      A year later, when a parts shortage stopped production of the Anubis,
+DCVW attempted to adapt the 'Mech's Hellespont Stealth armor for use on
+combat vehicles. The three surviving Arrow IV prototypes were brought
+back to the repair yard and stripped. A smaller DAV 160-rated engine was
+installed to accommodate the additional space and weight requirements
+of a Guardian ECM system. This reduced the Danai's maximum speed by
+over twenty kph, but increased armor protection by a half ton over the
+original specs.
+
+      Although physically attaching the new armor proved a simple task,
+problems with the Magestrix Gamma targeting system and Guardian
+continue to confound technicians. The targeting system was not hardened
+against hostile ECM fields, and when the Guardian is engaged, it gives faulty
+targeting information, sometimes fails to send the launch command to the
+missiles, and occasionally shuts down. Should this happen during combat,
+the Danai would be defenseless while the system reboots. Appropriately,
+DCVW has given orders to deploy the prototype only in dire circumstances.
+
+      Although weekly live fire trials are expected to continue for the next
+few months, the Danai Arrow may never enter production. Tabatabai
+remains optimistic that a solution will be found, but the project is slowly
+losing funding and support as other initiatives are brought online. All three
+prototypes are in danger of being scrapped. The minimum investment for
+this opportunity is a modest 5,000,000 C-Bills. Interested parties should
+contact their account managers today!
+
+8
+
+
+   Patton-SB
+
+Field Testing Summation: Custom Patton Refit                                     Type: Patton-SB                                     Equipment                     228      Mass
+Producer/Site: Taurus Territorial Industries / Taurus                            Technology Base: Inner Sphere (Experimental)        Armor Factor (Heavy Ferro):  Armor     11.5
+Supervising Technician: Kliment Sterba                                           Movement Type: Tracked                                                           Value
+Project Start Date: 3079                                                         Tonnage: 65                                               Front
+Non-Production Equipment Analysis:                                               Battle Value: 1,468                                       R/L Side                 50
+                                                                                                                                           Rear                   44/44
+      Silver Bullet Gauss Rifle                                                  Equipment                                     Mass        Turret
+      Supercharger                                                               Internal Structure:                            6.5                                 40
+                                                                                 Engine:                                       10.5                                 50
+Overview
+      The Taurian love of putting weapons platforms on asteroids is well               Type:             260                     0   Weapons and Ammo             Location        Tonnage
+                                                                                       Cruise MP:     XL Fusion                 3.5  Silver Bullet Gauss Rifle      Turret            15
+known, given the asteroid-heavy nature of their capital world. Generally,              Flank MP:                                 0   LRM 5                          Turret             2
+this defensive strategy has taken the form of fixed emplacements, zero-          Heat Sinks:               4                     0   2 ER Medium Lasers             Turret             2
+gee trained infantry, and BattleMechs adapted to the environment.                Control Equipment:      6 (8)                   2   Ammo (SB Gauss) 24             Body               3
+Conventional vehicles, with their frail construction and limited mobility,       Lift Equipment:          10                         Ammo (LRM) 24                  Body               1
+are seldom chosen for this duty, but move from an asteroid to a small moon,      Power Amplifier:                                    Supercharger                   Body             1.5
+planetoid, or any other dead rock large enough to possess a pull of half a G     Turret:                                             Environmental Sealing            --             6.5
+or more, and vehicles suddenly have a place. At least, that is the philosophy
+behind Kliment Sterba's one-off Patton refit. As the head of TTI's Advanced                                                          Notes: Features the following Design Quirks: Prototype, Trailer Hitch
+Projects (Adpro) team, Sterba has an illustrious history of developing
+cutting edge technological innovations for the Taurian Defense Force.
+
+      The Patton-SB features a number of improvements that prepare it
+for vacuum combat. Adpro spent six months in one of TTI's refit hangars
+dissembling the Patton chassis and rebuilding it with environmental
+sealing. A Magna 260-rated extralight engine was installed. This created
+significant weight savings, but also required considerable modifications
+to the aft section of the tank to accommodate the increased bulk. A
+supercharger was then installed, boosting speeds to nearly ninety kph in
+short bursts--further when operating at less than Terrestrial gravity. The
+combination of the XL engine and supercharger forced a redesign of the
+turret platform assembly that resulted in a smaller turret ring and a slower
+traverse speed.
+
+      The Patton-SB's weapons are designed to take advantage of the
+hazards of vacuum combat by spreading out their damage to maximize
+the chances of a breach. Its Silver Bullet Gauss rifle, combined with a Holly
+five-tube LRM launcher combine hull breach seeking ordinance and long
+range firepower in an attractive package; both with plenty of ammunition.
+Two Diverse Optics lasers serve as the tank's secondary weapons and
+deter close assault. This is good because the heavy environmental sealing
+components forced a slight reduction in the armor protection this Patton
+variant possesses. (Still, with eleven and a half tons of Durallex Special
+heavy ferro-fibrous, the Patton-SB retains ninety-seven percent of the
+standard Patton's protection.)
+
+      TTI needs significant numbers of inventors and buyers to get this
+project out of the prototype stage. With hostilities still simmering between
+the Taurians and the FedSuns, the biggest hurdle promises to be the
+acquisition of a reliable source for the Silver Bullet Gauss rifles. This would
+force TTI (or some partner supplier) to manufacture the unusual weapon
+domestically. (Interested parties should contact their account manager for
+a prospectus.)
+
+9
+
+
+    Dreadnought Mk II Land Train
+
+Field Testing Summation: Custom Gienah-Durapaq Elite Series 3 Refit         the Dreadnought--the Mk II. This new design would take advantage of             Type: Dreadnought Mk II Tractor Module
+Producer/Site: Marian Arms / Alphard                                        the latest technologies to further enhance defensive capabilities. O'Reilly     Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Proculeius Lodi                                     approved the refit of two Dreadnoughts for testing, and in consideration        Movement Type: Tracked
+Project Start Date: 3072                                                    of Lodi's success, gave him a generous budget.                                  Equipment Rating: E/X-X-D/E
+Non-Production Equipment Analysis:                                                                                                                          Mass: 200 tons
+Tractor:                                                                          The upgrades to both land trains only recently completed, and both        Battle Value: 1.057
+                                                                            trains are now undergoing field trials on Alphard. Train 838 and train 520
+      Hyper-Velocity AC/2s                                                  both feature the same armored tractor module. Train 838 normally runs           Equipment                   Fusion            Mass
+      Extended LRM 5s                                                       with two Configuration One and two Configuration Two trailers, while train      Chassis:                       3                60
+Trailer Configuration #1                                                    520 is most commonly pulling two each of Configurations Three and Four.         Engine/Controls:               5                49
+      HVAC/2                                                                The trailer modules are frequently exchanged for specific cargo runs, and                                      0
+Trailer Configuration #2                                                    four of each configuration have been completed.                                       Cruise MP:               0                 0
+      Extended LRM 10                                                                                                                                             Flank MP:
+Trailer Configuration #3                                                          The heart of both trains is the Dreadnought Mk II tractor module.         Heat Sinks:                   200                3
+      Extended LRM 5                                                        With eight tons of commercial grade ATC armor protecting a hardy frame,         Fuel N/A                   Internal             .5
+Trailer Configuration #4                                                    these vehicles can withstands repeated strikes from medium-class lasers.        Turret:                    Structure             8
+      Hyper-Velocity AC/5                                                   Unfortunately, heavier lasers and particle cannon can punch through with a      Sponson Turrets                               Armor
+                                                                            single shot, but the choice of non-military armor was a concession deemed       Armor Factor (BAR 7):         20              Value
+Overview                                                                    worthwhile to avoid over-burdening the structure and mobility of these                                        20                35
+      As an inexpensive way to transport nearly 200 tons of ore, Gienah-    cargo haulers.                                                                        Front                   20              26/26
+                                                                                                                                                                  Front R/L Side          20              26/26
+Durapaq land trains have been a valuable part of the Marian infrastructure        As the land train is a slow moving vehicle, its weaponry emphasizes             Rear R/L Side           20                26
+from the beginning. These mammoth vehicle trains ferry cargo from the       two defensive strategies: First, long range firepower to drive off would-be           Rear                                      35
+mines to improvised landing fields, and later to Nova Roma. As the Marian   attacker; and second., anti-infantry capabilities to repel boarding parties.          Turret
+Hegemony grew from a mere germanium mining operation to a pirate            The first is handily addressed by a brace of hyper-velocity autocannon,
+realm and finally to a bona-fide Periphery state, it began to attract an    backed by a pair of extended-range five-tube missile launchers. A               Weapons and Ammo              Location                   Mass
+ever-increasing number of raiders hoping to profit off the realm's growing  total of six arrayed machine guns defend the cab from predations by             2 Hyper-Velocity AC/2           Turret                    16
+economy. Thus, the land trains were organized into convoys and protected    conventional infantry, and in the event of a successful boarding action,        Ammo (HVAC) 90                  Body                       3
+by whatever military assets the Hegemony could field.                       five contubernias of infantry stand ready to defend the tractor. These          2 Extended LRM 5                Turret                    12
+                                                                            enhancements come at the price of comfort for all aboard the Mk II. The         Ammo (ELRM) 90                  Body                       5
+      By the time of the Blake terrorist attack on Nova Roma, land train    vehicle commander and his second make do with steerage-class quarters.          3 Machine Guns                                            1.5
+convoys were well-protected symbols in Hegemony industrial might,           The rest of the crew shares a single infantry bay. The fifty soldiers assigned  Machine Gun Array      Right Front Sponson                 .5
+and transported a wide variety of cargo. In the chaos that followed, ore    to the land train share two infantry bays, with NCOs garnering larger           3 Machine Guns         Right Front Sponson                1.5
+shipments stopped. When they resumed a year later, Lugdunum was the         bunks. A field kitchen and four tons of cargo space (usually devoted to         Machine Gun Array      Left Front Sponson                  .5
+primary destination, but the Hegemony could no longer spare military        food and medical supplies) round out the cab.                                   Ammo (MG) 200          Left Front Sponson                  1
+assets to protect them. When Caesar Cassius O'Reilly assumed the throne,                                                                                    Advanced Fire Control                                     3.5
+one of his first orders was to establish an armament program for the land         All four of the trailer configurations include turreted weaponry,                                         Body
+trains, appointing Proculeius Lodi as the overseer.                         advanced fire control systems, improved armor, and twenty gross tons                                            Body
+                                                                            of cargo space. Configuration One uses a light HVAC and five-tube multi-
+      With Alphard's industry in shambles, building new land trains was     missile launcher. Configuration Two--so far the most popular--features          Crew: 27 (5 officers, 6 enlisted/non-rated, 16 gunners)
+not an option. Instead, Lodi worked closely with HAF commander Michael      an extended-range ten-tube missile launcher and a six-tube SRM rack. The
+Alexander to develop specifications for an ambitious refit. Named the       third trailer model drops the LRM launcher to a five rack, upgrades the         Cargo:
+Dreadnought Land Train, these refits feature improved armor for both        SRMs to Streak models, and includes a machine gun. The final variant is
+the tractor and trailer units, and enough firepower to defend themselves    outfitted with a medium-class HVAC and a fifteen-tube rocket launcher.          2 Infantry Bays (10 tons)             2 Doors (Front Right/Left)
+against a variety of aggressors. By the late 3070s, many of Alphard's land  Trailer gunners bunk with the Mk II crew.
+trains boasted the Dreadnought upgrades, and life was slowly returning to                                                                                   4 tons standard                       1 Door (Rear)
+normal in the Hegemony.                                                           FrontierTech is proud to present this unique investment opportunity.
+                                                                            Additionally, adventure packages are also available through the end of          Notes: Features Tech D Chassis and Armor, Tractor Chassis Modification,
+      In September of 3079, O'Reilly met with Lodi and Alexander to review  this year (when testing of the Mk II concludes). Contact your account           3 steerage-class quarters (15 tons), lift hoist (3 tons, Rear), field kitchen (3
+the project. During that closed-door session, Lodi pitched an upgrade to    manager today!                                                                  tons); Features the following Design Quirks: Prototype, Non-Standard Parts
+
+10
+
+
+                       Dreadnought Mk II Land Train
+
+Type: Dreadnought Mk II Trailer                                                 Trailer Configuration #3                                                            Trailer Configuration #4
+Technology Base: Inner Sphere (Experimental)                                                                                                                        Hyper-Velocity AC/5
+Movement Type: Tracked                                                          Extended LRM 5            Turret  6                                                 Ammo (HVAC) 30                       Turret                 12
+Equipment Rating: D/X-X-F/E                                                                                                                                         Rocket Launcher 15                   Body                    2
+Mass: 50 tons                                                                   Ammo (ELRM) 36            Body    2                                                 Advanced Fire Control                Turret                  1
+                                                                                                                                                                                                         Body                   1.5
+                                                                                Streak SRM 6              Turret  4.5
+                                                                                                                                                                                                                 4 Doors (Front, Right, Left, Rear)
+                                                                                Ammo (Streak) 15          Body    1
+
+                                                                                Machine Gun               Turret  .5
+
+Equipment                                                  Mass                 Ammo (MG) 200             Body    .5                                                Crew: 6 (1 officer, 5 gunners)
+Chassis:                                                   7.5                                                                                                      Cargo:
+Engine/Controls:                                           0                    Advanced Fire Control     Body    1.5
+                                                                                                                                                                          16.6 tons Livestock (20 tons)
+   Cruise MP:                       N/A                    0                          Crew: 6 (1 officer, 5 gunners)                                                Battle Value: 291
+   Flank MP:                        N/A                    0                          Cargo:
+Heat Sinks:                                                1.5
+Fuel:                                0                     4.5                                 17.4 tons Refrigerated (20 tons) 4 Doors (Front, Right, Left, Rear)
+Turret:                             N/A       Armor                             Battle Value: 307
+Armor Factor (BAR 7):                         Value
+                                    100         20
+   Front                         Internal     20/20
+   R/L Side                      Structure      20
+   Rear                                         20
+   Turret                            5
+                                     5
+                                     5
+                                     5
+
+Notes: All trailer configurations feature the Tractor and Trailer Chassis
+Modifications; All trailer configurations feature the following Design
+Quirks: Non-Standard Parts, Rumble Seat
+
+Weapons and Ammo                 Location     Tonnage
+Trailer Configuration #1
+Hyper-Velocity AC/2                Turret          8
+Ammo (HVAC) 30                     Body            1
+MML 5                              Turret          3
+Artemis IV FCS                     Turret          1
+Ammo (MML) 48/40                   Body            2
+Advanced Fire Control              Body          1.5
+
+      Crew: 4 (4 gunners)                   4 Doors (Front, Right, Left, Rear)
+      Cargo:
+
+               20 tons standard
+Battle Value: 273
+
+Trailer Configuration #2
+
+Extended LRM 10                  Turret       8
+
+Ammo (ELRM) 18                   Body         2
+
+SRM 6                            Turret       3
+
+Ammo (SRM) 30                    Body         2
+
+Advanced Fire Control            Body         1.5
+
+      Crew: 4 (4 gunners)                   4 Doors (Front, Right, Left, Rear)
+      Cargo:
+
+               18.2 tons liquid (20 tons)
+Battle Value: 234
+
+    11
+
+
+    Seabuster
+
+Field Testing Summation: Prototype Mechbuster Refit                           FrontierTech is proud to offer adventure packages for this
+Producer/Site: Praxton Fusion Products, Praxton                         exciting platform.
+Supervising Technician: Amarante No
+Project Start Date: Circa 3060                                          Type: Seabuster
+Non-Production Equipment Analysis:                                      Technology Base: Inner Sphere (Experimental)
+                                                                        Tonnage: 50
+      Improved Heavy Gauss Rifle                                        Battle Value: 764
+
+Overview                                                                Equipment                    250 Fusion       Mass
+      "Ask any Mechbuster pilot about their bird, and they'll tell you  Engine:                            5           19
+                                                                                                           8
+it's a marvelous, responsive airframe, but getting in close with its          Safe Thrust:                 5            0
+Zeus-75 autocannon is more painful than the ending to Sonezaki                Maximum Thrust:             10            5
+Shinj. Give your pilots the edge they need for today's battlefield.     Structural Integrity:              2           2.5
+Upgrade to the Seabuster today!"                                        Heat Sinks:
+                                                                        Fuel: 320                         49
+      --Seabuster Advertising Campaign                                  Cockpit:                       Armor
+                                                                        Armor Factor (Heavy Ferro):     Value
+      Aerospace engineer Amarante No's proposal for a refit of
+the popular Mechbuster was not well received in the Draconis                  Nose                        19
+Combine, so she made her way to the Outworlds Alliance, where                 Wings                     10/10
+she wooed Praxton Fusion Products. PFP bankrolled the project in              Aft
+exchange for exclusive rights to supply the 250-rated fusion engine                                       10
+to any licensee of the design.
+                                                                        Weapons and Ammo Location Tonnage Heat SRV                            MRV  LRV  ERV
+      Ms. No set up shop in Praxton's warehouse facilities, and                                                                                22
+started the lengthy manual refit process. Her original design called    Improved Heavy Gauss Rifle Nose          20         2             22       22   --
+for a Heavy Gauss Rifle and one airframe was completed with that
+configuration. During live-fire tests the fighter suffered a critical   Ammo (iHeavy Gauss) 4        --          1
+failure of the main wing spar due to a fault in the recoil suppression
+system and it was destroyed in the subsequent crash. (The test          Recon Camera                 Nose        .5
+pilot ejected safely.)
+                                                                        Notes: Features Flotation Hull Chassis Modification; Features the following Design Quirks: Prototype, Hard to Pilot,
+      Completion of a second airframe was delayed for five years        Rumble Seat
+while Ms. No attempted to resolve the recoil problem. Ultimately,
+she negotiated a deal with Defiance Industries. In exchange for
+undisclosed concessions, Defiance provided test samples of an
+Improved Heavy Gauss Rifle. Its advanced recoil suppression
+system reduced the stress on the Mechbuster airframe and literally
+saved the project.
+
+      After several successful trials, five additional fighters were
+assembled on Praxton. In 3075, all six were subsequently adapted
+with flotation hulls at the request of a prospective client on an
+unidentified water-rich world. This adaptation proved so popular it
+became a permanent fixture, and resulted in the variant's new name.
+
+      In its present configuration, the Seabuster fills an interesting
+niche. While not as flexible as its STOL-based competitors, the
+Seabuster can operate out of any unimproved area with a sufficiently
+sized body of water eliminating the need for costly airfield
+construction. Additionally, few STOLs can match its firepower.
+
+      Ms. No is currently looking for prospective companies
+to assemble the refit or produce it from scratch. Although her
+licensing agreements with PFP and Defiance make this the most
+expensive Mechbuster variant to-date, she is confident that it will
+soon enter full-scale production.
+
+12
+
+
+TRB-XTS Thunderbird
+
+Field Testing Summation: Custom Thunderbird Refit                            Type: Thunderbird                                   Weapons and Ammo Location Tonnage Heat SRV    MRV  LRV  ERV
+Producer/Site: Rim Salvage / Gillfillan's Gold                               Technology Base: Inner Sphere (Experimental)                                                        
+Supervising Technician: Srikhar Swaminathan                                  Tonnage: 100                                        2 Centurion Weapon Systems Nose  10   8         9  --   --
+Project Start Date: 3073                                                     Battle Value: 2,494
+Non-Production Equipment Analysis:                                                                                               Large Pulse Laser  RW            7.5  9*  9    20  --   --
+                                                                                                                                                                                 9
+      Centurion Weapon System                                                                                                    with Insulator
+      Laser Insulators                                                                                                                                                          20
+                                                                                                                                 Rotary AC/5        RW            10   6   20       --   --
+Overview
+      [Editor's Note: The Thunderbird is a lie! Shortly before press time,   Equipment                                     Mass  Large Pulse Laser  LW            7.5  9*  9        --   --
+                                                                             Engine:                                        19
+we discovered incontrovertible evidence identifying Rim Salvage as a                                 300                         with Insulator
+Blakist shell corporation and this Thunderbird variant as one of their             Safe Thrust:        5                     9
+black projects. Based upon this information, we believe development is             Maximum Thrust:     8                     3   Rotary AC/5        LW            10   6   20       --   --
+actually taking place on Circinus, not Gillfillan's Gold, and have alerted   Structural Integrity:    10
+Able's Aces to the Blakist presence in their back yard. FrontierTech has     Heat Sinks:                                         Ammo (RAC) 80      --            4
+severed all contact with Rim Refit, and presents the following only to       Fuel: 400              19 [38]
+showcase the Blakist talent for misinformation.]                             Cockpit:                  5                         Notes: Against units susceptible to the Centurion, it has an aerospace range of Medium; against units
+                                                                                                                                 that are not susceptible it has an aerospace range of short. On a successful hit, the target immediately
+      Finding an aerospace fighter sporting experimental Star                Armor Factor (Ferro):  268                    15    rolls for shutdown as if its heat level were 14 points higher than it actually is. (see p. 127, Jihad Conspiracies:
+League lostech in the Rim Collection would raise curious eyebrows                                                                Interstellar Players 2);. *Laser Insulator reduces heat by 1 point; Features the following Design Quirk:
+for those not versed in the history of the region. In 3062, Able's                 Nose                                          Prototype, Rumble Seat
+Aces defended the Collection against Morrison's Extractors, a pirate               Wings
+band known to have stumbled upon a lostech cache.                                  Aft              Armor
+
+      Rim Salvage obtained a recovery contract for that campaign                                    Value
+and, during the process, uncovered information hidden aboard a
+wrecked Extractors BattleMech that pointed to another cache. It                                     96
+took ten years to raise the funds to launch an expedition, but in
+3072 they grounded on a lifeless planet in an unnamed system,                                       64/64
+where they discovered a SLDF aerospace testing facility.
+                                                                                                    44
+      Selling four of the six fighters they recovered from the site
+more than paid for the expedition and left Rim Salvage with two
+experimental Thunderbird chassis, equipped with the quixotic
+Centurion Weapon System. A failed SLDF project, the Centurion
+system was theoretically capable of remotely forcing target units to
+shutdown without inflicting any damage whatsoever. The system
+was apparently scrapped as unreliable and overcomplicated, but
+all four of the Centurions recovered by Rim Salvage are in working
+condition and their capabilities are impressive--when they work.
+
+      Rim chose to refit the Thunderbirds with these weapons, rather
+than restore the venerable fighters to their original configurations.
+Their variant stripped the SLDF secondary weapons and replaced
+them with paired pulse lasers and rotary autocannons. The
+combination creates a devastating medium-range dogfighter. Lostech
+laser insulators and nineteen freezers give the fighter sufficient heat
+dissipation for sustained fire, should the Centurions fail to do their job.
+
+      Neither airframe is available for sale or test flight, as Rim
+considers them too precious to lose in an accident. However, these
+impressive examples of lost technology mated with new tech are
+behind Rim's latest effort to raise funds for another expedition--
+this time in pursuit of additional SLDF proving grounds in the
+Periphery they may have located deeper in the Periphery.
+
+    13
+
+
+    Vengeance-Class Pocket WarShip Prototype
+
+Field Testing Summation: Customized Vengeance-Class Refit                      Vengeance-Class PWS Prototype MCS Danai Centrella       Life Boats: 0
+Producer/Site: Ebon Magistrate / Classified                                    Type: Military Aerodyne                                 Escape Pods: 33
+Supervising Technician: Unknown                                                Use: Pocket WarShip                                     Crew: 7 officers, 7 enlisted/non-rated, 20 gunners, , 6 NCSS crew, 51 bay
+Project Start Date: Unknown                                                    Tech: Inner Sphere (Experimental)                       personnel, 112 marines
+Non-Production Equipment Analysis:                                             Introduced: 3080
+                                                                               Mass: 11,400 tons                                       Notes: Equipped with 76 tons of Heavy Ferro-Aluminum armor and a
+      Piranha Sub-Capital Missile Launchers                                    Battle Value: 19,450                                    Small Naval Comm-Scanner (100 tons); Features the following Design
+      Enhanced LRM 20s                                                                                                                 Quirks: Prototype, Unstreamlined
+
+Overview                                                                       Dimensions                                              Weapons:Capital Attack Values (Standard)
+      The Taurian News Service called the MCS Danai Centrella the "New               Length: 234 meters
+                                                                                     Width: 96 meters                                  Arc (Heat) Type Heat Short Medium          Long     Extreme  Class
+Vandenberg White Wings of our generation". While that may be hyperbole,              Height: 20 meters                                                                           12 (120)      --
+the heavily customized DropShip is an enigma that no credible theory has                                                               Nose (74 Heat)                                          --   Capital
+yet explained. Officially, she was overhauled under direction of the Ebon      Fuel: 600 tons (18,000 points)                                                                     6 (64)       --   Missile
+Magistrate at a classified location in the Magistracy of Canopus. Based upon   Tons/Burn Day: 1.84                                     4 Piranha Launchers 36 12 (120) 12 (120)   3 (32)       --   LRM
+her arsenal of Piranha missiles, many have speculated the Blakists started     Safe Thrust: 4
+her refit during their occupation and later abandoned her. Even if these       Maximum Thrust: 6                                       (60 Missiles)                                --         --   LRM
+origins are true, however, they fail to explain how the Ebon Magistrate could  Heat Sinks: 148 (296)                                                                                           --
+have completed the work, as the only capable facilities in the Magistracy      Structural Integrity: 17                                4 LRM 20         24 6 (64) 6 (64)          6 (60)       --   Point
+were lost over a century ago.                                                                                                                                                     6 (64)       --   Defense
+                                                                               Armor:                                                  + Artemis IV (96 rounds)                   3 (32)       --
+      Built upon an obsolete Kallon Industries Vengeance hull, the Centrella         Nose: 400                                                                                                      Capital
+resembles her peers well enough to pass for them in casual observation,              Wings: 300                                        2 Enhanced LRM 20 12 3 (32) 3 (32)           --         --   Missile
+but a closer inspection reveals significant changes from the standard                Aft: 198                                                                                       --         --   LRM
+design. The DropShip sacrifices roughly half of her fighter complement                                                                 + Artemis IV (48 rounds)                                --
+to mount an impressive array of Piranha, LRM, and Enhanced LRM missile         Cargo:                                                                                             3 (32)       --   LRM
+launchers. Piranha launchers and ammunition consume the uppermost                    Bay 1: Fighters (18)                              2 AMS            2        --  --           2 (16)
+decks along with the top half of the port and starboard hangars, and the             Bay 2: Small Craft (3)                                                                                         Pulse
+LRMs all make use of Artemis IV fire control systems for improved damage             Bay 3: Foot Infantry Transport Bays (4)           (60 rounds)                                  --              Laser
+potential. Meanwhile, improved armor provides twice the protection of the            Bay 4: Cargo (376 Tons)                                                                        --              Point
+obsolete Vengeance-class, but the structural reinforcements necessary to                                                               RW/LW (68 Heat)                                              Defense
+support all of this even intrudes into the remaining hangars, complicating
+launch and recovery operations.                                                                                                        2 Piranha Launchers 18 6 (60) 6 (60)                         LRM
+
+      A product of naval strategies developed during the Jihad, the Danai                                                              (30 Missiles)                                                LRM
+Centrella features a robust point defense system and bunk space for over a
+hundred zero-gee trained marines--enough troops to repel simultaneous                                                                  4 LRM 20         24 6 (64) 6 (64)                            Laser
+boarding attempts from two Battle Taxis. Upgraded heat sinks, combined                                                                                                                              Point
+with ample ammunition for the main launchers, permit sustained use of                                                                  + Artemis IV(96 rounds)                                      Defense
+aggressive firing solutions. The inclusion of a Naval Comm-Scanner suite
+further enhances the Centrella's multi-role capabilities, and additional                                                               2 Enhanced LRM 20 12 3 (32) 3 (32)
+cargo and fuel capacity allow for extended operations.
+                                                                                                                                       + Artemis IV (48 rounds)
+      The refit has received mixed reviews. Critics have focused on the
+reduction in fighter capacity and the Piranhas' vulnerability to point                                                                 2 Medium X-Pulse 12 1 (12) --
+defense systems as critical flaws in the design. Proponents contend the
+added versatility is an acceptable trade.                                                                                              Lasers
+
+      The Centrella will be touring the Magistracy this year and FrontierTech                                                          2 AMS            2        --  --
+is pleased to announce that we have secured permission for a limited
+number of observers to accompany her. While we cannot guarantee                                                               4 Doors  (60 rounds)
+combat, the present state of the Periphery certainly raises the possibility.                                                  2 Doors
+Contact your account executive now for reservations!                                                                          1 Door   Aft (40 Heat)
+                                                                                                                              1 Door
+                                                                                                                                       2 LRM 20         12 3 (32) 3 (32)
+
+                                                                                                                                       + Artemis IV (48 rounds)
+
+                                                                                                                                       1 Enhanced LRM 20 6 2 (16) 2 (16)
+
+                                                                                                                                       + Artemis IV (24 rounds)
+
+                                                                                                                                       4 ER Medium Lasers 20 2 (20) 2 (20)
+
+                                                                                                                                       2 AMS            2        --  --
+
+                                                                                                                                       (60 rounds)
+
+14
+
+
+    Ailette Rescue PA(L)
+
+Field Testing Summation: Prototype Ailette Refit                       Type: Ailette Rescue PA(L)
+Producer/Site: Taurus Territorial Industries / Sterope                 Manufacturer: Taurus Territorial Industries
+Supervising Technician: Mike Peterson
+Project Start Date: 3076                                                     Primary Factory: Taurus
+Non-Production Equipment Analysis:                                     Equipment Rating: E/X-X-F/C
+
+      Battle Armor Mechanical Jump Booster                             Tech Base: Inner Sphere (Experimental)
+                                                                       Chassis Type: Humanoid
+Overview                                                               Weight Class: PA(L)
+      The Ailette engineering exoskeleton is a common sight in the     Maximum Weight: 400 kg
+                                                                       Battle Value: 5
+Taurian Concordat. TTI licensed the Ailette from Federated Boeing      Swarm/Leg Attack/Mechanized/AP: No/No/No/Yes
+in 3069, after a Blakist assault destroyed the Galax shipyards, and    Notes: May not attempt Anti-Mech Swarm and Leg Attacks in
+has been producing it non-stop since then.                             the same turn as it uses Jump MP; Features the following Design
+                                                                       Quirks: Prototype, Easy to Pilot.
+      In 3073, Lance Sergeant Julia Wilson was killed during a
+high-profile training accident. The accident investigation board       Equipment                                    Slots Mass
+identified two primary causes for her death: First, that Search and    Chassis:                                             80 kg
+Rescue (SAR) lacked the appropriate equipment to extract her           Motive System:
+from her damaged Seydiltz fighter; and second, a faulty directional                               2                 0 kg
+thruster in two of the SAR exoskeletons delayed response time.               Ground MP:
+Public backlash was brutal, and ultimately led to a review of all            Jump MP:             1                 0 kg
+Taurian SAR protocols. The review took two years to complete, and      Manipulators:
+agreed with the previous finding regarding extraction equipment.             Right Arm:           Armored Glove     0 kg
+(The second finding was not substantiated.)                                  Left Arm:             Salvage Arm      30 kg
+                                                                       Armor:                        Standard       50 kg
+      Anticipating the need, TTI started work on a new rescue suit     Armor Value:               1 + 1 (Trooper)
+based on the Ailette engineering exoskeleton even before the
+investigations were concluded. The result entered production           Weapons and Equipment      Location             Slots    Mass
+in 3074, and continues to earn excellent marks in service and          Improved Sensors               RA            (Capacity)  65 kg
+performance from the Concordat government. The version                 Space Ops Adaptation Gear    Body                        100 kg
+demonstrated for FrontierTech (and documented below) is an             Extended Life Support        Body                 1      25 kg
+experimental upgrade featuring a battle armor mechanical jump          Mechanical Jump Booster        --                 1      50 kg
+booster. The BAMJB is a miniaturized version of the system found                                                         1
+on some prototype 'Mechs today. Using a combination of high-                                                             --
+strength myomer and other specialized components, the BAMJB
+generates propulsion without the need for reaction mass or other
+fuel sources. This is an unusual choice for search and rescue, as
+BAMJB cannot be steered once engaged. TTI demonstrated the
+system functions faster than jump jets and other motive systems,
+and can be triggered where jump jets would inflict unacceptable
+damage. Still, extreme care must be taken with the system as a
+trajectory error could send an inexperienced operator careening
+off into space. TTI plans to provide extensive training opportunities
+should the new suit design enter mainstream production. In
+addition, this suit also features a versatile salvage arm to aid in
+difficult extraction scenarios and an impressive improved sensor
+array to meet SAR needs in a variety of conditions.
+
+      Investors should contact their account manager for additional
+information before 1 May.
+
+15
+
+
+                                                                                 O     (9)                (9)       (9)       O
+                                                                                 O     OO                          OO         O
+                                                                                O      OO             O            OO          O
+                                                                                O      O             OO                        O
+                                                                               O       OO          OOO                  O
+                                                                               O       OO          OOO             OO           O
+                                                                              O                   OOOOO            OO           O
+                                                                              O                                                  O
+Anubis ABS-3MC                                                                                                                   O
+
+                                  30                                                                    O
+
+8                                 Inner Sphere
+
+12                                (Experimental)
+
+0 Era: Jihad
+
+                                                                                           O O OOOOO O O
+
+1 Angel ECM Suite  CT    [E]                  6                                         OO                         OO
+1 Enhanced LRM 5   RT 2 1/Msl 3 7       14 21
+1 Enhanced LRM 5         [M,C,S]        14 21
+1 ER Medium Laser                       8 12                            (8)                                                   (8)
+1 ER Medium Laser  LT 2 1/Msl 3 7       8 12
+                               [M,C,S]                                                 OO         (11) O O
+
+                   RA 5 5 [DE]    4
+                   LA 5 5 [DE]    4
+
+                                                                                       OO                          OO
+
+                                                                        (12)        OO                    (4) O O (12)
+                                                                                                        O OO
+                                                                                   OO
+
+                                                                                        OOO       OO               OOO
+
+                         1,074
+
+                                                                              (3)                       O                     (3)
+
+     Shoulder                     Life Support      Shoulder                        O  (7)          O    OO              (7)
+     Upper Arm Actuator           Sensors           Upper Arm Actuator             O               OO    O
+     Lower Arm Actuator           Cockpit           Lower Arm Actuator             O     OO       OOO    OO        O
+     Hand Actuator                Roll Again        Hand Actuator                 O      O          O              O
+     ER Medium Laser              Sensors           ER Medium Laser                               OO    O           O
+     Endo Steel                   Life Support      Endo Steel          (5) O                 O     O    O          O
+     Endo Steel                                                                               O   OOO
+     Endo Steel                   XL Fusion Engine  Endo Steel               (7)                         O           O (5)
+     Endo Steel                   XL Fusion Engine  Endo Steel                                 O  (10)    O
+     Stealth                      XL Fusion Engine  Endo Steel                                O             O         (7)
+     Stealth                      Gyro              Stealth
+     Roll Again                   Gyro              Stealth                                  O               O
+                                  Gyro              Roll Again                              O                 O
+     XL Fusion Engine                                                                      O                   O
+     XL Fusion Engine             Gyro              XL Fusion Engine                      O
+     XL Fusion Engine             XL Fusion Engine  XL Fusion Engine                     O                      O
+     Double Heat Sink             XL Fusion Engine  XL Fusion Engine                    O
+     Double Heat Sink             XL Fusion Engine  Enhanced LRM 5                     O
+     Double Heat Sink             Angel ECM Suite   Enhanced LRM 5
+     Enhanced LRM 5               Angel ECM Suite   Endo Steel
+     Enhanced LRM 5
+     Ammo (NLRM 5) 24                               Endo Steel                                                     10 (20)
+     Endo Steel                                     Endo Steel                                                     Double
+     Stealth                                        Endo Steel
+     Stealth                                        Endo Steel                                                     O
+                                                    Stealth                                                        O
+     Hip                                            Stealth                                                        O
+     Upper Leg Actuator                                                                                            O
+     Lower Leg Actuator                             Hip                                                            O
+     Foot Actuator                                  Upper Leg Actuator                                             O
+     Stealth                                        Lower Leg Actuator                                             O
+     Stealth                                        Foot Actuator                                                  O
+                                                    Stealth                                                        O
+2011                                                Stealth                                                        O
+
+
+                                                                                                    OOOO
+                                                                                                    OOOO
+                                                                                                    OOO                               (9)
+
+                                                                                                                   (19)                           (19)
+
+Trebuchet TBT-XK7                                                                                     OO           OO                  O          OO       OO
+                                                                                                     OO            OO                 OO          OO       OO
+           4 [5]                                                                                     OO            OO               OOO           OO        OO
+           6 [8]                                                                                    OO             OO               OOO           OO        OO
+           4 Era:                                                                                   OO             OO              OOOOO          OO
+                                                                                                                                   OO OO                     OO
+                                                50                                                                                     O
+
+                                               Inner Sphere                                         OO                             OO OO                      OO
+
+                                            (Experimental)                                          OO             OOOO                O      OOOO            OO
+                                                Jihad                                               OO             OOOOO           OO OO      OOOOO           OO
+                                                                                                                                   OOOOO
+1 Modular Armor       CT    [E]             2 46                                                                           OO                 OO
+1 Medium Pulse Laser  RT 4 6 [P]            3 69                                                                          OO          (24)     OO
+1 Modular Armor       RT    [E]             3 57                                                                        OO                      OO
+1 Streak SRM 6        RT 4 2/Msl                                                                        (16)           OO                (7)
+1 ER Flamer                 [M,C]           4 8 12                                                  (24)              OO             OOO         O O (16)
+1 Modular Armor                             3 69                                                                     OO                           OO
+1 Chain Whip          LT 4 2                                                                                        OO                              OO
+1 ER Medium Laser                [DE,H,AI]                                                                        OO
+1 Small Shield                                                                                                   OO                                  OO
+1 Streak SRM 6        LT    [E]                                                                                 OO                                    OO
+                      RA    3                                                                                  OO                                      OO
+                      LA 5 5 [DE]                                                                             OO
+                      LA    3                                                                                                                           O O (24)
+                      LA 4 2/Msl                                                                                                                          OO
+                            [M,C]                                                                                                                          OO
+
+                                                                                                                                O             O
+
+                                                                                                                   OOO O O O OOO
+
+                            1,559
+
+                                                                                                    (5)                            OOO                        (5)
+
+Shoulder                                    Life Support                Shoulder                                O  (12)           O     OO              (12)
+Upper Arm Actuator                          Sensors                     Upper Arm Actuator                      O                OO     OO
+Lower Arm Actuator                          Cockpit                     Lower Arm Actuator                     O     OO         OOO               O
+Hand Actuator                               Endo Steel                  Hand Actuator                          O     OO         OOO        OO     O
+Streak SRM 6                                Sensors                     Chain Whip                             O                OOO     OO        O
+Streak SRM 6                                Life Support                Chain Whip                            O         OO        O    O           O
+                                                                                                              O         OO      OOO    O           O
+ER Medium Laser                             XL Fusion Engine            Endo Steel                                              OOO                O
+Small Shield                                XL Fusion Engine            Endo Steel                  (8) O                  O          O
+Small Shield                                XL Fusion Engine            Endo Steel                                         O    (16)       O        O
+Small Shield                                Gyro                        Endo Steel                       (12)
+Endo Steel                                  Gyro                        Endo Steel                                           O           O          O (8)
+Endo Steel                                  Gyro                        Endo Steel                                      O                O
+                                                                                                                         O                O          (12)
+XL Fusion Engine                            Gyro                        XL Fusion Engine                                O                 O
+XL Fusion Engine                            XL Fusion Engine            XL Fusion Engine                                O
+XL Fusion Engine                            XL Fusion Engine            XL Fusion Engine                               O                   O
+ER Flamer                                   XL Fusion Engine            Streak SRM 6                                   O                    O
+Ammo (Streak SRM 6) 15                      Jump Jet                    Streak SRM 6                                  O                     O
+Modular Armor [OOOOOOOOOO]                  Modular Armor [OOOOOOOOOO]  Medium Pulse Laser                           O                       O
+                                                                                                                     O
+Endo Steel                                                              Modular Armor [OOOOOOOOOO]                  O                         O
+Endo Steel                                                              Endo Steel                                  O                         O
+Endo Steel                                                              Endo Steel                                 O                           O
+Triple-Strength Myomer                                                  Triple-Strength Myomer                     O                           O
+Triple-Strength Myomer                                                  Triple-Strength Myomer
+Triple-Strength Myomer                                                  Triple-Strength Myomer                                                    10 (20)
+                                                                                                                                                  Double
+     Hip                                                                Hip
+     Upper Leg Actuator                                                 Upper Leg Actuator                                                        O
+     Lower Leg Actuator                                                 Lower Leg Actuator                                                        O
+     Foot Actuator                                                      Foot Actuator                                                             O
+     Jump Jet                                                           Jump Jet                                                                  O
+     Jump Jet                                                           Jump Jet                                                                  O
+                                                                                                                                                  O
+2011                                                                                                                                              O
+                                                                                                                                                  O
+                                                                                                                                                  O
+                                                                                                                                                  O
+
+
+                                                                                                                         (9)
+
+                                                                                                     (32)                            (32)
+
+Atlas Jurn AS7-00                         100                                          OOO           OOOOO             O        OOOOO       OO O
+                                                                                       OOO           OOOOO            OO        OOOOO       OO O
+           3                             Inner Sphere                                  OOO                          OOO         OO          OO O
+           5                                                                          OOO                   OO      OOO         OOOOO        OO O
+           0 Era:                     (Experimental)                                  O OO           OOOOO         OOOOO        OO           OO O
+                                          Jihad                                         O                          OOOOO       OO
+                                                                                     OO O                   OO     OOOOO       OO               O
+                                                                                     OO O                    OO    OOOOO       OO            OOO
+                                                                                     OOO                     OO    OOOOO       OOOO           OOO
+                                                                                    OOO                       OO   OOOOO       OOO            OOO
+                                                                                    OOO                 OOOO       OOOOO                       OO O
+                                                                                    OOO                 OOO        OOOOO
+                                                                                                                   OOOOO                       OO O
+                                                                                                                   OO                          OO O
+
+1 Beagle Active Probe CT      [E]              4                                                           OOO        (47)     OOO
+1 HVAC/10         RT 7 10             6  12 20
+                              [DB]       13 15                                                            OOO            (14)   OOO
+                                         12 18                                          (34)             OO O                    O OO               (34)
+1 Snub-Nose PPC   RT 10 10/8/5        9  12 18                                      (41)                OO O         OOO          O OO                 (41)
+                              [DE,V]     12 18                                                         OO O
+                                                                                                      OO                           O OO
+1 Thunderbolt 15  LT 7 15[M] 5 6                                                                        O                           OO
+1 Light PPC       RA 5 5 [DE] 3 6                                                                    OO
+1 Light PPC       LA 5 5 [DE] 3 6                                                                      O                               O
+1 Remote Sensor Dispenser RL  [E]                                                                   OO                               OO
+1 Remote Sensor Dispenser LL  [E]                                                                     O                               OO O
+                                                                                                   OO
+                                                                                                  O OO                                 OO O
+                                                                                                 O OO                                   OO O
+                                                                                                O OO                                     OOO
+                                                                                               OOO
+                                                                                                                                          OOO
+                                                                                              OOO                                          O OO
+
+                                                                                                                                            O OO
+
+                                                                                                     OOO O         OO          O OOO
+                                                                                                                     O
+                              2,052                                                                  OO O                      O OO
+                                                                                                     OOO           OO              OOO
+                                                                                                                     O
+
+                                                                                                                   OO
+
+                                                                                          (10)                     OOO                              (10)
+
+     Shoulder                         Life Support         Shoulder                 (17)          O    (21)          O     OOO       O      (21)
+     Upper Arm Actuator               Sensors              Upper Arm Actuator                   O                   OO     OOO        O       (17)
+     Lower Arm Actuator               O Command Console    Lower Arm Actuator                            OOO       OOO     OOO
+     Hand Actuator                    O Command Console    Hand Actuator                          O      OOO       OOO     OOO       O
+     Double Heat Sink                 Sensors              Double Heat Sink                     O        OOO       OOO     O           O
+     Double Heat Sink                 Life Support         Double Heat Sink                              OOO       OOO     O
+     Double Heat Sink                                                                            O                 OOO    O          O
+     Double Heat Sink                 XL Fusion Engine     Double Heat Sink                    O              O    OOO    O            O
+     Double Heat Sink                 XL Fusion Engine     Double Heat Sink                                   O    OOO   O
+     Double Heat Sink                 XL Fusion Engine     Double Heat Sink                      O             O   OOO   OO           O
+     Light PPC                        Gyro                 Double Heat Sink                    O               O   OOO     OO           O
+     Light PPC                        Gyro                 Light PPC                                               OOO    OO
+                                      Gyro                 Light PPC                             O              O    O     OO         O
+     XL Fusion Engine                                                                          O              OO            OO          O
+     XL Fusion Engine                 Gyro                 XL Fusion Engine                                OO      (31)     OO
+     XL Fusion Engine                 XL Fusion Engine     XL Fusion Engine                     O          OO                         O
+     Thunderbolt 15                   XL Fusion Engine     XL Fusion Engine                   O           OO                 OO         O
+     Thunderbolt 15                   XL Fusion Engine     HVAC/10                                        OO                  OO
+     Thunderbolt 15                   Beagle Active Probe  HVAC/10                              O        OO                    OO      O
+     Ammo (Thunderbolt 15) 4          Beagle Active Probe  HVAC/10                            O         OO                               O
+     Ammo (Thunderbolt 15) 4                                                                           OO                      OO
+     Ammo (HVAC/10) 8                                      HVAC/10                              O      OO                       OO     O
+     Ammo (HVAC/10) 8                                      HVAC/10                            O       OO                         OO      O
+     CASE II                                               HVAC/10                                   OO                           O
+     Roll Again                                            Snub-Nose PPC                       O     OO                                O
+                                                           Snub-Nose PPC                              O
+     Hip                                                   Roll Again                     (21)                                       (21)
+     Upper Leg Actuator
+     Lower Leg Actuator                                    Hip                                                                 16 (32)
+     Foot Actuator                                         Upper Leg Actuator                                                  Double
+     Remote Sensor Dispenser                               Lower Leg Actuator
+     Roll Again                                            Foot Actuator                                                       OO
+                                                           Remote Sensor Dispenser                                             OO
+2011                                                       Roll Again                                                          OO
+                                                                                                                               OO
+                                                                                                                               OO
+                                                                                                                               OO
+                                                                                                                               O
+                                                                                                                               O
+                                                                                                                               O
+                                                                                                                               O
+
+
+                                                                                                                  (9)
+
+                                                                                           (14)                            (14)
+
+                                (Industrial)                                   OO          OO                O             OO    OO
+                                                                               OO          OO               OO             OO    OO
+Dig Lord RCL-Z1 Armed Mining 'Mech                                            OO           OO             OOO              OO     OO
+                                                                              OO           OO             OOO              OO     OO
+                                                                             OO                          OOOOO
+                                   65                                        OO                                                    OO
+                                                                            OO                               O                     OO
+                                                                            OO                                                      OO
+3                                  Inner Sphere                                                          OO OO                      OO
+
+5                                  (Experimental)                                          OOO                 O       OOO
+
+0 Era: Jihad                                                                               OOO                         OOO
+
+                                                                                               O O OOOOO O O
+
+1 MML 5              RT 3 [M,S,C]                                                              OO                      OO
+     LRM
+     SRM                   1/Msl 6 7          14 21                                        OO                              OO
+                           2/Msl   3          69
+1 Heavy Rifle        LT 4 9 2 6               12 18                         (16)                                                       (16)
+1 Shoulder Turret
+1 AES                      [DB,S]                                                          OO            (16)
+1 Medium Vibroblade                                                                                                     OO
+                     LT    [E]
+                     RA    [E]
+                     RA 5 10                                                               OO                              OO
+
+                                                                                           OO                                 OO
+                                                                            (16)                               (5) O O (16)
+
+                                                                                          OO
+
+                                                                                  OO                     OO                      OO
+
+                                                                                           OOO                 O           OOO
+
+                           698
+
+                                                                            (3)                          OO                            (3)
+
+     Shoulder                      Life Support        Shoulder                         O    (15)          O     OOO             (15)
+     Upper Arm Actuator            Sensors             Upper Arm Actuator               O                 OO     OO
+     Lower Arm Actuator            Industrial Cockpit  Lower Arm Actuator               O      OOO                         O
+     Hand Actuator                 Roll Again          Hand Actuator                   O       OO        OOO        OO     O
+     Roll Again                    Sensors             AES                             O                 OOO     OO        O
+     Roll Again                    Life Support        AES                             O         OO      OOO     O         O
+     Roll Again                                                                       O        OO        OOO     O          O
+     Roll Again                    Fuel Cell Engine    AES                            O                  OOO                O
+     Roll Again                    Fuel Cell Engine    Medium Vibroblade              O             O    OOO    O           O
+     Roll Again                    Fuel Cell Engine    Medium Vibroblade                            O    OOO   O
+     Roll Again                    Gyro                Roll Again           (10) O                                          O
+     Roll Again                    Gyro                Roll Again                                    O   (21)    O           O
+                                   Gyro                Roll Again                (15)                 O             O
+     Heavy Rifle (T)                                                                                O                        O (10)
+     Heavy Rifle (T)               Gyro                MML 5                                     O              OO
+     Heavy Rifle (T)               Fuel Cell Engine    MML 5                                     OO              OO           (15)
+     Shoulder Turret               Fuel Cell Engine    MML 5                                    OO                OO
+     Ammo (Heavy Rifle) 6          Fuel Cell Engine    Ammo (MML 5/LRM) 24                     OO
+     Ammo (Heavy Rifle) 6          Roll Again          Ammo (MML 5/SRM) 20                    OO                   OO
+     Roll Again                    Roll Again          Roll Again                            OO                      OO
+     Roll Again                                                                             OO                        OO
+     Roll Again                                        Roll Again                          OO
+     Roll Again                                        Roll Again                           O                          OO
+     Roll Again                                        Roll Again                                                       O
+     Roll Again                                        Roll Again
+                                                       Roll Again                                                      7 (7)
+     Hip                                               Roll Again                                                      Single
+     Upper Leg Actuator
+     Lower Leg Actuator                                Hip                                                             O
+     Foot Actuator                                     Upper Leg Actuator                                              O
+     Roll Again                                        Lower Leg Actuator                                              O
+     Roll Again                                        Foot Actuator                                                   O
+                                                       Roll Again                                                      O
+2011                                                   Roll Again                                                      O
+                                                                                                                       O
+
+
+                                                                       (40)
+
+                                                               O OOOOO             O
+                                                                  OO O O O O OOO
+                                                                O OOOO          O
+                                                                       OOOOO
+Saladin Ifrit                                                  O O OOOO O
+                                                                    O  OOO O
+                                      35                       OO      OOO O O
+                                                                  O    OOO      O
+      9                               Inner Sphere          O O OO O O O
+      14
+                                      (Experimental)              OO         OO
+         Hover
+                      Era:            Jihad                 OO                OO
+                                                            OO                OO
+      Fusion Engine                                   (30)  O                        O
+                                                                 O                O
+                                                            O                          O
+                                                                O                 O
+                                                               O                  O
+
+9 Jump Jet            BD [E]                                OO                       OO
+1 Targeting Computer  BD [E]
+1 Snub-Nose PPC       FR 10/8/5       9 13 15                                             (30)
+
+                             [DE,V]
+
+                                                            OO                OO
+                                                              O                    O
+                                                              O                    O
+
+                                                            OO                OO
+                                                                  O             O
+                                                                                     O
+                                                             O
+
+                                                               OO O OO O O
+                                                                 O O OO O O
+
+                                                               O O OO O O
+
+                                                                       (19)
+
+                                 955
+2011
+
+2011
+
+
+                                                                                 Stealth
+
+                                                                                  (31)
+
+                                                                     O OO O O O                      O
+                                                                        O O O O OO
+                                                                                 OO O
+                                                                        O OO O O O
+Danai Arrow                                                                      O O OO
+                                                                                 OO
+                                                                           O                   O
+                                           45                              O OO O O
+                                                                        O              OO         O
+      4                                    Inner Sphere                          OO
+      6                                                                 O                         O
+                                           (Experimental)                     O             O
+         Wheeled
+                                   Era:    Jihad                  O        O  O             O  O        O
+
+      Fusion Engine                                         (19)     O                               O
+
+                                                                                 (27)
+
+                                                                  OO                                 O  O
+
+1 Guardian ECM Suite  BD [E]                             6           O                               O
+1 Arrow IV                                 1 28
+                      FR 20                                                        OO O O                  (19)
+4 MagShot                   [AE,S,F]       3 69                                  OOOOOOOOO
+                                                                                 OO O O O
+                      T            2                                             OOOOO
+                                   [DB,X]                                                              O
+                                                                  O                OOOO           O
+                                                                       O
+                                                                                                    O
+                                                                    O                               O
+                                                                    O                             O
+
+                                                                        O
+
+                                                                      OOOOOO
+                                                                           OOOOO
+
+                                                                        OOOOO
+
+Ammo: (Magshot) 50, (Arrow IV) 10                                                (16)
+                 2011
+                                   855
+
+2011
+
+
+                                                                                (50)
+
+                                                                          O OOO O OO O O O
+                                                                              O OO O OO O O
+                                                                          O O O OO O OO O
+                                                                             O O OO O O O O
+Patton-SB                                                                 OO    O OO O OO O O
+                                                                            O   OO O O     O
+           4                                                              O O O OO O O O
+           6 [8]                                      65                  O O O O OO O O O
+                                                                             O O O O OO O O O O
+              Tracked Era:                            Inner Sphere        OOO              OOO
+           XL Fusion Engine                       (Experimental)          OOO            OOO
+                                                                            OO             OO
+                                                      Jihad               O                       O
+
+                                                                    (44)  OOO (50)             O
+                                                                                             OO
+                                                                          O                   O
+                                                                          OO                 OO
+                                                                          O                   O
+2 ER Medium Laser            T 5 [DE]             4  8 12                 O                   O
+1 LRM 5                                              14 21
+                             T 1/Msl 6 7                                  O                   O      (44)
+1 Silver Bullet Gauss Rifle        [M,C,S]           15 22                O     OOOOOOO       O
+
+                             T        15 2 7                              O O OOOOOOOOO O O
+                                      [DB,C,F,X]
+                                                                                OOOOOOOOO
+                                                                          OO                 OO
+Chassis Modifications: Environmental Sealing                              OO    OOOOOOOO O O
+                                                                                OOOOOOOOO    OO
+                                                                          OO    OOOOOOOO       O
+                                                                            O                OO
+                                                                          OO
+
+                                                                             OOOO OOOO OOO OOO
+                                                                             O OOOO OOO OOOO O
+                                                                             OOO OOO OOOO OOO
+
+Ammo: (LRM 5) 24, (Silver Bullet) 24                                            (40)
+                 2011
+                                      1,468
+
+2011
+
+
+                                                                7
+                                                                                  (35)
+
+                                                                   OO O OO
+                                                                   O OO O O
+                                                                    OO O O O
+                                                                    O O OO O
+                                                                    O OO O O
+                                                                    O O O OO
+                                                          (26)  O      O OO O O
+Dreadnought Mk II Tractor                                 (26)   O                        OO
+                                                                O                             O
+                                                                OO                            OO
+                                         200                    OO                            OO
+
+      3                                  Inner Sphere           OO                            OO
+      5
+                                         (Experimental)         OO                            OO
+         Tracked
+                         Era:            Jihad                  OO                            OO
+                                                                OO                           OO
+                                                                OO                           OO
+      Fusion Engine                                             OO                            OO
+
+                                                                OOO                          OOO     (26)
+                                                                OO                            OO     (26)
+                                                                OO     OO O O O               OO
+                                                                OOO OOOO OOO
+1 Advanced Fire Control  BD [E]                                 OO OOOO                       OO
+1 Field Kitchen          BD [E]                                 O O O O O O OO O O
+3 Machine Gun            FRRS 2              1     23                  OOOOO
+                                             1     23           O O O O O OO O O O O
+1 Machine Gun Array             [DB,AI]                         O OO O O O O O O O
+3 Machine Gun                            10 12     22 38        OO                            OO
+                         FRRS [T]        3 10      20 35        OO                            OO
+1 Machine Gun Array      FRLS 2                                 OOO                          OOO
+1 Lift Hoist                                                    OO                            OO
+2 ExtendedLRM 5                 [DB,AI]                         OO                            OO
+                                                                OO O                          OO
+2 HVAC/2                 FRLS [T]                               OO                                O
+                         RR [E]                                                           O
+                         T 1/Msl                                    O  OO                  O
+
+                                [M,C,S]
+
+                         T 2 [DB]
+
+  Chassis Modifications: Tractor                                O      OO                 OO
+                                                                   OO    O                OO
+Cargo:                                                              OO     OO                    O
+Battle Armor Bay - 10 squads (2 doors)                              O  OO                  O
+Cargo Space - 4 tons (1 door)
+Steerage Quarters - 3                                                               (26)
+Ammo: (ELRM 5) 90, (Machine Gun) 200, (HVAC/2) 90               (35)
+
+                         1.057
+
+2011
+
+2011
+
+
+                                                                     BAR: 7              (20)
+
+                                                                              O OOO O O OO             O
+                                                                                      O  O
+                                                                                 O OO O O O         O
+Dreadnought Mk II Trailer 1                                                      OO O O O         O
+
+                                                     50                       OO O O O              O
+                                                                                                    O
+0                                                    Inner Sphere
+0                                                                                                      O
+                                                     (Experimental)           O       O        O       O
+   Tracked                                                                                        O
+None                                     Era:        Jihad                         O                    O
+
+                                                                     (20)  O  O                            O
+                                                                                                     O
+                                                                                 O (20)              O
+                                                                                 O
+
+1 Advanced Fire Control         BD [E]                                     O                      O
+1 HVAC/2                        T 2 [DB] 3 10
+1 MML 5                         T [M,S,C]                   20 35            O          OO O       O          (20)
+                                                            14 21            O        O O OO        O
+     LRM                               1/Msl 6 7            69               O                      O
+     SRM                               2/Msl 3                                          O OO      O
+     w/Artemis IV FCS                                                          O        OO OO
+                                                                           O            OO O           O
+Cargo Space - 20 tons                                                                   OO O      O
+Chassis Modifications: Tractor, Trailer                                         O
+
+                                                                              OO OO OO O
+                                                                              O OO O OO O
+
+                                                                                O OO OO O
+
+Ammo: (MML 5 SRM Artemis) 20, (HVAC/2) 30                                                (20)
+         (MML 5 LRM Artemis) 24
+
+                                                273
+
+                 2011
+
+                                                                     BAR: 7              (20)
+
+                                                                              O OOO O O OO             O
+                                                                                      O  O
+                                                                                 O OO O O O         O
+DREADNOUGHT MK II TRAILER 2                                                      OO O O O         O
+
+                                                     50                       OO O O O              O
+                                                                                                    O
+0                                                    Inner Sphere
+0                                                                                                      O
+                                                     (Experimental)           O       O        O       O
+   Tracked                                                                                        O
+None                                     Era:        Jihad                    O    O                    O
+
+                                                                     (20)  O                               O
+                                                                                                     O
+                                                                                 O (20)              O
+                                                                                 O
+
+1 Advanced Fire Control         BD [E]                                     O                      O
+1 ExtendedLRM 10
+                                T 1/Msl 10 12               22 38            O                     O          (20)
+1 SRM 6                                [M,C,S]              69               O                      O
+                                                                             O                      O
+                                T 2/Msl              3                                  OO O      O
+                                         [M,C]                                 O      O O OO
+                                                                           O                           O
+Liquid Cargo Space - 18,20 tons                                                         O OO      O
+Chassis Modifications: Tractor, Trailer                                         O       OO OO
+                                                                                        OO O
+                                                                                        OO O
+
+                                                                              OO OO OO O
+                                                                              O OO O OO O
+
+                                                                                O OO OO O
+
+Ammo: (ELRM 10) 18, (SRM 6) 30                                                           (20)
+                 2011
+                                         334
+
+
+                                                                  BAR: 7              (20)
+
+                                                                           O OOO O O OO             O
+                                                                                   O  O
+                                                                              O OO O O O         O
+Dreadnought Mk II Trailer 3                                                   OO O O O         O
+
+                                                  50                       OO O O O              O
+                                                                                                 O
+0                                                 Inner Sphere
+0                                                                                                   O
+                                                  (Experimental)           O       O        O       O
+   Tracked                                                                                     O
+None                                     Era:     Jihad                         O                    O
+
+                                                                  (20)  O  O                            O
+                                                                                                  O
+                                                                              O (20)              O
+                                                                              O
+
+1 Advanced Fire Control  BD [E]                                         O                      O
+1 ExtendedLRM 5
+                         T 1/Msl 10 12                   22 38            O                     O          (20)
+1 Machine Gun                   [M,C,S]                  23               O                      O
+                                                         69               O                      O
+1 Streak SRM 6           T               2        1                                  OO O      O
+                                                                            O      O O OO
+                                         [DB,AI]                        O                           O
+                                                                                     O OO      O
+                         T 2/Msl                  3                          O       OO OO
+                                         [M,C]                                       OO O
+                                                                                     OO O
+Refrigerated Cargo Space - 17,40 tons
+Chassis Modifications: Tractor, Trailer
+
+                                                                           OO OO OO O
+                                                                           O OO O OO O
+
+                                                                             O OO OO O
+
+Ammo: (ELRM 5) 36, (Machine Gun) 200, (Streak SRM 6) 15                               (20)
+
+                                                307
+
+                 2011
+
+                                                                  BAR: 7              (20)
+
+                                                                           O OOO O O OO             O
+                                                                                   O  O
+                                                                              O OO O O O         O
+DREADNOUGHT MK II TRAILER 4                                                   OO O O O         O
+
+                                                  50                       OO O O O              O
+                                                                                                 O
+0                                                 Inner Sphere
+0                                                                                                   O
+                                                  (Experimental)           O       O        O       O
+   Tracked                                                                                     O
+None                                     Era:     Jihad                    O    O                    O
+
+                                                                  (20)  O                               O
+                                                                                                  O
+                                                                              O (20)              O
+                                                                              O
+
+1 Advanced Fire Control  BD [E]                                         O                      O
+1 HVAC/5                 T 5 [DB]
+1 Rocket Launcher 15     T 1/Msl                  8 16 28                 O          OO O       O          (20)
+                                                  4 9 15                  O        O O OO        O
+                                 [M,C]                                    O                      O
+                                                                                     O OO      O
+Livestock Cargo Space - 16,60 tons                                          O        OO OO
+Chassis Modifications: Tractor, Trailer                                 O            OO O           O
+                                                                                     OO O      O
+                                                                             O
+
+                                                                           OO OO OO O
+                                                                           O OO O OO O
+
+                                                                             O OO OO O
+
+Ammo: (HVAC/5) 30                                                                     (20)
+                 2011
+                                         291
+
+
+Seabuster                           50              2 (19)
+                                                        O OO OO
+                  5                 Inner Sphere        O OO OO
+                  8                                     O OO OO
+                                    (Experimental)      O O OO
+
+                              Era:  Jihad
+
+1 Flotation Hull [E]   N0
+
+1 Improved Heavy Gauss Rifle
+[DB,X]                 N 2 22 22 22
+
+                                                                          5
+
+Ammo: (Heavy Gauss) 4                               1 (10)                O                              1 (10)
+Fuel: 320 Points                                                       O    O           O
+                                                                              O
+                              764                                      O         O      O
+                                                               OO                  O        O
+                                                       OO                            O       O    O
+                                                      OO                                       O   O
+                                                     OO                              O       O      O
+                                                                                   O
+                                                                                 O                     O
+                                                                              O
+
+                                                                          1 (10)
+
+                                                                                                  10 (10)
+                                                                                                  Single
+
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+                                                                                                  O
+
+        2011
+
+
+Thunderbird TRB-XTS                        100           10 (96)
+                                                              OOOOOOOOOOOOOOOOOOOOOOOOO
+                  5                        Inner Sphere       OOOOOOOOOOOOOOOOOOOOOOOOO
+                  8                    (Experimental)         OOOOOOOOOOOOOOOOOOOOOOOOO
+                                                              O O O O OOOOOOOOOOOOOOOOO
+                                 Era:      Jihad
+
+2 Centurion Weapon System
+
+[DE]                   N4
+1 Large Pulse Laser [P] LW 10  99
+                               20 20
+1 Laser Insulator [E]  LW 0    99
+                               20 20
+1 Rotary AC/5 [DB,R,C] LW 1
+1 Large Pulse Laser [P] RW 10
+
+1 Laser Insulator [E]  RW 0
+
+1 Rotary AC/5 [DB,R,C] RW 1
+
+                                                                                        10
+
+Ammo: (RAC/5) 80                                                 7 (64)                 O OO O                   7 (64)
+Fuel: 400 Points                                                                    OO  O OO O  OO
+                                                                                        O OO O  OO
+                               2,494                                              OO    O OO O
+                                                                                  OO    O OO O    OO
+                                                                                OOO     O OO O    OOO
+                                                                          OOOO          O OO O    OOO
+                                                                        OOOO            O OO O    OOOOO
+                                                           OOOOOOO                      O OO O
+                                                            OOOOOOO                     O OO O      OOOOOOO
+                                                          OOOOOOO                       O OO O     OOOOOOO
+                                                           OOOOOOO
+                                                         OOOOOOO                                     OOOOOOO
+                                                          OOOOOOO                                    OOOOOOO
+                                                            OOOOO
+                                                                                                      OOOOOOO
+                                                                                                       OOOOOO
+                                                                                                     OOOOOO
+
+                                                                                        5 (44)
+
+                                                                                                19 (38)
+                                                                                                Double
+
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                O
+
+      2011
+
+
+                                                                                                        40 (400)
+
+        Vengeance-Class Pocket WarShip
+
+                                                          11400
+
+                                                          Inner Sphere
+
+                                4                  (Experimental)
+                                6
+                                            Era:          Jihad
+                                 4 / 2
+                                                           8 / Turn                          OOOOOOOOOOOOOOOOOOOO
+                                                                                             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Capital Scale                                      (1-12) (13-24) (25-40) (41-50)
+                                                                                               OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Bay                              Loc Ht            SRV MRV LRV ERV                             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+4 Piranha                        N          36     12 12   12                                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+                                                                                                 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+[60 misl]
+                                                                                                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+2 Piranha                        FL/FR 18          66      6                                        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+                                                                                                      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+                                                                                                      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+                                                                                                         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+                                                                                                         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+[30 misl]                                                                                    OOOO                              17         OOOO
+                                                                                             OOOO                                         OOOO
+Standard Scale                                     (1-6) (7-12) (13-20) (21-25)              OOOO      OOOOOOOOOOOOOOOOOOOOOOO            OOOO
+                                                   SRV MRV LRV ERV                           OOOO      OOOOOOOOOOOOOOOOOOOOOOO            OOOO
+Bay                              Loc Ht            4 (48) 4 (48) 4 (48)                      OOOO      OOOOOOOOOOOOOOOOOOOOOOO            OOOO
+                                                                                             OOOO      OOOOOOOOOOOOOOOOOOOOOOO            OOOO
+4 LRM 20                         N          24                                                         OOOOOOOOOOOOOOOOOOOOOOO            OOO
+                                                                                               OOO     OOOOOOOOOOOOOOOOOOOOOOO            OOO
+[96 misl]                                                                                      OOO     OOOOOOOOOOOOOOOOOOOOOOO            OOO
+                                                                                               OOO     OOOOOOOOOOOOOOOOOOOOOOO            OOO
+w/Artemis IV FCS                                                                               OOO     OOOOOOOOOOOOOO                     OOO
+                                                                                               OOO                                        OOO
+2 Enhanced LRM 20                N          12     2 (24) 2 (24) 2 (24)                        OOO                                        OOO
+                                                                                               OOO                                        OOO
+[48 misl]                                                                                      OOO                                 OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+w/Artemis IV FCS                                                                               OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+2 AMS                            N          2      0 (6) Point Defense                         OOOOOO                              OOOOOO
+                                                   4 (48) 4 (48) 4 (48)                        OOOOOO                              OOOOOO
+[60 rnds]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+4 LRM 20                         FL/FR 24                                          30 (300)    OOOOOO                              OOOOOO       30 (300)
+                                                                                               OOOOOO                              OOOOOO
+[96 misl]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+w/Artemis IV FCS                                                                               OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+2 Enhanced LRM 20                FL/FR 12          2 (24) 2 (24) 2 (24)                        OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+[48 misl]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+w/Artemis IV FCS                                                                               OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+2 Medium X-Pulse Laser FL/FR 12                    1 (12)                                      OOOOOO                              OOOOOO
+                                                   0 (6) Point Defense                         OOOOOO                              OOOOOO
+2 AMS                            FL/FR 2                                                       OOOOOO                              OOOOOO
+                                                   2 (24) 2 (24) 2 (24)                        OOOOOO                              OOOOOO
+[60 rnds]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+2 LRM 20                         A          12                                                 OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+[48 misl]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+w/Artemis IV FCS                                                                               OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+1 Enhanced LRM 20                A          6      1 (12) 1 (12) 1 (12)                        OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+[24 misl]                                                                                      OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+w/Artemis IV FCS                                                                               OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+4 ER Medium Laser                A          20     2 (20) 2 (20)                               OOOOOO                              OOOOOO
+                                                   0 (6) Point Defense                         OOOOOO                              OOOOOO
+2 AMS                            A          2                                                  OOOOOO                              OOOOOO
+                                                                                               OOOOOO                              OOOOOO
+[60 rnds]                                                                                      OOOOOO
+
+Notes:
+
+Small Naval Comm-Scanner Suite
+
+Cargo:
+
+Aerospace Fighter Bay - 18 units (4 doors)
+
+Small Craft - 3 units (4 recovery open) (2 doors)
+
+Infantry - 4 platoons (1 door)
+
+Cargo Space - 376 tons (1 door)
+
+                                                   19,450
+
+                                                                                                        20 (198)
+
+                                                                                   40              112
+
+                                                                                   0
+
+                                                                                   0               0
+
+                                                                                             0/33
+
+                                                                                                        148 (296) Double 74 40
+
+                                                                                                                                   68           68
+
+                                                                                                                                   0            0
+
+           2011
+
+
+                                                 (Experimental)
+
+Ailette Rescue PA(L)Era: Jihad O
+
+                  2          Jump:1     O
+
+Extended Life Support        [E]     2  O
+
+Improved Sensors             [E]
+
+Mechanical Jump Booster      [E]
+
+Salvage Arm                  [E]
+
+Space Operations Adaptation  [E]        O
+
+Ailette Rescue PA(L)Era: Jihad O           28/5
+                                           28/5
+                  2          Jump:1     O  28/5
+                                           28/5
+Extended Life Support        [E]     2  O  28/5
+
+Improved Sensors             [E]
+
+Mechanical Jump Booster      [E]
+
+Salvage Arm                  [E]
+
+Space Operations Adaptation  [E]        O
+
+Ailette Rescue PA(L)Era: Jihad O
+
+                  2          Jump:1     O
+
+Extended Life Support        [E]     2  O
+
+Improved Sensors             [E]
+
+Mechanical Jump Booster      [E]
+
+Salvage Arm                  [E]
+
+Space Operations Adaptation  [E]        O
+
+Ailette Rescue PA(L)Era: Jihad O
+
+                  2          Jump:1     O
+
+Extended Life Support        [E]     2  O
+
+Improved Sensors             [E]
+
+Mechanical Jump Booster      [E]
+
+Salvage Arm                  [E]
+
+Space Operations Adaptation  [E]        O
+
+Ailette Rescue PA(L)Era: Jihad O
+
+                  2          Jump:1     O
+
+Extended Life Support        [E]     2  O
+
+Improved Sensors             [E]
+
+Mechanical Jump Booster      [E]
+
+Salvage Arm                  [E]
+
+Space Operations Adaptation  [E]        O
+
+2011

@@ -1,0 +1,1981 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20ComStar.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_comstar_pdf_20261218.pdf
+TITLE: XTRO ComStar.pdf
+
+INTRODUCTION
+
+                                                                         Greetings, David!
+
+                                                                         Thanks again for allowing me to call you "David". Quite cordial of you, I will try not to slip back in to old habits. I have to say that working in such
+                                                                  an informal environment takes some getting used to, but I can see the benefits. There seems to be a really genuine exchange of ideas, and everyone
+                                                                  feels as if they're making a major contribution to the construction of a kind of nation humanity hasn't seen in centuries, if ever! I certainly hope to do
+                                                                  my part to have a lasting impact on the process!
+
+                                                                         [Seriously?! What an ass-kisser! David, I've taken the liberty of editing this fool's bombastic document. You'll still find the original attached separately,
+                                                                  but honestly, don't bother. Oh and don't worry, I'm not leaving some security breech unattended. I've got admin rights on the message server, swapping
+                                                                  attachments is a piece of cake. Anyway, if you're seriously listening to sycophants like this, we're in for a world of hurt! This guy wouldn't know which way a
+                                                                  'Mech walks even if it'd step on him. And don't brush me off neither... -AB]
+
+                                                                         Ever since you approved the expenditure of funds needed for ComStar to submit details on many of its research projects, I have focused on
+                                                                  nothing else.
+
+                                                                         [Yeah. Don't tell me, again, that you're just humoring all factions, equal time, level playing field. Once you start spending coin on their pet projects, I'm calling
+                                                                  foul. I'm not privy to all the details surrounding the transition of the ComGuards over to us. I pretty much take it as a given that the politics involved would make
+                                                                  me puke all over the nearest suit. I don't particularly appreciate them not turning over the data for those projects, it's not like they'll ever deploy them now, huh?
+                                                                  But you know what? Here's how a contractor says no: quote way too much. If the fools accept, hey, at least you're raking in the big money. I guarantee you that's
+                                                                  what is going on here. Did you at least haggle before you gave this guy a blank check? Did we get some free HPG time out of this crap deal? Coasters? A t-shirt? -AB]
+
+                                                                         It is regrettable that ComStar elected to place such a high price on their now defunct projects, but fortunately the cheaper, reduced specs were
+                                                                  still enough to determine which projects warrant additional attention. Attached are the projects that I believe warrant additional investment with
+                                                                  ComStar to retrieve all project data and material for eventual adoption or adaptation by the RAF.
+
+                                                                         [Great, so we paid for superficial data, we didn't even get the whole package. We have to go back for that. Pay more. Seriously David, what the hell?
+                                                                  You used to be shrewd and sharp. It's made even worse by the realization that just about all of these ComStar projects are not worth pursuing! Since there's
+                                                                  apparently a serious threat of you spending more on this, you'll find my commentary in line with the document.]
+
+                                                                         For this analysis, I have had the good fortune of availing myself of the technical expertise of Chief Tech Lawson [Dreamer. -AB] Doctor Esther
+                                                                  Kalina Vondenbrock bis Lowingen [Beware of people that need multiple names in general, and this weird dingbat in particular. Did you know she's one of
+                                                                  those "alien visitor" conspiracy flakes? Oh, and Lyran too! -AB] as well as the frequent input of Heinz-Harold Tonne. [He's not on the payroll. How come
+                                                                  he got to have clearance to see any of this murky junk? I hope he's on your shadow payroll. Actually, no; seeing the good sir Brandon Cooper convicted for
+                                                                  treason would improve my day. I might even smile. No promises. -AB]
+
+                                                                         In closing, I believe we have some excellent opportunities here, and I hope to being considered as the project manager of the effort to receive
+                                                                  all ComStar research material, tooling and prototypes. Towards that end, I have attached my resume to facilitate the decision-making process.
+
+                                                                         [I hate this guy. -AB]
+
+                                                                         Respectfully,
+                                                                                --Brandon Cooper, esq.
+                                                                                RFK, RAK, PFS, ALA-1, ALA-2
+
+                                                                         (3 May 3082)
+
+                                                                         [His alphabet soup makes me throw up in my mouth a bit. Why would he list a cert in facility management? -Andrea Baker, Provisional Director,
+                                                                  MilTech Analysis (or should that be "PD/MTA"?)]
+
+1
+
+
+   INTRODUCTION
+
+   How to Use this Book
+
+         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: ComStar provide players with a sampling of the various
+   custom designs that have used by ComStar as test beds for a variety of projects and technologies. The designs featured in this book reflect limited-
+   run prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+   can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+   Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+   Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the
+   capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   Credits                                                                               Production Staff                                                          Factchecking/Playtesting: Joel Bancroft-
+                                                                                                                                                            Connors, Joshua "NCKestrel" Franklin, William "Mad
+         Project Development                                                                   Cover Design and Layout                                      Capellan" Gauthier, Keith "Xotl" Hann, Johannes
+                Herbert A. Beas II                                                                                                                          "jymset" Heidler, Daniel "DarkISI" Isberner, Chris
+                Development Assistance                                                                Ray Arrastia                                          "Alexander Knight" Marti, Luke "Jellico" Robertson,
+                       Randall N. Bills                                                        Illustrations                                                Chris "Chunga" Smith, Peter Smith, Chris Wheeler,
+                       Jason Schmetzer                                                                                                                      Patrick Wynne.
+                                                                                                      Joel Biske
+         BattleTech Line Developer                                                                    Dana Knutson                                                 Special Thanks: Paul Sjardijn would like
+                Herbert A. Beas II                                                                    Chris Lewis                                           to thank Herbert Beas for letting him live to write
+                Assistant Line Developer                                                              Matt Plog                                             another day....
+                        Ben H. Rome                                                                   Fronz Vohwinkel
+                                                                                               Record Sheets
+         Primary Writing                                                                              Joel Bancroft-Connors
+                Paul Sjardijn                                                                         "BV Smasha!" Sebastian Brocks
+                Writing Assistance:                                                                   Johannes "jymset" Heidler
+                       Herbert A. Beas II                                                             Christopher "Chunga" Smith
+                                                                                                      "Techno Wizard" Jason Tighe
+         Art Direction                                                                         BattleTech Logo Design
+                Brent Evans                                                                           Shane Hartley, Steve Walker
+
+                                                                                                      and Matt Heerdt
+
+                                                                                         �2012 The Topps Company, Inc. All Rights      STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    ComStar, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks
+                                                                                         of The Topps Company, Inc., in the United
+                                                                                         States and/or other countries. Catalyst Game  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Labs and the Catalyst Game Labs logo are
+                                                                                         trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT011
+
+2
+
+
+BEO-X-7a Beowulf
+
+Field Testing Summation: Prototype BEO Refit                             Type: Beowulf
+Producer/Site: ComStar / Various                                         Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Adept Jacob Arevalo                              Tonnage: 45
+Project Start Date: 3068
+Non-Production Equipment Analysis:                                       Equipment                  Composite                   Mass
+                                                                         Internal Structure:          270 XL                     2.5
+      1 Angel ECM Suite                                                  Engine:                          6                      7.5
+      1 Bloodhound Probe                                                                               9 (12)
+      Armored Components                                                       Walking MP:                7                       0
+      Composite Structure                                                      Running MP:            10 [20]                     3
+                                                                               Jumping MP:                                        2
+Overview                                                                 Heat Sinks:                    152                      9.5
+      ComStar used its then-close relationship with Odin                 Gyro:                        Internal         Armor
+                                                                         Cockpit (Small):            Structure         Value
+Manufacturing to have several Beowulfs manufactured specifically         Armor Factor (Stealth):                          9
+as a test bed for numerous emerging technologies. The new                                                 3              20
+Beofwulf X chassis was engineered to be substantially more flexible            Head                      14               7
+than the Beowolf 3 with regards to accepting new equipment. A                  Center Torso                              16
+key component of this process was the use of composite materials               Center Torso (rear)       11               6
+in the structure. It freed up mass for greater payloads, and allows            R/L Torso                                 14
+one to engineer multiple mounting hard points. As it is less bulky             R/L Torso (rear)           7              22
+than a full endo-steel frame, the needs to re-arrange myomer, and              R/L Arm                   11
+reroute power and data lines to new equipment were also more                   R/L Leg
+easily accommodated.
+                                                                         Weapons and Ammo Location      Critical       Tonnage
+      The Beowulf X-7a maintains the MASC, and introduces                                                  2                2
+improved jump jets. The arm-mounted large laser is reduced to            2 ER Medium Lasers         RA     1                1
+a pair of Diverse Optics, bringing the total to four. Introduction of                                      2                2
+stealth armor supported by an Angel ECM dramatically improves            TAG                        RA     2                2
+the capabilities of the design to infiltrate hostile territory, and                                        2                2
+return with information from its Bloodhound probe. Perhaps               MASC                       RA     3                2
+most interesting of all is that its two most experimental pieces of                                        6                3
+technology are sheaved in their own supplemental armor shell.            Angel ECM Suite            H      2                1
+The head received major modifications in order to mount the ECM                                            6                3
+suite, which severely reduced the size of the cockpit. It also forced    2 ER Medium Lasers         LA     0                1
+the relocation of the TAG to the right arm, but that is arguably a                                         0              1.5
+more versatile location. Of note is the installation of a full-head      Bloodhound Active Probe LA
+ejection system (FHES), which allows the MechWarriors and the
+expensive Angel ECM suite to be recovered.                               Improved Jump Jets         RT
+
+      I believe the opportunity that presents itself is that it pays to  Improved Jump Jet          CT
+armor high-cost components on scouts, especially if said components
+may be retrieved via the FHES. Further, the overall Beowulf X platform   Improved Jump Jets         LT
+would be an extremely valuable scout for the RAF.
+                                                                         Armored Comp. (Angel ECM) H
+      [And we kick off with an excellent example of why this guy is
+a fool. Clearly, ComStar did not intend for the Beowulf X-7a to be       Armored Comp. (Bloodhound) LA
+an actual combat-relevant design, or they would not have used an
+osteoporotic frame. I'll grant the stealth armor makes up for a lot,     Notes: Equipped with Full-Head Ejection System. Features the
+but that only leaves the problem of not being able to use half your      following Design Quirks: Prototype, Exposed Actuators, Extended
+firepower, as well as sucking at long-range. Even the Capellans would    Torso Twist
+laugh at this thing, and they made the Sha Yu!
+
+      My friend here also seems to have failed to notice that other
+Beowulf X design armor their components, especially when ComStar
+isn't tripping over replacements. I guarantee you they weren't planning
+on Odin making a thousand of these, and neither should we. -AB]
+
+    3
+
+
+TSN-X-4 Tessen
+
+Field Testing Summation: Prototype TSN Refit                                Type: Tessen
+Producer/Site: ComStar / Undisclosed                                        Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Adept Simon Lowenstein                              Tonnage: 50
+Project Start Date: 3074
+Non-Production Equipment Analysis:                                          Equipment                    Endo Steel                Mass
+                                                                            Internal Structure:            300 XL                   2.5
+      1 Angel ECM Suite                                                     Engine:                           6                     9.5
+      1 Bloodhound Active Probe                                                                               9
+      1 C3 Remote Sensor Dispenser                                                Walking MP:                 0                      1
+                                                                                  Running MP:              11 [22]                   3
+Overview                                                                          Jumping MP:                                        3
+      The Tessen project holds a great deal of promise for the RAF.         Heat Sinks:                      152                     9
+                                                                            Gyro:                         Internal        Armor
+Ostensibly, ComStar modified a handful of their stock of TSN-C3s            Cockpit:                      Structure       Value
+in order to field-test the new C3 Remote Sensor Dispenser. Also             Armor Factor (Light Ferro):                      9
+included in the package were a Bloodhound Active Probe and                                                    3             25
+an Angel ECM suite, which demanded the replacement of the C3                      Head                        16             6
+module, and the removal of one of the Diverse Optics pulse lasers.                Center Torso                              16
+Interior space demands mandated the removal of ferro-fibrous                      Center Torso (rear)         12             5
+armor, but the supervising tech, Adept Lowenstein, apparently                     R/L Torso                                 15
+compensated by replacing the skin with light ferro-fibrous.                       R/L Torso (rear)            8             20
+                                                                                  R/L Arm                     12
+      The end result is a swift scout that can double as a scout                  R/L Leg
+hunter, and that can augment just about every friendly C3 network
+with new nodes. The tactical flexibility of this is enormous and            Weapons and Ammo Location        Critical     Tonnage
+invaluable, and this technology would be invaluable to the RAF                                                  3              7
+now that we have adopted a strategy of using the C3 system                  ER PPC                       RA     1              2
+instead of the C3i system.                                                                                      3              2
+                                                                            Medium Pulse Laser           RA     1              1
+      [You used "invaluable" twice in the same sentence, dummy. -AB]                                            2              2
+      It is not obvious why ComStar elected to not include a C3             Bloodhound Active Probe RT          3              4
+slave on the Tessen, so that it might benefit from the pods it                                                  4              4
+dispenses.                                                                  TAG                          H
+      [Alright, the Remote C3 Sensor Dispensers show promise.
+      Except that they suck. They get only 30 seconds' life before          Angel ECM Suite              CT
+they're "full", and I've yet to bump in to a tech who can explain to me
+how a sensor gets "full". What does it get full of? And you can't just      C3 Remote Sensor Dispenser LA
+remote-activate those suckers for some reason. That'd be perfect, seed
+a battlefield with a gaggle of remote C3s, then just turn them on when      Ammo (C3 Dispenser) 16       LA
+you want or as they die.
+      Still, they'd be nice to fill in gaps for existing networks. They're  Notes: Features the following Design Quirks: Prototype
+substantially more expendable than the typical C3 network spotter
+'Mechs. But in that sense, I have yet another reason to disagree with
+the genius here: this Tessen is not deploying pods for itself, but for
+whatever big bastards are upwind, looking for some tracking info. He
+also seems to have missed that ComStar installed a hand in the left
+arm, by far one of the biggest failures of the original design. And kind
+of handy when you're collecting pods later.
+      Besides all that, we're talking about a single weapon system here
+that's attractive to us. Everything else this Tessen does, the Phoenix
+Hawk does better. Or that Beowulf. Why buy both the BEO and this
+TSN? The only reason that Lowenstein used a couple of Tessens
+instead of a Beowulf X frame is that he got the job to evaluate the
+C3 dispensers without a conceivable way of getting a BEO-X shipped
+over. -AB]
+
+    4
+
+
+   Grim Reaper Einar
+
+Field Testing Summation: Customized GRM-R Hybrid Refit                           I'll give it this, because it seems to be what ComStar was looking
+Producer/Site: Antigua 7 'Mech bay / Various                               at as well: Modular Armor may be a great solution on trooper 'Mechs,
+Supervising Technician: Adept Einar Halld�rsson                            especially when they're built with some vulnerabilities as far as
+Project Start Date: 3073                                                   performance goes. You knock the right arm off of this thing, and it's done.
+Non-Production Equipment Analysis:                                         That extra armor plate's worth its weight and then some. Personally, I'd
+                                                                           have taken armor off the left arm. Interesting thing this guy missed: they
+      Clan ER Large Laser                                                  installed a 280, I'm guessing from a Nova Cat or maybe even from an
+      Clan ER Medium Laser                                                 Arctic Wolf... While over-rated for the Gigi 200 chassis, I presume they
+      Clan LRM-20                                                          had a hard time finding 275 XLs. What uses those anyway? -AB]
+      Clan Laser AMS
+      Clan Light TAG                                                       Type: Grim Reaper
+      Clan Artemis V                                                       Technology Base: Mixed Inner Sphere (Experimental -
+      Clan CASE II                                                         FrankenMech)
+      Clan XL engine                                                       Tonnage: 55
+      Modular Armor
+
+Overview                                                                   Equipment                  Reinforced           Mass
+      Adept Halld�rsson proved himself exceptionally capable               Internal Structure:        280 XL (C)             11
+                                                                           Engine:                                           8
+at dispatching Ghost Bears on Tukayyid. This apparently caused                                            5 (4)
+sufficient reputation that Adept Einar faced repeated challenges                 Walking MP:              8 (6)              0
+from nearby Ghost Bear MechWarriors in subsequent years. When                    Running MP:                                 3
+the 104th Division was smashed on Orestes in 3068, he survived and               Jumping MP:                0                3
+was assigned to an independent ComStar unit tasked to raid Blakist         Heat Sinks:                  10 [20]            10.5
+assets. While relatively little notable came from those missions, it       Gyro:                                  Armor
+did put Halld�rsson in the interesting position to respond to some         Cockpit:                       185     Value
+of the more recent challenges issued against him. His talent and           Armor Factor (Ferro):        Internal     9
+connections had already allowed him access to some of ComStar's                                        Structure   26*
+Clantech salvage, and his heavily modified Grim Reaper proved                    Head                               10
+exceptionally capable at defeating Clan MechWarriors. It is through              Center Torso               3      18*
+these means that he managed to acquire some truly cutting-edge                   Center Torso (rear)       18        8
+Clan gear.                                                                       R/L Torso                         18*
+                                                                                 R/L Torso (rear)          13       26
+      When ComStar deployed Modular Armor, Halld�rsson was                       R/L Arm
+first in line. While this further detracted from his weapons payload,            R/L Leg                    9
+apparently he felt restricted in deploying his modified machine                                            18
+lest its priceless weaponry became damaged. The modular Armor              Weapons and Ammo
+significantly increased how long he could sustain combat.                  ER Large Laser (C)         Location  Critical  Tonnage                       Notes: *Modular Armor provides an additional 10 points to the
+                                                                           ER Medium Laser (C)            RA       1           4                        RA, RT, CT and LT locations, decreases Walk MP by 1, and applies
+      ComStar was apparently so impressed with the Adept's                 Modular Armor                  RA       1           1                        a +1 Piloting Skill target modifier. Features the following Design
+performance, that they seriously considered putting the design in to       LRM 20 (C)                     RA       1           1                        Quirks: Non-Standard Parts, Difficult to Maintain, Poor Sealing
+production somehow, despite Halld�rsson's death at an"undisclosed          Artemis V FCS                  RT       4           5
+location". This is surprising given that ComStar has not proven itself     Ammo (LRM) 12                  RT       2         1.5
+able to mass-produce Clan weaponry to our knowledge.                       Modular Armor                  RT       2           2
+                                                                           CASE II (C)                    RT       1           1
+      Still, that opportunity is far more in our reach, and using          Laser AMS (C)                  RT       1          .5
+existing plans of a battle-hardened 'Mech would dramatically               Modular Armor                  H        1           1
+reduce the design cycle, especially now that we have access to             Light TAG (C)                  CT       1           1
+Blankenburg Technologies.                                                  Modular Armor                  LT       1          .5
+                                                                                                          LT       1           1
+      [He's half-right here: we should seriously consider what it'll take
+to start producing Clantech-equipped 'Mechs in factories. But this
+thing? Really? It's cobbled together, if I'm being generous. I very much
+doubt we'd learn much of anything from a manufacturing perspective
+is concerned.
+
+5
+
+
+   EXT-6CS Exterminator
+
+
+Field Testing Summation: Prototype Refit                                      Type: Exterminator
+Producer/Site: ComStar / Undisclosed                                          Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Dr. Jenna Larson                                      Tonnage: 65
+Project Start Date: 3079
+Non-Production Equipment Analysis:                                            Equipment                  Endo Steel                  Mass
+                                                                              Internal Structure:          390 XL                     3.5
+      Null-Signature System                                                   Engine:                         6                        23
+      Chameleon LPS                                                                                           9
+      CASE II                                                                       Walking MP:               0                        0
+                                                                                    Running MP:            10 [20]                     4
+Overview                                                                            Jumping MP:                                        3
+      ComStar's reintroduction of the Exterminator caused                     Heat Sinks:                    208                       13
+                                                                              Gyro:                       Internal          Armor
+speculation of new BattleMech death squads with ComStar                       Cockpit:                    Structure         Value
+insignia scything through the Inner Sphere's notables.                        Armor Factor:                                    9
+                                                                                                              3               29
+      Those fears never seemed to be vindicated, and ComStar's                      Head                      21              10
+subsequent changes to the Exterminator all removed the coveted                      Center Torso                              22
+Null-Signature System and Chameleon Light Polarization Shield.                      Center Torso (rear)       15               8
+This seems to have been mostly a supply issue for the company,                      R/L Torso                                 20
+and the notes of the 6CS project largely concern efforts to get                     R/L Torso (rear)          10              30
+newly produced examples of the technology properly installed.                       R/L Arm                   15
+                                                                                    R/L Leg
+      The 6CS, when compared to the original 4D, is a superior
+machine in every way. The Light PPCs provide ample support for                Weapons and Ammo           Location  Critical  Tonnage
+the sustained MML-7 barrage, while at short-range firepower it                Light PPC                      RA       2           3
+adds two pulse lasers. CASE II handily mitigates the risk of carrying         Ammo (MML) 34/14               RT       3           3
+ammunition on an XL-engined 'Mech. Its armor has stayed at the                CASE II                        RT       1           1
+spec set by the 5F, and is notably superior to that of the 4D, easily         Medium Pulse Laser             H        1           2
+compensating for the lack of AMS.                                             Medium Pulse Laser             CT       1           2
+                                                                              MML 7                          LT       4         4.5
+      I would suggest that, along with such 'Mechs as the Prefect,            Light PPC                      LA       2           3
+the EXT-6CS would make an excellent addition to the Republic's                Null-Signature System           *       8           0
+burgeoning special-operations capability. I could also see a purpose          Chameleon LPS                  **       6           0
+for such a 'Mech among General Lee's "Errant Force" initiative.
+                                                                              Notes: *Null-Signature System occupies 1 critical slot in every
+      [I guess this guy never heard of the Raptor II, huh? Well it is fairly  location. **Chameleon Light Polarization Shield occupies 1
+classified so... oh wait, look here, he does have clearance! Looks like       critical slot in the RA, RT, RL, LL, LT, and LA locations. Features the
+he's an ignorant fool after all.                                              following Design Quirks: Prototype, Difficult to Maintain, Non-
+                                                                              Standard Parts, Sensor Ghosts
+      I'll grant that the 6CS' weapon loadout is superior to the 5F, and
+I'll even forgive it its lack of MASC. My main problem is the lack of jump
+jets, which are a pretty major component of why people worried about
+the 4D. It means that the massive 390 engine, without either MASC
+or JJs or, heck, TSM, is wasted. I'm all for a swift bruiser to support
+Raptors, but this isn't the way.
+
+      All that aside, my good buddy here does have one good point:
+we should get our paws on NSS and C-LPS, and as many examples of
+it as ComStar has. However, actually buying this set here would get us
+nothing. Genius here didn't scan the (massive) stack of boilerplate with
+the offer. Here, in 19.3.1.1.1.4, it says "Any armor augmentations and
+armor-mounted data acquisition or projection systems beyond those
+inherent to the Fibrolyte ArmorscaleTM system are excluded." What's
+that mean to you?
+
+      Speaking of projection systems, did I tell you bout the time I used
+a busted Purifier suit to project old Immortal Warrior reruns for the
+guys? I need to find a Raptor... -AB]
+
+6
+
+
+   Highlander 641-X-2
+
+Field Testing Summation: Prototype HGN- Refit                                   Type: Highlander
+Producer/Site: ComStar / Undisclosed but various                                Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Adept Lee Hyun-dok                                      Tonnage: 90
+Project Start Date: 3070
+Non-Production Equipment Analysis:                                              Equipment                    Reinforced                Mass
+                                                                                Internal Structure:            270 XL                    18
+      Angel ECM                                                                 Engine:                            3                    7.5
+      CASE II                                                                                                      5
+      Reinforced Internal Structure                                                   Walking MP:                  3                     0
+                                                                                      Running MP:              10 [20]                  1.5
+Overview                                                                              Jumping MP:                                        3
+      Not content with the enhanced capabilities of the 634,                    Heat Sinks:                      254                     15
+                                                                                Gyro (XL):                     Internal       Armor
+ComStar scientists continued to augment one of their primary                    Cockpit:                      Structure       Value
+assault 'Mechs.                                                                 Armor Factor (Light Ferro):                      9
+                                                                                                                   3            40
+      And we may benefit from their investment. The 641 series                        Head                        29            16
+seems to take the original 732 concept to new heights. It possesses                   Center Torso                              27
+ample ranged firepower courtesy of its Artemis-equipped Holly                         Center Torso (rear)         19            10
+MML 7 launchers and the M-7 Gauss Rifle. At proximity it can shift                    R/L Torso                               30/25
+the launchers to fire SRMs, while its ER medium lasers add to the                     R/L Torso (rear)            15            30
+target's troubles. All this firepower is brought to the field under                   R/L Arm                     19
+an extremely durable Light Ferro-Fibrous shell supported by CASE                      R/L Leg
+II to resolve the destructive effects of exploding ammunition or
+Gauss rifle alike. Of note is its durable bone structure, capable               Weapons and Ammo             Location  Critical  Tonnage
+of withstanding tremendous damage. The 641 series Highlander                    Gauss Rifle                      RA       7          15
+should be able to outlast many heavier BattleMechs.                             CASE II                          RA       1           1
+                                                                                2 ER Medium Lasers               RT       2           2
+      The inclusion of a C3 slave unit makes this an ideal element              Angel ECM Suite                  RT       2           2
+of most every C3 company in the RAF. Angel ECM is also included,                Ammo (Gauss) 16                  RT       2           2
+not merely to augment it and its lance mates defensively, but it also           C3 Slave                         H        1           1
+provides the unit with the excellent ability of counteracting hostile           MML 7                            LT       4         4.5
+ECM effectively from reducing the C3 network.                                   Artemis IV FCS                   LT       1           1
+                                                                                Ammo (MML) 34/14                 LT       3           3
+      [This is bull. Actually, that's a serious word, this needs a silly word.  CASE II                          LT       1           1
+It's horsepoopery. There we go.                                                 MML 7                            LA       4         4.5
+                                                                                Artemis IV FCS                   LA       1           1
+      Two reason we don't want this: Son Hoa and StarCorps.                     Ammo (MML) 17/0                  LA       1           1
+      That aside, I don't know, but I look at 2 MML-7s and a Gauss              Jump Jets                        RT       3           6
+on an assault, and I'm not exactly awed. It's an upgrade compared
+to the LRM-20 / SRM-6 combo of yore, but let's not gush. This thing'll          Notes: Features the following Design Quirks: Prototype, Command
+routinely be outgunned at range. And likewise, up close it gets better,         BattleMech, Cowl, Difficult Ejection, Reinforced Legs
+but hardly overwhelming.
+      Then this fool credits the durability of this thing. Yeah, it's got
+the structure and armor, CASE II is the way of the future, but he totally
+misses why it's critical it has them--the XL engine. Far worse still: the
+XL gyro! Hasn't this guy read anything about the leading cause of
+death of Grigoris WoB-wide?
+      I'll agree with him that a C3 company needs a big bully like a
+Highlander or two, but not these. Too fragile for too little gain.
+      So why was ComStar mucking with them? Well, my pall here
+apparently doesn't like to read much. It's not another -634 Com
+Guards-wide refit.
+      "Final assembly delayed again until all ten (10) C3 modules for
+the Starlight arrive."
+      Yeah. They made ten of these things. Don't ask me why. -AB]
+
+7
+
+
+   CLR-02-X-D Celerity
+
+Field Testing Summation: Prototype Refit                                      Type: Celerity                                               Weapons and Ammo        Location  Critical  Tonnage
+Producer/Site: Undisclosed                                                    Technology Base: Inner Sphere (Experimental)                 Drone Operating System      RT       1           2
+Supervising Technician: Precentor Ashok Sethi                                 Tonnage: 15                                                  Improved C3 Computer        H        2         2.5
+Project Start Date: 3052                                                                                                                   MASC                        LT       1           1
+Non-Production Equipment Analysis:
+                                                                              Equipment                  Endo Steel                  Mass  Notes: Equipped with Full Head Ejection System. Features the following
+      XXL Engines                                                             Internal Structure:         240 XXL                      1   Design Quirks: Prototype, Exposed Actuators, Modular Weapons
+      Drone Operating System                                                  Engine:                         16                       4
+                                                                                                           24 (32)
+Overview                                                                            Walking MP:               0                        0
+      Of all the units, I'm most excited about ComStar's Celerity                   Running MP:               10                      1.5
+                                                                                    Jumping MP:                                        2
+concept!                                                                      Heat Sinks:                     16                       1
+      While the Word of Blake relied on repeating tried-and-true              Gyro (XL):                  Internal          Armor
+                                                                              Cockpit (Small):            Structure         Value
+BattleMech systems for their drone projects, the technology at its            Armor Factor:                                    3
+essence benefits from extreme specialization.                                                                 3                2
+                                                                                    Head                      5                1
+      ComStar's drone project started immediately subsequent                        Center Torso                               2
+to Tukayyid. More recently, Precentor Sethi appears to have been                    Center Torso (rear)       4                1
+the reason behind the Celerity. Up to that point, all efforts to add                R/L Torso                                  1
+swift scouts to the Fury-deployed hubs focused on extremely                         R/L Torso (rear)          3                1
+swift hovercraft and VTOLs. Sethi's creation takes the matter to                    R/L Front Leg             3
+an extreme, making use of an ultra-light frame to pack in a bulky                   R/L Rear Leg
+240-rated engine. Combined with MASC, the drone is capable of
+speeds up to 345.6 kph!
+
+      They equipped it with a modular system equivalent to that
+used on the Mercury to mount the C3i module, arguably the most
+expensive piece of technology on the 'Mech save for its engine
+and gyro. Along with a Full-Head Ejection System, the expectation
+is that the expendability of the drone is offset if its data and the
+expensive C3 system can be recovered. Additionally, the modular
+design of the head mount creates excellent possibilities, such as
+installing an ECM pod, or a regular C3 slave unit. Even a booby trap
+device becomes feasible!
+
+      In closing, this is an extremely promising route to explore,
+and tapping in to some two decades worth of ComStar research is
+an opportunity we can't waste.
+
+      [Okay. This thing is rather cool, and could be an excellent
+force multiplier.
+
+      Except for its cost. Until we can make XXL engines affordable, this
+is just a big dead end. With their armor barely proof against a single skid,
+these things would drop like flies, especially when they have something
+relevant like C3 or TAG on them. Math isn't my strong suit, but that's
+what, 5 mil? 6? Plus that XL gyro... And taking the kamikaze route is
+even more irresponsible. Just buy cruise missiles or sub-cap missiles...
+
+      With a standard engine, these guys would become too slow to
+be functional, so I see no real promise here.
+
+      Anyway, my colleague also glosses over the various cautions in
+the document about this thing encountering a tree or something. For
+this thing to win out over a VTOL or hover drone of equal speed and
+payload, it really needs to excel when it comes to terrain. I don't want
+to see what the dent looks like when this 'Mech slams into the local
+ironbirch-equivalent at 340 kph. -AB]
+
+8
+
+
+Lightning CX-3
+
+Field Testing Summation: Prototype Refit Lightning CX-3                  Type: Lightning
+Producer/Site: Undisclosed                                               Technology Base: Inner Sphere (Experimental)
+Supervising Technician:                                                  Movement Type: Hovercraft
+Project Start Date: 30                                                   Tonnage: 35
+Non-Production Equipment Analysis:
+                                                                         Equipment                 210                 Mass
+      Sponson Turrets                                                    Internal Structure:      Fusion                3.5
+      Vehicular Stealth Armor                                            Engine:                                       13.5
+                                                                                                    11
+Overview                                                                       Type:                17                   0
+      The original Lighting hovercraft was intended to flank                   Cruise MP:           10                   2
+                                                                               Flank MP:                                3.5
+enemies and strike where they were least prepared for its short-         Heat Sinks:                32                   0
+range barrage. It was created a specialist, and it proved routinely      Control Equipment:       Armor                  1
+unable, or inefficient at performing other tasks assigned to             Lift Equipment:          Value                  2
+hovertanks.                                                              Power Amplifier:
+                                                                         Sponson Turrets:           10
+      Initially introduced as an innovation for the SLDF, One-Shot       Armor Factor (Stealth):    8/8
+technology became relatively widespread. The lack of sustained                                       6
+ammunition was seen as a minimal weakness given the SLDF's                     Front
+ready supply train, and it allowed for the deployment of dangerous             R/L Side
+missile ammunitions such as infernos with substantially less risk.             Rear
+Some commanders also praised the weapon system's ability to
+drive out "bad habits", such as sustained combat in vehicles or          Weapons and Ammo            Location          Tonnage
+'Mechs not designed for extensive engagements.                           Medium Pulse Laser            Front                2
+                                                                         3 Rocket Launcher 15                               3
+      As most every tactician will tell you, it was not worth the        3 Rocket Launcher 15     Right Sponson             3
+weight compared to having a durable ammunition bin.                      Guardian ECM Suite       Left Sponson            1.5
+
+      The Lightning further died out because most militaries                                            Body
+couldn't afford a dedicated strike force that could engage the
+enemy only intermittently.                                               Notes: Features the following Design Quirks: Prototype, Easy to
+                                                                         Pilot, Low Profile
+      ComStar has taken measures to upgrade the aging design.
+They have replaced the old Maxima launchers with three RL-15
+launchers mounted in sponson turrets. This provides a greater
+ability to strafe the intended target, and testing indicates the
+CX-3 Lightning is particularly effective when it engages a target in
+lemniscate formation, such that both missile batteries are utilized.
+
+      Given that the RAF will have a bias towards vehicles, we
+should seriously consider similar tactical capabilities. Duplicating
+the Lightning project may save serious time.
+
+      [Lemniscate? Good grief, what's wrong with saying "figure-eight"?
+      Thesaurus-boy does have half a point here, even if he seems to
+have not noticed the pretty-pretty vehicular stealth armor they put on
+this thing. The tactic can actually work if you use sponson turrets and
+as many rocket launchers as you can cram in to a unit. The Lightning
+may even be agile enough to pull off this move without crashing into
+the nearest tree too.
+      But honestly, you need about a company of these things to be
+relevant in the field. I don't think you'll find many colonels who have
+a company to spare to execute what is effectively a single aerospace
+fighter strafe. Sure, these things could get turned around and reloaded
+with missiles lickety-split, but it's a crap investment.
+      I see no application here outside something the size of ComStar
+at Tukayyid, or the kind of armies that were around when the Amaris
+line was too. -AB]
+
+    9
+
+
+    Demon CX-2
+
+Field Testing Summation: Prototype Refit                                   Type: Demon
+Producer/Site: Undisclosed                                                 Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Adept Liam York                                    Movement Type: Wheeled
+Project Start Date: 3070                                                   Tonnage: 60
+Non-Production Equipment Analysis:
+                                                                           Equipment                        220          Mass
+      Improved Heavy Gauss                                                 Internal Structure:         Light Fusion        6
+      Mine Dispensers                                                      Engine:
+      Reactive Armor                                                                                         4           11.5
+      Sponson Turrets                                                            Type:                       6
+                                                                                 Cruise MP:                  10            0
+Overview                                                                         Flank MP:                                 3
+      It seems our friends with ComStar were paying attention              Heat Sinks:                      160            0
+                                                                           Control Equipment:             Armor            0
+when the Word deployed a brace of Demons with heavy Gauss                  Lift Equipment:                 Value           0
+rifles in 3070. Work immediately began on modifying a series of            Power Amplifier:                                .5
+Demon tanks using the Lyrans' improved heavy Gauss rifle. To               Turret:                           50           10
+assist in its ambush role, or to help it disengage, ComStar also           Sponson Turrets:                30/30
+installed mine dispensers. While using Thunder LRMs is the de-             Armor Factor (Reactive):
+facto norm to dispense mines, their use is also relatively easy to                                           20
+observe at a distance, especially at night. The more conventional                Front                       30
+mine dispensers enable the Demons to work with substantially                     R/L Side
+greater stealth. ComStar even introduced of reactive armor to the                Rear
+hull, replacing the PanzerSlab of old.                                           Turret
+
+      The end result is even more capable in its traditional role, and     Weapons and Ammo               Location       Tonnage
+would be a welcome addition to the RAF. The CX-2 spec Demons               Improved Heavy Gauss Rifle       Front            20
+were previously built on Terra, and could be again!                        Ammo (iHeavy Gauss) 20            Body             5
+                                                                           Medium Laser                                       1
+      [The SLDF used Demons extensively, putting them in the field in      Medium Laser                Right Sponson          1
+pairs at choke points for days on end--because they could afford to!       4 Mine Dispensers           Left Sponson           2
+This is arguably worse than his Lightning advice, since those would
+at least deploy. Actually shedding a bunch of units to sit around with                                       Body
+their big main guns doing nothing is either Capellan or incompetent.
+                                                                           Notes: Features the following Design Quirks: Prototype, Poor
+      Wait, does that hurt your feelings? Heh.                             Workmanship, Trailer Hitch
+      Anyway, the Blakists got plenty of mileage from their C3 link
+back to the rest of the thugs. They were active units, not left about
+the scenery for days.
+      It all just gets worse when you consider these things are basically
+tank destroyers. Look up the term. Note the concept basically died out
+in the twentieth or twenty-first century or so. Without the Harpoons
+and turret-mounted gun, anyone sneaking up on these things will
+have a rather easy time, despite putting the Inteks on sponson.
+      Speaking of turrets, they left it on! What's up with that? Smells
+like a rush job, like they didn't want to spend the resources on removing
+it and redistributing the armor. I'd almost wish they parked the Inteks
+in there, or something.
+      What's really weird here is that they've actually been pondering
+this kind of HGR and iHGR deployment as far back as 3065. While the
+Demon had mixed reviews as an ambush vehicle against the Clans,
+ComStar has been thinking about it for quite some time. So why the
+rush job? -AB]
+
+10
+
+
+    Fury CX-17
+
+Field Testing Summation: Prototype Refit                                    Type: Fury
+Producer/Site: Undisclosed                                                  Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Precentor Ashok Sethi                               Movement Type: Tracked
+Project Start Date: 3052                                                    Tonnage: 80
+Non-Production Equipment Analysis:
+                                                                            Equipment                          320        Mass
+      Cockpit Command Console                                               Internal Structure:           Light Fusion      8
+      Angel ECM Suite                                                       Engine:
+      Drone Carrier Control System                                                                              4         25.5
+      Reactive Armor                                                              Type:                         6
+                                                                                  Cruise MP:                    10          0
+Overview                                                                          Flank MP:                                 4
+      A key component, and primary weak point, of any drone                 Heat Sinks:                        224          0
+                                                                            Control Equipment:               Armor          0
+network is its control hub. The operators and equipment must exist          Lift Equipment:                   Value        1.5
+somewhere, typically accessible by the enemy. While this risk can           Power Amplifier:                               14
+be mitigated in a number of ways, one desirable method can be               Turret:                             58
+a mobile command center. ComStar took that route with several               Armor Factor (Reactive):          38/38
+of their surviving Fury tanks almost immediately subsequent to
+Tukayyid. They have gone through several iterations, and the most                 Front                         34
+recent one manifested itself under the leadership of Precentor                    R/L Side                      56
+Ashok Sethi, also responsible for the Celerity drone.                             Rear
+                                                                                  Turret
+      This design takes its cues from the efforts of Jolassa-Kumbold
+Armored Weapons by installing a Lyran-sourced light fusion
+engine. This allows the vehicle to support up to six other drones
+in the field. It also created the opportunity to include a command
+console, which appears to be a critical component for organizing
+multiple drone operators, especially while controlling drones in
+non-adjacent locations. An Angel ECM suite was added to defeat
+hostile attempts at disrupting communications, aside from the
+more typical defensive use.
+
+      Reactive armor and a pair of LB 5-X autocannons are intended
+to defend against the Fury's ancient enemy: air strikes.
+
+      If the RAF seeks to pursue a drone program of its own, the
+Fury is an excellent starting point.
+
+      [I'll actually partially agree here. ComStar drone-command            Weapons and Ammo              Location        Tonnage
+Fury is a good idea, and the whole thing with the command console           2 LB 5-X AC                     Turret            16
+actually seems clever and functional. The paired LB cannons aren't          Ammo (LB-X) 20                  Body               1
+a bad fit either, apart from AA duty. It's not even half bad when           Cockpit Command Console         Body               3
+dealing with infantry infiltrators, or the likes of battle armor and swift  Angel ECM Suite                 Body               2
+hovertanks. Reactive armor, Angel ECM--it all makes sense to me.            Drone Carrier Control System    Body             4.5
+
+      But why would we want to go to ComStar for this stuff, even if we     Notes: Features the following Design Quirks: Prototype, Anti-
+do go the drone warfare route? Why wouldn't we take something we            Aircraft Targeting, Trailer Hitch
+can build ourselves and install the required gear in ourselves? I don't
+see gain. -AB]
+
+11
+
+
+    Zero ZRO-CX-3
+
+Field Testing Summation: Prototype Zero Refit                               [I don't know about this one. Is this answering a question anyone
+Producer/Site: Undisclosed                                            actually asked?
+Supervising Technician: [Redacted] (person was terminated
+                                                                            Also shaky on the Enhanced LRM launcher; Its main claim to
+      by ComStar)                                                     fame is reduced minimum range, but is that really that much of a
+Project Start Date: 3073                                              problem for fighters?
+Non-Production Equipment Analysis:
+                                                                            Feeling pretty confident in advising against this though.
+      PPC Capacitor                                                         As for the business about not disclosing who worked on this
+      Enhanced LRM-5                                                  thing, that's definitely suspicious. Smells like skeletons in the closet.
+                                                                      Maybe look in to that some; could be leverage. Or just make them turn
+Overview                                                              over everything, like they're supposed to. Jerks. -AB]
+      The venerable Zero aerospace fighter was upgraded by
+                                                                      Type: Zero
+ComStar to the ZRO-115 specification in response to encounters        Technology Base: Inner Sphere (Experimental)
+with the Clans. The improved capabilities at range were deemed        Tonnage: 35
+crucial to stay competitive. ComStar has apparently not been
+content with their work, and proceeded to further enhance its         Equipment                  140                   Mass
+nose-mounted ER PPC with a capacitor. This approach seems             Engine:                      6                     5
+promising, as it allows the weapon to exceed the capabilities of the                               9
+armor on most every fighter, and numerous DropShips. It demands             Safe Thrust:           6                     0
+a more restrained firing policy, however. The Streak launchers were         Maximum Thrust:                              5
+likewise replaced with a new Enhanced LRM, providing consistent       Structural Integrity:     10 [20]                  3
+performance across much longer ranges than the Streak launchers.      Heat Sinks:                400                    10
+                                                                      Fuel:
+      ComStar has apparently been able to deploy its CX-3             Cockpit                    160
+prototypes several times, each with positive results.                 Armor Factor:             Armor
+                                                                                                Value
+      I believe the proven performance of the capacitor enhanced            Nose
+ER PPC is something the RAF should emulate in its own designs.              Wings                 61
+Acquiring the ZRO-CX-3 research will dramatically reduce the cost           Aft                 28/28
+and time investment required on our end.
+                                                                                                  43
+      We do not know the circumstances surrounding the
+elimination of this project's manager, however, and this may be
+of concern. We know for a fact that their Adept Jacob Arevalo
+has passed, but they saw no reason to redact anything. That may
+warrant additional research on our part.
+
+    Weapons and Ammo Location Tonnage Heat SRV                                                           MRV           LRV                       ERV
+
+    ER PPC with Capacitor                                             Nose  8                5/20 10/15 10/15          10/15                     --
+
+    Enhanced LRM 5                                                    Nose  3                2  3                   3  3                         --
+
+    Ammo (NLRM) 24                                                    --    1
+
+    Notes: Features the following Design Quirks: Prototype, Atmospheric Flyer, Fragile Fuel Tank
+
+12
+
+
+    Tomahawk CX-11
+
+Field Testing Summation: Prototype Tomahawk Refit                           Type: Tomahawk
+Producer/Site: Undisclosed                                                  Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Acolyte Luis Da Costa                               Tonnage: 45
+Project Start Date: 3074
+Non-Production Equipment Analysis:                                          Equipment                    270              Mass
+                                                                            Engine:                        8              14.5
+      Laser Insulator                                                                                     12
+      Reflective Armor                                                            Safe Thrust:             8                2
+                                                                                  Maximum Thrust:                           5
+Overview                                                                    Structural Integrity:       12 [24]             3
+      The THK-63CS made good use of the heat dissipation system             Heat Sinks:                  400                9
+                                                                            Fuel:
+introduced on the THK-63 Tomahawk. But it also re-introduced                Cockpit                      144
+heat management problems for its pilots. Their loud and persistent          Armor Factor (Reflective):  Armor
+complaints apparently caused ComStar build the THK-CX-11. It installs                                   Value
+an advanced laser insulator on each large laser, which cuts their waste           Nose
+heat by almost ten percent. Installing these devices did demand a                 Wings                   47
+reduction in the craft's armor shell. It appears this motivated ComStar           Aft                   33/33
+to look at reflective armor to mitigate the loss.
+                                                                                                          31
+      While many consider the CX-11 an improvement, all test
+pilots apparently objected to the laser insulators. The devices can         Weapons and Ammo Location Tonnage Heat SRV             MRV  LRV  ERV
+apparently cause failures due to poor heat shunting at a rate of                                                                    --
+about 1.157 percent per discharge. While this damage can usually            ER Small Laser              Nose     .5       2     3    8  --   --
+be repaired, the unplanned reduction in firepower is an obvious                                                                      8
+concern. This proves the old Blake saying that you can please some          ER Large Laser with Insulator RW     5.5      11*   8       8    --
+people all the time, and all people some of the time, but you can't
+please all the people all the time.                                         ER Large Laser with Insulator LW     5.5      11*   8       8    --
+
+      Regardless, I believe the real opportunity here is their              Notes: *Laser Insulator reduces heat by 1 point. Features the following Design Quirks: Prototype, Bad
+deployment of reflective armor on aerospace fighters. That may              Reputation, Easy to Pilot
+have to become standard equipment. And actual performance
+data on the laser insulators may be worth a buy by itself.
+
+      [Well, this project is actually an amusing read. It kicked off after
+a personal donation from Luis Da Costa, who joined ComStar in
+3074. His real goal was to reinvigorate the Tomahawk line, of which
+numerous of his ancestors were pilots. I kid you not: he apparently
+found twenty-three of them. And more than a few of their premature
+deaths were blamed on the -42's heat problems, apparently
+causing several unscheduled high-speed "landings", or other lethal
+disadvantages. So, he demanded his money be used to right this
+wrong, despite being a clerk in a HPG somewhere. ComStar happily
+used the vast bulk of the money to figure out how to install reflective
+armor on the thing. And they were merciless about it: the armoring
+project kept getting more expensive, and they kept invoicing the guy
+with laser insulator line items!
+
+      And he kept paying!
+      Well, you can't fix stupid, I suppose. (Kind of like attributing a
+Lincoln quote to Blake: dumb.)
+      Obviously, there's no reason to spend a single stone here. Laser
+reflective armor does seem real promising if we can mass-produce it.
+But we'd just have to engineer all of that from the ground up anyway.
+So, what would we buy, beyond Acolyte Da Costa's affection?
+      Actually, if he still has cash left, that could pay off... -AB]
+
+13
+
+
+              Ironsides CX-19
+
+Field Testing Summation: Prototype Ironsides Refit                          Type: Ironsides
+
+Producer/Site: Undisclosed                                                  Technology Base: Mixed (Experimental)
+
+Supervising Technician: Acolyte Leena Philips                               Tonnage: 65
+
+Project Start Date: 3071
+
+Non-Production Equipment Analysis:                                          Equipment                                 Mass
+
+Clan ER Medium Lasers                                                       Engine:                       260         13.5
+
+Clan Streak SRM-6                                                           Safe Thrust:                  6
+
+                                                                            Maximum Thrust:               9
+
+Overview                                                                    Structural Integrity:         6
+
+The Ironsides fighter has been the ugly duckling of the fighter Heat Sinks:                         14 [28]           4
+
+community for much of its existence. In part, this was because the Fuel:                                  400         5
+
+craft was considered too "vanilla" plain, and in part it was because Cockpit                                          3
+
+of some rare but dramatic (and widely publicized) energy housing Armor Factor:                            184         11.5
+
+failures.                                                                                               Armor
+
+This did not deter Acolyte Philips, who used her influence                                              Value
+
+to upgrade her ancient Ironsides to incorporate a large quantity            Nose                          61
+
+of Clan weaponry. Five Clan ER medium lasers provide excellent              Wings                       36/36
+
+firepower at range, while an amazing seven Streak SRM-6 launchers           Aft                           51
+
+emit a devastating quantity of missiles at a target. The heat
+
+dissipation system still demands some restraint, but the damage
+
+output of the craft is a tremendous threat to any opponent.
+
+Of particular interest is that ComStar has apparently taken
+
+this one-off design, hand-built by Acolyte Philips and taken
+
+steps to engineer a more standardized method for installing the
+
+weaponry in other Ironsides fighters. The Republic could replicate
+
+this work rather easily, once we are provided with a steady supply
+
+of weaponry.
+
+[This isn't quite as good of a find as the Hurricane P19, but how
+
+can this guy see the same material I do, and totally miss it?
+
+Read what it says. "Engineering done to standardize installation
+
+into other Ironsides". And the weapons they're using: some of the most
+
+commonly available ones--almost mundane. Heck, Streaks and ER
+
+lasers are some of the oldest "modern" tech still in use by the Clans. So,
+
+clearly, ComStar has a source, right? This isn't like that Grim Reaper,
+
+where it's whatever they have in stock, or salvaged. So perhaps they're
+
+buying from the Sharks. Who doesn't, huh?
+
+Nope. They're building it. Or getting ready to, anyway. The
+
+engineering list includes parts not used by the Clans--at all. Just us. Weapons and Ammo Location Tonnage Heat SRV              MRV  LRV                                ERV
+                                                                                                                                  7
+Interface gear mostly. How bout them apples?                                3 ER Medium Lasers (C)  Nose           3  5     7    --  --                                 --
+
+Now, don't get too excited: they never actually got around to Streak SRM 6 (C)                      Nose           3  4     12    7  --                                 --
+                                                                                                                                 --
+manufacturing Clan tech beyond some prototypes. But it looks like Ammo (Streak) 30                  --             2              7
+                                                                                                                                 --
+they got closer than anyone else. -AB]                                      ER Medium Laser (C)     RW             1  5     7        --                                 --
+
+                                                                            3 Streak SRM 6 (C)      RW             9  4     12       --                                 --
+
+                                                                            ER Medium Laser (C)     LW             1  5     7        --                                 --
+
+                                                                            3 Streak SRM 6 (C)      LW             9  4     12       --                                 --
+
+                                                                            Notes: Features the following Design Quirks: Prototype, Bad Reputation, Non-Standard Parts
+
+14
+
+
+Hurricane PA(L) P17
+
+Field Testing Summation: Custom Tornado Refit                               Type: Tornado PA(L)
+Producer/Site: Undisclosed                                                  Technology Base: Mixed Inner Sphere (Experimental)
+Supervising Technician: Adept Kiran Michaelson-Lewis                        Chassis Type: Humanoid
+Project Start Date: Undisclosed                                             Weight Class: PA(L)
+Non-Production Equipment Analysis:                                          Maximum Weight: 400 kg
+                                                                            Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+      Clan AP Gauss Rifle                                                   Notes: Features the following Design Quirks: Prototype, Difficult
+      Clan Basic Stealth Armor                                              to Maintain, Non-Standard Parts
+
+Overview                                                                    Equipment                                Slots       Mass
+      Arguably the best opportunity presented in ComStar's material         Chassis:                                             80 kg
+                                                                            Motive System:                 PA(L)
+is their P17 model Hurricane PA(L). While power armor designs have                                                               50 kg
+been thoroughly eclipsed by heavier battle armor today, they still                Ground MP:               3                     0 kg
+prove themselves useful given their excellent cost point.                         Jump MP:                 0
+                                                                            Manipulators:                                        0 kg
+      It seems both Word of Blake and ComStar have realized this,                 Right Arm:               Armored Glove         0 kg
+as they continued to enhance and refine power armor technology                    Left Arm:                Armored Glove         60 kg
+through the Jihad. ComStar in particular spared no expense,                 Armor:                         Basic Stealth (C) 3
+installing advanced stealth armor and even the excellent Clan AP            Armor Value:                    2+1 (Trooper)
+Gauss rifle on their P17 model, of which only a handful are said to
+exist. The devastating anti-personnel weapon is installed on the            Weapons and Equipment          Location     Slots    Mass
+suit's arm in a similar fashion to the modular mount on the Blakist         AP Gauss Rifle (20 shots) (C)      RA    (Capacity)  200 kg
+G14 Tornado. The Blakists had to crib heavily from the Achileus             Mission Equipment                Body                10 kg
+to work out the problems with their modular arm mount, but                                                                2
+ComStar's provided research data indicates that their P17's fixed                                                         1
+mount derives from an earlier P-series design.
+
+      The P17 even boasts improved ground mobility. While not as
+flexible as jump jets, the system is a boon regardless.
+
+      The end result is an excellent design that can be an incredible
+multiplier if deployed in numbers, an action I would wholeheartedly
+recommend the RAF pursue.
+
+      [Wait, what? Full deployment? From where are we going to get
+all the AP Gauss rifles? Never mind that, where did ComStar get them?
+And before we get an answer to that question, how about they explain
+where they got a stockpile of Clan stealth armor?
+
+      They apparently had enough not just to armor an undisclosed
+amount of suits, but engineer the armoring job to begin with!
+
+      I'm astounded that this guy doesn't realize what he's holding
+here. It's the true gem in the pile of dung ComStar sold us. We're staring
+at an assassin suit here.
+
+      No JJs? Yeah, because those aren't stealthy. Meanwhile, the AP
+Gauss is a versatile murder-machine. Oh, and you can wield a decent
+sniper rifle as well.
+
+      ComStar has been knocking over people with Hurricanes long
+before WoB happened, and long before we even knew they had them.
+And it looks like they were not about to stop.
+
+      Now, they're trying to be coy here, and indicate all created suits
+deployed in a hunter-killer Level II that looks like it actually existed.
+Even gave them an Aurora to do their business with. Pretty decent
+Blakist kill list on them. Great.
+
+      What happened to the other suits? I guarantee you that you'll
+not find them among the former Com Guards ranks. We need to find
+these things. -AB]
+
+    15
+
+
+    Kobold X-C3
+
+Field Testing Summation: Prototype Kobold Refit                            Type: Kobold
+Producer/Site: Undisclosed                                                 Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Acolyte Lucille Vickers                            Chassis Type: Humanoid
+Project Start Date: 3076                                                   Weight Class: Light
+Non-Production Equipment Analysis:                                         Maximum Weight: 750 kg
+                                                                           Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+      Battle Armor C3i                                                     Notes: Features the following Design Quirks: Prototype, Bad
+                                                                           Reputation, Improved Communications
+Overview
+      ComStar was able to secure several of the Blakist Battle             Equipment                              Slots       Mass
+                                                                           Chassis:                                           100 kg
+Armor C3i systems, and promptly invested some of their remaining           Motive System:               Light
+Kobold suits into deploying the technology themselves. This                                                                    0 kg
+proved especially challenging. Not only did the captured systems                 Ground MP:             1                     75 kg
+do their level best to defy reverse engineering, the Kobold suits                Jump MP:               3
+themselves proved less flexible than expected. At least as far as          Manipulators:                                       0 kg
+interfacing with the suit's communication system was concerned,                  Right Arm:             Armored Glove          0 kg
+a need not anticipated by its designers at the time. Ironic, given               Left Arm:              Armored Glove         220 kg
+ComStar's nature.                                                          Armor:
+                                                                           Armor Value:                  Basic Stealth 3
+      Ultimately, the team prevailed over the problem by using a                                        4+1 (Trooper)
+scratch-built operating system for the C3i gear. Testing with the
+system proved to be extremely successful, and units augmented              Weapons and Equipment        Location     Slots    Mass
+with the Kobold X-C3 proved particularly effective in urban                Anti-Personnel Weapon Mount      RA    (Capacity)   5 kg
+environments and other close-quarters terrain. Even in testing, the        Battle Armor C3i               Body                350 kg
+resilience of a six-man Kobold team exposed to several casualties                                                      1
+kept them relevant well in excess of projections.                                                                      1
+
+      Given their success, we would be extremely remiss if we did
+not explore this innovation in C3 technology.
+
+      [Well, I can be quick here. We're moving away from C3i. Done.
+No need to look to this thing.
+
+      Alright, fine, I'm being too quick here. We should definitely look
+at the battle armor C3 system. There's some legitimate potential there,
+and the way ComStar has tested with Kobolds isn't entirely moot. Heck,
+even the Kobold suit itself isn't that bad, even though they weaned it
+off of the armor required to survive a medium laser hit. (Fools.) But the
+C3 versions of those suits aren't nearly as heavy, so we could totally
+armor a lighter suit properly, give it some mobility, and some teeth
+(which this thing also lacks).
+
+      Actually, you know what, the lack of teeth might be a feature.
+It makes the operators focus on the spotter job, rather than taking
+dumb risks to contribute damage. That's not their purpose, after all.
+Meanwhile, not having weaponry reduces the incentive to hit these
+things. So maybe that was intentional rather than desperation on
+ComStar's part.
+
+      There's no excuse for not up-armoring this thing though. -AB]
+
+16
+
+
+                                                                                                            (9)
+
+Beowulf BEO-X-7a                                                                       OO     (16)         O        (16)    OO
+                                                                                      OO                  OO                OO
+           6                                                                          OO      OO        OOO        OO        OO
+           9 [12]                                                                    OO       OO        OOO        OO        OO
+           7 Era:                                                                    OO       OO       OOOOO       OO
+                                                                                              OO                   OO         OO
+                                                                                                       OOOOO
+                                            45
+                                                                               OO                OOOO  OOOOO      OOOO         OO
+                                           Inner Sphere                        OO                                              OO
+                                                                                                 OOOO             OOOO
+                                        (Experimental)
+                                            Jihad
+
+                                                                                                    O O OOOOO O O
+
+                                                                                                  OO               OO
+
+1 Angel ECM Suite  HD            [E]                  6                                          OO                OO
+2 ER Medium Laser  RA 5         5 [DE]  4 8 12
+1 TAG              RA 0         0 [S]   5 9 15                                                OO                   OO
+1 Bloodhound Active Probe LA                                                   (14)                                            (14)
+                                 [E]                  6
+2 ER Medium Laser  LA 5         5 [DE]  4 8 12                                                OO          (20) O O
+
+                                                                                              OO                   OO
+
+                                                                                              OO                   OO
+
+                                                                                              OO                       OO
+
+                                                                               (22)       OO                (7) O O (22)
+                                                                                                                              OO
+                                                                                          OO
+
+                                                                                          OO              OOO             OO
+
+                                                                                                 OO               OO
+
+Note: If playing under Advanced Rules, treat head                                                 OO O O O OO
+       as having a Full-Head Ejection System.
+
+                                                                                                 O                 O
+
+                                                                                     (6)                  OOO                  (6)
+
+     Shoulder                           Life Support       Shoulder                           (11)     O                 (11)
+     Upper Arm Actuator                 Sensors            Upper Arm Actuator
+     Lower Arm Actuator                 Small Cockpit      Lower Arm Actuator              O  OO        OO  OO     O
+     Hand Actuator                      Sensors            Hand Actuator                   O  OO       OOO  OO     O
+     ER Medium Laser                    O Angel ECM Suite  ER Medium Laser                O            OOO         O
+     ER Medium Laser                    O Angel ECM Suite  ER Medium Laser                O     O             O     O
+     O Bloodhound Active Probe                                                           O    OO            OO      O
+     O Bloodhound Active Probe          XL Fusion Engine   TAG                           O                  O
+     O Bloodhound Active Probe          XL Fusion Engine   MASC                                    O                 O
+     Stealth                            XL Fusion Engine   MASC                (7) O
+     Stealth                            Gyro               Stealth                                   OOOO            O (7)
+     Roll Again                         Gyro               Stealth                  (11)               O OOO O
+                                        Gyro               Roll Again                             O OOO O             (11)
+     XL Fusion Engine
+     XL Fusion Engine                   Gyro               XL Fusion Engine                         O       O
+     XL Fusion Engine                   XL Fusion Engine   XL Fusion Engine
+     Improved Jump Jet                  XL Fusion Engine   XL Fusion Engine                         O       O
+     Improved Jump Jet                  XL Fusion Engine   Improved Jump Jet
+     Improved Jump Jet                  Improved Jump Jet  Improved Jump Jet                      O         O
+     Improved Jump Jet                  Improved Jump Jet  Improved Jump Jet
+     Improved Jump Jet                                                                            O         O
+     Improved Jump Jet                                     Improved Jump Jet
+     Stealth                                               Improved Jump Jet                     OO (14) OO
+     Stealth                                               Improved Jump Jet
+     Roll Again                                            Stealth                            O                O
+                                                           Stealth
+     Hip                                                   Roll Again                         O                 O
+     Upper Leg Actuator
+     Lower Leg Actuator                                    Hip                                O                 O
+     Foot Actuator                                         Upper Leg Actuator
+     Stealth                                               Lower Leg Actuator                 O                 O
+     Stealth                                               Foot Actuator
+                                                           Stealth                            O Composite O
+2011                                                       Stealth
+                                                                                                                   10 (20)
+                                                                                                                   Double
+
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+                                                                                                                   O
+
+
+                                                                                                                 (9)
+
+                                                                                              (16)                           (16)
+
+Tessen TSN-X-4                                                                    OO          OO                  O          OO       OO
+                                                                                              OO                 OO          OO
+           6                                                                      OO          OO               OOO           OO       OO
+           9                                                                     OO           OO               OOO           OO        OO
+           0                                                                     O                            OOOOO                    O
+                                                                                                              OOOOO
+                                                                                      O                                                      O
+                                    50                                          O                             OOOOO                     O
+                                                                                OO                                                      OO
+                                       Inner Sphere                            OO             O O O O OOOOO O O O O                      OO
+
+                                    (Experimental)                             OO                                                        OO
+
+                              Era:  Jihad                                                     OOOO                    OOOO
+
+                                                                                                  O O OOOOO O O
+
+                                                                                              OO                      OO
+
+1 TAG              HD 0 0 [S]       5 9 15                                                    OO                             OO
+1 Angel ECM Suite  CT         [E]                 6
+1 Bloodhound Active Probe RT  [E]                 6
+1 ER PPC           RA 15 10 [DE]                                               (15) O O (25) O O (15)
+1 Medium Pulse Laser RA 4 6 [P]     7 14 23
+4 Medium Pulse Laser LA 4 6 [P]     2 46                                                      OO                             OO
+                                    2 46
+
+                                                                                              OO                             OO
+
+                                                                                              OO                             OO
+
+                                                                               (20)       OO                     (6) O O (20)
+                                                                                                                                  OO
+                                                                                          OO
+
+                                                                                          OO                  OOO                  OO
+
+                                                                                                           O          O
+
+                                                                                              OOO O                   O OOO
+
+                                                                                     (5)                      OOO                        (5)
+
+     Shoulder                       Life Support      Shoulder                             O  (12)           O     OO              (12)
+     Upper Arm Actuator             Sensors           Upper Arm Actuator                   O                OO     OO
+     Lower Arm Actuator             Cockpit           Lower Arm Actuator                  O     OO         OOO               O
+     Medium Pulse Laser             TAG               ER PPC                              O     OO         OOO        OO     O
+     Medium Pulse Laser             Sensors           ER PPC                              O                OOO     OO        O
+     Medium Pulse Laser             Life Support      ER PPC                             O         OO        O    O           O
+     Medium Pulse Laser                                                                  O         OO      OOO    O           O
+     Endo Steel                     XL Fusion Engine  Medium Pulse Laser                                   OOO                O
+     Endo Steel                     XL Fusion Engine  Endo Steel               (8) O                  O          O
+     Roll Again                     XL Fusion Engine  Endo Steel                                      O    (16)       O        O
+     Roll Again                     Gyro              Roll Again                    (12)
+     Roll Again                     Gyro              Roll Again                                        O           O          O (8)
+                                    Gyro              Roll Again                                   O                O
+     XL Fusion Engine                                                                               O                O          (12)
+     XL Fusion Engine               Gyro              XL Fusion Engine                             O                 O
+     XL Fusion Engine               XL Fusion Engine  XL Fusion Engine                             O
+     Endo Steel                     XL Fusion Engine  XL Fusion Engine                            O                   O
+     Endo Steel                     XL Fusion Engine  Bloodhound Active Probe                     O                    O
+     Endo Steel                     Angel ECM Suite   Bloodhound Active Probe                    O                     O
+     Endo Steel                     Angel ECM Suite   Bloodhound Active Probe                   O                       O
+     Endo Steel                                                                                 O
+     Endo Steel                                       Light Ferro-Fibrous                      O                         O
+     Endo Steel                                       Light Ferro-Fibrous                      O                         O
+     Endo Steel                                       Light Ferro-Fibrous                     O                           O
+     Roll Again                                       Light Ferro-Fibrous                     O                           O
+                                                      Light Ferro-Fibrous
+     Hip                                              Roll Again                                                             11 (22)
+     Upper Leg Actuator                                                                                                      Double
+     Lower Leg Actuator                               Hip
+     Foot Actuator                                    Upper Leg Actuator                                                     OO
+     Endo Steel                                       Lower Leg Actuator                                                     O
+     Endo Steel                                       Foot Actuator                                                          O
+                                                      Light Ferro-Fibrous                                                    O
+2011                                                  Light Ferro-Fibrous                                                    O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+
+
+                                                                                                                                  (9)
+
+                                                                                                              (18)                         (18)
+
+Grim Reaper Einar                                                                                 OO          OO                O          OO       OO
+                                                                                                  OO          OO               OO          OO       OO
+           4                                                                                     OO           OO             OOO           OO       OO
+           6                                                                                     OO           OO             OOO           OO        OO
+           0 Era:                                                                               OO            OO            OOOOO          OO        OO
+                                                                                                OO            OOOO              O
+                                                                                               OO             OOOO          OO OO
+                                                                                               OO
+                                           55                                                  OO                               O                      OO
+                                                                                                                            OO OO                      OO
+                                           Mixed Tech (I.S.)                                                                                           OO
+                                       (Experimental)                                                                           O                       OO
+
+                                           Jihad                                                                            OO OO       OOOO
+                                                                                                                                O       OOOO
+
+                                                                                                                      OO    OOOOO O O
+                                                                                                                     OO
+                                                                                                                    OO                    OO
+                                                                                                                   OO
+1 Laser AMS (Clan)  HD 5 [PD]                                                                                    OO                        OO
+                                                                                                                OO
+1 Modular Armor     CT      [E]                                                                                OO                          OO
+1 LRM 20 (Clan)     RT 6 1/Msl         7 14 21                                                                OO               (26) O O (18)
+w/Artemis V FCS          [M,C,S]                                                                   (18)      OO
+                                       3 69                                                    (26)         OO                                OO
+1 Modular Armor     RT      [E]        8 15 25                                                             OO
+1 Light TAG (Clan)  LT 0 0 [S]         5 10 15                                                            OO
+1 Modular Armor     LT      [E]                                                                          OO                                OO
+
+1 ER Large Laser (Clan) RA 12 10 [DE]                                                                                                      OO
+1 ER Medium Laser (Clan) RA 5 7 [DE]
+1 Modular Armor     RA      [E]                                                                                                               OO
+
+                                                                                                                                               OO
+                                                                                                                               (10) O O (26)
+
+                                                                                                                                                 OO
+
+                                                                                                                               OOO               OO
+
+                                                                                                                 OOO O                  O OOO
+
+                                                                                                                               O
+
+                                                                                                                         O     OO       O
+                                                                                                                 OOO             O          OOO
+
+                                                                                               (8)                             OOO                     (8)
+
+Shoulder                               Life Support                Shoulder                                   (13)          O                    (13)
+Upper Arm Actuator                     Sensors                     Upper Arm Actuator
+Lower Arm Actuator                     Industrial Cockpit          Lower Arm Actuator                      O  OO        OO     OO          O
+Hand Actuator                          Laser AMS (Clan)            Hand Actuator                           O    OO               OO        O
+Ferro-Fibrous                          Sensors                     ER Large Laser (Clan)                  O            OOO                 O
+Ferro-Fibrous                          Life Support                ER Medium Laser (Clan)                 O   OO       OOO     OO          O
+                                                                                                          O   OO               OO           O
+Roll Again                             XL Fusion Engine            Modular Armor [OOOOOOOOOO]             O                    O            O
+Roll Again                             XL Fusion Engine            Ferro-Fibrous                         O         O
+Roll Again                             XL Fusion Engine            Ferro-Fibrous                         O                                  O
+Roll Again                             Gyro                        Ferro-Fibrous                                       O OOO O               O
+Roll Again                             Gyro                        Roll Again                  (9) O
+Roll Again                             Gyro                        Roll Again                                         O OOO O                O (9)
+                                                                                                    (13)              O OOO O
+XL Fusion Engine                       Gyro                        XL Fusion Engine                              O OOO O                      (13)
+XL Fusion Engine                       XL Fusion Engine            XL Fusion Engine
+Light TAG (Clan)                       XL Fusion Engine            LRM 20 (Clan)                                    O             O
+Modular Armor [OOOOOOOOOO]             XL Fusion Engine            LRM 20 (Clan)                                    O             O
+Ferro-Fibrous                          Modular Armor [OOOOOOOOOO]  LRM 20 (Clan)                                 O                O
+Ferro-Fibrous                          Ferro-Fibrous               LRM 20 (Clan)                                 O                O
+                                                                                                                 O                  O
+Ferro-Fibrous                                                      Artemis V FCS (Clan)                          O     (18) O
+Ferro-Fibrous                                                      Artemis V FCS (Clan)                          O                   O
+Roll Again                                                         Ammo (LRM 20 Artemis) 6                    O                      O
+Roll Again                                                         Ammo (LRM 20 Artemis) 6                    O                      O
+Roll Again                                                         Modular Armor [OOOOOOOOOO]                 O                        O
+Roll Again                                                         CASE II (Clan)                             O                        O
+                                                                                                              O                         O
+                                                                   Hip                                        O Reinforced O
+                                                                   Upper Leg Actuator
+     Hip                                                           Lower Leg Actuator                                                      10 (20)
+     Upper Leg Actuator                                            Foot Actuator                                                           Double
+     Lower Leg Actuator                                            Ferro-Fibrous
+     Foot Actuator                                                 Ferro-Fibrous                                                           O
+     Ferro-Fibrous                                                                                                                         O
+     Ferro-Fibrous                                                                                                                         O
+                                                                                                                                           O
+2011                                                                                                                                       O
+                                                                                                                                           O
+                                                                                                                                           O
+                                                                                                                                           O
+                                                                                                                                           O
+                                                                                                                                           O
+
+
+                                                                                                                                          (9)
+
+                                                                                                                       (22)                           (22)
+
+                                                                                                          OO          OOOOO              O     OOOOO        OO
+                                                                                                          OO                            OO                  OO
+                                                                                                          OO                           OOO                  OO
+                                                                                                         OO                            OOO                   OO
+                                                                                                         OO                                                  OO
+                                                                                                        OO                   O OOOOO O
+                                                                                                        OO                                                    OO
+Exterminator EXT-6CS                           65                                                      OO             OOOOO            OO OO    OOOOO         OO
+                                                                                                       OO                    OO            O    OO             OO
+           6                                  Inner Sphere                                             OO                     OO               OO              OO
+           9                                                                                                                   OO      OO OO   OO              OO
+           0 Era:                          (Experimental)                                                                                  O   OOO
+                                               Jihad                                                                     OOO                   OO
+                                                                                                                         OO            OO OO   OOO
+                                                                                                                                           O
+                                                                                                                            OOO
+                                                                                                                                       OO OO
+
+                                                                                                                                       OOOOO
+
+                                                                                                                       OOO                     OOO
+
+1 Medium Pulse Laser  HD 4 6 [P]           2  46                                                                       OOO                     OOO
+1 Medium Pulse Laser  CT 4 6 [P]           2  46
+1 MML 7               LT 4 [M,C,S]            14 21
+                      1/Msl 6 7               69                                                       (20) OOO (29) O OO (20)
+     LRM              2/Msl                3  12 18
+     SRM              RA 5 5 [DE] 3 6         12 18                                                                   OOO                             OOO
+1 Light PPC
+1 Light PPC           LA 5 5 [DE] 3 6                                                                                 OOO                             O OO
+
+                                                                                                                      OOO                             O OO
+
+                                                                                                       (30)       OOO                     (10) O OO (30)
+                                                                                                                                                           O OO
+                                                                                                                  OOO
+
+                                                                                                                  OOO                  OOO                  O OO
+                                                                                                                            OOO O              O OOO
+                                                                                                                                         O
+                                                                                                                                    O  OO      O
+                                                                                                                            OOO                    OOO
+                                                                                                                                         O
+
+                                                                                                             (8)                       OOO                        (8)
+
+Shoulder                                   Life Support           Shoulder                                         O    (15)          O     OOO             (15)
+Upper Arm Actuator                         Sensors                Upper Arm Actuator                               O                 OO     OO
+Lower Arm Actuator                         Cockpit                Lower Arm Actuator                               O      OOO                         O
+Hand Actuator                              Medium Pulse Laser     Hand Actuator                                   O       OO        OOO        OO     O
+Light PPC                                  Sensors                Light PPC                                       O                 OOO     OO        O
+Light PPC                                  Life Support           Light PPC                                       O         OO      OOO     O         O
+                                                                                                                 O        OO        OOO     O          O
+Chameleon Light Polarization Shield        XL Fusion Engine       Chameleon Light Polarization Shield            O                  OOO                O
+                                           XL Fusion Engine                                                      O             O    OOO    O           O
+Null Signature System                      XL Fusion Engine       Null Signature System                                        O    OOO   O
+Endo Steel                                 Gyro                   Endo Steel                           (10) O                                          O
+Endo Steel                                 Gyro                   Endo Steel                                                    O   (21)    O           O
+Endo Steel                                 Gyro                   Endo Steel                                (15)                 O             O
+Endo Steel                                                        Endo Steel                                                   O                        O (10)
+                                           Gyro                                                                             O              OO
+XL Fusion Engine                           XL Fusion Engine       XL Fusion Engine                                          OO              OO           (15)
+XL Fusion Engine                           XL Fusion Engine       XL Fusion Engine                                         OO                OO
+XL Fusion Engine                           XL Fusion Engine       XL Fusion Engine                                        OO
+MML 7                                      Medium Pulse Laser     Ammo (MML 7/LRM) 17                                    OO                   OO
+MML 7                                      Null Signature System  Ammo (MML 7/LRM) 17                                   OO                      OO
+MML 7                                                             Ammo (MML 7/SRM) 14                                  OO                        OO
+                                                                                                                      OO
+MML 7                                                             Chameleon Light Polarization Shield                  O                          OO
+                                                                                                                                                   O
+Chameleon Light Polarization Shield                               Null Signature System
+                                                                  CASE II                                                                      10 (20)
+Null Signature System                                             Endo Steel                                                                   Double
+Endo Steel                                                        Endo Steel
+Endo Steel                                                        Endo Steel                                                                   O
+Endo Steel                                                                                                                                     O
+                                                                  Hip                                                                          O
+     Hip                                                          Upper Leg Actuator                                                           O
+     Upper Leg Actuator                                           Lower Leg Actuator                                                           O
+     Lower Leg Actuator                                           Foot Actuator                                                                O
+     Foot Actuator                                                                                                                             O
+                                                                  Chameleon Light Polarization Shield                                          O
+      Chameleon Light Polarization Shield                                                                                                      O
+                                                                  Null Signature System                                                        O
+     Null Signature System
+
+2011
+
+
+                                                                                                          (9)
+
+                                                                                         (27)                     (27)
+
+                                                                               OOO       OOOOO             O   OOOOO         OO O
+                                                                               OOO                        OO
+                                                                               OOO                       OOO                 OO O
+                                                                              OOO                        OOO                  OO O
+                                                                              OOO                                             OO O
+Highlander 641-X-2                       90                                  OOO         OOOOO        OOOOO     OOOOO
+                                                                             OOO         OOOOO        OOOOO     OOOOO            O
+           3                            Inner Sphere                        OOO                       OOOOO     OO             OOO
+           5                                                                OOO                 OO    OOOOO    OO              OOO
+           3 Era:                    (Experimental)                         OOO                  OO   OOOOO    OO               OO O
+                                         Jihad                                                    OO  OOOOO    OOO
+                                                                                            OOO       OOOOO    OOO              OO O
+                                                                                            OOO       OOOOO    OOO
+                                                                                               OOO
+
+                                                                                             OOO                  OOO
+
+1 C3 Slave             HD    [E]                 6                                       OOO                      OOO
+1 Angel ECM Suite      RT    [E]           8 12
+2 ER Medium Laser      RT 5 5 [DE]   4     14 21
+1 MML 7                LT 4 [M,C,S]        69                               (30) OOO (40) O OO (25)
+                           1/Msl 6 7       15 22
+     LRM                   2/Msl     3                                                   OOO                      OOO
+     SRM                                   14 21
+     w/Artemis IV FCS  RA 1 15 2 7         69                                            OOO                      O OO
+1 Gauss Rifle                      [DB,X]
+1 MML 7                                                                                 OOO                       O OO
+     LRM               LA 4 [M,C,S]
+     SRM                   1/Msl 6 7
+     w/Artemis IV FCS      2/Msl     3                                                  OOO               (16) O OO (30)
+                                                                            (30)                                           O OO
+
+                                                                                  OOO
+
+                                                                                  OOO                    OOO                O OO
+                                                                                            OOO O              O OOO
+                                                                                                         OOO
+                                                                                            OO O           O   O OO
+                                                                                            OOO                    OOO
+                                                                                                         OO
+                                                                                                           O
+
+                                                                                                         OOO
+
+                                                                                  (10)                   OOO                      (10)
+
+Shoulder                             Life Support      Shoulder                          (19)         O                  (19)
+Upper Arm Actuator                   Sensors           Upper Arm Actuator                                                  (15)
+Lower Arm Actuator                   Cockpit           Lower Arm Actuator             O  OOO      OO      OOO     O
+Hand Actuator                        C3 Slave          Gauss Rifle                  O                               O
+MML 7                                Sensors           Gauss Rifle                       OOO OOO OOO
+MML 7                                Life Support      Gauss Rifle                    O  OOO              OOO     O
+                                                                                    O    O O OOO O O                O
+MML 7                                XL Fusion Engine  Gauss Rifle                             O OOO O
+MML 7                                XL Fusion Engine  Gauss Rifle                   O         O OOO O            O
+Artemis IV FCS                       XL Fusion Engine  Gauss Rifle                 O             O OOO O            O
+                                     XL Gyro           Gauss Rifle                               OOOO
+Ammo (MML 7 LRM Artemis) 17          XL Gyro           CASE II                       O           O OOO O           O
+                                     XL Gyro           Light Ferro-Fibrous         O           OO OOO OO             O
+Light Ferro-Fibrous                                                                          O OOO O
+Light Ferro-Fibrous                  XL Gyro           XL Fusion Engine             O                OOO           O
+                                     XL Gyro           XL Fusion Engine           O          OO          OO          O
+XL Fusion Engine                     XL Gyro           XL Fusion Engine     (15)             OO           OO
+XL Fusion Engine                     XL Fusion Engine  Jump Jet                     O                               O
+XL Fusion Engine                     XL Fusion Engine  Jump Jet                   O                                   O
+MML 7                                XL Fusion Engine  Jump Jet
+MML 7                                                                               O                               O
+MML 7                                                  ER Medium Laser            O                                   O
+                                                       ER Medium Laser
+MML 7                                                  Ammo (Gauss) 8              O                                O
+Artemis IV FCS                                         Ammo (Gauss) 8
+                                                       Angel ECM Suite                       OO           OO
+Ammo (MML 7 LRM Artemis) 17                            Angel ECM Suite                   OO               OO
+Ammo (MML 7 LRM Artemis) 17                                                              O O (29) O O
+Ammo (MML 7 SRM Artemis) 14                            Hip                               OO                   OO
+                                                       Upper Leg Actuator                OO                   OO
+CASE II                                                Lower Leg Actuator                OO                   OO
+                                                       Foot Actuator              (19)                                 (19)
+                                                       Light Ferro-Fibrous
+                                                       Light Ferro-Fibrous               OO                   OO
+                                                                                         O Reinforced O
+
+     Hip                                                                                                          10 (20)
+     Upper Leg Actuator                                                                                           Double
+     Lower Leg Actuator
+     Foot Actuator                                                                                                O
+     Light Ferro-Fibrous                                                                                          O
+     Light Ferro-Fibrous                                                                                          O
+                                                                                                                  O
+2011                                                                                                              O
+                                                                                                                  O
+                                                                                                                  O
+                                                                                                                  O
+                                                                                                                  O
+                                                                                                                  O
+
+
+                                                                                                                                 (3)
+
+                                                                                                      O                                   O
+
+                                                                                                                       OOO
+
+                                                                                                      O                                        O
+
+                                                                                                                       O
+
+Celerity CLR-02-X-D                            15                                              (2) O O                           O O (2)
+                                                                                                                                                 O
+           16                                 Inner Sphere
+           24 [32]
+           0 Era:                          (Experimental)
+                                               Jihad
+
+1 Improved C3 CPU  HD                 [E]
+1 Drone (Remote) Operating System RT  [E]
+                                                                                                                            (2)
+
+                                                                                                                  (1)                     (1)
+
+                                                                                               (1)                 OO                 O                  (1)
+
+                                                                                               (1)                                                       (1)
+
+                                                                                                                                          (1)
+
+     Hip                                   Life Support       Hip                                (4)  O                O         O                (4)
+     Upper Leg                             Sensors            Upper Leg                         (3)         O        OO                O          (3)
+     Lower Leg                             Small Cockpit      Lower Leg                        (3)          O                          O            (3)
+     Foot                                  Sensors            Foot                                                 OO
+     Endo Steel                            Improved C3 CPU    Endo Steel                              O                          O
+     Endo Steel                            Improved C3 CPU    Endo Steel
+                                                                                                                       OO
+     XXL Fusion Engine                     XXL Fusion Engine  XXL Fusion Engine
+     XXL Fusion Engine                     XXL Fusion Engine  XXL Fusion Engine                                OO           O
+     XXL Fusion Engine                     XXL Fusion Engine  XXL Fusion Engine                       O                              O
+     XXL Fusion Engine                     XL Gyro            XXL Fusion Engine
+     XXL Fusion Engine                     XL Gyro            XXL Fusion Engine                                O                 O
+     XXL Fusion Engine                     XL Gyro            XXL Fusion Engine                       O                                   O
+     Heat Sink
+     MASC                                  XL Gyro            Drone (Remote) Operating System                          (5)
+     Endo Steel                            XL Gyro
+     Endo Steel                            XL Gyro            Endo Steel                                        O           O
+     Endo Steel                            XXL Fusion Engine  Endo Steel                              O                               O
+     Roll Again                            XXL Fusion Engine  Endo Steel
+                                           XXL Fusion Engine  Roll Again
+     Hip                                                      Roll Again
+     Upper Leg                                                                                                                            10 (10)
+     Lower Leg                                                Hip                                                                         Single
+     Foot                                                     Upper Leg
+     Endo Steel                                               Lower Leg                                                                   O
+     Endo Steel                                               Foot                                                                        O
+                                                              Endo Steel                                                                  O
+2011                                                          Endo Steel                                                                  O
+                                                                                                                                          O
+                                                                                                                                          O
+                                                                                                                                          O
+                                                                                                                                          O
+                                                                                                                                          O
+                                                                                                                                          O
+
+
+                                                             Stealth
+
+                                                              (10)
+
+Lightning CX-3                                                     OO O O O                    O
+                                                                                          O
+                                     35                                                   O    O
+                                                                                               O
+      11                             Inner Sphere                                   O
+      17                                                           O OO                          O
+                                     (Experimental)                                               O
+         Hover                                                                              O
+                      Era:           Jihad                          O
+
+      Fusion Engine                                             O
+
+                                                      (8) O
+
+1 Guardian ECM Suite  BD [E]                       6  O                                            O
+1 Medium Pulse Laser  FR 6 [P]       2 46
+3 Rocket Launcher 15  RSpo 1/Msl     4 9 15           O                                                    (8)
+                                                          O
+3 Rocket Launcher 15          [M,C]  4 9 15                                                        O
+                                                                                               O
+                      LSpo 1/Msl
+                              [M,C]
+
+                                                      O      O
+                                                      O      O
+                                                      O      O
+
+                                                             (6)
+
+2011
+
+2011
+
+
+                                                                              Reactive
+
+                                                                               (50)
+
+                                                                      O OOO O OO O O O
+                                                                         O OO O OO O O
+                                                                      O O O OO O OO O
+                                                                              O OO O O O
+Demon CX-2                                                                    O OO O OO O
+                                                                      O         OO O O O
+                                                                           O
+                                               60                     O O O OO O O O
+                                                                         O    O OO        O
+      4                                        Inner Sphere        O O O OO O O O
+                                           (Experimental)
+      6                       Year:                                      OO         OO
+         Wheeled                               2750                OO                     OO
+                                                                   OO                     OO
+      Light Fusion Engine                                    (30)  O                           O
+                                                                      O                   O
+                                                                   O          (30)             O
+                                                                        O                 O
+                                                                      O                   O
+
+4 Mine Dispenser              BD [E]                                O                           O
+1 Improved Heavy Gauss Rifle                                          O                       O
+                              FR 22 3 6       12 19                             OO O OO   OO        (30)
+1 Medium Laser                       [DB,X]                        OO           O O OO O       O
+1 Medium Laser                                69                     O        O O OO O         O
+                              RSpo5 [DE]   3  69                     O          OO O OO   OO
+                                                                                O OO O O    O
+                              LSpo 5 [DE]  3                       OO         O OO O O
+                                                                         O                       O
+
+                                                                    O
+
+                                                                      OO OO OO O
+                                                                      O OO O OO O
+
+                                                                        O OO OO O
+
+Ammo: (Heavy Gauss) 16                                                        (20)
+                 2011
+
+2011
+
+
+                                                                                   Reactive
+
+                                                                                    (60)
+
+                                                                           O OOOO OO OO O O
+                                                                               OO OO OO OO OO
+                                                                           O OOO OO OO O O
+                                                                              O OO OO OOO O
+Fury CX-17                                                                 O OOO OO OO              O
+                                                                           O O O OOO OO O O
+           4                                           80                     O    O OO O        O
+           6                                                               O O O OO OO O O O
+                                                       Inner Sphere            O O OOO OO O O
+              Tracked Era:                         (Experimental)          O OO            OO O
+           Light Fusion Engine                                             OO                    OO
+                                                       Jihad               OO                    OO
+
+                                                                     (39)     O                  O
+                                                                           OO                    OO
+                                                                           O       (58)             O
+
+                                                                           O                        O
+                                                                           OO                    OO
+
+1 Angel ECM Suite          BD [E]                               6           O                          O
+                                                          14 21            O                            O
+1 Cockpit Command Console  BD [E]                                          O                            O
+                                                                           OO                    OO
+1 Drone Carrier Control System (5 drones) BD  [E]                          OO       OOO OOO O      OO      (39)
+2 LB 5-X AC                T                  5 37                                 OO OOO OO O     O
+                                              [DB,C/F/S]                        O                OO
+                                                                             OO      OOO OOO OO       O
+                                                                              O    OO OOO OOO      OO
+                                                                            OO
+                                                                                     OOO OO OOO
+                                                                                   OOO OOO OO
+                                                                                   OOO OOO OOO
+
+                                                                                     OO
+
+                                                                           OOO OO OOO OO OO
+                                                                           OOO OO OOO OO OOO
+
+                                                                             OO OO OOO OO OO
+
+Ammo: (LB 5-X) 20                                                                  (36)
+                 2011
+
+2011
+
+
+Zero ZRO-CX-3                  35                    7 (61)
+                                                         OO OO OO OO OO OO OO OO O
+                  6            Inner Sphere              OO OO OO OO OO OO OO OO O
+                  9                                           OOOOOOOO
+                               (Experimental)                 OOOOOOOO
+                                                         O O O O O O OO OO O
+                         Era:  Jihad
+
+1 Enhanced LRM 5     N 2 33        3
+     [M,C,S]         N 15 10 10 10
+
+1 ER PPC [DE,X]      N0
+1 PPC Capacitor [E]
+
+                                                                    6
+
+                                                  3 (28)            O OO O             3 (28)
+                                                                    O OO O
+Ammo: (NLRM 5) 24                                              O    O OO O  O
+Fuel: 400 Points                                               O    O OO O    O
+                                                                 O  O OO O       O
+    BV: 889                                                  OO     O OO O  O
+                                                                    O OO O       O
+                                                  O OO OO           O OO O       O     O
+                                                                    O OO O       O     O       O
+                                                  OO OO OO          O OO O  O OO OO
+                                                  O       O         O OO         OO OO OO
+                                               O   O       O
+                                                  OO OO O                        O     O       O
+                                                                                    O     O
+                                                      O       O                     O     O
+
+                                                                    5 (43)
+
+                                                                                          10 (20)
+                                                                                          Double
+
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+
+2011
+
+
+Tomahawk CX-11
+
+                                       45              5 (47)
+                                                           OO OO OO OO OO OO O
+                       8               Inner Sphere             OO OO OO OO OO OO
+                                                           OO OO OO OO OO OO O
+                       12              (Experimental)           O O O OO OO OO
+
+                                 Era:  Jihad
+
+1 ER Small Laser [DE] N 2 3
+
+1 ER Large Laser [DE] LW 12 8 8            8
+1 Laser Insulator [E]      LW 0
+
+1 ER Large Laser [DE] RW 12 8 8            8
+
+1 Laser Insulator [E]      RW 0
+
+                                                                                      8
+
+Fuel: 400 Points                                             4 (33)                   O OO                     4 (33)
+    BV: 1,099                                                                    O    O OO    OO
+                                                                                   O  O OO
+                                                                                      O OO      O
+                                                                               O      O OO      OO
+                                                                             OO       O OO      OOO O
+                                                                           OO         O OO
+                                                                     OO               O OO       O OO OO OO
+                                                            OOO                       O OO         O OO OO OO
+                                                         OOOO                         O OO
+                                                           OOO                        O                  OOO
+                                                        OOOO                                              OOO
+                                                          OOO                                      OOO
+                                                       OOOO
+                                                             OOO                                                         O
+
+                                                                                      4 (31)
+
+                                                                                              12 (24)
+                                                                                              Double
+
+                                                                                              OO
+                                                                                              OO
+                                                                                              O
+                                                                                              O
+                                                                                              O
+                                                                                              O
+                                                                                              O
+                                                                                              O
+                                                                                              O
+                                                                                              O
+
+2011
+
+
+Ironsides CX-19                       65                 7 (61)
+                                                             OO OO OO OO OO OO OO OO O
+                  6                   Mixed Tech (I.S.)      OO OO OO OO OO OO OO OO O
+                  9                                               OOOOOOOO
+                                      (Experimental)              OOOOOOOO
+                                                             O O O O O O OO OO O
+                                Era:  Jihad
+
+3 ER Medium Laser (Clan)        77
+                                12 12
+[DE]                      N5    77
+1 Streak SRM 6 (Clan)           12 12
+                                77
+[M,C]                     N4    12 12
+1 ER Medium Laser (Clan)
+
+[DE]                      LW 5
+
+3 Streak SRM 6 (Clan)
+[M,C]                     LW 4
+
+1 ER Medium Laser (Clan)
+[DE]                      RW 5
+                                                                                        6
+3 Streak SRM 6 (Clan)
+     [M,C]                RW 4
+
+Ammo: (Streak SRM 6) 30                                        4 (36)                   OOOOOO                   4 (36)
+Fuel: 400 Points                                                                   O    OOOOOO  OO
+                                                                                     O  OOOOOO
+                                                                                        OOOOOO    O
+                                                                                 O      OOOOOO    OO
+                                                                               OO       OOOOOO    OOO O
+                                                                             OO         OOOOOO
+                                                                       OO               OOOOOO     O OO OO OO
+                                                              OOO                       OOO          O OO OO OO
+                                                           OOOO
+                                                             OOO                                           OOO
+                                                          OOOO                                              OOO
+                                                            OOO                                      OOO
+                                                         OOOO                                              OOO
+                                                               OOO                                      O
+                                                            OOO
+
+                                                                                        6 (51)
+
+                                                                                                14 (28)
+                                                                                                Double
+
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                OO
+                                                                                                O
+                                                                                                O
+                                                                                                O
+                                                                                                O
+                                                                                                O
+                                                                                                O
+
+       2011
+
+
+                                                                             (Experimental)
+
+Hurricane P17 Era: Jihad OO
+
+                                      OO
+
+            3
+
+                                                                    OO
+
+AP Gauss Rifle (Clan) 3 [DB,X] 3 6 9  OO
+
+Ammo
+
+                                                                         OO
+Armor: Basic Stealth (+0/+1/+2) OO
+
+Hurricane P17 Era: Jihad OO
+
+                                      OO
+
+            3
+
+                                                                    OO
+
+AP Gauss Rifle (Clan) 3 [DB,X] 3 6 9  OO
+
+Ammo
+
+                                                                         OO
+Armor: Basic Stealth (+0/+1/+2) OO
+
+Hurricane P17 Era: Jihad OO
+
+                                      OO
+
+            3
+
+                                                                    OO
+
+AP Gauss Rifle (Clan) 3 [DB,X] 3 6 9  OO
+
+Ammo
+
+                                                                         OO
+Armor: Basic Stealth (+0/+1/+2) OO
+
+Hurricane P17 Era: Jihad OO
+
+                                      OO
+
+            3
+
+                                                                    OO
+
+AP Gauss Rifle (Clan) 3 [DB,X] 3 6 9  OO
+
+Ammo
+
+                                                                         OO
+Armor: Basic Stealth (+0/+1/+2) OO
+
+Hurricane P17 Era: Jihad OO
+
+                                      OO
+
+            3
+
+                                                                    OO
+
+AP Gauss Rifle (Clan) 3 [DB,X] 3 6 9  OO
+
+Ammo
+
+                                                                         OO
+Armor: Basic Stealth (+0/+1/+2) OO
+
+      2011
+
+
+                                           (Experimental)
+
+      Kobold X-C3        Era: Jihad  OOOO
+                         Jump: 3     OOOO
+                    1                OOOO
+                       [E]           OOOO
+Improved BC 3                        OOOO
+                                     OOOO
+Armor: Basic Stealth (+0/+1/+2)
+                                     OOOO
+      Kobold X-C3        Era: Jihad  OOOO
+                         Jump: 3     OOOO
+                    1                OOOO
+                       [E]           OOOO
+Improved BC 3                        OOOO
+
+Armor: Basic Stealth (+0/+1/+2)      OOOO
+                                     OOOO
+      Kobold X-C3        Era: Jihad  OOOO
+                         Jump: 3     OOOO
+                    1                OOOO
+                       [E]           OOOO
+Improved BC 3
+                                     OOOO
+Armor: Basic Stealth (+0/+1/+2)      OOOO
+                                     OOOO
+      Kobold X-C3        Era: Jihad  OOOO
+                         Jump: 3     OOOO
+                    1                OOOO
+                       [E]
+Improved BC 3                        OOOO
+                                     OOOO
+Armor: Basic Stealth (+0/+1/+2)      OOOO
+                                     OOOO
+      Kobold X-C3        Era: Jihad  OOOO
+                         Jump: 3     OOOO
+                    1
+                       [E]
+Improved BC 3
+
+Armor: Basic Stealth (+0/+1/+2)
+
+               2011

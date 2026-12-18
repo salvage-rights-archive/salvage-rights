@@ -1,0 +1,526 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/BattleTech%20-%20Warship%20Overview.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_battletech_warship_overview_pdf_20261218.pdf
+TITLE: BattleTech - Warship Overview.pdf
+
+Battleships and Carriers:
+
+Black Lion Class, Battlecruiser (Clans/Comstar)
+
+Introduced 2691      Armor  Capital Weapons      Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 802.000      Front  151 Front            120 120 120   Front
+
+Speed 3/5            Fore L/R 168 Fore L/R       180 180 180   Fore L/R                     14 14  14 14
+                                                                                            2 2    2 2
+Dropships 4          Aft L/R 168 Broadside       160 160 160   Broadside                    2 2    2 2
+
+Fighter 20           Aft    151 Aft L/R          160 160 160   Aft L/R
+
+Infantry 0                  Aft                  180 180 180   Aft
+
+Cameron Class, Battlecruiser (Clans / Comstar)
+
+Introduced 2668      Armor  Capital Weapons      Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 859.000 Front 120 Front                  30 30  30 30  Front
+
+Speed 2/3            Fore L/R 128 Fore L/R       30 30 30 30 Fore L/R                       6 6    6 6
+
+Dropships 2          Aft L/R 128 Broadside       117 117 117 17 Broadside
+
+Fighter 20           Aft    118 Aft L/R          141 141 141 41 Aft L/R                     6 6    6 6
+
+Infantry 0                  Aft                  30 30 30 30 Aft
+
+Conqueror Class, Carrier (Clan Snow Raven)
+
+Introduced 3052      Armor  Capital Weapons      Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 780.000      Front  215 Front            291 291 291   Front                        24 22  16 10
+
+Speed 3/5            Fore L/R 210 Fore L/R       24 24 24 13 Fore L/R                       7 5
+
+Dropships 2          Aft L/R 155 Broadside       316 316 316 36 Broadside                   24 22  16 10
+
+Fighter 100          Aft    142 Aft L/R          24 24  24 13  Aft L/R                      7 5
+
+Infantry 50 Element         Aft                  50 50 50      Aft                          24 22  16 10
+
+
+Leviathan Class, Arc Ship (Clan Ghost Bear)
+
+Introduced 3055       Armor          Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 2.400.000 Front 250 Front                     120 120 120 60 Front                       44 41  30 13
+
+Speed 2/3             Fore L/R 250 Fore L/R           45 45  45 15  Fore L/R                     21 18  3 3
+
+Dropships 8           Aft L/R 250 Broadside           47 47  47 47  Broadside                    41 41  33 10
+
+Fighter 50            Aft    200 Aft L/R              30 30  30     Aft L/R                      21 18  3 3
+
+Infantry 225 Element                 Aft              30 30  30 30  Aft                          28 25  14 3
+
+Mckenna Class, Battleship (Clans)
+
+Introduced 2652       Armor          Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                     Front
+Tonnage 1.930.000 Front 200          Fore L/R         91 91  11 11  Front
+                                     Broadside
+Speed 3/5             Fore L/R 250   Aft L/R          137 137 17 17 Fore L/R                     6 6    6 6
+                                     Aft
+Dropships 6           Aft L/R 250                     180 180 180 180 Broadside
+
+Fighter 50            Aft    143                      180 180 180 180 Aft L/R
+
+Infantry 0                                            182 182 22 22 Aft                          6 6    6 6
+
+Mjolnir Class, Battlecruiser (Lyran Alliance)
+
+Introduced 3061       Armor          Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 1,250.000 Front 504 Front                     250 250 90 90 Front                        14 12  12 6
+                                                                                                 14 12  12 6
+Speed 4/6             Fore L/R 479 Fore L/R           88 88  18 18  Fore L/R                     8 6    6
+                                                                                                 14 12  12 6
+Dropships 4           Aft L/R 474 Broadside           210 210 30 30 Broadside                    14 12  12 6
+
+Fighter 36            Aft    474 Aft L/R              88 88  18 18  Aft L/R
+
+Infantry 40 Element                  Aft              150 150 90 90 Aft
+
+Nightlord Class, Battleship (Clans)
+
+Introduced 2932       Armor          Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                     Front
+Tonnage 1.200.000 Front 350          Fore L/R         90 90  90 40  Front                        2 2    2  2
+                                     Broadside
+Speed 3/5             Fore L/R 320   Aft L/R          74 74 74 35 Fore L/R                       5 5    5 2
+                                     Aft
+Dropships 4           Aft L/R 290                     140 140 60 40 Broadside                    2 2    2 2
+
+Fighter 20            Aft    298                      74 74  74 35  Aft L/R                      5 5    5  2
+
+Infantry 500 Element                                  90 90 90 40 Aft                            2 2    2 2
+
+
+Potemkin Class, Troop Cruiser (Clans / Comstar)
+
+Introduced 2611       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 1.508.000 Front 179 Front                    9 9    9 9    Front
+
+Speed 2/3             Fore L/R 201 Fore L/R          14 14 14 14 Fore L/R                       4 4    4 4
+
+Dropships 25          Aft L/R 201 Broadside          90 90 90 90 Broadside
+
+Fighter 0             Aft    156 Aft L/R             108 108 108 108 Aft L/R
+
+Infantry 0                          Aft                            Aft                          8 8    8 8
+
+Texas Class, Battleship (Clans)
+
+Introduced 2618       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                    Front
+Tonnage 1.560.000 Front 234         Fore L/R                       Front
+                                    Broadside
+Speed 3/5             Fore L/R 342  Aft L/R          100 100 60 60 Fore L/R                     8 8    8 8
+                                    Aft                                                         6 6    6 6
+Dropships 6           Aft L/R 342                    54 54  54 54  Broadside                    6 6    6 6
+
+Fighter 40            Aft    234                     114 114 114 114 Aft L/R
+
+Infantry 0                                                         Aft
+
+Thera Class, Carrier (Free World League)
+
+Introduced 3060       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 960.000       Front  300 Front               69 69  69 6   Front                        28 17  9
+
+Speed 3/5             Fore L/R 297 Fore L/R          59 59 59 6    Fore L/R                     32 21  13 2
+
+Dropships 4           Aft L/R 284 Broadside          209 209 209 66 Broadside                   28 17  11
+
+Fighter 216           Aft    292 Aft L/R             59 59  59 6   Aft L/R                      30 19  11 2
+
+Infantry 100 Element                Aft              69 69 69 6    Aft                          28 17  9
+
+
+Cruisers
+
+Aegis Class (Clans / Comstar / Free World League)
+
+Introduced 2372       Armor  Capital Weapons       Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 745.000       Front  91 Front              70 70         Front
+
+Speed 2/3             Fore L/R 101 Fore L/R        70 70         Fore L/R                     9 9    9 9
+                                                                                              2 2    2 2
+Dropships 4           Aft L/R 101 Broadside        277 277 137 17 Broadside                   2 2    2 2
+                                                                                              6 6    6 6
+Fighter 20            Aft    91 Aft L/R            137 137 137 17 Aft L/R
+
+Infantry 0                   Aft                   158 158 18 18 Aft
+
+Agamemmnon Class (Free World League)
+
+Introduced 3058       Armor  Capital Weapons       Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 815.000       Front  57 Front              118 118 118 11 Front                       14 8   8
+
+Speed 4/6             Fore L/R 55 Fore L/R         71 71 71 11 Fore L/R                       14 8   8
+
+Dropships 4           Aft L/R 52 Broadside         141 141 61 41 Broadside                    14 8   8
+
+Fighter 18            Aft    53 Aft L/R            71 71  71 11  Aft L/R                      14 8   8
+
+Infantry 0                   Aft                   111 111 111 11 Aft                         14 8   8
+
+Avalon Class (Federated Commonwealth)
+
+Introduced 3061       Armor  Capital Weapons       Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 770.000       Front 344 Front              49 49  49     Front                        13 12  9 6
+
+Speed 4/6             Fore L/R 310 Fore L/R        74 74  34 25  Fore L/R                     17 16  15 12
+
+Dropships 6           Aft L/R 302 Broadside        70 70  70 50  Broadside                    7 6    4
+
+Fighter 12            Aft    275 Aft L/R           45 45  45 25  Aft L/R                      11 10  9 6
+
+Infantry 64 Elements         Aft                   51 51  11 11  Aft                          4 3    3
+
+
+Feng Huang Class (Capellan Confederation)
+
+Introduced 30581     Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 970.000      Front  310 Front               7 7    7      Front                        11 11      7
+
+Speed 4/6            Fore L/R 293 Fore L/R          30 30 30 19 Fore L/R                       6 6        4
+
+Dropships 6          Aft L/R 285 Broadside          71 71 71 54 Broadside                      6 6        4
+
+Fighter 24           Aft    280 Aft L/R             30 30  30 19  Aft L/R                      6 6        4
+
+Infantry 96 Element                Aft              7 7    7      Aft                          11 11      7
+
+Liberator Class (Clans)
+
+Introduced 2525      Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+                                   Front
+Tonnage 830.000 Front 240          Fore L/R         27 27  27 27  Front                        15     13
+                                   Broadside                                                   8
+Speed 3/5            Fore L/R 110  Aft L/R          70 70 70 30 Fore L/R                              8   5
+                                   Aft
+Dropships 6          Aft L/R 110                    171 171 171 90 Broadside
+
+Fighter 30           Aft    229                     87 87  87 47  Aft L/R                      10 10      5
+
+Infantry 50 Element                                 33 33 33 33 Aft                            15 13
+
+Kirishima Class (Draconis Combine)
+
+Introduced 3061      Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 790.000 Front 200 Front                     57 57  57 18  Front                        11 8       4
+
+Speed 5/8            Fore L/R 155 Fore L/R          97 97 97 27 Fore L/R                       11 8       4
+
+Dropships 3          Aft L/R 134 Broadside          57 57 57 57 Broadside                      11 8       4
+
+Fighter 12           Aft    150 Aft L/R             97 97  97 27  Aft L/R                      11 8       4
+
+Infantry 0                         Aft              43 43 43 18 Aft                            11 8       4
+
+Sovetskii Soyuz Class (Clans / Comstar)
+
+Introduced 2742      Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+
+Tonnage 823.000 Front 74 Front                                    Front                        8      8   8        8
+                                                                                               2                   2
+Speed 2/3            Fore L/R 88 Fore L/R           14 14 14 14 Fore L/R                              2   2
+
+Dropships 5          Aft L/R 88 Broadside           78 78 78 18 Broadside
+
+Fighter 20           Aft    68 Aft L/R              78 78  78 18  Aft L/R                      2 2        2        2
+
+Infantry 0                         Aft                            Aft
+
+
+Volga Transport Class (Clans / Comstar)
+
+Introduced 2709  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 775.000 Front 150 Front                    45 45  45 5  Front                         10 10     4         4
+
+Speed 2/3        Fore L/R 132 Fore L/R             65 65 65 5   Fore L/R                      7 7       4 4
+
+Dropships 4      Aft L/R 132 Broadside             37 37 37 30 Broadside                      9 9       6
+
+Fighter 20       Aft    140 Aft L/R                9 9    9 9   Aft L/R                       10 10     10
+
+Infantry 0                        Aft              40 40 40     Aft                           10 10     4 4
+
+Frigates
+
+Congress Class (Clans / Comstar)
+
+Introduced 2542  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+                                  Front
+Tonnage 760.000 Front 75          Fore L/R                      Front                         4      4  4         4
+                                  Broadside
+Speed 3/5        Fore L/R 72      Aft L/R          20 20 20     Fore L/R
+                                  Aft
+Dropships 2      Aft L/R 72                        20 20 20     Broadside                     5 5       3 3
+                                                                                              2 2
+Fighter 10       Aft    75                         50 50  50    Aft L/R                       2 2       2         2
+
+Infantry 0                                         60 60 60     Aft
+
+Dante Class (Comstar)
+
+Introduced 2941  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                  Front
+Tonnage 610.000 Front 100         Fore L/R         120 120 120  Front                         12 9      5
+                                  Broadside
+Speed 5/8        Fore L/R 90      Aft L/R          120 120 120  Fore L/R                      14 11     7
+                                  Aft
+Dropships 2      Aft L/R 80                        190 190 120  Broadside                     14 11     7
+
+Fighter 12       Aft    70                         120 120 120  Aft L/R                       14 11     7
+
+Infantry 0                                                      Aft                           16 13     9
+
+
+Eagle Class (Free World League)
+
+Introduced 3059  Armor           Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                 Front
+Tonnage 625.000  Front  39       Fore L/R         79 79  79 39  Front                        10 6      2
+                                 Broadside
+Speed 4/6        Fore L/R 36     Aft L/R          31 31 31 11 Fore L/R                       10 6      2
+                                 Aft
+Dropships 4      Aft L/R 33                       149 149 9 9   Broadside                    10 6      2
+
+Fighter 6        Aft    33                        27 27  27     Aft L/R                      10 6      2
+
+Infantry 0                                        40 40 40      Aft                          10 6      2
+
+Kyushu Class (Draconis Combine)
+
+Introduced 3057  Armor           Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+                                 Front
+Tonnage 625.000 Front 140        Fore L/R         142 142 62 15 Front                        8      5  5
+                                 Broadside                                                   8
+Speed 3/5        Fore L/R 90     Aft L/R          77 77 7       Fore L/R                     8      5  5
+                                 Aft                                                         8
+Dropships 4      Aft L/R 70                       36 36 36 9    Broadside                    8      5  5
+
+Fighter 18       Aft    110                       67 67  27     Aft L/R                             5  5
+
+Infantry 0                                        142 142 62 15 Aft                                 5  5
+
+
+Destroyers
+
+Essex Class (Clans / Comstar / Word of Blake / Free World League)
+
+Introduced 2711      Armor        Capital Weapons Short Medium Long  Extreme  Fighter Defense  Short Medium Long Extreme
+                                                                              Front
+Tonnage 612.000 Front 37 Front                     40 40  40         18       Fore L/R
+                                                                     18       Broadside
+Speed 3/5            Fore L/R 37 Fore L/R          60 60 60                   Aft L/R          2 2       2 2
+                                                                              Aft
+Dropships 0          Aft L/R 37 Broadside          25 25 25
+
+Fighter 10           Aft    35 Aft L/R             25 25  25
+
+Infantry 0                        Aft              80 80 80                                    2 2       2 2
+
+Impavido Class (Free World League / Capellan Confederation / Word of Blake)
+
+Introduced 3058      Armor        Capital Weapons Short Medium Long Extreme Fighter Defense    Short  Medium Long  Extreme
+
+Tonnage 485.000 Front 50 Front                     62 62  62 12               Front            9      8  7
+                                                                                               5
+Speed 5/8            Fore L/R 55 Fore L/R          55 55 55 5                 Fore L/R         6      5  4
+                                                                                               5
+Dropships 2          Aft L/R 54 Broadside          16 16 16 9                 Broadside        7      6  4
+
+Fighter 18           Aft    50 Aft L/R             55 55  55 5                Aft L/R                 5  4
+
+Infantry 56 Marines               Aft              55 55 55 5                 Aft                     5  4
+
+Lola III Class (Clans / Comstar)
+
+Introduced 2662      Armor        Capital Weapons  Short Medium Long Extreme Fighter Defense   Short Medium Long Extreme
+                                  Front
+Tonnage 678.000 Front 48          Fore L/R         11 11  11 11               Front
+                                  Broadside
+Speed 4/6            Fore L/R 48  Aft L/R          17 17 17 17 Fore L/R                        3 3       3 3
+                                  Aft                                                          4 4       4 4
+Dropships 0          Aft L/R 48                    45 45 45 5                 Broadside
+                                                                                               2 2       2 2
+Fighter 10           Aft    48                     45 45  45 5                Aft L/R
+
+Infantry 0                                         22 22 22 22 Aft
+
+
+Suffren Class (Comstar)
+
+Introduced 3062       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                    Front
+Tonnage 540.000 Front 80            Fore L/R         125 125 45 45 Front                        10 9      9
+                                    Broadside
+Speed 3/5             Fore L/R 63   Aft L/R          14 14 14 14 Fore L/R                       3 3       3
+                                    Aft
+Dropships 4           Aft L/R 60                     49 49 49 9    Broadside                    4 3       3
+
+Fighter -             Aft    70                      14 14 14 14 Aft L/R                        3 3       3
+
+Infantry 252 Marines                                 80 80         Aft                          10 9      9
+
+Tatsumaki Class (Draconis Combine)
+
+Introduced 3059       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 514.000 Front 70 Front                       70 70  70 30  Front                        7
+
+Speed 4/6             Fore L/R 70 Fore L/R           35 35 35 15 Fore L/R                       17 16     16
+
+Dropships 2           Aft L/R 70 Broadside           38 38 38 18 Broadside                      14 8      8
+
+Fighter 18            Aft    60 Aft L/R              49 49  49 9   Aft L/R                      17 16     16
+
+Infantry 108 Element                Aft              30 30 30 30 Aft                            9 8       8
+
+Whirlwind Class (Clans)
+
+Introduced 2606       Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+                                    Front
+Tonnage 520.000 Front 100           Fore L/R         125 125 65 15 Front                        7      6  3
+                                    Broadside
+Speed 4/6             Fore L/R 70   Aft L/R          15 15 15 15 Fore L/R
+                                    Aft
+Dropships 0           Aft L/R 65                     34 34 34 27 Broadside                      6 6       2
+
+Fighter 10            Aft    80                                    Aft L/R                      3 3       3
+
+Infantry 25 Element                                  85 85         Aft
+
+York Class (Clans)    Armor         Capital Weapons  Short Medium Long Extreme Fighter Defense  Short  Medium Long  Extreme
+                                    Front
+Introduced 2947       Front 120     Fore L/R         116 116 36 36 Front                        8      7  3         3
+Tonnage 595.000                     Broadside                                                   1
+Speed 4/6             Fore L/R 100  Aft L/R          16 16 16 9    Fore L/R                     4                   3
+Dropships 2                         Aft                                                         1
+Fighter 50            Aft L/R 100                    60 60 60      Broadside                    6      4  3
+Infantry
+                      Aft    120                     16 16  16 9   Aft L/R
+
+                                                     32 32 32 18 Aft                                   5  3
+
+
+Corvettes
+
+Carrack Transport Class (Clans)
+
+Introduced             Armor        Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                    Front
+Tonnage 300.000 Front 10            Fore L/R         27 27  27     Front                        8 6  6  2
+                                    Broadside
+Speed 3/5              Fore L/R 8   Aft L/R          17 17 17      Fore L/R                     8 6  6 2
+                                    Aft
+Dropships              Aft L/R 6                     27 27 27      Broadside                    8 6  6 2
+
+Fighter                Aft    9                      17 17  17     Aft L/R                      8 6  6  2
+
+Infantry                                             17 17 17      Aft                          8 6  6 2
+
+Fox Class (Federated Commonwealth)
+
+Introduced 3057        Armor        Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 235.000 Front 70 Front                       20 20  20     Front                        7 6  2  2
+
+Speed 3/5              Fore L/R 67 Fore L/R          20 20 20 10 Fore L/R                       4 3  2 2
+
+Dropships 5            Aft L/R 54 Broadside          10 10 10      Broadside                    4 4  2 2
+
+Fighter 12             Aft    64 Aft L/R             20 20  20 10  Aft L/R                      4 3  2  2
+
+Infantry 0                          Aft              20 20 20      Aft                          7 6  2 2
+
+Fredasa Class (Clans)
+
+Introduced 2962        Armor        Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                    Front
+Tonnage 175.000        Front  40    Fore L/R         49 49  9 9    Front                        8 7  7 4
+                                    Broadside
+Speed 5/8              Fore L/R 30  Aft L/R          20 20 20      Fore L/R                     4 4  4 4
+                                    Aft
+Dropships 1            Aft L/R 30                    9 9    9 9    Broadside                    5 4
+
+Fighter 20             Aft    35                                   Aft L/R                      3 3  3
+
+Infantry 0                                           9 9    9 9    Aft                          5 4  4 4
+
+
+Inazuma Class (Draconis Combine)
+
+Introduced 3058  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+                                  Front
+Tonnage 198.000 Front 28          Fore L/R         18 18  18 18  Front                        13 12  8
+                                  Broadside
+Speed 5/8        Fore L/R 30      Aft L/R          20 20 20      Fore L/R                     7 6    6
+                                  Aft
+Dropships 3      Aft L/R 30                        29 29 29 9    Broadside                    6 6    6
+
+Fighter 6        Aft    25                         20 20  20     Aft L/R                      7 6    6
+
+Infantry 0                                         20 20 20      Aft                          5 4
+
+Vincent MK 42 Class (Clans / Comstar / Word of Blake / Free World League / Taurian Concordad)
+
+Introduced 2432  Armor            Capital Weapons Short Medium Long Extreme Fighter Defense Short Medium Long  Extreme
+
+Tonnage 412.000  Front  16 Front                                 Front                        4 4    4         4
+
+Speed 4/6        Fore L/R 19 Fore L/R              10 10 10      Fore L/R                     2 2
+
+Dropships 0      Aft L/R 19 Broadside              10 10 10      Broadside                    2 2
+
+Fighter 10       Aft    16 Aft L/R                               Aft L/R
+
+Infantry 0                        Aft                            Aft
+
+Zechetinu I Class (Free World League)
+
+Introduced 3057  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 180.000  Front  24 Front                   27 27  27     Front                        7 5    4
+
+Speed 5/8        Fore L/R 21 Fore L/R              10 10  10 10  Fore L/R                     4 3    2
+
+Dropships 1      Aft L/R 20 Broadside              20 20  20     Broadside                    7 5    4
+
+Fighter 6        Aft    20 Aft L/R                 6 6    6 6    Aft L/R                      4 3    2
+
+Infantry 0                        Aft              7 7    7      Aft                          7 5    4
+
+Zechetinu II Class (Free World League)
+
+Introduced 3057  Armor            Capital Weapons  Short Medium Long Extreme Fighter Defense  Short Medium Long Extreme
+
+Tonnage 180.000  Front  24 Front                   20 20  20     Front                        13 11  10 6
+
+Speed 5/8        Fore L/R 21 Fore L/R              10 10  10 10  Fore L/R                     6 5    4 2
+
+Dropships 1      Aft L/R 20 Broadside              20 20  20     Broadside                    7 5    4
+
+Fighter 6        Aft    20 Aft L/R                 6 6    6 6    Aft L/R                      6 5    4 2
+
+Infantry 0                        Aft              0 0    0 0    Aft                          13 11  10 6

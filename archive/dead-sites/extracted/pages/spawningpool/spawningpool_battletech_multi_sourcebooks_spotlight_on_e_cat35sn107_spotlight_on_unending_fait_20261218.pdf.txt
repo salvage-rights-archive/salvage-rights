@@ -1,0 +1,751 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN107_Spotlight_On_Unending_Faith.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn107_spotlight_on_unending_fait_20261218.pdf
+TITLE: E-CAT35SN107_Spotlight_On_Unending_Faith.pdf
+
+Spotlight On:
+
+UNENDING FAITH
+
+
+Unending Faith-beta III
+
+Introduction                                                                                                                Credits
+
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                               Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard enough.                      Joshua C. Perian � Ray Arrastia
+Sure, the glory hounds who make the evening tri-vid news are movers and shakers, and can change
+national borders whenever they want, but they're not the only ones. For every Eridani Light Horse                                  Writing
+brigade, there is a mercenary crew with a storied battlefield history just as spectacular. These are the                      Joshua C. Perian
+unit commands that have gone largely unnoticed in the long, bloody history of the Inner Sphere,
+their stories untold or nearly forgotten. Take a closer look at the battles and events that have shaped                             Editing
+the human sphere, and you'll find even two-bit troops like Wilson's Hussars have made a difference.                              Philip A. Lee
+
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                    BattleTech Line Developer
+                                                                                                                                 Brent Evans
+How to Use This Book
+                                                                                                                        Assistant Line Developer,
+  Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity                              Graphic Design & Layout
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,
+and beyond.                                                                                                                      Ray Arrastia
+
+  The background information contained in the Unit History and Description section gives players                             AS/SBF/ACS Data
+the unit's history, notable events, tactics, traditions, organization, unique goals, and traits to                     Joshua Franklin � Chris Marti
+create an unlimited number of BattleTech games for play, while the Personalities section details
+some of the unit's more famous, interesting, or notorious members. Each character entry includes                             Factchecking/Playtesting
+additional gameplay and scenario-building material, as well as special abilities that set these                                Stephan Frabartolo �
+warriors apart from the rank and file. The Personnel Roster offers a complete vehicle listing for
+the outfit at particular points in BattleTech history. The Personnel Roster can be used to create                       Andreas Rudolph � Chris Wheeler
+stand-alone games, to weave into an existing game, or as part of a larger ongoing campaign.
+                                                                                                                        Special Thanks: The author would
+  The Mission Tracks section presents key battles that occurred in the unit's history, though they                   like to thank the blessed Jerome Blake.
+are not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign                         Without his inspiration, leadership
+campaigns should use the Warchest Points (WP) listed in brackets. Each track contains gameplay                       and plan, our true believers would
+information, such as terrain suggestions, weather, and special conditions rules. Each track also                     not exist. The author would also like
+contains a list of optional features that can be used to enhance your game experience. For the                       to thank the sainted Conrad Toyama,
+best results, all players should agree whether to use these bonus features before play.                              whose loyalty gave him the strength
+                                                                                                                     to commit to the greatest lie ever told.
+  Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO),
+Alpha Strike Companion (ASC), Campaign Operations (CO), and A Time of War (AToW).
+
+  Lastly, Special Command Abilities (Campaign Operations p. 83 or Alpha Strike Companion p. 44)
+and Formation Abilities (CO p. 60 or Alpha Strike Companion p. 147) for the unit is listed, along with
+corresponding Alpha Strike cards and unique record sheets (if applicable). Special Command Abilities,
+Special Pilot Abilities, and Formations can be used both in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                   JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                                  E-CAT35SN107
+
+�  �2018 The Topps Company Inc. All rights Reserved. Spotlight On: Unending Faith,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+Unending Faith-beta III
+
+Unit History                                                          their actions during the Jihad had earned the Com Guard the right
+and Description                                                       to serve what was quickly becoming the new ComStar, and they
+                                                                      were not alone. Many of ComStar's rank and file were sympathetic
+  When Task Forces SICKLE and                                         to the Com Guard. Unfortunately for the Com Guard, there was no
+MALLET freed Terra from the Word                                      going back to their pre-Jihad existence.
+of Blake and terminated their Jihad,
+it also signaled the beginning of the                                                                       Almost immediately after disbanding
+end for the Com Guard. Operation                                                                         the Com Guard, the disillusioned
+SCOUR ended by giving birth to                                                                           yet still-loyal members and former
+Devlin Stone's Republic of the                                                                           members of ComStar began the
+Sphere. With the creation of the new                                                                     arduous task of preserving the Com
+interstellar nation and ComStar's                                                                        Guard for what they believed was an
+ejection from the Free Rasalhague                                                                        uncertain future. These Com Guard
+Republic, ComStar was left with a                                                                        loyalists hated being bound to Stone
+battered army bereft of a home.                                                                          and feared what might happen if one
+While many within the new Republic                                                                       day his Republic turned on ComStar. In
+respected the Com Guard for their                                                                        secret, they cached old Com Guard and
+contributions during the war, many                                                                       Word of Blake Militia materiel and other
+more continued to hold ComStar--                                                                         abandoned military equipment. Other
+and by extension, the Com Guard--                                                                        supplies were salvaged from Republic
+responsible for the Jihad. Necessity,                                                                    MMRP reclamation teams and saved
+however, creates strange bedfellows,                                                                     from the smelter through the age-old
+and the pressures of nation building                                                                     ComStar tactic of record manipulation.
+coupled with the devastation of the                                                                      Over the course of several years the
+Word's Jihad compelled the Republic                                                                      Guard loyalists accumulated thousands
+and ComStar to make a deal that                                                                          of tons of war materiel from all over the
+ensured both would endure.                                                                               Republic of the Sphere and beyond. At
+                                                                                                         the same time, small groups of retired
+  A core stipulation of this                                                                             Guardsmen created informal Com
+agreement dictated that ComStar                                                                          Guard clubs and veteran associations.
+must dissolve its military, the Com                                                                      These loosely affiliated veteran groups
+Guard. Future security for ComStar                                                                       were the genesis of the future Unending
+would be provided by private                                                                             Faith III-beta and First Division. However,
+security or the state militaries                                                                         the effort to keep the Com Guard alive
+hosting the reformed organization.                                                                       in spirit was uncoordinated, and by
+Never again would ComStar deploy                                                                         the turn of the century it was headed
+an army capable of making war.                                                                           toward nothing as ComStar and
+Stone applied pressure to force                                                                          former Com Guard veterans moved on
+ComStar's acceptance by pointing                                                                         with their new lives while the painful
+to the still-smoldering fires of the                                                                     memories of the Jihad faded.
+Jihad as a stark reminder that the
+Word of Blake militarized from Com                                                                          At roughly the same time, a small
+Guard defectors during the Schism.                                                                       yet growing social movement within
+For Devlin Stone, the disbandment of                                                                     ComStar took root. Eventually known
+the Com Guard was a nonnegotiable                                                                        as the Blessed Order, the movement
+point and was accompanied by the                                                                         was characterized by the desire to
+barest hint of a threat: permanently                                                                     reintroduce ComStar to its pre-Focht
+disband the Com Guard or else.                                                                           Reformation roots. The Blessed Order
+                                                                                                         believed ComStar had lost something
+  The veteran soldiers of the surviving Com Guard received the                                           precious when it abandoned its Blakist
+news of their dissolution with mixed feelings. All were proud of      doctrines and wanted a "return to the pure faith" for all of ComStar.
+their achievements against the Word during the war, and many          The new Blakist faith provided a natural fit that very quickly aligned
+went on to serve with the growing RAF, but others were angered by     the loose goals of both the Blessed Order and the Com Guard loyalists
+the forced disposal of the Com Guard. Many Guardsmen believed         into a mutual pursuit. With the Blessed Order, the Com Guard cause
+                                                                      found real leadership and a religious devotion that swiftly invigorated
+                                                                      and merged loyalist preservation efforts into a unified cause.
+
+                                                                   2
+
+
+Unending Faith-beta III
+
+  The early 3100s saw the Blessed Order convert the Com Guard                 Slowly, the mercenaries began to push through the Com Guard.
+veteran associations into training houses where the children                  Using their own concentrated fire, the Jesters were on the verge
+and grandchildren of former Guardsmen and other prospective                   of breaking free until Grozda positioned his Excalibur between
+recruits could hone their skills. Monies were directed from                   the remaining mercs and their freedom. Facing nearly a company
+company pensions and charitable funds to provide training                     of 'Mechs alone, Grozda began firing wildly, but the combined
+equipment and software for "educational" and "historical                      firepower of almost an entire company was overwhelming. Seeing
+preservation" purposes, which served as fronts for sophisticated              their commander's selfless action, the remaining Guardsmen
+holo-training materials pilfered from Republic universities or                went into a frenzy, throwing themselves from their positions into
+purchased on the black market. By 3112 the Blessed Order began                a bloody close-quarters melee. Dust, falling rocks, and explosions
+funneling future Com Guard soldiers through private security                  reduced visibility to mere meters as both sides fought for survival.
+contractors so they could gain greater experience. In later years             Fifteen minutes later, the dust settled, and the Faith took stock. No
+the Blessed Order would use siphoned funds, shell companies,                  mercenary was spared, but the Faith's heavy losses included their
+and other corporate fronts to influence security-contractor                   valiant commander. After clearing the area, the shattered Level III
+staffing decisions and purchase military hardware from the                    limped back to base.
+legitimate mercenary market.
+                                                                                Buhl made the best of the situation. First Division was already
+  Eventually leadership of the Blessed Order fell to Malcolm Buhl.            growing at an exponential rate thanks to the materiel recovered
+Buhl was a true believer who knew that a re-formed Com Guard                  from Alpha Base, but the veterans of Unending Faith were the
+was key to fulfilling the Order's future destiny, and his first directive     most experienced soldiers in the Guard. Buhl decided that
+reflected this belief: the full re-formation of First Division, and with      diffusing Unending Faith's knowledge would best serve the
+it Unending Faith III. The division's first Level III was named in honor      division. He partially dissolved what remained of the Level III
+of the faithful who survived the Republic's purge and kept the spirit         and dispersed the survivors to a number of Blessed Order-
+of the Com Guard alive.                                                       controlled private or mercenary companies to train the influx
+                                                                              of new recruits. Seeing action as far away as the Fronc Reaches,
+  Woefully understrength, the newly re-formed Level III,                      Faith's soldiers drove the division's expansion, and grew the
+composed of HPG technicians, transport pilots, bankers, and                   division from two understrength Level IIIs to six reinforced Level
+technicians of every variety, could not operate in the open. For              IIIs by 3136.
+two years Buhl used his rank to reassign most of the Level III to
+Odessa, where he was station chief, and then again to Caph when               Unit Description
+he was reassigned, and finally to the search effort that located
+Alpha Base on Epsilon Eridani.                                                  The adepts and acolytes of Unending Faith III-beta are remarkable
+                                                                              defenders. Whenever Unending Faith III-beta is the Defender in any
+  As the Blessed Order refurbished Alpha Base, Unending Faith                 battle, the player may create Improved Positions (see pp. 198-199,
+III acted as security, a job they performed admirably. While                  TO) and position themselves as Dug-In (see p. 108, TO) in half the
+masquerading as private security for the mining company fronts                time and without the need for experienced engineers. The unit may
+the Order used to work on the Alpha facility, the Level III, quietly          also hide up to half (round up) of their units in terrain forbidden by
+terminated attempted penetrations around the Shamus base                      the Hidden Units rules (see p. 259, TW) even when the scenario does
+location on three different occasions over a three-year period. Led           not normally allow Hidden Units.
+by the Faith's first commander, Demi-Precentor Lachie Grozda, a
+fourth attempt in 3129 turned into a bloody fight when a group of               Unlike the original Com Guard, the soldiers of the reconstituted
+would-be raiders managed to secretly infiltrate Epsilon Eridani and           First Division, including Unending Faith III, spent a great deal
+get within 300km of the base.                                                 of time masquerading as corporate security or noncombatant
+                                                                              corporate personnel. Individually, acolytes and adepts will benefit
+  Oblivious to the presence of Alpha Base, the Pebble Court                   from a wide range of unique combat and noncombat skill sets.
+Jesters, a mercenary unit hired by a local mining corporation with            All members of the Level III have the Alternate ID trait (see p. 108,
+the express purpose of disrupting the region's growing economy,               AToW), In for Life trait (see p. 120, AToW) and a -5 TP Dark Secret
+marched into a well-laid trap. Using stealth technologies and                 trait (see p. 112, AToW), but each is allowed one Special Pilot
+superior knowledge of the terrain to conceal his troops as the Jesters        Ability (see p. 219, AToW). The Blessed Order also made a point
+moved deeper into the mountain range, Grozda placed the Level                 of offering cross-training when possible to make the most of its
+III in front of the raiders' advance and at potential escape routes.          members. More than half of the Level III is technically proficient
+When the mercenaries came within range, the Faith opened fire                 at repairing complex equipment and software in field conditions.
+with coordinated C3i. In minutes, most of the merc commanders                 When repairing their equipment, Unending Faith III receives an
+were knocked out by the concentrated fire. To their credit, the               extra -1 Skill Modifier to all repair, partial repair, salvage rolls,
+mercenaries quickly regrouped and fought back.                                and Time (in minutes) to repair equipment is halved (see. pp.
+                                                                              166-193, SO).
+  Several Guardsmen, including the Faith's senior adept, fell to
+the enemy. Despite numerical and tactical superiority, the more-
+experienced Jesters were motivated by being virtually trapped.
+
+                                                                           3
+
+
+Unending Faith-beta III
+
+  First Division and Unending Faith III-beta has a unique rank              Unending Faith III use a Word of Blake-derived Choir formation
+structure that combines elements drawn from both the original             that combines a Level II of BattleMechs and battle armor into a
+Com Guard and the Word of Blake Militia. First Division uses Com          single attack formation. The formation was originally developed
+Guard field ranks, but its members place considerable weight              by the Blakists on Galatea during the Jihad, and Unending Faith
+behind the years of service a member has devoted to their given           III co-opted the arrangement to create a dedicated headhunter
+rank or position. Thus, someone of sufficient experience will often       unit. Unending Faith III is the only First Division unit to use the
+be treated with the respect of a rank higher than they hold. In           Choir. Because Com Guard formations mix unit types, Level
+practice this means that an adept XVII will be treated with similar       IIs include battlesuit infantry and combat vehicles along
+respect as a veteran demi-precentor. Because of the division's covert     with BattleMechs.
+nature, until 3137 all members of Unending Faith III were assigned
+a military position and an administrative rank. After First Division        The command's artillery, transport, and aerospace assets are
+publicly revealed itself on Wyatt, the administrative cover ranks         assigned when needed by division command. A notable break in
+were dropped. As the rank structure and traditions of First Division      Com Guard tradition is the consolidation of the division's aerospace
+formed, the unofficial title of senior adept was adopted to designate     fighters to their own division-level command. For most of its
+Level II commanders.                                                      history, Unending Faith III used common civilian-model DropShips,
+                                                                          such as Mules and converted Union-class ships, for covert transport
+  Unending Faith III's insignia shows a stylized monk garbed in           duty. During the battle for Wyatt and after, the Level III operated a
+traditional ComStar robes kneeling in prayer before a stained-            number of Duat-class DropShips.
+glass window. The insignia is placed on the upper right torso of
+'Mechs and battlesuits, on the right wing and left tail of fighters,
+and on the front right side of vehicles. Unending Faith III-beta
+paint their units in the traditional all-white color scheme of the
+original Com Guard. When on duty, the soldiers of First Division
+wear the typical field dress determined by their branch and need.
+The traditional military garb of the original Com Guard, with
+its simple robes was retained by First Division with only minor
+alteration. The colors of the robes indicate the service branch:
+dark blue with white trim for MechWarriors, black with white
+trim for aerospace pilots and naval crews, light blue with white
+trim for vehicle crews, dark gray with white for infantry. Off-
+duty members often wore plain utilitarian jumpsuits with First
+Division's insignia or plain white robes.
+
+  Prior to the fighting on Luyten 68-28 in 3140, Unending Faith III
+had little experience fighting as a full Level III. Individual Level
+IIs suffer no penalty, but when the entire Level III is fighting
+together, a -1 Initiative penalty applies. After the events of
+Luyten 68-28, the Level III has had sufficient experience
+operating as a team, so the penalty is removed.
+
+  Before 3130 the Level III operated less than six Level
+IIs, and rarely together. For practical reasons, individual
+Level II cohesion was deemed more important than the
+total number. However, each Level II was reinforced
+to some degree, giving the unit greater strength than
+presented on paper. As First Division and the Blessed
+Order expanded their facilities and operations, new Level
+IIs were added, but the practice of reinforcing the Level
+II remained. After revealing the re-formed Com Guard
+on Wyatt, Buhl's consolidation of the Order ballooned
+First Division to its full size, bringing Unending Faith
+III and First Division to full strength for the first
+time. This was a major surprise to the
+attacking RAF, who believed the division
+to be much smaller than it actually was.
+
+                                                                       4
+
+
+Unending Faith-beta III
+
+Personalities                                                                to join the Blessed Order in 3127 after working security at the
+                                                                             Bone-Norman HPG station. A natural talent despite her physical
+JACOB KENYON                                                                 disabilities, Finlay is often seen with a rescue inhaler in-hand. Slow to
+Title/Rank: Demi-Precentor, Executive Officer of First Division              act--thanks in part to her slow breathing--Finlay's sharp analytical
+Born: 3095 (45 in 3140)                                                      mind made her the perfect candidate to command First Division's
+                                                                             administrative needs.
+  Jacob Kenyon hails from a family whose members have worked in
+one of two professions: dairy farming or ComStar. Originally from the          Special Rules: Senior Adept Finlay has a -3 TP Handicap (Lungs)
+former Iowa district in the North American Administrative Region on          (see p. 118-119, AToW), but a +3 TP for Patient (see p. 121, AToW)
+Terra, Kenyon is the nineteenth member of his family to enter the            due to lung injuries sustained as a child on Benet III.
+ranks of ComStar. Weaned on stories of his grandfather's and great-
+grandfather's service in the Com Guard, Kenyon was a natural
+recruit for the Blessed Order. Fresh from trade school,
+Kenyon took contract offers with Chayim Protective
+Services, a private security front, to gain military
+experience and see the Inner Sphere. He bounced
+from assignment to assignment for a number of years
+where he acquired a reputation for quick action. His
+use of a Peacemaker SecurityMech to destroy a small
+retention dam during the Appian-Curtis Raid in 3129
+saved the lives of twenty homesteader families. Upon
+returning from the Periphery, Kenyon's dedication,
+leadership qualities, and practical experience earned
+him a senior adept position under Demi-Precentor Juan
+Fredarico, whom he succeeded in 3135. By 3136 Kenyon
+was effectively running First Division, with administrative
+control of Unending Faith III falling to his second, Senior Adept
+Ina Finlay.
+
+  Special Abilities: Jacob Kenyon is a veteran MechWarrior. He
+possesses the Multi-Tasker, Oblique Attacker, and Tactical Genius
+special pilot abilities (see pp. 220, 221, and 225, AToW, respectively).
+If Kenyon is on the battlefield with Unending Faith III, the command
+automatically wins Initiative for Turn 1. Kenyon has the uncanny
+ability to coordinate and command the Level III's artillery even in
+the presence of heavy ECM. He has a +5 TP Natural Aptitude for
+Artillery (see pp. 121 and 144, AToW), and when spotting for
+artillery, treat his Gunnery Skill as 0 (see pp. 180-181, TO).
+
+INA FINLAY
+Title/Rank: Senior Adept
+Born: 3095 (45 in 3140)
+
+  Ina Finlay is a veteran MechWarrior born on Benet III just
+prior to the planet's death and abandonment. The poisonous
+death clouds of her homeworld scarred Finlay's infant lungs
+before she and her family were evacuated. She was destined to
+die a painful death, but a ComStar-affiliated charity provided
+Finlay with lifesaving medical attention. Finlay was recruited
+
+                                                                          5
+
+
+Unending Faith-beta III
+
+LACHIE GROZDA                                                                   Special Rules: Adept Grover possesses the Fist Fire and Melee
+Title/Rank: Demi-Precentor, Commander of Unending Faith III-beta              Specialist special pilot abilities (see pp. 220 and 224, AToW). She
+Born: 3077 (52 in 3129)                                                       excels at fighting infantry and conventional vehicles. She may
+                                                                              target infantry directly when they are inside buildings or vehicles.
+  Lachie Grozda was born to veterans of ComStar's Seventy-ninth               She ignores To-hit modifiers for infantry dispersal (e.g., the +1 for a
+Division who were among the handful of former Com Guardsmen                   battlesuit squad) and doubles autocannon and pulse laser damage
+disenfranchised with the precentor martial's decision to dissolve the         against unarmored infantry in open terrain.
+Com Guard. His parents helped form what would eventually become
+the Blessed Order and instilled in Lachie a strong sense of duty to           PETR BOYD
+ComStar. A founding officer in the re-formed First Division, the              Title/Rank: Acolyte
+fanatical Lachie was one of Buhl's strongest supporters. Much of the          Born: 3114 (26 in 3140)
+Level III's tactics and organization was formed and implemented by
+Lachie during the unit's formative years. The controversial decision            Petr Boyd is a regular MechWarrior and one of the youngest
+to use the Word's despised Choir formation was one of Grozda's                members of the Level III. The son of a Confederation Reserve
+lasting decisions. Despite resistance from the Order's inner circle,          Cavalry MechWarrior and a Republic merchant, Petr could not fit
+the Choir provided a lasting place for itself in the Level III during the     in either of his parents' native realms. Despite being a naturally
+3129 raid on Epsilon Eridani.                                                 skilled MechWarrior, the Confederation refused academy admission.
+                                                                              Instead, his father instructed him whenever time allowed. When
+PATRICIA HARWELL                                                              Petr's father was killed on Corodiz, he abandoned the Confederation
+Title/Rank: Adept                                                             for the Republic. There, his estranged but true-believer mother
+Born: 3109 (31 in 3140)                                                       hooked Petr up with a ComStar trade mission headed for the Taurian
+                                                                              Concordat. The trade mission was a front used by the Blessed Order
+  Born into a family with seven generations of ComStar service,               for supply acquisition, and Petr was soon recruited into the Order
+Patricia unsurprisingly became a member of the Blessed Order and              and assigned to the Level III.
+First Division. While Patricia's brother, Tucker, became a genius in
+the field of theoretical hyperspatial studies, Patricia took a more           AMIT ISSEL
+covert and martial direction in her studies. Fanatical in her belief          Title/Rank: Adept
+in The Word of Blake, Patricia naturally drifted toward individuals           Born: 3111 (29 in 3140)
+with similar beliefs. Recruited by the Order right out of college,
+Patricia was secretly trained by First Division for a number of years           Another new addition to the Level III, Issel is one of the many
+before reassignment to Buhl's protective duty. In Patricia, Buhl saw          next-generation soldiers raised with Order tenets since birth. A
+a capable true believer and a direct connection to one of the most            fifth-generation member of ComStar, Issel is the first member of
+brilliant minds in ComStar: her brother. As the HPG Blackout swept            his family to join the Com Guard. He is immensely proud of First
+the Inner Sphere, Patricia helped engineer the kidnapping of Tucker           Division and his fellow Guardsmen, and his infectious enthusiasm
+from Wyatt and was instrumental in the Order's first attempts to              for the words of Blake have made him a fiery preacher of sorts. Off
+inspire his cooperation.                                                      duty, the young soldier holds impromptu sermons at the foot of
+                                                                              his Eisenfaust, "Righteous Word." Clothed in either his cooling suit
+TAMA GROVER                                                                   or simple robes and clutching the Word of Blake, Issel will speak to
+Title/Rank: Adept                                                             the faithful for hours. In recent days his sermons have focused on
+Born: 3102 (38 in 3140)                                                       the impending doom Jerome Blake foresaw, which only the Blessed
+                                                                              Order will weather. Many older members of the Level III respect his
+  Former mercenary Tama Grover is a veteran MechWarrior whose                 conviction but worry his faith has taken a darker turn since the fall
+grandfather was the notorious Daniel Grover of Broadstreet Bullies            of the HPG network.
+fame. Orphaned at an early age on Acamar, Tama was drummed out
+of the planetary militia in 3124 and hopped on a transport bound for             Special Rules: When Adept Issel is a part of a unit, that unit
+the Filtvelt Coalition. There she joined the Rapier Frontier Security         receives a +2 modifier to any Morale rolls (see pp. 295-297, SO).
+Corporation, a Blessed Order-affiliated private security contractor.          Despite his young age and lack of experience, Adept Issel's intense
+A cold-hearted professional, Tama showed a predisposition for the             faith inspires leadership in his Level II. He as +3 Leadership Skill (see
+surgical application of bloodshed to de-escalate conflict. During             p. 148-149, AToW), which affects his Level II.
+a water dispute on Mararn, Tama prevented a major shootout
+between her trade employer and local merchants by making an
+example of one irate merchant's entire caravan. As a result, the
+remainder of the trade went smoothly. While working at Rapier,
+Tama was recruited into the Com Guard where she quickly found
+the faith missing in her life.
+
+                                                                           6
+
+
+Unending Faith-beta III
+
+TYLA SINGLETARY                                                             GALEN YO
+Title/Rank: Senior Adept                                                    Title/Rank: Acolyte
+Born: 3055 (74 in 3129)                                                     Born: 3103 (37 in 3140)
+
+  Tyla Singletary is a veteran MechWarrior born and raised on Sabik.          Raised in an unassuming middle-income Republic family, Galen
+Her parents were proud third-generation facility maintenance                Yo was not born into or fated to join the Blessed Order like many
+technicians for the planetary HPG who decided to remain with                of his fellow acolytes. Galen's father was a mid-level shipping
+ComStar after the Schism. Although Tyla's parents were adherents to         manager for Nashan based out of Skye, while his mother was a
+The Word of Blake, they did not believe in the overtly militant threats     communications specialist. Galen's childhood was normal, but as
+and spate of violence perpetrated by the Blakists. Sadly, in 3078 both      he grew, the young man never showed a real affinity for anything
+of Tyla's parents were killed when Word of Blake insurgents released        special. He was a mediocre student of mediocre intelligence and
+the Downing-Poltur virus into the local water supply. Coalition             standing. By all accounts, Galen was destined for nothing but a
+forces picked Tyla up during Operation SCOUR, and she received              cushy job as his father's personal assistant. However, during his
+rudimentary training and fought with the Com Guard First Army until         last year at college, Galen was hit by a speeding Avanti air cruiser
+the end of the war. A quiet proponent of caching military equipment         while on his way home from class. Grievously injured by the
+for a future Com Guard, Tyla used her childhood homeworld to help           impact, Galen was placed in a chemically induced coma and put
+hide much of First Division's founding equipment.                           on life support. For weeks he languished with no improvement
+                                                                            until the decision was made to discontinue life support. When
+CAMERON BOROCHANER                                                          the doctors pulled the plug, Galen miraculously awoke a changed
+Title/Rank: Acolyte                                                         man. Ranting about visions of Jerome Blake--who by all accounts
+Born: 3076 (64 in 3140)                                                     Galen had never seen a picture of--he forsook his old life and
+                                                                            joined ComStar. Soon, recruiters for the Blessed Order identified
+  Both of Cameron's parents were Protectorate Militia officers,             Galen's passion, drive, and loyalty to the ideal of Blake and brought
+survivors of the Jihad, and staunch opponents of Stone's resettlement       him into the fold.
+initiatives. The settling of so-called foreign barbarians on former
+Terran worlds created a lasting resentment of the Republic of the             Special Rules: Acolyte Yo possesses the Iron Will special pilot
+Sphere in the Borochaner household, which Cameron carried into              ability (see p. 54, ASC). A fervent believer in the Blessed Order's
+adulthood. Despite his personal dislike of the Republic, Cameron            cause, Yo and any unit he's attached to gain a +3 bonus on all Morale
+joined the Standing Guard to protect his homeworld of Liberty. While        Checks (see pp. 211-213, TO). Yo also has the unnerving ability to
+guarding the local HPG compound, Cameron came in contact with               maneuver through even the roughest terrain in the dark, guided
+members of the Blessed Order and was quickly recruited. During the          by his faith in Blake. This gives Yo the Terrain Master (Nightwalker)
+3129 raid on Epsilon Eridani, Cameron distinguished himself when            special pilot ability (see p. 57, ASC). He and his unit can ignore all
+he assumed command of his Level II and systematically killed three          modifiers for darkness.
+enemy MechWarriors. Despite his rank of acolyte, Cameron is one of
+the most respected soldiers in the Level III.
+
+  Special Rules: Thanks to his parents and his time with the
+Standing Guard, Cameron has a +5 TP Connections trait (see pp.
+111-112, AToW) with government and military officials of Liberty,
+which he uses to supply the Level III with personal odds and ends.
+Thanks to his long career, he also has a +2 Leadership Skill and a
++2 Perception Skill (see pp. 148-149 and 151, AToW, respectively).
+
+                                                                         7
+
+
+Unending Faith-beta III
+
+Personnel Roster                                                    Gamma Choir
+                                                                       Senior Adept Tyla Singletary, Veteran, GLT-6WB Guillotine
+Republic Era                                                           Adept Glen DiLeonardo, Regular, SHD-11CS Shadow Hawk
+                                                                       Acolyte Burton Bielawski, Green, KTO-21 Kintaro
+UNENDING FAITH III-BETA (3129)                                         Acolyte Rita Juarez, Regular, ARC-9W Archer
+  Alpha Fortified Level II                                             Acolyte Barbara Masaru, Regular, Battle Cobra
+     Demi-Precentor Lachie Grozda, Veteran, EXC-D1 Excalibur           Acolyte Michael Zhi-Wong, Green, GRF-6CS Griffin
+     Senior Adept Jasmine Lech, Regular, MAD-5W Marauder II            Iota Gamma I, Veteran, Elemental Squad
+     Adept Darrin Blair, Veteran, Mad Cat                              Iota Gamma II, Veteran, IS Standard Squad
+     Acolyte James Wolson, Regular, Burke (Heavy PPC)                  Iota Gamma III, Green, IS Standard Squad
+     Acolyte Armand Luk, Green, PAT-007 Puma (Combat Vehicle)
+     Acolyte Dorothy Vere, Green, Bolla Stealth Tank                H Iota Gamma IV, Regular, Kobold Squad
+     Iota Alpha I, Green, Purifier Adaptive Squad
+                                                                       Iota Gamma V, Green, Gray Death (Heavy) Squad
+  Beta Fortified Level II                                              Iota Gamma VI, Regular, Raiden Squad
+     Senior Adept Marvin Rizzuto, Veteran, STY-3D Starslayer
+     Adept Nikolas Kaminski, Regular, AV1-O Avatar                MH A M
+     Acolyte Styven Ahmed, Green, GLH-3D Galahad
+     Acolyte Erin Alexander, Regular, Demon HGR
+
+  H H Acolyte Benjamin Reed, Green, Demon HGR
+
+     Iota Beta I, Green, Purifier Adaptive Squad
+     Iota Beta II, Regular, Fa Shih (Support) [King David] Squad
+
+       H
+
+Unending Faith III-beta (3129)
+
+       H
+   HM
+
+Light 'Mech Medium 'Mech8 Heavy 'Mech Assault 'Mech Land-Air-Mech Light Aerospace Medium A
+
+
+   Unending Faith-beta III
+
+Dark Age Era                                                           Sigma Heavy Level II
+                                                                         Senior Adept Tama Grover, Veteran, DLR-0 Doloire
+UNENDING FAITH III-BETA (3140)                                           Adept Charles Shainne, Regular, MR-6B Cerberus
+  Alpha Heavy Level II                                                   Adept Walter Ziolo, Veteran, ARC-9W Archer
+     Demi-Precentor Jacob Kenyon, Veteran, AEM-05C Dragoon               Adept Carmen Abdulhadi, Regular, LNC25-04 Lancelot
+     Senior Adept Styven Ahmed, Veteran, UAE-7R Uraeus                   Adept Robert Shulkin, Green, MAD-9W Marauder
+     Adept Rita Juarez, Veteran, EXC-D1 Excalibur                        Adept Darrin Blair, Regular, Mad Cat
+     Adept Shin Lerner, Regular, MAD-5W Marauder II                      Acolyte Edmund Wetzel, Veteran, UAE-7R Uraeus
+     Adept Penny Baker, Veteran, Vulture Mk III                          Acolyte Terry Berg, Regular, BL-12-KNT Black Knight
+     Acolyte Kendra Wolson, Regular, Burke (Heavy PPC)                   Acolyte Louisa Park, Green, GRM-R-PR29 Grim Reaper
+     Acolyte Harrison Luk, Regular, PAT-007 Puma (Combat Vehicle)
+     Acolyte Dorothy Vere, Regular, Bolla Stealth Tank                 Tau Heavy Level II
+     Level I, Veteran, Purifier Adaptive Squad                           Senior Adept Aaron Tenner, Regular, TI-1Aj Titan II
+                                                                         Adept Edward Ushkow, Veteran, HGN-732b Highlander
+  Beta Heavy Level II                                                    Adept Jan Chadha, Regular, PKP-1A Peacekeeper
+     Senior Adept Ina Finlay, Veteran, THG-12E Thug                      Acolyte Elayne Harrison, Regular, VKG-2G Viking
+     Adept Emily Grandi, Veteran, TLR1-O Templar                         Acolyte Andreas Kornas, Green, FLS-9C Flashman
+     Adept Renato Neven, Veteran, KHP-7R Kheper                          Acolyte Angelo Rebisi, Regular, HEL-3D Helios
+     Adept Nikolas Kaminski, Veteran, AV1-EO Avatar                      Acolyte Adolph Mueller, Green, Prowler (WoB)
+     Acolyte Mikhail Gomez, Regular, GLH-3D Galahad                      Iota Tau I, Regular, Kopis Squad
+     Acolyte Kendra Dang, Regular, Demon HGR
+     Acolyte Galen Yo, Regular, Demon HGR                              Upsilon Heavy Level II
+     Iota Beta I, Regular, Purifier Adaptive Squad                       Senior Adept Amit Issel, Regular, EFT-7X Eisenfaust
+     Iota Beta II, Veteran, Fa Shih (Support) [King David] Squad         Adept Mari Pariser, Regular, CRB-30 Crab
+                                                                         Adept Elmer Hamre, Veteran, Uller
+  Gamma Choir                                                            Adept Kudza Graf, Regular, VLK-QW5 Valkyrie
+     Senior Adept Glen DiLeonardo, Elite, GLT-6WB Guillotine             Adept Clarence Gales, Green, GRM-R-PR29 Grim Reaper
+     Adept Petr Boyd, Regular, SHD-11CS Shadow Hawk                      Acolyte Chung Zigmond, Regular, HVC-6P Havoc
+     Adept Burton Bielawski, Veteran, KTO-21 Kintaro                     Acolyte Khris Johnson, Veteran, BE701 Joust
+     Acolyte Samantha Goldman, Regular, ARC-9W Archer                    Acolyte Miriam Espartero, Regular, BE701 Joust
+     Acolyte Barbara Masaru, Veteran, Battle Cobra                       Acolyte Jerome Ptak, Green, Shillelagh Missile Tank
+     Acolyte Cameron Borochaner, Veteran, KHP-7R Kheper
+     Iota Gamma I, Veteran, Agerona Squad
+     Iota Gamma II, Veteran, Gray Death Infiltrator (TAG) Squad
+     Iota Gamma III, Regular, Infiltrator II Magnetic Squad
+     Iota Gamma IV, Regular, Infiltrator II Magnetic Squad
+     Iota Gamma V, Veteran, Grenadier Hunter-Killer (C3/HRR) Squad
+     Iota Gamma VI, Regular, Quirinus Squad
+
+          H
+
+   Unending Faith III-beta (3140)
+
+   H HMH A M
+
+H                                                                   9
+
+
+Unending Faith-beta III
+
+STONE WALLED                                                                                             Unending Faith was the first line
+                                                                                                      of defense for the Blessed Order's
+GAME SETUP                                                                                            recent acquisition on Epsilon Eridani.
+                                                                                                      Deployed to protect the excavation
+  Recommended Terrain: Mountains                                                                      and construction teams, the Level III
+  Arrange at least four maps in a 2x2 formation. The Defender chooses a home edge; the                was fanatical in its mission. On three
+remaining three edges are the Attacker's home edges. Randomly add 4D6 Rubble hexes                    different occasions, the unit quietly
+throughout the playing area.                                                                          and efficiently disposed of nosy parties
+                                                                                                      entering the region. However, on the
+Attacker                                                                                              fourth time, the Pebble Court Jesters
+  Recommended Forces: Unending Faith III-beta (3129)                                                  attempted to access the Alpha site,
+  The Attacker consists of the entirety of the understrength Level III, of which 75% may begin        which brought the Com Guard soldiers
+                                                                                                      face to face with real opposition.
+the battle as Hidden Units (see p. 259, TW) and placed within 15 hexes of any home edge. The          As the mercenaries advanced, only
+hidden units must include battle armor and combat vehicles. The Attacker's remaining forces           Unending Faith stood between them
+deploy from the Defender's home edge on Turn 6.                                                       and the Blessed Order. In preparation,
+                                                                                                      the defenders concealed themselves
+Defender                                                                                              among the twisting canyons and deep
+  Recommended Forces: Pebble Court Jesters                                                            ravines of the Shamus Mountains. As
+  The Defender equals 100% of the Attacker's total force and must include a mixed company of          the mercenaries closed in, the hidden
+                                                                                                      warriors waited for Demi-Precentor
+combat vehicles and conventional infantry. The Defender enters via their home edge on Turn 1.         Grozda's order to spring their trap.
+
+WARCHEST                                                                                              SITUATION
+
+  Track Cost: 500                                                                                     Shamus Mountains
+                                                                                                      Epsilon Eridani, Republic of the
+Optional Bonuses                                                                                      Sphere
+  +200 Sheer Death. The Shamus Mountains are treacherous and unforgiving. Use the rules               12 June 3129
+
+for Sheer Cliffs (see p. 39, TO).                                                                        The Pebble Court Jesters move
+  +200 Mined Concerns. This area of the Shamus has a large concentration of dense minerals            through the treacherous terrain
+                                                                                                      of the Shamus Mountains toward
+that ruin modern sensor units. Use the rules for Electromagnetic Interference (EMI) (see p. 55, TO).  suspected mining activity. Unending
+                                                                                                      Faith III-beta is waiting for the right
+OBJECTIVES                                                                                            moment to strike.
+
+  1. Leave no survivors (Attacker Only)! Attacker must destroy all Defending units before
+Turn 13. [100 per unit]
+
+  2. If we're going down (Defender Only)... Destroy Attacking units. [100 per unit]
+
+SPECIAL RULES
+
+  The following rules are in effect for this track:
+
+Forced Withdrawal
+  The rules for Forced Withdrawal (see p. 258, TW) are suspended for this track.
+
+Frenzy
+  The Attacker may secretly designate one unit as Demi-Precentor Lachie Grozda; for historical accuracy he should pilot an Excalibur. If the
+
+enemy destroys Grozda's unit, the Attacker loses the Initiative for the following two turns and suffers from a +4 to-hit penalty for all weapon
+attacks, but physical attacks inflict double damage.
+
+10
+
+
+Unending Faith-beta III
+
+Gust from the Gods                                                          AFTERMATH
+  The high peaks and deep canyons of the Shamus Mountains are
+                                                                              The Com Guard waited as the mercenaries advanced and sprang
+perfect for channeling strong, fast-moving winds without warning.           the ambush with perfect timing. Shocked by the sudden assault,
+Every third turn a strong gale hits the battlefield, which has the          the Pebble Court Jesters rallied and charged for safety. Desperate
+following effects.                                                          to keep the mercenaries bottled up, Demi-Precentor Grozda
+                                                                            sacrificed himself to prevent the breakout. Enraged by the loss of
+  All units: apply a +2 to-hit modifier to all missile weapon attacks       their commander, the surviving soldiers of Unending Faith made a
+and a +1 to-hit modifier to all direct-fire ballistic weapon attacks.       frenzied charge that obliterated the Jesters. The secret of Alpha Base
+                                                                            was protected, but at great cost.
+  'Mechs: apply a +1 modifier to all Piloting Skill Rolls. Jumping
+movement is allowed, but every jumping unit must make a Piloting
+Skill roll with a modifier of +5. Prone BattleMechs attempting to rise
+must apply a +2 modifier.
+
+  Hover vehicles, WiGEs, and VTOLs: apply a +2 modifier to all
+Driving Skill Rolls.
+
+  Aerospace units (except airships): apply a +1 modifier to all
+Control Rolls.
+
+  Battle armor: apply -1 Ground MP, to a minimum of 0; any such
+units can either move or make a weapon attack in a turn, but not
+both (see p. 213, TW).
+
+  Conventional infantry: apply -2 Ground MP, to a minimum of 0;
+any units reduced to 0 MP can either move or make a weapon attack
+in a turn, but not both (see p. 213, TW).
+
+                                                                        11
+
+
+Unending Faith-beta III
+
+ON THE FRINGE                                                                                   To recruit, train, and blood new
+                                                                                             warriors, the Blessed Order operated a
+GAME SETUP                                                                                   number of private security companies
+                                                                                             throughout the Periphery. One of
+  Recommended Terrain: Lake Area and Wide River                                              the most active, Periphery Vanguard
+  Arrange the two maps with their short edges touching so the water hexes of each map align  Unlimited, operated in the so-called
+to create a long river connected to a lake (Wide River map hex 0817 should align with Lake   Fronc "hot zone," a patch of space
+Area map hex 0801). Randomly place 2D6 light buildings on the Lake Area map to represent     between the Magistracy, Capellan
+the settler town of Little Haibei. The bottom edge of the Lake Area map is the Defender's    Confederation, and Taurian Concordat,
+home edge, with opposite edge being the Attacker's home edge.                                notorious for major pirate activity.
+                                                                                             Typically assigned to low-level trade
+Attacker                                                                                     caravans and non-profit missions,
+  Recommended Forces: Periphery Vanguard Unlimited                                           Vanguard units were staffed with some
+  The Attacker consists of two Peacemaker SecurityMechs of the PVU, two battle armor         of the most experienced professional
+                                                                                             soldiers in the Blessed Order. Assigned
+squads, and two combat vehicles. No vehicle may weight more than 50 tons. The Attacker       to a convoy bringing agricultural and
+enters via their home edge on Turn 1.                                                        medical supplies to Appian, Vanguard
+                                                                                             was surprised to find they weren't the
+Defender                                                                                     only ones interested in the goods.
+  Recommended Forces: Pirate Raiders
+  The Defender consists of two mixed lances of combat vehicles, infantry, and battle armor.  SITUATION
+
+The Attacker may not deploy more than four vehicles, and no vehicle may weigh more           Outside of Little Haibei
+than 50 tons. The Defender is placed on map before Turn 1, all units within 15 hexes of      Curtis River Valley, Appian
+their home edge.                                                                             Fronc Reaches
+                                                                                             14 April 3129
+
+                                                                                                Providing security for a Magistracy-
+                                                                                             led trade caravan to the growing
+                                                                                             Appian colony in the Fronc Reaches,
+                                                                                             the Blessed Order-controlled
+                                                                                             Periphery Vanguard Unlimited fell
+                                                                                             afoul of a pirate raid. The pirates
+                                                                                             intend to show the colonists who is
+                                                                                             really in charge in the Reaches.
+
+12
+
+
+Unending Faith-beta III
+
+WARCHEST                                                                         edge should increase their depth by two levels (e.g., hex 1207 goes
+                                                                                 from Depth 2 to Depth 4, hex 1107 goes from Depth 1 to Depth 3).
+  Track Cost: 500                                                                All water hexes below the dam should reduce their depth by two
+                                                                                 (ex. Hex 0411 becomes Level -2). The water depth reduction is also
+Optional Bonuses                                                                 applied to all water hexes on the Lake Area map. The dam itself is a
+  +250 Heavy Duty. Increase the weight of the enemy vehicles                     Level 2 structure above the waterline.
+
+by 15 tons.                                                                      Valley Flood
+  +500 Reinforced. Increase size of enemy's vehicle force by 50%.                  If any part of the Curtis River Dam is destroyed a flood of water will
+  +200 Appian Gold. Treat every clear hex as Planted Fields (see
+                                                                                 rush through the opening at the start of the next turn. The onrushing
+p. 38, TO).                                                                      wave of water is 1 Level higher than any terrain feature and moves
+                                                                                 8 hexes towards the Defender's map home edge every turn. The
+OBJECTIVES                                                                       water radiates out diagonally from the damn opening, covering
+                                                                                 everything between the appropriate hexes with rushing water. (Ex.
+  1. Dam Assault/Defense! Destroy or protect the Curtis River                    If the dam piece at hex 1210 is destroyed, on the following turn
+Dam. [100]                                                                       the water will expand to hexes 1112, 1211, 1312, radiating outward
+                                                                                 to 0414 on the River Map, and 1201 on the Lake Map, and so on.)
+  3. Fronc Fisticuffs. Destroy or cripple 50% of the opposing force.             Any Level 1 units such as infantry and conventional vehicles caught
+[300]                                                                            in the water's path will be immediately submerged beneath the
+                                                                                 rushing wave and considered destroyed unless the unit can survive
+  4. No mercy. Destroy or cripple 100% of the opposing force. [600]              in Depth 1 water. BattleMechs caught in the water's path must make
+                                                                                 a successful Piloting Skill Roll with a +4 modifier to avoid falling.
+SPECIAL RULES
+                                                                                 AFTERMATH
+  The following rules are in effect for this track:
+                                                                                   The pirate attack surprised the small town of Little Haibei. The
+Forced Withdrawal                                                                greedy raiders quickly herded terrified settlers into the upper
+  Attacking units are operating under Forced Withdrawal rules (see               floors of the town hall while they ransacked surrounding storage
+                                                                                 depots for goods. Advance caravan scout elements of Periphery
+p. 258, TW). The Defender will not retreat.                                      Vanguard Unlimited traveling to Little Haibei for trade were soon
+                                                                                 alerted to the pirate threat. After a stealth recon of the village, the
+Retreat                                                                          Vanguard commander hatched a brilliant rescue plan. Leaving the
+  All of the Attacker's will retreat if half their starting force (in total      trade caravan a safe distance away from the town, the security force
+                                                                                 made a desperate dash for the local river dam. The pirates, now
+numbers) is crippled, destroyed, or forced to withdraw and the                   alerted to the presence of a possible threat, scrambled to meet
+Defender outnumbers the remaining Attacker units in any End                      the Vanguard soldiers. In the ensuing battle, both sides suffered
+Phase. Retreating units move and attack as though under Forced                   casualties, but eventually the pirates began a fighting withdrawal
+Withdrawal rules, but they must also exit the map on a turn, if                  through the town. Worried the raiders might destroy the town or
+possible. If the Defender loses enough units that the Attacker is                murder the settlers to cover their escape, and with the townspeople
+no longer outnumbered, the retreat may be called off in the End                  in a position of relative safety, the Vanguard blew the dam. The fast-
+Phase. Retreat will resume if the necessary condition recurs in any              moving waters rushed through the valley and swept away all of the
+End Phase. Units that have retreated off the map may not reenter                 remaining pirates.
+even if a retreat is called off.
+
+Curtis River Dam
+  On the Wide River mapsheet, place a line of medium (CF 40)
+
+structures across hexes 1110, 1209, and 1310 to represent the Curtis
+River Dam. All water hexes from the dam to the Attacker's home
+
+                                                                             13
+
+
+                                Unending Faith-beta III
+
+                                TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                                                             Off-Map Movement, Tactical Specialization (Defense)
+
+Formation                                       STRATEGIC BATTLEFORCE FORMATION
+
+Unending Faith III-Beta (3129)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                           MX  2  4  1  4  1   4  7 6 257 AC3, CAR54, ECM, IF3, IT6, MEC48, MHQ5,
+                                                                                      OMNI4, XMEC6
+Alpha Fortified Level II
+Beta Fortified Level II         Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Gamma Choir
+                                MX 3 4 1 4 1 29 10 9 4 4 91 AC3, CAR6, ECM, IF1, IT6, LPRB, MEC6, MHQ2,
+Formation                                                                                                                                              OMNI2
+
+Unending Faith III-Beta (3140)  MX  2  4  1  4  1 19 8 7 3 4       67 AC3, CAR12, ECM, MEC6, MHQ1, OMNI1, XMEC6
+
+Units                           MX  2  4  1  5  1(2) 29 11 8 5 4   99 AC3, AECM, CAR36, IF2, MEC36, MHQ2, OMNI1
+
+Alpha Heavy Level II            Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Beta Heavy Level II
+Gamma Choir                     MX  3  4  1  4  1   4  7 6 699 AC3, AECM, CAR60, IT6, MEC30, MHQ9, OMNI8,
+Sigma Heavy Level II                                                                  XMEC18
+Tau Heavy Level II
+Upsilon Heavy Level II          Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Combat Team                     MX  3  4  1  4  1   32 12 11 5  3  137 AC3, AECM, CAR6, IF1, IT6, MEC6, MHQ2, OMNI2
+
+Unending Faith III-Beta (3129)  MX  3  4  1  4  1   27 11 10 5  3  120 AC3, CAR12, ECM, MEC6, MHQ2, OMNI2, XMEC6
+Unending Faith III-Beta (3140)
+                                MX 2 4 1 5 1(2) 28 10 9 5 3 120 AC3, AECM, CAR36, IF2, MEC18, MHQ1, OMNI1,
+                                                                                                                                                       XMEC12
+
+                                BM  3  4  0  4  1   37 13 13 9  4  129 AC3, AECM, IF1, MHQ2, OMNI2
+
+                                BM  3  3  1  4  1   33 12 13 7  4  111 CAR6, ECM, IF1, MHQ1
+
+                                BM  2  5  1  5  2 22 9 9 5 4       82 ECM, IF2, MHQ1, OMNI1
+
+                                           ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+
+                                Type Size Move JUMP T. Move TMM Arm S M L Skill PV Combat Team Specials
+
+                                MX  2  4  1  4  2 26 10 8 4 4      85 AC3, CAR54, ECM, IT6, MEC48, OMNI4, XMEC6
+
+                                MX 3 4 1 4 2 59 22 21 13 4 233 AC3, AECM, CAR60, IT6, MEC30, MHQ9, OMNI8,
+                                                                                                                                                       XMEC18
+
+                                                14

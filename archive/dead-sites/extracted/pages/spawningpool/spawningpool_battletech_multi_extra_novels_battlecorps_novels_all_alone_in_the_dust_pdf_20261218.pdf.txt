@@ -1,0 +1,714 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/Novels/Battlecorps%20Novels/All%20Alone%20In%20The%20Dust.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_novels_battlecorps_novels_all_alone_in_the_dust_pdf_20261218.pdf
+TITLE: All Alone In The Dust.pdf
+
+All alone in the dust
+
+                             By Ben Rome
+
+    Sinclair throttled the Bushwacker into a run, keeping part of his attention on the HUD
+and the red icon which showed a Firefly closing on his position. A light 'Mech and an older
+Clan design, the Firefly's trio of medium lasers still demanded a modicum of respect. He
+would smash it from range, and then move on toward rendezvous.
+
+    The comm system crackled to life with an abnormally loud burst of static. "Leave it?
+...hauling explosives...Commander." A long pause. "Aff...bridge."
+
+    He'd set his system to scan known Clan civilian frequencies, though the receiver was
+having difficulty pulling in more than a broken signal. Thomas Sorenson had apparently
+picked it up as well.
+
+    "Lieutenant, did you receive? Laborer caste frequencies, but something about explosive
+charges? Watch your step."
+
+
+Situation
+
+Grid 45-E, Nav Point Baker
+N'Greve Desert
+Tranquil
+Clan Space
+Spring, 3060
+
+The Damocles Commando One strike force has made plan-
+et fall on the Smoke Jaguar hideout of Tranquil. Scattered
+across the drop area due to damage inflicted on the
+Blackhammer from a surprise attack, the Star League force
+is attempting to regroup after the orbital disaster. While
+doing an initial recon of the area, Lieutenant Sinclair has
+stumbled across a Jaguar communications base and its
+defenders, an ad-hoc command of Jaguar warriors. Lt.
+Sinclair must destroy the small communications tower be-
+fore the enemy units can inform Jaguar Command of his
+presence--and that of his valuable Mobile Field Bases,
+which are hidden nearby. He stands alone against the Clan
+defenders as his fellow pilots attempt to regroup.
+
+Game Set-Up
+
+    Lay out the BattleTech maps as shown. Use both Desert
+Mountain maps from BattleTech Map Set 3, or Classic
+BattleTech Map Set Compilation 1.
+
+    The Jaguar communications facility occupies hexes
+0802 and 0803 on the Desert Mountain #2 map and each
+building has a CF of 30. Additionally, there is a ramp con-
+necting 0806, 0906, and 1005 on the Desert Mountain #2
+map. The ramp may only be entered from 0806 and 1005 and has a CF of 60. Each hex of the
+ramp costs 2 MP for movement purposes.
+
+    Underneath the ramp in hex 1005 is a retaining wall. The wall has a CF of 20 and if de-
+stroyed, causes a rock slide that reduces hex 1005 to an elevation of Level 3. Any unit on the
+wall when it is destroyed must make a PSR with a +4 penalty to remain standing. A failure
+results in the unit taking damage for a one level fall as per the Falling Damage to a BattleMech
+rules (see p. 25, BMR) and the unit begins the next turn in the prone position. The wall cannot
+be destroyed if the ramp still exists.
+
+ATTACKER                                            DEFENDER
+   The attacker is Lt. Connor Sinclair of Damocles     The defender consists of remnants of Clan
+
+Commando One in his Bushwacker.                     Smoke Jaguar defending the Tranquil com-
+The Bushwacker begins the game with only            munications facility; these warriors have
+half a ton of LRM ammunition.                       recently returned from the Inner Sphere,
+                                                    fielding captured Inner Sphere designs.
+Damocles Commando One
+   BSW-X1 Bushwacker (Lt. Connor Sinclair;          Ad-hoc Smoke Jaguar Command
+                                                       FFL-4B Firefly
+Gunnery 2, Piloting 2)
+                                                    (MechWarrior Tristan; Gunnery 4, Piloting 5)
+                                                       FFL-4B Firefly
+
+                                                    (MechWarrior Isolde; Gunnery 3, Piloting 4)
+                                                       OW-1C Owens
+
+                                                    (MechWarrior Marjorie; Gunnery 4, Piloting 4)
+                                                       Flatbed Truck (no driver)
+
+
+Attacker Deployment                         Defender Deployment
+    The attacker enters anywhere along the
+                                                The defender places
+south edge of the Desert Mountain #2 map    all of its units before play
+during the Movement Phase of turn 1.        begins. One Firefly be-
+                                            gins in hex 0502 on the
+                                            Desert Mountain #2 map,             ramp at
+                                            another begins anywhere             #2 map
+                                            on the lower half of the
+                                            Desert Mountain #2 map,
+                                            and the Owens begins in
+                                            hex 0311 on the Desert
+                                            Mountain #1 map. The
+                                            flatbed truck is positioned on the
+                                            hex 0906 on the Desert Mountain
+                                            and is considered to be immobile.
+
+VICTORY CONDITIONS
+    The scenario ends if the attacker is able to either destroy the communications facility or
+
+destroy all three of the defender's 'Mechs, or if the attacker is destroyed. There are no partial
+victories for this scenario; it is an all-or-nothing battle.
+
+    The attacker wins if it destroys the communications facility or all of the defending
+'Mechs.
+
+    The defender wins if the attacker is destroyed.
+
+SPECIAL RULES
+    The following special rules apply during this scenario.
+
+Flatbed truck
+    The flatbed truck is wired to detonate on command from MechWarrior Isolde's cockpit.
+
+When detonated, the explosion does 30 points of damage to any unit in a one-hex radius, as-
+signed in 5 point clusters to the Front/Back column of the BattleMech Hit Location Table.
+
+    If detonated on the ramp, the explosion undercuts the ramp supports and destroys the
+entire ramp. The truck automatically detonates if destroyed by weapons fire.
+
+    MechWarrior Isolde will detonate the truck if the attacker comes within 3 hexes of the ramp
+(determined by the position of the attacker at the end of the Movement Phase). She may also
+detonate the truck at any time.
+
+Turrets
+    There are two retractable turrets located next to the ramp in hexes 0805 and 0905 on the
+
+Desert Mountain #2 map. Each turret contains a Clan Ultra Autocannon 2 with 30 rounds of
+ammunition. The turrets begin the scenario in the `down' position and only `pop up' when the
+attacker approaches within 6 hexes or less of the turret (determined by the attacker's position
+at the end of the Movement Phase). Once in the `up' position, the turrets may fire in a 360
+degree arc and have a gunnery skill of `5'.
+
+    Each turret has a CF of 10 and is considered inoperable once the CF is met or exceeded.
+
+Honor Level
+    The Clan players are fighting with Level 2 Honor Rules in effect. No defending unit may
+
+fire upon the attacker if another defending unit is already engaged.
+
+
+                                                                                   �                                                 ����� ����
+
+{|}~                                                                                                                  Type: Bushwacker BSW-X1
+                                                                                                                      Mass: 55 tons
+����������                                        ������                         �����
+
+Status: VALIDATED                                           Left   REAR          Right                                Movement Points: Tech, Config. & Level:
+                                                           Torso
+����� �������                                                                    Torso                                Walking: 5        Inner Sphere
+                                                           (4)     Center                                             Running: 8        Biped 'Mech
+                                                                                   (4)                                                  Level 2 / 3058
+                                                                                                                      Jumping: 0
+                                                                   Torso
+
+                       Head                                  �         (8)       �
+
+           Left         (9)            Right                       ��                                                 Weapons Inventory:         (hexes)
+
+           Torso                       Torso                 � ��           ��                                        Qty Type          Loc Ht Dmg Min Sht Med Lng
+           (22) � � � (22)
+�                 ���                                   �                                                             1 Autocannon/10 RA 3 10 - 5 10 15
+   �       � ��� �                                   �
+                                                  ��            �      �    �                Total Armor
+��                                                   �
+   �       �                           �          ��                                                                  1 LRM 5           LA 2 1/hit 6 7 14 21
+           ��                          ��            �
+��         �           ��              �                                                     Pts = 161                1 ER Large Laser CT 12 8 - 7 14 19
+   �                                                    �         ��
+           �� � � � ��                               �                      �
+�
+   �       �           ��              �                �                              Left            Right          1 Machine Gun     RT 0 2 - 1 2 3
+
+�          �� � � � ��                                                 �               Torso Head Torso               1 Machine Gun     LT 0 2 - 1 2 3
+           � �� �
+           ��� � ���
+                  � �� �                                                         � (13) � � � (13)                    1 LRM 5           LT 2 1/hit 6 7 14 21
+           �� � ��
+                  � �� �                                                         � ��� �                              Ammo Type:        Rounds: BV:
+                                                                                       �               �
+                  ���                                                            �        � �� �              �
+                                                                                       �               �
+                  � �� �                                                         �     � ��� �                �       Autocannon/10     10       21
+                    ���
+                                                                                 �        � �� �              �       LRM 5             24       8
+                                                                                 � ��� �
+Left Arm   �                           �          Right Arm                               �      �
+   (11)    � ��� �                                    (11)                                � �� �
+                                                                                 �           ���              �       Machine Gun       100      1
+
+           �� � � � ��                                                           � ��                         �
+
+           �                           �                   �� ��                 �           ���              �       Total Heat Sinks: 11 Double (22)
+
+           � � Center � �                                                                    ��                          ���������� �
+                                                                            Left � � � � � Right
+             �         Torso             �                   ����           Arm �� � � ��� Arm
+           ��           (26)           ��                    �� ��          (9)                                  (9)  Auto Eject:             Weapon Heat:
+                                                                                                                                        Disabled (19)
+             �                           �                                                � Center �                      Operational
+           ��                          ��                                              �� Torso � �
+Left Leg                                    Right Leg                                  � (18) �
+  (22)       �                           �     (22)
+           ��                          ��                                        Left �          � Right
+                                                                                 Leg ��          � � Leg
+             �                           �                                       (13) �
+                                                                                                  � (13)
+           ��                          ��                                                                                         ������� ����
+
+           �                           �
+
+           ��                          ��                    Damage                       �      �
+
+                                                             Transfer                  �               �
+
+                                                             Diagram        Internal Structure (91 Pts)               Name: Lt. Connor Sinclair
+
+           Left Arm �������� ��� ����� Right Arm                                                                      Gunnery Skill: 2    Piloting Skill: 2
+
+          1. Shoulder                                                       1. Shoulder                               Hits Taken 1 2 3 4 5 6
+
+       2.  Upper Arm Actuator                                                      2.  Upper Arm Actuator             Consciousness # 3 5 7 10 11 Dead
+           LRM 5                                                                       Autocannon/10
+1-3 4.3.   Ferro-Fibrous                       Head                         1-3 4.3.   Autocannon/10                                 ���� �����
+           Roll Again                                                                  Autocannon/10
+       5.  Roll Again                         1. Life Support                      5.  Autocannon/10
+       6.                                     2. Sensors                           6.
+                                              3. Cockpit
+
+       1.  Roll Again                         4. Roll Again                        1.  Autocannon/10                  30 Shutdown
+       2.  Roll Again                         5. Sensors                           2.  Autocannon/10                  29
+           Roll Again                         6. Life Support                          Autocannon/10                  28 Ammo Explosion, avoid on 8+
+4-6 4.3.   Roll Again                                                       4-6 4.3.   Ferro-Fibrous                  27
+           Roll Again                          Center Torso                            Roll Again                     26 Shutdown, avoid on 10+
+       5.  Roll Again                                                              5.  Roll Again                     25 -5 Movement Points
+       6.                                     1. XL Engine                         6.                                 24 +4 Modifier to Fire
+                                                                                                                      23 Ammo Explosion, avoid on 6+
+           Left Torso                         2.  XL Engine                  Right Torso                              22 Shutdown, avoid on 8+
+                                                  XL Engine                                                           21
+          1. XL Engine                 1-3 4.3.   Gyro                      1. XL Engine                              20 -4 Movement Points
+                                                                                                                      19 Ammo Explosion, avoid on 4+
+          2. XL Engine                        5. Gyro                       2. XL Engine                              18 Shutdown, avoid on 6+
+                                                                                                                      17 +3 Modifier to Fire
+1-3 4.3.   XL Engine                          6.  Gyro                      1-3 4.3.   XL Engine                      16
+           Ammo (LRM 5) 24                                                             Ammo (AC/10) 10                15 -3 Movement Points
+       5.  Machine Gun                        1.  Gyro                             5.  Machine Gun                    14 Shutdown, avoid on 4+
+       6.  LRM 5                              2.  XL Engine                        6.  Ammo (MG) 100                  13 +2 Modifier to Fire
+                                                  XL Engine                                                           12
+       1.  Ferro-Fibrous               4-6 4.3.   XL Engine                        1.  Ferro-Fibrous                  11
+                                                                                                                      10 -2 Movement Points
+          2. Ferro-Fibrous                    5. ER Large Laser             2. Ferro-Fibrous                          9
+                                                                                                                      8 +1 Modifier to Fire
+4-6 4. Ferro-Fibrous 3. Ferro-Fibrous         6. ER Large Laser 4-6 4. Ferro-Fibrous 3. Ferro-Fibrous                 7
+                                                                                                                      6
+          5. Ferro-Fibrous                    Engine Hits � � �             5. Ferro-Fibrous                          5 -1 Movement Point
+          6. CASE                               Gyro Hits � �               6. CASE                                   4
+                                                                                                                      3
+           Left Leg                           Sensor Hits � �                          Right Leg                      2
+                                                                                                                      1
+          1. Hip                              Life Support �                1. Hip                                    0
+
+          2. Upper Leg Actuator             Battle Value: 1,073             2. Upper Leg Actuator
+          3. Lower Leg Actuator             BV for 2 / 2: 1,663             3. Lower Leg Actuator
+          4. Foot Actuator                                                  4. Foot Actuator
+
+          5. Ferro-Fibrous                Weapon Value: 1,185 / 1,185       5. Ferro-Fibrous
+          6. Roll Again                     Cost, C-Bills: 9,807,366        6. Roll Again
+
+          Printed by ���������� ���. Copyright � 2006 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                       Permission to photocopy for personal use.
+
+
+                                                                                   �                                                     ����� ����
+
+{|}~                                                                                                                         Type: Firefly FFL-4B
+                                                                                                                             Mass: 30 tons
+���������� ������ �����
+
+Status: VALIDATED                                           Left   REAR     Right                                            Movement Points: Tech, Config. & Level:
+                                                           Torso            Torso
+                                                                                                                             Walking: 5        Inner Sphere
+����� �������                                              (3)     Center              (3)                                   Running: 8        Biped 'Mech
+                                                                                                                                               Level 2 / 3050
+                                                                   Torso                                                     Jumping: 4
+
+                                 Head                        �         (5)     �
+
+           Left                  (8)   Right                       ��                                                        Weapons Inventory:      (hexes)
+
+           Torso                       Torso                 �         �    �                                                Qty Type          Loc Ht Dmg Min Sht Med Lng
+
+           (11)                  ��    (11)
+
+�                   ����                          �                                                                          1 Medium Laser    CT 3 5 - 3 6 9
+ � � �� � �
+                                                                �      �    �                  Total Armor
+
+           �                           �                                                       Pts = 104                     1 Medium Laser    LT 3 5 - 3 6 9
+� � � � � � � � � � �
+ �                  ���                           �                                                                          1 Medium Laser    RT 3 5 - 3 6 9
+
+��          �          ��                  �      ��                                   Left                  Right           1 LRM 5           RT 2 1/hit 6 7 14 21
+   �       ��             �             ��           �
+                                          �             �                              Torso Head Torso
+�             �        ��              �             �
+   �             �        �                                                 � (7) � � � (7)                                  1 Anti-Missile System LA 1 1d6 - - - -
+
+                          �                                                                     �
+
+                                                                                            �                �
+                                                                            � � �� � �
+                                                                                                                             Ammo Type:        Rounds: BV:
+                  ���                                                       �� � � �
+                                                                                      � �� �                                    LRM 5          24         11
+Left Arm   ���                                    Right Arm
+   (10)                                               (10)                  � � � � �� �                                     Anti-Missile System 12       14
+           ��                          ��
+
+           ��             �            ��                                       �           � �� �                    �
+             �
+                       Center          �                   �� ��            Left               �                     Right   Total Heat Sinks: 10 Single
+           ��          Torso                                                Arm                                       Arm
+             �          (15)                                                (5)             �                �          (5)     ����������
+
+           ��                          � � � ����                              Left         ���                     Right    Auto Eject:             Weapon Heat:
+             �                                                                 Leg                                  Leg                        Disabled (12)
+                                       ��                    �� ��                          � Center �                           Operational
+           ��                                                                                   Torso
+Left Leg                                 � Right Leg
+  (14)                                 � � (14)                                             � (10) �
+
+                                                                                            �                �
+
+           �                           �                                    (7) �                            � (7)                       ������� ����
+
+                                                             Damage                         �                �
+
+                                                             Transfer                                                        Name: MechWarrior Tristan
+
+                                                             Diagram        Internal Structure (51 Pts)
+
+           Left Arm �������� ��� ����� Right Arm                                                                             Gunnery Skill: 4    Piloting Skill: 5
+
+          1. Shoulder                                                       1. Shoulder                                      Hits Taken 1 2 3 4 5 6
+
+       2.  Upper Arm Actuator                                                      2.  Upper Arm Actuator                    Consciousness # 3 5 7 10 11 Dead
+           Anti-Missile System                                                         Roll Again
+1-3 4.3.   Roll Again                          Head                         1-3 4.3.   Roll Again                                        ���� �����
+           Roll Again                                                                  Roll Again
+       5.  Roll Again                         1. Life Support                      5.  Roll Again
+       6.                                     2. Sensors                           6.
+                                              3. Cockpit
+
+       1.  Roll Again                         4. Roll Again                        1.  Roll Again                            30 Shutdown
+       2.  Roll Again                         5. Sensors                           2.  Roll Again                            29
+           Roll Again                         6. Life Support                          Roll Again                            28 Ammo Explosion, avoid on 8+
+4-6 4.3.   Roll Again                                                       4-6 4.3.   Roll Again                            27
+           Roll Again                          Center Torso                            Roll Again                            26 Shutdown, avoid on 10+
+       5.  Roll Again                                                              5.  Roll Again                            25 -5 Movement Points
+       6.                                     1. Fusion Engine                     6.                                        24 +4 Modifier to Fire
+                                                                                                                             23 Ammo Explosion, avoid on 6+
+           Left Torso                         2.  Fusion Engine              Right Torso                                     22 Shutdown, avoid on 8+
+                                                  Fusion Engine                                                              21
+          1. Single Heat Sink          1-3 4.3.   Gyro                      1. Single Heat Sink                              20 -4 Movement Points
+                                                                                                                             19 Ammo Explosion, avoid on 4+
+          2. Single Heat Sink                 5. Gyro                       2. Single Heat Sink                              18 Shutdown, avoid on 6+
+                                                                                                                             17 +3 Modifier to Fire
+1-3 4.3.   Medium Laser                       6.  Gyro                      1-3 4.3.   Medium Laser                          16
+           Ammo (LRM 5) 24                                                             LRM 5                                 15 -3 Movement Points
+       5.  Ammo (AMS) 12                      1.  Gyro                             5.  Roll Again                            14 Shutdown, avoid on 4+
+       6.  CASE                               2.  Fusion Engine                    6.  Roll Again                            13 +2 Modifier to Fire
+                                                  Fusion Engine                                                              12
+       1.  Roll Again                  4-6 4.3.   Fusion Engine                    1.  Roll Again                            11
+                                                                                                                             10 -2 Movement Points
+          2. Roll Again                       5. Medium Laser               2. Roll Again                                    9
+                                                                                                                             8 +1 Modifier to Fire
+4-6 4. Roll Again 3. Roll Again               6. Roll Again                 4-6 4. Roll Again 3. Roll Again                  7
+                                                                                                                             6
+          5. Roll Again                       Engine Hits � � �             5. Roll Again                                    5 -1 Movement Point
+          6. Roll Again                         Gyro Hits � �               6. Roll Again                                    4
+                                                                                                                             3
+           Left Leg                           Sensor Hits � �                          Right Leg                             2
+                                                                                                                             1
+          1. Hip                              Life Support �                1. Hip                                           0
+
+          2. Upper Leg Actuator              Battle Value: 716              2. Upper Leg Actuator
+          3. Lower Leg Actuator            Weapon Value: 341 / 341          3. Lower Leg Actuator
+          4. Foot Actuator                                                  4. Foot Actuator
+
+          5. Jump Jet                         Cost, C-Bills: 2,342,600      5. Jump Jet
+          6. Jump Jet                                                       6. Jump Jet
+
+          Printed by ���������� ���. Copyright � 2006 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                       Permission to photocopy for personal use.
+
+
+                                                                                   �                                                     ����� ����
+
+{|}~                                                                                                                         Type: Firefly FFL-4B
+                                                                                                                             Mass: 30 tons
+���������� ������ �����
+
+Status: VALIDATED                                           Left   REAR     Right                                            Movement Points: Tech, Config. & Level:
+                                                           Torso            Torso
+                                                                                                                             Walking: 5        Inner Sphere
+����� �������                                              (3)     Center              (3)                                   Running: 8        Biped 'Mech
+                                                                                                                                               Level 2 / 3050
+                                                                   Torso                                                     Jumping: 4
+
+                                 Head                        �         (5)     �
+
+           Left                  (8)   Right                       ��                                                        Weapons Inventory:      (hexes)
+
+           Torso                       Torso                 �         �    �                                                Qty Type          Loc Ht Dmg Min Sht Med Lng
+
+           (11)                  ��    (11)
+
+�                   ����                          �                                                                          1 Medium Laser    CT 3 5 - 3 6 9
+ � � �� � �
+                                                                �      �    �                  Total Armor
+
+           �                           �                                                       Pts = 104                     1 Medium Laser    LT 3 5 - 3 6 9
+� � � � � � � � � � �
+ �                  ���                           �                                                                          1 Medium Laser    RT 3 5 - 3 6 9
+
+��          �          ��                  �      ��                                   Left                  Right           1 LRM 5           RT 2 1/hit 6 7 14 21
+   �       ��             �             ��           �
+                                          �             �                              Torso Head Torso
+�             �        ��              �             �
+   �             �        �                                                 � (7) � � � (7)                                  1 Anti-Missile System LA 1 1d6 - - - -
+
+                          �                                                                     �
+
+                                                                                            �                �
+                                                                            � � �� � �
+                                                                                                                             Ammo Type:        Rounds: BV:
+                  ���                                                       �� � � �
+                                                                                      � �� �                                    LRM 5          24         11
+Left Arm   ���                                    Right Arm
+   (10)                                               (10)                  � � � � �� �                                     Anti-Missile System 12       14
+           ��                          ��
+
+           ��             �            ��                                       �           � �� �                    �
+             �
+                       Center          �                   �� ��            Left               �                     Right   Total Heat Sinks: 10 Single
+           ��          Torso                                                Arm                                       Arm
+             �          (15)                                                (5)             �                �          (5)     ����������
+
+           ��                          � � � ����                              Left         ���                     Right    Auto Eject:             Weapon Heat:
+             �                                                                 Leg                                  Leg                        Disabled (12)
+                                       ��                    �� ��                          � Center �                           Operational
+           ��                                                                                   Torso
+Left Leg                                 � Right Leg
+  (14)                                 � � (14)                                             � (10) �
+
+                                                                                            �                �
+
+           �                           �                                    (7) �                            � (7)                       ������� ����
+
+                                                             Damage                         �                �
+
+                                                             Transfer                                                        Name: MechWarrior Isolde
+
+                                                             Diagram        Internal Structure (51 Pts)
+
+           Left Arm �������� ��� ����� Right Arm                                                                             Gunnery Skill: 3    Piloting Skill: 4
+
+          1. Shoulder                                                       1. Shoulder                                      Hits Taken 1 2 3 4 5 6
+
+       2.  Upper Arm Actuator                                                      2.  Upper Arm Actuator                    Consciousness # 3 5 7 10 11 Dead
+           Anti-Missile System                                                         Roll Again
+1-3 4.3.   Roll Again                          Head                         1-3 4.3.   Roll Again                                        ���� �����
+           Roll Again                                                                  Roll Again
+       5.  Roll Again                         1. Life Support                      5.  Roll Again
+       6.                                     2. Sensors                           6.
+                                              3. Cockpit
+
+       1.  Roll Again                         4. Roll Again                        1.  Roll Again                            30 Shutdown
+       2.  Roll Again                         5. Sensors                           2.  Roll Again                            29
+           Roll Again                         6. Life Support                          Roll Again                            28 Ammo Explosion, avoid on 8+
+4-6 4.3.   Roll Again                                                       4-6 4.3.   Roll Again                            27
+           Roll Again                          Center Torso                            Roll Again                            26 Shutdown, avoid on 10+
+       5.  Roll Again                                                              5.  Roll Again                            25 -5 Movement Points
+       6.                                     1. Fusion Engine                     6.                                        24 +4 Modifier to Fire
+                                                                                                                             23 Ammo Explosion, avoid on 6+
+           Left Torso                         2.  Fusion Engine              Right Torso                                     22 Shutdown, avoid on 8+
+                                                  Fusion Engine                                                              21
+          1. Single Heat Sink          1-3 4.3.   Gyro                      1. Single Heat Sink                              20 -4 Movement Points
+                                                                                                                             19 Ammo Explosion, avoid on 4+
+          2. Single Heat Sink                 5. Gyro                       2. Single Heat Sink                              18 Shutdown, avoid on 6+
+                                                                                                                             17 +3 Modifier to Fire
+1-3 4.3.   Medium Laser                       6.  Gyro                      1-3 4.3.   Medium Laser                          16
+           Ammo (LRM 5) 24                                                             LRM 5                                 15 -3 Movement Points
+       5.  Ammo (AMS) 12                      1.  Gyro                             5.  Roll Again                            14 Shutdown, avoid on 4+
+       6.  CASE                               2.  Fusion Engine                    6.  Roll Again                            13 +2 Modifier to Fire
+                                                  Fusion Engine                                                              12
+       1.  Roll Again                  4-6 4.3.   Fusion Engine                    1.  Roll Again                            11
+                                                                                                                             10 -2 Movement Points
+          2. Roll Again                       5. Medium Laser               2. Roll Again                                    9
+                                                                                                                             8 +1 Modifier to Fire
+4-6 4. Roll Again 3. Roll Again               6. Roll Again                 4-6 4. Roll Again 3. Roll Again                  7
+                                                                                                                             6
+          5. Roll Again                       Engine Hits � � �             5. Roll Again                                    5 -1 Movement Point
+          6. Roll Again                         Gyro Hits � �               6. Roll Again                                    4
+                                                                                                                             3
+           Left Leg                           Sensor Hits � �                          Right Leg                             2
+                                                                                                                             1
+          1. Hip                              Life Support �                1. Hip                                           0
+
+          2. Upper Leg Actuator               Battle Value: 716             2. Upper Leg Actuator
+          3. Lower Leg Actuator               BV for 3 / 4: 895             3. Lower Leg Actuator
+          4. Foot Actuator                                                  4. Foot Actuator
+
+          5. Jump Jet                      Weapon Value: 341 / 341          5. Jump Jet
+          6. Jump Jet                        Cost, C-Bills: 2,342,600       6. Jump Jet
+
+          Printed by ���������� ���. Copyright � 2006 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                       Permission to photocopy for personal use.
+
+
+                                                                                   �                                                                   ����� ����
+
+{|}~                                                                                                                                  Type: Owens OW-1C
+                                                                                                                                      Mass: 35 tons
+���������� ������ �����
+
+Status: VALIDATED                                                 Left   REAR        Right                                            Movement Points: Tech, Config. & Level:
+                                                                 Torso               Torso
+                                                                                                                                      Walking: 8        Inner Sphere
+����� �������                                                    (4)     Center              (4)                                      Running: 12       Biped OmniMech
+                                                                                                                                                        Level 2 / 3058
+                                                                         Torso                                                        Jumping: 0
+
+                                 Head                              �         (5)     �
+
+               Left              (9)      Right                          ��                                                           Weapons Inventory:           (hexes)
+
+           Torso                          Torso                    �         �       �                                                Qty Type          Loc Ht Dmg Min Sht Med Lng
+            (12)                           (12)
+�                       ���                                   �              �                        Total Armor                     1 TAG             RT 0 * - 5 9 15
+   �           �        ���               �                �
+                        ���                             ��            �           �
+��                                                         �
+   �           �                             �          ��                                              Pts = 112                     1 C� Slave Unit   RT 0 - - - - -
+                                                           �
+��             �� � � ��                                                ��        �                                                   1 Beagle Active Probe LT 0 - - - - 4
+   �                      ���                                 �
+                                                           �                                 Left                     Right           1 Large Laser     LA 8 8 - 5 10 15
+�                 � �� �
+   �            �� � � � ��                                                                  Torso Head Torso
+
+                  � �� �                                                             � (8) � � � (8)                                  2 Medium Laser    RA 3 5 - 3 6 9
+
+                     ���                                                                          ���
+
+                     �                    �                                          �            � �� �                     �
+
+                     �           �     �                                             � � �� � �� � �
+
+Left Arm       �                 �            �         Right Arm                    � � �� � �
+   (10)          �                          �               (10)                                        �
+                                          ��                                                       �               �
+     Left Leg  ��       �              �    �                                        �                                       �
+        (15)     �                        ��
+                                 �                                                   �                  �                    �
+               ��
+                                                                 �� ��                               �             �                  Total Heat Sinks: 10 Single
+
+                        Center                                                    Left            ���                         Right      ����������
+                        Torso                                                     Arm                                          Arm
+                         (16)                                      ����           (6)             � ��� �                        (6)
+
+               �                          �                        �� ��             Left         � Center �                 Right    Auto Eject:             Weapon Heat:
+                                                                                                                                                        Disabled (14)
+               ��                         ��     Right Leg                                        � Torso �                               Operational
+                                                    (15)                                                (11)
+                                                                                                  �                   �
+               �                          �
+
+               ��                         ��                                         Leg �                            � Leg                     ������� ����
+                 �                          �                                         (8) �                           � (8)
+                    �                                              Damage
+                                          �                        Transfer                     �                     �
+                                                                   Diagram
+                                                                                  Internal Structure (58 Pts)                         Name: MechWarrior Marjorie
+
+           Left Arm �������� ��� ����� Right Arm                                                                                      Gunnery Skill: 4    Piloting Skill: 4
+
+1. Shoulder                                                                       1. Shoulder                                                Hits Taken 1 2 3 4 5 6
+
+       2.      Upper Arm Actuator                                                        2.  Upper Arm Actuator                       Consciousness # 3 5 7 10 11 Dead
+               Large Laser                                                                   Medium Laser
+1-3 4.3.       Large Laser                        Head                            1-3 4.3.   Medium Laser                                              ���� �����
+               Roll Again                                                                    Roll Again
+       5.      Roll Again                        1. Life Support                         5.  Roll Again
+       6.                                        2. Sensors                              6.
+                                                 3. Cockpit
+
+       1.      Roll Again                        4. Roll Again                           1.  Roll Again                                      30 Shutdown
+       2.      Roll Again                        5. Sensors                              2.  Roll Again                                      29
+               Roll Again                        6. Life Support                             Roll Again                                      28 Ammo Explosion, avoid on 8+
+4-6 4.3.       Roll Again                                                         4-6 4.3.   Roll Again                                      27
+               Roll Again                         Center Torso                               Roll Again                                      26 Shutdown, avoid on 10+
+       5.      Roll Again                                                                5.  Roll Again                                      25 -5 Movement Points
+       6.                                        1. XL Engine                            6.                                                  24 +4 Modifier to Fire
+                                                                                                                                             23 Ammo Explosion, avoid on 6+
+ Left Torso                                         2.  XL Engine                  Right Torso                                               22 Shutdown, avoid on 8+
+                                                        XL Engine                                                                            21
+1. XL Engine                                 1-3 4.3.   Gyro                      1. XL Engine                                               20 -4 Movement Points
+                                                                                                                                             19 Ammo Explosion, avoid on 4+
+2. XL Engine                                     5. Gyro                          2. XL Engine                                               18 Shutdown, avoid on 6+
+                                                                                                                                             17 +3 Modifier to Fire
+1-3 4.3.       XL Engine                         6.     Gyro                      1-3 4.3.   XL Engine                                       16
+                                                                                             TAG                                             15 -3 Movement Points
+       5.      Beagle Active Probe 1.                   Gyro                             5.  C� Slave Unit                                   14 Shutdown, avoid on 4+
+       6.      Beagle Active Probe 2.                   XL Engine                        6.  Roll Again                                      13 +2 Modifier to Fire
+               Roll Again 3.                            XL Engine                                                                            12
+       1.                                    4-6 4.     XL Engine                        1.  Roll Again                                      11
+               Roll Again                                                                                                                    10 -2 Movement Points
+                                                                                                                                             9
+2. Roll Again                                    5. Roll Again                    2. Roll Again                                              8 +1 Modifier to Fire
+                                                                                                                                             7
+4-6 4. Roll Again 3. Roll Again                  6. Roll Again                    4-6 4. Roll Again 3. Roll Again                            6
+                                                                                                                                             5 -1 Movement Point
+5. Roll Again                                    Engine Hits � � �                5. Roll Again                                              4
+6. Roll Again                                      Gyro Hits � �                  6. Roll Again                                              3
+                                                                                                                                             2
+           Left Leg                              Sensor Hits � �                             Right Leg                                       1
+                                                                                                                                             0
+1. Hip                                           Life Support �                   1. Hip
+
+2. Upper Leg Actuator                            Battle Value: 729                2. Upper Leg Actuator
+3. Lower Leg Actuator                            BV for 4 / 4: 765 +C�=83         3. Lower Leg Actuator
+4. Foot Actuator                                                                  4. Foot Actuator
+
+5. Roll Again                                Weapon Value: 536 / 536              5. Roll Again
+6. Roll Again                                  Cost, C-Bills: 7,929,280           6. Roll Again
+
+      Printed by ���������� ���. Copyright � 2006 RCW Enterprises. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, Inc.
+                                                                   Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                         Total Armor Pts = 8
+                                                                                                                    (Standard)
+ ������� ������� ������ �����
+                                                                                                                  Front Armor (2)
+
+Type: Flatbed Truck               Tons: 10  # Type  Weapons Inventory
+                                                                   Loc Dmg Min S M L
+Config: Wheeled
+Technology Base:       Cruising Flank                                                                                    �        �
+
+ Inner Sphere          MP:             MP:
+ 3025 Level 1
+Crew: no driver        5               8
+
+                                                                                                            �                � �            �
+
+Gunnery Skill:         Driving Skill:                                                  Left Side Armor (2)                                          Right Side Armor (2)
+
+Cost, C-Bills: 26,250
+
+BV: 9                  WV: 0 / 0                                                                                    � �                  � �
+                                                                                                            �                                   �
+                Ammo
+
+                                                          Body Inventory                                                     � �
+                                            30 I.C.E. Engine
+       Critical Damage                      1 Crew Members
+                                            6.00T Cargo Bay Capacity
+Wheel Damaged          Engine Hit                                                                              �                         �
+
+Axle Destroyed
+
+           Printed by ���������� ���, Copyright � 2006 RCW Enterprises                                                   Rear Armor (2)
+BattleTech� is a trademark of WizKids, Inc. Permission to photocopy for personal use.
+
+                                  MOVEMENT RECORD
+
+Turn   Type Num                   To-Hits           Damage & Notes:
+Num    C/F Hex
+
+  1                                                                                                          WHEELED VEHICLE
+  2                                                                                                         HIT LOCATIONS (2D6)
+  3
+  4                                                                                                         Roll Front/Back       Side
+  5
+  6                                                                                                         2 Armor (Critical)    Armor (Critical)
+  7                                                                                                         3 Armor 1             Armor 1
+  8                                                                                                         4 Armor 2             Armor 2
+  9                                                                                                         5 Armor               Armor 2
+ 10                                                                                                         6 Armor               Armor
+ 11                                                                                                         7 Armor               Armor
+ 12                                                                                                         8 Armor               Armor
+ 13                                                                                                         9 Armor               Armor
+ 14                                                                                                         10 Armor              Armor
+                                                                                                            11 Armor              Armor
+                     WHEELED VEHICLE CRITICAL HITS (1D6)                                                    12 Armor (Crit)       Armor (Crit)
+
+Roll Result                                                                                                 1 Axle has been destroyed; unit cannot
+  1 Crew Stunned (no actions for rest of this turn and next 2 turns).                                         move for rest of the game.
+  2 Main Weapon Jams (no fire from largest system for one turn).
+  3 Engine hit (no movement for rest of game).                                                              2 Wheel has been damaged; -1 Cruising
+  4 Crew Killed (vehicle out of game).                                                                        MP for rest of the game.
+  5 Fuel Tank Hit (vehicle explodes).
+  6 Ammo/Power Plant Hit (vehicle explodes).

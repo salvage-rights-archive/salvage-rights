@@ -1,0 +1,2273 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2012.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_12_pdf_20261218.pdf
+TITLE: Terra Post 12.pdf
+
+Ausgabe 12
+                                                                                     Verkaufspreis 2,50 EUR
+
+Terra Post
+                                               Vereinszeitung der MechForce Germany
+
+
+
+
+                          Vorwort
+
+Hallo BattleTech - Fans!
+
+   Zuerst einmal muss ich mich wohl f�r das versp�tete Erscheinen dieser Ausgabe entschuldigen. Daf�r gibt
+es zwei Gr�nde: Erstens die Feiertage und zweitens die Planung f�r die JHV 2002, die leider etwas mehr Zeit
+als gedacht in Anspruch genommen hat. Obwohl ihr diese Ausgabe erst 2002 in den H�nden haltet, wird die
+n�chste Terra Post schon Ende M�rz erscheinen.
+
+   Wie das halt so �blich ist, m�chte auch ich hier einen kurzen Jahresr�ckblick aus meiner Sicht geben. 2001
+war f�r die BattleTech-Spieler mal wieder ein Jahr der h�hen und Tiefen. Anfangs war die Stimmung wohl
+eher am Boden, da viele in MechWarrior: Dark Age, wie das neue System nun offiziell heisst, ihre schlimmsten
+Bef�rchtungen bewahrheitet sahen. Ein Spiel f�r Kinder und eines Strategiespielers nicht w�rdig.
+
+   Jedoch hatte diese Schwarzmalerei wohl auch ihre guten Seiten, denn die ,,Classic-Community" ist noch
+st�rker gewachsen. Besonders das erscheinen von classicbattletech.com als die erste vern�nftige offizielle
+amerikanische Seite zum Thema BattleTech gab wohl nochmal einen Schub. In Deutschland ist dieses Terrain
+ja von FanPro auch lange nur stiefm�tterlich behandelt worden und erst jetzt durch battletech.de angemessen
+repr�sentiert. Auf allen Seiten dieser Art ist vor allem die Aktivit�t in den Foren Richtung Classic-BT enorm,
+so dass man sich wohl keine Sorgen um den Fortbestand dieses Systems machen muss. Auch die Infos zum
+(hoffentlich bald) erscheinenden Technical Readout 3067 lassen hoffen.
+
+   Die Conventions 2001 gaben ein gemischtes Bild ab, wie auch Markus in dieser Ausgabe berichtet. Wir
+waren auf sovielen Cons wie noch nie vertreten, die Besucherzahlen f�r BattleTech reichten allerdings von
+ziemlich bescheiden (Fantasyspielfest) bis hin zu mehr als erwartet (DBTM auf dem RatCon). Auf der JHV
+werden wir kl�ren, wie es 2002 weitergeht.
+
+   Vorausschauend auf 2002 gibt es nat�rlich ein gro�es Highlight: Die Vorstellung von MechWarrior: Dark
+Age zum Gencon (Anfang August) in den USA. Erst hier wird sich zeigen, wie viel Potential das neue System
+haben wird und ob es an die Komplexit�t und den Spa�faktor von Classic BattleTech heranreichen wird.
+Entscheidend ist sicherlich, ob das Ziel, die vielen Computerspieler f�r ein schnelles Tabletop zu begeistern,
+erreicht werden wird.
+
+Auf ein gutes neues und viele spannende Kampagnen,
+
+Christian Waidner
+
+                              www.mechforce.de
+
+              News - Forum - Chat - Downloads - Links - und mehr...
+
+TerraPost 12                                                         3
+
+
+                              Inhaltsverzeichnis
+
+Interna                                               Infos
+
+   Vorwort                              3             Cons und Turniere           20
+
+   Impressum                            4             Konstrukteursmeisterschaft  24
+
+   Vereinsadressen                      5             Mechwarrior-Konzept         26
+
+   Adressen der Akademien               6             Chinesisch f�r BT-Spieler   36
+
+   Akademieabsolventen                  8             Cocktailrezepte             38
+
+   Spielcenter der MechForce            9
+
+   Chapterliste                         14            Fiction
+
+   Chapterrangliste                     18            Valerian Kaminski           28
+
+   AK Technik & Design                  23
+
+   Einladung zur JHV                    37            Mechs
+
+   Mitgliedsantrag                      42            Suncobra                    40
+
+News & Reviews                                        Szenarien
+    Newsticker
+    Conventions 2001                    12            Kampf um Neu-K�ln           21
+    Projekte 2001
+                                        19
+
+                                        33
+
+Verleger: MechForce Germany e.V.            Impressum
+
+Adresse der Redaktion (Chefredakteur):                   Alle Artikel au�er den hier aufgef�hrten wurden von
+Christian Waidner                                        Christian Waidner verfa�t. Ein gro�es Dankesch�n an
+Wiesbadener Str. 51                                      alle weiteren Mitarbeiter. Im einzelnen sind dies:
+55252 Mainz-Kastel
+Tel.: 06134/188703                                       Conventions 2001, MW-Konzept, Projekte 2001 -
+email: cwaidner@mechforce.de                                 Markus Kerlin
+
+Layout:                                                  Valerian Kaminski - Michael Brockhaus
+Susanne Neubecker                                        AK Technik & Design, Konstrukteursmeisterschaft -
+
+                                                             Wolfgang Rudolph
+                                                         Cocktailrezepte - Thomas Bredau
+
+Versand:                                              Redaktionsschlu� dieser Ausgabe: 10.1.2002
+Markus Kerlin                                         � MechForce Germany 2002
+
+Die Zeitschrift Terra Post dient dem MechForce
+Germany e.V. als Informationsorgan. Sie wird an
+die ordentlichen Mitglieder des Vereins ausgegeben
+und �ber den Vereinsbeitrag gedeckt. Nichtmitglieder
+k�nnen die Ausgaben der Vereinszeitschrift k�uflich
+erwerben. Der St�ckpreis dieser Ausgabe betr�gt
+2,50.
+
+4                                                                                 TerraPost 12
+
+
+                              Anschrift des Vereins
+
+                                        MechForce Germany e.V.
+                                           Steilshooper Str. 101
+                                             22305 Hamburg
+
+                                       email: info@mechforce.de
+                                     homepage: www.mechforce.de
+
+Vorsitzender der MFG:                Vereinsadressen
+Christian Waidner
+Wiesbadener Str. 51                                     Projektleiter:
+55252 Mainz-Kastel                                      Markus Kerlin
+Tel.: 06134/188703                                      Cesar-Klein-Ring 22
+email: cwaidner@mechforce.de                            22309 Hamburg
+                                                        Tel.: 040/6323350
+                                                        email: mkerlin@mechforce.de
+
+Mitgliederbetreuer:                  �ffentlichkeitsarbeit:
+Bj�rn Drewes                         (zurzeit vertreten durch den
+Steilhooper Str. 101                 Vorsitzenden, da Frank Siewert
+22305 Hamburg                        zur�cktrat)
+Tel.: 040/69794036
+email: bdrewes@mechforce.de
+
+Finanzen:                            stellv. Repr�sentant f�r �sterreich
+Malte Tombers                        Mario Fletzberger
+Forbacher Str. 8                     Schlo�parksiedlung 6
+22049 Hamburg                        A-2433 Margarethen am Moos
+Tel.: 040/69793230                   Tel.: (+43)2230/3631
+email: mtombers@mechforce.de
+
+Repr�sentant f�r �sterreich
+Johann Haderer
+Pater-Theresius-Siedlung 18
+A-2433 Margarethen am Moos
+Tel.: (+43)2230/3656
+email: jhaderer@hotmail.com
+
+stellv. Repr�sentant f�r �sterreich
+Heribert J�ly
+Satzgasse 9
+A-2433 Margarethen am Moos
+Tel.: (+43)676/7094898
+email: massiv@crosswinds.net
+
+TerraPost 12                                                                         5
+
+
+                           Adressen der Akademien
+
+Wolfs Dragoner                                   Norbert Schmetz
+                                                 Bahrenfelder Steindamm 53
+Christian Waidner                                22761 Hamburg
+Wiesbadener Str. 51                              Tel.: 040/8509180
+55252 Mainz-Kastel                               email: madman_6424@bigfoot.de
+Tel.: 06190/4452
+email: cwaidner@gmx.net                          Kell Hounds
+
+Haus Steiner                                     Daniel Albrecht
+                                                 B�lowstr. 19
+Michael Rieck                                    24105 Kiel
+Rottes 63                                        Tel.: 0431/8866620
+41564 Kaarst                                     email: cjf@kelsor.de
+email: michael.gerhard.ulrich.rieck@t-online.de
+
+Haus Davion                                      Oliver Senkel
+                                                 Lendsburger Landstr. 41
+Dustin Bracker                                   24113 Kiel
+Fritz-Schumacher Str. 83                         Tel.: 0431/6476434
+22844 Norderstedt
+Tel.: 040/5229211                                S�ldnerakademie
+email: padre-gerom@gmx.de
+                                                 Andre F�ssel
+Leonhard Bracker                                 Herman L�ns Str. 2
+Fritz-Schumacher Str. 83                         22926 Ahrensburg
+22844 Norderstedt                                Tel.: 04102/56308
+Tel.: 040/5229211                                email: hunchiic@hivesnest.de
+
+Haus Liao                                        Norbert Schmetz
+                                                 Bahrenfelder Steindamm 53
+Markus Klein                                     22761 Hamburg
+Amerner Weg 37b                                  Tel.: 040/8509180
+41751 Viersen                                    email: madman_6424@bigfoot.de
+Tel.: 02162/560925
+email: biokleinhazard@aol.com                    Peripherie
+
+Haus Marik                                       Bj�rn Drewes
+                                                 Steilhooper Str. 101
+Roger Witte                                      22305 Hamburg
+Hasloher Kehre 14                                Tel.: 040/69794036
+22417 Hamburg                                    email: drewes@bigfoot.de
+Tel.: 040/53780006
+email: novacats@t-online.de                      Malte Tombers
+                                                 Forbacher Stra�e 8
+Gray Death Legion                                22049 Hamburg
+                                                 Tel.: 040/69793230
+Markus Kerlin                                    email: mtombers@gemstar-ebook.de
+Cesar-Klein-Ring 22
+22309 Hamburg
+Tel.: 040/6323350
+email: graydeath-legion@kerlin.de
+homepage: www.kerlin.de
+
+6                                                                                  TerraPost 12
+
+
+Clan Blood Spirit                  Christoph Dittmar
+                                   Steiler Weg 3
+Olaf Heins                         37431 Bad Lauterberg
+Klosterbergenstr. 39               email: shadowcd@web.de
+21465 Reinbek
+Tel.: 040/7229722                  Clan Ice Hellion
+Fax.: 040/72811058
+email: akademie@bloodspirit.de     Michael Wandrei
+homepage: www.bloodspirit.de       Sch�tzenwall 51
+                                   24114 Kiel
+Jan Habermann                      Tel.: 0431/6613242
+Hornstra�e 16                      email: tankster@babylon6.de
+38855 Wernigerode
+Tel.: 03943/604062                 Johann Haderer
+email: bloodwolf@bloodspirit.de    Pater-Theresius-Sdlg. 18
+                                   A-2433 Margareten am Moos
+Clan Diamond Shark                 Tel.: (+43)2230/3656
+                                   email: jhaderer@hotmail.com
+Jens Brouwer
+L�tjenburger Weg 29                Clan Jade Falcon
+22846 Norderstedt
+Tel.: 040/5217392                  Heribert J�ly
+email: theodorekurita@hotmail.com  Satzgasse 9
+                                   A - 2433 Margarethen/M.
+Rene Thomschke                     �sterreich
+Hinrick-Thie�-Str. 50b             Tel.: 0043/676/7094898
+22844 Norderstedt                  email: massiv@crosswinds.net
+Tel.: 040/53530438
+                                   Daniel Albrecht
+Clan Ghost Bear                    B�lowstr. 19
+                                   24105 Kiel
+Bj�rn Drewes                       Tel.: 0431/8866620
+Steilshooper Str. 101              email: cjf@kelsor.de
+22305 Hamburg
+Tel.: 040/69794036                 Clan Nova Cat
+email: drewes@bigfoot.de
+                                   Peter Dierking
+Malte Tombers                      von Graffen Str. 12
+Forbacher Stra�e 8                 20537 Hamburg
+22049 Hamburg                      Tel.: 040/2505351
+Tel.: 040/69793230                 Handy: 0177/4498415
+email: mtombers@gemstar-ebook.de   email: 9910@01019freenet.de
+
+Clan Hell's Horses                 Robert Witte
+                                   Hasloher Kehre 14
+Falk Kalamorz                      22417 Hamburg
+Am Kummel 21                       Tel.: 040/53780006
+37431 Bad Lauterberg               email: novacats@t-online.de
+Tel.: 05524/2886
+email: fk.desaster@gmx.net
+
+TerraPost 12                                                     7
+
+
+Clan Smoke Jaguar                                     Clan Star Adder
+
+Michael Rieck                                         Stefan Pawlicki
+Rottes 63                                             Moltkestra�e 93
+41564 Kaarst                                          45138 Essen
+email: michael.gerhard.ulrich.rieck@t-online.de       Tel.: 0201/282168
+                                                      email: pawlicki@gmx.de
+Clan Snow Raven
+                                                      Clan Wolf
+Christian Schreiber
+Theodor-Storm-Str. 40                                 Johannes Lazar
+28201 Bremen                                          Horsterstr. 94
+Tel.: 0421/5967955                                    45968 Gladbeck
+email: clanschneerabe@aol.com                         Tel.: 02043/30996
+                                                      email: khan_clan_wolf@yahoo.de
+Andreas Dommen
+Auf dem Goldberge 7
+27777 Ganderkesee
+Tel.: 04222/400821
+Fax.: 04222/400822
+email: webmaster@clan-snow-raven.de
+
+                             Die Absolventen
+
+   Jedes Mitglied der MechForce kann sich durch       Teil, wo die spielerischen F�higkeiten zum tragen
+eine Akademiepr�fung einen h�heren Offiziersrang      kommen. Das h�rt sich alles schlimmer an, als es
+verdienen und damit, als zus�tzlichen Ansporn, eine   wirklich ist, fragt einfach mal nach. Spa� macht die
+schwerere Maschine oder mehr Konfigurationen f�r      Sache auf jeden Fall.
+seinen OmniMech bekommen. Wie das geht - man
+entscheidet sich einfach f�r eine Zeitschiene und        Sollte �brigens eure Akademie zu weit entfernt
+kontaktiert den jeweiligen Akademieleiter. Nach Ter-  sein, oder noch garnicht existieren, mu� man auch
+minabsprache wird dann die Pr�fung durchgef�hrt,      nicht verzweifeln. Einfach mal beim AK-Leiter, der
+bestehend aus einem theoretischen Teil, in dem Hin-   Wolfs Dragoner Akademie, nachfragen, wie man die
+tergrundwissen gefragt ist, und einem praktischen     Sache l�sen kann.
+
+   Absolvent Punkte neuer Rang Haus / Clan Zeitschiene
+
+   Thorsten Brandes    52    StarCommander            Hell's Horses  Clan
+
+   Oliver K�ppers      69,5  Leutnant                 Liao           3028
+
+   Oliver Senkel       63,5  StarCommander            Jade Falcon    Clan
+
+   Jan-Hendrik Garken 58,5   StarCommander            Jade Falcon    Clan
+
+   Lars Lange          75    StarCommander            Jade Falcon    Clan
+
+   Jens Brouwer        68    Leutnant                 Davion         3058
+
+   Thorsten Schneider  64    StarCommander            Nova Cat       Clan
+
+   Dustin Bracker      64    StarCommander            Diamond Shark  Clan
+
+   Markus Klein        69    Kompanief�hrer           Liao           3058
+
+   Henning Schramm     96    Leutnant                 Marik          3058
+
+   Bj�rn Drewes        54    Leutnant                 Steiner        3028
+
+   Thorsten Reisdorf   85    Leutnant                 Steiner        3028
+
+   Thorsten Schneider  72    Leutnant                 S�ldner        3028
+
+8                                                                                     TerraPost 12
+
+
+              Spielcenter der MechForce Germany
+
+    Die MechForce Germany arbeitet aktiv an der bundesweiten Einrichtung von sogenannten BattleTech -
+Spielcentern. Diese Orte sollen BattleTech - Spielern (auch Nichtmitgliedern) die M�glichkeit bieten, einmal
+au�erhalb des sonstigen privaten Rahmens BattleTech zu spielen oder einfach nur in aller Ruhe Neuigkeiten
+auszutauschen. Alle hier gelisteten Treffs finden regelm��ig statt, kosten keinen Eintritt o.�. und haben alles
+ben�tigte Spielmaterial vorr�tig. Oft finden auch Turniere statt oder es werden Einf�hrungsrunden veranstaltet.
+Schaut einfach mal vorbei, es lohnt sich bestimmt.
+
+   Weitere Spielkontakte k�nnen euch auch die Akademieleiter vermitteln. Fragt' einfach mal nach.
+
+Das Drachenei                    Kontaktperson:                   sich nach und nach immer mehr
+L�becker Strasse 127             Johann Haderer                   BT-Spieler ein und w�rfeln bis
+22087 Hamburg                    Pater-Theresius-Siedlung 18      wir um 20 Uhr den Laden
+Tel: 040 - 227 86 28             A-2433 Margarethen am Moos       schlie�en. Also schaut mal
+Homepage: www.drachenei.de       Tel.: (+43)2230/3656             vorbei...
+                                 email: jhaderer@hotmail.com
+Termin: jeder letzte Freitag im                                   Kontaktperson:
+Monat momentan eine              Gandalph/Kiel                    Andr� Bronswijk vom Auenland
+Kampagne: Liao und St. Ives um   Schlo�str. 16 - 18
+3060                             24103 Kiel                       Staralm (Pizzatreff)
+Tuniere: entsprechend der        Homepage: www.gandalph.de        Ludwigstr. 20
+Aush�nge entnehmen.                                               87600 Kaufbeuren
+                                 Termin: einmal im Monat am
+Kontaktperson:                   Samtag findet (genauer Termin    Programm: Hier findet jeden
+Markus Kerlin                    immer rechtzeitig im Board) von  Sonntag ab 14:00 Uhr und jeden
+email: mkerlin@mechforce.de      11:00 - 16:00 eine Battletech    Mittwoch ab 18:00 Uhr Battletech
+                                 Session statt                    auf die einzig wahre harte Tour:
+JFH "Die Burg"                                                    nach Solaris VII Regeln. Sonntags
+Friedrich-Wilhelm-Platz 11       Kontaktperson:                   Ligaspiele, Mittwochs:
+12161 Berlin                     Michael Wandrei                  Gestampfe, Teamk�mpfe usw.
+Homepage:                        email: tankster@babylon6.de      Kein Verein, keine
+www.nexus.phantasia.org          und                              Verpflichtungen, einfach mal
+                                 Daniel Albrecht                  vorbeikucken. Information dazu
+Termin: Hier findet jeden 2ten   Tel. 0431/8866620                findet ihr unter www.solarisvii.de
+Sonntag ab 15 Uhr eine Solaris   eMail : SC@Kelsor.de
+VII Liga in statt.                                                Kontaktperson:
+                                 Spieletreffs                     Mike und weitere durchschnittlich
+Kontaktperson:                                                    20 BT-Fans
+Dirk Zelwis                      Auenland                         email: Mike_Mage@hotmail.com
+030 / 453 19 77                  Gutenbergstr. 38
+email: DZelwis@01019freenet.de   44139 Dortmund                   Haus der Fantasie
+                                 Tel.: 0231-529855                Borgweg 14
+Albertkeller                     FAX: 0231-529859                 22303 Hamburg
+Schottenfelddgasse 65            email: mail@auenland.de          Tel/Fax.: 040 - 279 20 85
+1070 Wien                                                         Homepage: www.hdf-hh.de
+�sterreich                       Programm: Hier findet
+                                 regelm��ig ein w�chentlicher     Programm: Hier findet
+Termin: jeden ersten Sonntag im  Donnerstags-Treff statt. Jeden   regelm��ig BT statt. Im speziellen
+Monat, 12 Uhr                    Donnerstag ca. ab 15 Uhr finden  zahlreiche Szenarien. Siehe
+
+TerraPost 12                                                      9
+
+
+einfach auf die HP bzw. in den   WTB von 1861                        Programm: Wir sind eine
+Aushang.                         Kneesestr.7                         Spielerkreis von ca. 30 Personen
+                                 22041 Hamburg                       (darunter auch Frauen!). Unser
+Kontaktperson:                   Tel.: Mo 19:00 bis 21:00 040 - 68   Treffen findet jeden 2. Samstag
+Camo vom HDF                     54 82                               eines Monats statt (Beginn 10.00
+                                                                     Uhr, bis ca. 19.00 Uhr). Es
+Jukuz Aschaffenburg              Programm: Regelm��ig wird hier      gibt ein Liga-System (2 Ligen)
+Kirchhofweg 2, Gruppenraum 1     BattleTech und andere               und eine Kampagne. Der Eintritt
+63741 Aschaffenburg              Strategiespiele veranstaltet.       kostet 11,-DM, darin enthalten
+                                 Gespielt wird fast jeden Montag     sind 6,-DM Verzehrguthaben.
+Programm: Hier findet jeden      ab 19:15 bis open end (vorher       Figuren und Datenbl�tter werden
+Donnerstag ab 18 Uhr bis 24      anrufen ob jemand da ist , Volker   gestellt, falls jemand keine
+Uhr+ i.d.R. eine 3062er          Simon oder Jens Koopmann).          eigenen Figuren hat.
+Kampagne statt                   Anmerkung : Der WTB ist ein
+                                 Verein und erfordert eine           Kontaktperson:
+Kontaktperson:                   Mitgliedschaft bei regelm��iger     Holger Rogozinski
+Michael Kullmann                 Nutzung der R�umlichkeiten.         email: H-Rogo@t-online.de
+Kinzigstr. 16                    Aber man mu� nicht sofort
+63741 Aschaffenburg              Mitglied werden , erstmal ist       BurningHands
+Tel.: 06021/920561               jeder neuer Spieler Gast und        Goethestr. 51
+email: cpt.ultra@gmx.net         kann durch pers�nlichen Kontakt     19053 Schwerin
+                                 sp�ter sich entscheiden, ob er die  Tel: 0385/5812980
+Gamers Guide                     Leistungen des Vereins weiter in    80333 M�nchen
+Stifstra�e 21                    Anspruch nehmen m�chte.
+44135 Dortmund                                                       Programm: Spieler: ca. 15
+                                 Kontaktpersonen:                    Wann?: Samstags ab 12.00 Uhr
+Programm: Hier findet jeden      Volker Simon oder Jens              Die Jungs spielen hier zwar eher
+Freitag ab 17Uhr was statt?      Koopmann                            unregelm��ig, aber Samstags sind
+Nat�rlich BattleTech!!           Telefon: siehe oben                 meistens welche hier.
+                                                                     Au�erdem h�ngt auch eine Liste
+Kontaktperson:                   Ladenlokal neben dem                mit den Spielern aus.
+Alexander Sch�lling              Games-In (wird immer
+Neckarstr. 10                    ausgeschildert)                     Kontaktperson:
+58097 Hagen                      Karlsstrasse 43 (Innenhof)          Nico Beier (Hells Horses, Black
+Tel.: 0177/5787175               80333 M�nchen                       Watch und IS)
+email: schoelling@operamail.com                                      email: BurningHands@gmx.de
+
+10                                                                   TerraPost 12
+
+
+Haus der Jugend                        Mystery Land                       Kontaktpersonen:
+Nordstr. 15                            Leibnizstr.17                      Tox
+58452 Witten                           10625 Berlin-Charlottenburg        email: tox@mystery-island.de
+                                       (Direkt Ecke Schillerstra�e)       oder tox@snafu.de
+Programm: Ab November findet           (030) 31800-235                    homepage: www.mystery-
+im Haus der Jugend jeden ersten                                           island.de
+Sonntag im Monat ein                   Programm: Hallo Alle zusammen
+Battletechspieler-Treff statt, in der  Wir bieten als
+Zeit von 15.00 bis 20.00 Uhr.          Rollenspiel-Internetladen auch
+Ausreichend Kartenmaterial und         die M�glichkeit BT bei uns zu
+Platz ist vorhanden, alles andere      Spielen.
+mu� mitgebracht werden. Der            Es besteht eine kleine Gruppe die
+Treff findet im Rahmen des             alle 4 Wochen BT spielt.
+Wittener Spielecaf�s statt.            Jeder der gerne BT spielt ist
+Turniere mit Preisen gibt es auch      willkommen und eingeladen mal
+regelm��ig.                            reinzuschauen.
+                                       Wir haben eine selbstgebaute
+Kontaktperson:                         Karte (styropor) die mit
+Holger Schmidt                         Hexagonfelder ausgestattet ist.
+email: HolgerSchmidt@knuut.de
+
+TerraPost 12                                                                                            11
+
+
+                       BattleTech Newsticker
+
+WizKids / FanPro
+
+Phoenix von Peter Heid, einem jungen deutschen Autor ist erschienen.
+Initiation to War, ein neuer Teil der MechWarrior-Reihe ist erschienen.
+
+Unter www.classicbattletech.com ist im Oktober die offizielle englischsprachige Website zum Classic
+BattleTech online gegangen. Geleitet von Warner Doles, einem langj�hrigen Fan, erhaltet ihr hier alle
+Informationen zum alten System in englischer Sprache.
+
+Geplante Neuerscheinungen f�r das alte Spielsystem sind...
+Technical Readout 3067 - geplant f�r Winter diesen Jahres
+Record Sheets 3067 - Erstes Quartal 2002
+Map Set 7 - Zweites Quartal 2002
+AeroTech 2 Record Sheets - Sommer 2002
+FedCom Civil War - Drittes Quartal 2002
+THE DYING TIME (MW) Thomas S Gressman Januar - 2002
+IMMINENT CRISIS (MW) Randall N Bills - M�rz 2002
+STORMS OF FATE Loren L Coleman April - 2002
+OPERATION AUDACITY Blaine Lee Pardoe - Juni 2002
+ENDGAME Loren L Coleman - August 2002
+
+Mechkrieger 3, die deutsche �bersetzung des MW-Rollenspiels ist endlich
+auch erschienen.
+
+Ral Partha
+
+Anfang des n�chsten Jahres erscheinen die Minis zu MechWarrior 4 bzw. den RS Upgrades. Dabei sind u.a.
+Uziel, Thanatos, Osiris und die Fa Shih BattleArmor.
+
+RCW Enterprises
+
+Alle Teile der Heavy Metal Reihe sind �ber eine Sammelbestellung auf der Website der MechForce
+erh�ltlich.
+
+Microsoft
+
+MechWarrior 4 Black Knight, der Erweiterungspacken zu MW4 ist erschienen. Als Mitglied der S�ldnertruppe
+Black Knights gibt es neue Missionen mit neuen Mechs zu bestehen. Als zus�tzliches Feature ist nun ein
+Schwarzmarkt vorhanden, auf dem ihr eure Beute handeln k�nnt.
+www.microsoft.com/games/home/games.asp?g=171
+www.microsoft.com/games/mw4_blackknight/
+www.mechwarrior4.com
+
+Electronic Arts
+
+Nach den guten Nachrichten in der letzten Terra Post �ber den erfolgreichen und kostenlosen Beta-Test von
+Multiplayer BattleTech 3025 hat der Konzern inzwischen die Einstellung des Spieles eingeleitet. Seit dem 6.
+Dezember sind alle Server offline.
+
+12  TerraPost 12
+
+
+ReSaurus
+
+Ger�chten zufolge scheint die Firma pleite zu sein, die Website erreicht man jedenfalls nicht mehr. Damit sind
+die MechWarrior-Actionfiguren nat�rlich auch erstmal auf Eis.
+
+Foundation Imaging
+
+Zur geplanten BattleTech-Fernsehserie gibt es derzeit nichts neues.
+www.foundation-i.com
+
+K`nex
+
+Zus�tzlich zu den bisherigen Modellen wie Avatar, Sunder, MadCat usw. gibt es in den USA mittlerweile eine
+Kiste mit insgesamt 7 m�glichen, aber relativ kleinen Mechmodellen. Anfragen an Hasbro Deutschland wie es
+mit einer Verf�gbarkeit hierzulande aussieht, sind bisher unbeantwortet geblieben.
+mech.knex.com
+
+Armorcast
+
+Von den Gro�modell-Spezialisten von Armorcast ist immer noch der Atlas sowie als neuer Clanmech der
+Ryoken angek�ndigt. Offizielle Statements dazu fehlen aber leider noch.
+www.armorcast.com
+
+                 Preview Technical Readout 3067
+
+Um die Wartezeit zu verk�rzen hier schon einmal vorab ein paar Zeichnungen von Matthew Plog f�r das TR 3067.
+
+                     Heimdal
+
+              Arcas
+
+                     Solitaire
+
+                                Burrock
+
+TerraPost 12                             13
+
+
+    Chapter der MechForce Germany
+
+    Innere Sph�re 3031           email: tmatz1234@aol.com         Amerner Weg 37b
+                                 website: http://                 41751 Viersen
+ComStar                          www.gbstormbringers.de           Tel.: 02162/560925
+                                                                  email: biokleinhazard@aol.com
+1. Armee V-kappa                 Drachent�ter
+103rd Division IV-nu "Wisdom of  3.Avalon Husaren                 Steiner
+Light"                           Farion, Georg
+III-alpha "The Roadrunners"      Grasiger Weg 29                  32te Lyranische Garde
+G�nther, Guido                   89340 Leipheim                   "Killing Shadows"
+Bewerungstr. 17                  Tel.: 08221/273586               Drewes, Bj�rn
+45276 Essen                      email: Georg.Farion@t-online.de  Steilshooper Str. 101
+Tel.: 0201/504405                                                 22305 Hamburg
+email: overburn@cityweb.de       Kurita                           Tel.: 040/69794036
+                                                                  email: drewes@bigfoot.de
+"Madness with Method"            8th Sword of Light, The Jade
+2. Division, II-pi               Dragon                           15. Lyranische Garde
+Gehlert, Tim                     1st Battalion, 1st Company       J�ger, Frank
+Chemnitzerstr. 13                "Silent Caracals"                Karlsruher Str. 77a
+25355 Barmstedt                  Neumann, Thomas                  45478 M�lheim a.d. Ruhr
+Tel.: 04123/1820                 H�gelstr. 64                     Tel.: 0208/592504
+email: t.gehlert@sh-home.de      45968 Gladbeck                   email: frank.jaeger@cityweb.de
+                                 Tel.: 02043/73770
+Die Pr�torianer                  email: t.neumann@ob.kamp.net     Hanover Regulars
+CCCXII Einsatzregiment                                            Brockhaus, Michael
+Brouwer, Jens                    Bloody Ghosts                    Quantelholz 33
+L�tjenburger Weg 29              8. Schwert des Lichts            30419 Hannover
+22846 Norderstedt                3. Bataillon                     Tel.: 0511/792083
+Tel.: 040/5217392                von M�ller, Alexander            email:
+email:                           Uhlandstra�e 68                  michaelbrockhaus@gmx.de
+theodorekurita@hotmail.com       10717 Berlin                     website: http://
+                                 Tel.: 030/8618553                www.michael-brockhaus.de
+Return to Serenity               email: freakjr@team-gamestar.de
+6th Army V-Kappa,                                                 Kell Hounds
+102nd Division, IV, III-Nu       Liao
+Peters, Martin                                                    Smiling Rats,
+Dorotheenstra�e 5A - 381         Todeskommandos                   1st `Mech Battalion, 2nd
+30419 Hannover                   Golz, Andreas                    Company
+Tel.: 0170/1832144               Senftenberger Ring 52a           �hler, Martin
+email: inccubus_mp@yahoo.de      13435 Berlin                     Krummlachstra�e 37
+                                 Tel.: 030/40372205               67059 Ludwigshafen
+Davion                           email: andragon@lycos.de         Tel.: 0621/622121
+                                                                  email: martin.oehler@gmx.net
+1. Davion Claymores              3. Konf�derations Reserve
+Matz, Thorsten                   Kavallerie
+Arnulfstr. 14                    2. Battalion 3. Kompanie
+66954 Pirmasens                  "Die schwarzen Schafe"
+Tel.: 06331/94654                Klein, Markus
+
+14                                                                TerraPost 12
+
+
+Wolf`s Dragoons                 McCarron�s Armored Cavalry      Am Kummel 21
+                                Barton�s Regiment               37431 Bad Lauterberg
+Delta Regiment,                 3. Battalion                    Tel.: 05524/2886
+Charlie Battalion               3. Kompanie "Das dreckige       email: fk.desaster@gmx.net
+"Tenkterer Tribe"               Dutzend"
+Niederwipper, Mark              Bredau, Thomas                  The Sword
+R�hlingerstra�e 1               Am Sudfelde 12                  2nd New Ivaarsen Chasseurs
+65623 Mudershausen              31592 Stolzenau                 Bracker, Dustin
+Tel.: 06430/7305                Tel.: 05761/865                 Fritz-Schumacher Str. 83
+email: Commander.3025@web.de    email: thomas.bredau@gmx.net    22844 Norderstedt
+                                                                Tel.: 040/5229211
+andere S�ldner                  Periphery
+                                                                Timbiqui Defenders
+"Hamburg Husaren"               Drunken Master                  2nd Crucis Lanciers; 3.Bat.
+Kerlin, Markus                  Taurian Guard Hell's Heart      Rudolph, Wolfgang
+Cesar-Klein-Ring 22             Regiment                        Mozartstra�e 10
+22309 Hamburg                   Gehrlein, Alexander             6406 Bernburg
+Tel.: 040/6323350               Gr�tzingerstra�e 22             Tel.: 03471/624048
+email: hamburg-                 76227 Karlsruhe-Durlach         email: wolfgangjrudolph@web.de
+husaren@kerlin.de               Tel.: 0178/4373909
+website: http://www.kerlin.de   email: ghostbeartcr@web.de      Kurita
+
+Binsfeld Lightning Guards               Innere Sph�re           Ryuken-San
+Conzen, Lutz                        Aktuelle Zeitschiene        "Strength Of The Dragon"
+Hubertushof 1                                                   3. Battalion
+52388 N�rvenich                 ComStar                         3. Kompanie
+Tel.: 02421/770798                                              "Takashi�s Castle"
+email: baltasart@aol.com        "Der Erste Kreis"               Madlowski, Oliver
+                                Waidner, Christian              Ostlandstra�e 11a
+Northwind Highlanders           Wiebadener Str. 51              30952 Ronnenberg
+McCormacks Fussiliers           55252 Mainz-Kastel              Tel.: 05109/525225
+1st Battalion                   Tel.: 06134/188703              email: paladin@online.de
+Witte, Roger                    email: cwaidner@mechforce.de
+Hasloher Kehre 14                                               Liao
+22417 Hamburg                   Shark Bait IV-phi
+Tel.: 040/5378006               2nd Army V-Mu, 301st Division,  Kriegerhaus Ma-Tsu Kai
+email: rollo.witte@t-online.de  Focht Gladiators                Klein, Markus
+                                Peters, Martin                  Amerner Weg 37b
+"Doompatrons"                   Dorotheenstra�e 5A - 381        41751 Viersen
+Leichte Eridani Reiterei        30419 Hannover                  Tel.: 02162/560925
+151th Light Horses              Tel.: 0170/1832144              email: biokleinhazard@aol.com
+Albrecht, Daniel                email: inccubus_mp@yahoo.de
+B�lowstra�e 19                                                  Todeskommandos
+24105 Kiel                      Davion                          Gallone, Alexandro
+Tel.: 0431/8866620                                              Senftenberger Ring 71
+email: ler@kelsor.de            "The Steel Beasts"              13435 Berlin
+website: http://www.kelsor.de/  Davion Assault Guards RCT,      Tel.: 030/4031301
+Thor/TESMenue.html              2nd Bat.
+                                Kalamorz, Falk
+
+TerraPost 12                                                    15
+
+
+Marik                            Tel.: 0621/622121                            Clan
+                                 email: martin.oehler@gmx.net
+1st Marik Legionaires                                            Blood Spirit
+"The Eagles of Atreus"           1. Regiment,
+Dierking, Peter                  2. Battalion,                   Beta Galaxy,
+von Graffen Str. 12              "Wild Dogs"                     79th Blood Hussars
+20537 Hamburg                    J�rgensen, Arne                 Heins, Olaf
+Tel.: 040/2205351                Gerlingweg 43                   Klosterbergenstr. 39
+email: 9910@01019freenet.de      25335 Elmshorn                  21465 Reinbek
+                                 Tel.: 04121/5640                Tel.: 040/7229722
+Steiner                          email: j�rgensen-               email: chapter@bloodspirit.de
+                                 arne@t-online.de                website: http://
+15te Lyranische Garde                                            www.bloodspirit.de
+"Thor's Eiskalter Schatten"      Wolf`s Dragoons
+Albrecht, Daniel                                                 Diamond Shark
+B�lowstra�e 19                   Outreacher Husaren
+24105 Kiel                       Epsilon Regiment, 3. Battalion  Flashing Ivory
+Tel.: 0431/8866620               Pelka, Oliver                   27th Cluster, Alpha Galaxy
+email: tes@kelsor.de             G�nzburgerstra�e 70             Thomschke, Rene
+website: http://www.kelsor.de/   89340 Leipheim                  Hinrick-Thie�-Str. 50b
+Thor/TESMenue.html               Tel.: 0171/2739012              22844 Norderstedt
+                                 email: Oliver.Pelka@addcom.de   Tel.: 040/53530438
+Gray Death Legion
+                                 andere S�ldner                  Ghost Bear
+"Death Bringer"
+2nd BattleMech Battalion         Legion of doom                  Cave Bears
+Kerlin, Markus                   J�ger, Frank                    2. Angriffscluster
+Cesar-Klein-Ring 22              Karlsruher Str. 77a             Omega Galaxy
+22309 Hamburg                    45478 M�lheim a.d. Ruhr         von M�ller, Alexander
+Tel.: 040/6323350                Tel.: 0208/592504               Uhlandstra�e 68
+email: graydeath-                email: frank.jaeger@cityweb.de  10717 Berlin
+legion@kerlin.de                                                 Tel.: 030/8618553
+website: http://www.kerlin.de    "Desperado", 4th Company        email: freakjr@team-gamestar.de
+                                 17th Recognition RKG
+"Creeping Death"                 "Camacho�s Caballeros"          "The Steel Bears"
+Creeping Death Kompanie          Albrecht, Daniel                304th Assault Cluster
+Conzen, Lutz                     B�lowstra�e 19                  Beta Galaxy
+Hubertushof 1                    24105 Kiel                      Schommer, Sebastian
+52388 N�rvenich                  Tel.: 0431/8866620              Jupiterstr. 18
+Tel.: 02421/770798               email: cc@kelsor.de             41564 Kaarst
+email: baltasart@aol.com         website: http://www.kelsor.de/  Tel.: 02131/605494
+                                 Thor/TESMenue.html              email: schomms@fh-
+Kell Hounds                                                      niederrhein.de
+                                 Sturmkrieger
+Smiling Rats,                    Liebscher, Karsten              "The Black Bears"
+The Wild Hunters, 2nd Battalion  M�rikeweg 68                    50th Striker Cluster
+�hler, Martin                    18146 Rostock                   Alpha Galaxy
+Krummlachstra�e 37               Tel.: 0381/695440               Drewes, Bj�rn
+67059 Ludwigshafen                                               Steilshooper Str. 101
+                                 email: ensignphelankell@gmx.de
+
+16                                                               TerraPost 12
+
+
+22305 Hamburg                    email: fk.desaster@gmx.net      Tolkmit, Holger
+Tel.: 040/69794036                                               Hundsteinweg 8
+email: drewes@bigfoot.de         Jade Falcon                     12107 Berlin
+                                                                 Tel.: 030/7417468
+"Stormbringers"                  Bloodclaw
+Matz, Thorsten                   5th BattleCluster               Wolf
+Arnulfstr. 14                    Albrecht, Daniel
+66954 Pirmasens                  B�lowstra�e 19                  Smiling Rats,
+Tel.: 06331/94654                24105 Kiel                      Alpha Galaxy; 1st Wolf Assault
+email: tmatz1234@aol.com         Tel.: 0431/8866620              Cluster
+website: http://                 email: cjf@kelsor.de            �hler, Martin
+www.gbstormbringers.de           website: http://www.kelsor.de/  Krummlachstra�e 37
+                                 Thor/TESMenue.html              67059 Ludwigshafen
+"Black Claws"                                                    Tel.: 0621/622121
+Brockhaus, Michael               Nova Cat                        email: martin.oehler@gmx.net
+Quantelholz 33
+30419 Hannover                   489th Assault Cluster           "The Reivers"
+Tel.: 0511/792083                "The Third Eye"                 Alpha Galaxy
+email: blackclaws@battletech-    Dierking, Peter                 4th Striker Cluster
+hannover.de                      von Graffen Str. 12             Schmetz, Norbert
+website: http://www.battletech-  20537 Hamburg                   Bahrenfelder Steindamm 53
+hannover.de/chapter/             Tel.: 040/2205351               22761 Hamburg
+                                 email: 9910@01019freenet.de     Tel.: 040/8509180
+Delta Galaxy                     website: home.t-                email: madman_6424@bigfoot.de
+"The Blitzkrieg"                 online.de/~novacats             website: http://www.kerlin.de
+115th Striker Cluster
+(The Rolling Wave)               Snow Raven                      279th Battle Cluster
+3. Trinary "BigFoot"                                             Trinary First
+Rass, Markus                     100. Battle Cluster,            Alpha First Star
+Bischofskamp 20                  Gamma Garrison Galaxy,          "Hot Iron"
+31191 Algermissen                "The Ghost Raven"               Kruber, Franek
+Tel.: 05126/8139                 Schreiber, Christian            Berlinerstr. 13
+                                 Theodor Storm Stra�e 40         45968 Gladbeck
+Stone(d) Cold Bears              28201 Bremen                    Tel.: 02043/47319
+68th Striker Cluster             Tel.: 0421/5967955
+Auer, Reinhard                   email: clanschneerabe@aol.com   1. Grauw�lfe
+Gr�tzingerstra�e 22                                              J�ger, Frank
+76227 Karlsruhe-Durlach          5th Raven Stoop Cluster,        Karlsruher Str. 77a
+Tel.: 0174/6004757               Beta Galaxy,                    45478 M�lheim a.d. Ruhr
+email: GhostBearTCR@web.de       "The Wind Riders"               Tel.: 0208/592504
+                                 Nottelmann, Mirko               email: frank.jaeger@cityweb.de
+Hell`s Horses                    Moorkamp 3
+                                 25436 Uetersen                  Beta Galaxy, "The Wolf
+Hell's Inferno                   Tel.: 04122/7922                Marauders"
+Omega Keshik                                                     16th Wolf Guard Battle Cluster
+Kalamorz, Falk                   Steel Viper                     "The Golden Marauders", 4th
+Am Kummel 21                                                     Trinary
+37431 Bad Lauterberg             "Triasch Keshik"                Peters, Martin
+Tel.: 05524/2886                 Alpha Galaxy                    Dorotheenstra�e 5A - 381
+
+TerraPost 12                                                     17
+
+
+30419 Hannover
+Tel.: 0170/1832144
+email: inccubus_mp@yahoo.de
+
+ Klauen Kerensky's
+Gamma Galaxy, Beta Cluster
+Farion, Georg
+Grasiger Weg 29
+89340 Leipheim
+Tel.: 08221/273586
+email: Georg.Farion@t-online.de
+
+                   Chapterrangliste Innere Sph�re 3031
+
+Platz Chaptername              Haus                    Verein          Punkte      Fights
+
+    1  Return to Serenity      ComStar                 Mechforce       10              2
+
+       McCormacks Fussiliers S�ldner                   Mechforce       10              1
+
+       1. Davion Claymores Davion                      Mechforce       10              1
+
+       Die schwarzen Schafe Liao                       Mechforce       10              1
+
+       Doompatrons             S�ldner                 Mechforce       10              1
+
+       1st Argyll Lanciers FedCom                      Sternenbund     10              1
+
+    7  Das Dreckige Dutzend S�ldner                    Mechforce       0               1
+
+    8  Hanover Regulars        Steiner                 Mechforce       -5              2
+
+       Hamburg Husaren         S�ldner                 Mechforce       -5              1
+
+       Das Telekommando ComStar                        Sternenbund     -5              1
+
+       Killing Shadows         Steiner                 Mechforce       -5              1
+
+       Die Pr�torianer         ComStar                 Mechforce       -5              1
+
+       Die schwarzen Schafe Liao                       Mechforce       -5              1
+
+                               Chapterrangliste IS Aktuell
+Platz Chaptername                       Haus           Verein              Punkte          Fights
+                                                                                              1
+    1  The Steel Beasts                 Davion         MechForce               10             1
+                                                                                              1
+       Killing Shadows                  Wolf's Dragoons MechForce              10             1
+                                                                                              1
+       Eagle of Atreus                  Marik          MechForce               10             1
+                                                                                              1
+       The Sword                        Davion         MechForce               10             2
+
+       Todeskommandos                   Liao           MechForce               10
+
+    6  Kriegerhaus Ma-Tsu Kai           Liao           MechForce               -5
+
+       Desperados                       S�ldner        MechForce               -5
+
+    8  Shark Bait IV-phi                ComStar        MechForce           -10
+
+                                 Chapterrangliste Clan
+
+Platz Chaptername                       Clan                   Verein          Punkte     Fights
+  1 Hell's Inferno                                                               10          1
+         Stormbringers                  Hell's Horses  MechForce                 10          1
+         79th Blood Hussars                                                      10          1
+         The Thirdeye                   Ghost Bear     MechForce                 10          1
+  5 Bloodclaw                                                                    -5          1
+         The Golden Marauders           Blood Spirit   MechForce                 -5          1
+         Pryde's Pride                                                           -5          1
+         Cave Bears                     Nova Cats      MechForce                 -5          1
+         Black Claws                                                             -10         2
+                                        Jade Falcon    MechForce
+
+                                        Wolf           MechForce
+
+                                        Jade Falcon    Sternenbund
+
+                                        Ghost Bear     MechForce
+
+                                        Ghost Bear     MechForce
+
+18                                                                                                TerraPost 12
+
+
+              Conventions 2001
+
+Was sind Conventions?                                     Spielrunden usw. an.
+                                                             Die MechForce bot dieses Jahr neben den
+   Vielen ist i.d.R. nicht ganz klar, was Conventions
+sind. Aus diesem Grund gehe ich kurz darauf               Einf�hrungsrunden und Infos vor allem Turniere und
+ein. Conventions, auch kurz Cons genannt, sind            Szenarien an. Nach den Erfahrungen mit Turnieren
+meist Gro�veranstaltungen von unter 100 (UniCon,          zu Anfang des Jahres, bei denen recht wenig Leute
+Dragon-Inn) bis �ber 3000 (NordCon) Besuchern             daran teilnahmen, boten wir ab dem 2.Quartal mehr
+auf denen meist eine Vielzahl an unterschiedlichen        und mehr Szenarien nach dem MechWarrior Konzept
+Spielsystemen vorgestellt und gespielt werden, sowie      an. Speziell im Norden Deutschlands hatte diese
+gibt es vor allem auf den gro�en Cons viele Events        Idee einen recht guten Erfolg und f�hrte sogar dazu,
+wie Shows, Diskussionsrunden, usw.                        das wir dadurch neue Mitglieder unter uns begr��en
+                                                          d�rfen.
+   Diese Cons sind ein riesiger Treffpunkt f�r Fans
+und Interessierten des Fantasy / Science Fiction Genre    Fazit
+und dies spiegelt sich durch die gro�e Spannbreite der
+Anwesenden. Dies geht �ber Brettspiele; TableTops;           Die aktuelle MechForce war dieses Jahr auf mehr
+Trading Cards; Pen und Paper Games bis hin zu             Cons pr�sent, als wahrscheinlich in ihrer ganzen
+Live Rollen Spieler. So ziemlich alles was der            bisherigen Vereinsgeschichte. Wir waren, wie geplant,
+Markt hergibt l�sst sich auf den einen oder anderen       auf den vier gro�en Cons anwesend und haben
+Con wiederfinden. Des weiteren sind meist ein paar        dar�ber hinaus vor allem im Norden auf zahlreichen
+H�ndler vor Ort, von denen man zu recht g�nstigen         kleineren etwas veranstaltet. Dieses wurde vor allem
+Preisen teilweise richtige Rarit�ten kriegen kann, da     durch wenige Personen gew�hrleistet, im speziellen
+diese meist ihr altes Lager f�r Cons aufr�umen und        seien hier genannt Michael Brockhaus und Bernd
+immer wieder etwas interessantes finden.                  Jacobitz.
+
+MechForce und Cons?                                          Die Teilnahme von MechForce Mitgliedern an
+                                                          Veranstaltungen der MechForce auf den Cons war
+   Weil BattleTech die letzten Jahre auf diesen           sehr gering. Im bestenfalls 10-15 Personen und diese
+Veranstaltungen unterrepr�sentiert war und somit          nur dann, wenn ein MW-Szenario angeboten wurde
+nicht die Breitenwirkung erhielt, wie es sich eigentlich  (NordCon). Inwieweit eine Angebots�nderung dieses
+geh�rt, begann ich nach der �bernahme des                 �ndern wird, bin ich mir nicht sicher, da generell das
+Vorstandspostens, dieses f�r die MechForce zu             Besuchen von Cons bei den MechForce Mitgliedern
+�ndern.                                                   nicht weit verbreitet ist. Ich weise darauf hin, das man
+                                                          auf Cons am ehesten mit Mitgliedern des Vorstandes
+   Nach einer Reihe von Vorarbeiten wie z.B.              und der einzelnen AKs in pers�nlichen Kontakt
+Turnierregeln und BattleValue Liste erstellen, ging       kommt.
+es darum, Kontakt zu m�glichst vielen Veranstaltern
+herzustellen. Dabei ging es schwerpunktm��ig um die          Zu guter letzt sei gesagt, das ich ab n�chstes Jahr
+vier gro�en Cons (NordCon; FeenCon; AmigoCon              nicht mehr den Arbeitskreis Cons und Turniere leiten
+und RatCon) und um die deutsche BattleTech                werde, da ich zus�tzlich zu meiner anderen Arbeit eine
+Meisterschaft. Speziell bei der DBTM stellte sich         vern�nftige Weiterentwicklung des Arbeitskreises aus
+schnell heraus, dass der Sternenbund e.V. die Leitung     zeitlichen Gr�nden nicht mehr gew�hrleisten kann.
+dessen inne hatte und auf einer Anfrage von mir           Nat�rlich werde ich meinen Nachfolger unterst�tzen
+schlug ich eine Zusammenarbeit vor, die sich in der       und ihn in die Arbeit einweisen.
+Verbreitung von Information sowie Durchf�hrung
+von Vorausscheidungsturnieren kristallisierte. Dar�ber       Also, wer Interesse hat oder mehr Information
+hinaus bot die MechForce auf Cons (wie z.B.               ben�tigt kann sich mal bei mir melden:
+Hannover Spielt!; FeenCon; usw.) als Nebenangebot         mkerlin@mechforce.de oder 040 / 6323350
+zu den vom Sternenbund e.V. angebotenen Turniere
+f�r die Leute, die nicht dran teilnahmen, Szenarien,         Markus Kerlin
+
+TerraPost 12                                              19
+
+
+    Cons & Turniere
+
+Datum: 15.Februar 2002 bis 17.Februar 2002                     Szenario im letzten Jahr und der guten Zusammenarbeit
+Convention: Adventure Convention, Hamburg                      mit dem Sternenbund e.V. wird sicher wieder dort was
+Ort: Eidelstedter B�rgerhaus                                   mit BattleTech passieren.
+Programm: Die MechForce Germany e.V. plant dort            Zeit: von Sa 10:00 bis So 18:00 NONSTOP Eintritt: Ein
+                                                               Tag 5  / 2 Tage 9  / GFR-Mitglieder, Gewandete und
+    BattleTech Szenarien nach dem MechWarrior Konzept          angemeldete Vereine: 2,50 bzw. 4,50 
+    anzubieten. Weitere Details zum MechWarrior Konzept    Kontakt: Tore Herr
+    findet Ihr unter Projekte.                             Tel.: 0228 / 6897971
+Kontakt: Der Zauberstein                                   Homepage: www.gfrev.de/feencon/index.php
+www.derzauberstein.de                                      E-Mail: gildengrossmeister@gfrev.de
+
+Datum: 22.M�rz 2002 bis 24.M�rz 2002                       Datum: 6.September 2002 bis 8.September 2002
+Convention: Conventus Leonis, Braunschweig                 Convention: RatCon 2002, Dortmund
+Ort: Jugendzentrum M�hle                                   Ort: Fritz-Hen�ler-Haus, Geschwister-Scholl-Str. 33-37
+Programm: Nachdem guten Erfolg vom letzten Jahr gehen      Programm: Tja.. was soll man sagen. Der HausCon von
+
+    wir davon aus wieder dort vertreten zu sein. Also          Fanpro. Ein lohnender Besuch, vorallem in Hinblick
+    kommt flei�ig nach Braunschweig ;-)                        auf das neue Spielsystem. Mit hoher Wahrscheinlichkeit
+Kontakt: Team Leonis                                           ist die MechForce wieder vertreten und wird sicher
+Homepage: www.con-leonis.de                                    BattleTech "Classic" pr�sentieren.
+                                                           Kontakt: Fanpro
+Datum: 27.April 2002 bis 28.April 2002                     Homepage: www.fanpro.de
+Convention: Hannover spielt!, Hannover                     E-Mail: arnfried@fanpro.com
+Ort: Hannover
+Programm: Naaa.. wird die Hannoveraner Gruppe um
+
+    Michael Brockhaus die MechForce wieder auf der Spielt
+    vertreten? Angesagt ist es zumindestens. Geplant sind
+    zumindestens Szenarien zum MechWarrior Konzept.
+Eintritt: 5 DM bis 15 DM
+Kontakt: Daniel Stanke
+Gretchenstr.6, 30161 Hannover
+mobil 0177-3887323
+fax 01805-28130087769
+Homepage: www.hspielt.de
+E-Mail: info@hspielt.de
+
+Datum: 25. und 26. Mai. 2002
+Convention: NordCon; Hamburg
+Ort: Hamburg-Haus Doormannsweg 12; Hamburg
+Programm: Zum 4.Mal in Folge wird die MechForce
+
+    Germany e.V. auf dem NordCon pr�sent sein. Diesmal
+    steht uns ein komplettes Haus zur Verf�gung, das
+    BattleTech-Haus ;-), in dem wir �ber beide Tage
+    ein volles Programm mit Szenarien; Turniere;
+    Einf�hrungsrunden; Filmen; etc. fahren werden.
+Kontakt: Karsten Wiegers
+Tel.: 040 / 76 5000 66
+Homepage: www.nordcon.de
+E-Mail: 2002@nordcon.de
+
+Datum: 20.Juli 2002 bis 21.Juli 2002
+Convention: FeenCon 2002, Bonn, Bad Godesberg
+Ort: Stadthalle Bonn Bad Godesberg
+Programm: Nachdem sehr guten Erfolg mit dem TableTop
+
+20                                                         TerraPost 12
+
+
+                       Kampf um Neu-K�ln
+
+Nach langer Zeit pr�sentieren wir in der Terra Post mal       3 "Luftaufnahmen" beigef�gt.
+wieder einen Szenariovorschlag f�r das BattleTech-Table-
+Top. Es handelt sich um eine Schlacht einer Kampagne,         Wer noch gute Szenariovorschl�ge bei sich herumliegen
+die auf dem Dreieich-Con im letzten Jahr gespielt worden      hat, kann diese �brigens, auch wenn sie noch
+ist. Das Szenarion ist als Idee zu verstehen, die Siegbedin-  unvollst�ndig sind, gerne an die Redaktion schicken.
+gungen oder Platzierung der Einheiten ist nicht komplett
+ausgearbeitet. Ein paar einfallsreichen Spielern sollte dies
+aber hoffentlich nicht allzu schwer fallen.
+Als Erleichterung f�r die Aufstellung der Karten usw. sind
+
+--- most secret --- befehle f�r einsatzgruppe eagle, 4. dieron regulars ---
+
+Im Rahmen der �bernahme des Planeten Neu K�ln, der noch von feindlichen Truppen
+des Lyranischen Commonwealth gehalten wird, ist ihr Auftrag die Sicherung des
+Raumhafens und die Einschr�nkung der Kommunikationsf�higkeit des Gegners. Ihr
+Landungsschiff, die ,,Rising Star", wird als Frachter getarnt regul�r auf dem
+Raumhafen des Planeten aufsetzen und damit ihre Einsatzlanze genau in das
+Zielgebiet bringen. Aufgrund der Tarnung als Frachter werden die Waffensysteme
+der ,,Rising Star" nur eingeschr�nkt nutzbar sein.
+
+Geheimdienstberichten zufolge wiegen sich die Verteidiger in Sicherheit und
+haben nur eine Lanze Mechs der 22. Skye Rangers zum Schutz des Raumhafens
+abkommandiert. Eventuell mu� mit konventioneller Verst�rkung gerechnet werden.
+
+Prim�rziel:
+Zerst�rung der Satelliteneinrichtung des Raumhafens, um damit die
+Kommunikationsf�higkeit des Gegners zu schw�chen
+
+Sekund�rziele:
+Zerst�rung der Mannschaftsunterk�nfte
+Zerst�rung des Kontrollturms
+Vernichtung aller gegnerischen Einheiten. Dazu z�hlen Mechs und Fahrzeuge, genau
+wie Luft/Raumj�ger
+
+Lage:
+Ihre Einheit wird im Westen auf dem Raumhafen landen, die Einsatzziele erf�llen
+und das Gebiet Richtung Osten verlassen, um die Hauptkampftruppe bei der
+Erreichung ihrer Ziele weiter zu unterst�tzen.
+Ihr Landungsschiff wird sie absetzen und danach schnellstm�glich wieder abheben,
+um nicht gekapert zu werden. Auf dem �bersichtlichen Gel�nde des Raumhafens sind
+sie leichte Ziele. Versuchen sie daher so effektiv wie m�glich zu arbeiten.
+
+Verf�gbare Einheiten:
+
+Marauder-3R   75t
+
+Crusader-3K   65t
+
+Grand Dragon-1G 60t
+
+Wolverine-6K  55t
+
+TerraPost 12                                                                    21
+
+
+Einsatzbefehle: 22. Skye Rangers, Neu K�ln
+
+Aufgrund der dauerhaften Aggressionen des Hauses Kurita werden sie zum
+Schutze des Raumhafens von Neu K�ln eingeteilt. Das Oberkommando sch�tzt
+die Wahrscheinlichkeit eines direkten Angriffes als gering ein, eher werden
+Aktivit�ten von Guerilla-Truppen, eventuell von konventionellen Fahrzeugen
+unterst�tzt, vermutet. Behalten sie also vor allem die Zug�nge zum Raumhafen im
+Auge und versuchen sie bei allen Kampfhandlungen die Kollateralsch�den so gering
+wie m�glich zu halten. Die Bev�lkerung z�hlt auf sie.
+Weitere prim�re Aufgaben sind die Sicherung aller milit�rischer Einrichtungen,
+wie des Kontrollturmes und der Kommunikationseinrichtungen.
+
+Verf�gbare Einheiten:
+
+Crusader-3R     65t     ohne MGs, daf�r 12 W�rmetauscher
+
+Thunderbolt-5S  65t
+
+Rifleman-3N     60t
+
+Griffin-1S      55t
+
+Striker Light Tank 35t
+
+-------
+
+High Priority Message: Die 4. Dieron Regulars haben einen Angriff auf den
+Planeten gestartet. Wir erwarten, dass in kurzer Zeit auch der Raumhafen von
+vorr�ckenden Truppen als Ziel gew�hlt wird. Setzen sie ihre Piloten in erh�hte
+Alarmbereitschaft und warten sie auf weitere Anweisungen.
+
+22                                                        TerraPost 12
+
+
+                     Vorstellung des AK Technik & Design
+
+Mitglieder:                                             Wir  organisieren  au�erdem                        die
+
+        Im AK sind wir zur Zeit zwei Leute:             Konstrukteursmeisterschaft (siehe n�chste Seite).
+        - Frank Roloff (AK-Leiter)
+        - Wolfgang Rudolph                              ENTW�RFE:
+
+Unsere Aufgaben:                                           Was geh�rt dazu?
+                                                           Das Design sollte sich nicht auf das Record
+Wir sammeln ALLE Eigenkonstruktionen, egal              Sheet/Datenbogen allein beschr�nken. Um die
+                                                        Ver�ffentlichung etwas sch�ner zu gestalten und der
+ob es sich um Mechs, Fahrzeuge oder Equipment           Sache etwas mehr ,,Leben" einzuhauchen, sollte auch
+                                                        eine Story dabei stehen. Der Hit w�re ein Bild, muss
+handelt. Diese Designs werden auf Regelkonformit�t      aber nicht. Die Story muss kein Bestseller werden,
+                                                        sondern einfach nur unauff�llig in eines der vielen
+und stimmige Hintergrundstory gepr�ft und in der        Hardware-Handb�cher passen, die es f�r Battletech
+                                                        schon gibt.
+entsprechenden Sparte abgelegt.
+
+Bei Anfragen zu den Konstruktionsregeln f�r
+
+Mechs, Fahrzeuge und Equipment nehmen wir gerne
+
+Stellung. Bindend ist jedoch die  Entscheidungdes
+
+AK Regeln.                                                 �ber jede Art von Mithilfe w�rden wir uns freuen,
+                                                        sei es in Form eingereichter Konstruktionen oder
+Wenn eine passende Anzahl an Designs zusammen           als Mithilfe bei der Konstrukteursmeisterschaft (als
+                                                        Juroren, Schiedsrichter oder in der Organisation).
+ist, wird das ganze in Buchform angeboten. Die
+
+Designs werden auch an die Terra Post zur
+
+Ver�ffentlichung weitergegeben.
+
+Das Ziel ist einfach, dass alle Designs
+
+zentral gesammelt werden und allen gleicherma�en
+
+zug�nglich sind. Sp�ter ist ein WEB-Interface geplant,
+
+um den Zugriff und das Abgeben von Designs
+
+leichter zu machen.
+
+TerraPost 12                                                                                               23
+
+
+    MechForce Germany Konstrukteursmeisterschaft
+
+   Das Federated Commonwealth will, um den                Das Turnier wird im Raum Frankfurt/Main
+Schutz seiner B�rger und Welten zu verbessern, neue    stattfinden. Aus organisatorischen Gr�nden kann der
+Battlemechs beschaffen. Diese Mechs sind speziell      Termin noch nicht festgelegt werden. Er wird in
+f�r den Einsatz in den Mark-Milizen und planetaren     der n�chsten Terra Post sowie auf der Homepage des
+Garnisonseinheiten vorgesehen. Daraus ergeben sich     Vereins ver�ffentlict.
+einige spezielle Anforderungen:
+                                                       1.Konstruktionswettbewerb:
+- mittelschwerer(40-55t) Battlemech
+- hohe Kampfkraft und �berlebensf�higkeit auf dem         Voraussetzungen:
+
+   Schlachtfeld                                        - Es muss eine Story sowie ein kompletter Datensatz
+- Vielseitige Einsatzm�glichkeiten                        eingereicht werden. (Ein Leser muss anhand
+- einfacher Nachschub und Reparatur                       des Datensatzes ein komplettes Recordsheet/
+- preiswert (KEIN XL-Reaktor)                             Datenbogen erstellen k�nnen)
+- In Hinblick auf die �berlebensf�higkeit sollte CASE
+                                                       - Ein Recordsheet/Datenbogen sollte/muss aber nicht
+   bei munitionsabh�ngigen                                eingereicht werden.
+  Waffen Standard sein.
+                                                       - Der eingereichte Entwurf muss ein Tech-Level
+Die Konstrukteursmeisterschaft gliedert sich in 2         1 oder 2 Mechdesign sein und oben genannte
+Teile:                                                    Bedingungen erf�llen.
+
+1.Konstruktionswettbewerb                              - Bei eingereichten Omnimechs wird nur die
+2.Turnier                                                 Prim�rkonfiguration beurteilt.
+
+Der Sieger des Konstruktionswettbewerbs und der        - Die Story muss mindestens folgende Rubriken
+des Turniers erhalten als Preis eine Mechminiatur auf     beinhalten:
+einem Pokalsockel.                                        - �bersicht (Allgemeines zum Mech)
+                                                          - M�glichkeiten (Genaue Beschreibung des
+Organisatorisches:                                        Entwurfs)
+
+   Die Entw�rfe m�ssen bis zum 31. M�rz 2002 per       - Bonus gibt es f�r:
+Post oder per E-Mail beim Leiter des AK Technik und       - Bild
+Design eingereicht werden (damit auch die Studenten       - gr��ere/kreativere Story
+unter den Battletechlern gen�gend Zeit haben in den       - kreative Ideen
+Semesterferien ihre Mechs einzureichen).
+                                                       Das Design wird nach folgenden Kriterien von einer
+Eingereicht werden muss:                               Jury beurteilt:
+- Story (Beschreibung des Mechs)
+- Datensatz (Spielwerte)                                  - Kampfkraft
+- R�ckantwortadresse (Postalisch und E-Mail wenn          - Flexibilit�t
+                                                          - Preis
+   m�glich)                                               - �berlebensf�higkeit
+- Angabe, ob man am Turnier teilnehmen will.              - Nachschub/Logistik
+                                                          - Story
+                                                          - Bonus
+
+Adresse:                                               Es wird ein Hardwarehandbuch aus den eingereichten
+Frank Roloff                                           Konstruktionen zusammengestellt und von der
+Im Singes 4                                            Mechforce ver�ffentlicht.
+63225 Langen
+E-Mail: frank.roloff@epost.de
+
+24                                                     TerraPost 12
+
+
+2.Turnier:
+
+Ein Turnierteilnehmer hat folgende Mechs zur
+Auswahl:
+
+- entweder nimmt er mit seinem eingereichten
+   Entwurf teil. Bei eingereichten Omnimechs muss
+   die Prim�rkonfiguration verwendet werden.
+
+- oder f�hrt ein Design von FASA:
+   - Watchman WHC-4M(WTC-4M)
+   - Sentry SNT-04
+   - Line Holder KW1-LH2
+   - Line Holder KW1-LH3
+   - Dunkelfalke DKF-2SD(SHD-2SD)
+   - oder benutzt einen eingereichten Entwurf eines
+   anderen Konstrukteurs (mit dessen
+   Einverst�ndnis)
+
+d.h.: auch wer nicht am Konstruktionswettbewerb
+teilnimmt kann am Turnier teilnehmen!! (und auch
+andersherum)
+
+   W�hrend des gesamten Turniers wird nur der
+gew�hlte Mech verwendet. Recordsheets/Datenb�gen
+werden f�r alle Teilnehmer gestellt (auch f�r
+eingereichte Mechs).
+
+Durchf�hrung:
+
+a) Es werden Gruppen (variable Spielerzahl) ausgelost.
+
+In den Gruppen spielt jeder gegen jeden. Danach
+
+spielen die Gruppensieger gegeneinander, bis ein
+
+Sieger feststeht.
+
+b) Folgende Spielwerte werden verwendet:
+
+Pilotenwert :      5
+
+Bordsch�tzenwert: 4
+
+c) Es wird auf einer zuf�llig ausgew�hlten offiziellen
+
+Karte gespielt, um die verschiedenen
+
+Gegebenheiten der einzelnen Garnisonsplaneten
+
+zu simulieren.
+
+   Ansonsten gelten die Allgemeinen Regeln und
+die Gunslinger-Regeln aus dem Turnierregelwerk der
+Mechforce Germany.
+
+TerraPost 12                                            25
+
+
+    MechWarrior-Konzept der MechForce Germany
+
+   Nach einem dreiviertel Jahr MechWarrior Konzept      m�glich sein au�erhalb von Gro�veranstaltungen
+mag man gerne ein kleinen R�ckblick machen.             und Conventions MW-Konzept Szenarien zu spielen.
+                                                        Weitere details dazu erhlt Ihr auf der Homepage bzw.
+   Das auf der Jahreshauptversammlung im Februar        in der n�chsten Terra Post.
+in Hamburg eingef�hrte MechWarrior Konzept der
+MechForce Germany e.V. hat sich im Laufe des Jahres        Ich hoffe, das damit auch die Mitglieder aus
+zu einem kleinen, aber feinen Erfolg gemausert.         den s�dlichen und �stlichen Bundesl�nder die
+                                                        M�glichkeiten des Konzeptes wahrnehmen werden.
+F�r alle die es nicht kennen hier die
+                                                           Markus Kerlin
+Kurzzusammenfassung:
+                                                        Ranking
+    Das Mechwarrior Konzept der MechForce
+                                                        Ma�stab f�r das Ranking ist die Summe der
+Germany e.V. ist entwickelt worden, um den              gesammelten Erfahrungspunkte (EP�s).
+                                                        KIA = Killed in Action (-> schon verstorbener
+rollenspezifischen Hintergrund von BattleTech mehr      Charakter)
+
+zu f�rdern. Aus diesem Grund ist beim Mechwarrior       Rang / EP�s / Name des Mechwarrior / IS oder Clan?
+                                                           / Name des Spielers
+Konzept ein anderer Ansatz vorhanden als beim
+                                                        1./ 25 / Rainbow / IS / Thomas Bredau
+Konzept der HausMechs. Um es gleich richtig             2./ 24 / Endre Morsorske / IS / Markus Kerlin
+                                                        3./ 13 / Zeronismus / IS / Sven Bossmann
+klarzustellen .. es geht hier um den MechKrieger nicht  3./ 13 / Inccubus / IS / Martin Peters
+                                                        5./ 11 / Markus Coki / Clan / Markus Kerlin
+um  die               BattleMechs!!!!                   5./ 11 / Xiu Jin / IS / Oliver Mundt
+                                                        7./ 10. / Steve Smith / IS / Michael Wandrei
+Aus diesem Grund hat die MechForce Germany              7./ 10. / Frank "Sin" Atra / IS / Roger Witte / KIA
+                                                        7./ 10 / Herr Mess / IS / Henning Schramm
+e.V. vor dieses Konzept erst einmal auf Convention      10./ 9 / Nathan Amaris / IS / Michael Brockhaus
+                                                        11./ 8 / Hektor / Clan / Oliver Mundt
+und anderen Gro�veranstaltungen anzuwenden.             11./ 8 / Takeshi Hiro / IS / Mirko Nottelmann
+                                                        13./ 7 / Valerian Kaminski / IS / Michael Brockhaus /
+Kurzversion: Man kann hier seine Pilot und Gunnery
+                                                           KIA
+Werte verbessern, sowie Erweiterte F�higkeiten          13./ 7 / Cooper Hawk / IS / Paul Heinrich
+                                                        13./ 7 / Blake Kirkpatrik / IS / Olaf Sch�tte / KIA
+erhalten. Aber nicht f�r die Piloten der HausMechs!!    16./ 6 / Brutus / Clan / Martin Peters
+                                                        17./ 5 / Forger / IS / Carsten Fegel
+Auf entsprechend diesen Cons wurde das Konzept          17./ 5 / Morgan "MadMan" Black / IS / Norbert
+regelm��ig angeboten.
+Das unten angegebene Ranking zeigt schon eine              Schmetz
+ziemlich hohe Anzahl von Mitgliedern (ca. 20 -          17./ 5 / Jesus Karim Tiberik / IS / Guido Diers
+25%) die wenigstens einmal daran Teilgenommen           20./ 4 / kommt noch / IS / Rene Thomschke
+haben. Leider beschr�nkt sich die Masse davon auf       20./ 4 / Headhunter / IS / Andreas Baumann
+Norddeutschland, was wohl daran liegt dass:             20./ 4 / Lucifer / Clan / Olaf Sch�tte
+                                                        23./ 3 / Mongomery Burns / Clan / Oliver Senkel
+1. Ein Gro�teil der ,,aktiven" Mitglieder halt im       24./ 2 / Iglesias Gerom / IS / Dustin Bracker
+   Norden ist.                                          24./ 2 / kommt noch / IS / Marc Tietgens
+                                                        24./ 2 / kommt noch / IS / Leonard Bracker
+2. Die MechForce Germany e.V. im Norden aus
+   personaltechnischen Gr�nden auf sehr vielen Cons
+   im Norden war.
+
+3. Bei den Norddeutschen sogar die Bereitschaft
+   vorhanden ist notfalls weitere Strecken auf sich
+   zu nehmen (RatCon; FeenCon; etc.) um an den
+   Szenarien teil zu nehmen.
+
+4. Es vor allem in Hannover eine gro�e Gruppe von
+   Spieler gibt die so ziemlich alle gr��eren Cons
+   besucht.
+
+   Dies kann nat�rlich nicht ein Dauerzustand bleiben.
+Aus diesem Grund wird es ab n�chstes Jahr auch
+
+26                                                      TerraPost 12
+
+
+24./ 2 / Sven / Clan / Andreas Baumann
+24./ 2 / Fabian / IS / Fabian Wicke
+24./ 2 / Ian McDougal / IS / Rene Wenzel
+24./ 2 / Duncan Idaho / IS / Frank Siewert
+24./ 2 / Igor / Clan / Guido Diers
+24./ 2 / Pelmay / Clan / Carsten Masche
+24./ 2 / Mark Bishop / IS / Robert Witte
+24./ 2 / kommt noch / IS / Michael Stermann
+24./ 2 / Jal / Clan / Christian Konarske
+24./ 2 / Bartholomeus / Clan / Michael Stermann
+24./ 2 / Wilia Striker / IS / Olaf Sch�tte
+24./ 2 / Azrael / Clan / Thomas Bredau
+24./ 2 / Adriano / Clan / Roger Witte
+24./ 2 / Al / Clan / Henning Schramm
+24./ 2 / Olaf / Clan / Jens Mohrmann
+42./ 1 / kommt noch / IS / Tim Gehlert
+42./ 1 / kommt noch / IS / Jens Mohrmann
+42./ 1 / kommt noch / IS / Christian Konarske
+42./ 1 / kommt noch / IS / Ralf Belling
+42./ 1 / kommt noch / IS / Arne J�rgensen
+42./ 1 / kommt noch / IS / Fabian Svirac
+42./ 1 / Nonserius / IS / Benjamin Pawlowsky
+42./ 1 / kommt noch / IS / Benjamin Thiel
+42./ 1 / Tiberius Smith / IS / Patrick Berndt
+
+TerraPost 12                                     27
+
+
+    Valerian Kaminski - Teil 3
+
+   Kurz danach war sein Mech betriebsbereit. Valerian     unangenehmes Gef�hl zwischen denen des Piloten.
+aktivierte die Sprungd�sen zu einem 150 -                 Der zweite mittlere Laser traf das andere Bein
+Metersprung, der ihn auf etwa 850 Meter an den            und fra� fast die gesamte Panzerung. Die sechser-
+Feind heranbrachte. Jetzt hatten sie ihn bemerkt. Die     KSRlafette war perfekt gesetzt: Eine Rakete traf das
+Mechs, voran die Wespe, st�rmten auf ihn zu, der          vom schweren Laser vorgearbeitete Bein und ri� es
+unbesch�digte Pegasus und der nicht besch�digte           ab. Drei weitere vernichteten den Rest der Panzerung
+Zers�rer taten es ihnen gleich. Valerian entschied sich,  des linken Beins, trafen den Lademechanismus der
+vorerst von dem Haupttrek der Banditen abzulassen,        KSRlafette und zerst�rten den H�ftaktuator, indem
+um nicht in das t�dliche Feuer der AK/20er zu laufen,     sie das Bein in sich verdrehten. Der Wespenpilot
+obwohl er gerne den Turm des einen Zerst�rer n�her        versuchte vergeblich, die Energie des Einschlags zu
+von innen betrachtet h�tte. So wandte er sich zun�chst    verarbeiten. Die Wespe kippte im Sprung nach vorne
+gegen die Mechs. Die Wespe war mittlerweile auf           und zog �hnlich einem Luft - Raumj�ger �ber den
+etwa 500 Meter herangekommen. Er senkte die               Kopf ihres Peinigers hinweg. Valerian bedauerte den
+Fadenkreuze seiner gesamten Waffen auf den Torso          Wespenpiloten etwas, da er aus Simulator- trainings
+des leichten Mechs, in der Hoffnung, mit einem            wu�te, da� man einen Springenden `Mech ohne Beine
+Schu� die Papierpanzerung des Ultraleichtkolosses         so gut wie nicht mehr stabilisieren konnte und also
+zu durchbrechen und schwere innere Verw�stungen           die Wespe mit ihrer d�nnen Kopfpanzerung genau
+anzurichten. Er wartete ruhig ab, bis auch die            mit diesem voran auf den Boden oder in den Wald
+mittelschweren Laser ihr Ziel erfa�t hatten und           schlagen w�rde. So oder so, er konnte sich nicht
+k�mmerte sich nicht um die Langstreckenraketen            vorstellen, nochmal etwas von dem Piloten zu h�ren.
+aus der F�nferlafette des Attent�ters, die wirkungslos    Motiviert durch diesen schnellen Erfolg, wandte er
+an ihm vorbeizogen. Als auch das Fadenkreuz der           sich dem Attent�ter zu. Dieser schien nicht viel
+kleineren Waffen die Wespe, die mit etwa neunzig          von Valerians Aktion gehalten zu haben, jedenfalls
+Kilometern pro Stunde auf ihn zu rannte, erfasst hatten,  schienen die beiden Kurzstreckenraketen, die auf
+zog Valerian s�mtliche verf�gbaren Feuerkn�pfe            Valerian zuflogen, ihm das sagen zu wollen. Valerian
+seines `Mechs durch. Der `Mech quittierte diesen          versuchte, den Raketen auszuweichen. Das gelang
+Gewaltakt mit einem warnenden Tuten, das Valerian         ihm nur halb, da eine der beiden Raketen in den
+signalisierte, das die W�rmetauscher der anfallenden      linken Arm des Steppenwolfs schlug und diesem
+W�rmeentwicklung nicht Herr wurden und der `Mech          einen leichten Drall nach links gab. Valerian hatte
+�berhitzte. Diese Warnung kam allerdings etwas            keine M�he, diesen Drall auszugleichen, obwohl
+�berfl�ssig, da die W�rme der Energiewaffen �ber          sich sein `Mech immer noch mit knapp achtzig
+Valerian schwappte, als h�tte er einen Backofen           Stundenkilometern auf den Gegner zubewegte, da
+ge�ffnet. Der Wespenpilot mu�te seinen `Mech gut          der mittelschwere Laser des Attent�ters in fast dem
+einsch�tzen k�nnen und auf Valerians Feuer gewartet       selben Moment in seine rechte Torsoh�lfte schlug und
+haben. Jedenfalls spuckten die Sprungd�sen der            ihm damit half. Valerian hob den linken Arm des
+Wespe nach einer kurzen Reaktionspause Feuer und          Steppenwolfes, der den schweren Laser beherbergte
+hoben den `Mech in die Luft. Allerdings war die           und feuerte diesen grob gezielt auf den gegnerischen
+Reaktionspause zu kurz, um Valerians Feuer zu             `Mech ab. Der Laser traf sein Ziel und kochte eine
+entgehen. Als die Waffen ihr Ziel erreichten, befand      halbe Tonne Panzerung von der rechten Schulter
+sich nicht mehr der Torso des `Mechs in ihrer             des `Mechs, was dessen Piloten nicht besonders
+Schu�linie, sondern die Beine. Der Schwere Laser          zu beeindrucken schien. Valerian entschied sich,
+bohrte sich in das rechte Bein der Wespe, vernichtete     das Gefecht mit dem Attent�ter zu verschieben,
+die komplette dort vorhandene Panzerung und               da dieser dem zus�tzlich herankommenden Pegasus
+Pulverisierte einen Teil der tragenden Beinelemente.      an Bewaffnung weit unterlegen war, aber ungleich
+Ein Mittelschwerer Laser, der genau die Mittelpartie      schwerer zu zerst�ren. Der Hoverpanzer war auf
+des Torsos getroffen h�tte, fuhr zwischen den Beinen      etwa dreihundert Meter an die K�mpfenden Mechs
+der Wespe durch und verursachte garantiert ein            herangekommen und �ffnete gerade die Luken �ber
+
+28                                                        TerraPost 12
+
+
+seinen t�dlichen KSR-6-Lafetten. Valerian feuerte          Valerian sah sich nach dem Zerst�rer um, der mit
+seine kompletten Laser auf den unteren Teil des         den anderen Einheiten den Konvoi verlassen hatte
+Panzers ab, in der Hoffnung, diesem die Luftsch�rze     und bemerkte, das dieser fast auf die Reichweite
+und damit seine Beweglichkeit, die Valerian das         seiner Autokanonen herangekommen war. Um dieser
+Treffen erheblich erschwerte, zu nehmen. Valerian       Feuerkraft zu entgehen, wandte er seinen `Mech
+traf das Fahrzeug genau in dem Augenblick, als          vom Konvoi der Banditen ab und rannte auf die offene
+es beide Lafetten abfeuerte. Durch die Nickbewe-        Lichtung zu. W�hrenddessen drehte er den Torso
+gung, die Valerians mittelschwere Laser dem Hover       seines Steppenwolfs ein und feuerte weiter mit dem
+abn�tigten, fuhren zwei Drittel der Rakteten zwischen   schweren Laser auf den bewegungsunf�higen Pegasus.
+Valerian und dem Pegasus in den Boden, der dadurch      Nach f�nf Sch�ssen, von denen vier die Frontpartie
+wirksam umgepfl�gt wurde. Das letzte Drittel sa�        trafen, gab die Karosserie des Panzers auf und dieser
+allerdings im Ziel und erleichterte Valerians Beine je
+um eine Vierteltonne Panzerung. Valerians schwerer                          fiel f�rmlich auseinander. Der
+Laser gesellte sich zu den KSRs des Panzers und ging                        Attent�terpilot, offensichtlich durch
+mit diesen auf Maulwurfjagd. Trotzdem hatte der                        den schnellen Verlust zweier Fahrzeuge
+Pegasus eine gute Schlagseite bekommen, und                            erheblich ver�rgert, folgte blind feuernd
+bewegte sich deutlich langsamer, da Teile                                   Valerians `Mech. Der Attent�ter
+seiner rechten Seite durch das Gras,                                        feuerte mit allem, was er hatte.
+das hier den Boden bedeckte, schliffen.                                      Die LSRs schossen unkontrolliert
+Valerian z�ndete seine Sprungd�sen, um
+auf die andere Seite des Panzers zu                                           durch die Luft. Einige trafen die
+gelangen. Das erwies sich als                                                   Mauer der etwa siebenhundert
+keine schlechte Entscheidung,                                                  Meter entfernt liegenden Fabrik
+denn der Attent�ter, den Valerian                                            und rissen Gesteinsbrocken von ihr
+hinter sich gelassen hatte, f�hlte
+sich wohl vernachl�ssigt und                                                     los, andere gruben sich in die
+erinnerte durch zwei Kurzstreckenraketen                                         Erde, verschwanden im Wald
+und einen Laser, die an der Stelle, an der                                       oder in Calloways Atmosph�re.
+Valerians `Mech zwei Sekunden vorher                                             Der mittelschwere Laser lieferte
+noch gestanden hatte, einschlugen, an                                           ein �hnliches Bild: Er zog seine
+seine Anwesenheit. Valerian kam auf                                   Streifen �berall, nur nicht auf Valerians
+der anderen Seite des Hovercrafts, mit                               `Mech. Besser erging es den Raketen
+der Front seines Mechs auf dieses                                    der Kurzstreckenlafette. Insgesamt sechs
+gerichtet, auf, und feuerte da- bei die                            Raketen trafen den Steppenwolf und lie�en
+beiden mittelschweren Laser und seine                                ihn einige unfreiwillige Haken schlagen.
+6er-Lafette Kurzstreckenraketen ab.                                  Als Valerian sich mehr als f�nfhundert
+Die gesamte Salve sa� und                                            Meter Vorsprung zum herannahenden
+verdampfte �ber ein Drittel der                                           Zerst�rer erlaufen hatte, wandte er
+Seitenpanzerung des Fahrzeug.                                                    seinen Mech wieder gegen den
+Schlimmer f�r dieses war                                                         verfolgenden `Mech. Wieder
+allerdings die Tatsache, da� einerseits                                          entschied er sich, die gesamte
+auch auf dieser Seite das Luftkissen stark in                                    Salve auf den heranst�rmenden
+Mitleidenschaft gezogen wurde, und andererseits                                  Attent�ter abzufeuern. Diesmal
+ein Strom fl�ssiger Panzerung, den die beiden                                    hatte er allerdings nicht die
+mittelschweren Laser vom Turm geschmolzen hatten,       Zeit zum Zielen, die er sich bei der Wespe hatte
+in den Drehring lief und dort erkaltete. Damit war      lassen k�nnen. Daher trafen zwar alle Waffen, aber
+das leichte Fahrzeug so gut wie gefechtsunt�chtig,      sie zogen ein wildes Muster quer �ber das Ziel.
+da es sich einerseits fast nicht mehr bewegen und       Der schwere Laser zerfra� den Teil der Panzerung
+andererseits seinen Turm nicht mehr drehen konnte.      des rechten Arms, den er beim letzten Mal �brig
+                                                        gelassen hatte und kochte noch einen kleinen Teil
+                                                        der internen Struktur, bis er seine gesamte Energie
+                                                        abgegeben hatte. Ein mittelschwerer Laser traf die
+
+TerraPost 12                                            29
+
+
+linke Torsoh�lfte, der Zweite den linken Arm.            war, es mit diesem Stahlballen, der rund das Doppelte
+Drei der sechs Kurzstreckenraketen trafen ihr Ziel       der Panzerung seines Steppenwolfes mit sich herum-
+und verzierten den Torso des `Mechs mit drei             schleppte und in der Lage war , mit einer Salve
+symmetrischen Kratern. Der Attent�ter wurde durch        die H�lfte der Panzerung des Steppenwolfs zu
+die Wucht der Einschl�ge zwar etwas abgebremst,          pulverisieren, aufzunehmen. Das w�rde er lieber der
+feuerte aber den mittelschweren Laser und die KSR        �berschweren Lanze, die in etwa einer halben Stunde
+ab. Auch diese Salve sa� im Ziel. Der Laser nagte        eintreffen sollte, �berlassen. Sollten allerdings noch
+an der Torsopanzerung des Steppenwolfs, w�hrend          Einheiten der Banditen auf der Stra�e zwischen
+die Kurzstreckenraketen die Beinpanzerung weiter         ihm und der Bravolanze sein, mu�te er diese
+dezimierten. Valerian lie� sofort seine Antwort          Feindkr�fte irgendwie auf ihn ziehen. Das w�rde ihm
+folgen, verzichtete aber auf den schweren und einen      nicht gelingen, wenn er nur vor der Fabrik einige
+mittelschweren Laser, um die W�rme seines `Mechs         feindliche Einheiten attackierte oder auch zerst�rte. So
+unter Kontrolle zu halten. Obwohl diese Salve            bedrohlich w�rde ein mittelschwerer `Mech vor
+weniger Schlagkraft hatte als die Erste, erzielte sie    der T�re nicht sein. Und da war noch der
+einen besseren Effekt, da sowohl der mittelschwere       Panzerungslose Zerst�rer, der sich samt den
+Laser als auch vier der sechs Raketen den Torso des      besch�digten Hovercrafts in die Fabrik zur�ckgezogen
+Attent�ters trafen, die Panzerung dort auf ein Drittel   hatten. In der Fabrik gab es sicherlich die
+des Neuwertes reduzierten, und eine weitere Rakete       Einrichtungen, um die Fahrzeuge binnen drei�ig
+den besch�digten rechten Arm traf und abri�. Die         Minuten wieder halbwegs gefechtstauglich zu machen.
+sechste Rakete verfehlte ihr Ziel.                       Das w�rde die Aufgabe der Bravolanze auch nicht
+                                                         unbedingt erleichtern. All diese Gr�nde bewogen
+   Der Attent�terpilot, der sich mit dem mittel-         Valerian, sich f�r den Sprung ins Wespennest zu
+schweren Laser seiner schlagkr�ftigsten Waffe beraubt    entscheiden. Er steuerte seinen Steppenwolf auf
+sah, suchte jetzt sein Heil in der Flucht. Er beging     die von den Langstreckenraketen des Attent�ters
+allerdings nicht den Fehler, Valerian den R�cken         durchsiebte Fabrikmauer zu und z�ndete kurz vor ihr
+zuzuwenden, sondern zog sich r�ckw�rts in Richtung       die Sprungd�sen des Steppenwolfs.
+der anrollenden beiden Autokanonen samt Panzer
+zur�ck, indem er mit der Kurzstreckenlafette auf            Als er die Mauer �berflog, bot sich ihm ein
+den Steppenwolf einscho�. Vier Raketen trafen ihr        Bild, das seine bisherigen Vermutungen best�tigte.
+Ziel, vornehmlich den Torso des Steppenwolfs. Auf        Der Innenhof des Fabrikkomplexes sah keineswegs
+der Gegenseite feuerte Valerian ununterbrochen seine     aus wie ein Provisorisches Rebellenlager, sondern
+Laserbewaffnung ab. Die Hitze seines `Mechs stieg        eher wie ein geordneter Feldgefechtsstand. Die
+dadurch an, aber nur langsam. Ein Laserschu� nach        besch�digten Hovercrafts waren ordentlich an einer
+dem anderen traf den Attent�ter. Die Treffer verteilten  Geb�udemauer abgestellt, an ihnen machten sich
+sich regelm��ig �ber den gesamten Oberk�rper             einige Techniker zu schaffen. Der besch�digte
+des Mechs. Nach der vierten Salve gab dann der           Zerst�rer stand unter einer Reperaturplattform, auf der
+linke Torso, der wegen des fehlenden Schutzes des        einige Panzerplatten bereitlagen. F�nf Techs waren
+vorher verlorenen Arms am meisten leiden mu�te,          damit besch�ftigt, mit Schleifern die Schwei�n�hte
+nach. Der Attent�terpilot, der jetzt auch noch die       vorzubereiten. Auf dem Platz standen drei Zelte,
+Langstreckenlafette seines `Mechs verloren hatte,        zwei kleine und ein recht gro�es. Aus einem der
+erinnerte sich offensichtlich an die jetzt blo�liegende  kleineren ragten Antennen. Daher hielt Valerian es f�r
+Munition in diesem Torso, und beschlo�, sich aus         die Kommunikationszentrale der Banditen. Das gro�e
+dem `Mech zu schie�en.                                   Zelt schien der Kommandostand zu sein, was f�r eine
+                                                         Funktion das dritte Zelt erf�llte, war er nicht in der
+   Valerian stellte fest, das vom Konvoi der Bandi-      Lage, zu bestimmen. Links und rechts neben dem
+ten mittlerweise jede Spur fehlte. Offensichtlich war    Eingangstor waren zwei Maschinengewehrstellungen
+dieser in der Zwischenzeit in die Fabrik gelangt. Der    errichtet worden, die sofort das Feuer auf seinen
+verbliebene Zerst�rer kam immer noch auf ihn zu          Steppenwolf er�ffneten. Er drehte seinen `Mech
+gefahren, als ob er die Geschehnisse um ihn herum        im Flug und scho� noch vor der Landung seine
+bis jetzt noch �berhaupt nicht wahrgenommen h�tte.       Kurzstrechenlafette auf die linke Stellung ab. Die
+Valerian beschlo�, das er absolut nicht in der Lage
+
+30                                                       TerraPost 12
+
+
+Wucht der einschlagenden Raketen lie� die Sands�cke      und ihm eine Ladung aus beiden KSR- Werfern in
+der Stellung, wenn sie nicht verbrannten, in alle        den R�cken gejagt hatten. �rgerlich, weniger �ber
+Richtungen fliegen, zerfetzte in Sekundenbruchteilen     die Techs in dem Hovercraft als �ber seine eigene
+die beiden Soldaten, die das MG bedient hatten und       Unaufmerksamkeit hob er den Rechten Arm des
+lie� das Tor halb einst�rzen. Auf dem Hof entbrannte     Steppenwolfs und bestrafte den aufs�ssigen Hover
+eine wilde Panik. Techs liefen durcheinander, aus        mit einer Lasersalve. Der Pegasus, der antriebslos auf
+den Geb�uden versuchten Infanteristen, den Hof           dem Hof stand, kippte auf seine rechte Seite und bot
+zu erreichen, wurden aber von den Fl�chtenden,           Valerian dadurch die Unterseite. Valerian scho� aus
+die den Schutz der Geb�ude suchten, gr��tenteils         �rger noch eine zweite Salve auf den Pegasus, was
+zur�ckgedr�ngt. Diejenigen, die es auf den Hof           die Munition in dem Fahrzeug explodieren lie� und
+schafften, nahmen den Steppenwolf, der sie um            die Mauer hinter dem Pegasus einst�rzen lie�.
+das f�nffache �berragte, mit Handwaffen unter
+Feuer, in der vergeblichen Hoffnung, ihn dadurch            Der Hof der Fabrik bot ein Bild der Verw�stung
+aufhalten zu k�nnen. Valerian ignorierte das             dar: Die Plattform mit dem Zerst�rer lag auf der
+Geschehen und vernichtete mit einem Schu� des            Seite, aus dem Zerst�rer stiegen schwarze Wolken
+schweren Lasers die zweite MG-Stellung. Diesmal          auf. Das Kommunikationszelt brannte Lichterloh,
+bleib das Tor unbeeintr�chtigt. Nachdem die beiden       das Tor war ru�geschw�rzt und halb eigefallen, eine
+augenblicklichen Bedrohungen ausgeschaltet waren,        Ecke des Hofes war mit Tr�mmern des Pegasus und
+wandte sich Valerian der Reperaturplattform mit dem      der eingest�rzten Hauswand �bers�ht, der J Edgar
+Zerst�rer zu. Er jagte eine komplette Salve seines       neben dem Ex- Pegasus lag auf der Seite und stie�
+`Mechs in den reglosen Panzer. Dabei zerschmolz          seinerseits Rauchwolken aus. Auf dem gesamten
+er einen Teil der Reperaturplattform und t�tete drei     Hof verteilt lagen die Leichen von Techs und
+Techs, die es nicht rechtzeitig geschafft hatten,        Infanteristen, die entweder von KSR - Schrapnellen
+diese zu verlassen. Der Rest der Salve, vor allem        getroffen oder durch die Explosionen und Laser-
+die Kurzstreckenraketen schlugen in den praktisch        sch�sse verbrannt worden waren. Von den Leuten,
+panzerungslosen Turm des Fahrzeugs ein und rissen        die in der Kommandozentrale gewesen sein mu�ten,
+diesen aus der Verankerung. Der Turm flog etwa           fehlte jede Spur, es sei denn, sie waren immer noch
+drei Meter zur Seite, bis er auf einem Infanteristen,    in dem Zelt. Valerian hielt es aber f�r besser, das Zelt
+der wohl hinter der Plattform Schutz gesucht hatte       nicht zu zerst�ren, da es sicherlich sinnvoll war, dem
+und jetzt versuchte, dem Inferno zu entkommen,           Marik - Geheimdienst �berlebende zum Befragen zu
+landete und diesem auf H�he des ersten Rippenbogens      lassen. Valerian schaltete also die Au�enlautsprecher
+den Oberk�rper abtrennte. Valerian bekam davon           seines `Mechs ein und forderte jeden noch in der
+allerdings nichts mehr mit, da er sich schon dem Zelt    Fabrik Befindlichen auf, sich sofort zu ergeben und
+zugewandt hatte, das er als Funkzentrale identifiziert   unbewaffnet mit erhobenen H�nden auf dem Hof zu
+hatte. Er jagte wieder eine Raketensalve in das          erscheinen. Die Reaktion war schwach. Nur etwa ein
+Zelt, das augenblicklich Feuer fing. In diesem           Dutzend Gestalten, offensichtlich der einheimische
+Moment wurde sein Steppenwolf herumgewirbelt.            Teil der Aktion, erschien nach etwa zwanzig Minuten
+Valerian hatte M�he, die Kontrolle �ber die Maschine     auf dem Hof. Aus dem Kommandozelt erfolgte keine
+zu behalten, so heftig war der Einschlag. Rote           Reaktion. Als Valerian sich mit seinem `Mech dem
+Lampen blinkten auf und signalisierten ihm, da�          Zelt n�herte, um es mit dem Fu� seines `Mechs
+die R�ckenpanzerung des gesamten Torsos                  umzusto�en, erfolgte allerdings eine Reaktion, mit
+durchschlagen, die interne Struktur besch�digt worden    der Valerian nicht gerechnet hatte. Das Zelt wurde
+war und er einen Punkt Reaktorabschirmung verloren       von einer gewaltigen Explosion zerissen, die den
+hatte. Er bef�rchtete schon, der intakte Zerst�rer       Steppenwolf wie eine Puppe nach hinten schleuderte
+h�tte den Innenhof erreicht und das Feuer auf ihn        und ihn genau auf den durchschlagenen Torso fallen
+er�ffnet. Als er sich umdrehte, bemerkte er allerdings,  lie�. Wieder heulten Alarmsirenen durch den Mech.
+das es keineswegs der Zerst�rer gewesen war, der         Diesmal hatte der Gyro seines Mechs Schaden
+ihm so zugesetzt hatte, sondern einige Techs, die        genommen. Valerian stand mit seinem Mech torkelnd
+offensichtlich den besch�digten Pegasus besetzt hatten   auf. F�r die Gefangenen auf dem Hof h�tte das Ganze
+                                                         unter anderen Umst�nden sicher ziemlich witzig
+
+TerraPost 12                                             31
+
+
+ausgesehen, dachte sich Valerian. Als er allerdings    TerraPost 12
+nach den Gefangenen sah, stellte er fest, das er
+trotz des Sturzes einen unheimlichen Vorteil durch
+seinen `Mech gehabt hatte: die meisten Gefangenen
+lagen verwundet auf dem Boden, einige, die mehr
+Gl�ck gehabt hatten, k�mmerten sich um sie. Valerian
+beschlo�, nach dem Zerst�rer vor dem Komplex zu
+sehen. Er ging unter etwas M�he durch das Tor,
+da er einen Sprung mit dem besch�digten Gyroskop
+nicht riskieren wollte. Er trat gerade aus dem Tor,
+als zwei PPK - Strahlen an ihm vorbeizogen und in
+ein Objekt au�erhalb seiner Sichtweite einschlugen,
+dicht gefolgt von zwei B�ndeln LSRs. Als er in die
+Richtung blickte, aus der das Feuer kam, erblickte er
+den Pirscher und den Awesome der Bravo - Lanze. Er
+nahm Funkkontakt zu Leutnant Jenkins, dem Piloten
+des Pirschers und stellvertretendem Kommandanten
+der Lanze, auf und erl�uterte ihm die Ereignisse, die
+in der Fabrik stattgefunden hatten. Leutnant Jenkins
+erkl�rte ihm das Fehlen der anderen beiden Mechs: die
+Banditen hatten nicht die komplette Stra�e ger�umt.
+Die schnelleren Mechs der Lanze waren in einen
+zweiten Hinterhalt geraten, der gl�cklicherweise nur
+aus zwei KSR - Z�gen bestanden h�tte. Allerdings
+h�tten selbst diese am Kampftitan und am Donnerkeil
+solche Sch�den angerichtet, das die beiden sich zur
+Basis zur�ckziehen mu�ten.
+W�hrend des Gespr�chs hatte der
+Awesomepilot dem Zerst�rer so
+zugesetzt, da� dieser eine Kette verloren
+hatte, und sich gem�tlich knapp
+au�erhalb der Autokanonenreichweite
+aufgestellt, von wo aus er den wehrlosen
+Panzer mit einzelnen PPK - Sch�ssen
+bearbeitete.
+Leutnant Jenkins forderte aus der
+Basis Medschweber an und informierte
+Oberleutnant Griesing, der seinerseits
+�ber den Regimentsstab den Marik -
+Sicherheitsdienst �ber die Ereignisse in
+Kenntnis setzte. Mit den Medschwebern
+kamen auch Milit�rpolizisten an, die die
+Gefangenen in Gewahrsam nahmen und
+den Komplex nach weiteren Bantiten
+absuchten.
+Mit Eintreffen der Milit�rpolizei
+kehrten die drei `Mechs zur Basis
+zur�ck.
+
+32
+
+
+              Projekte 2001 und Ausblick
+
+   Seit ich meinen Vorstandsposten als Projektleiter    und Animationen. Der letztere Film wurde auch als
+�bernommen hatte, stand ich vor der Aufgabe einen       Abschlussprojekt anerkannt und erhielt eine Note von
+Bereich in der MechForce zu besetzen, welcher in        96%!
+den Jahren zuvor nicht existent war. Insofern musste
+ich von Grund auf Anfangen.                                Zum Kurzfilm selbst. Urspr�nglich geplant f�r
+                                                        Februar 2002 passierte Anfang Dezember dem Jan M.
+   In den ersten Wochen hatte ich kaum Zeit mich        ein Missgeschickt. Anscheinend ist seine Festplatte
+darum zu k�mmern, da ich pers�nlich durch die           mit allem Material (3D-Modellen; Texturen; etc.)
+F�hrung des Arbeitskreises voll ausgelastet war. Nicht  irreparabel besch�digt worden. Wie weit diese Dateien
+desto trotz fand zwischen Bj�rn Drewes und mir eine     noch gerettet werden k�nnen, steht noch nicht fest.
+Reihe von Treffen statt, um Ideen zu sammeln, wie       Fest steht, das Jan M. in seiner Arbeit ziemlich weit
+ich meinen Bereich zu definieren habe und auf was       zur�ckgeschmissen wurde, da er fast alle 3D-Modelle,
+wir einen Schwerpunkt legen sollten.                    inklusiv eines Landungschiffes, fertig hatte. Teile
+                                                        davon hat er retten k�nnen, aber es wird auf jedenfall
+   Prim�r ging es dabei um Projekte, welche das         verhindern, das er bis Ende Februar fertig wird.
+Spielen von BattleTech, dem Brettspiel, f�rdern
+sollen. Infolgedessen entstanden im Laufe der Monate       Entsprechend steht noch nicht fest, ob das Projekt
+folgende Projekte: MechWarrior Konzept der              in der Form �berhaupt umgesetzt wird. Im Moment
+MechForce Germany e.V., Record Sheets f�r Aerotech      plant Jan, damit �berhaupt im n�chsten Quartal was
+und Battle Space, sowie Regeln f�r den 1.               erscheinen wird, einen Werbetrailer f�r den Film zu
+Nachfolgekrieg.                                         basteln. Also 3 Minuten reine Kampfszenen. Das wird
+                                                        sicher den einen oder anderen ein wenig bes�nftigen.
+   Dar�ber hinaus kamen noch die Projekte               Ob es in der n�chsten Zeit zusammenh�ngende
+BattleTech Kurzfilm, WarFare, LegoMechs,                Kampfszenen geben wird steht noch nicht fest. Zu
+Viererdrax, Indexverzeichnis und seit neuestem          hoffen ist es, denn mit dem sich innerhalb der
+MechWar Kompanie 3025 hinzu.                            MechForce Germany e.V. entwickelnden Kreis von
+                                                        3D-Freaks und guten Kontakten zu Steffen Hacker;
+   Zu jedem einzelnen gehe ich hier darauf ein.         Jan Mackowiak und unserem neuem Vereinsmitglied
+   Vorweg: Wer an einem dieser Projekte mitarbeiten     RayWolf ist es sicher m�glich ein paar geniale Sachen
+m�chte bzw. selbst eines hat, was er gerne Umsetzen     n�chstes Jahr in diesem Bereich umzusetzen.
+m�chte, kann sich bei Markus Kerlin (040 / 632 33 50
+oder mkerlin@mechforce.de) melden.
+
+BattleTech Kurzfilm von Jan Mackowiak                   WarFare
+
+   Wie viele von Euch schon Wissen arbeitet Jan            Eine 1 zu 1 Umsetzung des Brettspiels auf
+Mackowiak seit Ende 2000 an einem BattleTech            Computer von Andreas Haugg. Aus zeitlichen und
+Kurzfilm �ber die Gray Death Legion mit                 pers�nlichen Gr�nden wird seit geraumer Zeit nicht
+Unterst�tzung der MechForce Germany e.V. Der            weiter daran gearbeitet. Einige Erg�nzungsprogramme
+BattleTech Kurzfilm war mal als Abschlussprojekt        sowie zahlreiche MechFiles k�nnen auf der Homepage
+seiner Ausbildung zum Digital Designer geplant.         downgeloadet werden.
+Leider spielte dabei seine Schule nicht mit, welche
+Kriegsfilme nicht akzeptieren w�rde. Demzufolge            �ber die Zukunft des Programms ist noch nicht
+wurde die Fertigstellung durch andere Projekte bis      entschieden. Ob Andreas es weiterbearbeiten wird
+heute immer wieder hinausgez�gert. Zwischendurch        oder ein anderer es �bernimmt ist noch nicht ganz
+produzierte Jan M. zwei kleine Kurzfilme welchen        klar, da hier hohe Programmierkenntnisse gefordert
+einen Zusammenhang zu BattleTech haben und beide        sind.
+bei uns auf der Vereinshomepage downgeloadet
+werden k�nnen. Das ist zum einen ,,Crusader in the         Ich weise hierbei auch auf das ganz neue Projekt
+Box". Ein ,,Spielzeug-,, Crusader der eine Plastikbox   MechWar Kompanie 3025 hin.
+verl�sst und ein Werbefilm f�r die MechForce
+Germany e.V. mit einer Mischung aus Realszenen
+
+TerraPost 12                                            33
+
+
+LegoMechs                                                und ist mittlerweile ein integriertes Bestandteil des
+                                                         Leistungsangebots der MechForce Germany e.V..
+    Einigen ist ja die seit Anfang des letzten Jahres
+
+existierende Homepage Mechcommander von
+
+Burkhardt bekannt, auf der Baupl�ne und viele Fotos      Record Sheets f�r AeroTech 2 und
+
+von LegoMechs pr�sentiert werden. Als einer der          BattleSpace
+
+Ersten nahm ich mit ihm Kontakt              auf,                               Dieses Projekt, welches von
+                                                                                Bj�rn Drewes geleitet wird, ist
+um eine Verbreitung dieser Idee zu                                             dazu gedacht, das Spielen mit
+                                                                              den ansonsten Stiefm�tterlich
+f�rdern. Kurz darauf beschlossen                                             behandelten Systemen zu f�rdern.
+                                                                             Zu BattleSpace sind im Laufe
+wir zu pr�fen, ob es m�glich sei                                            dieses Jahres die ersten beide B�nde,
+                                                                          je ein RS Band Gro�kampfschiffe
+Baus�tze bei Lego Deutschland zu                                         und Fighter, erschienen. Beide k�nnen
+                                                                      von Mitgliedern der MechForce Germany
+bestellen. Nach mehrfachen Anl�ufen                                   e.V. gegen einen Preis von 10 DM pro
+                                                                     Band (Porto und Versand extra) bei Bj�rn
+die zum Teil an Lego DT und zum                                     Drewes bestellt werden (Kontaktadresse
+                                                                     ist vorne).
+Anderen ein meinem Zeitmangel                                         Die B�nde Dropship 3057 und
+                                                                        Miscellaneous 3057 warten aus
+scheiterten, entschloss ich mich                                           zeitlichen Gr�nden auf ihre
+                                                                           Vollendung.
+dieses Projekt an zwei Mitglieder zur                                      Der RS-Band AeroTech 2 ist
+                                                                           im Moment nicht in der
+Umsetzung abzugeben. Dies sind Pierre                                    Umsetzungsphase und es ist auch nicht
+                                                                  wann dieser fertig wird.
+Ebeling und Marc Tietgens. Wenn ihr
+
+diese Zeilen lie�t d�rfte das erste Treffen
+
+stattgefunden haben und ab 2002 wird
+
+aktiv an der Umsetzung dieser Idee wieder
+
+gearbeitet.
+
+Viererdrax                                               bekannt
+
+Viererdrax ist ein Kartenspiel aus                       Regeln f�r den 1. Nachfolgekrieg
+dem BatteTech Universum. Die Regeln
+dazu befinden sich im M�chte der Inneren Sph�re             Diese Regeln sollen nachvollziehbar den Rahmen
+3031 von FanPro. Seit geraumer Zeit suchen wir eine      f�r Gefechte zur Zeiten der Star League und des
+g�nstige M�glichkeit dieses Kartenspiel als Hardware     1.Nachfolgekriegs setzen.
+heraus zu bringen. Alle bisherigen Vorschl�ge waren
+leider nicht umsetzbar.                                     Seit geraumer Zeit ist f�r dieses Projekt Rene
+                                                         Thomschke zust�ndig, der prim�r die Quellen
+Indexverzeichnis                                         durchforstet und nach wichtigen Hinweisen f�r
+                                                         entsprechende Regeln fahndet. Wer an diesem Projekt
+   Das Projekt Indexverzeichnis versucht auf Dauer       Interesse hat oder sich gerne Beteiligen m�chte, kann
+ein Index �ber den Inhalt aller Fanpro und Fasa          sich an Dustin Bracker, dem Leiter des Arbeitskreises
+Produkte zu erstellen. Dies soll eine intensivere        Regeln, wenden, bei dem das Projekt untergeordnet
+Auseinandersetzung mit der BattleTech Literatur          ist. Die Kontaktadresse findet ihr ebenfalls vorne in
+erleichtern und das m�hsame Suchen nach Material         diesem Heft.
+verringern.
+                                                            Je mehr sich daran beteiligen desto eher ist
+   Im Moment werden in erster Linie die Indices          nat�rlich dieses Mammutprojekt umsetzbar.
+aus den Field Manuals aufgenommen. Abschluss
+dieses Bereichs ca. bis zur Jahreshauptversammlung.
+Danach sind erst mal alle andere FASA Publikationen
+geplant.
+
+MechWarrior Konzept                                      MechWar Kompanie 3025
+
+   Zum Mechwarrior Konzept weise ich auf den                MechWar Kompanie 3025 ist ein seit kurzem unter
+entsprechenden Bericht in dieser Terra Post hin. Dieses  der Regie der MechForce Germany e.V. stehende
+Projekt kann als erfolgreich abgeschlossen gelten        Projekt. Dieses Computerspiel von Stefan Franke,
+
+34                                                                    TerraPost 12
+
+
+basierend auf dem bekannten MechWar von Klaus
+Breuer, bietet einem die M�glichkeit mit je einer
+Kompanie Mechs auf jeder Seite gegen den Computer
+oder einem menschlichen Gegner anzutreten. Die
+Mitglieder der MechForce Germany e.V., sowie
+Besucher unser Vereinshomepage haben in vielf�ltiger
+Form die M�glichkeit auf die Weiterentwicklung
+dieses Spiels einzuwirken. Entsprechende W�nsche,
+Ideen, usw. k�nnen an Markus Kerlin geleitet
+werden.
+
+   Stefan Franke ist bereit an diesem Spiel
+umfangreich zu basteln und es ist nicht ganz so
+komplex, vom Programmieren her, wie WarFare. Eins
+der ersten Verbesserungen wird die M�glichkeit sein,
+es als MailGame (sprich f�r E-Mail Spiele) zu nutzen.
+Weitere Information dazu findet ihr bei uns auf der
+Vereinshomepage.
+
+Unreal Tournament Map
+
+   Noch zum Schluss sei auf die Unreal Tournament
+Map von Harun Bozkurt hingewiesen.
+Unreal Tournament ist ein Ego
+Shooter Computerspiel. Diese Spiele
+spielt man in grafischen Landschaften,
+auch Maps genannt. Bei vielen dieser
+Spiele, wie z. b. Half Life;
+Counterstrike und auch Unreal
+Tournament, besteht mit Hilfe eines
+Programms die M�glichkeit selbst
+solche Maps zu kreieren. Harun
+arbeitet im Moment mit so einem
+Programm an einer Map die ein
+BattleTech Hangar darstellen soll. Das
+bedeutet, man kann als Infanterist
+entspannt durch die Beine eines Warhammers laufen
+und zur PPK eines Maro�s hochschauen.
+
+   Nach einem von uns auf der Homepage
+durchgef�hrte Wahl werden in diesem Hangar mit
+hoher Wahrscheinlichkeit folgende Mechs zu sehen
+sein: Marauder; Warhammer; Mad Cat und Atlas.
+
+   Momentan kann man sich bei uns auf der
+Homepage ein Beta Version dieser Map downloaden.
+Hier ist schon der Warhammer integriert. Ich kann
+nur sagen. Ein Mech ist grooossss......
+
+   Markus Kerlin
+
+TerraPost 12                                           35
+
+
+    Chinesisch f�r BattleTech-Spieler
+
+Neulich bin ich in der amerikanischen Newsgroup �ber       Falls jemand des japanischen oder russischen m�chtig ist,
+ein Posting eines Liao-Fans gestolpert, der sich die M�he  kann er nat�rlich auch gerne einige Bezeichnungen f�r
+gemacht hat, einige Mechnamen sowie den Titel unseres      Kurita oder Marik umschreiben.
+Lieblingsspieles in chinesische Schriftzeichen zu setzen.
+Eine Garantie auf Richtigkeit kann ich mangels
+Chinesischkenntnissen nicht geben, aber da sich bisher
+kein Posting negativ ge�u�ert hat, wird`s wohl
+einigerma�en korrekt sein.
+
+36                                                         TerraPost 12
+
+
+              Einladung zur Jahreshauptversammlung 2002
+
+   Es ist mal wieder soweit. Am 30.3.2002 findet die    Rolle im zuk�nftigen Vereinsleben spielen werden.
+Jahreshauptversammlung f�r die MechForce Germany           Weiterhin rufen wir alle Arbeitskreismitglieder
+e.V. statt. Als Veranstaltungsort wurde nach den guten
+Erfahrungen mit der Organisation dort wieder einmal     dazu auf, sich nach der JHV noch einmal kurz Zeit zu
+Hamburg gew�hlt, auch wenn dies nicht unbedingt         nehmen, um sich zusammenzusetzen und die Projekte
+als zentral zu bezeichnen ist. Wir sind uns dieses      zu diskutieren und zu planen.
+Problems bewusst und w�rden es begr��en, wenn
+sich Mitglieder dazu bereiterkl�ren w�rden, daf�r          Weitere Informationen zur JHV werdet ihr in
+zu sorgen, dass die n�chste Veranstaltung dieser Art    K�rze auch unserer Homepage entnehmen k�nnen.
+deutlich weiter s�dlich stattfinden kann.               Dazu geh�ren nat�rlich erst einmal die
+                                                        Anfahrtsbeschreibung sowie weitere Details zum
+   Aber nun zu den Details: Jedes ordentliche           Programm. Wir werden uns weiterhin bem�hen,
+Mitglied der MechForce Germany e.V. ist dazu            Unterk�nfte zu organisieren und Mitfahrgelegenheiten
+aufgerufen, sich am 30.3. diesen Jahres im              zu koordinieren.
+
+            Klubhaus Clipper e.V.                          Im Namen des Vorstandes w�rde ich mich �ber
+          Heinrich Hertz Stra�e 24                      ein zahlreiches Erscheinen sowie einen konstruktiven
+                                                        Dialog freuen.
+                22085 Hambrg
+                                                           Ach ja, als kleinen Anreiz pers�nlich
+   einzufinden. Wir haben den Raum ab 11 Uhr            vorbeizuschauen, dachten wir daran, ein kleines JHV-
+gemietet, die JHV beginnt dann um 12 Uhr. Um            Special f�r die Anwesenden herauszugeben. Was
+an den Abstimmungen teilnehmen zu k�nnen, wird          genau das werden wird, k�nnen wir aber leider noch
+der Mitgliedsausweis ben�tigt! Nichtteilnehmende        nicht verraten.
+Mitglieder haben die M�glichkeit, ihr Stimmrecht
+schriftlich einem anderen Mitglied zu �bertragen.
+
+   Interessierte Nichtmitglieder k�nnen ebenfalls
+gerne an der Veranstaltung teilnehmen.
+
+Tagesordnung:
+
+-Begr��ung, �berblick u.�.
+-T�tigkeits- und Finanzbericht
+-Entlastung des Vorstandes und Bericht der
+
+   Kassenpr�fer
+-Wahl des neuen Vorstandes
+-Ernennung neuer Arbeitskreismitglieder sowie
+
+   Gr�ndung und Aufl�sung von Arbeitskreisen
+-Vereinsprogramm 2002
+-Sonstiges
+
+   Neben den �blichen Themen wie dem Bericht des
+Vorstandes �ber das abgelaufene Gesch�ftsjahr wird
+nat�rlich auch wieder das Programm und Vorgehen
+f�r dieses Jahr ein zentrales Thema sein. Ihr habt
+so die M�glichkeit, Einfluss auf die Geschicke eures
+Vereins zu nehmen. Wir als Vorstand sehen dann zu,
+dass die Entscheidungen der JHV eine gewichtige
+
+TerraPost 12                                             37
+
+
+                             BattleTech Cocktailrezepte
+
+In vielen BattleTech-Romanen werden spezielle Drinks    Auszug aus der langen Liste abgedruckt. Auf unserer
+erw�hnt, die der eine oder andere bei einem stilechten  Website im Ideenpool gibt es die volle Version, komplett
+Rollenspielabend sicher einmal ausprobieren will.       mit Tips zu den Getr�nken und den zu verwendenden
+Thomas Bredau hat sie f�r unsere Homepage               Gl�sern.
+zusammengetragen und ich habe hier einmal einen
+
+PPK (PPC)                    Hauszugeh�rigkeit          Gausgesch�tz (gauss rifle)
+
+4 Schu� Strohrum                                        2cl wei�er Rum
+Als Zusatz wird je nach                                 1 cl dunkler Rum
+gew�hlt:                                                1 Spritzer Grenadine
+1 Schu�                                                 0,5 cl Grenadine
+-Pfefferminzlik�r (Steiner)                             0,5 cl Triple Sec
+-Sake (Kurita)                                          Zutaten in ein hohes Glas gie�en und umr�hren
+-Ouzo (Marik)                                           In das Glas geh�ren noch silberne runde Dragees
+-Pflaumenwein (Liao)                                    oder �hnliches, das nach Gaussgesch�tzmunition
+-Bourbon (Davion)                                       ausschaut. (wer eine Idee hat, immer heraus
+-Tequila (Mark Capella)                                 damit)
+-Wodka (Tikonov)
+                                                        Flammer (flamer)
+M-Laser (medium laser)
+                                                        3cl Zimt Schnaps
+3 cl Gin                                                3 Tropfen Tabasco Sauce
+Ein Spritzer Scotch                                     Zutaten in ein Shot Glas f�llen und umr�hren
+Ein Cocktailglas k�hlen und darin servieren             Sprungschiff (Jumpship)
+                                                        3 cl Gin
+Grash�pfer (Grasshopper)                                2 cl Zitronensaft
+                                                        4 Spritzer Grenadine
+2cl Cr�me de Menthe wei�                                2 cl Sahne
+2cl Cr�me de Menthe gr�n                                Gut in einem Mixer shaken und in ein gro�es
+2cl Sahne                                               Highball Glas mit Eis f�llen
+in einen Shaker mit zersto�enem Eis geben und
+nach dem mixen in ein Cocktailglas seihen               AK/20 (AC/20)
+Diesen Cocktail sollte man an jeder besser
+ausgestatteten Bar bekommen, den gibt es                2 cl Bourbon
+n�mlich tats�chlich!                                    1 cl Scotch
+                                                        1 cl Wodka
+Banshee                                                 Brauner Zucker
+                                                        Zitronensaft
+2 cl Bananenlik�r                                       In ein Collins Glas geben und umr�hren, bis der
+2 cl White Creme de Cacao                               Zucker aufgel�st ist
+2 cl Sahne
+Zutaten in einen Mixer mit zersto�enem Eis
+geben und 30 Sekunden shaken. In
+einem Daiquiri Glas servieren.
+
+38                                                       TerraPost 12
+
+
+Hornisse (Stinger)
+
+3 cl Brandy
+2cl Cr�me de Menthe wei�
+in ein mit Eis gef�lltes Rocks Glas f�llen und
+umr�hren
+Drachenatem (Dragon�s Breath)
+0,5 cl Grenadine
+0,5 cl Midori
+0,5 cl Grand Marnier
+
+Zuerst Grenadine in ein Shot Glas f�llen. Danach
+den Midori und anschlie�end den Grand Marnier
+�ber die Unterseite eines ins Glas gehaltenen
+L�ffel vorsichtig einf�llen. Die Idee hinter
+der Geschichte ist die, die verschiedenfarbigen
+Getr�nke nicht miteinander zu vermischen.
+
+PPK (leichte Version)
+
+1 Schu� Blue Curacao
+1-2 Schu� Zitrus-Wodka
+1 Schu� silberner Tequilla (am besten Cuervo)
+Seven-Up
+In ein Old Fashioned-Glas 3 Eisw�rfel und den
+Alkohol geben, mit der 7-up auff�llen.
+
+Mechk�hlmittel (Mech Coolant)
+
+2cl Mountain Dew
+2cl Tequila Gold
+in einem Shot Glas mixen und servieren
+
+Unwegsames Gel�nde (Rough Terrain)
+
+Ginger Ale mit Wodka mixen
+Erw�rmen, und auch warm servieren
+
+TerraPost 12                                      39
+
+
+    Neue Mechs
+
+                SC-O Suncobra                         Einsatzgeschichte:
+
+�bersicht:                                               Der einzige Kampfeinsatz der Suncobra fand
+                                                      w�hrend der K�mpfe auf New Avalon statt. Mit der
+   Die Suncobra ist eine neue Omnimechkonstruktion    Serienfertigung soll noch vor Ende 3063 begonnen
+des Federated Commonwealth. Jahrelang lag das         werden.
+FedCom, aufgrund knapper Finanzmittel, bei der
+Konstruktion und dem Einsatz von Omnimechs            Ber�hmte Mechs und Mechkrieger:
+hinter den anderen Nachfolgerstaaten zur�ck.Deshalb
+entwickelten die Ingenieure des NAIS einen               George Mankiw war Mechkrieger bei den First
+mittelschweren Omnimech, der g�nstig in der           Davion Guards und wurde als Testpilot zum Suncobra-
+Beschaffung ist und �ber eine hohe                    Programm abkommandiert. Er k�mpfte zusammen
+�berlebensf�higkeit und Kampfkraft verf�gt.           mit seiner alten Einheit gegen die Katherine-loyalen
+S�mtliche Pl�ne f�r den Mech wurden von dem,          Regimenter auf New Avalon.Er starb den Heldentod,
+zu Prinz Victor loyalen, Entwicklerteam von New       als der einzig existierende Suncobra-Prototyp bei
+Avalon geschmuggelt und bald soll die Produktion      einer Reaktorexplosion zerst�rt wurde. Katherines
+auf einem durch Anh�nger des Prinzen gesicherten      Leute fanden nicht genug Tr�mmer um R�ckschl�sse
+Planeten beginnen.                                    auf die Konstruktion zu ziehen.
+
+M�glichkeiten:
+
+   Aus Kostengr�nden und aufgrund der angestrebten
+�berlebensf�higkeit wurde auf einen XL-Reaktor
+verzichtet. Auch Panzerung und Interne Struktur
+entsprechen eher dem Standard der Nachfolgekriege.
+Andererseits erleichtert dies Nachschub und Logistik
+erheblich, in der modernen Kriegsf�hrung ein nicht
+zu vernachl�ssigender Faktor. Zus�tzlich ist der
+Panzerschutz f�r einen Mech dieser Gewichtsklasse
+maximal. Sternenbundtechnologie wurde nur dort
+eingebaut, wo es darauf ankommt: beim
+W�rmetauschersystem und in Form eines zellularen
+Case- Munitionslagers im linken Torso. Ansonsten
+wurden Bauteile verwendet, die f�r ihre
+Zuverl�ssigkeit bekannt sind oder gr�ndlich getestet
+wurden wie das Dalban Micronics
+Kommunikationssystem oder das neue OMNEX-
+Zielerfassungssystem.
+
+   Die Prim�rkonfiguration verf�gt �ber zwei schwere
+Impulslaser und zwei zus�tzliche W�rmetauscher.
+Mit dieser Konfiguration erzielen selbst
+unerfahrenePiloten auf naher Distanz hohe
+Trefferquoten. Die hohe W�rmetauscheranzahl
+erm�glicht eine hohe Feuerrate selbst bei
+kontinuierlicher Bewegung.
+
+   Weitere Konfigurationen sind zur Zeit nicht
+bekannt.
+
+40                                                    TerraPost 12
+
+
+Technische Daten:                         Spielwerte:                  Tonnen:
+                                                                        5,5
+Typ: SC-O Suncobra                        Techlevel: 2                  15,5
+Einsatzgebiet: Omnimech                   Interne Struktur:
+Gewicht: 55t                              Reaktor: 275                  0
+Erstes Baujahr:3063                       BP Gehen: 5                   3
+Chassis: Crucis OM                        BP Laufen: 8                  3
+Reaktor: CoreTek 275                      BP Springen: 0                11,5
+Man�vergeschwindigkeit: 54km/h            W�rmetauscher:10 Doppelte
+H�chstgeschwindigkeit: 86km/h             Gyroskop:
+Panzerung: Kallon Royalstar               Cockpit:
+Sprungd�sen: Keine                        Panzerwert: 184
+Sprungweite: 0m
+Bewaffnung: 16t Modulraum                           IS        PP
+Hersteller: vermutlich Kallon Industries
+Hauptherstellungsort: Nanking             Kopf: 3             9
+Kommunikationssystem: Dalban Micronics
+Zielerfassungssystem: OMNEX TTS           CT:       18        28
+
+                                          CT(R):              7
+
+                                          R/LT: 13            21
+
+                                          R/LT(R):            5
+
+                                          R/LA: 9             18
+
+                                          R/LL: 13            26
+
+                                          Gewicht und Raumverteilung:
+
+                                          Lokation fest eingebaut Freie Zeilen       Tonnen
+                                                                                       0,5
+                                          Kopf           -               1
+
+                                          CT             -               2
+
+                                          RT             -               12
+
+                                          LT            Case             11
+
+                                          RA             -               10
+
+                                          LA             -               10
+
+                                          RL             -               2
+
+                                          LL             -               2
+
+                                          SC-OP Prim�rkonfiguration:
+
+                                          Waffen und Ausr�stung Lokation     Zeilen  Tonnen
+                                                                                2       7
+                                          Schwerer Impulslaser RA+LA            3       1
+
+                                          W�rmetauscher           RT+LT
+
+TerraPost 12                                                                                 41
+
+
+                                                        Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte ofzieller           Der Jahresmitgliedsbeitrag betr�gt 48 DM zzgl. einer einmaligen Aufnahmegeb�hr
+                                   in H�he von 12 DM. Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende
+                                   eines Jahres automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung
+                                   bei uns eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige
+                                   Mitgliedsbeitrag bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als ofzieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031  Aktuelle Zeitschiene IS Zeitschiene Clan
+
+Schlie�e dich mit Freunden zu      � Davion             � Davion                                 � Wolf
+
+einer Einheit zusammen und         � Kurita             � Kurita                                 � Wolf-in-exile
+
+trage Gefechte gegen andere        � Steiner            � Steiner                                � Jade Falcon
+
+Chapter aus, oder versuche in den  � Marik              � Marik                                  � Ghost Bear
+
+Arenen von Solaris VII alleine     � Liao               � Liao                                   � Smoke Jaguar
+
+dein Gl�ck.                        � St. Yves Compact   � St. Yves Commonality                   Renegades
+
+Weiterhin kannst du Akademien      � ComStar            � ComStar                                � Diamond Shark
+
+besuchen, um dein Wissen und       � Wolf`s Dragoons    � Wolf`s Dragoons                        � Nova Cats
+
+deine        Fertigkeiten  zu      � Kell Hounds        � Kell Hounds                            ( Star League )
+
+verbessern.                        � Gray Death Legion  � Gray Death Legion                      � Snow Raven
+
+Egal f�r was du dich entscheidest  � andere S�ldnereinheit � andere S�ldnereinheit � Fire Mandrill
+
+- MechForce wants you!             � Banditen           � Rasalhague                             � Goliath Scorpion
+
+                                   � Peripherie         � Banditen                               � Hell Horses
+
+Die Mitgliedschaft enth�lt:                             � Peripherie                             � Coyote
+�Mitgliedsausweis
+�Hauszertikat                                           � Word Of Blake                          � Cloud Cobra
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-                                                                � Star Adder
+
+  schrift                                                                                        � Ice Hellion
+�Regelerl�uterungen
+�Spielhilfen & News                                                                              � Blood Spirit
+�die M�glichkeit, an Blood-
+                                                                                                 � Steel Viper
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-    Meine Hauptzeitschiene: __________________________________________
+
+  Cons                             Unterschrift:
+�10% Preisnachla� auf nicht
+                                   (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+  preisgebundene BT-Artikel
+                                               MechForce Germany e. V. - Steilshooper Str. 101 - 22305 Hamburg
+                                                     Website: www.mechforce.de - email: info@mechforce.de
+                                                       Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024
+
+
+    {|}~ �                                                                                                                                   ����� ����
+
+    ���������� ������ �����                                                                                                      Type: Suncobra SC-O
+                                                                                                                                 Mass: 55 tons
+
+                                                                 Left                   Right                                    Movement Points: Tech, Config. & Level:
+                                                             Torso REAR Torso
+    Status: VALIDATED                                                                                                            Walking: 5       Inner Sphere
+                                                                                                                                 Running: 8       Biped 'Mech
+    ����� �������                                                (5)         Center          (5)                                 Jumping: 0       Level 2 / 3062
+
+                                   Head                                      Torso
+
+                                                                 �           (7)        �
+
+                   Left              (9)     Right                           ��                                                  Weapons Inventory:  (hexes)
+
+               Torso                      Torso                  �           �          �                                        Qty Type         Loc Ht Dmg Min Sht Med Lng
+                   (21) � � � (21)
+       �                     ���                              �              ��                                                  1 Large Pulse Laser RA 10 9 - 3 7 10
+          �        � ��� �                                 �
+                   �                         �          ��             �     �       �                  Total Armor
+       ��                                                  �
+          �        ��                     ��            ��                                              Pts = 184                1 Large Pulse Laser LA 10 9 - 3 7 10
+                                                           �
+       ��           � ����� �                           ��             ��            �
+          �        �� � � ��                               �
+                   � ��� �                                                                   Left                  Right
+       ��          � � ����� � �                              �
+          �           � �� �                               �              �          � Torso Head Torso
+
+       �           � � ��� � �                                �                          �   (13) � � (13)                �
+          �                          �                     ���                           �                                �
+                         �                �                �                             �        ���                     �
+       �           � � ��� � �                                                           �                                �
+    ���                                                                                  �        �                   �   �
+                         �                �                                              �   �� � � ��                    �
+          �                                                                              �        � ��� �                 �
+                                                                                         �                                �
+                            ���                                                          �        � �� �                  �
+
+    Left Arm       �� � ��                         Right Arm                         Left         ���                     Right
+       (18)        ��                     ��           (18)                          Arm             �             �       Arm
+                                                                                     (9)          � �� �
+         Left Leg  ��                �    ��            �� ��                                        ���                    (9)
+            (26)                                          ����
+                   � ��� �                                                                              ��
+                                                Right Leg �� ��                                      ���
+                   ��                     ��                                                           ��                        Total Heat Sinks: 12 Double (24)
+                   � Center �                      (26)                                              ���
+                   � � Torso � �                                                                  �                �
+                   �                      �                                                       �� � � � � �                   ���������� ��
+                   � � (28) � �
+                   �                      �                                                          � Center �                  Auto Eject:            Weapon Heat:
+                   ��                     ��                                                                                                      Disabled (20)
+                   �                      �                                                       � Torso �                          Operational
+                   ��                     ��                                                      �� (18) � �
+                   �                      �
+                   ��                     ��                                            Left �                     � Right
+                   �                      �                                             Leg ��                     � � Leg
+                   ��                     ��                                            (13) �                                          ������� ����
+                                                                                                                    � (13)
+                   �                         �                   Damage                                                          Name: _____________________________________
+                                                                                                     �             �             Gunnery Skill: ________ Piloting Skill: ________
+
+                                                                 Transfer                         �                �                      Hits Taken 1 2 3 4 5 6
+                                                                                                                                 Consciousness # 3 5 7 10 11 Dead
+                                                                 Diagram             Internal Structure (91 Pts)
+
+               Left Arm                      �������� ��� ����� Right Arm
+
+    1, Shoulder                                                                      1, Shoulder
+
+           2,      Upper Arm Actuator                Head                                2,  Upper Arm Actuator                      ���� �����
+                   Lower Arm Actuator                                                        Lower Arm Actuator
+    1-3 4,3,       Hand Actuator                    1, Life Support               1-3 4,3,   Hand Actuator                       30 Shutdown
+                   Large Pulse Laser                2, Sensors                               Large Pulse Laser                   29
+           5,      Large Pulse Laser                3, Cockpit                           5,  Large Pulse Laser                   28 Ammo Explosion, avoid on 8+
+           6,                                                                            6,                                      27
+                                                                                                                                 26 Shutdown, avoid on 10+
+           1,      Roll Again                       4, Roll Again                        1,  Roll Again                          25 -5 Movement Points
+           2,      Roll Again                       5, Sensors                           2,  Roll Again                          24 +4 Modifier to Fire
+                   Roll Again                       6, Life Support                          Roll Again                          23 Ammo Explosion, avoid on 6+
+    4-6 4,3,       Roll Again                                                     4-6 4,3,   Roll Again                          22 Shutdown, avoid on 8+
+                   Roll Again                        Center Torso                            Roll Again                          21
+           5,      Roll Again                                                            5,  Roll Again                          20 -4 Movement Points
+           6,                                       1, Fusion Engine                     6,                                      19 Ammo Explosion, avoid on 4+
+                                                                                                                                 18 Shutdown, avoid on 6+
+     Left Torso                                     2,  Fusion Engine                 Right Torso                                17 +3 Modifier to Fire
+                                                        Fusion Engine                                                            16
+    1, CASE                                  1-3 4,3,   Gyro                         1, Double Heat Sink                         15 -3 Movement Points
+                                                                                                                                 14 Shutdown, avoid on 4+
+    2, Roll Again                                   5, Gyro                          2, Double Heat Sink                         13 +2 Modifier to Fire
+                                                                                                                                 12
+    1-3 4,3,       Roll Again                       6,  Gyro                      1-3 4,3,   Double Heat Sink                    11
+                   Roll Again                                                                Roll Again                          10 -2 Movement Points
+           5,      Roll Again                       1,  Gyro                             5,  Roll Again                          9
+           6,      Roll Again                       2,  Fusion Engine                    6,  Roll Again                          8 +1 Modifier to Fire
+                                                        Fusion Engine                                                            7
+           1,      Roll Again                4-6 4,3,   Fusion Engine                    1,  Roll Again                          6
+                                                                                                                                 5 -1 Movement Points
+    2, Roll Again                                   5, Roll Again                    2, Roll Again                               4
+                                                                                                                                 3
+    4-6 4, Roll Again 3, Roll Again                 6, Roll Again                 4-6 4, Roll Again 3, Roll Again
+                                                                                                                                 12 �
+    5, Roll Again                                   Engine Hits � � �                5, Roll Again
+    6, Roll Again                                      Gyro Hits � �                 6, Roll Again                               0
+
+               Left Leg                             Sensor Hits � �                          Right Leg
+
+    1, Hip                                          Life Support �                   1, Hip
+
+    2, Upper Leg Actuator                       Battle Value: 1.053                  2, Upper Leg Actuator
+    3, Lower Leg Actuator                                                            3, Lower Leg Actuator
+
+    4, Foot Actuator                          Weapon Value: 946 / 946                4, Foot Actuator
+
+    5, Roll Again                               Cost, C-Bills: 4.729.256             5, Roll Again
+    6, Roll Again                                                                    6, Roll Again
+
+             Printed by ���������� ��� V5.03. Copyright 2001 WizKids, LLC. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, LLC.
+
+42                                                                                                                                                                        TerraPost 12

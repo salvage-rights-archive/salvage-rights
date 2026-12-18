@@ -1,0 +1,1146 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/BattleTech%20-%203050%20Record%20Sheets%20Vehicles.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_battletech_3050_record_sheets_vehicles_pdf_20261218.pdf
+TITLE: BattleTech - 3050 Record Sheets Vehicles.pdf
+
+{|}~ �                                                                                                                Total Armor Pts = 240
+                                                                                                                            (Standard)
+������� ������� ������ �����
+
+                                                                                                                                Front Armor (60)
+
+Type: Fury                                      # Type  Weapons Inventory                                          �����������
+                                                                       Loc Dmg Min S M L
+Config: Tracked               Tons: 80                                                                                ����������
+Technology Base:
+                                                1 Gauss Rifle  T 15 2 7 15 22                                          ���������
+ Inner Sphere                                                                                                      � ��������� �
+ 3050 Level 2-FA          Cruising       Flank
+Crew:                       MP:          MP:                                                                       � � � � � � � � � � � � � � � � � � � ��
+
+                          4              6                                                                      � �� � � � � � � �� �
+
+                                                                                                                � � � � � � � � � � � � � � � � � � � � � �
+                                                                                                                � � � � �                         � � � � �
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (40)  � ��                                   �� �                   Right Side Armor (40)
+
+Cost, C-Bills: 4,183,500                                                                                        � � � � �                         � � � � �
+                                                                                                                           � �                    � �
+BV: 692           WV: 593 / 593                                                                                 � ��            � � � � � � � �        �� �
+
+                                                                                                                                � � � � � � � �
+
+Ammo Type           Ammo                                                                                        � � � � � � � TurretArmor(60) � � � � �������� � � � � � � �
+Gauss Rifle     Rounds                                                                                                � �������� �
+                                                                                                                � � � � �������� � � � �
+                    16                                                                                                � �������� �
+
+                                                                                                                ��              ��������               ��
+                                                                                                                      � � � �������� � � �
+                                                                                                                ��              ��������               ��
+                                                               Body Inventory                                   � � � �         ����              � � � �
+                                                320 Pitban Fusion Engine                                           �                                   �
+                                                6 Crew Members                                                  �     � � � � � � � � � � � � � � � �        �
+             Critical Damage                    0.75T Cargo Bay Capacity
+                                                                                                                      ����������
+Drive Damaged             Engine Hit
+                                                                                                                ���������������
+
+Track Destroyed           Turret Locked                                                                         ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                        Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                                Total Armor Pts = 240
+                                                                                                                            (Standard)
+������� ������� ������ �����
+
+                                                                                                                                Front Armor (60)
+
+Type: Fury                                      # Type  Weapons Inventory                                          �����������
+                                                                       Loc Dmg Min S M L
+Config: Tracked               Tons: 80                                                                                ����������
+Technology Base:
+                                                1 Gauss Rifle  T 15 2 7 15 22                                          ���������
+ Inner Sphere                                                                                                      � ��������� �
+ 3050 Level 2-FA          Cruising       Flank
+Crew:                       MP:          MP:                                                                       � � � � � � � � � � � � � � � � � � � ��
+
+                          4              6                                                                      � �� � � � � � � �� �
+
+                                                                                                                � � � � � � � � � � � � � � � � � � � � � �
+                                                                                                                � � � � �                         � � � � �
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (40)  � ��                                   �� �                   Right Side Armor (40)
+
+Cost, C-Bills: 4,183,500                                                                                        � � � � �                         � � � � �
+                                                                                                                           � �                    � �
+BV: 692           WV: 593 / 593                                                                                 � ��            � � � � � � � �        �� �
+
+                                                                                                                                � � � � � � � �
+
+                    Ammo                                                                                        � � � � � TurretArmor(60) � � � � �
+                Rounds                                                                                          � � � � �������� � � � �
+Ammo Type                                                                                                             � �������� �
+Gauss Rifle         16                                                                                          � � � � �������� � � � �
+                                                                                                                      � �������� �
+                                                                                                                ��              ��������               ��
+                                                                                                                      � � � �������� � � �
+                                                                                                                ��              ��������               ��
+                                                               Body Inventory                                   � � � �         ����              � � � �
+                                                320 Pitban Fusion Engine                                           �                                   �
+                                                6 Crew Members                                                  �     � � � � � � � � � � � � � � � �        �
+             Critical Damage                    0.75T Cargo Bay Capacity
+                                                                                                                      ����������
+Drive Damaged             Engine Hit
+                                                                                                                ���������������
+
+Track Destroyed           Turret Locked                                                                         ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                        Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                             Total Armor Pts = 125
+                                                                                                                      (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                      Front Armor (29)
+
+Type: Zephyr                                  # Type   Weapons Inventory                                          �������
+                                                                      Loc Dmg Min S M L
+Config: Hovercraft           Tons: 40
+Technology Base:                              3 Medium Laser        T 5 - 369                                     �������
+
+ Inner Sphere             Cruising Flank      1 SRM 6               F 2/hit - 3 6 9                            ��������
+ 3050 Level 2-FA
+Crew:                     MP:            MP:                                                                   � ����� �
+
+                          9              14   1 Small Laser         R 3 - 123                                  �� � � � � ��
+
+                                              1 TAG                 T - - 5 9 15                               � � � � � � � � � � � �
+
+                                                                                                               �                          �       Right Side Armor (24)
+                                                                                         Left Side Armor (24)  � � � �                   � � � �
+Gunnery Skill:      Driving Skill:
+
+Cost, C-Bills: 2,323,050                                                                                       ��                         ��
+
+BV: 640             WV: 502 / 502                                                                              � � � � � � � � � � � � � � � �
+
+                    Ammo                                                                                       � � TurretArmor(29) � �
+                Rounds
+Ammo Type                                                                                                      � � � � � � � � � � � � � �
+SRM 6               30                                                                                                  ������
+                                                                                                               ��                         ��
+                                                                                                                        ������
+                                                             Body Inventory                                    � � � � � � � � � � � � � �
+
+                                              185 GM Fusion Engine                                             ��       �����             ��
+
+           Critical Damage                    3 Crew Members                                                   � � � � � � � � � �
+
+Airskirt Damaged          Engine Hit          1 Guardian ECM        B 0 - --6                                      ��������
+
+Lift Fan Destroyed        Turret Locked       0.25T Cargo                                                      �����������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                Rear Armor (19)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                             Total Armor Pts = 125
+                                                                                                                      (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                      Front Armor (29)
+
+Type: Zephyr                                  # Type   Weapons Inventory                                          �������
+                                                                      Loc Dmg Min S M L
+Config: Hovercraft           Tons: 40
+Technology Base:                              3 Medium Laser        T 5 - 369                                     �������
+
+ Inner Sphere             Cruising Flank      1 SRM 6               F 2/hit - 3 6 9                            ��������
+ 3050 Level 2-FA
+Crew:                     MP:            MP:                                                                   � ����� �
+
+                          9              14   1 Small Laser         R 3 - 123                                  �� � � � � ��
+
+                                              1 TAG                 T - - 5 9 15                               � � � � � � � � � � � �
+
+                                                                                                               �                          �       Right Side Armor (24)
+                                                                                         Left Side Armor (24)  � � � �                   � � � �
+Gunnery Skill:      Driving Skill:
+
+Cost, C-Bills: 2,323,050                                                                                       ��                         ��
+
+BV: 640             WV: 502 / 502                                                                              � � � � � � � � � � � � � � � �
+
+                    Ammo                                                                                       � � TurretArmor(29) � �
+                Rounds
+Ammo Type                                                                                                      � � � � � � � � � � � � � �
+SRM 6               30                                                                                                  ������
+                                                                                                               ��                         ��
+                                                                                                                        ������
+                                                             Body Inventory                                    � � � � � � � � � � � � � �
+
+                                              185 GM Fusion Engine                                             ��       �����             ��
+
+           Critical Damage                    3 Crew Members                                                   � � � � � � � � � �
+
+Airskirt Damaged          Engine Hit          1 Guardian ECM        B 0 - --6                                      ��������
+
+Lift Fan Destroyed        Turret Locked       0.25T Cargo                                                      �����������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                Rear Armor (19)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                                Total Armor Pts = 134
+                                                                                                                         (Ferro-Fibrous)
+ ������� ������� ������ �����
+                                                                                                                         Front Armor (30)
+
+Type: Thor                                      # Type  Weapons Inventory                                          �������
+                                                                       Loc Dmg Min S M L
+Config: Wheeled               Tons: 55
+Technology Base:                                1 Thumper Artillery  F 5/2 - - - -                                 �������
+
+ Inner Sphere              Cruising      Flank  2 Medium Laser       T 5 - 369                                     ��������
+ 3050 Level 2-FA             MP:         MP:
+Crew:                                                                                                              � ����� �
+
+                           5             8                                                                         � ������� �
+
+                                                                                                                �     � � � � � � � � � � � �     �
+
+                                                                                                                �  �                           �  �
+
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (25)  ��                             ��    Right Side Armor (25)
+
+Cost, C-Bills: 1,906,125                                                                                        � � � �                   � � � �
+
+BV: 325           WV: 342 / 342                                                                                 � � � � � � � � � � � � � �
+                                                                                                                         � � � � � �
+                                                                                                                � � � � TurretArmor(30) � � � �
+                     Ammo                                                                                       ��                             ��
+Ammo Type Rounds                                                                                                         ������
+                                                                                                                    � � � � � � � � � �
+Thumper Artillery 40                                                                                            �                                 �
+                                                                                                                � � � � � � � � � � � � � �
+                                                                                                                ��                             ��
+                                                                                                                         ������
+
+                                                               Body Inventory                                   � � � � � � � � � � � � � �
+                                                 255 Strand Fusion Engine
+                                                4 Crew Members                                                  �     � � � � � � � � � � � �     �
+                                                1 CASE System
+         Critical Damage                                                                                            ����������
+
+Wheel Damaged             Engine Hit
+
+Axle Destroyed            Turret Locked                                                                         ��������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (24)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                                Total Armor Pts = 134
+                                                                                                                         (Ferro-Fibrous)
+ ������� ������� ������ �����
+                                                                                                                         Front Armor (30)
+
+Type: Thor                                      # Type  Weapons Inventory                                          �������
+                                                                       Loc Dmg Min S M L
+Config: Wheeled               Tons: 55
+Technology Base:                                1 Thumper Artillery  F 5/2 - - - -                                 �������
+
+ Inner Sphere              Cruising      Flank  2 Medium Laser       T 5 - 369                                     ��������
+ 3050 Level 2-FA             MP:         MP:
+Crew:                                                                                                              � ����� �
+
+                           5             8                                                                         � ������� �
+
+                                                                                                                �     � � � � � � � � � � � �     �
+
+                                                                                                                �  �                           �  �
+
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (25)  ��                             ��    Right Side Armor (25)
+
+Cost, C-Bills: 1,906,125                                                                                        � � � �                   � � � �
+
+BV: 325           WV: 342 / 342                                                                                 � � � � � � � � � � � � � �
+                                                                                                                         � � � � � �
+                                                                                                                � � � � TurretArmor(30) � � � �
+                     Ammo                                                                                       ��                             ��
+Ammo Type Rounds                                                                                                         ������
+                                                                                                                    � � � � � � � � � �
+Thumper Artillery 40                                                                                            �                                 �
+                                                                                                                � � � � � � � � � � � � � �
+                                                                                                                ��                             ��
+                                                                                                                         ������
+
+                                                               Body Inventory                                   � � � � � � � � � � � � � �
+                                                 255 Strand Fusion Engine
+                                                4 Crew Members                                                  �     � � � � � � � � � � � �     �
+                                                1 CASE System
+         Critical Damage                                                                                            ����������
+
+Wheel Damaged             Engine Hit
+
+Axle Destroyed            Turret Locked                                                                         ��������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (24)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                          Total Armor Pts = 18
+                                                                                                                   (Ferro-Fibrous)
+ ������� ������� ������ �����
+                                                                                                                   Front Armor (6)
+
+Type: Rotunda                Tons: 20        # Type   Weapons Inventory                                         �              �         �
+                                                                     Loc Dmg Min S M L
+Config: Wheeled
+Technology Base:                             1 Large Laser  F 8 - 5 10 15
+
+ Inner Sphere             Cruising Flank     1 SRM 2        F 2/hit - 3 6 9
+ 3050 Level 2
+Crew:                     MP:           MP:                                                                              �     �     �
+
+                          9             14                                                                   � � �                       � � �
+
+Gunnery Skill:          Driving Skill:                                                  Left Side Armor (4)                                        Right Side Armor (4)
+
+Cost, C-Bills: 440,367                                                                                        �                                �
+                                                                                                                    � �                  � �
+BV: 341           WV: 46 / 46
+                                                                                                             �                                  �
+                    Ammo
+Ammo Type       Rounds
+SRM 2
+                    50
+
+                                                                                                             � � �                       � � �
+
+           Critical Damage                                 Body Inventory                                       � �                      � �
+                                             160 LTV Fusion Engine
+Wheel Damaged           Engine Hit           2 Crew Members                                                  �              �     �           �
+
+Axle Destroyed
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (4)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                          Total Armor Pts = 18
+                                                                                                                   (Ferro-Fibrous)
+ ������� ������� ������ �����
+                                                                                                                   Front Armor (6)
+
+Type: Rotunda                Tons: 20        # Type   Weapons Inventory                                         �              �         �
+                                                                     Loc Dmg Min S M L
+Config: Wheeled
+Technology Base:                             1 Large Laser  F 8 - 5 10 15
+
+ Inner Sphere             Cruising Flank     1 SRM 2        F 2/hit - 3 6 9
+ 3050 Level 2
+Crew:                     MP:           MP:                                                                              �     �     �
+
+                          9             14                                                                   � � �                       � � �
+
+Gunnery Skill:          Driving Skill:                                                  Left Side Armor (4)                                        Right Side Armor (4)
+
+Cost, C-Bills: 440,367                                                                                        �                                �
+                                                                                                                    � �                  � �
+BV: 341           WV: 46 / 46
+                                                                                                             �                                  �
+                    Ammo
+Ammo Type       Rounds
+SRM 2
+                    50
+
+                                                                                                             � � �                       � � �
+
+           Critical Damage                                 Body Inventory                                       � �                      � �
+                                             160 LTV Fusion Engine
+Wheel Damaged           Engine Hit           2 Crew Members                                                  �              �     �           �
+
+Axle Destroyed
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (4)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                          Total Armor Pts = 27
+                                                                                                                   (Ferro-Fibrous)
+          ֮ԮϮ̮ ������ �����
+                                                                                                                  Front Armor (10)
+                                                      Weapons Inventory
+Type: Ripper              Tons: 10            # Type                 Loc Dmg Min S M L                           ���
+                                                                                                                ���
+Config: V.T.O.L.                              2 Medium Laser  F 5 - 369
+Technology Base:                                                                                                ����
+                        Cruising Flank
+ Inner Sphere
+ 3050 Level 2           MP:              MP:                                            Left Side Armor (5)     �       �                        Right Side Armor (5)
+Crew:
+                        12 18                                                                                   � � � �
+
+                                                                                                                �       �
+
+                                                                                                             �     � �                        �
+
+Gunnery Skill:          Piloting Skill:                                                                         �       �
+
+Cost, C-Bills: 282,222                                                                                          � � � � � �
+
+BV: 518           WV: 50 / 50
+
+                  Ammo
+
+         Critical Damage                                  Fuselage Inventory                                                         � �
+                                              70 Omni Fusion Engine
+Rotor Damaged           Engine Hit            1 Crew Members                                                                     �
+                                              1.00T Infantry                                                                     �
+Rotor Destroyed                                                                                                                  �
+                                                                                                                                 �
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                         �
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+                                                                                                                       Rear Armor (5)
+                                                                                                                Rotor Type: Main/Tail Rotors
+
+{|}~ �                                                                                                          Total Armor Pts = 27
+                                                                                                                   (Ferro-Fibrous)
+          ֮ԮϮ̮ ������ �����
+                                                                                                                  Front Armor (10)
+                                                      Weapons Inventory
+Type: Ripper              Tons: 10            # Type                 Loc Dmg Min S M L                           ���
+                                                                                                                ���
+Config: V.T.O.L.                              2 Medium Laser  F 5 - 369
+Technology Base:                                                                                                ����
+                        Cruising Flank
+ Inner Sphere
+ 3050 Level 2           MP:              MP:                                            Left Side Armor (5)     �       �                        Right Side Armor (5)
+Crew:
+                        12 18                                                                                   � � � �
+
+                                                                                                                �       �
+
+                                                                                                             �     � �                        �
+
+Gunnery Skill:          Piloting Skill:                                                                         �       �
+
+Cost, C-Bills: 282,222                                                                                          � � � � � �
+
+BV: 518           WV: 50 / 50
+
+                  Ammo
+
+         Critical Damage                                  Fuselage Inventory                                                         � �
+                                              70 Omni Fusion Engine
+Rotor Damaged           Engine Hit            1 Crew Members                                                                     �
+                                              1.00T Infantry                                                                     �
+Rotor Destroyed                                                                                                                  �
+                                                                                                                                 �
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                         �
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+                                                                                                                       Rear Armor (5)
+                                                                                                                Rotor Type: Main/Tail Rotors
+
+
+{|}~ �                                                                                                                     Total Armor Pts = 272
+                                                                                                                                 (Standard)
+������� ������� ������ �����
+
+                                                                                                                                 Front Armor (64)
+
+Type: Rhino                                     # Type    Weapons Inventory                                          �����������
+                                                                         Loc Dmg Min S M L
+Config: Tracked              Tons: 80                                                                                   �����������
+Technology Base:
+                                                2 LRM 20        T 1/hit 6 7 14 21                                    � � � � � � � � � � � � � � � � � � � � �
+ Inner Sphere
+ 3050 Level 1-FA          Cruising       Flank  2 Medium Laser  T 5 - 369                                            � � � � � � � � � � � �
+Crew:                       MP:          MP:                                                                         �� � � � � � � � � � � � �
+
+                          3              5      1 LRM 10        F 1/hit 6 7 14 21                                 �� ��������� ��
+
+                                                                                                                  � � � � � � � � � � � � � � � � � � � � � �
+                                                                                                                  � � � �                                   � � ��
+Gunnery Skill:    Driving Skill:                                                            Left Side Armor (54)  � � � � � � �                    � � � � �        Right Side Armor (54)
+                                                                                                                                                       ���
+Cost, C-Bills: 4,285,800                                                                                          � � � � � �                      � � � � �
+
+BV: 904           WV: 1,345 / 1,345                                                                               � � � � �      � � � � � � � �   � � � � �
+                                                                                                                          �      � � � � � � � �      �
+                                                                                                                  �� � � � � � TurretArmor(60) � � � � � � �
+                    Ammo                                                                                          � � � � �������� � � � �
+Ammo Type       Rounds                                                                                               �           ��������                   �
+LRM 20                                                                                                            � � �������� � �
+LRM 10              18                                                                                            � � � � � �������� � � � � �
+                    12                                                                                            ��             ��������                   ��
+                                                                                                                        � � � �������� � � �
+                                                                                                                  � � � �������� � � �
+                                                               Body Inventory                                     � � � �        ����              � � � �
+                                                240 Pitban Fusion Engine                                          ���                                       ���
+                                                6 Crew Members                                                    �        � � � � � � � � � � � � � � � �      �
+           Critical Damage                      0.25T Cargo Bay Capacity
+                                                                                                                        ����������
+Drive Damaged             Engine Hit
+                                                                                                                  ���������������
+
+Track Destroyed           Turret Locked                                                                           ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                         Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                                     Total Armor Pts = 272
+                                                                                                                                 (Standard)
+������� ������� ������ �����
+
+                                                                                                                                 Front Armor (64)
+
+Type: Rhino                                     # Type    Weapons Inventory                                          �����������
+                                                                         Loc Dmg Min S M L
+Config: Tracked              Tons: 80                                                                                   �����������
+Technology Base:
+                                                2 LRM 20        T 1/hit 6 7 14 21                                    � � � � � � � � � � � � � � � � � � � � �
+ Inner Sphere
+ 3050 Level 1-FA          Cruising       Flank  2 Medium Laser  T 5 - 369                                            � � � � � � � � � � � �
+Crew:                       MP:          MP:                                                                         �� � � � � � � � � � � � �
+
+                          3              5      1 LRM 10        F 1/hit 6 7 14 21                                 �� ��������� ��
+
+                                                                                                                  � � � � � � � � � � � � � � � � � � � � � �
+                                                                                                                  � � � �                                   � � ��
+Gunnery Skill:    Driving Skill:                                                            Left Side Armor (54)  � � � � � � �                    � � � � �        Right Side Armor (54)
+                                                                                                                                                       ���
+Cost, C-Bills: 4,285,800                                                                                          � � � � � �                      � � � � �
+
+BV: 904           WV: 1,345 / 1,345                                                                               � � � � �      � � � � � � � �   � � � � �
+                                                                                                                          �      � � � � � � � �      �
+                                                                                                                  �� � � � � � TurretArmor(60) � � � � � � �
+                    Ammo                                                                                          � � � � �������� � � � �
+Ammo Type       Rounds                                                                                               �           ��������                   �
+LRM 20                                                                                                            � � �������� � �
+LRM 10              18                                                                                            � � � � � �������� � � � � �
+                    12                                                                                            ��             ��������                   ��
+                                                                                                                        � � � �������� � � �
+                                                                                                                  � � � �������� � � �
+                                                               Body Inventory                                     � � � �        ����              � � � �
+                                                240 Pitban Fusion Engine                                          ���                                       ���
+                                                6 Crew Members                                                    �        � � � � � � � � � � � � � � � �      �
+           Critical Damage                      0.25T Cargo Bay Capacity
+                                                                                                                        ����������
+Drive Damaged             Engine Hit
+                                                                                                                  ���������������
+
+Track Destroyed           Turret Locked                                                                           ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                         Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                                Total Armor Pts = 192
+                                                                                                                            (Standard)
+������� ������� ������ �����
+                                                                                                                         Front Armor (50)
+
+Type: Puma PMA-005                                        Weapons Inventory                                          ����������
+                                                                         Loc Dmg Min S M L
+Config: Tracked              Tons: 95           # Type                                                               ����������
+Technology Base:
+                                                1 LRM 20            RS 1/hit 6 7 14 21                               ���������
+ Inner Sphere
+ 3050 Level 1-FA          Cruising       Flank  1 LRM 20            LS 1/hit 6 7 14 21                               � �������� �
+                            MP:          MP:                                                                         � � � � � � � � � ��
+Crew:
+                          3              5      1 PPC               T 10 3 6 12 18                                   � � ������ � �
+
+                                                2 Medium Laser      F 5 - 369                                     � � � �� �� �� �� �� �� �� �� �� � � �
+
+                                                1 SRM 4             F 2/hit - 3 6 9         Left Side Armor (34)  �� � � � �                       � � �� � �  Right Side Armor (34)
+
+Gunnery Skill:       Driving Skill:             1 Flamer (Vehicle)  R 2 - 123                                     � � � �                          � � � �
+
+Cost, C-Bills: 5,911,912                        1 Small Laser       R 3 - 123                                     �� � � �                         � � � � �
+
+BV: 943              WV: 1,305 / 1,305                                                                            � � � �     � � � � � � � � � �  � � � �
+                                                                                                                              � � � � � � � � � �
+                                                                                                                  � � � � TurretArmor(50) � � � �
+                 Ammo                                                                                             � � � � ������� � � � �
+
+Ammo Type Rounds                                                                                                  � � � � ������� � � � �
+                                                                                                                              �������
+LRM 20           12                                                                                               �                                     �
+                                                                                                                  � � � � ������� � � � �
+SRM 4            25                                                                                                  � ������� �
+                                                                                                                  �   � � ������� � �                   �
+Flamer (Vehicle) 20                                                                                               � � ������� � �
+
+                                                                                                                  ��  � �     �                    � �  ��
+
+                                                              Body Inventory                                      �   � �� �� �� �� �� �� �� �� �� �    �
+                                                285 Pitban Fusion Engine
+         Critical Damage                        7 Crew Members                                                        ����������
+
+Drive Damaged             Engine Hit
+
+Track Destroyed           Turret Locked                                                                           ��������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                      Rear Armor (24)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                                Total Armor Pts = 192
+                                                                                                                            (Standard)
+������� ������� ������ �����
+                                                                                                                         Front Armor (50)
+
+Type: Puma PMA-005                                        Weapons Inventory                                          ����������
+                                                                         Loc Dmg Min S M L
+Config: Tracked              Tons: 95           # Type                                                               ����������
+Technology Base:
+                                                1 LRM 20            RS 1/hit 6 7 14 21                               ���������
+ Inner Sphere
+ 3050 Level 1-FA          Cruising       Flank  1 LRM 20            LS 1/hit 6 7 14 21                               � �������� �
+                            MP:          MP:                                                                         � � � � � � � � � ��
+Crew:
+                          3              5      1 PPC               T 10 3 6 12 18                                   � � ������ � �
+
+                                                2 Medium Laser      F 5 - 369                                     � � � �� �� �� �� �� �� �� �� �� � � �
+
+                                                1 SRM 4             F 2/hit - 3 6 9         Left Side Armor (34)  �� � � � �                       � � �� � �  Right Side Armor (34)
+
+Gunnery Skill:       Driving Skill:             1 Flamer (Vehicle)  R 2 - 123                                     � � � �                          � � � �
+
+Cost, C-Bills: 5,911,912                        1 Small Laser       R 3 - 123                                     �� � � �                         � � � � �
+
+BV: 943              WV: 1,305 / 1,305                                                                            � � � �     � � � � � � � � � �  � � � �
+                                                                                                                              � � � � � � � � � �
+                                                                                                                  � � � � TurretArmor(50) � � � �
+                 Ammo                                                                                             � � � � ������� � � � �
+
+Ammo Type Rounds                                                                                                  � � � � ������� � � � �
+                                                                                                                              �������
+LRM 20           12                                                                                               �                                     �
+                                                                                                                  � � � � ������� � � � �
+SRM 4            25                                                                                                  � ������� �
+                                                                                                                  �   � � ������� � �                   �
+Flamer (Vehicle) 20                                                                                               � � ������� � �
+
+                                                                                                                  ��  � �     �                    � �  ��
+
+                                                              Body Inventory                                      �   � �� �� �� �� �� �� �� �� �� �    �
+                                                285 Pitban Fusion Engine
+         Critical Damage                        7 Crew Members                                                        ����������
+
+Drive Damaged             Engine Hit
+
+Track Destroyed           Turret Locked                                                                           ��������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                      Rear Armor (24)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                              Total Armor Pts = 32
+                                                                                                                         (Standard)
+          ֮ԮϮ̮ ������ �����
+                                                                                                                      Front Armor (10)
+                                                   Weapons Inventory
+Type: Nightshade          Tons: 25         # Type                 Loc Dmg Min S M L                                     ���
+                                                                                                                       ���
+Config: V.T.O.L.                           1 Medium Laser            F 5 - 369
+Technology Base:
+                          Cruising Flank                                                                               ����
+ Inner Sphere
+ 3050 Level 2             MP:         MP:                                              Left Side Armor (6)          �  � � � �  �                         Right Side Armor (6)
+Crew:
+                          14 21                                                                                     � � � � � � � �
+
+                                                                                                            �  � �     � �                        � �  �
+
+Gunnery Skill:    Piloting Skill:                                                                                   � � � � � �
+
+Cost, C-Bills: 1,375,000                                                                                            � � � � � �
+
+BV: 355           WV: 34 / 34                                                                                                         � � � �
+
+                 Ammo                                                                                                                    � �
+                                                                                                                                         � �
+                                                   Fuselage Inventory                                                                    � �
+
+                                           210 GM Fusion Engine                                                                      �
+                                                                                                                                     �
+         Critical Damage                   2 Crew Members                                                                            �
+                                                                                                                                     �
+Rotor Damaged             Engine Hit       1 Guardian ECM            B 0 - --6                                                       �
+                                                                                                                                     �
+Rotor Destroyed                            0.50T Cargo Bay Capacity                                                                  �
+                                                                                                                                     �
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.                                      Rear Armor (8)
+                                                                                                                    Rotor Type: Main/Tail Rotors
+
+{|}~ �                                                                                                              Total Armor Pts = 32
+                                                                                                                         (Standard)
+          ֮ԮϮ̮ ������ �����
+                                                                                                                      Front Armor (10)
+                                                   Weapons Inventory
+Type: Nightshade          Tons: 25         # Type                 Loc Dmg Min S M L                                     ���
+                                                                                                                       ���
+Config: V.T.O.L.                           1 Medium Laser            F 5 - 369
+Technology Base:
+                          Cruising Flank                                                                               ����
+ Inner Sphere
+ 3050 Level 2             MP:         MP:                                              Left Side Armor (6)          �  � � � �  �                         Right Side Armor (6)
+Crew:
+                          14 21                                                                                     � � � � � � � �
+
+                                                                                                            �  � �     � �                        � �  �
+
+Gunnery Skill:    Piloting Skill:                                                                                   � � � � � �
+
+Cost, C-Bills: 1,375,000                                                                                            � � � � � �
+
+BV: 355           WV: 34 / 34                                                                                                         � � � �
+
+                 Ammo                                                                                                                    � �
+                                                                                                                                         � �
+                                                   Fuselage Inventory                                                                    � �
+
+                                           210 GM Fusion Engine                                                                      �
+                                                                                                                                     �
+         Critical Damage                   2 Crew Members                                                                            �
+                                                                                                                                     �
+Rotor Damaged             Engine Hit       1 Guardian ECM            B 0 - --6                                                       �
+                                                                                                                                     �
+Rotor Destroyed                            0.50T Cargo Bay Capacity                                                                  �
+                                                                                                                                     �
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.                                      Rear Armor (8)
+                                                                                                                    Rotor Type: Main/Tail Rotors
+
+
+{|}~ �                                                                                                          Total Armor Pts = 134
+                                                                                                                   (Ferro-Fibrous)
+������� ������� ������ �����
+                                                                                                                   Front Armor (54)
+
+Type: Marksman                Tons: 65          # Type  Weapons Inventory                                        �����������
+                                                                       Loc Dmg Min S M L                           ����������
+Config: Tracked                                                                                                      ���������
+Technology Base:                                1 Sniper Artillery  F 10/5 - - - -
+                                                                                                                 � ��������� �
+ Inner Sphere              Cruising      Flank  1 Large Laser       T 8 - 5 10 15                               � �������� �
+ 3050 Level 2-FA             MP:         MP:                                                                    � � � � � � � � � � � � � � � � � � � � � � � � �
+Crew:
+                           4             6
+
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (20)  � � � �                       � � � �              Right Side Armor (20)
+
+Cost, C-Bills: 2,951,300                                                                                         � � � �                      � � � �
+                                                                                                                �                                        �
+BV: 392           WV: 415 / 415                                                                                                � � � � � �
+                                                                                                                      � � �  � � � � � � � �  � � �
+                                                                                                                �                                        �
+
+                     Ammo                                                                                       � � � � TurretArmor(20) � � � �
+Ammo Type Rounds
+                                                                                                                � � � � � � � � � � � � �
+Sniper Artillery 20                                                                                                              �����
+
+                                                                                                                � � � � � � � � � � � � �
+
+                                                                                                                � � � � � � � � � � � � �
+
+         Critical Damage                                      Body Inventory                                    � � � � � � � � � � � � � � � �
+                                                260 Magna Fusion Engine
+Drive Damaged             Engine Hit            5 Crew Members                                                  ��������
+
+Track Destroyed           Turret Locked                                                                         ������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                     Rear Armor (20)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                          Total Armor Pts = 134
+                                                                                                                   (Ferro-Fibrous)
+������� ������� ������ �����
+                                                                                                                   Front Armor (54)
+
+Type: Marksman                Tons: 65          # Type  Weapons Inventory                                        �����������
+                                                                       Loc Dmg Min S M L                           ����������
+Config: Tracked                                                                                                      ���������
+Technology Base:                                1 Sniper Artillery  F 10/5 - - - -
+                                                                                                                 � ��������� �
+ Inner Sphere              Cruising      Flank  1 Large Laser       T 8 - 5 10 15                               � �������� �
+ 3050 Level 2-FA             MP:         MP:                                                                    � � � � � � � � � � � � � � � � � � � � � � � � �
+Crew:
+                           4             6
+
+Gunnery Skill:    Driving Skill:                                                          Left Side Armor (20)  � � � �                       � � � �              Right Side Armor (20)
+
+Cost, C-Bills: 2,951,300                                                                                         � � � �                      � � � �
+                                                                                                                �                                        �
+BV: 392           WV: 415 / 415                                                                                                � � � � � �
+                                                                                                                      � � �  � � � � � � � �  � � �
+                                                                                                                �                                        �
+
+                     Ammo                                                                                       � � � � TurretArmor(20) � � � �
+Ammo Type Rounds
+                                                                                                                � � � � � � � � � � � � �
+Sniper Artillery 20                                                                                                              �����
+
+                                                                                                                � � � � � � � � � � � � �
+
+                                                                                                                � � � � � � � � � � � � �
+
+         Critical Damage                                      Body Inventory                                    � � � � � � � � � � � � � � � �
+                                                260 Magna Fusion Engine
+Drive Damaged             Engine Hit            5 Crew Members                                                  ��������
+
+Track Destroyed           Turret Locked                                                                         ������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                     Rear Armor (20)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                             Total Armor Pts = 170
+                                                                                                                      (Ferro-Fibrous)
+������� ������� ������ �����
+                                                                                                                      Front Armor (44)
+
+Type: Magi                                   # Type  Weapons Inventory                                          ����������
+                                                                    Loc Dmg Min S M L
+Config: Tracked               Tons: 70                                                                             ��������
+Technology Base:                             1 Medium Laser  F 5 - 369
+                                                                                                                � �������� �
+ Inner Sphere             Cruising    Flank
+ 3050 Level 2-FA            MP:       MP:    1 Medium Laser  RS 5 - 3 6 9                                       � ������� �
+Crew:
+                          5           8      1 Medium Laser  LS 5 - 3 6 9                                       �� � � � � � � ��
+                                                                                                             � �� � � � � � �� �
+                                             2 Machine Gun   F 2 - 123                                       � � � � � � � � � � � � � � � � � � � �
+
+Gunnery Skill:    Driving Skill:                                                       Left Side Armor (43)  � � � � �                       � � � � �      Right Side Armor (43)
+                                                                                                             � ��                               �� �
+                                                                                                             � � � � �                       � � � � �
+Cost, C-Bills: 3,585,867
+
+BV: 395           WV: 373 / 373                                                                              � � � � �                       � � � � �
+                                                                                                             ��                                 ��
+                                                                                                             � � � � �                       � � � � �
+                    Ammo                                                                                     � � � � � � �                   � � � � � � �
+Ammo Type       Rounds                                                                                          �                               �
+Machine Gun
+                    200
+
+                                                            Body Inventory                                   � � � � �                       � � � � �
+                                              350 Magna Fusion Engine                                        � � � � �                       � � � � �
+                                             5 Crew Members                                                  ���                                ���
+                                             1 CASE System                                                   �     � � � � � � � � � � � � � �     �
+             Critical Damage                 0.25T Cargo Bay Capacity
+                                                                                                                   ����������
+Drive Damaged             Engine Hit
+                                                                                                             ���������������
+
+Track Destroyed                                                                                              ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                    Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                             Total Armor Pts = 170
+                                                                                                                      (Ferro-Fibrous)
+������� ������� ������ �����
+                                                                                                                      Front Armor (44)
+
+Type: Magi                                   # Type  Weapons Inventory                                          ����������
+                                                                    Loc Dmg Min S M L
+Config: Tracked               Tons: 70                                                                             ��������
+Technology Base:                             1 Medium Laser  F 5 - 369
+                                                                                                                � �������� �
+ Inner Sphere             Cruising    Flank
+ 3050 Level 2-FA            MP:       MP:    1 Medium Laser  RS 5 - 3 6 9                                       � ������� �
+Crew:
+                          5           8      1 Medium Laser  LS 5 - 3 6 9                                       �� � � � � � � ��
+                                                                                                             � �� � � � � � �� �
+                                             2 Machine Gun   F 2 - 123                                       � � � � � � � � � � � � � � � � � � � �
+
+Gunnery Skill:    Driving Skill:                                                       Left Side Armor (43)  � � � � �                       � � � � �      Right Side Armor (43)
+                                                                                                             � ��                               �� �
+                                                                                                             � � � � �                       � � � � �
+Cost, C-Bills: 3,585,867
+
+BV: 395           WV: 373 / 373                                                                              � � � � �                       � � � � �
+                                                                                                             ��                                 ��
+                                                                                                             � � � � �                       � � � � �
+                    Ammo                                                                                     � � � � � � �                   � � � � � � �
+Ammo Type       Rounds                                                                                          �                               �
+Machine Gun
+                    200
+
+                                                            Body Inventory                                   � � � � �                       � � � � �
+                                              350 Magna Fusion Engine                                        � � � � �                       � � � � �
+                                             5 Crew Members                                                  ���                                ���
+                                             1 CASE System                                                   �     � � � � � � � � � � � � � �     �
+             Critical Damage                 0.25T Cargo Bay Capacity
+                                                                                                                   ����������
+Drive Damaged             Engine Hit
+                                                                                                             ���������������
+
+Track Destroyed                                                                                              ���������������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                    Rear Armor (40)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                             Total Armor Pts = 63
+                                                                                                                      (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                     Front Armor (20)
+
+Type: Lightning                            # Type  Weapons Inventory                                            ������
+                                                                  Loc Dmg Min S M L
+Config: Hovercraft        Tons: 35
+Technology Base:                           2 Medium Pulse Laser F 6 - 2 4 6                                        �����
+
+ Inner Sphere             Cruising Flank   1 SRM 4 (OS)  RS 2/hit - 3 6 9                                       �  �����                           �
+ 3050 Level 2
+Crew:                     MP:         MP:                                                                    � ���� �
+                                                                                                             � � � � � � � � � � � �
+                          11 17            1 SRM 4 (OS)  LS 2/hit - 3 6 9
+
+Gunnery Skill:      Driving Skill:                                                     Left Side Armor (16)  � � � �                          � � � �       Right Side Armor (16)
+
+Cost, C-Bills: 1,470,500                                                                                     ��                                    ��
+
+BV: 349             WV: 136 / 136                                                                            �     � �                        � �     �
+
+                    Ammo                                                                                           �                               �
+                                                                                                             �                                           �
+
+                                                                                                                        � �                   � �
+                                                                                                             ��                                    ��
+
+                                                                                                             � � � �                          � � � �
+
+                                                                                                             �                                        �
+
+         Critical Damage                                 Body Inventory                                            � � � � � � � �
+                                           210 GM Fusion Engine
+Airskirt Damaged          Engine Hit       3 Crew Members                                                                    ����
+
+Lift Fan Destroyed                                                                                              �������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                     Rear Armor (11)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                             Total Armor Pts = 63
+                                                                                                                      (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                     Front Armor (20)
+
+Type: Lightning                            # Type  Weapons Inventory                                            ������
+                                                                  Loc Dmg Min S M L
+Config: Hovercraft        Tons: 35
+Technology Base:                           2 Medium Pulse Laser F 6 - 2 4 6                                        �����
+
+ Inner Sphere             Cruising Flank   1 SRM 4 (OS)  RS 2/hit - 3 6 9                                       �  �����                           �
+ 3050 Level 2
+Crew:                     MP:         MP:                                                                    � ���� �
+                                                                                                             � � � � � � � � � � � �
+                          11 17            1 SRM 4 (OS)  LS 2/hit - 3 6 9
+
+Gunnery Skill:      Driving Skill:                                                     Left Side Armor (16)  � � � �                          � � � �       Right Side Armor (16)
+
+Cost, C-Bills: 1,470,500                                                                                     ��                                    ��
+
+BV: 349             WV: 136 / 136                                                                            �     � �                        � �     �
+
+                    Ammo                                                                                           �                               �
+                                                                                                             �                                           �
+
+                                                                                                                        � �                   � �
+                                                                                                             ��                                    ��
+
+                                                                                                             � � � �                          � � � �
+
+                                                                                                             �                                        �
+
+         Critical Damage                                 Body Inventory                                            � � � � � � � �
+                                           210 GM Fusion Engine
+Airskirt Damaged          Engine Hit       3 Crew Members                                                                    ����
+
+Lift Fan Destroyed                                                                                              �������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                     Rear Armor (11)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                          Total Armor Pts = 56
+                                                                                                                     (Standard)
+     ���������� ������ �����
+                                                                                                                  Front Armor (20)
+
+Type: Kanga                                # Type    Weapons Inventory                                       ������
+                                                                    Loc Dmg Min S M L
+Config: Hovercraft             Tons: 50
+Technology Base:                           1 Autocannon/5     F 5 3 6 12 18                                     �����
+
+ Inner Sphere             Cruising Flank                                                                        �����
+ 3050 Level 2
+Crew:                     MP:         MP:
+
+                          8           12                                                                     � ���� �
+
+                                                                                                             � � � � � � � � � � � �
+
+                                                                                                             �                            �          Right Side Armor (12)
+
+Gunnery Skill:      Driving Skill:                                                     Left Side Armor (12)  �                                  �
+                                                                                                                    � �                   � �
+Cost, C-Bills: 2,119,000
+                                                                                                             �                                   �
+
+BV: 680             WV: 209 / 209                                                                            � � �                        � � �
+                                                                                                             �                                   �
+
+                    Ammo                             Body Inventory                                          � � �                        � � �
+                Rounds
+Ammo Type                                  6 Jump Jets (6 Jump MP)                                           �                                    �
+Autocannon/5        20                                                                                       � � �                        � � �
+LRM 10              12
+SRM 4               25                     165 I.C.E. Engine                                                 �                                    �
+Machine Gun         100                                                                                      � � �                        � � �
+                                           4 Crew Members
+
+              Critical Damage              1 LRM 10           B 1/hit 6  7 14 21                                � � � � � � � � � �
+                                                                         369
+Airskirt Damaged          Engine Hit       1 SRM 4            B 2/hit -  123                                    �����
+
+Lift Fan Destroyed                         1 Machine Gun      B2-                                            �������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (12)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                          Total Armor Pts = 56
+                                                                                                                     (Standard)
+     ���������� ������ �����
+                                                                                                                  Front Armor (20)
+
+Type: Kanga                                # Type    Weapons Inventory                                       ������
+                                                                    Loc Dmg Min S M L
+Config: Hovercraft             Tons: 50
+Technology Base:                           1 Autocannon/5     F 5 3 6 12 18                                     �����
+
+ Inner Sphere             Cruising Flank                                                                        �����
+ 3050 Level 2
+Crew:                     MP:         MP:
+
+                          8           12                                                                     � ���� �
+
+                                                                                                             � � � � � � � � � � � �
+
+                                                                                                             �                            �          Right Side Armor (12)
+
+Gunnery Skill:      Driving Skill:                                                     Left Side Armor (12)  �                                  �
+                                                                                                                    � �                   � �
+Cost, C-Bills: 2,119,000
+                                                                                                             �                                   �
+
+BV: 680             WV: 209 / 209                                                                            � � �                        � � �
+                                                                                                             �                                   �
+
+                    Ammo                             Body Inventory                                          � � �                        � � �
+                Rounds
+Ammo Type                                  6 Jump Jets (6 Jump MP)                                           �                                    �
+Autocannon/5        20                                                                                       � � �                        � � �
+LRM 10              12
+SRM 4               25                     165 I.C.E. Engine                                                 �                                    �
+Machine Gun         100                                                                                      � � �                        � � �
+                                           4 Crew Members
+
+              Critical Damage              1 LRM 10           B 1/hit 6  7 14 21                                � � � � � � � � � �
+                                                                         369
+Airskirt Damaged          Engine Hit       1 SRM 4            B 2/hit -  123                                    �����
+
+Lift Fan Destroyed                         1 Machine Gun      B2-                                            �������
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                                 Rear Armor (12)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+
+{|}~ �                                                                                                               Total Armor Pts = 18
+                                                                                                                        (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                        Front Armor (5)
+
+Type: Gabriel             Tons: 5           # Type  Weapons Inventory                                             �     �            �
+                                                                   Loc Dmg Min S M L
+Config: Hovercraft
+Technology Base:                            1 Medium Laser  T 5 - 369
+
+ Inner Sphere             Cruising Flank
+ 3050 Level 2-FA
+Crew:                     MP:          MP:                                                                           �       �
+
+                          15 23
+
+                                                                                                               �        � �                   �
+
+Gunnery Skill:         Driving Skill:                                                  Left Side Armor (3)                                          Right Side Armor (3)
+
+Cost, C-Bills: 98,633                                                                                       � � �       � � � � �
+
+BV: 175                WV: 17 / 17
+
+                    Ammo                                                                                             TurretArmor(4)
+
+                                                                                                                     ���
+
+                                                                                                            �                                    �
+
+                                                                                                                        �
+
+         Critical Damage                                  Body Inventory                                                � �
+                                            35 VOX Fusion Engine
+Airskirt Damaged       Engine Hit           1 Crew Members                                                        �     �                  �
+
+Lift Fan Destroyed     Turret Locked
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                             Rear Armor (3)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.
+
+{|}~ �                                                                                                               Total Armor Pts = 18
+                                                                                                                        (Ferro-Fibrous)
+     ���������� ������ �����
+                                                                                                                        Front Armor (5)
+
+Type: Gabriel             Tons: 5           # Type  Weapons Inventory                                             �     �            �
+                                                                   Loc Dmg Min S M L
+Config: Hovercraft
+Technology Base:                            1 Medium Laser  T 5 - 369
+
+ Inner Sphere             Cruising Flank
+ 3050 Level 2-FA
+Crew:                     MP:          MP:                                                                           �       �
+
+                          15 23
+
+                                                                                                               �        � �                   �
+
+Gunnery Skill:         Driving Skill:                                                  Left Side Armor (3)                                          Right Side Armor (3)
+
+Cost, C-Bills: 98,633                                                                                       � � �       � � � � �
+
+BV: 175                WV: 17 / 17
+
+                    Ammo                                                                                             TurretArmor(4)
+
+                                                                                                                     ���
+
+                                                                                                            �                                    �
+
+                                                                                                                        �
+
+         Critical Damage                                  Body Inventory                                                � �
+                                            35 VOX Fusion Engine
+Airskirt Damaged       Engine Hit           1 Crew Members                                                        �     �                  �
+
+Lift Fan Destroyed     Turret Locked
+
+                 Printed by �???��?�?? ???, Copyright 2002 WizKids, LLC.                                             Rear Armor (3)
+BattleTech� is a trademark of WizKids, LLC. Permission to photocopy for personal use.

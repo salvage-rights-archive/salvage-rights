@@ -1,0 +1,1872 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/3rd%20party/BattleTech%20-%20Field%20Ops%20Manual%20%28Fan%20Supplement%29.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_3rd_party_battletech_field_ops_manual_fan_supplement_pdf_20261218.pdf
+TITLE: BattleTech - Field Ops Manual (Fan Supplement).pdf
+
+F I E L D  M A N U A L
+
+
+
+
+introduction
+
+Welcome to Field Ops -- a fan-produced e-book supplement for Classic Battletech. The material you
+see laid out before you was first written in 1993/94 and was distributed at the time through a slightly less
+sophisticated paper method. After another successful e-book offering and the re-emergence of CBT with
+the publishing of TRO 3067 et al, I thought it was time for a proper resurrection. A bit of polish, adding
+a few new pieces, throwing out some old or outdated ones (read: officially-published versions of those
+rules), a book theme to tie it together, et voila!
+
+Within the following pages one will find variant rules, new weapons and new construction options, all
+designed to bring one up to date to the latest battlefield conditions within the Inner Sphere and beyond
+into the Clan Homeworlds. It is meant as a supplement to the existing set of rules and expansions, an
+addition of material to enhance game play.
+
+For the most part, these rules and equipment can be used piecemeal at will; that is, one does not
+depend on the other in order to function correctly. Mix and match as desired (but do consider using
+them all, of course). At the end of each set of rules or equipment is a footnote which describes the thrust
+and particulars behind them, as well as anything to watch out for. I can't promise everything has been
+playtested, but there shouldn't be anything truly unbalancing here.
+
+I hope you enjoy and get good use out of the material in this e-book. Please feel free to stop by my
+website and/or email me any comments and feedback you may have.
+
+Oliver Bollmann                                                   Version 1.0, October 2002
+http://www.madcoyote.com/kannik/rpg.html
+
+                                                  copyright information
+
+Textual Contents and Material contained within this book, save for the Trademarks and material listed below, are
+copyright Oliver Bollmann, �2002.
+
+WizKids, LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game . WizKids, LLC has granted permission to
+Oliver Bollmann to use such names, logos, artwork, marks and/or any proprietary materials for promotional and
+informational purposes on its website but does not endorse, and is not affiliated with Oliver Bollmann in any
+official capacity whatsoever.
+
+BattleTech�, Mech�, BattleMech�, Mechwarrior� and AeroTech are Registered Trademark of WizKids, LLC.
+Classic BattleTech is a Trademark of WizKids, LLC. Classic BattleTech is being published by FanPro.
+All images and trademarks are used without malicious intent nor with intent to challenge current trademark
+ownership.
+
+Please visit www.classicbattletech.com for more Classic BattleTech information and to purchase.
+Please visit www.wizkidsgames.com for more information about BattleTech and Mechwarrior: Dark Ages.
+
+Cover images generated without permission from pictures available on the Armor Cast web site.
+Please visit www.armorcast.com for more mighty fine and impressive BattleTech resin models.
+
+                                          BATTLETECH - FIELD OPS  1
+
+
+2  BATTLETECH - FIELD OPS
+
+
+chapter 1: RULES OF WARFARE
+
+The conventions of the battlefield are forever
+
+evolving.  New ideas and new strategies keep
+
+tactics from ever being predictable or stale. War
+
+never ceases to be in flux. Rules change. So it is
+
+as well within the confines of the Inner Sphere and
+
+BattleTech. Just as tactics evolve, so do the rules.
+
+           BATTLETECH - FIELD OPS  3
+
+
+terrain                                                 Complete Terrain Table provided at back of book.
+
+The BattleTech universe is a vast one, containing
+many worlds with an equally diverse set of
+environments. With the constant state of conflict,
+any world can become a battleground, at any time.
+As proven countless times in countless wars,
+the weather can often be one's greatest ally - or
+enemy.
+
+The expanded Terrain Table provides an extended
+set of terrain options along with unifying all terrain
+effects (to combat, heat, piloting and LOS) into
+one location. Each movement mode possesses
+its own set of terrain costs and associated
+piloting roll checks. The exception is VTOLs,
+who suffer no terrain costs or modifiers, except
+for elevation changes and Light/Heavy winds (+2/
++4, respectively). VTOLs do, however, still suffer
+penalties for firing through terrain as appropriate.
+
+Amphibious vehicles use the movement column as
+appropriate for their current operating mode.
+
+Apply all rules on this expanded table as appropriate
+from the BattleTech Rules and/or Max Tech/etc.
+
+ This table was created for a threefold reason: help differentiate between movement types (and
+         give advantages to some vs others), cover more terrain types (obviously) and unify all terrain
+information from its disparate locations into one. A bit of care was taken to keep it unified with other
+Terrain Tables already published, as possible.
+
+Most of the new/modified terrain costs are pretty self-explanatory.
+
+Heat effects were changed from above 50 to above 30 as it seemed more appropriate, though the low
+end of the scale seems a plausible candidate for adjustment upward.
+
+LOS values in brackets represents the maximum range a unit can see effectively under those conditions.
+For the most part, these are beyond the range of any weapon and can be ignored for gameplay (but are
+included for completeness). They are also based not so much on reality but on the BTech range idea.
+
+A base cooling factor was added to water, which is above and beyond the normal heat-sink dissipation.
+Rain and snow reduces the mech's heat with a bit of wetness across all heat sinks and weaponry. Even
+when no heat sinks are installed in a mech's legs, there will still be coolant loops for the myomers and
+other associated joints located there, not to mention splash-up that will invariably occur as the mech
+manoeuvres through the water.
+
+4  BATTLETECH - FIELD OPS
+
+
+                new terrain types                         Heavy Rubble
+                                                          Huge chunks of demolished buildings, scrapyard with
+Cultivated                                                vehicles piled atop each other, etc.
+Farming land, a mix of fields that have been worked
+(tilled over, etc) and growing crops. No differentiation  Rapids
+is made as per the type of crop (low as strawberries      River body with many rocks that cause the water to
+or high as corn) for ease of use.                         churn and makes walking dangerous underfoot.
+
+Brush                                                     Choppy
+Mostly open ground dotted with bushes and low-            Small whitecaps, usually found across large bodies
+height trees. Rises 1 level above underlying terrain.     of water.
+
+Sparse Woods                                              Turbulent
+Forest or woodland with mostly small trees that are       Very large waves, or water travelling in many
+well-spaced (far apart from one another) and little       directions such as near a shore.
+undergrowth. Due to the spacing of the trees it is
+more easily passable than light or heavy woods.
+Rises 2 levels above underlying terrain.
+
+Light Woods
+Denser, medium-diameter trees. Rises 2 levels.
+
+Heavy Woods
+Dense, large-diameter trees. Rises 2 levels.
+
+Ultra-Heavy Woods
+Massive trees akin to redwood forests on ancient
+earth. Rises 3 levels.
+
+(Light, Heavy, Ultra-Heavy) Jungle
+As Light, Heavy and Ultra-Heavy woods, except with
+significant undergrowth (be it smaller trees, bushes,
+vines, or other flora) that makes movement very
+difficult.
+
+Sand
+Ocean of sand, as per beach or desert.
+
+Mud             loose dirt that makes movement
+Water-soaked    example, cultivated land during a
+difficult. For
+thunderstorm.
+
+Bog/Swamp
+Level 0 water with much plant growth and a soft, very
+muddy bottom.
+
+                                              BATTLETECH - FIELD OPS  5
+
+
+AVOIDANCE VALUE                                            Example: A player rolls his stats for his Inner
+                                                           Sphere pilot. Through the luck of the dice, he rolls
+A Battlemech is much more than just a vehicle.             a piloting skill of 4, and a gunnery of 4. With a pilot
+While a beginner-controlled mech will move rather          skill of 4, the pilot receives an avoidance value of
+stiffly through the use of the gross-motor control         (3-4)/2 = 1. Whenever an enemy fires upon this
+units, as the operator gains more skill and begins to      mech, they will add 1 to their target number.
+impart finer control via the use of the neurohelmet,
+a Battlemech can achieve fluidity that one would           VTOLs and Fighters (Aerospace or Atmosphere)
+not expect of such large machines. In combat,              also gain an avoidance bonus from pilot skill. Apply
+this smoothness of piloting allows an adept                as above.
+mechwarrior to maneuver their unit across the
+battlefield in ways that present a lesser target for       Ground vehicles do not possess the same
+their opponents. Be it moving more humanisticly            nimbleness as Mechs and do not gain an avoidance
+in a crouched walk, ducking and weaving or hiding          value. They may, however, go hull-down; see Hull
+behind obstacles along the way, this skill of control      Down, next page.
+is an asset towards battlefield survivability.
+
+A pilot's Avoidance Value is the reflection of this
+ability. As a pilot gains in levels, their avoidance
+value increases, making it more difficult for opposing
+pilots to target their mechs. The avoidance value is
+generated as follows:
+
+   AVOIDANCE VALUE GENERATION
+
+   3 - 1/2 Piloting Score
+
+Skill 7 6 5 4 3 2 1 0
+Avoid -1 0 0 1 1 2 2 3
+
+Thus, the average Inner Sphere pilot will have a
+rating of +0; no modifier to the opponent's targeting
+roll. As the pilot gains skill (and their Piloting Target
+Number drops), their Avoidance Value will go up.
+
+ Note that as Clan pilots generally have a piloting skill one better than there Inner Sphere
+         counterparts, this makes Clan mechs even tougher as they will automatically be harder to hit.
+
+Similarly, experienced pilots vs greener pilots will be that much deadlier as the more experienced group
+will have the double bonus of higher gunnery and an avoidance bonus. However, against equally
+experienced pilots, it will keep the playing field more level, for increases in gunnery are now partially
+kept in check by the bonus provided by the avoidance value.
+
+Hull-Down is a tactic that dates back to the advent of the modern tank; including it in these rules has
+the double effect of providing a counterpoint to the Mech's Avoidance Value, keeping the two combatant
+types `balanced' in their abilities. The hit location table is based off that in the Tac Handbook, which
+provides vehicles with a `fighting chance' regular hit location table.
+
+6  BATTLETECH - FIELD OPS
+
+
+hull down                                              Emplacements are permanent and fabricated
+                                                       hull-down positions. Emplacements have the
+Hull-down refers to a classic battlefield position     advantage of being of a known location (requiring
+where only the turret of an armoured vehicle           no piloting roll to find and only 1 MP to occupy) and
+is exposed to enemy fire, the hull itself being        can also be built to provide protection on multiple
+protected by a natural or man-made obstacle such       sides. Emplacement locations are detailed in the
+as a ridge or a low wall. This drastically reduces     scenario.
+the chances of being hit while not impeding the
+attacker's own fire. For vehicles, who do not have                           Hull Down Table
+the agility that a BattleMech possesses, going hull-
+down is an effective tactic to improve their chances   Terrain       Check       Direction
+of survival on the battlefield.
+                                                       Paved         N/A
+Terrain on a battlefield is always more varied than
+what can be shown effectively on a map. Even           Road          N/A
+on clear terrain there are small swales, debris
+and other bits that can be used for protection.        Clear         +3
+The difficulty comes in finding such areas, and in
+positioning the vehicle effectively to make use of     Rough/Broken  +0
+the protection. Worse, such shelter is unidirectional
+- it only affects incoming fire from one direction.    Brush         +2
+
+Vehicles may attempt to make use of a hull-down        Sparse Woods  +0
+position by declaring their intention to do so during
+the Movement Phase. The vehicle must have              Lt Woods      -1
+entered the hex in which they wish to find a firing
+position, and they must also declare the desired       Sand          +1
+direction of protection (as diagramed on the Hull-
+Down Table). Each 2 MP spent grants one roll on        Cultivated    +2
+the Hull-Down Table below; success indicates a
+suitable hull-down position has been found, and        Light Rubble  -2
+the vehicle may end their movement in the hex in a
+hull-down position.                                    Urban         -1
+
+Incoming fire that passes through the designated       Level Change  *
+protected arc rolls on the Hull-Down Hit Location
+Table if the strike is successful. While the turret    * A vehicle can always find a hull-down position in the
+remains exposed, the obstacle will often absorb the    same hex as a level change; they must still spend 2
+incoming fire (with the occasional blow-through).      MPs to set up position.
+Incoming fire from any other arc is not affected and
+rolls on the Vehicle Hit Location Table (from the Tac                Hull Down HIT LOCATION TABLE
+Handbook) normally.
+                                                                   Frront/Rear           Side
+While outgoing fire from the protected vehicle's
+turret is not influenced in any way, any weapons       2 Front/Rear (Critical)     Side (Critical)
+mounted in the vehicle's tracing a path to the target                                    Side
+through the hull-down protection are blocked and       3             Front/Rear
+cannot fire.                                                                        No Damage
+                                                       4             No Damage      No Damage
+                                                                                    No Damage
+                                                       5             No Damage      No Damage
+                                                                                    No Damage
+                                                       6             No Damage      No Damage
+
+                                                       7             No Damage        Turret **
+                                                                                       Turret **
+                                                       8             No Damage   Turret (Critical) **
+
+                                                       9             No Damage
+
+                                                       10            Turret **
+
+                                                       11            Turret **
+
+                                                       12 Turret (Critical) **
+
+                                                       ** If the vehicle has two turrets and is hit from the rear,
+                                                       apply damage to the rear turret; if hit from the side,
+                                                       apply damage to the turret closes t to line of fire.
+
+BATTLETECH - FIELD OPS                                                                                 7
+
+
+Movement modes                                           Steady
+
+Sprinting/OverSpeed
+
+Units moving at overspeed cover more ground, but         Used in conjunction with any of the standard
+are unstable and also suffer great penalties to hit, if  movement modes (walking, running, jumping),
+able to fire at all. All units moving at overspeed can   a unit that is steadying has forgone any efforts
+move up to double their cruising MPs in a turn; this     to avoid enemy fire, instead striving forward and
+effect is cumulative with MASC, units using both in      concentrating on aiming their own weapons. This
+a turn can move up to 2.5 times their walking MPs.       gains the mech a -1 bonus to hit for all its attacks.
+The unit suffers a +2 penalty to all regular piloting    Opponents also receive a -1 bonus to strike the
+rolls it must make during the turn. Furthermore,         bracing unit, and in addition, the bracing unit loses
+the unit must make a piloting roll (with no penalty,     all Avoidance Value bonuses for the turn.
+however) for every hex it enters that wouldn't
+normally require a piloting roll. Failure of such rolls  Evading
+are handled as normal. Sprinting generates 3 heat
+points per turn.                                         The opposite of a steady, a unit that is evading
+                                                         is making every attempt to get out of the way of
+Only Vehicles and Aero/Mechs with gunners may            incoming fire. Combined with any movement mode
+fire if the unit is sprinting, at a +3 penalty. Single   (except for sprinting), this takes the full attention of
+Pilot mechs may not fire that turn.                      the pilot and hence a single pilot Mech or Aerospace
+                                                         fighter cannot fire during the turn. Vehicles and
+Varying Speed                                            gunners in Aero/Mechs may fire with an extra +2
+                                                         penalty (atop the movement mode penalty) to hit.
+A unit varying its speed is constantly speeding up       In return, the unit doubles its Avoidance Value for
+and slowing down to throw off the targeting of its       the turn (minimum bonus of 1).
+opponent. The unit may only move its Walking
+MPs, but generates the heat as if it were running        A pilot may not Steady and Evade in the same
+and suffers the worse running To Hit penalty.            turn.
+Opposing units, however, suffer an additional +1
+penalty to hit the unit, in addition to the penalty due
+to the number of hexes moved.
+
+ Sprinting and Evading are older ideas of mine and are a bit different than those presented in
+         Max Tech/Tac Handbook. Varying Speed and Steady just add extra options, with inspiration
+from various sources.
+
+8                    BATTLETECH - FIELD OPS
+
+
+cross-grain movement                                    Example: On the river valley map a Mech in hex 1016 facing
+                                                        hex 1015 wishes to move to hex 0713 and face hex 0612.
+Every hex on the map has six edges, called a            Using standard rules, the mech would move to hex 1015, into
+hexside, and six points, called a hexpoint. Every       heavy woods hex 1014, turn to hex 0914, move into heavy
+BattleMech must be aligned to either a hexside or       woods hexes 0914, 0813 & 0713. Total cost: 14 MPs. Still
+a hexpoint. A Mech is considered to be heading          using standard rules, the Mech could turn to hex 0916, move
+in the direction its feet are pointing; a vehicle is    into hex 0916, then move into the river hexes 0815, 0715, turn
+considered to be heading in the direction of its front  to hex 0714, move into heavy woods hexes 0714, 0713, then
+side. A Mech may torso-twist to any hexside/point       turn to face 0612. Total cost: again 14 MPs.
+up to 60~ away from its heading. Vehicles may
+face their turrets in any direction they choose.
+Infantry have no facing.
+
+Cross-Grain Movement occurs when a mech is
+facing and travels along hex-points. Turning from
+hex-side to hex-point (and from hex-point to hex-
+side) costs 1/2MP. Any leftover fractions at the end
+of a turn are lost. To move forward, the Mech must
+move in a zig-zag pattern, so it always remains "in"
+a hex. The movement must alternate sides, IE if
+the `Mech just zigged right, it must now zag left.
+Quads may zag twice to one side using a Lateral
+Shift, spending the extra MP. There is no change
+in the cost to enter a hex
+
+All other movement rules remain the same.               Using cross-grain movement, Mech turns to hexpoint between
+                  cross-grain movement                  hex 1025 and 0916, then moves into hexes 0916, 0915, 0814,
+                                                        then through heavy woods hexes 0813 and 0713, then turns to
+                                                        hex 0612. Total cost: 10 MPs. A saving of 4 MPs.
+
+ Cross-Grain movement is present in many other games, ported here for BattleTech.
+
+                                           BATTLETECH - FIELD OPS                  9
+
+
+Attack Direction and Hit Location                      If the attack direction lands right along an
+                                                       intersection, the determination of which table
+Incoming fire strikes a BattleMech based upon the      should be used shall be made by either mutual
+direction of the attack and the facing of the target.  consent of what makes sense, or by defender's
+Whenever a weapon connects, trace the LOS from         choice.
+the centre of the attacker's hex to the centre of the
+defender's hex and compare the hexside crossed         Remember that hit location is determined by
+to the Attack Direction diagram to find the side of    heading, and is never affected by torso twists.
+the unit hit by the fire.
+
+Once the attack direction has been determined, the
+attacker rolls 3d6 on the appropriate Hit Location
+table to determine final contact point, with the
+defending player applying damage accordingly.
+
+    attack direction                                         HIT LOCATION TABLE
+
+                                                       ROLL  LEFT  FRONT /       RIGHT
+                                                                    BACK
+                                                          3    LT                  RT
+                                                          4    LT      RT          RT
+                                                          5    LA      RT          RA
+                                                          6  HEAD      CT        HEAD
+                                                          7    CT   HEAD           CT
+                                                          8    CT      CT          CT
+                                                          9    LL      RA          RL
+                                                         10    LT      RL          RT
+                                                         11    LT      RT          RT
+                                                         12    LA      LT          RA
+                                                         13    RT      LL           LT
+                                                         14    RA      LA          LA
+                                                         15    RL      CT           LL
+                                                         16  CRIT      CT         CRIT
+                                                         17    RL    CRIT           LL
+                                                         18    RL      LT           LL
+                                                                       LT
+
+ Using 3d6 vs 2d6 allows for a hit location chart that provides more accurate hit distribution (ie,
+         how often each body part should be hit for its size). Note that the chance to hit the head has
+increased slightly, up to 4.63% from 2.78%; however, the critical chance remains the same at 2.78%.
+
+For punches and kicks, continue to use the standard Punch/Kick Hit Location tables.
+
+10  BATTLETECH - FIELD OPS
+
+
+Missile strikes                                          Thus, the normal to hit roll no longer determines
+                                                         whether the missiles hit or not, just how well they
+Missiles on the modern battlefield are different         were aimed by the pilot. Because these missiles
+than those of old. ECM, battlefield conditions,          are barrage fired the regular to hit roll should
+weight and the general technology capabilities           not determine a strict hit/miss result. Better rolls
+of modern armies have made simpler, lower-tech           will mean better missile grouping, worst rolls will
+battlerockets with minimal guidance the norm.            quickly ensure few weapon hits, but it is never an
+Gang fired towards their target, they saturate           all-or-nothing proposition (except with Streaks).
+an area in hopes some (or all) will connect. To
+reflect this, these tables below provide for a less      Note that these tables do not apply to Streak SRM
+granular spread than those in the regular game of        systems.
+battletech, along with allowing better simulation of
+area saturation.
+
+For each missile launcher fired at a target, after       Example: An intrepid mechwarrior fires his LRM 20
+the to hit roll has been made, roll on the Missile       at long range towards his advancing foe. After all
+Hit table to determine the number of missiles that       modifiers, he needs an 11 to hit. He fires, and rolls
+connect. Subtract the target number from the to-hit      an 8. This counts as a -6 modifier. Fortunately, his
+roll: if this number is positive, add the result to the  mech is equipped with an Artemis system, so the
+roll; if this number is negative, multiply by 2 and      final modifier is only -4. Rolling on the table, he
+subtract from the roll. As well, each +1 bonus for       rolls a 6. After the modifier, the final result is a 2;
+equipment results in a +1 bonus to the roll.             checking the chart, that means 2 missiles hit.
+
+     Missile hit table                                   A little later, the warrior
+                                                         fires again, but now he's at
+
+                                                         medium range. This time,
+
+Die  Number of Missiles in Flight                        he is in a very good position,
+
+Roll 2 3 4 5 6 9 10 12 15 20 30 40 and requires but a 6 to hit.
+
+2    1 1 1 1 1 1 1 1 2 2 2 2 Re rolls an 11, which with
+3 1 1 1 1 2 2 2 2 3 4 3 4 the Artemis is a modifier
+                                                         of +7. Rolling on the table,
+4    1 1 2 2 2 3 3 3 5 6 6 8 he gets a 6, modified to 13,
+
+5    1 2 2 2 3 4 4 4 7 8 9 12 which means all 20 missiles
+
+6    1 2 2 3 3 5 5 6 9 10 12 16 hit.
+
+7    1 2 3 3 4 6 6 8 11 12 15 20
+
+8    2 2 3 3 4 6 7 9 11 14 18 24
+
+9    2 2 3 4 5 7 8 10 13 16 21 28
+
+10 2 3 3 4 5 8 9 11 13 18 24 32
+
+11 2 3 4 5 6 9 10 12 15 20 27 36
+
+12 2 3 4 5 6 9 10 12 15 20 30 40
+
+ This rule seems to be the perennial favourite amongst those who have used any of these variant
+         rules. The original writing used a d100 table and provided for an even smoother progression,
+however, sticking with d6s in the context of BattleTech seems more prudent. Bonus wise, this creates
+rules that match the missile types in BattleTech perfectly; for more massive, `real world' missiles
+(though without countermeasures, etc), use Thunderbolts.
+
+     BATTLETECH - FIELD OPS                              11
+
+
+Critical Hits - Ammunition                                    Each location that takes damage from the explosion must
+                                                              roll on the Critical Hit table, applying a +3 modifier for the
+Ammunition explosions are the most feared type of             original location, and +1 for all others. This may cause
+damage a Battlemech can take, often knocking them out         subsequent ammunition explosions.
+of the fight. Even if the damage done doesn't immediately
+render the Mech useless, the damage to the mechwarrior        In all ammo explosions, the unfortunate MechWarrior
+can be equally debilitating. It is no wonder much time and    takes 2 Points of Damage (unless protected by equipment)
+energy has been spent in creating new ways of protecting      through his Neurohelmet due to electric feedback from
+against such occurrences, such as with CASE.                  electric systems exploding and overloading. One point of
+                                                              damage is done for each weapon exploding.
+Whenever a critical hit strikes a location carrying
+ammunition, all the ammunition of the same type in that       Critical Hits - Cockpit
+location explodes. Thus, in a location containing 2 tons
+LRM and ton of AC ammunition, if the LRM ammunition           A critical hit to a cockpit location destroys that
+was hit then the entire remainder of the 2 tons LRM           location, killing the MechWarrior located there.
+ammunition would explode, with damage applied as
+below.
+
+Calculate the total Damage Value of the exploding             In mechs with two warriors, the other Mechwarrior,
+ammunition type and divide the value by three. If a           be it the pilot or gunner/RIO/GIB, is still alive and
+volatile weapon was hit, use the damage value is listed in    able to function. However, the cockpit has been
+the weapon's description. Apply this amount of damage         breached and the mech is counted as no longer
+to the Internal Structure of the location containing the      having any life support, which may have impact if
+ammo.                                                         the Mech is operating on a hostile world.
+
+Torso locations mounting CASE apply the excess                Critical Hits - Side torso w/ xl
+damage to the rear armour, then vent any remaining
+damage without further harm. Limbs with CASE are              One of the major disadvantages to an XL engine
+destroyed, but no further damage is done.                     is the critical spaces it occupies in the side torsos
+                                                              of a mech. A destruction of the torso through the
+If the explosion occurs in a torso location not protected by  loss of Internal Structure would cause an Inner
+CASE, apply 1/2 of the remaining damage to the adjacent       Sphere mech to be quite out of commission. As
+torso location(s). Side torso explosions also apply 1/3       an optional rule, in order to increase the hardiness
+of the remaining damage to the external armour of the         of such mechs, the loss of a torso through internal
+adjacent arm.                                                 structure results in a 2-point engine hit (1 point if a
+                                                              Clan Mech). Note that this is irregardless of how
+For arm locations not protected by CASE, apply 1/3 of the     many engine hits already taken, whether in the
+remaining damage to the external armour of the adjacent       now-destroyed side torso or not, and count towards
+leg and side torso. Legs without CASE apply 1/3 of the        the max 3 hits an engine may take.
+remaining damage to the external armour of the adjacent
+leg.
+
+ Ammunition explosions in the Master Rules seem oddly powerful, given the force of the blast is being
+         directed omnidirectionally and without the appropriate firing mechanism and velocity. Furthermore,
+transfering damage somehow loses none of its potency, again despite omnidirectionality and, in the case of limbs,
+minor attachment. While it is unlikely these rules will save the affected body part, they may save adjacent ones.
+
+Cockpit-wise, this just clarifies what should occur in double-cockpit mechs. XL damage was just a variant sometimes
+used that, admittedly, reduces the liability of an XL just a smiggen, but truth be told, at that stage, the Mech is pretty
+much gone at any rate. It gives the opportunity for one or two last hurrahs.
+
+12  BATTLETECH - FIELD OPS
+
+
+Physical Attacks                                      Parrying
+
+The base to hit numbers for physical attacks should   When two machines, each weighing several tens of
+be determined by the Piloting Target Number of the    tons, go toe-to-toe, the results can be spectacular.
+pilot to better reflect their skill.                  While physical attacks are more rare on the
+                                                      open battlefield, in the arena they are not only
+                     physical attacks                 commonplace, they elicit great cheers from the
+                                                      crowds. Pilots of this circuit quickly learn how to
+Base To-Hit: Piloting Skill                           better defend themselves from such attacks.
+
+Punch          No Penalty                             A mech may attempt to parry a punch or melee
+Kick           +1 Penalty                             weapon attack in place of one or both of its punch
+Hatchet/Claws  No Penalty                             opportunities for the turn. Both mechs roll to hit
+Sword                                                 each other as normal punch/melee attacks, and
+Mace             -1 Bonus                             determine their Margin of Success by subtracting
+DFA            +2 Penalty                             their roll from their required target number). If the
+Charge                                                attacker has the higher margin of success, the
+                    Special                           attack proceeds as normal; if the defender rolls
+                    Special                           a higher margin of success, they have parried the
+                                                      attack. A successful parry inflicts 1/2 damage on the
+Charging Damage                                       parrying arm only .
+
+Both units take damage from the collision. The        A mech may also attempt to parry with a hatchet. A
+defender takes 1 point of damage per 10 tons          mech successfully parrying with a hatchet or sword
+of the charging unit, multiplied by the number of     takes no damage at all.
+hexes moved by the attacker during the Movement
+Phase, including the defender's hex. The charging     Accidental Falls From Above
+unit takes one point of damage per 10 tons of the
+defending unit, multiplied by half (rounded up) the   The Base To-Hit Number versus another Mech is 9;
+number of hexes moved by the charger.                 versus a vehicle it is 10.
+
+Melee and Different Elevations
+
+Punching, Clubbing, Kicking and Charging may
+only be done if the two units are within 1 elevation
+level of each other. There is no modifier to any of
+the standard procedures, including the use of to-hit
+tables.
+
+ Physical attacks based on piloting skills was first introduced in Solaris VII.
+
+Charging damage was reduced for the attacking unit to better reflect their `preparedness' to receive the
+impact and direct the energy into the opponent mech.
+
+When making physical attacks, the mechs are toe-to-toe. Even on a hill there would not be enough
+elevation difference between them to warrant a kick striking the head (punch table).
+
+The fact it was easier to accidentally fall on a target than it was to perform a DFA was... wrong.
+
+                             BATTLETECH - FIELD OPS   13
+
+
+WEAPON RANGES                                  weapon ranges & modifiers
+
+As the target gets further away,   Base              Modifier
+it gets harder to hit. May your   Range +0
+aim be true.                                +1 +2 +3 +4 +5 +6 +7 +8
+
+Use the maximum range listed      3   1     1  2  2  3         4          4  5  5
+on the standard BattleTech
+weapons table (the last number    4   1     2  2  3  4         5          6  6  7
+in the Long Range column) to
+determine the weapon's Base       5   1     2  3  4  5         6          7  8  9
+Range. This is used with the
+chart to determine the new        6   1     2  4  5  6         7          8  10 11
+range brackets.
+                                  7   1     2-3 4 5-6 7        8 9-10 11 12-13
+For weapons with base ranges
+less than 5 (where several        8   1-2   3 4-5 6 7-8 9-10 10-11 12-13 14
+range bands have duplicate
+numbers) use the following to     9   1-2   3-4 5 6-7 8-9 10-11 12-13 14 15-16
+determine which range modifier
+to apply: If the target stays     10  1-2   3-4 5-6 7-8 9-10 11-12 13-14 15-16 17-18
+equal to or below the listed
+value range for the entire        11  1-2   3-4 5-7 8-9 10-11 12-13 14-15 16-18 19-20
+movement turn, use the more
+advantageous Modifer; else        12  1-2   3-5 6-7 8-10 11-12 13-14 15-17 18-19 20-22
+use the higher Modifier.
+                                  13  1-3   4-5 6-8 9-10 11-13 14-16 17-18 19-21 22-23
+
+                                  14  1-3   4-6 7-8 9-11 12-14 15-17 18-20 21-22 23-25
+
+                                  15  1-3   4-6 7-9 10-12 13-15 16-18 19-21 22-24 25-27
+
+                                  16  1-3   4-6 7-10 11-13 14-16 17-19 20-22 23-26 27-29
+
+                                  17  1-3   4-7 8-10 11-14 15-17 18-20 21-24 25-27 28-31
+
+                                  18  1-4   5-7 8-11 12-14 15-18 19-22 23-25 26-29 30-32
+
+                                  19  1-4   5-8 9-11 12-15 16-19 20-23 24-27 28-30 31-34
+
+                                  20  1-4   5-8 9-12 13-16 17-20 21-24 25-28 29-32 33-36
+
+                                  21  1-4   5-8 9-13 14-17 18-21 22-25 26-29 30-34 35-38
+
+                                  22  1-4   5-9 10-13 14-18 19-22 23-26 27-31 32-35 36-40
+
+                                  23  1-5   6-9 10-14 15-18 19-23 24-28 29-32 33-37 38-41
+
+                                  24  1-5   6-10 11-14 15-19 20-24 25-29 30-34 35-38 39-43
+
+                                  25  1-5   6-10 11-15 16-20 21-25 26-30 31-35 36-40 41-45
+
+                                  26  1-5   6-10 11-16 17-21 22-26 27-31 32-36 37-42 43-47
+
+                                  27  1-5   6-11 12-16 17-22 23-27 28-32 33-38 39-43 44-49
+
+                                  28  1-6   7-11 12-17 18-22 23-28 29-34 35-39 40-45 46-50
+
+                                  29  1-6   7-12 13-17 18-23 24-29 30-35 36-41 42-46 47-52
+
+                                  30  1-6   7-12 13-18 19-24 25-30 31-36 37-42 43-48 49-54
+
+ Ranges in BattleTech are interesting, in that for the most part they are simply a division of the max range
+
+and the difficulty increases linearly (+2, +4 at bracket 2 and bracket 3, which is 1/3 and 2/3 Max, repectively). These
+alternate Weapon Ranges aim to smooth out the jump in the range penalty.
+Rather than simply splitting the range bands in half, thus making it equate to "more difficult or as difficult), the BTech
+max (Base) range was re-worked to give a smooth +1 to +8 spread that evens out the same, more difficult and less
+difficult (than the base rules) results.
+Note that some weapons do not exactly follow the 1/3|2/3 progression, instead bringing on Long Range early. If
+this remains a desire/concern, then adjust the above table on a per-weapon basis to make it match.
+
+14  BATTLETECH - FIELD OPS
+
+
+chapter 2: engineering
+
+Note that the material presented herein does not speak of any history or
+background. This is done to allow the best fit into each individual's BattleTech
+campaign, though most of the items here would be universal.
+
+Designing teams never rest. Though old now by
+centuries, new twists on the concept of the BattleMech
+continue to arise every day. Pushing the limits of
+design philosophies, these new ideas and technologies
+vie to tip the scales in their favour towards victory.
+Engineers may not be the most flamboyant or visible,
+but their own brand of internal tactics are just as
+important as the warrior who rides them into battle.
+
+BATTLETECH - FIELD OPS                                                            15
+
+
+construction: arm actuators                             Case 2 (Warhammer, Victor, Wolfhound)
+                                                        The `Mech is built without Lower or Hand actuators.
+Being anthropomorphic vehicles, almost all              This results in the lower `arm' being the weapon
+Battlemechs have arms of some sort (the major           itself. As per the standard rules, this Mech may
+exception being quads, of course). However, there       arm-flip and fire into the rear arc with no penalty
+are a plethora of arm shapes and options, each          (though this can be overruled by the illustration).
+offering differing values of functionality. Choosing    Should the Upper actuator be hit in combat, apply
+which arm configuration is right for a mech is often    a +2 to hit, or +4 (total) if the shoulder is hit. For
+a design skill in its own.                              physical attacks, the lack of a hand and a lower arm
+                                                        actuator means that the Mech will always punch at
+                      arm actuators                     a +3 penalty, and should the upper actuator be hit,
+                                                        the Mech suffers a +5 penalty and does only half
+Shoulder  Shoulder                                      damage.
+Upper         Elbow
+Lower          Wrist                                    Case 3A (Marauder, Cataphract, TimberWolf)
+Hand           Hand                                     The `Mech is built with ball-jointed weapons pods.
+                                                        With their great flexibility, the Mech may arm-flip
+Taking these actuators in combinations, there are       with no penalty. Apply a +1 to ranged attacks if the
+five ways an arm can be constructed. Note that          Upper or Lower actuator is hit, +2 if both, and +4,
+each arm can be constructed differently on a mech,      total, if the Shoulder is hit. Physical attacks begin
+they need not be identical.                             with a +1 penalty and suffer +2 for one actuator hit,
+                                                        +4 for both.
+Case 1 (Locust, Jenner, Rifleman, Catapult)
+The Mech is built with no Upper, Lower or Hand          Case 3B (Dervish)
+actuators. This Mech may arm-flip and fire into the     The weapon itself is like a hand. Due to the more
+rear arc with no penalty, but the shoulder joint is     humanoid-nature of the arm, the Mech cannot fire
+generally constructed so it may not fire into the side  the weapon into the rear arc (though may attempt
+arcs with its weapons. Obviously, only the standard     to fire over the shoulder, see case 5). Otherwise,
++4 penalty can applies should the shoulder be hit.      handle as case 3A, above.
+Such a Mech is generally incapable of punching;
+however, some Mechs (such as the Rifleman)              Case 4 (Thug)
+are able to swat with its long-barreled weapons.        The `Mech is built with a Hand actuator, but no
+Swatting does 1/2 standard punching damage, and         Lower arm actuator. This is very rare, but it can
+suffers the penalty for the missing Upper and Lower     happen; essentially having a hand with no wrist
+actuators, for a total penalty of a +4 modifier.        (glued to the side of the weapon, as it were).
+                                                        Weapons fire follows the rules for case 5 below,
+                                                        while physical attacks follow the rules as if there
+                                                        was no Hand, Case 2, above.
+
+ These arm actuator rules are meant to clear up the ambiguity in the standard ruleset..
+
+16        BATTLETECH - FIELD OPS
+
+
+Case 5A (Atlas, etc)                                       Case 7 (Zeus)
+The arm possesses all actuators, and the weapons           This is an addition to any of the previous cases that
+are mounted in the lower arm. Most arm-mounted             do not possess a hand actuator. A Mech may be
+weapons in Mechs are mounted this way. This                built with a `weighted core' (colloquially known as a
+mech cannot arm-flip; assess a +4 penalty should           `bashing thing') that improves the Mech's hand to
+it try to shoot backwards over its shoulders. No           hand capability. This core could indeed be a heavy
+penalty to weapon fire is incurred if the hand or          solid core, a set of blades or a chopping zone. The
+lower actuators are hit, but apply +2 if the Upper         effect is to remove the penalty for the missing hand
+actuator is hit or +4 (total) if the shoulder is hit. For  actuator, in effect, giving a -1 bonus to the Cases
+physical attacks, +1 for the hand actuator, +2 for         listed above.
+the lower or upper actuator, +4 total if both hit, and
+no physical attacks if the shoulder is hit (as per
+standard BattleTech rules, no physical attacks are
+ever allowed when the shoulder is hit).
+
+Case 5B (Panther, Shadow Hawk)
+The difference between 5B and 5A lies in the length
+of the arm-mounted weapons. With longer weapon
+barrels that extend past their hand, Case 5B Mechs
+have a much more difficult time punching, and thus
+follow Case 2. Otherwise, they behave exactly like
+Case 5A.
+
+Case 6 (Battlemaster, Wolverine)
+The `Mech has a hand-held weapon. While this
+provides many advantages, for rear-attacks it can
+only fire over its shoulder as per Case 5 above.
+Additionally, if the hand actuator is hit, the weapon
+falls, and may be damaged (follow "Handgun"
+rules presented elsewhere). For damage affecting
+ranged attacks, see case 3A above, while physical
+attacks are handled as in case 5A (a `normal' fisted
+mech). Note that for obvious reasons the Mech
+cannot punch while holding its weapon.
+
+ ...if at the (serious) risk of being overly detailed.
+
+BATTLETECH - FIELD OPS                                     17
+
+
+construction: quads                                       construction: armour placement
+
+Quad mechs are unusual and specialized beasts.            A BattleMech's torso is its most heavily armoured
+While the control systems are harder for a pilot to       section, for within contains their heart. However,
+get used to, especially the neurohelmet interface,        under the standard BattleTech rules, legs on a
+once mastered, their stability and extra mobility         Mech are often more heavily armoured than the
+can prove to be a great asset on the battlefield.         front of a side torso location, as few wish to leave
+Due to their unique construction, Quads present           their rear torsos undefended.
+rather unique options for construction, as well as
+in combat.                                                To rectify this situation, allow each of the 3 torso
+                                                          regions to allocate 2 times their internal structure
+Only changes to the Quad rules as presented in the        value on their front, and 3/4 their internal structure
+Master Rulebook will be noted.                            value on the back, rather than 2 times the internal
+                                                          structure value total, front and back.
+Due to their style of construction, a quad presents
+a much smaller target when in a hull-down position,       To allow for this increase in overall armour protec-
+or in partial cover. Opponents receive an extra +1        tion, and not invalidate existing designs (nor force
+penalty to hit a quad in partial cover.                   new designs to allocate more weight to armour),
+                                                          Mechs should receive 18 points of armour per ton.
+Quads may mount a turret if desired (the most
+notable example being the Goliath). A turret on
+a quad posesses the same internal structure
+value as would a mech of that size and can be as
+armoured as such. 12 critical slots are available,
+and no slots need to be dedicated to actuators of
+any kind. Unlike a vehicle, Mechs have standard
+weights to mount a turret: 0 tons for mechs 10-20
+tons, 1/2 ton for mechs 25-70 tons, 1 ton for mechs
+75 tons and up. Instead of torso-twisting (which
+a quad obviously cannot do), the player instead
+points the turret in any direction, the same as for a
+vehicle. If any of the torso locations on a quad are
+indicated on the Hit Location Table, roll 1d6. On
+a roll of 1, the turret was hit instead. If the turret
+takes a ever takes critical hit or a hit to its internal
+structure, roll 2d6. On a 2-4, the turret is frozen in
+its current position.
+
+ Each ruleset Quads get less and less of the shaft. These two final points push them over the top
+         into the realm of `right and sensible', with advantages befitting of their form.
+
+The whole `pick a side torso and make it a turret' never sat well in logic-alness. It was decided to make
+the turret a standard-weiging affair with spaces, rather than the free-form weight/space like a vehicle, in
+order to better fit within the standard Mech construction metaphor. (All mechs have certain size arms,
+etc)
+
+The new armour values is more appropriate with values that make more sense. Even with the new
+armour placement, the side torsos still have it rough, as though they now can have the same front
+armour as a leg, they are hit more often than a leg.
+
+18  BATTLETECH - FIELD OPS
+
+
+construction: Hand Carried Weapons                            Player consent whether a `Mech can use two weapons
+                                                              in either hand. Either way, continual use would provide
+As anthropomorphic machines, BattleMechs have                 too much a strain on the engine and targeting computer.
+sometimes been given similar tools to those of man,
+carrying them in their large armoured fists. Both tools       A non-melee weapon may be used by any Mech for a
+of hand-to-hand combat and handguns have been                 single clubbing attack, which automatically destroys the
+adapted into these large-scale methods of destruction.        weapon if successful.
+The benefits of hand-carried weapons are numerous. As
+they can be carried in either hand they have a wider field    The handgun is automatically considered armoured.
+of fire and can be transferred from a damaged limb to an      Whenever the arm is hit, roll 1d6; on a 1, the weapon is
+intact one. Weapons can be traded or replaced easily          hit rather than the arm Roll 2d6 on the critical hit chart,
+during or in between combats. But the disadvantages           adding 2 to the roll, as well as an extra +1 for each hit
+are also numerous and thus keep hand-held weapons             over the second. If a critical is called for, and the gun
+from being the norm. Quite obviously, they are more           uses ammo, roll 1d6.
+fragile and more easily damaged, both by incoming
+weapons fire as well as being dropped. Furthermore,           On a 1-4, the weapon(s) is/are hit, follow the critical hit
+the hand-weapon interface can be tricky to get to engage      procedure as normal, allocating the six critical slots in the
+(power and targeting links) and are very prone to crud-       gun as needed. As usual, one hit to a weapon destroys
+infestation due to battlefield and general filth conditions.  it. If there are two weapons in the gun, the other still
+                                                              operates even if the other is destroyed.
+Weapons placed in hand-held mounts (called handguns
+from this point on) may be of either a sword/mace/hatchet     On a 5-6 the ammo is hit. The ammo explodes,
+type or of a ranged-weapon variety; the two types may         destroying the gun in the process. Divide ammo
+not be mixed. While handguns require no internal space        damage potential (as per normal ammo explosion rules)
+on the arm critical chart, the weapon weight still applies    and divide by 15, rounding off. Apply the resulting once
+to total weight of the Mech. A handgun may hold up to a       to the armour of the applicable arm, leg, and side torso.
+maximum of 6 critical spaces worth of weapons and heat        CASE cannot be built into the gun.
+sinks, or up to 7 spaces if but one weapon (and only the
+one weapon) is being built into the gun. This allows for      If the hand actuator is hit, the weapon automatically falls
+100-tonner hatchets, among other things. Ammunition           to the ground. As well, If the arm takes 10+ damage in
+is stored separately in the gun and requires none of the      a turn, or if the carrying arm is hit by a physical attack,
+6(7) slots. Weapons that require ammo must, however,          the pilot must make a piloting roll (no modifier) or drop
+have the ammo stored in the handgun, not in the arm or        the gun.
+torso. Handgun slots may never be filled for Endo Steel
+or Ferro Fibrous armour.
+
+Before the game, the player must specify which arm            If the `Mech ever falls onto on its front, back or the side
+is using the handgun. If they do not, assume the right        the gun is on, the pilot must make an additional piloting
+arm. At any time during a movement phase, the player          roll (+1 for falling on the front, +0 for landing on the rear,
+may announce they are switching the handgun gun from          and +2 if he lands on the side). If this piloting check fails,
+one hand to the other. To retrieve a gun from the ground      the weapon takes damage.
+requires 3 MP.
+                                                              If the handgun is dropped or fallen onto, roll 2d6 and
+The weapon can only be used by a specific make of             follow the above critical damage procedure, except
+`Mech. (IE only another Battlemaster-1G can use a             ammo cannot not explode, though all remaining ammo
+Battlemaster-1G's PPC) It is up to the Referee or mutual      is rendered useless.
+
+ While a bit complex, these rules add good flavour to the otherwise `same old' that handgun weapons have
+         under the standard rules. No spaces taken in return for chances to drop and damage...
+
+BATTLETECH - FIELD OPS                                        19
+
+
+construction: dual cockpits                                If the pilot is incapacitated, the co-pilot may assume
+                                                           full control of the mech, however, all piloting rolls
+While most Mechs can accommodate a passenger               are done at a +2 penalty due to the pared-down
+in a pinch, they are are built as single-pilot affairs.    nature of the controls. As well, the -1 bonus to hit
+There are some mechs however, particularly                 no longer applies.
+the larger ones, that allow for a second active
+crewmember in the cockpit. While some are set              A dual-cockpit adds 1.5 tons and 1 critical space to
+up to be a commander's command post, most are              the regular cockpit weight and size.
+more simple pilot-gunner configurations.
+                                                           For field commanders, see the information on
+The gunner/co-pilot (also known colloquially as the        Command Consoles in Maximum Tech.
+Guy In Back, or GIB) can perform several functions
+during a battle:
+
+- The gunner may fire any chest-, turret and/or
+head-mounted weapons. As the gunner can
+concentrate solely on gunnery (and not piloting as
+well), all weapon attacks from the co-pilot will be
+at a -1 to hit bonus. Note that in no case does this
+give any weapon the ability to fire twice per turn - it
+may be controlled by the pilot or co-pilot, not both.
+
+- If the pilot is evading fire, the co-pilot can fire the
+weapons at a +2 (plus movement) to hit penalty.
+
+- If the pilot is sprinting, the co-pilot may fire
+available weapons, with a +3 penalty to hit.
+
+- The co-pilot can fire weapons while the pilot is
+making a physical attack, or charging, or death
+from above.
+
+- The co-pilot can reconfigure a TIC without the
+pilot loosing a turn.
+
+- The co-pilot can fire at a different target than the
+pilot, thereby avoiding the +1 penalty normally
+associated with firing on two targets.
+
+- Either the pilot or the co-pilot may direct indirect
+fire or TAG an opponent, leaving the other the
+ability to fire other weapons.
+
+ The Battlemaster is the classic 2-person mech. Using the Handgun rules and the Integrated Heat Sink rule
+         allows for the 1.5 tons necessary for the extra cockpit weight.
+
+20  BATTLETECH - FIELD OPS
+
+
+construction: Battle Turrets                                 A quad may mount a 1, 2 or 3 space battle turret
+                                                             on the underside of the centre torso, gaining a 360-
+A weapon is of no use if it cannot point in the              degree arc of fire as well as firing straight down.
+direction of the target. Coverage of fire can cause          Another 1, 2 or 3 space battle turret ma be mounted
+an engineer to spend hours carefully designing               to the top of the centre torso if no regular (full size)
+Battlemech components and firing assemblies to               turret is mounted; or this turret may be mounted
+give weapons as wide a field of fire as possible.            atop the regular turret. In either case, this turret
+Additionally, few mechs carry rear-firing weapons.           receives a 360-degree arc of fire. Finally, a quad
+Both of these concerns have caused the evolution             may mount a 1 or 2 space turret in either/both side
+of small battle-turrets, mounted on the shoulders or         torsos. These weapons gain a firing arc equivalent
+the centre torso of a mech. While they cannot carry          to the arm arcs of a biped mech (front and side or
+large or heavy-recoil weapons, they nonetheless              rear and side).
+add effectiveness and flexibility to the weapon load
+of a mech.
+
+Battle turrets come in 1, 2 or 3 space sizes;                Battle turret arcs
+regardless of their size they each weigh a 1/2 ton.
+Battle turrets are considered part of the body               Mounted:          May fire into:
+location they occupy, and are fully armoured by              Biped, LT              F, L, B
+that location's armour. No space is gained or                Biped, RT              F, R, B
+lost by installing a battle turret, and weapons in a         Biped, CT
+battle turret list their critical slots in the normal slots                       F, L, B, R
+for the location. Only energy weapons, missiles,             Quad, LT
+machine guns, AMS and flamers can be mounted                 Quad, RT                 F, L
+in a battle turret.                                          Quad, CT, U              F, R
+                                                             Quad, CT, T      F, L, B, R, Down
+On a biped mech, a 1 or 2 space battle turrets               Quad, Turret, T      F, L, B, R
+may be mounted on one or each shoulder (left/                                     F, L, B, R
+right torso), and/or a 1, 2 or 3 space battle turret
+mounted atop the centre torso. Shoulder turrets
+have a firing arc of 300 degrees, while the torso
+turret may fire a full 360 degrees.
+
+ Mechs with battle turrets: Cerebrus and Battlehawk(ok, its the AMS which has a turret arc, but stil its an
+         example), Wolverine (180 degree limited, and don't make it the head), Savage Coyote could almost have
+one (but its on the arms, which they shouldn't be).
+
+BATTLETECH - FIELD OPS                                                                          21
+
+
+construction: Integrated heat sinks                    construction: Miscellaneous
+
+The newfound power of energy weapons have              All ammunition may be bought be bought in 1/2 ton
+brought with them a large problem, that of             lots, not only MG ammo. A 1/2 ton lot of ammo takes
+exacerbating the already tricky situation of waste     1 critical space.
+heat dissipation. This is especially true on refits,
+where double heat sinks cannot be used to stave        Weapons of the same type that weigh 1/2 or 1/4 ton
+off shutdown. However, even regular heatsinks          may be combined into one critical slot. However,
+can have their efficiency boosted when they are        both weapons are destroyed on a successful
+integrated and dedicated to individual weapons.        critical hit to that slot.
+
+When building a mech, a heat sink (either a single     Round up Gyro requirements to the nearest 1/2 ton.
+or double) can be installed as an integral part of
+a weapon. When placed in this way, the sink            For some odd reason, an SRM6 gets shafted by 15
+dissipates an extra point of heat each turn (2 points  shots (15x6=90) vs SRM2 and SRM4 (25x4=100).
+for a HS, 3 for a DHS). However, the sink can          LRMs do not follow this pattern (6x20=120,
+only remove heat from the weapon into which it is      24x5=120), so logically neither should SRMs.
+installed. If the weapon is destroyed, the heat sink   SRM6s should receive 16 shots per ton, not 15.
+is useless, though the reverse is not true.
+
+The integrated heat sink must be placed in the
+same location as the weapon. Note that in no
+circumstances may the ten free heat sinks received
+with the engine be used in this fashion. In all other
+aspects, the heat sink functions normally. The
+easiest way to keep track of this change is to
+subtract the integral heat sinks from the heat the
+weapon does, and use that value every time the
+weapon is fired.
+
+This idea is most useful in smaller mechs, with a
+single, high heat weapon.
+
+Example: A lighter mech is being built with single
+heat sinks (to save cost) and an ERPPC. The
+designer decides to add three heat sinks to his
+design, placing two of them directly in the ERPPC.
+For record keeping, every time the ERPPC is fired,
+it generates 11 points of heat, which are easily
+dissipated by the 11 standard heat sinks.
+
+ Integrated heat sinks do allow for specialized designs and might be an item that is abused by unscrupulous
+         players...
+
+The miscellaneous construction items are mainly extrapolations. (I've never understood the SRM6 dissapearing
+missiles).
+
+22  BATTLETECH - FIELD OPS
+
+
+chapter 3: weaponry
+
+Note that the material presented herein does not speak of any history or
+background, instead concentrating on the weapons themselves. This is done to
+allow the best fit into each individual's BattleTech campaign.
+
+One can defeat an opponent in many ways. But
+the foundation always remains the ability to damage
+them and remove their capacity to fight. War drives
+technology, and technology in turn drives war. New
+ways to hurt adversarial units are the most common
+and the first to see the light of the battlefield.
+Sometimes even altering the face of warfare forever.
+
+BATTLETECH - FIELD OPS                                                        23
+
+
+weaponry: gauss Cannons                               weaponry: ultra gauss Cannons
+
+The gauss rifle has proven itself to be a remarkable  For slug-throwing weapons, there are two ways
+weapon on the battlefield. Easily the champion of     to increase damage potential: increase the
+ballistic weapons, the gauss rifle possesses an       kinetic energy of the projectile (through speed
+excellent range, great armour penetration and as      and mass) or increase the rate of fire. While the
+a bonus, generates little heat. Once the original     latter is relatively easy for chemically-propelled
+model was in full production and all the kinks        autocannons, it proves to be much more difficult for
+worked out, it was only natural for engineers to      gauss rifles. While the ammunition feed is greatly
+begin creating different damage-classed gauss         simplified (moving a single slug of metal), the
+rifles much like autocannons, to open them up to a    limitation lies with the huge energy requirements
+greater variety of mechs.                             for the weapon, which draws an enormous amount
+                                                      of power from the fusion reactor to recharge itself,
+Discharge damage (during critical hits) for each      a process which takes some time. It is not possible
+class of GC is equal to their damage rating.          to draw enough power to fire shots off in rapid
+                                                      succession.
+
+                                                      To work around this problem, engineers added
+                                                      a second set of capacitors to a standard gauss
+                                                      rifle. These capacitors can be charged over
+                                                      time and used to quickly discharge 2 rounds at a
+                                                      target. When the next lull in firing occurs, the bank
+                                                      automatically recharges for another double blast.
+
+                                                      `Ultra' Gauss Rifles (so-called for lack of a better
+                                                      name) may fire twice per round when the second
+                                                      bank of capacitors is charged. Roll separately for
+                                                      each hit. Due to the immense recoil of the weapon,
+                                                      the second shot suffers a +2 penalty to hit. The
+                                                      weapon also generates twice its normal heat for
+                                                      the turn. The extra bank of capacitors may only
+                                                      recharge themselves on a turn where the UGC
+                                                      does not fire; a mechwarrior can fire the UGC in
+                                                      a single shot mode as often as they like. If the
+                                                      UGC suffers a critical hit when both capacitors are
+                                                      charged, double the normal discharge damage is
+                                                      incurred on the internal structure. Otherwise, a
+                                                      UGC operates in the same manner as a GC.
+
+24  BATTLETECH - FIELD OPS
+
+
+                    Heat Damage Min Short Med Long Tons Crit Ammo
+
+Gauss Rifle         1   5    -  9  18  27  8.5          3  26
+GC 5
+GC 8                1   8    -  8  17  25  12           5  16
+GC 10
+GC 15               1   10   -  8  16  24  13.5         6  12
+GC 20
+                    1   15   -  7  15  22  15           7  8
+
+                    2   20   -  6  14  20  17           8  6
+
+Ultra' Gauss        1*  5*   -  9  18  27  10.5         4  26
+UGC 5
+UGC 8               1*  8*   -  8  17  25  13           6  16
+UGC 10
+UGC 15              1*  10*  -  8  16  24  15           7  12
+UGC 20
+                    1*  15*  -  7  15  22  17           8  8
+
+                    2*  20*  -  6  14  20  19.5         9  6
+
+Clan Gauss Rifle
+
+GC 5                1   5    -  9  18  27            7  2  26
+
+GC 8                1   8    -  8  17  25  9.5          4  16
+
+GC 10               1   10   -  8  16  24  11           5  12
+
+GC 15               1   15   -  7  15  22  12           6  8
+
+GC 20               2   20   -  6  14  20  13.5         7  6
+
+Clan `Ultra' Gauss
+
+UGC 5               1*  5*   -  9  18  27  7.5          3  26
+
+UGC 8               1*  8*   -  8  17  25  11           5  16
+
+UGC 10              1*  10*  -  8  16  24  12.5         6  12
+
+UGC 15              1*  15*  -  7  15  22  14           7  8
+
+UGC 20              2*  20*  -  6  14  20  16           8  6
+
+ The extra Gauss Rifles classes are simply extrapolations of the current classes, listed in the same manner
+         as ACs. (Note that the uber-heavy GaussRifle is a special case and not accounted for here)
+
+`Ultra' Gauss rifles are another extrapolation, a logical way to increase their rate of fire w/o making them into
+machine gun gauss devices. They are powerful, however, and adding the `Jam on a Roll of 2' option similar to an
+Ultra AC can be used if desired.
+
+                             BATTLETECH - FIELD OPS                25
+
+
+weaponry: PPC/ERPPCs                                        weaponry: Variable range PPc
+
+Particle Projection Cannons and their Extended              Recently developed by NAIS, the Variable PPC is a
+Range counterparts have a unique target-effect              major leap forward in Inner Sphere PPC technology.
+profile, not to mention the visual effect of an artificial  A PPC is a very simple energy weapon, being
+lightning bolt streaking across the battlefield. Like       essentially a magnetically constricted pathway
+all energy weapons, (ER)PPCs scale well to create           down which high-energy electrons are fired. With
+a range of weapons with different power outputs.            no focussing lenses needed nor any moving parts,
+Take delivery today.                                        the weapon's beam profile can easily be adjusted.
+                                                            The VPPC allows the pilot of a mech to do just that,
+weaponry: Fusion cannon                                     adjusting the PPC to fire in a standard or, with the
+                                                            addition of extra power and beam focussing, in an
+The Fusion Cannon is a development of the PPC               extended range mode. Thus a pilot to can gain the
+that fires with a unique principal:                         advantage of extra range when needed, then scale
+                                                            down when that range isn't needed, avoiding the
+From the description of the Manticore Tank (TRO             unnecessary supplemental heat build-up.
+3026):
+                                                            Before firing, the player announces whether the
+Unlike other particle cannons, the Parti-Kill does          PPC is firing as a standard or ER PPC, with heat
+not use an energy collection capacitor or similar           and range determined by the choice. It takes no
+chamber. Instead, it uses a series of magnetic              time to switch modes. A VRPPC cost 21/2 times as
+collection bottles that gather their energy straight        much as a regular ERPPC.
+from the fusion reactor. These energies are then
+channelled through a larger magnetic bottle and             weaponry: Multiple Frequency laser
+released from the cannon. This fires an energy
+"shell" that loses cohesion and disintegrates at            Lasers work by injecting a large amount of energy
+540 metres. The Parti-Kill's bolts are unstable at          onto a very small area, essentially superheating
+ranges under 90 meters.                                     and vapourising the armour to burn a hole into the
+                                                            vehicle. This very principal, however, works against
+The advantage of this method of collection is a             them for the very material they are vapourising acts
+weapon that while having the same performance               to diffuse the incoming beam and scatter the energy
+characteristics generates far less heat, due to             harmlessly. To combat this, Clan engineers have
+the direct collection of a natural by-product of the        developed a laser that utilizes multiple, overlapping
+fusion reaction. As the eternal bane of all energy          beams of different frequencies. By rapidly cycling
+weapons is their excessive heat build-up, this is a         through different power levels to each frequency
+very welcome development. Care must be taken                the beam is able to better diffuse the vapour as
+with the Fusion Cannon, however, for should the             well as differing frequencies can penetrate better
+magnetic bottle holding the plasma before release           (or worse) through the obscuration. While the
+be disrupted, it would release its contents quite           system possesses a shorter range and requires
+explosively causing severe damage to the carrying           a much more complex and heavy system, the
+vehicle.                                                    extra damage potential is often well received by
+                                                            mechwarriors who mount them for extra punch.
+Fusion Cannons operate as do PPCs, save their
+heat profile. If a fusion cannon suffers a critical         Multiple Frequency Lasers (MFSL, MFML, MFLL)
+hit they inflict Internal Structure damage equal to         possess the same characteristics in damage, heat,
+their damage rating, in the same manner as the              range, weight and space as do Heavy Lasers from
+discharge from a damaged Gauss Rifle.                       the Master Rulebook.
+
+26  BATTLETECH - FIELD OPS
+
+
+                        Heat Damage Min Short Med Long Tons Crit Ammo
+
+Particle Cannons        5   5   2  5  10  15            3    2  -
+Light PPC
+PPC                     10  10  3  6  12  18            7    3  -
+Heavy PPC
+                        15  15  4  7  14  21            11   4  -
+ER Particle Cannons
+Light ERPPC             8   5   -  6  12  19            3    2  -
+ERPPC
+Heavy ERPPC             15  10  -  7  14  23            7    3  -
+
+Vari Particle Cannons   23  15  -  8  16  27            11   4  -
+VRPPC
+                        *   *   *  *  *   *             7    4  -
+
+Clan Particle Cannons
+
+Very Light ERPPC        5   5   -  5  10  15            1    1  -
+
+Light ERPPC             10  10  -  6  12  19            2.5  1  -
+
+ERPPC                   15  15  -  7  14  23            6    2  -
+
+Heavy ERPPC             20  20  -  8  16  27            9.5  3  -
+
+Fusion Cannons          3   5   2  5  10  15            4.5  3  -
+Light FC
+Medium FC               5   10  3  6  12  18            9    4  -
+Heavy FC
+                        8   15  4  7  14  21            14   5  -
+
+Clan Fusion Cannons
+
+Very Light FC           2   5   2  4  8   12
+
+Light FC                4   10  3  5  10  15            2.5  1  -
+
+Medium FC               6   15  4  6  12  18            6    2  -
+
+Heavy FC                8   20  5  7  14  21            9.5  3  -
+
+Clan ER Fusion Cannons
+
+Very Light ERFC         3   5   2  5  10  15            2.5  1  -
+
+Light ERFC              5   10  3  6  12  19            4.5  2  -
+
+Medium ERFC             8   15  4  7  14  23            8    3  -
+
+Heavy ERFC              10  20  5  8  16  27            12   4  -
+
+ The extra PPC/ERPPC classes are simply extrapolations of the current classes, listed in the same manner
+         as Lasers. The VRPPC is a nifty addition based on the way PPCs work and a balanced new weapon.
+
+Fusion Cannons are an example of taking fluff text and running with it. Note that it is not necessarily a balanced
+weapon -- even with its greater weight when one takes into account heat sinks needed vs a standard PPC, one
+can come out ahead with a FC. While this is partially balanced by the explosive factor, use with caution.
+
+MFLs are simply different fluff text to go with Heavy Lasers, rather than just `bigger and hotter' (and they matched
+the stats I had given to MFLs long ago).
+
+                                BATTLETECH - FIELD OPS          27
+
+
+weaponry: Autocannons                                 weaponry: cannons
+
+Weaponry Industries are always looking for new        Battlemech-mounted ballistic weaponry have
+markets, and new niches. Thus they often develop      evolved to suit the platform. Autocannons are
+new classes of existing weapons to fill gaps in       lower-calibre, rapid-firing affairs that throw volumes
+the market. The AC/8 and AC/15 are two such           of dual-purpose projectiles at their target. With
+weapons.                                              shorter barrels and lower (impulse, not cumulative)
+                                                      recoils, they can be successfully mounted on the
+weaponry: LB-X autocannons                            walking machines of war. Vehicles, on the other
+                                                      hand, are not hampered by these necessities, and
+The rediscovery of the LB 10-X autocannon from        thus can dispense with the limitations autocannons
+the Grey Death Memory Core was a boon to the          provide. While restrained, development on full-
+weapon's programs of the Inner Sphere. Now that       blown cannons has not stopped during the years of
+the technology has matured once more, it was only     the mech's supremacy.
+a matter of time before this technology was applied
+across all classes of autocannons.                    Cannons are large bore affairs, firing specialized
+                                                      armour-defeating shells with great accuracy. The
+weaponry: long range autocannons                      smaller classes begin around 50mm in size, and
+                                                      run up to 200mm for the largest cannons. Due to
+New autocannon technologies, either rediscovered      their high recoil, only tracked and naval vehicles
+from the Star League or gleaned off salvaged Clan     can carry them. Wheeled vehicles may mount up
+equipment, have provided Inner Sphere weapon          to Class 10 with no penalty; Class 15 and Class 20
+technologists with a plethora of information on how   cannons force a piloting roll if the vehicle is in motion
+to lighten and stabilize autocannons, as well as      at a +2 penalty; failure causes a skid and possible
+provide new barrel and shell technologies to improve  crash.
+range. Most of these technologies were applied to
+the LBX series of autocannons, as well as to the      As an optional (and powerful) rule, quads may also
+Ultra models to prevent them from becoming too        carry Cannons.
+unwieldy. However, Yeffters Weapons Industries
+chose to apply the technologies in a different
+direction. Using composites they managed to
+reduce the bulk and lighten the basic components of
+the standard autocannon, then applied the savings
+to increased stabilization, recoil compensators and
+improved barrels, thereby increasing the range with
+some significance.
+
+In all other aspects, LRACs behave as standard
+ACs.
+
+28  BATTLETECH - FIELD OPS
+
+
+                        Heat Damage Min Short Med Long Tons Crit Ammo
+
+Autocannons             2  8   1  5   9   16           10   6   12
+AC/8
+AC/15                   5  15  -  4   8   12           13   8   7
+
+LB-X Autocannons        1  2   4  9   18  27           5.5  4   45
+LB-2X
+LB-5X                   1  5   3  7   14  21           7.5  5   20
+LB-8X
+LB-10X                  1  8   1  6   13  19           9.5  6   12
+LB-15X
+LB-20X                  2  10  -  6   12  18           11   6   10
+
+                        4  15  -  5   10  15           12   8   7
+
+                        6  20  -  4   8   12           13   10  5
+
+Long Range Autocannons
+
+LRAC/2                  1  2   5  10  20  30           6    1   45
+
+LRAC/5                  1  5   4  8   15  22           8    4   20
+
+LRAC/8                  2  8   2  7   15  21           10   6   12
+
+LRAC/10                 3  10  1  7   14  20           12   7   10
+
+LRAC/15                 5  15  -  6   12  17           13   8   7
+
+LRAC/20                 7  20  -  4   9   13           14   10  5
+
+Clan LB-X Autocannons
+
+LB-8X                   2  8   1  7   13  20           9    4   12
+
+LB-15X                  5  15  -  5   10  15           11   6   7
+
+Clan Ultra Autocannons
+
+UAC/8                   1  8   -  7   14  21           9    4   13
+
+UAC/15                  4  15  -  5   10  15           11   7   7
+
+Cannons                 1  2   6  10  20  30           6    1   45
+C/2
+C/5                     1  5   6  10  19  29           8    4   20
+C/8
+C/10                    1  8   5  9   19  28           10   6   12
+C/15
+C/20                    2  10  5  9   18  27           12   7   10
+
+                        4  15  4  8   17  25           13   8   7
+
+                        6  20  4  8   16  24           14   10  5
+
+Clan Cannons            1  2   6  10  20  30           5    1   45
+C/2
+C/5                     1  5   6  10  19  29           7    3   20
+C/8
+C/10                    1  8   5  9   19  28           9    5   12
+C/15
+C/20                    2  10  5  9   18  27           10   6   10
+
+                        4  15  4  8   17  25           11   7   7
+
+                        6  20  4  8   16  24           12   9   5
+
+ AC/8 and AC/13 are extrapolations. LB-Xs differ from the stats presented in the Master Rules--those oddly do not
+          follow the `lighter and smaller' pattern of the LB-10X and as written in the 3050 fluff; these ones do. Long Range ACs
+is another development that takes certain developments and applies them laterally. Additionally, one can usually easily drop in
+an LR version during retrofits.... LRACs may seem light compared to HVACs, but IMHO they are more logical in progression.
+As an option, one can allow LRACs to use the special ammo (AP, etc) that normally can only be used in vanilla ACs.
+
+Cannons are the tank guns of the future, giving vehicles some nasty bite and helping to equalize them. Rheinmetall is back!
+While they fire a single shot, their use rules-wise is the same as ACs. While describing ACs as low-calibre contradicts much fluff
+text (which call them over 200mm at times), it fits the mech concept better, and allows for cannons.
+
+                               BATTLETECH - FIELD OPS           29
+
+
+weaponry: Streak lrm                                        SLRM systems are adversely affected by ECM
+                                                            systems. If the target is protected by an ECM
+One of the greatest advancement in the modern               system, subtract 2 from the Missile Hit roll (total of
+use of battlefield missiles was the development             -2, not +2-2 for 0) as the missiles become confused
+of the Streak missile system. With this system,             and fly about trying to find the beacon once again.
+missile accuracy was assured, allowing not only             SLRMs cannot perform Indirect Fire.
+for a more damaging weapon system but also
+increasing ammunition conservation dramatically.            weaponry: srm10/ssrm10
+For the Clans, with their long supply lines (to the
+homeworlds) and their unaccustomedness to long,             When bigger is better...
+protracted battles, this ammunition efficiency was of
+a special boon.
+
+Hoping to transfer these capabilities to all their missile
+systems, Clan engineers got to work on creating a
+Streak LRM system. They soon discovered that the
+requirements to make every missile autonomously
+tracking proved to be very prohibitive in terms of
+cost, complexity and system weight. Instead, they
+resurrected a technology from the days of the Star
+League and combined it with their existing Streak
+technology to create a hybrid that was acceptable
+for both goals of efficiency and effectiveness.
+
+Unlike Streak SRM systems, only one missile in a
+Streak LRM is fully self-guiding. Slightly larger than
+a standard missile, the nose of the missile contains
+a highly advanced IR-based imaging system very
+similar to that found in the SSRM systems, capable
+of locking onto a target and directing itself to impact.
+This guided missile also carries a broadcasting
+beacon in its electronic suite, and it is this beacon
+that the rest of the missile flight uses for guidance
+by utilizing Follow-the-Leader technology. As
+the `Prime' missile (as it is known) is guided, the
+following missiles have a greater chance of striking
+their target with improved grouping. Additionally, as
+with all streak systems, if the Prime does not have
+a solid lock, it will not fire - thereby guaranteeing
+improved ammunition usage.
+
+Streak LRM systems (SLRM) should be handled
+much in the same way as SSRMs, except that
+a successful lock-on roll does not indicate that
+every missile strikes its target. Instead, roll on the
+Missile Hit chart and add a +2 bonus to account
+for their improved grouping through the use of FTL
+technology. If the initial lock-on roll fails, no missiles
+are fired, and no heat is generated.
+
+30  BATTLETECH - FIELD OPS
+
+
+                 Heat Damage Min Short Med Long Tons Crit Ammo
+
+Clan Streak LRM  2  1/m  4  8  16  24            2    1  24
+SRLM 5
+SLRM 10          4  1/m  4  8  16  24            3.5  2  12
+SLRM 15
+SLRM 20          5  1/m  4  8  16  24            4.5  3  8
+
+SRM              6  1/m  4  8  16  24            6    5  6
+SRM 10
+                 5  2/m  -  3  6   9             5    3  10
+Streak SRM
+SSRM10           5  2/m  -  3  6   9             7.5  3  10
+
+Clan SRM         5  2/m  -  3  6   9             2.5  2  10
+SRM 10
+                 5  2/m  -  4  8   12            5    3  10
+Clan Streak SRM
+SSRM10
+
+ This is an earlier Streak LRM system I created before the TacBook/MaxTech came out. Personally, I prefer
+         it, being a flavourful difference, and making a bit more technological sense. Both can be used, however, as
+they do not overlap in weight and capabilities.
+
+SRM10s are just an extrapolation for those wanting the big guns. Missile systems are totally linear in their weight/
+space, etc, so this is easy.
+
+                         BATTLETECH - FIELD OPS          31
+
+
+weaponry: missile systems                                weaponry: Medium range missiles
+
+Missile systems have become the ubiquitous               Example 1: To build a real MRM system (not the
+system of just about every modern battlemech             dead-fire simplified version found in Max Tech):
+design. Capable of either rounding-out a weapons         Damage 1, Range 15. Thus, weight will be .375
+compliment or, with large numbers, forming the           tons per missile, .1875 crits per missile, there are
+offensive mainstay, these light, simple and cheap        160 missiles per ton and the launcher will generate
+missiles prove their worth in every conflict. It comes   (.25 heat points per missile)+1. The results for
+as no surprise that weapon manufacturers over            a 4, 6, 10, 15 and 20 launcher are found on the
+the years have created a cornucopia of different         following page.
+configurations. Be it range, damage capacity or
+simply the number of missiles fired at one time,         weaponry: heavy lrms
+within this matrix of options any battlemech designer
+can find exactly the arrangement they need.              Example 2: Building a Heavy LRM system (HLRM)
+                                                         we chose a 2 point, 21 hex range missile. Weight
+While SRMs and LRMs are the most well-known              is .75 tons per missile, .375 crits per missile, (.44
+missile systems, there exists the possibility for all    heat per missile)+1, and we receive 60 missiles per
+manners of missiles. To use the following system         ton. The final results for a 2, 4, 6, 10, 15 and 20
+to build these missile launchers, select a damage        shot system are found on the next page.
+class damage class (1, 2 or 3 points per missile)
+and a range bracket (9 to 24 hexes) for the missiles.
+The tables to the right give the various statistics for
+the launcher on a per-missile basis; to build the
+launcher, multiply the launcher size (2, 4, 6, 10, etc)
+by these values (rounding off, half ton for weight).
+Missiles per ton is also given; to determine the
+number of shots per ton divide this number by the
+size of the launcher (round down).
+
+To conform to the standard BT rules, 1-point
+missiles apply damage in 5 point groups, whereas
+2- and 3-point missile groups do their damage
+individually. As an option, one can assign 1-point
+missiles individually as well, however, to prevent
+them from becoming a crit-monster (a role played
+by the LB-X autocannons), apply a -1 modifier
+to any Crit Table rolls on mech sections that still
+posess armour.
+
+32  BATTLETECH - FIELD OPS
+
+
+                         Heat Damage Min Short Med Long Tons Crit Ammo
+
+Medium Range Missile
+
+MRM 4                     2       1/m         2       5     10      15   1.5   1      40
+
+MRM 6                     3       1/m         2       5     10      15   2.5   1      26
+
+MRM 10                    4       1/m         2       5     10      15   4     2      16
+
+MRM 15                    5       1/m         2       5     10      15   5.5   3      10
+
+MRM 20                    6       1/m         2       5     10      15   7.5   4      8
+
+Heavy LRM                 2       2/m         6       7     14      21   1.5   1      30
+HLRM 2
+HLRM 4                    3       2/m         6       7     14      21   3     2      15
+HLRM 6
+HLRM 10                   4       2/m         6       7     14      21   4.5   2      10
+HLRM 15
+HLRM 20                   5       2/m         6       7     14      21   7.5   4      6
+
+                          8       2/m         6       7     14      21   11.5  6      4
+
+                         10       2/m         6       7     14      21   15    8      3
+
+                                           missile systems
+
+                 RANGE BRACKETS
+
+                      Min Short        Med Long
+
+Range 9                       3        6         9
+Range 12
+Range 15                      4        8         12
+Range 18
+Range 21              2       5        10        15
+Range 24
+                      4       6        12        18
+
+                      6       7        14        21
+
+                      7       8        16        24
+
+                      WEIGHT                                        MISSILES PER TON
+
+Damage                   Range                              Damage             Range
+
+    1       9    12   15      18         21     24                  9 12 15 18 21 24
+    2     0.250                        0.500  0.5625
+    3     0.500  0.3125 0.375 0.4375   0.750  0.8125        1       200 180 160 140 120 100
+          0.850                        1.100  1.1625
+                 0.5625 0.625 0.6875                        2       100 90 80 70 60 50
+
+                 0.9125 0.975 1.0375                        3       40 36 32 28 24 20
+
+                 CRITICAL SPACES                                    HEAT GENERATED
+
+Damage                   Range                              Damage
+
+           9     12   15      18       21        24
+
+1         0.15 0.16875 0.1875 0.20625 0.225 0.24375         1       .25                 Heat =
+                                                                               (Missiles X Value) +1
+2         0.25 0.28125 0.3125 0.34375 0.375 0.40625         2       .44
+
+3         0.45 0.50625 0.5625 0.61875 0.675 0.73125         3       .78
+
+ Missile systems in Battletech are remarkably linear in their progression and composition, and this made it a
+          rather simple affair to extrapolate the values above. Build away!
+
+Even if this system gets too insane for most play, the MRM and HLRM systems add a mix of missile systems neatly
+into the existing ones without going overboard. Remember that Clan versions weight half as much and take one
+less crit.
+
+                                           BATTLETECH - FIELD OPS                     33
+
+
+weaponry: Thunderbolt Missiles                           In combat, TBs are fired much like any other direct-
+                                                         fire Mech weapon. A Thunderbolt is not fully armed
+The large missiles of yesteryear had all but             until after its minimum range; any successful hit in
+disappeared in modern warfare. Slow to start but         the minimum range band deals only half damage.
+powerful, streaking across the battlefield with semi-    AMS systems may attempt to shoot down an
+autonomy, they fell victim to the advanced ECM           incoming TB, however, they must inflict at least 4
+of the day. Their construction complexity sealed         points of damage (4+ the roll on the AMS roll) to
+their fate, and they were replaced with the simpler      knock the TB out of the action
+battlerocket systems of the modern Mech. Until
+recently that is, for they have begun to make a          Example 1: Constructing the 15-shot TB launcher
+comeback. With countermeasures a thing of the            that rides on the TimberWolf's sides:
+past, and their inherent flexibility a bonus, they
+have found themselves a niche in the world of mech
+combat.
+
+Thunderbolt systems are purchased differently            15x5pt Missles = 15x1 = 15 spaces.
+than regular SRM, MRM and LRM systems. There             15/3 = 5 x 1/2 = 2.5 tons.
+are three components to the TB system: the               15/12 = 11/4 = 2 crits.
+missile rack/pod, the control unit, and the missiles     5 pt Control = 1 ton, 0 crits.
+themselves. Rack size will determine how many            FINAL SYSTEM: 3.5 tons, 2 crits.
+missiles (of a certain) can be carried, while the
+control unit dictates what missiles can be fired. One    Example 2: Construct very large missile system to
+control unit is required per missile rack, and only one  compare to MTTB:
+rack may be installed per Mech location.
+                                                         6x20pt Missiles = 6x12 = 72 spaces.
+To place a TB system in a mech, simply choose the        72/3 = 24 x 1/2 = 12 tons.
+number of rack space desired and determine the           72/12 = 6 = 6 spaces.
+tonnage and space required. Once this has been           20pt Control = 4 tons, 2 crits.
+placed onto the chassis, install the control system      FINAL SYSTEM = 16 tons, 8 crits.
+of choice (for maximum missile class). The control
+system must be placed in the same location as the
+missile rack.
+
+The missiles come in 4 damage classes, with 2
+range brackets each. Before combat, the Mech
+pilot may outfit their missile racks with whatever
+combination of missiles they desire, so long as the
+total number of Missile Space Points (MSPs) does
+not exceed the capacity of the Missile Rack and that
+the Missile Class does not exceed the capability of
+the Control Unit.
+
+34  BATTLETECH - FIELD OPS
+
+
+                      Heat Damage Min Short Med Long MSP
+
+Thunderbolt Missiles  3  5            5     6  12     18      1
+TB 5
+TB 10                 5  10           5     6  12     18      3
+TB 15
+TB 20                 7  15           5     6  12     18      6
+
+TB 5L                 8  20           5     6  12     18      12
+TB 10L
+TB 15L                4  5            7     8  15     22      4/3
+TB 20L
+                      6  10           7     8  15     22      4
+
+                      8  15           7     8  15     22      8
+
+                      9  20           7     8  15     22      16
+
+Missile Racks                                             Control Units
+
+Inner Sphere             Clan                  Max Missile    Weight     Crits
+                                                   Type
+
+1/2 Ton per 3 Spaces  1/2 Ton per 4 Spaces         5               1     0
+1 Crit per 12 Spaces  1 Crit per 15 Spaces
+
+Round Spaces Up to Nearest Full Crit               10              2     1
+
+                                                   15              3     1
+
+                                                   20              4     2
+
+ As is likely obvious, this is a re-working of the TB systems presented in Max Tech (herein referred to as
+          MTTBs), with an effort to make the TBs more like true-to-life big missiles, and not another AC-like launcher
+with ammo. A full-on missile system with flares, chaff, guidance types, etc, was avoided to keep complexity down,
+which has the downside of making even this modified TB system somewhat bland and acting much like all the other
+weapons in BattleTech.
+
+Weights, Crits and MSPs were determined using the values from Max Tech. However, if one compares a MTTB with
+one ton ammo to the TB values, one will find TBs weigh less. Conversely, an MTTB with 2 tons ammo will generally
+weigh less than a TB system -- such is the nature of not using the norm of gun+ammo.
+
+One other thing to note is that TBs, even MTTBs, can weigh much, much less than an AC for a similar damage class
+(and more range). Though with Ultra ACs it likely redresses the balance.
+
+                                      BATTLETECH - FIELD OPS                    35
+
+
+36  BATTLETECH - FIELD OPS
+
+
+TERRAIN TABLE                Mech      Tread     Wheeled     Hover     Infantry    Naval    LOS    To     Heat
+                          MPs Pilot  MPs Pilot  MPs Pilot  MPs Pilot  MPs Pilot  MPs Pilot
+Activity                                                                                           Hit
+Facing Change               1-         1-         1-         1-         0-         1-
+Lateral Shift A             2-       N/A -      N/A -        2-       N/A -      N/A -      -      -      -
+Drop to Ground              1-       N/A -      N/A -      N/A -      N/A -      N/A -
+Standing Up                 2 +0*    N/A -      N/A -      N/A -      N/A -      N/A -      -      -      -
+
+                                       1-         1-         1-         1-       N/A -      -      -      -
+                                       2-       N/A -        3-         1-       N/A -
+                                       1 +02                 1-         1-       N/A -      -      -      +1
+                                       1 +02      1 +0 2     1-         1-       N/A -
+Solid Terrain             1-                      1 +0 2                                    (330)  -      -
+Clear                                  2-                  N/A -        2-       N/A -
+Rough/Broken              2-           2-         2-       N/A -        1-       N/A -      -      -      -
+Paved                     1 +0 2       4-         3-       N/A -        2-       N/A -
+Road B                    1 +0 2     N/A -      N/A -      N/A -        3-       N/A -      -      -      -
+                                     N/A -      N/A -      N/A -        4-       N/A -
+                                     N/A -      N/A -      N/A -        3-       N/A -      -      -      -
+                                     N/A -      N/A -      N/A -        4-       N/A -
+Brush                      1-        N/A -      N/A -      N/A -        5        N/A -      -      +1iv   -
+Sparse Woods               1-                   N/A -
+Light Woods                2-         +0 -                  +2 -       +0 -      N/A -      5      +1/2   -
+Heavy Woods                3-         +0 -       +1 -       +0 -       +1 -      N/A -
+UltraHeavy Woods          N/A +2*     +1 +1      +1 +1 2    +0 -       +1 -      N/A -      3      +1     -
+Light Jungle               3 +1*      +2 +11     +1 +12     +0 -       +2 -      N/A -
+Heavy Jungle               4 +2*      +0 -       +1 +11     +1 +1      +1 -      N/A -      2      +2     -
+UltraHeavy Jungle         N/A +3*     +1 +1      +0 -       +2 +2      +2 -      N/A -
+                                      +1 +42     +1 +1      +0 -       +1 -      N/A -      1      +3     -
+                                      +2 +0*2    +1 +42    N/A -       +1 -      N/A -
+                                     N/A -      N/A -      N/A -       +2 -      N/A -      2      +1/2i  -
+                                                N/A -
+                                      +2 -                  +2 -       +2 -      +14 -      1      +2/3i  -
+                                     N/A -       +2 -      N/A -      N/A -      N/A -
+                                     N/A -      N/A -      N/A -      N/A -      N/A -      1      +3/4i  -
+                                                N/A -
+Solid Terrain Mods        +0 -         1-                    1-         2-       N/A -      -      -      -
+                          +1 +12       1-         1-         1-         2-       N/A -
+Cultivated                +0 +12     N/A -        1-         1-       N/A -                 -      -      -
+Sand C                    +1 +11     N/A -      N/A -        1-       N/A -        1-
+                                     N/A -      N/A -        1-       N/A -        1-       -      -      -
+Mud                       +0 -                  N/A -                              1-
+Swamp/Bog C               +1 +11      +1 -                  +0 -       +1 -                 -      -      -
+                          +1 +42     N/A -       +1 +1      +0 -      N/A N/A    N/A -
+Light Snow                +1 +0*2    N/A -      N/A -       +0 -      N/A N/A     +1 +1     -      -      -
+                          +2 +1*2               N/A -                             +2 +2
+Deep Snow                              --                    --         --                  -      -      -
+Ice C                                  --         --         --         --         --
+                                       --         --         --         --         --       -      -      -++
+Light Rubble                           - +1       --         - +1      +1 -        --
+                                       - +1       - +1       - +1      +1 -        --       -      -      -
+Heavy Rubble                           - +2       - +1       - +2     N/A5 -       - +1
+                                       --         - +2       --         --         - +2     -      -      -
+                                       --         --         --         --         --
+Level Change              +1 -         --         --         --         -5 -       --       -      -      -
+      1 Level             +2 -         - +1       --         - +1       --         --
+      2 Levels            N/A -        - +2       - +1       - +2      +1 -        --       -      -      -
+      3+ Levels                        - +0       - +2       - +2      +2 -        --
+                                       - +1       - +0       - +3     N/A5 -       - +1     -      -      -
+                                                  - +1                             - +2
+Hydrographic Terrain      1-           --                    --       +15 -                 -      -      -
+River B                   1-           --         --         --       +15 -        --
+Water - LVL 0             2 -1*                   --                               --       -      -      -
+Water - LVL 1             4 +0*
+Water - LVL 2             4 +1*                                                             -      +1|+2 -1++
+Water - LVL 3+
+                                                                                            Y6     W      -2++
+
+                                                                                            Y6     W      -2++
+
+Hydro Terrain Mods        +1 -                                                              -      -      -
+Rapids C                  +1 +1
+                          +2 +2                                                             -      +1|-   -
+Choppy
+                                                                                            -      +2|-   -
+Turbulent
+
+Weather Mods              --                                                                (60)   +2     -
+Night - No Moon           --
+Night - Full Moon / Dusk  --                                                                (180) +1      -
+Light Rain                - +1
+Heavy Rain                - +1                                                              (100)  -      -1
+Light Hail                - +2
+Heavy Hail                - +03                                                             (60)   +1     -2
+Light Fog/Duststorm       - +03
+Heavy Fog                 - +03                                                             (120) +1/2m   -
+Smoke / Sandstorm         - +1
+Light Snowfall            - +2                                                              (80) +1/3m    -
+Heavy Snowfall            - +1
+Moderate Wind             - +2                                                              (40) +1/2e    -
+Heavy Wind
+                                                                                            (20) +2/3e    -
+
+                                                                                            1      +2     -
+
+                                                                                            (80)   -      -1
+
+                                                                                            (40)   +1     -2
+
+                                                                                            -      +1m    -
+
+                                                                                            - +1b/2m -1
+
+Temp Above 30�C           --                                                                -      -      +1/10
+Temp Below 30�C           --
+                                                                                            -      -      -1/10
+
+
+                                          TERRAIN TABLE NOTES
+
+Terrain Type/Activity
+
+A    Available only to Quad, VTOL and Hover Units.
+
+B    Only if travelling along the road or river, otherwise cost of underlying terrain.
+
+C    Unit may ignore extra MP cost if desired, but must make a piloting roll to avoid falling/crash.
+
+MPs/Piloting Modifier
+
+*    Indicates a piloting roll must be made, with all appropriate modifiers, each time a hex of said terrain type is entered.
+
+1    Piloting roll required (with full modifiers) or Mech/Vehicle may become stuck. See Special Rules section of BT rules.
+
+2    Must roll to avoid slipping, see BT rules.
+
+3    Poor visibility. Units jumping into woods hexes must make piloting rolls to avoid falling from one level. See below.
+
+4    Submarines only.
+
+5    Infantry are unable to fight effectively in these conditions without special training or equipment.
+
+6    Only if both units are below water.
+
+Block LOS?
+
+(n)  Maximum Sight Range
+
+N    Number of Hexes to block LOS, not including target hex.
+
+To-Hit Modifier
+
+x|x Attacker|Defender
+
+W    See Water Rules, BT rules.
+
+i    vs Infantry
+
+v    vs Vehicles
+
+b    for Ballistic Weapons (Gauss, AC, Missiles, etc)
+
+e    for Energy Weapons (Lasers, PPCs, etc)
+
+m    for Missile Weapons
+
+Heat Modifier
+
+-x   Number of Heat Points subtracted per turn.
+
++    One heat subtracted if mech has at least one operational leg-mounted heat sink.
+
+++ One heat subtracted per heat sink below water; two heat per double heat sink below water; max 6 heat subtracted, total.
+
++/10 +1 heat at 30�C, +2 at 40�C, +3 at 50�C, etc.
+
+-/10 -1 heat at -30�C, -2 at -40�C, -3 at -50�C, etc.
+
+
+
+
+"Roger that, Quinn 3. Moving to Intercept." His 75 ton battle
+machine thrumming beneath him, Pilot Dimitri maneuvered to
+bring his weapons to bear. Scanning his sensors, he smiled
+as he recognized his enemy's profile. Nothing he couldn't
+handle. "This is Quinn 6, enga....what the heck was THAT?"
+With a thunderous noise, his mech `Mech wrenched around
+from a savage weapon impact. His damage monitor glared an
+angry crimson; his support lance was still moving towards his
+area. "Screw this." Forfeiting any desire to return fire, with
+as much grace as his `Mech could muster he shirked his way
+towards the woods, biding time until reinforcements arrived...
+
+Battletech�: Field Manual is a fan-produced eBook, filled
+with the latest on warfare in the 31st Century. New game
+rules, new construction items and a plethora of new weapon
+technologies describe the latest battlefield conditions in the
+Inner Sphere. Provided to update the field commander, this
+book should never be far from your side.
+
+WizKids, LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video and/or any proprietary
+material used in connection with the game . WizKids, LLC has granted permission to Oliver Bollmann to use such names, logos,
+artwork, marks and/or any proprietary materials for promotional and informational purposes on its website but does not endorse,
+and is not affiliated with Oliver Bollmann in any official capacity whatsoever.
+
+BattleTech�, Mech�, BattleMech�, Mechwarrior� and AeroTech are Registered Trademark of WizKids, LLC.
+Classic BattleTech is a Trademark of WizKids, LLC. Classic BattleTech is being published by FanPro.
+
+All images and trademarks are used without malicious intent nor with intent to challenge current trademark ownership.
+See Inside for further specific Copyright information.
+
+F I E L D  M A N U A L

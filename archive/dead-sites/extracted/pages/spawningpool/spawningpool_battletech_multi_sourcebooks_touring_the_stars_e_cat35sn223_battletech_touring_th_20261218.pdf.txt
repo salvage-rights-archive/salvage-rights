@@ -1,0 +1,855 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN223%20BattleTech%20-%20Touring%20The%20Stars%20-%20Sherwood%20%5B2019%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn223_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN223 BattleTech - Touring The Stars - Sherwood [2019].pdf
+
+TOURING THE STARS
+
+SHERWOOD
+
+                                                                                       A BATTLETECH SOURCEBOOKS COMPANION
+
+
+                                                                                                                                                                                                                                                                                                                                TM
+                                                                                                                                                                                                                                                                                                                                TM
+                                                                                                                                                                                                                                                                                                                                TM
+                                                                                                                                                                                                                                                                                                                                TM
+
+    TOURING THE STARS
+
+SHERWOODTM
+
+Under License From                                                                                                                                                                                                                                                                                                                  E-CAT35SN223
+
+                                                                             �
+
+                                        �2019 The Topps Company Inc. All rights Reserved. Touring the Stars: Sherwood, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger ongoing campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather,
+and flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your
+game experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                  STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                    SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Brent Evans
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Aaron "Gravedigger" Pollyea
+Editing: Philip A. Lee
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: David Kerber, Geoff Swift
+
+Special Thanks: I want to thank my friends Jeff
+Skidmore and Charles Wilson for all of the fun
+BattleTech games over the years. I'd also like to thank
+my loving wife, Darlene Morgan, who has gamed
+along side of me in our thirteen years of marriage.
+
+                                                         3
+
+
+                                                    Atlas
+
+SHERWOOD
+
+Star Type (Recharge Time): G8V (189 hours)
+Position in System: 2 (of 8)
+Time to Jump Point: 6.19 days
+Number of Satellites: 1 (Nottingham)
+Surface Gravity: 0.92
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 28oC
+Surface Water: 68%
+Recharging Station: Nadir (after 3089),
+
+  Zenith (after 3093)
+HPG Class: B
+Highest Native Life: Mammal-Like
+
+  (see Flora and Fauna)
+Population: 150,000,000 (2750), 190,000,000 (3145)
+Socio-Industrial Levels: B-C-A-C-B
+Landmasses (Capital City): Huntingdon, Loxley
+
+  (Marion), Birkland
+
+   Before its settlement, the world of Sherwood was entirely suited to            grow up their sides, and have native species planted on their roofs. Even
+human inhabitation without the need for terraforming, a rarity for the            inside the cities, it isn't uncommon to see a herd of arboreal Chestnut
+worlds settled in the nearby region. The flora was highly diverse, with           Astoria moving along the sides of buildings, and Digging Glimmershawls
+many of the planet's biomes filled with soaring treelike plants reaching          building their mating mounds in the middle of a city park.
+over 100 meters tall. When settlers from Western Europe on Terra and
+ecological minded groups from New Avalon and Belladonna came                         The Green Law was only one of Sherwood's many enforced laws
+together to begin settlement of the planet in 2415, the dense woods               that outside observers would consider quirky at best and bizarre at
+led the colonists to name their world after the legendary forest in the           worst. Besides the enforced architectural style, the constitution also
+British Isles on Terra.                                                           has clauses enforcing strict population limits on settlements outside
+                                                                                  of Marion, draconian immigration requirements for nonskilled
+   The colonists built their capital, Marion, on the shores of the                workers, native species protections, free public education through
+Peaceful Sea and along the River Kent. The settlers also set up an                local agricultural universities, and a volunteer police and military force.
+elected Court of Elders that would be a representative democracy. The             Politicians on New Avalon in the early twenty-fifth century worried
+Court initially consisted of six leaders called barons, who represented           that these laws would stifle growth and cause Sherwood to become
+the primary groups of settlers. The Court would later expand to include           another failed colony, but by the dawn of the Star League, the planet
+representatives from each city on Sherwood with a population greater              was thriving. Sherwood had over 100 million people who were highly
+than 250,000, and a representative of the planetary militia. While these          educated, materially self-sufficient, and had a high quality of life not
+barons could be elected from the general population, typically they               seen on most worlds in the Periphery March.
+came from five separate extended families that came to dominate
+Sherwoodian politics to the point that the title of baron came to be a               The success of the Sherwood colony wasn't without its failures,
+noble title passed from parent to eldest child with the assumption that           the largest and most enduring problem being organized crime and
+they would go on to be elected to the Court.                                      piracy. The large swaths of pristine wilderness and uninhabited areas,
+                                                                                  along with the well-to-do population, drew in criminal organizations
+   Marion's buildings were constructed among the trees in an attempt              seeking easy pickings and a safe haven for basing their operations.
+to prevent damage to the local ecosystem. This style of construction              For decades the Sherwood Jabberwockies militia, named after the
+became known as "Sherwood Green" and was enshrined in the planetary               native apex predator in the forests surrounding Marion, protected the
+constitution as the style in which all future settlements and large-scale         major settlements from raids and arrested the smaller bands of raiders,
+construction projects would be built, blending nature and function in a           until the Court of Elders determined the overworked militia couldn't
+way that is still being used in the thirty-second century. From a distance,       protect the smaller outlying settlements to the satisfaction of all
+most cities and industrial complexes on Sherwood are unable to be seen            residents. The Court requested aid from the AFFS in 2674 when these
+as separate from the rolling hills and dense forests typical of the inhabited     raids continued to escalate, and when New Avalon couldn't spare
+areas. Most building exteriors use organic shapes, allow creeping plants to       troops to the backwater of the Crucis March, the Court turned to the
+
+                                                                               4
+
+
+                                                                                                                                                                                      Atlas
+
+SLDF. Beginning in 2676, the Third Army of the SLDF began deploying                                                                                                                                             operating base at Montfriar. The Blade ultimately destroyed the
+elements of its BattleMech divisions to Sherwood to aid in rooting out                                                                                                                                          company of 'Mech defenders and absconded with millions of League
+the criminals from the Loxley Forest Preserve around Marion, but not                                                                                                                                            dollars' worth of munitions, repair equipment, and even a grounded
+in time to prevent a particularly ruthless band of pirates, the Titanium                                                                                                                                        Leopard DropShip loaded with newly deployed Wasp LAMs. The SLDF
+Blade, from taking root. Originally a small pirate group of a single                                                                                                                                            investigation of the incident in 2759 blamed both the limited thinking
+company of 'Mechs, the Blade would continue to grow into a demi-                                                                                                                                                by divisional and regimental commanders and an overreliance on
+brigade of conventional forces and BattleMechs over the next century.                                                                                                                                           BattleMechs in a conflict unsuited for them. During the yearlong
+                                                                                                                                                                                                                investigation, SLDF forces were pulled back to their HQ outside of
+   The SLDF began using its deployed BattleMech brigades along with                                                                                                                                             Marion, allowing the Blade to operate almost without hindrance,
+the Jabberwockies to fight a guerrilla campaign against the Blade.                                                                                                                                              except for the Jabberwockies' overstretched conventional forces.
+Typical SLDF tactical planning meant overwhelming force could                                                                                                                                                   Something needed to change, so the SLDF redeployed the 132nd
+usually solve most military problems, but the areas the Blade used were                                                                                                                                         Royal Jump Infantry Division to the region in late 2761, under the
+far from any infrastructure, and the dense forests often bogged down                                                                                                                                            command of the newly promoted Major General Jonas Tyler.
+BattleMechs and prevented accurate orbital intelligence, allowing
+the isolated SLDF and Jabberwocky forces to be overwhelmed and                                                                                                                                                     Tyler was the youngest major general in Third Army, only thirty-one
+destroyed. In early 2731, the Court of Elders revolted against the SLDF                                                                                                                                         years old when he took command of the 132nd. Wishing to prove
+when an SLDF WarShip squadron passed through the system and                                                                                                                                                     himself worthy of his position, he took personal command of the
+suggested orbitally bombarding the "dirt-pounding pirates." The mere                                                                                                                                            1321st and 1322nd Royal Jump Infantry Regiments when he deployed
+suggestion of the destruction it would cause to the ecology of the                                                                                                                                              them on Sherwood. The following two years saw a drastic change
+region was enough that the Court publicly denounced the SLDF admiral                                                                                                                                            in the fight against the Titanium Blade as Tyler would set ambushes
+and caused the normally sedate population of Sherwood to take to the                                                                                                                                            when he could, but focus on extremely aggressive tactics to keep the
+streets in the only anti-Star League protests the planet has ever seen.                                                                                                                                         strategic initiative in his hands. Tyler would almost always lead his
+Instead, Third Army command continued to deploy BattleMech forces                                                                                                                                               infantry formations from the front line, his VTOL aircraft fighting at
+with little to show for it, all the while SLDF intelligence found evidence                                                                                                                                      treetop level, and in one of the last large engagements with the pirates,
+suggesting the Titanium Blade was getting assistance from elements                                                                                                                                              LAMs from the 1322nd fought the Blade's own stolen LAMs and light
+within the Taurian military.                                                                                                                                                                                    aerospace fighters in a low-altitude engagement over the rooftops of
+                                                                                                                                                                                                                Marion itself. By the middle of 2763, the 132nd had soundly defeated
+   The stagnation in the fight against the criminal forces of Sherwood                                                                                                                                          forces that less aggressive COs had failed to defeat for nearly a century.
+would continue until the Titanium Blade attacked the SLDF forward
+
+  Holme                                                                                                                                                                                                                       PEACEFUL                                                                                      WINTER'S
+Pierrepont                                                                                                                                                                                                                                                                                                                  REMINDER
+
+L A N G L A N D Montpierre                                                                                                                                                                                                                 SEA                                                                              MAIDEN MOUNTAINS
+ FOREST
+            H BARONY OF                                                                                                                                                                                                                                         TUCK
+                   SAMPREIS                                                                                                                                                                                                                         B FA A S R S O E L Tuck's N Y O F M                         AT THE LEE  Wickham  BARONY OF
+                                                                                                                                                                                                                                                                                                                  FOREST               ROWSE
+                            U                                                                                                                                                                                                                                         Tonsure
+                              N                                                                                        Former                                              BARONY OF
+                                                                                                                  Titanium Blade                                           SANROMEA                                                                    Montfriar
+                                 Connery                                                                          Headquarters                                                                                                                                                                        OUNTAINS  BIRKLAND
+                                                                                                                                                                    Y                      A
+            Stutely T T I HE GR                                            PEACEFUL                               L O X L E WAT L IN G LO X L E Y M O U N TA I N S                    Barnesdale
+                                                N EENWO                          SEA                                                                                   BUDBY          ERMINE MOUNTINS
+                                                     G OD                                                         F O R E S T Jabberwocky                               BAY                                                                                                              Bilhaugh
+                                                                           N                                                       Headquarters
+                                                            D
+                                                                                                          YEOMAN           Marion
+REBELLIOUS O                                                                                               SOUND                            L I N CF O R EO SL TN                     FSC ATH                   GESTS                      KNIGHTS
+                                                                                                                                                     Verysdale                             O                    SOUND                       SOUND
+                                                                                                                                                                                           R E S TE L O K E
+S E A HA                                                              TAINS                                       BARONY OF                                                                                      Jonas Tyler  Bloodturne
+                                                                   MOUN                                                                                                                                           Memorial       GYSBORNE
+                                                               UKYN                                                           FLYNTHAM LAKE
+
+                                                                                                                  Littlejohn                LIONHEART                             W I L L' S
+                                                                                                                                                                                    BAY
+                                                     Crowe
+                                                                                                                                                                    THYNGHOWE
+
+                                                     FITZO                                                         SHERIFF'S         WELBECK                                                                             TYLER
+                                                     FOR OTH                                                      DRYLAND               BAY                                                                               ISLE
+
+                                                         EST               Hode                                              S                                                                      REBELLIOUS
+                                                         ARONY BO YF RES                                                                                                                                   SEA
+                                                        B THO                                                     MF IO LLER         BLAND    IVANHOE                                                                                                                                                                                           REBELLIOUS
+                                                                                                                    REST 'S           BAY                                                     ADAMBELLE                                                                                                                                                SEA
+
+                                 S OB O DU KN I N D
+
+                                                                                                                              Moche
+
+                            Allan-a-Dale
+
+                                      R OAK
+                                 MA JO ND ISLA
+
+                                                     COLDHO
+                                                            SEN
+
+                                                                                                                                                                                                             5
+
+
+Atlas
+
+   The success of Tyler and his division endeared him to the grateful           a severe strain on food stocks across the planet. Feeling unable to
+population of Sherwood. The media on Sherwood had begun to refer                protect themselves, the Court of Elders would go against Jonathon
+to the 132nd as Sherwood's Sheriffs, a nickname picked up by the rest           Tyler's wishes and vote to join the Filtvelt Coalition in February 3072,
+of the Federated Suns. The Court of Elders went so far as to name Tyler         in a 55-45 split. Tyler was unable to return home with the entirety of
+"earl" of the Court when he married the daughter of one of the Court's          the Terrors due to promises he had made to Jackson Davion. Instead,
+barons, Yulia Flyntham in 2765, just prior to the 132nd's redeployment          he ordered the withdrawal of the Terrors' conventional forces back to
+to the Taurian Concordat during the Periphery Uprising. The success             Sherwood in time to hold off a Court of Elders vote, which prevented
+in defeating the Taurian-backed Titanium Blade on Sherwood led the              the deployment of a Thumpers company from the Filtvelt Citizen's
+Concordat to single out the 132nd during the Periphery Uprising, and            Militia. This tactic didn't last, as Filtvelt deployed elements of the Third
+Tyler's forces were subjected to exceptionally brutal Taurian tactics. The      Militia to Sherwood in 3078. Tyler would go on to survive the Jihad
+division was operationally destroyed in 2766. Tyler was crippled in the         with his Shadow Hawk, but most of the Terrors MechWarriors would
+fighting and decided to retire to Sherwood along with a small amount            never return to Sherwood. Those that did were veterans of some of the
+of other survivors from the 132nd, integrating what equipment they              heaviest fighting seen in the war against the Word of Blake.
+had into the Jabberwockies and forming a new ad hoc planetary
+militia that they named Tyler's Terrors.                                           Earl Tyler was scarred mentally by the Jihad. When the Word of
+                                                                                Blake first attacked New Avalon, his first wife and native Sherwoodian,
+   After the fall of the Star League, little changed on Sherwood. Piracy        Victoria, was killed in the initial orbital bombardment of Avalon City.
+remained low, and the remote world saw little merchant traffic. The             Many of his friends and family had also been lost in the fighting.
+First Prince of the Federated Suns officially approved of the title of earl     Sullen and feeling his world had betrayed the nation so many
+given to Jonas Tyler, whose children were sent
+to military academies on New Avalon and                                                                       he cared about had died defending, he
+New Syrtis for their educations; upon their                                                                   withdrew from public life. In 3084, when
+return, they received command of the Terrors,                                                                 rumors spread that the Court of Elders was
+and their election to the Court of Elders was                                                                 considering voting in a regent for the earl,
+believed inevitable. Instead, the planetary                                                                   Tyler appeared unexpectedly at the Court.
+constitution was altered to adjust the political                                                              He gave a passionate, hour-long lecture to
+structure to a crowned republic, where the                                                                    the barons on betrayal and how they, or their
+Tyler family would represent the planet and                                                                   fathers and mothers before them, had reaped
+have ceremonial duties but would otherwise                                                                    the benefits of freedom and peace from the
+only have the same, single vote as any other                                                                  Federated Suns and then fled when things
+member of the Court of Elders.                                                                                began to look sour. Transcripts of the session
+                                                                                                              were published by every major news outlet in
+   Though planets deeper into the Periphery                                                                   the Filtvelt Coalition and began a movement
+were abandoned and the Outback region as                                                                      that became known as "The Peaceful Revolt."
+a whole would become the butt of jokes
+due to lackluster education and struggling economies, Sherwood's                                                 Earl Tyler began his Revolt against the
+high standard of living would hold for centuries. However, this                 Coalition by calling in favors owed him by the services the Terrors
+stability began to falter during the FedCom Civil War as piracy and             provided during the Jihad. Using personal funds and heavy investment
+economic uncertainty first shook the insular world.                             by New Avalon, Tyler began the expansion and improvement of the
+                                                                                planet's infrastructure to ease the movement of people across the wide
+   The outbreak of the Jihad at the end of 3067 was the tipping point           uninhabited areas of the planet, including forest-friendly maglev trains
+on Sherwood's political instability. Just before the Jihad began, then-         between Marion and every regional capital. The off-world infrastructure
+earl of Sherwood and CO of Tyler's Terrors Jonathon Tyler had recently          also improved with the construction of a recharge station at the nadir
+returned from fighting Katherine Steiner-Davion's forces on New                 jump point (completed in 3089) and a recharge station at the zenith
+Avalon as a member of the Davion Light Guards. As soon as the Word              (finished in 3093), bringing in an increased number of merchant vessels
+of Blake attacked New Avalon, Tyler began using the Terrors as though           each month. While other improvements were made, Tyler pointed to
+they were an extension of the AFFS. He deployed the Terrors to worlds           these as grand successes due only to the Federated Suns.
+outside the Sherwood system, as far afield as the border regions
+of the Capellan Confederation. The charismatic earl explained his                  Tyler traveled from Sherwood to nearby Filtvelt Coalition systems and
+deployment of the militia by claiming that, as citizens of the Federated        headed infrastructure improvements funded by the Federated Suns and
+Suns trained to fight, the Terrors were obligated to do their part to           his family's own pocketbook. He never took credit for any of it, merely
+destroy those that would do their countrymen harm. While this helped            saying, "None of it would be possible without the Federated Suns." In
+take pressure off regular AFFS units in the area, it also left Sherwood         3098 the Sherwood Court voted unanimously to rejoin the Federated
+unprotected except for public police forces and the small Court Guard,          Suns out of shame at both the original vote and the impassioned
+inexperienced jump infantry continuing the tradition of Jonas Tyler's           speeches and actions by Earl Tyler. In the years after, the nearby systems
+132nd Royal Jump Division.                                                      of Ebro, Memphis, and others followed Sherwood's lead. In the decades
+                                                                                since, Sherwood has continued to be a leader in agricultural education,
+   A series of bandit attacks began in 3070, the largest being an               eco-friendly forestry training, and is still one of the staunchest defenders
+attack on the Lake Lionheart aquaculture facilities that would cause            of the Federated Suns in the new Periphery March.
+
+                                                                             6
+
+
+                A Time of War Adventure Seeds
+
+WALKING THROUGH THE WOODS ONE DAY... (STAR LEAGUE ERA)
+
+Recommended Group Size: 4-8 player characters
+Recommended Group Type: Military, Mercenary, Pirates, Black Ops
+Recommended Skill Levels: Green-Elite (Key Skill levels of 1-8)
+
+   The dense woods of Sherwood have provided cover for state-sponsored pirate bands to take root. Elements of the Star League's Third Army have been
+fighting the pirates for nearly a century, but now new blood has been brought in by the 132nd Royal Jump Infantry. Will they be the new sheriff in town?
+Complications: A few obstacles for players to tackle.
+The Deep Green: The typical heavily forested landscape of Sherwood presents unique problems for BattleMechs and some ground vehicles, slowing
+
+   them down enough that they are nearly worthless in an attack. If the players are a typical BattleMech or conventional armored force, how will they
+   deal with the point-blank ranges and slow movement through the forests of Sherwood? If they are a part of the 132nd or have infantry forces at their
+   own disposal, how will they use them to their advantage?
+Out of Touch: While Sherwood does have satellite and ground-based beacon navigation systems, the dense temperate forests and thick tree canopy
+   block signals easily. Getting lost in the woods isn't something that is joked about on this world. Even the Sherwood Jabberwockies at times have
+   difficulty finding their way around. What will the players do to make sure they don't get lost, turned around, or involved in a friendly fire incident? If
+   they are pirates and don't have easy access to local knowledge, the situation is even worse.
+Are We the Aliens?: The plants of Sherwood give people visiting the planet a false sense of normality, but the unsettling sight of the native animals is
+   often enough to make people lose sleep at night (See Flora and Fauna, p. 10). In addition, with the ecologically minded laws and people of Sherwood,
+   many of the creatures have little to no fear of humans. How will the players handle their first encounter with the dreaded Jabberwocky? How will they
+   deal with hundreds of Seven-Legged Mewlers coating their combat vehicles after stopping for the night because the creatures liked the warm engine?
+   Tips: This is a great opportunity for the gamemaster to move players out of their comfort zones by going slowly deeper into the forest and away from
+the rest of civilization. The forest will slowly strip the players of the armored vehicles and heavy equipment they tend to keep around themselves and
+leave them vulnerable alone in the middle of what seems like a sylvan glade that can turn into an intense firefight with pirates or a Jabberwocky ambush
+at any moment. This same adventure seed can be applied in any era.
+
+ON THE DEFENSIVE (STAR LEAGUE ERA OR JIHAD ERA)
+
+Recommended Group Size: 4-8 player characters
+Recommended Group Type: Military, Mercenary, Police, Pirate
+Recommended Skill Levels: Green-Veteran (Key Skill levels of 1-6)
+
+   Description: Unable to use their heavy equipment, elements of the Star League Third Army leave their BattleMechs and other heavy equipment in
+static locations in an attempt to defend high-value targets, but is surrendering the initiative to the pirates the best solution?
+Complications: A few obstacles for players to tackle.
+It's the Waiting That'll Kill Us: Days and weeks can go by without an attack on Sherwoodian and Star League facilities. How will the players ensure they are
+
+   ready and able to immediately jump to the defense? If the players are pirates, how do they choose when to attack? How will they gain intelligence on the
+   local defenders, and how will that intelligence change what they will do? War is utter boredom for months, punctuated by brief moments of acute terror.
+Are We on Maple Drive or Oak Park?: While not uncommon elsewhere in the Inner Sphere, combat can easily occur in an "urban" environment on Sherwood.
+   How will the players' typical urban tactics change when they realize the open spaces in Sherwood's cities are instead filled with trees, or that their rooftops
+   aren't easy landing pads for jumping 'Mechs but are covered in forest instead? How will they deal with cities that have been called "where UrbanMechs fear to
+   tread"? Also, will the players attempt to mitigate damage to the civilian structures, or will they attempt to cause as much damage as possible if they are pirates?
+Is It Ironic that Eco-Protesters are Using Paper Placards?: Damage and destruction of the local ecosystem is something that occurs easily when
+   ballistic weapons use depleted-uranium rounds, your vehicles burn petrochemicals and sometimes get ruptured fuel tanks, and fusion reactors tend
+   to vent superheated plasma after taking heavy damage. What makes it worse is when all of these things happen within filming distance of the local
+   holovid news VTOL. If the players are the Star League, how will they deal with the public backlash? If the players are the pirates, do they even care
+   about the publicity? Will they worry about the public helping the SLDF and Jabberwocky forces even more because of their actions?
+   Tips: This adventure seed could be used just as easily in the Jihad era, with Tyler's Terrors or the Court Guard defending against smaller pirate raids.
+Many campaigns use an urban setting, but the cities of Sherwood are both smaller and far more integrated with the local ecosystem than those on other
+worlds. The usual black, white, and gray urban camo tends to stick out against the greens and browns of Marion's buildings. Players can also be taken out
+of their comfort zone by Sherwood's strange laws and the people who love them. For example: local bureaucrats trying to fine players for ICE vehicles,
+or citizens preventing military units entering a city park because it's mating season for a rare animal that lives there. Less ridiculous examples would be
+NPCs warning players against entering an area of the city after dark because a pack of Jabberwockies has been known to be hunting there recently, or
+even serious philosophical debates on eco-protectionism and the destructive nature of man.
+
+                                                 7
+
+
+Rules Annex
+
+   The following section is designed to assist both players and               who wish to radically cut down transit times and local defense
+gamemasters with guidelines and reference tables for using Objectives         preparations. In night combat situations, worlds with one or more
+to create games and/or campaign based on the target systems,                  moons or rings may produce lighting effects caused by solar
+factories, or cities described herein. The following rules primarily rely     reflections off the lunar surfaces (depending, of course, on lunar
+on the players' understanding of the core game rules found in Total           phases), while worlds without any moons at all may present equally
+Warfare (TW) and Tactical Operations (TO), but additional references          distracting effects. To reflect these possible effects as applicable,
+may be made to Strategic Operations (SO).                                     see the Full Moon Night, Moonless Night, or Pitch Black rules on p.
+                                                                              58 of Tactical Operations.
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and         SURFACE GRAVITY
+scenarios using the material in this annex are encouraged to accept,             Surface Gravity has a distinct effect on the performance of virtually
+modify, or even completely ignore these guidelines if they prove
+too cumbersome.                                                               all combat units in game play. Values higher than 1.00 reflect worlds
+                                                                              where units are significantly heavier than they are under normal Terran
+USING PLANETARY DATA                                                          gravity, while values lower than 1.00 reflect worlds where units are
+                                                                              significantly lighter. The full effects of gravity on combat may be found
+   The planet in this book was presented with a block of basic                on p. 55 of Tactical Operations.
+planetary data. This data provides key details that players can use to
+further tailor their gameplay, reflecting the unique features of the          ATMOSPHERIC PRESSURE
+world. The following rules identify the core rules that apply, based on          This detail describes the relative density and breathability of the
+the indicated world data.
+                                                                              local atmosphere, which can have a profound impact on game play if
+STAR TYPE,                                                                    the atmosphere is anything but "Standard (Breathable)." Thin or Thick
+POSITION IN SYSTEM, TIME TO JUMP POINT                                        atmospheres can affect the use of several unit types in gameplay
+                                                                              and may even have an impact on weather conditions. Likewise,
+   These lines are most pertinent to the advanced aerospace aspects           atmospheres classified as Tainted or Toxic can affect how various
+of gameplay defined in Strategic Operations, and will generally have no       combat units function and suffer damage in gameplay. For rules
+impact on games that focus entirely on ground combat.                         covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+                                                                              for pressure variations, and p. 56 of Tactical Operations for Tainted and
+   Star Type identifies the color, size, and stability of the world's         Toxic Atmosphere effects.
+primary star, as well as how long an arriving JumpShip requires to
+charge its K-F drive while in system (when using only its jump sail).         EQUATORIAL TEMPERATURE AND SURFACE WATER
+Particularly large and/or unstable stars can be prone to odd lighting            A world's Equatorial Temperature helps define whether the world can
+effects that can affect combat, such as glares and solar flares. Rules
+for Glare and Solar Flare effects may be found in Tactical Operations         be broadly classified as hot, warm, or cold by indicating the temperate
+(see p. 58, TO).                                                              (in degrees Celsius) it averages at the equator--typically the warmest
+                                                                              region on the planet's surface. Temperatures at the north and south
+   Position in System indicates how many orbital positions away from          pole of most worlds may average as much as 30 degrees colder than
+the star the world orbits; an "orbital position" may be held by other         at the world's equator, but it is always important to know that local
+planets or asteroid belts.                                                    conditions such as weather and terrain can vary these averages
+                                                                              somewhat. Nevertheless, the equatorial temperature helps players
+   The Time to Jump Point indicates how many days' worth of travel            gauge whether much of the world will likely be arctic, tropical, desert,
+DropShips accelerating (at 1 G, the same acceleration produced by             and so forth. If gameplay falls in regions where temperatures are
+gravity on Terra) would take to travel from the system's standard zenith      extreme (below -30� C or above 50�C), Extreme Temperature rules (see
+or nadir jump points to the world. This transit time includes a midpoint      p. 62, TO), will apply.
+turnover and 1-G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world                Surface Water reflects the percentage of the world's surface that is
+and its local jump point mean longer transit times for incoming vessels       covered in water, and essentially defines whether the world might be
+and thus more time for local defenders to arrange defenses once they          covered in vast, lifeless wastelands, lush forests or minuscule, rocky
+realize there are inbound attackers.                                          islands. Worlds with low Surface Water values (50 percent or less)
+                                                                              will rarely see much rainfall or snowfall weather effects, and water or
+NUMBER OF SATELLITES                                                          woods features on terrain maps may instead be considered sinkholes,
+   This line indicates how many natural satellites (moons) the world          craters, and rough terrain instead to reflect the lack of significant water
+                                                                              sources and vegetation. Worlds with higher Surface Water values,
+has (and their names, if applicable). Many orbital facilities may             meanwhile, will much more likely have active, precipitation-heavy
+be found in the Lagrange Points (regions where the gravitational              weather patterns and support more water and woods terrain features.
+forces between the planet and its moon or moons cancel each other
+out), and some of these same points (specifically, places near the
+L1 points) are occasionally used as "pirate points" by daring raiders
+
+                                                                           8
+
+
+Rules Annex
+
+RECHARGING STATION,                                                             local source of food in the event of supply shortage, or a hazard to
+HPG CLASS, NATIVE LIFE, AND POPULATIONS                                         establishing secure perimeters while operating outside of vehicular
+                                                                                protection. This detail, however, does not cover introduced species the
+   These details describe other noteworthy features of a target system          human population may have imported to the world, so while a target
+that could affect campaigns to greater or lesser degree.                        world may be host only to native-born trees, horses originally raised on
+                                                                                Terra may yet make an appearance.
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's K-F drive (and, if so, at               Population defines the number of humans estimated to be living on
+which of the two standard jump points they are located). Recharging             world. Worlds with particularly high populations--those numbering
+stations are often small and fairly unarmed but also act as spaceborne          in the billions--are often highly developed, with many major cities.
+hubs of trade and communication to the local world. Raiders often               Sparsely populated worlds--with populations in the millions or less--
+avoid these stations by taking nonstandard jump points, so their arrival        are less likely to have major cities than they are small towns or even
+cannot be blown to the locals, but more significant invasions often             tiny outposts and domed arcologies. As a more densely populated
+begin by seizing the local recharge stations instead, to secure effective       world often raises the threat of local armed resistance or merely has
+strategic control over the jump point.                                          more eyes to spot incoming invaders and more voices to raise an
+                                                                                alarm, raiders tend to target less populous worlds, while invaders often
+   HPG Class defines the presence of a local hyperpulse generator on            attempt to secure the greater manpower and infrastructure reflected
+the planet, indicating its ability to transmit signals to other systems         in high population worlds.
+nearby. Such stations are always located on the planetary surface
+and are largely considered inviolate by all but the most serious                SOCIO-INDUSTRIAL LEVELS
+attack forces. (Attacking an HPG is still considered a crime against               The world's Socio-Industrial Level is a five-letter code used to broadly
+humanity by most civilized realms.) Class A stations reflect major
+interstellar communications hubs, while Class B stations usually                define the world's level of wealth and development using a series of
+send transmissions in massive bundles less frequently. Although                 A-F letter grades. The more A's and B's that appear in this code versus
+any HPG can send an emergency signal to a nearby system within                  D's and F's will generally denote a world that is more self-sufficient,
+hours of an attacking force's discovery, many raiders target worlds             technologically sophisticated, and resource wealthy than the average.
+with Class B stations (or no stations at all), in the hopes that their          As many of these factors can be used to enhance role-playing aspects
+arrival will raise the alarm among nearby systems more slowly.                  of game play, an in-depth explanation of this code structure may be
+Assault forces, meanwhile, may target Class A worlds in an attempt              found on pp. 366-373 of A Time of War.
+to secure a realm's communications hub and disrupt responses to a
+border-wide campaign.                                                           LANDMASSES AND CAPITAL CITIES
+                                                                                   The major landmasses (continents, regions, and/or island chains)
+   Native Life describes (in very basic terms) the highest level of native-
+born life forms the world has. More life-barren worlds in the Inner             identified on each world are listed, with the planetary capital city listed
+Sphere may be host only to microbes or plants, while more evolved               in parentheses beside the name of the landmass where it is located.
+planets often host their own species of animal life up to and including         Traveling between landmasses often requires the use of high-speed
+mammals. Though this rarely impacts a planetary campaign, it cannot             rails (overland), aerospace transit (via DropShips, airships, and other
+be ignored that many local creatures can pose a threat--or a boon--             aerospace craft), or seagoing vessels.
+to raiders and invaders in some circumstances, ranging from being a
+
+                                                                             9
+
+
+Optional Rules
+
+SHERWOOD FLORA AND FAUNA                                                    Mass: 50-75 kg
+
+   While the plant life of Sherwood wouldn't seem out of place on most          STR BOD DEX RFL INT WIL EDG
+inhabited worlds except for its size, the animal life that evolved on
+Sherwood stands out even with xenobiologists. Nearly all animal life on         6         5  6         15            6          4  2
+Sherwood resembles Terran starfish, with five or seven multipurpose
+limb-heads that are often tipped with sensory organs and eating             Size Class (Modifier): Medium (0)
+orifices. In the lizard analogues, these eating organs also allow for the
+expulsion of waste materials. With the mammal analogues, the central        BAR (M/B/E/X): 2/2/1/1 (Tough Hide)
+body's reproductive and waste elimination are on the main body,
+which allows the animal to give live birth. Mammalian young attach          Damage (AP/BD): 2M/1
+to gland bulbs found on both genders, giving these creatures the
+appearance of having dozens of small twitching limbs on their central       Move (W/R/S): 21/31/62
+bodies. Typically, all Sherwoodian animals have incredibly large eyes
+to help them see in low-light conditions below the tree canopy. For         Traits: Aggressive, Armor (+2), Camouflage (+2, E/I/C: 3/1/0), Flight (+1),
+most animals these eyes are located on the sides of each limb-head,
+but some herbivorous prey animals only have a single eye on the top         Good Vision (+1), Night Vision (+1), Sound Mimicry
+of each limb-head.
+                                                                            Skills (A/P/T): +5/+5/+4
+   Avian forms never evolved on Sherwood, but many lizard-
+and mammal-analogue species, such as the dreaded Sherwood                   STRIPED HOUSE GRUNTER
+Jabberwocky and the less terrifying Parachute Mouse, have specialized          Living alongside the settlers of Sherwood are the many varieties
+elongated limbs with a membrane stretched between them, which
+allows them to glide without taking away the arboreal traits common         of Striped House Grunter, with different base coloration and stripe
+amongst most species on this world. Most mammal analogues on                patterns. The House Grunter is a small herbivorous mammal analogue
+Sherwood have sparse hair, but some have a layer of specialized             with five short and thick limb-heads between 20 and 30 centimeters
+melanocyte cells that allow them to shift their colors to blend in with     from tip to tip, and typically are found in mated pairs with their young.
+tree bark, foliage, or even to signal warnings to others of their species.  Originally settlers used House Grunters to keep their property from
+                                                                            being overwhelmed by vines and other vegetation, but the House
+JABBERWOCKY                                                                 Grunter's soft fur and playful behavior led to many people keeping
+   The apex predator of Sherwood and most commonly seen in the              them as pets. When startled or threatened by a person or creature a
+                                                                            House Grunter is not used to, they will inhale with all of its mouths and
+Loxley Forest Preserve around Marion, the Jabberwocky quickly became        puff up its limb-heads, expelling the air in the loud grunts that give
+a legend amongst the original settlers. This mammal-analogue has a          the creature its name. It also uses its melanocytes to shift the colors of
+central body half a meter in diameter. When at full extension, its five     its stripes, alternating the colors in a strobing fashion as a warning to
+long limb-heads and their attached membranes stretch three meters           others of its kind. This makes House Grunters useful as guard animals,
+from tip to tip. The Jabberwocky has a mottled brown and green              and it is typical to see small groups of them maintaining a clear
+skin coloration, making it difficult to pick out against the trunks and     perimeter around secure facilities or being kept as animal companions
+limbs of the trees it tends to live in. Primarily an ambush predator, the   by members of Tyler's Terrors, to warn of unexpected attacks.
+Jabberwocky waits for prey to pass under it before throwing itself off its
+perch. When stretching its limbs-heads, the membranes between them          Mass: 2-4 kg
+act as a parachute or wing, allowing it to glide towards its prey before
+falling on top of it. The Jabberwocky then engulfs and slowly suffocates        STR BOD DEX RFL INT WIL EDG
+its prey while the mouths on each of its limb-heads begin eating the
+still-living animal. Jabberwockies can also attack by running on two or         1         3  1         10            4          2  2
+three of its limb-heads, with the others stretched out to grasp its prey.
+Most disturbing is the tendency for each of the mouths to seemingly         Size Class (Modifier): Very Small (-2)
+babble as it attacks, making random sounds from each of its five mouths
+to confuse prey. Sometimes these sounds can resemble human speech,          BAR (M/B/E/X): 1/1/0/1 (Leathered Hide)
+as Jabberwockies tend to mimic the creatures around them.
+                                                                            Damage (AP/BD): 0M/1
+
+                                                                            Move (W/R/S): 11/21/42
+
+                                                                            Traits: Armored (+1), Camouflage (+1, E/I/C: 1/1/0), Domesticated,
+
+                                                                            Good Hearing (+1), Good Vision (+1), Night Vision (+1), Skittish
+
+                                                                            Skills (A/P/T): +1/ +4/-1
+
+                                                                            10
+
+
+Optional Rules
+
+TUCK'S TONGUE                                                                  SHERWOOD TERRAIN
+   Considered by most people as a plant, Tuck's Tongue is actually an
+                                                                                  The typical terrain found on Sherwood is heavily forested. Near
+animal similar in some respects to Terran coral. Found in tropical glades      settlements, it is recommended that all Light Woods hexes be
+and clearings, Tuck's Tongue is a colonial organism that uses symbiotic        considered Heavy Woods, and all Clear hexes be considered Light
+algae to get the energy it needs to survive, in addition to digesting any      Woods. For each unit under the control of a player, they may designate
+rotting organic matter it can slowly move across. Resembling a human           two hexes to be Clear terrain, to represent glades or areas where trees
+tongue, hence its name, the animal's deep red and green surface                have fallen. Away from any civilization, the terrain is much denser with
+is slightly bumpy with tiny nodules that contain a type of bufotoxin           trees. Use the same rules previously mentioned, but for wooded hexes,
+that can be absorbed through bare skin. Brushing up against these              Light Woods hexes should be considered Heavy Woods, and Heavy
+animals gives an immediate reaction as though a person was exposed             Woods hexes should be considered Ultra-Heavy Woods (see p. 40, TO).
+to Terran poison ivy, but within minutes the person affected begins
+to experience extreme paranoia, hallucinations, and muscle spasms.                The integration of vegetation and wildlife into cities on Sherwood
+These muscle spasms continue to worsen until the heart begins to fail          also changes the dynamics of warfare there. Consider the tops of any
+and respiratory collapse begins, with death often occurring in 10-15           buildings as being Light Woods hexes and all lines-of-sight down
+minutes. The toxin isn't viable outside of the animal for more than            roadways should always be considered as having one Light Woods hex
+a few minutes, and while there is an antidote, it is difficult to get to       between the firing unit and the target for purposes of determining To-
+administer it to the hallucinating and paranoid person before death.           hit numbers. This represents thick branches over the roadways, vine
+Thankfully Tuck's Tongue is rare and only found in the rainforests near        networks creeping across wires, etc.
+Sherwood's equator.
+
+                                                                                                              MAPSHEETS TABLES
+
+                                                                               URBAN/SEMI-URBAN   2d6 Result                            Map
+                                                                                                   2          Scattered Woods (MS2,MSC1)
+                                                                                                   3          Scattered Woods (MS2,MSC1)
+                                                                                                   4          Open Terrain #2 (MS5, MSC1)
+                                                                                                   5          City (Hills/Residential) #2 (MS3,MSC1)
+                                                                                                   6          City Residential (MS6, MSC2)
+                                                                                                   7          City Residential (MS6, MSC2)
+                                                                                                   8          City (Hills/Residential) #1 (MS3,MSC1)
+                                                                                                   9          Open Terrain #1 (MS5, MSC1)
+                                                                                                   10         Rolling Hills #1 (MS3, MSC1)
+                                                                                                   11         Rolling Hills #2 (MS3, MSC1)
+                                                                                                   12         Wide River (MS6, MSC2)
+
+                                                                               RURAL/UNINHABITED  2d6 Result                            Map
+                                                                                                   2          Scattered Woods (MS2,MSC1)
+                                                                                                   3          Scattered Woods (MS2,MSC1)
+                                                                                                   4          Open Terrain #2 (MS5, MSC1)
+                                                                                                   5          River Valley (MS2, MSC1)
+                                                                                                   6          Heavy Forest #1 (MS4, MSC1)
+                                                                                                   7          Heavy Forest #2 (MS4, MSC1)
+                                                                                                   8          Desert Mountain #1 or #2 (MS3,MSC1)
+                                                                                                   9          Open Terrain #1 (MS5, MSC1)
+                                                                                                   10         Rolling Hills #1 (MS3, MSC1)
+                                                                                                   11         Rolling Hills #2 (MS3, MSC1)
+                                                                                                   12         Wide River (MS6, MSC2)
+
+                                                                           11
+
+
+                                                                                                                                                                                                                                                                                        12
+
+                                                                                                                                                                    SHERWOOD
+
+  Holme                                                                                                                                                                                                                    PEACEFUL                                                                                         WINTER'S
+Pierrepont                                                                                                                                                                                                                                                                                                                  REMINDER
+
+L A N G L A N D Montpierre                                                                                                                                                                                                              SEA                                                                                 MAIDEN MOUNTAINS
+ FOREST
+            H BARONY OF                                                                                                                                                                                                                                      TUCK
+                   SAMPREIS                                                                                                                                                                                                                      B FA A S R S O E L Tuck's N Y O F M                            AT THE LEE  Wickham  BARONY OF
+                                                                                                                                                                                                                                                                                                                  FOREST               ROWSE
+                            U                                                                                                                                                                                                                                      Tonsure
+                              N                                                                                        Former                                              BARONY OF
+                                                                                                                  Titanium Blade                                           SANROMEA                                                                 Montfriar
+                                 Connery                                                                          Headquarters                                                                                                                                                                        OUNTAINS  BIRKLAND
+                                                                                                                                                                    Y                      A
+            Stutely T T I HE GR                                            PEACEFUL                               L O X L E WAT L IN G LO X L E Y M O U N TA I N S                    Barnesdale
+                                                N EENWO                          SEA                                                                                   BUDBY          ERMINE MOUNT
+                                                     G OD                                                         F O R E S T Jabberwocky                               BAY            INS                                                                                            Bilhaugh
+                                                                           N
+                                                            D                                                                      Headquarters
+                                                                                                          YEOMAN           Marion
+REBELLIOUS O                                                                                               SOUND                            L I N CF O R EO SL TN                     FSC ATH                GESTS                      KNIGHTS
+                                                                                                                                                                                           O                 SOUND                       SOUND
+                                                                                                                                                     Verysdale                             R E S TE L O K E
+S E A HA                                                                                                                                                                                                      Jonas Tyler  Bloodturne
+                                                                      TAINS                                       BARONY OF                                                                                    Memorial       GYSBORNE
+                                                                   MOUN
+                                                               UKYN                                                           FLYNTHAM LAKE
+
+                                                                                                                  Littlejohn                LIONHEART                             W I L L' S
+                                                                                                                                                                                    BAY
+                                                     Crowe
+                                                                                                                                                                    THYNGHOWE
+
+                                                     FITZO                                                         SHERIFF'S         WELBECK                                                                             TYLER
+                                                     FOR OTH                                                      DRYLAND               BAY                                                                               ISLE
+
+                                                         EST               Hode                                              S                                                                      REBELLIOUS
+                                                         ARONY BO YF RES                                                                                                                                   SEA
+                                                        B THO                                                     MF IO LLER         BLAND    IVANHOE                                                                                                                                                                                           REBELLIOUS
+                                                                                                                    REST 'S           BAY                                                     ADAMBELLE                                                                                                                                                SEA
+
+                                 S OB O DU KN I N D
+
+                                                                                                                              Moche
+
+                            Allan-a-Dale
+
+                                      R OAK
+                                 MA JO ND ISLA
+
+                                                     COLDHO
+                                                            SEN
+
+
+                                                           A01
+
+              1                                       B01  B06                                                                3
+
+                                                 C01            C03  C06                                                                                                                             C06
+
+                                            D01       D03                 D04     D06                                                                                                      D06
+                                                        Holme
+                                                      Pierrepont
+
+                          E01                    E02  L A N G L A N D MontpierreE04               F05                                                                            E06                 E07
+                                                       FOREST
+                                                                          H BARONY OF     E06
+                                                                                 SAMPREISE05
+                                                                                  U
+                     F01                    F02       F03                 F04       N                           Connery                         F06 H06UKY N M J06 L06 N06                 F07
+
+                                                                          Stutely T T I HE GR                                                                               PEACEFU
+                                                                                                                     N EENWO                                                      SEA
+                          G01                    G02            G03                    G04                               G05G OD                                                 G06                 G07
+                                                                                                                              D                                             N
+                                                 REBELLIOUS O
+                                            H02       H03  S E A HA       H04                                   H05                                                                                        YH07
+
+                                                 I02            I03                    I04                               I05                                              OUNTA  I06                 I07
+
+                                                                                                                           Crowe                                            INS
+
+                                                      J03                 J04                                               FITZOJ05                                             Hode      J07
+                                                                                                                             FOR OTH
+              N                                                 K03                           L05 OA K N03               K05                                                     K06                 K07
+                                                                                       K04 MA I SJ LO AR N M03 D                 EST
+                                                                                                                                 ARONY BO YF RES
+                                                                                                                                B THO
+                                                                                                                S OB O DU KN I N D
+
+                                                           2 Allan-a-Dale L03                                                                                                              L07  L08
+
+KEY KEY                   WATER                                                                                          M05                                                     M06  M08
+                          DESERT
+          PLAINS          ARCTIC                                                                                         COLDHO                                           N08
+                                                                                                                                SEN
+      Plains
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                          O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                                    P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+A01                                                                                                    A01
+
+B06  B11                                            5                                                  B11           T                                          7
+                                                                                                                   OUN
+          C08  C11                                                                             C11                     C13  C16
+                                                                                                                  B16
+D08                 D09  D11                                                         D11               D13                             D14  D16
+
+          E08                      E09  E11                                E11                 E12                     E13                       E14  E16
+
+F08                 F09  Former              F10              F11                           BARONY OFF12F13ERMINE M                    F14                 F15            F16
+                    Titanium Blade                                                          SANROMEA
+                    Headquarters
+                                                                                     Y
+L         L O X L E WAT L IN G LO X L E Y M O U N TA I N SG08G09G10        G11                 G12                  A BarnesdaleG13              G14            G15
+                                                                                        BUDBY
+YEOMAN    F O R E S T Jabberwocky                                                        BAY                           INS
+SOUND
+                           Headquarters
+                   Marion
+                                                    L I N CF O R EO SL TN                                         FSC ATH                                  GESTS
+H08                 H09                      H10              H11                    H12               H13             O               H14                 SOUNDH15       H16
+                                                             Verysdale                                                 R E S TE L O K E
+                                                                                                                                                                                        Bloo
+                         BARONY OF
+                                                                                                                                                                                      G
+                           FLYNTHAM LAKE
+                                                                                                                                                              Jonas Tyler
+               Littlejohn                           LIONHEART                                                W I L L' S                                        Memorial
+                                                                                                               BAY
+          I08                      I09              I10                    I11                 I12                     I13                       I14              TYLERI15
+                                                                                               THYNGHOWE                                                           ISLE
+
+                          SHERIFF'S          WELBECK                                                                                                REBELLIOU
+                         DRYLAND                BAY                                                                                                        SEA
+
+J08                 J09             S        J10              J11                    J12               J13                       J14                       J15            J16
+
+                         MF IO LLER          BLAND                 IVANHOE
+                           REST 'S            BAY
+
+          K08                      K09              K10                    K11                 K12                    K13                        K14            K15
+
+                              Moche                                                                    6 ADAMBELLE
+
+4                   L08                      L10              L11                    L12  L13                                    L13                       L15            L16
+
+                              M08                   M10                    M11  M13                                                              M13            M15
+
+                                             N08              N11  N13                                                                                     N13            N16  N18
+
+                                                    O08  O13                                                                                                    O13  O18
+
+                                                    P01                                                                                                         P01
+
+
+                                       E01                                                                                    REBE
+
+0110                                   E24                                       G24                                I24                   10K24       M23
+
+                     D01
+
+                     D24                                 BARONY OF     F24                           H24                 J24       L23
+                                                            ROWSE
+                C01
+
+                C23          REMINDER  E23                                       G23                                I23       K23
+                          WINTER'S
+      A01  B01                         MAIDEN MOUNTAINS
+
+           B21       D23                                 Wickham       F23                           H23                 J23
+
+                C21                    E22                             BIRKLAND  G22                                I22       K22
+
+                                                                                                                                   L23
+
+                     D21                                    FOREST     F22                           H22                 J22       L22
+                                                         AT THE LEE
+                                                                                                                                                      M23
+
+                                       E21                                       G21                                I21       K21                     M21
+
+                                                                                                                                                           N23
+
+                                                                       F21                           H21                 J21       L21                     N21
+
+           9                                                                                                                                                                  O23  P01
+
+                                                                                 G20                                I20       K20                     M20                     O18
+
+                                                                       F20 S H20 J20Bilhaugh                                                     L20                     N18
+                                       E21 UN TA I N                                                                          K19                     M18
+                          PEACEFUL     E19                          O            G19                                I19
+                             SEA
+                     D21
+                                                   FA S S E L Tuck's
+                     D19                                               F19                           H19                 J19       L18
+                                            BARONY OF M
+                C21                     TUCK
+
+                C18                                          TonsureE18          G18                                I18       K18
+                                                                    Montfriar
+      A01  B21                                                                             KNIGHTS                            US
+                                                                                              SOUND
+           B16       D18                                               F18                           H18                 J18              8
+
+                C16                    E17                                       G17                                I17       K17
+
+                                                                                                                                   L18
+
+                     D16                                               F17                           H17                 J17       L17
+
+                                                                                                     odturne                                          M18
+
+                                       E16                                       G16                      GYSBORNE  I16       K16                     M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201                  1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202                  1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203                  1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204                  1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205                  1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                              1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                   1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                             O03
+                                               P                                P                                                                                              O23
+
++0                                                                                                                                                                       P01 +0
+                                                                                                                                                                        N
+                                                                           H02                              J03  ELLIOUSK03                     M03
+                                         F01                               H01                              J02     SEA K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                               L03                     N03
+                                                        G25                                                                                L02                     N01
+                                                                                                            J01
+                                                                           H25                                          K01                     M25
+                                                                                         I25
+                                                                                                                                           L01                     N23
+                                                                                                            J25
+                                                                                                                        K25
+
+                                                                                                                                           L25

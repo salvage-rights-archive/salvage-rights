@@ -1,0 +1,133 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Regeln/AlphaStrikeGlossar_20d9.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_regeln_alphastrikeglossar_20d9_pdf_20261218.pdf
+TITLE: AlphaStrikeGlossar_20d9.pdf
+
+TM
+
+Glossar der englischen und deutschen Begriffe bei Alpha Strike
+
+Spezialf�higkeiten            K�rzel        Deutsch                            K�rzel
+Active Probe                  PRB           Aktive Sonde                       SON
+Advanced Fire Control         AFC           Verbessertes Feuerleitsystem       VFLS
+Aerospace-Transport           AT#           Luft-/Raumtransporter              LRT
+Amphibious                    AMP           Amphibisch                         AMP
+Angel ECM                     AECM          Engel-St�rsender                   EST�R
+Anti-Mech                     AM            Mechabwehr                         MA
+Anti-Missile System           AMS           Raketenabwehrsystem                RAS
+Armored Component             ARM           Gepanzerte Komponenten             GK
+Armored Movement System       ARS           Gepanzerte Antriebssysteme         GA
+Artillery                     ARTX-#        Artillerie                         ARTX-#
+Autocannon                    AC#/#/#/#     Autokanone                         AK#/#/#/#
+BAR                           BAR           Schutzpanzerwert                   SPW
+Basic Fire Control            BFC           Basis-Feuerleitsystem              BFLS
+BattleMech HarJel             BHJ           BattleMech-HarJel                  BHJ
+BattleMech Shield             SHLD          BattleMech-Schild                  SCHD
+Bloodhound                    BH            Bluthund                           BH
+Bomb                          BOMB#         Bombe                              BOMB#
+Booby Trap                    BT            Sprengfalle                        SF
+Bridge Layer                  BRID          Pontonleger                        PON
+C3/C3I Boosted System         C3BS#         Hochleistungs-K3-/K3V-System       HL-K3#
+C3 Emergency Master Compu-    C3EM#         K3-Notfall-Master                  K3NM#
+ter
+C3 Master Computer            C3M#          K3-Meistercomputer                 K3M#
+C3 Remote Sensor              C3RS#         K3-Fernsensor                      K3FS#
+C3 Slave Computer             C3S#          K3-Diener                          K3D#
+C3 Improved Computer          C3I#          Verbesserter K3-Computer           K3V#
+Capital                       CAP           Schiffsklassewaffe                 SKW
+Cargo Transport (Kilotons)    CK#           Frachttransport (Kilotonnen)       FTK#
+Cargo                         CAR#          Fracht                             FRA#
+Cargo Transport (Tons)        CT#           Frachttransport (Tonnen)           FTT#
+CASE/CASE II                  CASE/CASE II  CASE / CASE II                     CASE / CASE II
+Crew                          CRW#          Besatzung                          BES#
+Critical-Resistent            CR            Resistent gegen Kritische Treffer  RGK
+Door                          D#            Schleuse                           S#
+Drone                         DRO#          Drohne                             DRO
+Drone Carrier Control System  DCC#          Drohnentr�ger-Kontrollsystem       DKS#
+
+
+Ejecetion Seat                  ES          Schleudersitz                  SCHLEU
+Electronic Countermeasures      ECM         St�rsender                     ST�R
+Elementary or Fuel Cell Engine  EE/FC       Gew�hnlicher Antrieb oder      GEA/BZR
+                                            Brennstoffzellenreaktor
+Energy                          ENE         Energie                        ENE
+Engineering                     ENG         Pionier                        PIO
+Environmental Sealing           SEAL        Umweltversiegelung             SIEG
+Extended Mechanized             XMEC        Erweiterter Gefechtsr�s-       EGRT
+                                            tungs-Transport
+Fire Resistent                  FR          Feuerfest                      FF
+Firefighter                     FF          Feuerwehr                      FW
+Flak                            FLK#/#/#/#  Flak                           FLK#/#/#/#
+Flight Deck                     FD          Flugdeck                       FD
+Heat                            HT#         Hitze                          HT#
+Helipad                         HELI        Hubschrauberlandeplatz         HLP
+iNarc                           VNARC       vNarc                          VNARC
+Indirect Fire                   IF          Indirekter Beschuss            IB
+Industrial TSM                  I-TSM       Industrielle Dreifachmyomere   I-DM
+Infantery Transport             IT#         Infanterietransporter          IT#
+Large                           LG          Gro�                           G
+Light Active Probe              LPRB        Leichte Aktive Sonde           LSON
+Light ECM                       LECM        Leichter St�rsender            LST�R
+Light TAG                       LTAG        Leichtes Zielerfassungssystem  LZES
+Long-Range Missiles             LRM#/#/#/#  Langstreckenraketen            LSR#/#/#/#
+Maglev                          MAG         Magnetschwebebahn              MAG
+Mech Transport                  MT#         Mechtransporter                MT#
+Mechanized                      MECH        Gefechtsr�stungstransport      GRT
+Melee                           MEL         Nahkampfwaffe                  NKW
+Mimetic Armor Systems           MAS / LMAS  Mimetisches Panzerungssystem   MPS/LMPS
+Mine Dispenser                  MDS#        Minenleger                     MIL#
+Minesweeper                     MSW         Minenr�umer                    MIR#
+Missile                         MSL#/#/#/#  Raumrakete                     RR#/#/#/#
+Mobile Headquarter              MHQ#        Mobiles Hauptquartier          MHQ#
+Mountain Troops                 MTN         Gebirgsj�ger                   GJ
+Narc Missle Beacon              CNARC#/     Narc-Raketenboje               KNARC#/
+                                SNARC#                                     SNARC#
+Off-Road                        ORO         Gel�ndewagen                   GLW
+Omni                            OMNI        Omni                           OMNI
+Overheat Long                   OVL         Weites �berhitzen              W�H
+Paratroopers                    PAR         Fallschirmj�ger                FJ
+Point Defense                   PNT#        Punktverteidigung              PV#
+ProtoMech Transport             PT#         ProtoMech-Transporter          PT#
+Rail                            RAIL        Schienen                       SCHIE
+Reactive Armor                  RCA         Reaktive Panzerung             RPA
+Recon                           RCN         Sp�her                         SP�
+
+
+Reflective Armor             RFA            Reflektive Panzerung         RFA
+Remote Sensor Dispenser      RSD#           Fernsensorenverteiler        FSV
+Saw                          SAW            S�ge                         S�G
+Searchlight                  SRCH           Suchscheinwerfer             SUCH
+Short Range Missiles         SRM#/#/#/#     Kurzstreckenrakete           KSR#/#/#/#
+Space Craft Transport        ST#            Raumboottransporter          RBT#
+Space Defense System         SDS-X#         Raumverteidigungssystem      RVS-X#
+Space Ops Adaption           SOA            Weltraumoperations-Anpas-    WOA
+                                            sung
+Stealth                      STL            Tarnkappenpanzerung          TARN
+Sub-Capital                  SCAP           Unterschiffsklassewaffe      USKW
+Super Large                  SLG            �bergro�                     �G
+Target Aqusition Gear        TAG            Zielerfassungssystem         ZES
+Taser                        BTAS# / MTAS#  Taser                        BTAS# / GTAS#
+Torpedo                      TOR#/#/#       Torpedo                      TOR#/#/#
+Trenchworks Engineer         TRN            Sch�tzengr�ben-/Schanzenpi-  SSP
+                                            onier
+Triple-Strength Myomer       TSM            Dreifachmyomere              DM
+Turret                       TUR #/#/#      Gesch�tzturm                 GST #/#/#
+Underwater Maneuvering Unit  UMU            Unterwasser-Man�vereinheit   UME
+Variable Range Targeting     VRT            Variable Zielerfassung       VZE
+Vehicle Transport            VTX#           Fahrzeugtransporter          FTX#
+Very Large                   VLG            Sehr Gro�                    SG
+VSTOL                        VSTOL          Ultrakurzstart               UKS
+Watchdog                     WAT            Wachhund                     WACH
+Dune Buggy                   DUN            Strandbuggy                  SB
+
+                                                                         Stand: 24.03.2014
+
+                                                Unter Lizenz von
+
+�2014 The Topps Company, Inc. Alle Rechte vorbehalten. BattleTech, Total Warfare, TechManual, Tactical
+Operations, Strategic Operations Interstellar Operations, A Time of War: The Battle-Tech RPG, MechWarri-
+or, Mech, BattleMech, BattleForce und Record Sheets Unabridged: 3039 sind eingetragene Warenzeichen
+bzw. Warenzeichen der Topps Company, Inc. in den United States und/oder anderen L�ndern.
+Catalyst Game Labs, ein Unternehmen der InMediasRes Productions, LLC.
+PMB 202 � 303 91st Ave NE � E502 � Lake Stevens, WA 98258.
+�2014 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Reche vorbehalten.

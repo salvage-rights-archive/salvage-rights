@@ -1,0 +1,2467 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/3rd%20party/BattleTech%20-%20Mech%20List%20v2.4.1.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_3rd_party_battletech_mech_list_v2_4_1_pdf_20261218.pdf
+TITLE: BattleTech - Mech List v2.4.1.pdf
+
+BattleTech 'Mech Listing, Version 2.4.1
+
+Please EMail any suggestions or corrections to dlow@physics.adelaide.edu.au
+
+         Up to date copies may be found buried in Dave's Web homepage, at:
+              http://www.physics.adelaide.edu.au/~dlow/Btech/mechlist.html
+
+                                       Last update 21st September 1995.
+
+---------------------------------------------------------------------------
+
+     * Original concept V1.0 by Carl Hommel (notelrac@world.std.com),
+         February 1992 (extracted from MECHEDIT)
+
+     * Major revision V2.0 by David J. Low (dlow@physics.adelaide.edu.au),
+         October 1993 (entries corrected, plus 3055/MechForce/Solaris/...
+         'Mechs)
+
+     * Minor revision V2.1 by DJL November 1993 (MFNA Combat Values and MFNA
+         record numbers included [source: MFNA Handbook])
+
+     * Minor revision V2.2 by DJL January 1994 (Designations and ammunition
+         added)
+
+     * Minor revision V2.3 by DJL February 1994 (C-Bill costs added [source:
+         Mercenaries Handbook 2nd Edition]; extra CBVs from same source also
+         included)
+
+     * Correction (V2.3.1) by DJL March 1994 (Mike Flynn) (GLT-3N CT(R) 12
+         not 14)
+
+     * Additions (V2.3.2) by DJL April 1994 (IQS-7R, BGR-2-F, Grand Crusader
+         - all from MECH #12)
+
+     * Additions (V2.3.3) by DJL July 1994 (DCVR-2A, BLT-2R, BattleMaster IIC
+         from MECH #10; Black Knight IIC, BGR-2-U from MECH #11; TZU-1L,
+         OCR-5L, TAL-3L from MECH #13; GRF-1DS corrected (Mike Flynn))
+
+     * Additions (V2.3.4) by DJL August-November 1994 (HSR400-D, WVE-9N,
+         CHP-3N, BL9-KNT, KGC-001, Wolfhound IIC - Tukayyid; Mad Cat variant
+         Timber Wolf-Pryde {OMNI Mad Cat-Pryde} added - Tukayyid; some missing
+         ammo loadouts now included (Kip Landon); Crusader-Crael - Royalty and
+         Rogues)
+
+     * Additions and updates (V2.3.5) by DJL December 1994 (RVN-3L, MAL-1R,
+         Vulture-Primary, Mad Cat-Primary updated - Hardback Compendium;
+         BSW-X1, AXM-2N, Hunchback IIC, Thor-M added - Hardback Compendium;
+         AVT-7A added - BattleTechnology #21; Shootist, Grendel-Primary/A,
+         Shadowcat-Primary/A/B, Kingfisher-Primary/A updated - Black Thorns)
+
+     * Corrections (V2.3.6) by DJL January 1995 (Phantom-Primary, Fenris-C,
+         Loki-Primary, Mad Cat-Primary/C, Kingfisher-B/C/D, Gladiator-C,
+         HNT-171, RVN-3L, ON1-M, STK-5M, WLF-2, SA-RN, CHP-1N, BNC-3E, CL-P3,
+         IMP-3E (Mirko Streckenbach))
+
+     * Updates (V2.3.7) by DJL February 1995 (VTR-9K, Mad Cat-Primary updated
+         - CityTech 2nd Edition)
+
+     * Corrections (V2.3.8) by DJL April 1995 (Kingfisher-B/C/D, BattleMaster
+         IIC, CTF-3L, MAD-5D, IMP-3E (Mirko Streckenbach))
+
+     * Minor revision V2.4 by DJL September 1995 (Index table of
+         abbreviations and designations added) (New FASA-MFNA 'Mechs from
+         MechForce Quarterly v1#2 - CRK-4D Cricket, FOX-4N FoxHound, PIN-3R
+         Pioneer, TRB-1D ThunderBird, RNG-1 Renegade; New 'Mechs from MECH #14:
+         YMA-1K Yadama, KTU-1K Keisotsu, GGR-4FC Gigger, MAD-3T (Tamborg's)
+         Marauder, TRT-2A Turtle)
+
+     * Corrections (V2.4.1) by DJL September 1995 (Black Hawk-B, WSP-1S,
+         BattleMaster IIC - Mirko Streckenbach)
+
+
+---------------------------------------------------------------------------
+HISTORY: The original mech.lst was extracted by Carl Hommel (February 1992)
+using a perl script from Henry Link's MECHEDIT program. The 'Mechs had
+errors due to some quirks in the MECHEDIT software. In the never-ending
+search for a ready reference, David Low (October 1993) corrected the
+entries based on the Technical Readouts and the (corrected) Record Sheets,
+and added the 3055, MechForce, Solaris VII, and other published 'Mechs.
+MFNA Combat Values and record numbers were also added, and the notation was
+tidied up. Technology and source designations were added later, together
+with ammunition loads. The most recent major addition is the C-Bill cost
+column.
+
+HTMLisation was originally suggested by Roqueforte O'Leary
+(rocky@st.nepean.uws.edu.au). I've taken the suggestion to heart, and all
+future updates will be in this format.
+
+Ideas for further improvement (once I get my thesis finished!) include
+explicit weapon/ammo locations, actuator status, etc....
+
+---------------------------------------------------------------------------
+This listing contains 'Mechs that satisfy at least one of the following
+criteria:
+
+     * They have a FASA-published 'Mech record sheet (complete with armor
+         diagram, critical tables, etc...);
+
+     * They have an assigned MechForce North America (MFNA) number.
+
+Most 'Mechs satisfy both (standard 3025/3050/3055); some only satisfy the
+first condition (Crossbow, Battle Cobra, etc.); some satisfy only the
+second (Starslayer, Spector, Devastator, etc.). Some satisfy neither, and
+are not included (Grand Crusader, Nexus, Raijin, etc.).
+
+The columns running across the chart are, respectively: Designation/Name;
+Tonnage; Combat Value; MechForce Number; C-Bill Cost; Engine Rating;
+Walk/Run/Jump Movement; Armor Factor; Armor Allocations (Head, Center Torso
+Front/Rear, Right/Left Torso Front/Rear, Arm, Leg); Heat Dissipation
+Capability; Weapons and Equipment. A '*' next to a field means one of:
+
+     * Quad design (if after the name)
+     * Endo Steel (if in the Tons column)
+     * MFNA Combat Value non-calculable or not published (if in the CBV
+
+         column)
+     * No MFNA number issued (if in the MNA column)
+     * No published C-Bill cost (if in the C-Bills column)
+     * XL Engine (if in the Eng column)
+     * MASC (if next to Walking MPs in the W/R/J column)
+     * Ferro-Fibrous (if in the AF column)
+     * Double Heat Sinks (if in the HS column)
+     * Rear-mounted weapon (if next to a weapon type)
+
+The designation column should be interpreted as follows:
+OM{50/55/MF/NI} - Clan OmniMech, from TR3050/TR3055/MECH magazine/other
+CL{2L/RF/MF/AN} - Clan second-line/refit/MECH magazine/other
+2750 - Inner Sphere advanced technology, from TR2750
+{30/VR/MF/SP}25 - Inner Sphere original technology, from
+TR3025/variant/MECH/other
+{30/VR/MF/S7/SP}50 - Inner Sphere advanced technology, from
+
+
+TR3050/variant/MECH/SolarisVII/other
+3055 - Inner Sphere advanced technology, from TR3055
+{MF}57 - Uses Level 3 technology, from MECH
+
+* PPC, LL, ML, SL, AC, MG, LRM, SRM should be obvious :-)
+* Extended Range versions are indicated by + (so LL+ = ER Large Laser)
+* Pulse versions are written as LPL, MPL, SPL
+* FL: Flamer
+* LB: LB-X AC
+* ULT: Ultra AC
+* GR: Gauss Rifle
+* STK: Streak SRM
+* OS: One-Shot SRM
+* SOS: Streak One-Shot SRM
+* ARROW: Arrow IV Artillery
+* NARC: Narc Beacons
+* (): CASE (Cellular Ammunition Storage Environment). It can generally
+
+   be assumed that CASE is in all appropriate locations if it exists in
+   the 'Mech. Clan 'Mechs automatically have CASE where appropriate, and
+   hence it is not indicated.
+* ams: Anti-Missile Systems
+* apod: Anti-Personnel Pod
+* artemis: Artemis IV
+* bap: Bloodhound Active Probe
+* beagle: Beagle Active Probe
+* c3m: C3 Master System
+* cargo: Available Cargo space (tonnage in parantheses)
+* claw: Claw
+* cool: Coolant System
+* ecm: Guardian ECM Suite
+* hatchet: Hatchet
+* lams: Laser Anti-Missile Systems
+* ofp: Omni-Directional Firing Platform
+* sword: Sword
+* tag: Target Acquisition Gear
+* tarcomp: Clan Targetting Computer
+* torpit: Torso-Mounter Cockpit
+* tsm: Triple Strength Myomer
+
+The total ammunition available for a particular weapon type is shown after
+the first weapon of that type.
+
+This listing should be printed out on 120-column printers, or in landscape
+mode.
+---------------------------------------------------------------------------
+
+NAME            Tons CBV MNA C-Bills Eng W/R/J        AF H CT               Side
+                                                                            7/2
+A L HS Weapons                                                              4/2
+                                                                            4/2
+CL2L Baboon     20* 1182 205 1829840 140 7/11/0 58* 7 9/2                   4/2
+
+5 6 20* LRM5(72) LRM5 LRM5
+
+OM50 Dasher-Primary 20* 1311 107 4189300 200* 10*/15/0 38* 5 5/2
+
+3 4 20* ML+ ML+ SRM6(15) SRM4(25)
+
+OM50 Dasher-A   20* 1313 103 4357300 200* 10*/15/0 38* 5 5/2
+
+3 4 20* STK4(25) ams(24) beagle tag
+
+OM50 Dasher-B   20* 1334 104 4096600 200* 10*/15/0 38* 5 5/2
+
+3 4 20* MPL MPL MG(200) ecm apod
+
+
+OM50 Dasher-C         20* 1276 105 4057300 200* 10*/15/0 38* 5 5/2 4/2
+
+3 4 20* LRM5(48) LRM5 ams(48)
+
+OM50 Dasher-D         20* 1363 106 4171300 200* 10*/15/0 38* 5 5/2 4/2
+
+3 4 20* ML+ ML+ ML+ ML+ ML+ FL tarcomp
+
+OM50 Koshi-Primary    25* 1735 136 4510807 175* 7/11/6 67* 9 10/6 7/5
+
+4 5 20* LRM10(12) STK4(25) MG(200) beagle
+
+OM50 Koshi-A          25* 1769 132 4690182 175* 7/11/6 67* 9 10/6 7/5
+
+4 5 20* FL MG(200) ams(72) ams beagle tag apod apod
+
+OM50 Koshi-B          25* 1798 133 4742683 175* 7/11/6 67* 9 10/6 7/5
+
+4 5 20* ML+ ML+ SL+ SRM6(30) SRM6 beagle
+
+OM50 Koshi-C          25* 1890 134 5003620 175* 7/11/6 67* 9 10/6 7/5
+
+4 5 20* LL+ ML+ ams(24) ecm beagle
+
+OM50 Koshi-D          25* 1694 135 4580183 175* 7/11/6 67* 9 10/6 7/5
+
+4 5 20* ULT2(45) ML+ SL+ beagle
+
+CL2L Locust IIC       25* 1388 203 2161979 200 8/12/0 77* 8 10/3 8/2
+
+8 10 20* MPL SL+ SL+ SL+ SL+ SL+ SL+ SL+ SL+
+
+OM50 Uller-Primary    30* 1922 172 5242088 180* 6/9/0     77* 9 9/5 8/4
+
+7 8 20* LL+ SPL LB5(20) STK4(25)
+
+OM50 Uller-A          30* 1939 168 5082837 180* 6/9/0     77* 9 9/5 8/4
+
+7 8 20* GR(16) ML+ ML+
+
+OM50 Uller-B          30* 1999 169 5318462 180* 6/9/0     77* 9 9/5 8/4
+
+7 8 20* ULT10(20) ML+ SL+ SRM6(15)
+
+OM50 Uller-C          30* 2165 170 5912237 180* 6/9/0     77* 9 9/5 8/4
+
+7 8 20* LL+ SPL MG(200) MG ams(96) ams ams ecm beagle tag apod apod
+
+OM50 Uller-D          30* 2049 171 5394837 180* 6/9/0     77* 9 9/5 8/4
+
+7 8 20* LRM15(32) LRM15 LRM5(24) NARC(6)
+
+CL2L Vixen            30* 1956 206 5436990 270* 9/14/0 105* 9 15/5 10/4
+
+10 14 20* LPL ML+ ML+ MG(100) MG MG MG MG
+
+CL2L Jenner IIC       35* 2169 204 7550888 315* 9/14/8 67* 7 13/7 6/3
+
+3 8 20* STK4(25) SRM6(30) SRM6
+
+CL2L Peregrine        35* 2322 207 3606323 210 6/9/6      96* 9 13/6 10/4
+
+9 11 20* LPL MPL MPL
+
+OM50 Puma-Primary     35* 2406 157 6960516 210* 6/9/0     115* 9 16/6 12/4
+
+12 14 22* PPC+ PPC+ FL tarcomp
+
+OM50 Puma-A           35* 2353 153 7122516 210* 6/9/0     115* 9 16/6 12/4
+
+12 14 20* LRM20(24) LRM20 SPL SPL FL
+
+OM50 Puma-B           35* 2261 154 7006079 210* 6/9/0     115* 9 16/6 12/4
+
+12 14 20* LPL ML+ ML+ LB5(20) FL
+
+OM50 Puma-C           35* 2373 155 7085391 210* 6/9/0     115* 9 16/6 12/4
+
+12 14 20* LRM15(32) LRM15 MPL FL NARC(6)
+
+OM50 Puma-D           35* 2300 156 6950391 210* 6/9/0     115* 9 16/6 12/4
+
+12 14 20* LL+ ULT5(20) STK2(100) STK2 FL
+
+CL2L Wolfhound-Grinner 35 2351 192 0*         210* 6/9/0  115* 9 16/6 11/5
+
+12 14 20* LPL MPL MPL MPL MPL* ecm
+
+CL2L Wolfhound IIC    35* 2659 0* 0*          210* 6/9/0  119* 9 16/6 11/5
+
+12 16 28* LL+ MPL MPL MPL ML+* ecm
+
+---------------------------------------------------------------------------
+
+NAME                  Tons CBV MNA C-Bills Eng     W/R/J  AF H CT Side
+                                                   6/9/0  125* 9 17/5 14/5
+A L HS Weapons                                     6/9/0  125* 9 17/5 14/5
+                                                   6/9/0  125* 9 17/5 14/5
+OMNI Battle Cobra-Prim 40* 2285 0* 4739000 240
+
+11 17 20* LPL LPL SPL SPL
+
+OMNI Battle Cobra-A 40* 2291 0* 4658500 240
+
+11 17 20* MPL MPL MPL MPL SPL SPL SPL SPL SPL SPL
+
+OMNI Battle Cobra-B 40* 2387 0* 5176500 240
+
+11 17 20* PPC+ PPC+ SPL SPL
+
+
+OM50 Dragonfly-Primary 40* 2792 326 10696284 320* 8/12/8 134* 9 16/7 13/7
+
+12 19 20* MPL MPL SRM4(25) MG(200) ams(24)
+
+OM50 Dragonfly-A  40* 2894 322 11002533 320* 8/12/8 134* 9 16/7 13/7
+
+12 19 20* ML+ ML+ ML+ ML+ ML+ SRM6(15) artemis
+
+OM50 Dragonfly-B  40* 2732 323 10159033 320* 8/12/8 134* 9 16/7 13/7
+
+12 19 20* PPC+ SPL SPL FL
+
+OM50 Dragonfly-C  40* 2722 324 10811784 320* 8/12/8 134* 9 16/7 13/7
+
+12 19 20* ML+ ML+ FL FL FL MG(600) MG MG MG MG beagle
+
+OM50 Dragonfly-D  40* 2791 325 10545783 320* 8/12/8 134* 9 16/7 13/7
+
+12 19 20* ML+ ML+ SL+ STK6(15) LRM5(24)
+
+CL2L Griffin IIC  40* 2719 430 4291910 240 6/9/6              134* 9 17/6 15/5
+
+11 20 20* LL+ SL+ LRM5(48) LRM5 LRM5 LRM5
+
+OM55 Phantom-Primary 40* 2627 434 11304388 360* 9/14/0 115* 9 12/8 11/7
+
+12 13 24* ML+ SL+ LRM5(24) ecm beagle tag
+
+OM55 Phantom-A    40* 2597 435 10648138 360* 9/14/0 115* 9 12/8 11/7
+
+12 13 24* ML+ SL+ SL+ SL+ SL+ LRM5(24) LRM5 SL+*
+
+OM55 Phantom-B    40* 2559 436 11111888 360* 9/14/0 115* 9 12/8 11/7
+
+12 13 24* ML+ SRM4(50) SRM4 SL+* beagle
+
+OM55 Phantom-C    40* 2529 437 10551888 360* 9/14/0 115* 9 12/8 11/7
+
+12 13 24* ML+ SL+ SL+ SL+ SL+ SL+ SL+ SL+ SL+ SL+* tarcomp
+
+OM55 Phantom-D    40* 2572 438 10901888 360* 9/14/0 115* 9 12/8 11/7
+
+12 13 24* ML+ ML+ ML+ SL+ STK4(25)
+
+OM55 Pouncer-Primary 40* 2966 439 8892188 240* 6/9/5          115* 9 12/8 11/7
+
+12 13 24* PPC+ PPC+ SL+ tarcomp
+
+OM55 Pouncer-A    40* 3068 440 9169388 240* 6/9/5             115* 9 12/8 11/7
+
+12 13 24* LRM15(32) LRM15 ML+ ML+ ML+ ML+ SL+*
+
+OM55 Pouncer-B    40* 3110 441 9149700 240* 6/9/5             115* 9 12/8 11/7
+
+12 13 24* LL+ LL+ LRM10(12) SRM4(50) SRM4
+
+OM55 Pouncer-C    40* 2921 442 8772663 240* 6/9/5             115* 9 12/8 11/7
+
+12 13 24* ULT10(20) ML+ ML+ SL+ SL+ SL+
+
+OM55 Pouncer-D    40* 3004 443 8896388 240* 6/9/5             115* 9 12/8 11/7
+
+12 13 24* ML+ ML+ ML+ ML+ ML+ ML+ STK6(30) STK6 SL+* tarcomp
+
+OM50 Fenris-Primary 45* 2933 331 12399041 360* 8/12/0 144* 9 19/8 14/7
+
+14 19 24* PPC+ SL+ STK2(50) beagle
+
+OM50 Fenris-A     45* 2813 327 12297540 360* 8/12/0 144* 9 19/8 14/7
+
+14 19 24* ML+ ML+ LB2(45) ams(24)
+
+OM50 Fenris-B     45* 2941 328 12157979 360* 8/12/0 144* 9 19/8 14/7
+
+14 19 24* LL+ SPL SRM6(15) SRM4(25)
+
+OM50 Fenris-C     45* 3033 329 12389978 360* 8/12/0 144* 9 19/8 14/7
+
+14 19 24* LRM5(72) LRM5 LRM5 SL+ artemis
+
+OM50 Fenris-D     45* 2990 330 12210540 360* 8/12/0 144* 9 19/8 14/7
+
+14 19 24* MPL MPL MPL MPL ams(24)
+
+OMMF Grendel-Primary 45* 3363 398 12365691 315* 7/11/7 144* 9 18/9 16/6
+
+12 20 24* LL+ ML+ ML+ ML+ SL+ STK6(15)
+
+OMMF Grendel-A    45* 3138 399 12191691 315* 7/11/7 144* 9 18/9 16/6
+
+12 20 20* LRM15(32) LRM15 MPL SL+
+
+OMMF Grendal-B    45* 3432 400 0*               315* 7/11/7 153* 9 18/10 16/6
+
+14 22 20* ULT5(20) MPL MPL ML+ SL+
+
+OMMF Grendal-C    45* 3302 401 0*               315* 7/11/7 153* 9 18/10 16/6
+
+14 22 20* LB10(10) ML+ ams(24)
+
+OMMF Grendal-D    45* 3533 402 0*               315* 7/11/7 153* 9 18/10 16/6
+
+14 22 20* PPC+ SRM6(30) ML+ MPL SPL
+
+OMMF Shadowcat-Primary 45* 3049 414 11657876 270* 6*/9/6 134* 8 20/6 18/4
+
+10 18 20* GR(16) ML+ ML+ beagle
+
+OMMF Shadowcat-A  45* 3485 415 11966063 270* 6*/9/6 134* 8 20/6 18/4
+
+10 18 26* LL+ LL+ STK6(30) beagle
+
+
+OMMF Shadowcat-B     45* 3365 416 12662063 270* 6*/9/6 134* 8 20/6 18/4
+
+10 18 20* LRM15(32) LRM15 ML+ ML+ artemis ecm beagle
+
+CL2L Shadow Hawk IIC 45* 2949 431 4717866 270 6/9/6            144* 9 20/7 17/5
+
+12 20 20* MPL MPL ML+ SL+ STK2(100) STK2 STK2 STK2
+
+OM50 Black Hawk-Primar 50 4305 310 11216875 250* 5/8/5         160 9 23/8 16/8
+
+16 20 36* ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+
+
+OM50 Black Hawk-A    50 3823 306 11119375 250* 5/8/5           160 9 23/8 16/8
+
+16 20 28* PPC+ PPC+ MPL ams(24) ams
+
+OM50 Black Hawk-B    50 3631 307 10620626 250* 5/8/5           160 9 23/8 16/8
+
+16 20 28* LPL SL+ ULT5(20) MG(200) MG
+
+OM50 Black Hawk-C    50 3561 308 10399375 250* 5/8/5           160 9 23/8 16/8
+
+16 20 28* GR(8) SPL SRM4(25)
+
+OM50 Black Hawk-D    50 3548 309 10725625 250* 5/8/5           160 9 23/8 16/8
+
+16 20 28* LB5(20) LRM20(12)
+
+CL2L Hellhound       50* 3228 432 5363250 300 6/9/6            163* 9 23/7 19/5
+
+14 24 20* LPL ML+ ML+ STK2(50) STK2
+
+CL2L Hunchback IIC   50* 3822 0* 7960000 200* 4/6/4            96 8 18/4 12/3
+
+6 12 24* ULT20(10) ULT20 ML+ ML+
+
+CL2L Goshawk         55* 3939 433 12276233 330* 6/9/6          182* 9 30/5 20/5
+
+18 26 22* LPL MPL MPL MPL STK2(50) STK2 MG(100) MG MG tarcomp
+
+OM50 Ryoken-Primary 55* 4812 363 14698940 330* 6/9/0           185* 9 25/11 17/9
+
+18 26 44* LL+ LL+ ML+ ML+ ML+
+
+OM50 Ryoken-A        55* 3694 359 14795816 330* 6/9/0          185* 9 25/11 17/9
+
+18 26 20* MPL MPL MPL MPL LRM20(12) STK6(30) STK6
+
+OM50 Ryoken-B        55* 3937 360 15353816 330* 6/9/0          185* 9 25/11 17/9
+
+18 26 26* ULT20(10) ML+ ML+ ML+ ML+ ML+ ML+
+
+OM50 Ryoken-C        55* 3420 361 14836503 330* 6/9/0          185* 9 25/11 17/9
+
+18 26 20* LPL MPL MPL LB10(30)
+
+OM50 Ryoken-D        55* 3537 362 15001191 330* 6/9/0          185* 9 25/11 17/9
+
+18 26 20* LRM20(36) LRM20 SRM2(100) SRM2 NARC(12)
+
+CLRF SHD-2H(C) Shadow 55 2687 366 5105519 275 5/8/5            152 9 23/8 18/6
+
+16 16 12 LB5(20) ML+ LRM5(24) STK2(50)
+
+---------------------------------------------------------------------------
+
+NAME                 Tons CBV MNA C-Bills Eng W/R/J            AF H CT Side
+
+A L HS Weapons
+
+CL2L Galahad         60* 3355 624 5678400 240 4/6/0            201* 9 30/10 20/8
+
+20 28 20* GR(40) GR
+
+CLRF RFL-3N(C) Riflema 60 2617 526 5491200 240 4/6/0           120 6 22/4 15/2
+
+15 12 10 LPL LPL LB5(20) LB5
+
+OM50 Vulture-Primary 60 4130 500 15092000 300* 5/8/0           163* 9 23/7 16/7
+
+16 23 24* LPL LPL MPL MPL LRM20(12) LRM20
+
+OM50 Vulture-A       60 3938 501 15270000 300* 5/8/0           163* 9 23/7 16/7
+
+16 23 24* PPC+ LB5(40) SRM6(60) SRM6 SRM6 SRM6 SRM6 SRM6
+
+OM50 Vulture-B       60 4367 502 14898000 300* 5/8/0           163* 9 23/7 16/7
+
+16 23 24* LL+ LL+ MPL MPL MPL LRM20(6) STK6(15) STK6 artemis
+
+OM50 Vulture-C       60 3758 503 14310000 300* 5/8/0           163* 9 23/7 16/7
+
+16 23 24* GR(32) GR
+
+OMNI Crossbow-Primary 65 3615 0* 8799828 325 5/8/0             192 9 26/13 19/9
+
+18 26 20* LRM20(24) LRM20 artemis
+
+OMNI Crossbow-A      65 3517 0* 7776828 325 5/8/0              192 9 26/13 19/9
+
+18 26 20* MPL MPL STK6(30) STK6 LRM5(48) LRM5
+
+OMNI Crossbow-B      65 3425 0* 7455078 325 5/8/0              192 9 26/13 19/9
+
+18 26 20* STK6(60) STK6 STK6 STK6
+
+OM55 Linebacker-Primar 65* 4522 626 20264063 390* 6/9/0        192* 9 23/10 22/9
+
+20 24 28* PPC+ PPC+ STK4(25) LRM5(24) SL+*
+
+
+OM55 Linebacker-A   65* 4697 627 20391731 390* 6/9/0        192* 9 23/10 22/9
+
+20 24 28* LL+ LL+ ML+ ML+ LRM15(16) LRM5(24)
+
+OM55 Linebacker-B   65* 4462 628 19721419 390* 6/9/0        192* 9 23/10 22/9
+
+20 24 28* GR(16) ML+ ML+ ML+ SL+
+
+OM55 Linebacker-C   65* 4539 629 20300156 390* 6/9/0        192* 9 23/10 22/9
+
+20 24 28* LL+ ML+ ML+ ML+ ULT5(20) MG(100) ML+* FL* MG*
+
+OM55 Linebacker-D   65* 4499 630 19221469 390* 6/9/0        192* 9 23/10 22/9
+
+20 24 28* STK6(30) STK6 STK6 STK6 ML+ ML+ SL+*
+
+OM50 Loki-Primary   65 4610 548 18296403 325* 5/8/0         128 9 17/8 14/7
+
+11 15 26* PPC+ PPC+ ML+ ML+ ML+ STK6(15) MG(200) tarcomp ams(24) ecm beagle apo
+
+OM50 Loki-A         65 4553 549 18353328 325* 5/8/0         128 9 17/8 14/7
+
+11 15 26* LL+ LL+ ML+ ULT5(20) MG(200) MG MG LRM20(6) NARC(6) beagle
+
+OM50 Loki-B         65 4225 550 17569579 325* 5/8/0         128 9 17/8 14/7
+
+11 15 26* GR(8) LB5(20) SRM6(30) SRM6 SL+ artemis
+
+CL2L Rifleman IIC   65* 5287 623 5530388 195 3/5/3          211* 9 30/12 20/10
+
+20 30 40* LPL LPL LPL LPL
+
+CLRF TDR-5S(C) Thunder 65 3868 552 5499148 260 4/6/0        208 9 30/11 24/6
+
+20 29 15 LPL LL+ ML+ SL+ SL+
+
+CLRF ARC-2R(C) Archer 70 3935 560 0*            280 4/6/0   208 9 33/10 24/6
+
+22 26 10 LRM20(24) LRM20 ML+ ML+ ML+* ML+*
+
+OM50 Thor-Primary   70 4947 575 20986145 350* 5/8/5         182* 9 27/8 22/7
+
+17 23 28* PPC+ LB10(10) LRM15(16)
+
+OM50 Thor-A         70 4985 576 20476145 350* 5/8/5         182* 9 27/8 22/7
+
+17 23 28* GR(8) LPL SRM6(30)
+
+OM50 Thor-B         70 5003 577 21124271 350* 5/8/5         182* 9 27/8 22/7
+
+17 23 28* LRM20(24) LRM20 SRM4(50) SRM4 NARC(6) ams(24)
+
+OM50 Thor-C         70 5076 578 20743896 350* 5/8/5         182* 9 27/8 22/7
+
+17 23 28* ULT20(10) LL+ SL+ STK6(15)
+
+OM50 Thor-D         70 5825 579 20527145 350* 5/8/5         182* 9 27/8 22/7
+
+17 23 40* LL+ LL+ ML+ ML+ MG(200) tarcomp ams(48)
+
+OMNI Thor-M         70 4844 0* 21091333 350* 5/8/5          182* 9 27/8 22/7
+
+17 23 28* PPC+ LB10(10) STK6(30)
+
+CLRF WHM-6R(C) Warhamm 70 3753 584 6087133 280 4/6/0        160 9 22/9 17/8
+
+20 15 18 LPL LPL ML+ ML+ SL+ SL+ STK6(15) MG(200) MG
+
+CLMF Black Knight IIC 75* 5202 608 0*           300* 4/6/0  220* 9 36/9 25/5
+
+23 30 20* PPC+ LL+ ML+ MPL LB10(10) LRM15(16) SRM6(15) STK2(100) STK2 MPL* MPL*
+
+OM50 Mad Cat-Primary 75* 5557 590 24012734 375* 5/8/0       230* 9 36/9 25/7
+
+24 32 34* LL+ LL+ ML+ ML+ MPL LRM20(12) LRM20 MG(200) MG
+
+OM50 Mad Cat-A      75* 6330 591 23180391 375* 5/8/0        230* 9 36/9 25/7
+
+24 32 42* PPC+ PPC+ MPL MPL MPL STK6(15)
+
+OM50 Mad Cat-B      75* 5480 592 23381641 375* 5/8/0        230* 9 36/9 25/7
+
+24 32 30* GR(8) LPL SPL SL+ LRM10(12) SRM4(25) artemis
+
+OM50 Mad Cat-C      75* 5604 593 23904453 375* 5/8/0        230* 9 36/9 25/7
+
+24 32 30* LL+ LL+ SL+ ULT5(20) LRM15(24) LRM15 ams(24)
+
+OM50 Mad Cat-D      75* 5450 594 22874140 375* 5/8/0        230* 9 36/9 25/7
+
+24 32 30* PPC+ PPC+ STK6(60) STK6 STK6* STK6*
+
+OMNI Mad Cat-Pryde  75* 6058 0* 0*              375* 5/8/4  230* 9 36/9 25/7
+
+24 32 34* LL+ LL+ ML+ ML+ LRM20(12) LRM20
+
+CLRF MAD-3R(C) Maraude 75 3803 599 6800063 300 4/6/0        184 9 35/10 17/8
+
+22 18 16 LPL LPL ML ML ULT5(20)
+
+CLAN Prometheus     75* 0* 0* 0*                375* 5/8/0  206* 8 35/9 25/7
+
+17 28 26* PPC+ LPL MPL LRM15(16) LRM15 SRM6(30) SRM6 MG(200) MG MG MG MG MG tor
+
+CL2L Viper          75* 5527 625 18974813 375* 5/8/5        211* 9 30/12 22/10
+
+22 26 26* LPL LPL MPL MPL SPL SPL SPL SPL MG(100) tarcomp
+
+---------------------------------------------------------------------------
+
+
+NAME                Tons CBV MNA C-Bills Eng W/R/J          AF H     CT     Side
+                                                                     35/15  21/13
+A L HS Weapons                                                       30/10  24/10
+                                                                     30/10  24/10
+CLAN Epimetheus     80* 0* 0* 0*              400* 5/8/0    221* 7   30/10  24/10
+                                                                     30/10  24/10
+21 27 26* ULT10(10) LL+ LL+ MPL MPL tarcomp torpit                   17/10  15/9
+                                                                     17/10  15/9
+OM50 Man O'War-Primary 80 5300 769 25767750 400* 5/8/0      211* 9   17/10  15/9
+                                                                     17/10  15/9
+23 24 32* LB5(40) LB5 SRM6(30) SRM6 SL+                              17/10  15/9
+                                                                     27/15  20/10
+OM50 Man O'War-A    80 5832 770 26080501 400* 5/8/0         211* 9   30/15  20/10
+                                                                     30/15  24/10
+23 24 32* PPC+ PPC+ LPL MPL ML+ SL+                                  30/12  26/8
+                                                                     42/10  26/10
+OM50 Man O'War-B    80 5566 771 25747500 400* 5/8/0         211* 9   42/10  26/10
+                                                                     42/10  26/10
+23 24 32* GR(16) LRM10(12) SRM4(25) artemis                          42/10  26/10
+                                                                     40/9   27/8
+OM50 Man O'War-C    80 5768 772 26439600 400* 5/8/0         211* 9   44/13  28/10
+                                                                     44/13  28/10
+23 24 32* ULT20(10) ML+ ML+ ML+ ML+ ML+ ML+ apod apod apod           44/13  28/10
+                                                                     44/13  28/10
+OM55 Naga-Primary   80* 4671 800 26448938 400* 5/8/0        144 9    44/13  28/10
+                                                                     37/9   20/10
+14 16 24* ARROW(30) ARROW SL+ SL+ SL+                                37/9   20/10
+                                                                     37/9   20/10
+OM55 Naga-A         80* 4731 801 26758313 400* 5/8/0        144 9
+
+14 16 24* ARROW(25) ARROW ML+ ML+ SL+
+
+OM55 Naga-B         80* 4752 802 26938313 400* 5/8/0        144 9
+
+14 16 24* ARROW(20) ARROW ML+ ML+ ML+ SL+
+
+OM55 Naga-C         80* 4701 803 26603625 400* 5/8/0        144 9
+
+14 16 24* ARROW(20) ARROW SRM6(15) SL+ SL+
+
+OM55 Naga-D         80* 4714 804 26713313 400* 5/8/0        144 9
+
+14 16 24* ARROW(20) ARROW SRM4(25) ML+ SL+
+
+CL2L Phoenix Hawk IIC 80* 5231 797 21638040 400* 5/8/5      211* 9
+
+20 30 20* ULT10(60) ULT10 MG(100)
+
+CLRF VTR-9B(C) Victor 80 4165 781 8276520 320 4/6/4         184 9
+
+15 20 15 GR(24) ML+ ML+ STK4(25)
+
+CL2L Warhammer IIC  80* 6411 798 9264000 320 4/6/0          230* 9
+
+24 30 40* PPC+ PPC+ MPL MPL MPL MPL MPL SRM6(15)
+
+CL2L Marauder IIC   85* 6922 799 10043496 340 4/6/0         221* 9
+
+24 27 42* PPC+ PPC+ PPC+ MPL MPL SL+ SL+ SL+ SL+
+
+OM50 Masakari-Primary 85 7107 700 25867432 340* 4/6/0       259* 9
+
+28 35 40* PPC+ PPC+ PPC+ PPC+ LRM10(12) tarcomp
+
+OM50 Masakari-A     85 6829 701 25490495 340* 4/6/0         259* 9
+
+28 35 40* LL+ LL+ LB10(20) LRM15(8) STK6(15) tarcomp
+
+OM50 Masakari-B     85 6717 702 25340183 340* 4/6/0         259* 9
+
+28 35 40* GR(16) ML+ ML+ ML+ SRM6(75) SRM6 NARC(6) tarcomp
+
+OM50 Masakari-C     85 7493 703 25377182 340* 4/6/0         259* 9
+
+28 35 44* PPC+ PPC+ LPL LPL FL tarcomp
+
+CLMF BattleMaster IIC 90* 8142 807 0*         360* 4/6/4    256 9
+
+28 36 42* PPC+ PPC+ ML+ ML+ ML+ ML+ ML+ ML+ STK6(30) STK6 apod apod
+
+OMMF Kingfisher-Primar 90* 6552 704 12814669 360 4/6/0      278* 9
+
+30 38 34* LPL LPL MPL MPL SL+ LRM10(12) STK6(15)
+
+OMMF Kingfisher-A   90* 6232 705 13254756 360 4/6/0         278* 9
+
+30 38 34* PPC+ LB10(20) SRM6(15) MPL ML+ SL+
+
+OMMF Kingfisher-B   90* 6554 706 0*           360 4/6/0     278* 9
+
+30 38 34* ULT20(10) LL+ ML+ ML+ ML+ ML+ SL+ ams(24)
+
+OMMF Kingfisher-C   90* 7784 707 0*           360 4/6/0     278* 9
+
+30 38 50* PPC+ PPC+ ML+ ML+ ML+ ML+
+
+OMMF Kingfisher-D   90* 6539 708 0*           360 4/6/0     278* 9
+
+30 38 34* ULT10(20) LL+ LL+ LL+
+
+OM50 Gladiator-Primary 95 7943 773 36696228 380* 4*/6/4 259* 9
+
+32 40 38* GR(16) LL+ LL+ MG(200)
+
+OM50 Gladiator-A    95 8003 774 37137416 380* 4*/6/4 259* 9
+
+32 40 38* LPL LPL LPL ML+ ML+ ML+ ML+ MG(200) MG
+
+OM50 Gladiator-B    95 7923 775 37290978 380* 4*/6/4 259* 9
+
+32 40 38* ULT20(15) PPC+ SL+ SL+ ams(24)
+
+
+OM50 Gladiator-C        95 7402 776 37298291 380* 4*/6/4 259* 9 37/9 20/10
+
+32 40 32* ULT20(15) LRM20(18) SL+ tarcomp
+
+OM50 Gladiator-D        95 7944 777 36671853 380* 4*/6/4 259* 9 37/9 20/10
+
+32 40 38* LPL MPL MPL MPL SPL SPL SPL SPL SPL SRM6(45) SRM6 FL
+
+CLRF AS7-D(C) Atlas 100 5706 782 9776000 300 3/5/0           304 9 47/14 32/10
+
+34 41 20 ULT20(15) LRM20(12) STK6(15) ML ML ML* ML*
+
+CL2L Behemoth           100 5906 795 10482000 300 3/5/3      288 9 46/15 27/14
+
+32 36 20* GR(32) GR LPL LPL SPL
+
+OM50 Daishi-Primary 100 8901 778 28942500 300* 3/5/0         304 9 47/14 32/10
+
+34 41 44* LL+ LL+ LL+ LL+ MPL MPL MPL MPL ULT5(40) ULT5 LRM10(12)
+
+OM50 Daishi-A           100 8363 779 27650000 300* 3/5/0     304 9 47/14 32/10
+
+34 41 42* GR(24) LPL LPL LPL STK6(30) STK6 ams(72)
+
+OM50 Daishi-B           100 7032 780 28810000 300* 3/5/0     304 9 47/14 32/10
+
+34 41 30* PPC+ PPC+ LB10(20) ULT2(90) ULT2 ULT2 ULT2 MPL MPL SL+
+
+OM50 Daishi-Widowmaker 100 9138 783 0*        300* 3/5/0     304 9 47/14 32/10
+
+34 41 50* ULT20(10) PPC+ PPC+ LPL LPL ML+ ML+ SL+
+
+CL2L Kraken             100 5644 796 22630000 300* 3/5/0     304 9 46/13 32/10
+
+34 42 20* ULT2(180) ULT2 ULT2 ULT2 ULT2 ULT2 ULT2 ULT2 ULT2 ULT2 MG(100) MG MG
+
+---------------------------------------------------------------------------
+
+NAME                    Tons CBV MNA C-Bills  Eng   W/R/J    AF H CT Side
+A L                                           220*  11/17/0  64 9 9/2 8/2
+3055  HS Weapons                              120   6/9/0    32 5 5/2 3/1
+5 7                                           120   6/9/0    48 5 8/3 5/3
+VR25  ALM-7D Fireball 20* 917 193 3133840     120   6*/9/0   48 5 8/3 5/3
+3 3                                           100   5/8/5    64 8 8/4 8/2
+VR25  10 STK2(50) MG(200)                     100   5/8/3    63* 7 8/4 8/2
+4 4                                           160   8/12/0   64 8 10/2 8/2
+3050  FLE-4 Flea        20 777 112 1633200    160   8/12/0   64 8 10/2 8/2
+4 4                                           160   8/12/0   16 3 2/1 2/1
+VR25  10 LL SL SL FL*                         160   8/12/0   48 6 6/2 6/2
+6 6                                           160   8/12/0   64 8 10/2 8/2
+3050  FLE-15 Flea       20 783 113 1633200    160   8/12/0   45* 7 6/2 5/1
+6 6                                           160   8/12/0   54* 7 7/2 6/2
+VR25  10 ML ML FL MG(200) MG SL* SL*          160   8/12/0   45* 7 6/2 5/1
+4 8                                           160   8/12/0   56 8 10/2 6/2
+VR50  FLE-17 Flea       20* 834 114 1842000   160   8*/12/0  54* 5 7/4 6/2
+4 8                                           160   8*/12/0  54* 5 7/4 6/2
+VR25  10 MPL MPL FL SL* SL*
+1 1
+VR25  HNT-151 Hornet 20 883 123 1311700
+3 6
+3025  10 ML SL LRM5(24)
+4 8
+VR50  HNT-171 Hornet 20* 909 124 1473400
+4 5
+3050  10 ML LRM5(48) () ams(12)
+4 7
+VR50  LCT-1E Locust     20 791 137 1685800
+4 5
+VR25  10 ML ML SL SL
+4 6
+3050  LCT-1L Locust     20 772 138 1958800
+5 6
+2750  10 ML MG(200) MG tsm
+5 6
+      LCT-1M Locust     20 758 139 1646800
+
+      10 ML LRM5(24) LRM5
+
+      LCT-1S Locust     20 766 140 1622800
+
+      10 ML SRM2(50) SRM2
+
+      LCT-1V Locust     20 752 141 1670800
+
+      10 ML MG(200) MG
+
+      LCT-3D Locust     20* 789 142 1675600
+
+      10 LRM5(24) LRM5
+
+      LCT-3M Locust     20* 855 143 1900000
+
+      10 ML SL SL SL SL () ams(12)
+
+      LCT-3S Locust     20* 832 144 1687600
+
+      10 ML STK2(50) STK2 ()
+
+      LCT-3V Locust     20 775 145 1658800
+
+      10 ML ML MG(100) MG
+
+      MCY-97 Mercury 20 894 146 2082700
+
+      10 ML SL beagle
+
+      MCY-99 Mercury 20 881 147 1908040
+
+      10 ML ML SL SL
+
+
+VR25 STG-3G Stinger 20 979 164 1773840      120   6/9/6    64 8 8/4 7/3
+                                            120   6/9/6    48 4 6/4 6/2
+6 7 10 ML ML                                120   6/9/6    56 6 8/4 8/2
+                                            120   6/9/0    69 9 8/4 6/4
+3025 STG-3R Stinger 20 936 165 1704240      120   6/9/6    48 4 6/4 6/2
+                                            120   6/9/6    48 4 6/4 6/2
+4 5 10 ML MG(200) MG                        120   6/9/6    56 5 7/4 7/2
+                                            120   6/9/6    48 4 6/4 6/2
+3050 STG-5M Stinger 20* 1017 166 1856040    120   6/9/6    54* 6 7/3 6/2
+                                            120   6/9/6    48 4 6/4 6/2
+4 5 10 ML FL ams(12)                        120   6/9/6    45* 4 6/3 5/2
+                                            120   6/9/6    36* 3 5/2 5/1
+2750 THE-N Thorn      20* 906 167 1729920   150   6/9/0    64 6 8/4 6/3
+                                            150   6/9/0    48 4 6/4 4/3
+6 8 10 ML ML LRM5(24) ()                    150   6/9/0    54* 5 8/3 6/2
+                                            200*  8/12/0   88 8 12/4 9/3
+3025 WSP-1A Wasp      20 929 181 1704240    225   9/14/0   56 6 7/3 7/3
+                                            200*  8/12/0   80* 8 12/4 10/2
+4 5 10 ML SRM2(50)                          200   8/12/0   89* 9 12/4 10/2
+                                            200*  8/12/8   72 6 10/6 7/4
+VR25 WSP-1D Wasp      20 928 182 1747920    150*  5/8/5    99* 9 16/4 11/3
+                                            150   5/8/4    104 8 15/5 11/3
+4 5 10 ML SL SL FL                          150   5/8/4    104 8 15/5 11/3
+                                            180   6/9/6    96 9 14/3 12/2
+VR25 WSP-1K Wasp      20 922 183 1723920    180   6/9/5    96 9 14/3 12/2
+                                            270   9/14/0   88* 7 14/5 9/4
+5 6 10 ML MG(200)                           270   9*/14/0  45* 5 6/2 6/2
+                                            270   9*/14/0  45* 5 6/2 6/2
+VR25 WSP-1L Wasp      20 915 184 1735920
+
+4 5 10 SRM4(25)
+
+VR50 WSP-1S Wasp      20* 968 185 1836720
+
+5 6 10 MPL SL SL FL
+
+VR25 WSP-1W Wasp      20 917 186 1744930
+
+4 5 10 SL SL SL SL SL SL
+
+3050 WSP-3M Wasp      20* 980 187 1839120
+
+4 5 10 MPL SRM2(50) ()
+
+VR50 WSP-3W Wasp      20 909 188 1768320
+
+3 4 10 SPL SPL SL SL SL SL
+
+3025 COM-2D Commando 25 1098 100 1937812
+
+6 8 10 ML SRM6(15) SRM4(25)
+
+VR25 COM-3A Commando 25 1103 101 1959688
+
+4 6 10 ML SRM6(15) SRM6 FL
+
+3050 COM-5S Commando 25* 1202 102 2131563
+
+5 6 10 ML SRM6(30) STK2(50) () artemis
+
+MF50 CRK-4D Cricket 25* 1417 0* 3415105
+
+8 12 20* LL+ SL LRM5(24)
+
+3055 DRT-3S Dart      25 998 194 2297813
+
+5 5 10 SPL SPL SPL
+
+S750 KT-P2 Koto       25* 1376 0* 3541667
+
+6 10 20* LPL SL MG(200) MG ()
+
+2750 MON-66 Mongoose 25* 1199 148 2343542
+
+8 12 10 ML ML ML SL beagle
+
+3055 ZPH-1A Tarantula* 25 1602 195 3666979
+
+7 7 20* ML ML STK2(50)
+
+3055 BH-K305 Battle Ha 30 1961 196 3805490
+
+10 12 22* MPL MPL MPL STK2(50) ams(12)
+
+VR25 FFL-4A Firefly 30 1351 108 2263151
+
+10 14 10 ML ML ML SL SL SL SL LRM5(24)
+
+3050 FFL-4B Firefly 30 1387 109 2399651
+
+10 14 10 ML ML ML LRM5(24) () ams(12)
+
+VR25 FLC-4N Falcon    30 1484 110 2315841
+
+8 13 12 ML SL SL MG*(200) MG*
+
+3050 FLC-4P Falcon    30 1491 111 2358640
+
+8 13 12 MPL SL SL ams(12)
+
+2750 HER-1S Hermes    30* 1278 119 2817621
+
+9 10 10 ML ML FL
+
+3050 HER-3S Hermes    30* 1309 120 3704871
+
+4 4 10 ML ML beagle
+
+VR50 HER-3S1 Hermes 30* 1319 121 3483870
+
+4 4 10 ML ML ecm
+
+
+VR50 HER-3S2 Hermes 30* 1338 122 3457870 270       9*/14/0  45* 5 6/2 6/2
+                                                   7*/11/0  80 8 10/6 8/4
+4 4 10 ML ecm tag                                  5/8/0    96 9 14/5 11/3
+                                                   9/14/0   27* 3 4/2 3/2
+3055 HM-1 Hitman        30* 1664 198 5576870 210*  8/12/0   54* 9 11/2 8/1
+                                                   7/11/0   96 8 15/5 10/4
+7 9 10 ML ML ML LRM5(24) artemis ecm beagle tag    6/9/6    96 7 15/4 9/4
+                                                   6/9/6    64 6 8/2 8/2
+3055 HMR-3M Hammer      30* 1549 197 2449590 150   6/9/6    64 6 8/2 8/2
+                                                   9*/14/0  89* 9 14/6 7/4
+10 10 11 ML ML ML LRM5(48) LRM5 artemis            10/15/0  99* 9 12/6 10/4
+                                                   8/12/8   56 6 8/4 6/2
+2750 HSR-200D Hussar 30 1236 125 2907191 270       8/12/6   56 6 8/4 6/2
+                                                   8/12/8   56 6 8/4 6/2
+2 2 20* LL+                                        8/12/8   54* 6 8/4 6/2
+                                                   8/12/8   104 8 15/5 10/4
+SP50 HSR-400D Hussar 30 1368 0* 0*       240*      9/14/0   96 9 11/8 8/4
+                                                   6/9/6    104 8 15/5 10/4
+2 5 10 LB10(10)                                    2/3/2    96 9 11/8 8/4
+                                                   2/3/2    64 6 8/4 6/3
+3055 JA-KL-1532 Jackal 30* 1569 199 4679090 210*   2/3/2    96 9 11/8 8/4
+                                                   5/8/5    96 8 14/4 12/2
+8 12 11 PPC+ STK2(50) ams(12)                      5/8/5    105* 9 16/4 12/2
+                                                   5/8/5    96 8 14/4 12/2
+VR25 JVN-10F Javelin 30 1561 129 2478190 180       7/11/2   127* 9 16/8 12/6
+                                                   7/11/2   127* 9 16/8 12/6
+9 13 12 ML ML ML ML                                5/8/0    72* 7 10/4 8/3
+                                                   7*/11/7  113 9 15/6 12/4
+3025 JVN-10N Javelin 30 1447 130 2398391 180
+
+6 8 10 SRM6(30) SRM6
+
+3050 JVN-10P Javelin 30 1446 131 2333391 180
+
+6 8 10 SRM6(15) STK2(50) STK2
+
+S750 SA-MN Mantis       30* 1765 0* 5683600 270*
+
+8 11 24* ML SL SL hatchet hatchet
+
+3055 SCB-9A Scarabus 30* 1495 200 5593120 300*
+
+9 13 10 ML ML SL SL hatchet ecm tag
+
+VR25 SDR-5D Spider      30 1432 160 3058640 240
+
+5 6 10 ML FL FL
+
+VR25 SDR-5K Spider      30 1372 161 2843490 240
+
+5 6 10 ML MG(200) MG
+
+3025 SDR-5V Spider      30 1459 162 3014491 240
+
+5 6 10 ML ML
+
+3050 SDR-7M Spider      30* 1510 163 3145791 240
+
+5 5 10 MPL MPL
+
+MF50 TAL-3L Talon       30* 0* 0* 0*     240*
+
+10 14 22* ML ML ML SL beagle
+
+MF50 TRT-2A Turtle      30 1609 0* 0*    270*
+
+10 12 20* PPC+ SL
+
+MF50 TZU-1L Tzunami 30* 0* 0* 0*         180*
+
+10 14 20* LL ML ML STK2(50) MG(100)
+
+3025 UM-R60 UrbanMech 30 1267 173 1575076 60
+
+10 12 11 AC10(10) SL
+
+VR25 UM-R60L UrbanMech 30 1264 174 1684475 60
+
+6 8 11 AC20(5) SL
+
+3050 UM-R63 UrbanMech 30 1304 175 1859776 60
+
+10 12 11 LB10(10) SPL SL
+
+3025 VLK-QA Valkyrie 30 1436 177 2248283 150
+
+9 12 11 LRM10(12) ML
+
+3050 VLK-QD Valkyrie 30* 1547 178 2527120 150
+
+10 14 10 LRM10(12) MPL () artemis
+
+VR25 VLK-QF Valkyrie 30 1409 176 2240420 150
+
+9 12 11 LRM10(12) FL
+
+MF50 BGR-2 Badger (F) 35* 2268 220 0*    245*
+
+12 17 20* PPC ML ML LRM5(24) artemis
+
+MF50 BGR-2 Badger (U) 35* 2223 209 0*    245*
+
+12 17 20* LPL ML ML SRM4(25) artemis
+
+3055 BZK-F3 Hollander 35* 1641 201 2649623 175
+
+6 8 10 GR(16)
+
+MF50 DRA-R-PR19 Diablo 35 2267 189 0*    245
+
+12 15 20* LL+ STK2(50)
+
+
+3025 FS9-H Firestarter 35 1593 115 3097912 210 6/9/6        88 9 13/6 12/6
+
+6 6 10 ML ML FL FL FL MG(200) MG FL*
+
+VR25 FS9-M Firestarter 35 1655 116 3183638 210 6/9/6        119 9 16/6 12/4
+
+12 16 11 ML ML SL SL MG(200) MG
+
+3050 FS9-S Firestarter 35* 1743 117 3561300 210 6/9/6       88 9 13/6 10/6
+
+7 7 10 ML ML SL FL FL FL FL* ams(12) beagle
+
+VR50 FS9-S1 Firestarte 35* 1753 118 3360826 210 6/9/6       88 9 13/6 10/6
+
+7 7 10 ML ML SL FL FL FL FL* ams(12) ecm
+
+3025 JR7-D Jenner       35 1540 126 3234450 245 7/11/5 64 7 10/3 8/4
+
+4 6 10 ML ML ML ML SRM4(25)
+
+VR25 JR7-F Jenner       35 1554 127 3239888 245 7/11/5 112 7 15/6 11/5
+
+11 15 10 ML ML ML ML
+
+3050 JR7-K Jenner       35 1559 128 3347175 245 7/11/5 63* 7 9/3 8/4
+
+4 6 10 ML ML ML ML SRM4(25) ()
+
+S750 LNG-1B Longshot 35* 2083 0* 5724968 245* 7/11/0 98 9 14/7 11/5
+
+7 10 20* SRM6(30) SRM6 ML ML SL SL NARC(6)
+
+MF50 OCR-5L Oracle      35* 0* 0* 0*          245* 7/11/7 104 8 16/4 10/4
+
+10 14 20* LL ML SRM4(25) hatchet
+
+3025 OTT-7J Ostscout 35 1596 149 3417623 280 8/12/8 72 6 12/4 9/2
+
+6 8 10 ML
+
+3050 OTT-7K Ostscout 35 1615 150 3423563 280 8/12/8 72 6 12/4 9/2
+
+6 8 10 tag
+
+3025 PNT-9R Panther 35 1776 151 2538323 140 4/6/4           104 9 14/7 10/5
+
+10 12 13 PPC SRM4(25)
+
+3050 PNT-10K Panther 35* 1940 152 2797523 140 4/6/4         104 9 14/7 10/5
+
+10 12 13 PPC+ SRM4(25) () artemis
+
+VR50 RVN-1X Raven       35 1390 158 2443038 210 5/8/0       64 6 8/4 6/3
+
+6 8 12 ML ML SRM6(15) ecm
+
+3050 RVN-3L Raven       35 1777 159 5692950 210* 6/9/0      81* 6 11/4 11/3
+
+8 8 11 ML ML SRM6(15) NARC(12) () ecm beagle tag
+
+SP50 SPR-5F Spector 35 2265 208 6276443 245* 7/11/7 119 9 18/4 13/3
+
+12 16 20* LL ML ML ecm
+
+3055 SDR-9K Venom       35 1929 202 6490373 280* 8/12/8 63* 8 7/4 7/3
+
+6 6 12 MPL MPL MPL MPL
+
+VR25 WLF-1 Wolfhound 35 1567 179 3043643 210 6/9/0          119 9 16/6 11/5
+
+12 16 10 LL ML ML ML ML*
+
+3050 WLF-2 Wolfhound 35 1949 180 3259643 210 6/9/0          119 9 16/6 11/5
+
+12 16 20* LL+ ML ML ML ML*
+
+---------------------------------------------------------------------------
+
+NAME                    Tons CBV MNA C-Bills  Eng   W/R/J   AF H CT Side
+                                              280*  7/11/7  136 8 19/5 15/5
+A L HS Weapons                                280*  7/11/7  136 8 19/5 15/5
+                                              280   7/11/7  72 8 12/4 10/2
+MF50 ADR-4E Adder       40* 2244 446 0*       280   7/11/7  72 8 12/4 10/2
+                                              280   7/11/5  64 7 11/4 9/2
+12 20 22* PPC ML ML ML ML                     320   8/12/0  64 9 11/6 6/3
+                                              320   8/12/0  56 8 10/6 6/2
+MF50 ADR-5E Adder       40* 2270 417 0*
+
+12 20 22* PPC+ ML ML ML ML
+
+3025 ASN-21 Assassin 40 1856 300 3688813
+
+6 6 10 ML SRM2(50) LRM5(24)
+
+3050 ASN-23 Assasin 40 1900 301 3058813
+
+6 6 10 MPL LRM5(24) artemis
+
+VR25 ASN-101 Assassin 40 1786 302 3577863
+
+5 5 10 ML SL SL SL SRM2(50) LRM5(24)
+
+3025 CDA-2A Cicada      40 1439 311 3825617
+
+4 6 10 ML ML SL
+
+VR25 CDA-2B Cicada      40 1429 312 3813367
+
+3 5 10 ML ML FL
+
+
+VR25 CDA-3C Cicada      40 1525 313 3425333   280   7/11/0  64 9 11/6 6/3
+                                              320*  8/12/0  64 9 11/6 6/3
+4 6 11 PPC MG(200) MG                         240   6/9/0   72 9 11/4 6/4
+                                              240   6/9/6   72 9 11/4 6/4
+3050 CDA-3M Cicada      40 2125 314 7855867   240   6/9/6   72 9 11/4 6/4
+                                              240   6/9/0   72 9 11/4 6/4
+4 6 20* ULT5(20) ML ML SPL ()                 200   5/8/0   134* 9 16/7 15/5
+                                              280*  7/11/7  99* 8 12/5 10/5
+VR25 CLNT-1-2R Clint 40 1624 317 3332280      240   6/9/0   120 9 17/6 14/5
+                                              240   6/9/0   120 9 17/6 14/5
+6 8 10 AC10(10) ML                            240   6/9/0   120 9 17/6 14/5
+                                              240   6/9/0   120 9 17/6 14/5
+3025 CLNT-2-3T Clint 40 1852 315 3425080      200*  5/8/5   127 9 18/4 15/4
+                                              240   6/9/0   88 9 10/7 8/5
+6 8 10 AC5(20) ML ML                          240   6/9/0   88 9 10/7 8/5
+                                              240   6/9/6   136 9 17/6 15/5
+3050 CLNT-2-3U Clint 40 2339 316 4092600      240   6/9/6   80 8 10/6 8/4
+                                              240   6/9/6   80 8 10/6 8/4
+6 8 20* PPC+ MPL MPL                          240*  6*/9/6  90* 8 10/6 10/5
+                                              240   6/9/6   112 9 15/6 12/4
+VR25 CLNT-2-4T Clint 40 1578 318 3157280      200   5/8/5   136 8 16/8 14/6
+                                              160   4/6/4   128 9 16/7 12/6
+6 8 10 AC2(45) AC2 ML                         160   4/6/4   128 9 16/7 12/6
+                                              160   4/6/4   128 9 16/7 12/6
+3055 DMO-1K Daimyo      40 2210 420 3310347   180   4/6/4   136 9 18/9 15/6
+                                              180   4/6/4   120 9 16/7 14/5
+12 19 22* PPC+ ML ML SRM6(30)                 180   4/6/0   136 9 18/9 15/6
+                                              180   4/6/4   136 9 18/9 15/6
+MF57 GGR-4FC Gigger 40* 2825 0* 0*
+
+8 14 20* ML ML STK4(25) STK4 lams bap
+
+VR25 HER-2M Hermes II 40 1728 345 3236380
+
+11 14 12 ML ML ML FL MG(200) MG
+
+3025 HER-2S Hermes II 40 1633 346 3279780
+
+11 14 10 AC5(20) ML FL
+
+3050 HER-5S Hermes II 40* 2194 348 3563980
+
+11 14 20* ULT5(20) MPL FL
+
+VR25 HER-4K Hermes III 40 1779 347 3314360
+
+11 14 12 LL LL
+
+MF50 ODY-55 Odysseus 40* 2884 396 0*
+
+12 17 24* LL+ LL+ MPL MPL ML ML
+
+2750 STN-3L Sentinel 40 1650 369 3327030
+
+8 10 10 ULT5(20) STK2(50) SL
+
+3050 STN-3M Sentinel 40 1667 370 3360280
+
+8 10 10 ULT5(20) ML SRM2(50)
+
+S750 TS-P4 Tsunami      40 2355 0* 3760960
+
+12 20 20* ML ML STK2(50) MG(200) MG ()
+
+3025 VL-2T Vulcan       40 1768 376 3494100
+
+6 10 10 AC2(45) ML FL MG(200)
+
+3050 VL-5M Vulcan       40* 2371 381 3732100
+
+6 10 22* LPL MPL FL MG(200)
+
+VR50 VL-5S Vulcan       40 2098 382 7255500
+
+6 12 10 ULT5(20) ML FL MG(200) ()
+
+VR25 VL-5T Vulcan       40 1949 377 3677100
+
+11 14 12 ML ML ML ML FL MG(200)
+
+3055 WTC-4M Watchman 40 2045 421 3109027
+
+12 20 12 LL ML ML MG(200) MG ()
+
+3025 WTH-1 Whitworth 40 1884 384 2910933
+
+12 18 10 ML ML ML LRM10(24) LRM10
+
+VR25 WTH-1S Whitworth 40 2030 385 2904533
+
+12 18 14 ML ML ML SRM6(30) SRM6
+
+3050 WTH-2 Whitworth 40 1942 386 3078933
+
+12 18 10 ML LRM10(24) LRM10 artemis
+
+3025 BJ-1 Blackjack 45 2003 303 3255863
+
+12 17 11 AC2(45) AC2 ML ML ML ML
+
+VR25 BJ-1DB Blackjack 45 2299 304 3227338
+
+11 14 17 LL LL ML ML
+
+VR25 BJ-1DC Blackjack 45 1880 305 3094663
+
+12 17 12 AC2(45) AC2 ML ML ML ML SL SL
+
+3050 BJ-2 Blackjack 45 2642 403 3527463
+
+12 17 22* LL+ LL+ STK2(100) STK2 STK2 STK2
+
+
+MF50 CV-11L Canaveral 45 2693 395 0*           225 5/8/5     144 9 18/9   16/6
+                                                             128 8 20/8   16/6
+10 22 20* LRM5(24) SRM4(50) SRM4 ML SL () beagle             104 6 14/4   14/4
+                                                             104 6 14/4   14/4
+S750 DAD-3C Daedlus 45* 2934 0* 8241366 270* 6/9/6           152* 9 21/6  16/6
+                                                             120 9 13/6   12/4
+11 13 20* LPL SL SRM6(15) SRM4(25) SRM4 MG(200) ()           153* 9 20/8  16/6
+                                                             152 9 20/7   17/5
+3025 HCT-3F Hatchetman 45 2270 342 3172503 180 4/6/4         153* 9 22/6  17/5
+                                                             128 6 23/5   18/4
+11 11 14 AC10(20) ML ML                                      128 6 23/5   18/4
+                                                             152 8 23/5   18/4
+VR25 HCT-3NH Hatchetma 45 2270 343 3221103 180 4/6/4         128 6 23/5   18/4
+                                                             143* 9 23/5  18/4
+11 11 14 AC10(20) ML ML                                      128 6 23/5   18/4
+                                                             152 8 23/5   18/4
+3050 HCT-5S Hatchetman 45 2401 344 6169652 180* 4/6/4        112 8 16/6   11/4
+                                                             152 9 22/5   17/5
+14 22 10 LB10(10) MPL MPL MPL () hatchet                     72 7 12/5    8/3
+                                                             144 9 18/9   16/6
+3055 KIM-2 Komodo      45 3440 422 7856753 225* 5/8/5        144 9 18/9   16/6
+                                                             128 9 17/6   13/5
+14 16 28* ML ML ML ML ML ML ML ML ML ML ams(24) ams ecm tag  152 9 20/7   16/6
+                                                             128 9 20/5   15/5
+MF50 KTU-1K Keisotsu 45* 2943 0* 0*            270* 6/9/0    136 9 18/7   13/6
+                                                             136 9 18/7   13/6
+14 22 24* PPC+ MPL MPL MPL LRM5(24) STK2(50)                 169 9 23/9   17/7
+                                                             136 9 18/7   13/6
+MF50 PIN-3R Pioneer 45* 3025 0* 9203803 315* 7/11/7
+
+14 22 22* LL LL SL
+
+SP50 PLS-1A Pulsar     45* 0* 0* 0*            225 5/8/5
+
+14 22 20* LPL LPL c3s
+
+3025 PXH-1 Phoenix Haw 45 2190 353 4078903 270 6/9/6
+
+10 15 10 LL ML ML MG(200) MG
+
+VR25 PXH-1D Phoenix Ha 45 2276 354 4179553 270 6/9/6
+
+10 15 12 LL ML ML
+
+VR25 PXH-1K Phoenix Ha 45 2081 355 3750716 270 6/9/0
+
+14 22 13 LL ML ML SL
+
+VR50 PXH-3D Phoenix Ha 45* 3208 356 8517953 270* 6/9/6
+
+10 15 24* LL+ LL+ MPL MPL ams(24)
+
+VR50 PXH-3K Phoenix Ha 45* 3108 357 8417903 270* 6/9/6
+
+13 18 24* LL+ LL+ MPL MPL
+
+3050 PXH-3M Phoenix Ha 45* 3050 411 8470952 270* 6/9/6
+
+10 15 20* LL+ LL+ MPL MPL MG(200) () ams(24)
+
+VR50 PXH-3S Phoenix Ha 45* 3162 358 8938453 270* 6*/9/6
+
+14 22 24* LPL ML ML MG(200) MG () ams(24)
+
+3055 SNK-1V Snake      45 2835 423 7303433 225* 5/8/5
+
+10 16 22* LB10(20) STK2(50) STK2 STK2 ()
+
+3055 STH-1D Stealth 45* 3010 424 10468203 315* 7*/11/7
+
+14 22 20* ML ML SRM6(15) STK2(50) beagle
+
+VR25 VND-1AA Vindicato 45 2348 378 3942696 225 5/8/5
+
+5 8 16 PPC ML ML LRM5(24)
+
+3025 VND-1R Vindicator 45 2375 379 3211145 180 4/6/4
+
+14 18 16 PPC ML SL LRM5(24)
+
+3050 VND-3L Vindicator 45 3046 380 3554432 180 4/6/4
+
+14 18 30* PPC+ MPL LRM5(24) ()
+
+3050 WFT-1 Wolf Trap 45* 2206 383 7953032 270* 6/9/0
+
+13 17 10 LB10(20) ML ML LRM10(12) ()
+
+2750 WVE-5N Wyvern     45* 2384 387 3393628 180 4/6/4
+
+14 22 12 LL SL SL LRM10(12) SRM6(15) ()
+
+SP50 WVE-9N Wyvern     45* 2749 0* 0*          180 4/6/4
+
+10 17 20* LPL MPL MPL LRM10(12) STK2(50) ()
+
+3025 CN9-A Centurion 50 2133 319 3507251 200 4/6/0
+
+16 16 10 AC10(20) ML LRM10(24) ML*
+
+VR25 CN9-AH Centurion 50 2050 320 3533500 200 4/6/0
+
+16 16 10 AC20(10) LRM10(24)
+
+VR25 CN9-AL Centurion 50 2454 321 3422125 200 4/6/0
+
+16 24 16 LL ML SL LRM10(24) ML*
+
+3050 CN9-D Centurion 50* 2475 404 9572251 300* 6/9/0
+
+16 16 10 LB10(20) ML LRM10(24) ML* () artemis
+
+
+2750 CRB-27 Crab      50 2483 410 4168626 250         5/8/0   161* 9 20/8 16/6
+                                                      5/8/0   161* 9 20/8 16/6
+16 24 16 LL LL ML SL                                  4/6/4   144 9 23/4 17/3
+                                                      5/8/5   161* 9 23/7 19/5
+3050 CRB-27 Crab      50 2483 410 4168626 250         6/9/6   136 9 18/7 16/5
+                                                      5/8/5   168 8 24/8 18/6
+16 24 16 LL LL ML SL                                  4/6/0   160 9 26/5 20/4
+                                                      4/6/0   160 9 26/5 20/4
+3025 ENF-4R Enforcer 50 2353 406 3591626 200          4/6/0   160 9 26/5 20/4
+                                                      4/6/0   160 9 26/5 20/4
+14 20 12 AC10(10) LL SL                               4/6/0   160 9 26/5 20/4
+                                                      4/6/0   160 9 26/5 20/4
+3050 ENF-5D Enforcer 50 2651 407 8802875 250*         4/6/0   160 9 26/5 20/4
+                                                      5/8/0   160 9 22/9 17/7
+16 21 12 LB10(20) LL+ SL ()                           7/11/7  168 9 24/7 18/6
+                                                      4/6/4   168 8 26/6 20/4
+MF50 FOX-4N FoxHound 50* 3231 0* 10144500 300*        6/9/6   152 9 23/6 18/5
+                                                      5/8/0   161* 8 23/8 17/6
+15 15 20* PPC+ LB10(20) ()                            ()      169* 9 26/6 19/5
+                                                      5/8/5   128 9 22/7 15/5
+MF50 GYX-13 Grey Fox 50* 3337 397 0*            250*  5/8/5   120 9 22/7 11/5
+                                                      5/8/0   120 9 22/7 11/5
+16 24 20* GR(16) MPL ML ML ML                         5/8/0   120 9 22/7 11/5
+                                                      5/8/0   120 9 22/7 11/5
+3025 HBK-4G Hunchback 50 2334 335 3561626 200         5/8/5   96 9 16/3 10/2
+                                                      6/9/6   184 9 28/7 20/6
+16 20 13 AC20(10) ML ML SL                            4/6/0   160 9 20/7 18/6
+                                                      4/6/0   161* 9 26/8 22/4
+VR25 HBK-4H Hunchback 50 2367 336 3531625 200         5/8/0
+
+16 20 13 AC10(20) ML ML ML ML SL
+
+VR25 HBK-4J Hunchback 50 2470 337 3594625 200
+
+16 20 14 ML ML ML ML ML SL LRM10(24) LRM10
+
+VR25 HBK-4N Hunchback 50 2382 338 3509125 200
+
+16 20 13 AC5(20) ML ML ML ML SL LRM5(24) LRM5
+
+VR25 HBK-4P Hunchback 50 2897 339 3501625 200
+
+16 20 23 ML ML ML ML ML ML ML ML SL
+
+VR25 HBK-4SP Hunchback 50 2675 340 3489625 200
+
+16 20 19 ML ML ML ML SL SRM6(30) SRM6
+
+3050 HBK-5M Hunchback 50 3006 341 3751751 200
+
+16 20 26* AC20(5) ML ML SPL ()
+
+3055 HUR-W0-R4L Huron 50* 2594 425 8342750 250*
+
+16 20 11 GR(16) LL+ MPL
+
+MF50 HXT-3A Hector    50 3199 394 0*            350*
+
+16 24 20* PPC+ ML ML
+
+SP50 LDR-1A Pulse Lead 50* 0* 0* 0*             200
+
+16 24 20* LPL LPL ams(24) c3m
+
+3055 NGS-4S Nightsky 50 3236 426 9507750 300*
+
+14 20 22* LPL MPL MPL SPL hatchet
+
+S750 SA-RN Ronin      50* 3002 0* 8993750 250*
+
+15 23 20* LPL SRM4(50) SRM4 SRM4 SRM4 claw artemis
+
+SP50 STY-3C Starslayer 50* 3109 444 4956875 250
+
+16 24 22* LL LL ML ML SRM4(25) SL* ()
+
+VR25 TBT-5J Trebuchet 50 2591 371 4462250 250
+
+10 15 14 ML ML ML LRM15(8)
+
+3025 TBT-5N Trebuchet 50 2170 372 4327251 250
+
+10 15 10 ML ML ML LRM15(16) LRM15
+
+VR25 TBT-5S Trebuchet 50 2498 373 4066250 250
+
+10 15 18 ML ML ML SRM6(30) SRM6
+
+VR25 TBT-7K Trebuchet 50 2131 374 4127750 250
+
+10 15 11 PPC AC5(20) SRM2(50)
+
+3050 TBT-7M Trebuchet 50* 3243 375 8651000 250*
+
+10 15 20* ML ML ML LRM15(16) LRM15 NARC(12) ()
+
+SP25 TRC-4B Chameleon 50 2395 418 0*            300
+
+10 12 10 LL ML ML SL SL SL SL MG(200) MG
+
+3055 APL-1M Apollo    55 3060 427 4805336 220
+
+18 26 20* LRM15(32) LRM15 SPL SPL artemis
+
+MF50 DCVR-2A Ballpeen 55 2521 445 4250359 220
+
+17 21 13 LL LL ML ML LRM5(24) LRM5 SOS6
+
+SP50 BSW-X1 Bushwacker 55 3251 0* 9822712 275*
+
+11 22 22* LL+ AC10(10) LRM5(24) LRM5 MG(100) MG ()
+
+
+3025 DV-6M Dervish       55 2513 408 4824991 275 5/8/5     120 8 20/4 15/4
+
+10 15 10 ML ML LRM10(24) LRM10 SRM2(100) SRM2
+
+3050 DV-7D Dervish       55* 3398 409 5336182 275 5/8/5    143* 9 21/5 19/5
+
+13 17 20* ML ML LRM10(24) LRM10 STK2(100) STK2 ()
+
+VR50 GRF-1DS Griffin 55 3814 332 10077144 275* 5/8/5       152 9 20/7 20/6
+
+14 18 28* LPL LRM20(12) ()
+
+3025 GRF-1N Griffin 55 2721 333 4875831 275 5/8/5          152 9 20/7 20/6
+
+14 18 12 PPC LRM10(24)
+
+VR25 GRF-1S Griffin 55 2940 334 4862169 275 5/8/5          152 9 20/7 20/6
+
+14 18 16 LL ML ML LRM5(24)
+
+3050 GRF-3M Griffin 55 3871 405 10171020 275* 5/8/5        152 9 20/7 20/6
+
+14 18 28* PPC+ LRM20(12) SL ()
+
+3055 GRM-R-PR29 Grim R 55 3284 428 10198819 275* 5/8/0     185* 9 26/10 18/8
+
+18 26 20* LL+ MPL LRM20(12) SRM6(15) () ams(12)
+
+VR25 HOP-4C Hoplite 55 2323 349 4163171 220 4/6/0          184 9 26/9 18/8
+
+18 26 16 AC10(10) LRM5(24)
+
+3050 HOP-4D Hoplite 55 2352 350 4481696 220 4/6/0          184 9 26/9 18/8
+
+18 26 16 LB10(20) LRM5(24)
+
+2750 KTO-19 Kintaro 55 2438 351 4828069 275 5/8/0          179* 9 26/10 18/8
+
+18 23 10 ML ML SRM6(30) SRM6 LRM5(24) NARC(6)
+
+3050 KTO-20 Kintaro 55 3014 352 4921069 275 5/8/0          179* 9 26/10 18/8
+
+18 23 20* LL ML ML SRM6(30) SRM6 LRM5(24)
+
+3025 SCP-1N Scorpion* 55 2289 412 5264652 330 6/9/0        112 8 24/8 11/5
+
+10 10 10 PPC SRM6(15)
+
+3050 SCP-1O Scorpion* 55 2865 419 5512652 330 6/9/0        112 8 24/8 11/5
+
+10 10 20* PPC+ SRM6(15)
+
+VR25 SHD-2D Shadow Haw 55 2649 364 4575419 275 5/8/3       72 9 12/6 9/5
+
+5 5 14 AC5(20) ML ML SRM2(100) SRM2 LRM5(24)
+
+VR50 SHD-2D2 Shadow Ha 55 2587 365 4615719 275 5/8/3       104 6 16/6 13/5
+
+10 10 12 AC5(20) ML ML STK2(50) STK2 LRM5(24)
+
+3025 SHD-2H Shadow Haw 55 2571 367 4528381 275 5/8/3       152 9 23/8 18/6
+
+16 16 12 AC5(20) ML SRM2(50) LRM5(24)
+
+VR25 SHD-2K Shadow Haw 55 2857 368 4623469 275 5/8/3       152 9 23/8 18/6
+
+16 16 17 PPC LRM5(24)
+
+3050 SHD-5M Shadow Haw 55* 3072 413 10241931 275* 5/8/5    168 9 23/8 19/7
+
+18 20 20* ULT5(20) LRM20(6) ML STK2(50) ()
+
+MF50 TBR-1D ThunderBir 55* 3738 0* 10472008 275* 5/8/5     176 9 25/10 18/8
+
+16 24 22* LL+ LRM20(18) STK2(50) STK2 () artemis
+
+3055 TR-1 Wraith         55* 3511 429 13365986 385* 7/11/7 161* 8 24/7 18/5
+
+15 23 20* LPL MPL MPL
+
+VR25 WVR-6K Wolverine 55 2615 388 4555657 275 5/8/0        184 9 25/10 20/6
+
+18 26 14 LL ML ML SL SRM6(30)
+
+VR25 WVR-6M Wolverine 55 2868 389 4948969 275 5/8/5        168 9 25/8 20/6
+
+18 19 14 LL ML ML SRM6(15)
+
+3025 WVR-6R Wolverine 55 2686 390 4790581 275 5/8/5        152 8 20/8 20/6
+
+16 16 12 AC5(20) ML SRM6(15)
+
+3050 WVR-7D Wolverine 55 3122 391 11266182 275* 5*/8/5 179* 9 24/8 20/6
+
+18 25 13 ULT5(20) MPL SRM6(15) ()
+
+VR50 WVR-7K Wolverine 55 3742 392 10003519 275* 5/8/5      185 9 26/10 20/6
+
+18 26 26* LPL MPL SPL SRM6(30) SRM6
+
+VR50 WVR-7M Wolverine 55 3772 393 11224919 275* 5*/8/5 160 9 23/8 20/6
+
+16 18 24* LL+ LL+ MPL MPL SRM6(15)
+
+MF50 YMA-1K Yadama       55 3657 0* 0*         275* 5/8/5  179* 9 26/10 18/8
+
+18 23 20* LL LL ML ML LRM15(16) ()
+
+---------------------------------------------------------------------------
+
+
+NAME                    Tons CBV MNA C-Bills Eng W/R/J   AF H CT Side
+
+A L HS Weapons
+
+3055 ANV-3M Anvil       60* 3750 612 5983360 300 5/8/3   152 9 24/7 19/7
+
+15 15 24* LPL LPL ML ML ecm
+
+2750 CHP-1N Champion 60 2290 504 5583200 300 5/8/0       145* 9 24/8 18/6
+
+12 15 10 LB10(20) ML ML SL SL SRM6(15) artemis
+
+SP50 CHP-3N Champion 60 3333 0* 0*          300* 5/8/0   134* 9 21/6 15/7
+
+12 15 20* LB10(20) LL LL ML ML SL SL SRM6(15) artemis
+
+VR25 DRG-1C Dragon      60 2424 505 5020800 300 5/8/0    201 9 28/12 18/10
+
+20 28 10 AC2(45) ML LRM10(24) ML*
+
+VR25 DRG-1G Grand Drag 60 2620 506 5243200 300 5/8/0     160 9 27/12 16/8
+
+14 18 12 PPC ML ML LRM10(24) ML*
+
+3025 DRG-1N Dragon      60 2410 507 5052800 300 5/8/0    160 9 27/12 16/8
+
+14 18 10 AC5(40) ML LRM10(24) ML*
+
+3050 DRG-5K Grand Drag 60 3746 508 13377600 360* 6/9/0   160 9 27/12 16/8
+
+14 18 26* PPC+ ML LRM10(24) ML* ML* ()
+
+VR50 DRG-5N Dragon      60 2512 509 5108800 300 5/8/0    160 9 27/12 16/8
+
+14 18 10 ULT5(20) ML LRM10(24) ()
+
+MF57 LMT-1R Lamentor 60 0* 609 0*           360* 6/9/4   192 9 28/9 20/8
+
+18 27 20* LL+ ML ML SRM4(25) () sword cool
+
+2750 LNC-25-01 Lancelo 60 3544 510 13161600 360* 6/9/0   152 7 21/16 16/10
+
+14 14 26* PPC LL LL ML
+
+VR25 MRL-1N Merlin      60 3344 610 5044960 240 4/6/0    160 9 24/11 17/7
+
+15 19 18 PPC ML ML LRM5(24) FL MG(200)
+
+3025 OSR-2C Ostroc      60 2771 511 5236800 300 5/8/0    144 8 22/6 22/4
+
+8 20 15 LL LL ML ML SRM4(25)
+
+3050 OSR-2D Ostroc      60 3855 512 5444160 300 5/8/0    144 8 22/6 22/4
+
+8 20 30* LL+ LL+ ML ML SRM4(25)
+
+VR25 OSR-2L Ostroc      60 2766 513 5060800 300 5/8/0    144 8 22/6 22/4
+
+8 20 15 LL LL ML ML LRM5(24)
+
+VR25 OSR-2M Ostroc      60 2975 514 5364800 300 5/8/5    144 8 22/6 22/4
+
+8 20 15 LL LL
+
+VR25 OSR-3C Ostroc      60 2751 515 5044800 300 5/8/0    144 8 22/6 22/4
+
+8 20 15 LL LL LL
+
+3025 OTL-4D Ostsol      60 2979 516 5016000 300 5/8/0    144 8 22/6 22/4
+
+8 20 16 LL LL ML ML ML* ML*
+
+VR25 OTL-4F Ostsol      60 2923 517 5223360 300 5/8/0    144 8 22/6 22/4
+
+8 20 16 PPC PPC
+
+3050 OTL-5M Ostsol      60 4169 518 11581760 300* 5/8/0  144 8 22/6 22/4
+
+8 20 32* LPL LPL MPL MPL MPL* MPL* ams(12)
+
+S750 PAL-2A Paladin 60* 3193 0* 5715200 300 5/8/0        197* 9 31/9 21/7
+
+20 26 20* LPL SRM6(15) STK2(50) STK2 MG(200) MG MG MG MG MG MG () artemis
+
+3025 QKD-4G Quickdraw 60 3023 519 5549760 300 5/8/5      128 9 17/8 14/7
+
+11 15 13 ML ML LRM10(12) SRM4(25) ML* ML*
+
+VR25 QKD-4H Quickdraw 60 3023 520 5549760 300 5/8/5      128 9 17/8 14/7
+
+11 15 13 ML ML ML ML LRM10(12) SRM4*(25)
+
+VR25 QKD-5A Quickdraw 60 3267 521 5530560 300 5/8/5      128 9 17/8 14/7
+
+11 15 17 ML ML ML ML SRM4(25) ML* ML*
+
+VR50 QKD-5K Quickdraw 60 4302 522 5799360 300 5/8/5      143* 9 18/8 17/8
+
+13 16 34* ML ML ML ML SRM4(25) ML* ML*
+
+3050 QKD-5M Quickdraw 60 3816 523 5872960 300 5/8/5      143* 9 18/8 17/8
+
+13 16 26* ML ML LRM10(12) OS4 ML* ML* ()
+
+VR25 RFL-3C Rifleman 60 2345 525 4915200 240 4/6/0       136 9 22/7 15/4
+
+15 15 10 AC10(20) AC10 ML ML
+
+3025 RFL-3N Rifleman 60 2395 524 4979200 240 4/6/0       120 6 22/4 15/2
+
+15 12 10 LL LL ML ML AC5(20) AC5
+
+
+VR25 RFL-4D Rifleman 60 2751 527 5107200 240 4/6/0           120 6   22/4   15/2
+                                                                     22/8   15/8
+15 12 10 PPC PPC LL LL                                               22/8   15/8
+                                                                     30/10  20/8
+VR50 RFL-5D Rifleman 60 4209 528 9378400 240* 4/6/0          144 8   30/6   23/6
+                                                                     28/6   21/6
+15 15 34* PPC+ PPC+ LL LL ML ML                                      24/15  20/10
+                                                                     24/11  23/9
+3050 RFL-5M Rifleman 60 3637 529 10038400 240* 4/6/0         136 6   24/11  19/8
+                                                                     24/11  19/8
+15 12 24* LL LL ML ML ULT5(20) ULT5 ()                               24/11  19/8
+                                                                     24/11  20/8
+SP50 RGR-1A Ranger      60* 0* 0* 0*           300 5*/8/5 201* 9     33/8   24/6
+                                                                     33/8   24/6
+20 28 20* LPL SL hatchet c3s                                         33/8   24/6
+                                                                     33/8   24/6
+3050 AXM-1N Axman       65 4061 530 11926723 260* 4/6/4      197* 9  33/8   24/6
+                                                                     33/8   24/6
+19 28 20* AC20(10) LPL ML ML ML () hatchet                           33/8   24/6
+                                                                     33/8   24/6
+SP50 AXM-2N Axman       65 4094 0* 11989010 260* 4/6/4       179* 9  25/8   24/6
+                                                                     21/8   20/8
+17 24 20* LPL ML ML ML LRM15(16) LRM15 () hatchet                    20/5   17/3
+                                                                     18/5   17/5
+2750 BMB-12D Bombardie 65 3752 531 14088086 325* 5/8/0       200 9   16/5   13/3
+                                                                     34/7   24/6
+20 26 20* LRM20(12) LRM20 SRM4(25) () ams(12)                        30/11  24/6
+                                                                     30/11  24/6
+VR25 CPLT-A1 Catapult 65 3070 533 5587588 260 4/6/4          192 9
+
+18 24 15 LRM15(32) LRM15
+
+3025 CPLT-C1 Catapult 65 3162 532 5818588 260 4/6/4          160 9
+
+13 18 15 LRM15(16) LRM15 ML ML ML ML
+
+3050 CPLT-C3 Catapult 65 3238 534 5983588 260 4/6/4          160 9
+
+13 18 15 ARROW(5) ML ML ML ML
+
+VR25 CPLT-C4 Catapult 65 2785 535 5830963 260 4/6/4          160 9
+
+13 18 10 LRM20(24) LRM20 SL SL
+
+VR25 CPLT-K2 Catapult 65 3361 536 5475388 260 4/6/0          176 9
+
+18 20 20 PPC PPC ML ML MG(200) MG
+
+VR25 CRD-3D Crusader 65 3135 538 5598973 260 4/6/0           192 9
+
+20 21 14 LRM15(16) LRM15 SRM4(25) SRM4 ML ML
+
+VR25 CRD-3K Crusader 65 3241 539 5424073 260 4/6/0           192 9
+
+20 21 16 LRM10(24) LRM10 SRM6(15) SRM6 ML ML
+
+VR25 CRD-3L Crusader 65 3211 540 5704573 260 4/6/4           192 9
+
+20 21 12 LRM10(24) LRM10 SRM4(25) SRM4 ML ML MG(200) MG
+
+3025 CRD-3R Crusader 65 2913 537 5668272 260 4/6/0           192 9
+
+20 21 10 LRM15(16) LRM15 SRM6(15) SRM6 ML ML MG(200) MG
+
+VR50 CRD-4D Crusader 65 3054 541 5513173 260 4/6/0           192 9
+
+20 21 13 LRM15(16) LRM15 STK2(50) STK2 MPL MPL
+
+VR50 CRD-4K Crusader 65 3113 542 5483473 260 4/6/0           192 9
+
+20 21 14 LRM10(24) LRM10 SRM6(15) SRM6 MPL MPL
+
+3050 CRD-5M Crusader 65 4373 543 11704798 260* 4/6/4         192 9
+
+20 21 26* LRM15(16) LRM15 STK2(50) STK2 ML ML FL MG(200) () ams(12)
+
+VR50 CRD-5S Crusader 65 3518 544 5824693 260 4/6/0           192 9
+
+20 21 20* LRM15(16) LRM15 SRM6(15) SRM6 ML ML FL ()
+
+SP50 Crusader-Crael 65 2971 0* 0*              260 4/6/0     184 9
+
+20 21 10 ML ML SRM6(15) SRM6 SRM6 SRM6 MG(200) MG claw claw
+
+2750 EXT-4D Exterminat 65 4010 588 15644723 390* 6/9/6       168 9
+
+18 19 20* ML ML ML ML SL LRM10(12) ams(12)
+
+VR25 JM6-A JagerMech 65 2531 546 5541388 260 4/6/0           128 9
+
+11 16 10 AC2(45) AC2 LRM15(16) LRM15 ML ML
+
+3050 JM6-DD JagerMech 65 2870 547 11407137 260* 4/6/0        116* 9
+
+8 12 10 ULT5(40) ULT5 AC2(90) AC2 MPL MPL ()
+
+3025 JM6-S JagerMech 65 2427 545 5354112 260 4/6/0           96 9
+
+6 11 10 AC5(40) AC5 AC2(45) AC2 ML ML
+
+S750 MR-P1 Morpheus 65 4065 0* 16444973 390* 6/9/6           210 9
+
+20 30 20* MPL MPL ML ams(12) beagle ecm
+
+3025 TDR-5S Thunderbol 65 3189 551 5396023 260 4/6/0         208 9
+
+20 29 15 LL ML ML ML LRM15(16) SRM2(50) MG(200) MG
+
+VR25 TDR-5SE Thunderbo 65 3529 553 5589073 260 4/6/4         208 9
+
+20 29 17 LL ML ML ML LRM10(24)
+
+
+VR25 TDR-5SS Thunderbo 65 3560 554 5403448 260 4/6/0           208 9 30/11   24/6
+                                                                             24/6
+20 29 21 PPC ML ML ML SRM6(15) FL                                            24/6
+                                                                             24/6
+3050 TDR-7M Thunderbol 65 4242 555 6031272 260 4/6/0           206* 9 30/11  24/6
+                                                                             24/6
+20 28 30* LL+ ML ML ML LRM15(16) STK2(50) MG(200) MG ()                      20/5
+                                                                             24/6
+VR50 TDR-9S Thunderbol 65 4262 556 5532148 260 4/6/0           207 9 30/12   24/6
+                                                                             20/6
+20 28 30* PPC+ ML ML ML SRM6(15) FL FL MG(200) MG () ams(12)                 24/6
+                                                                             22/5
+VR50 TDR-9SE Thunderbo 65 4400 557 5920723 260 4/6/4           207 9 30/12   24/6
+                                                                             24/6
+20 28 30* LPL ML ML ML LRM10(12) ()                                          15/6
+                                                                             16/6
+3055 TMP-3M Tempest 65* 4247 613 11949163 260* 4/6/4           208 9 34/7    16/9
+                                                                             16/9
+19 30 22* GR(16) LPL ML ML ML SRM6(15)                                       20/8
+                                                                             14/5
+SP50 P1 Wildfire    65* 0* 0* 0*               390* 6/9/0      197* 9 33/9   23/7
+                                                                             20/10
+20 23 26* LPL MPL SPL STK2(50) STK2 MG(200) () ams(12) torpit                20/10
+                                                                             22/8
+VR25 ARC-2K Archer  70 3199 559 6095123 280 4/6/0              176 9 29/8    22/8
+                                                                             22/10
+18 22 12 LRM15(32) LRM15 LL LL                                               20/10
+                                                                             24/5
+3025 ARC-2R Archer  70 3123 558 6309324 280 4/6/0              208 9 33/10
+
+22 26 10 LRM20(24) LRM20 ML ML ML* ML*
+
+VR25 ARC-2S Archer  70 3131 561 6258323 280 4/6/0              208 9 33/10
+
+22 26 10 LRM15(32) LRM15 SRM4(50) SRM4 ML ML ML* ML*
+
+VR25 ARC-2W Archer  70 3081 562 6326323 280 4/6/0              160 9 22/9
+
+15 19 10 LRM20(24) LRM20 SRM4(25) SRM4 ML ML
+
+3050 ARC-4M Archer  70* 4098 563 7072624 280 4/6/0             216 9 33/10
+
+22 30 20* LRM20(24) LRM20 ML ML ML* ML* () artemis
+
+VR50 ARC-5R Archer  70* 4378 564 6872023 280 4/6/0             184 9 29/8
+
+20 22 24* LRM15(32) LRM15 LL+ LL+ () artemis
+
+VR50 ARC-5S Archer  70 4117 565 13347323 280* 4/6/0            208 9 33/10
+
+22 26 20* LRM15(32) LRM15 STK2(100) STK2 MPL MPL MPL* MPL* NARC(6) ()
+
+VR50 ARC-5W Archer  70 4067 566 13347323 280* 4/6/0            208 9 33/10
+
+22 26 20* LRM20(24) LRM20 SRM4(50) SRM4 NARC(12) ()
+
+3050 CES-3R Caesar  70 4987 567 13485024 280* 4/6/0            168 9 26/7
+
+21 21 32* PPC+ GR(16) MPL MPL MPL* MPL* ()
+
+VR25 CTF-1X Cataphract 70 3411 569 6116203 280 4/6/0           176 9 26/9
+
+22 22 16 AC10(10) PPC ML ML ML* ML*
+
+3050 CTF-3D Cataphract 70 4004 568 13671004 280* 4/6/4         176 9 26/9
+
+22 19 16 LB10(20) ULT5(20) ML ML ML* ML* ()
+
+VR50 CTF-3L Cataphract 70 4870 570 8673003 280* 4*/6/0 176 9 26/9
+
+22 19 32* LB10(20) PPC+ MPL MPL MPL* MPL*
+
+3055 DAI-01 Daikyu  70* 4410 614 16214657 350* 5/8/0           192 9 27/10
+
+19 26 22* PPC+ ULT5(40) ULT5 ML LRM5(24) ()
+
+SP50 EXC-B1 Excalibur 70 3410 611 15798157 350* 5/8/0          120 9 16/5
+
+13 13 12 GR(16) LRM20(12) SPL ams(12) artemis
+
+3055 GAL-1GLS Gallowgl 70* 5174 615 6774528 280 4/6/3          192 9 30/9
+
+20 22 36* PPC+ LL LL MPL MPL SL
+
+3025 GHR-5H Grasshoppe 70 4114 571 6101924 280 4/6/4           208 9 30/13
+
+22 26 22 LL ML ML ML ML LRM5(24)
+
+3050 GHR-5J Grasshoppe 70 4120 572 6280424 280 4/6/4           208 9 30/13
+
+22 26 22 LL+ ML ML STK2(100) ams(12)
+
+2750 GLT-3N Guillotine 70* 4247 574 6388884 280 4/6/4          192 9 27/12
+
+20 22 25 LL ML ML ML ML SRM6(15) ()
+
+3050 GLT-5M Guillotine 70* 4279 573 6558884 280 4/6/4          192 9 27/12
+
+20 22 25 LL+ ML ML ML ML SRM6(15) ()
+
+3055 HRC-LS-9000 Hercu 70 4246 616 16390437 350* 5/8/0         197* 9 37/13
+
+15 22 24* PPC+ LB10(20) MPL STK2(50) SPL* SPL* ams(12)
+
+MF50 RNG-1 Renegade 70* 4219 0* 8005358 350 5/8/5              215* 9 30/14
+
+21 30 20* LL+ LL+ ML ML SL SL
+
+MF50 Shootist       70 4213 607 6570698 280 4/6/0              215* 9 34/10
+
+22 30 26* AC20(10) LL+ MPL MPL SL ()
+
+
+VR25 STK-4P Stalker 70 3506 758 6901888 210 3/5/0              217 9 36/8 25/5
+
+22 30 20 LL LL LRM10(12) SRM6(30) SRM6
+
+3055 THR-1L Thunder 70 3951 617 15645837 350* 5/8/0            216 9 34/9 23/7
+
+22 30 22* AC20(15) MPL MPL MPL LRM5(24) ()
+
+VR25 WHM-6D Warhammer 70 3628 581 6073533 280 4/6/0            217 9 34/10 22/8
+
+22 30 20 PPC PPC ML ML SL SL
+
+VR25 WHM-6K Warhammer 70 3622 582 6167033 280 4/6/0            160 9 22/9 17/8
+
+20 15 20 PPC PPC ML ML SL SL SRM6(15)
+
+VR25 WHM-6L Warhammer 70 3490 583 6134733 280 4/6/0            160 9 22/9 17/8
+
+20 15 18 PPC PPC ML ML SL SL SRM6(15) FL FL
+
+3025 WHM-6R Warhammer 70 3486 580 4818401 280 4/6/0            160 9 22/9 17/8
+
+20 15 18 PPC PPC ML ML SL SL SRM6(15) MG(200) MG
+
+3050 WHM-7M Warhammer 70 4824 585 6771384 280 4/6/0            160 9 22/9 17/8
+
+20 15 36* PPC+ PPC+ ML ML SRM6(15) MG(200) ams(12)
+
+VR50 WHM-7S Warhammer 70 4795 586 6614133 280 4/6/0            160 9 22/9 17/8
+
+20 15 36* PPC+ PPC+ MPL MPL SL SL STK2(50) STK2
+
+2750 BL6-KNT Black Kni 75* 4253 587 7329437 300 4/6/0          208 9 29/10 24/8
+
+24 24 20 PPC LL LL ML ML ML ML SL beagle
+
+SP50 BL9-KNT Black Kni 75* 5364 0* 0*          300* 4/6/0      216 9 35/10 24/8
+
+24 25 30* PPC+ LPL LL LL MPL MPL MPL MPL hatchet
+
+3055 BNDR-01A Bandersn 75 4299 618 15800313 300* 4/6/0         176 9 23/10 23/8
+
+18 18 20* LB10(40) LB10 ML ML ML ML LRM5(48) LRM5 LRM5 ML* ML* ()
+
+3055 FLC-8R Falconer 75* 4658 619 18959063 375* 5/8/5          192 9 31/10 21/8
+
+20 22 20* GR(16) PPC+ ML ML ML ML
+
+2750 FLS-8K Flashman 75 4957 589 17893751 375* 5/8/0           216 9 25/16 22/10
+
+24 27 30* LL LL LL ML ML ML ML FL ML* ams(12)
+
+VR25 MAD-3D Marauder 75 3881 596 6726563 300 4/6/0             184 9 35/10 17/8
+
+22 18 20 PPC PPC LL ML ML
+
+VR25 MAD-3L Marauder 75 3672 597 6588313 300 4/6/0             184 9 35/10 17/8
+
+22 18 18 PPC LL ML ML AC5(20)
+
+VR25 MAD-3M Marauder 75 3788 598 6420313 300 4/6/0             184 9 35/10 17/8
+
+22 18 20 LL LL ML ML AC5(20)
+
+3025 MAD-3R Marauder 75 3556 595 6756313 300 4/6/0             184 9 35/10 17/8
+
+22 18 16 PPC PPC ML ML AC5(20)
+
+MF50 MAD-3T Marauder 75 6208 0* 0*             300* 4/6/4      231 9 35/11 25/7
+
+24 32 44* LL+ LL+ LL+ LL+ ML cargo(0.5)
+
+3050 MAD-5D Marauder 75 5448 600 15863312 300* 4/6/4           224 9 35/10 24/8
+
+23 30 32* PPC+ PPC+ LPL MPL MPL STK2(50) ()
+
+VR50 MAD-5M Marauder 75 5313 601 15749563 300* 4/6/4           184 9 35/10 17/8
+
+22 18 32* LPL LPL MPL MPL LB10(10) ()
+
+VR50 MAD-5S Marauder 75 5232 602 15592063 300* 4/6/0           184 9 35/10 17/8
+
+22 18 32* PPC+ PPC+ GR(8) MPL MPL ()
+
+3055 MDG-1A Rakshasa 75* 5189 621 18880313 375* 5/8/0          215* 9 33/9 23/7
+
+22 30 30* LL+ LL+ MPL ML ML LRM10(24) LRM10 artemis
+
+3025 ON1-K Orion   75 3090 603 6621563 300 4/6/0               224 9 36/9 22/10
+
+21 32 10 AC10(20) LRM15(16) SRM4(37) ML ML
+
+3050 ON1-M Orion   75 4390 604 15443312 300* 4/6/0             224 9 36/9 22/10
+
+21 32 22* LB10(20) LRM20(12) SRM4(50) ML ML NARC(12) ()
+
+VR25 ON1-V Orion   75 3084 605 6682813 300 4/6/0               184 9 32/9 20/8
+
+19 20 10 AC10(20) LRM15(16) SRM4(50) SRM4 ML ML
+
+VR25 ON1-VA Orion  75 3494 606 6450063 300 4/6/0               231 9 36/10 22/10
+
+24 32 16 AC10(20) SRM4(50) SRM4 ML ML
+
+S750 SA-OS Onslaught 75* 4619 0* 18665500 375* 5/8/5           192 9 30/15 20/10
+
+23 16 20* ULT5(20) LL SRM6(30) SRM6 MG(200) MG MG MG MG MG ()
+
+3055 PTR-4D Penetrator 75 4445 620 7753813 300 4/6/4           208 9 34/9 24/7
+
+21 26 24* LL+ LL+ MPL MPL MPL MPL MPL MPL ams(12)
+
+
+VR25 STK-4N Stalker 75 4233 757 7072088 210 3/5/0           217 9 36/8 25/5
+
+22 30 26 LL LL ML ML ML ML SRM6(30) SRM6
+
+3055 WR-DG-02FC War Do 75 0* 622 15532563 300* 4/6/0        206* 9 34/10 22/10
+
+20 25 20* GR(40) LPL MPL MPL SOS2 SOS2 SPL* () ams(24) ecm
+
+---------------------------------------------------------------------------
+
+NAME                  Tons CBV MNA C-Bills Eng W/R/J           AF H CT      Side
+                                                               144 9 25/10  17/6
+A L HS Weapons                                                 240 9 30/19  24/10
+                                                               240 9 30/19  24/10
+SP50 AVT-7A Avatar    80 0* 0* 0*               320 4/6/0      240 9 30/19  24/10
+                                                               240 9 30/19  24/10
+20 26 20* PPC+ ML+ ML+ ML+ ARROW(45) tsm                       247 9 30/20  24/10
+                                                               160 9 25/6   20/5
+3025 AWS-8Q Awesome 80 4778 716 6727770 240 3/5/0              88 8 10/6    9/5
+                                                               179* 9 27/7  24/7
+24 33 28 PPC PPC PPC SL                                        247 9 40/10  24/10
+                                                               232 9 35/10  26/8
+VR25 AWS-8R Awesome 80 4778 717 6457770 240 3/5/0           MG hatchet      20/13
+                                                               232 9 30/19  21/13
+24 33 28 LRM15(16) LRM15 LL SL                                 240 9 30/19  25/9
+                                                               232 9 35/14  25/9
+VR25 AWS-8T Awesome 80 4454 718 6619770 240 3/5/0              247 9 34/16  25/9
+                                                               247 9 34/16  25/9
+24 33 23 LRM15(16) LRM15 LL LL SL                              247 9 34/16  25/9
+                                                               247 9 34/16  25/9
+VR25 AWS-8V Awesome 80 4801 719 6502770 240 3/5/0              247 9 34/16  28/6
+                                                               247 9 42/8   26/8
+24 33 28 PPC LRM15(16) LL SL                                   224 9 31/12  25/9
+                                                               247 9 34/16  25/9
+3050 AWS-9M Awesome 80 6147 720 18111450 320* 4/6/0            247 9 34/16  12/6
+                                                               136 9 18/9
+26 34 40* PPC+ PPC+ PPC+ MPL SL STK2(50) STK2
+
+3025 CGR-1A1 Charger 80 3032 730 7649970 400 5/8/0
+
+15 20 10 SL SL SL SL SL
+
+VR25 CGR-1L Charger 80 3068 731 7791720 400 5/8/0
+
+7 11 10 LL ML ML
+
+3050 CGR-3K Charger 80 5106 733 21250320 400* 5/8/5
+
+15 22 24* LRM20(12) MPL MPL MPL MPL () artemis
+
+VR25 CGR-SB Charger 80 4864 732 5636520 240 3/5/0
+
+26 34 28 LL LL LL LL ML
+
+S750 CDG-1B Cudgel    80* 5363 0* 22666920 400* 5*/8/0
+
+25 30 32* SRM6(15) SPL SPL MG(200) MG MG MG MG MG MG MG MG
+
+3025 GOL-1H Goliath* 80 3944 739 7636440 320 4/6/0
+
+24 30 17 PPC LRM10(24) LRM10 MG(200) MG
+
+3050 GOL-3M Goliath* 80 4330 740 17131440 320* 4/6/0
+
+26 31 17 GR(8) LRM10(24) LRM10 MG(400) MG ()
+
+MF57 Grand Crusader 80* 5217 822 0*             320* 4/6/0
+
+23 30 20* LRM20(12) LRM20 LL+ ML ML ML ML ofp ofp artemis
+
+3050 HTM-27T Hata-Chi 80* 4213 741 8269320 320 4/6/0
+
+26 34 18 PPC PPC SRM6(30) SRM6 ()
+
+VR50 HTM-27U Hata-Hi 80* 4279 742 8251320 320 4/6/0
+
+26 34 19 PPC PPC MPL MPL MPL MPL
+
+VR50 HTM-27V Hata-Kaze 80* 4169 743 7909320 320 4/6/0
+
+26 34 19 PPC PPC LRM5(96) LRM5 ()
+
+VR50 HTM-27W Hata-Ku 80* 4122 744 8026320 320 4/6/0
+
+26 34 18 PPC PPC AC5(20)
+
+VR50 HTM-27Y Hata-Mizo 80* 4499 745 8175720 320 4/6/0
+
+26 34 22 PPC PPC LL+
+
+3055 PPR-5S Salamander 80* 4704 788 18050520 320* 4/6/0
+
+26 34 20* LRM20(54) LRM20 LRM20 ML ML ()
+
+VR50 SPT-N1 Spartan 80 3998 784 20351040 400* 5/8/0
+
+26 26 13 PPC+ MPL MPL MPL STK2(100) STK2 ams(24) tag
+
+2750 THG-11E Thug     80* 5733 710 8446440 320 4/6/0
+
+26 34 36* PPC PPC SRM6(30) SRM6 ()
+
+MF50 THG-11Ee Thugee 80 6262 785 0*             320* 4/6/4
+
+26 34 36* LL+ LL+ LL LL SPL SL SRM6(15) ()
+
+VR25 VTR-9A Victor    80 3847 761 8203620 320 4/6/4
+
+12 20 15 AC20(15) ML ML SRM4(25) FL FL MG(100)
+
+
+VR25 VTR-9A1 Victor 80 3865 762 8053320 320 4/6/4           160 9 25/12   15/7
+                                                                          20/10
+15 20 15 AC20(15) ML ML SRM4(25) MG(100) MG                               23/10
+                                                                          17/8
+3025 VTR-9B Victor  80 3885 763 8071320 320 4/6/4           184 9 30/15   18/6
+                                                                          18/6
+15 20 15 AC20(15) ML ML SRM4(25)                                          25/6
+                                                                          28/8
+3050 VTR-9K Victor  80* 4234 765 8503320 320 4/6/4          200 9 34/15   28/8
+                                                                          28/8
+18 20 15 GR(16) MPL MPL SRM4(25) ()                                       27/8
+                                                                          25/11
+VR25 VTR-9S Victor  80 3886 764 8089320 320 4/6/4           168 9 28/11   23/8
+                                                                          25/11
+15 20 15 AC20(15) ML ML SRM6(15)                                          30/6
+                                                                          32/4
+3025 ZEU-6S Zeus    80 3782 766 7685400 320 4/6/0           184 9 26/9    18/7
+                                                                          28/8
+22 24 17 LL ML ML AC5(20) LRM15(8)                                        28/8
+                                                                          25/7
+VR25 ZEU-6T Zeus    80 4001 767 7827600 320 4/6/0           184 9 26/9    25/7
+                                                                          27/9
+22 24 19 PPC LRM15(8) LL ML ML*                                           25/7
+                                                                          20/8
+3050 ZEU-9S Zeus    80 5294 768 8689800 320 4/6/0           197* 9 26/8   29/8
+                                                                          20/8
+22 24 34* PPC+ LRM15(8) LL+ MPL MPL* ()                                   20/8
+                                                                          30/8
+VR25 BLR-1D BattleMast 85 4781 726 8274156 340 4/6/0        248 9 40/11
+
+27 31 24 PPC ML ML ML ML MG(200) MG
+
+3025 BLR-1G BattleMast 85 4368 727 8529456 340 4/6/0        232 9 40/11
+
+24 26 18 PPC ML ML ML ML SRM6(30) MG(200) MG ML* ML*
+
+3050 BLR-3M BattleMast 85 5924 728 8967905 340 4/6/0        232 9 40/11
+
+24 26 36* PPC+ ML ML ML ML SRM6(30) MG(200) ML* ML* ()
+
+VR50 BLR-3S BattleMast 85 5004 729 19524006 340* 4/6/0      224 9 39/10
+
+23 25 22 LRM20(12) SRM6(30) MPL MPL MPL MPL MPL* MPL* ()
+
+2750 CRK-5003-1 Crocke 85 5606 734 8352288 255 3/5/3        263 9 35/19
+
+28 36 30* LB10(30) LL+ LL+ SL SL SRM6(30) SRM6
+
+3050 CRK-5003-2 Katana 85 4629 748 7778788 255 3/5/3        200 9 31/12
+
+19 24 20 LB10(20) LL LL SL SL SRM6(30) SRM6
+
+3055 GUN-1ERD Gunsling 85 5278 789 16478413 255* 3/5/2      248 9 34/19
+
+25 32 20* GR(40) GR ML ML ML ML MPL* MPL* ecm beagle
+
+MF50 IQS-7R Inquisitor 85 5541 822 0*           340* 4/6/4  242* 9 35/10
+
+28 30 24* PPC+ GR(8) LL+ ML FL FL SRM2(50) ofp
+
+MF50 KDK-2E Kodiak  85 6077 787 0*              255 3/5/0   256 9 45/8
+
+27 34 36* PPC+ PPC+ LB10(20) LRM10(12) ()
+
+VR25 LGB-OW Longbow 85 3462 786 8444634 340 4/6/0           144 9 21/10
+
+9 18 13 LRM20(24) LRM20 LRM5(48) LRM5 SL
+
+VR50 SHG-2E Shogun  85 4459 753 7689063 255 3/5/3           248 9 40/11
+
+22 36 17 PPC LRM15(16) LRM15 SRM6(30) SRM6 ()
+
+3050 SHG-2F Shogun  85 4485 754 8059063 255 3/5/3           248 9 40/11
+
+22 36 17 PPC+ LRM15(16) LRM15 SRM6(30) SRM6 ()
+
+3025 STK-3F Stalker 85 4325 755 7382888 255 3/5/0           216 9 36/11
+
+23 25 20 LL LL ML ML ML ML LRM10(24) LRM10 SRM6(30) SRM6
+
+VR25 STK-3H Stalker 85 4291 756 7419888 255 3/5/0           216 9 36/11
+
+23 25 20 LRM20(12) LRM20 SRM6(30) SRM6 ML ML ML ML
+
+3050 STK-5M Stalker 85 5537 759 7753812 255 3/5/0           232 9 36/11
+
+25 27 34* LL+ ML ML ML ML LRM10(48) LRM10 SRM6(30) SRM6 NARC(12)
+
+VR50 STK-5S Stalker 85 4666 760 15717138 255* 3/5/0         216 9 36/11
+
+23 25 20 LPL LPL ML ML ML ML LRM10(24) LRM10 SRM6(30) SRM6 () ams(12)
+
+VR25 CP10-HQ Cyclops 90 3782 735 8916510 360 4/6/0          160 9 30/11
+
+10 17 12 LRM10(24) SRM4(25) ML ML
+
+VR25 CP10-Q Cyclops 90 4163 736 9000110 360 4/6/0           272 9 46/11
+
+29 37 14 LRM10(48) LRM10 SRM4(25) ML ML ML
+
+3025 CP10-Z Cyclops 90 3905 737 9163511 360 4/6/0           160 9 30/11
+
+10 17 12 AC20(20) LRM10(12) SRM4(25) ML ML
+
+3050 CP11-A Cyclops 90 4010 738 9163511 360 4/6/0           160 9 30/11
+
+10 17 12 GR(16) LRM10(24) SRM4(25) ML ML
+
+MF50 EXC-3R Executione 90* 6342 806 0*          360* 4/6/0  272 9 45/12
+
+30 35 30* GR(24) MPL MPL MPL MPL MPL MPL MPL MPL hatchet
+
+
+2750 HGN-732 Highlande 90 4424 709 8916531 270 3/5/3       278* 9 40/17 28/10
+
+30 38 12 GR(16) LRM20(12) SRM6(30) ML ML ()
+
+S750 SA-JG Juggernaut 90 5249 0* 8597310 270 3/5/0         264 9 35/20 24/14
+
+28 34 24* LPL LPL LPL MPL MPL MPL SPL SPL SPL SPL MG(400) MG MG MG MG MG MG MG
+
+3050 MAL-1R Mauler    90 5010 752 18399600 270* 3/5/0      206* 9 27/10 26/10
+
+22 22 22* LL+ LL+ LRM15(32) LRM15 AC2(90) AC2 AC2 AC2 ()
+
+3055 ALB-3U Albatross 95 5853 790 25506813 380* 4/6/0      208 9 37/10 24/8
+
+21 23 28* LB10(20) LL+ LPL ML ML LRM15(16) SRM6(15) ()
+
+3025 BNC-3E Banshee 95 4447 721 9652249 380 4/6/0          244 9 40/17 30/10
+
+21 26 16 PPC AC5(20) SL
+
+VR25 BNC-3M Banshee 95 4568 722 10010552 380 4/6/0         240 9 40/17 30/10
+
+21 26 16 PPC PPC ML ML SL
+
+VR25 BNC-3Q Banshee 95 4029 723 9587890 380 4/6/0          240 9 40/17 30/10
+
+21 26 12 AC20(30) SL
+
+VR25 BNC-3S Banshee 95 5256 724 8924858 285 3/5/0          240 9 40/17 30/10
+
+21 26 21 PPC PPC AC10(20) SRM6(15) ML ML ML ML SL SL
+
+3050 BNC-5S Banshee 95 6297 725 25468007 380* 4/6/0        240 9 40/17 30/10
+
+21 26 28* PPC+ PPC+ GR(8) SRM6(15) ML ML SL SL ML* ML*
+
+S750 CL-P3 Colossus 95* 5598 0* 9346838 285 3/5/2          288 9 40/19 30/10
+
+32 38 26* AC20(5) LPL LPL MPL MPL () cool cool cool cool
+
+3055 MR-V2 Cerberus 95 5910 791 25166733 380* 4/6/0        197* 9 35/15 21/10
+
+19 19 24* GR(32) GR MPL MPL MPL MPL MG*(100) MG* ams(12)
+
+3055 NG-C3A Naginata 95 0* 792 12104333 285 3/5/0          240 9 35/14 26/8
+
+25 32 30* PPC+ LRM15(48) LRM15 LRM15 () artemis c3m
+
+VR25 ANH-1A Annihilato 100 4952 711 7778667 200 2/3/0      200 9 25/10 21/9
+
+24 24 18 AC10(40) AC10 AC10 AC10 ML ML ML ML
+
+3050 ANH-2A Annihilato 100 5012 712 9734667 200 2/3/0      200 9 25/10 21/9
+
+24 24 17 LB10(40) LB10 LB10 LB10 MPL MPL MPL MPL ()
+
+3025 AS7-D Atlas      100 5371 713 9542000 300 3/5/0       304 9 47/14 32/10
+
+34 41 20 AC20(10) LRM20(12) SRM6(15) ML ML ML* ML*
+
+3050 AS7-K Atlas      100 5961 714 22500667 300* 3/5/0     304 9 47/14 32/10
+
+34 41 20 GR(16) LL+ LL+ LRM20(12) MPL* MPL* () ams(12)
+
+VR50 AS7-S Atlas      100 6421 715 10702000 300 3/5/0      304 9 47/14 32/10
+
+34 41 30* AC20(15) LRM20(12) SRM6(15) ML ML STK2*(50) STK2* ML* ML*
+
+MF50 BLT-2R Battleride 100 7053 809 0*         300* 3/5/3  307 9 44/18 30/12
+
+34 42 28* PPC+ LPL LB10(30) MPL MPL MPL hatchet ecm tsm
+
+3055 BRZ-A3 Berserker 100* 6944 793 32176333 400* 4*/6/0 296 9 46/15 31/10
+
+34 38 32* PPC+ LPL LPL FL hatchet ams(12) ecm
+
+SP50 DVS-2 Devastator 100 6420 805 22368000 300* 3/5/0     296 9 47/12 30/10
+
+34 40 28* GR(32) GR PPC PPC ML ML ML ML*
+
+VR50 IMP-2E Imp       100 6201 746 9500000 300 3/5/0       287 9 40/22 30/12
+
+24 42 30 PPC PPC LRM15(8) ML ML ML ML ML
+
+3050 IMP-3E Imp       100 6624 747 22350000 300* 3/5/0     287 9 40/22 30/12
+
+24 42 30 PPC+ PPC+ LRM15(16) LPL MPL MPL ML ML ()
+
+2750 KGC-000 King Crab 100 4888 749 10120000 300 3/5/0     287* 9 40/16 30/12
+
+34 35 15 AC20(10) AC20 LRM15(8) LL ()
+
+SP50 KGC-001 King Crab 100 4860 0* 0*          300* 3/5/0  297* 9 45/15 30/10
+
+34 40 13 GR(32) GR LRM15(8) LPL STK2(100) STK2 ()
+
+VR25 MAD-4A MarauderII 100 6314 750 10026000 300 3/5/3     304 9 45/16 31/11
+
+34 41 29 PPC PPC LL ML ML
+
+3050 MAD-5A MarauderII 100 6733 751 23126000 300* 3/5/3    304 9 45/16 31/11
+
+34 41 29 PPC+ PPC+ LB10(30) ML ML ()
+
+SP25 TIA-1A Titan     100 0* 0* 0*             300 3/5/0   304 9 50/11 35/7
+
+34 41 22 PPC PPC ML ML ML ML ML ML SRM6(15) SRM4(50) SRM4 SRM4 SRM4
+
+SP50 TIA-1D Titan     100 0* 0* 0*             300* 3/5/3  304 9 50/11 32/10
+
+34 41 32* PPC+ PPC+ MPL MPL MPL MPL MPL MPL MPL SRM4(50) SRM4 SRM4 SRM4 SRM4 SR
+
+
+SP50 TIA-2D Titan  100 0* 0* 0*          300* 3/5/3     304 9 50/11 32/10
+
+34 41 32* PPC+ PPC+ MPL MPL MPL MPL MPL MPL MPL SRM4(50) SRM4 SRM4 SRM4 SRM4 SR
+
+MF50 TYP-2N Typhoon 100 0* 0* 0*         300* 3/5/0     307* 9 47/15 32/10
+
+34 42 20* GR(40) GR GR MPL MPL ML ML ML
+
+3055 T-IT-N10M Grand T 100* 0* 794 28537333 400* 4/6/0  289 9 42/20 34/13
+
+24 38 20* LPL LPL MPL MPL LRM15(8) SRM6(30) SRM6 SOS2 SOS2 SPL* SPL* ams(12) ar
+
+---------------------------------------------------------------------------
+
+                   Back

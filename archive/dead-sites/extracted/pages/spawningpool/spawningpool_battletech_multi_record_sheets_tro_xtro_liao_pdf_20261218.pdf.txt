@@ -1,0 +1,1582 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Liao.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_liao_pdf_20261218.pdf
+TITLE: XTRO Liao.pdf
+
+INTRODUCTION
+
+                                                                    As I'm sure his Celestial Wisdom realizes the deflagration of the conflict with the Word of Blake is not cause enough for us to
+                                                              lessen our search for more advanced weaponry to defend the Confederation. In concert with the Capellan Science Foundation
+                                                              and the Ministry of the Military we have identified a number of project foci that should bear plentiful fruit to the Capellan
+                                                              Confederation Armed Forces.
+
+                                                                    Our development of the plasma rifle provided us with a powerful new weapon which we put to good use during the
+                                                              Federated Suns' unprovoked attack on our worlds, and when combined with the BattleMech Taser offered our forces a significant
+                                                              advantage. It is this advantage our program seeks to continually revive, and now that the shadow lances are an undeniable asset
+                                                              it is time to shift our focus.
+
+                                                                    The Jihad ushered in an orgy of weapons development and, although Stone and his cronies would wish otherwise,
+                                                              the Maskirovka has gained a considerable trove of technology which is even now being experimented upon at BattleMech
+                                                              and vehicle manufacturers across the Confederation. New types of armor, new types of structure, even newly-enhanced
+                                                              engines are being applied to prototypes on Grand Base, Sian, Capella, and Victoria, and thanks to the Strategios' prescience in
+                                                              constructing a full-scale experimentation division on Victoria after the damage suffered several years ago--our most recent
+                                                              successes have come from there.
+
+                                                                    One flaw we must be aware of in our tactics and our design philosophies is the newest-toy phenomenon: each of the major
+                                                              militaries in the Inner Sphere has become overrun with new technologies in very narrow areas. Our development of stealth armor
+                                                              led to nearly every class of 'Mech produced in the Confederation being redesigned to take advantage of it. The Davions have
+                                                              retrofitted their rotary autocannons onto almost every chassis they field; the Steiners, heavy Gauss rifles and light fusion engines,
+                                                              and the remnants of the Free Worlds League are overrun with extended-range lasers and more kinds of missile ammunitions than
+                                                              one has time to count.
+
+                                                                    In partnership with the CSF, Ceres Metals facilities across the Confederation, but headquartered in the main office on
+                                                              Capella, began in 3076 far-reaching research and development projects in all aspects of military technology. Although funding
+                                                              is beginning to be drawn away from the project to support the burgeoning hostilities along the Tikonov border, many impressive
+                                                              prototypes and design projects have appeared and are listed here. It is our belief that through experimentation we may uncover
+                                                              advances unknown to the Confederation's enemies, and so we beg the Chancellor to continue funding our programs.
+                                                              Most humbly and respectfully,
+                                                              Dr. Veronica Baxter, Capellan Science Foundation, 3079
+
+1
+
+
+   INTRODUCTION
+
+   HOW TO USE THIS BOOK
+
+         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Liao provide players with a sampling of the various
+   custom designs that have arisen in the technical divisions of the military manufacturers of the Confederation. The designs featured in this book
+   reflect limited-run prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+   can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+   Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+   Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the
+   capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   Project Development: Herbert A. Beas II                                                                                                   Factchecking/Playtesting: Joel Bancroft-Connors, Roland
+      Development Assistance: Randall N. Bills and Jason Schmetzer                                                                     "ColBosch" Boshnack, Joshua "NCKestrel" Franklin, William "Mad
+                                                                                                                                       Capellan" Gauthier, Keith "Xotl" Hann, Johannes "jymset" Heidler,
+   BattleTech Line Developer: Herbert A. Beas II                                                                                       Daniel "DarkISI" Isberner, Chris "Alexander Knight" Marti, Luke "Jellico"
+      BattleTech Assistant Line Developer: Ben H. Rome                                                                                 Robertson, Chris "Chunga" Smith, Peter Smith, Chris Wheeler, Patrick
+                                                                                                                                       Wynne.
+   Primary Writing: Jason Schmetzer
+      Writing Assistance: Herbert A. Beas II                                                                                                 Record Sheets: "BV Smasha!" Sebastian Brocks, Christopher
+                                                                                                                                       "Chunga" Smith, "Techno Wizard" Jason Tighe
+   Production Staff
+      Cover Design and Layout: Matt Heerdt                                                                                                   Special Thanks: Jason would like to thank Herb, for having a sense
+      Evolved Faction Logos Design: Jason Vargas                                                                                       of humor.
+      Original Illustrations:
+         Doug Chaffee
+         Brent Evans
+         Chris Lewis
+         Jim Nelson
+         Justin Nelson
+
+                                                                                         �2010 The Topps Company, Inc. All             STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Rights Reserved. Experimental Technical
+   Under License From                                                                    Readout: Liao, Classic BattleTech,            SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         BattleTech, BattleMech, 'Mech and the
+                                                                                      �  Topps logo are registered trademarks and/
+                                                                                         or trademarks of The Topps Company, Inc.,
+                                                                                         in the United States and/or other countries.
+                                                                                         Catalyst Game Labs and the Catalyst Game
+                                                                                         Labs logo are trademarks of InMediaRes
+                                                                                         Productions, LLC.
+
+                                                                                                CAT35XT003
+
+2
+
+
+   RVN-3X RAVEN X
+
+Field Testing Summation: Prototype RVN Refit                           Type: Raven X
+Producer/Site: Hellespont Industrials, Sian                            Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Abel Mencius                                   Tonnage: 35
+Project Start Date: 3078                                               Battle Value: 1,050
+Non-Production Equipment Analysis:
+                                                                       Equipment                  Composite                   Mass
+      Composite Structure                                              Internal Structure:          210 XL                      2
+      Apollo Fire Control System                                       Engine:                          6                      4.5
+      Bloodhound Active Probe                                                                           9
+      Angel ECM Suite                                                        Walking MP:                0                       0
+      Medium X-Pulse Lasers                                                  Running MP:            10 [20]                    1.5
+      Laser Anti-Missile System                                              Jumping MP:                                        3
+                                                                       Heat Sinks:                     89                       5
+Overview                                                               Gyro (XL):                   Internal         Armor
+      In the 3020s the Raven was a source of great pride for the       Cockpit:                    Structure         Value
+                                                                       Armor Factor (Ferro):                            9
+Capellan Confederation. One of the few new BattleMech designs                                           3              13
+since the fall of the Star League to reach standard production, it           Head                      11               3
+was a jewel in the Confederation's crown even if it was saddled              Center Torso                              13
+with substandard technology. It wasn't until the CSF was able to             Center Torso (rear)        8               3
+unlock the secrets of the Helm memory core that the Raven was                R/L Torso                                  8
+given the technology it needed to compete on the battlefield, but            R/L Torso (rear)           6               8
+those secrets also rejuvenated the entire warmaking industry of              R/L Arm                    8
+the Successor States. Since the 3050s several upgrades have been             R/L Leg
+performed on the base Raven chassis, but in 3078 Hellespont
+Industrials revealed a new prototype Raven that mounted the            Weapons and Ammo           Location  Critical  Tonnage
+most advanced equipment yet found on any battlefield.                  2 Medium X-Pulse Lasers        RA       2           4
+                                                                       Laser Anti-Missile System      RT       2         1.5
+      Built on a cutting-edge composite frame and using an             Angel ECM Suite                RT       2           2
+extralight gyro to free mass, the Raven X is powered by an             Bloodhound Active Probe        RT       3           2
+extralight fusion engine and continues the Raven-class' long           MRM 20                         LT       3           7
+tradition of battlefield electronic warfare. Outwardly the Raven X is  Apollo FCS                     LT       1           1
+similar to the stock -3L model made famous on the battlefields of      Ammo (MRM) 12                  LT       1           1
+the Liberation of 3057, but the insides are revamped as far above      CASE                           LT       1          .5
+the 3050 model as it was above the 3025.
+
+      An Angel ECM replaces the older Guardian model, while a
+more powerful Bloodhound active probe replaces the Beagle.
+The standard medium lasers of the -3L are upgraded to medium
+x-pulse lasers, and a prototype laser anti-missile system provides
+solid antimissile defense. The real treat of the Raven's arsenal,
+however, is a large twenty-tube medium range missile launcher
+mated to a stolen Apollo fire controls system. Given the Raven
+X's fragility, Hellespont designers wanted to make sure it could
+engage any enemy discovered from a distance and still have time
+to escape.
+
+      Although the specifications of the Raven X are impressive,
+Strategios planners have discovered in simulation that the
+BattleMech is just as susceptible to damage as the 3025 model.
+Its build offsets its increases in productivity and potential: the
+extralight engine is thinly armored, as is the soft composite
+structure. Most damning is the Raven's speed, which hasn't
+increased since 3025, and is now almost slow compared to
+other states' reconnaissance BattleMechs. It seems unlikely that
+the Strategios will approve the Raven X for anything more than
+demonstration purposes.
+
+3
+
+
+VND-3LD VINDICATOR DAO
+
+Field Testing Summation: Custom VND Hybrid Refit                          often using this unexpected velocity to get near enough to use
+Producer/Site: None                                                       his Taser. A laser anti-missile system mounted where a standard
+Supervising Technician: Dao                                               Vindicator carries a medium laser provides close-in defense.
+Project Start Date: 3078                                                  Although he has refused all offers of purchase for his `Mech, the
+Non-Production Equipment Analysis:                                        Capellan Science Foundation urges the Chancellor to require the
+                                                                          Maskirovka to acquire this`Mech for disassembly and examination.
+      Clan Endo Steel Structure
+      Clan Ferro-Fibrous Armor                                            Type: Vindicator Dao
+      Clan Double Heat Sinks                                              Technology Base: Mixed (Experimental)
+      Actuator Enhancement System                                         Tonnage: 45
+      Supercharger                                                        Battle Value: 1,814
+      Clan ER PPC
+      Laser Anti-Missile System                                           Equipment                  Endo Steel (C)           Mass
+      BattleMech Taser                                                    Internal Structure:        180 Compact               2.5
+                                                                          Engine:                                             10.5
+Overview                                                                                                    4
+      The anger amongst Capellan citizens after the withdrawal                  Walking MP:                6 [8]                0
+                                                                                Running MP:                                     3
+and destruction of the Word of Blake is at levels unseen since                  Jumping MP:                 4                   2
+the Andurien invasion of the 3030s, and this atmosphere has               Heat Sinks (Clan):             10 [20]                8
+bred a massive pool of funds and people seeking restitution               Gyro (Compact):                            Armor
+and vengeance wherever they can. In the remnants of the Liao              Cockpit (Small):                 153       Value
+Commonality especially, a horde of bounty hunters have                    Armor Factor (Ferro (C)):      Internal       9
+appeared, taking contracts to right old wrongs and settle old                                           Structure      22
+scores and profit in the doing. One of them, a former Capellan                  Head                                    6
+national who goes by no other name than Dao, pilots a customized                Center Torso                3          18
+Vindicator claimed from a renegade MechWarrior. He is good                      Center Torso (rear)         14          4
+enough at his job--and prolific enough in taking contracts--that                R/L Torso                              14
+he's managed to outfit his Vindicator specially for his purposes.               R/L Torso (rear)            11         22
+The Maskirovka was able to copy the maintenance logs for this                   R/L Arm
+powerful `Mech and extrapolated its design parameters.                          R/L Leg                     7
+                                                                                                            11
+      Although appearing much like a conventional VND-
+3L Vindicator, Dao's machine is anything but. He's taken full             Weapons and Ammo Location              Critical  Tonnage
+advantage of the appearance of Clan technology in the area and                                                      2           6
+had his BattleMech completely rebuilt. Dao's Vindicator uses Clan         ER PPC (C)                 RA             2         1.5
+double heat sinks, endo steel internal structure, and ferro-fibrous                                                 3           4
+armor in addition to several weapons. This makes it extremely             Actuator-Enhancement Sys. RA              1           1
+hard to kill, and his most recent upgrade further strengthened its                                                  2         1.5
+near-invulnerability. Stripping parts from a graveyard of Federated       Taser (BattleMech)         LA             1         1.5
+Suns BattleMechs, Dao replaced his engine with a compact fusion                                                     2         1.5
+engine and his gyro with a compact gyro--making the actual                Ammo (Taser) 5             LA             2           1
+target area of his Vindicator much smaller. Penetrating weapons                                                     2           1
+fire in the Vindicator's torso is much less likely to strike valuable     Actuator-Enhancement Sys. LA
+components, making his `Mech appear unkillable.
+                                                                          Supercharger               CT
+      Since many of his contracts are wanted-alive bounties, Dao's
+Vindicator carries a BattleMech Taser in its left arm, which he uses      Laser Anti-Missile System  H
+to shut down enemy BattleMechs and vehicles so he can capture
+their pilots. If the Taser fails to cripple his enemy the PPC inside the  Jump Jets                  RL
+Vindicator's right battlefist is a Clan-made weapon, half-again as
+powerful as comparable Inner Sphere weapons--and Dao doesn't              Jump Jets                  LL
+miss. It was only in the last month that we managed to confirm
+actuator enhancement systems on both the Vindicator's arms--
+making his aim that much more deadly.
+
+      Despite its average speed Dao's Vindicator is an excellent
+hunter-killer BattleMech. He retained its jump jets for dealing with
+terrain obstacles and has installed a supercharger for burst speed,
+
+  4
+
+
+   TSG-9DDC Ti Ts'ang DDC
+
+Field Testing Summation: Custom TSG Experimental Refit                Type: Ti Ts'ang DDC
+Producer/Site: None                                                   Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Senior Technician Hua Wan                     Tonnage: 60
+Project Start Date: 3076                                              Battle Value: 1,984
+Non-Production Equipment Analysis:
+                                                                      Equipment                  Endo Steel                  Mass
+      Supercharger                                                    Internal Structure:          360 XL                      3
+      BattleMech Lance                                                Engine:                       6 (7)
+      Small X-Pulse Lasers                                                                          9 (14)                   16.5
+                                                                            Walking MP:               6
+Overview                                                                    Running MP:            10 [20]                     0
+      The warriors of House Dai Da Chi epitomize the warrior ethos          Jumping MP:                                        4
+                                                                      Heat Sinks:                    184                       2
+of the Confederation. Totally devoted to the Chancellor and his will  Gyro:                       Internal                   11.5
+for the Confederation they choose to show that devotion through       Cockpit (Small):            Structure         Armor
+excellence in combat above all other areas. They are known as         Armor Factor:                                 Value
+the elite warriors of the CCAF, and as such they receive the best                                     3                9
+in equipment and support from the Ministry of the Military.                 Head                      20              30
+Recently, several warriors of the House have taken advantage of             Center Torso                               9
+the surplus of technology and upgraded their `Mechs to more                 Center Torso (rear)       14              20
+accurately reflect their talents.                                           R/L Torso                                  6
+                                                                            R/L Torso (rear)          10              20
+      The Ti Ts'ang has been a wildly successful BattleMech in the          R/L Arm                   14              22
+Capellan Armed Forces and served valiantly throughout the Jihad.            R/L Leg
+Always popular with the Warrior Houses, three Dai Da Chi warriors
+have deemed them too uncertain for honorable warriors and             Weapons and Ammo           Location  Critical  Tonnage
+adapted them to be more in line with their style of combat. Already   Lance                          RA       3           3
+a fast `Mech, the Dai Da Chi Ti Ts'angs now have a supercharger to    2 ER Medium Lasers             RT       2           2
+make them even faster. Eschewing comfort for utility, the cockpits    Targeting Computer             RT       3           3
+have been replaced with smaller, lighter models to make room for      Supercharger                   CT       1           2
+the supercharger.                                                     Triple-Strength Myomer                  6           0
+                                                                      2 ER Medium Lasers          CT/RA       2           2
+      The weaponry of the Ti Ts'ang--especially the hatchet--         ER Medium Laser                LT       1           1
+has always emphasized up-close fighting styles, but the Dai           4 Small X-Pulse Lasers         LA       4           4
+Da Chis consider the hatchet too blunt an instrument for their        Jump Jets                      LA       2           2
+taste. Seeing reports of the BattleMech lance from the games on       Jump Jet                       RL       1           1
+Solaris and Westerhand, they instructed the Dai Da Chi armorers       Jump Jet                       RT       1           1
+to mount lances in place of their hatchets. Warriors who triumph      Jump Jets                      LT       2           2
+using weapons that require more skill earn more honor in the eyes                                    LL
+of the Warrior House MechWarriors, and the lance has proven to
+be one of the most difficult weapons for a MechWarrior to master.
+
+      Two more additions improve the Dai Da Chi's accuracy: first,
+the extended-range small lasers have been replaced with small
+X-pulse lasers. Second, a three-ton targeting computer, based on
+captured Davion designs, ties all the laser weaponry together to
+make the Ti Ts'angs more accurate, and the heat generated by all
+the lasers will quickly activate the `Mechs' triple-strength myomer.
+All in all, the MechWarriors of House Dai Da Chi have created
+fearsome combat units uniquely tailored to their talents.
+
+5
+
+
+   PLG-4X PILLAGER ANVIL
+
+Field Testing Summation: Prototype PLG Refit                              Type: Pillager Anvil
+Producer/Site: HildCo Interplanetary, St. Ives                            Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Enoch Hartstrait                                  Tonnage: 100
+Project Start Date: 3077                                                  Battle Value: 1,927
+Non-Production Equipment Analysis:
+                                                                          Equipment                  300 Light                   Mass
+      Artillery Cannons                                                   Internal Structure:             3                        10
+      Laser Anti-Missile System                                           Engine:                         5                      14.5
+      Coolant Pods                                                                                        0
+                                                                                Walking MP:                                        4
+Overview                                                                        Running MP:           14 [28]                      3
+      St. Ives is a world that often suffered during the Succession             Jumping MP:                                        2
+                                                                          Heat Sinks:                   272                        17
+Wars, and the tribulations of its short-lived primacy in the St. Ives     Gyro:                       Internal          Armor
+Compact and the predations of the Jihad did little to break this          Cockpit (Small):           Structure          Value
+trend. During the last Word of Blake attack millions of citizens were     Armor Factor:                                    9
+killed before the Confederation Armed Forces drove the invaders                                           3               41
+off-planet, and the vital factories of HildCo Interplanetary were               Head                     31               10
+severely damaged. HildCo's board of directors immediately began                 Center Torso                              30
+rebuilding with assistance from the state, but were determined                  Center Torso (rear)      21                8
+not to let the same thing happen again. Programs were begun to                  R/L Torso                                 30
+fortify the factories even more, and improve the HildCo corporate               R/L Torso (rear)         17               18
+defense force.                                                                  R/L Arm                  21
+                                                                                R/L Leg
+      The Pillager is one of the most imposing BattleMechs on
+the field, but even a company of those massive BattleMechs                Weapons and Ammo           Location  Critical  Tonnage
+couldn't keep the Word of Blake out. One of the HildCo managers           Long Tom Artillery Cannon   RT/RA     10/5         20
+finally voiced a thought many had already had: walls and turrets          Ammo (Long Tom) 5              RA       1           1
+can deter, but only a wall of fire can keep the enemy from                Ammo (Long Tom) 10             RL       2           2
+crossing them. To that end, the HildCo design team created two            Laser AMS                      H        2         1.5
+demonstration prototypes of a new-model Pillager designed for             2 Coolant Pods                 CT       2           2
+static defense: the Pillager Anvil.                                       Long Tom Artillery Cannon    LT/LA    10/5         20
+                                                                          Ammo (Long Tom) 5              LA       1           1
+      All of the Pillager's weaponry--even its trademark Gauss            Ammo (Long Tom) 10             LL       2           2
+rifles--have been removed and the `Mech's entire torso reworked.
+Indeed, there is little to distinguish the `Mech's arms from its
+torsos: two huge Long Tom artillery cannons replaced the Gauss
+rifles, which has turned the Pillager into little more than a walking
+double-turret. The sacrifice of several tons of armor still left plenty,
+and a laser anti-missile system embedded alongside the small
+cockpit will protect the Pillager Anvils from incoming missiles
+without the worry of ammunition depletion. As they're intended
+solely for static defense inside a perimeter, no secondary weapons
+were added--just generous ammunition storage.
+
+      The two artillery cannons generate more heat--when fired
+in tandem--than even the Pillager's fourteen double heat sinks
+can compensate for, which is why two experimental coolant pods
+are embedded in the `Mech's chest. These pods will allow the
+`Mech to quickly recover and continue its bombardment, and it's
+deemed unlikely that an enemy will survive the awesome level of
+firepower the Pillager Anvil can put out long enough to exhaust
+the coolant pods.
+
+      The two prototypes are currently being evaluated by the
+HildCo test team before being presented to the Strategios for
+possible sale, but it seems unlikely the CCAF will choose to
+purchase the Pillager Anvil--current Capellan defensive doctrine
+calls for a more mobile forward defense than the `Mech is built for.
+
+6
+
+
+   DOL-1A DOLA
+
+Field Testing Summation: Custom Prototype Chassis                          Type: Dola
+Producer/Site: Shengli Arms, Victoria                                      Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Pers Hyams                                         Tonnage: 30
+Project Start Date: 3079                                                   Battle Value: 936
+Non-Production Equipment Analysis:
+                                                                           Equipment                    Composite                 Mass
+      'Mech Vibroblade                                                     Internal Structure:            240 XL                   1.5
+      Angel ECM                                                            Engine:                            8                     6
+                                                                                                             12
+Overview                                                                         Walking MP:                  8                     0
+      One of the tenets of Xin Sheng was the embodiment of                       Running MP:              10 [20]                  1.5
+                                                                                 Jumping MP:                                        2
+the Capellan soldier as protector of the state, which succeeded            Heat Sinks:                      101                     6
+immeasurably to increase the MechWarrior's already-established             Gyro (XL):                     Internal       Armor
+role as a neo-knight of the current age. When Shengli Arms was             Cockpit (Small):              Structure       Value
+rebuilt after the Word of Blake attack, production design teams            Armor Factor (Light Ferro):                      9
+began designing a `Mech intended to convey this image of                                                      3            14
+protection as completely as possible, using the most advanced                    Head                        10             6
+equipment and weaponry possible. The outcome of this project                     Center Torso                              10
+was a prototype that just recently began field-testing on                        Center Torso (rear)          7             4
+Victoria--the Dola.                                                              R/L Torso                                 10
+                                                                                 R/L Torso (rear)             5            12
+      In ancient Terran mythology the dola are the protective                    R/L Arm                      7
+spirits that embody human fate, an image that meshes very well                   R/L Leg
+with the traditional MechWarrior's role. Although only thirty tons
+in mass the Dola is capable of facing much heavier foes, thanks            Weapons and Ammo             Location  Critical  Tonnage
+to its advanced maneuverability and weaponry. As fast on the               Medium Vibroblade                RA       2           5
+ground or in the air as a Marik Spider, the Dola is designed to            Angel ECM Suite                  H        2           2
+arrive rapidly and dispatch its enemies just as rapidly--a super-          2 ER Medium Lasers               LA       2           2
+cavalry unit.                                                              Jump Jets                        RT       4           2
+                                                                           Jump Jets                        LT       4           2
+      Built around a composite frame and an extralight gyro, with
+six tons of light ferro-fibrous armor protecting it and its pilot,
+the Dola is a hardy example of its weight class. Where it exceeds
+its weight class is in weaponry: Shengli designers mounted a
+prototype BattleMech-scale vibroblade on the right arm, one
+of the most powerful melee weapons a `Mech can carry. Two
+extended-range medium lasers in the left arm provide respectable
+firepower at range, but all indications are that Dola pilots would
+prefer to close and hack their enemies to glowing bits with the
+hyper-vibrating blade. To help keep the Dola from being destroyed
+at range, an Angel ECM suite capable of defeating nearly every
+known battlefield targeting system is included.
+
+      Four prototypes are planned, although only one has yet
+moved under its own power. The other three are meant to
+experiment with other weapons configurations, although early
+indicators from test pilots are that the first option is the best option.
+In simulated combat the Dola has already been credited with kills
+on nearly every common Federated Suns BattleMech, including
+an Axman twice its mass. Whether the`Mech could perform as well
+in live-fire tests remains to be seen, but the Strategios has already
+assigned three procurement officers to monitor the testing.
+
+7
+
+
+   SCORPION MINESWEEPER
+
+Field Testing Summation: Custom Scorpion Hybrid Refit                         Type: Scorpion Minesweeper                                            Armor
+Producer/Site: Aldis Industries, Betelgeuse                                   Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Farrad al-Shar                                        Movement Type: Tracked                                                Value
+Project Start Date: 3078                                                      Tonnage: 25
+Non-Production Equipment Analysis:                                            Battle Value: 350                                   Front             16*
+
+      Modular Armor                                                                                                               R/L Side          11/11
+
+Overview                                                                                                                          Rear              10
+      Although we have made great strides in our understanding of the use
+                                                                                                                                  *Modular Armor provides an additional 10 points to this locations,
+of minefields, we would be doing Capellan citizens a disservice if we didn't
+also make comparable advances in how we deal with minefields after the        Equipment                                     Mass  decreases Cruise MP by 1, and applies a +1 Piloting Skill target modifier
+battle is over. To that end, Aldis Industries recently offered a prototype    Internal Structure:
+Scorpion light tank to the Ministry of the Military for consideration.        Engine:                                       2.5
+Although a number of non-combat minesweeping vehicles already exist,
+the use of an established combat vehicle might reduce the logistical cost           Type:          100                      6     Weapons and Ammo  Location  Tonnage
+of deploying mine-clearance vehicles to our worlds.                                 Cruising MP:                                  2 LRM 5             Front        4
+                                                                                    Flank MP:      ICE                            Ammo (LRM) 72       Body         3
+      The minesweeper version of the Scorpion is noticeably different         Heat Sinks:                                         Machine Gun         Front       .5
+from the combat version; foremost among its differences is the lack of        Control Equipment:   4 (3)                          Ammo (MG) 100       Body        .5
+a turret or cannon. Aldis removed the turret entirely and replaced the        Lift Equipment:                                     Minesweeper         Front        3
+cannon with two Magna five-tube long-range missile launchers. The             Power Amplifier:     6 (5)                          Modular Armor       Front        1
+three tons of ammunition storage for these weapons is divided into two        Turret:
+distinct magazines, with one ton of standard missiles shared for defensive    Armor Factor:        0                        0
+fire, and one ton of mine-clearance missiles dedicated to each launcher.
+The engineers left the anti-personnel Gatling gun as well.                                                                  1.5
+
+      Removal of the turret and cannon freed enough mass for the
+Scorpion Minesweeper to mount a minesweeper attachment on the front
+of the tank. This shield is further backed up by a replaceable section of
+modular armor mounted on the Scorpion's bow. Although the mass of the
+armor slows the tank down, no sane crew would want to speed through
+a minefield so it's unlikely that will be an issue. The additional armor,
+over and above the Scorpion's integral plating and the minesweeper's
+protection, offers significant protection to the citizens charged with
+clearing the minefield.
+
+      Aldis has produced four prototype vehicles that are currently
+undergoing testing with the Betelgeuse Home Guard; early reports are
+favorable, although the ongoing conflicts along the Tikonov border make
+it unlikely the Strategios will divert funds from needed combat vehicles to
+finance a second-line chassis. In testing, one of the crews actually drove
+the tank into a live minefield to demonstrate its endurance. The crews
+themselves are clamoring for the tank, but the crews don't control the
+budget.
+
+                                                                                                                            0
+
+                                                                                                                            0
+
+                                                                                                                            0
+
+                                                                                                   48                       3
+
+8
+
+
+   REGULATOR ALAN
+
+Field Testing Summation: Custom Regulator Refit                                   Equipment                 170    Mass        Front                 Armor    Tonnage
+Producer/Site: None                                                               Internal Structure:      Fusion   4.5        R/L Side               Value       15
+Supervising Technician: Alan Novak                                                Engine:                            9         Rear                                2
+Project Start Date: 3077                                                                                      9                Turret                  20        1.5
+Non-Production Equipment Analysis:                                                      Type:                14      0                               11/11
+                                                                                        Cruising MP:         10     2.5  Weapons and Ammo
+      Silver Bullet Gauss Rifle                                                         Flank MP:                   4.5  Silver Bullet Gauss Rifle     10
+      Vehicular Stealth Armor                                                     Heat Sinks:                72      0   Ammo (SB Gauss) 16            20
+                                                                                  Control Equipment:                1.5  Guardian ECM Suite
+Overview                                                                          Lift Equipment:                   4.5                             Location
+      A mercenary group recently on Poznan had in their possession a              Power Amplifier:                                                    Turret
+                                                                                  Turret Equipment:                                                   Body
+customized Regulator hovertank that came to the Maskirovka's attention,           Armor Factor (Stealth):                                             Body
+and we have included their findings in this report as a possible avenue
+to explore with future Regulator production. Only a single instance of
+the this conversion is known to exist, but the trickle-down of the Word
+of Blake's extravagant technology rewards will certainly mean more and
+more of these kinds of vehicles will appear.
+
+      In hindsight it's not as significant a discovery as some may think: we
+have been experimenting with stealth armor-equipped Regulators since
+we put the Lite Stealth into full production, but it's startling to realize that
+a simple mercenary company can put together the technical knowledge
+necessary to engineer such significant changes. Replacing the Regulator's
+usual armor with stealth armor makes for a very difficult to hit fast-
+cavalry unit, even if the addition of the integral Guardian ECM suite did
+necessitate the removal of some of its protection. The armor, however, is
+not the truly startling part of Alan Novak's Regulator. It's armament is even
+more surprising.
+
+      Somewhere on the battlefields of the former Chaos March he and his
+crew located a serviceable "silver bullet" Gauss rifle. Our own technicians
+are only now beginning to bring our prototypes on line, yet these
+mercenaries have somehow acquired one and found the means to supply
+it with ammunition. The Maskirovka observation team that recorded the
+modified Regulator in action opined that they must have located a lost
+Word of Blake supply cache, which is a likely expostulation.
+
+      In combat this Regulator performed very well, working with the
+mercenary's cavalry platoon to raid a Stone-aligned repair facility. Novak's
+Regulator quickly outpaced its Condor escorts and laid down deadly
+fire from its silver bullet Gauss rifle. In short order Novak had crippled a
+Liberator Valkyrie and damaged two Myrmidon medium tanks before
+breaking off and allowing the lighter-armed Condors to close and destroy
+them. The mercenary company's trailing elements--a pair of medium
+BattleMechs and nineteen flatbed trucks--quickly sacked the repair
+facility and made off with quite a bit of loot.
+
+Type: Regulator Alan
+Technology Base: Inner Sphere (Experimental)
+Movement Type: Hover
+Tonnage: 45
+Battle Value: 896
+
+9
+
+
+    PO HEAVY TANK (HV)
+
+Field Testing Summation: Custom Po Hybrid Refit                                  Type: Po Heavy Tank (HV)                                  Front            Armor
+Producer/Site: Ceres Metals, Menke                                               Technology Base: Inner Sphere (Experimental)              R/L Side          Value
+Supervising Technician: Arlen Petra                                              Movement Type: Tracked                                    Rear
+Project Start Date: 3077                                                         Tonnage: 60                                               Turret             20
+Non-Production Equipment Analysis:                                               Battle Value: 870                                                          16/16
+                                                                                                                                     Weapons and Ammo
+      Hyper Velocity Autocannon                                                  Equipment                  240                Mass  Hyper Velocity AC/10     15     Tonnage
+      Hardened Armor                                                             Internal Structure:       Fusion                6   Ammo (HVAC) 16           17         14
+                                                                                 Engine:                                             Streak SRM 6                         2
+Overview                                                                                                      4                17.5  Ammo (Streak) 15      Location     4.5
+      The Po is a mainstay of Home Guard, militia, and mercenary                       Type:                  6                                              Turret       1
+                                                                                       Cruising MP:          10                  0                           Body
+formations across the nearer Inner Sphere and enjoys strong export                     Flank MP:                                 3                           Front
+sales to our former Trinity allies, the Magistracy of Canopus and Taurian        Heat Sinks:                 84                  0                           Body
+Concordat. In fact, the Concordat has been purchasing so many chasses            Control Equipment:                              0
+that Taurian engineers have been regularly visiting Ceres Arms' Menke            Lift Equipment:                                1.5
+facility to take technical training classes. One of those visiting engineers     Power Amplifier:                              10.5
+described a field-expedient repair made by Concordat technician on the           Turret:
+Federated Suns front. The Ceres designers were so impressed that they            Armor Factor (Hardened):
+extended the engineer's stay for six months while they tinkered with a
+promising new configuration based on his descriptions.
+
+      The prototype Po is expected off the line in two months, and early
+simulations are quite promising. The basic autocannon is replaced with
+an advanced hyper-velocity model, providing quite a bit more bang for
+the Po's buck. The heavy smoke generated by the HV cannon's firing is a
+natural obstacle--already Strategios planners are experimenting with
+tactics based on faster cavalry forces bursting through this smoke screen
+to rapidly attack. The anti-personnel machine gun is replaced by a six-tube
+Streak short-range missile launcher, which still defends against infantry
+attacks and provides a more serious deterrent to enemy armored units.
+
+      Since the tank had to be redesigned to house a fusion engine, the
+Ceres engineers took the opportunity to field-test a new method of
+armor construction based on samples provided by the Maskirovka. The
+hyper-velocity autocannon-armed Po is also protected by experimental
+hardened armor; the HV cannon is enough of an investment that the
+developers wanted the strongest possible protection, and the dense
+plating of the hardened armor is extremely tough, if mass-intensive.
+
+      Dr. Petra has remained in the Confederation despite requests
+from Vandenburg Mechanized Industries to return to New Vandenburg,
+stating his intention to see the new Po in field-testing on Menke. Several
+purchasing officers from McCarron's Armored Cavalry have also expressed
+interest in reviewing the trial results, but Ceres has stated it will not offer
+the new variant for sale until it is proven a viable combat unit.
+
+10
+
+
+    TR-13X TRANSIT GLARE
+
+Field Testing Summation: Prototype TR Airframe Refit                            Type: TR-13X Transit Glare                          Weapons and Ammo Location       Tonnage  Heat  SRV MRV LRV ERV
+Producer/Site: Ceres Metals, Capella                                            Technology Base: Inner Sphere (Experimental)                                            20     2    22 22 22 --
+Supervising Technician: Hao Wan                                                 Tonnage: 50                                         Improved Heavy Gauss Nose            3
+Project Start Date: 3077                                                        Battle Value: 1,683                                                                      2     5    5 5 ----
+Non-Production Equipment Analysis:                                                                                                  Ammo (iHeavy Gauss) 12 --            1     5    5 5 ----
+                                                                                                                                                                         1     5    5 5 ----
+      Improved Heavy Gauss Rifle                                                                                                    2 ER Medium Lasers  Nose
+      Laser-Reflective Armor
+                                                                                                                                    ER Medium Laser     Left Wing
+Overview
+      The Davion invasion of the Confederation just after the start of the      Equipment                                     Mass  ER Medium Laser     Right Wing
+                                                                                Engine:                                        4.5
+Word of Blake's Jihad--dubbed Operation Sovereign Justice--illustrated                                  200 XL
+the difference in design philosophies between the standard medium                     Safe Thrust:         6                    0
+aerospace fighters of the Confederation and the Federated Suns. The                   Maximum Thrust:      9                    0
+Transit is an attack craft, built to quickly punish its enemies and retire for  Structural Integrity:      6                    5
+rearmament, a role which it excels at. Few craft can stand the punishment of    Heat Sinks:                                     3
+the massive Tomodzuru autocannon. The Davions' Corsair, in comparison,          Fuel: 400               10 [20]               10.5
+is a longer-ranged craft with laser weaponry designed for staying power         Cockpit:
+and freedom from logistical tails. While one craft is not necessarily superior  Armor Factor (Glazed):   168
+than the other, part of a massive R&D campaign at Ceres Metals on Capella                               Armor
+devoted itself to making the Transit more capable against the Corsair.                Nose              Value
+                                                                                      Wings
+      The first issue identified was range: the large lasers which the                Aft                 65
+Corsair depends on can outreach the big Tomodzuru significantly, making                                 35/35
+Transit pilots focus on evasion during their closing attack. In keeping
+with the design philosophy of the Transit, Ceres designers replaced the                                   33
+autocannon with an improved heavy Gauss rifle captured from Lyran
+terrorists near Liao. This weapon, with a longer reach than the Tomodzuru
+and comparable damage, makes the Transit a greater danger at range.
+The supporting medium lasers are replaced with the commonly available
+Diverse Optics extended-range models and the heat sinks upgraded to
+double-strength.
+
+      Secondly, since the most common Corsair variants in service are all
+laser-armed, Ceres outfitted their Transit prototype with experimental
+laser-reflective armor, specially designed to defeat laser attacks. Strategios
+purchasers who've attended the performance trials are quite impressed
+with the armor, noting that it would stand equally well against the Stingray
+fighter of the former Free Worlds League, who since that realm's dissolution
+have became aggressively unpredictable along our border.
+
+      Despite the early buzz Ceres Metals is not expanding their production
+quite yet--troubles with getting the laser-reflective armor into standard
+production are holding things up, according to Maskirovka reports from
+inside the factory. It is unknown if the prototype program can survive long
+enough for the armor issues to be worked out, and attempts to reverse
+engineer the improved heavy Gauss rifle have thus far failed. Funding is
+getting tight, even on Capella, given the hostilities with Devlin Stone's
+forces near Tikonov.
+
+11
+
+
+    CMT-3TV TROIKA VIKTOR
+
+Field Testing Summation: Custom Troika Hybrid Refit                            Type: CMT-3TV Troika Viktor                  Weapons and Ammo          Location   Tonnage  Heat  SRV MRV LRV ERV
+Producer/Site: None                                                            Technology Base: Mixed (Experimental)        Streak LRM 20 (C)           Nose         10     6    20 20 20 --
+Supervising Technician: Viktor Janko                                           Tonnage: 65                                  Ammo (Streak) 18 (C)          --          3
+Project Start Date: 3074                                                       Battle Value: 2,975                          ER PPC (C)                                6    15    15 15 15 --
+Non-Production Equipment Analysis:                                                                                          ER Med. Pulse Laser (C)  Right Wing       2     6    7 7 ----
+                                                                               Equipment              260 XL          Mass  ER PPC (C)               Right Wing       6    15    15 15 15 --
+      Clan Streak LRM 20                                                       Engine:                   6              7   ER Med. Pulse Laser (C)  Left Wing        2     6    7 7 ----
+      Clan ER PPC                                                                                        9                                           Left Wing
+      Clan ER Medium Pulse Laser                                                     Safe Thrust:        6              0
+                                                                                     Maximum Thrust:                    7
+Overview                                                                       Structural Integrity:  17 [34]           6
+      Since the capture of Terra more and more Clansmen have been              Heat Sinks:                              3
+                                                                               Fuel: 480               232             13
+spotted fighting under Devlin Stone's banner on the worlds around              Cockpit:               Armor
+Terra. One facet of this trend has been allowing the Confederation             Armor Factor (Ferro):  Value
+Armed Forces to finally capture some of the still-scarce Clan technology
+other realms have been taking for granted, and much of it has been                   Nose               74
+diverted to the Capellan Science Foundation for research and reverse-                Wings            55/55
+engineering. Much of it, but not all of it. Some is retained for use, such as        Aft
+the weaponry mounted on pilot Viktor Janko's Troika aerospace fighter                                   48
+on Tikonov.
+
+      Part of a convoy defense squadron that regularly skirmishes with
+Stone's aerospace forces as the Confederation attempts to return to
+the worlds stolen from us by the Word of Blake, he has used salvaged
+weaponry to make his Troika easily the equal of two other fighters. A
+hyper-accurate Clan-made Streak long-range missile system replaces the
+standard rack; the extended-range PPCs are pulled and replaced with Clan
+equivalent models. Finally, two valuable extended-range medium pulse
+lasers--irreproducible with present Confederation technology--replace
+the supplemental lasers. Maskirovka analysts have been screaming for
+the Strategios to order Janko to release those weapons to the Capellan
+Science Foundation, but his capture of a former Nova Cat transport and
+subsequent release of six large-class weapons has quieted them.
+
+      Janko's fighter has earned quite a reputation in the still-smarting
+Liao Commonality, where several popular newscasts have dramatized his
+quest to free the occupied Capellan words still under Stone's thumb. In
+one recent action, he was credited with killing three Liberator Lightning
+aerospace fighters in action over St. Andre. His Troika was damaged but
+he limped back to the carrier DropShip before his squadmates drove off
+the other three Lightnings pursuing him. Upon his return to Confederation
+space the Chancellor decreed him a Hero of the Confederation and offered
+him a Barduc title, which Janko politely refused. "I am too much a service
+to the Confederation to retire to a nobleman's duties," he reportedly told
+the Chancellor's envoy."Please thank the Celestial Wisdom, and ask him to
+remember his offer when we've freed our captured citizens from Stone's
+occupiers."
+
+12
+
+
+    LUNG WANG PREDATOR
+
+Field Testing Summation: Custom Lung Wang Refit                                   Introduced: 3077                                                          Ammunition: 60 rounds ELRM 20 ammunition (15 tons), 40 rounds LB
+Producer/Site: Rashpur-Owens, Capella                                             Mass: 2,600 tons                                                          10-X ammunition (4 tons), 12 rounds LRM 20 ammunition (2 tons), 15
+Supervising Technician: Evan Theobold                                             Battle Value: 7,937                                                       rounds SRM 6 ammunition (1 ton).
+Project Start Date: 3076
+Non-Production Equipment Analysis:                                                Dimensions                                                                Notes: Equipped with 46 tons of standard armor, and mobile HPG system
+                                                                                        Length: 57 meters                                                   (50 tons).
+      Mobile HPG                                                                        Width: 54 meters
+      Extended LRMs                                                                     Height: 47 meters                                                   Weapons:                         Capital Attack Values (Standard)
+                                                                                                                                                            Arc (Heat) Type               Short Medium Long Extreme
+Overview                                                                                                                                                    Nose (171 Heat)         Heat                                       Class
+      The Word of Blake attack on the Capellan throneworld of Sian showed                                                                                   1 SCL/3
+                                                                                  Fuel: 75 tons (3,000 points)                                              1 SCL/3                  32   3/30    3/30     --      --          Capital Laser
+that even the most sacred Capellan worlds are not immune from attack,             Tons/Burn-day: 1.84                                                       1 SCL/3                  32   3/30    3/30     --      --          Capital Laser
+and since then the Confederation Armed Forces have done their best to             Safe Thrust: 5                                                            3 ELRM 20s (60 rounds)   32   3/30    3/30     --      --          Capital Laser
+make the homeworlds of the Confederation as impregnable as possible.              Maximum Thrust: 8                                                         2 Large Pulse Lasers     36   4 (36)  4 (36)  4 (36)  4 (36)
+Despite the Blakists' defeat, the Confederation is still beset on all side by     Heat Sinks: 100 [200]                                                                              24   2 (24)  2 (18)   --      --              LRM
+enemies. No one in the Confederation took the threat to the citizenry more        Structural Integrity: 15                                                      Medium Pulse Laser                                                 Pulse
+seriously than the engineers at Rashpur-Owens over Capella, who can still                                                                                   FL/FR (39 Heat)           2
+look down on the planet and see the scars of the Confederation's founding,        Armor                                                                     LB 10-X AC (20 rounds)   18   1 (6) 1 (6) --          --           LB-X
+when Franco Liao annihilated Capella Prime and its Davion occupiers rather              Nose: 220
+than submit to Reynard Davion.                                                          Sides: 190                                                          ER Large Laser           15                                        Autocannon
+                                                                                        Aft: 190                                                                2 Medium Lasers       4
+      The Lung Wang-class DropShip has been an unqualified success since                                                                                                                  2 (18) 1 (8) 1 (8)      --           Laser
+the first vessel launched. A solid workhorse vessel, equally at home as an        Cargo                                                                     ER PPC                   18
+assault ship, escort vessel, or even 'Mech carrier, Lung Wangs are among the            Bay 1: Fighters (2)                                                 Medium Pulse Laser            1 (10) 1 (10) 1 (10)    --           PPC
+most coveted vessels in the Capellan Navy, second only to the massive Feng              Bay 2: Infantry (2 foot platoons)                                   Aft (38 Heat)             6                                        Pulse
+Huang cruisers in prestige. However, when faced with the WarShips and                   Bay 3: Cargo (18.5 tons)           2 Doors                          ER Large Laser                1 (6)   --      --      --
+Pocket WarShips of the Word of Blake, even the Lung Wangs fared poorly. RO                                                 1 Door                                                     4
+engineers took much of the weaponry salvaged from the defeated Blakist                                                     1 Door                               2 Medium Lasers           2 (18) 1 (8) 1 (8)      --           Laser
+and turned to the drawing board. Once they were ready, the requested the                                                                                    LRM 20 + Artemis IV
+most decorated Lung Wang in the Capellan Navy be recalled for trials.             Life Boats: 0                                                                                           2 (16) 2 (16) 2 (16)    --           LRM
+                                                                                  Escape Pods: 2                                                                (12 rounds)
+      CCS Predator fought with distinction throughout the Jihad, facing           Crew: 4 officers, 4 enlisted/non-rated, 10 gunners, 60 bay personnel, 10  SRM 6 + Artemis IV            1 (10) --       --      --           SRM
+Blakist Pocket WarShips on several occasions and destroying two Union-            HPG operators
+class Pocket WarShips on her own. After eighteen months in the graving                                                                                          (15 rounds)
+docks at RO's new high technology annex, Predator slipped her moorings
+and proceeded to Capella's sparse asteroid belt to test her new weaponry.
+
+      The Blakists demonstrated clearly the power of capital weaponry
+applied to DropShip combat, but the prohibitive production and financial
+costs of capital missiles makes them available only to the Confederation's
+WarShips. Instead, a trio of sub-capital lasers replaced much of Predator's
+nose weapons in three single-laser bays. These weapons, although not
+significantly dangerous to larger WarShips, are near-annihilators of
+enemy aerospace craft. When joined with a triple-battery of extended
+long-range missile launchers, they give Predator a standoff bombardment
+range few orbital craft can match.
+
+      Furthermore, given the suddenness of many Blakist attacks, the
+Capellans placed one of the few mobile hyperpulse generators they have
+captured from the Word aboard Predator, making faster-than-light detection
+and early warning a possibility no matter how far out-system it patrols. The
+Capellan Navy has already stated Predator's next duty station is Capella, and it
+actively watching to see how the modified Lung Wang performs.
+
+Lung Wang Predator-Class DropShip
+Type: Military Spheroid
+Use: Assault DropShip
+Tech: Inner Sphere (Experimental)
+
+13
+
+
+    FA SHIH 2
+
+Field Testing Summation: Custom Fa Shih Hybrid Refit                      Type: Fa Shih 2
+Producer/Site: Ceres Metals, Capella                                      Manufacturer: Ceres Metals
+Supervising Technician: Ogden Isray
+Project Start Date: 3078                                                        Primary Factory: Capella
+Non-Production Equipment Analysis:
+                                                                          Tech Base: Mixed (Experimental)
+      Battle Armor Myomer Booster (Clan)                                  Chassis Type: Humanoid
+                                                                          Weight Class: Medium
+Overview                                                                  Maximum Weight: 1,000 kg
+      The Fa Shih has become synonymous with Capellan infantry            Battle Value: 23
+                                                                          Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/No
+combat teams and built a deserved reputation for excellence on            Notes: Ground MP includes effects of Battle Armor Myomer
+the battlefield. Produced at maximum capacity since its inception,        Booster. This Booster also increases damage inflicted by Swarm/
+the mine-laying battlesuits have been somewhat eclipsed by                Leg Attacks by 2 points per trooper, and makes it impossible to
+the multi-purpose Ying Long (Trinity) battlesuit, but the Fa Shih's       use Hidden Units rules
+utility means that it will never be completely replaced. In an effort
+to close the gap between the Ying Long and the Fa Shih, Ceres             Equipment                       Slots                 Mass
+Metals engineers have used captured technology to create a                                                                      175 kg
+demonstration team of Fa Shih battlesuits.                                Chassis:
+                                                                                                                                 0 kg
+      One of the few benefits to the appearance of Clan troops            Motive System:                                        150 kg
+along the Tikonov and former Liao Commonality borders has
+been the acquisition of Clan technology. One of those troves of           Ground MP:                          3                 15 kg
+technology yielded a supply of experimental Clan battle armor                                                                   15 kg
+myomer boosters--a sort of myomer acceleration signal circuitry           Jump MP:                            3                 200 kg
+for battlesuits. Ceres engineers, seeing a chance to showcase the
+Fa Shih, quickly adapted it to the Fa Shih.                               Manipulators:
+
+      The adaptation was not without cost; the new Fa Shih's armor        Right Arm:            Basic w/ Mine Clearance
+protection is cut almost in half and it loses the anti-personnel
+weapon mount. This loss is offset, however, by the increase in            Left Arm:             Basic w/ Mine Clearance
+ground speed and general strength. The new myomer-equipped
+Fa Shih is just as fast on the ground as it is in jump, making it one of  Armor:                          Standard
+the most maneuverable battle suits in the Inner Sphere. It retains
+its magnetic clamps and minelaying equipment, which makes its             Armor Value: 4 + 1 (Trooper)
+emplacement of tactical minefields even more prodigious.
+                                                                          Weapons and Equipment Location               Slots    Mass
+      In simulation the Ceres Arms demonstration team has also                                                      (Capacity)  10 kg
+showed an increase in anti-BattleMech attack power, using their           Modular Weapon Mount            RA                    100 kg
+enhanced strength to tear even greater swaths of armor free                                                             1 (2)   250 kg
+with each grasp. Strategios evaluators have already indicated             Machine Gun (50 shots) RA                      1      50 kg
+their preference for this version of the Fa Shih, but unless Ceres                                                       3      30 kg
+can reverse-engineer the myomer booster technology, or devise             Battle Armor Myomer Booster (C) LA             2
+some means of trade with the Clans to acquire more, the four                                                             2
+suits currently on Capella will be the only examples. Ceres Metals        Mine Dispenser                  Body
+had already made a sizable donation to the Capellan Science
+Foundation earmarked for myomer booster research, but early               Magnetic Clamps                 Body
+reports have the researchers more or less throwing up their hands
+in disgust.
+
+14
+
+
+    YING LONG BC3
+
+Field Testing Summation:                                               Type: Ying Long BC3
+      Experimental Trinity (Ying Long) Prototype Refit                 Manufacturer: Ceres Metals
+
+Producer/Site: Ceres Metals, Capella                                         Primary Factory: Capella
+Supervising Technician: Ogden Isray
+Project Start Date: 3078                                               Tech Base: Inner Sphere (Experimental)
+Non-Production Equipment Analysis:                                     Chassis Type: Humanoid
+                                                                       Weight Class: Medium
+      Battle Armor C3                                                  Maximum Weight: 1,000 kg
+                                                                       Battle Value: 33
+Overview                                                               Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/No
+      Despite the effort put into the Fa Shih, a separate design       Notes: None
+
+division experimented with several suits of Ying Long battle armor     Equipment                       Slots              Mass
+to see if its effectiveness could be increased as well. Production                                                       175 kg
+of the Ying Long (or Trinity, as it's known to the rest of the Inner   Chassis:
+Sphere) has, in sheer numbers, eclipsed the Fa Shih but few count                                                         80 kg
+that as negative toward the specialized Fa Shih; the Ying Long is      Motive System:                                     0 kg
+built for more general missions.
+                                                                       Ground MP:                      3                  15 kg
+      During the Jihad it was repeatedly demonstrated that the                                                            15 kg
+Word of Blake's ease with communications--from interstellar            Jump MP:                        0            7 200 kg
+to intercounty--gave them a sizable advantage over all of their
+enemies, so the Ceres teams attempted to create a Trinity variant      Manipulators:
+that could operate with battlefield companies to increase their
+communication. While the battle armor-scale command, control,          Right Arm:                      Battle Claw
+and communications system lacks the dedicated master system
+of 'Mech-scale units it does greatly increase the accuracy and         Left Arm:                       Battle Claw
+communication of the squad mounting it.
+                                                                       Armor:                          Mimetic
+      The mass of the BC3 systems required the Ying Long's
+weaponry to be downgraded to a King David light Gauss rifle            Armor Value: 7 + 1 (Trooper)
+weapon, built from plans stolen from Andurien in 3077. The lighter
+weaponry means the squad is less dangerous individually, but the       Weapons and Equipment        Location           Slots    Mass
+added accuracy from the BC3 more than offsets this in simulation.      Modular Weapon Mount           Body          (Capacity)  10 kg
+Currently an armored infantry team from Warrior House Dai Da                                          Body                      100 kg
+Chi is on their way to the Tikonov border to field-test the system in        David Lt. Gauss Rifle                      1 (1)
+combat conditions--we look forward to their reports.                             (15 shots)           Body               1      250 kg
+
+      Despite the more impressive results in the Fa Shih tests, the    Battle Armor C3 System                            1
+CSF is actually more interested in the Ying Long project. BC3 is a
+technology within the scale of Confederation manufacturers, and
+if this technology can be harnessed to our will it may provide a
+decisive edge over the hodgepodge troops of Devlin Stone.
+
+15
+
+
+              O                      O                  O
+          O                          OO                    O
+       O                        OOO                           O
+                 OO             OOO              OO
+         OO      OO                              OO      OO
+      O               OO                 O OO O                 O
+                 O OO
+        O           O                    OO                  O
+           O        O OO O                                 O
+                    O OO O
+                       OO                        O
+                                     O
+                    OO O OO
+                                     O
+                                O
+                    O
+                                         O
+
+                    O                               O
+
+                    O                               O
+
+                 O                                  O
+
+                 O              O               O
+                 O                  O            OO
+
+                       O          O                     O
+
+                 O                             O
+                                             O
+                      O                  O
+                         O
+                             O
+
+          O         OO          O     OO         O
+          O         O         OO      O          O
+       O
+        O             O      OO         O           O
+      O               O      O          O          O
+       O                     OO       O
+                         O           O               O
+                          O       O                 O
+                               O      O
+                         O     O
+                               O        O
+                       O       O        O
+                       O      O
+                                       O
+                       O               O
+                       O
+                                           O
+                    O
+                                          O
+                    O                     O
+                    O
+                                              O
+                 O
+
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+                                                 O
+
+2010
+
+
+               O                     O                   O
+           O                         OO                     O
+        OO                     OOO
+          O       OOO          OOO O O O                 OO
+       O          OO                              OO        O
+          OO                                      OO            O
+                    OO         OO
+      OO            OO         O O OO                     OO
+         O          OO         O O OO
+                               O OO O                      OO
+      OOO               O        O OO                         O
+                        O      OO O
+                               OO O                         OO O
+                           O         O
+                         O
+
+                  OO           O OO O O O O
+                          O          O
+
+                  OO                 O   OO
+                 O
+                OO                                OO
+              OO
+             OO                                   OO
+           OO
+       OO                                         OO
+      O OO O
+       OO                                            OO
+          O
+                                                  O O O O
+                                                      OO
+
+                                                   OO
+
+                                                         OO
+
+      OO O OO
+
+                  O                  O               O
+                  O                                  O
+                                     O
+                    O                             O
+                      O
+                                     O            O
+
+                                     O
+
+                               O
+
+          O          OO           O    OO         O
+          O          OO         OO     OO         O
+         O                                         O
+                       O       OOO        O
+       O             OO        OO      OO            O
+      O                        O                      O
+                          O            O
+       O                         O                   O
+       O                   O   OOO    O              O
+
+                            O    O   O
+                       O       OO         O
+                        O       O        O
+
+                          O            O
+                          O            O
+                        O                O
+                        O                O
+                       O
+                       O                  O
+                     O                    O
+                     O                      O
+                    O                       O
+
+                  O                          O
+
+                                               O
+
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+                                                  O
+
+2010
+
+
+                                   O
+                                   OO
+            OO                OOO                       OO
+           O    OOO           OOO O O O                    O
+        OO        OO                            OO
+           O                  OOOOO OOOOO               OO
+        OO      OOO           OOO OO                       O
+       OO O       OO          OOOOOOO O O
+          O       OO          OO O                       OO
+      OO O            O       O O OO                     OOO
+      OOO                O      OO O
+        OO             O      OOO OO                        O
+                          O   OOO                         OO O
+                        O                                  OO O
+                   OO                                      OO
+                           O
+                              OO
+                  OO               O   OO
+                 O
+                OO                              OO
+              OO
+             OO                                 OO
+           OO
+       OO                                       OO
+      O OO O
+       OO                                          OO
+          O
+                                                O O O O
+                                                    OO
+
+                                                 OO
+
+                                                        OO
+
+      OO O                                     OO
+                              O        OO
+                OO
+                                   O       O
+                   O               O       O
+                   OO O                OO
+                O             O
+
+                                   OO
+
+                                   O
+
+           O       OO           O    OO         O
+         O           OO       OO        OO        O
+         O                                        O
+       O           OO        OO      OO            O
+          O          OO        OO    OOO         O
+         O              O            O            O
+         O              O    OO                   O
+      O                        OO   O               O
+      O                  O         O                 O
+      O                   O  OO                      O
+                        O    OO      O
+                     O       OO         O
+                      O      OO        O
+                        O    OO
+                    OO               O
+                    O           O    OO
+                      O       O
+                     O                   O
+                   O                   O
+                 O                      O
+                   O
+                OO                        O
+                O                           O
+                O                         O
+                                          OO
+                                             O
+                                             O
+
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+
+2010
+
+
+               O                       O                       O
+            OO                         OO
+         OO O                    OOO                           OO
+           OO     OOO O          OOO O OOO OO O
+        OO        OOO O                           O OOO O O
+        OO O                     OO OO OOO                        OO
+       OO O         OOO          O OO OO OO OO O
+       OOO        OO OO          O OO OO O                        OOO
+         O        O OO           OO OO OO                         OO O
+      OO                         OO O
+      OOO               OO       OO O O                           O
+      OOO                  O     OO OO OO
+        OO                       O OO O                           OO
+                         OO                                       OO O
+                         O       O OO OO                          OO O
+                          OO     OO OO OO
+                       OO        OO OOO                           O  O
+                          OO
+                                 OO
+                   OO            O O OO
+                  OO                                 OO
+                  OO                                 OO
+                 OO                                  OO
+                OO                                    OO
+               O                                      O
+               OO                                     OO
+              OO                                      OO
+             OO                                       OO
+            OO                                             OO
+        O                                                   OO
+       OO OO                                          O OO
+       OO OO                                          OO
+             O                                        OOO
+         OO                                                   OO
+        OO                                                    OO
+        OO                                                    OO
+
+      OOO                        O                          OOO
+                                   O              OO
+                      OO                     O
+                      O                                   O
+                         OO O    O                  OO
+
+                         O                O             O
+                  O O OO                              O
+
+                                                            O
+
+                                          O
+                                          O
+
+         O            OOO           O     OOO         O
+        O                         OO                    O
+          O OOO                           OOO O
+        O             OOO        OOO      OOO         O
+         O OOO                   OOO      OOO O
+       O                   O     OOO      O            O
+         O                 O     OOO      O           O
+       O                         OOO                  O
+        O                   O    OOO   O              O
+      O                     O    OOO   O                 O
+        O                     O  OOO   O              O
+      O                          OOO                     O
+       O                   OO     OO   OO             O
+      OOO OO O                    OO      OO            O
+                                                      O
+                                           O               O
+                           O              O
+      O                  O                  O            O
+                       OO                 O
+                                             O
+                         O                O
+                       O                    O
+                      O  O                O    O
+
+                       O                     O
+                      O                        O
+                   O    O                    O  O
+
+                      O                        O
+                   O                             O
+                  O  O                         O  O
+
+                  OO                            O O
+
+                  OO                              OO
+
+                                                     OO
+                                                     OO
+                                                     OO
+                                                     OO
+                                                     O
+                                                     O
+                                                     O
+                                                     O
+                                                     O
+                                                     O
+
+2010
+
+
+           OO  O  O        O    O            O        O  O  OO
+                               OO                              O
+          O                   OOO
+       OO                     OOO                            OO
+                                                                O
+         O           O  O     O           O     O  O
+      OO                                                       OO
+                  O              O     O              O           O
+        O
+          O          O              O           O              O
+                                    O
+                                       O                    O
+                     O           O              O            O
+                              O           O                 O
+                        O                 O  O
+                        O        O           O
+                                       O
+                              O
+                  O
+                  O                          O
+                                             O
+
+                  O                             O
+
+                     O                                O
+
+                  O                                      O
+                                                         O
+                  O
+
+               O                                      O
+
+      O           O                                O
+                  O
+
+               O
+
+      O OO
+
+                  O                 O                 O
+                  O                                   O
+                                    O
+                    O                              O
+                      O
+                                    O           O
+
+                                    O
+
+                                 O
+
+           O      OO          O      OO         O
+         O        O         OO       O            O
+          O                          OO          O
+                       O   OO
+         O             O   OO       O             O
+      O                    O         O               O
+                        O  OO
+                       O               O
+                     O          O    O
+                       O   O
+                   O                    O
+                    O         O         O
+                O
+                  O                        O
+               O                         O
+
+                                             O
+
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+
+2010
+
+
+         O OO O O                       O
+                  O O OO
+                      OO O
+                      OO O O
+               OO
+                                     O
+
+                   O                 O
+                O                      O
+         O                                     O
+         O                                    O
+
+            O                           O
+
+            O                           O
+
+         O                                 O
+
+      O                                       O
+
+      O                                       O
+
+            O     O   O     O  O     O  O
+
+               O         O        O
+
+2010
+
+2010
+
+
+         O OOOOO OO OO O
+                     O     O        O
+               OO             OO
+                        O     O
+                           O
+                  OO O O O O O
+         O                                O
+
+         O                                O
+
+            O                          O
+
+            O                          O
+
+         O              OO O              O
+                     O O OO
+      O                 O OO                 O
+                        OO OO
+      O OO O
+                        OO O                 O
+
+            O     O  O     O  O     O  O
+
+               O        O        O
+
+2010
+
+2010
+
+
+         O OOOOO OO OO             O
+         O OO O O O
+         O OOO                     O
+         O O OOO O                 O
+                O             O
+      O                            O
+      O                               O
+      O                                O
+                                       O
+         O                           O
+                                     O
+      O
+                                    O
+         O
+                                     O
+        O            OOO                O
+      O            O OO OO O
+                   O OO OO O     O
+             O                     O
+            O          OO
+
+         OOO       OO
+         OOO       OO
+         OOO       OO
+
+2010
+
+2010
+
+
+      OO OO OO OO OO OO OO OO O
+      OO OO OO OO OO OO OO OO O
+
+          OOOOOOOO
+          OOOOOOOO
+      O O OO OO OO OO OO OO O
+
+                                O    O OO  OO
+                                  O  O OO    O
+                                     O OO    OO
+                              O      O OO    OOO O
+                            OO       O OO     O OO OO OO
+                          OO         O OO       O OO OO OO
+                    OO               O OO             OOO
+           OOO                       O OO              OOO
+        OOOO                         O OO       OOO
+          OOO                        O OO             OOO
+       OOOO                          O OO
+         OOO
+      OOOO
+            OOO
+                 OO
+
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+                                           O
+
+2010
+
+
+OOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOO
+O OOOOOOOOOOOOOOOOOOOOOOO
+
+                           OO  OOOOOO  OO
+                         OO    OOOOOO  OO
+                         OO    OOOOOO
+                       OOO     OOOOOO    OO
+                 OOOO          OOOOOO    OOO
+               OOOO            OOOOOO    OOO
+  OOOOOOO                      OOOOOO    OOOOO
+   OOOOOOO                     OOOOOO
+ OOOOOOO                                   OOOOOOO
+  OOOOOOO                                 OOOOOOO
+OOOOOOO
+                  OOO                       OOOOOOO
+                                            OOOOOOO
+
+                                             OOOOOOO
+                                                           OOO
+
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       OO
+                                                                                                                                                                       O
+                                                                                                                                                                       O
+                                                                                                                                                                       O
+
+2010
+
+
+      OOO   OOOOOOOOOO                      OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+      OOO   OOOOOOOOOO                      OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+      OOO                                   OOO
+                                            OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO                                  OO
+        OO
+
+2010
+
+
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+                                                             OOOO
+
+2010
+
+
+      35 8  OOOOOOO
+            OOOOOOO
+            OOOOOOO
+            OOOOOOO
+
+      35 8  OOOOOOO
+            OOOOOOO
+            OOOOOOO
+            OOOOOOO
+
+      35 8  OOOOOOO
+            OOOOOOO
+            OOOOOOO
+            OOOOOOO
+
+      35 8  OOOOOOO
+            OOOOOOO
+            OOOOOOO
+            OOOOOOO
+
+      35 8  OOOOOOO
+            OOOOOOO
+            OOOOOOO
+            OOOOOOO
+
+2010

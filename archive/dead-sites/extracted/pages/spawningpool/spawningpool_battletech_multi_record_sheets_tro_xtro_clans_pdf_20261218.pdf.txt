@@ -1,0 +1,1884 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Clans.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_clans_pdf_20261218.pdf
+TITLE: XTRO Clans.pdf
+
+INTRODUCTION
+
+                                                                 David,
+                                                                 I can now say with some certainty that we have been able to complete our preliminary survey of the industrial and
+                                                           technological capabilities of the local Clan militaries. I have also been able to confirm that the recent disruptions in the Clan
+                                                           Homeworlds--whatever their nature was--have indeed severed all communications and trade between the worlds of the
+                                                           Pentagon and Kerensky Cluster, and the eight Inner Sphere Clans (including the Exiled Wolves and Nova Cats in that count).
+                                                           We are still awaiting word from the most distant operatives that we dispatched to the Deep Periphery, but I am confident that
+                                                           their findings will further reinforce what we are seeing on this end of things: the Homeworlds have indeed ousted their invader
+                                                           brothers for reasons we can only guess at.
+                                                                 That said, it appears that the local Clans have turned toward upgrading and expanding their local infrastructure, now that
+                                                           they have been cut off from the more secure caches and production facilities of their original enclaves, and the pace is close to
+                                                           frantic. Whether fearing predations by one another, or retribution from the Homeworlds--or perhaps even from the nations of the
+                                                           Inner Sphere--our Clan "neighbors" are struggling to bring a number of heretofore experimental technologies and designs into
+                                                           production to strengthen their war-battered toumans. This has forced them to look to many facilities in their territories that were
+                                                           only partially brought up to Clan specs (if at all).
+                                                                 Attached are thirteen noteworthy experimental and prototype designs the various Clans have been working on most recently.
+                                                           Most are actually in battlefield-ready form--testament to a mentality that universally believes in doing nothing halfway--but
+                                                           have yet to enter mainstream production due to strained supply lines, process refinements, or various other disruptions. You
+                                                           should find many of these enlightening with respect to what weapons and concepts the Clans are most actively exploring. I know
+                                                           I certainly have!
+                                                                 A more extensive analysis should be on your desk by next week. Until then, David, take care!
+                                                                 Sincerely,
+                                                                 --General Albrecht Hoff, RAF/DMI, 16 November 3081
+
+1
+
+
+   INTRODUCTION
+
+   How to Use this Book
+
+         The 'Mechs, combat vehicles, ProtoMechs, fighters, and battle armor described in Experimental Technical Readout: Clans provide players with a
+   sampling of the various custom designs that have arisen in the technical divisions of the military manufacturers among the Inner Sphere Clans. The
+   designs featured in this book reflect limited-run prototypes and "one-offs" that have yet to reach full factory production--and perhaps never will.
+
+         The rules for using these units in BattleTech game play can be found in Total Warfare, while the rules for their construction can be found in
+   TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical Operations.
+   Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged. Furthermore,
+   the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the capture or
+   destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   Credits                                                                               Illustrations                                                             Factchecking/Playtesting: Joel Bancroft-
+                                                                                               Doug Chaffee                                                 Connors, Rich Cenarik, Joshua "NCKestrel" Franklin,
+         Project Development                                                                   Chris Lewis                                                  William "Mad Capellan" Gauthier, Keith "Xotl" Hann,
+                Herbert A. Beas II                                                             Matthew Plog                                                 Johannes "jymset" Heidler, Glenn "Lobsterback"
+                Development Assistance                                                         David White                                                  Hopkins, Daniel "DarkISI" Isberner, Chris "Alexander
+                       Randall N. Bills                                                                                                                     Knight" Marti, Mike Miller, Darrell "FlailingDeath"
+                                                                                         Record Sheets                                                      Myers, Luke "Jellico" Robertson, Andreas "Gaiiten"
+         BattleTech Line Developer                                                             Joel Bancroft-Connors                                        Rudolf, Chris Searls, Chris "Chunga" Smith, Peter
+                Herbert A. Beas II                                                             "BV Smasha!" Sebastian Brocks                                Smith, Eiliotte Want III, Chris Wheeler, Patrick Wynne.
+                Assistant Line Developer                                                       Christopher "Chunga" Smith
+                        Ben H. Rome                                                            "Techno Wizard" Jason Tighe                                         Special Thanks: Herbert Beas would like to
+                                                                                                                                                            thank his family, friends, and colleagues--whose
+         Primary Writing                                                                 BattleTech Logo Design                                             collective support keeps him trudging the fifty feet
+                Herbert A. Beas II                                                             Shane Hartley, Steve Walker                                  or so that separates his office from his bed every
+                                                                                                                                                            day. (And, of course, loving acknowledgements to
+         Art Direction                                                                         and Matt Heerdt                                              Oscar, Annie, Blaze, Meggie, and Kurita--the feline
+                Brent Evans                                                                                                                                 overlords who make sure he never forgets his place
+                                                                                                                                                            in the cosmos.)
+         Production Staff
+                Cover Design and Layout
+                       Ray Arrastia
+
+                                                                                         �2011 The Topps Company, Inc. All Rights      STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    The Clans, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks
+                                                                                         of The Topps Company, Inc., in the United
+                                                                                         States and/or other countries. Catalyst Game  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Labs and the Catalyst Game Labs logo are
+                                                                                         trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT009
+
+2
+
+
+Cougar-XR
+
+Field Testing Summation: Cougar Experimental Refit                               hard-trained Clan MechWarriors unfortunate enough to be assigned to               Note: *Partial Wing adds +2 Jump MP, and -3 heat per turn in Standard
+Producer/Site: Olivetti Weaponry, Sudeten                                        one of these machines.                                                            atmosphere. See p. 295, TO for additional rules. Features the following
+Supervising Technician: Scientist Holman (Goodall)                                                                                                                 Design Quirks: Unbalanced, Prototype, Modular Weapons
+Project Start Date: 3070                                                               Overall, the technologies used in the Cougar-XR's design appear to be
+Non-Production Equipment Analysis:                                               viable, especially given reports that many of the experimental technologies
+                                                                                 it employs may soon be entering the mainstream as the Jihad winds down.
+      Inner Sphere Small Cockpit                                                 Nevertheless, less than a handful of these prototypes have been seen in
+      Partial Wing                                                               the field to date. It thus remains unclear if the Olivetti factories in the Jade
+      Laser-Reflective Armor                                                     Falcon Occupation Zone will be upgraded to produce this particular model
+      ER Medium Pulse Laser                                                      in the future, or something merely based on these principles.
+      Artemis V FCS
+                                                                                 Type: Cougar-XR
+Overview                                                                         Technology Base: Mixed Clan (Experimental)
+      The Cougar-XR (Experimental Refit) appears to be a concept machine the     Tonnage: 35
+                                                                                 Battle Value: 1,783
+Jade Falcons recently began toying with. Though it is based on the frame of the
+Cougar OmniMech, the extent of this refit is so extreme that our intelligence    Equipment                   Endo Steel               Mass
+believes it to be incapable of employing modular, pod-mounted weaponry.          Internal Structure:           175 XL                   2
+In one instance, for example, Falcon technicians were observed having to         Engine:                          5                    3.5
+dismantle several components of a misfiring missile launcher before the                                           8
+weapon itself could be detached from its mount--a process that took over an            Walking MP:                5*                    0
+hour in the repair bays at Sudeten's refit wing of Olivetti Weaponry.                  Running MP:            10 [20]*                  2
+                                                                                       Jumping MP:                                      2
+      At a glance, the Cougar almost looks like a Land-Air 'Mech, and            Heat Sinks:                     112                    7
+indeed it was rumors of Clan-made LAMs that drew our attention to this           Gyro:                        Internal       Armor
+development. After all, reports of failed Jade Falcon LAMs on Huntress during    Cockpit (Small (IS)):        Structure      Value
+the final days of the Clan war led many to believe the Falcons--and their        Armor Factor (Reflective):                     9
+fellow Clansmen--considered the concept a dead-end. Thus, a resumption                                            3            13
+of such a possible new Clan LAM unit came as some surprise. In truth, closer           Head                       11            6
+inspection revealed that the Cougar-XR was no fighter-BattleMech hybrid,               Center Torso                            11
+but a standard 'Mech built around the added lift capabilities of a partial             Center Torso (rear)        8             5
+wing system. Using ordinary jump jets for a 'Mech its size, the Cougar-XR can          R/L Torso                               12
+fly for an additional sixty meters per leap in standard atmosphere, gaining            R/L Torso (rear)           6            14
+almost the same mobility as it might otherwise achieve with improved jump              R/L Arm                    8
+jets for the same overall tonnage. The additional cooling capabilities of the          R/L Leg
+wing system, however, provides a bonus that improved jets cannot deliver--
+providing the Cougar-XR the ability to launch a powerful alpha strike while      Weapons and Ammo            Location  Critical  Tonnage
+executing a full jump, all at negligible heat.                                   ER Medium Pulse Laser           RA       2           2
+                                                                                 LRM 15                          RT       2         3.5
+      The Cougar's weapons and armor are also enhanced. Its right arm            Artemis V FCS                   RT       2         1.5
+mounts an extended-range pulse laser that offers more accurate energy            Ammo (LRM) 8                    RT       1           1
+damage than the conventional Clan ER medium laser, at virtually the              Partial Wing*                            6           2
+same range. Twin, fifteen-tube LRM racks in the side torsos provide long-        LRM 15                        RT/LT      2         3.5
+range support fire potential, with the enhanced accuracy of the Clans            Artemis V FCS                   LT       2         1.5
+experimental Artemis V fire-control system. Protecting this entire chassis are   Ammo (LRM) 8                    LT       1           1
+seven tons of laser-reflective armor, likely installed based on the calculated   Jump Jets                       LT       2           1
+belief that a 'Mech so light and so maneuverable will likely draw more fire      Jump Jet                        RL       1          .5
+from energy-based weapons such as pulse lasers and particle cannons than         Jump Jets                       CT       2           1
+from ammo-hungry ballistics better used on heavier, harder prey.                                                 LL
+
+      Making room for all of these modifications clearly challenged even the
+Clans'engineering efficiency, but nowhere is this more apparent than in the
+ultra-cramped cockpit system the Cougar-XR employs. Undoubtedly based
+on Inner Sphere small cockpits, the Clan version takes the notoriously tight
+confines of their BattleMech control systems and makes them downright
+claustrophobic. This saves another ton of weight, but impairs even the
+
+    3
+
+
+   Ursus-PR
+
+Field Testing Summation: Ursus Prototype Refit                               Protecting the Ursus-PR, the Bears are using standard
+Producer/Site: Bergan Industries, Alshain                              Clan-made ferro-fibrous armor, but this has been augmented
+Supervising Technician: Technician Josef                               with the use of CASE II for superior protection against internal
+Project Start Date: 3074                                               damage should it suffer catastrophic damage to its more volatile
+Non-Production Equipment Analysis:                                     components. This, combined with the use of a less bulky standard
+                                                                       engine, ensures that withdrawal will remain an effective option if
+      Improved Heavy Medium Laser                                      the Ursus-PR finds itself overwhelmed.
+      CASE II
+      Inner Sphere Improved C3 Computer                                Type: Ursus-PR
+                                                                       Technology Base: Mixed Clan (Experimental)
+Overview                                                               Tonnage: 50
+      Echoing the political and social amalgamation with the           Battle Value: 1,194
+
+resident Rasalhagian population that has become so central             Equipment                     200                    Mass
+to their non-military efforts, Clan Ghost Bear's engineers have        Internal Structure:            4                       5
+apparently begun working to integrate Inner Sphere technologies        Engine:                        6                      8.5
+into their military forces. At an R&D facility attached to the Bergan                                 0
+factories on Alshain, a small number of second-line BattleMechs              Walking MP:                                      0
+have been set aside for use as experimental test-beds. One of the            Running MP:           10 [20]                    2
+first fully operational results of this effort, debuting in 3075, was        Jumping MP:                                      3
+the Ursus-PR (Prototype Refit).                                        Heat Sinks:                   163                     8.5
+                                                                       Gyro:                      Internal         Armor
+      Based on the chassis of a first-generation Ursus, the Ursus-     Cockpit:                   Structure        Value
+PR is built for close-range combat, either as a result of the Bears'   Armor Factor (Ferro):                          9
+experiences with urban resistance in the former Rasalhague                                            3              25
+Republic, or perhaps with the idea of deploying 'Mechs like these to         Head                    16               7
+defensive commands. It is also built to be a pack hunter, employing          Center Torso                            18
+improved C3 computer technology likely derived from former                   Center Torso (rear)     12               5
+ComStar parts stockpiles. The integrated C3 units can network the            R/L Torso                               15
+targeting and sensor data of up to six Ursus-PRs, granting them              R/L Torso (rear)         8              23
+the ability to coordinate in even the most densely packed cities.            R/L Arm                 12
+(Interestingly enough, the Bears have built only five of these               R/L Leg
+machines to date, demonstrating their preference for Clan-style
+organization at the expense of what would be a more optimum            Weapons and Ammo Location             Critical  Tonnage
+use of the C3i equipment.) A combined team of Rasalhagian and                                                   8          11
+Ghost Bear engineers evidently smoothed out any difficulties           2 ProtoMech AC/8           RA            2           2
+arising from the use of Spheroid tech in an otherwise Clan design,                                              1          .5
+as the Ursus-PRs seen while undergoing trials demonstrated few         Ammo (PAC) 20              RT            2           1
+signs of malfunction.                                                                                           1           1
+                                                                       CASE II                    RT            2         2.5
+       The weaponry carried by this design is cutting-edge for Clan                                             2           1
+technology, but not exactly overpowering. Two heavy ProtoMech-         Improved Heavy Medium LaserRT            3         1.5
+scaled autocannons mounted in the right arm are useful against                                                  2           2
+lighter 'Mechs, vehicles, or battle armor, but would hardly deter      ER Flamer                  H             1          .5
+heavier 'Mechs, and these are backed up by a pair of torso-
+mounted improved heavy medium lasers, which deliver greater            Improved C3 Computer (IS) CT
+accuracy than older heavy medium lasers, but carry a significant
+explosive risk in the event of an armor breach. For additional         Improved Heavy Medium LaserLT
+firepower against conventional infantry, the Ursus-PR rounds
+out its weapons with a trio of anti-personnel Gauss rifles, and an     3 AP Gauss Rifles          LA
+extended-range flamer. Taken together, these weapons give the
+Ursus-PR an effective kill zone of over 200 meters, but the 'Mech is   Ammo (AP Gauss) 80         LA
+positively murderous at ranges of ninety meters or less.
+                                                                       CASE II                    LA
+
+                                                                       Notes: Features the following Design Quirks: Camped Cockpit,
+                                                                       Prototype, Protected Actuators
+
+4
+
+
+   Mad Cat III-X
+
+Field Testing Summation: Prototype Mad Cat Experimental Refit                         The Sharks ultimately allowed our men to return unharmed,
+Producer/Site: Manufacturing Plant DSF-IT1/Itabaiana                            armed with the specs on their newest technologies. Though the entire
+Supervising Technician: Senior Tech Valeria                                     event may well have been staged, enough separate reports on similar
+Project Start Date: 3076                                                        Clan developments have reached us to confirm the technology and its
+Non-Production Equipment Analysis:                                              capabilities are very real. What could still be a set-up, however, was the
+                                                                                too-good-to-be-true offer from the Sharks to share their new project with
+      Endo-Composite Structure                                                  our forces--for a price they have yet to name, of course.
+      Ferro-Lamellor Armor
+      Artemis V FCS                                                             Type: Mad Cat III-X
+                                                                                Technology Base: Clan (Experimental)
+Overview                                                                        Tonnage: 55
+      When we learned of the Diamond Sharks' development of a new               Battle Value: 2,232
+
+medium weight BattleMech, it at first looked like another sign of typically     Equipment                  Endo Composite           Mass
+lax Clan security. Tapping a cache of new advanced-tech supplies only           Internal Structure:              330 XL              4.5
+recently developed at their Twycross facilities, and shipping them around       Engine:                             6               12.5
+the fringe of Clan-controlled space to their newer refit plants on Itabaiana                                        9
+in the Draconis Combine, it did not take long for the shipments to attract            Walking MP:                   0                 0
+attention, given their heavy fighter escort and armed transports. Slipping            Running MP:                10 [20]              4
+agents onto their trail and eventually onto Itabaiana itself took considerable        Jumping MP:                                     3
+efforts, as they risked detection by multiple counter-intel agents working      Heat Sinks:                        140                10
+for at least three governments.                                                 Gyro:                           Internal   Armor
+                                                                                Cockpit:                       Structure   Value
+      One can therefore imagine those agents' total shock when they were        Armor Factor (Lamellor):                      9
+swiftly captured by Diamond Shark Watch personnel and escorted to                                                   3        19
+their very objective--all under the guidance of a smiling Diamond Shark               Head                         18         8
+merchant factor.                                                                      Center Torso                           15
+                                                                                      Center Torso (rear)          13         7
+      The prototypes presented to our agents were impressive. Based on                R/L Torso                              12
+the popular silhouette of the Timber Wolf OmniMech--still referred to                 R/L Torso (rear)              9        18
+by many agencies today by its Inner Sphere name of Mad Cat--the so-                   R/L Arm                      13
+named Mad Cat III weighed in a full twenty tons lighter than the iconic               R/L Leg
+Omni. Boasting a land speed some twenty percent faster, it also carried
+twin twenty-tube LRM launchers and a total of eight extended-range laser        Weapons and Ammo           Location   Critical  Tonnage                     Notes: Features the following Design Quirks: Difficult to Maintain,
+weapons ranging from the ultra-small micro lasers to the more powerful          ER Medium Laser                RA        1           1                      Prototype
+mediums. As our agents listened, the Sharks' representative explained that      ER Small Laser                 RA        1          .5
+the LRMs were enhanced with cutting-edge Artemis V fire control systems         LRM 20                         RT        4           5
+for greater accuracy, and each carried enough missiles for two minutes of       Artemis V FCS                  RT        2         1.5
+sustained fire.                                                                 Ammo (LRM) 12                  RT        2           2
+                                                                                2 ER Micro Lasers              RT        2          .5
+      Noting the bulkier armor design, the Sharks further extolled the          LRM 20                         LT        4           5
+virtues of the Clans' brand-new ferro-lamellor armor system, and how it         Artemis V FCS                  LT        2         1.5
+protected a skeleton of lightweight, low-bulk endo composite. The ten tons      Ammo (LRM) 12                  LT        2           2
+of this experimental armor, our agents learned, could provide protection        2 ER Micro Lasers              LT        2          .5
+far superior to any armor on the markets today. By way of demonstration,        ER Medium Laser                LA        1           1
+the Sharks allowed our men to witness an attack by a Vulture (Mad Dog) in       ER Small Laser                 LA        1          .5
+Alpha configuration. After unloading a full volley of almost forty SRMs and
+several blasts from its LB-X autocannon, the Vulture left the experimental
+Mad Cat III nearly unscathed. The LB-X cluster munitions simply bounced
+off the miniature Mad Cat's hide with little more than paint damage and
+scorch marks to show for their effort, while the SRMs merely flaked away
+small scraps of armor wherever they landed. Only when the Vulture pilot
+switched his autocannon to solid burst rounds and fired his PPC did the
+mini-Mad Cat show any real signs of armor loss.
+
+5
+
+
+   Ha Otoko-HR
+
+Field Testing Summation: Ha Otoko Hybrid Refit                         planning a long campaign against Inner Sphere forces, or another
+Producer/Site: Unknown (Presumably mobile)                             possible marketing ploy to cross sell to Clan and Spheroid buyers, or
+Supervising Technician: Unknown                                        even a long-term strategy intended to hedge their bets and ensure
+Project Start Date: 3077?                                              suitable supply sources in the event they never re-establish contact
+Non-Production Equipment Analysis:                                     with the distant Homeworlds. This last theory looks best, especially
+                                                                       in light of the suggested sale of advanced Clan technologies to
+      Inner Sphere Light Fusion Engine                                 our people. With few worlds at their disposal, but many resources
+      Inner Sphere Small Cockpit                                       to barter, the Sharks may be trying to establish allies and secure
+      Inner Sphere Double Heat Sinks                                   their own means to survive now that they apparently cannot go
+                                                                       home again.
+Overview
+      Another curious development the Diamond Sharks are               Type: Ha Otoko-HR
+                                                                       Technology Base: Mixed Clan (Experimental)
+reportedly working on comes from our sources in the Draconis           Tonnage: 65
+Combine. Unlike the discovery of the Mad Cat III-X, this one was       Battle Value: 1,547
+not "advertised" to us, but instead revealed by allied operatives in
+the Combine's ISF, who have promised to share such information         Equipment                  260 Light (IS)            Mass
+as part of our resource-exchange agreements.                           Internal Structure:               4                   6.5
+                                                                       Engine:                           6                  10.5
+      Curiously, this Diamond Shark experiment mirrors efforts                                           0
+within the Inner Sphere to integrate Clan technologies. However,             Walking MP:                                      2
+rather than focusing such efforts on powerful, but hard-to-come-             Running MP:           12 [24] (IS)               3
+by items such as C3 systems, the idea behind the so-named Ha                 Jumping MP:                                      2
+Otoko-HR is apparently aimed at demonstrating the feasibility of       Heat Sinks:                     208                    13
+using more common Inner Sphere components to maintain Clan             Gyro:                         Internal      Armor
+machines in the Inner Sphere. This assessment comes from careful       Cockpit (Small (IS)):        Structure      Value
+study of the specs for this hybrid BattleMech, and the relatively      Armor Factor:                                  9
+inconsequential effects of its Sphere-born technologies.                                                 3           31
+                                                                             Head                       21           10
+      Starting with a basic, Clan-made Ha Otoko chassis, the Shark           Center Torso                            23
+engineers kept the complications to a minimum; with this base                Center Torso (rear)        15            7
+design using standard internal structure and armor components                R/L Torso                               20
+easily made in either the Inner Sphere or Clan space, parts can              R/L Torso (rear)           10           29
+be easily used or machined even on comparatively lower-tech                  R/L Arm                    15
+worlds. The use of an Inner Sphere light fusion engine allows the Ha         R/L Rear Legs
+Otoko to achieve a decent land speed for a heavy 'Mech, without
+racking up the resource cost of a Clan XL, and without risking the     Weapons and Ammo           Location  Critical  Tonnage
+chance of incapacitation through destruction that comes with an        'Mech Mortar/8                 RA       3           5
+Inner Sphere-made extralight. Moreover, for a mere 1.5 tons of         Ammo (Mortar) 8                RA       2           2
+additional weight and the same overall bulk within the chassis,        LRM 20                         RT       4           5
+the Ha Otoko-HR could upgrade its speed and power through the          Ammo (LRM) 12                  RT       2           2
+use of a Clan-made 325-rated XL engine. This means that a field        LRM 20                         LT       4           5
+refit that improves performance using Clan tech remains a viable       Ammo (LRM) 12                  LT       2           2
+option for damaged hybrid Ha Otokos. It would also be an option        'Mech Mortar/8                 LA       3           5
+to swap out the Clan-made 'Mech Mortar launchers this machine          Ammo (Mortar) 8                LA       2           2
+sports in its shoulders. Though a strange weapon choice even
+in the best of times, their use on a heavy fire support unit is not    Notes: Features the following Design Quirks: Bad Reputation,
+entirely pointless, but it is not entirely optimal--suggesting that    Non-Standard Parts, Prototype, Protected Actuators
+this, too, is an experimental notion.
+
+      With the Inner Sphere-made engine also comes a Sphere-
+made cooling system, and thus the Ha Otoko-HR further reinforces
+the notion of a design purpose-built to survive off of existing Inner
+Sphere sources, rather than Clan supply lines. The full implications
+of this tack are many, and range from the possibility of the Sharks
+
+6
+
+
+   Kraken-XR
+
+Field Testing Summation: Kraken Experimental Refit                                      The sheer volume of experimental tech placed in this chassis suggests
+Producer/Site: Olivetti Weaponry, Sudeten                                         a high resource cost for its design and to date, we believe the Falcons have
+Supervising Technician: Technician Immanuel                                       constructed no more than three Kraken-XRs. It is therefore rather unlikely
+Project Start Date: 3073                                                          that we will be seeing this machine in full production any time soon.
+Non-Production Equipment Analysis:                                                Ultimately, the Kraken-XRs may be little more than what they appear to be:
+                                                                                  field test chasses, built only to determine the viability of as many new items
+      Endo Composite Structure                                                    as the Clan can squeeze on them.
+      Laser Reflective Armor
+      Laser Heat Sinks                                                            Type: Kraken-XR
+      CASE II                                                                     Technology Base: Clan (Experimental)
+      Rotary AC/2s                                                                Tonnage: 100
+      Streak LRM 10s                                                              Battle Value: 3,055
+
+Overview                                                                          Equipment                   Endo Composite           Mass
+      Emerging from an adjunct wing of the Jade Falcons' Olivetti factories       Internal Structure:               300 XL              7.5
+                                                                                  Engine:                              3                9.5
+on Sudeten, the Kraken-XR, like the Cougar-XR, is an experimental refit                                                5
+based on a Clan standby. As with the other prototypes described in this                 Walking MP:                    0                 6
+volume, it remains to be seen if the Clans will begin fielding such advanced            Running MP:                 16 [32]              3
+technologies in the near future, but if so, we might expect to see more                 Jumping MP:                                      3
+like the Cougar and less like this hundred-ton monstrosity, which has             Heat Sinks (Laser):                 304                19
+apparently been built almost entirely from experimental components.               Gyro:                            Internal   Armor
+                                                                                  Cockpit:                        Structure   Value
+      While based on the design specs of the Kraken (Clan name, Bane)             Armor Factor (Reflective):                     9
+BattleMech, the Kraken-XR uses an endo-composite internal structure                                                    3        46
+that reduces its skeletal weight for half as much bulk as endo steel. This              Head                          31        13
+compromise structure protects a 300-rated extralight engine that gets the               Center Torso                            32
+'Mech up to a maximum land speed of fifty-four kph, but uses the Falcons'               Center Torso (rear)           21        10
+fancy laser heat sinks instead of the traditional freezers. Since these sinks           R/L Torso                               34
+were first observed in use on the Night Gyr OmniMech, we have not seen                  R/L Torso (rear)              17        42
+them used all that extensively, likely due to supply troubles or perhaps the            R/L Arm                       21
+Falcons considered them a technological dead end. After all, while they                 R/L Leg
+do seem to offset the catastrophic effects of overheating somewhat, they
+tend to make any 'Mech using this technology a glowing target on the              Weapons and Ammo            Location  Critical  Tonnage                         Note: Features the following Design Quirks: Difficult to Maintain, Poor
+battlefield. The use of these special sinks on this refit thus suggests that the  2 Rotary AC/2                   RA       8          16                          Performance, Prototype, Extended Torso Twist, Protected Actuators
+Falcons may have found some odd use for them that we have overlooked.             Ammo (RAC) 45                   RA       1           1
+                                                                                  CASE II                         RA       1          .5
+      If the laser sinks are intended to offset potential ammunition              Streak LRM 10                   RT       2           5
+explosions, the Kraken-XR looks like a design that likes to take few chances      Ammo (Streak) 12                RT       1           1
+there. Though the 'Mech does sport a typically high number of ammunition-         ER Large Laser                  RT       1           4
+fed weapons (including experimental Clan-tech rotary autocannons and              CASE II                         RT       1          .5
+Streak LRM launchers), our analysis shows that this machine could not even        Streak LRM 10                   LT       2           5
+spike its heat if it fired a full volley from all of its weapons combined while   Ammo (Streak) 12                LT       1           1
+moving at a run. Between the lock-to-fire efficiency of the Streak launchers,     CASE II                         LT       1          .5
+and the low heat curve of the RACs, even adding in the extended-range             2 Rotary AC/2                   LA       8          16
+large laser housed in the Kraken-XR's right torso would accomplish little         Ammo (RAC) 45                   LA       1           1
+more than to raise the 'Mech's cockpit temperature a couple of degrees for        CASE II                         LA       1          .5
+ten seconds, thanks to its sixteen laser sinks.
+
+      Indeed, even if the Kraken-XR were to suffer a breach to its maximized
+shell of reflective armor, every ammunition bin it carries is protected by the
+improved CASE II system. As a result, this 'Mech becomes a virtual battlefield
+zombie, unlikely to fall to a flash ammunition explosion or overheating,
+and more likely to perish from massed fire as it holds its ground to rain
+destruction on enemies from over 600 meters away.
+
+7
+
+
+   Enyo-XR
+
+Field Testing Summation: Enyo Experimental Refit                                  Type: Enyo-XR                               Weapons and Ammo       Location  Tonnage
+Producer/Site: Provisional Testing Site Stallion, Nouveaux Paris                  Technology Base: Clan (Experimental)        ER Large Pulse Laser     Turret       6
+Supervising Technician: Scientist Kefvin                                          Movement Type: Tracked                      Supercharger             Body       2.5
+Project Start Date: 3075                                                          Tonnage: 55                                 Armored Motive System      --       5.5
+Non-Production Equipment Analysis:                                                Battle Value: 1,144
+
+      XXL Fusion Engine                                                           Equipment                             Mass  Notes: Features the following Design Quirks: Difficult to Maintain,
+      Supercharger                                                                Internal Structure:                    5.5  Prototype, Trailer Hitch, Rumble Seat.
+      Armored Motive System                                                       Engine:                                22
+      ER Large Pulse Laser                                                                                   385
+                                                                                        Type:            XXL Fusion       3
+Overview                                                                                Cruise MP:                        3
+      The Enyo-XR reportedly emerged from the testing grounds of the                    Flank MP:              7          0
+                                                                                  Heat Sinks:              11 (14)        0
+Hell's Horses Deep Periphery base on Nouveaux Paris in the middle of the          Control Equipment:                      1
+Jihad. Given their preference for conventional forces, it comes as no great       Lift Equipment:             13         6.5
+surprise that the Horses would choose to invest heavily in upgrading their        Power Amplifier:
+combat vehicle forces, and the Enyo is a solid medium-weight strike design        Turret:                    124
+to start with.                                                                    Armor Factor (Ferro):     Armor
+                                                                                                            Value
+      The theory behind this refit clearly aims at maximizing the Enyo's                Front
+survivability in battle, and it spares no expense in doing so. Using a                  R/L Side              29
+prototype XXL-type fusion engine, with a supercharger to boot, the Enyo                 Rear                25/25
+can sustain a top flank speed of nearly 120 kilometers per hour--and can                Turret
+even achieve short bursts just above 150 with the supercharger engaged.                                       25
+Such speeds enable this refit to keep up with most high-performance                                           20
+light 'Mechs and vehicles, and can even give hovertanks a challenge. As
+a further effort to add resilience to this vehicle, the Horses even armored
+the Enyo-XR's motive system, but while those efforts reduce the chances
+of suffering debilitating mobility damage in combat, drivers are cautioned
+to use restraint when pushing the vehicle's limits. The Enyo's supercharger
+bursts, after all, can cause severe motive and engine damage if mishandled.
+
+      The extensive modifications to the Enyo's engine and drive systems
+may have created a speedy, hard-to-hit, and hard-to-disable monster, but all
+of this comes at an extreme cost in the vehicle's mass. As a result, the Enyo-XR
+is lightly armed compared to its base model. Sacrificing the SRM launchers
+and machine guns that backed up its main gun, the Enyo-XR's primary
+weapon is now its only weapon. Considering the type of high-speed combat
+expected of their new refit, the Horses opted to enhance the Enyo's large
+pulse laser to an extended-range large pulse weapon to offer greater range
+while maintaining the increased accuracy of pulse technology. This change
+may ironically be the cause of the Enyo-XR's lack of secondary armaments,
+however, as the additional heat sinks required could have been used instead
+to retain at least some of the original vehicle's deleted SRM tubes.
+
+      The Hell's Horses have reportedly produced at least four Enyo-XRs to
+date. One of these was lost to a catastrophic engine failure during a speed
+test in the badlands on Nouveaux Paris. Communications chatter intercepts
+have indicated that the Horses are also finding themselves hard-pressed
+to secure reliable supplies for the XXL engines these vehicles have been
+using, making the steady flow of such refits extraordinarily unlikely. We
+may thus presume that whatever production-grade vehicles emerge from
+these tests, they will not match the profile of the Enyo-XR.
+
+8
+
+
+   Athena-XR
+
+Field Testing Summation: Athena Experimental Refit                                Type: Athena-XR                             Weapons and Ammo          Location  Tonnage
+Producer/Site: Niles Proving Grounds Enclave, Niles                               Technology Base: Clan (Experimental)        2 Medium Chemical Lasers  Turret 1       2
+Supervising Technician: Guilford                                                  Movement Type: Tracked                      Ammo (MCL) 60                            2
+Project Start Date: 3068                                                          Tonnage: 75                                 4 Machine Guns              Body         1
+Non-Production Equipment Analysis:                                                Battle Value: 1,427                         Ammo (MG) 200             Turret 1       1
+                                                                                                                              4 Large Chemical Lasers                 20
+      Dual Turret Configuration                                                   Equipment                             Mass  Ammo (LCL) 60               Body         6
+      Large Chemical Lasers                                                       Internal Structure:                    7.5  Targeting Computer        Turret 2       5
+      Medium Chemical Lasers                                                      Engine:                                12
+                                                                                                                                                          Body
+Overview                                                                                Type:                             0                               Body
+      The Athena-XR is another experimental vehicle variant clearly                     Cruise MP:                        4
+                                                                                        Flank MP:          225            0   Notes: Features the following Design Quirks: Poor Performance, Prototype,
+developed by the Hell's Horses Clan. Unlike the Enyo-XR, the Athena's origins     Heat Sinks:            Fuel Cell        0   Trailer Hitch, Rumble Seat.
+apparently hail from a project initiated in the Homeworlds some time just         Control Equipment:                     2.5
+after the start of the Jihad. This would put the vehicle's development as         Lift Equipment:            3           12
+taking place concurrent with the Clans' early moves against the Wolves in         Power Amplifier:           5
+the Homeworlds, and it may even be possible that the Horses started the           Turrets:                   1
+project as a diversion, using the activity at their Niles Industriplex to cover   Armor Factor (Ferro):
+up the rapid movement of equipment and units they must have already                                        230
+initiated at the time.                                                                  Front             Armor
+                                                                                        R/L Side          Value
+      As design refits go, the Athena-XR makes some rather significant                  Rear
+structural changes to the base design. Dropping the twin Gauss rifles                   Turret 1            46
+radically alters the tank's chassis, producing a look that is lower to the              Turret 2          40/40
+ground, almost to the point of sleekness. However, a small turret now exists
+between the now-absent rifles--just above the driver's viewport, while                                      39
+the Athena's original top-mounted turret has been expanded greatly. The                                     30
+forward turret houses two medium lasers and a quartet of machine guns,                                      35
+while the higher rear turret carries four large laser muzzles.
+
+      More than the radical dual turret design, the lasers intrigued our
+operatives who learned of their range and overall effectiveness, as they
+matched those of standard Inner Sphere design. Though still mated to an
+advanced targeting computer for accuracy, it seemed peculiar that the
+Horses would refit one of their more potent combat vehicle chasses with such
+inferior weapons. More baffling with the cooler thermal image the Athena-XR
+produced, which was quickly traced to its lack of an actual fusion power plant.
+
+      Close analysis ultimately revealed that the Athena-XR was, indeed,
+operating on a combat-rated fuel cell engine, instead of a battlefield
+fusion plant. Its peculiar lasers, as it turned out, did not require fusion
+to power them, but were instead an evolved form of primitive chemical
+lasers, developed specifically by the Horses for vehicular use. With these
+weapons, the Horses could gain the armor-penetrating effect of energy
+weapons without a reliance on fusion power or amplifiers to keep their
+lasers firing. Instead, a chemical "ammunition" provides the means by which
+the Athena-XR can lay waste to its targets (though we now understand
+the high pressure and toxic nature of these chemicals present as serious a
+danger to the vehicle crew as live ammunition).
+
+      The unique combination of the fuel cell engine and the chemical lasers
+has given the Horses an interesting new advantage in vehicle design that we
+likely have not seen the last of. Even though only a handful of these Athena-XRs
+made it into the Inner Sphere, it is quite likely that we will see more vehicles
+like these, should the technologies involved reach mainstream production.
+
+9
+
+
+    Minotaur-XP
+
+Field Testing Summation: Minotaur Experimental Prototype                      Only about ten Minotaur-XPs remain in operation at this
+Producer/Site: Niles Industriplex Alpha                                 time, and the Horses have apparently recalled them to their
+Supervising Technician: Master Tech Earid                               regional capital on Csesztreg. As much of the Horses' Inner Sphere
+Project Start Date: 3078                                                manufacturing seems centered on that world, we can readily
+Non-Production Equipment Analysis:                                      presume that additional ProtoMechs may soon enter production
+                                                                        as the Clan stabilizes its supply lines. If this happens, the battle
+      Improved Heavy Small Lasers                                       proven Minotaur-XPs may yet become a new mainstream variant
+                                                                        in the Clan's touman.
+Overview
+      With only a handful of Clans still known to field ProtoMechs,     Type: Minotaur-XP
+                                                                        Technology Base: Clan (Experimental)
+there have been few reports of experimental technologies being          Tonnage: 9
+employed on such units. The Hell's Horses--as one of the few Clans      Battle Value: 294
+we know of who have embraced the ProtoMech concept--have
+thus become a front-runner in exploring these miniature 'Mechs,         Equipment                      45               Mass
+but this only truly became evident during their recent move into        Internal Structure:             3              900 kg
+the Inner Sphere.                                                       Engine:                         5             1,000 kg
+                                                                                                        0
+      The Minotaur-XP, our operatives have learned, originated                Walking MP:               6                 0
+from one of the last Hell's Horses crash programs launched at                 Running MP:                             1,500 kg
+the Niles Industriplex site in the Clan Homeworlds. In this refit, a          Jumping MP:              45              500 kg
+basic weapon swap, the removal of jump jets, and the addition of        Heat Sinks:                 Internal          2,250 kg
+a main gun mount were performed on a Star's worth of Minotaur           Cockpit:                    Structure  Armor
+ProtoMechs the Clan had yet to deploy. Seeking to improve the           Armor Factor:                          Value
+overall lethality of these designs, these prototypes swapped                                            2         6
+out the standard Minotaur's shoulder-mounted extended-range                   Head                      9        18
+medium lasers for improved heavy small lasers. Although the                   Torso                    2/2      4/4
+resulting firepower was slightly weaker than that of the medium               R/L Arm                   5        10
+lasers, and suffered from a vastly reduced range, they saved a great          Legs                      1         3
+deal of tonnage in terms of heat sinks and overall weapon weight.             Main Gun
+
+      With the tonnage saved by this weapon trade and the               Weapons and Ammo            Location    Mass
+removal of the Minotaur's jump jets, the Horses were able to add a      Improved Heavy Small Laser       T      500 kg
+twelve-shot, five-tube SRM launcher in an attached main gun pod,        Improved Heavy Small Laser       T      500 kg
+and maximized the armor protecting the nine-ton machine. As a           SRM 5                           M      1,250 kg
+result, the Minotaur-XPs became tougher, and could deliver more         Ammo (SRM) 12                   M       600 kg
+effective damage than the base models--albeit with less mobility
+and a much reduced strike range.                                        Notes: Features the following Design Quirks: Prototype, Distracting
+
+      The Minotaur-XP's changes naturally mandate a very diffeent
+strategy and target selection from those of the standard Minotaurs.
+Rather than trying to snipe at armored targets such as BattleMechs
+and vehicles, using jump jets to leap in and out of cover while firing
+away at range, these prototypes are best deployed against vehicles
+and armored infantry, and often strike best when deployed in
+advance, as part of an ambush. Indeed, reports reached us that
+two Points of Minotaur-XPs were used as part of a defense against
+a recent Jade Falcon raid into the Horses' new Occupation Zone.
+In the ensuing battle, the Minotaur-XPs, using the ruins of an
+abandoned city for cover, ambushed a mixed Star consisting of two
+Elemental Points and three Jade Falcon heavy 'Mechs. The firefight
+cost the Horses an entire Point of XPs before they could dispatch
+reinforcements--but not before they destroyed all of the Falcon
+Elementals and crippled a Cougar OmniMech.
+
+10
+
+
+    Ammon-XR
+
+Field Testing Summation: Ammon Experimental Refit                               The weight of these advanced weapons gave away the fact
+Producer/Site: Clan Diamond Shark (Facility Unknown)                      that the Diamond Sharks had to trade in the original Ammon's
+Supervising Technician: Unknown                                           standard engine for an extra-light version. This change, which
+Project Start Date: 3076                                                  can lead to a virtual ground-up reconstruction effort for most
+Non-Production Equipment Analysis:                                        aerospace craft, may have made it possible to make the Ammon-XR
+                                                                          a more effective fighter craft, but only at significant cost increase.
+      Improved Heavy Large Lasers                                         Should this refit prove impressive enough to others, and the
+      Streak LRM 15s                                                      technologies used reach mainstream production, we may well
+      Laser Anti-Missile System                                           see the Ammon-XR enter service as a new defense fighter for Clan
+                                                                          DropShips and the like. Until then, it appears that the Sharks are
+Overview                                                                  content to retain their only samples as an elite squadron in their
+      The origins and development history of the Ammon-XR                 naval command Star.
+
+aerospace fighter is largely unknown to us, but to date only a            Type: Ammon-XR
+half dozen of these craft have been seen, all of them attached            Technology Base: Clan (Experimental)
+to the Diamond Sharks' naval fleet. Though it is possible these           Tonnage: 65
+fighters are a refit performed in the field, a careful analysis of their  Battle Value: 2,549
+capabilities--cross-referenced with known specs on the Clans'
+latest weapon designs--has convinced our people that the refit is         Equipment              260 XL            Mass
+rather extensive in nature.                                               Engine:                   6                7
+                                                                                                    9
+      Based on the second-line Ammon aerospace fighter that first               Safe Thrust:        6               10
+entered service in 3065, the Ammon-XR clearly takes great pains                 Maximum Thrust:                      3
+to hide its upgrades. It shares the same performance profile and          Structural Integrity:  20 [40]            14
+silhouette, topping out at the same four-point-five Gs of maximum         Heat Sinks:               5
+acceleration, with an identical armor layout. Its flight endurance        Fuel: 400
+and heat control systems likewise appear to be unchanged,                 Cockpit:                224
+indicating the same fuel reserves and number of heat sinks.               Armor Factor:          Armor
+                                                                                                 Value
+      In combat, the changes become instantly more apparent.                    Nose
+Though the weapon layout is visually similar, only the closest                  Wings              70
+inspections can discern that the Ammon-XR's missile launcher                    Aft              60/60
+are slightly larger and have more launch tubes than the standard
+Ammon, or that there is one fewer weapon muzzle in the fighter's                                   34
+nosecone. Of course, for the enemy unfortunate enough to get
+close enough to realize this, it may be too late. Mounted in the          Weapons and Ammo Location Tonnage Heat SRV                                  MRV  LRV  ERV
+Ammon-XR's nose are two improved heavy large lasers. Though                                                                                            16
+they lack the range advantage of the original Ammon's trio of             2 Improved Heavy       Nose           8        18                       16       --   --
+extended-range large lasers, the combined hitting power of                                                                                             15
+these two weapons actually exceeds their predecessors' potential          Large Lasers                                                                 15
+damage for less waste heat. The wing-mounted launchers are the
+second big surprise, upgrading from six-tube Streak SRMs to far-          Streak LRM 15          RW             7        5                        15   --  15   --
+reaching Streak LRM 15s. Combined, these missiles and lasers can
+ravage enemy fighters, and just two Points of Ammon-XRs could             Streak LRM 15          LW             7        5                        15       15   --
+easily pose a serious threat to many combat DropShips.
+                                                                          Ammo (Streak) 24       --             3
+      Even the tail-mounted laser of the original Ammon has been
+swapped out, replaced by a laser anti-missile system to defend            Laser Anti-Missile System Aft         1        5                        --       --   --
+against incoming fire. This change is slightly more dubious
+than the others only because it leaves the Ammon-XR without a             Notes: Features the following Design Quirks: Prototype, Atmospheric Flyer
+weapon to truly deter pursuing fighters, and forces the pilot to
+present his weaker tail section to incoming missile fire for any sort
+of protection.
+
+11
+
+
+               Scytha-XR
+
+Field Testing Summation: Scytha Experimental Refit                        the Ravens' redesign balances its protection and carries more tail
+
+Producer/Site: Clan Snow Raven (Possibly Crest Foundries, armor than can be found on the nose of almost any Clan fighter
+
+Quatre Belle)                                                             under eighty tons. What this means is that hostile fighters will be
+
+Supervising Technician: Unknown                                           hard-pressed to breach the Scytha-XR's skin with lighter weapons,
+
+Project Start Date: 3076                                                  even when using lateral or tailing attacks. This underestimation can
+
+Non-Production Equipment Analysis:                                        give the XR pilot all the time he needs to wheel around and blow
+
+Ferro-Lamellor Armor                                                      a dogged pursuer out of the sky.
+
+Rotary AC/5                                                               To date, only four Scythas operating in Snow Raven space
+
+Improved Heavy Large Lasers                                               have been confirmed as being of this experimental refit type.
+
+                                                                          Though its design suggests that the Ravens are trying to ensure
+
+Overview                                                                  their ability to maintain these craft locally, it remains to be seen
+
+As with the Diamond Sharks' Ammon-XR, the origins of Clan if the Scytha-XR itself is destined for production, or if it is merely
+
+Snow Raven's recently unveiled Scytha-XR prototypes remain a precursor to a completely ground-up design based on these
+
+murky at this time, but an educated guess suggests it was made prototypes.
+
+in a refit wing of the Crest Foundries factory on Quatre Belle.
+
+What we can tell is that this refit, like that of the Jade Falcons' Type: Scytha-XR
+
+experimental Cougar design, is somehow so extensive that it has Technology Base: Clan (Experimental)
+
+transformed a modular OmniFighter into a static-configuration Tonnage: 90
+
+craft. The Scytha OmniFighter, known to be rare outside of the Jade Battle Value: 3,213
+
+Falcons'aerospace ranks, was likely selected for this refit specifically
+
+because of its rarity. The theory goes that, given the difficulties Equipment                                            Mass
+
+in maintaining their extant Scythas, the Ravens instead chose to Engine:                                    360 XL       16.5
+
+redesign them, swapping any specialized parts for those of more           Safe Thrust:                      6
+
+local design in the bargain. If so, we might expect all Snow Raven        Maximum Thrust:                   9
+
+Scythas to one day become Scytha-XRs--presuming, of course, the Structural Integrity:                       9
+
+craft survives its current testing cycle.                                 Heat Sinks:                       26 [52]      16
+
+Derived loosely from the primary configuration of the Fuel: 400                                             5
+
+Syctha OmniFighter, the XR drops its progenitor's massive Cockpit:                                                       3
+
+Ultra autocannon/20 in favor of a prototype Clan-made rotary Armor Factor (Lamellor):                       287          20.5
+
+autocannon. Though this weapon loses some of its punch, it makes                                            Armor
+
+up for the loss with greater reach, and is backed up by a large pulse                                       Value
+
+laser for more accurate strafing fire. In each wing, the Scytha-XR        Nose                              76
+
+packs a single improved heavy large laser, while provides unlimited       Wings                             72/72
+
+medium-range firepower on par with that of a Gauss rifle. Twin aft-       Aft                               67
+
+mounted extended-range medium lasers remain on this fighter,
+
+exactly like those of the primary Scytha, and are used to discourage
+
+any pursuit. This weapons array is significantly lighter than that of
+
+the Scytha OmniFighter, but the Ravens devoted only some of the           Weapons and Ammo Location Tonnage Heat SRV                                MRV  LRV          ERV
+                                                                                                                                                     20
+spared tonnage to heat sinks and fuel.                                                     Nose                                                 20
+Satisfied that the resulting craft can run farther and more Rotary AC/5                                              10        2                     10  20           --
+                                                                                                                                                     16
+reliably employ its firepower than the original, the Ravens devoted Ammo (RAC) 60          --                        3                               16
+                                                                                                                                                      5
+the rest of the Scytha-XR's weight to armor, installing over twenty Large Pulse Laser      Nose                      6         10               10       10           --
+
+tons of their own prototype ferro-lamellor in place of the original Improved Heavy Large Laser RW 4 18 16                                                --           --
+
+fourteen tons of ferro-aluminum. This protection has proven Improved Heavy Large Laser LW 4 18 16                                                        --           --
+
+most ideal at negating the effects of many favored anti-aircraft 2 ER Medium Lasers Aft 2 5 5                                                            --           --
+
+weapons. For example, a Scytha-XR performing a ground attack run          Notes: Features the following Design Quirks: Prototype, Atmospheric Flyer, Modular Weapons
+is virtually impervious to LB-X autocannon fire, while most modern
+
+missiles find their effectiveness severely reduced by the fighter's
+
+skin. The configuration of the armor is also more uniform than
+
+that of the Scytha OmniFighter; where the original Falcon design
+
+boasted almost twice as much protection in the nose as in the aft,
+
+12
+
+
+    Sylph-XR
+
+Field Testing Summation: Sylph Experimental Refit                               Other Sylph-XR troopers have also cited the lack of heavier
+Producer/Site: CSR Battle Armor Facility Alpha, Ramora                    weapons as a problem when facing opponents who have access to
+Supervising Technician: Marco Arujo                                       armored vehicles and the like. Noting that their enhanced strength
+Project Start Date: 3077                                                  to execute anti-vehicular attack is lessened by the lack of decent
+Non-Production Equipment Analysis:                                        anti-vehicular weapons, these warriors may have a point. Given
+                                                                          the fact that we have not spotted any more new Sylph-XRs in the
+      Battle Armor Myomer Booster                                         field since the initial batch was deployed, the Raven leadership may
+                                                                          actually be considering these complaints.
+Overview
+      Among the various new technologies that have emerged                Type: Sylph-XR
+                                                                          Manufacturer: CSR Battle Armor Facility Alpha
+recently, the Clans' battle armor myomer boosters seem to have
+become an early favorite. Offering greater mobility and damage                  Primary Factory: Ramora
+potential in anti-'Mech attacks, these enhanced myomers can
+push battlesuit technology beyond its normal design limits, but           Tech Base: Clan (Experimental)
+produces an infrared signature that makes its users impossible to         Chassis Type: Humanoid
+conceal. Among many Clans, stealth is not a priority, so it comes         Weight Class: Light
+as little surprise to see these experimental boosters used in spite       Maximum Weight: 750 kg
+of their limits, but this feature makes the traditional tactic of battle  Battle Value: 42
+armor ambushes completely unfeasible.                                     Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/No
+                                                                          Notes: *Ground MP includes effects of Battle Armor Myomer
+      Clan Snow Raven's Sylph-XR suit is a prime example. Eschewing       Booster. This Booster also increases damage inflicted by Swarm/
+its trademark VTOL systems and bomb racks, it uses a battle armor         Leg Attacks by 2 points per trooper, and makes it impossible to
+myomer booster to achieve a ground speed of more than fifty               use Hidden Units rules; Features the following Design Quirks: Hard
+kilometers per hour, making it one of the fastest battlesuits in          to Pilot, Prototype
+existence today. Though this Sylph is no longer able to take to the
+skies, its ground speed enables it to keep up with or overtake most       Equipment                                Slots       Mass
+infantry. This is particularly important because the Sylph-XR is clearly  Chassis:                                             150 kg
+designed with infantry and insurgency combat in mind.                     Motive System:               5*
+                                                                                                        0                      60 kg
+      Armed with a pair of light machine guns and equipped with                 Ground MP:                                      0 kg
+a searchlight for night operations, several Points of refit Sylphs              Jump MP:      Basic Manipulator
+have been observed combing the woodlands and urban centers                Manipulators:       Basic Manipulator                 0 kg
+on Ramora, searching for survivors of the Dante's Inferno terrorists            Right Arm:                                      0 kg
+they know to be colluding with the Word of Blake. Often working                 Left Arm:          Standard                    125 kg
+in concert with other, stealthier suits and conventional troops, the      Armor:               5 + 1 (Trooper)
+Sylph-XR troopers have acted more like hunting dogs, flushing out               Armor Value:
+hidden insurgents by charging into their suspected strongholds
+with flashing searchlights and a burst of machine gun fire. As the        Weapons and Equipment          Location     Slots    Mass
+terrorists scatter, the Sylph troopers and their comrades can either      Light Machine Gun (100 shots)      RA    (Capacity)  80 kg
+gun them down or capture them at leisure, knowing that none can           Light Machine Gun (100 shots)      LA                80 kg
+escape the superior mobility and firepower of the Clan battlesuits.       Battle Armor Myomer Booster      Body         1      250 kg
+                                                                          Searchlight                      Body         1       5 kg
+      The development of the Sylph-XR seems primed for full-scale                                                       3
+production, but reports from Ramora have not been entirely rosy for                                                     1
+the Ravens'factory sites there, and there is talk of relocation. At the
+same time, there have been complaints about serious discomfort
+and even burn injuries sustained from the simple operation of the
+Sylph-XR suits, likely due to poor insulation against the thermal
+effects of the myomer boosters. A few Raven Elementals have even
+been lost (though their suits were recovered intact) because they
+opened their visors to breathe in cooler air while in the field. This
+inadvertently exposed themselves to eagle-eyed Omniss snipers,
+who prioritized the fearsome Sylphs over all other targets.
+
+13
+
+
+    Elemental II (X)
+
+Field Testing Summation: Elemental Prototype Refit
+Producer/Site: Transitional Facility A-4, Mobile
+Supervising Technician: Arnold
+Project Start Date: 3076
+Non-Production Equipment Analysis:
+
+      Battle Armor Myomer Booster
+
+Overview                                                                 Type: Elemental II (X)
+      Reportedly developed in a mobile facility en route to the          Manufacturer: Transitional Facility A-4
+
+Inner Sphere, the Elemental II (X) is a prototype battle armor                 Primary Factory: Mobile
+developed by Clan Hell's Horses to integrate the capabilities of
+the standard Elemental battlesuit (known to many in the Inner            Tech Base: Clan (Experimental)
+Sphere as "Toad" armor) with myomer-boosting technology. The             Chassis Type: Humanoid
+goal of this experimental design was to enhance the Elemental as         Weight Class: Heavy
+the Clans' "gold standard" in battle armor design, and produce a         Maximum Weight: 1,500 kg
+more effective general-purpose suit.                                     Battle Value: 46
+                                                                         Swarm/Leg Attack/Mechanized/AP: No/No/Yes/Yes
+      The result, evidently, failed to impress the Horses leadership.    Notes: *The Elemental II has a maximum Ground MP of 1 and may
+      In order to balance mobility, firepower, armor, and the            not jump while carrying the DWP-mounted Micro Pulse Laser;
+capabilities of the battle armor myomer booster system, the Clan         Features the following Design Quirks: Bad Reputation, Prototype
+engineers wound up increasing the Elemental II (X)'s total mass
+by fifty percent. At this weight and size, the suit could sustain its    Equipment                                            Slots  Mass
+standard protection level, and even retain its trademark battle          Chassis:                                                    400 kg
+claws, but its maximum jump radius was diminished, and the               Motive System:                           3*
+flexibility needed to execute anti-'Mech attacks was lost. The                                                    2*                  80 kg
+Elemental II (X) could still be field-deployed by friendly Omnis,              Ground MP:                                            250 kg
+but one of its deadliest functions was lost in the bargain. To make            Jump MP:                      Battle Claw
+up for the loss of jump distance, the myomer boosters enable the         Manipulators:                       Battle Claw             15 kg
+Elemental II (X) to achieve a ground speed three times faster than             Right Arm:                     Standard               15 kg
+that of the standard Elemental, but even this became ultimately                Left Arm:                  10 + 1 (Trooper)           250 kg
+limited by the need to install its main weapon--a micro pulse            Armor:
+laser--in a detachable weapon pack mount.                                      Armor Value:
+      Backing up the Elemental II (X)'s primary weapon--and
+often filling in for it if the laser is discarded in battle--is a light  Weapons and Equipment            Location     Slots         Mass
+machine gun, mounted under the right forearm. An anti-personnel          Light Machine Gun (50)               RA    (Capacity)       75 kg
+weapon mount was also added to the left forearm to provide a             Anti-Personnel Weapon Mount          LA                      5 kg
+little extra firepower at the trooper's discretion. Protected by         Detachable Weapon Pack             Body         1           125 kg
+enough standard battlesuit armor to offer the same protection as                                                         1
+the lighter Elemental, the II (X) design is still a deadly contender        Micro Pulse Laser (34 shots)                 1
+in the battlefield, easily capable of savaging almost any of the         Battle Armor Myomer Booster
+Inner Sphere's first-generation suits and many Clan models, but its                                       Body      3                250 kg
+limited mobility and flexibility, combined with its increased weight,
+have left the Clansmen who designed it less than enthused.
+      Only a couple handfuls of Elemental II (X) battlesuits have
+been seen to date, operating in the Horses' new capital city
+enclave on Csesztreg, and no more seem to be in the making (in
+part because its transitional production facilities are themselves
+undergoing a major relocation). There are reports, however, that
+the Clan's engineers are planning to revisit the battle armor's
+design, to see if they can yet save the initial concept and offer a
+capable successor to the venerable Elemental.
+
+14
+
+
+    Rogue Bear-HR
+
+Field Testing Summation: Rogue Bear Hybrid Refit                        rebels and terrorists, such as Motst�nd. Critics remain somewhat
+Producer/Site: BA Facility Gamma, Mannendorf                            unconvinced by these arguments, however, because they feel
+Supervising Technician: Sven Hitomi                                     that even in that role, the Rogue Bear-HR is lightly armed. The
+Project Start Date: 3078                                                armor's single machine gun and anti-personnel mount, after all, is
+Non-Production Equipment Analysis:                                      barely sufficient for "containing" large groups of hostile insurgents,
+                                                                        no matter how much of a surprise the stealth equipment and
+      Inner Sphere Partial Wing                                         enhanced mobility provides.
+      Inner Sphere Camo System
+                                                                              This continuing debate has apparently slowed down any
+Overview                                                                potential mainstream production of the Rogue Bear-HR, but at
+      As if in response to the efforts of their ancient enemies, Clan   this point, it is too early to tell if this is a permanent situation, or if
+                                                                        Hitomi and Koslow have decided to take their hybrid back to the
+Ghost Bear has also been developing experimental battle armor           drawing boards.
+of its own. Rather than turning to the classic models, the Bears'
+efforts have actually focused on using a comparatively new design,      Type: Rogue Bear-HR
+the heavy Rogue Bear, as the platform for their newest project,         Manufacturer: BA Facility Gamma
+which--much like the Ursus-HR--aims to integrate Inner Sphere
+and Clan technologies.                                                        Primary Factory: Mannendorf
+
+      The project is evidently the brainchild of Sven Hitomi, a native  Tech Base: Mixed Clan (Experimental)
+Rasalhagian who now serves the Ghost Bears as a chief technician,       Chassis Type: Humanoid
+and �verste Jack Koslow, a retired member of the Rasalhague             Weight Class: Heavy
+Kungsarm�. Based on Koslow's principles of enhanced infantry            Maximum Weight: 1,500 kg
+reconnaissance, Hitomi's approach aimed at granting the Rogue           Battle Value: 48
+Bear the mobility of lighter battlesuits, and the stealth capabilities  Swarm/Leg Attack/Mechanized/AP: No/No/Yes/Yes
+of Inner Sphere infiltration armor. The addition of a partial wing      Notes: *Jump MP incorporates effect of Partial Wing (IS); Includes
+system, inspired by the Draconis Combine's Kage battlesuits, easily     Camo System (Movement Modifiers +2/+1/+0), and Basic Stealth
+addresses the first factor by giving the Rogue Bear an extra thirty     Armor (Range Modifiers 0/+1/+2; Invisible to Probes); Features the
+meters of distance with every jump, though this advantage would         following Design Quirks: Non-Standard Parts, Prototype
+be lost in low-to-zero atmosphere environments. For the second
+factor, Hitomi managed to mesh the operational capabilities of          Equipment                                        Slots  Mass
+Clan and Inner Sphere technologies by using basic, Clan-made,           Chassis:                                                400 kg
+radar-absorbing thermal plates, mated with a Spheroid-designed          Motive System:                        1
+visual camouflage system. The result gives the Rogue Bear-HR the                                             3*                  0 kg
+ability to move as swiftly as the conventional Elemental battlesuit,          Ground MP:                                        250 kg
+and conceal itself almost as well as the mimetic battle armor the             Jump MP:                  Battle Claw
+Word of Blake favors.                                                   Manipulators:                   Battle Claw             15 kg
+                                                                              Right Arm:               Basic Stealth 3          15 kg
+      The fusion of these technologies is reportedly quite good,              Left Arm:              10 + 1 (Trooper)           300 kg
+but not exactly perfect. Minor glitches have cropped up in              Armor:
+various stages of the testing for all five of the Rogue Bear-HR               Armor Value:
+suits Hitomi and his team have produced, and some grumbling
+among potential HR troopers has been reported in resistance to          Weapons and Equipment        Location     Slots         Mass
+the "unClanlike" stealth concept. Another complaint some troopers       Anti-Personnel Weapon Mount      RA    (Capacity)        5 kg
+have voiced regards the loss of almost a quarter of the Rogue Bear's    Machine Gun (50 shots)           LA                     100 kg
+armor to the stealth equipment and wing apparatus, as well as the       Partial Wing (IS)              Body         1           200 kg
+loss of the heavy suit's four-shot SRM launcher and its vibro-claws.    Camo System (IS)               Body         1           200 kg
+                                                                                                                    1
+      Hitomi and Koslow have calmly responded to these                                                              2
+detractors by explaining the central function of the Rogue Bear-
+HR is not to confront heavily armored opponents, but instead to act
+as an infiltration and recon unit. Recognizing the benefits of native
+Rasalhagian cooperation with the Clan-ruled Dominion, the Rogue
+Bear-HR is built to help locate and contain (or eliminate) pockets of
+
+15
+
+
+                                                                                                OO          (11)                  (9)      (11)    OO
+                                                                                                OO                                                 OO
+                                                                                               OO           OO                O           OO        OO
+                                                                                              OO            OO               OO           OO
+                                                                                             OO             OO             OOO            OO         OO
+                                                                                             OO                            OOO                        OO
+                                                                                                                          OOOOO                       OO
+
+Cougar XR                                 35                                                                              OOO
+
+           5                              Mixed Tech (Clan)
+           8
+           7                              (Experimental)                                                    OO                         OO
+                                                                                                            OOO                        OOO
+                 Era:                     Jihad
+
+                                                                                                                 O O OOOOO O O
+
+1 LRM 15         RT 5 1/Msl               7 14 21                                                           OO                          OO
+                                          7 14 21
+w/Artemis V FCS                  [M,C,S]  5 9 14
+
+1 LRM 15         LT 5 1/Msl                                                                  (12) O O (13) O O (12)
+w/Artemis V FCS                  [M,C,S]
+
+1 ER Medium Pulse Laser RA 6 7 [P]
+
+                                                                                                            OO                            OO
+
+                                                                                                             OO                            OO
+                                                                                             (14) O O                        (6) O O (14)
+
+                                                                                                  OO                      OOO                    OO
+
+                                                                                                                       O               O
+
+                                                                                                            OOO O                      O OOO
+
+                                 1,768
+
+                                                                                             (5)                          OOO                        (5)
+
+     Shoulder                             Life Support       Shoulder                                    O  (8)          O    OO                (8)
+     Upper Arm Actuator                   Sensors            Upper Arm Actuator                          O              OO    O
+     Lower Arm Actuator                   Small Cockpit      Lower Arm Actuator                         O     OO       OOO                O
+     Hand Actuator                        Sensors            Double Heat Sink                           O     O        OO       O         O
+     Double Heat Sink                     Reflective         Double Heat Sink                          O                 O      O          O
+     Double Heat Sink                     Roll Again         ER Medium Pulse Laser                               O     OO     O            O
+                                                                                             (6) O               O     OOO   O              O
+     Double Heat Sink                     XL Fusion Engine   ER Medium Pulse Laser
+     Double Heat Sink                     XL Fusion Engine   Endo Steel                           (8)              O   (11)   O             O (6)
+     Endo Steel                           XL Fusion Engine   Endo Steel                                             O
+     Endo Steel                           Gyro               Endo Steel                                                       O              (8)
+     Endo Steel                           Gyro               Roll Again                                            O           O
+     Roll Again                           Gyro               Roll Again                                                         O
+                                                                                                                  O
+                         (CASE)           Gyro                                       (CASE)                      O               O
+     XL Fusion Engine                     XL Fusion Engine   XL Fusion Engine                                   O                 O
+     XL Fusion Engine                     XL Fusion Engine   XL Fusion Engine                                  O                   O
+     LRM 15                               XL Fusion Engine   LRM 15                                           O
+     LRM 15                               Jump Jet           LRM 15                                          O                      O
+     Artemis V FCS                        Endo Steel         Artemis V FCS                                  O                        O
+     Artemis V FCS                                           Artemis V FCS                                  O
+
+     Ammo (LRM 15 Artemis) 8                                 Ammo (LRM 15 Artemis) 8                                                      10 (23)
+     Partial Wing                                            Partial Wing                                                                 Double
+     Partial Wing                                            Partial Wing
+     Partial Wing                                            Partial Wing                                                                 O
+     Reflective                                              Reflective                                                                   O
+     Reflective                                              Reflective                                                                   O
+                                                                                                                                          O
+     Hip                                                     Hip                                                                          O
+     Upper Leg Actuator                                      Upper Leg Actuator                                                           O
+     Lower Leg Actuator                                      Lower Leg Actuator                                                           O
+     Foot Actuator                                           Foot Actuator                                                                O
+     Jump Jet                                                Jump Jet                                                                     O
+     Jump Jet                                                Jump Jet                                                                     O
+
+2011
+
+
+                                                                                                                                       (9)
+
+                                                                                                                    (18)                           (18)
+
+Ursus PR                                       50                                                       OO          OO                  O         OO        OO
+                                                                                                                    OO                 OO         OO
+           4                                   Mixed Tech (Clan)                                        OO          OO               OOO          OO        OO
+           6                                                                                           OO           OO               OOO          OO         OO
+           0                                   (Experimental)                                          O            OO              OOOOO         OO         O
+                                                                                                                    OOOO            OOOOO      OOOO
+                                    Era:       Jihad                                                        O       OOOO            OOOOO      OOOO                O
+                                                                                                      O                             OOOOO                     O
+                                                                                                      OO                            OOOOO                     OO
+                                                                                                     OO                                                        OO
+                                                                                                                                       (25)
+                                                                                                     OO                                                        OO
+                                                                                                                                          (7)
+                                                                                                                            OO        OOO      OO
+
+                                                                                                                           OO                  OO
+                                                                                                                         OO
+1 ER Flamer       HD 4 2                       3 57                                                                     OO                         OO
+                                    [DE,H,AI]                                                                          OO                           OO
+1 Improved C3CPU                               3 69                                                                   OO                             OO
+                  CT                [E]        3 69                                                      (15)        O                                          (15)
+1 Improved Heavy Medium Laser RT 7             3 7 10                                                (23)          OO                                  OO          (23)
+                                    10         3 69                                                               OO                                         O
+                                    [DE,X]                                                                       OO
+                                                                                                                OO                                      OO
+1 Improved Heavy Medium Laser LT 7  10                                                                                                                   OO
+                                    [DE,X]                                                                     OO                                          OO
+
+2 ProtoMech AC/8  RA 2 8
+                              [DB,S]
+
+3 AP Gauss Rifle  LA 1 3
+                              [DB,X]
+
+                                                                                                                                                         OO
+
+                                                                                                                                                         OO
+
+                                                                                                                                 O             O
+
+                                                                                                                    OOO O O O OOO
+
+                                    1,194
+
+                                                                                                     (5)                            OOO                         (5)
+
+                  (CASE II)                    Life Support       Shoulder                                       O  (12)           O     OO              (12)
+Shoulder                                       Sensors            Upper Arm Actuator                             O                OO     OO
+Upper Arm Actuator                             Cockpit            Lower Arm Actuator                            O     OO         OOO               O
+Lower Arm Actuator                             ER Flamer          ProtoMech AC/8                                O     OO         OOO        OO     O
+Hand Actuator                                  Sensors            ProtoMech AC/8                                O                OOO     OO        O
+AP Gauss Rifle                                 Life Support       ProtoMech AC/8                               O         OO        O    O           O
+AP Gauss Rifle                                                                                                 O         OO      OOO    O           O
+                                               Fusion Engine      ProtoMech AC/8                                                 OOO                O
+AP Gauss Rifle                                 Fusion Engine      ProtoMech AC/8                     (8) O                  O          O
+Ammo (AP Gauss) 40                             Fusion Engine      ProtoMech AC/8                                            O    (16)       O        O
+Ammo (AP Gauss) 40                             Gyro               ProtoMech AC/8                          (12)
+CASE II                                        Gyro               ProtoMech AC/8                                              O           O          O (8)
+Ferro-Fibrous                                  Gyro               Ferro-Fibrous                                          O                O
+Ferro-Fibrous                                                                                                             O                O          (12)
+                                               Gyro                                       (CASE II)                      O                 O
+                    (CASE)                     Fusion Engine      Improved Heavy Medium Laser                            O
+                                               Fusion Engine      Improved Heavy Medium Laser                           O                   O
+Improved Heavy Medium Laser                    Fusion Engine      Ammo (Proto AC/8) 10                                  O                    O
+Improved Heavy Medium Laser                    Improved C3 CPU    Ammo (Proto AC/8) 10                                 O                     O
+Ferro-Fibrous                                  Improved C3 CPU    CASE II                                             O                       O
+Ferro-Fibrous                                                     Ferro-Fibrous                                       O
+Roll Again                                                                                                           O                         O
+Roll Again                                                        Ferro-Fibrous                                      O                         O
+                                                                  Roll Again                                        O                           O
+Roll Again                                                        Roll Again                                        O                           O
+Roll Again                                                        Roll Again
+Roll Again                                                        Roll Again                                                                       10 (20)
+Roll Again                                                        Roll Again                                                                       Double
+Roll Again
+Roll Again                                                        Hip                                                                              O
+                                                                  Upper Leg Actuator                                                               O
+     Hip                                                          Lower Leg Actuator                                                               O
+     Upper Leg Actuator                                           Foot Actuator                                                                    O
+     Lower Leg Actuator                                           Double Heat Sink                                                                 O
+     Foot Actuator                                                Double Heat Sink                                                                 O
+     Double Heat Sink                                                                                                                              O
+     Double Heat Sink                                                                                                                              O
+                                                                                                                                                   O
+2011                                                                                                                                               O
+
+
+                                                                                                                                (9)
+
+                                                                                                          (15)                           (15)
+
+Mad Cat III X                                                                                 OO          OO               O             OO       OO
+                                                                                              OO          OO              OO             OO       OO
+           6                                                                                 OO           OO            OOO              OO        OO
+           9                                                                                OO            OO            OOO              OO
+           0                                                                               OO                          OOOOO                        OO
+                                           55                                              OO                                                        OO
+                                                                                                                       OO OO                         OO
+
+                                              Clan                                                                           O
+
+                                           (Experimental)                                                 OOO          OO OO         OOO
+
+                              Era:         Jihad                                                          OOOO                       OOOO
+
+                                                                                                              O O OOOOO O O
+
+                                                                                                              OO                     OO
+
+2 ER Micro Laser      RT 1 2 [DE]          1 24                                                             OO                           OO
+1 LRM 20              RT 6 1/Msl           7 14 21                                         (12)                                                             (12)
+                                           1 24
+     w/Artemis V FCS              [M,C,S]  7 14 21                                                        OO           (19)              OO
+2 ER Micro Laser      LT 1 2 [DE]          5 10 15
+1 LRM 20              LT 6 1/Msl           2 46                                                           OO                             OO
+                                           5 10 15
+     w/Artemis V FCS              [M,C,S]  2 46                                                           OO                             OO
+1 ER Medium Laser     RA 5 7 [DE]
+1 ER Small Laser      RA 2 5 [DE]                                                                         OO                                 OO
+1 ER Medium Laser     LA 5 7 [DE]                                                          (18)                              (8) (18)
+1 ER Small Laser      LA 2 5 [DE]
+                                                                                                        OO                                    OO
+
+                                                                                                OO                     OOO                     OO
+
+                                                                                                          OO O                       O OO
+
+                                                                                                              OO       OO            OO
+                                                                                                          OO                               OO
+                                  2,232
+
+                                                                                           (7)                         OOO                           (7)
+
+Shoulder                                   Life Support      Shoulder                                  O  (13)           O     OO              (13)
+Upper Arm Actuator                         Sensors           Upper Arm Actuator                        O                OO        OO
+Lower Arm Actuator                         Cockpit           Lower Arm Actuator                       O     OO         OOO               O
+ER Medium Laser                            Roll Again        ER Medium Laser                          O        OO      OOO     OO        O
+ER Small Laser                             Sensors           ER Small Laser                           O                OOO     OO        O
+Endo-Composite                             Life Support      Endo-Composite                           O     OO         OOO     O         O
+                                                                                                     O      OO         OOO    O           O
+Endo-Composite                             XL Fusion Engine  Endo-Composite                          O                 OOO   O            O
+Ferro-Lamellor                             XL Fusion Engine  Ferro-Lamellor                                      O           O
+Ferro-Lamellor                             XL Fusion Engine  Ferro-Lamellor                (9) O                  O    (18)               O
+Ferro-Lamellor                             Gyro              Ferro-Lamellor                                         O             O        O
+Ferro-Lamellor                             Gyro              Ferro-Lamellor                     (13)                O
+Roll Again                                 Gyro              Roll Again                                        O                O          O (9)
+                                                                                                                O               O
+                      (CASE)               Gyro                                (CASE)                           O                O          (13)
+                                           XL Fusion Engine                                                    O                 O
+XL Fusion Engine                           XL Fusion Engine  XL Fusion Engine                                 O
+XL Fusion Engine                           XL Fusion Engine  XL Fusion Engine                                 O                   O
+LRM 20                                     Roll Again        LRM 20                                          O                    O
+                                           Roll Again                                                        O                     O
+LRM 20                                                       LRM 20                                         O                      O
+LRM 20                                                       LRM 20                                         O
+                                                                                                           O                        O
+LRM 20                                                       LRM 20                                        O                         O
+                                                                                                          O                          O
+                                                                                                          O                           O
+
+                                                                                                                                      O
+
+Artemis V FCS         Artemis) 6                             Artemis V FCS     Artemis) 6                                                10 (20)
+Artemis V FCS         Artemis) 6                             Artemis V FCS     Artemis) 6                                                Double
+ER Micro Laser                                               ER Micro Laser
+ER Micro Laser                                               ER Micro Laser                                                              O
+Ammo (LRM 20                                                 Ammo (LRM 20                                                                O
+Ammo (LRM 20                                                 Ammo (LRM 20                                                                O
+                                                                                                                                         O
+     Hip                                                     Hip                                                                         O
+     Upper Leg Actuator                                      Upper Leg Actuator                                                          O
+     Lower Leg Actuator                                      Lower Leg Actuator                                                          O
+     Foot Actuator                                                                                                                       O
+     Ferro-Lamellor                                          Foot Actuator                                                               O
+     Ferro-Lamellor                                          Ferro-Lamellor                                                              O
+
+2011                                                         Ferro-Lamellor
+
+
+                                                                                                                                  (9)
+
+                                                                                                              (23)                            (23)
+
+                                                                                                  OO          OOOOO           O        OOOOO        OO
+                                                                                                  OO                         OO                     OO
+                                                                                                  OO                        OOO                     OO
+                                                                                                 OO                         OOO                      OO
+                                                                                                 OO                                                  OO
+                                                                                                OO                  OO OOOOO OO
+                                                                                                OO                                                    OO
+Ha Otoko HR                               65                                                   OO             OOOOO         OOOOO       OOOOO         OO
+                                                                                               OO                    OO         O       OO             OO
+           4                              Mixed Tech (Clan)                                    OO                     OO               OO              OO
+           6                                                                                                           OO   OO OO      OO              OO
+           0                              (Experimental)                                                                        O      OOO
+                                                                                                                 OOO                   OO
+                                 Era:     Jihad                                                                  OO         OO OO      OOO
+                                                                                                                                O
+                                                                                                                    OOO
+                                                                                                                            OOOOO
+
+                                                                                                                            OOOOO
+
+1 LRM 20      RT 6 1/Msl                  7      14 21                                                             OO O                O OO
+1 LRM 20                         [M,C,S]         14 21
+1 Mortar 8                                       14 21                                                           OO O                   O OO
+1 Mortar 8    LT 6 1/Msl                  7      14 21                                             (20)         OO                       OO               (20)
+                                 [M,C,S]                                                       (29)                                                          (29)
+                                                                                                                  O         (31)             O
+              RA 10 0 [S] 6 7                                                                                 OO               (10)        OO
+              LA 10 0 [S] 6 7
+                                                                                                                O                              O
+                                                                                                             OO                             OO
+                                                                                                                                              OO O
+                                                                                                               O
+                                                                                                           OO                                  OO O
+                                                                                                          O OO
+                                                                                                                                                 OOO
+                                                                                                         O OO
+
+                                                                                                         OOO                OOO                     O OO
+                                                                                                                   OO O                O OO
+                                                                                                                              O
+                                                                                                                       OO   OO         OO
+                                                                                                                   OO                        OO
+                                                                                                                              O
+
+                                 1,553
+
+                                                                                               (7)                          OOO                           (7)
+
+                       (CASE)             Life Support                              (CASE)                 O    (15)          O     OOO             (15)
+     Shoulder                             Sensors              Shoulder                                    O                 OO     OO
+     Upper Arm Actuator                   Small Cockpit        Upper Arm Actuator                          O      OOO                         O
+     Lower Arm Actuator                   Sensors              Lower Arm Actuator                         O       OO        OOO        OO     O
+     Hand Actuator                        Roll Again           Hand Actuator                              O                 OOO     OO        O
+     Mortar 8                             Roll Again           Mortar 8                                   O         OO      OOO     O         O
+     Mortar 8                                                  Mortar 8                                  O        OO        OOO     O          O
+                                          Light Fusion Engine                                            O                  OOO                O
+     Mortar 8                             Light Fusion Engine  Mortar 8                                  O             O    OOO    O           O
+     Ammo (Mortar AP 8) 4                 Light Fusion Engine  Ammo (Mortar AP 8) 4                                    O    OOO   O
+     Ammo (Mortar AP 8) 4                 Gyro                 Ammo (Mortar AP 8) 4            (10) O                                          O
+     Roll Again                           Gyro                 Roll Again                                               O   (21)    O           O
+     Roll Again                           Gyro                 Roll Again                           (15)                 O             O
+     Roll Again                                                Roll Again                                              O                        O (10)
+                                          Gyro                                                                      O              OO
+                         (CASE)           Light Fusion Engine                          (CASE)                       OO              OO           (15)
+     Light Fusion Engine                  Light Fusion Engine  Light Fusion Engine                                 OO                OO
+     Light Fusion Engine                  Light Fusion Engine  Light Fusion Engine                                OO
+     Double Heat Sink (IS)                Roll Again           Double Heat Sink (IS)                             OO                   OO
+     Double Heat Sink (IS)                Roll Again           Double Heat Sink (IS)                            OO                      OO
+     Double Heat Sink (IS)                                     Double Heat Sink (IS)                           OO                        OO
+     LRM 20                                                    LRM 20                                         OO
+                                                                                                               O                          OO
+     LRM 20                                                    LRM 20                                                                      O
+     LRM 20                                                    LRM 20
+     LRM 20                                                    LRM 20                                                                  12 (24)
+     Ammo (LRM 20) 6                                           Ammo (LRM 20) 6                                                         Double
+     Ammo (LRM 20) 6                                           Ammo (LRM 20) 6
+     Roll Again                                                Roll Again                                                              OO
+                                                                                                                                       OO
+     Hip                                                       Hip                                                                     O
+     Upper Leg Actuator                                        Upper Leg Actuator                                                      O
+     Lower Leg Actuator                                        Lower Leg Actuator                                                      O
+     Foot Actuator                                             Foot Actuator                                                           O
+     Roll Again                                                Roll Again                                                              O
+     Roll Again                                                Roll Again                                                              O
+                                                                                                                                       O
+2011                                                                                                                                   O
+
+
+                                                                                                                                     (9)
+
+                                                                                                                 (32)                            (32)
+
+Kraken XR                                  100                                                     OOO           OOOOO             O        OOOOO       OO O
+                                                                                                   OOO           OOOOO            OO        OOOOO       OO O
+           3                              Clan                                                     OOO                          OOO         OO          OO O
+           5                                                                                      OOO                   OO      OOO         OOOOO        OO O
+           0                           (Experimental)                                             O OO           OOOOO         OOOOO        OO           OO O
+                                                                                                    O                          OOOOO       OO
+                  Era:                     Jihad                                                 OO O                   OO     OOOOO       OO               O
+                                                                                                 OO O                    OO    OOOOO       OO            OOO
+                                                                                                 OOO                     OO    OOOOO       OOOO           OOO
+                                                                                                OOO                       OO   OOOOO       OOO            OOO
+                                                                                                OOO                 OOOO       OOOOO                       OO O
+                                                                                                OOO                 OOO        OOOOO
+                                                                                                                               OOOOO                       OO O
+                                                                                                                                   O                       OO O
+
+1 Streak LRM 10   RT 4 1/Msl               7 14 21                                                  (34)               OOO        (46)     OOO                  (34)
+1 ER Large Laser              [M,C,S]      8 15 25                                              (42)                  OOO                   OOO                    (42)
+1 Streak LRM 10                            7 14 21                                                                   OOO             (13)    OOO
+2 Rotary AC/2     LT 12 10 [DE]            8 17 25                                                                  OOO
+2 Rotary AC/2     LT 4 1/Msl               8 17 25                                                                 OOO           OOO          OOO
+                                                                                                                  OOO                          OOO
+                              [M,C,S]                                                                            OOO                            OOO
+                  RA 1 2/Sht                                                                                    OOO
+                                                                                                               OOO                               OOO
+                             [DB,R,C]                                                                         OOO                                 O OO
+                  LA 1 2/Sht                                                                                 OOO                                   O OO
+                                                                                                            OOO
+                             [DB,R,C]                                                                      OOO                                      O OO
+                                                                                                          OOO                                        O OO
+                                                                                                                                                      O OO
+
+                                                                                                                                                       O OO
+                                                                                                                                                        O OO
+
+                                                                                                                 OOO O           O         O OOO
+                                                                                                                               OO
+                                    3,055                                                                        OO O                      O OO
+                                                                                                                 OOO             O             OOO
+                                                                                                                               OO
+
+                                                                                                                                 O
+
+                                                                                                      (10)                     OOO                              (10)
+
+                       (CASE II)           Life Support                           (CASE II)     (17)          O    (21)          O     OOO       O      (21)
+     Shoulder                              Sensors           Shoulder                                       O                   OO     OOO        O       (17)
+     Upper Arm Actuator                    Cockpit           Upper Arm Actuator                                      OOO       OOO     OOO
+     Rotary AC/2                           Endo-Composite    Rotary AC/2                                      O      OOO       OOO     OOO       O
+     Rotary AC/2                           Sensors           Rotary AC/2                                    O        OOO       OOO     O           O
+     Rotary AC/2                           Life Support      Rotary AC/2                                             OOO       OOO     O
+     Rotary AC/2                                             Rotary AC/2                                     O                 OOO    O          O
+                                           XL Fusion Engine                                                O              O    OOO    O            O
+     Rotary AC/2                           XL Fusion Engine  Rotary AC/2                                                  O    OOO   O
+     Rotary AC/2                           XL Fusion Engine  Rotary AC/2                                     O             O   OOO   OO           O
+     Rotary AC/2                           Gyro              Rotary AC/2                                   O               O   OOO     OO           O
+     Rotary AC/2                           Gyro              Rotary AC/2                                                       OOO    OO
+     Ammo (RAC/2) 45                       Gyro              Ammo (RAC/2) 45                                 O              O    O     OO         O
+     CASE II                                                 CASE II                                       O              OO            OO          O
+                                           Gyro                                                                        OO      (31)     OO
+                         (CASE II)         XL Fusion Engine                          (CASE II)              O          OO                         O
+     XL Fusion Engine                      XL Fusion Engine  XL Fusion Engine                             O           OO                 OO         O
+     XL Fusion Engine                      XL Fusion Engine  XL Fusion Engine                                         OO                  OO
+     Laser Heat Sink                       Endo-Composite    Laser Heat Sink                                O        OO                    OO      O
+     Laser Heat Sink                       Reflective        Laser Heat Sink                              O         OO                               O
+     Laser Heat Sink                                         Laser Heat Sink                                       OO                      OO
+     Laser Heat Sink                                         Laser Heat Sink                                O      OO                       OO     O
+                                                                                                          O       OO                         OO      O
+     Streak LRM 10                                           Streak LRM 10                                       OO                           O
+     Streak LRM 10                                           Streak LRM 10                                 O     OO                                O
+     ER Large Laser                                          Ammo (Streak LRM 10) 12                              O
+     Ammo (Streak LRM 10) 12                                 CASE II                                  (21)                                       (21)
+     CASE II                                                 Endo-Composite
+     Endo-Composite                                          Roll Again                                                                    16 (32)
+                                                                                                                                           Laser
+     Hip                                                     Hip
+     Upper Leg Actuator                                      Upper Leg Actuator                                                            OO
+     Lower Leg Actuator                                      Lower Leg Actuator                                                            OO
+     Foot Actuator                                           Foot Actuator                                                                 OO
+     Reflective                                              Reflective                                                                    OO
+     Reflective                                              Reflective                                                                    OO
+                                                                                                                                           OO
+2011                                                                                                                                       O
+                                                                                                                                           O
+                                                                                                                                           O
+                                                                                                                                           O
+
+
+                                                                       (29)
+
+                                                         O OO O O O                      O
+                                                                 O     O O OO
+                                                            O OO OO OO O O
+Enyo XR                                                     O OOO
+                                                                                      O
+           7                                                O          OOO O
+           11 [14]                     55                        O     OO          O
+                                                                       OO
+              Tracked Era:             Clan                      O  O OO O            O
+           XXL Fusion Engine       (Experimental)        O                                  O
+                                                         O          O           O           O
+                                       Jihad                     O                 O
+                                                         O                                 O
+                                                   (25)       O                       O
+                                                         OO (20) OO
+                                                         O                               O
+                                                            O                         O
+
+1 Armored Motive System  BD [E]    7 15 23               O                               O
+1 ER Large Pulse Laser   T 10 [P]
+
+                                                         O               OO O              O   (25)
+                                                              O        O O OO         O
+                                                              O                       O
+                                                                         O OO
+                                                           O             OO OO          O
+                                                              O          OO O         O
+                                                                         OO O
+                                                         O                                 O
+                                                            O                           O
+
+                                                            OOOOOOOOO
+                                                              OOOOOOOO
+
+                                                            OOOOOOOO
+
+                                                                       (25)
+
+                         1,144
+
+2011
+
+2011
+
+
+                                                             O (46) O
+                                                                   OO OO O OO OO
+                                                                   O OO OO OO O
+                                                                   OO OO O OO OO
+                                                                   O OO OO OO O O
+                                                                                         O OO
+                                                             O               OO O
+                                                                             OO
+Athena XR                                                    O (30)  OO OO   OO O
+                                                                O                 O
+           3                                                 O       OO OO OO O                O
+           5                              75                    O O OO OO O       O
+                                                             O OO OO OO O O
+              Tracked Era:                Clan                     O O OO OO O O
+           Fuel Cell Engine           (Experimental)
+                                                               OOOO               OOOO
+                                          Jihad              OOOOO                OOOOO
+
+                                                       (40)    OOO   (35)           OOO
+                                                             OOO                      OOO
+1 Targeting Computer  BD [E]          5 10 15                OO                       OO
+4 Large Chem Laser    RT 8            1 23                   OOO                      OOO
+                                      3 69                   OO                          OO
+4 Machine Gun                [DE,S]
+                                                             OO      OO O OO O      OO            (40)
+2 Medium Chem Laser   FT 2                                   OO      O OO O OO      OO
+                             [DB,AI]                         OOO     O OO O O O   OOO
+                                                             OOO     O O OO O O   OOO
+                      FT 5                                                          O
+                             [DE,S]                            O       OO O O OO
+                                                                       O OO O O
+
+                                                                OO OO O OO O OO
+                                                                O OO OO O OO O O
+                                                                O O OO O OO OO O
+
+                                                                  OO O OO O OO O
+
+Ammo: (Medium Chemical Laser) 60, (Machine Gun) 200                  (39)
+         (Large Chemical Laser) 60
+
+                                                1,427
+
+                 2011
+
+2011
+
+
+    Minotaur -XP                                                                     O
+                                                                                   OO
+     9 (Experimental)
+Era: Jihad             Torso A: Improved Heavy Small Laser 6           12 3             OOO
+                                                                       12 3
+    3 / 5                                                   [DE,X]     36 9     O       OO          O
+                                                                             OO         O        OO
+                                                                                   O         O
+                         Torso B:  Improved Heavy Small Laser 6                 O  OO O O OO        O
+                       Main Gun:                                                   OO O O OO
+                                                               [DE,X]              OO        OO
+
+                                   SRM 5  2/Msl
+
+                                          [M,C]
+
+                       Ammo: (SRM 5) 12
+
+                                                                       276   OO                 OO
+
+                                                                             OO                 OO
+                                                                               O                  O
+
+    Minotaur -XP                                                                     O
+                                                                                   OO
+     9 (Experimental)
+Era: Jihad             Torso A: Improved Heavy Small Laser 6           12 3             OOO
+                                                                       12 3
+    3 / 5                                                   [DE,X]     36 9     O  O    OOO  O      O
+                                                                             OO                  OO
+                         Torso B:  Improved Heavy Small Laser 6                    OO        OO
+                       Main Gun:                                                O  OO O O OO        O
+                                                               [DE,X]
+                                                                                   OO O O OO
+                                   SRM 5
+                                          2/Msl
+
+                                          [M,C]
+
+                       Ammo: (SRM 5) 12
+
+                                                                       276   OO                 OO
+
+                                                                             OO                 OO
+                                                                               O                  O
+
+    Minotaur -XP                                                                     O
+                                                                                   OO
+     9 (Experimental)
+Era: Jihad             Torso A: Improved Heavy Small Laser 6           12 3             OOO
+                                                                       12 3
+    3 / 5                                                   [DE,X]     36 9     O  O    OOO  O      O
+                                                                             OO                  OO
+                       Torso B: Improved Heavy Small Laser 6                       OO O O OO
+                                                                                O  OO        OO     O
+                                                            [DE,X]
+                                                                                   OO O O OO
+                       Main Gun: SRM 5
+                                          2/Msl
+
+                                          [M,C]
+
+                       Ammo: (SRM 5) 12
+
+                                                                       276   OO                 OO
+
+                                                                             OO                 OO
+                                                                               O                  O
+
+    Minotaur -XP                                                                     O
+                                                                                   OO
+     9 (Experimental)
+Era: Jihad             Torso A: Improved Heavy Small Laser 6           12 3             OOO
+                                                                       12 3
+    3 / 5                                                   [DE,X]     36 9     O       OO          O
+                                                                             OO         O        OO
+                                                                                   O         O
+                         Torso B:  Improved Heavy Small Laser 6                 O  OO O O OO        O
+                       Main Gun:                                                   OO O O OO
+                                                               [DE,X]              OO        OO
+
+                                   SRM 5  2/Msl
+
+                                          [M,C]
+
+                       Ammo: (SRM 5) 12
+
+                                                                       276   OO                 OO
+
+                                                                             OO                 OO
+                                                                               O                  O
+
+    Minotaur -XP                                                                     O
+                                                                                   OO
+     9 (Experimental)
+Era: Jihad             Torso A: Improved Heavy Small Laser 6           12 3             OOO
+                                                                       12 3
+    3 / 5                                                   [DE,X]     36 9     O  O    OOO  O      O
+                                                                             OO                  OO
+                         Torso B:  Improved Heavy Small Laser 6                    OO        OO
+                       Main Gun:                                                O  OO O O OO        O
+                                                               [DE,X]
+                                                                                   OO O O OO
+                                   SRM 5
+                                          2/Msl
+
+                                          [M,C]
+
+                       Ammo: (SRM 5) 12
+
+                                                               276           OO                 OO
+2011
+                                                                             OO                 OO
+                                                                               O                  O
+
+
+Ammon-XR                                   65             7 (70)
+                                                              OOOOOOOOOOOOOOOOOOOOOOOOO
+                  6                        Clan               OOOOOOOOOOOOOOOOOOOOOOOOO
+                  9                                           O O O O O OOOOOOOOOOOOOOO
+                                          (Experimental)
+
+                                    Era:   Jihad
+
+2 Improved Heavy Large Laser
+
+     [DE,X]          N 18 16 16
+1 Streak LRM 15
+
+[M,C,S]              LW 5 15 15 15
+
+1 Streak LRM 15      RW 5 15 15 15
+     [M,C,S]
+
+1 Laser AMS [PD]     A           5
+
+                                                                                         6
+
+Ammo (CASE): (Streak LRM 15) 24                                   6 (60)                 O OO O                   6 (60)
+Fuel: 400 Points                                                                     OO  O OO O  OO
+                                                                                         O OO O  OO
+                                    2,549                                          OO    O OO O
+                                                                                   OO    O OO O    OO
+                                                                                 OOO     O OO O    OOO
+                                                                           OOOO          O OO O    OOO
+                                                                         OOOO            O OO O    OOOOO
+                                                            OOOOOOO                      OO
+                                                             OOOOOOO                                 OOOOOOO
+                                                           OOOOOOO                                  OOOOOOO
+                                                            OOOOOOO
+                                                          OOOOOOO                                     OOOOOOO
+                                                           OOOOOOO                                    OOOOOOO
+                                                             O
+                                                                                                       OOOOOOO
+                                                                                                        OOOOOO
+                                                                                                      OO
+
+                                                                                         4 (34)
+
+                                                                                                 20 (40)
+                                                                                                 Double
+
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+                                                                                                 OO
+
+         2011
+
+
+Scytha-XR                              90             8 (76)
+                                                          OOOOOOOOOOOOOOOOOOOOOOOOO
+                  6                    Clan               OOOOOOOOOOOOOOOOOOOOOOOOO
+                  9                                       OOOOOOOOOOOOOOOOOOOOOOOOO
+                                      (Experimental)      O
+
+                                Era:   Jihad
+
+1 Large Pulse Laser [P] N 10 10 10 10
+
+1 Rotary AC/5 [DB,R,C] N 1
+1 Improved Heavy Large Laser
+
+[DE,X]                   LW 18 16 16
+
+1 Improved Heavy Large Laser
+[DE,X]                   RW 18  16 16
+
+2 ER Medium Laser [DE] A      5 77
+
+                                                                                     9
+
+Ammo (CASE): (RAC/5) 60                                       8 (72)                 OOOOOO                         8 (72)
+Fuel: 400 Points                                                                 OO  OOOOOO        OO
+                                                                                     OOOOOO        OO
+                                3,213                                          OO    OOOOOO
+                                                                               OO    OOOOOO          OO
+                                                                             OOO     OOOOOO          OOO
+                                                                       OOOO          OOOOOO          OOO
+                                                                     OOOO            OOOOOO          OOOOO
+                                                        OOOOOOO                      OOOOOO
+                                                         OOOOOOO                     OOOOOO            OOOOOOO
+                                                       OOOOOOO                       OOOOOO           OOOOOOO
+                                                        OOOOOOO
+                                                      OOOOOOO                                   O       OOOOOOO
+                                                       OOOOOOO                                          OOOOOOO
+                                                         OOOOOO
+                                                          OOOOOO                                         OOOOOOO
+                                                                O                                         OOOOOO
+                                                                                                        OOOOOO
+                                                                                                         OOOOOO
+                                                                                                           OO
+
+                                                                                     7 (67)
+
+                                                                                                   26 (52)
+                                                                                                   Double
+
+                                                                                                   OOO
+                                                                                                   OOO
+                                                                                                   OOO
+                                                                                                   OOO
+                                                                                                   OOO
+                                                                                                   OOO
+                                                                                                   OO
+                                                                                                   OO
+                                                                                                   OO
+                                                                                                   OO
+
+        2011
+
+
+                                                        (Experimental)
+
+Sylph -XR              Era: Jihad        OOOOO
+                                         OOOOO
+      5                                  OOOOO
+                                         OOOOO
+BA Myomer Booster          [E]     24 6  OOOOO
+Basic Manipulator (2)      [E]     24 6
+Light Machine Gun      1 [DB,S]          OOOOO
+Light Machine Gun      1 [DB,S]          OOOOO
+                                         OOOOO
+Sylph -XR              Era: Jihad        OOOOO  221/32
+                                         OOOOO  221/32
+      5                                         221/32
+                                         OOOOO  221/32
+BA Myomer Booster          [E]     24 6  OOOOO  221/32
+Basic Manipulator (2)      [E]     24 6  OOOOO
+Light Machine Gun      1 [DB,S]          OOOOO
+Light Machine Gun      1 [DB,S]          OOOOO
+
+Sylph -XR              Era: Jihad        OOOOO
+                                         OOOOO
+      5                                  OOOOO
+                                         OOOOO
+BA Myomer Booster          [E]     24 6  OOOOO
+Basic Manipulator (2)      [E]     24 6
+Light Machine Gun      1 [DB,S]          OOOOO
+Light Machine Gun      1 [DB,S]          OOOOO
+                                         OOOOO
+Sylph -XR              Era: Jihad        OOOOO
+                                         OOOOO
+      5
+
+BA Myomer Booster          [E]     24 6
+Basic Manipulator (2)      [E]     24 6
+Light Machine Gun      1 [DB,S]
+Light Machine Gun      1 [DB,S]
+
+Sylph -XR              Era: Jihad
+
+      5
+
+BA Myomer Booster          [E]     24 6
+Basic Manipulator (2)      [E]     24 6
+Light Machine Gun      1 [DB,S]
+Light Machine Gun      1 [DB,S]
+
+2011
+
+
+                                                                                (Experimental)
+
+Elemental II (X) Era: Jihad                                 OOOOOOOOOO
+                                                            OOOOOOOOOO
+                 1 [3]  Jump: 2                             OOOOOOOOOO
+                                                            OOOOOOOOOO
+BA Myomer Booster       [E]                                 OOOOOOOOOO
+Battle Claw (2)         [E]
+Light Machine Gun       1 [DB,S]      24 6
+Micro Pulse Laser (Body) (DWP) 3 [P]  12 3
+
+must detach DWP before jumping or moving full ground speed
+
+                                                                        296/42
+
+Elemental II (X) Era: Jihad                                 OOOOOOOOOO
+                                                            OOOOOOOOOO
+                 1 [3]  Jump: 2                             OOOOOOOOOO
+                                                            OOOOOOOOOO
+BA Myomer Booster       [E]                                 OOOOOOOOOO
+Battle Claw (2)         [E]
+Light Machine Gun       1 [DB,S]      24 6
+Micro Pulse Laser (Body) (DWP) 3 [P]  12 3
+
+must detach DWP before jumping or moving full ground speed
+
+                                                                        296/42
+
+Elemental II (X) Era: Jihad                                 OOOOOOOOOO
+                                                            OOOOOOOOOO
+                 1 [3]  Jump: 2                             OOOOOOOOOO
+                                                            OOOOOOOOOO
+BA Myomer Booster       [E]                                 OOOOOOOOOO
+Battle Claw (2)         [E]
+Light Machine Gun       1 [DB,S]      24 6
+Micro Pulse Laser (Body) (DWP) 3 [P]  12 3
+
+must detach DWP before jumping or moving full ground speed
+
+                                                                        296/42
+
+Elemental II (X) Era: Jihad                                 OOOOOOOOOO
+                                                            OOOOOOOOOO
+                 1 [3]  Jump: 2                             OOOOOOOOOO
+                                                            OOOOOOOOOO
+BA Myomer Booster       [E]                                 OOOOOOOOOO
+Battle Claw (2)         [E]
+Light Machine Gun       1 [DB,S]      24 6
+Micro Pulse Laser (Body) (DWP) 3 [P]  12 3
+
+must detach DWP before jumping or moving full ground speed
+
+                                                                        296/42
+
+Elemental II (X) Era: Jihad                                 OOOOOOOOOO
+                                                            OOOOOOOOOO
+                 1 [3]  Jump: 2                             OOOOOOOOOO
+                                                            OOOOOOOOOO
+BA Myomer Booster       [E]                                 OOOOOOOOOO
+Battle Claw (2)         [E]
+Light Machine Gun       1 [DB,S]      24 6
+Micro Pulse Laser (Body) (DWP) 3 [P]  12 3
+
+must detach DWP before jumping or moving full ground speed
+
+                                                                        296/42
+
+2011
+
+
+                                                           (Experimental)
+
+Rogue Bear -HR Era: Jihad              OOOOOOOOOO
+                                       OOOOOOOOOO
+      1          Jump: 3               OOOOOOOOOO
+                                       OOOOOOOOOO
+Battle Claw (2)      [E]         12 3  OOOOOOOOOO
+Machine Gun      2 [DB,S]
+
+Camo System (+2 -hexes moved)
+
+Armor: Basic Stealth (+0/+1/+2)
+
+                                                   336/48
+
+Rogue Bear -HR Era: Jihad              OOOOOOOOOO
+                                       OOOOOOOOOO
+      1          Jump: 3               OOOOOOOOOO
+                                       OOOOOOOOOO
+Battle Claw (2)      [E]         12 3  OOOOOOOOOO
+Machine Gun      2 [DB,S]
+
+Camo System (+2 -hexes moved)
+
+Armor: Basic Stealth (+0/+1/+2)
+
+                                                   336/48
+
+Rogue Bear -HR Era: Jihad              OOOOOOOOOO
+                                       OOOOOOOOOO
+      1          Jump: 3               OOOOOOOOOO
+                                       OOOOOOOOOO
+Battle Claw (2)      [E]         12 3  OOOOOOOOOO
+Machine Gun      2 [DB,S]
+
+Camo System (+2 -hexes moved)
+
+Armor: Basic Stealth (+0/+1/+2)
+
+                                                   336/48
+
+Rogue Bear -HR Era: Jihad              OOOOOOOOOO
+                                       OOOOOOOOOO
+      1          Jump: 3               OOOOOOOOOO
+                                       OOOOOOOOOO
+Battle Claw (2)      [E]         12 3  OOOOOOOOOO
+Machine Gun      2 [DB,S]
+
+Camo System (+2 -hexes moved)
+
+Armor: Basic Stealth (+0/+1/+2)
+
+                                                   336/48
+
+Rogue Bear -HR Era: Jihad              OOOOOOOOOO
+                                       OOOOOOOOOO
+      1          Jump: 3               OOOOOOOOOO
+                                       OOOOOOOOOO
+Battle Claw (2)      [E]         12 3  OOOOOOOOOO
+Machine Gun      2 [DB,S]
+
+Camo System (+2 -hexes moved)
+
+Armor: Basic Stealth (+0/+1/+2)
+
+                                                   336/48
+
+2011

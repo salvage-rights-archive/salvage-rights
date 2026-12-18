@@ -1,0 +1,481 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20A%20Time%20of%20War%20GM%20Screen.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_a_time_of_war_gm_screen_pdf_20261218.pdf
+TITLE: BattleTech - A Time of War GM Screen.pdf
+
+TM
+
+
+                                                                                                                                                      TM
+
+                                                                                                                                                                         TM
+
+    GAMEMASTER SCREEN
+
+                                                                           STANDARD EDITION
+ PRE-ORDER IT NOW FOR $19.99
+For the rst time ever, BattleTech gets a gamemaster screen! This must-have for GMs
+features art from Total Warfare and puts important tables and data at your ngertips!
+
+                                                                                                                                                                                                                                                                                                                                                        TM
+
+LIMITED EDITION  PRE-ORDER BOTH FOR $29.99
+
+This GM screen will only be available at conventions that Catalyst Game Labs attends.
+But for a limited time, you can pre-order this Limited Edition screen along with the
+standard GM screen. Don't miss out! Run a great game and look good while you're at it.
+
+                                                                                        TM
+
+      www.BattleCorps.com/catalog
+
+�2011 The Topps Company, Inc. All rights Reserved. BattleTech, BattleMech, MechWarrior and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc., in the United States and/or other countries.
+                                                      Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+                                                                                                                                                                            P. 178
+
+                                                                  BASIC COMBAT MODIFIERS
+
+Conditional Modi ers                                              Roll Modi er  Conditional Modi ers                                    Roll Modi er
+
+Range (Ranged Combat Only)                                                      Attacker Actions/Conditions (Ranged and Melee Combat)
+
+Point-Blank Range                                                 +1            Attacker Encumbered                                     -1
+
+Short Range                                                       +0            Attacker Very Encumbered                                -2
+
+Medium Range                                                      -2            Attacker Overloaded                                     -3
+
+Long Range                                                        -4            Attacking Secondary Target/Defending vs. Melee          -1
+
+Extreme Range                                                     -6            Attacking with O -hand                                  -1
+
+Target's Cover (Ranged Combat Only)                                             Attacker is Fatigued (see Damage E ects)               -(Fatigue points - WIL)
+
+Light Cover (Target 5-25% concealed)                              -1            Attacker is Injured (see Damage E ects)         -(Injury Modi er, see p. 182)*
+
+Moderate Cover (Target 26-50% concealed)                          -2            Miscellaneous Conditions (Ranged and Melee Combat)
+
+Heavy Cover (Target 51-75% concealed)                             -3            Environmental Conditions                                See pp. 230-238
+
+Full Cover (Target 76-100% concealed)                             -4            Target Stunned/Surprised                                +2
+
+Other Characters in Line of Fire                                  -1            Attacking from Behind                                   +1
+
+Movement (Ranged and Melee Combat)                                              Using O -Hand                                           -1
+
+Attacker Walking/Treading Water                                   -1            Aimed Shot** (Ranged and Melee Combat)
+
+Attacker Running/Crawling/Swimming                                -2            Chest                                                   -2
+
+Attacker Jumping/Gliding/Flying                                   -3            Arm, Leg, Abdomen (Wing/Fin)                            -3
+
+Target Moved 10-45 meters                                         -1            Head, Hand, Foot (Tail)                                 -5
+
+Target Moved 46-75 meters                                         -2            Additional Ranged Attack Modi ers (Ranged Combat Only)
+
+Target Moved 76-105 meters                                        -3            Attacker Taking Careful Aim                         +(1 per Careful Aim Action,
+                                                                                                                                               max +3)
+
+Target Moved 106-150 meters                                       -4            Friendly Character in Melee with Target                 -2
+
+Target Moved 151+ meters                                          -5            Burst-Fire Attack                                       -Recoil Modi er
+
+Target Evading                                                    -(Target's Acrobatics Skill, Splash or Area-E ect (Blast) Attack +2
+                                                                             Max -4)
+
+Target Jumping/Gliding/Flying                                     -2            Suppression Fire Attack                                 -1
+
+Target Crawling/Prone                                             -1            Indirect Attack (with Spotter)                          -2
+
+Target Immobile                                                   +4            Blind Fire/Indirect Attack (without Spotter)            -4
+
+Target Size (Ranged and Melee Combat)                                           Additional Melee Combat Modi ers (Melee Combat Only)
+
+Monstrous (Ex: Whale, DropShip)                                   +5            Attacker Stunned/Surprised                              -6
+
+Very Large (Ex: Elephant, BattleMech)                             +3            Friendly Character in Melee with Target                 +2
+
+Large (Ex: Horse, battle armor, ground car)                       +1            Crawling/Prone Target in Melee Range                    +2
+
+Medium (Ex: Adult human, refrigerator)                            +0            Using Ranged Weapon in Melee Combat                     -2
+
+Small (Ex: Young child, co ee table)                              -1            Attempting Grapple (Attacker Only)                      -1
+
+Very Small (Ex: Dog, desktop computer)                            -2            Grappling Attacker vs. Grappled Target                  +2
+
+Extremely Small (Ex: Cat, book)                                   -3            Grappled Target vs. Grappling Attacker                  +1
+
+Tiny (Ex: Mouse, micro-communicator)                              -4
+
+*If Hit Location rules are in use, do not apply general Injury modi ers to actions. **Only if Hit Location rules are in use. Do not apply Full Cover modi er when using Blind Fire or Indirect Fire (without spotter)
+
+                                                                   P. 177                                                                                    P. 166
+
+BASIC COMBAT TARGET NUMBERS                                                                               INITIATIVE TABLE
+
+                                                                                       Base Initiative Roll                             Individual
+
+Combat Action Check                    Target Number (TN)                              Basic Initiative                                 Base: 2D6
+
+                                       Appropriate Ranged Weapon                       Combat Paralysis                                 Base: 3D6 (worst 2D6)
+                                       Attack Skill TN
+Ranged Attack                                                                          Combat Sense                                     Base: 3D6 (best 2D6)
+
+Melee Weapons Attack                   Appropriate Melee Weapon                        Additional Conditions*                           Individual
+(and Defense)                          Attack Skill TN
+
+Martial Arts Attack (and Defense)      Appropriate Martial Arts Skill TN               Tactics Skill                                    +Skill level
+
+Maintain / Disengage from Grapple Appropriate Martial Arts Skill TNs*                  Leadership Skill (Squad Leaders only)            +Skill level
+
+*Opposed Action Check. Only made after successful melee grapple.                *To use Skill modi ers, Squad or Team Initiative rules must be in play. For Tactics, the appropriate Subskill
+                                                                                   is required; For both, the squad leader must be present, active and able to communicate with his
+                                                                                   troops to apply the modi er.
+
+
+                                                                    P. 182                                                                                                 P. 179
+
+        STANDARD DAMAGE TABLE                                                                                  DAMAGE NOTATION TABLE
+
+Attack Type               Standard Damage Value                                                     Armor Penetration Factor             Base Damage Factor
+
+Ranged (Standard)* Weapon Damage + (Attacker's MoS x 0.25)**                                        Code       E ect               Code  E ect
+
+Ranged (Burst-Fire) Weapon Damage + (Attacker's MoS)                                                B          Ballistic           A     Area-E ect
+
+Melee (Unarmed)           (Winner's STR � 4) + (Winner's MoS x 0.25)                                E          Energy              B     Burst-Fire
+
+Melee (Armed)             (Weapon Damage) + (Winner's STR � 4) + (Winner's                          M          Melee               C     Continuous Damage
+                          MoS x 0.25)
+
+Falling (Hard Surface) 0.2 x (Falling Distance in meters)                                           S          Special             D Subduing/Disabling
+                                                                                                                                                       Damage
+
+Falling (Soft Surface) 0.1 x (Falling Distance in meters)                                           X          Explosive           S     Splash Damage
+
+Area-Effect               Weapon Damage - (Distance from Impact in meters)**
+
+*Also for burst- re weapon used as suppression re                                                                                                                          P. 186
+**Round down; area-e ect damage AP is reduced by 1 per meter of distance, also rounded down.
+Round up; For net MoS, subtract loser's MoS from winner's if both succeeded (or add loser's MoF to             BATTLE ARMOR BAR TABLE
+
+   winner's MoS)
+Round up; Damage AP = (0.1 x falling distance, rounded normally; 0.5 rounds up)
+
+                                                                                                    Tactical              BAR                 BAR
+                                                                                                    Armor                 (Clan)         (Inner Sphere)
+
+                                                                    P. 186                                 1              4/4/5/4        4/4/5/4
+
+        BARRIER INTEGRITY TABLE                                                                            2              5/5/6/5        4/5/6/5
+
+Points       Example                                                                                       3              6/5/6/5        5/5/6/5
+
+  0-1        Easily shattered (crystal, glass or paper construction)                                       4              7/6/6/6        6/6/6/5
+  2-3        Flimsy (interior doors, light furniture, tree branch/sapling)
+  4-5        Modest (interior walls, exterior doors, heavy furniture, tree trunk)                          5              7/7/6/6        7/7/6/6
+ 6-10        Tough (exterior walls, industrial equipment)
+11-20        Ironclad (reinforced walls, airlock hatches, military equipment)                              6              8/7/6/6        8/7/6/6
+21-50+       Impregnable (armored walls, solid rock)
+                                                                                                           7              8/7/7/7        8/7/6/6
+
+                                                                                                           8              9/7/7/7        9/7/7/7
+
+                                                                                                           9              9/8/7/7        9/8/7/7
+
+                                                                                                           10             9/8/8/8        9/8/8/7
+
+                                                                                                           11             9/9/8/8        9/8/8/8
+
+                                                                                                           12         10/9/8/8           9/9/8/8
+
+                                                                                         P. 190            13         10/9/9/8           10/9/8/8
+
+               HIT LOCATIONS TABLE                                                                         14         10/9/9/8           10/9/9/8
+
+             ANGLE OF ATTACK MODIFIERS                                                                     15         10/9/9/9           10/9/9/9
+
+                                                                                                           16         10/10/9/9          10/10/9/9
+
+Attack Direction                                         Modifer                                           17         10/10/9/9          10/10/9/9
+
+From Left Side                                             -1                                              18         10/10/9/9          10/10/9/9
+
+From Right Side                                            +1                                       Fire-Resistant Armor: Fire-resistant armor provides a BAR of 10 vs. any Incendiary damage.
+                                                                                                    Exoskeletons: Unless the extended life support system is installed, lower all BAR values for exoskeletons
+From Front or Back                                         +0
+                                                                                                       by 2 (to a minimum of 0) to re ect their open construction.
+
+From Above                Reroll Leg Results*
+
+From Below                Reroll Head Results*
+
+*Second location result stands, even if it is identical                                                                                                                   P. 191
+
+                     HIT LOCATION ROLL                                                                         LOCATION EFFECTS TABLE
+
+             Roll (2D6)                                  Location                                                 Damage
+                                                                                                    Location Multiplier Combat E ects
+
+               2 or less                                 Head                                                  x2 Roll 1D6: 1-4 = Dazed; 5 = Deafened; 6 =
+                                                                                                                           Blinded
+                 3                                       Left Foot                                  Head
+
+                 4                                       Left Hand                                  Chest      x1 Roll 1D6: 1-3 = No added e ect; 4 = Dazed; 5
+                                                                                                                           = Knockdown; 6 = Internal Damage
+                 5                                       Left Arm
+
+                 6                                       Torso*                                     Abdomen x1 Roll 1D6: 1-2 = No added e ect; 3-4 = Dazed;
+                                                                                                                                      5 = Knockdown; 6 = Internal Damage
+
+                 7                                       Legs**                                     Arm x0.5 All actions using a ected arm su er -1 roll
+                                                                                                                                      modi er (max -2)
+                 8                                       Torso*
+
+                 9                                       Right Arm                                  Leg x0.75 Knockdown; reduce all movement by 2
+                                                                                                                                      meters/turn (to a min. of 0 meters/turn)
+                 10                                      Right Hand
+
+                 11                                      Right Foot                                 Hand*      x0.25      All actions using a ected hand su er -2 roll
+                                                                                                                          modi er (max -4)
+
+             12 or more                                  Head                                       Foot x0.25 Knockdown; reduce all movement by 1 meter/
+                                                                                                                                      turn (to a min. of 0 meters/turn)
+*Roll 1D6: 1-4 = Chest; 5-6 = Abdomen
+**Roll 1D6 and add Angle of Attack Modi er: 3 or less = Left Leg; 4 or more = Right Leg             *If the a ected hand is holding an object or grappling, the wounded character must make an immediate
+                                                                                                       DEX Attribute Check (applying all Injury and Wound E ect modi ers) to avoid releasing the held object.
+
+                                                                                                    Any hits to a limb that would otherwise exceed the maximum listed e ects (such as an arm-based roll
+                                                                                                       modi er of -3 or a reduction of the character's Walking MP to less than 0) render the limb Shattered
+                                                                                                       (see below).
+
+
+                                                                           P. 40                                                                                                                       P. 41
+
+            BASIC ACTION CHECK TABLE                                                                                                  ACTION CHECK MODIFIERS
+
+Action Check                                                Target Number                                           Attribute Check Modi ers (                       Roll Modi er
+                                                                                                                    Attributes and Untrained Skills)
+Skill Check (Simple-Basic Skill)                                     7
+Skill Check (Simple-Advanced Skill)                                  8                                              Single Attribute                                 + Attribute Score
+Skill Check (Complex-Basic Skill)                                    8
+Skill Check (Complex-Advanced Skill)                                 9                                              Dual Attribute                                    + Sum of Both
+Attribute Check/Untrained Skill Check (Single-Attribute)            12                                                                                               Attribute Scores
+Attribute Check/Untrained Skill Check (Double Attribute)            18
+                                                                                                                    Attempting Untrained Skill                       -4
+
+                                                                                                                    Skill Check Modi ers (Trained Skills Only)       Roll Modi er
+
+                                                                                                                    All Skill Checks                                 + Skill Level
+
+                                                                                                                    Skill Specialization
+
+                                                                           P. 107                                   Skill is not specialized                         +0
+
+                    MASTER TRAITS LIST                                                                              Skill is specialized (Specialty applies)         +1
+
+                                                                                                                    Skill is specialized (Specialty does not apply)  -1
+
+Positive Character Traits                 Negative Character Traits                                                 Linked Attribute Value
+
+Alternate ID                2 TP          Animal Antipathy             1 TP                                         0                                                -4
+
+Ambidextrous                2 TP          Bloodmark         5 to -1 TP                                              1                                                -2
+
+Animal Empathy              1 TP          Combat Paralysis             4 TP                                         2-3                                              -1
+
+Attractive                  2 TP          Compulsion        -5 to -1 TP                                             4-6                                              +0
+
+Citizenship/Trueborn        2 TP          Dark Secret       -5 to -1 TP                                             7-9                                              +1
+
+Combat Sense                4 TP          Dependent         2 to -1 TP                                              10                                               +2
+
+Connections                 1 to 10 TP    Enemy             1 to -10 TP                                             11+                                              + (Attribute � 3)*
+
+Exceptional Attribute       2 TP          Glass Jaw                    3 TP                                         Action Di culty and Special Conditions           Roll Modi er
+
+Fast Learner                3 TP          Gremlins                     3 TP                                         General Action Di culty (All Checks)
+
+Fit                         2 TP          Handicap          5 to -1 TP                                              Very Easy                                        +3
+
+G-Tolerance                 1 TP          Illiterate                    1 TP                                        Easy                                             +1
+
+Good Hearing                1 TP          Impatient                    1 TP                                         Average                                          +0
+
+Good Vision                 1 TP          In For Life                  3 TP                                         Di cult                                          -1
+
+Gregarious                  1 TP          Introvert                    1 TP                                         Very Di cult                                     -3
+
+Implant/Prosthetic          1 to 6 TP     Lost Limb         5 to -1 TP                                              Extremely Di cult                                -5
+
+Natural Aptitude            3 or 5 TP     Poor Hearing      5 to -1 TP                                              Vision-based Action Checks (Perception Skill)**
+
+Pain Resistance             3 TP          Poor Vision       9 to -2 TP                                              Target at Point-Blank Range (less than 1 meter)  +1
+
+Patient                     1 TP          Slow Learner                 3 TP                                         Target at Short Range (1 to 300 meters)          +0
+
+Phenotype                   0 TP          Thin-Skinned                 1 TP                                         Target at Medium Range (301 to 600 meters)       -2
+
+Poison Resistance           2 TP          TDS                          1 TP                                         Target at Long Range (601 to 900 meters)         -4
+
+Property                    1 to 10 TP    Unattractive                 1 TP                                         Target at Extreme Range (over 900 meters)        -6
+
+Rank                        1 to 15 TP    Unlucky           10 to -2 TP                                             Miscellaneous Conditions (All Checks)
+
+Sixth Sense                 4 TP                                                                                                                                     - (Injury Modi er;
+                                                                                                                                                                         see p. 182)
+Tech Empathy                3 TP                                                                                    Character is Injured
+
+Thick-Skinned               1 TP                                                                                    Character is Fatigued                            - (Fatigue Points - WIL,
+                                                                                                                                                                           minimum 0)
+Title/Bloodname             3 to 10 TP
+
+Toughness                   3 TP                                                                                    Planetary Conditions                             See p. 230
+
+Flexible Character Traits                 Vehicle Traits                                                            Good Conditions +1
+                                                                                                                    (unencumbered, no hazards, unhurried)
+                                          Custom Vehicle
+Equipped                    -1 to 8 TP    Design Quirk      1 to 6 TP                                               Poor Conditions -1
+                                          Vehicle Level     -5 to 5 TP                                              (encumbered, minor hazards, rushed)
+Extra Income                -10 to 10 TP                    1 to 12 TP
+
+Reputation                  -5 to 5 TP                                                                              Bad Conditions -2
+                                                                                                                    (very encumbered, serious hazards, under re)
+Wealth                      1 to 10 TP
+
+                                                                                                       *Round down, to a maximum of +5
+                                                                                                       **Applies primarily to Perception Skill Checks (other a ected actions are at the gamemaster's discretion). General
+                                                                                                       Action Di culty and Miscellaneous Conditions modi ers (for darkness, concealment and so forth) may also apply.
+
+                                                                  P. 191                                                                                                                               P. 42
+
+SPECIFIC WOUND EFFECTS TABLE                                                                                        MARGIN OF SUCCESS/FAILURE TABLE
+
+E ect          Description
+
+Dazed          Character suffers 1D6 additional Fatigue damage points                                  Margin          Result               Example
+
+Deafened       Character suffers critical damage to ear equal to Level 3 Poor                          +7 or more      Spectacular           (Perception) Spotted a housefly at 100 meters
+               Hearing (see p. 122)*                                                                   +5 to +6        Extraordinary         (Acrobatics) Double-flip while diving into a pool six stories below
+                                                                                                       +3 to +4        Good                  (Computers) Hacked the local interweb game server
+Blinded        Character suffers critical damage to eye equal to Level 3 Poor                          +1 to +2        It'll do...           (Surgery) "Well, there will be some scarring..."
+               Vision (see p. 122)*                                                                    0               Barely made it!       (Acting) Two out of three critics found your performance "forgettable."
+                                                                                                       -1 to -2        Almost...             (Driving) Stopped two meters into the intersection at the red light
+Internal       Character suffers 1D6 additional Standard damage points                                 -3 to -4        Bad                   (Cryptography) One in every three words might make sense...
+Damage         (check for bleeding)*                                                                   -5 to -6        Terrible              (Stealth) Snap! You found the loudest, driest twig in the sandbox!
+                                                                                                       -7 or worse     Disastrous            (Security Systems) "Warning! Intruder alert! Release the gas!"
+Knockdown      Character must make a RFL Attribute Check to avoid falling,
+               applying Injury modifiers
+
+Shattered Limb Character cannot use the affected limb (check for bleeding)*
+
+*Surgery Skill required to stabilize/repair this wound type; apply a -2 modi er to all Surgery Checks
+
+
+                                                                                                                                   P. 143
+
+                              MASTER SKILLS LIST
+
+Skill Name                    Links      TN/C Skill Name                                                      Links              TN/C
+
+Acrobatics                    RFL        7 / SB MedTech                                                         INT              7 / SB                                                         P. 167
+                                                                                                               DEX               7 / SB*
+Acting                        CHA        8 / CB Melee Weapons [Basic Tier]                                  RFL + DEX            8 / SA*   ACTION COMPLEXITY TABLE
+                                                                                                                INT              7 / SB
+Administration                INT + WIL  8 / SA Melee Weapons [Advanced Tier]                                  CHA               8 / CB
+                                                                                                                INT              7 / SB
+Animal Handling               WIL        7 / SB Navigation                                                  RFL + DEX            8 / SA    Incidental Actions
+                                                                                                               DEX               7 / SB*
+Appraisal                     INT        8 / CB Negotiation                                                 RFL + DEX            8 / SA*   Non-Movement
+                                                                                                            WIL + CHA            9 / CA       Crouch
+Archery                       DEX        7 / SB Perception                                                      RFL              7 / SB       Drop Prone
+                                                                                                            INT + WIL            9 / CA
+Art [Basic Tier]              DEX        8 / CB* Piloting                                                   DEX + INT            9 / CA       Leaping (Downward)        Drop Object
+                                                                                                            INT + WIL            8 / SA                                 Gesture
+Art [Advanced Tier]           DEX + INT  9 / CA* Prestidigitation [Basic Tier]                                 DEX               7 / SB       Observe Quickly           Melee Defense
+                                                                                                            RFL + INT            8 / SA       (No Perception Skill)     (except Break
+Artillery                     INT + WIL  8 / SA Prestidigitation [Advanced Tier]                            INT + WIL            9 / CA       Speak (Single Word)       Grapple)
+                                                                                                               CHA               8 / CB    Movement
+Career                        INT        7 / SB Protocol                                                       DEX               7 / SB       No Movement               Sit Down
+                                                                                                            DEX + INT            9 / CA
+Climbing                      DEX        7 / SB Running                                                     BOD + INT            9 / CA                                 Stand Up
+                                                                                                                STR              7 / SB
+Communications                INT        7 / SB Science                                                     INT + WIL            9 / CA                                 Walking
+                                                                                                            DEX + INT            9 / CA
+Computers [Basic Tier]        INT        8 / CB* Security Systems                                              DEX               7 / SB
+                                                                                                            INT + WIL            8 / SA
+Computers [Advanced Tier]     DEX + INT  9 / CA* Sensor Operations                                          INT + CHA            9 / CA
+                                                                                                                RFL              7 / SB
+Cryptography                  INT + WIL  9 / CA Small Arms
+
+Demolitions                   DEX + INT  9 / CA Stealth
+
+Disguise                      CHA        7 / SB Strategy                                                                                   Simple Actions
+
+Driving                       RFL + DEX  8 / SA Streetwise                                                                                 Non-Movement
+                                                                                                                                              Lead Team
+Escape Artist                 STR + DEX  9 / CA Support Weapons                                                                               Load Weapon               Leaping (Upward or
+                                                                                                                                              Melee Defense             Horizontaly)
+Forgery                       DEX + INT  8 / SA Surgery                                                                                       (Break Grapple)           Melee Attack
+                                                                                                                                                                        Observe in Detail
+Gunnery                       RFL + DEX  8 / SA Survival                                                                                      Pick Up/Put Down Object   (Perception Skill)
+                                                                                                                                                                        Ranged Attack (other
+Interest [Basic Tier]         INT        8 / CB* Swimming                                                                                     Ready/Draw Non-Crewed     than Suppression
+                                                                                                                                              Weapon/Small Equipment    Fire)
+Interest [Advanced Tier]      INT + WIL  9 / CA* Tactics                                                                                      Speak (Brief Phrase)
+                                                                                                                                                                        Recover From Stun
+Interrogation                 WIL + CHA  9 / CA Technician                                                                                    Use Simple Object
+                                                                                                                                           Movement                     Stow (Sheath
+Investigation                 INT + WIL  9 / CA Thrown Weapons                                                                                                          Equipment)
+                                                                                                                                              Climbing                  Use Simple Skill
+Language                      INT + CHA  8 / SA Tracking                                                                                      (with Climbing Skill)     (Trained)
+                                                                                                                                              Running
+Leadership                    WIL + CHA  8 / SA Training                                                                                                                Crawling
+
+Martial Arts [Basic Tier]     RFL        7 / SB* Zero-G Operations                                                                                                      Swimming (with
+                                                                                                                                                                        Swimming Skill)
+Martial Arts [Advanced Tier]  RFL + DEX  8 / SA*
+
+Complexity Codes: CA = Complex-Advanced, CB = Complex-Basic; SA = Simple-Advanced; SB = Simple-Basic
+*Tiered Skill: Basic Tier has a Skill Level maximum of 3; Advanced Tier has a Skill Level minimum of 4.
+
+                                                P. 168                                                     P. 168
+
+MOVEMENT COSTS TABLE                                       MOVEMENT RATES TABLE
+
+ Terrain/Situation              MP Cost (per meter)        Movement Mode Base MPs (Meters per Turn)                                        Complex Actions
+
+ Clear Terrain                               1             Walk                                          (STR + RFL)                       Non-Movement                 Extinguish Fire
+ Rough Terrain                              +1                                                                                                Careful Aim               Ready Large
+ Di cult Terrain                            +3             Run 10 + (STR + RFL) + (Running                                                                              Equipment/
+ Blocking Terrain                     Impassable                                       Skill Level)                                           Ranged Attack             Crewed Weapon
+ Change Elevations            +1 per meter of elevation                                                                                       (Suppression Fire)        Speak (Conversation)
+ Maneuvers                                                 Sprint                                        (Running MPs) x 2*                                             Use Complex Object
+                                            +1                                                                                                Recover Fatigue           Use Untrained Skill
+     Crouching/Sitting                      +0             Special Movement                                                                   Spot for Indirect Fire
+     Dropping Prone                         +0             Modes                                                                              Use Complex Skill         Evading
+     Turning (0-120                                                                                                                        Movement
+     degrees)                               +1              Climb                                        [(Walking MP) � 2]** +               Climbing                  Swimming (without
+     Turning (each 60                                                                                    (Climbing Skill Level)               (without Climbing Skill)  Swimming Skill)
+     degrees over 120)*                     +2
+     Leaping Up/                            +1              Crawl                                        [(Walking MP) � 4]**                 Sprinting
+     Horizontal                             +2
+     Leaping Down                                           Evade                                        Running MP
+     Standing Up                            x2
+ Encumbrance                                x3              Swim                                         (Walking MP) + (Swimming
+     Encumbered                     1 MP Maximum                                                         Skill Level)
+     Very Encumbered
+     Overloaded                                             Turn in Place                                0
+
+*Or fraction thereof                                      *Sprinting creates fatigue each turn (see Fatigue, p. 189) **Round up Half
+                                                             movement (rounding down), if the character lacks the indicated Skill
+
+                                                          Turning in place is a movement rate in which the character moves a
+                                                             negligible distance and thus spends no MPs.
+
+                                                                                                                                                                                                                                                          TM
+
+�2011 The Topps Company, Inc. All rights Reserved. BattleTech, Classic BattleTech, A Time of War, BattleMech, MechWarrior and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc., in the United States and/or other countries.
+                                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.

@@ -1,0 +1,910 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Core%20Rulebooks/BattleTech%20-%20Starterbook%20-%20Sword%20and%20Dragon%20-%20Record%20Sheets.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_core_rulebooks_battletech_starterbook_sword_and_dragon_record_sh_20261218.pdf
+TITLE: BattleTech - Starterbook - Sword and Dragon - Record Sheets.pdf
+
+TM
+
+                                                                                                           ARMOR DIAGRAM
+
+                                                                                                          Left Torso  Head (7)             Right Torso
+                                                                                                                (8)                         (8)
+
+                                'MECH RECORD SHEET
+
+'MECH DATA                                                WARRIOR DATA
+
+Type: JR-7K JENNER GRACE II                               Name:
+
+Movement Points:                Tonnage:    35            Gunnery Skill:  Piloting Skill:
+
+Walking: 7                      Tech Base:  Inner Sphere        Hits Taken 1 2 3 4 5 6
+Running: 11                                     3067      Consciousness# 3 5 7 10 11 Dead
+Jumping: 0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type               Loc Ht Damage Min Sht Med Lng
+
+1 Light PPC            RA 5 5 (DE) 3 6 12 18                                                   Left Arm                Center                      Right Arm
+                                                                                                   (4)                  Torso                          (4)
+1 Light PPC            LA 5 5 (DE) 3 6 12 18
+                                                                                               Left                       (9)                            Right
+1 NARC                 LT 0     --         03 6 9                                              Leg                                                        Leg
+                                                                                               (6)                     Center                            (6)
+1 C� Slave                ----  --         ---- -- --                                                                  Torso
+                                                                                                                      Rear (3)
+
+                                                                                                   Left                                               Right
+                                                                                               Torso Rear                                          Torso Rear
+
+                                                                                                    (4)                                                 (4)
+
+CRITICAL HIT TABLE                                                                             INTERNAL STRUCTURE DIAGRAM                               Heat
+                                                                                                                                                        Scale
+      Left Arm                       Head                       Right Arm                                       Head          Right Torso (8)
+                                                                                               Left Torso (8)                                           Overflow
+       1. Shoulder                  1. Life Support              1. Shoulder
+       2. Upper Arm Actuator        2. Sensors                   2. Upper Arm Actuator                                                                   30*
+                                    3. Cockpit                                                                                                           29
+1-3 4. Light PPC 3. Light PPC       4. Ferro-Fibrous      1-3 4. Light PPC 3. Light PPC                                                                  28*
+                                    5. Sensors                                                                                                           27
+       5. Ferro-Fibrous             6. Life Support              5. Ferro-Fibrous                                                                        26*
+       6. Ferro-Fibrous                                          6. Ferro-Fibrous                                                                        25*
+                                      Center Torso                                                                                                       24*
+       1.  Roll Again                                            1.       Roll Again           Left                   Center                   Right     23*
+       2.  Roll Again                  1. Engine                 2.       Roll Again           Arm                    Torso                     Arm      22*
+           Roll Again                  2. Engine                          Roll Again            (6)                    (11)                      (6)     21
+4-6 4.3.   Roll Again                                     4-6 4.3.        Roll Again                                                                     20*
+           Roll Again           1-3 4. Gyro 3. Engine                     Roll Again                Left                                   Right         19*
+       5.  Roll Again                                            5.       Roll Again                Leg                                     Leg          18*
+       6.                              5. Gyro                   6.                                 (8)                                     (8)          17*
+                                       6. Gyro                                                                                                           16
+                                                                                                                                                         15*
+      Left Torso                       1.   Gyro                Right Torso                                                                              14*
+                                       2.   Engine                                                                                                       13*
+       1. NARC                              Engine               1. Single Heat Sink                                                                     12
+       2. NARC                  4-6 4.3.    Engine               2. Endo Steel                                                                           11
+                                            C� Slave                                                                                                     10*
+1-3 4. CASE 3. Ammo (NARC) 6           5.   Endo-Steel    1-3 4. Endo Steel 3. Endo Steel
+                                       6.                                                                                                                  9
+       5. Ferro-Fibrous                                          5. Endo Steel                                                                             8 *
+       6. Ferro-Fibrous              Engine Hits                 6. Endo Steel                 HEAT DATA                                                   7
+                                       Gyro Hits                                                                                                           6
+                                                                                               Heat                                        Heat Sinks:     5 *
+                                    Sensor Hits                                                                                                            4
+       1.  Ferro-Fibrous            Life Support                 1.       Endo Steel           Level*      Effects                           10            3
+       2.  Ferro-Fibrous                                         2.       Endo Steel                                                       Single          2
+           Ferro-Fibrous                                                  Endo Steel           30 Shutdown                                                 1
+4-6 4.3.   Ferro-Fibrous                                  4-6 4.3.        Endo Steel                                                                       0
+           Ferro-Fibrous                                                  Endo Steel           28 Ammo Exp. avoid on 8+
+       5.  Roll Again                                            5.       Endo Steel
+       6.                                                        6.                            26 Shutdown, avoid on 10+
+
+                                                                                               25 -5 Movement Points
+
+                                                                                               24 +4 Modifier to Fire
+
+                                                                                               23 Ammo Exp. avoid on 6+
+
+                                                                                               22 Shutdown, avoid on 8+
+
+                                                                                               20 -4 Movement Points
+
+ Left Leg                                                         Right Leg                    19 Ammo Exp. avoid on 4+
+
+1. Hip                                                           1. Hip                        18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                            2. Upper Leg Actuator
+3. Lower Leg Actuator                                            3. Lower Leg Actuator         17 +3 Modifier to Fire
+4. Foot Actuator                                                 4. Foot Actuator
+5. Ferro-Fibrous                                                 5. Endo Steel                 15 -3 Movement Points
+6. Ferro-Fibrous                                                 6. Endo Steel
+                                                                                               14 Shutdown, avoid on 4+
+
+                                                                                               13 +2 Modifier to Fire
+
+                                                                                               10 -2 Movement Points
+
+                                            Damage Transfer                                    8 +1 Modifier to Fire
+                                                 Diagram
+                                                                                               5 -1 Movement Points
+
+                       � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                       Permission to photocopy for personal use.
+
+
+                                                                                                                      TM
+
+                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                Left Torso       Head (9)  Right Torso
+                                                                                                                                       (16)                (16)
+
+                                             'MECH RECORD SHEET
+
+'MECH DATA                                                                WARRIOR DATA
+
+Type: HCT-5S HATCHETMAN AUSTIN                                             Name:
+                                                                          Gunnery Skill:
+Movement Points:                             Tonnage: 45                                         Piloting Skill:
+                                                                                Hits Taken 1
+Walking: 4                                   Tech Base: Inner Sphere      Consciousness# 3    2 3 4 5 6
+Running: 6                                                       3059                         5 7 10 11 Dead
+
+Jumping: 4
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht Damage Min Sht Med Lng
+
+1 LB 10-X AC      RT 2                       10           --6  12 18                                                      Left Arm                Center                Right Arm
+                                                                                                                            (14)                   Torso                   (14)
+                                             (DB, C/S/F)                                                                                            (21)
+                                                                                                                          Left                                               Right
+3 ER Medium Laser LA 5 5 (DE) -- 4 8 12                                                                                   Leg                    Center                       Leg
+                                                                                                                          (22)                    Torso                      (22)
+1 Hatchet         RA --                      9            ---- -- --                                                                             Rear (6)
+
+                                                                                                                              Left                                    Right
+                                                                                                                          Torso Rear                               Torso Rear
+
+                                                                                                                               (6)                                      (6)
+
+CRITICAL HIT TABLE                                                                                                        INTERNAL STRUCTURE DIAGRAM                    Heat
+                                                                                                                                                                        Scale
+      Left Arm                                    Head                          Right Arm                                                  Head      Right Torso (11)
+                                                                                                                          Left Torso (11)                               Overflow
+       1. Shoulder                               1. Life Support                 1. Shoulder
+       2. Upper Arm Actuator                     2. Sensors                      2. Upper Arm Actuator                                                                   30*
+                                                 3. Cockpit                                                                                                              29
+1-3 4. Hand Actuator 3. Lower Arm Actuator       4. Roll Again            1-3 4. Hand Actuator 3. Lower Arm Actuator                                                     28*
+                                                 5. Sensors                                                                                                              27
+       5. ER Medium Laser                        6. Life Support                 5. Double Heat Sink                                                                     26*
+       6. ER Medium Laser                                                        6. Double Heat Sink                                                                     25*
+                                                   Center Torso                                                                                                          24*
+       1.  ER Medium Laser                                                       1.  Double Heat Sink                     Left               Center            Right     23*
+       2.  Ferro-Fibrous                            1. Light Engine              2.  Hatchet                              Arm                Torso              Arm      22*
+           Ferro-Fibrous                            2. Light Engine                  Hatchet                               (7)                (14)               (7)     21
+4-6 4.3.   Ferro-Fibrous                                                  4-6 4.3.   Hatchet                                                                             20*
+           Ferro-Fibrous                     1-3 4. Gyro 3. Light Engine             Ferro-Fibrous                             Left                        Right         19*
+       5.  Ferro-Fibrous                                                         5.  Ferro-Fibrous                             Leg                          Leg          18*
+       6.                                           5. Gyro                      6.                                            (11)                        (11)          17*
+                                                    6. Gyro                                                                                                              16
+                                                                                                                                                                         15*
+      Left Torso                                    1.    Gyro                  Right Torso                                                                              14*
+                                                    2.    Light Engine                                                                                                   13*
+       1. Light Engine                                    Light Engine           1. Light Engine                                                                         12
+       2. Light Engine                       4-6 4.3.     Light Engine           2. Light Engine                                                                         11
+                                                          Ferro-Fibrous                                                                                                  10*
+1-3 4. Double Heat Sink 3. Double Heat Sink         5.    Ferro-Fibrous   1-3 4. LB 10-X AC 3. LB 10-X AC
+                                                    6.                                                                                                                     9
+       5. Double Heat Sink                                                       5. LB 10-X AC                                                                             8 *
+       6. Double Heat Sink                        Engine Hits                    6. LB 10-X AC                            HEAT DATA                                        7
+                                                    Gyro Hits                                                                                                              6
+                                                                                                                          Heat                             Heat Sinks:     5 *
+                                                 Sensor Hits                                                                                                               4
+       1.  Double Heat Sink                      Life Support                    1.  LB 10-X AC                           Level*      Effects              10              3
+       2.  Double Heat Sink                                                      2.  LB 10-X AC                                                                            2
+           Ferro-Fibrous                                                             Ammo (LB 10-X) 10                    30 Shutdown                      Double          1
+4-6 4.3.   Ferro-Fibrous                                                  4-6 4.3.   Ammo (LB 10-X) 10                                                                     0
+           Ferro-Fibrous                                                             CASE                                 28 Ammo Exp. avoid on 8+
+       5.  Ferro-Fibrous                                                         5.  Ferro-Fibrous
+       6.                                                                        6.                                       26 Shutdown, avoid on 10+
+
+                                                                                                                          25 -5 Movement Points
+
+                                                                                                                          24 +4 Modifier to Fire
+
+                                                                                                                          23 Ammo Exp. avoid on 6+
+
+                                                                                                                          22 Shutdown, avoid on 8+
+
+                                                                                                                          20 -4 Movement Points
+
+ Left Leg                                                                        Right Leg                                19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                          1. Hip                                    18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                           2. Upper Leg Actuator
+3. Lower Leg Actuator                                                           3. Lower Leg Actuator                     17 +3 Modifier to Fire
+4. Foot Actuator                                                                4. Foot Actuator
+5. Jump Jet                                                                     5. Jump Jet                               15 -3 Movement Points
+6. Jump Jet                                                                     6. Jump Jet
+                                                                                                                          14 Shutdown, avoid on 4+
+
+                                                                                                                          13 +2 Modifier to Fire
+
+                                                                                                                          10 -2 Movement Points
+
+                                                               Damage Transfer                                            8 +1 Modifier to Fire
+                                                                    Diagram
+                                                                                                                          5 -1 Movement Points
+
+                  � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                  Permission to photocopy for personal use.
+
+
+                                                                                                                  TM
+
+                                                                                                                                  ARMOR DIAGRAM
+
+                                                                                                                            Left Torso       Head (9)  Right Torso
+                                                                                                                                  (19)                  (19)
+
+                                              'MECH RECORD SHEET
+
+'MECH DATA                                                              WARRIOR DATA
+
+Type: ENF-5D ENFORCER DANIEL                                             Name:
+                                                                        Gunnery Skill:
+Movement Points:                              Tonnage:    50                                   Piloting Skill:
+                                                                              Hits Taken 1
+Walking: 5                                    Tech Base:  Inner Sphere  Consciousness# 3    2 3 4 5 6
+Running: 8                                                    3054                          5 7 10 11 Dead
+
+Jumping: 5
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht Damage Min Sht Med Lng
+
+1 Gauss Rifle     RA 1 15 (DB, X) 2 7 15 22                                                                           Left Arm               Center            Right Arm
+                                                                                                                        (16)                 Torso                (16)
+2 ER Medium Laser LA 5 5 (DE) -- 4 8 12                                                                                                       (23)
+
+1 ER Small Laser LT 2 3 (DE) -- 2 4 5
+
+                                                                                                                      Left                   Center                 Right
+
+                                                                                                                      Leg                    Torso                  Leg
+
+                                                                                                                      (21)                   Rear (7)               (21)
+
+                                                                                                                          Left                                    Right
+                                                                                                                      Torso Rear                               Torso Rear
+
+                                                                                                                           (5)                                      (5)
+
+CRITICAL HIT TABLE                                                                                                    INTERNAL STRUCTURE DIAGRAM                    Heat
+                                                                                                                                                                    Scale
+      Left Arm                                 Head                           Right Arm                                                Head       Right Torso (12)
+                                                                                                                      Left Torso (12)                               Overflow
+       1. Shoulder                            1. Life Support                  1. Shoulder
+       2. Upper Arm Actuator                  2. Sensors                       2. Upper Arm Actuator                                                                 30*
+                                              3. Cockpit                                                                                                             29
+1-3 4. ER Medium Laser 3. Lower Arm Actuator  4. Roll Again             1-3 4. Gauss Rifle 3. Lower Arm Actuator                                                     28*
+                                              5. Sensors                                                                                                             27
+       5. ER Medium Laser                     6. Life Support                  5. Gauss Rifle                                                                        26*
+       6. Ferro-Fibrous                                                        6. Gauss Rifle                                                                        25*
+                                                    Center Torso                                                                                                     24*
+       1.  Ferro-Fibrous                                                       1.  Gauss Rifle                        Left              Center             Right     23*
+       2.  Ferro-Fibrous                             1. XL Engine              2.  Gauss Rifle                        Arm               Torso               Arm      22*
+           Roll Again                                2. XL Engine                  Gauss Rifle                         (8)               (16)                (8)     21
+4-6 4.3.   Roll Again                                                   4-6 4.3.   Gauss Rifle                                                                       20*
+           Roll Again                         1-3 4. Gyro 3. XL Engine             Ferro-Fibrous                           Left                        Right         19*
+       5.  Roll Again                                                          5.  Ferro-Fibrous                           Leg                          Leg          18*
+       6.                                            5. Gyro                   6.                                          (12)                        (12)          17*
+                                                     6. Gyro                                                                                                         16
+                                                                                                                                                                     15*
+      Left Torso                                     1.   Gyro                Right Torso                                                                            14*
+                                                     2.   XL Engine                                                                                                  13*
+       1. XL Engine                                       XL Engine            1. XL Engine                                                                          12
+       2. XL Engine                           4-6 4.3.    XL Engine            2. XL Engine                                                                          11
+                                                          Jump Jet                                                                                                   10*
+1-3 4. ER Small Laser 3. XL Engine                   5.   Roll Again    1-3 4. Ammo (Gauss) 8 3. XL Engine
+                                                     6.                                                                                                                9
+       5. Ferro-Fibrous                                                        5. Ammo (Gauss) 8                                                                       8 *
+       6. Ferro-Fibrous                        Engine Hits                     6. Ammo (Gauss) 8                           HEAT DATA                                   7
+                                                 Gyro Hits                                                                                                             6
+                                                                                                                      Heat                             Heat Sinks:     5 *
+                                              Sensor Hits                                                                                                              4
+       1.  Ferro-Fibrous                      Life Support                     1.  CASE                               Level*      Effects              10              3
+       2.  Ferro-Fibrous                                                       2.  Ferro-Fibrous                                                                       2
+           Ferro-Fibrous                                                           Ferro-Fibrous                      30 Shutdown                      Double          1
+4-6 4.3.   Ferro-Fibrous                                                4-6 4.3.   Ferro-Fibrous                                                                       0
+           Roll Again                                                              Roll Again                         28 Ammo Exp. avoid on 8+
+       5.  Roll Again                                                          5.  Roll Again
+       6.                                                                      6.                                     26 Shutdown, avoid on 10+
+
+                                                                                                                      25 -5 Movement Points
+
+                                                                                                                      24 +4 Modifier to Fire
+
+                                                                                                                      23 Ammo Exp. avoid on 6+
+
+                                                                                                                      22 Shutdown, avoid on 8+
+
+                                                                                                                      20 -4 Movement Points
+
+ Left Leg                                                                   Right Leg                                 19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                     1. Hip                                     18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                      2. Upper Leg Actuator
+3. Lower Leg Actuator                                                      3. Lower Leg Actuator                      17 +3 Modifier to Fire
+4. Foot Actuator                                                           4. Foot Actuator
+5. Jump Jet                                                                5. Jump Jet                                15 -3 Movement Points
+6. Jump Jet                                                                6. Jump Jet
+                                                                                                                      14 Shutdown, avoid on 4+
+
+                                                                                                                      13 +2 Modifier to Fire
+
+                                                                                                                      10 -2 Movement Points
+
+                                                          Damage Transfer                                                  8 +1 Modifier to Fire
+                                                               Diagram
+                                                                                                                           5 -1 Movement Points
+
+                  � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                  Permission to photocopy for personal use.
+
+
+                                                                                                                     TM
+
+                                                                                                                                     ARMOR DIAGRAM
+
+                                                                                                                               Left Torso       Head (9)  Right Torso
+                                                                                                                                     (18)                  (18)
+
+                                            'MECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: HBK-4G HUNCHBACK HOHIRO                                             Name:
+                                                                         Gunnery Skill:
+Movement Points:                            Tonnage: 50                                         Piloting Skill:
+                                                                               Hits Taken 1
+Walking: 4                                  Tech Base: Inner Sphere      Consciousness# 3    2 3 4 5 6
+Running: 6                                                      3056                         5 7 10 11 Dead
+
+Jumping: 0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type               Loc Ht Damage Min Sht Med Lng
+
+1 Med. Pulse Laser RA 4                     6 (P)  --2 4 6                                                               Left Arm                Center           Right Arm
+                                                                                                                            (16)                  Torso              (16)
+1 Med. Pulse Laser LA 4                     6 (P)  --2 4 6                                                                                         (24)
+                                                                                                                         Left                                           Right
+1 Ultra AC/10          RT 4 10/sht, R2 -- 6 12 18                                                                        Leg                     Center                  Leg
+                                   (DB, R/C)                                                                             (24)                    Torso                  (24)
+                                                                                                                                                Rear (8)
+1 ER Small Laser          H 2 3 (DE) -- 2 4 5
+
+1 C� Slave             CT --                --     ---- -- --
+
+                                                                                                                             Left                                    Right
+                                                                                                                         Torso Rear                               Torso Rear
+
+                                                                                                                              (6)                                      (6)
+
+CRITICAL HIT TABLE                                                                                                       INTERNAL STRUCTURE DIAGRAM                    Heat
+                                                                                                                                                                       Scale
+      Left Arm                                      Head                       Right Arm                                                  Head     Right Torso (12)
+                                                                                                                         Left Torso (12)                               Overflow
+       1. Shoulder                                 1. Life Support              1. Shoulder
+       2. Upper Arm Actuator                       2. Sensors                   2. Upper Arm Actuator                                                                   30*
+                                                   3. Cockpit                                                                                                           29
+1-3 4. Hand Actuator 3. Lower Arm Actuator         4. ER Small Laser     1-3 4. Hand Actuator 3. Lower Arm Actuator                                                     28*
+                                                   5. Sensors                                                                                                           27
+       5. Med. Pulse Laser                         6. Life Support              5. Med. Pulse Laser                                                                     26*
+       6. Endo Steel                                                            6. Ferro-Fibrous                                                                        25*
+                                                  Center Torso                                                                                                          24*
+       1.  Endo Steel                                                           1.  Ferro-Fibrous                        Left              Center             Right     23*
+       2.  Endo Steel                              1. Engine                    2.  Ferro-Fibrous                        Arm               Torso               Arm      22*
+           Endo Steel                              2. Engine                        Ferro-Fibrous                         (8)               (16)                (8)     21
+4-6 4.3.   Endo Steel                                                    4-6 4.3.   Ferro-Fibrous                                                                       20*
+           Endo Steel                       1-3 4. Gyro 3. Engine                   Ferro-Fibrous                             Left                        Right         19*
+       5.  Endo Steel                                                           5.  Ferro-Fibrous                             Leg                          Leg          18*
+       6.                                          5. Gyro                      6.                                            (12)                        (12)          17*
+                                                   6. Gyro                                                                                                              16
+                                                                                                                                                                        15*
+      Left Torso                                   1.  Gyro                    Right Torso                                                                              14*
+                                                   2.  Engine                                                                                                           13*
+       1. Single Heat Sink                             Engine                   1. Ultra AC/10                                                                          12
+       2. Endo Steel                        4-6 4.3.   Engine                   2. Ultra AC/10                                                                          11
+                                                       Single Heat Sink                                                                                                 10*
+1-3 4. Endo Steel 3. Endo Steel                    5.  C� Slave          1-3 4. Ultra AC/10 3. Ultra AC/10
+                                                   6.                                                                                                                     9
+       5. Endo Steel                                                            5. Ultra AC/10                                                                            8 *
+       6. Endo Steel                                Engine Hits                 6. Ultra AC/10                           HEAT DATA                                        7
+                                                      Gyro Hits                                                                                                           6
+                                                                                                                         Heat                             Heat Sinks:     5 *
+                                                   Sensor Hits                                                                                                            4
+       1.  Endo Steel                              Life Support                 1.  Ultra AC/10                          Level*      Effects              14              3
+       2.  Endo Steel                                                           2.  Ammo (Ultra AC 10) 10                                                                 2
+           Ferro-Fibrous                                                            Ammo (Ultra AC 10) 10                30 Shutdown                      Single          1
+4-6 4.3.   Ferro-Fibrous                                                 4-6 4.3.   Ferro-Fibrous                                                                         0
+           Ferro-Fibrous                                                            Ferro-Fibrous                        28 Ammo Exp. avoid on 8+
+       5.  Ferro-Fibrous                                                        5.  Ferro-Fibrous
+       6.                                                                       6.                                       26 Shutdown, avoid on 10+
+
+                                                                                                                         25 -5 Movement Points
+
+                                                                                                                         24 +4 Modifier to Fire
+
+                                                                                                                         23 Ammo Exp. avoid on 6+
+
+                                                                                                                         22 Shutdown, avoid on 8+
+
+                                                                                                                         20 -4 Movement Points
+
+ Left Leg                                                                  Right Leg                                     19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                    1. Hip                                         18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                     2. Upper Leg Actuator
+3. Lower Leg Actuator                                                     3. Lower Leg Actuator                          17 +3 Modifier to Fire
+4. Foot Actuator                                                          4. Foot Actuator
+5. Single Heat Sink                                                       5. Single Heat Sink                            15 -3 Movement Points
+6. Single Heat Sink                                                       6. Single Heat Sink
+                                                                                                                         14 Shutdown, avoid on 4+
+
+                                                                                                                         13 +2 Modifier to Fire
+
+                                                                                                                         10 -2 Movement Points
+
+                                                         Damage Transfer                                                 8 +1 Modifier to Fire
+                                                              Diagram
+                                                                                                                         5 -1 Movement Points
+
+                       � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                       Permission to photocopy for personal use.
+
+
+                                                                                                                 TM
+
+                                                                                                                                 ARMOR DIAGRAM
+
+                                                                                                                           Left Torso       Head (9)  Right Torso
+                                                                                                                                 (19)                  (19)
+
+                                            'MECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: DRG-7K GRAND DRAGON MARK                                           Name:
+
+Movement Points:                            Tonnage: 60                  Gunnery Skill:  Piloting Skill:
+
+Walking:     5                              Tech Base: Inner Sphere            Hits Taken 1 2 3 4 5 6
+Running:     8 [10]                                             3067     Consciousness# 3 5 7 10 11 Dead
+Jumping:     0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht Damage Min Sht Med Lng
+
+1 Heavy PPC       RA 15 15 (DE) 3 6 12 18                                                                            Left Arm                Center            Right Arm
+                                                                                                                        (18)                  Torso               (18)
+1 ER Medium Laser LA 5 5 (DE) -- 4 8 12                                                                                                        (26)
+                                                                                                                     Left                                            Right
+1 LRM 15                  LT 5 1/Msl (M, C, S) 6 7 14 21                                                             Leg                     Center                   Leg
+1 C� Slave                                                                                                           (25)                    Torso                   (25)
+                          LT --             --         ------ --                                                                            Rear (8)
+
+                                                                                                                         Left                                     Right
+                                                                                                                     Torso Rear                                Torso Rear
+
+                                                                                                                         (6)                                       (6)
+
+CRITICAL HIT TABLE                                                                                                   INTERNAL STRUCTURE DIAGRAM                    Heat
+                                                                                                                                                                   Scale
+      Left Arm                                   Head                          Right Arm                                              Head     Right Torso (14)
+                                                                                                                     Left Torso (14)                               Overflow
+       1. Shoulder                              1. Life Support                 1. Shoulder
+       2. Upper Arm Actuator                    2. Sensors                      2. Upper Arm Actuator                                                               30*
+                                                3. Cockpit                                                                                                          29
+1-3 4. Hand Actuator 3. Lower Arm Actuator      4. Endo Steel            1-3 4. Heavy PPC 3. Lower Arm Actuator                                                     28*
+                                                5. Sensors                                                                                                          27
+       5. ER Medium Laser                       6. Life Support                 5. Heavy PPC                                                                        26*
+       6. Ferro-Fibrous                                                         6. Heavy PPC                                                                        25*
+                                                  Center Torso                                                                                                      24*
+       1.  Ferro-Fibrous                                                        1.       Heavy PPC                   Left              Center             Right     23*
+       2.  Ferro-Fibrous                           1. Light Engine              2.       Ferro-Fibrous               Arm               Torso               Arm      22*
+           Ferro-Fibrous                           2. Light Engine                       Ferro-Fibrous               (10)               (20)               (10)     21
+4-6 4.3.   Ferro-Fibrous                                                 4-6 4.3.        Ferro-Fibrous                                                              20*
+           Ferro-Fibrous                    1-3 4. Gyro 3. Light Engine                  Ferro-Fibrous                    Left                        Right         19*
+       5.  Ferro-Fibrous                                                        5.       Ferro-Fibrous                    Leg                          Leg          18*
+       6.                                          5. Gyro                      6.                                       (14)                         (14)          17*
+                                                   6. Gyro                                                                                                          16
+                                                                                                                                                                    15*
+      Left Torso                                   1.  Gyro                    Right Torso                                                                          14*
+                                                   2.  Light Engine                                                                                                 13*
+       1. Light Engine                                 Light Engine             1. Light Engine                                                                     12
+       2. Light Engine                      4-6 4.3.   Light Engine             2. Light Engine                                                                     11
+                                                       Endo Steel                                                                                                   10*
+1-3 4. LRM 15 3. LRM 15                            5.  Endo Steel        1-3 4. MASC 3. MASC
+                                                   6.                                                                                                                 9
+       5. LRM 15                                                                5. MASC                                                                               8 *
+       6. Ammo (LRM 15) 8                        Engine Hits                    6. Endo Steel                        HEAT DATA                                        7
+                                                   Gyro Hits                                                                                                          6
+                                                                                                                     Heat                             Heat Sinks:     5 *
+                                                Sensor Hits                                                                                                           4
+       1.  Ammo (LRM 15) 8                      Life Support                    1.       Endo Steel                  Level*      Effects              12 (24)         3
+       2.  C� Slave                                                             2.       Endo Steel                                                                   2
+           CASE                                                                          Endo Steel                  30 Shutdown                      Double          1
+4-6 4.3.   Ferro-Fibrous                                                 4-6 4.3.        Endo Steel                                                                   0
+           Ferro-Fibrous                                                                 Endo Steel                  28 Ammo Exp. avoid on 8+
+       5.  Roll Again                                                           5.       Endo Steel
+       6.                                                                       6.                                   26 Shutdown, avoid on 10+
+
+                                                                                                                     25 -5 Movement Points
+
+                                                                                                                     24 +4 Modifier to Fire
+
+                                                                                                                     23 Ammo Exp. avoid on 6+
+
+                                                                                                                     22 Shutdown, avoid on 8+
+
+                                                                                                                     20 -4 Movement Points
+
+ Left Leg                                                                        Right Leg                           19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                          1. Hip                               18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                           2. Upper Leg Actuator
+3. Lower Leg Actuator                                                           3. Lower Leg Actuator                17 +3 Modifier to Fire
+4. Foot Actuator                                                                4. Foot Actuator
+5. Endo Steel                                                                   5. Endo Steel                        15 -3 Movement Points
+6. Endo Steel                                                                   6. Endo Steel
+                                                                                                                     14 Shutdown, avoid on 4+
+
+                                                                                                                     13 +2 Modifier to Fire
+
+                                                                                                                     10 -2 Movement Points
+
+                                                         Damage Transfer                                             8 +1 Modifier to Fire
+                                                              Diagram
+                                                                                                                     5 -1 Movement Points
+
+                  � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                  Permission to photocopy for personal use.
+
+
+                                                                                                                      TM
+
+                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                Left Torso       Head (9)   Right Torso
+                                                                                                                                       (20)                 (20)
+
+                                             'MECH RECORD SHEET
+
+'MECH DATA                                                             WARRIOR DATA
+
+Type: CTF-3X CATAPHRACT SARA                                            Name:
+                                                                       Gunnery Skill:
+Movement Points:                             Tonnage:    70                                   Piloting Skill:
+                                                                             Hits Taken 1
+Walking: 4                                   Tech Base:  Inner Sphere  Consciousness# 3    2 3 4 5 6
+Running: 6                                                   3062                          5 7 10 11 Dead
+
+Jumping: 0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht Damage Min Sht Med Lng
+
+1 ER Large Laser RA 12 8 (DE) -- 7 14 19                                                                                  Left Arm                 Center                Right Arm
+                                                                                                                            (22)                    Torso                   (22)
+1 Streak SRM 4    LA 3 2/Msl (M, C) -- 3 6 9                                                                                                         (30)
+                                                                                                                          Left                                                Right
+1 Rotary AC/5     RT 1 5/sht, R6 -- 5 10 15                                                                               Leg                      Center                      Leg
+                               (DB, R/C)                                                                                  (29)                     Torso                      (29)
+                                                                                                                                                 Rear (14)
+1 ER Medium Laser RT 5 5 (DE) -- 4 8 12
+
+1 ER Medium Laser LT 5 5 (DE) -- 4 8 12
+
+                                                                                                                              Left                                      Right
+                                                                                                                          Torso Rear                                 Torso Rear
+
+                                                                                                                              (10)                                       (10)
+
+CRITICAL HIT TABLE                                                                                                        INTERNAL STRUCTURE DIAGRAM                     Heat
+                                                                                                                                                                         Scale
+      Left Arm                                Head                           Right Arm                                                     Head      Right Torso (15)
+                                                                                                                          Left Torso (15)                                Overflow
+       1. Shoulder                           1. Life Support                  1. Shoulder
+       2. Upper Arm Actuator                 2. Sensors                       2. Upper Arm Actuator                                                                       30*
+                                             3. Cockpit                                                                                                                   29
+1-3 4. Hand Actuator 3. Lower Arm Actuator   4. Roll Again             1-3 4. Double Heat Sink 3. Lower Arm Actuator                                                      28*
+                                             5. Sensors                                                                                                                   27
+       5. Streak SRM 4                       6. Life Support                  5. Double Heat Sink                                                                         26*
+       6. Ferro-Fibrous                                                       6. Double Heat Sink                                                                         25*
+                                                   Center Torso                                                                                                           24*
+       1.  Ferro-Fibrous                                                      1.  ER Large Laser                          Left               Center             Right     23*
+       2.  Ferro-Fibrous                            1. Engine                 2.  ER Large Laser                          Arm                Torso               Arm      22*
+           Ferro-Fibrous                            2. Engine                     Ferro-Fibrous                           (11)                (22)               (11)     21
+4-6 4.3.   Roll Again                                                  4-6 4.3.   Ferro-Fibrous                                                                           20*
+           Roll Again                        1-3 4. Gyro 3. Engine                Ferro-Fibrous                                Left                         Right         19*
+       5.  Roll Again                                                         5.  Ferro-Fibrous                                Leg                           Leg          18*
+       6.                                           5. Gyro                   6.                                              (15)                          (15)          17*
+                                                    6. Gyro                                                                                                               16
+                                                                                                                                                                          15*
+      Left Torso                                    1.   Gyro                Right Torso                                                                                  14*
+                                                    2.   Engine                                                                                                           13*
+       1. Double Heat Sink                               Engine               1. ER Medium Laser                                                                          12
+       2. Double Heat Sink                   4-6 4.3.    Engine               2. Rotary AC/5                                                                              11
+                                                         Roll Again                                                                                                       10*
+1-3 4. Double Heat Sink 3. Double Heat Sink         5.   Roll Again    1-3 4. Rotary AC/5 3. Rotary AC/5
+                                                    6.                                                                                                                      9
+       5. Double Heat Sink                                                    5. Rotary AC/5                                                                                8 *
+       6. Double Heat Sink                    Engine Hits                     6. Rotary AC/5                              HEAT DATA                                         7
+                                                Gyro Hits                                                                                                                   6
+                                                                                                                          Heat                              Heat Sinks:     5 *
+                                             Sensor Hits                                                                                                                    4
+       1.  ER Medium Laser                   Life Support                     1.  Rotary AC/5                             Level*      Effects               14 (28)         3
+       2.  Ammo (Streak 4) 25                                                 2.  Ammo (RAC 5) 20                                                                           2
+           CASE                                                                   Ammo (RAC 5) 20                         30 Shutdown                       Double          1
+4-6 4.3.   Ferro-Fibrous                                               4-6 4.3.   Ammo (RAC 5) 20                                                                           0
+           Roll Again                                                             CASE                                    28 Ammo Exp. avoid on 8+
+       5.  Roll Again                                                         5.  Ferro-Fibrous
+       6.                                                                     6.                                          26 Shutdown, avoid on 10+
+
+                                                                                                                          25 -5 Movement Points
+
+                                                                                                                          24 +4 Modifier to Fire
+
+                                                                                                                          23 Ammo Exp. avoid on 6+
+
+                                                                                                                          22 Shutdown, avoid on 8+
+
+                                                                                                                          20 -4 Movement Points
+
+ Left Leg                                                                  Right Leg                                      19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                    1. Hip                                          18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                     2. Upper Leg Actuator
+3. Lower Leg Actuator                                                     3. Lower Leg Actuator                           17 +3 Modifier to Fire
+4. Foot Actuator                                                          4. Foot Actuator
+5. Ferro-Fibrous                                                          5. Ferro-Fibrous                                15 -3 Movement Points
+6. Ferro-Fibrous                                                          6. Ferro-Fibrous
+                                                                                                                          14 Shutdown, avoid on 4+
+
+                                                                                                                          13 +2 Modifier to Fire
+
+                                                                                                                          10 -2 Movement Points
+
+                                                         Damage Transfer                                                  8 +1 Modifier to Fire
+                                                              Diagram
+                                                                                                                          5 -1 Movement Points
+
+                  � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                  Permission to photocopy for personal use.
+
+
+                                                                                                                      TM
+
+                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                Left Torso       Head (9)   Right Torso
+                                                                                                                                       (25)                 (25)
+
+                                               'MECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: BL-10-KNT BLACK KNIGHT ROSS                                         Name:
+                                                                         Gunnery Skill:
+Movement Points:                               Tonnage: 75                                      Piloting Skill:
+                                                                               Hits Taken 1
+Walking:   4 [5]                               Tech Base: Inner Sphere   Consciousness# 3    2 3 4 5 6
+Running:   6 [8]                                                   3055                      5 7 10 11 Dead
+
+Jumping: 0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht Damage Min Sht Med Lng
+
+1 ER PPC          RA 15 10 (DE)                    -- 7 14 23                                                             Left Arm                 Center                Right Arm
+                                                   --2 4 6                                                                  (24)                    Torso                   (24)
+1 Med. Pulser Laser LT 4 6 (P)                     --2 4 6                                                                                           (36)
+                                                   -- 4 8 12                                                              Left                                                Right
+1 Med. Pulse Laser RT 4 6 (P)                      -- 4 8 12                                                              Leg                      Center                      Leg
+                                                   --2 4 5                                                                (32)                     Torso                      (32)
+1 ER Medium Laser LT 5 5 (DE)                      --2 4 6                                                                                       Rear (10)
+                                                   ---- -- --
+1 ER Medium Laser RT 5 5 (DE)                      ---- -- --
+
+1 ER Small Laser LA 2 3 (DE)
+
+1 Med. Pulse Laser RA 4 6 (P)
+
+1 Hatchet         LA 0                         15
+
+1 Targeting Computer LT --                     --
+
+                                                                                                                              Left                                      Right
+                                                                                                                          Torso Rear                                 Torso Rear
+
+                                                                                                                               (7)                                        (7)
+
+CRITICAL HIT TABLE                                                                                                        INTERNAL STRUCTURE DIAGRAM                     Heat
+                                                                                                                                                                         Scale
+      Left Arm                                      Head                       Right Arm                                                   Head      Right Torso (16)
+                                                                                                                          Left Torso (16)                                Overflow
+       1. Shoulder                                 1. Life Support              1. Shoulder
+       2. Upper Arm Actuator                       2. Sensors                   2. Upper Arm Actuator                                                                     30*
+                                                   3. Cockpit                                                                                                             29
+1-3 4. Hand Actuator 3. Lower Arm Actuator         4. Ferro-Fibrous      1-3 4. Hand Actuator 3. Lower Arm Actuator                                                       28*
+                                                   5. Sensors                                                                                                             27
+       5. Hatchet                                  6. Life Support              5. ER PPC                                                                                 26*
+       6. Hatchet                                                               6. ER PPC                                                                                 25*
+                                                     Center Torso                                                                                                         24*
+       1.  Hatchet                                                              1.  ER PPC                                Left               Center             Right     23*
+       2.  Hatchet                                    1. Engine                 2.  Medium Pulse Laser                    Arm                Torso               Arm      22*
+           Hatchet                                    2. Engine                     Ferro-Fibrous                         (12)                (23)               (12)     21
+4-6 4.3.   ER Small Laser                                                4-6 4.3.   Ferro-Fibrous                                                                         20*
+           Ferro-Fibrous                       1-3 4. Gyro 3. Engine                Ferro-Fibrous                              Left                         Right         19*
+       5.  TSM                                                                  5.  TSM                                        Leg                           Leg          18*
+       6.                                             5. Gyro                   6.                                            (16)                          (16)          17*
+                                                      6. Gyro                                                                                                             16
+                                                                                                                                                                          15*
+      Left Torso                                      1.  Gyro                 Right Torso                                                                                14*
+                                                      2.  Engine                                                                                                          13*
+       1. Double Heat Sink                                Engine                1. Double Heat Sink                                                                       12
+       2. Double Heat Sink                     4-6 4.3.   Engine                2. Double Heat Sink                                                                       11
+                                                          Ferro-Fibrous                                                                                                   10*
+1-3 4. Medium Pulse Laser 3. Double Heat Sink         5.  Ferro-Fibrous  1-3 4. Double Heat Sink 3. Double Heat Sink
+                                                      6.                                                                                                                    9
+       5. ER Medium Laser                                                       5. Double Heat Sink                                                                         8 *
+       6. Targeting Computer                        Engine Hits                 6. Double Heat Sink                       HEAT DATA                                         7
+                                                      Gyro Hits                                                                                                             6
+                                                                                                                          Heat                              Heat Sinks:     5 *
+                                                   Sensor Hits                                                                                                              4
+       1.  Targeting Computer                      Life Support                 1.  Medium Pulse Laser                    Level*      Effects               15 (30)         3
+       2.  Targeting Computer                                                   2.  ER Medium Laser                                                                         2
+           Targeting Computer                                                       Ferro-Fibrous                         30 Shutdown                       Double          1
+4-6 4.3.   Ferro-Fibrous                                                 4-6 4.3.   Ferro-Fibrous                                                                           0
+           Ferro-Fibrous                                                            Ferro-Fibrous                         28 Ammo Exp. avoid on 8+
+       5.  TSM                                                                  5.  TSM
+       6.                                                                       6.                                        26 Shutdown, avoid on 10+
+
+                                                                                                                          25 -5 Movement Points
+
+                                                                                                                          24 +4 Modifier to Fire
+
+                                                                                                                          23 Ammo Exp. avoid on 6+
+
+                                                                                                                          22 Shutdown, avoid on 8+
+
+                                                                                                                          20 -4 Movement Points
+
+ Left Leg                                                                     Right Leg                                   19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                       1. Hip                                       18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                        2. Upper Leg Actuator
+3. Lower Leg Actuator                                                        3. Lower Leg Actuator                        17 +3 Modifier to Fire
+4. Foot Actuator                                                             4. Foot Actuator
+5. TSM                                                                       5. TSM                                       15 -3 Movement Points
+6. Ferro-Fibrous                                                             6. Ferro-Fibrous
+                                                                                                                          14 Shutdown, avoid on 4+
+
+                                                                                                                          13 +2 Modifier to Fire
+
+                                                                                                                          10 -2 Movement Points
+
+                                                            Damage Transfer                                               8 +1 Modifier to Fire
+                                                                 Diagram
+                                                                                                                          5 -1 Movement Points
+
+                  � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                  Permission to photocopy for personal use.
+
+
+                                                                                                                          TM
+
+                                                                                                                                          ARMOR DIAGRAM
+
+                                                                                                                                    Left Torso       Head (9)   Right Torso
+                                                                                                                                          (25)                   (25)
+
+                                               'MECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: HTM-27T HATAMOTO-CHI DANIEL II                                      Name:
+                                                                         Gunnery Skill:
+Movement Points:                               Tonnage: 80                                      Piloting Skill:
+                                                                               Hits Taken 1
+Walking: 3                                     Tech Base: Inner Sphere   Consciousness# 3    2 3 4 5 6
+Running: 5                                                         3052                      5 7 10 11 Dead
+
+Jumping: 0
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type               Loc Ht Damage Min Sht Med Lng
+
+1 LB 10-X AC           RA 2                    10         --6   12 18                                                         Left Arm                 Center           Right Arm
+1 LB 10-X AC                                                    12 18                                                            (26)                   Torso              (26)
+1 Streak SRM 6                (DB, C/S/F)                       69                                                                                       (34)
+1 Streak SRM 6                                                  69                                                            Left                                            Right
+1 C� Master            LA 2                    10         --6   ----                                                          Leg                      Center                  Leg
+                                                                                                                              (34)                     Torso                  (34)
+                              (DB, C/S/F)                                                                                                            Rear (16)
+
+                       RT 4                    2/Msl      --3
+                                               (M, C)
+
+                       LT 4                    2/Msl      --3
+                       RT --                   (M, C)     ----
+
+                                                  --
+
+                                                                                                                                  Left                                     Right
+                                                                                                                              Torso Rear                                Torso Rear
+
+                                                                                                                                   (9)                                       (9)
+
+CRITICAL HIT TABLE                                                                                                            INTERNAL STRUCTURE DIAGRAM                     Heat
+                                                                                                                                                                             Scale
+      Left Arm                                          Head                   Right Arm                                                       Head     Right Torso (17)
+                                                                                                                              Left Torso (17)                                Overflow
+       1. Shoulder                                     1. Life Support          1. Shoulder
+       2. Upper Arm Actuator                           2. Sensors               2. Upper Arm Actuator                                                                         30*
+                                                       3. Cockpit                                                                                                             29
+1-3 4. LB 10-X AC 3. Lower Arm Actuator                4. Endo Steel     1-3 4. Hand Actuator 3. Lower Arm Actuator                                                           28*
+                                                       5. Sensors                                                                                                             27
+       5. LB 10-X AC                                   6. Life Support          5. LB 10-X AC                                                                                 26*
+       6. LB 10-X AC                                                            6. LB 10-X AC                                                                                 25*
+                                                     Center Torso                                                                                                             24*
+       1.  LB 10-X AC                                                           1.  LB 10-X AC                                Left              Center              Right     23*
+       2.  LB 10-X AC                                 1. Engine                 2.  LB 10-X AC                                Arm               Torso                Arm      22*
+           LB 10-X AC                                 2. Engine                     LB 10-X AC                                (13)               (25)                (13)     21
+4-6 4.3.   Endo Steel                                                    4-6 4.3.   LB 10-X AC                                                                                20*
+           Endo Steel                          1-3 4. Gyro 3. Engine                Endo Steel                                     Left                         Right         19*
+       5.  Endo Steel                                                           5.  Endo Steel                                     Leg                           Leg          18*
+       6.                                             5. Gyro                   6.                                                (17)                          (17)          17*
+                                                      6. Gyro                                                                                                                 16
+                                                                                                                                                                              15*
+      Left Torso                                      1.  Gyro                 Right Torso                                                                                    14*
+                                                      2.  Engine                                                                                                              13*
+       1. Streak SRM 6                                    Engine                1. C� Master Computer                                                                         12
+       2. Streak SRM 6                         4-6 4.3.   Engine                2. C� Master Computer                                                                         11
+                                                          Endo Steel                                                                                                          10*
+1-3 4. Ammo (LB 10-X) 10 3. Ammo (LB 10-X) 10         5.  Endo Steel     1-3 4. C� Master Computer 3. C� Master Computer
+                                                      6.                                                                                                                        9
+       5. Ammo (Streak 6) 15                                                    5. C� Master Computer                                                                           8 *
+       6. CASE                                          Engine Hits             6. Streak SRM 6                               HEAT DATA                                         7
+                                                          Gyro Hits                                                                                                             6
+                                                                                                                              Heat                              Heat Sinks:     5 *
+                                                       Sensor Hits                                                                                                              4
+       1.  Endo Steel                                  Life Support             1.  Streak SRM 6                              Level*      Effects               10              3
+       2.  Endo Steel                                                           2.  Ammo (LB 10-X) 10                                                                           2
+           Endo Steel                                                               Ammo (LB 10-X) 10                         30 Shutdown                       Single          1
+4-6 4.3.   Endo Steel                                                    4-6 4.3.   Ammo (Streak 6) 15                                                                          0
+           Endo Steel                                                               CASE                                      28 Ammo Exp. avoid on 8+
+       5.  Roll Again                                                           5.  Endo Steel
+       6.                                                                       6.                                            26 Shutdown, avoid on 10+
+
+                                                                                                                              25 -5 Movement Points
+
+                                                                                                                              24 +4 Modifier to Fire
+
+                                                                                                                              23 Ammo Exp. avoid on 6+
+
+                                                                                                                              22 Shutdown, avoid on 8+
+
+                                                                                                                              20 -4 Movement Points
+
+ Left Leg                                                                         Right Leg                                   19 Ammo Exp. avoid on 4+
+
+1. Hip                                                                           1. Hip                                       18 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                            2. Upper Leg Actuator
+3. Lower Leg Actuator                                                            3. Lower Leg Actuator                        17 +3 Modifier to Fire
+4. Foot Actuator                                                                 4. Foot Actuator
+5. Roll Again                                                                    5. Single Heat Sink                          15 -3 Movement Points
+6. Roll Again                                                                    6. Roll Again
+                                                                                                                              14 Shutdown, avoid on 4+
+
+                                                                                                                              13 +2 Modifier to Fire
+
+                                                                                                                              10 -2 Movement Points
+
+                                                                Damage Transfer                                               8 +1 Modifier to Fire
+                                                                     Diagram
+                                                                                                                              5 -1 Movement Points
+
+                       � 2006 WizKids, Inc. Classic BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved.
+                                                                       Permission to photocopy for personal use.

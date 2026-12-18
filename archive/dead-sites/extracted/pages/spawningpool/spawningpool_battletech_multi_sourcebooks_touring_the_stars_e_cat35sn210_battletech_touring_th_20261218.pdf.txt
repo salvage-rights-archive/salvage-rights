@@ -1,0 +1,749 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN210%20Battletech%20-%20Touring%20The%20Stars%20-%20Butte%20Hold%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn210_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN210 Battletech - Touring The Stars - Butte Hold [OEF][2016].pdf
+
+TOURING THE STARS
+
+BUTTE HOLD
+
+                                                                                        A BATTLETECH SOURCEBOOKS COMPANION
+
+
+  BATTLETECHTM
+
+     TOURING THE STARS
+
+BUTTE HOLDTM
+
+Under License From                                                                                                                                                  E-CAT35SN210
+
+                                                                             �
+
+                                       �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Butte Hold, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                  STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                    SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Aaron "Gravedigger" Pollyea
+Editing: Herbert A. Beas II
+Production Staff
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Stephan Frabartolo,
+Eric Salzman, Chris Wheeler
+
+Special Thanks: I'd like to thank Joshua Perian for
+giving me the opportunity to once again write for
+BattleTech and to expand the universe that we all love.
+
+Haha, Butte Hold!
+
+                                                         3
+
+
+                                                  Atlas
+
+BUTTE HOLD
+
+Star Type (Recharge Time): G8V (189 hours)
+Position in System: 3 (of 7)
+Time to Jump Point: 6.19 Days
+Number of Satellites: None
+Surface Gravity: 1.02
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 39oC (Desert)
+Surface Water: 43 percent
+Recharging Station: None
+HPG Class: B (2750, and post-3120)
+Highest Native Life: Fish
+Population: 205,000 (3150)
+Socio-Industrial Levels: D-F-F-D-B
+Landmasses (Capital City): Throline (Butte Hold,
+
+  aka Raider's Roost)
+
+   Butte Hold has had a long history of being the home of criminals            food source to the present, with the compressed (and tasteless)
+and iconoclasts, and this nearly 700-year history continues to influence       micro-krill cubes lovingly called "Butte Bricks". A centuries-long
+the planet's destiny today. The planet had less nefarious beginnings           economic depression took hold, and many analysts in the Rim
+when a group of ichthyologists and aqua-culturalists originally settled        Worlds government considered relocating the few inhabitants
+it from Apollo in 2597 who felt that selective breeding of the native          as the cost of policing the world against the Cavemen and other
+fish-analogue species could produce a high protein food source for             bandit gangs outweighed the profits of the strip mining of selenium
+Rim Worlds Army field rations. The large, shallow, and briny seas of           and tellurium salts from the Throline Desert. Many historians see
+their world provided ample species to experiment on and the relative           the Butte Hold Compromise of 2640 as a blunder, the RWA police
+old age of the planet (nearly a billion years older than Terra) meant          force was removed from the planet and the population was tasked
+genetic diversity was high. The scientists and farmers set up their            with forming their own police force from assets already on world.
+research colony on the wide salt flats on the planet's single equatorial       That meant miners, farmers, and fishermen with no training and
+landmass, along the northern Selenide Sea. They named the world                little more than basic firearms would be left to defend themselves
+Butte Hold after the tall rhyolite butte they built their research and         against much better armed bandits. The lawlessness that followed
+storage facilities into.                                                       came to define Butte Hold.
+
+   After two decades of inhabitation, the Rim Worlds Republic claimed             During the Third Hidden War, the Draconis Combine made use of
+the world. While this did little to impede the scientific research or          the world as a staging ground for mercenary forces striking at the
+change the lifestyle of the few dozen permanent inhabitants, the               Lyran Commonwealth. As the planet had no space traffic system,
+growing awareness of Butte Hold started to draw the wrong kind of              no permanent staff for the HPG system, nor an official spaceport,
+attention. Even during the arrival of the original waves of colonists, the     the Combine mercenaries were able to arrive and depart without
+first large criminal organization began to set its roots into the dusty        any official notice by anyone other than lone prospectors that knew
+soil of the world spanning equatorial Throline Desert. Known as the            how to keep their mouths shut. The mercenaries used the same vast
+Cavemen, the bandits would prey on new colonists settling the edge             limestone cave systems to hide their supply caches and repair bays
+of the Throline Desert and disappear into the deep limestone cave              as the Cavemen of centuries before. This would all end in 2742 when
+networks common under the desert floor.                                        the Lyran Intelligence Corps traced a raid by the Combine mercenaries
+                                                                               from The Edge back to Butte Hold. Archon Michael Steiner deployed
+   The original colonists did find success in engineering a better             both the entire Twelfth Lyran Regulars and a LIC team to Butte Hold.
+protein source. But with more desirable and productive farming                 The assault was a success with the Regulars wiping out the regiment of
+locations for the newly bred krill on Apollo and Crellacor the farming         mercenaries and LIC learning the origins of the mercenaries. The lack of
+of the new micro-krill was moved off-world along with the planet's             governance on Butte Hold was so great that the Rim Worlds Republic
+largest employer. The native micro-krill remain the primary native
+
+                                                                            4
+
+
+                                                                                   Atlas
+
+didn't learn of the battle for nearly six months, when Archon Steiner                                   flee to Butte Hold along with a battalion of BattleMechs formerly of
+and Coordinator Kurita came to blows over it in the winter Star League                                  the Oberon Guards in 3017. Ryan proclaimed himself "King" of Butte
+Council session of 2742.                                                                                Hold--a title that had never existed before, nor had any meaning to
+                                                                                                        the locals besides how to address Ryan respectfully when they were
+   The dissolution of the Star League and the Rim Worlds Republic did                                   brought before him.
+nothing to change life on Butte Hold. Foreign interest waned after the
+last of the Lyran regiments passed through the system to conquer                                           Redjack Ryan's rule over Butte Hold was the strongest felt on the
+worlds that were more important. In 2865 Butte Hold gained some                                         world in its history, with BattleMechs patrolling the deserts and heavily
+renewed interest as salt prospectors broke into an unknown cave                                         armed pirates in the small ocean-side settlements ensuring the only
+network that contained military rations, small arms, and ammunition                                     law followed was theirs. Ryan placed his throne at the same butte on
+left over from the Third Hidden War. A brief land grab ensued with                                      the Selenide Sea that the original colonists had abandoned centuries
+other prospectors and families claiming areas of worthless desert in                                    before and only now notable for the small abandoned HPG station on
+an attempt to uncover more relics of the Star League era, with little to                                the top of the butte. Declaring it the planetary capital, Ryan used the
+show for it besides worthless wreckage left from the battles of 2742                                    tunnels and storerooms as his palace, his hostage camp, and his harem
+and the occasional small find of repair parts or munitions. What good                                   of unwilling victims. Being brought to "the Butte" (or "Raider's Roost" as
+did come of the land rush was limited to having nearly ninety-eight                                     Ryan called it) as a citizen of Butte Hold meant death, life as a sex slave,
+percent of the population armed with pistols from the Star League                                       or worse--depending upon Ryan's whims.
+era. This statistic included even small children who were given guns
+and taught how to defend themselves and their families. A saying                                           Between 3017 and 3028 Ryans' forces grew along with his war
+that circulated in the coreward Periphery at the time was, "Welcome                                     coffers after a series of successful interstellar raids. His pirate gang
+to Butte Hold, here's your gun, here's your ammo, and the hole in the                                   grew to encompass more than two battalions of BattleMechs and
+desert where you'll end up is yours to find."                                                           an assortment of combat vehicles used to guard his most important
+                                                                                                        convoys. DropShips full of stolen artwork, weapons, clothing, food,
+   The knowledge of the cave network and the possibility of more                                        and even ice were stored across the planet in the Throline Desert cave
+hidden caches across the Throline Desert brought the attention of                                       complexes. The average citizen saw nothing of these of riches unless
+Butte Hold's most infamous citizen, Redjack Ryan. After splitting from                                  they were buried alive with the loot to serve as a warning to others.
+the Oberon Confederation and holding thousands hostage with the                                         Even other planetary and interplanetary governments hesitated to
+threat of chemical weapons and the eventual death of half of the                                        move against them due to his previous use of chemical weapons and
+population of Fianna, Ryan "borrowed" a JumpShip that he used to                                        the risk to many of the hostages he held.
+
+SELENI                                     `Urt
+      D E
+          SEA                              BIG FULLAS
+
+                                                                                                                                                                                                                                                                                                  UNTAINCOMET CANY
+                                                                                                                                                                                                                                                                                                        SON
+ Mater                                                                                                                           Raider's                  SELENIDE SEA
+                                                   POCKET SEA                                                                     Roost
+                               BIG FULLAS
+                                                                                   TH
+THROLINE                                                                                ROL
+                                                                                                INE
+                                                                                                     Thieves'                                   CAVES                          LD MO
+                                                                                                     Harbor                        E LOSTECH                             SCOFE
+                                                                                                                                 TH
+                                                                                                                                                                                                 Singlestown
+                                                                                                                                           GROANING PEAKS                             TONGUESWEL
+
+                                                                                                               Yonker Oasis                                                                 BAY
+
+                                                      ID                                                       Council of Water                            THROLINE
+                                                    N                                                             Monastery
+                                                 N
+SEA OF THE                                     E                                                                                                                                                                                                                                                           SEA OF THE
+                                             R                                                                                                                                                                                                                                                             RIGHTEOUS
+                                           G
+
+                                                          Grennid
+
+RIGHTEOUS
+
+                                                                                                     5
+
+
+Atlas
+
+   In 3028 Ryan married his old lover Maria Morgraine and with                 raged across the Inner Sphere, Butte Hold saw none of the horrors. The
+her formed a new bandit kingdom called the Greater Valkyrate.                  planet was so peaceful that the solahma Elementals left behind by Clan
+Many on Butte Hold hoped that with Ryan now having a wife and a                Wolf (and ignored by Clan Hell's Horses) became convinced that their
+legitimate heir, Susie Morgraine-Ryan, would temper Ryan's passions            duty was to peace more than fighting. Drawing on ideas of peace and
+and bring relief to the terrified citizenry. This would not be the case.       friendship from the old Star League, the Elementals started a monastic-
+One eyewitness from late 3029 reported that while visiting from                like group called the "Council of Water." The Council's membership,
+Gotterdammerung, Morgraine with her eleven-year old daughter Susie             which quickly grew, tasked itself with guarding all caches of water
+watching, took part in the horrible mutilation of an algae farmer who          found in the vast Throline Desert but also to wander the desert with as
+refused to part with his last Butte Brick when asked by one of Ryan's          much water as they could carry, to seek out those that needed it and
+bandits. Over the tortured screams of the farmer, who was learning             provide fellowship and friendship.
+firsthand about Ryan's experience with a scalpel and magnesium salts,
+Morgraine coolly explained to Susie how best to cause pain to gain                As the Clans pulled back from their far flung holdings in the coreward
+respect through fear of those around them.                                     Periphery in 3083, a new interstellar entity began to pull together from
+                                                                               the old administrative centers on Oberon VI. Reportedly, Butte Hold
+   Starvation, torture, and poverty were the three words that best             joined the fledgling New Oberon Confederation due to a simple hands-
+described Butte Hold in the years leading up to the Clan invasion. When        up vote of two dozen citizens gathered around the planetary HPG that
+Clan Wolf made its uncontested landing on Butte Hold in September              was unanimous due to the promise of free alcohol and an hour at the
+of 3049 they found a planet worse off than their Star League records           `Butte Brothel' from the representative of Oberon VI. With the vast
+indicated. Teetering on the edge of becoming entirely uninhabited,             majority of the population living in temporary settlements of less than
+the population welcomed Clan Wolf and the rations they brought.                twenty people changes in government or law meant nothing to the
+Clan Wolf quickly rounded up
+Redjack's scattered forces on                                                                                                 planet as a whole. An example
+Butte Hold. Meanwhile, Clan                                                                                                   of this occurred soon after the
+Jade Falcon destroyed nearly                                                                                                  inclusion of Butte Hold into the
+all that was left on the other                                                                                                Confederation; a new currency
+worlds of the Greater Valkyrate                                                                                               was started and introduced to
+bringing the terror of Redjack                                                                                                massive confusion. The paper
+Ryan's rule to an end.                                                                                                        bills were such a novelty on the
+                                                                                                                              treeless world that most people
+   The Clans brought much                                                                                                     used the money as artwork in
+needed stability to Butte Hold.                                                                                               their drab homes, as a surface
+Lostech advanced hydroponic                                                                                                   to write notes to themselves or
+systems from the Star League                                                                                                  letters to each other, or even
+helping to feed the hungry                                                                                                    as long desired toilet paper.
+population and the rule of law                                                                                                Barter was still the norm on
+where not every infraction                                                                                                    Butte Hold and that meant the
+meant torture and death.                                                                                                      world did little to add to the
+Without fear of Redjack Ryan                                                                                                  interstellar economy of the
+many salt prospectors and                                                                                                     New Oberon Confederation.
+miners quickly changed professions and became treasure hunters. The               The Confederation's presence on Butte Hold soon disappeared and
+first of Ryan's caches of loot was discovered in early 3050 by Eli Yonker,     left the planet on its own once more. Since the collapse of the Republic
+a man now famous for donating the fifty-thousand cubic meters of               of the Sphere, the lives of Butte Hold's citizenry have been improving.
+water he found to the planet he called home. The Yonker Oasis became           Most historians and economists agree that Butte Hold is currently
+the most popular spot for other prospectors to stop and trade tales or         seeing its golden era, with Clan technology holding starvation at bay
+treasure they had found in the desert. The peace was kept by Yonker            and nearby star systems interested in trading for the easily obtained
+himself along with volunteers that made sure the water was freely              industrial minerals that can be found amid the salt lands of the Throline
+available to those who needed it, and after six months of operation            Desert. The Council of Water's continued existence, and the emergence
+Clan Wolf assigned the Oasis a point of solahma Elementals to act as a         of small bands of heavily armed "peacekeepers," has brought even
+reminder of who really ran the show.                                           more normalcy to the wastelands of Butte Hold. With war raging once
+                                                                               again across the Inner Sphere, media outlets such as INN have gone
+   Over the next three decades, little changed on Butte Hold except for        out of their way to make documentaries showing the tenacious and
+a change in ownership from Wolf to Hell's Horses, a distinction totally        rugged people who have made Butte Hold their home. Perhaps it is
+lost on the majority of the population. Dozens of Redjack's caches were        to show their viewers that no matter how bad things are, people will
+eventually uncovered, providing wealth and a better life to those that         survive; but perhaps it is to remind their viewers they could always
+found them, but even to the present records show the vast majority             have it worse.
+of Redjack's stolen goods have never been found. While the Jihad
+
+                                                                            6
+
+
+A Time of War Adventure Seeds
+
+THE THIRD HIDDEN WAR "BUSINESS IS BUSINESS"                                 GOLD RUSH! "SQUATTERS RIGHTS!"
+
+Recommended Group Size: 4-8 player characters                               Recommended Group Size: 4 to 6 player-characters
+
+Recommended Group Type: Military, Mercenary, Pirates, Special               Recommended Group Type: Military (Clan or non-Clan), Mercenary,
+   Forces, or Covert Ops                                                       Police, or Pirates
+
+Recommended Skill Levels: Green - Elite (Key Skill levels of 1-8)           Recommended Skill Levels: Green to Elite (Key Skill levels of 1-8)
+
+   The Lyran Intelligence Corps, along with the Terran Hegemony,               The combination of vast wealth that can be found in the lost caches of
+has back-tracked the well-equipped pirate forces that have been             the Third Hidden War or Redjack Ryan and the general lawless nature of
+raiding the coreward Commonwealth to Butte Hold. The Twelfth                Butte Hold provides ample need for strong arms to defend or even to take
+Lyran Regulars (along with select small mercenary/black ops forces)         away found loot held by a small group of prospectors.
+is deployed to take out the.
+                                                                            Complications: A few obstacles for players to tackle.
+Complications: A few obstacles for players to tackle.
+                                                                            "...Then Go East for Twenty Kilometers after you See the Bones of
+"Who Cares? Big Deal!": The Throline Desert is a big place with a              Poor Uncle Abraham.": Unless the players have brought their own
+   lot of places to hide. Even with ships in orbit it's tough to find a        surveillance satellites with them, they are going to be horribly lost when
+   regiment that has spent years using cave networks to hide in. The           trying to find their way around the featureless salt flats common on
+   natives aren't very helpful either, either not knowing anything at all,     Butte Hold. How are they going to find a guide both willing and able to
+   or knowing enough not to say anything. How are the players going            lead them to where they need to go? Maybe the guide they obtained is
+   to find the bandits? On the other side of the story, if the players         selling out the person who found the cache and is leading the players
+   are working for the "bandits", how are they going to monitor the            into a trap.
+   Lyrans' progress? With kilometer after kilometer of salt flats, anyone
+   is going to stick out like a sore thumb as soon as they come above       Circle the Wagons!: Even if the cache is next to worthless spare boots
+   the horizon.                                                                hundreds of years old, there will always be someone more desperate to
+                                                                               get hold of the find than the group that has it now. More valuable caches
+Bunker Busters: Now that the players know where the bandits are                might even bring out and unite different feuding groups or families that
+   hiding, it's time to blast through their well-defended underground          will do their best to take out the players and the owners of the cache to
+   positions. As the attack begins, will the players try and sneak in, to      claim it as their own. Without knowing all the groups on the planet, it's
+   get intel or sabotage key defenses in advance of the main assault,          going to be tough for the players to plan for every eventuality.
+   or will they opt for a shock-and-awe strike to push the bandits
+   back on their heels by sheer brute force? As the defenders, how          "That was our Last Compressor. Looks Like it's Going to Get Hot.":
+   do the players plan to defend themselves from the oncoming                  The extreme heat at the center of the continent and the ever present
+   Lyrans that have space superiority and have the choice to bring in          corrosive salts make modern vehicles luxuries at best on Butte Hold.
+   reinforcements?                                                             Even brand new trucks and transports don't stand up well, having
+                                                                               clogged air intakes, components shorting out, or lubricants becoming
+When the Killing is Done: After the main battle is over, how will the          muddy grit. Even directing DropShips in for a landing is dangerous
+   players mop up the opposing forces that may be scattered across             without navigational satellites and the collapsing salt domes that they
+   the vast unexplored wastes of the Throline Desert? The harsh                may find themselves on top of. While transport animals might be more
+   temperatures, lack of food and water, and unexpected sinkholes              common (albeit still rare), they require food, water, and rest. How are
+   make any sort of expedition into the desert one that the players            the players going to get the loot back to what passes for civilization on
+   need to plan out in detail.                                                 Butte Hold?
+
+   Tips: The gamemaster can use this seed during the Late                      Tips: As before, the gamemaster should treat the planet of Butte Hold
+Succession War days of Redjack Ryan just as easily as they would            itself as the primary antagonist. Unless the players have their own vehicles,
+during the Star League era's Third Hidden War. Doing so simply              getting hold of any transport will be difficult at best and animals to haul
+requires adjusting the opposing forces for the times. Also, keep            things may have owners not willing to leave them alone with the players
+in mind the full ruthlessness of Ryan and his pirate forces, who            without having a share of the find. This seed should be seen as not just
+are perfectly willing to sacrifice innocents and able to justify the        an action adventure with the players fighting off enemy prospectors, the
+destruction of huge swaths of land just to save their own skins. As         gamemaster should do their best to make NPCs that have real motivations
+with any adventure on Butte Hold, the gamemaster is encouraged              to do the things they are doing, maybe even sympathetic reasons the
+to think of the planet itself as an antagonist. Whereas the bandits,        players may agree with. Desperate women and children willing to kill for a
+or even Ryan's pirates, might take prisoners, the planet itself cares       cup of water or an ancient krill farmer that will go to any lengths to get his
+not who suffers, and will kill off anyone unprepared to meet the            wife's necklace back since it is the last thing left of her after Redjack Ryan
+challenges it presents.                                                     kidnapped and killed her.
+
+                                                                            7
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                     drive while in system (using only its jump sail). Particularly large and/
+gamemasters in using this series to create games and/or campaigns                   or unstable stars can be prone to odd lighting effects that can affect
+based on the worlds described herein. The following rules primarily                 combat, such as glares and solar flares. Rules for Glare and Solar Flare
+rely on the players' understanding of the core game rules found in                  effects may be found in Tactical Operations (see p. 58, TO).
+Total Warfare (TW), Tactical Operations (TO), and A Time of War (AToW)
+but additional references may be made to Strategic Operations (SO) and                 Position in System indicates how many orbital positions away from
+other rulebooks.                                                                    the star the world orbits; an "orbital position" may be held by other
+                                                                                    planets or asteroid belts.
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and scenarios        The Time to Jump Point indicates how many days' worth of travel
+using the material in this annex are encouraged to accept, modify, or even          DropShips accelerating (at 1 G, the same acceleration produced by
+completely ignore these guidelines if they prove too cumbersome.                    gravity on Terra) would take to travel from the system's standard zenith
+                                                                                    or nadir jump points to the world. This transit time includes a mid-point
+USING PLANETARY DATA                                                                turnover and 1-G deceleration rate as well, which are standard transit
+                                                                                    rates to and from most worlds. Longer distances between the world
+   The world featured in this product was presented with a block of                 and its local jump point mean longer transit times for incoming vessels
+basic planetary data. This data provides key details that players can use           and thus more time for local defenders to arrange defenses once they
+to further tailor their game play, reflecting the unique features of the            realize there are inbound attackers.
+world. The following rules identify the core rules that apply, based on
+the indicated world data.                                                           NUMBER OF SATELLITES
+                                                                                       This line indicates how many natural satellites (moons) the world
+   Across the Ages: It should also be noted that many of the worlds
+presented in this series will have data that actually changes greatly               has (and their names, if applicable). Many orbital facilities may be
+over time--as in the case of Lone Star, which radically changes                     found in the LaGrange Points (regions where the gravitational forces
+between 2822, 2825, and beyond. Players and gamemasters should                      between the planet and its moon or moons cancel each other out),
+thus account for the time period their games are set in when using                  and some of these same points (specifically, places near the L-1 points)
+worlds that have such variable data values.                                         are occasionally used as "pirate points" by daring raiders who wish to
+                                                                                    radically cut down transit times and local defense preparations.
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT                                                                     In night combat situations, worlds with one or more moons or rings
+                                                                                    may produce lighting effects caused by solar reflections off the lunar
+   These lines are most pertinent to the advanced aerospace aspects                 surfaces (depending, of course, on lunar phases), while worlds without
+of gameplay defined in Strategic Operations, and will generally have no             any moons at all may present equally distracting effects. To reflect
+impact on games that focus entirely on ground combat.                               these possible effects as applicable, see the Full Moon Night, Moonless
+                                                                                    Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+   Star Type identifies the color, size, and stability of the world's primary
+star, as well as how long an arriving JumpShip requires to charge its K-F
+
+                                                                                 8
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                            HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct effect on the performance of virtually                the planet, indicating its ability to transmit signals to other systems
+                                                                                        nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds                   and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran                 forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are                    by most civilized realms, even in the post-Clan Invasion eras.) Class A
+significantly lighter. The full effects of gravity on combat may be found               stations reflect major interstellar communications hubs, while Class B
+on p. 55 of Tactical Operations.                                                        stations usually send transmissions in massive bundles less frequently.
+                                                                                        Although any HPG can send an emergency signal to a nearby system
+ATMOSPHERIC PRESSURE                                                                    within hours of an attacking force's discovery, many raiders target worlds
+   This detail describes the relative density and breathability of the                  with Class B stations (or no stations at all), in the hopes that their arrival
+                                                                                        will raise the alarm among nearby systems more slowly. Assault forces,
+local atmosphere, and can have a profound impact on game play if the                    meanwhile, may target Class A worlds in an effect to secure a realm's
+atmosphere is anything but "Standard (Breathable)". Thinner or Thicker                  communications hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                               Native Life describes (in very basic terms) the highest level of native-
+atmospheres classified as Tainted or Toxic can affect how various                       born life forms the world has. More life-barren worlds in the Inner
+combat units' function and suffer damage in game play. For rules                        Sphere may be host only to microbes or plants, while more evolved
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations                     planets often host their own species of animal life up to and including
+for pressure variations, and p. 56 of Tactical Operations for Tainted and               mammals. Though this rarely impacts a planetary campaign, it cannot
+Toxic Atmosphere effects.                                                               be ignored that many local creatures can pose a threat--or a boon--
+                                                                                        to raiders and invaders in some circumstances, ranging from being a
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                                source for local food in the event of supply shortage, or a hazard to
+   A world's Equatorial Temperature helps define whether the world can                  establishing secure perimeters while operating outside of vehicular
+                                                                                        protection. This detail, however, does not cover introduced species the
+be broadly classified as hot, warm, or cold by indicating the temperate (in             human population may have imported to the world, so while a target
+degrees Celsius) it averages at the equator--typically the warmest region               world may be host only to native-born trees, horses originally raised on
+on the planet's surface. Temperatures at the north and south pole of most               Terra may yet make an appearance.
+worlds may average as much as 30 degrees colder than at the world's
+equator, but it is always important to know that local conditions such as                  Population defines the number of humans estimated to be living on
+weather and terrain can vary these averages somewhat. Nevertheless, the                 world. Worlds with particularly high populations--those numbering in
+equatorial temperature helps players gauge whether much of the world                    the billions--are often highly developed, with many major cities. Sparsely
+will likely be arctic, tropical, desert, and so forth. If gameplay falls in regions     populated worlds--with populations in the millions or less--are less likely
+where temperatures are extreme (below -30 Celsius or above 50 Celsius),                 to have major cities than they are small towns or even tiny outposts and
+Extreme Temperature rules (see p. 62, TO), will apply.                                  domed arcologies. As a more densely populated world often raises the
+                                                                                        threat of local armed resistance or merely more eyes to spot incoming
+   Surface Water reflects the percentage of the world's surface that is                 invaders and more voices to raise an alarm, raiders tend to target less
+covered in water, and essentially defines whether the world might be                    populace worlds, while invaders often attempt to secure the greater
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky                 manpower and infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or                 SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,                        The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,                        broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy                       series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.                    in this code versus "D"s and "F"s will generally denote a world that is
+                                                                                        more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                                          than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                            role-playing aspects of game play, an in-depth explanation of this code
+                                                                                        structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                                LANDMASSES AND CAPITAL CITIES
+                                                                                           The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which               identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations                  listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of                  located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these                   speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot                    other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                                     9
+
+
+Optional Rules
+
+   The following additional special rules are intended to provide                  BUTTE HOLD TERRAIN
+further flavor to games set on the world featured in this product. For                When selecting masheets for Butte Hold scenarios, the Butte Hold
+the most part, these rules may be considered advanced and optional,
+as they primarily reflect conditions and/or features unique to this one            Coastal Mapsheets Table reflects the terrain typical of the regions
+planet or planetary system.                                                        within 10 to 15 kilometers of the planet's shorelines, where most
+                                                                                   settlements may be found. For more interior regions, the Throline
+BUTTE HOLD FLORA AND FAUNA                                                         Desert Mapsheets Table is recommended.
+
+   With no native life that has evolved to live outside of its shallow and         BUTTE HOLD TERRAIN MODIFICATIONS
+briny seas, Butte Hold is one of the most inhospitable places in human                Because of these conditions, the following changes are suggested
+settled space. While the air is breathable, thanks to the thick algae mats
+that float on the northern Selenide Sea and the southern Perrhenate                for any scenarios or adventures taking place on Butte Hold. Firstly, all
+Ocean, the land is lifeless, its soils leeched of any nutrients millions of years  woods or jungle hexes on mapsheets should be treated as Rough terrain
+ago, leaving only harsh salts, heavily weathered rocks, and sand behind.           (see p. 32, TW). All water hexes should be replaced by either flat terrain
+                                                                                   of listed elevation, or treated as a "salt crust". Salt crusts use the same
+   Only the ocean has any animal life, limited to species like micro-krill and     rules as Magma crusts (see p. 36, TO), except they produce no magma
+centimeter-long bitter herring. The only native danger would come from             effects to units that fall through. Instead, a unit that breaks through a salt
+the small brine jellyfish that cause a burning sensation to any exposed            crust simply suffers falling damage as they plunge through the crust and
+flesh their tentacles brush against. The greatest danger to visitors to Butte      crash down a number of levels equal to the depth of the water feature
+Hold is therefore mainly other humans...that, and the total lack of food or        shown on the mapsheet. As there is generally no actual water beneath
+water of any kind outside of a couple hundred kilometers from the oceans.          salt crusts, this damage is not halved.
+
+BUTTE HOLD PLANETARY CONDITIONS                                                       If the scenario in question is taking place closer to the middle of the
+                                                                                   Throline Desert, treat all clear terrain as Sand (see p. 39, TO) and make
+   Butte Hold is rare for an inhabited world in that, outside of greenhouses,      use of the Extreme Temperature Rules (see p. 62, TO), to reflect the
+there are no imported Terran flora that exist on its surface, let alone native     incredible heat and dry nature.
+plants that have ever evolved to survive on land. With no moon to provide
+tides, the stagnant, shallow, and very salty seas only are stirred up by                                               MAPSHEETS TABLES
+massive storms that rage across the landscape. Their rains are torrential,
+and sweep away what little soil ever develops on the surface, leeching                 BUTTE HOLD COASTAL  2d6 Result                           Map*
+away anything but more salt. The interior of the Throline Desert is even less                               2          City Ruins (MS2, MSC1)
+habitable than the coasts, with daytime temperatures often exceeding 60                                     3          Coast #1 (MS7)
+degrees Celsius, and dropping to near freezing at night. The desert holds                                   4          Coast #2 (MS7)
+hidden dangers as well, with salt domes or limestone caves that could                                       5          Open Terrain #2 (MS5, MSC1)
+easily collapse underfoot, dropping people a hundred meters or more                                         6          Open Terrain #1 (MS5, MSC1)
+down from a surface that looks so solid just moments before.                                                7          Open Terrain #1 (MS5, MSC1)
+                                                                                                            8          Open Terrain #2 (MS5, MSC1)
+                                                                                                            9          Coast #1 (MS7)
+                                                                                                            10         Coast #2 (MS7)
+                                                                                                            11         Rolling Hills #1 (MS3, MSC1)
+                                                                                                            12         Box Canyon (MS6, MSC2)
+
+                                                                                       THROLINE DESERT     2d6 Result                           Map*
+                                                                                                            2          Open Terrain #1 (MS5, MSC1)
+                                                                                                            3          Open Terrain #2 (MS5, MSC1)
+                                                                                                            4          Box Canyon (MS6, MSC2)
+                                                                                                            5          Desert Sinkhole #1 (MS3, MSC1)
+                                                                                                            6          Desert Sinkhole #2 (MS3, MSC1)
+                                                                                                            7          Desert Hills (MS2, MSC1)
+                                                                                                            8          Moonscape #1 (MS5, MSC2)
+                                                                                                            9          Lake Area (MS2, MSC1)**
+                                                                                                            10         Moonscape #2 (MS5, MSC2)
+                                                                                                            11         Rolling Hills #1 (MS3, MSC1)
+                                                                                                            12         Rolling Hills #2 (MS3, MSC1)
+
+                                                                                      *See rules for additional conditions and modifications.
+                                                                                      **On this mapsheet, the Lake Area map is meant to represent a large salt flat. The lake area itself may
+                                                                                   thus be treated as a salt crust (see the Butte Hold Terrain Modifications rules, above).
+
+                                                                                   10
+
+
+                                                                                                                                                                                                         11
+
+                                                                                   BUTTE HOLD
+
+SELENI                                     `Urt
+      D E
+          SEA                              BIG FULLAS
+
+                                                                                                                                                                                                                                                                                                  UNTAINCOMET CANY
+                                                                                                                                                                                                                                                                                                        SON
+ Mater                                                                                                                           Raider's                  SELENIDE SEA
+                                                   POCKET SEA                                                                     Roost
+                               BIG FULLAS
+                                                                                   TH
+THROLINE                                                                                ROL
+                                                                                                INE
+                                                                                                     Thieves'                                   CAVES                          LD MO
+                                                                                                     Harbor                        E LOSTECH                             SCOFE
+                                                                                                                                 TH
+                                                                                                                                                                                                 Singlestown
+                                                                                                                                           GROANING PEAKS                             TONGUESWEL
+
+                                                                                                               Yonker Oasis                                                                 BAY
+
+                                                      ID                                                       Council of Water                            THROLINE
+                                                    N                                                             Monastery
+                                                 N
+SEA OF THE                                     E                                                                                                                                                                                                                                                           SEA OF THE
+                                             R                                                                                                                                                                                                                                                             RIGHTEOUS
+                                           G
+
+                                                          Grennid
+
+RIGHTEOUS
+
+
+                                                           A01
+
+              1                                       B01  B06                                          3
+
+                                         SELENI  C01            C03  C06                                                                   C06
+                                               D E
+                                                   SEAD01D03              D04  D06                                               D06
+
+                          E01                    E02                                                                 BIGE04E05E06E06       E07
+
+                     F01                    F02      MaterF03             F04                 F05            F06                 F07
+
+                          G01                    G02                               BIG FULLASG03G04G05                 G06                 G07
+
+                                                    THROLINE
+
+                                            H02       H03                 H04                 H05            H06                 H07
+
+                                                 I02            I03                 I04            I05                 I06                 I07
+
+                                                      J03                 J04                 J05            J06                 J07
+
+              N                                                 K03                 K04            K05                 K06                 K07
+
+                                                           2              L03            SEA OF THEL05       L06                 L07  L08
+
+KEY KEY                                                                                  RIGHTEOUS
+
+          PLAINS          WATER                                                     M03            M05                 M06  M08
+                          DESERT
+      Plains              ARCTIC                                                              N03            N06  N08
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                    O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                              P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                       Yon                                                  N18
+                                                                                Council of Water
+                          F16       H16                                J16                             L16                  N16
+                                                                                   Monastery
+     7                                                                                                                           O18  P01
+
+                               G15                                I15                             K15                  M15       O13
+
+                          F15       H15Thieves'                        J15                             L15                  N13
+                                          Harbor
+                     E16
+
+                     E14       G14                                I14                             K14                  M13
+
+                D16
+
+                D14       F14       H14                                J14                             L13
+
+          C16                        LINE
+                                  RO
+          C13        E13       G13TH                              I13                             K13
+
+A01  B16                                                                                                  4 Grennid 6
+
+     B11        D13       F13       H13                                J13
+
+          C11        E12       G12                                I12                             K12
+
+                                                                                                       L13
+
+                D11       F12       H12                                J12                             L12
+
+                                                                                                                       M13
+
+                     E11       G11                                I11                             K11                  M11
+
+                                                                                                                            N13
+
+                          F11       H11                                J11                             L11                  N11
+
+     5                                                                                                                           O13  P01
+
+                               G10                I10                                             K10                  M10       O08
+                     G FULLAS
+                          F10       H10                                J10                             L10                  N08
+                                    MET CANYON
+                                   CO
+
+                                                        POCKET SEA
+                     E11D E09
+
+                               G09                                I09                             K09                  M08
+                I D11
+                N D09
+                          F09       H09                                J09                             L08
+          N C11
+          E C08
+                     E08       G08                                I08                             K08
+     R B11
+A01  G B06`Urt
+                D08       F08       H08                                J08
+
+
+                          E01                                 Sing                                                     SEA  RIG
+
+0110                      E24                   G24                            BAYI24                             K24            M23
+                                                                           TONGUESWE
+                     D01                             UNTAINS
+
+                     D24       F24                   H24                                                J24                 L23
+
+                C01                                            SCOFELD
+                                                            MO
+                C23       E23                 G23             I23                                                 K23
+
+      A01  B01                                                                                                              10
+
+           B21       D23       F23                   H23                                                J23
+
+                C21       E22                 G22             I22                                                 K22
+
+                                                                                                        THROLINE            L23
+
+                     D21       F22                   H22                                                J22                 L22
+
+                                    SELENIDE SEA                                                                                 M23
+
+                          E21                   G21                    I21                                        K21            M21
+
+                                                                                                                                      N23
+
+                               F21                   H21                                                J21                 L21       N21
+
+           9                                                                                                                               O23  P01
+
+                                                G20           I20                                                 K20            M20       O18
+
+                               F20                   H20                                                J20                 L20       N18
+
+                          E21
+
+                          E19                   G19                    I19                                        K19            M18
+
+                     D21
+
+                     D19       F19                   H19                    GROANING PEAKS              J19                 L18
+
+                C21
+
+                C18       E18                 G18             I18                                                 K18
+
+      A01  B21                                               THE LOSTEC                                                     8
+                                                        H CAVES
+           B16       D18       F18                   H18                                                J18
+
+                C16       E17                 G17                      I17                                        K17
+
+                                    Raider's                                                                                L18
+                                       Roost
+                     D16       F17                   H17                                                J17                 L17
+
+                                                                                            nker Oasis                           M18
+
+                          E16                 G16                      I16                                        K16            M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201              1301  1401                                                                           1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202              1302  1402                                                                           1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203              1303  1403                                                                           1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204              1304  1404                                                                           1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205              1305  1405                                                                           1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                          1306  1406                                                                           1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                                     1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                                                                               O03
+                                               P                                P                                                                                                                                                O23
+
++0                                                                                                                                                                   +0
+                                                                                                                                                                    N
+
+                                         F01                               H02  glestown                    J03     K03                     M03
+                                         F25                               H01                              J02     K02                     M01
+                                                                                             LI02
+                                                        G01                              I01                                           L03                     N03
+                                                        G25                                            OF THE                          L02                     N01
+                                                                                                          HTEOUSJ01
+                                                                           H25                                      K01                     M25
+                                                                                                                                                                                                                              P01I25
+                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                    K25
+
+                                                                                                                                       L25

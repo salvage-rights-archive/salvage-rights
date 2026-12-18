@@ -1,0 +1,1430 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/Magazines/BattleTech%20-%20Dragon%20Magazine%20Articles.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_magazines_battletech_dragon_magazine_articles_pdf_20261218.pdf
+TITLE: BattleTech - Dragon Magazine Articles.pdf
+
+by Margaret Weis and Kevin Stein                                                  Weapons and Ammo:  Facing                        Tons
+
+�1986 FASA Corporation                                                            Type               Front                         14
+                                                                                  AC/20
+  It had taken a direct appeal to King Jeverid to free up much of                 Ammo (AC) 20       Front                         4
+the equipment the Lancers needed, including eight battered but
+serviceable hovercraft weapons carriers, five-man machines like                   Mass: 40 tons
+those Grayson had seen in Sarghad. Three of them mounted auto                     Movement Type: Wheeled
+cannons, and one a combat laser. Two . . . carried short-range                    Power Plant: SitiCide 140 I.C.E.
+Skorpiad anti-armor missiles, while the rest carried anti-                        Cruising Speed: 43.2 kph
+personnel heavy machine guns. This small armada was no match                      Maximum Speed: 64.8 kph
+for the entire enemy Mech force. With luck though, they might                     Armor: Star Slab 6
+knock out one or more of the light Mechs in open battle.                          Armament: One Crusher SH Cannon
+                                                                                  Manufacturer: Quikscell Company
+                                                      Decision at Thunder Rift    Communications System: Johnston Q-Band
+                                                        by William H. Keith, Jr.  Robotic System: Furbish Robocheck
+                                                                                  Targeting and Tracking System: Scantrex DualTac
+  Accusations have been made against battlefield historians of
+the Succession Wars that they ignore or gloss over the role                       Overview:
+played by ground forces support units in favor of the more glam-                    The Hetzer Wheeled Assault Gun is primarily used to provide
+orous escapades of the MechWarrior.
+                                                                                  cheap fire support to troops on planets of limited military signifi-
+  According to these jokers, a Marauder nailing a Marauder is                     cance. Because the mechanical systems of the Hetzer are ex-
+history, grumbles Anjin Smith, Liao sergeant and proud operator                   tremely simple to operate, it has become standard practice to
+of a Hetzer Wheeled Assault Gun. A Hetzer nailing a Marauder                      install robotic remote-control units in the Hetzer, using it as an
+is an accident.                                                                   unmanned scout vehicle.
+
+  But there have been many occasions when the ground forces                       Capabilities:
+proved to be the decisive factor in battles. To quote Katrina                       The Hetzer is generally used only in a support role. It is never
+Steiner, Winning commanders are those who recognize the
+unique abilities of the support units and who make astute and                     found operating alone unless it is a robotic scout. The Crusher
+creative use of them on the battlefield. This article examines                    Super Heavy Cannon gives the Hetzer enormous fire power po-
+three representative ground-forces vehicles.                                      tential, but its lack of a turret and other, more diversified, weap-
+                                                                                  onry makes it a nightmare machine for crewmen who are
+  [Vehicle and component weights are expressed in metric tons (1                  compelled by either fate or a deranged commander to take one
+metric ton = 1,000 kilograms). - Editor]                                          into a non-defensive combat situation.
+
+Type: Hetzer Wheeled Assault Gun                                                    The Hetzer is a wheeled vehicle. This has the advantage of
+                                                                                  keeping its cost down (the whole concept behind the Hetzer), but
+Movement Type:       Wheeled         Tons                                         it restricts the vehicle to moving only over terrain that is either
+                                                                                  naturally flat or has been flattened. These manmade Hetzer
+Tonnage:                             40                                           paths are a dead giveaway that Hetzers are operating in the
+Cruise Speed:        4                                                            area.
+Flank Speed:         6
+Engine:                              10                                             Most people will do anything to avoid being forced into the
+Rating               140                                                          cramped crew compartment of a Hetzer. If the vehicle catches
+                     I.C.E.                                                       fire, those caught inside are doomed. Certain sadistic sergeants
+Type                                 2                                            have been known to use duty in the Rolling Coffin as a means of
+Control:             Robotic Option                                               punishing poor performance.
+
+Lift Equipment:                                                                   Battle History:
+Power Amplifier:                                                                    The only known battle fought by Hetzers in a nonsupport role
+Heat Sinks:          0
+Internal Structure:                  4                                            occurred on Exit, in Liao space. It was, of course, an accident.
+Turret:                                                                           Two commanders, bored with tedious patrol duty on a planet
+                                                                                  well behind the front lines, challenged each other to a war game
+Armor:               96              6                                            using the only vehicles they currently had at hand  robotic-
+Location             Points                                                       controlled Hetzers  for the playing pieces. The robotic-
+Front                30                                                           controlled Hetzers were reprogrammed to handle simulated
+Lt./Rt. Side         22/22                                                        battlefield conditions. Since the programmers had so much time
+Back                 22                                                           on their hands, some of the programs designed were, in fact,
+Turret               0                                                            quite unique.
+
+78 OCTOBER 1986
+
+
+   On the day of the mock battle, a Marik advance scout force -     Control:             0                               1
+not noted for its luck  dropped on planet to see what, if any       Lift Equipment:                                     2.5
+troop concentrations had been left there. Here was a real, live     Power Amplifier:     32                             2.5
+target! Overjoyed, the Liao commanders gleefully sent the Het-      Heat Sinks:          Points                          .6
+zers into action. The reprogrammed Hetzers almost completely        Internal Structure:  7                               2
+destroyed the smaller but better-armed Marik forces. Marik          Turret:              6/6
+commanders are still pondering the last message of their scout                           7                             Tons
+force, warning of a planet crawling with berserk Hetzers.           Armor:               6                               3
+                                                                      Location           Facing                          3
+  The Hetzer commanders were promoted and are currently in            Front              Turret                          2
+charge of reprogramming other Hetzers for the use of Liao             Lt./Rt. Side       Turret
+nobles.                                                               Back               Body
+Variants:                                                             Turret
+
+  Although the cannon is a preferred weapon, Hetzers have been      Weapons and Ammo:
+known to carry long- or short-range missile packs, or even lasers     Type
+and flamers. These, however, are rare modifications.                  SRM 6
+                                                                      SRM 6
+  Some forces use Hetzers equipped with advanced scouting and         Ammo (SRM) 30
+detection equipment, but the high cost of such equipment gener-
+ally prohibits its use to better-armed and more mobile units.       Mass: 25 Tons                                      Packs
+Notable Armor Units and Crews:                                      Movement Type: Hover
+                                                                    Power Plant: GM Classic II I.C.E.
+  Anjin Smith, a Liao sergeant, is the only member of a Hetzer      Cruising Speed: 108.0 kph
+crew never to have requested transfer to a different vehicle unit.  Maximum Speed: 162.0 kph
+Operating in a Hetzer he reprogrammed himself, Smith has been       Armor: 2 Star Slab
+through more than fifteen engagements, with fifteen kills of        Armament: Two Sureshot Mk. VI Short Range Missile
+assorted larger vehicles to his credit  among them a Marauder       Manufacturer: Foxcell Products, Inc.
+                                                                    Communications System: ZaiBan X-1000
+Type: Harrasser Missile Platform                                    Targeting and Tracking System: TacTex Fixer
+
+Movement Type:  Hover             Tons                              Overview:
+                                                                      The Harrasser Missile Platform is used in support of infantry
+Tonnage:                          25
+Cruise Speed:   10                                                  that is moving into enemy-held territory. The Harrassers high
+Flank Speed:    15                                                  speed keeps it out of harms way.
+Engine:                           8
+Rating                                                                Most of the original Harrassers were built on civilian worlds in
+                120                                                 2996, designed to defend against either invading troops or lighter
+                I.C.E.                                              Mechs bold enough to move into a city. This vehicles high speed
+Type                                                                and easy maneuverability made it instantly popular with its oper-
+
+Hetzer Wheeled Assault Gun
+
+
+Harrasser Missile
+      Platform
+
+ators. Before long, the Harrasser was one of the most popular        sizes. A lesser-used option is to replace the missiles with flamers
+privately-owned military vehicles on the market.                     or communications-detection gear. These are generally used only
+                                                                     for very specialized missions.
+  Not only does the Harrasser require a skilled and daring driver,   Notable Armor Units and Crews:
+but the vehicle itself is a pure joy to operate. It is no wonder,
+then, that Harrasser drivers take pride in their machine, spend-       Marklin Chevy Chevalier is the owner of one of an original
+ing long hours tinkering with it. Harrassers are lovingly kept in    Harrasser, one of the first ever to come off the assembly line. It is
+perfect condition. Many have been passed down from generation        rumored that he won it in a card game, having staked his family
+to generation and are today worth more than five times their         estate for a chance to acquire the coveted vehicle. Chevy has kept
+normal C-bill cost.                                                  his Harrasser, known as Aces and Eights, in perfect condition,
+Capabilities:                                                        both, for fighting and to exhibit in the Harrasser shows held at
+                                                                     various times and places throughout the star systems. Here,
+  The Harrassers armament is designed for quick infighting. Its      proud Harrasser owners come together to admire each others
+two SureShot Mk. VI Short Range Missile Packs give the Harras-       machines, learn new variations, and swap war stories. Chevy is
+ser a good chance of disabling a vehicle much bigger than itself.    commander of the 17th Support Unit stationed on Shroedinger.
+In general, however, it cannot win a sustained fight because of its  He is also president of the 57 Club, a group of Harrasser collec-
+light armor.                                                         tors stationed on the planet.
+
+  The Harrassers best defence is its amazing speed. When mov-        Type: Schrek PPC Carrier
+ing full out, it is difficult for even Mechs to land a hit on an
+evading Harrasser.                                                   Movement Type:       Track   Tons
+Battle History:
+                                                                     Tonnage:                     80
+  One of the first and greatest Harrasser victories occurred on      Cruise Speed:        3
+Quentin, a planet where many Harrassers were built. In 3000, an      Flank Speed:         5
+advance group from an unknown Kurita Jump Ship invaded the           Engine:                      17.5
+planet during a border skirmish that had gotten out of hand.         Rating               240
+Catching the forces of House Davion garrisoned on Quentin com-                            Fusion
+pletely by surprise, the Kurita troops quickly disabled or cap-      Type                         4
+tured most of the defending armor units. The few Mechs that          Control:
+had been stationed on Quentin had been recently transferred to       Lift Equipment:
+guard the border, leaving behind only a couple of light Mech         Power Amplifier:
+lances and one medium lance. Kurita forces crushed these with-       Heat Sinks:          30      20
+out difficulty.                                                      Internal Structure:          8
+                                                                     Turret:                      2.1
+  The Kurita forces had just settled down to relish their triumph
+when they were suddenly attacked out of nowhere. The 3rd and         Armor:               112     7
+5th Infantry Support Companies of House Davion had been out          Location             Points
+on maneuvers in a remote area of the planet. Using their Harras-     Front                27
+sers, the 3rd and 5th ISC launched a series of hit-and-run guerilla  Lt./Rt. Side         20/20
+raids. Their precision strikes so devastated the invaders that the   Back                 20
+Kurita troops surrendered within one week.                           Turret               25
+Variants:
+                                                                     Weapons and Ammo:    Facing  Tons
+  Many variations have become popular with Harrasser operators
+over the years, since part of the joy of owning one of these vehi-   * Type                       7
+cles is souping it up. Replacing the two missile packs with one      PPC                  Turret
+FarFire-10 Long Range Missile System and 24 loads of ammuni-         PPC                  Turret  7
+tion is one of the most popular modifications. Another popular       PPC                  Turret  7
+variation replaces the missile pacs with laser weapons of various
+80 OCTOBER 1986
+
+
+Schrek PPC Carrier
+
+Mass: 80 Tons                                                         Ryan has allowed this story to be made public. According to
+Movement Type: Track                                                  Ryan, he and his troops were away from their homeworld of
+Power Plant: Pitban Fusion 240                                        Butte Hold in an attempt to purchase several pieces of agricul-
+Cruising Speed: 32.4 kph                                              tural equipment necessary to the peaceful, agrarian pursuits of
+Maximum Speed: 54.0 kph                                               our people. Some unknown invader, hearing that the main forces
+Armor: ArcShield VII                                                  of Ryans army were off-world, took advantage of the opportunity
+Armament: Three HellStar PPCs                                         to raid several of Butte Holds outposts.
+Manufacturer: Aldis Industries
+Communications System: Olmstead 3000                                    After stealing large quantities of supplies and equipment, the
+Targeting and Tracking System: Omicron IX                             invaders set up camp outside one of Ryans major strongholds,
+                                                                      obviously preparing a full-out assault. Fortunately, Ryans com-
+Overview:                                                             manders had the presence of mind to investigate certain large
+  For many years, the Demolisher heavy tank was one of the            crates marked Tractor that Ryan had brought back from his last
+                                                                      farm equipment purchasing expedition. No one was more sur-
+most feared vehicles on the battlefield. Unfortunately, it was        prised than Ryan upon learning that the five Tractors were five
+feared as much by its own crew as it was by the enemy. The            Schreks.
+Demolishers main guns had the side effect of generating such
+extreme amounts of heat that the crew had to wear specially             I cant imagine how such a mix-up occurred, Ryan commented
+designed coolant suits when operating it. If the Demolisher be-       later. I suppose well have to return them sometime!
+came involved in a sustained firefight, even the crews coolant
+suits would give out. If they didnt die from the heat, the crew-        The invaders force consisted of light and medium Mechs, and
+men were so weakened they could no longer fire and instantly          also included several aerospace fighters. Its initial plan was to
+became sitting ducks.                                                 completely overwhelm and overrun the strongholds defenders.
+                                                                      Within thirty minutes, however, the five Tractors had reduced
+  Ten years and hundreds of coolant suits later, Aldis Industries     the enemy to scrap metal.
+announced the release of a vehicle of a size and fire power com-      Variants:
+parable to the Demolisher, but without the heat problems. This
+vehicle was the Schrek PPC carrier.                                     Very few variants of the Schrek have come into use. Occasion-
+                                                                      ally, troops mount external machine guns or small lasers on them,
+Capabilities:                                                         but this is rare.
+  The Schreks main function on the battlefield is to act as long-     Notable Armor Units and Crews:
+
+range heavy fire support to vehicles and Mechs. The three Hell-         A private in the heavy armor unit of Halstens Brigade, Fre-
+Star PPCs allow the Schrek to engage and destroy practically any      derick Sniper Jones earned his nickname by his skill in making
+Mech in combat. A light Mech may be able to close with the            incredible shots. On at least three occasions when his Shreck has
+Schrek, but one hit from the PPCs will usually disable or kill the    been battling overwhelming Mech forces, Jones has picked out a
+Mech. By the time heavier Mechs lumber near enough to engage          commander and made a kill with a PPC shot to the head.
+a Schrek, the Schreks PPCs may have already inflicted severe
+damage on them. Medium-sized Mechs are most dangerous to a              In summation, we quote Hanse Davion, speaking at the award
+Schrek, since these Mechs combine both good speed and strong          ceremonies held in honor of the 3rd and 5th ISC. In his speech,
+fire power capabilities.                                              Davion commented, I have sometimes heard Mech pilots sneer
+                                                                      at those who act in a ground-support capacity. I have noticed that
+  The Schreks angled, sloped armor and low profile make it a          it is often these very pilots who end up fighting alone against
+difficult target to spot and destroy. It is, therefore, particularly  uneven odds, having been abandoned by those who might have
+good for taking fire from hidden gun emplacements. The                been able to save them. I can only say that these unprofessional
+Schreks two treads allow it to move easily over soft terrain.         imbeciles richly deserved their fate. I know more than one Mech-
+                                                                      Warrior who owes his life to his ground support. The smart ones
+  The Schrek lacks close-range attack capability. The PPCs have       never forget it.
+difficulty concentrating a particle stream at ranges under 90
+meters, so a Schrek generally attempts to avoid direct engage-
+ments with an enemy.
+Battle History:
+
+  Though understandably reluctant to release any information
+concerning his homeworld, the alleged interstellar pirate Redjak
+82 OCTOBER 1986
+
+
+
+
+
+
+DragonStrike (SSI)
+
+                    Saddle up your silver dragon and hit the sky!
+
+Reviews                                      Strategic Simulations, Inc.                 the evil Dark Queen, Takhisis. As a Knight
+                                             675 Almanor Avenue                          of Solamnia, you ride a good dragon from
+Computer games ratings                       Sunnyvale CA 94086                          your base on Sancrist Isle against the
+                                             (408) 737-6800                              enemy hordes, advancing through the
+                                                                                         three orders of knighthood: the Knights of
+X                   Not recommended          DragonStrike                      *****     the Crown, the Knights of the Sword, and
+*                                     Poor                                               the Knights of the Rose. To become one of
+**                                     Fair  PC/MS-DOS version                 $49.95    the latter is a rare privilege; to survive and
+***                                  Good    DragonStrike is an enormous amount of       advance through the 22 different battles in
+****                                         fun to play. Its a dragon-flight simulator  DragonStrike is a rare feat as well.
+*****                          Excellent     that combines air-to-air and air-to-ground
+                                  Superb     combat from the perspective of a warrior      Every mission is fully explained. You can
+                                             astride a great winged beast. Given the     even safely fly over a mission area to get a
+                                             feel of powerful flight and the reassuring  taste for the battlegrounda good way for
+                                             weight of the dragonlance resting in its    novice lancers to learn how to effectively
+                                             saddle mount, youre ready to do battle      guide a dragon in flight. You can use the
+                                             with any number of evil dragons.            keyboard, a mouse, or a joy stick to do
+                                             The land of Ansalon has been overrun        this. You must also use combinations of
+                                             by evil Dragonarmies. Only you and the      keys on the keyboard to control various
+                                             forces of Good can stop the onslaught of    aspects of the simulator. For example, we
+
+                                                                                                                                  DRAGON 47
+
+
+found the mouse was quite effective in         DragonStrike (SSI)                           detail to speed up the game, if you wish.
+controlling the dragon; push forward on                                                       We thoroughly enjoy DragonStrike, the
+the mouse and the dragon climbs, pull          you are to hunt them down and prevent
+back and it dives. Moving the mouse to the     them from warning the Evil Queen of the      latest member of SSIs AD&D� computer
+left or right causes the dragon to move in     good alliances plans. Your next mission is   games. It is highly original in design and
+those directions. Pressing the right mouse     entitled Occupational Hazard. Here you       play, offers enormous dollar-to-play value,
+button fires the dragons primary breath        approach the Isle of Cristyne and spot       and is a superior arcade/strategy game.
+weapon, while pressing the left button         several wyverns about to drop onto mem-      We dont think youll want to miss this
+fires the dragons secondary breath             bers of your forces naval fleet. Wyverns,    one. Try it out at your dealer and see if
+weapon. To properly aim the lance, you         as you probably know, have deadly sting-     you dont agree that DragonStrike is
+must use another set of nine keys on the       ers. Riding your bronze dragon, you can      highly addictive.
+keyboard; you can assign any keys you          eliminate the wyverns and save the ships.
+wish to the flight controls. Your view is      The third mission, Black Plague, has you     Activision      Mechwarrior  (Activision)
+from the saddle atop the dragon, so you        in combat against a black dragon that has
+can easily determine if your lance is prop-    wreaked havoc on the knights outpost in      3885 Bohannon Drive
+erly aimed to strike a target. Navigating      southern Ergoth. This dragon is a real       Menlo Park CA 94025
+the dragon properly saves time and en-         sneak; watch out for back attacks!           (415) 329-0800
+ergy in concentrating on adjusting the
+lance. By moving the dragon in any direc-        All of the missions are exciting and       Mechwarrior                  *****
+tion and by keeping the lance in the center    increasingly dangerous. Your first mount
+position, you can pierce the hide of an evil   is a bronze dragon; you graduate to a        PC/MS-DOS (EGA) version      $49.95
+beast quite nicely!                            silver dragon and finally to a gold dragon   This game requires a PC/MS-DOS com-
+                                               as you join different knightly orders. Con-  puter running at no less than 8MHz with
+  The vivid graphics screen (ours was in       sidering that the gold dragon has a 190      512K RAM, or 640K RAM on a Tandy
+EGA mode) displays not only the main           body and a 159 tail, youd think little       microcomputer. A color monitor is also
+view from the back of your dragon but          could measure up to his stature. Well,       required. Mechwarrior supports EGA,
+also your current direction of flight          think again! Takhisiss Death Dragon has      VGA (in EGA emulation) and Tandy 16-
+(north, south, east, or west). A height and    an armor class of - 11 and 200 of body       color graphics boards. Option support is
+pitch indicator shows your dragon in           length, with a Death Gas breath weapon!      offered for the AdLib sound board or the
+relation to the ground and his angle of        Other forces that oppose you include         Roland MT-32. A joy stick is optional.
+flight up or down. The amount of breath,       manticores, sivak draconians, and flying     If you have played FASAs BATTLETECH�
+power, and speed left to your dragon are       citadelsfortresses held aloft by magic.      game or Activisions Battletech computer
+shown, as are the remaining hit points for                                                  game, you can probably guess that Mech-
+both yourself and your dragon. These             Included with the game on the back         warrior involves tactical-level, 3-D combat
+values can be displayed as either numeric      page of the users manual is a keyboard
+values or as colored bars. Also on-screen is   command diagram to assist gamers in
+a Crystal Ball that enables you to deter-      learning key presses for this arcade flight
+mine where enemy forces are located. An        simulator. The copy protection method
+Arrow of Enemy Detection shows you             used is to match two symbols shown on-
+where the nearest enemy unit is currently      screen with two symbols in your book.
+located, and three doses of Keoghtoms          You are then asked to enter a specific
+Healing Ointment are available. Other          numbered word from a specific numbered
+magical items found during your adven-         paragraph on that page, and all is well!
+tures are shown on-screen as well.
+                                                 DragonStrike supports the AdLib sound
+  As you pilot your dragon into combat         board. One reason for this arcade games
+with an enemy dragon, vicious hand-to-         success is the fact that Westwood Associ-
+hand and tooth-and-claw combat are han-        ates programmed the material for Strate-
+dled automatically. As a knight lancer, you    gic Simulations, assuring top quality. You
+can sustain damage only from an attack         can also change the amount of on-screen
+from above, but dont forget that your life
+depends upon your dragon; an attack
+from below would certainly injure him. If
+enough damage is taken to reduce your
+dragons hit points to zero, youll both fall!
+Keep an eye on your dragons power;
+should his power fall, a good maneuver is
+to wait until your dragons power returns
+to full, then climb and drift for a while.
+Youll still be pursuing the enemy, but your
+dragon will get enough rest to be at full
+power for combat.
+
+  Should you succeed and complete a
+mission, an award ceremony is held. Youll
+learn if you have gained rank or are enti-
+tled to join a new order. You can complete
+DragonStrike no matter which of the
+three orders of knighthood you are in.
+
+  The first mission for new lancers is
+called Snow Blind. Your army has left
+Sancrist Isle to battle Takhisiss forces, and
+you have been left on the island to watch
+for enemy white-dragon scouts. Should
+any scouts appear (and naturally, they do),
+48 SEPTEMBER 1990
+
+
+Mechwarrior (Activision)                       ing a water tower or other installation         messages from others using the com-
+using Mechs. This is a highly entertaining,    against a single enemy unit, As you start       plexes. Keep your pen and notepad handy.
+edge-of-the-seat combat/adventure game         the adventure with a Jenner Mech, try to
+that finds you ultimately controlling an       find defensive contracts in which the             At the complexes, you can repair, reload,
+entire lance of Mech combat machines (if       enemy force is of like caliber. However,        and sell your Mechs. Its not uncommon to
+youre lucky enough to survive your first       there are a few contracts that are a wee        buy a Mech at a reasonable price on a
+missions, that is). The programming was        bit off in their calculations of enemy          major world, then sell it at a premium on a
+managed by the staff at Dynamix, the           strength; where there are supposed to be        minor planet. You can build quite a hoard
+coders responsible for A-10 Tank Killer,       one enemy unit, two or three are some-          by using this maneuver throughout the
+Arctic Fox, and Abrams Battle Tank.            times the reality.                              galaxy.
+
+  Before you can participate in Mech-            Jenners are not the strongest of Mechs;         When selecting a contract, you can
+warrior, you must enter the data needed        they are considered light and weigh 20-40       attempt to alter the contract to reflect
+to complete a Mech ID and code check.          tons. Other Mechs you will probably             what you believe your value is in complet-
+You match the Mech picture on-screen           encounter and control include the Locust,       ing the assignment. A total amount for the
+with an identical Mech pictured in the         Phoenix Hawk, Shadow Hawk, Rifleman,            completion of the mission is revealed in
+users manual, then cross-reference the         Warhammer, Marauder, and Battlemaster.          the contract, as well as a percentage of the
+code check for that Mech and enter an                                                          salvage that you will receive upon victory.
+authorization code. Once thats accepted,         With the Jenner, we found a great tactic      Additionally, a final percentage is offered
+the adventure begins.                          to use on the slower adversaries was to         up front. Try to increase these percentages
+                                               circle behind them and fire. Not only were      and the total payment; youll be surprised
+  You start the adventure having been          we able to take foes out of the action, but     at how often you can earn far more than
+accused of killing your uncle, Duke Van-       our Jenner received no damage whatso-           the contract initially stipulates. Submit
+denburg, by one Jarris McBrin. Jarris has      ever. Garnering the credits for a successful    your revised percentages and totals to the
+his eye on your uncles title, but youve got    mission and for salvage helped us move on       house in question, and itll either accept
+to prove your innocence by finding the         to new planets in our quest for clues as to     your terms or youll see a new contract
+real killers, whose symbol is the deaths       the identity of the Dark Wing.                  on-screen (and usually the new contract
+skull and who are known collectively as                                                        has upgraded the percentages to reflect
+the Dark Wing. Your true name of Gideon          As you will work for various spacefaring      your demand for higher amounts). How-
+B. Vandenburg must remain secret, as a         political families (houses), its a wise merce-  ever, you wont always succeed in obtain-
+warrant for your arrest has been issued.       nary who keeps track of how those fami-         ing higher payments. The house may grow
+The warrant carries a reward for those         lies feel about you, especially before you      tired of dickering and refuse to offer you
+tempted to turn you in. The trials and         try for a contract. Such checks are han-        a contract. You must be wise enough to
+tribulations youll encounter in your           dled through the NewsNet, where mes-            figure out how close you can push the
+search are but one annoyance, as youve         sages of importance are gleaned and             house before it closes the contract to you.
+got to complete your mission in five years.    posted for you by your software agent.
+                                               Read the messages thoroughly! It is only          To travel from planet to planet, a star
+  In order to find the killers, you will need  through the NewsNet that youll learn of         map is offered. You can move the mouse
+moneylots of money. You can earn               the Dark Wings location. And when you           cursor over any dot and quickly learn the
+money by requesting missions from the          do learn of its location, be certain you        name of the planet and its leading attrib-
+various Successor States, that make up the     build your lance before taking the enemy        ute. For example, those interested in find-
+Star League. Missions reward success with      on. That requires money, crews, and             ing the best pizza in the Star League are
+hard cash, as well as with equipment you       Mechs, so select assignments carefully.         advised to head for the planet Galuzzo in
+can salvage from the battlefields.                                                             House Kurita! You can access each planets
+                                                 You can change crew assignments when          database for more information. Access a
+  Through exhaustive research and many         you wish. Also, when you enter various          house, and a list of all aligned planets are
+defeats, we can say that the best contracts    Mech complexes on the planets, youll            displayed. Move the cursor over a planets
+awarded at the start of the game are those     sometimes be greeted with important             name and press RETURN; the Star Map
+that are defensive in naturee.g., defend-                                                      returns, and the flight path from your
+                                                                                               current location to the new planet is indi-
+                                                                                               cated, as well as the cost, in credits, itll
+                                                                                               require to get there.
+
+                                                                                                 The first undertaking on any new planet
+                                                                                               should be to go to the local bar and order
+                                                                                               a drink. Most times youll be told that its
+                                                                                               been pretty quiet and you should come
+                                                                                               back another day. Occasionally the bar-
+                                                                                               tender will reveal critical information to
+                                                                                               you. When you follow his tips, remember
+                                                                                               your mission is to clear your name, not to
+                                                                                               get killed in pointless firefights. Fight only
+                                                                                               when there is no other course of action.
+
+                                                                                                 When you are involved in actual Mech
+                                                                                               combat, the screen reveals Mech controls.
+                                                                                               As with many combat simulators, you
+                                                                                               have a forward view of the terrain with
+                                                                                               weapon cross-hairs. The MechWarrior
+                                                                                               Mech control screen is quite compact. You
+                                                                                               can rotate your Mechs torso while track-
+                                                                                               ing an enemy Mech with weapon cross-
+                                                                                               hairs, or you can instantly autoalign your
+                                                                                               Mechs torso to the aiming crosshairs.
+                                                                                               Theres a weapon-status board where you
+                                                                                               select a weapon to fire. Indicators for life
+                                                                                               support, sensors, gyros, and engines are
+
+                                                                                                                                       DRAGON 49
+
+
+all directly below the main viewscreen and    Budokan (Electronic Arts)                      you in a precarious situation. This hap-
+are easy to read. A target display shows                                                     pened to us a number of times, and we
+how much damage youve inflicted on an         Budokan (Electronic Arts)                      turned off the computer before we took
+enemy Mech. By using Automatic Weapon                                                        out our frustration on it. The animation
+Selection and the TAB key, you can fire all   inflicted with each hit.                       and sound were well done. Except for the
+your weapons at a single target automati-       After you spar, the computer gives you       one negative point mentioned, we recom-
+cally. You must watch the heat indicator                                                     mend Budokan to any martial-arts or
+for your Mech; should you overheat, you       pointers on how to improve your fighting.      arcade fan.
+will not be able to move or fire.             You can then enter a sparring building to
+                                              compete against another human player or        News and new products
+  Some specific hints for those entering      against the computer itself. You can even
+the world of MechWarrior include:             fight the computer using a different form        Accolade (408-985-1700) enters the ani-
+                                              of martial arts; e.g., you can use the bo      mated graphic-adventure game category
+  Light Mechs can jump over enemy             style while the computer uses karate.          with two new offerings. The first is Search
+units to get behind them;                     When you feel that you have practiced          for the King. Players assume the identity
+                                              enough, you can enter the Budokan and          of Les Manley, an employee of WILL, the
+  Zanzibar in the Capellan Confederacy        fight other computerized opponents. You        lowest-rated television station in New
+has some great buys;                          choose which martial art to use for each       York. The station has put up a reward of
+                                              match. Each style can be used only four        $1 million to anyone who can find the
+  Lands End is probably a good starting       times, so use the weaker styles on oppo-       King, the worlds greatest and most elusive
+point;                                        nents with less strength and save the          entertainer. You control the actions of
+                                              oetter-prepared styles for later. If you win,  bumbling Les Manley in search of the
+  An assignment to Dustball should be         you progress to the next level. If you fail    King, trying as you do so to become famil-
+accepted;                                     to beat an opponent one of three times,        iar with the character. What seems logical
+                                              you drop to the next lower level.              may not always be the correct move. The
+  Brown is both helpful and dangerous;                                                       second offering is Altered Destiny,
+  Stone Arrow;                                  Overall, Budokan is a refreshing martial-    wherein players are introduced to a world
+  Wendall can lead you to Willard;            arts game with competition and variety.        from another space and time. Designed by
+  Okefenokee; and                             The moves, however, are a double-edged         author Michael Berlyn (The Eternal Enemy
+  Kearney knows all!                          sword. It is fun to have a variety of attacks  and four other science-fiction novels), you
+  MechWarrior is a great strategy/            and defenses, but some are hard to accom-
+adventure game. We found that the sound       plish, and you might become frustrated         Future Wars (Interplay)
+sometimes became monotonous, especially       when attempting to do one move but
+in the bars, but thankfully there is a        ending up with another move that puts
+sound-off option. The game can be played
+using a mouse, joy stick, or keyboard. We
+found the keyboard/mouse option best for
+the adventure portion of the game, and
+the joy stick most appropriate for Mech
+combat. You can save as many as 12 games
+in progress, and any can be recalled when
+you wish.
+  MechWarrior will have you sitting on
+the edge of your chair as you take enemy
+Mechs head-on. The combat sequences
+alone would have been enough for most
+gamers. Add in the adventure of finding
+your familys killers based on clues you
+must find throughout the Star League, and
+youve got an offering with an extremely
+high entertainment value. We recommend
+MechWarrior not only to arcaders but also
+to adventure gamers.
+
+Electronic Arts
+1820 Gateway Drive
+San Mateo CA 94404
+(415) 571-7171
+
+Budokan                                 ****
+
+Commodore Amiga version  $39.95
+Martial arts are back again. In Budokan,
+your character learns four different types
+of martial arts and uses them in a competi-
+tion called the Budokan. Each style of
+martial arts has over 25 moves, so the
+game takes time to master. At the begin-
+ning, you enter different buildings to
+practice karate, kendo, nunchaku, and bo.
+You can practice the moves by yourself or
+against one of three skilled opponents. A
+bar at the top of the screen shows your
+stamina and ki. Stamina drops as the
+player performs complicated moves or is
+hit by the opponent. This bar slowly re-
+turns with rest. Ki represents mental
+power; the more ki, the more damage is
+
+50 SEPTEMBER 1990
+
+
+Photography by Mike Bethke
+
+Here's something you can fight about! BATTLETECH� campaign rules, part 1
+
+  In DRAGON� issue #144, this column        materials are required for campaign play:    drawing slips of paper from an opaque
+presented a miniatures battle taken from a  the second-edition BATTLETECH boxed          container; players who chose randomly
+campaign based on FASAs BATTLETECH�         game, The BATTLETECH Manual: The             may trade Houses, but all House vacancies
+game, run by the Gamemasters Guild of       Rules of Warfare, and BATTLETECH Battle      must be filled. Dont allow gamers to take
+Waukegan. The battle was well received      Maps. Supplemental rules to be used as       the roles of mercenaries until this is done.
+by the readers, and many people re-         needed include the MECHWARRIOR�              This allows for smooth-flowing games with
+quested copies of the rules we used to set  game, the AEROTECH and CITYTECH              quick-playing turns and battles.
+up that campaign. As it turned out, the     boxed sets, DropShips and JumpShips, The
+campaign died shortly thereafter due to     Mercenary's Handbook, BATTLETECH               3. Pick a judge who will have final veto
+bookkeeping problems. Since then, our       Technical Readout 3025, BATTLETECH           power when game disputes take place.
+club has worked hard to produce viable      Technical Readout 3026, and the five Suc-    The judge must have complete knowledge
+BATTLETECH campaign rules for long-         cessor States books on the Houses in-        of the game rules and (if he plays) should
+term play.                                  volved. Other materials used (such as        play a mercenary force so that his rulings
+                                            articles from gaming magazines) must be      are as unbiased as possible. A judge should
+  The breakthrough came through the         agreed upon by all players and the judge     intervene only if the Houses cannot come
+efforts of one of our members, Jay          at the start of the game.                    to a decision while using the game rules.
+Clenndenny, with the assistance of fellow
+member Ralph Cooper and with the rest         A few hints might help your campaign:        4. House Liao may be given a few extra
+of the club offering suggestions and play-    1. See if you can get a copy of FASAs old  benefits when the game is being set up
+ing devils advocates. Jay has had long      Successor Wars poster through your local     (such as two or three extra turns of pro-
+experience in smoothing out gaming prob-    hobby shop (or assemble a map using the      duction), as it may be so easily attacked by
+lems, as he heads the clubs playtesting     maps in the backs of the Successor States    other Houses.
+efforts for different game companies and    books), and mount it in your gaming area.
+is a long-time board and miniatures game    This poster can help you plan strategy in      These rules assume that the players will
+player. He has also won the National STAR   the campaign. If you mount the poster on     show good judgment with their unit pro-
+FLEET BATTLES Patrol Ship Tournament        corkboard, you can use color-coded pins      ductions and deployments. If players go
+for the past two years, and he co-authored  to show which Houses forces own which        out of their way to abuse the rules in
+the PANZERTRUPPEN 1990 modern-armor         planets. The posters map scale is 1 = 16     certain areas (particularly with regards to
+miniatures rules.                           parsecs.                                     vehicles), then the judge reserves the right
+                                              2. Make sure that each House has a         to make corrections and changes with the
+  This article begins a two-part series     minimum of two players, and that at least    approval of the five heads of Houses and
+giving you the full set of BATTLETECH       one person from each House is available      the mercenary representative. The bottom
+miniatures campaign rules that we now       for playing at each meeting time. Players    line is to have fun and not abuse the rules.
+use. Changes may be freely made to these    who wish to play specific Houses should
+rules, though all changes should use com-   be allowed to do so. The other players         Questions on these campaign rules may
+mon sense. The following BATTLETECH         should choose the remaining Houses by        be directed to: Gamemasters Guild of
+                                                                                         Waukegan, c/o Friends Hobby; 1411 Wash-
+                                                                                         ington Street, Waukegan IL 60085, U.S.A.
+                                                                                         Please enclose an SASE for a reply.
+
+                                                                                         DRAGON 103
+
+
+BATTLETECH�                                     sizes, each building up to five vehicles         starts as a 4-4 (in pilot and gunnery skills).
+Campaign                                        with a total weight of up to 125 tons per        Houses may lower each number by one
+Introduction                                    turn. (Houses must also buy infantry out         for every five tons spent in production (it
+                                                of this fund.) Each vehicle facility can         is assumed that money that would have
+  These rules offer House-specific guide-       produce only one vehicle for every 25 tons       been spent on a factory instead goes for
+lines for many aspects of the campaign          or fraction thereof of capacity. Also, each      pilot training). Houses may also knock off
+game, but the production rules are generic      facility may allot a maximum of 40% of its       one point from one of the two skill scores
+and apply to all Houses. Generic rules are      total production capacity to fusion-engine       if the unit being piloted is represented by
+outlined first; House specifics are covered     vehicles, hovercraft, and VTOLS. Vehicle         an actual miniature. (This was a club rule
+later. The campaign can be expanded to          facilities may also produce weapons for          designed to encourage miniatures use!) In
+include FASAs AEROTECH game for                 fixed defenses, but these must be made in        no case may new pilots go below 2-2, and
+fighter combat, and production can be           25-ton lots.                                     each House is allowed only one 2-2 per
+modified to represent the actual produc-                                                         turn; other pilots may lowered to 3-3.
+tion abilities of each House, as noted in the     3. DropShip facilities can handle all ship
+Successor States books and other sources.       sizes, up to 1,000 tons total per turn.            Replacement parts: Production is also
+                                                                                                 used to create replacement parts. When a
+  All references to weights are rounded           All facilities may carry over the con-         House fails to repair something, it must be
+up to the nearest half ton. Note that pro-      struction of units from turn to turn.            replaced with an exact duplicate. The cost
+duction costs are given in terms of the         (DropShip facilities must do this anyway.)       of any nonweapon replacement item is
+tonnage that must be processed by a pro-                                                         equal to the items weight in tons.
+duction facility.                                 Expansion: A facility may expand its size
+                                                by applying up to 10% of its current capac-        The replacement weight of a weapon is
+Production                                      ity for five turns. The facility then increases  found by taking the number of critical
+                                                by the amount invested per turn (e.g., a         spaces destroyed divided by the original
+  Each House has several production             heavy Mech facility of 100-tons capacity that    number of critical spaces. The result is the
+facilities located throughout its space, as     invests 10 tons of its capacity for 5 turns      percent of the weapons original weight
+noted in the BATTLETECH Campaign                becomes a 110-ton Mech facility.)                that must be replaced (e.g., a PPC has one
+Planetary Directory herein. Each produc-                                                         critical space left out of three, so it must
+tion facility is subject to the following         New facilities: A facility may also build      pay 66% of seven tons to be replaced).
+rules:                                          a completely new type of facility using the
+                                                rules in the previous paragraph; after five        The replacement weight of infantry
+  1. Mech facilities have the following         turns of construction, the new facilitys         equals the squads post-combat size di-
+capacity limitations per turn:                  capacity will equal only half the invest-        vided by its original size, then multiplied
+                                                ment per turn. (In the above example, the        by the original cost in tons (see Infantry
+Size                Capacity                    heavy Mech facility applying 10 tons of its      Costs in next months column). An infan-
+Assault              100 tons                   capacity to construction could create a          try squad may be put together from sev-
+Heavy                100 tons                   new facility for light Mechs with a five-ton     eral damaged squads, but the infantry
+Medium               120 tons                   capacity.) Facilities may also be started on     involved must be of the same type.
+Light                100 tons                   planets that do not have such facilities.
+                                                The cost is the same as above, but con-            Any leftover production space may be
+  The light Mech facility may not turn out      struction requires 10 turns to complete, as      used for replacement ammunition and
+more than two of the same Mech model in         well as control of local starports (for ship-    parts. The only exception is that specific
+one turn (e.g., it cannot build three Lo-       ping the parts).                                 and unique equipment for a unit (e.g.,
+custs in a single turn).                                                                         lifters for a hovercraft or an arm from an
+                                                  New pilots: A Houses production must           Atlas) must come from the specific pool of
+  2. Vehicle facilities can handle all vehicle  also cover the cost of all new pilots needed     production. Houses must also use specific
+                                                for Mechs and vehicles. Each new pilot           production for the pilots and initial ammu-
+                                                                                                 nition for the unit in question.
+
+                                                                                                   Resources: Each facility needs re-
+                                                                                                 sources in order to operate every turn.
+                                                                                                 Resources are measured in tons and come
+                                                                                                 from resource planets. Each turn, a House
+                                                                                                 can assign as many tons of resources as
+                                                                                                 are available to the production plants of its
+                                                                                                 choice. The total resources for each House
+                                                                                                 will equal the number of planets and their
+                                                                                                 resource values that are controlled within
+                                                                                                 that Houses sphere of influence. A House
+                                                                                                 must be in control of the spaceport of a
+                                                                                                 resource planet in order to ship resources.
+                                                                                                 A production turn may go like this:
+                                                                                                 TOTAL RESOURCES: 1000 tons
+                                                                                                 Assault: 100 tons for an Atlas
+                                                                                                 Heavy: 70 tons for a Grasshopper, 5 tons
+
+                                                                                                     for pilot modification
+                                                                                                 Medium: 45 tons for a Phoenix Hawk, 55
+
+                                                                                                     tons for a Shadow Hawk
+                                                                                                 Light: 40 tons for two Locusts, 30 tons for
+
+                                                                                                     a Panther, 10 tons to expand (1st turn)
+                                                                                                 Vehicles: 60 tons for an LRM carrier
+                                                                                                 DropShips: 520 tons for a Leopard
+                                                                                                 Other: 20 tons for ammunition, 20 tons for
+
+                                                                                                     parts
+
+104 SEPTEMBER 1990
+
+
+  Stockpiles: Any resources not used in       resources as well.                               rule is suspended.) Military units wishing
+production are stockpiled at the facility of    3. Strategic planets: These have no re-        to capture one of these installations must
+the Houses choice. All stockpiles must be                                                      cross one gaming board (as defined in
+documented to avoid confusion and loss.       sources or production facilities, but they       Terrain & Maps in the section on Bat-
+                                              are located in strategically important           tles) to reach the installation. However,
+  Legality: Only units from official          stellar positions.                               two boards must be crossed to reach a
+BATTLETECH publications and articles may                                                       production facility, the first being the
+be used in the campaign. The only exception     Each planet can have several types of          facilitys perimeter. Fixed defenses prohibit
+is that up to 10% of each facilitys capacity  installations on it. These installations         attacking forces from landing closer to or
+may be used to work on modified Mechs or      include:                                         on top of these installations. This rule also
+vehicles, which must be built from scratch                                                     allows for battles to be fought across a
+and must be approved by the judge before        1. Cities: Cities are always found adja-       variety of environments.
+they can be used.                             cent to any of the following four types of
+                                              installations. More than one installation          Captured production facilities and re-
+  Statistics on each Houses units and         may be present with any one city.                source centers need one turn to begin
+production must be checked by players of                                                       working for their new owners. New own-
+two other Houses for accuracy. The loca-        2. Resource centers: These are found           ers might also need to control adjacent
+tion of a Houses units need not be dis-       only on resource planets and on a few            spaceports and cities. All partially com-
+closed. Detailed espionage is assumed to      production planets. Control of the city          pleted units captured in their installations
+provide such information in game terms.       adjacent to a controlled resource center is      become the property of the new owner
+                                              not required in order for a House to ac-         and may be finished as usual, subject to
+  Ensuring the legality of mercenary con-     quire resources from that center.                these guidelines.
+struction is the responsibility of the House
+employing the unit. Illegal units will be       3. Production facilities: Resources are          If a partially completed unit exists at a
+removed from the game by the judge.           turned into manufactured items (like             facility that is under attack, the defender
+                                              Mechs) at these installations. In order for      may use that unit with all of its attacks
+DropShips & JumpShips                         a House to produce items in a production         and defenses at half strength. The incom-
+                                              facility, it must control the city adjacent to   plete unit gains a 4-4 pilot (he hasnt fin-
+  As AeroSpace Fighters are not used in       the facility as well as the facility itself.     ished his training).
+these campaign rules, DropShips can land
+safely on planets and can participate in        4. Spaceport facilities: These are the only    Battles
+battle as noted in The Rules of Warfare.      places from which a planet can move
+DropShips can carry the number of             resources off-world. Without control of a          Each battle uses The BATTLETECH
+Mechs listed for them in FASAs DropShips      spaceport, a House cannot ship resources         Manual: The Rules of Warfare as a guide,
+and JumpShips manual or else can carry        off-world, and such resources will accu-         and initiative is used. Each battle con-
+one vehicle of up to 100 tons (or two vehi-   mulate instead at the local resource stockpile.  tinues until one side has no active units
+cles, each of 50 tons or less) per Mech                                                        remaining on the playing area.
+cubicle. VTOLs may be carried in place of       5. Resource stockpiles: These accumu-
+the listed AeroSpace Fighters on each         late as noted, either adjacent to starports        Terrain & Maps: For game purposes, a
+DropShip (one VTOL per AeroSpace              or adjacent to resource centers.                 board is a 5 x 5 square of 25 BATTLE-
+Fighter cubicle). Each DropShip can carry                                                      TECH game maps, each marked off in
+only one set of units per turn; Houses can      Facilities and combat: Resource                hexes for movement purposes. Terrain for
+drop off and pick up vehicles, Mechs, and     centers, production facilities, and space-       each battle is randomly determined using
+troops after each move (e.g., a House cant    ports may not be shot at; they are consid-       the Terrain Generation Tables (see Terrain
+carry 50 units in one Leopard). All troops    ered too valuable by all sides involved. (If a   Generation in next months column). Once
+must debark from a DropShip at the end        scorched earth campaign is allowed, in           terrain is generated, a rough map of the
+of its movement phase.                        which the defensive side destroys its own
+                                              facilities to prevent their capture or in
+  Each House is assumed to have enough        which the attacker wants to knock out
+JumpShips each turn to move its Drop          facilities it cannot capture, this
+Ships. Mercenaries are assumed to have
+enough transports to move their units, but
+their DropShips and JumpShips are not
+represented in the game.
+
+  JumpShips move 48 parsecs per turn (3
+on the old Successor Wars map) when
+making regular attacks. Each Houses
+JumpShip movement is unlimited within
+its own territory, but unlimited movement
+may not be combined with making attacks
+during the same turn; attack movement is
+limited because it involves crossing into
+hostile territory, careful maneuvering, etc.
+JumpShip and DropShip movements
+change when making raids (see Raids).
+
+Planets
+
+   For game purposes, three types of plan-
+ets exist:
+
+   1. Resource planets: Each has resource
+centers from which resources may be
+shipped to production facilities on other
+planets.
+
+   2. Production planets: Each has one or
+more production facilities and might have
+
+                                                                                               DRAGON 105
+
+
+playing area must be made and kept so            do not disengage in that direction, they       Houses spare-parts stockpile at no charge.
+that future battles in this area may use         may not participate if the battle continues    Engines and weapons may be salvaged,
+this same map for setup. Wind direction          at the installation itself.                    going to the spare-parts stockpile to await
+must be rolled each time the area is used                                                       usage (when used, the House may make a
+for battle (see Terrain Generation in next         Time: Time has no meaning from one           free roll to replace an engine with an
+months column).                                  battle to the next. While this seems unreal-   exact duplicate). All remaining ammuni-
+                                                 istic, it is too hard to keep track of multi-  tion is added to the Houses stockpiles.
+  Stacking: A House may have at most 24          board battles turn by turn and still keep
+Mechs and vehicles on a single board,            everything straight. All perimeter battles       3. If a House decides to salvage an en-
+though with appropriate off-board sup            take place first, followed by installation     emy unit for its own use, and the salvaged
+port for its force (but no more than two         battles. Damage or wounds may not be           unit is not unique to a particular House
+artillery units and two other units, such as     repaired or healed while a unit moves          (see House-Specific Units), it may repair
+LRMs). If one sides force is larger than 24      from one board to the next, unless the         the unit as one of its own but must pay
+Mechs, it is assumed to occupy more than         House wishes to regroup and declare his        10% of the units total weight before it can
+one board, and both attacker and de-             intent not to pursue any further battles       integrate it into its own forces. If this is
+fender must commit forces to each of the         for that turn. Ammunition, however, can        not done, the unit must be scrapped.
+two boards (each battle is then played out       be replaced.
+in sequential order). Home Guard units do                                                         4. If a House decides to salvage an en-
+not count for stacking purposes.                   Artillery: Off-board artillery can be        emy unit for its own use, but the salvaged
+                                                 assigned to a particular battle and board,     unit is unique to a particular House (see
+  Installations: For assaults against an         and regular rules governing its use are        House-Specific Units), then the House has
+installation, the fixed defenses placed at       applied. Off-board LRMs are stationed at a     two options: a) It may repair the unit and
+the beginning of the campaign are free for       specific point along a board side. Ranges      use it in its own forces, except that it must
+stacking purposes. If they are destroyed,        are calculated by figuring the distance        pay a 20% fee for its initial use and an
+the owning House may replace them (such          from the edge to the target in question,       extra 10% fee for any parts required to
+replacements also do not count for stack-        then adding three hexes to the range. Off-     repair the unit; or b) It may send the unit
+ing purposes). The defender is allowed to        board LRMs may not be shot at and are          to an appropriate construction facility for
+place up to 24 units (including additional       always considered to be shooting by indi-      study and research. In the latter case, the
+fixed defenses, with every 25 tons or            rect fire. The owning House may change         House must pay 10% of the captured units
+fraction thereof counting as a unit) in the      an off-board artillery units location at the   weight out of its production tonnage for
+city next to the installation. Each side may     units normal movement rate, or at half         that facility, paid each turn for five turns,
+then bring in up to 24 units more (plus          movement if the unit has no turret. Addi-      to study the unit. After that time, it may
+support) per board side that it currently        tional movement modifiers are added at         attempt a die roll on the Weapons and
+controls. Thus the attacker must capture         whatever rate was used (cruise or flank).      Equipment Availability and Cost tables on
+the territory around the installation in                                                        page 66 in the MECHWARRIOR rules,
+order to cut the defender off, and the           Salvage                                        selecting the most difficult availability roll
+defender must protect more than the                                                             appropriate to the unit captured. If the
+installation alone or else face the prospect       The winner of a battle may salvage the       roll fails, the House may continue to pay
+of being attacked from all directions.           enemys equipment, subject to the follow-       10% of that units weight each turn for a
+                                                 ing guidelines:                                new roll (to a total of three such rolls).
+  Disengaging: Any unit may disengage                                                           Once the roll succeeds, the House may
+from a battle and leave the game maps;             1. An ammunition explosion that de-          build that unit as one of its own. Captured
+once it leaves, it cannot return to that         stroys a unit or three engine hits against a   units of the same type as the unit studied
+battle. In an installation perimeter battle,     unit will make that unit worthless for         will not then require the extra 10% for
+the defender must designate which edge           salvage.                                       repairs.
+of the playing area is closest to the installa-
+tion he is defending. If the defenders units       2. A House may scrap one or more of its      Repairs
+106 SEPTEMBER 1990                               units. Spare armor may be collected, with
+                                                 50% of the remaining armor added to the          Each House and mercenary unit must
+                                                                                                repair its units at the end of each turn.
+                                                                                                This is accomplished in the following
+                                                                                                manner:
+
+                                                                                                  1. For every piece of equipment de-
+                                                                                                stroyed, a roll on the appropriate Weapons
+                                                                                                and Equipment Availability and Cost ta-
+                                                                                                bles, on page 66 in the MECHWARRIOR
+                                                                                                rules, is used to check for a repair at-
+                                                                                                tempt. If the roll succeeds, the equipment
+                                                                                                is fixed. If the roll fails, the equipment
+                                                                                                must be replaced. A House must always
+                                                                                                pay to replace armor.
+
+                                                                                                  2. If the repair is not made, the House may
+                                                                                                either use battlefield salvage or pay (in tons)
+                                                                                                to replace the part in question (see Produc-
+                                                                                                tion and Salvage for details).
+
+                                                                                                House-Specific Units
+
+                                                                                                  Each House starts the game with partic-
+                                                                                                ular units (and their variants) that it alone
+                                                                                                can produce. Other Houses have trouble
+                                                                                                using these specific units if these units are
+                                                                                                captured, and those Houses must spend
+                                                                                                more to operate those units as their own.
+                                                                                                Mercenary units may use these units with
+                                                                                                no restrictions but cannot pass informa-
+
+
+tion to other Houses on how to use these
+units. House-specific units include:
+
+  1. Davion: Enforcer, Valkyrie
+  2. Kurita: Dragon, Panther
+  3. Steiner: Zeus, Wolfhound, Hatchet-
+
+     man, Commando
+  4. Marik: Hermes II, Orion
+  5. Liao: Vindicator, Cataphract, Ravin
+  A House may trade information on the
+operation of its own House-specific units
+with other Houses. How such agreements
+and payments are reached is left up to the
+Houses involved (but such agreements
+should be made in writing to aid record
+keeping). Any House receiving this infor-
+mation may now build and operate that
+specific unit as if it were that Houses own.
+
+Initial House Forces
+
+  Each House gets 15 turns worth of initial
+construction. No expansion of existing
+facilities may take place; only units may be
+built. Pilots are created as per the usual
+rules, except that each House gains one
+each of the following types of pilots for
+free: 0-0, 1-1, 2-2. These are the Houses
+combat leaders and the cream of its mili-
+tary. In addition, each House receives one
+
+Raid Success Table
+
+1d6  Results
+1    Attackers are caught just before the raid; roll on Combat Subtable.
+2-5  Continue with raid as planned.
+6    Attackers have 50% chance to be caught after the raid (roll 1d6: 1-3, all
+     escape; 4-6, roll on Combat Subtable).
+
+Combat Subtable
+
+1d6 Results
+1-2  DropShips are caught while trying to escape and are destroyed. Raiding
+     House loses half its force (including pilots) and half of all booty, if any.
+3-6  DropShips are caught and surrender while trying to escape. Raiding House
+     loses half its force (including pilots): all booty is recaptured. Captured
+     pilots may be ransomed.
+
+BATTLETECH� Campaign Planetary Directory
+
+                                                             Houses
+
+Facility            Davion                    Kurita         Steiner               Marik      Liao
+Assault Mech-       New Avalon                Luthien        Tharkad               Atreus     Sian
+                    Robinson                  Benjamin       Skye                  Regulas    Capella
+  DropShip/500      New Sytris                Dieron         Donegal               Marik      Sarna
+Heavy Mech/150      Montcoal                  Rasalhaghe     Tamar                 Escobas    Tikonov
+Medium Mech/100     Delphos                   Pesht          Turinge               Oriente    St. Ives
+Light Mech/50       Kentares IV               Iljima         Bountiful Harvest     New Delos  Glasgow
+Vehicle/50          Pattonsburg               Soverzene      Hespherus II          Rasalas    Shensi
+200                 New Ivaarsen              Alya           Carstairs             Amity      Dilon
+100                 Steins Folly              Junction       Halfway               Ibstock    Menke
+Strategic           Aucara                    Beta Mensau V  Borghese              Loongana   Capolla
+                    Damevang                  Caldrea        Vulcan                Preston    Heligoland
+                    Ulan Bator                Gunzburg       Zwenkau               Talitha    Tantara
+
+Notes: These are merely the worlds used in the Gamemasters Guild of Waukegan campaign; other campaigns may use other
+worlds. Mercenaries are assumed to come from Terra.
+
+                                                                                                          DRAGON 107
+
+
+Overlord, one Union, and two Leopard            Mercenary Units                                 and medium Mech, and two each modified
+DropShips for free. Houses ignore the                                                           light Mechs and vehicles.
+limits on the number and types of units           Mercenary units are available for pur-
+produced for the initial construction per-      chase in the game. Each such unit is about      Raids
+iod (as noted under Production), and            two companies in strength, with support-
+each House may have two modified assault        ing vehicles. Each contract should be             Each House may conduct hit-and-run
+Mechs, two modified heavy Mechs, four           written out and must contain the follow-        raids against another House to gain re-
+modified medium Mechs, eight modified           ing information:                                sources and equipment parts.
+light Mechs, and eight modified vehicles.
+                                                  1. Payment in tons (but see following           To gain resources, a Houses forces must
+  Each House may also place up to 25 tons       section);                                       get to the storage area for a Houses re-
+of fixed defenses on each of its worlds for                                                     source production area or a stockpile at a
+free. The world designated as the Houses          2. Length of contract (in turns); and         Houses unit production area. Each attack-
+capital gets 50 tons and one of the produc-       3. Maintenance terms. If the House            ing unit may carry off resources at the
+tion facilities. Houses may not add to their    allows the mercenary unit to use that           rate given for picking up things in The
+fixed defenses with initial construction        Houses own maintenance facilities, then         BATTLETECH Manual: The Rules of War-
+projects.                                       the mercenary unit may roll on the appro-       fare (page 41). The raided House gets to
+                                                priate Weapons and Equipment Availability       keep the difference between what it pro-
+  Each group of players operating a House       and Cost tables on page 66 of the MECH-         duced and what the raiders took.
+must designate a leader to coordinate the       WARRIOR rules, under the appropriate
+efforts of all players on the team, to help     House. If the use of House maintenance is         To gain equipment parts, the procedure is
+with rules disputes, and to check the           not permitted, then the mercenary unit          the same as for gaining resources except
+accuracy and legality of the Houses plans       must roll under the Periphery headings of       that parts are found only at a Houses pro-
+and actions.                                    those tables.                                   duction facility. Partially completed units
+                                                  A House may pay mercenaries with new          may be carried off and completed at the
+Pilot Swaps                                     vehicles and Mechs, but these must come         raiding Houses own production facilities.
+                                                from that Houses production. Mercenaries
+  Switching a pilot from one unit to the        may use any unit, even House-specific             Special JumpShip movement must be
+same type of unit is allowed without pen-       units, with no additional costs. Other          used on deep raids (raids extending over
+alty (e.g., an Atlas pilot can run any Atlas).  aspects of the contract (e.g., no attacking     48 parsecs to a limit of 128 parsecs from a
+When a pilot goes to a similar but differ-      the former employer) are left to be de-         friendly planet). DropShips used on a raid
+ent unite.g., to a Mech in the same             cided between the mercenary and House.          may each have a maximum of only 12
+weight class as the original Mechs (light,      Each mercenarys goal is to keep his unit        Mech cubicles (Overlord DropShips can-
+medium, etc.), or to a vehicle or other unit    alive and growing in reputation and size,       not be used). The whole DropShip raiding
+having the same mode of movement as the         while having a good time.                       force must have a total of at least 24 Mech
+original (track, hover, et&he loses one           Starting out: A mercenary unit may            cubicles of space to make the raid (e.g., if
+skill level each from both pilot and gun-       start the campaign with 1,600 tons for          using only Leopards, each having four
+nery skills. If a pilot is transferred to any   building its initial units. Each mercenary      Mech cubicles, a House must use at least
+other Mech or vehicle in the same type of       unit must complete its construction projects    six Leopards on a raid).
+unite.g., from a Wasp to a Griffin (differ-     as if it were a House with 1,600 tons of
+ent weight classes), or from a hover vehi-      resources to be used over four turns. Drop        To conduct a raid, the attacking House
+cle to a tracked vehiclehe loses two skill      Ships are provided for free at the games        announces that a raid is taking place, then
+levels each from both pilot and gunnery         start, as are a l-l pilot and a 2-2 pilot (the  rolls on the Raid Success Table to make
+skills. A pilot sent from Mechs to vehicles     leaders of the mercenary unit). The unit        sure that its forces got there.
+or vice versa loses three skill levels each     may build one each modified assault, heavy,
+from both pilot and gunnery skills.                                                               Look for part 2 of our BATTLETECH
+108 SEPTEMBER 1990                                                                              campaign rules next month!
+
+                                                                                                                            If you corres-
+                                                                                                                            pond with us
+
+                                                                                                 Label at DRAGON�
+                                                                                                                            Magazine,
+
+                                                                                                 Your please label
+                                                                                                                            the outside of
+                                                                                                                           your envelope
+
+                                                                                                 Letter! to show what
+
+                                                                                                    your letter contains  a letter to
+                                                                                                    the editor, Forum submission,
+                                                                                                    request for guidelines, gaming
+                                                                                                    article, short story, artwork,
+                                                                                                    cartoons, or subscription corre-
+                                                                                                    spondence. This ensures that
+                                                                                                    the letter you send gets to the
+                                                                                                    right person. In the United
+                                                                                                    States or Canada, write to:
+                                                                                                    DRAGON Magazine, P.O. Box
+                                                                                                    111, Lake Geneva WI 53147,
+                                                                                                    U.S.A. In Europe, write to:
+                                                                                                    DRAGON Magazine, TSR Ltd,
+                                                                                                    120 Church End, Cherry Hin-
+                                                                                                    ton, Cambridge CB1, 3LB,
+                                                                                                    United Kingdom.
+
+                                                                                                               DRAGON is a trademark of TSR, Inc.
+                                                                                                                �1990 TSR, Inc. All Rights Reserved.
+
+
+
+
+Photography by Mike Bethke
+
+                   �1990 by Robert Bigelow, Jay Clenndenny, and Ralph Cooper
+
+Setting fire to the galaxy: BATTLETECH� campaign rules, part 2
+
+  For those of you just joining us this         one resource planet per two players (see       contracts. Mercenary units must have a
+month, we present the second half of our        Mercenary Campaign Set-Up diagram).            newly written deal at the end of this phase
+miniatures campaign rules for FASAs             Each players home planet contains 300          in order to break a contract with a
+BATTLETECH� game, as used by the                resource points, plus one each of six facili-  Houseand gain the resultant problems.
+Gamemasters Guild of Waukegan. These            ties (DropShip, assault, heavy, medium,        (Mercenary units simply dont break con-
+campaign rules were put together from           light, and vehicle) and two spaceports,        tracts for the heck of it.) Record keeping is
+club input, the sacrifice of time and effort    each with cities. Each resource planet         very important here!
+by Ralph Cooper, and the knowledge and          contains one resource facility, one space-
+skill of Jay Clenndenny.                        port, and 700 tons of resources. Players         3. Each House plots its own movements
+                                                may raid each others planets for re-           on paper. This also includes orders for
+An alternative campaign                         sources or production facilities. All other    mercenary units on contract. If the merce-
+                                                control rules apply to the use of resource     nary unit has secretly broken a contract,
+  A short, bloody BATTLETECH campaign           points, and all other campaign rules apply.    then the mercenary unit must plot where
+may be created by using The Mercenarys                                                         it plans to go independently of House
+Handbook and restricting construction           BATTLETECH�                                    orders.
+projects to a total of 1,000 points per turn.   Campaign (cont.)
+No Houses are involved, as this is strictly a   Sequence of Play                                 4. Each House and mercenary force
+campaign between mercenaries. In addi-                                                         moves its units.
+tion to 1,600 points for initial construction,    1. Industries consume resources and
+each player gains JumpShips as needed,          produce new units. Check your account-           5. Combat is resolved by miniatures
+but starts with only two Leopard Drop-          ing figures carefully and have someone         battles.
+Ships and a converted Leopard oreship           double check them.
+(having open compartments that cannot                                                            6. Repairs, battlefield salvage, and am-
+transport Mechs).                                 2. Any mercenary unit not under con-         munition replacement are conducted. You
+                                                tract may come up for bid, and offers may      may not use battlefield salvage collected
+  The players planets should form a dou-        be made to mercenary units under con-          this turn to repair units, unless the sal-
+ble ring around a central star (ignoring        tracts to encourage them to break their        vaged material is used to repair a unit
+orbital effects), with a ring of resource                                                      involved in the same battle. Only repair
+planets between the other rings to make                                                        parts designated at the beginning of the
+                                                                                               turn are available for use. Repair parts are
+                                                                                               generic except for limbs and drive compo-
+
+                                                                                               DRAGON 103
+
+
+nents, which must be designated as sepa-          (rear); add 7 HS; no other variants       Griffin-S: Add 3 HS.
+rate parts. (You can generate spares on the       allowed.                                  Hunchback: No variants allowed.
+following turn.)                              Blackjack: Remove 2 ML (RA/LA); add 2 LL      JagerMech: Add 2 LRM (RA/LA) and 2 tons
+                                                  (RA/LA) and 6 HS; armor: H 5, RT/LT
+   7. Resources are shipped to production         13/5, RL/LL 16, CT 16/7, RA/LA 12.            ammunition each to RT/LT.
+planets.                                      Catapult-LRM20: Remove 4 ML and 4 HS;         Javelin-F: Add 4 ML (RA/LA/RT/LT), 1 SL
+                                                  add 1 ton ammunition (CT) and 2 SL
+  Note: If a production facility is cap-          (RT/LT).                                      (H), and 1 HS; armor: H 8, RT/LT 10/4,
+tured, resources may be shipped to that       Catapult-PPC: Remove all JJ and LRM; add          RL/LL 14, CT 16/4, RA/LA 10.
+facility starting on the following turn, and      2 PPC (RA/LA) and 6 HS.                   Jenner: Armor: H 8, RT/LT 12/4, RL/LL 13,
+actual manufacturing may begin for the        Centurian-L: Remove AC10; add 1 LL and            CT 18/4, RA/LA 12.
+capturing force on the turn after that.           1 ML (RA), and 2 HS; armor: H 9, RT/LT    Kirin VTOL: Remove 2 ML; add 1 HS and 1
+                                                  18/6, RL/LL 24, CT 24/7, RA/LA 16.            SRM-2 (front).
+Variants                                      Centurian-20: Add AC20 (RA).                  LRM/SRM carrier: You may design this
+                                              Charger: No variants allowed, except for          unit as you wish, though the unit must
+  Some of the variants given in official          the Challenger.                               have an I.C.E. engine and must weigh
+sources and articles are not possible due     Cicada-F: Remove 1 ML (RT) and SL; add 2          60 tons.
+to weight or rules restrictions. Below are        flamers (RT/CT); armor: H 6, CT 8/4 (all  Locust 1E: Remove 2 MG and ammunition;
+our official campaign versions of which           else is same).                                add 1 ML (CT) and 2 SL (RA/LA); keep
+unit variants are used. Other Mechs and       Cicada-PPC: Not allowed.                          other ML; armor as Wasp.
+variants are from Battletechnology maga-      Clint-AC10: Remove all JJ and ML (CT);        Locust 1M: Remove 2 MG and ammuni-
+zine, produced by Pacific Rim Publishing          replace AC5 with AC10.                        tion; add 2 LRM (RT/LT); armor: H 1,
+(3833 Lake Shore Avenue, Oakland CA           Clint-D AC5: Remove all JJ and ML; add            RT/LT 2/1, RL/LL 2, CT 2/1, RA/LA 1.
+94610, U.S.A.). The use of variants must be       AC5 (RA); armor: H 5, RT/LT 2/1, RL/LL    Locust 1S: Remove 2 MG and ammunition;
+agreed upon by all of the players taking          2, CT 4/1, RA/LA 2.                           add 2 SRM (RA/LA); armor: H 6, RT/LT
+part in a campaign game. Mech body-part       Commando-AC: Remove 1 SRM; add AC2                5/2, RL/LL 6, CT 8/2, RA/LA 3.
+abbreviations used include: H = head,             (RA) and 1 ton ammunition (RT).           Marauder-D: Add 1 LL (RT) and 4 HS.
+RA = right arm, LA = left arm, RL = right     Commando-L: Remove 1 ML; add 1                Marauder-M: Add 4 HS.
+leg, LL = left leg, RT = right torso, CT          flamer (RA).                              Marauder-L: Add 2 HS, 1 PPC (RA),
+= center torso, LT = left torso. Systems      Commando-LL: Remove 1 ML and 6 SRM;               1 LL (LA).
+abbreviations used include: AC = autocan-         add 1 LL (LA).                            Mercury: Add 1 extra ML (LT).
+non; HS = heat sink; JJ = jump jets;          Crusader-D: Add 4 HS.                         Orion: Add 3 SRM-4 and 2 tons ammuni-
+LL = light laser; LRM = long-range missile;   Crusader-K: Add 4 HS.                             tion (LT), and add 1 HS.
+MG = machine gun; ML = medium laser;          Crusader-L: Add 2 JJ each in RT/LT, and       Ostroc: 1 LRM replaces 1 SRM; no other
+PPC = particle projection cannon; SL =            add 2 HS.                                     variants allowed.
+small laser; SRM = short-range missile.       Cyclops: Remove AC20 and ammunition;          Ostsol: Remove all ML; add 2 PPC (RT/LT).
+Alliance: No variants allowed.                    add 2 LRM-15 and 4 tons ammunition        Phoenix Hawk-K: Add 3 HS and 1 SL (CT);
+Archer: No variants allowed.                      in place of AC20; armor: RA/LA 25/25          armor: H 9, RT/LT 18/4, RL/LL 22, CT
+Assassin: Remove 2 JJ (RT/LT); add 2 SL           (all else is same).                           23/5, RA/LA 14.
+                                              Firestarter: Add 2 SL (CT) and 3 SL (RT);     Quickdraw: Add 4 HS and 2 ML (LT).
+    (RL/LL); armor: H 8, RT/LT 8/4, RL/LL 6,      armor: H 9, RT/LT 12/6, RL/LL 12, CT      Rifle AC: Remove all LL and AC; add 2
+    CT 10/4, RA/LA 6.                             16/6, RA/LA 12.                               AC10, 2 ML, 2 tons ammunition (one of
+Atlas: Remove 1 ML (RA) and 1 SRM; add 1      Gladiator: Remove all JJ; add 2 ML (RT/LT).       each to each arm); armor: H 6, RT/LT
+    LL (RA).                                  Goshawk VTOL: Remove 1 HS; add 1 ML               12/2, RL/LL 10, CT 20/4, RA/LA 13.
+Awesome: No variants allowed.                     (front).                                  Rifle PPC: Remove all AC5 and LL; add 2 PPC
+Battleaxe: No variants allowed.                                                                 and 2 ML (one to each arm) and 11 HS.
+Battlemaster: Remove 2 ML and 1 SRM                                                         Shadow Hawk-2D: Remove 2 HS; add
+                                                                                                SRM-2 (RT) and ML (RT).
+  104 OCTOBER 1990                                                                          Shadow Hawk-2K: Model has only 14 HS.
+                                                                                            Spider (both): Remove 2 JJ (one each side).
+                                                                                            Stinger-V: Add ML (LA); armor as Wasp-K.
+                                                                                            Super Griffin: Not possible.
+                                                                                            Thunderbolt-E: Add 2 JJ each to RT/LT, 1
+                                                                                                LRM-10 in RT, and 2 HS.
+                                                                                            Thunderbolt-S: Add 2 flamers (RT) and 5 HS.
+                                                                                            Titan-J: Remove 1 SRM-4 from each side;
+                                                                                                move SRM-6 to LT; add 3 JJ (RT/CT/LT).
+                                                                                            Titan-2: Ignore comment on extra 5 tons of
+                                                                                                ammunition; add SRM-2 (LT).
+                                                                                            Trebuchet-5J: Add 5 JJ (2 RL, 2 LL, 1 CT),
+                                                                                                4 HS, and 1 ton LRM ammunition (RT);
+                                                                                                armor: H 9, RT/LT 13/5, RL/LL 16, CT
+                                                                                                22/7, RA/LA 11.
+                                                                                            Trebuchet-5S: Add 2 SRM-6 (RT), 1 ton
+                                                                                                ammo (RT), and 8 HS.
+                                                                                            Urbanmech: Add AC20 (RA); remove 1 HS;
+                                                                                                armor: H 5, RT/LT 7/3, RL/LL 10, CT
+                                                                                                10/7, RA/LA 9.
+                                                                                            Vindicator: Not possible.
+                                                                                            Victor-S: Remove 1 HS; replace SRM-4 with
+                                                                                                SRM-6.
+                                                                                            Vulcan: Add 1 MG (LA) and 3 ML (RT);
+                                                                                                armor: H 8, RT/LT 16/4, RL/LL 20, CT
+                                                                                                16/6, RA/LA 12.
+
+
+Warhammer-D: Add 3 HS; armor: H 9, RT/         all fit on the map.                              City Layout
+     LT 21/8, RL/LL 30, CT 30/9, RA/LA 21.       If a resource center or a spaceport is on
+                                                                                                  To create natural terrain on a board
+Warhammer-L: Add 1 flamer in RT/LT.            the board, the defender places that facility     showing a city layout, each player selects a
+Wasp-D: Remove SRM-2; add 2 SL (LT) and        after all terrain features have been laid        number between 1 and 3 and uses the
+                                               out, and he can automatically place a two-       Terrain Generation Table. This terrain is
+    1 flamer (LL).                             hex-wide road from that center leading off       placed first. Any reference to possible
+Wasp-K: Remove ML; armor: H 6, RT/LT           the board. The defender will also be able        extra buildings is automatically treated as
+                                               to place two small maintenance OF defense        open terrain.
+    8/2, RL/LL 8, CT 8/4, RA/LA 6.             buildings (one-level, one-hex, 75 CFs) for
+Wasp-L: Remove all weapons; add                every 25 tons of fixed defenses. These             The defender of an urban area involved
+                                               must be placed within six hexes of the           in Mech combat is allowed to use 2,000
+    1 SRM-4 (LL).                              facility in question and must also be placed     CFs of buildings to form his city. This sum
+Wasp-WD: Remove all weapons; add 2 SL          within six hexes of each other, so long as       must be distributed in lots of 25 CFs size.
+                                               they can each trace a line of sight back to      The Building CF Costs Table is used to
+    (RA), 2 SL (LT), and 2 SL (LL).            the facility.                                    determine building costs. The selected CF
+Whirlwind Hover: Change fusion to 135                                                           is multiplied by the given multiplier, and
+                                                 A spaceport building is two hexes wide,        the product is then multiplied by the
+    I.C.E; remove 2 ML; add 1 MG (turret)      one hex deep, and three levels tall. Next to     buildings level (e.g., a two-hex, level-2
+    and � ton ammunition; allow 3 tons         it is a concrete launching and landing pad       structure of 50 CFs would be 100 CFs
+    for infantry transport.                    that covers a square four hexes across.          total). After the defender decides upon his
+Whitworth: Remove LRM; add 3 SRM-6                                                              buildings, they are placed on the board.
+    (RT/CT/LT) and 2 tons ammunition             Resource centers cover four hexes and          The player must place paved streets using
+    (RT/LT)                                    have two levels. A concrete lot one hex in       common sense.
+Wolfman: Not allowed in play.                  size lies immediately next to the facility;
+Wolverine-K: Add 1 LL (RA), 1 ML (CT), 1       this lot is where resources awaiting ship-       Infantry Costs
+    SL (CT), 3 HS; armor: H 8, RT/LT 20/6,     ment are found (and from where they get
+    RL/LL 26, CT 28/8, RA/LA 18.               stolen on raids).                                  The Infantry Costs Tables show the
+Wolverine-M: Add 1 LL (RA), 1 ML (RA),                                                          production costs (in tons) for infantry
+    and 4 HS.                                    Production facilities cover six hexes and      units in a BATTLETECH campaign. Note
+Wyvern VTOL: Replace 1 SL with 1 HS;           have three levels. A concrete lot one            that anti-Mech infantry costs double the
+    armor: F 26, L/R 22, B 20, R 2 15.         square wide encircles the facility. No other     values given.
+                                               terrain features may be placed next to this
+Prohibited Items                               facility.                                        Home Guard
+
+  No Star League materials or units are          No military units may enter or stand on          Each of the five Houses has a Home
+used in the campaign. Additionally, mines,     top of a spaceport, a resource center, or a      Guard to protect its capital. Because of
+vibra-bombs, Land Air Mechs, and pop-up        production facility. Concrete pads and lots      their special status, Home Guard units are
+pill boxes or other fancy fixed defenses       may be entered like any other area of            treated as exceptions to several rules
+are not used. All fixed weapons in a city      clear terrain.                                   presented in this column.
+are placed in buildings. If these units are
+used, prepare to limit them to avoid pro-        Wind: After terrain is laid out, wind            Home Guard units for all Houses are
+longed trench, siege, or fortress warfare.     direction is determined by rolling 1d6. On       created during the initial (pre-game) con-
+                                               a roll of 1-2, wind is present; numbers are      struction period. Each such unit consists
+Terrain Generation                             assigned to the cardinal directions              of 12 Mechs totalling 400 tons (only
+                                               (1 = north, 2 = northeast, 3 = east, etc.),      Mechs may be purchased for Home
+  Terrain for miniatures battles is gener-     then 1d8 is rolled for the direction itself. If  Guards). Home Guard Mechs may be of
+ated whenever there is combat in nonur-        the initial 1d6 roll is 3-6, no wind is          any size but must be regular Mechs or
+ban areas across open ground, at resource      present. Wind direction remains constant         approved variants without modifications.
+centers, or at spaceports. One representa-     throughout the course of a battle.
+tive from each side involved in the fighting                                                                                          DRAGON 105
+chooses a number between one and six.
+Add one to each number selected. Each
+result represents the number of times that
+the player may roll on the Terrain Genera-
+tion Table to create the battlefield environ-
+ment. (If generating terrain for urban
+battlefields, see City Layout.)
+
+  Both players reveal their chosen num-
+bers at the same time. The person who
+selected the lowest number (or the defend-
+ing player, if the numbers selected were a
+tie) rolls 2d6 on the Terrain Generation
+Table and places the result on the board;
+this is his first turn. Players alternate
+rolling dice and choosing terrain until one
+player has made as many rolls as he is
+allowed. The other player then finishes
+out his rolls. Terrain is placed as it is
+rolled, before the next roll on the Terrain
+Generation Table is made.
+
+  First and foremost, the layout of the
+battlefield board must make sense. You
+cant run a river over the mountains, but
+you can start one there. You may place
+trees on mountains if you wish, but they
+may not be placed on buildings. Buildings
+may be placed on hills only if they fit.
+Buildings may not be placed on water. You
+must use the terrain as rolled, and it must
+
+
+                                                                                             Mountains Subtable
+                                                                                             1d6 Mountain result
+                                                                                             1 One five-level mountain
+                                                                                             2 One four-level mountain
+                                                                                             3-4 One three-level mountain
+                                                                                             5-6 Two two-level hills
+
+                                                                                             Hills Subtable
+                                                                                             1d6 Hill result
+                                                                                             1-2 One three-level hill
+                                                                                             3-4 One two-level hill
+                                                                                             5-6 Two one-level hills
+
+Pilots for such units are received free and     In engine weight calculations of modi-       Roads Subtable
+include a 2-2 commander, with all other       fied vehicles, the engine must have at least   1d6 Road result
+Home Guard pilots being 3-3.                  twice the rating of the weight of the vehi-    1 One two-hex-wide road across the
+                                              cle before suspension becomes a factor.
+  Home Guard units and pilots may not be                                                             board
+transferred or moved off the capital city       Torso critical hits are not automatic. You   2 One one-hex-wide road across the
+board during a battle. These units do not     must roll on the Mech Hit Location Table
+count for stacking purposes in combat (see    and Critical Hit Effects Table, pages 22 and           board
+Battles: Stacking in last months column).     23, in The BATTLETECH Manual: The              3-6 No roads
+                                              Rules of Warfare.
+  Finally, Home Guards may replace losses,                                                   Buildings Subtable
+ammunition, and make repairs at the rate        An ammunition explosion destroys a           2d6 Building result
+of 40 tons per turn, over and above all       Mechs limb when that limb is blown off,        2 One large two-level, three-hex build-
+other production considerations.              but the blast does not hurt the rest of the
+                                              Mech.                                                  ing (50 CF)
+Rules Clarifications                                                                         3 One large one-level, two-hex build-
+                                                Damages for purposes of a piloting skill
+  In any campaign, rules disputes may         roll are cumulative (e.g., if your unit takes          ing (50 CF)
+appear and rules lawyers might try to         40 points of damage, it gains a +2 PSR         4 One small two-level, one-hex build-
+change the intent of the game. The            modifier; 45 points of damage would still
+BATTLETECH Manual: The Rules of War-          be + 21. A piloting roll for leg damage need           ing (50 CF)
+fare governs the conduct of combat in this    be made only after a successful physical       5 No buildings
+campaign. All rules disputes must be set-     attack against a Mechs leg.                    6 No buildings
+tled by the representatives of each House,                                                   7 No buildings
+the mercenary representative, and the         Questions                                      8 No buildings
+judge. Possible areas of rules conflicts are                                                 9 One medium, one-level, two-hex
+addressed as follows:                           All questions and comments on these
+                                              campaign rules may be directed to: Robert              building (50 CF)
+  Punching rules in the game are not very     Bigelow, c/o Friends Hobby, 1411 Wash-         10 One large, three-level, two-hex
+clear. You may punch only if your Mech        ington Street, Waukegan IL 60085, U.S.A.
+has a lower arm actuator (a fist) on the                                                             building (50 CF)
+limb in question. It does not matter what     Terrain Generation Table                       11 One medium one-level, two-hex
+weapons the unit has in the arm it            2d6 Terrain result
+punches with. Each official Mechs actua-      2 Roll on Mountains Subtable                           building (50 CF)
+tors are given on its sheet from the          3 Roll on Hills Subtable                       12 One huge two-level, four-hex build-
+BATTLETECH Reinforcements pack. The           4 One one-level hill
+referee is the final authority on what        5 One lightly wooded area                              ing (25 CF)
+Mechs have in any event. Do not forget        6 Open terrain (roll on Roads
+the - 1 penalty to hit if no hand actuator                                                   Water Subtable
+is present.                                           Subtable)                              1d6 Water result
+                                              7 Open terrain                                 1-2 One two-level-deep river (two hexes
+  A charge attack requires that the charg-    8 Open terrain (roll on Buildings
+ing unit has a chance to survive the attack                                                          wide) crossing the board
+at the time the charge is declared. VTOLS             Subtable                               3-4 One one-level-deep river (one hex
+may never declare a charge. The damage        9 Roll on Water Subtable
+points caused by a charge attack are fig-     10 One one-level hill                                  wide) crossing the board
+ured by multiplying the charging units        11 One lightly wooded area                     5-6 One small lake with a one-level-deep
+tonnage by the distance to the target in      12 Roll on Woods Subtable
+hexes, then dividing the result by 10 and                                                            river (one hex wide) leading away
+rounding up to the nearest whole number.                                                             from it to the edge of the board
+106 OCTOBER 1990
+
+
+Woods Subtable
+1d6 Woods result
+1-2 Two heavily wooded areas
+3-4 One heavily wooded area
+5-6 Two lightly wooded areas
+
+Building CF Costs Table
+
+             Level Level         Level
+
+Building               1  2          3
+                                 Min/
+hex          Min/ Min/           Max
+
+size   Multiplier Max     Max    25/50
+1 hex     1  25/100       25/75    25
+2 hex     2  25/75        25/50    n/a
+3 hex     3  25/50                 n/a
+4 hex     4  25             25
+                           n/a
+
+Infantry Costs Tables     Cost          Mech infantry    cost  Jump infantry    Cost
+Foot infantry               7           Rifles            21   Rifles            30
+Rifles                     10           Machine guns      30   Machine guns      28
+Machine guns               10           Flamers           30   Flamers           28
+Flamers                    14           Portable lasers   28   Portable lasers   33
+Portable lasers            14           SRM               28   SRM               33
+SRM
+
+                                                                                DRAGON 107
+
+
+
+
+TRICKS OF THE TRADE
+
+Artwork by Earl Geier                   �1991 by Mike Speca
+Courtesy of FASA Corporation
+
+A BATTLETECH* guide to making your Mechs unique
+
+While readingTechnical Readout 3025     tain Mechs and vehicles inferior to otherms ore damage on a successful hit.
+                                        because their complex systems had no So, I have created a list of modifications
+and Technical Readout 3026, put out by
+the FASA Corporation for the BATTLE- effect on which was doing a better job. for all the Mechs and vehicles for which I
+TECH* game, a glaring inconsistency For instance, the Rifleman and JagerMecchurrently have the statistics and in-depth
+caught my eye. Under the Capabilities Mechs were both praised for their abili- descriptions (all the Mechs and vehicles
+section in the equipment descriptions ties as antiaircraft platforms. But I wouldpresented in the two books listed above).
+were discussions on the superior and much rather have an Archer or MarauderThe modifiers given are listed for each die-
+inferior systems each Mech and vehicle Mech taking on aircraft, because in the roll target number, not the actual die roll.
+utilized. However, these descriptions had actual game all four Mechs have the samTehis system concurs with that presented
+no real effect on the game. This was not chance of hitting the aircraft, and the in theBATTLETECH Manual: The Rules of
+only disappointing, but it also made cer- Marauder and Archer would do much Warfare.
+
+16 FEBRUARY 1991
+
+
+BattleMechs                                he will allow the players to have, as    on his piloting skill number per 5
+                                           well as their effects and cost. See the points of armor (rounded up) because
+Light Mechs                                Capabilities section of the Phoenix of the weight imbalance created by the
+Commando: None.                            Hawk in FASAsTechnical Readout:          collar. Attackers may aim at the collar
+Firestarter: None.                                                                  as per the normal aimed-shot rules, at
+                                           3025.
+Javelin: A piloting skill check at a -1 Scorpion: This Mech may change its fac- an additional +1 penalty on their to-hit
+bonus is required when running             ing at the cost of .5 MPs per hex side numbers.
+through rough terrain, rubble, or          turned. All leftover fractions are Orion: The Orions efficient design makes
+woods.                                     rounded up. For example, a two-          it very easy to repair, so divide the
+Jenner: This Mech cannot punch because hexside facing change costs 1 MP and a repair time by 1d4. The Orions missile
+of its arm design.                         three- or four-hexside facing change systems also have a -1 bonus on their
+Locust: This Mech cannot punch because costs 2 MPs. These facing changes can to-hit numbers against aircraft. Unfor-
+of its arm design.                         be made at any time during the Scorpi- tunately, the Mechs LRMs might shut
+Ostscout: This Mech has highly sensitive ons turn in the Movement Phase. Any down because of their inferior cooling
+sensor arrays that can detect heat,        attack against this Mech made by in- system. When rolling for shutdown due
+light, sound, etc., at a 90-km radius. fantry in the same hex as the Scorpion to heat, roll separately for the LRM
+While in deep scan, however, the Mech automatically gets a chance for a criti- system.
+will not be able to warn its pilot of      cal hit in each of the following areas: Ostroc: This Mech has a +1 penalty on its
+danger. Another scanning mode can          the left torso, center torso, right torso, to-hit number when punching, and all
+also alert pilots to the location of       and head.                                attackers gain an additional +1 penalty
+Mechs, vehicles, large groups of men Shadow Hawk: None.                             on their to-hit numbers when the Os-
+(10 or more within 10 meters of each Trebuchet: None.                               troc is in partial cover.
+other), mine fields, and cities.           Vindicator: None.                       Ostrol: This Mech has 5km scanning and
+Panther: This Mech must roll 2d6 upon Vulcan: All attacks on this Mech are at a targeting equipment.
+any successful punches with the right +2 penalty to hit at long range and +1Quickdraw: This Mech may fire all its
+arm. If a 12 is rolled, the heat output of penalty at medium range because of medium lasers rearward. The Quick-
+the PPC increases by one point.            the Vulcans shape. The Vulcan also has draw loses 1 MP for each 8 points of
+Spider: All attacks on a jumping Spider are a mandatory heat gain of two, instead damage done to its legs.
+penalized with an additional +1 pen- of three, when jumping.                       Rifleman: The Rifleman has a -2 bonus
+alty to their to-hit numbers.              Whitworth: None.                         on its to-hit number against aircraft
+Stinger: None.                             Wolverine: None.                         because of its tracking system.
+UrbanMech: This Mech cannot punch, but                                             Thunderbolt: None.
+attackers get an additional +1 penaltyHeavy Mechs                                  Warhammer: None.
+on their to-hit numbers in any situatioAnrcher: None.
+in which the Urbanmech has partial Catapult: This Mech cannot punch be- Assault Mechs
+cover.                                     cause of its arm design.                Atlas: This Mech can communicate with
+Valkyrie: None.                            Crusader: None.                          ships in space.
+Wasp: None.                                Dragon: This Mech receives a -1 bonus Awesome: None.
+                                           to its piloting skill number when rollinBganshee: None.
+Medium Mechs                               to prevent falling from massive damageBattlemaster: None.
+Assassin: The game master should roll 2d6 and when falling from physical attacksCharger: None.
+every time the Assassin falls or is hit in (inflicted or received). Attackers also Cyclops: The Cyclops communications
+its left torso. If12ais rolled, the SRM 2 gain a +1 penalty to hit when firing at systems allow for a planet-wide sending
+ammo jams and will no longer feed into the Dragon from long range.                  radius as well as surface-to-space com-
+the SRM, although the round currentlyGrasshopper: None.                             munications.
+loaded may still fire. This jam can onlyJagerMech: The JagerMech has a -2          Goliath: This Mech cannot move if one of
+be repaired in a fully functional Mech bonus on its to-hit number against           its legs is disabled.
+repair bay.                                aircraft because of its tracking systemS.talker: This Mech cannot punch because
+Blackjack: None.                           Marauder: This Mech has one critical     of its arm design.
+Centurion: None.                           weakness: the collar that connects theVictor: None.
+Cicada: None.                              pod-shaped torso to the Mechs legs. Zeus: The Zeus LRM system has a cumula-
+Clint: All repair times are multiplied by  On any hit on the center torso on the tive 30% chance of failing each month
+1d4.                                       Back or Side Hit Table, the attacker     it goes without maintenance. This
+Dervish: None.                             should roll 2d6. If a 12 is rolled, the Mechs right arm punch does 10 points
+Enforcer: None.                            Marauder either loses its ability to     of damage.
+Griffin: None.                             swivel its torso, or its ammo train to
+Hatchetman: The Hatchetmans hatchet        the autocannon is jammed (roll 1d6: 1-3
+does 9 points of damage, instead of the torso cannot swivel, 4-6 ammo is           Aerospace Fighters
+standard 5 points of damage done by a jammed). If two successful hits are
+normal punch from a 45-ton Mech.           made on the torso swivel, the Mechs Light Fighters
+The Mech ejection system removes the movement is reduced by half. If three Cheetah: This fighter has a +1 on its
+entire head of the Mech, not just the such hits occur, the Mech loses all           piloting skill number (PSN) for atmo-
+pilot. This Mech also has a -1 bonus movement. If multiple ammo-train hits spheric
+on its to-hit number against aircraft. occur, 1-6 ammo shells explode. Ma-          maneuvers.
+Hermes II: This Mechs advanced com-        rauder pilots may wish to add an im- Seydilitz: None.
+munications system has a 1000-km           provised armor collar around the        Sholagar: This fighter has a +1 penalty on
+range and can communicate with             linkage. To do this, the Tech may add its PSN for atmospheric
+spacecraft in orbit.                       up to 10 points of armor that strictly maneuvers.
+Hunchback: None.                           protects the linkage. If this is done, thSeparrow Hawk: Any wing damage on the
+Phoenix Hawk: This Mech has many op-       armor must be breached before critical Sparrow Hawk results in a +1 penalty
+tional devices available to it. The GM hits on the linkage only may be made. on its to-hit number per 5 points of
+should decide which of these devices The pilot of the Mech also gains a +1 damage.
+
+                                                                                                           DRAGON 17
+
+
+Thrush: This fighter has a +1 penalty on Hunter Support Tank: None.              Vedette: None.
+its PSN for atmospheric maneuvers. J-27 Ordinance Transport: This transport Warrior Attack VTOL: This vehicle has a
+                                         carries three tons of ammo.             -1 bonus on its to-hit number against
+Medium Fighters                          J. Edgar: Because of the amount of old  any target because of its advanced
+Corsair: This fighter has a -1 bonus on its equipment in these vehicles, repair  target acquisition system. It can also
+                                         times are multiplied by 1d4 and         carry 250 kg of remote sensors and
+PSN for atmospheric maneuvers.           monthly maintenance costs are doubled monitor them from a range of 10 km.
+Lucifer: None.
+Shilone: None.                           for this tank.
+Stingray: None.                          Karnov UR Transport: This air transport Heavy Vehicles
+Transit: This fighter has a -1 bonus on its has VTOL capability.                 Behemoth: None.
+PSN for atmospheric maneuvers.           M.A.S.H. Units: The M.A.S.H. trucks can Bulldog: None.
+                                         support 100 men.                        Demolisher: None.
+Heavy Fighters                           Maxim Transport: None.                  Hi-Scout Drone Carrier: The Hi-Scouts
+Chippewa: This fighter has a +1 penalty MechBuster Fighter: This fighter has a -1 scanners have a detection range of 60
+on its PSN for atmospheric maneuvers. bonus on its to-hit number when its km. The scanners are similar in per-
+Riever: The Riever is very easy to repair, dive bombing.                         formance to that of an Ostscout.
+so divide the repair time by 1d4.        Mobile HQ: The Headquarters can commu- LRM/SRM Carrier: None.
+Slayer: None.                            nicate with any friendly unit in the Manticore: None.
+Stuka: None.                             local solar system.                     Mobile Long Tom: This artillery unit can
+Transgressor: This fighter has a +1 pen- Packrat: This vehicle carries 10 men, who travel only on roads.
+alty on its PSN for atmospheric maneu- can live without support for two          Monitor Naval Vessel: None.
+vers.                                    months. It can also jam all communicaN- apfind/Pathtrack: These drones have
+Note: There was no information available tions within a 10-km range and trans- scanning systems that tie into the Hi-
+for the Centurion, Eagle, Hellcat, Light- mit in a 1000-km radius.               Scout. The two systems are virtually
+ning, Sabre, and Thunderbird.            Pegasus Scout Tank: The Pegasus has a 30- the same. When the drones are away
+                                         km scanning range.                      from the Hi-Scout for extended periods
+Vehicles                                 Planetlifter Air Transport: The Planetlifter of time or are out of the carriers sen-
+                                         can carry up to 70 tons of equipment, sor range, the drones can record gath-
+Light Vehicles                           including vehicles, Mechs, or even      ered information. The Pathtracks
+                                         another Planetlifter (some Mechs and sensor range is 20 km, while the Nap-
+Armored Personnel Carriers: None.        vehicles may need to be broken down finds is 10 km.
+Boomerang Plane: None.
+Condor: None.                            first). It also has VTOL capabilities andNeptune Submarine: None.
+CoolantTruck: This truck can cool up to  does not need an established airfield inOntos: None.
+five Mechs.                              order to land.                          Partisan: The Partisan has a -2 bonus on
+Drillson: The Drillson can fire its weapon Saladin Assault Tank: None.           all to-hit numbers against aircraft. The
+systems in darkness or without line ofSaracen: None.                             targeting computer can also be used
+sight with no penalties, and has no Savannah Master: None.                       from a remote position, allowing the
+need for a forward observer.             Scimitar: None.                         gunner to retreat to an improved posi-
+                                         Scorpion: None.                         tion and avoid being killed if the Parti-
+Engineering Vehicle: None.                                                       san is destroyed. This allows the tank
+Ferret VTOL: The Ferret carries 15 remoteSea Skimmer Hydrofoil: None.
+sensors.                                 Skulker Scout Tank: This vehicle has a 500- to function even if the crew is killed,
+Galleon: The Galleons medium laser gen- km radio range. It can also deploy 15 because the gunner is not in the actual
+erates six heat per round.               remote sensors and monitor them from vehicle.
+Goblin: None.                            inside the tank at a range of 7 km. Patton: This vehicles AC/10 cannot aim
+Guardian Fighter: This fighter needs only Striker: None.                         higher than a Mechs legs at a range of
+50 meters to take off and land. Its Swift Wind: This scout car can enter         three hexes or less.
+design is also very efficient, so repair rough and rubble hexes at one-quarterPike Support Vehicle: All three AC/2s on
+times should be divided by 1d4 and       speed. It has a 1000-km communication the Pike fire with the same targeting
+support costs are reduced by half.       range and can communicate with space track, causing all three to hit or miss in
+Harasser Missile Platform: None.         vessels,including JumpShips. It can     one volley.
+Hetzer: There is a 35% chance that any also tapinto enemy communication Rommel: This vehicles AC/20 cannot aim
+Hetzer is inoperable when purchased. systems.                                    higher than a Mechs legs at a range of
+                                                                                 three hexes or less.
+                                                                                 Shreck PPC Carrier: None.
+                                                                                 Sturmfeur: This barrage vehicle does not
+                                                                                 need forward observers to use indirect
+                                                                                 fire from its LRMs.
+                                                                                 Von Luckner: Every five rounds, roll 2d6.
+                                                                                 If a 12 is rolled, one of the tanks
+                                                                                 weapon systems jams. Also, the tanks
+                                                                                 SRM 6 systems fire to the right and left
+                                                                                 of the AC/20 and thus cannot fire at the
+                                                                                 same targets.
+
+                                                                                 * indicates a product produced by a company other
+                                                                                 than TSR, Inc. Most product names are trademarks
+                                                                                 owned by the companies publishing those products.
+                                                                                 The use of the name of any product without mention
+                                                                                 of its trademark status should not be construed as a
+                                                                                 challenge to such status.
+
+18 FEBRUARY 1991

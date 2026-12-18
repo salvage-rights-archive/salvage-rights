@@ -1,0 +1,1364 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Technical%20Readout%2C%20Project%20Phoenix%20%7BWK10991%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_technical_readout_project_phoenix_wk10991_20261218.pdf
+TITLE: BattleTech - Technical Readout, Project Phoenix {WK10991}.pdf
+
+Confidential: Eyes Only
+From: Precentor XIV-Delta Tempest Stryker
+To: Precentor ROM Victoria Parrdeau
+Date: 7 August 3067
+
+Precentor Martial Anastasius Focht was a fool.
+
+I know that most people consider him to be the savior of mankind and a hero the likes of which we've not seen since Aleksandr Kerensky. As such, my words are tantamount to blasphemy
+and I'm confident censure will be forthcoming. Nevertheless, we have known each other for years and you know me; I feel that my views must become known.
+
+In 3058 our zealot brethren recaptured Terra. What did Focht do? Did he attempt to take it back? Attempt to put down the rabid dog that our lost brethren have become? No, instead he
+"contained" them while he dealt with his obsession: the Clans. Of course the Clan threat needed to be settled, but not at the expense of all else. Because of that, our current Precentor Mar-
+tial pushed all other responsibilities from his mind-and gave us five years of Civil War! At least the Clans are a known element, staring across a battlefield from the cockpit of a Mad Cat with
+their customs and traditions.
+
+It is the unknown enemy, however, that I fear will be our undoing, an enemy Focht should have eliminated years ago. While we spent so much time distracted first by the Clans and then by
+our own foolish notions of loyalty to one House or another, when instead we should have only been loyal to the Order, the serpent in the grass has been stealing our eggs.
+
+In mid 3064, numerous Cohorts from the elite Legions of the Marian Hegemony struck like a hammer's blow onto the worlds of Blantleff and Maximillian in the Circinus Federation. All that
+stood in the way of the complete annihilation and absorption of the Federation-like the ill-fated Illyrian Palatinate before it-were the Black Warriors and McIntyre House Guard; a more mis-
+matched confrontation I cannot imagine. Yet by the end of 3064, the Hegemony forces had been stopped cold and an uneasy peace had ensued. The Inner Sphere was so preoccupied with
+its own bitter struggles that almost no one questioned why. Only after intensive investigations by myself, along with several well-placed ROM agents, did the truth become known.
+
+In an eerie similarity to Primus Myndo Waterly's actions in handing over Star League vintage BattleMechs to the Combine, which helped to shock and paralyze the Federated Commonwealth
+into aborting their bid to destroy House Kurita in 3039, it is my firm belief that the Word of Blake handed over prized new BattleMechs to the Federation. These BattleMechs were not new
+machines rolling off of any production line known to currently exist, however.
+
+Instead, the four different machines documented by ROM in the Black Warriors' employ were heavily modified versions of older BattleMechs that have been in use for centuries. Additionally,
+unlike previous "field upgrades," not only did these incorporate the latest technology into the very bones and hearts of the machines, but they extensively upgraded their physical appear-
+ance. That the four machines employed new League and Confederation technology only further cements my belief of their source.
+
+It is known that most of the new technology developed in both Houses was due to the assistance of the Word of Blake. Furthermore, it is extremely disturbing to note that the Confederation
+does not have a single line capable of producing either the Phoenix Hawk or Marauder-so where were they manufactured? That is a question that keeps me up at night. Why the fanatics
+chose this route is unknown. Yet like the unknown movements of an alien creature, you only learn its ultimate intention when it eviscerates you. All we know today are the interesting conse-
+quences of this latest plot.
+
+Giovanni Estrella De la Sangre, Demeter's planetary governor and CEO of Vicore Industries, learned of these "new" 'Mech designs-we are still unsure where the leak originated from, but we
+cannot rule out that Giovanni is a Word of Blake agent himself. Officially, at least, he was so intrigued by the thought and its potential for revenue for his world that he sank a vast portion of
+his considerable personal wealth into creating numerous prototypes that mirror these Blakist machines to a "T," acquiring the necessary technologies through both legal and nefarious means.
+Furthermore, he built proofs of concept for several other older BattleMechs. From there he designed additional variants based on these 'new' 'Mech chassis, incorporating new technologies
+garnered from other Houses. He then spent the next year meeting with the heads of such major arms manufacturers as General Motors, Defiance Industries, and Earthwerks, using
+"acquired" battle ROMs showing these "new" BattleMechs in action to aid in selling his idea.
+
+Already Giovanni has managed to sell his nascent Project Phoenix in the right circles, an amazing testament to the fact that, while a millennia separates us from the first use of electricity,
+"medicine men" can still sell us our snake oil. The Confederation in particular has already begun a small but aggressive program of recycling older machines and using scavenged parts to
+help build their next generation of 'Mechs; I'm confident the other Houses are only waiting to see if this plan is a success before enacting their own.
+
+Construction is still happening on a small scale, and production runs will likely account for only a small fraction of the total BattleMech output for some time to come; nonetheless, these ma-
+chines are by all accounts here to stay.
+
+Attached to this transmission are the specifications on the first of these BattleMechs; I'll append future transmissions with additional specifications as they become available.
+
+
+Inner Sphere Mechs
+
+
+LCT-5M Locust                                                                                                                                                                     xx
+
+Mass: 20 tons                                                      DEPLOYMENT                                                         Type: LCT-5M Locust
+Chassis: Corean-II Delux Endo Steel                                True to their word, Blakist officials from the Office of Procure-  Technology Base: Inner Sphere
+Power Plant: Hermes 240 XL                                         ment arrived at the completion of the first production run for     Tonnage: 20
+Cruising Speed: 129.6 kph                                          the LCT-5M. The new 'Mechs were shipped in Level II size to        Battle Value: 516
+Maximum Speed: 194.4 kph                                           each Blakist Division and dispersed, giving each Level III ac-
+Jump Jets: None                                                    cess to at least one new LCT-5M.                                   Equipment:           Endo Steel      Armor  Mass
+                                                                                                                                      Internal Structure:  240 XL          Value  1
+    Jump Capacity: None                                            VARIANTS                                                           Engine               12              9      6
+Armor: Kallon FWL Special Ferro-Fibrous                            Corean Enterprises was the only manufacturer in the Inner          Walking MP:          18              9
+Armament:                                                          Sphere that began production of the new Locust. Achernar           Running MP:          0               3      3
+                                                                   BattleMechs agreed to terms with Vicore, but has not yet be-       Jumping MP:          10 [20]         8      3
+    1 Magna Mk VI Extended Range Medium Laser                      gun production. They are slated to start up on August 1 3067.      Heat Sinks                           2      4
+    4 Magna Mk IV Extended Range Small Lasers                      They will be producing the LCT-5M after purchasing the li-         Gyro:                69              6
+Manufacturer: Corean Enterprises                                   cense from Corean Enterprises. Currently, the remaining            Cockpit:             Internal        8      Mass
+    Primary Factory: Stewart                                       Houses have expressed no interest in the Locust program.           Armor Factor:        Structure              1
+Communications System: Garret T10 B                                                                                                                        3           Critical   1
+Targeting & Tracking System: Corean CalcMaster                     The Periphery nations, on the other hand, readily agreed to        Head                 6               1      1
+                                                                   the new design. They were happy to have a design that              Center Torso                         2
+OVERVIEW                                                           would take advantage of their latest Rocket Launcher Tech-         Center Torso (Rear)  5               2
+Corean Enterprises initially balked at the idea of investing       nology. Two variants were introduced to the Periphery na-          R/L Torso
+any cash into the Locust program until they received assur-        tions.                                                             R/L Torso (Rear)     3
+ances from the Word of Blake that the Militia would purchase                                                                          R/L Arm              4
+the first year's limited production run. After studying the plans  The LCT-5V has been picked up by both the Magistracy of            R/L Leg
+of the redesign, they were thoroughly impressed and satisfied      Canopus and Taurian Concordat for production. This variant
+with what they saw. The redesign would require very little         would incorporate Ferro-Fibrous Armor, two extended range          Weapons & Ammo       Location
+capital investment for start up, and Corean moved forward          medium lasers and two Rocket Launcher 10s. The original            ER Medium Laser      CT
+confident in the knowledge that the company would reap             160 LTV engine would be used keeping the original speed of         2 ER Small Lasers    RT
+plenty of profit in producing the new Locust. Agreeing to          the Locust.                                                        2 ER Small Lasers    LT
+terms with Vicore, contracts were signed and designs li-
+censed, after which Corean Enterprises designated the Lo-          The LCT-1V2 variant has been seen in the forces of the
+cust the LCT-5M and began production.                              Marian Hegemony, but where it has been manufactured is
+                                                                   unknown at the current time. Speculations and rumors from
+CAPABILITIES                                                       the region, however, are rife concerning a new small-scale
+The Locust redesign required a few fundamental design              BattleMech factory located within the depths of the Hegem-
+changes. The engineers on the R&D team decided that the            ony. Considering the rumors circulating concerning a major
+best attribute of the Locust was its speed and further made        new Germanium find, the two could go hand in hand. This
+the choice to increase the 'Mech's speed by thirty-three per-      variant appears to remove all the weapons save one medium
+cent. They did this by replacing the Magna 160 with the Her-       laser and add four Rocket Launcher 10s.
+mes 240 XL power plant. To take advantage of the new
+speed, the designers replaced the original LCT-3M's weap-
+ons with a loadout of extended range lasers. In doing so, they
+dropped the Anti-Missile System and CASE, increasing the
+'Mech's armor protection to its maximum.
+
+
+LCT-5M Locust  xx
+
+
+STG-5R Stinger                                                                                                                                                                   xx
+
+Mass: 20 tons                                                      Wasps as payment. The new production facility was con-           Type: STG-5R Stinger
+Chassis: Earthwerks STG                                            structed and placed on New Vandenberg.                           Technology Base: Inner Sphere
+Power Plant: Vox 120                                                                                                                Tonnage: 20
+Cruising Speed: 65 kph                                             CAPABILITIES                                                     Battle Value: 409
+Maximum Speed: 97 kph                                              The Stinger had not seen many changes since its commis-
+Jump Jets: Rawlings 52                                             sion in 2479-something that would not be true for the Tauri-     Equipment:           120 Vox              Mass
+                                                                   ans' new variant. The first change made was a new head as-       Internal Structure:  6                    2
+    Jump Capacity: 180 meters                                      sembly that incorporated a full cockpit ejection system. This    Engine               9                    4
+Armor: Durallex Light Ferro-Fibrous                                was done to remove a major drawback, as the cockpit as-          Walking MP:          6
+Armament:                                                          sembly was too small for most pilots. The original STG-3R        Running MP:          10 [20]              3
+                                                                   used a single energy weapon backed by machine guns. The          Jumping MP:                               3
+    1 Diverse Optics Extended Range Medium Laser                   Taurians decided to give the Stinger firepower that would live   Heat Sinks           54                   3
+    2 Death Blossom 15 Pack Rocket Launchers                       up to its name. Upgrading the medium laser with a new Di-        Gyro:                Internal   Armor
+Manufacturers: Vandenberg Mechanized Industries, Pinard            verse Optics extended-range model produced on Sterope,           Cockpit:             Structure  Value
+Protectorates Limited, Detroit Consolidated MechWorks              two new rocket launcher 15 packs were installed. Armored         Armor Factor:        3          8
+    Primary Factories: Macleod's Land, New Vandenberg,             with Taurian developed ferro-fibrous armor, the Stinger now                           6          6
+and Detroit                                                        carried a half-ton more protection along with increased fire-    Head                            2
+Communications System: Garret T10 B                                power. The Stinger retained its standard engine for surviv-      Center Torso         5          6
+Targeting and Tracking System: O/P 911 Targeting System            ability and standard internal structure. This configuration al-  Center Torso (Rear)             2
+                                                                   lowed the Taurians to upgrade most of their existing Stingers    R/L Torso            3          5
+OVERVIEW                                                           in a matter of months.                                           R/L Torso (Rear)     4          6
+The second most produced 'Mech in the Inner Sphere, the                                                                             R/L Arm
+Stinger was designed as a scout and reconnaissance 'Mech.          DEPLOYMENT                                                       R/L Leg
+The Stinger has filled a variety of roles including as a 'Mech     The Taurian forces received shipments of new Stingers early
+trainer, a testament to the design's usefulness. When the          in 3067. Deployment would have been earlier had it not been      Weapons & Ammo       Location   Critical  Mass
+Taurians began looking to revamp their existing scout              for the Blakists' payments being made. Our operatives were       ER Medium Laser      RA             1     1
+'Mechs, they turned to the venerable Stinger. They were al-        unable to obtain the numbers but they do know that a large       Rocket Launcher 15   RT             2     1
+ready involved with the Capellans in producing the new Wasp        amount was shipped. We were able to discover that some of        Rocket Launcher 15   LT             2     1
+3L, but they desired to go it alone on this one. We believe        the shipments were sent to Terra and the Circinus Federa-        3 Jump Jets          RT             3     1.5
+that this may be due to a rift forming in their alliance with the  tion.                                                            3 Jump Jets          LT             3     1.5
+Capellans and Magistracy. The Capellans have thus far ig-
+nored the Taurians' new venture.                                   VARIANTS
+                                                                   The only known variant that has been identified is being pro-
+The Taurian engineers encountered technical difficulties from      duced on Detroit and Sian for the Magistracy and Capellans.
+the outset in producing the armor needed for this configura-       The Stinger STG-6L will incorporate the new Stealth Armor,
+tion. Though they had the technical know-how to produce            yet use two standard medium lasers. The most important up-
+ferro-fibrous armor, they lacked the facilities. Enter the Word    grade of the STG-6L is its power plant. Using the Pitban 240,
+of Blake.                                                          this variant will be able to reach speeds of 130 kph. The jump
+                                                                   jets were dropped to allow the maximum use of armor protec-
+Following up their successful negotiations with the Taurians'      tion.
+Archer project, the Blakists offered to give the Taurians the
+plans and material to build a plant dedicated to producing
+ferro-fibrous armor and endo steel. It is rumored that in re-
+turn, they asked for an unspecified number of Stingers and
+
+
+STG-5R Stinger  xx
+
+
+WSP-3L Wasp                                                                                                                                                                        xx
+
+Mass: 20 tons                                                     the same time, though a relatively minor move, the designers         Type: WSP-3L Wasp
+Chassis: Hellespont Type W Endo Steel                             chose to incorporate only standard heat sinks to cut down on         Technology Base: Inner Sphere
+Power Plant: Hermes 120                                           expenses-and to make use of the CCAF's huge stockpile of             Tonnage: 20
+Cruising Speed: 65 kph                                            these heat sinks, a stockpile that had barely been touched in        Battle Value: 411
+Maximum Speed: 97 kph                                             the past decade. Finally, the Wasp was equipped with a pilot
+Jump Jets: Hellespont Leapers                                     ejection system similar to that on the Phoenix Hawk.                 Equipment:           Endo Steel      Armor  Mass
+                                                                                                                                       Internal Structure:  120             Value  1
+    Jump Capacity: 180 meters                                     Like the original, this new Wasp is only lightly armed, carrying     Engine               6               9      4
+Armor: Hellespont Lite Stealth Armor                              an extended-range medium laser as its primary armament. In           Walking MP:          9               8
+Armament:                                                         a somewhat controversial move, the CCAF authorized the               Running MP:          6               3      0
+                                                                  addition of a single Marian rocket launcher to the design, giv-      Jumping MP:          10              7      3
+    1 Diverse Optics ER Medium Laser                              ing it an additional punch to help it extract itself from difficult  Heat Sinks                           2      3
+    1 Death Blossom 10 Pack Rocket Launcher                       situations. When added to its high mobility and stealth char-        Gyro:                64              6      4
+Manufacturer: Hellespont Industrials, Taurus Territorial In-      acteristics, the weapons loadout makes the Wasp 3L an ex-            Cockpit:             Internal        7
+dustries, Detroit Consolidated MechWorks                          tremely effective and survivable light recon 'Mech.                  Armor Factor:        Structure              Mass
+Primary Factories: Sian, Taurus, and Detroit                                                                                                                3           Critical   1
+Communications System: Hellespont Tight Beam                      DEPLOYMENT                                                           Head                 6               1      0.5
+Targeting and Tracking System: RadCom TXXI -                      The first production run of Wasps was completed in late July.        Center Torso                         1      1.5
+                                                                  Within the CCAF, these first units were assigned into lances         Center Torso (Rear)  5               2      1
+OVERVIEW                                                          with Raven 4Ls and the new Phoenix Hawk which, along with            R/L Torso                            2      1
+The Wasp was the first recon 'Mech ever to be mass-               the new Stinger or Sha Yu, would form light Shadow Lances-           R/L Torso (Rear)     3               2      1
+produced. Over the last six centuries, the Wasp has served in     "Ying Qiang."                                                        R/L Arm              4               2
+every House army. This fact made negotiations run smoother                                                                             R/L Leg
+between the Vicore group and Hellespont Industrials, and          VARIANTS
+paved the way for the CCAF's approval and financing of the        With the development of this new Wasp, we have solidified            Weapons & Ammo       Location
+light 'Mech's construction.                                       confirmation of the Word Blake's involvement. Our operatives         ER Medium Laser      RA
+                                                                  sighted a Blakist Level II of Wasps, painted in typical Black        Rocket Launcher 10   RT
+Vicore's goals for the Wasp were simple: to be both cost ef-      Warrior schemes, off-loading from a Union-class DropShip on          Guardian ECM Suite   LT
+fective and innovative. Hellespont industrials would have to      Circinus. Now, with the Capellans producing this design, we          2 Jump Jets          CT
+make only minor changes to their Wasp line to produce this        are pushing harder to find the link between Word of Blake            2 Jump Jets          RT
+new version. The Strategios took one look at the new Wasp         and Vicore. So far we have found no solid leads or facts.            2 Jump Jets          LT
+and immediately jumped at the chance to add another stealth
+BattleMech to their TO&Es.                                        Both the MAF and the TDF are building this Capellan design
+                                                                  under license from Hellespont, though it took years of up-
+CAPABILITIES                                                      grades to the Taurus Territorial factories on Taurus before
+This new model incorporates Hellespont's endo steel which,        that facility could work with the Capellans' stealth armor. The
+with the inclusion of a standard fusion engine and the maxi-      Lyrans are building their own design on Furillo, mounting a
+mum possible amount of stealth armor, gives the new Wasp          light engine, two extended-range medium lasers, a TAG des-
+an incredible survivability for the lightest of BattleMechs-a     ignator and a Guardian ECM suite. Archernar on New Avalon
+quality absolutely necessary in a scout 'Mech. In designing       has received a license from Defiance Industries to produce
+the 'Mech's armor layout, the project engineers paid close        the same design.
+attention to better protecting the Wasp's joints. They also re-
+located the jump jets to the torso-a fact that not only provided
+better protection for the 'Mech but actually saved costs. At
+
+
+WSP-3L Wasp  xx
+
+
+VLK-QD1 Valkyrie                                                                                                                                                             xx
+
+Mass: 30 tons                                                   Valkyrie variants. Corean Enterprises issued Vicore a license    Type: VLK-QD1 Valkyrie
+Chassis: Corean Model 101AA Endo Steel                          to manufacture both variants; in return Vicore supplies the      Technology Base: Inner Sphere
+Power Plant: Omni 150 XL                                        jump jets.                                                       Tonnage: 30
+Cruising Speed: 54 kph                                                                                                           Battle Value: 835
+Maximum Speed: 86 kph                                           CAPABILITIES
+Jump Jets: Vicore Thrust-Masters Model L                        Recovered BattRoms from many destroyed light 'Mechs, in-         Equipment:           Endo Steel      Armor  Mass
+                                                                cluding the Valkyrie, showed that the limited long-range fire-   Internal Structure:  150 XL          Value  1.5
+    Jump Capacity: 150 meters                                   power in the design contributed to their destruction. Design-    Engine               5               9      3
+Armor: StarGuard III                                            ers addressed these issues in the Valkyrie by replacing the      Walking MP:          8               13
+Armament:                                                       older engine with Omni's new extra light. Though it reduced      Running MP:          5               4      0
+                                                                the survivability factor, the new engine allowed for additional  Jumping MP:          10 [20]         10     2
+    1 Defiance Model XII Extended Range Medium                  firepower.                                                       Heat Sinks                           3      3
+    Laser                                                                                                                        Gyro:                96              9      6
+    1 Valiant Arbalest LRM 15 Missile Pack                      The designers installed Valiant's new Arbalest LRM 15 mis-       Cockpit:             Internal        13
+Manufacturer: Corean Enterprises, Vicore Industries             sile pack used in the Striker Light Tank. Two tons of ammuni-    Armor Factor:        Structure              Mass
+    Primary Factories: New Avalon, Demeter                      tion for combat endurance and an Artemis IV was mated to                              3           Critical   1
+Communications System: Lynx-shur                                launcher. Defiance's ER medium laser was installed for           Head                 10              1      7
+Targeting and Tracking System: Sync Tracker (40-TC) with        longer range, combining it with a targeting computer to give     Center Torso                         3      1
+Artemis IV FCS                                                  the new laser the accuracy of the pulse weapon it replaced.      Center Torso (Rear)  7               1      2
+                                                                The original endo steel was retained, while standard armor       R/L Torso                            2      1
+OVERVIEW                                                        was used for ease of repair in the field. The Valkyrie's ap-     R/L Torso (Rear)     5               1      0.5
+The civil war took a toll on the Federated Suns' 'Mech forces,  pearance was altered, separating it from the original models.    R/L Arm              7               1      1
+leaving them strewn across the battlefields throughout Fed      Finally as with most of the new redesigns, the Valkyrie's head   R/L Leg                              2      1
+Suns space. The losses for the Davion light 'Mechs were hor-    assembly incorporated a full-cockpit ejection system.                                                 2
+rendous. With the demand for larger and more powerful                                                                            Weapons & Ammo       Location
+'Mechs, manufacturers were forced to reduce production of       DEPLOYMENT                                                       ER Medium Laser      RA
+lighter 'Mechs to meet the demand. Near the end of the war,     The Davion Light Guards and First Davion Guards were the         LRM 15               RT
+the light 'Mech numbers in most of Davion's regiments were      first to receive shipments from Corean's plant by July 3067.     Artemis IV FCS       RT
+so denuded that it severely reduced their scouting and recon-   The Fifteenth Deneb Cavalry, Third Crucis Lancers and inde-      Ammo (LRM) 16        RT
+naissance capabilities. Force commanders began calling for      pendent commands that aided Victor's campaign received           Targeting Computer   CT
+replacements to meet mission requirements.                      the first shipments from Vicore in mid-September through         Jump Jet             CT
+                                                                October of 3067.                                                 Jump Jet             RL
+Corean Enterprises was in negotiations with Vicore Industries                                                                    Jump Jet             LL
+to upgrade the Valkyrie when the demand for increased pro-      VARIANTS
+duction was announced. Corean Enterprises' production lines     The VLK-QD3 is the only other variant being produced. It is a
+for the Valkyrie had been halted due to the lack of jump jets.  direct upgrade of the existing VLK-QDs. This variant installs
+HildCo-the main supplier for Corean's Valkyrie-was no longer    the GM 210 increasing the speed to 115 kph. The weapons
+supplying their famous jump jets, ceasing shipments when        package includes 2 extended-range medium lasers and a
+St. Ives fell to the Capellan Confederation.                    Holly LRM 5 pack. CASE was installed to quiet the concerns
+                                                                of pilots. With Vicore producing both the PXH-3PL Phoenix
+In response, Vicore delivered a much-needed solution. ROM       Hawk and the VLK-QD1, they will only build the VLK-QD3 in
+had uncovered evidence that Vicore secretly negotiated a        limited runs while Corean will produce both variants equally.
+license with HildCo to manufacture the jump jets under Vi-
+core's name. The companies engineered a solution for pro-
+duction requirements and in the process upgraded both
+
+
+VLK-QD1 Valkyrie  xx
+
+
+OTT-9CS Ostscout                                                                                                                                                               xx
+
+Mass: 35 tons                                                   theorists are working now to identify and isolate Kesselring's     Type: OTT-9CS Ostscout
+Chassis: Krupp 255 Endo Steel                                   potentially non-existent network. Though he was listed as
+Power Plant: 280 Vox XL Fusion                                  MIA, presumed dead, they are not assuming that he died on          Technology Base: Inner Sphere
+Cruising Speed: 86 kph                                          Tharkad, instead believing that he was evacuated after the
+Maximum Speed: 130 kph                                          final battle for Tharkad by Blakist operatives.                    Tonnage: 35
+Jump Jets: Rawlings 45                                                                                                             Battle Value: 734 (C3i:53)
+                                                                CAPABILITIES
+    Jump Capacity: 240 meters                                   Like the original, this new design has many of the same op-        Equipment:           Endo Steel      Armor  Mass
+Armor: Krupp 155                                                erational specifications. The recognized improvement over          Internal Structure:  280 XL          Value  2
+Armament:                                                       the original is the integration of fixed sensors across the front  Engine               8               8      8
+                                                                and back of the torsos-including the head assembly. The Ost-       Walking MP:          12              14
+    2 Diverse Optics ER Medium Lasers                           scout is not required to slow down to gather accurate infor-       Running MP:          8               4      0
+    1 Diverse Optics ER Small Laser                             mation, a vulnerability of the previous design. The new sen-       Jumping MP:          10              12     3
+    1 TRSS Beagle Active Probe                                  sors use side-scanning with look-ahead and phased Doppler          Heat Sinks                           3      3
+    1 TRSS Guardian ECM Suite                                   and triangulation sensors, allowing it to gather information       Gyro:                96              9      6
+    1 Krupp Dead Eye Target Acquisition Gear                    very quickly. All data is filtered through TRSS's Beagle Active    Cockpit:             Internal        11
+Manufacturer: Krupp Armament Works and Odin                     Probe and monitored by a high-speed computer capable of            Armor Factor:        Structure              Mass
+Manufacturing                                                   processing terabytes of information in seconds. The inclusion                           3           Critical   1
+    Primary Factories: Germany, Terra and Orestes               a Guardian ECM suite only improves the Ostscout's mission          Head                 11              1      1
+Communications System: Exeter Longscan 300 with Im-             success potential while the C3i Computer allows better-            Center Torso                         1      2.5
+proved C3 and Guardian ECM                                      coordinated fire missions, including the processing of real-       Center Torso (Rear)  8               2      2
+Targeting and Tracking System: TRSS Eagle Eye w/                time data feeds. Finally, Krupp's Target Acquisition Gear al-      R/L Torso                            4      1.5
+Beagle Active Probe                                             lows the Ostscout to make pinpoint strikes with artillery- and     R/L Torso (Rear)     6               2      1.5
+                                                                air-delivered guided munitions.                                    R/L Arm              8               2      2
+OVERVIEW                                                                                                                           R/L Leg                              4      0.5
+The Ostscout has been the benchmark that manufacturers          DEPLOYMENT                                                                                              1      1
+building new scout 'Mechs have sought for centuries. Speed,     As of this security brief, the Com Guards have upgraded            Weapons & Ammo       Location        1
+maneuverability and advanced electronics ensured the Ost-       nearly fifty percent of the Ostscouts in service. At least three   ER Medium Laser      RA
+scout's survival long after the fall of the Star League, with   Blakist units in the Chaos March also field this upgraded          ER Medium Laser      LA
+many examples still operational and in mint condition. It       'Mech. In addition, the Lyrans' Inarcs-built models are being      C3i Computer         RT
+therefore came to a shock when the Blakists began deploying     sent to all their line regiments. One of the Lyran models has      4 Jump Jets          RT
+a newly-constructed redesign of the Ostscout.                   also been seen in a Highlanders unit; SLDF records do not          Beagle Active Probe  LT
+                                                                show that any were purchased, though the 'Mech could well          Guardian ECM         LT
+To make matters worse, the redesign is identical to the vari-   have been claimed as battlefield salvage. Those who see            4 Jump Jets          LT
+ant ComStar is building on Orestes; ROM operatives con-         ghosts behind every door point to the fact that they field one     ER Small Laser       CT
+firmed this after gaining access to one in a close inspection.  of these Ostscouts as proof of the Northwind Highlanders'          TAG                  H
+Additionally, the Lyrans have one that closely resembles the    collusion with the Blakists.
+ComStar variant in almost every aspect. Some conspiracy
+theorists point to this as proof that Precentor Dag Kesselring  VARIANTS
+compromised ComStar security and secrets, and in conjunc-       The Lyran variant differs slightly from the Blakist version, us-
+tion with former-ArchonKatherine Steiner-Davion, gave or        ing a light engine instead of an XL and mounting anti-
+sold that information to the Word of Blake. Most who have       personnel pods in the place of the small laser. Total armor
+investigated the evidence believe, however, that only one or    protection has been slightly reduced, but that decrease was
+two individuals in the archives bureau-individuals who have     considered minimal given the increased survivability the light
+been punished appropriately-are responsible for this breach.    engine provides.
+
+This revelation has proven that, even now, ComStar's
+security is vulnerable. Those who believe the conspiracy
+
+
+OTT-9CS Ostscout  xx
+
+
+PXH-4L Phoenix Hawk                                                                                                                                                            xx
+
+Mass: 45 tons                                                    CAPABILITIES                                                      Type: PXH-4L Phoenix Hawk
+Chassis: Ceresplex IV Endo Steel                                 The new Phoenix Hawk's torsos were given more angles for          Technology Base: Inner Sphere
+Power Plant: Warner 270M Fusion                                  better deflection of incoming weapons fire. The arms were         Tonnage: 45
+Cruising Speed: 64.8 kph                                         redesigned to give greater protection around the shoulder         Battle Value: 1117
+Maximum Speed: 97.2 kph                                          and lower arm actuators. All weapons were moved to forearm
+Jump Jets: Anderson Propulsion 30                                mountings. The jump jets were re-engineered to protect the        Equipment:           Endo Steel      Armor  Mass
+                                                                 exhaust ports and improved air induction to help keep the         Internal Structure:  270             Value  2.5
+    Jump Capacity: 180 meters                                    jump jets cooler during operations. The most radical depar-       Engine               6               9      14.5
+Armor: Ceres Metals Stealth Armor                                ture from the original design was in the head. The sensors        Walking MP:          9               23
+Armament:                                                        and communication arrays were built into the cowling protect-     Running MP:          6               6      1
+                                                                 ing the head. Lastly, the engineers incorporated the same         Jumping MP:          11 [22]         18     3
+    1 Martell Extended Range Large Laser                         style ejection system used by the Wolfhound and Hatchet-          Heat Sinks                           4      3
+    2 Ceres Arms Extended Range Medium Lasers                    man BattleMechs.                                                  Gyro:                128             10     8
+    2 Sperry Browing 30mm Mini-Gun Machineguns                                                                                     Cockpit:             Internal        15
+    1 Apple Churchill Guardian ECM System                        DEPLOYMENT                                                        Armor Factor:        Structure              Mass
+Manufacturer: Ceres Metal Industries                             The Strategios saw the value in the new Phoenix Hawk im-                               3           Critical   5
+    Primary Factory: St. Ives                                    mediately. They ordered it paired with the RVN-4L Raven in a      Head                 14              2      1
+Communications System: Ceres Metals Model 686 w/                 support role. The Phoenix Hawk's speed would allow it to          Center Torso                         1      0.5
+Guardian ECM                                                     keep up with the Raven, while its jump jets would add that        Center Torso (Rear)  11              1      0.5
+Targeting & Tracking System: Apple Churchill 2000                needed measure of mobility to support the Raven in its mis-       R/L Torso                            1      1
+                                                                 sion. The first production run of the Phoenix Hawk was com-       R/L Torso (Rear)     7               1      0.5
+OVERVIEW                                                         pleted late in 3066. Only front-line units were authorized to     R/L Arm              11              1      1.5
+As usual, contacting companies-especially arms manufactur-       order the new designs. Of those orders shipped, however,          R/L Leg                              2      1.5
+ers-within the Capellan Confederation proved exceptionally       only MacCarron's Armored Cavalry did not receive their ship-                                           3      1.5
+difficult for Vicore Industries. Only after General Motors con-  ment of Phoenix Hawks-those units simply disappeared. -           Weapons & Ammo       Location        3
+tacted Ceres Metals on his behalf was the Capellan company                                                                         ER Large Laser       RA
+willing to listen to Giovanni's proposal.                        VARIANTS                                                          ER Medium Laser      RA
+                                                                 There is solid evidence that the PXH-4L currently manufac-        Machine Gun          RA
+Vicore Industries had originally planned on building the new     tured by House Liao is identical to that seen in use by the       Ammo (MG) 100        CT
+Phoenix Hawk, but for production reasons the plan was            Black Warriors, a disturbing possibility.                         ER Medium Laser      LA
+scrapped. Instead, Giovanni pitched a bold plan that would                                                                         Machine Gun          LA
+retool the BJ-3 Production Line on St. Ives. Of course the       The other variants haven't been confirmed as of yet. Never-       Guardian ECM Suite   RT
+issue of a power plant was still problematic, but it was subtly  theless, it appears they will be equipped in the following man-   3 Jump Jets          LT
+suggested that the Warner 270M power plant built by the          ner: One variant may have a targeting computer with a large       3 Jump Jets          RT
+Taurians would be suitable. After a few months of old fash-      pulse laser, backed up medium pulse lasers and extended
+ioned Chinese negotiations, a deal was signed leaving both       range lasers. There is a possibility of one variant using a tar-
+parties looking forward to doing business with one another in    geting computer and mating it with an ER PPC and some
+the future-and wondering who got the best of whom in the         medium lasers. ComStar purchased a license to produce one
+exchange.                                                        that would mount lasers, C3i and iNarc. There is also one
+                                                                 planned with a new light engine. Whether these variants are
+                                                                 actually under production or are simply unique proofs of con-
+                                                                 cept are unknown at this time.
+
+
+PXH-4L Phoenix Hawk  xx
+
+
+GRF-6S Griffin                                                                                                                                                                xx
+
+Mass: 55 tons                                                    CAPABILITIES                                                     Type: GRF-6S Griffin
+Chassis: Earthwerks GRF Endo Steel                               The Griffin has been completely redesigned, inside and out.      Technology Base: Inner Sphere
+Power Plant: Defiance 275 Light Fusion Engine                    Designers made use of the light fusion engine to not only        Tonnage: 55
+Cruising Speed: 54 kph                                           showcase the new technology but also to increase the             Battle Value: 1461
+Maximum Speed: 86 kph                                            'Mech's battlefield survivability. Endo steel strengthened the
+Jump Jets: Rawlings 55                                 Victory   chassis while at the same freeing up additional mass for         Equipment:           Endo Steel             Mass
+                                                                 weapons and armor. The 'Mech's armor plating uses layered        Internal Structure:  275 Light              3
+    Jump Capacity: 150 meters                                    sections of steeply-angled armor for better incoming weap-       Engine               5                      12
+Armor: Starshield A with CASE                                    ons fire deflection. The PPC and lasers are all extended-        Walking MP:          8
+Armament:                                                        range models, giving the 'Mech a significant medium- to long-    Running MP:          5                      0
+                                                                 range damage profile, a capability only enhanced by the Arte-    Jumping MP:          10 [20]                3
+    1 Defiance 1001 ER PPC                                       mis-equipped missile rack. The design work did not concen-       Heat Sinks                                  3
+    2 RamTech 1500Z ER Medium Lasers                             trate solely on the offensive and defensive systems, though;     Gyro:                185                    12
+    1 Coventry StarFire LRM Pack 15 with Artemis                 additional space has been included in the Griffin's cockpit,     Cockpit:             Internal
+Manufacturer: Defiance Industries, Kallon Industries,            giving MechWarriors a bit of extra comfort, while the entire     Armor Factor:        Structure              Mass
+Industries                                                       cockpit section is a single module that can be ejected, provid-                       3                      7
+    Primary Factories: Hesperus II, Talon, Marduk                ing more protection to the MechWarrior in the event of bail-     Head                 18                     1
+Communications System: Neil 6000                                 out.                                                             Center Torso                                1
+Targeting and Tracking System:RCA InstatracMk X                                                                                   Center Torso (Rear)  13                     1
+                                                                 DEPLOYMENT                                                       R/L Torso                                   2
+OVERVIEW                                                         All three Houses are scrambling to recoup losses suffered        R/L Torso (Rear)     9               Armor  1
+The Griffin has been a workhorse for every house military for    over the past five years and are assigning these 'Mechs into     R/L Arm              13              Value  0.5
+centuries. Both Defiance and Kallon Industries were an initial   their front-line units as quickly as they can be produced.       R/L Leg                              9      1
+part of the Vicore Group and immediately began production        Within the Lyran Commonwealth, the decimated Royal Guard                                              27     1
+of the new Griffin. Victory Industries, a company that at one    and Donegal Guards regiments are receiving the bulk of                                                9      0.5
+time had mass-produced the GRF-1DS for the DCMS (and             these; indeed, two of these new Griffins are already guarding                                         20
+still churned out a dozen per year on special orders) acquired   the royal throne on Tharkad once more. The AFFS has as-                                               6
+the new design specifications and likewise devoted precious      signed quite a few to the First Federated Suns Armored Cav-                                           18
+production capacity to this "new" 'Mech.                         alry and the rebuilding Davion Guards. The DCMS is not con-                                           26
+                                                                 centrating their few Griffins quite so much, however, and
+What clinched the deal for the DCMS procurement officers         have spread them throughout the regional "regulars" regi-        Weapons & Ammo       Location    Critical
+was the inclusion of the "Lyran" light fusion engine. Shortly    ments.                                                           ER PPC               RA              3
+after the Lyran Alliance "acquired" the technology they                                                                           ER Medium Laser      LA              1
+needed to field the light engine, Wolf's Dragoons filed          VARIANTS                                                         LRM 15               RT              1
+charges in the Star League Court, indicting the Lyran Alliance   Two other variants are known at this time. One is a design       Artemis IV FCS       RT              1
+in theft, fraud and a dozen other charges. While litigations     that we are having built for our Com Guards. Intelligence        Ammo (LRM) 16        RT              2
+went forward and the Dragoons seized what Lyran assets           from Caph shows that the Word of Blake is also fielding this     ER Medium Laser      CT              1
+they could on Outreach, the mercenary command sold the           variant-our operatives recorded a Level II containing a new      Jump Jet             CT              1
+light fusion engine technology to both the Draconis Combine      Griffin herding a group of large mammals that had escaped a      2 Jump Jets          RL              2
+and the Free Worlds League through GM / Blackwell. They          zoo. The Free Worlds League Military also fields its own vari-   2 Jump Jets          LL              2
+agreed to build over a thousand assorted units for each          ant, though this one using an XL engine and mounting a light     CASE                 RT              1
+house (to be shipped over a multi-year deal)-and in doing so     Gauss rifle.
+not only slapped the Archon in the face but also made a tidy
+profit. For their part, the DCMS was ecstatic to get their
+hands on that new piece of Lyran technology and quickly ap-
+proved purchase of the first two runs of Victory's new Griffin.
+
+
+GRF-6S Griffin  xx
+
+
+SHD-5D Shadow Hawk                                                                                                                                                            xx
+
+Mass: 55 tons                                                    CAPABILITIES                                                       Type: SHD-5D Shadow Hawk
+Chassis: Kallon Type VII Endo Steel                              The Shadow Hawk manufactured by Talon Industries makes             Technology Base: Inner Sphere
+Power Plant: 275 CoreTek Fusion                                  extensive use of the latest technologies, including endo steel     Tonnage: 55
+Cruising Speed: 54 kph                                           and Ferro-fibrous armor. The engine used is the standard           Battle Value: 1629
+Maximum Speed: 86 kph                                            CoreTek fusion plant that the 'Mech originally used; the de-
+Jump Jets: Rawlings 55                                           signers felt that, while an XL engine might have allowed more      Equipment:           Endo Steel           Mass
+                                                                 weapons, it would have decreased the Shadow Hawk's sur-            Internal Structure:  275 Core Tek         3
+    Jump Capacity: 150 meters                                    vivability factor. The 'Mech's speed has not changed, though       Engine               5                    15.5
+Armor: Kallon Unity Weave Ferro-Fibrous w/ CASE                  its maneuverability has vastly improved with the addition of       Walking MP:          8
+Armament:                                                        new jump jets. The original Shadow Hawk had suffered a ma-         Running MP:          5                    0
+                                                                 jor handicap with its original armor capacity, but the inclusion   Jumping MP:          10 [20]              3
+    2 Intek Hellborer Medium Lasers                              of Kallon's Unity Weave erased the problem that the original       Heat Sinks                                3
+    1 Mydron Tornado Rotary AC/5 Cannon                          Maximillian armor had created. Like many of these redesigns,       Gyro:                168           Armor  9.5
+    1 Harpoon-4S SRM 4 Rack Streak Launcher                      the Shadow Hawk's head assembly incorporates a full-               Cockpit:             Internal      Value
+Manufacturer: Kallon Industries                                  cockpit ejection system.                                           Armor Factor:        Structure     9      Mass
+    Primary Factories: Nanking, Talon                                                                                                                    3             23     1
+Communications System: Neil 6000                                 DEPLOYMENT                                                         Head                 18            8      1
+Targeting and Tracking System: Garret D2j                        Many units in the Federated Suns military, such as the First       Center Torso                       19     1
+                                                                 FedSuns Armored Cavalry and the Deneb Light Cavalry,               Center Torso (Rear)  13            7      10
+OVERVIEW                                                         have received the new Shadow Hawks. Kallon has also sold           R/L Torso                          18     2
+Designed as a multi-role 'Mech, the original Shadow Hawk         a few to mercenary units (with the authorization of Duke Ha-       R/L Torso (Rear)     9             20     1
+exceeded even the designers' wildest expectations. Serving       sek) such as the Arcadians and even Wilson's Hussars, in           R/L Arm              13                   0.5
+all house militaries, including the Star League army, this me-   gratitude for their support of the Capellan March during the       R/L Leg                                   1
+dium BattleMech used its impressive array of firepower with      Civil War.                                                                                                   0.5
+devastating effect. The Shadow Hawk was as adept at serv-                                                                           Weapons & Ammo       Location   Critical  3
+ing in a heavy lance as it is in a recon lance. Given both its   VARIANTS                                                           Medium Laser         RA             1
+track record and popularity, the push to redesign this vener-    ComStar's new variant incorporates the C3i Computer sys-           Medium Laser         LA             1
+able BattleMech was only natural.                                tem, tied to an LRM 15 with Artemis supplemented, an Ultra         2 Jump Jets          RT             2
+                                                                 AC/5 and two ER medium lasers. Earthwerks' Shadow Hawk             Rotary AC/5          LT             6
+During the summer of 3066, the Vicore group contacted most       is similar in design, though it uses their new light Gauss rifle   Ammo (RAC) 40        LT             2
+of the house militaries with their idea. Somewhat surprisingly,  for long-range sniping, supported by an LRM and lasers. Re-        Ammo (SRM) 25        LT             1
+only the Free Worlds League, the Federated Suns and Com-         ports have indicated that the SHD-7CS has been seen in             CASE                 LT             1
+Star showed any interest in this new design.                     Blakist Militia units serving in the Chaos March. Unlike the       2 Jump Jets          LT             2
+                                                                 other reports of Blakist operations, the use of this design has    Jump Jet             CT             1
+Kallon Industries, Earthwerks Incorporated and ComStar all       not yet been confirmed.                                            Streak SRM 4         H              1
+worked with the designers in the evolution of this new
+Shadow Hawk, which they envisioned as a cavalry unit. The        Reports have been confirmed that House Liao has purchased
+one hurdle, however, that ComStar and the Federated Suns         the license for producing the SHD-7M, ostensibly to add to its
+had to overcome was the lack of facilities cleared to manu-      own forces and to sell to Magistracy forces. House Liao has
+facture the 'Mech. Using a similar solution to the one reached   apparently also given their Taurian allies permission to con-
+with the Capellans, Vicore recommended that Odin Manufac-        struct that variant, though the Capellans will still need to pro-
+turing on Orestes build the design, with Kallon using both the   vide access to many of the advanced technologies used to
+Nanking and Talon plants.                                        both of their Trinity allies.
+
+
+SHD-5D Shadow Hawk  xx
+
+
+SCP-12S Scorpion                                                                                                                                                                 xx
+
+Mass: 55 tons                                                     bronco" are pleasantly surprised by the smoothness of the          Type: SCP-12S Scorpion
+Chassis: Defiance SLAM Endo-Steel                                 ride and the comfort of the new cockpit module. The inclusion      Technology Base: Inner Sphere
+Power Plant: Edasich 330 Light                                    of a Light engine keeps costs down while allowing a heavier        Tonnage: 55
+Cruising Speed: 65 kph                                            LB 10-X autocannon to be carried in place of a PPC. Paired         Battle Value: 969
+Maximum Speed: 97 kph                                             with an SRM 6 launcher, this gives the Scorpion a weapons
+Jump Jets: None                                                   array that is perfect for anti-vehicle and anti-battle-armor op-   Equipment:           Endo Steel      Armor  Mass
+                                                                  erations. The ammunition for both weapons systems is stored        Internal Structure:  330 Light       Value  3
+    Jump Capacity: None                                           in a CASE-protected magazine in the left side of the body.         Engine               6               9      18.5
+Armor: Maximillian 100 with CASE                                                                                                     Walking MP:          9               21
+Armament:                                                         Critics point out that while the unique maneuverability of the     Running MP:          0               6      0
+                                                                  Scorpion is a distinct advantage, it still suffers the problem of  Jumping MP:          10 [20]         18     4
+    1 Defiance Shredder LB 10-X Autocannon                        all Quad designs; a limited arc of fire for the torso mounted      Heat Sinks                           4      3
+    1 Harvester 20K SRM-6 Launcher                                weapons. Lacking arms, the Scorpion is also very vulnerable        Gyro:                144             16     9
+Manufacturer: Defiance Industries                                 in the kind of tight quarters in which infantry and vehicles are   Cockpit:             Internal        16
+    Primary Factory: Furillo                                      most effective.                                                    Armor Factor:        Structure              Mass
+Communications System: Neil 6000-g                                                                                                                        3           Critical   11
+Targeting and Tracking System: RCA Instatrac Mark XXII            DEPLOYMENT                                                         Head                 18              6      3
+                                                                  Although Quad designs have gained acceptance, Defiance             Center Torso                         2      2
+OVERVIEW                                                          Industries still have an uphill struggle in overcoming the Scor-   Center Torso (Rear)  13              2      1
+Developed as the first production Quad BattleMech, the Scor-      pion's past reputation. They had to sweeten the deal with dis-     R/L Torso                            1      0.5
+pion unfortunately became one of the most unpopular assign-       counts on spare parts before the Lyran Regulars were willing       R/L Torso (Rear)     13              1
+ments for MechWarriors ever fielded. Faced with poor sales,       to accept a production run for their Lightning Companies.          R/L Arm              13
+Brigadier ceased manufacturing the design before the start of     They have had far more success in selling the relatively inex-     R/L Leg
+the Succession Wars. The Scorpion faded into the mists of         pensive design to cost-conscious Mercenary commands.
+memory and life went on in the Inner Sphere.                                                                                         Weapons & Ammo       Location
+                                                                  VARIANTS                                                           LB 10-X AC           RT
+In 3065, heavy fighting on Hesperus II uncovered a long-          In early 3067, Word of Blake representatives approached the        SRM 6                RT
+forgotten bunker containing records and prototypes from an        Brigadier Corporation with plans for an upgraded Scorpion          Ammo (LB-X) 20       LT
+abandoned Scorpion-LAM program. Defiance Industries ini-          incorporating the same innovations made by Defiance Indus-         Ammo (SRM) 15        LT
+tially had no interest in reviving an unworkable project that     tries. The SCP-12C uses an XL engine and ferro-fibrous ar-         CASE                 LT
+previous executives had buried (literally). The chassis redes-    mor in place of an endo steel internal structure. A Magna
+ign in the prototypes, however, promised to correct the poor      Firestar ER PPC and an ER small laser replace the autocan-
+handling that had made the Scorpion so unpopular. Ulti-           non, while the space occupied by the SRM 6 and CASE is
+mately, the success of the Tarantula and Barghest combined        left empty. It appears that the Blakists mount an iNarc
+with Vicore Industries' successful initiative of revamping clas-  launcher and C3i unit after taking delivery.
+sic designs persuaded Defiance Industries to use this data to
+produce a conventional BattleMech. With the Lyran mer-            Why the Word of Blake requires yet another BattleMech de-
+chants' legendary guile, Defiance acquired a license to pro-      sign is a mystery. The recently formed Grand Illusion III-
+duce the reviled Scorpion from Brigadier for a song (naturally    gamma of the Ninth Division fields several Scorpions, but
+omitting to disclose their discovery).                            most of Brigadier's output has vanished, possible to help out-
+                                                                  fit one of the Word of Blake's "Phantom Divisions" that our
+CAPABILITIES                                                      analysts speculate about.
+The suspension system redesign and the streamlining of
+some components (holdovers from the doomed LAM project)
+altered the profile of the Scorpion considerably. MechWarri-
+ors expecting to strap themselves into a veritable "bucking
+
+
+SCP-12S Scorpion  xx
+
+
+WVR-8K Wolverine                                                                                                                                                             xx
+
+Mass: 55 tons                                                     in an under-slung weapon mount on the right arm. A head-        Type: WVR-8K Wolverine
+Chassis: Crucia-A                                                 mounted medium pulse laser and a shoulder-mounted               Technology Base: Inner Sphere
+Power Plant: Nissan 275XL                                         Streak-6 rounded out the new weapon configuration. While        Tonnage: 55
+Cruising Speed: 54 kph                                            CASE protects the Wolverine from complete destruction fol-      Battle Value: 1481
+Maximum Speed: 86.4 kph                                           lowing a catastrophic ammunition explosion, the use of an XL
+Jump Jets: Northrup 12000                                         power plant often results in the Wolverine receiving disabling  Equipment:           275 XL Nissan         Mass
+                                                                  engine damage. In order to speed production, the armor sys-     Internal Structure:  5                     5.5
+    Jump Capacity: 150 meters                                     tem was designed to make the re-armoring process as             Engine               8                     8
+Armor: Starshield A with CASE                                     quickly as possible. Concerns over the efficiency of the re-    Walking MP:          5
+Armament:                                                         vised armor layout were soon laid to rest, but gave refitted    Running MP:          15 [30]               5
+                                                                  Wolverines a very different profile.                            Jumping MP:                                3
+    1 Lords Light ER Particle Beam Weapon                                                                                         Heat Sinks           185            Armor  3
+    1 Victory Heartbeat Medium Pulse Laser                        DEPLOYMENT                                                      Gyro:                Internal       Value  12
+    1 Guided Technologies 2nd Gen SRM-6                           While units like the Sword of Light and Genyosha turned up      Cockpit:             Structure      9
+    1 Diverse Optics Extended Range Medium Laser                  their noses at the idea of reconditioned equipment, other       Armor Factor:        3              29     Mass
+Manufacturer: Victory Industries                                  units couldn't afford to be so fastidious. The Ghost Regiments                       18             7      7
+    Primary Factory: Marduk                                       and the Legion of Vega received the first shipments of the      Head                                21     1
+Communications System: Garret T11-b                               new Wolverine, though many other Combine units accepted         Center Torso         13             5      2
+Targeting and Tracking System: Cat's Eyes 5                       the design after the fine showing it made on Al Na'ir as a      Center Torso (Rear)                 18     4.5
+                                                                  heavy scout and raider.                                         R/L Torso            9              26     1
+OVERVIEW                                                                                                                          R/L Torso (Rear)     13                    0.5
+Mauled in the Ghost Bear War, the DCMS was starved of             VARIANTS                                                        R/L Arm                                    1
+vital equipment by the loss of Marduk and Al Na'ir to Duke        With the supply of old chassis drying up, Victory Industries    R/L Leg                                    0.5
+Sandoval's Draconis March forces. Following the recapture of      developed an endo steel chassis for a new variant designed                                                 1
+Victory Industries on Marduk in mid-3064, Theodore Kurita         for close combat. The WVR-8C mounts two Streak-6 launch-        Weapons & Ammo       Location   Critical
+called upon the Combine weapons industries to redouble            ers and large, medium and small pulse lasers combined with      ER PPC               RA             3
+their efforts. Inspired by Vicore Industries, Victory Industries  a C3 slave unit, but carries less armor, only thirteen heat     ER Medium Laser      RA             1
+scoured the Combine for old Wolverines and performed a            sinks and lacks CASE.                                           Medium Pluse Laser   H              1
+factory refit, significantly increasing the 'Mech's production.                                                                   Streak SRM 6         LT             2
+By 3067 the Combine was virtually picked clean, but the Wol-      The Federated Suns attempted to copy the Combine's refit        Ammo (SRM) 15        LT             1
+verine was well received, prompting Victory Industries to         program by producing two versions at Kallon Industries on       CASE                 LT             1
+manufacture the design from scratch.                              Talon. Both use an endo steel chassis and mount a new Ro-       2 Jump Jets          RL             2
+                                                                  tary AC/2, a Streak-6, and MASC. The WVR-8D carries a           Jump Jet             CT             1
+CAPABILITIES                                                      sophisticated Targeting Computer, a head-mounted ER me-         2 Jump Jets          LL             2
+Faced with a nightmare hodge-podge of field modifications         dium laser, and CASE, but carries only ten heat sinks. The
+and jury-rigging, the refit team established a triage line;       WVR-9D sacrifices jump jets in favor of a head-mounted TAG
+'Mechs requiring minimal work were processed first. Those in      system, two medium pulse lasers and two more heat sinks.
+the worst shape supplied parts for the others. Rather than        The time and cost required to replace the chassis has raised
+work around a lifetime of patched and repaired armor to get       doubts over the efficiency of the program, with critics noting
+at internal systems, each chassis was striped.                    that the FWL (a prolific Wolverine user) haven't instigated a
+                                                                  refit program.
+The primary lasers or autocannon armaments were replaced
+with an ER PPC (a weapon in plentiful supply following the
+Panther upgrade debacle) and an ER medium laser mounted
+
+
+WVR-8K Wolverine  xx
+
+
+OSR-4L Ostroc                                                                                                                                                                  xx
+
+Mass: 60 tons                                                    CAPABILITIES                                                      Type: OSR-4L Ostroc
+Chassis: Ceresplex Ostroc Lite Endo Steel                        Throughout its long history, the Ostroc was always slated as      Technology Base: Inner Sphere
+Power Plant: Rawlings 300 Fusion                                 a heavy scout raider, though it was used in variety of other      Tonnage: 60
+Cruising Speed: 54 kph                                           roles. Ceres Metals planned the new design around the origi-      Battle Value: 1431
+Maximum Speed: 86 kph                                            nal concept, giving it the capability to operate equally as well
+Jump Jets: HildCo 13 Jump Jets                                   in an urban environment as it would in the wilderness. Endo       Equipment:           Endo Steel      Armor  Mass
+                                                                 steel was chosen for the frame of the new 'Mech. In keeping       Internal Structure:  300             Value  3
+    Jump Capacity: 150 meters                                    with the same design principle of its predecessor, a standard     Engine               5               9      19
+Armor: Ceres Heavy Stealth Armor                                 fusion engine was installed, increasing its survivability; the    Walking MP:          8               22
+Armament:                                                        engine allows the Ostroc the speed of a standard medium           Running MP:          5               7      3
+                                                                 'Mech. HildCo's famous jump jets were also installed, giving it   Jumping MP:          13 [26]         20     3
+    2 Martell Extended Range Large Lasers                        the maneuverability the original lacked. Remaining faithful to    Heat Sinks                           6      3
+    2 Ceres Arms Extended Range Medium Lasers                    its original design specifications, no ammo-dependent weap-       Gyro:                168             18     10.5
+    1 Apple Churchill Guardian ECM System                        ons were mounted. Thirteen double heat sinks were installed       Cockpit:             Internal        21
+Manufacturer: Ceres Metals Industries, Detroit Consolidated      to manage the heat generated by the lasers.                       Armor Factor:        Structure              Mass
+MechWorks                                                                                                                                               3           Critical   5
+    Primary Factories: Warlock, Capella, Detroit                 Originally, the Ostroc was slated for standard armor. Before      Head                 20              2      1
+Communications System: Ceres Metals Model 686 with               the design was finalized, however, engineers at Ceres Metals      Center Torso                         1      5
+Guardian ECM                                                     reworked the design to incorporate the new Stealth Armor.         Center Torso (Rear)  14              2      1
+Targeting and Tracking System: Ceres Bullseye                    Along with the new agility and weapons packages, the addi-        R/L Torso                            1      1.5
+                                                                 tion of the new armor would allow the new Ostroc to operate       R/L Torso (Rear)     10              2      1
+OVERVIEW                                                         in any environment-including the Capellans' new Shadow            R/L Arm              14              1      2
+With revitalization of the Capellan Military-and more impor-     Lances.                                                           R/L Leg                              2      2
+tantly, its 'Mech forces-nearly complete, the Strategios had                                                                                                            2
+one more issue to address: the Ostroc. Since the fall of the     DEPLOYMENT                                                        Weapons & Ammo       Location
+original Star League, the Ostroc had figured prominently in      Confederation Reserve Cavalry units were the first to receive     ER Large Laser       RT
+urban defenses within the Confederation. The problem was         the new Ostrocs when the first production run was completed       ER Medium Laser      RT
+this: Ostmann Industries-the original manufacturer-was oblit-    in January 3067. The rest of the CCAF began receiving their       ER Large Laser       LT
+erated during the final days of the Amaris War on Terra. Op-     units by the summer of 3067, including units in the Magis-        ER Medium Laser      LT
+tions were limited to either reverse engineering the Ostroc, or  tracy of Canopus.                                                 Guardian ECM Suite   LT
+completely redesigning and creating a new build using the                                                                          Jump Jet             CT
+Ostroc's name. The latter was chosen as the best option          VARIANTS                                                          Jump Jets            RT
+available, considering time and expenses involved.               Just before this report was finalized, our agents discovered      Jump Jets            LT
+                                                                 that the Circinus Federation was producing their own variant.
+In an unprecedented move, the Strategios requested that all      Reportedly, they are fielding an Ostroc very similar in look
+of the Confederation's BattleMech manufacturers submit bids      and design to what the Capellans have, but without Stealth
+to replace the Ostroc; only one presented exactly what was       Armor. Armed with four Rocket Launchers and backed up by
+requested. Ceres Metals won the contract and began work,         lasers, this design came as surprise to the Capellans, espe-
+with production slated for the fall of 3066.                     cially when they discovered the Taurians producing the same
+                                                                 'Mech at their New Vandenburg plant. The Capellans immedi-
+                                                                 ately charged the Taurians with espionage, further cooling
+                                                                 relations between the two Trinity Alliance powers.
+
+
+OSR-4L Ostroc  xx
+
+
+OTL-6D Ostsol                                                                                                                                                              xx
+
+Mass: 60 tons                                                  RSB was experiencing supply problems of all kinds, espe-        Type: OTL-6D Ostsol
+Chassis: Kell/H                                                cially with lasers, but a solution came from an unexpected      Technology Base: Inner Sphere
+Power Plant: GM 300 XL                                         source: the Periphery. Lushann Industries began producing       Tonnage: 60
+Cruising Speed: 54 kph                                         advanced beam weapons, and the Outworlds Alliance               Battle Value: 1379
+Maximum Speed: 86.4 kph                                        needed foreign currency to fuel their "Long Road" program of
+Jump Jets: None                                                social and industrial reform. An array of these superb          Equipment:            300 XL GM      Armor  Mass
+                                                               Lushann manufactured lasers was used in the refit. Indeed,      Internal Structure:   5 (6)          Value  6
+    Jump Capacity: None                                        they proved so reliable that they were used on the BL-12-       Engine                8 (9)          8      9.5
+Armor: StarGuard Ferro-Fibrous                                 KNT Black Knight (an upgraded version created by RSB after      Walking MP:           0              30
+Armament:                                                      acquiring another manufacturing license from the Kong Inter-    Running MP:           14 [28]        10     4
+                                                               stellar Corporation) and later production runs of the SGT-8R    Jumping MP:                          21     3
+    2 Diverse Optics Sunbeam ER Large Lasers                   Sagittaire assault 'Mech. Technicians working on the Ostsol     Heat Sinks            201            7      3
+    2 Diverse Optics ER Medium Lasers                          have learned to keep an eye on their changes, lest other        Gyro:                 Internal       20     11.5
+    2 Magna 600P Medium Pulse Lasers                           Techs "borrow" these prized weapons. Interfacing an ad-         Cockpit:              Structure      28
+    2 Magna 200P Small Pulse Lasers                            vanced targeting computer with the old TRSS 2L3 tracking        Armor Factor:         3                     Mass
+Manufacturer: Robinson Standard Battleworks (factory refit)    system proved to be impractical, prompting a swap of the                              20         Critical   5
+    Primary Factory: Robinson                                  whole unit for the proven Federated Stalker system. Adding      Head                                 2      1
+Communications System: Barrett 509p                            ferro-fibrous armor improved protection, but significantly      Center Torso          14             1      2
+Targeting and Tracking System: Federated Stalker with          changed the appearance of the Ostsol. The pressure to           Center Torso (Rear)                  1      5
+Targeting Module                                               quickly field the refitted 'Mech left no time to match the old  R/L Torso             10             5      2
+                                                               armor layout.                                                   R/L Torso (Rear)      14             1      2
+OVERVIEW                                                                                                                       R/L Arm                              2      5
+In 3064, Duke James Sandoval realized too late that the        DEPLOYMENT                                                      R/L Leg                              2      1
+strike against House Kurita could backfire. He had inaccu-     The Draconis March Militia and the Robinson Ranger regi-                                             1
+rately gauged DCMS losses in the Ghost Bear War when           ments received most of the refitted Ostsols, with the rest go-  Weapons & Ammo        Location
+planning his unsanctioned invasion. That conflict had been     ing to units damaged in the Draconis Combine invasion.          ER Large Laser        RT
+resolved in honorable combat on Courchevel, not with both      Combine and mercenary units have acquired a few examples        ER Medium Laser       RT
+sides pummeling each other into exhaustion (as the             through battlefield salvage.                                    Medium Pulse Laser    RT
+Sandoval assumed would happen).                                                                                                Targeting Computer    RT
+                                                               VARIANTS                                                        Medium Pulse Laser    H
+In addition, the FedCom Civil War gobbled up Common-           Kong Interstellar Corporation (KIC) upgraded their plant on     2 Small Pulse Lasers  CT
+wealth military output, forcing the desperate Duke to search   Connaught (perhaps with Word of Blake aid) to produce a         ER Large Laser        LT
+for alternative sources. Seeing successes with refitting old   complete 'Mech in 3065. Now able to manufacture a chassis       ER Medium Laser       LT
+designs, Duke Sandoval directed Robinson Standard Battle-      using endo-steel, KIC produce two new variants.
+works (RSB) to assess older BattleMech designs for quick
+refitting. A frenzied study suggested that the Ostsol was a    The OTL-7M mounts twin light Gauss riles and four ER me-
+likely candidate, a hand-me-down 'Mech received in quantity    dium lasers. It carries additional armor and CASE, but only
+by the Draconis March Militia. Negotiations with Kong Inter-   ten double heat sinks.
+stellar Corporation (who had been performing factory refits
+for years) secured technical schematics for the refit.
+
+CAPABILITIES                                                   The OTL-8M is the first League design fitted with triple-
+Like the FWL refit, the OTL-6D Ostsol replaces the Vlar 300    strength myomers. A massive 360XL makes it fast, but limits
+power plant with an XL model. This frees up significant space  the weapons array to a PPC, one large and two medium
+with which to upgrade weapons without compromising speed.      pulse lasers and one medium and one small ER laser.
+Indeed, the use of triple-strength myomers allows the Ostsol
+an extra burst of speed-literally from the heat of battle.
+
+
+OTL-6D Ostsol  xx
+
+
+RFL-8D Rifleman                                                                                                                                                                 xx
+
+Mass: 60 tons                                                      new version carries almost twice the armor protection of the     Type: RFL-8D Rifleman
+Chassis: Kallon Type XV Endo Steel                                 RFL-3N. The bulky chassis required some exterior modifica-       Technology Base: Inner Sphere
+Power Plant: Hermes 240 XL                                         tion, however, so the design team elected to rework the exte-    Tonnage: 60
+Cruising Speed: 43 kph                                             rior styling entirely. The greatest complaint thus far from the  Battle Value: 1664
+Maximum Speed: 65 kph                                              test pilots is simply the lack of CASE to protect the large am-
+Jump Jets: McCloud Specials (Reinforced)                           munition bays in the torso.                                      Equipment:           Endo Steel      Armor  Mass
+                                                                                                                                    Internal Structure:  240 XL          Value  3
+    Jump Capacity: 120 meters                                      Eleven double heat sinks and a new weapons payload allevi-       Engine               4               9      6
+Armor: Kallon Royalstar                                            ated the heat problem. The old arm-mounted Magna Mk. III         Walking MP:          6               28
+Armament:                                                          heavy lasers were replaced with Bright-Blossom ER medium         Running MP:          4               9      1
+                                                                   lasers. The reduction in range and damage potential is more      Jumping MP:          11 [22]         20     3
+    2 Mydron Model RC Rotary Autocannon 5                          than balanced by the revolutionary Mydron-built rotary auto-     Heat Sinks                           7      3
+    2 Bright-Blossom ER Medium Lasers                              cannons, which are paired with the lasers in arm mounts.         Gyro:                192             19     12
+Manufacturer: Kallon Industries                                                                                                     Cockpit:             Internal        27
+    Primary Factory: Talon                                         As a final surprise, the design team added a set of modified     Armor Factor:        Structure              Mass
+Communications System: Garret T-11A                                McCloud Specials jump jets to improve the unit's mobility.                            3           Critical   10
+Targeting and Tracking System: Garret D2j                                                                                           Head                 20              3      3
+                                                                   DEPLOYMENT                                                       Center Torso                         3      1
+OVERVIEW                                                           Several attempts to run the Allied blockade of Talon met with    Center Torso (Rear)  14              1      10
+Kallon Industries on Talon found themselves in a difficult po-     varying degrees of success. Ultimately, both sides in the Civil  R/L Torso                            3      3
+sition in late 3063. While the Loyalist Twenty-second Avalon       War fielded the design. After the war, the bulk of production    R/L Torso (Rear)     10              3      1
+Hussars held the factory, the Seventh Federated Common-            was routed to the Avalon Hussars and Crucis Lancers regi-        R/L Arm              14              1      2
+wealth RCT had been charged by Duke George Hasek to                ments.                                                           R/L Leg                              2      2
+take control of the plant. With the Twenty-second dug in, the                                                                                                            2
+Seventh F-C cut the shipping routes into and out of the            VARIANTS                                                         Weapons & Ammo       Location
+Wernke system. Their blockade disrupted production of the          The Talon plant also experimented with an advanced anti-         Rotary AC/5          RA
+popular JM7-F JagerMech-while most of the components               aircraft variant. Designated the RFL-5X, this version mounts     Ammo (RAC) 60        RA
+were produced locally, the sophisticated Targeting Computer        LB 10-X autocannons in place of the RAC 5s. Torso-mounted        ER Medium Laser      RA
+came from Salem. Local stockpiles could only support one of        ER small lasers replace one heat sink and the jump jets are      Rotary AC/5          LA
+the two JagerMech lines. As a stopgap measure, Kallon In-          sacrificed for a more powerful 300 XL engine and CASE.           Ammo (RAC) 60        LA
+dustries examined the possibility of mating the RAC 5s (sans                                                                        ER Medium Laser      LA
+the targeting system) with another chassis.                        RFL-7M is another wonder-product from the Vicore Group,          Jump Jets            RL
+                                                                   built at the Kallon plant on Thermopolis. A light Gauss rifle    Jump Jets            LL
+Earlier research had produced a Rifleman prototype for             and two ER medium lasers are mounted in each arm. Twin
+evaluation, but now Kallon's engineers had to turn it into a       torso-mounted ER medium lasers and a head-mounted small
+product ready for the battlefield.                                 laser completes the weapons complement. This variant lacks
+                                                                   jump jets and CASE, but does carry a Guardian ECM suite.
+CAPABILITIES                                                       The Free Worlds Legionnaires and the Word of Blake both
+The Rifleman's greatest problems had always been the twin          use this 'Mech to provide anti-aircraft and ECM cover to com-
+bugbears of limited armor and poor heat management. While          mand units.
+not an issue in its anti-aircraft role, these features had earned
+the Rifleman an inferior reputation on the battlefield. A new
+endo steel chassis solved the armor problem; indeed, the
+
+
+RFL-8D Rifleman  xx
+
+
+CRD-5K Crusader                                                                                                                                                                    xx
+
+Mass: 65 tons                                                      chassis but upgrading its physical appearance, the develop-       Type: CRD-5K Crusader
+Chassis: Foundation CMRFa6                                         ment costs were slashed; CBR had a 'Mech they could sell to
+Power Plant: Nissan 260XL                                          "picky" units, and the Coordinator looked favorably on a rapid    Technology Base: Inner Sphere
+Cruising Speed: 43 kph                                             return on his investment.
+Maximum Speed: 65 kph                                                                                                                Tonnage: 65
+Jump Jets: Chilton 460                                             CAPABILITIES                                                      Battle Value: 1223 (C3: 183)
+                                                                   Like the ubiquitous "Missile Boat" of the Succession Wars
+    Jump Capacity: 120 meters                                      era, the redesigned Crusader retains the ability to rain mis-     Equipment:             Endo Steel      Armor  Mass
+Armor: Starshield A with CASE                                      siles upon a target with two arm-mounted Shigunga MRM-30          Internal Structure:    260 XL          Value  3.5
+Armament:                                                          launchers. The 'Mech scores over the similarly armed CPLT-        Engine                 4               9      7
+                                                                   5K Catapult (produced at Yori 'Mech Works) by mounting two        Walking MP:            6               33
+    2 Shigunga Medium Range Missile 30-Racks                       powerful hand actuators to give extra punch in close combat.      Running MP:            4               8      1
+    2 Victory 23R Medium Lasers                                    While the CDR-5K lacks auxiliary SRM launchers, the MRMs          Jumping MP:            11 [22]         24     3
+    2 Victory Heartbeat Medium Pulse Lasers                        are backed up with four torso-mounted medium lasers, two of       Heat Sinks                             6      3
+Manufacturer: Cosby BattleMech Research Firm                       which are pulse models. Designed primarily as an in-fighter,      Gyro:                  192             20     12
+    Primary Factory: Vega                                          the CDR-5K's performance in this role is enhanced with jump       Cockpit:               Internal        21
+Communications System: Garret T11-A w/C3 Slave                     jets, heavy armor and a C3 Slave unit.                            Armor Factor:          Structure              Mass
+Targeting and Tracking System: Garret D5j                                                                                                                   3           Critical   10
+                                                                   A CASE protected magazine holds almost a thousand                 Head                   21              5      1
+OVERVIEW                                                           MRMs. While an ammunition explosion will probably disable         Center Torso                           1      2
+Combine society rests upon five "pillars", with emphasis           the Crusader, the MechWarrior's odds of survival are greatly      Center Torso (Rear)    15              2      4
+placed upon the military (the Pillar of Steel). That philosophy    improved and the unit will remain salvageable.                    R/L Torso                              2      1
+extends to the very core of Combine life; a blow dealt to any                                                                        R/L Torso (Rear)       10              1      4
+of it shakes the foundations of the whole, but none more so        DEPLOYMENT                                                        R/L Arm                15              2      1
+than a threat to the Pillar of Steel. With that in mind, the loss  The CDR-5K Crusader reached front line units during the           R/L Leg                                1      4
+of territory during the Fourth Succession War illustrated the      close of the Ghost Bear War. Acting as the "point 'Mech" for                                             4      0.5
+start of a trend devastating to an already shaky economic          C3 formations in the Sword of Light and Ryuken, losses were       Weapons & Ammo         Location        1      10
+and industrial base (the Pillar of Jade). House Kurita needed      regrettably high. The Ghost Bears' casualties were just as        MRM 30                 RA              5
+more than military might to survive.                               bad, however-earning the CDR-5K respect from both the             Medium Laser           RT
+                                                                   DCMS and their Clan opponents.                                    Jump Jets              RT
+With that in mind, Theodore Kurita extended the program that                                                                         2 Medium Pulse Lasers  CT
+had successfully rebuilt the DCMS to modernize the Com-            VARIANTS                                                          C3 Slave               H
+bine's neglected industrial infrastructure. His plan was that by   TharHes began production of the CDR-8S for the Royal              Jump Jets              LT
+doing so, his realm's economy would benefit and House Ku-          Guards during the Civil War. The arm-mounted medium la-           Medium Laser           LT
+rita would escape its dependency on imported weapons, both         sers of the original remain, but the missile launchers were       Ammo (MRM) 32          LT
+objectives that were equally worthwhile.                           downgraded to LRM-10s. A heavy Gauss rifle is the only            CASE                   LT
+                                                                   other weapon. Allied forces salvaged several during the fight-    MRM 30                 LA
+Cosby BattleMech Research Firm (CBR) made their debut as           ing on Tharkad by Allied forces.
+a BattleMech manufacturer with their No-Dachi design. Now
+provided with the funding to expand their Vega plant, they         Production of the CDR-7L has just started alongside the
+planned to secure lucrative contracts. The prestige (or lack       VTR-10L Victor at the Tao MechWorks on Styk. This version
+thereof) of their former designs, however, proved a problem        uses more conventional armament, with dual medium lasers
+within the honor-driven society. Several premier units             and Streak-4s supporting two LRM 15s. A Guardian ECM
+shunned the No-Dachi because of its links with the Legion of       system ties into sophisticated stealth armor, and the power
+Vega.                                                              plant is downgraded to a Nissan Fusion 195. The Word of
+                                                                   Blake have already received half the first production run, sup-
+To combat this, CBR made an effort to expand their list of         porting speculation over their collusion in the fall of the Styk
+designs. They had acquired manufacturing rights for the Cru-       Commonality to House Liao.
+sader years before in a hostile takeover. By using an existing
+
+
+CRD-5K Crusader  xx
+
+
+TDR-9M Thunderbolt                                                                                                                                                                xx
+
+Mass: 65 tons                                                       CAPABILITIES                                                      Type: TDR-9M Thunderbolt
+Chassis: Earthwerks TDR II Endo Steel                               The design engineers had learned that most pilots felt the        Technology Base: Inner Sphere
+Power Plant: Magna 260                                              Thunderbolt's cockpit needed to be changed. They felt like        Tonnage: 65
+Cruising Speed: 43.2 kph                                            they were sitting out in front of the machine instead on top. A   Battle Value: 1500
+Maximum Speed: 64.8 kph                                             more opened cockpit was designed and moved to the left
+Jump Jets: Chilton 465 Jump Jets                                    torso. This change was to protect the pilot from shrapnel if a    Equipment:           Endo Steel      Armor  Mass
+                                                                    Gauss weapon exploded on the arm. The T-Bolt's new body           Internal Structure:  260             Value  3.5
+    Jump Capacity: 120 meters                                       was designed with angled and sloped armor. Finally, the           Engine               4               9      13.5
+Armor: Starshield A with CASE                                       Thunderbolt was equipped with flight stabilizers when it          Walking MP:          6               28
+Armament:                                                           jumped.                                                           Running MP:          4               9      3
+                                                                                                                                      Jumping MP:          10 [20]         22     3
+    1 Imperator Automatic Weaponry Light Gauss Rifle                DEPLOYMENT                                                        Heat Sinks                           7      12.5
+    1 Delta Dart Long Range Missile 15-Rack                         The first Blake Militia unit to receive the new TDR-9M was        Gyro:                200             19
+    3 Diverse Optic Extended Range Medium Lasers                    the Tenth Division. Three Level IIs were shipped from Key-        Cockpit:             Internal        29     Mass
+Manufacturer: Earthwerks Incorporated                               stone to Tinogasta, Argentina on Terra where the Tenth was        Armor Factor:        Structure              12
+    Primary Factory: Keystone                                       stationed. Ironically, the LCCC submitted a request to have                            3           Critical   1
+Communications System: Neil 8000                                    two companies of Thunderbolts shipped to units in the Free        Head                 21              6      7
+Targeting & Tracking System: RCA Instatrac Mark X                   World Legionnaires, despite what Irian's lobbyists have to        Center Torso                         1      2
+                                                                    say.                                                              Center Torso (Rear)  15              5      3
+OVERVIEW                                                                                                                              R/L Torso                            2      0.5
+Of all the redesigns, the Thunderbolt was given special atten-      VARIANTS                                                          R/L Torso (Rear)     10              3      2
+tion. The T-Bolt, as it has been affectingly called, served in all  The remaining Houses all jumped at the chance to have new         R/L Arm              15              1      2
+the armies of the Inner Sphere at one time or another, mak-         Thunderbolts in their BattleMech regiments again. It is un-       R/L Leg                              2
+ing it one of the most versatile BattleMechs ever produced.         clear, however, what designs will actually be produced. What                                           2
+When Earthwerks had the chance to redesign the 'Mech, they          is clear is that, like the Phoenix Hawk redesign, the 9M Thun-    Weapons & Ammo       Location
+did not stray far from the original's specifications.               derbolt is identical to that seen within the Marian legions.      Light Gauss Rifle    RA
+                                                                                                                                      Ammo (Gauss) 16      RT
+The problem Earthwerks encountered came from the LCCC,              Based on the best intelligence available, there will be a vari-   LRM 15               RT
+thanks to Irian BattleMechs Unlimited-they had been pushing         ant armed with a Gauss rifle, some pulse lasers and an ECM        Ammo (LRM) 16        RT
+their TMP-3M Tempest as a replacement for the Thunderbolt           suite. Another will be equipped with extended-range weap-         3 ER Medium Lasers   LT
+for some time. Irian pressed the LCCC to stop Earthwerks            ons, such as a PPC and some lasers, configured nearly like        CASE                 RT
+from proceeding with their project. Lawsuits were being             the original. There are also rumors of one being designed by      2 Jump Jets          RL
+drafted to put an injunction on Earthwerks when Precentor           the NAIS that is armed with a RAC 5, missiles, ER weapons         2 Jump Jets          LL
+Blaine stepped in and negotiated a settlement. A compromise         and an advanced targeting computer. Whether any of these
+was reached settling the dispute of which both sides ap-            variants are under production or still in the planning stages is
+proved. The prospective companies would have their 'Mechs           unknown at this time.
+battle in a test trial. The winner would get a lucrative contract
+with the Word of Blake. The Word of Blake received the first
+shipment of TDR-9Ms early in April of 3067, thanks to the
+efforts of Captain Mordel Blacknight in his stunning victory
+over Irian's Tempest.
+
+
+TDR-9M Thunderbolt  xx
+
+
+ARC-8M Archer                                                                                                                                                                     xx
+
+Mass: 70 tons                                                        CAPABILITIES                                                     Type: ARC-8M Archer
+Chassis: Earthwerks Archer II Endo Steel                             Earthwerks' new Archer employs extended-range laser weap-        Technology Base: Inner Sphere
+Power Plant: 280 Vox Fusion                                          onry, including a single Large Laser and a pair of Mediums,      Tonnage: 70
+Cruising Speed: 43 kph                                               and reduces the missiles to LRM 15-racks. Artemis Fire Con-      Battle Value: 1377
+Maximum Speed: 65 kph                                                trol systems have been mated to the Delta Dart missile sys-
+Jump Jets: None                                                      tems, though, increasing their effectiveness nearly to that of   Equipment:           Endo Steel      Armor  Mass
+                                                                     the old 20-racks. This new Archer, while still able to inflict   Internal Structure:  280 Vox         Value  3.5
+    Jump Capacity: None                                              nearly the same ranged damage potential, has increased that      Engine               4               9      16
+Armor: Maximilian 100 with CASE                                      potential measurably in the short- to medium-range brackets.     Walking MP:          6               33
+Armament:                                                                                                                             Running MP:          0               10     2
+                                                                     Though not built as a brawler, the ARC-8M has the armor          Jumping MP:          12 [24]         24     3
+    2 Delta Dart LRM 15 Missile Packs                                protection to engage in a close-range slugging match with        Heat Sinks                           6      3
+    1 Diverse Optics Sunbeam ER Large Laser                          most 'Mechs. CASE is installed in both torso locations to pro-   Gyro:                216             22     13.5
+    3 Diverse Optics Sunfire ER Medium Lasers                        tect the 'Mech from catastrophic damage resulting from an        Cockpit:             Internal        30
+Manufacturer: Earthwerks Incorporated                                ammunition hit. Its upper body traversing assembly was com-      Armor Factor:        Structure              Mass
+    Primary Factory: Calloway VI                                     pletely redesigned to better protect the lower torso and hip                          3           Critical   1
+Communications System: Neil 9000                                     actuators. The upper body is also more compact, with sloped      Head                 22              1      1
+Targeting and Tracking System: RCA Instatrac Mark XII                armor for better deflection of weapons fire. Finally, its feet   Center Torso                         1      7
+with Artemis IV System                                               were completely redesigned to make the Archer a more sta-        Center Torso (Rear)  15              3      1
+                                                                     ble firing platform as well as to give it better footing when    R/L Torso                            1      2
+OVERVIEW                                                             walking or running.                                              R/L Torso (Rear)     11              2      0.5
+Recognized as one of the most successful 'Mechs ever de-                                                                              R/L Arm              15              1      7
+signed, the Archer has been a keystone in every house mili-          DEPLOYMENT                                                       R/L Leg                              3      1
+tary since the fall of Star League. Countless thousands were         At the time of this report, exactly which Word of Blake Militia                                       1      2
+produced for the Star League Army, and though significant            units have received these new Archers is unknown. Seventy-       Weapons & Ammo       Location        2      0.5
+numbers were destroyed in the Liberation of Terra and the            two units were shipped out at the end of June 3067, however,     ER Medium Laser      RA              1      5
+Succession Wars, some factories continue to produce the              to an unknown destination.                                       ER Medium Laser      LA              2      1
+Archer even today. Its undisputed claim to fame is its out-                                                                           LRM 15               RT              1
+standing performance as a superior fire support 'Mech, a role        VARIANTS                                                         Artemis IV FCS       RT
+it still fills admirably today, some six centuries after its intro-  ROM reports indicate that House Liao is fielding a stealth       Ammo (LRM) 16        RT
+duction.                                                             variant in their new Shadow Lances; Earthwerks on Grand          CASE                 RT
+                                                                     Base has been granted a license to produce this new Capel-       LRM 15               LT
+Earthwerks Incorporated is building a newly redesigned               lan variant. It will be slower, yet retain the LRM 20s, coupled  Artemis IV FCS       LT
+Archer for the Word of Blake, at the specific request of Pre-        with Artemis IV FCS. The Taurian's Vandenburg Mechanized         Ammo (LRM) 16        LT
+centor Martial St. Jamais. Many of the Periphery realms, in-         Industry is producing their own variant, equipped with eight     CASE                 LT
+cluding the Taurian Concordat, are somehow part of this              RL 20s and two RL 10s, backed up by four conventional me-        ER Large Laser       CT
+equation, with this new Archer turning up within the militaries      dium lasers.                                                     ER Medium Laser      H
+of most. ROM has uncovered a potential link between the
+Taurians and the Circinus Federation, and learned of a sig-          In addition, both Defiance Industries and Bowie Industries are
+nificant increase of HPG traffic between New Vandenburg              cooperating to build their own version. This variant uses a
+and Grand Base in the Capellan Confederation. As Word of             light fusion engine and endo steel while mounting Streak
+Blake controls communications in those realms, and all trans-        SRM 2s, backing up paired LRM 20s mated with Artemis IV
+missions were encoded, the actual content of these mes-              FCS. Two medium lasers round out its weapons comple-
+sages is unknown. Analysts suspect that House Liao and               ment.
+Word of Blake have reached a mutually beneficial agree-
+ment, however, placing this 'Mech in a number of different
+militaries.
+
+
+ARC-8M Archer  xx
+
+
+WHM-8D Warhammer                                                                                                                                                                  xx
+
+Mass: 70 tons                                                       CABILITIES                                                        Type: WHM-8D Warhammer
+Chassis: StarFrame Heavy Endo Steel                                 The WHM-8D is the descendent of the venerable Warham-
+Power Plant: GM 280 Fusion                                          mer 6D, but has been given a complete redesign. It retains a      Technology Base: Inner Sphere
+Cruising Speed: 43 kph                                              weapons loadout similar to that of its forebearer, though
+Maximum Speed: 65 kph                                               mounting extended-range lasers and PPCs instead of the            Tonnage: 70
+Jump Jets: None                                                     standard versions of those weapons. Replacing the tradi-          Battle Value: 1396 (C3: 247)
+                                                                    tional SRM 6 launcher is the new Harpoon Streak 6 launcher.
+    Jump Capacity: None                                             The addition of the C3 module allows this model to work in        Equipment:           Endo Steel      Armor  Mass
+Armor: Durallex Heavy                                               lances and companies with the new Thanatos and other C3-          Internal Structure:  280             Value  3.5
+Armament:                                                           equipped AFFS 'Mechs. It retains the theoretically maximum-       Engine               4               9      16
+                                                                    possible armor protection that, when combined with its stan-      Walking MP:          6               33
+    2 Johnston High Speed ER PPCs                                   dard fusion engine and CASE, makes the Warhammer 8D a             Running MP:          0               10     7
+    2 Defiance Model XII ER Medium Lasers                           powerful and tough BattleMech. In fact, to date no complaints     Jumping MP:          17 [34]         23     3
+    2 BlazeFire Longshot ER Small Lasers                            about the 8D has yet been forwarded from the field.               Heat Sinks                           7      3
+    1 Harpoon-6S SRM 6 Pack Streak Launcher                                                                                           Gyro:                216             20     13.5
+Manufacturer: StarCorps Industries                                  DEPLOYMENT                                                        Cockpit:             Internal        30
+    Primary Factory: Crofton,Emris IV,Menke,Son Hoa                 StarCorps was able to deliver a full production run to each of    Armor Factor:        Structure              Mass
+Communications System: Garret T60 FasScan w/ C3                     the four involved Houses by mid-August of 3066, giving these                           3           Critical   7
+Targeting & Tracking System: Garret F22C                            new Warhammers the chance to test their mettle against            Head                 22              3      7
+                                                                    other new 'Mech designs during the FedCom Civil War. Sur-         Center Torso                         3      1
+OVERVIEW                                                            prisingly, AFFS and LCAF reports show that every single           Center Torso (Rear)  15              1      0.5
+Like the Marauder, the Warhammer is one of the most feared          Warhammer delivered to those two militaries is still in service.  R/L Torso                            1      4.5
+BattleMechs ever designed. Throughout its more than five            As it once did years ago, the Warhammer is again becoming         R/L Torso (Rear)     11              2      1
+centuries of history, many a weak-spirited warrior has run          the backbone for many heavy lances within the AFFC, CCAF,         R/L Arm              15              1      1
+from the sight of a "Hammer" bearing down on them. Star-            FWLM and the LAAF.                                                R/L Leg                              1      0.5
+Corps Industries, the original builder of the Warhammer,                                                                                                                   1      1
+jumped at the chance to redesign and build what is arguably         VARIANTS                                                          Weapons & Ammo       Location        1      0.5
+the most famous BattleMech in history.                              Three additional Warhammer variants have seen the light of        ER PPC               RA              1
+                                                                    day. The Capellan Confederation is, of course, producing a        ER PPC               LA
+As the initial design and development process progressed on         stealth armor-equipped model to further their Shadow              ER Medium Laser      RT
+Crofton, the Lyran bureau on Son Hoa expressed an interest          Lances. The LAAF version built on Son Hoa makes use of            ER Small Laser       RT
+in this redesign. It didn't take long for the other bureaus to get  their light fusion engine, removing the small lasers and the C3   Streak SRM 6         RT
+wind of this update and soon production managers and engi-          slave and filling the available mass with additional heat sinks.  Ammo (Streak) 15     RT
+neering chiefs from all of Star Corps' divisions had made their     The Federated Suns has taken a completely different tactic        ER Medium Laser      LT
+way to Crofton. What was supposed to be a weeklong busi-            with a second version built on Crofton, though; the WHM-9D        ER Small Laser       LT
+ness negotiation allegedly turned into a month long festival        increases replaces the power plant with a 350 extra light, and    C3 Slave Unit        H
+where all parties celebrated endlessly as StarCorps execu-          adds jump jets and a targeting computer.                          CASE                 RT
+tives made the decision to simultaneously produce this new
+Warhammer in four realms. The 'Mech's base chassis would            House Marik is already producing the 8D on Emris IV, but is
+remain the same; the only differences between the final pro-        also working on obtaining a license for Ronin, Inc. on Wallis,
+duction 'Mechs would be House-specific technologies that            a company likely to design and produce a FWL-exclusive
+would, naturally, not be shared between the four involved           variant. The most disturbing fact, however, is that the WHM-
+realms.                                                             9S has been sighted in service with the Black Warriors. No
+                                                                    known units have been stolen from Son Hoa, however, and
+                                                                    the LAAF has not yet determined the source of these War-
+                                                                    hammers.
+
+
+WHM-8D Warhammer  xx
+
+
+MAD-5L Marauder                                                                                                                                                                xx
+
+Mass: 75 tons                                                  CAPABILITIES                                                      Type: MAD-5L Marauder
+Chassis: Ceres Marauder Lite                                   The Capellan variant was originally armed with two large la-      Technology Base: Inner Sphere
+Power Plant: Rawlings 300 Fusion                               sers and one PPC. The old Dalban HiRez targeting system           Tonnage: 75
+Cruising Speed: 43.2 kph                                       had problems with two different weapons systems on the            Battle Value: 1614
+Maximum Speed: 64.8, 86.4 kph w/TSM                            same circuit, however. This problem was eliminated by locat-
+Jump Jets: None                                                ing both lasers in the arms, while the PPC went into the right    Equipment:           300                  Mass
+                                                               torso. Triple strength myomer was installed to give the Ma-       Internal Structure:  4 (5)                7.5
+    Jump Capacity: None                                        rauder greater power and speed. The redesigned body elimi-        Engine               6 (8)                19
+Armor: Ceres Heavy Stealth Armor                               nated the old vulnerable rotation ring with a better-protected    Walking MP:          0
+Armament:                                                      rotational assembly. The Marauder's overall profile had been      Running MP:          18 [36]              8
+                                                               angled and shorted to reduce its radar signature as part of its   Jumping MP:                               3
+    2 Martell Extended Range Large Lasers                      stealth characteristics.                                          Heat Sinks           224                  3
+    1 Ceres Arms Warrior ER-PPC                                                                                                  Gyro:                Internal             14
+    2 Ceres Arms ER Medium Lasers                              DEPLOYMENT                                                        Cockpit:             Structure  Armor
+    1 Apple Churchill Guardian ECM System                      The first production run was completed in early July and          Armor Factor:        3          Value
+Manufacturer: Ceres Metals Industries                          shipped out to front line units to form "Ying Qiang" (Shadow                           23         9
+    Primary Factory: Warlock, Capella                          Lances).                                                          Head                            33
+Communications System: Ceres Metals Model 666 with                                                                               Center Torso         16         10
+Guardian ECM                                                   VARIANTS                                                          Center Torso (Rear)             24
+Targeting & Tracking System: Ceres Bullseye                    Like the rumor of a new production plant within the Marian        R/L Torso            12         8
+                                                               Hegemony, talk that the Circinus Federation has a new small       R/L Torso (Rear)     16         24
+OVERVIEW                                                       factory in the mountains on Baltazar III could simply be dis-     R/L Arm                         30
+The Marauder was considered one of the most effective Bat-     missed out of hand. The proof of its existence is much            R/L Leg
+tleMechs ever produced. Not surprisingly, all the Houses uni-  clearer, however, considering the appearance of new Ma-
+versally welcomed a redesigned Marauder. The problem for       rauder designs in Federation hands. That the Word of Blake        Weapons & Ammo       Location   Critical  Mass
+the Capellans was that they had never manufactured the de-     is behind this appears obvious. At this point, ComStar may        ER Large Laser       RA             2     5
+sign. During a meeting on Sian with the Strategios this was    need to proceed as though most of the Circinus government         ER Medium Laser      RA             1     1
+addressed. The consensus was that Ceres Metal's plants on      has been supplanted by Blake supporters.                          ER Large Laser       LA             2     5
+Warlock and Capella were perfect to produce the Marauder,                                                                        ER Medium Laser      LA             1     1
+as they had been upgraded to build with the latest technolo-   The other variants planned may include being armed with           ER PPC               RT             3     7
+gies.                                                          extended ranged weapons, an advanced autocannon and               Guardian ECM Suite   CT             2     1.5
+                                                               electronics. There is one variant that is rumored to be armed
+One hurdle that had to be cleared, however, was that George    with nothing but heavy extended range lasers, streak missiles
+Hasek was against the prospect of giving the Capellans ac-     and special electronics. There are three other variants that all
+cess to any of GM's designs. Sun Tzu himself offered the so-   are armed similarly, using rotary autocannons, targeting com-
+lution to settle this issue, purchasing the rights from GM     puters and a variety of other weapons as well.
+through a third party and building the design using only
+Capellan materials. In return, HildCo would resume export to
+the Federated Suns. Terms were accepted and agreed upon,
+paving the way for the Capellans to produce the Marauder.
+
+
+MAD-5L Marauder  xx
+
+
+GOL-4S Goliath                                                                                                                                                                 xx
+
+Mass: 80 tons                                                    To help ensure survivability, the Goliath makes use of the      Type: GOL-4S Goliath
+Chassis: Earthwerks GOL Quad-A                                   new light engine. The Defiance-built GOL-4S mounts maxi-        Technology Base: Inner Sphere
+Power Plant: Pitban 320 Light Fusion Engine                      mum armor while the TharHes 3S has two and half tons less       Tonnage: 80
+Cruising Speed: 43 kph                                           armor, but carries more overall firepower. Finally, because of  Battle Value: 1730
+Maximum Speed: 65 kph                                            the cockpit's location-under the main weapons system-the
+Jump Jets: None                                                  ejection system had to be redesigned. Many theories and         Equipment:           320 Light            Mass
+                                                                 plans were put forward before one of the design engineers,      Internal Structure:  4                    8
+    Jump Capacity: None                                          Joseph Frazier, came up with a plan that was disarmingly        Engine               6                    17
+Armor: Durallex Heavy with CASE                                  simple. Under normal conditions, the rear legs of the Goliath   Walking MP:          0
+Armament:                                                        collapse down, effectively raising the front end of the 'Mech.  Running MP:          10 [20]              4
+                                                                 The entire cockpit would then fire, launching into the air. In  Jumping MP:                               3
+    2 RamTech 1500Z ER Medium Lasers                             practice, however, engineers have had to install powerful       Heat Sinks           256                  16
+    1 Light Crossbow LRM 10-Pack                                 boosters in the bottom of the cockpit assembly to boost it      Gyro:                Internal   Armor
+    1 Defiance Hammerfist Heavy Gauss Rifle                      clear when activated under anything other than ideal condi-     Cockpit:             Structure  Value
+Manufacturer: Defiance Industries and TharHes Industries         tions-which in combat are almost non-existent.                  Armor Factor:        3          9
+    Primary Factory: Hesperus II, Tharkad                                                                                                             25         37
+Communications System: Angst Clear Channel 3G                    DEPLOYMENT                                                      Head                            12
+Targeting & Tracking System: Angst Clear View Multitask          These new Goliaths are being delivered from Tharkad and         Center Torso         17         25
+                                                                 Hesperus as quickly as they can be produced, though trans-      Center Torso (Rear)             8
+OVERVIEW                                                         portation still remains an issue. Indeed, while there are no    R/L Torso            17         33
+The Civil War and the Jade Falcon Incursion brought the Ly-      shortages of JumpShips and DropShips in and around these        R/L Torso (Rear)     17         33
+ran military machine to the edge of collapse. During those       key worlds, the shipping lanes to and from the furthest         R/L Arm
+five years of hard fighting, many of the Commonwealth's best     reaches of the Lyran Commonwealth are still woefully short      R/L Leg
+units were either torn asunder or so denuded that they ex-       of the transports needed to bring supplies in and exports out.
+isted on paper only. Factories that supplied the Lyran war       Rebuilding will indeed be a long process for House Steiner's    Weapons & Ammo Location         Critical  Mass
+machine were damaged and supply lines cut, and replace-          military machine.                                                                                   2     2
+ments were long in coming. This is what the Vicore Group                                                                         2 ER Medium Lasers RT               2     5
+addressed when they met with their contemporaries. The so-       VARIANTS                                                                                            2     2
+lution they put forward was the resurrection of the Goliath.     ROM operatives were able to gather evidence that may link       LRM 10               RT             11    18
+                                                                 Dag Kesselring as a possible leak. A message traced to his                                          2     2
+With the success of the Barghest, militaries throughout the      headquarters by our operatives on Circinus referenced the       Ammo (LRM) 24        RT             2     2
+Inner Sphere realized that the Quad could be an effective        Goliath in passing. Subsequently, a lance billeted with a                                           1     0.5
+combat platform. Both Defiance and TharHes Industries,           Rocket Launcher-equipped Goliath was seen in the McIntyre       Heavy Gauss Rifle    LT/CT
+each in the process of repairing factory lines damaged during    House Guard in just a few short months ago, a unit that could
+the Civil War, agreed to share in the manufacturing of this      now consist of upwards of three regiments of BattleMechs.       Ammo (Heavy Gauss) 8 RRL
+BattleMech. With the devastation wrought on the Lyran 'Mech      While these regiments consist primarily of older designs, with
+forces by the Civil War, replacements were in high demand.       'Mechs like the refitted Goliath among their number, they cer-  Ammo (Heavy Gauss) 8 LRL
+They all agreed the new Goliath would be part of the solution.   tainly represent a significant threat to any who would oppose
+                                                                 the Federation.                                                 CASE                 RT
+CAPABILITIES
+Using the same principle of the Barghest, the designers          At the same time, the AFFS took delivery of the first produc-
+turned to another 'Mech to help solve problems that con-         tion run of Goliaths from GM Kathil-which mount both a rotary
+stantly plagued the original. One of the flaws of the original   autocannon and advanced targeting computer-in late July,
+Goliath was its ungainly height. The Goliath's precarious cen-   adding to the growing number of militaries again looking to
+ter of gravity was its Achilles Heel. Using the Clan Daishi as   this venerable BattleMech.
+inspiration, they redesigned the Goliath with a shorter and
+wider stance. This gave the Goliath the stability it would need
+when it fired the Heavy Gauss rifle or the massive LB 20-X
+autocannons.
+
+
+GOL-4S Goliath  xx
+
+
+BLR-4S BattleMaster                                                                                                                                                          xx
+
+Mass: 85 tons                                                   CAPABILITIES                                                     Type: BLR-4S BattleMaster
+Chassis: StarFrame Heavy                                        The BattleMaster was originally armed with a LRM 20 and by       Technology Base: Inner Sphere
+Power Plant: 340 Vox Light                                      six medium pulse lasers, but on today's battlefield those        Tonnage: 85
+Cruising Speed: 43 kph                                          weapons would be considered defensive rather than offen-         Battle Value: 1606
+Maximum Speed: 64 kph                                           sive. J.B. BattleMechs redesigned the BLR-4S weapons, giv-
+Jump Jets: None                                                 ing the 'Mech the offensive punch it lacked. The Gauss rifle     Equipment:            340 Vox Light         Mass
+                                                                was chosen for its range and damage. Four extended range         Internal Structure:   4                     8.5
+    Jump Capacity: None                                         medium lasers were added to increase damage potential at         Engine                6                     20.5
+Armor: ArcShield Maxi X Ferro-fibrous w/CASE                    intermediate ranges, and two medium lasers, small pulses         Walking MP:           0
+Armament:                                                       and a SRM 6 with an Artemis IV were added for close sup-         Running MP:           13 [26]               3
+                                                                port. For increased survivability, 13.5 tons of ferro-fibrous    Jumping MP:                                 4
+    1 Zeus Slingshot Gauss Rifle                                armor was installed, including using one of the new light en-    Heat Sinks            241            Armor  3
+    2 Defiance P5S Small Pulse Laser                            gines.                                                           Gyro:                 Internal       Value  13.5
+    4 RAMTech 1500Z ER Medium Lasers                                                                                             Cockpit:              Structure      9
+    2 Defiance B3M Medium Lasers                                DEPLOYMENT                                                       Armor Factor:         3              41     Mass
+    1 TharHes Maxi Short Range 6 Pack Launcher                  J.B. BattleMechs has been hard pressed to meet the de-                                 27             11     15
+Manufacturers: J.B. BattleMechs Inc, Red Devil Industries       mands of the LAAF given the loss of the Red Devil factory.       Head                                 28     3
+(Jade Falcons)                                                  Both the Lyran Regulars and Lyran Guards are slated to re-       Center Torso          18             8      2
+    Primary Factories: Storfors, Pandora                        ceive the BattleMasters as they become available. Though         Center Torso (Rear)                  26     2
+Communications System: O/P 3000 COMSET                          not for lack of transportation, some units out on the Rim area   R/L Torso             14             28     1
+Targeting and Tracking System: Cyclops Multi-Tasker 10          of the Alliance have mysteriously failed to receive their ship-  R/L Torso (Rear)      18                    2
+w/ Artemis IV FCS                                               ments, while the Falcons are using the BLR-4S to help re-        R/L Arm                                     1
+                                                                plenish their depleted second-line units.                        R/L Leg                                     3
+OVERVIEW                                                                                                                                                                     2
+In the spring of 3061, Red Devil Industries was ready to shut   VARIANTS                                                         Weapons & Ammo        Location   Critical   1
+down its Pandora Plant. That all changed when the Archon        The Free Worlds League are building a variant based on a         Gauss Rifle           RA             7      0.5
+gave Red Devil a grant to refurbish the worn-out plant. The     captured unit recovered from Kristen Marik's Crushers. This      Ammo (Gauss) 24       RT             3
+Archon asked J.B. BattleMechs Inc. to help speed up the re-     variant, identified as the BLR-5M, will use the light Gauss      2 Small Pulse Lasers  LA             2
+furbishment of the plant, offering them special incentives for  version including an extended-range large laser and upgrad-      2 ER Medium Lasers    RT             2
+their cooperation. This was possible due to Pandora's nobil-    ing the medium lasers to extended type. The BLR-5M still         Medium Laser          RT             1
+ity-without the plant, the Nobles would lose their cash flow.   retains the standard fusion engine including the armor protec-   2 ER Medium Lasers    LT             2
+During the planning of the plant's refurbishment, both agreed   tion of the BLR-3M.                                              Medium Laser          LT             1
+to a mutually beneficial partnership in a new redesign of the                                                                    SRM 6                 LT             2
+BLR-3S.                                                         The DCMS is fielding variants based on units captured in the     Ammo (SRM) 30         LT             2
+                                                                Lyon's Operations. They chose to use a standard engine in        Artemis IV FCS        LT             1
+J.B. BattleMechs Inc. began production of the new Battle-       the BLR-CM and an XL in the BLR-K3. The CM variant is            CASE                  LT             1
+Master in the spring of 3062. The first 'Mechs had just begun   equipped with 2 C3 masters, limiting the weapons to an ER
+reaching front-line units when the Civil War erupted, delaying  PPC backed by a Shigunga MRM 30 and two ER medium
+Red Devil's production schedule another two years. Pandora      lasers. The K3 variant has been armed with an ER PPC and
+had finally begun production in May of 3064, only to see the    2 ER large lasers. Four ER medium lasers, including an SRM
+Jade Falcons launch a third invasion. The Civil War forced      6, were added for close-in support along with a C3 Master for
+most of the Lyran defenders to relocate off of Pandora when     lance command. The first K3 seen in service is piloted by Tai-
+the Falcons arrived in September of 3064. The planet fell in    i Drew Williams. Awarded to him for his service on the Dra-
+twenty-two days. Completely refurbished, Red Devil was now      conis March front, Tai-i Williams is now serving as a com-
+producing the new BLR-4S; the Falcons accepted the new          pany commander in the Ryoken-ni.
+design into their second-line units.
+
+
+BLR-4S BattleMaster  xx
+
+
+LGB-12C Longbow                                                                                                                                                                      xx
+
+Mass: 85 tons                                                       bows had their cockpits buried deep within the torso, but dur    Type: LGB-12C Longbow
+Chassis: StarCorp 100                                               ing systems failures-commonplace by the beginning of this        Technology Base: Inner Sphere
+Power Plant: Strand-Martin 255 Extralight                           century-the MechWarrior had no way of seeing what was go-        Tonnage: 85
+Cruising Speed: 32 kph                                              ing on. The 7Q and 7V models attempted to remedy that with       Battle Value: 1342
+Maximum Speed: 54 kph                                               an entirely new cockpit design-unfortunately one that left
+Jump Jets: None                                                     MechWarriors feeling unprotected.                                Equipment:           255 XL               Mass
+                                                                                                                                     Internal Structure:  3                    8.5
+    Jump Capacity: None                                             The LGB-12C truly brings together the best of both worlds.       Engine               5                    6.5
+Armor: StarSlab/12.5 with CASE                                      The spacious cockpit is buried within the 'Mech's torso, but     Walking MP:          0
+Armament:                                                           multi-redundant systems keep the MechWarrior well informed       Running MP:          12 [24]              2
+                                                                    even in the unlikely event of a heat-induced shutdown, while     Jumping MP:                               3
+    2 Holly "Ballista-20" LRM-20 Missile Racks                      small armored windows give the pilot some measure of psy-        Heat Sinks           200                  3
+    2 Holly "Ballista-15" LRM-15 Missile Racks                      chological assurance. The Longbow's signature barrel-arms        Gyro:                Internal             12.5
+    3 Diverse Optics Extended Range Small Lasers                    now each house thirty-five LRM tubes, all tied to an Artemis     Cockpit:             Structure  Armor
+Manufacturer: StarCorp Industries                                   fire control system that in turn is slaved to the newly-         Armor Factor:        3          Value
+    Primary Factories: Crofton, Emris IV, Loburg, St. Ives          designed Martin-Quarry targeting and tracking system.                                 27         9
+Communications System: O/P 3950 COMSET M7                                                                                            Head                            35
+Targeting and Tracking System: Martin-Quarry Tarsys XLR             Initial tests of the 12C's weapon systems proved the 'Mech       Center Torso         18         10
+2.2 with Artemis IV FCS                                             could simultaneously engage both fast-moving aircraft as well    Center Torso (Rear)             25
+                                                                    as slower ground-based targets with ease. In fact, actual bat-   R/L Torso            14         8
+OVERVIEW                                                            tlefield reports indicate the system is even better than origi-  R/L Torso (Rear)     18         20
+Though considered old and outmoded by many of today's               nally thought-with some believing the Martin-Quarry system       R/L Arm                         20
+battlefield commanders, the Longbow has long been the               is better than the highly acclaimed Garret D2j and Spar 3c       R/L Leg
+backbone of the Successor States' mobile fire support com-          computers put together. At the very least, field reports regu-
+panies. With the advent of 'Mechs like the Naginata and the         larly show MechWarriors successfully engaging targets well       Weapons & Ammo       Location   Critical  Mass
+Salamander, however, the Longbow's position seemed in               outside of typical combat ranges, a fact the 12C's users are     LRM 20               LA             5     10
+jeopardy, especially in light of the marketing disaster sur-        doing their best not to advertise.                               Artemis IV FCS       LA             1     1
+rounding the debut of the LGB-7V. In attempting to give the                                                                          LRM 15               LA             3     7
+'Mech more close-in bite, they managed to do so only at the         The Longbow is protected by twelve and a half tons of con-       Artemis IV FCS       LA             1     1
+expense of preventing it from doing what it does best: raining      ventional armor, with CASE in both side torsos to prevent        LRM 20               RA             5     10
+missiles down upon an enemy from extreme ranges. Having             complete destruction of the 'Mech in the event of a catastro-    Artemis IV FCS       RA             1     1
+debuted in the years immediately following the Clan Invasion,       phic ammunition explosion. The 'Mech also mounts enough          LRM 15               RA             3     7
+the LGB-7V gained such a bad reputation from its pilots-who         heat sinks to maintain a continual missile fusillade with no     Artemis IV FCS       LT             1     1
+attempted to fight toe-to-toe with their enemies, rarely surviv-    adverse effects. Three extended-range small lasers round         Ammo (LRM) 18        LT             3     3
+ing-that every major military that fielded it sold it in droves to  out the 'Mech's armament, providing the MechWarrior with a       Ammo (LRM) 16        LT             2     2
+mercenaries and other private concerns. StarCorp recog-             small amount of close-in defense without encouraging a fool-     CASE                 LT             1     0.5
+nized this and, in an effort to boost lagging sales of this bat-    ish-and likely suicidal-toe-to-toe charge with an enemy.         Ammo (LRM) 12        RT             2     2
+tlefield icon, introduced the LGB-12C in early 3061.                                                                                 Ammo (LRM) 16        RT             2     2
+                                                                    DEPLOYMENT                                                       CASE                 RT             1     0.5
+CAPABILITIES                                                        The LGB-12C has found places in the militaries of the Feder-     2 ER Small Lasers    CT             2     1
+StarCorps' designers had attempted to cater to a specific           ated Suns, the Free Worlds League, the Lyran Alliance and        ER Small Laser       H              1     0.5
+type of MechWarrior and battlefield commander with the              even the Capellan Confederation, via the regiments of the
+LGB-7V and failed miserably. But instead of simply reworking        former St. Ives Compact. The 'Mech figured heavily in the
+the existing version to correct the problem, they redesigned        FedCom Civil War, where it served well in very visible assign-
+the Longbow from the ground up, carefully considering every-        ments. AFFS Marshal Stephan Cooper made particular use
+thing some five centuries of experience had taught them             of his Longbows in the fight for Addicks. There, he massed
+about the 'Mech. The ability to make powerful ranged attacks        an entire reinforced battalion of the 'Mechs together, savag-
+was without a doubt the 'Mech's greatest asset. Additionally,       ing Tai-sa Samual Noda's Fifteenth Dieron Regulars outside
+the Longbow's targeting and tracking system allowed it to           of St. Randall while Noda met the bulk of the Davion Assault
+excel in an air defense role, a valuable capability even in to-     Guards head-on. Rumor has it that battalion remained to-
+day's specialized environment.                                      gether throughout the rest of the war and has since been as-
+                                                                    signed as a special operations unit under the direction of the
+The designers also paid attention to the gripes and concerns        AFFS High Command.
+of generations of Longbow pilots, though. The oldest of Long
+
+
+LGB-12C Longbow  xx
+
+
+MAD-4S Marauder II                                                                                                                                                                   xx
+
+Mass: 100 tons                                                    The Dragoons did significantly alter the 'Mech's outward ap-       Type: MAD-4S Marauder II
+Chassis: GM Marauder                                              pearance, but internally the Marauder II is still very much the    Technology Base: Inner Sphere
+Power Plant: GM 300 Light                                         'Mech it used to be. It has a heavy long-range punch and,          Tonnage: 100
+Cruising Speed: 32 kph                                            combined with maximum armor protection and the inclusion           Battle Value: 2249
+Maximum Speed: 54 kph                                             of jump jets, an incredible survivability. Further, the Dragoons
+Jump Jets: Chilton 850 Mk. II                                     designed this to be a command 'Mech in every sense of the          Equipment:           300 Light            Mass
+                                                                  word, adding a communications suite that can not only link         Internal Structure:  3                    10
+    Jump Capacity: 90 meters                                      with any satcom system, but can easily accept C3 modules           Engine               5                    14.5
+Armor: Valiant Lamellor                                           and other upgraded communications gear.                            Walking MP:          3
+Armament:                                                                                                                            Running MP:          16 [32]              6
+                                                                  DEPLOYMENT                                                         Jumping MP:                               3
+    1 Blackwell Arms "Thunderfist" Heavy Gauss Rifle              The Dragoons took delivery of the first production run from        Heat Sinks           307                  3
+    2 Magna Firestar ER PPC                                       their Outreach factory themselves, assigning them into the         Gyro:                Internal             19.5
+    2 Diverse Optics ER Medium Lasers                             various regiments fighting within the Chaos March, though          Cockpit:             Structure  Armor
+Manufacturer: General Motors/Blackwell Industries                 several also made their way to Colonel Shelly Brubaker's           Armor Factor:        3          Value
+    Primary Factories: New Valencia, Outreach                     Delta Regiment on Tukayyid. Additionally, Duke Tancred                                  31         9
+Communications System: Blackwell Multi-Linq 55                    Sandoval appropriated several companies of these 'Mechs            Head                            46
+Targeting & Tracking System: Dragwell HiRez IV                    from New Valencia before making his way to New Avalon.             Center Torso         21         16
+                                                                  With such public displays of the Marauder II's capabilities-       Center Torso (Rear)             32
+OVERVIEW                                                          news vids and gun camera footage of battles on New Avalon,         R/L Torso            17         10
+When GM/Blackwell first debuted the Marauder II over half a       Carver V (now known as Liberty) and Epsilon Eridani have           R/L Torso (Rear)     21         34
+century ago, House units and mercenary commands alike             circulated throughout the Inner Sphere-orders again are            R/L Arm                         42
+scrambled to get their hands on this powerful 'Mech, only to      pouring into GM/Blackwell's purchasing offices.                    R/L Leg
+be rebuffed by Wolf's Dragoons, who had exclusive rights to
+the design. It took some three decades before the Dragoons        For their part, the Dragoons are allowing a wider access to        Weapons & Ammo       Location   Critical  Mass
+allowed significant sales to outside units, and even then they    the 'Mech than previously offered, a move partially motivated      ER PPC               LA             3     7
+carefully doled these 'Mechs out to only those units that met     by profit and partially to "punish" the Lyran Alliance for steal-  ER Medium Laser      LA             1     1
+their discriminating criteria. This restriction ensured a de-     ing their light fusion engine design (a Star League court sub-     ER PPC               RA             3     7
+mand for the 'Mech that constantly outstripped availability.      sequently mediated a settlement between the Lyran state            ER Medium Laser      RA             1     1
+That is, until Barber's Marauder IIs were destroyed on Koniz      and the Dragoons that allowed both to keep the light engine        Ammo (Hvy Gauss) 16  LT             4     4
+in June of 3064.                                                  and the heavy gauss rifle technologies that each had appar-        Heavy Gauss Rifle    RT/CT          11    18
+                                                                  ently stolen from the other). GM/Blackwell is selling to merce-    Jump Jet             CT             1     2
+The Dragoons and GM/Blackwell's corporate officers needed         nary and House units alike in the two nations of the former        Jump Jet             LL             1     2
+a way to rekindle interest in their flagship 'Mech following its  Federated Commonwealth, the Free Worlds League, the Dra-           Jump Jet             RL             1     2
+disastrous showing on Koniz. The sudden resurgence of             conis Combine and even the Star League Defense Force.
+"classic" 'Mech designs, thanks to the Vicore Group's efforts,    Only the Word of Blake and the nations of the Trinity Alli-
+and the Lyran Alliance's theft of the light fusion engine tech-   ance-both aggressors in the continuing war for the Chaos
+nology gave GM/Blackwell the ammunition they needed to do         March-are being blacklisted.
+just that.
+                                                                  VARIANTS
+CAPABILITIES                                                      The Dragoons produce a variant of this 'Mech that makes
+Today's Marauder II is every bit as tough as the Dragoons'        significant use of Clan technologies. Based on the MAD-5A,
+original design, but carries significantly more firepower than    they increased the maximum speed to 65 kph, freeing up the
+its precursor. Rather than rely upon an extralight engine, the    mass necessary for the larger engine by building the 'Mech
+Dragoons chose to incorporate their light fusion engine, free-    with Clan-tech endo steel and ferro-fibrous armor. They, of
+ing up the mass needed to mount a heavy weapons loadout           course, jealously guard this design for themselves.
+without sacrificing survivability. The designers chose to retain
+the MAD-4A's general weapons configuration, one that had          The second variant of this 'Mech seen in service has turned
+proven devastating for decades. The paired PPCs and me-           up in the Marian Hegemony. The 'Mech was not sold to the
+dium lasers have been upgraded to extended-range models           Hegemony, however. Instead, a shipment of Marauder II
+while the main weapon is now the Dragoons' latest techno-         chassis bound for the Lyran Alliance was hijacked and turned
+logical "acquisition"-the heavy gauss rifle.                      up in the Hegemony. This variant also mounts paired ER
+                                                                  PPCs and lasers, backed up by a bevy of rocket launchers.
+
+
+MAD-4S Marauder II  xx
+
+
+Clan Mechs
+
+
+Locust IIC 4                                                                                                                                                                   xx
+
+Mass: 25 tons                                                   CAPABILITIES                                                     Type: Locust IIC 4
+Chassis: Olivetti Stage 2                                       With OmniMechs receiving shipping priority from Clan space,      Technology Base: Clan
+Power Plant: Fusion 200 Standard                                the Falcon Scientists acquired needed technical information      Tonnage: 25
+Cruising Speed: 86 kph                                          from Clan Wolf that allowed the chassis to be put into produc-   Battle Value: 701
+Maximum Speed: 130 kph                                          tion quickly. Modifications were made to allow manufacturing
+Jump Jets: None                                                 at primitive Inner Sphere factories, thus avoiding the inevita-  Equipment:             Endo Steel      Armor  Mass
+                                                                ble delays associated with manufacturing the line in Clan        Internal Structure:    200             Value  1.5
+    Jump Capacity: None                                         space. These changes were not without effect, however:           Engine                 8               8      8.5
+Armor: Compound Alpha Ferro Fibrous with CASE                   while not compromising reliability or performance, they re-      Walking MP:            12              10
+Armament:                                                       sulted in a marked change in appearance. On Ballynure, the       Running MP:            0               3      2
+                                                                warriors of the Twenty-fourth Provisional Garrison Cluster put   Jumping MP:            12 [24]         8      2
+    1 Series 7Ja Extended Range Medium Laser                    the confusion this caused their mercenary opponents to good      Heat Sinks                             2      3
+    6 General Systems Small Heavy Lasers                        use.                                                             Gyro:                  77              8      4
+Manufacturer: Olivetti Weapons                                                                                                   Cockpit:               Internal        10
+    Primary Factories: Sudeten                                  For such a small 'Mech, the Locust IIC is surprisingly robust.   Armor Factor:          Structure              Mass
+Communications System: Angst 2400                               Above average speed offsets the lack of jump jets, though                               3           Critical   1.5
+Targeting and Tracking System: Omicron XX                       MechWarriors must be wary of becoming trapped in rough           Head                   8               3      1
+                                                                terrain. This variant of the Locust IIC replaces the arm-        Center Torso                           1      1.5
+OVERVIEW                                                        mounted ER lasers with six new heavy lasers. An ER me-           Center Torso (Rear)    6               3
+Clan Mongoose introduced an upgraded version of the Lo-         dium laser replaces the centrally mounted pulse laser, and       R/L Torso
+cust in 2832. The new version retained the speed of the origi-  two additional heat sinks have been installed to deal with the   R/L Torso (Rear)       4
+nal, while enhancing firepower with advanced laser weapons.     ferocious heat the heavy lasers generate.                        R/L Arm                6
+The design's speed and striking power epitomized Mongoose                                                                        R/L Leg
+tactics, wining several Trials against Clan Star Adder and      DEPLOYMENT
+Widowmaker. The success attracted interest from other           The six Freebirth and Second Line Clusters raised for the        Weapons & Ammo         Location
+Clans, and subsequent Trials spread the design throughout       campaign against the Lyran Alliance received the majority of     3 Heavy Small Lasers   RA
+Clans space. The advent of the OmniMech, however, halted        the new Locust IICs. A number of Locust IIC 4s fell to the       ER Medium Laser        CT
+Locust IIC production. The 'Mech was relegated to second-       Wolves as isorla, and are now deployed beside the Wolves'        3 Heavy Small Lasers   LA
+line duty. When the Smoke Jaguars absorbed Clan Mon-            own Locust IIC 5 in their Iota and Omega Galaxies.
+goose in 2868, the production lines on Circe became their
+property. Subsequently, when the Smoke Jaguar clan was          Clan Ghost Bear has replaced its oldest second line 'Mechs
+annihilated, the Jade Falcons took Circe and the production     with Locust IICs, but have also traded some output with Clan
+facilities there.                                               Diamond Shark for HarJel.
+
+Prior to their 3064-65 incursion into the Lyran Alliance, the   Both ComStar and the Lyran Alliance captured a number of
+Jade Falcons were faced with the task of equipping six sec-     Locust IICs from the Jade Falcons in the counter-offensive
+ond-line Clusters. Khan Marthe Pryde relied heavily on the      that ultimately halted the Clan advance.
+newly commissioned Spirit design, but needed more (and
+less expensive) BattleMechs for the new units if they were to   VARIANTS
+participate in her planned assault. Charged by their Khan, the  Clan Wolf produced the Locust IIC at their manufacturing
+technicians at Olivetti Weapons poured over reams of techni-    plant on Satalice. The Ghost Bears capture of Satalice and
+cal data before identifying the Locust IIC as a design that     Rasalhague left the Wolves only a single Inner Sphere Battle-
+could be reproduced easily and cheaply.                         Mech production facility on New Oslo. Both Clan Wolf and
+                                                                Clan Ghost Bear continue to manufacture the Locust IIC 5,
+                                                                which mounts twin ATM 3 launchers in place of the heavy
+                                                                lasers and two heat sinks.
+
+
+Locust IIC 4  xx
+
+
+Pheonix Hawk IIC 4                                                                                                                                                              xx
+
+Mass: 80 tons                                                     stagnation. In a rare attempt at innovation, the Viper Scientist  Type: Pheonix Hawk IIC 4
+Chassis: DSAM 4                                                   Caste based an Assault 'Mech on the venerable Phoenix             Technology Base: Clan
+Power Plant: Type 79 400 XL Fusion                                Hawk. While the new unit remained fast and mobile, it proved      Tonnage: 80
+Cruising Speed: 54 kph                                            to be under-gunned. The introduction of the remarkable new        Battle Value: 2157
+Maximum Speed: 86 kph                                             OmniMech soon relegated Phoenix Hawk IIC to second line
+Jump Jets: Grandthrust Mk. 5                          Produc-     duty.                                                             Equipment:           Endo Steel             Mass
+                                                                                                                                    Internal Structure:  400 XL                 4
+    Jump Capacity: 150 meters                                     When tooling up to produce the design for the Steel Vipers,       Engine               5                      26.5
+Armor: Forging AM15 Ferro Fibrous with CASE                       the Sharks altered the basic chassis and armor. Their rea-        Walking MP:          8
+Armament:                                                         sons became clear following their acquisition of the Twycross     Running MP:          5                      0
+                                                                  system. The modifications enabled the reconditioned Trell-        Jumping MP:          10 [20]                4
+    4 CC 9-rack Advanced Tactical Missile Systems                 shire Heavy Industries plant to start production of the 'Mech     Heat Sinks                                  3
+Manufacturer: Trellshire Heavy Industries, Auxiliary              without delay, quickly bolstering their Inner Sphere garrison.    Gyro:                202                    10.5
+tion Site #5                                                                                                                        Cockpit:             Internal
+                                                                  The Diamond Sharks addressed the lack of punch in the de-         Armor Factor:        Structure              Mass
+    Primary Factories: Twycross, Babylon                          sign by mounting four ATMs in the cavernous torso weapon                               3                      3
+Communications System: MegaBand System 21                         bays. With these flexible weapons, the Phoenix Hawk IIC 4         Head                 25                     10
+Targeting and Tracking System: Dtrac Suit 4                       uses superb mobility to either snipe at long range or close       Center Torso                                1
+                                                                  quickly to deliver devastating close range attacks.               Center Torso (Rear)  17                     10
+OVERVIEW                                                                                                                            R/L Torso                            Armor  3
+Weakened and disgraced by their ejection from the Inner           DEPLOYMENT                                                        R/L Torso (Rear)     13              Value  2
+Sphere, the Steel Vipers were faced with the difficult task of    The Diamond Sharks have assigned the bulk of Inner Sphere         R/L Arm              17              8      1
+rebuilding. Upgrading older BattleMechs (such as the Storm        manufactured Phoenix Hawk IIC 4s to Omega Galaxy. The             R/L Leg                              26     2
+Giant) provided weapons for some of the Freeborn warriors         Spina Galaxies receive the same version from the Babylon                                               15
+who joined the Touman, but demand soon outstripped sup-           manufacturing site. The older ultra-autocannon and LRM ver-                                            20
+ply. Steel Viper factories were stretched to their limit produc-  sions have also been manufactured using the redesigned                                                 10
+ing new front-line OmniMechs, so Khan Zalman turned to            chassis on Twycross. Other Clans have voiced concern that                                              20
+Clan Diamond Shark for aid.                                       these less advanced versions are going to be sold to the In-                                           26
+                                                                  ner Sphere. In such an event, they note wryly, these ammuni-
+It was curious that the Merchant-Warriors didn't press their      tion-dependant models promise the Diamond Sharks a tidy           Weapons & Ammo       Location    Critical
+advantage over their desperate "customer" during negotia-         profit. While Inner Sphere ordinance can be used, it often        Ammo (ATM) 21        RA              3
+tions. It appeared that the Vipers got the best of the deal: In   results in accelerated wear to the weapons.                       2 ATM 9              RT              8
+return for captured heavy laser technology and plans for the                                                                        Ammo (ATM) 7         CT              1
+ancient Phoenix Hawk IIC, the Diamond Sharks would supply         VARIANTS                                                          2 ATM 9              LT              8
+second-line equipment. Pererigard Zalman had hardly fin-          The Phoenix Hawk IIC 3 is the version the Diamond Sharks          Ammo (ATM) 21        LA              3
+ished congratulating himself on acquiring such a good deal,       manufacture for the Steel Vipers. It mounts two heavy large       Jump Jets            RT              2
+before another (superior) version of the Phoenix Hawk IIC,        lasers, two small and one medium pulse laser, all tied into a     Jump Jet             CT              1
+using newly acquired ATM technology, began to march off           sophisticated targeting computer. Still, twenty-two double effi-  Jump Jets            LT              2
+the production lines and into Diamond Shark units.                ciency heat sinks barely manage the heat generated by a full
+                                                                  salvo of laser fire. Many of these 'Mechs have been used to
+CAPABILITIES                                                      bolster the under-strength Delta Galaxy.
+Among the Clans, the Phoenix Hawk IIC has always been
+something of an oddball. For the Steel Vipers, the tenure of
+Jacob Masters as their Khan was a period of technological
+
+
+Pheonix Hawk IIC 4  xx
+
+
+CREDITS
+
+Design & Writing
+         Randall N. Bills
+         Warner Doles
+         David L. McCulloch
+         Christoffer "Bones" Trossen
+
+Product Development
+         Randall N. Bills
+
+Product Editing
+         Michelle Lyons
+
+BattleTech Line Developer
+         Randall N. Bills
+
+Production Staff
+Layout
+
+         Warner Doles
+Illustrations
+
+         Chris Lewis
+
+Special Thanks:
+To Chris Lewis for generating some fabulous concept art to show us all the possibilities; Iron Wind Metals for instantly and enthusiastically
+throwing their support behind the project; Jordan Weisman, Jim Long and Steve Saunders at WizKids for their comments and support that
+opened up additional vistas; Christoffer "Bones" Trossen, Loren Coleman, Chris Hartford and Warner Doles for their help in hammering the
+idea into a workable project; Yeo Jia Tian for Chinese translations; Warner Doles for the kick in the pants that got the whole ball rolling.
+
+Classic BattleTech Technical Readout: Project Phoenix, BattleTech, 'Mech, BattleMech, and WK Games are registered trademarks and/or
+trademarks of WizKids LLC. Copyright� 2002 WizKids LLC. All Rights Reserved. No part of this work may be reproduced, stored in a retrieval
+system, or transmitted in any form or by any means, without the prior permission in writing of the Copyright Owner, nor be otherwise circulated
+in any form other than that in which it is published.
+
+Published by:
+Fantasy Productions US
+1608 N. Milwaukee - Suite 1005
+Chicago, IL 60647

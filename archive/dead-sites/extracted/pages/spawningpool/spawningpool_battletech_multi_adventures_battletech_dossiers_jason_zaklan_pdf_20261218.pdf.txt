@@ -1,0 +1,393 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Adventures/BattleTech%20-%20Dossiers%20-%20Jason%20Zaklan.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_adventures_battletech_dossiers_jason_zaklan_pdf_20261218.pdf
+TITLE: BattleTech - Dossiers - Jason Zaklan.pdf
+
+JIHAD PLOT SUPPLEMENT
+
+
+DOSSIERS     Jason Zaklan
+
+                                   AGENT DCGF-037-1127-4MX
+
+               Name: Jason Zaklan
+               Rank: Sang-wei
+               Last Update: 22-Nov-3069
+               Classification: EXECUTIVE SECURITY 1A
+               Presumed Location: Homestead
+
+  The attached report identifies recent activity by Non-Official Cover operative
+Jason Zaklan. Prior to the Federated Suns attack, Sang-wei Zaklan had been dis-
+patched to coordinate and escalate counter-intelligence operations within the
+Federated Suns' Crucis March. His presence was unknown to any CCAF military per-
+sonnel on Homestead. However, before adequate transportation could be arranged
+through non-traditional channels, the assault identified as OPERATION SOVEREIGN
+JUSTICE erupted across the Capellan border. With his planned route into the Fed-
+erated Suns compromised, he enacted standard protocols and initiated resistance
+activities.
+
+  Soon he discovered the role of the Third Capellan Reserve Cavalry within the
+planetary resistance. He began to reveal himself and utilize various lances to
+augment his own operations. The scattered command staff of the Third CRC rarely
+heard about these operations. Had they known, it is likely they would have pro-
+tested. Lances that did not perform to Zaklan's standards were discarded or worse,
+led into situations from which they would not escape. He wanted to know who his
+best available assets were. Eventually, he settled upon Arthur Chin and the "Youl-
+ing Zhanshi".
+
+  When back-channel communications informed Zaklan of the impending arrival of
+Warrior House Lu Sann his operational profile changed significantly. He worked on
+identifying enemy assets that were crucial to the Illician Lancers command and
+control activities. His quick and decisive campaign to eliminate those assets was
+invaluable in ensuring the success of the eventual counter-assault.
+
+          1
+
+
+DOSSIERS                                                                      Jason Zaklan
+
+                 HOW TO USE THIS PDF                                             If you enjoy using miniatures in your games, be sure to check out Iron
+                                                                              Wind Metals' companion products: Liao Lance Pack Light/Medium and
+                             Dossiers: Jason Zaklan provides players with     Liao Lance Pack Heavy/Assault.
+                         the character sheet of an independent MechWar-
+                      riors, as well as record sheet for his BattleMech.
+                   Along with the provided background material, players
+            can use Jason Zaklan in their own campaign, either as the
+opposition, ally, or as a ready-for-use player character.
+   The Unit Profile section includes a brief background on the Mech-
+Warrior, as well as Design Quirk suggestions for use with the optional
+Design Quirk rules as found in Strategic Operations pp. 193-199. These
+Design Quirks are optional, and can affect the difficulty level of the
+Missions.
+   The Record Sheets section provides character sheet and record
+sheet for the mechwarrior and his BattleMech. To convert a charac-
+ter's relevant Gunnery or Piloting Skill in A Time of War over to Total
+Warfare, simply subtract the character's Skill Level from the Skill's
+Base Target Number (TN) as listed in the Skills block of the Character
+Sheet. For example, Jason Zaklan's Piloting Skill Level of 6 in A Time
+of War would have a Total Warfare Piloting Skill Rating of 2; Base TN
+8 - 6 = 2.
+   Players are encouraged to check out the Dossiers: Youling Zhanshi
+PDF, as it is designed as a companion product intended to enhance
+gameplay. Do note that this will affect the difficulty level as well.
+
+CREDITS                                          Factchecking/Playtesting: Paul Sjardijn.
+
+Project Development: Herbert A. Beas II          Special Thanks: I'd like to thank Michael Stackpole and all of the BattleTech
+                                                 novelists for fueling my passion for the BattleTech Universe. I'd also like to thank all
+BattleTech Line Developer: Herbert A. Beas II    of the players I've met or known in twenty years of Battletech for giving me a way
+                                                 to enjoy the game so richly and completely, they know who they are.
+Writing: Craig K. Erne
+                                                    �2011 The Topps Company Inc. All Rights Reserved. BattleTech Dossiers: Jason
+Product Editing: Herbert A. Beas II                   Zaklan, Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered
+
+Production Staff                                    trademarks and/or trademarks of The Topps Company Inc. in the United States
+Art Direction: Brent Evans                         and/or other countries. Catalyst Game Labs and the Catalyst Game Labs logo are
+Cover Design and Layout: Ray Arrastia
+Original Illustrations: Jarrod Owen                                      trademarks of InMediaRes Productions, LLC.
+Miniatures Painting & Photography:
+
+   Matt Edwards
+Unit design and Record Sheets: Ray Arrastia,
+
+   Joel Bancroft-Connors, Chris Smith
+
+STAR LEAGUE ERA CLAN INVASION ERA  JIHAD ERA
+
+                                                                                                                                           �
+
+SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+
+                                                                           2
+
+
+DOSSIERS     Subject Profile
+
+JASON     ZAKLAN
+
+                        AGENT LS-037-1127-4MX
+                         Rank: Sang-wei
+                         Last Update: 22-Nov-3067
+                         Classification: Executive Security 1A
+                         Presumed Location: Homestead
+
+                         MechWarrior Profile
+                            Jason Zaklan was a small child who, until puberty, was often
+
+                         picked on and beaten up at school. When puberty did arrive,
+                         he blossomed into a tallish, lean young man who instantly
+                         took up martial arts. He excelled with a natural aptitude and
+                         an ocean of misplaced rage waiting to unleash. He began to
+                         pile up tournament victories and various planetary awards for
+                         his kung-fu prowess.
+
+                            Publicity and exposure brought the pre-teen Jason fame.
+                         Eventually this attention included state officials and military
+                         personnel who saw within the gifted youngster the poten-
+                         tial for an exceptional warrior. When he was offered access to
+                         some of the most exclusive martial arts programs in the entire
+                         nation, he was more than happy to accept.
+
+                            Jason's temper and stubbornness was set aside during his
+                         training. He was so desperate to learn every possible facet of
+                         what was being offered that he was willing to listen and to
+                         absorb. Since the pervading culture of the Capellan people
+                         prize the MechWarrior as the ultimate combatant, he eventu-
+                         ally gravitated there. His meditative background and nearly
+                         superhuman ability to endure the pain of training should have
+                         made him the top graduate of his class. However, several scuf-
+                         fles with upper-class students marred his record.
+
+                            Zaklan's early career was wildly dichotomous. While he was
+                         one of the youngest MechWarriors to ever achieve "ace" status,
+                         he also spent many weekends on some form of punishment
+                         due to run-ins with fellow MechWarriors or various command-
+                         ers. He bounced around companies and regiments as an ar-
+                         ray of Capellan officers attempted to tame the talented young
+                         MechWarrior. None of them succeeded.
+
+                            Sao-shao Martin Wu, a decorated Death Commando officer,
+             saw potential within the young man. He made an effort to study Zaklan,
+             going as far as a lengthy personal interview and sparring session where
+             he beat Zaklan severely to test the limits of his fabled pain tolerance.
+             What he found was a highly intelligent MechWarrior who simply felt no
+             respect for the abilities of his comrades. Since he didn't deem them his
+             equal, he rejected their commands. Wu offered Zaklan a chance to be-
+             come a Death Commando despite some reservations within the CCAF
+             and Maskirovka command structures.
+
+          3
+
+
+         DOSSIERS                                                                  Subject Profile
+
+                              For his own part, Sang-wei Zaklan worked with
+                           Herculean focus to adapt and excel at the rigor-
+                         ous Death Commando training program. He had
+                       finally found a challenge he felt worthy of his very
+                    best efforts, and a cadre of MechWarriors both mentally
+               and physically worthy of his respect. His ability to adjust and
+endure impressed his instructors. When his training was complete, Zak-
+lan was marked for observation and possible elevation to Non-Official
+Cover status.
+   As part of the operational Death Commando lances, he proved to be
+a capable and lethal asset. His history of insubordination simply van-
+ished and he served with distinction in operations on Bithinia, Irian,
+and Warlock (see files 87LS-118902, 87LS-137521 and 87LS-14882). It
+was clear that Sao-shao Wu's vision had proved accurate. Soon, Zaklan
+was released to NOC status. After exposing internal security breaches
+and gathering intelligence on Canopian cells operating within Capellan
+space, he was dispatched to Homestead to locate and develop potential
+intelligence assets within the Crucis March.
+
+TSG-9H Ti Ts'ang Jason
+   Jason's Ti Ts'ang has Protected Actuators (see p. 195, SO).
+   Sang-wei Zaklan was first assigned a captured Hatchetman BattleM-
+
+ech. It was there that his fusion of martial arts and traditional Mech-
+Warrior tactics blended into a highly capable combatant with a thirst
+for close-in and brutal fighting. The Death Commandos embraced this
+tendency. Zaklan was often assigned mission roles that dictated rapid
+close-quarters contact with enemy forces. If an objective required a bold
+and aggressive element, Zaklan was assigned to complete it. Whenever
+possible, his BattleMech was either built with, or retrofitted to include,
+some type of melee weapon.
+
+   Once San-wei Zaklan was assigned to NOC status, he was given his
+choice of BattleMechs. His choice of the Ti Ts'ang was viewed as obvious
+and inappropriate for a covert operative. Zaklan saw too much potential
+within the machine to alter his selection. While it certainly marked him
+as a Capellan or at the very least as a person with important Capellan
+contacts, Zaklan remained steadfast that the Ti Ts'ang be his BattleMech.
+Using contacts within the Solaris VII underworld, a Ti Ts'ang was pro-
+cured that could not be traced back directly to CCAF sources.
+
+                                                                                4
+
+
+                                                               TM
+
+                                                                                   JASON ZAKLAN
+
+ PERSONAL DATA                                  Weight: 88 kg         Player:
+Name: Jason Zaklan                              Eyes: Hazel           Affiliation: Capellan Confederation
+Height: 188 cm                                                        Extra:
+Hair: Brown
+
+ATTRIBUTES                                                      COMBAT DATA
+                                                               Condition Monitor
+Attribute         Score      Link                       XP     Standard Damage:
+
+STR               5              0                             Fatigue Damage:
+BOD
+RFL               5              0
+DEX
+INT               7             +1
+WIL
+CHA               6              0                             Stun:                        Unconscious:
+EDG
+                  4              0                             Movement (Meters per Turn)
+
+                  6              0                             Walk:       12               Climb:                 7
+
+                  3              -1
+
+                  3              -1                            Run/Evade: 25                Crawl:                 3
+
+                                                               Sprint:     50               Swim:                  13
+
+TRAITS (PERSONAL)                                              Personal Armor (Loc)    Armor Type                  BAR (M/B/E/X)
+                                                                           ( Torso ): Cooling Vest                  (1 /2 / 0/ 1)
+Trait                        TP Page Ref. XP                   Main
+
+Ambidextrous                 2                  p. 108         Helmet      ( Head ): Neurohelmet, Standard ( 4 / 4 / 3 / 2 )
+
+Citizen/Capellan             2                  p. 109         Boots       ( Feet ): Plasteel Boots (4 /6 / 4 / 4 )
+                                                               Body Armor  (Torso, Arms, Legs): Concealed AB/Flak Suit ( 2 / 3 / 3 / 2 )
+Compulsion/Hot-Headed        -2                 p. 110
+
+Connections                  3                  p. 111
+
+Fit                          2                  p. 117         Weapon Skill AP/BD Range Ammo Notes
+                                                               Martial Arts +6 0 / 2 ( Melee ) N/A
+Impatient                    -1                 p. 119
+
+In For Life/Death Commandos  -3                 p. 120
+
+Natural Aptitude/Piloting    5                  p. 121         VibroKatana +6 6M/ 3 ( /Me/lee/ ) 2 PPS +1 to Attack Roll
+
+Pain Resistance              3                  p. 121
+
+Rank                         5                  p. 123         Avenger CCW +5 2B /6BS ( 7 /18/28/62) 15                p. 268
+
+Pilot Special Ability: Melee Specialist p. 224                 Sea Eagle Needler P. +5 1B /4BS ( 2 / 5 /10/20) 10
+
+                                                                                                                       p. 268
+
+ SKILLS                      Lvl Links TN/C XP                 Skill                        Lvl Links TN/C XP
+Skill                        +3 INT 7//SB                      Piloting/'Mech               +6 RFL+DEX 8//SA
+Career/Soldier
+Climbing                     +3 DEX                     7//SB  Running                      +4 RFL                 7//SB
+Comms/Conventional           +2 INT                            Security Systems/Electronic  +5 DEX+INT
+Cryptography                 +2 INT+WIL                 7//SB  Sensor Operations            +3 INT+WIL             9//CA
+Disguise                     +2 CHA                     9/CA   Small Arms                   +5 DEX                 8/SA
+Escape Artist                +4 STR+DEX                        Stealth                      +6 RFL+INT
+Gunnery/'Mech                +6 RFL+DEX                   /    Streetwise/Capellan          +5 CHA                   /
+Interrogation                +4 WIL+CHA                 7/SB   Support Weapons              +4 DEX                 7/SB
+Language/Chinese             +4 CHA                            Survival/Forest              +4 BOD+INT
+Language/English             +3 CHA                       /    Swimming                     +3 STR                   /
+Martial Arts                 +6 RFL                     9/CA   Tactics/Land                 +3 INT+WIL             8/SA
+MedTech/General
+Melee Weapons                                             /                                                          /
+Navigation/Ground                                       8/SA                                                       8/SB
+Negotiation
+Perception                                                /                                                          /
+                                                        9/CA                                                       7/SB
+
+                                                          /                                                          /
+                                                        8/SA                                                       9/CA
+                                                        8//SA                                                      7//SB
+
+                                                        8//SA                                                      9//CA
+
+                             +3 INT 7//SB                      Technician/Electronics       +3 DEX+INT 9//CA
+
+                             +6 DEX 8//SA                      Technician/Mechanical        +3 DEX+INT 9//CA
+
+                             +3 INT 7//SB                      Thrown Weapons               +5 DEX 7//SB
+
+                             +3 CHA 8//CB                      Tracking/Urban               +5 INT+WIL 8//SA
+
+                             +6 INT 7//SB                      Tracking/Wilds               +4 INT+WIL 8//SA
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                 (9)
+
+                                                                                             (22)                            (22)
+
+Ti Ts'ang Jason                                                                  OO          OOOOO            O        OOOOO          OO
+                                                                                 OO                    O     OO        O              OO
+6 [7]                               60                                           OO                        OOO         OOOOO          OO
+                                                                                OO           OOOOO         OOO         OO              OO
+9 [11]                      Era:    Inner Sphere                                OO                  OO    OOOOO       OO               OO
+                                                                               OO                    OO   OOOOO       OO
+                                    Jihad                                      OO                     OO  OOOOO       OOO               OO
+                                                                              OO                          OOOOO       OO                OO
+6                                                                             OO                OOO       OOOOO                          OO
+                                                                              OO                OO        OOOOO                          OO
+                                                                                                                                         OO
+                                                                                                             (30)
+1 ER Medium Laser     CT 5  5 [DE]  4 8 12                                        (20)               OO               OO                 (20)
+2 Medium Pulse Laser  RT 4  6 [P]   2 46                                      (28)                  OO          (9)    OO                   (28)
+1 Hatchet             RA    12      2 46                                                           OO       OOO         OO
+1 Medium Pulse Laser  LA 4  6 [P]   1 23                                                          OO
+4 Small Pulse Laser   LA 2  3 [P]                                                                OO                      OO
+                                                                                                OO                        OO
+                                                                                               OO                          OO
+                                                                                              OO
+                                                                                             OO                             OO
+                                                                                            OO                               OO
+                                                                                           OO                                 OO
+                                                                                          OO
+                                                                                         OO                                    OO
+                                                                                        OO                                      OO
+                                                                                                                                 OO
+
+                                                                                                                                  OO
+                                                                                                                                   OO
+
+                                                                                             OO                       OO
+
+                                                                                               OO O       OOO         O OO
+                                                                                             O                                O
+                            1,602
+
+                                                                              (6)                         OOO                            (6)
+
+Shoulder                            Life Support      Shoulder                            O  (14)           O      OO              (14)
+Upper Arm Actuator                  Sensors           Upper Arm Actuator                  O                OO         OO
+Lower Arm Actuator                  Cockpit           Lower Arm Actuator                  O    OO         OOO                O
+Medium Pulse Laser                  Roll Again        Hand Actuator                      O        OO      OOO      OO        O
+Small Pulse Laser                   Sensors           Hatchet                            O                OOO      OOO       O
+Small Pulse Laser                   Life Support      Hatchet                            O     OO         OOOOO    O         O
+Small Pulse Laser                                                                       O         OO      OOO                 O
+Small Pulse Laser                   XL Fusion Engine  Hatchet                           O           O     OOO     O           O
+Endo Steel                          XL Fusion Engine  Hatchet                           O           O            O            O
+Endo Steel                          XL Fusion Engine  Endo Steel                                     O    (20)
+Endo Steel                          Gyro              Endo Steel              (10) O                   O           O          O
+Endo Steel                          Gyro              Endo Steel                                    O                 O        O
+                                    Gyro              Endo Steel                   (14)           O
+XL Fusion Engine                                                                                   O                O          O (10)
+XL Fusion Engine                    Gyro              XL Fusion Engine                             O                O
+XL Fusion Engine                    XL Fusion Engine  XL Fusion Engine                            O                  O          (14)
+Jump Jet                            XL Fusion Engine  XL Fusion Engine                            O                  O
+Endo Steel                          XL Fusion Engine  Jump Jet                                   O
+Endo Steel                          ER Medium Laser   Medium Pulse Laser                         O                    O
+Endo Steel                          Roll Again        Medium Pulse Laser                        O                     O
+Triple-Strength Myomer                                                                                                 O
+Triple-Strength Myomer                                Endo Steel                                O                      O
+Triple-Strength Myomer                                Endo Steel                               O
+Roll Again                                            Endo Steel                               O                        O
+Roll Again                                            Triple-Strength Myomer                  O                         O
+                                                      Triple-Strength Myomer                  O                          O
+Hip                                                   Triple-Strength Myomer                 O                           O
+Upper Leg Actuator                                                                           O
+Lower Leg Actuator                                    Hip                                                                 O
+Foot Actuator                                         Upper Leg Actuator                                                  O
+Jump Jet                                              Lower Leg Actuator
+Jump Jet                                              Foot Actuator                                                          10 (20)
+                                                      Jump Jet                                                               Double
+  2011                                                Jump Jet
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O
+                                                                                                                             O

@@ -1,0 +1,874 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN220%20BattleTech%20-%20Touring%20The%20Stars%20-%20Regis%20Roost%20%5B2018%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn220_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN220 BattleTech - Touring The Stars - Regis Roost [2018].pdf
+
+TOURING THE STARS
+
+REGIS ROOST
+
+                                                                                            A BATTLETECH SOURCEBOOKS COMPANION
+
+
+                                                                                                                                                                                                                                                                                                                                                             TM
+                                                                                                                                                                                                                                                                                                                                                             TM
+                                                                                                                                                                                                                                                                                                                                                             TM
+                                                                                                                                                                                                                                                                                                                                                             TM
+
+       TOURING THE STARS
+
+REGIS ROOST TM
+
+Under License From                                                                                                                                                   E-CAT35SN220
+
+                                                                             �
+
+                                       �2018 The Topps Company Inc. All rights Reserved. Touring the Stars: Regis Roost, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game, or become part
+of a larger campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                  STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                    SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Brent Evans
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Aaron "Gravedigger" Pollyea
+Editing: Herbert A. Beas II
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall, Geoff
+Swift, Chris Wheeler
+
+Special Thanks: I'd like to thank Joshua Perian for
+giving me the opportunity to once again write for
+BattleTech and to expand the universe that we all love.
+
+                                                         3
+
+
+                                                       Atlas
+
+REGIS ROOST
+
+Star Type (Recharge Time): M6V (207 hours)
+Position in System: 1 (of 2)
+Time to Jump Point: 2.34 days
+Number of Satellites: 2 (Tagaen and Morrison),
+
+  plus Ring System
+Surface Gravity: 0.85
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 28oC (Temperate)
+Surface Water: 41 percent
+Recharging Station: None
+HPG Class: B
+Highest Native Life: Insects
+Population: 44,000,000* (3150)
+Socio-Industrial Levels: C-D-D-C-A
+Landmasses (Capital City): Greenfield (Landhere),
+
+  Sienne (Toscane), Borlal (Basilica), Down Under
+  (Lighthouse)
+* The combined population of Ring System, Tagaen, and
+   Morrison is approximately 1,500,000 in 3150.
+
+   Unlike many worlds added to the Taurian Concordat during the thirty-            doubled as living spaces for the locals. Each of the planet's small, shepherd
+first century, Regis Roost was not a colony world, nor did it enjoy its status     moons--located at opposing edges of the ring system--possessed
+as a member of the Concordat. The world was originally settled in 2977             larger, more durable structures built by the Regis Company. The inner
+by the Regis Company, a conglomerate of families similar to the Terran             moon, Tagaen, served as the distribution point for material collected
+system's Belters led by the wealthy Regis clan. The star system they found         on the planetary surface, including most of the food supporting the
+was a small one, with only two planets: a large gas giant, and a single,           ring system workers. The outer moon, Morrison, acted as the system's
+habitable world that possessed an extensive ring system. When Neville              primary spaceport, refinery, and corporate headquarters for the Regis
+Regis, patriarch and CEO of Regis Company, discovered that the habitable           Company. With little gravity of their own, both of "the Roost's" moons
+world's ring system and its shepherd moons were more metal-rich than               enabled the microgravity-dwelling Regis workers to move between their
+most of the asteroids his family had mined over the past hundred years, he         worksites and orbital communities with little difficulty or adjustment.
+decided that this world would be where fortunes were made.
+                                                                                      Before the IE craft left the Regis Roost system with knowledge of
+   Regis Roost quickly became one of the best-kept secrets in the                  the mother lode, the Regis Company delivered a team of lawyers to
+Taurian corporate sector. Once every two months, the Regis Company                 accompany them back to New Vandenburg, where they formally staked
+JumpShip Orsini appeared in the New Vandenburg system and                          their claim to the entire system, and requested the Concordat's protection
+unloaded DropShips full of titanium, germanium, and iridium before                 against banditry. Seeing the Regis Roost system as a resource amounting
+disappearing back to where it came from, taking with it thousands                  to trillions of C-Bills, the Concordat government refused to grant full rights
+of workers from Regis, Regis-friendly corporations, and their families.            of exploitation to Regis Company. While Regis had demonstrated its
+Rival corporations across the Concordat attempted to ascertain the                 ability to exploit the vast resources in the Roost's orbit, the Concordat felt
+location of the conglomerate's deep-space holdings in hopes of either              the company had not shown as much interest in developing the planet
+buying them out, or employing mercenaries to attack and control                    beyond limited agriculture to support its employees. The Concordat courts
+their lucrative mining facilities. None of these efforts met with any              thus ruled that the Regis Company could not claim the entire planet for
+success. The close-knit family structure of the Regis Company's upper              itself, and opened the system for immediate colonization in 3031.
+echelons made it difficult for outsiders to gain the information needed
+to backtrack Orsini's course. It would not be until 3030 that Regis Roost             Tensions immediately rose between the space-based Regis
+was finally "discovered" by an Interstellar Expeditions vessel trying to           Company personnel and the quickly growing population of dirtside
+complete an archive of potentially habitable systems found in one of               Concordat settlers. The first incident occurred in late 3031, when
+their partial Star League Stellar Catalogs.                                        the Ministry of Trade and Colonization claimed the right of eminent
+                                                                                   domain to seize Tagaen, its port, and trans-shipment facilities "to better
+   What the IE team discovered was a temperate world, with a                       serve the citizens settling the surface." Although the MoTC offered to
+breathtaking ring system that was swarming with small craft. Scattered             compensate the Regis Company for its loss by providing free transport
+stations and small refineries, devoted to mining the ring fragments,               of foodstuffs from the surface for the next one hundred years, this did
+
+                                                                                4
+
+
+                                                                                                                                                                                                                           Atlas
+
+little to offset the independence Regis and its employees had grown                                                                                                                                                                                      On 6 July 3037, President Boudon began eminent domain
+to enjoy. The strain of railing against the MoTC proved too much for                                                                                                                                                                                  proceedings to formally acquire the moon Morrison--including the
+Neville Regis, who died on 4 February 3032 from a brain aneurysm                                                                                                                                                                                      Regis Company headquarters and primary Ringer spaceport located
+while meeting with a Concordat arbiter over the "Tagaen Incident."                                                                                                                                                                                    there--for use as a permanent base for a future TDF aerospace
+"Remember Neville" would become a company-wide rallying cry                                                                                                                                                                                           garrison. Despite the protests of Karl Regis and the knowledge that
+against the Concordat government for decades to come.                                                                                                                                                                                                 the planetary government would have to resettle nearly 500,000
+                                                                                                                                                                                                                                                      corporate employees and their dependents, the vote was nearly
+   The death of Neville Regis solidified a growing gap between the                                                                                                                                                                                    three-to-one in support of the proposal. On 30 September 3037, Karl
+original ring settlers and the waves of ground colonists. The "Ringers,"                                                                                                                                                                              Regis reportedly watched as the first shuttles from the planet's surface
+as they came to be known, began to see themselves as tenants on                                                                                                                                                                                       approached Morrison to begin an enforced resettlement of Ringers.
+their own land, with little protection for the facilities and culture they'd                                                                                                                                                                          He subsequently broadcast a widely popular speech decrying the
+built, and few benefits from those who lived on the world below. The                                                                                                                                                                                  Concordat government for not only abusing the right of eminent
+"Roosters"--as they called the surface-dwellers--were Concordat                                                                                                                                                                                       domain, but also prosecuting a war of aggression against non-
+loyalists, who often defended their position with the opinion that the                                                                                                                                                                                planetary dwellers. He ended his speech shouting "Remember Neville!"
+Ringers were benefiting from Taurian markets, while failing to provide                                                                                                                                                                                as Ringer cargo ships approaching Morrison released gravel-sized
+decent jobs and infrastructure to those outside of their space-based                                                                                                                                                                                  pellets of titanium. With the high velocity enabled by fusion rocketry,
+corporate families. The growing divide became exceptionally clear                                                                                                                                                                                     the pellets ripped through the shuttles, killing their crews and the
+during the first planetary elections held in 3035.                                                                                                                                                                                                    company of planetary police accompanying them.
+
+   Running for the presidency of Regis Roost was the Regis Company's                                                                                                                                                                                     The violence between Ringers and Roosters continued to escalate
+new CEO, Karl Regis (Neville Regis' son), who represented the Ringers'                                                                                                                                                                                for nearly two years, but neither gained the upper hand. The Concordat
+interests. Unfortunately for him, in the mere three years since the world                                                                                                                                                                             government declared the Regis Company a terrorist organization and
+was opened to colonization, the Concordat delivered millions of settlers                                                                                                                                                                              froze its financial assets, a move that did little to harm the conglomerate
+whose voting clout easily outnumbered that of the smaller Ringer                                                                                                                                                                                      as it had already moved a significant amount of its holdings to Davion
+population. Karl had little recourse except to publicly congratulate                                                                                                                                                                                  banks. The colonists took control of the Regis Company's agricultural
+his opponent, Tamara Boudon, for her victory. In the election's wake,                                                                                                                                                                                 concerns, nationalizing them in the hopes of starving the Ringers out,
+however, he brought the Regis Company's considerable economic                                                                                                                                                                                         but Regis used its business connections (and outright bribery) to prevent
+might to work against the now-exclusively dirtside government                                                                                                                                                                                         TDF involvement while hiring mercenaries to protect their assets.
+"elected" by the Concordat citizenry.
+
+                                                                                                 THE RIPOFF                                                                                              EVIDENCE
+                                                                                                                                                                                                            LOST
+
+                                  SEA                                              GREENFIELD                                                                                                                              Horsemantis                                                        The Greenflume                                                 ELESTINE SEA
+                                                                                                                                                                                                                           Central Nest                                                           (Volcano)                                                 C
+                                                                                                                                       ANNALDI'S
+      STINE                                                 AINS                                                                                                                              GLOBAL                                                                                    WAR
+CELE                                                      OUNT                                                                                                                                          REACHE                                                                          JU MGLO
+                                                     HOARD M                                                                                                                                                     S
+             B                                                                                                                                                                                                                                                                             NGLE W
+
+                     Crosspoint                                                                                                                                                                                                                                                 Lavishino
+                      Toll-locks                                                                                                                                                                                                                                                  Farms
+
+                                                                                                             DIVE
+
+                                                                                                VALUE OVERPRICE PEAKS                                                                           Bountina's                                                                                                                                                                            PARTNE
+                                                                                                 JUNGLE                                                                                          Nursery                                                                                                                                                                                     RS PO
+                                                                                                         Stockpile                                                                                                                                                                                                                                                                                INT
+                                                                                                                                                                                                                                                                        STOCKS
+                                       Prospero's                                                                                                                                                                  PLAINS  INVESTOR'S                                    POND
+                                        Gardens                                                                                                                                                                 IGM
+                                                                                                                                                                                                           PARAD
+                                  ORLAL                                                                                                           LUCRELAWN                                       IN                               SEA                         Racinna                                                            D A M P K AY Ideaton
+                                                                                                                                                                                               MOUNTA                      Impacta
+                                                                  OUT-OF-THE-BOX                                                                                                     S      WEALTH                                                                                                 Potentialton
+                                                                          BAY                                                                              GAMECHANGE
+                                                                                       Landhere                                                                                                                                                                                                                                    ORGANIC
+                                                                                                                                                              JUNGLE                                                                                                                                                              FLATLANDS
+                                                                                                         IN-THE-BOX                                                               Scraperton                                                                                                 REVENUE                                                                                             Basilica
+                                                                                                             BAY
+                                                                                   PIVOT POINT                                                                                                                                           SYNERGY JUN  MARKET            IN  VESTM                     REST
+                                                                                                                                                                                                                                                GLE
+                                                                                                                                                                                                                                                            M                      ENT  STR                                                                                                                             AKS
+                                                                                                                                                                                                                                                                                                                                                                                                                     CE PE
+                                                                                                                                                                                                                                                                                                                                                                                                                  LUEN
+                                                                                                                                                                                                                                                                                                                                                                                                              INF ERED
+                                                                                                                                                                                                                                                                                                                                                                                                          POW EST
+                                                                                                                                                                                                                                                                                                                                                                                                       EM FOR
+                                                                                                                                                                                                                                                              OUNTAINS                       AITS                                                           ASSET MOUNTAINS           CALABRIAN
+                                                                                                                                                                                                                                                                                                                                                                                                                                             QD UESEALIT YSEA
+                                                                                                                                                                                                                                                                                                   CELESTINE                      SEA
+                                                                  ORSIN                                                                                          WEAL                                                                                                                                                                                                                                                                               RTAL
+                                                                           I SEA                                                                                              AINSOUNT                   ELD                                                                                                                       S K I N P E E L R E N S                     LAINS                           RL
+                                                                                                                                                                 TH M                       FI                                                                          LEVERAGE                                                    BAR                                    TY P                            BO
+                                                                                                                                                                                                                                                                                    LANDS                                                                             ALIDI
+                                                                                                                                                                                                                                                                                                   SIE                                                               V                                                       Forwidia
+
+                                                                                                                                                                 EN                                                                                                                                              NNE                                        Toscane
+
+                                       Lighthouse D  O W N GOLDEN                                                       G Elonda                  RE                                                                                                                                         STRATEGY J               CORE PEAKS                                       E CHE WED HT   MONATERY
+                                                                                                                                                                                                                                                                                                          UNGLE                                                      TH BIG             COAST
+                                                                                                                                                                                            D M ESE ETA
+                                                                     U DRYLANDS                                                                                                                   RT
+
+                                                     N Neville Regis                                                                                                                                                                     ROVERE                SEA                                               Pigroach
+                                                     Memorial                      DE                                                                                                                                                                                                                             Mines
+                                                              BRAND
+                                                                     MOUNT R                                 Rooster's                            THE HARD SALE                                                                                                                                                                                                                                                ORSINI                  SEA
+                                                                                                             Tollpass
+
+                                                                     AINS                                                                                                                                                                INCULCATED
+                                                                                                                                                                                                                                          ICELANDS
+                                                                     Caracciolo's
+                                                                         Gain
+
+                                                                                                                                                                                                                                         5
+
+
+Atlas
+
+   Following a series of aerospace strikes against Rooster ground                Local media became heavily censored and filled with pro-Taurian
+targets, mercenary forces hired by the Regis Company assaulted                propaganda; mercenary forces "policed" major population centers
+Tagaen on 5 June 3039. Ringer forces encountered heavy resistance as          and spaceports on Morrison, Tagaen, and the planetary capital of
+soon as they landed, in the form of a task force consisting of Concordat      Landhere, and Ringer mining and transport craft were routinely
+Constabulary units advised by Special Task Groups from the Taurian            boarded and confiscated for weeks at a time for "possible terrorist
+Ministry of Intelligence. Casualties were extraordinarily high, thanks        connections." Fearing the Regis Roost system would follow the same
+to the low-oxygen environment on Tagean's surface and within its              path to independence that the Hellespont system took in late 3066,
+exposed tunnels. Despite possessing only transport craft equipped             Protector Grover Sharplen sent Vince Olya to dissolve the planet's
+with low-power civilian weapons systems and facing TMI-operated               elected government and act as its "President Pro Tempore." To enforce
+anti-vehicle weaponry, the Ringers' lightly armored low-gee infantry          his rule, a reinforced regiment of mixed infantry and armor, raised from
+and seemingly endless numbers drove the Taurian forces into retreat           training centers across the Hyades Cluster, backed Olya.
+after hours of heavy combat.
+                                                                                 Fighting immediately erupted across the system as Roosters
+   After the Battle of Tagaen, a sort of status quo developed between         and Ringers alike united against Olya. The Roosters relied on high
+the two groups. The Regis Company and other orbit-based companies             explosives used in mining, and large-caliber firearms designed to hunt
+came to see themselves as a single group with shared goals, finally and       the planets' native basking crabs for their resistance, while the Ringers
+formally uniting in 3040 as the Ringer Cooperative with Karl Regis as its     used small mining spacecraft and high-velocity rocks. The Taurian
+CEO. The same year, President Boudon was removed from office in the           government eventually went so far as to allow the Word of Blake's
+second planetary election, and replaced with a more diplomatic (and           Twenty-Sixth Division to stage in the occupied ring facilities in 3069 in
+Ringer-friendly) choice in Alan Mouisse. Peace seemed possible at last,       an effort to suppress the rebellion.
+with two separate states operating
+in the Regis Roost system. While                                                                                             During one engagement in
+not ideal, both President Mouisse                                                                                         3068, mercenary forces loyal
+and CEO Regis knew that an uneasy                                                                                         to Olya attempted to capture
+peace was better than trying to                                                                                           former President Walter Rogers
+force together two groups who                                                                                             at a disused spaceport while
+distrusted each other so intensely.                                                                                       mercenaries hired by Rogers and
+Each also knew that any further                                                                                           his loyalists fought a delaying
+violence could bring down the TDF                                                                                         action to ensure the government
+on both sides, removing many of                                                                                           officials could escape to a waiting
+the freedoms each enjoyed.                                                                                                Ringer Cooperative DropShip.
+                                                                                                                          In orbit, a Ringer mining ship
+   In the years between 3040 and                                                                                          let loose a rock large enough to
+the breakaway of the Calderon                                                                                             survive atmospheric reentry. Not
+Protectorate in 3066, Regis Roost                                                                                         intending to make a direct hit
+saw sustained economic growth                                                                                             on Olya's forces, the rock struck
+and a population boom. The                                                                                                an area two kilometers away,
+Ministry of Trade and Colonization                                                                                        releasing the explosive equivalent
+negotiated the use of Ringer                                                                                              of approximately 100 kilotons of
+orbital facilities and warehouses to assist in transferring material to       TNT. The blast wave and flying debris caused heavy casualties amongst
+new Taurian colonies such as Carthage, Argos, and faraway Hellespont.         Olya's unarmored infantry forces and provided enough of a distraction
+Those same warehouses also saw enormous wealth returning from the             for the government-in-exile to board their waiting DropShip and
+new colony worlds. Just a tiny fraction of these profits proved enough        escape to orbit.
+to boost Regis Roost's economy and nearly eliminated unemployment                After nearly twenty years of guerrilla warfare against their own
+entirely. The average living conditions for both Ringer and Rooster           government, the combined forces of Regis Roost celebrated as the
+citizens rose to standards enjoyed on Taurus itself.                          Taurian government finally pulled the last of its forces out of the
+                                                                              system. Overstretched by its campaign in the Pleiades Cluster, and
+   These boom times ended with the breakaway of the Calderon                  lacking the support of a Word of Blake division, the Concordat simply
+Protectorate. The loss of resources to the Protectorate meant the             no longer had the resources to fight rebellions on its border worlds.
+Concordat government was even less willing to tolerate the Ringers'           Declaring its independence in 3088, Regis Roost's newly united
+semi-independence, and even less so their continued financial                 government formed as a parliamentary republic with a legislative
+ties to Federated Suns banks. Against the wishes of the planetary             branch split into two houses--one representing the Ringers and the
+government, the TDF assigned multiple small-sized, combined-                  other the Roosters. This system has proven stable, providing a political
+arms mercenary commands to the Regis Roost system in order to                 and economic environment that has helped to make Regis Roost one
+ensure resources and taxes kept flowing to New Vandenburg and                 of the wealthiest independent systems rimward of the Hyades Cluster.
+the Hyades Cluster.
+
+                                                                           6
+
+
+A Time of War Adventure Seeds
+
+THE EARLY YEARS                                                                         COCK FIGHT
+
+"MAYBE I SHOULDN'T BE ASKING HOW MUCH IT'S WORTH..."                                    "ONE MAN'S TERRORIST IS ANOTHER MAN'S FREEDOM FIGHTER."
+
+Recommended Group Size: 4-6 player characters                                           Recommended Group Size: 4 to 8 player-characters
+
+Recommended Group Type: Military, Mercenary, Pirates, Special Forces, or Covert         Recommended Group Type: Military, Mercenary, Police,
+   Ops                                                                                     Special Forces, or Covert Ops
+
+Recommended Skill Levels: Regular - Veteran (Key Skill levels of 3-5)                   Recommended Skill Levels: Green to Elite (Key Skill levels of
+                                                                                           1-8)
+   The Regis Company is making so much money from its hidden source that people
+are getting interested. The Very Important People don't really care about how they         Both sides of the Regis Roost conflict are trying to gain an
+learn where all of this material is coming from, as long as they learn it first.        upper hand, but that is difficult when one is based in the rings
+                                                                                        and the other on the planet's surface. Perhaps the players can
+Complications: A few obstacles for players to tackle.                                   break the deadlock and give either the Ringers or the Roosters
+                                                                                        the advantage they need.
+Black Hat, Will Travel: While most of the Inner Sphere is distracted with the
+   buildup of the Fourth Succession War and its aftermath, many companies and           Complications: A few obstacles for players to tackle.
+   states in the Periphery see the vast resources exploited by the Regis Company as
+   a way to break into the big leagues. Even mercenary forces are playing at spying     Eyes in the Sky: If the players are working for the Roosters, how
+   to try to become independently wealthy. With so many spies and information              will they handle having little to no ability to recon enemy
+   brokers, the players will have a lot of competition in trying to steal the location     positions? If the players are working for the Ringers, how
+   of Regis Roost from the Regis Company.                                                  will they deal with assaulting opponents who have become
+                                                                                           adept at hiding their movements from the always-watching
+Making it Personal: Once the players have the information, word will get out               eyes in the sky? Stealth? Misdirection? Blunt force?
+   quickly that they have it. Not only will every other group that has been out to
+   get the data be after the players, but the Regis Company, with its large wallet,     It's Just Like Shooting Basking Crabs Back Home!: With
+   will be in on the action. How will the players keep the information safe, and how       no military industry on Regis Roost, how will the players
+   will they keep themselves safe?                                                         cope when they start running low on the supplies they
+                                                                                           brought with them? Will they try to leave on a supply run,
+Worth Killing For? Worth Dying For?: Will the players stay true to their contract          or will they "go native" and rely on locally-produced slug-
+   or original orders once they know how far some groups are willing to go to get          throwers and body armor that looks like it came out of a
+   ahold of the location? Will the players decide that the risk of trying to auction       post-apocalyptic tri-vid?
+   off the information is worth the danger? After they hand over the data to the
+   person they were working for, it's possible the Regis Company won't hold back        When Things Get Bad: It's a rare occurrence, but how will the
+   its hired thugs. Are the players' lives worth more than some ones and zeros?            players handle the possibility of the Ringers dropping rocks
+                                                                                           from orbit onto threats they feel are getting out of control?
+   Tips: This type of adventure is perfect for a gamemaster who wants to give players      How will the players try to avoid making the Ringers believe
+a less combat-oriented mission in favor of a focus on espionage, intrigue, and double-     that they have no other option? Will the players even think
+dealing. With so many groups seeking the location of Regis Roost, the gamemaster           about the morality of using what is effectively a weapon of
+should have a number of NPC spies and agents ready with distinct personalities and         mass destruction?
+goals in order for players to easily distinguish them from each other. This also gives
+the gamemaster the opportunity to introduce ideas and plot hooks from across               Tips: This part of the campaign is directed toward a
+the rimward reaches of known space. While New Vandenburg was the center of the          combat-oriented player group. This seed also can be used
+historical spy game involving Regis Roost, by no means is the gamemaster limited to     as a basis for the planet's rebellion against `President' Olya,
+using that world; any world in or near the Taurian Concordat could quickly become a     not just the fight between the Ringers and Roosters. The
+center of clandestine activities.                                                       gamemaster should keep in mind that neither the Ringers
+                                                                                        nor Roosters should be seen as heroes or villains--they are
+                                                                                        a combination of both. Both have done horrible things in the
+                                                                                        past, and among both are people who want to do the right
+                                                                                        thing for both groups. This grey area isn't present for the fight
+                                                                                        against the Taurian puppet president, and the gamemaster
+                                                                                        may find many opportunities for players to become involved
+                                                                                        in resolving old conflicts between the Ringers and Roosters as
+                                                                                        they attempt to work together against "President" Olya. The
+                                                                                        gamemaster should also keep in mind how far the players
+                                                                                        are from any sort of resupply, as the only sort of material
+                                                                                        coming through the orbital spaceports are minerals, not
+                                                                                        weapons. How will the players handle the destruction of their
+                                                                                        man-portable PPC? Perhaps going into combat with a muzzle
+                                                                                        loading black-powder gun is better than going in with just a
+                                                                                        combat knife.
+
+7
+
+
+Rules Annex
+
+   The following section is designed to assist both players and               longer transit times for incoming vessels and thus more time for local
+gamemasters in using this series to create games and/or campaigns             defenders to arrange defenses once they realize there are inbound
+based on Regis Roost. The following rules draw on the core game rules         attackers.
+found in Total Warfare (TW), Tactical Operations (TO), and A Time of War
+(AToW) but additional references may be made to Strategic Operations          NUMBER OF SATELLITES
+(SO) and other rulebooks.                                                        This line indicates how many natural satellites (moons) the world
+
+   Players and gamemasters alike should realize that these rules are          has (and their names, if applicable). Many orbital facilities may be
+substantially less rigid than core rules. Players creating tracks and         found in the LaGrange Points (regions where the gravitational forces
+scenarios using the material in this annex are encouraged to accept,          between the planet and its moon or moons cancel each other out),
+modify, or even completely ignore these guidelines if they prove              and some of these same points (specifically, places near the L-1 points)
+too cumbersome.                                                               are occasionally used as "pirate points" by daring raiders who wish to
+                                                                              radically cut down transit times and local defense preparations.
+USING PLANETARY DATA
+                                                                                 In night combat situations, worlds with one or more moons or rings
+   The world featured in this product was presented with a block of           may produce lighting effects caused by solar reflections off the lunar
+basic planetary data. This data provides key details that players can use     surfaces (depending, of course, on lunar phases), while worlds without
+to further tailor their game play, reflecting the unique features of the      any moons at all may present equally distracting effects. To reflect
+world. The following rules identify the core rules that apply, based on       these possible effects as applicable, see the Full Moon Night, Moonless
+the indicated world data.                                                     Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+   Across the Ages: It should also be noted that
+many of the worlds presented in this series will
+have data that actually changes greatly over
+time--as in the case of Lone Star, which radically
+changes between 2822, 2825, and beyond. Players
+and gamemasters should thus account for the
+time period their games are set in when using
+worlds that have such variable data values.
+
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT
+
+   These lines are most pertinent to the advanced
+aerospace aspects of gameplay defined in Strategic
+Operations, and will generally have no impact on
+games that focus entirely on ground combat.
+
+   Star Type identifies the color, size, and stability
+of the world's primary star, as well as how long
+an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail).
+Particularly large and/or unstable stars can be
+prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for
+Glare and Solar Flare effects may be found in
+Tactical Operations (see p. 58, TO).
+
+   Position in System indicates how many orbital
+positions away from the star the world orbits; an
+"orbital position" may be held by other planets or
+asteroid belts.
+
+   The Time to Jump Point indicates how many days'
+worth of travel DropShips accelerating (at 1 G, the
+same acceleration produced by gravity on Terra)
+would take to travel from the system's standard
+zenith or nadir jump points to the world. This
+transit time includes a mid-point turnover and 1-G
+deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances
+between the world and its local jump point mean
+
+                                                                           8
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                    HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct effect on the performance of virtually        the planet, indicating its ability to transmit signals to other systems
+                                                                                nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds           and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran         forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are            by most civilized realms, even in the post-Clan Invasion eras.) Class A
+significantly lighter. The full effects of gravity on combat may be found       stations reflect major interstellar communications hubs, while Class B
+on p. 55 of Tactical Operations.                                                stations usually send transmissions in massive bundles less frequently.
+                                                                                Although any HPG can send an emergency signal to a nearby system
+ATMOSPHERIC PRESSURE                                                            within hours of an attacking force's discovery, many raiders target
+   This detail describes the relative density and breathability of the          worlds with Class B stations (or no stations at all), in the hopes that
+                                                                                their arrival will raise the alarm among nearby systems more slowly.
+local atmosphere, and can have a profound impact on game play if the            Assault forces, meanwhile, may target Class A worlds in an effect to
+atmosphere is anything but "Standard (Breathable)". Thinner or Thicker          secure a realm's communications hub and disrupt responses to a
+atmospheres can affect the use of several unit types in gameplay and            border-wide campaign.
+may even have an impact on weather conditions. Likewise, atmospheres
+classified as Tainted or Toxic can affect how various combat units'                Native Life describes (in very basic terms) the highest level of native-
+function and suffer damage in game play. For rules covering Atmospheric         born life forms the world has. More life-barren worlds in the Inner
+Pressure, see pp. 54-55 of Tactical Operations for pressure variations, and     Sphere may be host only to microbes or plants, while more evolved
+p. 56 of Tactical Operations for Tainted and Toxic Atmosphere effects.          planets often host their own species of animal life up to and including
+                                                                                mammals. Though this rarely impacts a planetary campaign, it cannot
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                        be ignored that many local creatures can pose a threat--or a boon--
+   A world's Equatorial Temperature helps define whether the world can          to raiders and invaders in some circumstances, ranging from being a
+                                                                                source for local food in the event of supply shortage, or a hazard to
+be broadly classified as hot, warm, or cold by indicating the temperate         establishing secure perimeters while operating outside of vehicular
+(in degrees Celsius) it averages at the equator--typically the warmest          protection. This detail, however, does not cover introduced species the
+region on the planet's surface. Temperatures at the north and south             human population may have imported to the world, so while a target
+pole of most worlds may average as much as 30 degrees colder than               world may be host only to native-born trees, horses originally raised on
+at the world's equator, but it is always important to know that local           Terra may yet make an appearance.
+conditions such as weather and terrain can vary these averages
+somewhat. Nevertheless, the equatorial temperature helps players                   Population defines the number of humans estimated to be living on
+gauge whether much of the world will likely be arctic, tropical, desert,        world. Worlds with particularly high populations--those numbering in
+and so forth. If gameplay falls in regions where temperatures are               the billions--are often highly developed, with many major cities. Sparsely
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature            populated worlds--with populations in the millions or less--are less likely
+rules (see p. 62, TO), will apply.                                              to have major cities than they are small towns or even tiny outposts and
+                                                                                domed arcologies. As a more densely populated world often raises the
+   Surface Water reflects the percentage of the world's surface that is         threat of local armed resistance or merely more eyes to spot incoming
+covered in water, and essentially defines whether the world might be            invaders and more voices to raise an alarm, raiders tend to target less
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky         populace worlds, while invaders often attempt to secure the greater
+islands. Worlds with low Surface Water values (50 percent or less)              manpower and infrastructure reflected in high population worlds.
+will rarely see much rainfall or snowfall weather effects, and water or
+woods features on terrain maps may instead be considered sinkholes,             SOCIO-INDUSTRIAL LEVELS
+craters, and rough terrain instead to reflect the lack of significant water        The world's Socio-Industrial Level is a five-letter code used to
+sources and vegetation. Worlds with higher Surface Water values,
+meanwhile, will much more likely have active, precipitation-heavy               broadly define the world's level of wealth and development using a
+weather patterns, and support more water and woods terrain features.            series of classic A-F letter grades. The more "A"s and "B"s that appear
+                                                                                in this code versus "D"s and "F"s will generally denote a world that is
+RECHARGING STATION, HPG CLASS,                                                  more self-sufficient, technological sophisticated, and resource wealthy
+NATIVE LIFE, AND POPULATIONS                                                    than the average. As many of these factors can be used to enhance
+                                                                                role-playing aspects of game play, an in-depth explanation of this code
+   These details describe other noteworthy features of a target system          structure may be found on pp. 366-373 of A Time of War.
+that could affect campaigns to greater or lesser degree.
+                                                                                LANDMASSES AND CAPITAL CITIES
+   Recharging Stations describes whether a system has any space                    The major landmasses (continents, regions, and/or island chains)
+station capable of recharging a JumpShip's KF drive (and, if so, at which
+of the two standard Jump Points they are located). Recharging stations          identified on each world are then listed, with the planetary capital city
+are often small and fairly unarmed, but also act as spaceborne hubs of          listed (in parentheses) beside the name of the landmass where it is
+trade and communication to the local world. Raiders often avoid these           located. Traveling between landmasses often requires the use of high-
+stations by taking non-standard jump points, so their arrival cannot            speed rails (overland), aerospace transit (via DropShips, airships, and
+be blown to the locals, but more significant invasions often begin by           other aerospace craft), or seagoing vessels.
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             9
+
+
+                                                    Optional Rules
+
+   The following additional special rules are intended to provide
+further flavor to games set on the world featured in this product. For
+the most part, these rules may be considered advanced and optional,
+as they primarily reflect conditions and/or features unique to this one
+planet or planetary system.
+
+REGIS ROOST FLORA AND FAUNA                                                                                      MAPSHEETS TABLES
+
+   Evolutionarily speaking, Regis Roost is in the same developmental            REGIS ROOST          2d6 Result                           Map*
+stage as Earth in the Carboniferous Period. Regis Roost's dense forests                               2          Heavy Forest #2 (MS4, MSC1)
+and thick algae, with colors ranging from very dark green to black,                                   3          Heavy Forest #1 (MS4, MSC1)
+produce high oxygen levels that led to large arthropods. On Regis                                     4          Scattered Woods (MS2, MSC1)
+Roost, these massive insect-like creatures look more terrifying than                                  5          Open Terrain #2 (MS5, MSC1)
+they really are, but generally avoid humans because they are too                                      6          Open Terrain #1 (MS5, MSC1)
+warm to be seen as food. They only become dangerous if spooked or                                     7          Open Terrain #1 (MS5, MSC1)
+panicking, such as if an individual steps on a Basking Crab, falls into a                             8          Open Terrain #2 (MS5, MSC1)
+nest of Velvet Shelled Milkapedes, or finds their vehicle's vents clogged                             9          Woodland (MS6, MSC2)
+by a swarm of meter-wide Cockerelflies.                                                               10         Coast #1 (MS7)
+                                                                                                      11         Rolling Hills #1 (MS3, MSC1)
+BASKING CRAB                                                                                          12         City (Suburbs) (MS6, MSC2)
+   The Regis Roost Basking Crab is notable for being the one of the
+
+largest arthropods found on any planet so far. Basking Crabs are two
+meters wide with six upward facing eyes, a large segmented jaw on
+the top of its body, and six legs. The Basking Crab is seen during the
+days, buried halfway in beach sand and resembling large smooth
+rocks. During the night, the Basking Crab hunts the coastal waters for
+fish-analogues or other smaller arthropods. During the day, it buries
+itself in the warm sand to use the day's heat to help digest its meal. Old
+and large Basking Crabs present the most significant danger to people
+unaware of their presence, as they tend to dig themselves deeper and
+can lurk just below a thin layer of sand. Stepping on these hidden
+Basking Crabs is a sure way to lose a foot as the animal panics and bites
+at the foot, grinding the appendage away with its interlocking jaws.
+
+Mass: 60kg
+
+STR BOD DEX RFL INT WIL EDG
+
+4           8  1      6                   1         5  2
+
+Size Class (Modifier): Medium (0)                                               TAGAEN AND MORRISON  2d6 Result                           Map**
+                                                                                                      2          Moonscape #2 (MS5, MSC2)
+BAR (M/B/E/X): 3/2/1/2 (Chitin Hide)                                                                  3          Moonscape #1 (MS5, MSC2)
+                                                                                                      4          Moonscape #1 (MS5, MSC2)
+Damage (AP/BD): 2M/2                                                                                  5          DropPort #1 (MS7, MSC2)
+                                                                                                      6          DropPort #1 (MS7, MSC2)
+Move (W/R/S): 2 (land), 10/20/40 (Water)                                                              7          DropPort #2 (MS7, MSC2)
+                                                                                                      8          Moonscape #1 (MS5, MSC2)
+Traits: Aggressive, Armor (+3), Camouflage (+1), Poor Vision (-4)                                     9          Moonscape #2 (MS5, MSC2)
+                                                                                                      10         Moonscape #2 (MS5, MSC2)
+Skills: AniMelee (+2), Stealth (+1), Swimming (+5)                                                    11         Desert Sinkhole #1 (MS3, MSC1)
+                                                                                                      12         Desert Sinkhole #2 (MS3, MSC1)
+REGIS ROOST, TEGAEN, AND MORRISON
+TERRAIN AND PLANETARY CONDITIONS                                               *Because of the dense vegetation of Regis Roost, all Light Woods hexes are considered Heavy Woods (see p.
+                                                                            32, TW). Players may also choose to add extra Light Woods Hexes equal to the number of hexes upgraded to
+   Regis Roost is a fairly typical inhabited world, with a wide range of    HeavyWoods.These extra hexes should be divided equally amongst players and placed however they may wish.
+biomes and possible terrain modifications and conditions to choose
+from (see p. 28, TO) with some being more applicable than others.              **If for any reason the maps used for Tegean or Morrison have Light Woods, Heavy Woods, or Water these
+Bug Storms (see p. 40, TO) are an excellent example of the local fauna      hexes should be replaced with Rubble (see p. 33, TW) due to both moons lacking atmospheres and any life
+interfering in combat situations. Meteor Showers (p. 56, TO) could          on their surfaces. Players should also use the following terrain conditions: Atmospheric Pressure: Vacuum (p.
+occur on Regis Roost or its two moons due to bombardment by the             54, TO), and Low Gravity: 0.05G (Tagaen) and 0.10G (Morrison) (see p. 55, TO).
+Ringers, or from collisions between large ring fragments sending rocks
+on a collision course with the players.
+
+                                                                            10
+
+
+                                                                                                                                                                                                                                                                                                                                11
+
+                                                                                                                                                                                                         REGIS ROOST
+
+                                                                                                 THE RIPOFF                                                                                              EVIDENCE
+                                                                                                                                                                                                            LOST
+
+                                  SEA                                              GREENFIELD                                                                                                                              Horsemantis                                                        The Greenflume                                                 ELESTINE SEA
+                                                                                                                                                                                                                           Central Nest                                                           (Volcano)                                                 C
+                                                                                                                                       ANNALDI'S
+      STINE                                                 AINS                                                                                                                              GLOBAL                                                                                    WAR
+CELE                                                      OUNT                                                                                                                                          REACHE                                                                          JU MGLO
+                                                     HOARD M                                                                                                                                                     S
+             B                                                                                                                                                                                                                                                                             NGLE W
+
+                     Crosspoint                                                                                                                                                                                                                                                 Lavishino
+                      Toll-locks                                                                                                                                                                                                                                                  Farms
+
+                                                                                                             DIVE
+
+                                                                                                VALUE OVERPRICE PEAKS                                                                           Bountina's                                                                                                                                                                            PARTNE
+                                                                                                 JUNGLE                                                                                          Nursery                                                                                                                                                                                     RS PO
+                                                                                                         Stockpile                                                                                                                                                                                                                                                                                INT
+                                                                                                                                                                                                                                                                        STOCKS
+                                       Prospero's                                                                                                                                                                  PLAINS  INVESTOR'S                                    POND
+                                        Gardens                                                                                                                                                                 IGM
+                                                                                                                                                                                                           PARAD
+                                  ORLAL                                                                                                           LUCRELAWN                                       IN                               SEA                         Racinna                                                            DA M P K AY Ideaton
+                                                                                                                                                                                               MOUNTA                      Impacta
+                                                                  OUT-OF-THE-BOX                                                                                                     S      WEALTH                                                                                                 Potentialton
+                                                                          BAY                                                                              GAMECHANGE
+                                                                                       Landhere                                                                                                                                                                                                                                    ORGANIC
+                                                                                                                                                              JUNGLE                                                                                                                                                              FLATLANDS
+                                                                                                         IN-THE-BOX                                                               Scraperton                                                                                                 REVENUE                                                                                             Basilica
+                                                                                                             BAY
+                                                                                   PIVOT POINT                                                                                                                                           SYNERGY JUN  MARKET            IN  VESTM                     REST
+                                                                                                                                                                                                                                                GLE
+                                                                                                                                                                                                                                                            M                      ENT  STR                                                                                                                             AKS
+                                                                                                                                                                                                                                                                                                                                                                                                                     CE PE
+                                                                                                                                                                                                                                                                                                                                                                                                                  LUEN
+                                                                                                                                                                                                                                                                                                                                                                                                              INF ERED
+                                                                                                                                                                                                                                                                                                                                                                                                          POW EST
+                                                                                                                                                                                                                                                                                                                                                                                                       EM FOR
+                                                                                                                                                                                                                                                              OUNTAINS                       AITS                                                           ASSET MOUNTAINS           CALABRIAN
+                                                                                                                                                                                                                                                                                                                                                                                                                                             QD UESEALIT YSEA
+                                                                                                                                                                                                                                                                                                   CELESTINE                      SEA
+                                                                  ORSIN                                                                                          WEAL                                                                                                                                                                                                                                                                               RTAL
+                                                                           I SEA                                                                                     OUNT     AINS                       ELD                                                                                                                       S K I N P E E L R E N S                     LAINS                           RL
+                                                                                                                                                                 TH M                       FI                                                                          LEVERAGE                                                    BAR                                    TY P                            BO
+                                                                                                                                                                                                                                                                                    LANDS                                                                             ALIDI
+                                                                                                                                                                                                                                                                                                   SIE                                                               V                                                       Forwidia
+
+                                                                                                                                                                 EN                                                                                                                                              NNE                                        Toscane
+
+                                       Lighthouse D  O W N GOLDEN                                                       G Elonda                  RE                                                                                                                                         STRATEGY J               CORE PEAKS                                       E CHE WED HT   MONATERY
+                                                                                                                                                                                                                                                                                                          UNGLE                                                      TH BIG             COAST
+                                                                                                                                                                                            D M ESE ETA
+                                                                     U DRYLANDS                                                                                                                   RT
+
+                                                     N Neville Regis                                                                                                                                                                     ROVERE                SEA                                               Pigroach
+                                                     Memorial                      DE                                                                                                                                                                                                                             Mines
+                                                              BRAND
+                                                                     MOUNT R                                 Rooster's                            THE HARD SALE                                                                                                                                                                                                                                                ORSINI                  SEA
+                                                                                                             Tollpass
+
+                                                                     AINS                                                                                                                                                                INCULCATED
+                                                                                                                                                                                                                                          ICELANDS
+                                                                     Caracciolo's
+                                                                         Gain
+
+
+                                                                  A01
+
+              1                                              B01  B06                                                   3
+
+                                                 C01                   C03  C06                                                                             C06
+
+                                            D01              D03                 D04  D06                                                         D06
+
+                          E01             SEA    E02                   E04                        U N TA I NS F05                       E06  GREE           E07
+                                STINE                                                           D MO
+                          CELE                                                              H OAER06                                                               VAL
+                                                                                           E05
+                     F01                    F02              F03                 F04       Prospero's                         F06                 F07
+                                                                                            Gardens
+
+                                                 G02  BORLAL           G03                 G04                     G05  OUT-OF-THE-BOX                 Landhere
+                          G01                                                                                                   BAY     G06                 G07
+
+                                                 Crosspoint                                                                                       PIVOT POINT
+                                                 Toll-locks
+                                            H02              H03                 H04                     H05                  H06                 H07
+
+                                                 I02                   I03                 I04                     I05  ORSIN           I06                 I07
+                                                                                                                                 I SEA
+                                                             J03                 J04                     J05                  J06                 J07
+
+              N                                                   2 D O LighthouseK03                 L05W         K05                  K06                 K07
+                                                                                           K04
+                                                                                                                             GOL
+                                                                                                                   N DEN DRYL
+                                                                                                         U Neville Regis A N D S
+                                                                                                                                   ND
+                                                                                 L03                     Memorial             L06                 L07  L08
+
+KEY KEY                                                                                                            BRAND      UNTAINS             ER
+                                                                                                                          MO
+          PLAINS
+                          WATER                                                                       N03          M05  Caracciolo's    M06  M08
+      Plains              DESERT                                                           M03                              Gain
+                          ARCTIC
+          FOREST                                                                                                              N06  N08
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                    O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                              P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                                                   Racinna                                                                                 R 6 O V E R E S E A                                  N18
+
+                                                                                                                        M
+                                                               U N F16 H16 TA I N S J16 L16 N16                            O                                                                                                                         O18
+
+     7                                                                                             G15 M A R K E T I15                                                       K15                                                  M15                O13  P01
+
+                                                               F15                                                  H15                                                 J15                L15                                    INCULCATED    N13
+                                                                                                                                                                                                                                      ICELANDS
+                                                          E16                                                     SYNERG
+                                                                                                        Y JUNGLE
+                                                          E14                                      G14                               I14                                     K14                                                  M13
+
+                           D16                                                         INVESTOR'S
+                                                                                          SEA
+                           D14                                 F14                                                  H14                                                 J14                L13
+
+          C16              Horsemantis                                                                                                                         Impacta
+                              Central Nest
+          C13                                             E13                                      G13                               I13                                     K13
+
+A01  B16  EVIDENCE
+             LOST
+     B11                   D13              GLOBAL REACHES     F13                                                  H13              D                                  J13
+
+          C11                                             E12  Bountina's                                      PLAINS                                TH MOU E L              K12
+                             D11                                             F12Nursery            R A D G12 I G M I12
+                                                                                                   PA                                                                                           L13
+                                                                                                                                                                                                L12
+                                                                                                                    H12                                        FI       J12     M
+                                                                                                                                                                             DES EERTTA
+                                                          E11 W E A LT H M OGU11 I11 N TA I N                  JUNGLE                            WEAL
+                                                                                                          GAMECHANGE                 AINSNT                             EN                                                        M13
+
+                                                                                                        S                                                                    K11                                                  M11
+
+                                                                                                                         Scraperton                                                                                                             N13
+
+                                                               F11                                                  H11                                                 J11  Elonda G R E  L11                                                  N11
+
+     5                                                                                                                                                                                        T H E H A R D S A L E 4                                O13  P01
+
+                                                                                       LUCRELAWN   G10                               I10                                     K10                                                  M10                O08
+
+                                                               F10                                                  H10                                                 J10                L10                                                  N08
+
+                                  NFIELD                  E11
+
+                                                          E09                                      G09  IN-THE-BOX                   I09                                     K09                                     Rooster's    M08
+                                                          ANNALDI'S                                        BAY                                                                                                          Tollpass
+                           D11                               DIVE
+
+                           D09                                  OVERPRICE PEAKSF09                                  H09                                                 J09                L08
+
+          C11  THE RIPOFF                                                   Stockpile
+
+          C08                                             E08                                      G08                               I08                                     K08
+
+A01  B11                                                       LUE GLE JUN
+
+     B06                   D08                                 F08                                                  H08                                                 J08
+
+
+                                                                                                                            INFLUENCE ED           BOR                                                     O
+                                                                                                              G24 OW S E T R I24
+0110                                      E01                                                                                                                               K24                            M23
+                                          E24                                                                                   EM F P ORE
+                                                                                                                 Basilica                                                      COAST
+                     D01                                                                                                                                                    MONATERY
+
+                     D24                                 F24                                                                H24                    J24                                       L23
+
+                C01  E S E A C E L E S T I N                   RS INT PO                                                         CALABRIAN
+                                                           RTNE                                                                     SEA
+                C23                                 E23  PA                                                   G23                           I23                             K23
+
+      A01  B01                                                                                                                                                                               10
+
+           B21       D23                                 F23                                                                H23                    J23
+
+                C21                                 E22                                                       G22                           I22        IT Y VALID           K22
+                                                                                                                                                  PLAIN                         THE BC IGHT
+                                                                                                                                          ASSET MS                            HEW            L23
+                                                                                                                               OUNTAINS                                     ED
+                     D21                                 F22                                                                H22                    J22                                       L22
+
+                                                                                                                                                                   Toscane                                 M23
+
+                                                    E21                                                       G21                           I21                             K21                            M21
+                                                                                                              ORGANIC
+                                                                          D A M P K AY Ideaton                   FLATLANDS                                                                                      N23
+
+                                                         F21                                                                H21                    J21                                       L21                N21
+
+           9                                                                                                                     SEA                                                             BARRE               O23  P01
+                                                                                                                                                                                               SKIN NS
+                                                                                                              G20                           I20                             K20                            M20       O18
+                                                                                                                                                                                             PEEL
+
+                                                         F20                                                                H20                    J20                                       L20                N18
+                                                                                                                               T STRAITS
+                                                    E21                                                                   STMEN                                    NNE                       Pigroach A 8
+                                                                                                                    INVE UE REST                                                 CORE PEAKS     Mines
+                                                    E19                                                       G19                           I19                             K19                            M18
+                                                                                                                 REVEN
+                     D21
+                                                                                                                            CELESTINE
+                     D19                                 F19                                                                H19                    J19                                       L18
+
+                C21                                                                             Potentialton                                       SIE
+
+                C18                                 E18                                                       G18                           I18                             K18
+                                                                                                                                                                            TRATEGY JUNGLE
+      A01  B21       The Greenflume                                                                                                                                         S
+                        (Volcano)
+           B16       D18                                 F18                                                                H18                    J18
+                               J U N G L ELO W
+                C16          RMG                    E17                                                       G17                           I17      ERAGE LANDS            K17
+                                                                                                                                                   LEV
+                           WA                                                                                                                                                                L18
+                                           Lavishino
+                     D16                                 F17                                                                H17                    J17                                       L17
+                                              Farms
+
+                                                         STOCKS                                                                                                                                            M18
+                                                            POND
+                                                    E16                                                       G16                           I16                             K16                            M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801  P                                +6 +6 +60901   1001          1101  1201              1301  1401                                                                                1501
+  0102  0202  0302  0402     0502        0602           0702  0802                                           0902   1002          1102  1202              1302  1402                                                                                1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                                           0903  P1003+6 +6     1103  1203              1303  1403                                                                                1503
+  0104  0204  0304  0404     0504        0604           0704  0804                                           0904   1004          1104  1204              1304  1404                                                                                1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805  P                                        0905   1005        +61105  1205              1305  1405                                                                                1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                                           0906              P                          1306  1406                                                                                1506
+  0107  0207  0307  0407     0507        0607           0707                                                        J03                                                                                                                             1507
+  0108  0208  0308  0408     0508  P                                                                               PJ02
+  0109  0209  0309                                      G01                                                         J01                                                                                                                             O03
+                                               P        G25         P                                               J25                                                                                                                             O23
+
++0                                                                                                                                                                                 +0
+                                                                                                                                                                                  N
+
+                                                                                   I02     QU        LAL                          K03                     M03
+                                                                                   I01DE A S LERTIT Y                     ForwidiaK02                     M01
+                                                              H02
+                                         F01                  H01                                                               ORSINI SEA           L03                     N03
+                                         F25                                                                                                                                                                                                     P01L02N01
+                                                                                   I25
+                                                                                                                                  K01                     M25
+                                                              H25 P E A K S
+                                                                                                                                                     L01                     N23
+
+                                                                                                                                  K25
+
+                                                                                                                                                     L25

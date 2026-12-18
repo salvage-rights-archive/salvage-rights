@@ -1,0 +1,1707 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Hintergrund/Sternenbrand2.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_hintergrund_sternenbrand2_pdf_20261218.pdf
+TITLE: Sternenbrand2.pdf
+
+Bitte lesen Sie sich den folgenden Text sorgf�ltig durch, bevor Sie dieses
+Dokument verwenden:
+
+Indem Sie dieses Dokument installieren, kopieren oder anderweitig verwenden,
+erkl�ren Sie sich einverstanden, die hier genannten Bedingungen zu akzeptieren.
+Falls Sie den Bestimmungen nicht zustimmen, sind Sie nicht berechtigt,
+das Dokument zu installieren, zu kopieren oder zu verwenden.
+Der Inhalt dieser Datei ist urheberrechtlich gesch�tzt.
+Copyright � 1999 by FASA Corporation.
+Copyright der deutschen �bersetzung � 2000 by Fantasy Productions Gmbh, Erkrath.
+Alle Rechte vorbehalten.
+Nachdruck, auch auszugsweise, oder Verarbeitung und Verbreitung in jedweder Form,
+insbesondere zu Zwecken der Vervielf�ltigung auf photomechanischem oder
+�hnlichem Wege nur mit schriftlicher Genehmigung von Fantasy Productions Gmbh, Erkrath.
+Diese Datei darf im Internet zum Download angeboten werden, jedoch
+ausschlie�lich unter den folgenden beiden Adressen:
+http://www.fanpro.com/download/sternenbrand2.pdf
+http://www.f-shop.de/download/sternenbrand2.pdf
+F�r den privaten Einsatz (und nur f�r diesen) darf die Datei von einer der beiden Adressen
+geladen und auf der lokalen Festplatte gespeichert werden. Dort kann sie dann auf privater
+Basis genutzt werden.
+Die Datei darf jedoch nicht �ber ein Netzwerk (z.B. LAN, Intranet, Internet [au�er �ber die
+o.g. Adressen] etc.) verf�gbar gemacht werden.
+Es darf grunds�tzlich NICHT DIREKT auf die Datei verwiesen werden (z.B. via Link),
+sondern nur auf folgende Seite:
+
+http://www.fanpro.com/download/download.htm
+
+                                                           15
+
+
+STERNENBRAND (TEIL 2)
+
+BATTLETECH, BATTLEMECH, und MECH sind eingetragene Warenzeichen der FASA Corporation.
+SHATTERED SPHERE ist ein Warenzeichen der FASA Corporation
+Copyright � 1999 by FASA Corporation.
+Copyright der deutschen �bersetzung � 2000 by Fantasy Productions GmbH.
+
+INHALT
+
+DIE CLANS IM ZWIELICHT                   16
+
+Einsatzgruppe Schlange                   16
+
+Jenseits der Peripherie                  17
+
+Die Eroberung beginnt                    17
+
+Heimkehr                                 19
+
+DAS VEREINIGTE COMMONWEALTH              19
+
+Aktuelle Ereignisse                      19
+
+Neuere Geschichte                        21
+
+Das Milit�r des VerComs - Statusbericht  27
+
+Stationierungsplan                       28
+
+Wichtige Pers�nlichkeiten                35
+
+Lieutenant General Jerrard Cranston      35
+
+Baron Tancred Sandoval                   35
+
+Herzogin Yvonne Steiner-Davion           36
+
+Cadet Arthur Steiner-Davion              37
+
+Leftenant Peter Steiner-Davion           37
+
+DIE CLANS IM ZWIELICHT
+
+3058 wird als das Jahr in die Geschichte der Inneren Sph�re eingehen, in dem die Clan-Bedrohung beseitigt und der
+Sternenbund wiedergeboren wurde. Die Lords s�mtlicher gro�en H�user versammelten sich im Oktober jenes Jahres
+auf Tharkad zur Whitting-Konferenz, die von Prinz Victor Steiner-Davion in die Wege geleitet worden war. Auf dieser
+Konferenz wurde der Sternenbund erneut geschlossen und ein auf den ersten Blick kaum zu realisierender Entschlu�
+gefa�t - die Vernichtung eines ganzen Clans.
+
+     Prinz Victor und andere Milit�rplaner entschieden sich dabei aus mehreren Gr�nden f�r Clan Nebelparder: Von den
+bedeutenden Kreuzritter-Clans, die an der Invasion beteiligt gewesen waren, mu�ten sich die W�lfe und die Jadefalken
+noch immer von ihrem erst k�rzlich beendeten Krieg gegeneinander erholen, so da� sie von den anderen Clans als
+ohnehin schwache Ziele abgetan werden w�rden. Clan Novakatze geh�rte zwar eigentlich zu den Kreuzrittern, hatte
+mittlerweile jedoch gegen�ber dem Draconis-Kombinat Verhandlungsbereitschaft zu signalisieren begonnen und fiel
+aus diesem Grunde ebenfalls weg. Die Nebelparder waren hingegen der m�chtigste und gewaltt�tigste Clan der Kreuz-
+ritter; ihre Vernichtung w�rde eine gerechte Strafe f�r all die Grausamkeiten darstellen, die sie begangen hatten, und
+zudem der Sache der Kreuzritter einen schweren Schlag versetzen.
+
+     Die Gespr�che zwischen dem Draconis-Kombinat und den Novakatzen, die traditionelle Feinde der Nebelparder
+waren, hatten ergeben, da� die Katzen bereit waren, viele ihrer Welten nach einem kurzen symbolischen Widerstand
+aufzugeben, um ihrer Clan-Ehre Gen�ge zu tun. Mit diesem Wissen in der Hinterhand begannen die Milit�rf�hrer der
+Inneren Sph�re eine Angriffsoperation zu planen, die von St�tzpunkten des Draconis-Kombinats aus in mehreren Wel-
+len die von den Nebelpardern gehaltenen Welten treffen sollte. Als dann ein MechKrieger der Nebelparder zu ComStar
+�berlief und dabei den sogenannten Exodus-Weg mitbrachte - die Route nach Huntress, der Heimatwelt der Nebelparder
+- erweiterten die Milit�rbefehlshaber ihre Pl�ne noch um einen weit gezielten Schlag gegen diesen Planeten. Zu diesem
+Zweck zogen sie einen Angriffsverband zusammen, der aus Truppen s�mtlicher Sternenbund-Mitgliedsstaaten bestand
+und Einsatzgruppe Schlange getauft wurde. Den Oberbefehl �ber diesen Verband erhielt Marshal of the Armies Morgan
+Hasek-Davion aus dem Vereinigten Commonwealth. Seine Reputation als brillanter Schlachtfeldtaktiker und seine per-
+s�nliche Integrit�t machten ihn zur idealen Wahl f�r das Kommando �ber diese bunt zusammengew�rfelte Schar von
+Soldaten.
+
+EINSATZGRUPPE SCHLANGE
+
+Das Vereinigte Commonwealth hatte bereits viele seiner besten Einheiten f�r Operation Bulldogge abgestellt, den An-
+griff auf die Nebelparder-Besatzungszone. An Einsatzgruppe Schlange beteiligte sich das VerCom nun mit zwei Verb�n-
+den: den 1. Kathil-Ulanen, Marshal Hasek-Davions altem Regiment, und zwei Teams von MI6-Kommandotruppen, die
+auch als "Die tollw�tigen F�chse" bekannt waren. Au�erdem �berlie� Prinz Victor der Einsatzgruppe noch zwei Korvet-
+ten der Fox-Klasse, womit er nicht unwesentlich zur Schlagkraft dieser Flotte beitrug. Genauso beteiligten sich auch
+ComStar, der St. Ives-Pakt, das Freie Rasalhaag, die Liga Freier Welten und die Lyranische Allianz mit erfahrenen und
+Elitetruppen. Nachdem seine Mechverb�nde bereits durch Operation Bulldogge gebunden waren, entsandte das Draconis-
+Kombinat drei Draconis Elite Strike Teams, die mit den neuesten Gefechtsr�stungen ausgestattet waren, und eine seiner
+hervorragenden Fregatten der Kyushu-Klasse. Im Kontrast dazu trug die Konf�deration Capella Kingstons Legion�re
+bei, ein Linienregiment, das f�r seine fragw�rdigen Taktiken ber�chtigt war.
+
+                                         16
+
+
+     Zu der Einsatzgruppe z�hlten au�erdem noch bekannte S�ldnereinheiten, allesamt unter dem Banner des Sternen-
+bundes vereint. Die Northwind Highlanders wurden durch McLeod's Regiment, die 1. Ghurkas und die Royal Black
+Watch vertreten. Die Leichte Eridani-Reiterei, die von einer SBVS-Einheit abstammte, die sich geweigert hatte, General
+Kerensky bei seinem damaligen Exodus zu begleiten, sah sich f�r ihre Ergebenheit gegen�ber den alten Traditionen des
+Sternenbundes reich belohnt, als die Oberkommandierende ihres Verbandes, General Ariana Winston, zur stellvertre-
+tenden Befehlshaberin �ber Einsatzgruppe Schlange ernannt wurde.
+
+JENSEITS DER PERIPHERIE
+
+Die Einsatzgruppe begab sich zuerst auf die Vereinigtes Commonwealth-Welt Defiance, wo sie �bungen untereinander,
+aber auch gegen ComStars Invasor-Galaxis abhielt, einen Verband, der nach Organisationsschema und Taktik der
+Clans aufgebaut worden war und normalerweise bei der Ausbildung der ComGuards als Man�vergegner diente. Am 1.
+Mai 3059 brach Einsatzgruppe Schlange dann unter strengster Geheimhaltung in Richtung Clanraum auf.
+
+     Mitte Dezember traf die Einsatzgruppe unvermittelt auf eine Flottille der Geisterb�ren. Nach einer wilden Raum-
+schlacht, die im nachhinein den Namen "Trafalgar" erhielt, konnten die SBVS die Geisterb�ren besiegen und sogar ein
+intaktes KampfSchiff der Whirlwind-Klasse von ihnen erbeuten. Durch den Sieg trug man jedoch pl�tzlich auch die
+Verantwortung f�r 300 gefangengenommene Krieger und mehr als 1.000 Zivilisten. Wer von ihnen bereit war, den Treue-
+schwur zu leisten, wurde als Leibeigener mitgenommen. Die anderen setzte man aus, da die Einsatzgruppe einerseits
+nicht �ber genug Wasser und Lebensmittelvorr�te verf�gte, um alle Gefangenen versorgen zu k�nnen, sie andererseits
+aber auch nicht einfach freilassen konnte.
+
+     Als die Einsatzgruppe immer n�her an Huntress herankam, kam es zum Ungl�ck. Am 3. Januar 3060 wurde Marshal
+Morgan Hasek-Davion tot in seinem Quartier aufgefunden. Nachdem bei der routinem��igen Autopsie Gift in seinem
+K�rper gefunden wurde, leitete General Ariana Winston intensive Ermittlungen ein. Ein gl�cklicher Fund in den Aufzeich-
+nungen der Einsatzgruppe f�rderte f�nf Personen zutage, die f�r die Zeit vor ihrem Eintritt bei ComStar scheinbar keine
+Vergangenheit aufwiesen - unter ihnen ein gewisser Lucas Penrose. Als man ihn zu einer Befragung vorf�hren wollte,
+t�tete Penrose seine Wachen und nahm dann das gesamte Schiff als Geisel, indem er behauptete, eine Bombe in einer
+der Munitionskammern angebracht zu haben. Penrose forderte ein Gespr�ch unter vier Augen mit General Winston
+sowie ein SprungSchiff, das ihn in die Innere Sph�re zur�ckbringen sollte. Als man entdeckte, da� es sich bei der
+Bombendrohung nur um einen Bluff handelte, erscho� der General Penrose mit seiner eigenen Pistole.
+
+DIE EROBERUNG BEGINNT
+
+Nachdem die Einsatzgruppe schlie�lich Huntress erreicht hatte, legten die DEST-Truppen zuerst einmal erfolgreich das
+Raumabwehrsystem des Planeten lahm. Danach sprang der Rest von Einsatzgruppe Schlange am 5. M�rz in das Huntress-
+System.
+
+     Dort wurde sie bereits von drei Nebelparder-KampfSchiffen erwartet. Im Verlauf der darauffolgenden Raumschlacht
+wurden mehrere SBVS-KampfSchiffe besch�digt und eines zerst�rt. Die SBVS konnten jedoch den Sieg davontragen,
+so da� die Einsatzgruppe rasch ihre LandungsSchiffe in Richtung Huntress losschicken konnte.
+
+     Die ersten Angriffe konzentrierten sich auf mehrere wichtige Ziele. S�mtliche Verb�nde der Einsatzgruppe konnten
+ihren jeweiligen Auftrag erf�llen, wobei es allerdings zu unterschiedlich hohenVerlusten kam. Die Northwind Highlanders
+wurden schwer in Mitleidenschaft gezogen, als sie auf ProtoMechs trafen - eine verkleiner te Version des BattleMechs,
+die wie eine Ar t von Superelementar k�mpft. Angesichts hartn�ckigen Widerstands forderte Marshal Sharon Bryan von
+der Lyranischen Garde Unterst�tzungsfeuer von einem im Orbit kreisenden KampfSchiff an. Das sich anschlie�ende
+Bombardement vernichtete mehrere Parder-Mechs und brach den Kampfgeist derjenigen, die es �berlebten. Nach die-
+ser furchtbaren Demonstration purer Vernichtungskraft endete die Invasion von Huntress mit einem Sieg.
+
+     Danach leitete Einsatzgruppe Schlange den zweiten Teil ihrer Mission ein: die Zerst�rung des R�stungspotentials
+der Nebelparder, wobei alle Einrichtungen angegriffen wurden, die zur Herstellung oder Lagerung von Kriegsmaterial
+dienen konnten. In der Zwischenzeit ersuchte ilKhan Lincoln Osis von Clan Nebelparder die anderen Khane um Hilfe,
+dieser Appell stie� jedoch auf taube Ohren. Die Khane der Clans Wolf und Jadefalke konnten die Konklave davon
+�berzeugen, da� es sich bei den Angriffen um eine interne Angelegenheit der Nebelparder handele, und die anderen
+Clans votierten dann auch einstimmig f�r eine Nichteinmischung. Ein �u�erst erz�rnter Khan Osis machte sich darauf-
+hin mit seiner pers�nlichen Elitestreitmacht auf den Weg nach Huntress.
+
+DER KRIEG ZU HAUSE
+
+In der Inneren Sph�re hatte sich Operation Bulldogge derweil zu einem ph�nomenalen Erfolg entwickelt. Viel schneller
+als erwar tet hatte die Koalitionsstreitmacht unter der F�hrung von Prinz Victor Steiner-Davion den Nebelpardern eine
+Welt nach der anderen abnehmen k�nnen. Die gesamte Operation konnte bereits nach vier Monaten abgeschlossen
+werden und hatte somit weniger Zeit in Anspruch genommen, als von den Computersimulationen allein f�r die erste
+Angriffswelle angesetzt worden war. Die �briggebliebenen Nebelparder traten die Flucht nach Huntress an, wobei sie
+nicht ahnten, da� auch dieser Planet l�ngst zu einem Ziel geworden war. Prinz Victor nahm zusammen mit einem
+kleinen Teil seiner Armee die Verfolgung auf und gelangte gerade noch rechtzeitig nach Huntress, um verhindern zu
+k�nnen, da� die Einsatzgruppe von einem Gegenangriff der Nebelparder vernichtet wurde.
+
+GEGENANGRIFF DER NEBELPARDER
+
+Am 19. M�rz erreichten die Transportraumer der Parder, die aus der Inneren Sph�re gefl�chtet waren, das Huntress-
+System. Die Clan-Verst�rkungen machten sich sofort auf den Weg zu dem Planeten, w�hrend ihre KampfSchiffe gegen
+die SBVS-Flotte vorgingen. Die Sternenbund-Flottille konnte schlie�lich einen Pyrrhussieg davontragen, bei dem sie
+viel von ihrer Schlagkraft einb��te.
+
+                                                           17
+
+
+18
+
+
+     Nachdem sie vom Kommandeur ihrer Flotte vor der anr�ckenden Clan-Streitmacht gewarnt worden war, teilte Gene-
+ral Winston ihre Truppen in drei gro�e Gruppen auf, um die Clans zu der gleichen Ma�nahme zu zwingen. Sterncolonel
+Paul Moon, der befehlshabende Offizier der Parder, forderte General Winston zum Kampf in den Ebenen westlich von
+Lootera. Der General nahm diese Herausforderung im Namen des Sternenbundes an. Die Schlacht wurde von Artillerie-
+salven der n�rdlichen SBVS-Armee er�ffnet. Dann fuhren die Parder mitten in die SBVS-Linien, besessen von einer
+berserkerhaften Wut, die alle K�mpfe auszeichnete, die von den aus der Inneren Sph�re vertriebenen Pardern ausge-
+fochten wurden. Als dann auch noch der Parder-Khan seine Anwesenheit in Lootera bekanntgab, wo er die Truppen
+zusammen mit seinem Parderhort-BefehlsTrin�rstern verst�rkte, verlieh dies den Pardern noch einen zus�tzlichen Moral-
+schub.
+
+DIE KAVALLERIE TRIFFT EIN
+
+Die Parder fuhren damit fort, General Winstons Streitkr�fte unabl�ssig zu attackieren und zu st�ren, und obwohl jeder
+dieser Angriffe den Parder-Truppen gleich hohe Verluste abverlangte, gewann der Clan langsam die Oberhand, was in
+erster Linie daran lag, da� die Kr�fte aus der Inneren Sph�re sich im Feindesland abgeschnitten und ohne Hoffnung auf
+Verst�rkung befanden. Fest dazu entschlossen, ihren Aufrag zu erf�llen, starb General Winston bei heftigen K�mpfen,
+wenige Minuten bevor Einsatzgruppe Schlange von der Nachricht erreicht wurde, da� Prinz Victor im Huntress-System
+eingetroffen war.
+
+     Zehn Tage sp�ter war die Eroberung von Huntress abgeschlossen. Von der Einsatzgruppe Schlange war nur wenig
+�briggeblieben. Nur wenige ihrer Einheiten hatten weniger als 80 Prozent Verluste zu verzeichnen. Die Soldaten hatten
+sich auf dem Altar des Krieges geopfert, damit der Rest der Inneren Sph�re sorgenfrei den hart errungenen Frieden
+genie�en konnte. Jetzt war es ganz allein an Prinz Victor Steiner-Davion und seinen frischen Truppen, den Clan-Krieg
+insgesamt zu einem guten Ende zu bringen.
+
+VORW�RTS NACH STRANA METSCHTY
+
+Die Niederlage der Nebelparder hatte die anderen Clans aufmerken lassen. In einem mutigen Schritt reiste Prinz Victor
+nach Strana Metschty, der Clan-Heimatwelt, wo er s�mtliche Clans zu einem Widerspruchstest um die Invasion der
+Inneren Sph�re herausforderte. Falls die Innere Sph�re gew�nne, sollte die Invasion beendet werden. Falls die Clans
+gew�nnen, w�rde der Waffenstillstandsvertrag von Tukayyid hinf�llig und die Invasion fortgesetzt werden k�nnen.
+
+     Jeweils eine Kompanie aus jedem Reich der Inneren Sph�re k�mpfte gegen den Khan und einen Bin�rstern aus
+dessen Leibwache des jeweiligen Kreuzritter-Clans. Die Bewahrer-Clans bezeichneten die Invasion als Angelegenheit
+der Kreuzritter-Clans und nahmen nicht teil. In einer erstaunlichen Wendung der Ereignisse k�mpfte Clan Novakatze
+allerdings an der Seite des Sternenbundes. Nach brutalen K�mpfen, in deren Verlauf Prinz Victor gezwungen war,
+ilKhan Lincoln Osis im Zweikampf zu t�ten, hatten die SBVS den Test gewonnen. Prinz Victor und die SBVS hatten das
+Unm�gliche m�glich gemacht - sie hatten der Inneren Sph�re den Frieden zur�ckgebracht.
+
+HEIMKEHR
+
+F�r diese Leistung mu�te Prinz Victor allerdings einen hohen pers�nlichen Preis zahlen. W�hrend seiner Abwesenheit
+hatte Archontin Katherine Steiner-Davion aus der Lyranischen Allianz die Regierungsgesch�fte im Vereinigten
+Commonwealth an sich gezogen, wo sie sich bis zum heutigen Tag an der Macht h�lt. Mit R�cksicht auf sein Volk hat
+Prinz Victor Haltung bewahrt und diese Situation als gegeben hingenommen; seitdem ist er nach Anastasius Fochts
+R�cktritt nun Pr�zentor Martialum von ComStar. Aus dieser Position heraus wird der Prinz auch weiterhin �ber das
+Schicksal des Vereinigten Commonwealth und der anderen Sternenbund-Nationen wachen.
+
+     [Victor: Ich wei�, das letzte ist ein bi�chen dick aufgetragen, aber Deinem Volk mu� irgend etwas an die Hand
+gegeben werden, mit dem es den Falschinformationen begegnen kann, die Katherine zweifellos �ber Deine Rolle in
+dieser ganzen Angelegenheit verbreitet. Falls es einmal notwendig werden sollte, gegen Katherine vorzugehen, w�re
+ich mehr als willens, dieses Dokument an den richtigen Stellen auftauchen zu lassen, um Dein Image aufzupolieren. -
+JC]
+
+DAS VEREINIGTE COMMONWEALTH
+
+[Der folgende Buchauszug sollte Dir eine recht gute Vorstellung von den politischen Richtlinien vermitteln, die zur Zeit
+von Katherines Anh�ngern im Vereinigten Commonwealth verbreitet werden. Ich habe mir sagen lassen, da� das Buch
+in New Avalon auf der Bestsellerliste steht, was allerdings wohl gr��tenteils dem Umstand zu verdanken ist, da� ein
+paar wenige Leute jede Menge Sammelbestellungen geordert haben. Die Leitung des Lichtbringer-Verlages verf�gt
+�ber Verbindungen zu Alicia Savinson, der Chefin des lyranischen Geheimdienstes. - JC]
+
+AKTUELLE EREIGNISSE
+
+- Aus Schicksalhafte Erf�llung: Die Steiner-Renaissance von Richard Keller; Lichtbringer-Verlag, New Avalon-Nieder-
+lassung, 3061
+
+      ... Nie sind die Pflichten einer Herrscherin klarer definiert gewesen als in dieser unruhigen Zeit, in der alte Gewi�heiten
+nicht l�nger g�ltig sind und erst noch durch neue ersetzt werden m�ssen. Sie mu� ihrem Volk Stabilit�t und Kontinuit�t
+bieten, sie mu� seine Bed�rfnisse �ber ihr eigenes Streben nach Ruhm stellen, und sie mu� bereit sein, all denen die
+Verantwortung aus den H�nden zu nehmen, die unf�hig sind, diesen Idealen zu gen�gen. All diese Eigenschaften - und
+noch einige mehr - sind es, die Katrina Steiner-Davion auszeichnen, die Archontin der Lyranischen Allianz. Nachdem die
+Archontin vor kurzem das Steuer des Vereingten Commonwealth �bernommen hat, d�rfen wir hoffen, da� unser traditio-
+
+                                                           19
+
+
+nell von Unruhen gesch�tteltes Reich nun den gleichen Frieden und Wohlstand genie�en wird, wie sein lyranischer
+Schwesterstaat - ein Wohlstand, der eher auf friedlichem Handel beruht als auf den Maschinen des Krieges.
+
+      Und doch mag es ein Krieg sein, der sich am Horizont abzeichnet. Der ehemalige F�hrer dieser Nation, Victor
+Steiner-Davion, wird zu Recht f�r seinen Anteil an der Beendigung der Invasion der Inneren Sph�re durch die Clans
+gepriesen. Doch nachdem die gr��te milit�rische Bedrohung f�r unseren Raumsektor nun entsch�rft ist, fragt man sich
+unwillk�rlich, was ein solch besessener Krieger wie Victor als n�chstes mit sich anfangen wird. Worauf wird er seine
+Energien nun konzentrieren, dieser Anf�hrer von M�nnern beim blutigen Opfergang des Krieges? Nachdem unsere
+vormalige Regentin,Yvonne Steiner-Davion, die Archontin darum gebeten hat, die Leitung desVereinigten Commonwealth
+zu �bernehmen, den Yvonne ganz offenkundig nicht zu beherrschen vermochte, ist Victor nun ohne einen Thron. Ob-
+wohl Victor in den letzten Jahren sein bestes getan hat, um seinen wachsenden Neid auf die Beliebtheit der Archontin
+herunterzuspielen, m�ssen die hartn�ckigen Ger�chte um seine bitteren Gef�hle ihr gegen�ber doch zumindest teilwei-
+se der Wahrheit entsprechen. Kann es nicht sein, da� er diesen Gef�hlen nachgibt und versuchen k�nnte, sich den
+Thron von New Avalon mit Gewalt zur�ckzuholen? Werfen wir einen Blick auf die Fakten.
+
+DIE MILIT�RISCHE BEDROHUNG
+
+Obwohl er die ruhmreiche Armee aus Staaten der gesamten Inneren Sph�re, die den Sieg �ber die Clans errang, nun
+entlassen hat, mangelt esVictor nicht an milit�rischen Ressourcen. Ganz im Gegenteil. Vor wenigen Monaten hat Pr�zentor
+Martialum Anastasius Focht auf der 2. Whitting-Konferenz seinen R�cktritt verk�ndet und Victor Steiner-Davion zu sei-
+nem Nachfolger erkl�rt.
+
+      Der neue Pr�zentor Martialum kann sich nun auf die milit�rische Macht und Erfahrung der ComGuards st�tzen, die
+trotz der Verluste in der Nebelparder-Besatzungszone und auf der Clanwelt Huntress noch immer betr�chtlich sind.
+Nachdem die Bedrohung durch die Clans nun so gut wie verschwunden ist, werden die ComGuards, die momentan in
+den �berbleibseln der Freien Republik Rasalhaag stationiert sind, dort eigentlich nicht l�nger gebraucht. Pr�zentor
+Martialum Steiner-Davion kann mit ihnen verfahren, wie es ihm beliebt.
+
+      Bislang gibt es noch keine Anzeichen daf�r, da� die in Rasalhaag befindlichen Truppen verlegt werden sollen, und
+den ComGuards nahestehende Quellen deuten an, da� sie dort als Gegengewicht zu der starken milit�rischen Pr�senz
+des Clans Geisterb�r verbleiben sollen. Desinformation ist nun aber eine Taktik, deren sich schon seit je viele M�chte
+bedienen, unter anderem auch ComStar. Nimmt man hinzu, da� ein abgesetztes Prinzlein auf einem solch wichtigen
+Posten innerhalb seiner Organisation sitzt, so darf man wohl annehmen, da� ComStar den pers�nlichen Pr�ferenzen
+seines Pr�zentors Martialum zumindest in Teilen zugeneigt sein d�rfte. Wer vermag also schon zu sagen, wie lange die
+ComGuards noch im Freien Rasalhaag verbleiben werden?
+
+POLITISCHE VERBINDUNGEN
+
+Ein weiterer Grund zur Sorge ist Victor Steiner-Davions N�he zu den Kuritas des Draconis-Kombinats. Das Kombinat
+betrachtet von jeher dasVereinigte Commonwealth, und davor dieVereinigten Sonnen und das Lyranische Commonwealth,
+als seine gr��ten Gegner. Allein die allgemeine Bedrohung durch die Clans hat die F�hrer des Kombinats dazu veran-
+la�t, ihre Feindseligkeit uns gegen�ber im Zaum zu halten. Nachdem diese Bedrohung nun im Grunde genommen nicht
+l�nger existiert - mag es da nicht sein, da� Koordinator Theodore Kurita aus dem Kombinat der Bitte seines guten
+Freundes Victor entsprechen k�nnte, ihm Truppen f�r eine Invasionsstreitmacht zur Verf�gung zu stellen? Gewi� gibt es
+mehr als nur ein paar Kommandeure der Vereinigten Soldaten des Draconis-Kombinats, die einen erneuten Krieg gegen
+den "Davion-Feind" willkommen hei�en w�rden, besonders, wenn sie am Ende mit dieser oder jener Welt aus dem
+Vereinigten Commonwealth belohnt werden w�rden.
+
+      Bislang gibt es noch keinen Beweis daf�r, da� Pr�zentor Martialum Davion eine solche Bitte an den Koordinator
+herangetragen hat. Einige Anzeichen m�ssen uns allerdings tief besorgt stimmten. Zu Beginn des Clankrieges hat Victor
+Davion das Leben der ihm anbefohlenen M�nner aufs Spiel gesetzt, um Hohiro Kurita, den Erben des Koordinators, zu
+retten, nachdem dieser auf Teniente hinter die feindlichen Linien geraten war. Allem Anschein nach sind die beiden
+seitdem miteinander befreundet. Omi Kurita, die Tochter des Koordinators, steht Victor noch n�her. Im Rahmen einer
+�ffentlichen Ausstrahlung, die kurz vor der letzten Operation gegen die Clans im gesamten Kombinat verfolgt werden
+konnte, gestand Omi ein Gef�hl gro�er pers�nlicher Verbundenheit zwischen Victor und ihr selbst ein. Schlimmer noch
+- jene Ausstrahlung verfolgte offensichtlich den Zweck, diese Beziehung in den Augen ihrer Nation tragf�hig zu machen.
+Omis Ableugnen der Behauptung, da� die beiden ein Liebespaar seien, mangelt es an Glaubw�rdigkeit; insbesondere
+angesichts der Tatsache, da�Victor sie eines Nachts vor einer Bande von Attent�tern retten konnte, nachdem die beiden
+an einem privaten Zufluchtsort miteinander allein gelassen worden waren. Victor ist inzwischen weit �ber den Nichtan-
+griffspakt hinausgegangen, dem sein Vater, Prinz Hanse Davion, vor zehn Jahren zugestimmt hat; im Prinzip ist er
+bereits zu einem Mitglied der Kurita-Familie geworden. K�nnen solch einem Mann tats�chlich die Interessen der B�rger
+des Vereinigten Commonweath am Herzen liegen?
+
+      Bis jetzt sind die Vermutungen �ber eine anstehende Invasion zum Gl�ck rein theoretischer Natur. Ironischerweise
+hat die Bestallung von Theodore Kurita zum Ersten Lord des Sternenbundes daf�r gesorgt, da� die Wahrscheinlichkeit
+f�r ein bewaffnetes Vorgehen gegen das Commonwealth eher ab- als zugenommen hat. Als Erster Lord ist Theodore
+Kurita gezwungen, R�cksicht auf die Stimmen und Meinungen der anderen Mitgliederstaaten des Sternenbundes zu
+nehmen, die jegliche Absichten seinerseits vereiteln werden, dem Einsatz von SBVS-Truppen zum Zweck der Erf�llung
+von Victor Davions pers�nlichen Ambitionen zuzustimmen. Aus diesem Grund tr�gt Victors Kommando �ber die SBVS
+nicht notwendigerweise zu seinem milit�rischen Potential bei. Abgesehen davon wird Archon-Prinzessin Katrina es un-
+ter keinen Umst�nden zulassen, da� in irgendeinem Teil ihres Reiches Blut vergossen wird, nur um das Verlangen eines
+Kriegers nach Eroberungen zu befriedigen. Dabei kann sie durchaus auf die Hilfe der H�user Liao und Marik z�hlen, die
+ja ihre eigenen Gr�nde haben, jeglichen Ans�tzen von milit�rischem Abenteurertum entgegenzutreten, mit denen Victor
+Steiner-Davion es versuchen mag.
+
+                                                           20
+
+
+FEINDE VON INNEN?
+
+Derweil sieht sich das Vereinigte Commonwealth mit Problemen konfrontiert, die sich wesentlich n�her der Heimat
+abspielen. Die tragische Ermordung von Marshal Morgan Hasek-Davion hat seinem Sohn George das Hasek-Herzog-
+tum in der Mark Capella eingebracht, womit einer der ergebensten Anh�nger des ehemaligen Prinzen nun in eine macht-
+volle Position gelangt ist, von der aus er sich in die Regierungsgesch�fte der Archontin einmischen kann. Im Moment
+scheint Herzog Hasek noch vollauf damit besch�ftigt zu sein, vor seiner eigenen Haust�r zu kehren, doch das k�nnte
+sich schon bald �ndern. Er teilt die N�he seines Vaters zu Ex-Prinz Victor und k�nnte leicht zur Galionsfigur f�r Herr-
+scher anderer Marken werden, die nicht in der Lage sind, die Vorteile des letzten Regierungswechsels im Vereinigten
+Commonwealth zu erkennen. Ger�chten zufolge soll es mehr als nur einen Herzog geben, der lieber einen unerfahrenen
+Herrscher auf dem Thron s�he oder gar vollkommen unabh�ngig von unserem Reich sein m�chte. Die Hartn�ckigkeit,
+mit der sich diese Geschichten halten, sorgen f�r genug Rauch, um irgendwo dahinter ein Feuer vermuten zu d�rfen. Die
+Mark Capella? Vielleicht. Eventuell auch die Provinz Skye, die einen Teil des lyranischen Gebiets der Isle of Skye mit
+einschlie�t, die wiederum schon seit je als Hochburg der Separatisten gilt. Erst mit der Zeit wird sich zeigen, von wo die
+Bedrohung ausgeht und ob die Archon-Prinzessin fr�h genug darauf reagieren kann, um uns alle zu retten ...
+
+NEUERE GESCHICHTE
+
+- Aus Und nichts als die Wahrheit, einem politischen Rundschreiben des "alternativen Untergrundes", das im gesamten
+VerCom popul�r ist; Ausgabe November 3061
+
+BLUTIGE ERNTE
+
+Drei Mordanschl�ge und ihre Konsequenzen
+19. Juni 3055: Archontin Melissa Steiner. 20. April 3056: Galen Cox, Held des Clankrieges. 24. April 3056: Herzog Ryan
+Steiner von der Isle of Skye. Diese drei Morde, die in einem Zeitraum von zehn Monaten stattfanden, sollten die politi-
+sche Landschaft des Vereinigten Commonwealth f�r immer ver�ndern und die gesamte Innere Sph�re destabilisieren.
+Einige sagen, da� Victor Steiner-Davion diese Attentate veranla�t hat; andere wiederum, allerdings nur einige wenige,
+behaupten insgeheim, da� Katrina Steiner-Davion aus der Lyranischen Allianz die Schuldige sei. Beide Lager haben
+jedoch den wahren Drahtzieher hinter diesen schrecklichen Ereignissen �bersehen.
+
+      Der Tod von Archontin Melissa Steiner-Davion hat das Vereinigte Commonwealth des einzigen F�hrers beraubt, der
+beliebt genug war, um dieses riesige Reich zusammenhalten zu k�nnen. Nach ihrem Tod ist es Pr inz Victor nicht gelun-
+gen, die Einheit des Vereinigten Commonwalth zu erhalten.
+
+      Wenn die Spaltung des VerComs das Ziel ist, das mit Archontin Melissas Ermordung verfolgt wurde, stellt sich
+nat�rlich sofort die Frage, wer davon profitiert hat. Wer zieht den gr��ten Gewinn aus einem geteilten VerCom - einem
+VerCom, dessen H�lften nun miteinander verfeindet sind, genau wie in der Zeit vor der ber�hmten Heirat, durch die es
+zur Vereinigung dieser beiden Nachfolgerstaaten kam?
+
+      Jedermann kennt die "inoffizielle Wahrheit" �ber den Tod von Archontin Melissa - man verbreitet sie beim Abendes-
+sen in der abgeteilten Nische eines Restaurants oder beim Cocktail in den Privatr�umen des niederen Adels und reicher
+Gesch�ftsleute. Die sich da im Besitz der Wahrheit glauben, stellen die Behauptung auf, Prinz Victor Steiner-Davion
+h�tte seine Mutter get�tet, weil er nicht l�nger auf den Thron h�tte warten wollen. Ihre Beweise? Prinz Victor hat es nicht
+rechtzeitig zu Archontin Melissas Begr�bnis geschafft. Sein angeblicher Hang zur Gewalt, der sich in seinen Leistungen
+auf dem Schlachtfeld widerspiegelt. Die simple Tatsache, da� er als Thronerbe scheinbar am meisten zu gewinnen hat.
+Aber hat er das auch wirklich? In Wahrheit hat Victor nichts gewonnen, was ihm nicht ohnehin fr�her oder sp�ter in den
+Scho� gefallen w�re, und es sich durch Mord anzueignen h�tte ihm auch ohne die Sezession der lyranischen H�lfte ein
+zutiefst in sich gespaltenes Reich garantiert. Sich zum Herrscher �ber eine Nation zu machen, deren B�rger ihn des
+Mordes verd�chtigen - das w�re ein recht hoher Preis f�r seine Ungeduld gewesen; insbesondere auch deshalb, weil
+Archontin Melissa ein paar Jahre sp�ter vielleicht ohnehin zu seinen Gunsten abgedankt h�tte.
+
+      Moment, sagen nun diejenigen, die von Victors Schuld �berzeugt sind. Was ist mit der Ermordung von Herzog Ryan
+Steiner und Galen Cox? Herzog Ryan hatte Victor in aller �ffentlichkeit des Mordes an Melissa beschuldigt, w�hrend
+Galen Cox immer mehr zum Fokus von Anti-Davion-Separatisten im Gebiet der Isle of Skye wurde. Die Ermordung von
+Herzog Ryan lag ganz sicher in Victors Interesse - sie brachte einen seiner prominentesten Ankl�ger zum Schweigen
+und zog Ryans Skye-Separatistenbewegung gleichzeitig den Boden unter den F��en weg. Galen Cox erhielt derweil
+mehr und mehr das Image eines Sohns-Skyes-der-zum-Kriegsheld-wurde, das wegen der Ger�chte um seine romanti-
+sche Beziehung zu Katherine Steiner-Davion in den Augen der �ffentlichkeit nur noch st�rker glorifiziert wurde. Cox'
+eigene milit�rische Leistungen und seine Skye-Herkunft sorgten zusammen mit dem Abglanz von Katherines Popularit�t
+daf�r, da� er zum Herzen der Separatistenbewegung wurde. Und nat�rlich kann ein Mann, der es fer tigbringt, seine
+eigene Mutter zu ermorden, ohne mit der Wimper zu zucken, auch einen ehemaligen Waffenkameraden beseitigen.
+
+      Dieses Szenario klingt plausibel - doch der gesamte Fall steht und f�llt mit den Nachwirkungen dieser Morde, von
+denen Prinz Victor weit weniger profitiert, als es vielleicht den Anschein haben mag. Ryan Steiner schon so bald nach
+dessen Beschuldigungen bez�glich Melissas Ermordung zu t�ten w�rde deren "Wahrheitsgehalt" in den Augen der
+�ffentlichkeit doch nur best�tigen. Und die Ermordung eines engen, pers�nlichen Freundes, mit dem zusammen er
+gegen die Clans gek�mpft hat, w�rde Victor als ein Monster ohne auch nur eine Spur von menschlichen Gef�hlen
+hinstellen - wohl kaum ein Image, das ihm bei der Regierung des Reiches helfen w�rde, das er angeblich so dringlich in
+Besitz nehmen wollte, da� er daf�r zu t�ten bereit war. Die Anschuldigungen gegen Victor sind also aus der Luft gegrif-
+fen, was jedem, der sich n�her damit besch�ftigt, sofor t klar wird. Wenn also nicht Victor - wer dann?
+
+      Diejenigen, die Katherine Steiner-Davion die Schurkenrolle zuweisen, behaupten, da� sie Victor f�r alle drei Morde
+verantwortlich machen wollte, um auf diese Weise eine unhaltbare politische Situation zu schaffen, die nur von ihr selbst
+mit ihrem Image als Friedensstifterin gerettet werden kann. Angeblich wollte Katherine Victor dazu zwingen, zu ihren
+
+                                                           21
+
+
+Gunsten abzudanken oder - falls das nicht funktionieren w�rde - ihr doch zumindest in eine Mitregentschaft �ber das
+Vereinigte Commonwealth in der Hoffnung zu gew�hren, da� ihre Popularit�t ihm helfen w�rde. Im Jahr 3056 tat er denn
+auch genau dies; und gut ein Jahr darauf l�ste Katherine Steiner-Davion die lyranische H�lfte in aller Form aus dem
+B�ndnis heraus.
+
+      Katherine Steiner-Davion hat also allem Anschein nach den gleichen Gewinn aus dem Tod von Melissa und Ryan
+Steiner gezogen: ein eigenes Reich, das sich keine Sorgen mehr wegen der Separatistenbewegung von Skye machen
+mu�. Einem weiteren Ger�cht zufolge soll sie mit Herzog Ryan konspiriert haben, um Archontin Melissa zu t�ten, wo-
+nach Katherine ihren ehemaligen Mitverschw�rer zum Schweigen gebracht haben soll. Ungekl�rt bleibt hingegen, war-
+um sie vier Tage vor der Ermordung von Herzog Ryan auch diejenige von Galen Cox veranla�t haben soll. Die Motive
+hierf�r bleiben im dunkeln; dem �u�eren Anschein nach hat ihr dieser Mann viel bedeutet, und sein Tod hat tiefe Betrof-
+fenheit bei ihr ausgel�st. Ihre Ankl�ger behaupten dazu, sie habe allen nur etwas vorgespielt, um Cox auf ihre Seite zu
+ziehen, so da� ein Keil zwischen ihn und Victor getrieben werden konnte; in diesem Fall w�re die Herbeif�hrung seines
+Todes als Rache f�r das Mi�lingen dieses Vorhabens allerdings eine arge �berreaktion auf eine kleine Schw�che in
+ihrem unterstellten Schlachtplan. Abgesehen davon w�re damit vor allen Dingen nicht erkl�rt, warum Cox wichtig genug
+war, um �berhaupt den Tod zu verdienen. Victor hat die verschiedensten Freunde und Berater, warum sollte man sich
+also ausgerechnet gegen Galen Cox wenden, einen einfachen Soldaten?
+
+     Das Endresultat der Mordanschl�ge besteht aus einem auseinandergebrochenen Staat, dessen H�lften von einem
+Bruder und einer Schwester regiert werden, die einander mit tiefstem Mi�trauen begegnen. Herzog Ryan und Galen Cox
+wurden beide zu M�rtyrern f�r die Sache der Skye-Separatisten: ihr Tod mag die Bewegung f�r den Moment geschw�cht
+haben, langfristig gesehen hat er jedoch ihr �berleben gesichert, weil er das Volk von Skye mit einem neuerlichen Grund
+zum Gram versorgte. Hinzu kommt noch, da� Ryan Steiners Tod das Vereinigte Commonwealth noch weiter geschw�cht
+hat, weil er das Bild von Prinz Victor als kaltbl�tigem M�rder st�tzt. Was nun den Tod von Cox angeht, so gibt es
+Anzeichen daf�r, da� Katherine das eigentliche Ziel dieses Attentats war. Nachdem dieser Mordanschlag scheiterte,
+griffen die M�chte, die eigentlich hinter den Anschl�gen stecken, auf Plan B zur�ck: rasch arrangierten sie den Tod von
+Ryan Steiner, um Victor und Katherine zu Ma�nahmen zu verleiten, die sie ansonsten nie ergriffen h�tten. Diese Ma�-
+nahmen kamen n�mlich den Ambitionen einer Macht aus der Inneren Sph�re zugute, deren Repr�sentanten ihre F�hig-
+keit zu weitgespannten Intrigen bereits unter Beweis gestellt haben und die sichergehen wollen, da� sie die einzige
+stabilisiernde Kraft sind: die reaktion�re ComStar-Splittergruppe, die sich selbst Blakes Wort nennt.
+
+      Unter der F�hrung der gr��enwahnsinnigen Prima Myndo Waterly hatte der alte ComStar schon einmal versucht,
+die Innere Sph�re zugrunde zu richten, um sie danach zu retten. Dank des rechtzeitigen Eingreifens von Pr�zentor
+Martialum Anastasius Focht gingen Waterlys Pl�ne jedoch nicht auf. Die geistigen Erben der verstorbenen Prima sagten
+sich daraufhin von ComStar los und gr�ndeten Blakes Wort, wo sie auch weiterhin voller Hingabe ihrem Selbstbild des
+alleinigen Retters der Menschheit folgen k�nnen. Falls �berhaupt m�glich, sind sie in dem Jahrzehnt nach Waterlys
+Sturz gar noch schlimmer geworden. Sie wollen dort triumphieren, wo sie versagt hat - doch um die Innere Sph�re
+"retten" zu k�nnen, m�ssen sie zuerst jede einzelne Macht beseitigen, in deren M�glichkeiten es liegt, sie zu stabilisie-
+ren. Das Vereinigte Commonwealth war solch eine Macht; indem sie es mit Hilfe der Mordanschl�ge entzweit und die
+Schuld daran unschuldigen Parteien in die Schuhe geschoben haben, konnten die Blakisten ein gro�es Hindernis f�r
+ihre Pl�ne beseitigen.
+
+      Selbst die k�rzlich erfolgte Macht�bernahme durch Archontin Katherine wird die Blakisten nicht lange aufhalten
+k�nnen; das VerCom und die Lyranische Allianz sind auf dem Papier nach wie vor zwei getrennte Reiche, und Victor
+genie�t auch weiterhin die Unterst�tzung durch die Adeligen des Vereinigten Commonwealth. Die gesamte Situation
+bleibt �u�erst instabil, und Blakes Wort wird diesen Umstand ganz sicher zu seinem eigenen Vorteil zu nutzen wissen ...
+
+DIE LIAO/MARIK-INVASION
+
+[Der folgende Auszug stammt aus Eine neuere Geschichte des Vereinigten Commonwealth, einer Textsammlung, die
+Anfang letzten Jahres beim Lichtbringer-Verlag erschienen ist. Meinen Agenten zufolge wurde das Buch gerade zur
+Pflichtlekt�re f�r Kurse in Milit�rgeschichte auf den Milit�rakademien des Vereinigten Commonwealth gemacht. Die
+Sichtweise der j�ngsten Ereignisse ist ... interessant. - JC]
+
+      ... Kaum f�nf Jahre nach dem Sieg �ber die Clans auf Tukayyid erlebte das Jahr 3057 einen erneuten Kriegsaus-
+bruch zwischen V�lkern der Inneren Sph�re. In jenem Jahr f�hrten die Liga Freier Welten und die Konf�deration Capella
+eine Invasion auf die Mark Sarna des Vereinigten Commonwealth durch.
+
+      Als Z�ndfunke f�r diese Invasion diente ein Akt nie gekannter und grausamer Hinterlist von seiten des damaligen
+Prinzen Victor Steiner-Davion. Einige Jahre zuvor, auf dem H�hepunkt der Clan-Bedrohung, hatten sich die Anf�hrer der
+gro�en H�user auf Outreach versammelt, um �ber eine gemeinsame Verteidigung zu beraten. Zum Ausgleich f�r Liefe-
+rungen an dringend ben�tigtem Kriegsmaterial aus der Liga Freier Welten stimmte Prinz Hanse Davion vom Vereinigten
+Commonwealth zu, Joshua Marik, dem Erben der Liga, eine moderne Behandlung gegen seine Leuk�mie auf der
+Commonwealth-Hauptwelt New Avalon zukommen zu lassen. Als Victor Steiner-Davion Mitte 3052 die Nachfolge seines
+Vaters antrat, erbte er diese Verpflichtung zusammen mit dem Thron. Und er erbte auch ein Problem: Die Behandlung
+schlug nicht an; trotz aller Bem�hungen w�rden die besten �rzte des New Avalon-Instituts der Wissenschaften Joshua
+Marik nicht mehr lange am Leben erhalten k�nnen. Und ohne Joshua verf�gte Victor �ber kein Druckmittel gegen�ber
+dem Generalhauptmann der Liga Freier Welten. Aus diesem Grund ersann Victor einen riskanten und letztendlich zum
+Scheitern verurteilten Plan, laut dem er Joshua t�ten und durch ein Double ersetzen lie�. [Diese Falschinformation ist
+einfach nicht totzukriegen. Wir beide wissen, da� Joshua eines nat�rlichen Todes gestorben ist, aber offenbar werden
+wir das den Anh�ngern der Konspirationstheorie niemals hinreichend beweisen k�nnen. - JC] Nachdem Agenten der
+Liga Freier Welten die Wahrheit herausgefunden hatten, reagierte Generalhauptmann Thomas Marik darauf mit einer
+Kriegserkl�rung an Prinz Victors Reich.
+
+                                                           22
+
+
+      Weil Marik mit seinem Milit�rschlag Victor auf einer pers�nlichen Ebene bestrafen wollte, w�hlte er sein Ziel mit
+besonderer Sorgfalt aus. Zusammen mit Kr�ften aus der Konf�deration Capella marschier ten die Truppen der Liga
+Freier Welten in die Mark Sarna ein, wo man 25 Jahre zuvor sowohl capellanische als auch Welten der Liga an Streitkr�f-
+te des Vereinigten Commonwealth verloren hatte. Marik formulierte es bei einer �ffentlichen Ansprache zur Er�ffnung
+der Feindseligkeiten wie folgt: "... Niemand, der vom Joch der Davions befreit werden m�chte, mu� seine [Victor Steiner-
+Davions] Unterdr�ckung l�nger dulden. Aus diesem Grund habe ich mit der R�ckeroberung ehemaliger Planeten der
+Liga Freier Welten begonnen ... Au�erdem werde ich alle Befreiungsbewegungen auf �hnlich besetzt gehaltenen
+capellanischen Welten in der Mark Sarna unterst�tzen ... Ich werde all denjenigen helfen, die selbst bestimmen wollen,
+wer sie regiert und wie ihre Zukunft aussehen soll." [Diese "Befreiungsbewegungen" wurden fast durchweg von Sun-Tzu
+Liao initiiert. Er hatte Jahre damit zugebracht, Agenten und Terroristen auf ehemals capellanischen Welten einzuschleu-
+sen, und wartete nur darauf, sie in Marsch setzen zu k�nnen. - JC]
+
+      Schon zwei Tage nach Thomas Mariks Kriegserkl�rung verk�ndete Archontin Katrina Steiner-Davion in aller Form
+die Gr�ndung der Lyranischen Allianz. Au�erdem erkl�rte sie die Allianz als neutral im Marik/Liao-Konflikt und lud s�mt-
+liche lyranischen Milit�rverb�nde, die im Vereinigten Commonwealth ihren Dienst versahen, zur R�ckkehr in den Raum
+der Allianz ein. Etliche Einheiten nahmen diese Einladung an, so da� Victor viele Truppen verlor, und ganz besonders
+SprungSchiffe, mit denen er seine Loyalistenverb�nde zu den Brennpunkten des Konflikts bef�rdern konnte. Dies hatte
+zur Folge, da� die VerCom-Streitkr�fte w�hrend der ersten Angriffswelle der Invasion ganz besonders schlecht aussa-
+hen.
+
+      In der Zwischenzeit landeten Marik-Kr�fte auf sechs verschiedenen Welten, und S�ldnereinheiten in Mariks Dien-
+sten gingen noch auf einigen weiteren nieder, um capellanisch inspirierte Revolutionen zu unterst�tzen. Ohne die M�g-
+lichkeit, vorauszusehen, wo der Gegner als n�chstes zuschlagen w�rde, und mit zu wenigen SprungSchiffen, um seine
+eigenen Truppen effektiv verlegen zu k�nnen, durfte Victor sich keine Hoffnungen machen, die Invasion stoppen zu
+k�nnen. Lediglich das Draconis-Kombinat verschaffte ihm eine kleine Erleichterung, als es "Friedenstruppen" in den
+lyranisch kontrollierten Lyons-Daumen entsandte, um einer angeblichen Mobilmachung auf den Welten des Daumen zu
+begegnen. Durch diese Umgruppier ungen des Kombinats wurden Truppen von der Grenze zum Vereinigten
+Commonwealth abgezogen, so da� Davion-Grenztruppen in die Mark Sarna verlegt werden konnten. [Katherine zeich-
+nete f�r diese Verst�rkung der lyranischen Milit�rpr�senz verantwortlich; in Verbindung mit ihrer Ansprucherhebung auf
+Northwind begann sich das Kombinat verst�ndlicherweise dar�ber Sorgen zu machen, da� sie vielleicht gegen Dieron
+vorgehen k�nnte. Die Situation im Daumen bleibt ihr ein Dorn im Auge, den wir nutzen k�nnen. - JC] Der Mangel an
+SprungSchiffen blieb allerdings auch weiterhin ein gro�es Problem, bis Archontin Katrina die SprungSchiffe Victor zum
+Kauf anbot - was von diesem am Ende widerwillig akzeptiert wurde. [Nat�rlich wurde dieses Angebot erst unterbreitet,
+nachdem es zu capellanisch gesteuer ten Revolten auf Planeten in der Mark Sarna kam, die Katherine f�r die Lyranische
+Allianz beanspruchte. Abgesehen davon hat sie uns nur ein paar wenige verkauft. - JC]
+
+      Die zweite Invasionswelle verlief weniger gl�cklich f�r die Angreifer, brachte aber auch Prinz Victor keinen Vor teil.
+Die meisten Welten, die im Verlauf dieser Welle nicht von Marik oder Liao eingenommen wurden, erkl�rten ihre Unab-
+h�ngigkeit; viele davon schlossen sich dabei mit nahe gelegenen Welten zu Ver teidigungsb�ndnissen zusammen, um
+ihre neugewonnene Freiheit bewahren zu k�nnen. Zu dem Zeitpunkt, als Thomas Marik schlie�lich um Frieden nach-
+suchte, hatte sich die Mark Sarna in vollkommene Anarchie aufgel�st. Nun als "Chaosmark" bezeichnet, ist sie ein
+Niemandsland voller einander widerstrebender B�ndnisse des VerComs, der Lyranischen Allianz, der Konf�deration
+Capella und des jeweils st�rksten Kriegsherrn vor Ort.
+
+KONFLIKT MIT DEN CLANS
+
+Im Jahr 3058 f�hrte Clan Jadefalke einen Blitzangriff auf die Lyranische Allianz aus und konnte vier Welten einnehmen,
+bevor Victor Steiner-Davion schlie�lich der Bitte der Archontin um milit�rischen Beistand folgte. Anstatt das Gebiet zu
+verteidigen, das er noch immer als Bestandteil des Vereinigten Commonwealth betrachtete, hatte der Prinz seine Zeit
+lieber mit Milit�rman�vern zur Clanabwehr auf Tukayyid verbracht, die von ComStar veranstaltet wurden. [Tatsache ist,
+da� Katrina sich erst Wochen nach dem ersten Angriff des Clans auf Coventry an Dich gewandt hat. Davor hatten
+Tormano Liao und General Nondi Steiner eine allianzweite Nachrichtensperre speziell zu dem Zweck verh�ngt, damit Du
+keinen Wind von den Angriffen der Falken bek�mst. - JC] Victor stellte aus den an den Man�vern beteiligten Einheiten
+eine bunt zusammengew�rfelte Streitmacht zusammen und machte sich auf den Weg zu der umk�mpften Welt Coventry.
+
+      Victors Koalitionsstreitmacht h�tte es sehr wohl mit den Invasionstruppen des Clans aufnehmen k�nnen, doch er
+entschied sich anders - angesichts seiner Besessenheit von der Bedrohung durch die Clans eine merkw�rdige Wahl.
+Anstatt gegen die Falken-Kr�fte zu k�mpfen, die den seinen von ihrer St�rke her nahekamen, gestattete Victor Steiner-
+Davion dem Clan einen kampflosen R�ckzug von Coventry. Durch diese Vorgehensweise verblieb der Planet zwar im
+Besitz der Allianz, doch andererseits lie� man die Invasionsstreitmacht auch unversehrt entkommen.
+
+      W�hrend der n�chsten drei Jahre vertiefte sich Prinz Victors Fixiertheit auf die Clan-Bedrohung noch durch sein
+Versagen beim Kampf gegen die Jadefalken auf Coventry. Nachdem er ihnen einmal ausgewichen war, hatte er den
+festen Entschlu� gefa�t, dies nicht noch einmal geschehen zu lassen. [Eine wortreiche Umschreibung f�r Feigheit, die
+mit gro�er Sorgfalt alle Hinweise auf die wirkliche Situation vermeidet. Katherines Propagandisten machen offenbar
+�berstunden. - JC] Coventry hatte sein Urteilsverm�gen derma�en in Mitleidenschaft gezogen, da� er bedenkenlos die
+Interessen seines eigenen Reiches aufs Spiel setzte, als er sich immer enger mit den Kuritas aus dem Draconis-Kombi-
+nat verb�ndete. Genau wie Victor wollte auch Koordinator Theodore Kurita den Krieg in das Lager der Clans tragen; f�r
+Victors Begriffe reichte diese eine Gemeinsamkeit bereits vollkommen aus, um s�mtliche Konflikte, die in der Vergan-
+genheit zwischen dem Kombinat und seiner Nation bestanden hatten, beiseite zu wischen.
+
+                                                           23
+
+
+Tod eines Clans
+Von Theodore Kurita ermutigt, begann Victor einen Plan zu entwickeln, mit dem ein ganzer Clan aus der Inneren Sph�re
+ver trieben werden konnte. Die Whitting-Konferenz, die im Oktober 3058stattfand, verschaffte ihm dann die Gelegenheit,
+diesen Plan in die Tat umzusetzen. Indem er sich selbst an ihre Spitze plazierte, stellte Victor Davion eine aus vielen
+Verb�nden bestehende, multinationale Einsatztruppe zusammen, die den Clan Nebelparder vernichten sollte. Den gr��-
+ten Teil des darauffolgenden Jahres brachte er dann damit zu, die Parder-Besatzungszone f�r das Draconis-Kombinat
+zur�ckzuerobern, w�hrend sein eigenes Reich in den unerfahrenen H�nden seiner Regentin Yvonne Steiner-Davion ins
+Wanken geriet. Als der Angriff auf die Besatzungszone mit einem fr�hzeitigen Sieg endete, wandte Victor Davion sich
+nicht etwa seinen Pflichten dem Reich gegen�ber zu, sondern verabschiedete sich lieber zum n�chsten Schlachtfeld -
+dem Parder-Heimatplaneten Huntress, der sich tausend Lichtjahre entfernt im Clanraum befindet. [Damit wird unter-
+stellt, da� Du Dich auf diese Reise begeben hast, weil Du ganz einfach Lust dazu hattest. Keine Erw�hnung des wirkli-
+chen Grundes - n�mlich, da� die verfr�hte Flucht der Nebelparder aller Wahrscheinlichkeit nach zu einem Gemetzel an
+Morgan Hasek-Davions Einsatzgruppe gef�hrt h�tte, sobald sie von den auf der Flucht befindlichen Besatzungstruppen
+der Parder eingeholt worden w�re. - JC]
+
+      Der Angriff auf Huntress endete mit einem weiteren Sieg, der allerdings teuer erkauft wurde. Zu den Verlusten, die
+das Vereinigte Commonwealth erlitt hat, z�hlt Morgan Hasek-Davion, Marshal of the Armies, der von einem unbekann-
+ten Meuchelm�rder niedergestreckt wurde, noch bevor seine Einsatzgruppe an ihrem Ziel angelangt war, sowie die 1.
+Kathil-Ulanen, die bei schweren K�mpfen gegen hartn�ckig Widerstand leistende Nebelparder dezimiert wurden. Die
+Bedrohung der Inneren Sph�re durch die vereinigten Clans ist gl�cklicherweise geschwunden; solange auch nur einer
+von ihnen im Gebiet der Inneren Sph�re milit�risch pr�sent ist, bleibt die Clan-Gefahr jedoch weiter bestehen. Dem
+Vereinigten Commonwealth droht jedoch auch noch von anderen Seiten Gefahr, gerade jetzt, nachdem die Clans wei-
+testgehend zur�ckgedr�ngt werden konnten. Das Vereinigte Commonwealth ist zu seiner Verteidigung mehr denn je auf
+patriotisch gesinnte, entschlossene Soldaten angewiesen, die jeder Bedrohung entgegentreten - egal, woher sie kommt.
+
+     [Die folgenden Nachrichten�bertragungen sollten Dir einen Eindruck davon vermitteln, aus welcher Perspektive die
+�berwiegende Mehrheit des VerComs die wichtigen Ereignisse der letzten drei Jahre betrachtet - die Wiedergeburt des
+Sternenbundes, den k�rzlich errungenen Sieg �ber die Clans und den Tod von Morgan Hasek-Davion. Der letzte Auszug
+verdient besondere Beachtung als Gradmesser f�r die �ffentliche Meinung im VerCom und Katherines Reaktion darauf.
+- JC]
+
+DIE WIEDERGEBURT DES STERNENBUNDES
+
+- Auszug aus einer Holovid�bertragung auf New Avalon, 21. November 3058
+      SPRECHER: Heute ging die Whitting-Konferenz zu Ende, auf der zwei Ziele erreicht wurden, die von vielen f�r
+
+unerreichbar gehalten wurden: die Neuerrichtung des Sternenbundes und die Schaffung einer vereinten Milit�rstreitmacht
+f�r den Kampf gegen die Clans. Vor wenigen Stunden haben die Konferenzteilnehmer die Sternenbund-Verfassungsur-
+kunde unterzeichnet und damit ein neues Zeitalter der Zusammenarbeit zwischen den Nachfolgerstaaten eingel�utet.
+Was nun den milit�rischen Teil betrifft, so hat ein Sprecher von Pr�zentor Martialum Anastasius Focht best�tigt, da� es
+zur Aufstellung einer gemeinsamen Einsatzgruppe kommen wird, die es mit den Clans in deren eigenen Besatzungszo-
+nen aufnehmen wird. Diese Streitmacht wird vom Pr�zentor Martialum selbst zusammen mit Prinz Victor Steiner-Davion
+als seinem Stellver treter befehligt werden und von Reserveverb�nden unter dem Kommando von Marshal of the Armies
+Morgan Hasek-Davion unterst�tzt werden. Das exakte Ziel dieser Einsatzgruppe bleibt das Thema aufgeregter Speku-
+lationen - Experten sind der Meinung, da� sich die Angriffe auf einen einzigen Clan konzentrieren werden, obwohl
+andere auch von einer breit angelegten Angriffsoperation gegen alle Clantruppen in der Inneren Sph�re ausgehen. Die
+auf der Konferenz anwesenden Milit�rplaner haben sich unter Verweis auf "Sicherheitsgr�nde" bislang geweigert, Ein-
+zelheiten zu nennen. Wie auch immer die Wahrheit aussehen mag - unbestreitbar bleibt die Tatsache, da� die Innere
+Sph�re mit Hilfe der neu aufgestellten Sternenbund-Verteidigungsstreitkr�fte, die von zwei noblen Abk�mmlingen des
+Hauses Davion befehligt werden, nicht l�nger einfach nur dasitzen wird, um auf den n�chsten Angriff der Clans zu
+warten. Zum ersten Mal seit dem Sieg von Tukayyid wird die Innere Sph�re zur�ckschlagen - und dieses Mal k�nnten
+unsere Streitkr�fte dabei mehr gewinnen als eine f�nfzehnj�hrige Atempause.
+
+INTERESSANTE ZEITEN
+
+- Auszug aus Real News, einem Holovid-Nachrichtenmagazin auf New Syrtis, 31. Dezember 3058
+      SPRECHER: ... Es mag kein besseres Symbol f�r den gegenw�rtigen Zeitenwandel geben als die Visite von Prinz
+
+Victor Steiner-Davion auf der Hauptwelt des Draconis-Kombinats. Den Menschen des VerComs war diese Welt �ber
+lange Zeit hinweg nur als "Schwarzes Luthien" bekannt, sowohl wegen der dunklen Machenschaften ihrer Herrscher als
+auch aufgrund ihrer geographischen Besonderheiten. Im Laufe der Geschichte haben unsere beiden Nationen unz�hli-
+ge Kriege mit Tausenden von Toten gef�hrt - von denen der letzte gerade erst zwanzig Jahre zur�ckliegt. Und doch hat
+sich das Universum in diesen beiden Jahrzehnten derma�en ver�ndert, da� ein Herrscher desVereinigten Commonwealth
+nun offenbar herzlich von den F�hrern und der Bev�lkerung des Kombinats willkommen gehei�en werden kann ...
+genau wie es Prinz Victor gerade erst vor zwei Tagen erging, als er seinen Fu� zum allerersten Mal auf den Boden
+Luthiens setzte. <EINSPIELUNG: VICTORS ANKUNFT IM EMPFANGSBEREICH, TAKASHI KURITA-GED�CHTNIS-
+RAUMHAFEN. NAHAUFNAHME VON VICTOR, THEODORE KURITA BEI DER GEGENSEITIGEN VERBEUGUNG>
+
+      Prinz Victor kommt in den vollen Genu� der Gastfreundschaft des Kombinats. Er scheut dabei keine M�he, sich an
+die Gebr�uche und Erwartungen seiner Gastgeber anzupassen, wobei er die f�r ihn ungewohnte Rolle des Diplomaten
+mit gr��erer Kunstfertigkeit spielt, als viele es diesem Soldaten-Prinzen zugetraut h�tten. <EINSPIELUNG: VICTOR BEI
+DER ANNAHME EINES KATANA, DAS IHM VON THEODORE KURITA �BERREICHT WIRD, VICTOR BEIM PROBIE-
+REN VON SUSHI IN EINEM DER RESTAURANTS VON IMPERIAL CITY, VICTOR GENIESST GEMEINSAM MIT OMI
+KURITA EIN KOTO-KONZERT.> Dabei verbirgt er seine Pers�nlichkeit als Davion-Herrscher derma�en perfekt hinter
+
+                                                           24
+
+
+der Fassade eines Touristen, da� man sich unwillk�rlich fragen mu�: warum? Ist er der Meinung, da� die Unterst�tzung
+des Kombinats gegen die Clans von derma�en gro�er Wichtigkeit ist, da� er es lieber nicht riskieren m�chte, seine
+Gastgeber mit einer �ffentlichen Zurschaustellung seiner Davion-Herkunft zu beleidigen - bis hinab zu der Kleidung, die
+er tr�gt, und dem Essen, das er zu sich nimmt? Wir wollen gerne glauben, da� dem Prinzen die Interessen unseres
+Reiches am Herzen liegen, und wir begr��en auch diesen mutigen Schritt, bei dem es ihm darum geht, uns vor den
+Clans zu sch�tzen. Aber was f�r eine Ar t von Partnerschaft ist das, wenn der Prinz des Vereinigten Commonwealth das
+Gef�hl hat, in der Hauptstadt der Nation, die bis vor kurzem noch der gr��te Feind seiner Nation war, nicht einmal die
+Kleidung seiner Heimat tragen zu d�rfen?
+
+      Und welches Verhalten wird dieser Feind an den Tag legen, sobald die Bedrohung durch die Clans schwindet?
+      Wir k�nnen nur hoffen, da� die Anf�hrer des Kombinats keine neuerliche Kehrtwende vollf�hren, falls die neuen
+SBVS ihre Aufgabe erf�llen. Hoffentlich werden sich die angestrengten Bem�hungen des Prinzen, sich als "einer von
+ihnen" zu geben, in Form von Ver trauensbanden auszahlen, die auch dann noch halten, wenn die Kombinatswelten
+nicht mehr von den Clans bedroht werden. Prinz Victor glaubt ganz sicher daran. Wir k�nnen nur beten, da� er auch
+recht beh�lt ...
+     [Zum selben Thema ist vor kurzem ein ganz besonders explosives Ger�cht aufgetaucht, nach dem Du schon seit
+Jahren insgeheim VerCom-Gelder in das KampfSchiff-R�stungsprogramm des Kombinats schleust - angeblich wegen
+Deiner Besessenheit von den Clans und Deinen Gef�hlen gegen�ber Omi. Man h�rt es �brigens besonders h�ufig in der
+Mark Draconis. - JC]
+
+EINSATZGRUPPE SCHLANGE
+
+- Auszug aus einer Holovid�bertragung von WNSY auf New Syrtis, Mark Capella, 15. Juni 3061
+      <EINGEBLENDETE STIMME kommentiert Filmmaterial �ber Morgan Hasek-Davion in verschiedenen Abschnitten
+
+seines Lebens: Abschlu� der Milit�rakademie, Verleihung einer milit�rischen Auszeichnung durch Prinz Hanse Davion,
+w�hrend einer Parade an der Spitze seiner Einheit durch die Stra�en New Avalons marschierend, Teilnahme an einem
+offiziellen Empfang zusammen mit seiner Frau und seinem damals noch kleinen Sohn George, im Ehrenspalier auf der
+Hochzeit von George Hasek (neben Prinz Victor stehend), bei einer W�rdigung durch Prinz Victor Steiner-Davion am
+k�niglichen Hof, bei seiner Ankunft auf Tharkad vor der Whitting-Konferenz.>
+
+      EINGEBLENDETE STIMME: Wenn die Gr��e eines Mannes sich nach seinen Taten bemessen lie�e, so geh�rte
+Gro�herzog Morgan Hasek-Davion zu den Giganten seiner Generation. Als brillanter Taktiker und begnadeter Menschen-
+f�hrer, dessen Treue zu seinem Cousin von k�niglichem Blut, Prinz Hanse Davion, und sp�ter zu dessen Sohn Victor
+niemals ins Wanken geriet, steht Morgan Hasek-Davion f�r die vornehmsten Werte des Vereinigten Commonwealth. Von
+seinen fr�hen Tagen als einfacher Lanzenf�hrer �ber seine Zeit als Befehlshaber der hervorragenden 1. Kathil-Ulanen
+hinweg bis hin zu seinem letzten Posten als Marshal of the Armies hat Morgan stets Mut, Umsicht und eine tiefe pers�n-
+liche Verpflichtung gegen�ber dem Wohlergehen seiner Truppen und der gesamten Nation gezeigt. Diese Qualit�ten
+machten ihn auch zur bestm�glichen Wahl f�r das letzte Kommando seines Lebens - den Befehl �ber die Einsatzgrup-
+pe, die entsandt wurde, um die Heimatwelt des Clans Nebelparder zu zerst�ren.
+
+      Die Geschichte von Morgan Hasek-Davions letztem Kommando beginnt gegen Ende 3058 mit der Whitting-Konfe-
+renz. Dort waren die Milit�rf�hrer der Inneren Sph�re gerade mit den Planungen f�r einen massiven Angriff auf die
+Nebelparder-Besatzungszone besch�ftigt, als sie von einem unerwarteten Ereignis dazu veranla�t wurden, ihre Zielset-
+zung zu erweitern. Ein zu ComStar �bergelaufener Angeh�riger der Clans pr�sentierte dieser Organisation den Weg zu
+den Heimatwelten der Clans. Dank dieses Pfads durch den Dschungel der Sterne wurde die Innere Sph�re in die Lage
+versetzt, den Krieg mit Nachdruck in das Lager der Clans zu tragen. Wenn sie ihm folgte, w�rde er sie direkt zu der Welt
+Huntress f�hren, wo sie die Kriegsmaschinerie der Nebelparder vollst�ndig w�rde vernichten k�nnen.
+
+      Geheimhaltung war das oberste Gebot. Die Clans hatten mittlerweile ihren eigenen Geheimdienst gegr�ndet, der
+als "Die Wacht" bekannt war; falls sie von dem geplanten Angriff auf Huntress erf�hren, w�rden die Parder den Planeten
+sicherlich befestigen und die Einsatzgruppe schon bei ihrer Ankunft abschlachten. Allein der Vorteil der �berraschung
+konnte der Einsatzgruppe den Erfolg bescheren. Aus diesem Grund stimmte Morgan Hasek-Davion zu, offiziell lediglich
+mit dem Befehl �ber eine "Kampfreserve" bedacht zu werden, die allem Anschein nach nur die Aufgabe hatte, die in der
+Besatzungszone k�mpfenden Truppen bei Bedarf zu verst�rken. Die Wahrheit �ber die Bedeutsamkeit seines Komman-
+dos wurde nicht enth�llt.
+
+      Die Reservestreitmacht, die man auf "Einsatzgruppe Schlange" taufte, enthielt Verb�nde aus s�mtlichen Reichen
+der Inneren Sph�re, hinzu kamen noch einige S�ldnereinheiten, die f�r ihre Integrit�t und ihr Kampfgeschick bekannt
+waren. Schon kurz nach dem Ende der Whitting-Konferenz f�hrte Morgan Hasek-Davion seine "Reservestreitmacht" in
+das Vereinigte Commonwealth auf die Welt Defiance, wo die Truppen einem rigorosen Training unterzogen wurden.
+Nachdem sie teilweise so angelegt worden waren, da� besonderer Wert auf die Zusammenarbeit zwischen den un-
+gleichartigen Einheiten gelegt wurde, dienten diese �bungen in erster Linie dem Zweck, Einsatzgruppe Schlange zu
+einer schlagkr�ftigen Waffe zusammenzuschmieden. Die pers�nliche Ausstrahlung und die Integrit�t von Marshal Hasek-
+Davion erledigten dann den Rest, indem sie immer dort die F�hrungsspitzen zusammenhielten, wo Unstimmigkeiten
+oder altes Mi�trauen die hart erarbeitete Einheit der Einsatzgruppe in Gefahr zu bringen drohten.
+
+      Am 1. Mai 3059 brach die Einsatzgruppe Schlange von Defiance auf - vorgeblich zum Draconis-Kombinat, um sich
+f�r Angriffe auf die Besatzungszone bereitzuhalten. In Wirklichkeit hatte die Einsatzgruppe ihre erste Etappe auf dem
+langen Weg in den Clanraum angetreten. Doch Marshal Hasek-Davion sollte den blutigen und hart erk�mpften Sieg von
+Einsatzgruppe Schlange nicht mehr erleben. Am 30. Januar 3060 wurde er tot aufgefunden, nachdem er dem ersten
+Anschein nach einem Herzanfall erlegen war. Bei einer Autopsie wurde allerdings Fugu-Gift in seinem K�rper entdeckt,
+das er offenbar zusammen mit dem Whisky seines Schlummer trunks zu sich genommen hatte. Der Fugu - besser
+bekannt als japanischer Pufferfisch - und weitere Details des Verbrechens schienen auf eine Beteiligung des Kombinats
+hinzudeuten, doch die F�hrung des Kombinats konnte eigentlich kein Interesse am Tod des Marshals oder an einer
+
+                                                           25
+
+
+Behinderung der Einsatzgruppe haben. Tats�chlich konnte das Kombinat von einem Erfolg der Einsatzgruppe nur profi-
+tieren. General Ariana Winston, die nach Morgans Tod das Kommando �bernahm, wies diesen allzu offensichtlichen
+Verdacht zur�ck und ordnete umfangreiche Ermittlungen an.
+
+      Diese Untersuchungen f�rderten Lucas Penrose zutage, bei dem es sich dem ersten Anschein nach um einen Loki-
+Agenten handelte und der zweifellos die Vergiftung des Marshals eingef�delt hatte. Penrose provozierte jedoch eine
+gewaltt�tige Auseinandersetzung und wurde get�tet, bevor man ihn vernehmen konnte; aus diesem Grund bleibt die
+genaue Identit�t seiner Auftraggeber auch weiterhin im dunkeln. Wer befahl Marshal Hasek-Davions Tod? War es tat-
+s�chlich Loki? Oder hat Penrose f�r jemand anderen gearbeitet?
+
+      Dar�ber existieren viele Theorien, aber nur wenige Fakten. Eine Denkrichtung macht reaktion�re Anti-Davion-Ele-
+mente aus dem Draconis-Kombinat verantwortlich, die eher die Versklavung ihrer Nation durch die Clans akzeptieren
+w�rden als die Hilfe ihrer historischen Feinde und die sich zudem f�r Marshal Hasek-Davions Rolle im Krieg von 3039
+r�chen wollten. Eine andere Theorie verweist auf die Konf�deration Capella, deren Kanzler den Marshal angeblich
+wegen seines Vorgehens gegen capellanische Welten im 4. Nachfolgekrieg tot sehen wollte. Kanzler Sun-Tzu Liao
+entstammt einer Familie, die ber�chtigt f�r ihre geistige Instabilit�t ist, und k�nnte also durchaus bereit gewesen sein,
+das �berleben der Einsatzgruppe aufs Spiel zu setzen, nur um einen pers�nlichen Feind loszuwerden. Noch merkw�r-
+digere Szenarien suchen die Schuld bei der lyranischen Archontin Katrina Steiner oder den Fanatikern von Blakes Wort.
+
+      Einige behaupten, die Archontin h�tte den Marshal t�ten lassen, um Prinz Victor eines wertvollen Beraters und
+Freundes zu berauben und gleichzeitig die Einsatzgruppe zu sabotieren. Ihre Motive f�r den letzteren Verdacht: eine
+geheime Allianz mit Clan Nebelparder, dem sie ihre Unterst�tzung im Gegenzug f�r seine Hilfe gegen weitere �bergriffe
+durch die Jadefalken zugesagt hatte. Anh�nger der Blakes Wort-Theorie behaupten, da� die Blakisten Einsatzgruppe
+Schlange behindern wollten, um auf diese Weise einen brutalen Angriff der Clans zu erm�glichen, der die Innere Sph�re
+zerschmettern w�rde; danach wollten die Blakisten als Retter in der Not auftreten und auf diese Weise f�r die absehbare
+Zukunft die Oberherrschaft gewinnen.
+
+      Es mag sein, da� wir die Wahrheit nie erfahren werden. Nur eines ist gewi�: da� Herzog Morgan Hasek-Davion eine
+hervorstechende Pers�nlichkeit war und bitterlich vermi�t werden wird. Mit den Worten des ber�hmten St�ckeschrei-
+bers William Shakespeare: "Wir werden nimmer seinesgleichen sehen."
+
+STURMWARNUNGEN
+
+[Das Folgende ist nie �ffentlich ausgestrahlt worden; es wurde vorher von Katherines Leuten konfisziert. Mehreren
+Quellen zufolge kommt es �berall im Vereinigten Commonwealth mit zunehmender H�ufigkeit zu Demonstrationen die-
+ser Art. - JC]
+
+      - Auszug aus einer lokalen Nachrichtensendung aus der Stadt New Hope, Kathil, Mark Capella; 12. Dezember 3061
+      REPORTER: ... Schon seit mehreren Stunden versammelt sich die Menge im Hope-Park, wo sie darauf wartet, da�
+die Beh�rden vor Ort ihr Verbot gegen diese friedliche Demonstration aufheben. Viele tragen Plakate, mit denen sie ihre
+Dankbarkeit gegen�ber Victor Steiner-Davion, dem vormaligen Herrscher des Vereinigten Commonwealth, zum Aus-
+druck bringen wollen, der diese Nation und die gesamte Innere Sph�re vor den Clans gerettet hat. <SCHNITT ZU
+SCHILD MIT DER AUFSCHRIFT "LANG LEBE DER PRINZ; ALLIANZ RAUS"> Andere zeigen noch kontroversere Paro-
+len - ein m�glicher Grund, warum B�rgermeister und Stadtrat den Demonstrationsmarsch der Menge verboten haben.
+     <NAHAUFNAHME EINER FRAU, 45 JAHRE ALT, VORZEITIG ERGRAUTES HAAR, BLAUES STRICKKLEID>
+     FRAU: Wir haben nichts gegen die Archontin .. naja, jedenfalls die meisten von uns nicht. Sie macht sich sehr gut als
+Herrscherin, und seit sie an der Regierung ist, hatten wir auch keinerlei Probleme hier. Aber wir haben uns schon immer
+an die Davions gehalten, und wir sehen keinen Grund, warum die Archontin Prinz Victor nicht zur�ck auf seinen Thron
+lassen sollte, jetzt, wo er mit seinem Kampf gegen die Clans fertig ist. Das w�re nur gerecht.
+     REPORTER: Sie betrachten Archontin Katrina also nicht als eine Davion, obwohl sie die Tochter von Hanse Davion
+ist?
+     FRAU: Sie ist es doch, die sich nicht als eine Davion betrachtet. Das hat sie doch durch ihre eigenen Taten bewiesen
+- sie hat die lyranischen Welten aus dem Commonwealth genommen, f�r dessen Erschaffung ihre Eltern so hart gear-
+beitet haben, au�erdem tr�gt sie bei vielen �ffentlichen Auftritten das Steiner-Blau, und sogar ihren Namen hat sie
+ge�ndert. Ich kann nicht verstehen, was am guten alten "Katherine" falsch sein soll. Meine eigene Mutter hie� Katherine.
+      REPORTER: Sie erheben aber keinen Protest gegen die Rechtm��igkeit der Herrschaft durch die Archontin?
+      FRAU: Ich habe keine Ahnung von der Rechtm��igkeit. Ich sch�tze, sie hat genausoviel Recht wie jeder andere
+Steiner-Davion, auf dem Thron zu sitzen. Aber jetzt, wo Prinz Victor wieder da ist, sollte sie sich lieber wieder um ihre
+eigenen Welten k�mmern und ihm seine �berlassen. Genauso, wie es vorher war. Das ist alles.
+      <EIN JUNGER MANN IN EINEM ROTEN SWEATER, MILIT�RISCH KURZ GESCHNITTENES HAAR, BESTEIGT
+EIN IMPROVISIERTES PODIUM IN DER MITTE DES PARKS. ER BEGINNT EINE ANSPRACHE VOR DER MENGE ZU
+HALTEN.>
+      MANN: Jetzt sind schon f�nf Stunden vergangen, und noch immer hat das B�rgermeisteramt nichts von sich h�ren
+lassen. Man verweigert uns unser gottgegebenes Recht auf freie Meinungs�u�erung; das Recht auf Versammlungsfrei-
+heit; das Recht, in unserer eigenen Heimatstadt hinzugehen, wohin wir wollen; und warum? Weil der B�rgermeister und
+der Stadtrat Angst haben. Angst davor, da� jemand �rgerlich werden k�nnte, wenn wir durch die Stra�en New Hopes
+marschieren, um unsere Unterst�tzung f�r unseren Prinzen zu demonstrieren. Jemand mit einer Menge Macht, der
+ihnen vom Thron auf New Avalon aus das Leben schwermachen kann. Jemand, der diesen Thron seinem rechtm��igen
+Inhaber entrissen hat. Die lyranische Archontin, die sich selbst Katrina nennt und ihre Davion-Herkunft verleugnet, hat
+einfach kein Recht, �ber Davion-Welten zu regieren. Sie hat Prinz Victor seines Reiches beraubt und sogar seines
+Empfangs als Held, den er sich redlich verdient hat, nachdem er uns von den Clans erl�ste. Sie hat ihn in ein zeitweiliges
+Exil auf Luthien gezwungen, der Hauptwelt des Draconis-Kombinats, damit sie weiter �ber die Nation herrschen kann,
+
+                                                           26
+
+
+die immer Prinz Victors Heimat sein wird. Der Staat, der einst unser Feind war, hat unserem Prinzen mehr Dankbarkeit
+erwiesen als seine eigene Schwester! Das ist eine Schande, die wir als seine treuen Untertanen nicht dulden werden.
+Wir werden protestieren; wir werden durch unsere eigene Stadt marschieren und Zeugnis ablegen von dieser Unger...
+
+      <KLANG N�HER KOMMENDER SIRENEN>
+      REPORTER: Was ist jetzt los ... Bill, halt die Kamera mal in die Richtung, ja?
+      <BLAULICHT UND LAUTE SIRENEN, W�HREND MEHRERE FAHRZEUGE ZUR AUFSTANDSBEK�MPFUNG VOR
+DEM PARK IN STELLUNG GEHEN. POLIZISTEN IN VOLLER SCHUTZMONTUR STR�MEN HERAUS UND BEWE-
+GEN SICH AUF DIE MENGE ZU. ES KOMMT ZU GERANGELN.>
+
+         REPORTER: Oh, mein Gott ... Das glaub' ich einfach nicht! �berall werden Demonstranten von der Polizei nie-
+dergekn�ppelt ... Gott, es sind so viele! Ein paar wenige Menschen leisten Gegenwehr, wobei sie ihre Schilder als
+Waffen benutzen ... Bill, da vorne! Der Polizist, der gerade zu Boden gegangen ist ... Wir berichten live aus dem Hope-
+Park - hier ist das totale Chaos ausgebrochen, �berall sinken Getroffene zu Boden. Die gewaltt�tige Reaktion der
+Beh�rden ist offenkundig unprovoziert und absolut ohne Beispiel ... uh-oh, sie kommen auf uns zu ...! Stell die Kamera
+ab, Bill. Sie d�rfen die Filme nicht in die Hand bekommen - la� auf keinen Fall ...
+
+DAS MILIT�R DES VERCOMS - STATUSBERICHT
+
+- Aufbereitet von Dr. Michael Pondsmith, Milit�rexperte und Instruktor an der Milit�rakademie Sakhara; 30. Dezember
+3061
+
+      Trotz der Desertationen infolge der lyranischen Abspaltung und der Verluste, die bei der Invasion der Chaosmark
+hingenommen werden mu�ten, befinden sich die Streitkr�fte des Vereinigten Commonwealth nach wie vor in he rvorra-
+gendem Zustand. Selbst die k�rzlich durchgef�hr ten Offensiven gegen die Clans haben weniger Sch�den beim VerCom-
+Milit�r verursacht, als man h�tte meinen k�nnen. Der Sieg auf Coventry wurde im gro�en und ganzen kampflos errun-
+gen, und die 1. Kathil-Ulanen waren die einzige VerCom-Streitmacht von Bedeutung, die an dem Angriff auf Huntress
+teilgenommen hat. Allerdings haben die Ulanen dort nicht nur schwere Verluste hinnehmen m�ssen, sondern sind da-
+nach auch noch dem Befehlshaber der Einheit, Andrew Redburn, nahezu komplett in den Dienst bei den neuen Sternen-
+bund-Verteidigungsstreitkr�ften gefolgt.
+
+      Der Angriff auf die Nebelparder-Besatzungszone hat zu gr��eren Verlusten gef�hrt, weil dor t ganz einfach mehr
+Einheiten aus dem VerCom beteiligt waren. Im Verlauf von Operation Bulldogge hatte insbesondere die 3. Davion Heavy
+Guards RKG betr�chtliche Ausf�lle auf Luzern zu verzeichnen. Die anderen VerCom-Verb�nde haben keine gr��eren
+Sch�den davongetragen. Die einzelne Kompanie, die an dem Widerspruchstest auf Strana Metschty beteiligt war, hat
+nur ein einziges Opfer zu beklagen: Danai Centrella, die Tochter der Magestrix von Canopus.
+
+      Durch die lyranische Sezession und die Invasion der Chaosmark hat das VerCom einige seiner Einheiten durch
+Desertation zur Lyranischen Allianz und Verluste in der Schlacht verloren. Letztere konnten jedoch zum gr��ten Teil
+wieder ersetzt werden. Die 3. Donegal Guards und das 5. Lyranische Heer haben ihre Posten auf Styk beziehungsweise
+Saiph und Tall Trees im Stich gelassen. Die 1. Kestrel-Grenadiere konnten sich auf New Canton zun�chst eine Pattsitua-
+tion gegen McCarron`s Armored Cavalry erk�mpfen, mu�ten sich dann allerdings aufgrund von Terroranschl�gen und
+wachsender Feindseligkeit von seiten der Bev�lkerung schlie�lich doch zur�ckziehen. Gustafsons Grenadiere stecken
+weiterhin in einem Guerillakrieg auf Caph fest; genauso, wie die 30. Lyranische Garde noch immer f�r die Unabh�ngig-
+keit von New Home k�mpft. Die 2. VerCom-RKG hatte von allen in der Chaosmark eingesetzten Loyalisteneinheiten die
+gr��ten Verluste zu verzeichnen; aufeinanderfolgende Gefechte gegen Liao- und Marik-Streitkr�fte auf Hsien f�hrten
+zur Vernichtung dieses Regiments.
+
+      Was den St. Ives-Pakt betrifft, so erh�lt Katherine die Unterst�tzung durch das VerCom aufrecht, indem sie die 14.
+Donegal Guards durch die 5. Davion Guards ersetzte und die Illician Lancers dorthin verlegte. Diese beiden Einheiten
+leisten zusammen mit der 7. VC-RKG auf St. Ives-Welten aktiven Widerstand gegen capellanische Streitkr�fte, aller-
+dings hat Katherine ihre Einsatzzentrale nach Spica verlegt, was man - mag es in ihrer Absicht liegen oder nicht - als
+einen Hinweis auf Katherines Vorstellungen von einer capellanischen L�sung bewerten kann.
+
+      Am widrigsten ist der effektive Verlust der Northwind Highlanders, einer f�higen und kampfstarken S�ldnereinheit,
+die von Haus Davion unter Vertrag genommen wurde, nachdem sie von Prinz Hanse Davion im 4. Nachfolgekrieg ihre
+Heimatwelt zugesprochen bekommen hatte. Der Kommandeur der 3. Royal Guards RKG kam zu dem ungl�cklichen
+Entschlu�, die Highlanders angreifen zu wollen, w�hrend sie gerade eine erbitterte Debatte dar�ber f�hrten, ob sie
+ihrem Kontrakt nachkommen und f�r Haus Davion k�mpfen sollten oder nicht. Nach schweren K�mpfen wurde die Dritte
+durch McLeod's Regiment und Stirling's Fusiliers von Northwind vertrieben. Seit diesem Vorfall sind die Highlanders auf
+Distanz zu Haus Davion gegangen; obwohl sie Euch pers�nlich nichts nachtragen, werden sie bei einer Auseinanderset-
+zung zwischen Euch und Katherine wahrscheinlich neutral bleiben.
+
+      Wie Ihr Euch erinnern werdet, hattet Ihr als Ausgleich f�r den Verlust der Northwind Highlanders-Regimenter die
+Wiederaufstellung von drei ber�hmten traditionellen Davion-Einheiten angeordnet, die in den letzten f�nfzig Jahren
+vernichtet worden waren. Ich wei�, da� diese Bem�hungen im Zusammenhang mit Eurem neuen BattleMech-Programm
+stehen, das ja bereits die Modelle J�gerMech III und Enforcer III hervorgebracht hat, um insgesamt die Moral des
+Vereinigten Commonwealth zu st�rken und zugleich Euer angeschlagenes Image zu verbessern. Alle drei Regimenter -
+die 5. Davion Guards RKG, die 41. Avalon-Husaren und die 2. New Ivaarsen Chasseurs - haben mittlerweile ihren
+Dienst aufgenommen. Dank ihrer tiefen Verwurzelung in der Davion-Tradition haben sie dabei mitgeholfen, das Herz von
+so manchem B�rger und manchem Krieger wieder f�r Euch und ihre stolze Davion-Herkunft schlagen zu lassen.
+
+      Allerdings konnte sich Katherine kurz nach ihrer Besteigung des Throns von New Avalon die g�nstige Gelegenheit
+nicht entgehen lassen, darauf etwas zu erwidern, und stellte die 3. Robinson Rangers auf, immer in der Hoffnung, damit
+die Sympathien der Robinson-Familie und der einfachen B�rger in der Mark Draconis zu gewinnen. Beunruhigender-
+weise scheint dieser Trick recht gut funktioniert zu haben.
+
+                                                           27
+
+
+      Der Wiederaufbau der SVC-SprungSchifflotte n�hert sich seinem Abschlu�, wobei er ungl�cklicherweise einen
+Gro�teil des Milit�rbudgets verschlungen hat. Hinzu kommt noch, da� das VerCom den L�wenanteil der astronomisch
+hohen Kosten von Operation Bulldogge schultern mu�te; dies hat zur Folge, da� die SVC sich einen betr�chlichen
+Finanzdefizit gegen�bersehen. In gewisser Weise mag dies eine gute Nachricht sein, weil es Herzogin Katherine sein
+wird, die sich mit diesem Problem auseinandersetzen mu�. L�ngerfristig gesehen kann eine finanziell unterversorgte
+Armee dem VerCom allerdings nur schaden. Abgesehen davon kann Katherine den Geldmangel sogar zu ihrem Vorteil
+nutzen, indem sie selektiv vorrangig die ihr treu ergebenen Einheiten finanziert und solche, die ihrer Meinung nach zu
+wenig Unterst�tzung zeigen, am ausgestreckten Arm verhungern l��t; wahrscheinlich ist dies auch der exakte Grund f�r
+die Aufstellung der 3. Robinson Rangers.
+
+     [Wir haben k�rzlich einen weiteren Grund f�r die Geldschwierigkeiten endeckt. Katherines Regierung hat vor kur-
+zem die betr�gerischen Machenschaften eines Adeligen aus dem VerCom aufgedeckt, der offenbar die Bedarfszahlen
+der milit�rischen Ausr�stung manipuliert hat, die f�r den Kampf gegen die Clans ben�tigt wurde. Es gelang ihm, einen
+ordentlichen Batzen Geld abzusch�pfen, bevor man ihn erwischte, und es sieht ganz so aus, als ob dieser Fall nur die
+Spitze des Eisbergs darstellt. Wir k�nnten nun dar�ber nachdenken, einigen dieser Personen zu helfen - dies w�rde
+Katherine schaden und zugleich die Adeligen in Deine Schuld bringen. Besonders letzteres k�nnte sich noch als unge-
+mein n�tzlich erweisen. - JC]
+
+      Katherines k�rzliche �bernahme des VerComs hat viele Pro-Davion-Einheiten in erhebliche Unruhe versetzt. Etli-
+che von diesen halten an ihrer Loyalit�t Euch und Haus Davion gegen�ber fest, wobei sie es insbesondere ablehnen,
+von einer Frau angef�hrt zu werden, die ihre Bevorzugung des Steiner-Erbes so unmi�verst�ndlich zur Schau stellt.
+Trotz gr��ter Bem�hungen von Katherines L�gendoktoren kauft ihr ein gro�er Teil des VerCom-Milit�rs die offiziellen
+Bekundungen nicht ab, nach denen das gesamte Commonwealth unter ihrer erleuchteten Herrschaft irgendwann wieder
+zusammenwachsen wird. Solltet Ihr Euch irgendwann in der Zukunft daf�r entscheiden, gegen sie in Aktion zu treten,
+kann Euch dieser Bericht bei der Bestimmung helfen, auf wessen Loyalit�t Ihr vertrauen k�nnt und auf wessen nicht oder
+wen man eventuell dazu �berreden kann, auf Euren Kurs umzuschwenken.
+
+      S�ldnereinheiten wurden dabei unber�cksichtigt gelassen, da sie grunds�tzlich f�r die Hand k�mpfen werden, von
+der sie gerade gef�ttert werden.
+
+     [Eine letzte Anmerkung zum Thema Loyalit�t - ich verf�ge �ber konkrete Informationen, die beweisen, da� General
+Motors auf Kathil und Johnston Industries auf New Syrtis beide eine signifikante Zahl von S�ldnern angeworben haben,
+die mit der Sicherung der Planeten beauftragt wurden, die w�hrend des Chaos der letzten f�nf Jahre unter einer ruin�-
+sen Unterbrechung ihrer Gesch�fte gelitten haben. Die Tatsache, da� diese beiden wichtigen VerCom-Konzerne zu
+einer solch gewagten und nicht abgestimmten milit�rischen Ma�nahme gegriffen haben, ist Anzeichen f�r einen gra-
+vierenden Mangel an Respekt und Vertrauen gegen�ber der gegenw�rtigen Regierung des Vereinigten Commonwealth. Ein
+weiterer Beweis daf�r, da� das Fahrwasser nicht so ruhig ist, wie Katherine alle anderen glauben machen m�chte. - JC]
+
+STREITKR�FTE DES VEREINIGTEN COMMONWEALTH
+
+(Gefechtsaufstellung am 30. Dezember 3061)
+Oberbefehlshaber: Archon-Prinzessin Katherine Steiner-Davion
+Adjutant: Marshal of the Armies Jackson Davion
+BattleMech-St�rke: 87 Regimenter
+
+MARK DRACONIS
+
+Befehlshaber: Field Marshal James Sandoval
+Adjutant: Marshal Aileen Lugo
+BattleMech-St�rke: 29 Regimenter, 1 Bataillon
+
+KERNW�RTIGER MILIT�RSCHAUPLATZ (OPERATIONSGEBIET ROBINSON)
+
+Schauplatz-Befehlshaber: Field Marshal Vanessa Bisla
+Adjutant: Marshal Kingsley Phillips
+BattleMech-St�rke: 19 Regimenter, 2 Bataillone
+
+Addicks-PDZ (Befehlsstelle Addicks)
+Befehlshaber: Marshal Andrew Terlecki
+Adjutant: Hauptmann General Douglas Garett
+BattleMech-St�rke: 3 Regimenter
+
+Name der Einheit                               Erfahrung  Loyalit�t    Partei     Heimatwelt
+Addicks-MDM                                    Normal     Zuverl�ssig  Neutral    Addicks
+
+     (BO: Leftenant General Nancy Bannson)     Normal     Zuverl�ssig  Katherine  Addicks
+6. VC-RKG
+                                               Normal     Zuverl�ssig  Neutral    Tybalt
+     (BO: Hauptmann General James McConnel)
+12. Leichte Deneb-Kavallerie
+
+     (BO: Leftenant General Jeffrey Neece)
+
+                                               28
+
+
+Kentares-PDZ (Befehlsstelle Kentares)
+Befehlshaber: Marshal Anton Jacowitz
+Adjutant: Marshal Charles Swaine
+BattleMech-St�rke: 4 Regimenter
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Clavis-MDM                                      Unerfahren  Zuverl�ssig  Neutral    Kentares IV
+                                                            Fanatisch
+     (BO: Leftenant General Brian Bruning)      Unerfahren  Zuverl�ssig  Victor     Schedar
+1. NAIW-Ausbildungskader                        Normal      Zuverl�ssig  Neutral    Mara
+                                                Unerfahren               Katherine  Markab
+     (BO: Leftenant General Jonathan Sanchez)               Loyalit�t
+8. Crucis-Lanciers RKG                                      Zuverl�ssig
+                                                            Fragw�rdig
+     (BO: Hauptmann General Frank Jeffson)                  Zuverl�ssig
+5. Lyranische Garde RKG                                     Zuverl�ssig
+
+     (BO: Hauptmann General Louise Kopper)                  Loyalit�t
+                                                            Zuverl�ssig
+Raman-PDZ (Befehlsstelle Raman)                             Zuverl�ssig
+Befehlshaber: Marshal Melford Dennis                        Fanatisch
+Adjutant: Hauptmann General Lee Chou                        Fanatisch
+BattleMech-St�rke: 4 Regimenter                             Fanatisch
+                                                            Fanatisch
+Name der Einheit                                Erfahrung                Partei     Heimatwelt
+Raman-MDM                                       Unerfahren  Loyalit�t    Katherine  Raman
+                                                            Zuverl�ssig
+     (BO: Leftenant General Renee Mazner)       Unerfahren  Zuverl�ssig  Katherine  Breed
+1. Chisholm's Raiders RKG                       Normal      Zuverl�ssig  Katherine  Benet III
+                                                Normal      Zuverl�ssig  Victor     Benet III
+     (BO: Hauptmann General Arisota Neece)
+5. Donegal Guards RKG
+
+     (BO: Hauptmann General Ursa Potroy)
+41. Avalon-Husaren
+
+     (BO: Hauptmann General Laura Hamilton)
+
+Le Blanc-PDZ (Befehlsstelle Le Blanc)
+Befehlshaber: Marshal Mason Vanderkellos
+Adjutant: Hauptmann General Vivian Colgate
+BattleMech-St�rke: 5 Regimenter, 1 Bataillon
+
+Name der Einheit                                Erfahrung                Partei     Heimatwelt
+Robinson-MDM                                    Unerfahren               Neutral    Le Blanc
+                                                Unerfahren               Neutral    Robinson
+     (BO: Leftenant General Jennifer Durret)    Veteranen                Neutral    Robinson
+Ausbildungsbataillon der Robinson-Akademie      Veteranen                Victor     Robinson
+                                                Elite                    Victor     New Ivaarsen
+     (BO: Kommandant Samuel O'Day)              Normal                   Victor     New Ivaarsen
+1. Robinson Rangers
+
+     (BO: Hauptmann General Mai Fortuna)
+10. Lyranische Garde RKG
+
+     (BO: Marshal James McFarland)
+1. New Ivaarsen Chasseurs
+
+     (BO: Leftenant General Sal Cole)
+2. New Ivaarsen Chasseurs
+
+     (BO: Hauptmann General Krisi Johnson)
+
+Dahar-PDZ (Befehlsstelle Dahar)
+Befehlshaber: Marshal Nasha Tiljurga
+Adjutant: Hauptmann General Salvatore Herrmann
+BattleMech-St�rke: 3 Regimenter, 1 Bataillon
+
+Name der Einheit                                Erfahrung                Partei     Heimatwelt
+Dahar-MDM                                       Normal                   Katherine  Dahar IV
+                                                Elite                    Victor     Cassias
+     (BO: Leftenant General Brian DeWaters)     Normal                   Neutral    Cassias
+3. Crucis-Lanciers RKG
+                                                Unerfahren               Katherine  Sakhara V
+     (BO: Hauptmann General Acabee Zardetto)
+17. Avalon-Husaren RKG
+
+     (BO: Hauptmann General Kev Evans)
+Ausbildungsbataillon der Sakhara-Akademie
+
+     (BO: Kommandant Elkin Odds)
+
+                                                29
+
+
+RANDW�RTIGER MILIT�RSCHAUPLATZ (OPERATIONSGEBIET WOODBINE)
+
+Schauplatz-Befehlshaber: Field Marshal George Powell
+Adjutant: Hauptmann General Edward Vishlo
+BattleMech-St�rke: 9 Regimenter, 2 Bataillone
+
+Bremond-PDZ (Befehlsstelle Bremond)
+Befehlshaber: Marshal Mary Tallman
+Adjutant: Hauptmann General Brian Gruber
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Bremond-MDM                                     Normal      Zuverl�ssig  Katherine  Bremond
+
+     (BO: Leftenant General Syraman Simpreeni)
+
+Bryceland-PDZ (Befehlsstelle Bryceland)
+Befehlshaber: Marshal Petra Nichols
+Adjutant: Hauptmann General Bannion Gessern
+BattleMech-St�rke: 4 Regimenter, 1 Bataillon
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Bryceland-MDM                                   Normal      Zuverl�ssig  Katherine  Bryceland
+                                                Unerfahren  Zuverl�ssig  Katherine  Tancredi IV
+     (BO: Leftenant General Oci Begurnson)      Veteranen   Fanatisch    Victor     Kesai IV
+1. Conroe-Ausbildungsbataillon                  Normal      Fanatisch    Victor     Pajarito
+                                                Normal      Zuverl�ssig  Katherine  Pitkin
+     (BO: Kommandant Leona Peterson)
+3. Davion Guards RKG
+
+     (BO: Marshal Jim Seymon)
+1. Ceti-Husaren RKG
+
+     (BO: Marshal Vance Lamont)
+3. Lyranisches Heer
+
+     (BO: Leftenant General Jessica Carson)
+
+Mayetta-PDZ (Befehlsstelle Mayetta)
+Befehlshaber: Marshal Vonda DeGreer
+Adjutant: Hauptmann General Mary Ann Heinrich
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Mayetta-MDM                                     Unerfahren  Zuverl�ssig  Katherine  Mayetta
+
+     (BO: Leftenant General Jason Yalos)
+
+Milligan-PDZ (Befehlsstelle Milligan)
+Befehlshaber: Marshal Lynn Merrow
+Adjutant: Hauptmann General Juan Nishioka
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Milligan-MDM                                    Unerfahren  Zuverl�ssig  Katherine  Milligan
+
+     (BO: Leftenant General Jill Farlon)
+
+Kilbourne-PDZ (Befehlsstelle Kilbourne)
+Befehlshaber: Marshal Lisa Talrude
+Adjutant: Marshal Frannie Assure
+BattleMech-St�rke: 2 Regimenter, 1 Bataillon
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimat
+Kilbourne-MDM                                   Unerfahren  Zuverl�ssig  Katherine  Kilbourne
+
+     (BO: Leftenant General Mariva Kelly)       Unerfahren  Zuverl�ssig  Katherine  Kilbourne
+Ausbildungsbataillon der Kilbourne-Akademie
+                                                Normal      Fanatisch    Victor     Bastrop
+     (BO: Kommandant Sam Collin)
+1. Crucis-Lanciers RKG
+
+     (BO: Marshal Ivor Wasjinji)
+
+MARK CAPELLA
+
+Befehlshaber: Field Marshal George Hasek
+Adjutant: Marshal Roman Steiner
+BattleMech-St�rke: 42 Regimenter, 1 Bataillon
+
+                                                30
+
+
+KERNW�RTIGER MILIT�RSCHAUPLATZ (OPERATIONSGEBIET KATHIL)
+
+Schauplatz-Befehlshaber: Field Marshal Suzanne Zellner
+Adjutant: Hauptmann General Vivian Chou
+BattleMech-St�rke: 25 Regimenter, 1 Bataillon
+
+Achernar-PDZ (Befehlsstelle Achernar)
+Befehlshaber: Marshal Richard Kleindienst
+Adjutant: Leftenant General Jay Pfeifer
+BattleMech-St�rke: 9 Regimenter
+
+Name der Einheit                                   Erfahrung   Loyalit�t    Partei     Heimatwelt
+Achernar-MSM                                       Unerfahren  Fragw�rdig   Katherine  Achernar
+                                                   Unerfahren  Fragw�rdig   Katherine  Tikonov
+     (BO: Hauptmann General Walter Flostet)        Unerfahren  Fragw�rdig   Katherine  Nanking
+Ausbildungsgruppe der Tikonov-Kriegsakademie       Veteranen   Zuverl�ssig  Victor     Tigress
+                                                   Veteranen   Fragw�rdig   Katherine  Yangtze
+     (BO: Leftenant General Greg Murray)           Veteranen   Zuverl�ssig  Neutral    Nanking
+Nanking-MSM                                        Elite       Fanatisch    Victor     Z�rich
+                                                   Veteranen   Fragw�rdig   Katherine  Kansu
+     (BO: Leftenant General Fritz Tull)            Normal      Fragw�rdig   Katherine  Algol
+Davion Assault Guards RKG
+                                                                                       Heimatwelt
+     (BO: Marshal Stephan Cooper)                                                      Valexa
+3. Republikanisches Heer                                                               Axton
+                                                                                       New Aragon
+     (BO: Leftenant General Karl Lopiz)                                                Demeter
+1. VC-RKG                                                                              Chesterton
+                                                                                       New Aragon
+     (BO: Marshal Ally Swanson)
+1. Kestrel-Grenadiere                                                                  Heimatwelt
+                                                                                       Kathil
+     (BO: Marshal Agatha Stromp)                                                       Kathil
+1. Republikanisches Heer                                                               Novaya Zemlya
+
+     (BO: Leftenant General John Joseph Atherton)
+2. Republikanisches Heer
+
+     (BO: Leftenant General Suzie Foster)
+
+Valexa-PDZ (Befehlsstelle Valexa)
+Befehlshaber: Marshal Piper Burullo
+Adjutant: Hauptmann General Quentin Drathers
+BattleMech-St�rke: 5 Regimenter, 1 Bataillon
+
+Name der Einheit                                   Erfahrung   Loyalit�t    Partei
+Valexa-MCM                                         Normal      Zuverl�ssig  Victor
+                                                   Unerfahren  Zuverl�ssig  Neutral
+     (BO: Leftenant General Sarah Delittle)        Normal      Zuverl�ssig  Katherine
+1. Bell-Ausbildungsbataillon                       Veteranen   Fanatisch    Victor
+                                                   Unerfahren  Zuverl�ssig  Katherine
+     (BO: Kommandant Paula Quarnry)                Veteranen   Zuverl�ssig  Victor
+3. VC-RKG
+
+     (BO: Hauptmann General Charles Finnigan)
+5. Crucis-Lanciers RKG
+
+     (BO: Hauptmann General Olaf Richardson)
+5. VC-RKG
+
+     (BO: Hauptmann General James White)
+1. Aragon-Grenzer
+
+     (BO: Leftenant General Jimmy Kirston)
+
+Kathil-PDZ (Befehlsstelle Monongahela)
+Befehlshaber: Marshal Ashton Cumberland
+Adjutant: Hauptmann General Lana Knothe
+BattleMech-St�rke: 3 Regimenter
+
+Name der Einheit                                   Erfahrung   Loyalit�t    Partei
+2. NAIW-Ausbildungskader                           Unerfahren  Fanatisch    Victor
+
+     (BO: Leftenant General Helen Sanderson)       Normal      Zuverl�ssig  Katherine
+8. VC-RKG
+                                                   Elite       Zuverl�ssig  Neutral
+     (BO: Hauptmann General Mitchell Weintraub)
+6. Syrtis-F�siliere RKG
+
+     (BO: Hauptmann General Richard Silver)
+
+Alcyone-PDZ (Befehlsstelle Alcyone)
+Befehlshaber: Marshal Kinsely Crossburns
+Adjutant: Hauptmann General Galen Meinecke
+BattleMech-St�rke: 8 Regimenter
+
+                                                   31
+
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Alcyone-MCM                                       Normal      Zuverl�ssig  Katherine  Alcyone
+                                                  Veteranen   Fanatisch    Victor     Alcyone
+     (BO: Leftenant General Dan Kendall)          Unerfahren  Zuverl�ssig  Neutral    Lee
+20. Avalon-Husaren RKG                            Unerfahren  Fanatisch    Victor     Lee
+                                                  Veteranen   Zuverl�ssig  Katherine  Monhegan
+     (BO: Hauptmann General Jack Roberts)         Normal      Zuverl�ssig  Neutral    Kittery
+5. Syrtis-F�siliere RKG                           Normal      Fanatisch    Victor     Spica
+                                                  Normal      Fanatisch    Victor     Spica
+     (BO: Hauptmann General Nathaniel Hasek)
+3. NAIW-Ausbildungskader
+
+     (BO: Leftenant General Carlos Post)
+8. Donegal Guards RKG
+
+     (BO: Hauptmann General Tadeusz Pasnik)
+1. Kittery-Grenzer
+
+     (BO: Leftenant General Deedee Faulkner)
+5. Davion Guards RKG
+
+     (BO: Marshal Linda Archer)
+7. VC-RKG (2 Bataillone)
+
+     (BO: Hauptmann General Timothy Seiser)
+
+RANDW�RTIGER MILIT�RSCHAUPLATZ (OPERATIONSGEBIET TAYGETA)
+
+Schauplatz-Befehlshaber: Field Marshal Jennifer Lawson
+Adjutant: Hauptmann General Clifford Scott
+BattleMech-St�rke: 17 Regimenter
+
+New Syrtis-PDZ (Befehlsstelle New Syrtis)
+Befehlshaber: Marshal Hugh Teitjan
+Adjutant: Leftenant General Peter Zaro
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+New Syrtis-MCM                                    Unerfahren  Fragw�rdig   Neutral    New Syrtis
+
+     (BO: Leftenant General Tia Caruthers)
+
+Sirdar-PDZ (Befehlsstelle Sirdar)
+Befehlshaber: Marshal Adam Korsant
+Adjutant: Marshal Lyle Cerny
+BattleMech-St�rke: 11 Regimenter
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Sirdar-MCM                                        Normal      Zuverl�ssig  Katherine  Sirdar
+                                                  Veteranen   Zuverl�ssig  Katherine  Velhas
+     (BO: Leftenant General Russel Ito)           Normal      Zuverl�ssig  Neutral    Manapire
+4. Donegal Guards RKG                             Normal      Zuverl�ssig  Katherine  Demeter
+                                                  Elite       Fanatisch    Victor     Ziliang
+     (BO: Hauptmann General Victor Amelio)        Normal      Fragw�rdig   Neutral    Verlo
+3. Ceti-Husaren RKG                               Veteranen   Zuverl�ssig  Neutral    Frazer
+                                                  Veteranen   Zuverl�ssig  Katherine  Verlo
+     (BO: Hauptmann General Kellie Lee-Merrow)    Veteranen   Zuverl�ssig  Katherine  Bromhead
+15. Leichte Deneb-Kavallerie RKG                  Veteranen   Fanatisch    Victor     Bromhead
+                                                  Veteranen   Zuverl�ssig  Neutral    Mendham
+     (BO: Marshal Michael Lipstein)
+1. Federated Suns Armored Cavalry
+
+     (BO: Hauptmann General Rudolph Chapman)
+1. Capella-Dragoner
+
+     (BO: Leftenant General Ulso Dripe)
+2. Ceti-Husaren RKG
+
+     (BO: Hauptmann General Oscar Carlson)
+2. Chisholm's Raiders RKG
+
+     (BO: Hauptmann General Helen Eisner)
+22. Avalon-Husaren RKG
+
+     (BO: Marshal Donna Iona)
+2. Davion Guards RKG
+
+     (BO: Hauptmann General William Kossacks)
+Davion Light Guards RKG
+
+     (BO: Hauptmann General Jon Buckvold)
+
+Altair-PDZ (Befehlsstelle Ridgebrook)
+Befehlshaber: Marshal Gil Carlson
+Adjutant: Hauptmann General Salvatore Watselburg
+BattleMech-St�rke: 2 Regimenter
+
+                                                  32
+
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Ridgebrook-MCM                                    Unerfahren  Zuverl�ssig  Katherine  Ridgebrook
+
+     (BO: Leftenant General Seth Miller)          Normal      Zuverl�ssig  Katherine  Brockway
+11. Avalon-Husaren RKG
+
+     (BO: Hauptmann General Justin Leabo)
+
+Warren-PDZ (Befehlsstelle Warren)
+Befehlshaber: Hauptmann General Coaler Merrick
+Adjutant: Leftenant General Joey Zibler
+BattleMech-St�rke: 3 Regimenter
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Warren-MCM                                        Unerfahren  Zuverl�ssig  Katherine  Warren
+
+     (BO: Leftenant General Martin Masar)         Unerfahren  Fanatisch    Victor     Enchi
+2. Albion-Ausbildungskader
+                                                  Normal      Zuverl�ssig  Neutral    Lothair
+     (BO: Leftenant General Vincent Rasmussen)
+8. Syrtis-F�siliere RKG
+
+     (BO: Hauptmann General Deborah Palu)
+
+MARK CRUCIS
+
+Befehlshaber: Field Marshal Simon Gallagher
+Adjutant: Marshal Bertrom Winn
+BattleMech-St�rke: 15 Regimenter, 1 Bataillon
+
+KERNW�RTIGER MILIT�RSCHAUPLATZ (OPERATIONSGEBIET MARKESAN)
+
+Schauplatz-Befehlshaber: Marshal Sharon Zardetto
+Adjutant: Hauptmann General Ruby Ellis
+BattleMech-St�rke: 8 Regimenter, 1 Bataillon
+
+Milit�rbereich Achernar (Befehlsstelle Marlette)
+Befehlshaber: Marshal Peter Chesterton
+Adjutant: Hauptmann General Mary Lyman
+BattleMech-St�rke: 1 Regiment, 1 Bataillon
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Marlette-MCM                                      Normal      Zuverl�ssig  Katherine  Marlette
+
+     (BO: Leftenant General Dennis Waxon)         Unerfahren  Zuverl�ssig  Neutral    Goshen
+Ausbildungsbataillon der Goshen-Kriegsschule
+
+     (BO: Kommandant Archibald Enoch)
+
+Milit�rbereich Kestrel (Befehlsstelle Kestrel)
+Befehlshaber: Marshal Phillip Abrams
+Adjutant: Leftenant General Christopher Espinosa
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+Kestrel-MCM                                       Normal      Zuverl�ssig  Neutral    Kestrel
+
+     (BO: Leftenant General Vivian Petty)
+
+Milit�rbereich New Avalon (Befehlsstelle New Avalon)
+Befehlshaber: Marshal Gilliam Davis
+Adjutant: Hauptmann General Jadwiga Poole
+BattleMech-St�rke: 6 Regimenter
+
+Name der Einheit                                  Erfahrung   Loyalit�t    Partei     Heimatwelt
+New Avalon-MCM                                    Normal      Zuverl�ssig  Katherine  New Avalon
+                                                  Elite       Fanatisch    Victor     New Avalon
+     (BO: Leftenant General Russel Payne)         Elite       Fanatisch    Victor     New Avalon
+1. Davion Guards RKG                              Veteranen   Zuverl�ssig  Katherine  New Avalon
+                                                  Veteranen   Zuverl�ssig  Katherine  New Avalon
+     (BO: Marshal Bishop Sortek)                  Unerfahren  Zweifelhaft  Katherine  Salem
+Davion Heavy Guards RKG
+
+     (BO: Marshal Ann Adelmana)
+10. Leichte Deneb-Kavallerie RKG
+
+     (BO: Hauptmann General Jameson Gaston)
+3. Robinson Rangers
+
+     (BO: Leftenant General Jason McBride)
+19. Arkturusgarde
+
+     (BO: Leftenant General Gloria Bishop)
+
+                                                      33
+
+
+RANDW�RTIGER MILIT�RSCHAUPLATZ ALPHA (OPERATIONSGEBIET CHIRIKOF)
+
+Schauplatz-Befehlshaber: Marshal James Flinn
+Adjutant: Hauptmann General Victoria Seymour
+BattleMech-St�rke: 3 Regimenter
+
+Milit�rbereich Nunivak (Befehlsstelle Nunivak)
+Befehlshaber: Hauptmann General Brenda Mast
+Adjutant: Leftenant General Rudolph Bratge
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Remagen-MCM                                     Normal      Zuverl�ssig  Katherine  Nunivak
+
+     (BO: Leftenant General Hans Scheller)
+
+Milit�rbereich Islamabad (Befehlsstelle Islamabad)
+Befehlshaber: Hauptmann General Lucille Carton
+Adjutant: Leftenant General Zeller Shuftan
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Islamabad-MCM                                   Unerfahren  Zuverl�ssig  Katherine  Islamabad
+
+     (BO: Leftenant General Carrie Zetso)
+
+Milit�rbereich Malagrotta (Befehlsstelle Malagrotta)
+Befehlshaber: Hauptmann General David Paulson
+Adjutant: Leftenant General Eda Shrake
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Malagrotta-MCM                                  Unerfahren  Zweifelhaft  Katherine  Malagrotta
+
+     (BO: Leftenant General Andrew Grundy)
+
+RANDW�RTIGER MILIT�RSCHAUPLATZ BETA (OPERATIONSGEBIET MINETTE)
+
+Schauplatz-Befehlshaber: Marshal Jonathan Steiner-Sortek
+Adjutant: Hauptmann General Harold Halbrig
+BattleMech-St�rke: 4 Regimenter
+
+Milit�rbereich Point Barrow (Befehlsstelle Point Barrow)
+Befehlshaber: Hauptmann General Sheridan Miley
+Adjutant: Leftenant General Ross Irsud
+BattleMech-St�rke: 1 Bataillon
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Ausbildungsbataillon der Point Barrow-Akademie  Unerfahren  Zuverl�ssig  Katherine  Point Barrow
+
+     (BO: Kommandant Laurie Empen)
+
+Milit�rbereich Tsamma (Befehlsstelle Tsamma)
+Befehlshaber: Hauptmann General Jeremy Swaine
+Adjutant: Leftenant General Jocasta Zibler
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Tsamma-MCM                                      Normal      Zuverl�ssig  Katherine  Tsamma
+
+     (BO: Leftenant General Michael Buckley)
+
+Milit�rbereich Anjin Muerto (Befehlsstelle Anjin Muerto)
+Befehlshaber: Hauptmann General Suzane Lipstein
+Adjutant: Leftenant General George Kubas
+BattleMech-St�rke: 1 Regiment
+
+Name der Einheit                                Erfahrung   Loyalit�t    Partei     Heimatwelt
+Anjin Muerto-MCM                                Normal      Zuverl�ssig  Katherine  Anjin Muerto
+
+     (BO: Leftenant General Earl Renquin)
+
+                                                      34
+
+
+Milit�rbereich Broken Wheel (Befehlsstelle Broken Wheel)
+Befehlshaber: Hauptmann General Albert Carson
+Adjutant: Leftenant General Robin Maynard
+BattleMech-St�rke: 1 Regiment, 2 Bataillone
+
+Name der Einheit                           Erfahrung      Loyalit�t             Partei     Heimatwelt
+1. Albion-Ausbildungskader                 Unerfahren     Fanatisch             Victor     Broken Wheel
+
+     (BO: Leftenant General Derrick Gray)  Unerfahren     Zuverl�ssig           Katherine  Filtvet
+Ausbildungsbataillon der Filtvet-Akadenie
+                                           Unerfahren     Zuverl�ssig           Katherine  Brockton
+     (BO: Kommandant Asumi Tomisawa)
+1. Brockton-Ausbildungsbataillon
+
+     (BO: Kommandant Leslie Stokoi)
+
+WICHTIGE PERS�NLICHKEITEN
+
+[Die ersten beiden der folgenden Eintr�ge stammen von Katherines eigenen Leuten und konnten von einem meiner
+Agenten bei Loki beschafft werden. (Von meiner Warte aus liest sich das �ber mich erstellte Profil nat�rlich besonders
+am�sant ...) Bei den Profilen von Arthur, Yvonne und Peter handelt es sich um meine eigenen Einsch�tzungen dieser
+Personen, die man in den kommenden Jahren im Auge behalten sollte - besonders, falls Du dich dazu entschlie�t,
+Katherine vom Thron in New Avalon zu holen. Da in Zukunft auch noch andere Personen Zugriff auf diese Profile ben�-
+tigen k�nnten, spreche ich von Dir darin grunds�tzlich in der dritten Person. - JC]
+
+LIEUTENANT GENERAL JERRARD CRANSTON
+
+Rang/Position: Lieutenant General, F�hrungsstelle des SBVS-Nachrichtendienstes
+Geburtsjahr: 3020 (41 Jahre)
+
+Profil:
+Die Person mit dem Namen Jerrard Cranston dient Vicor Steiner-Davion offi-
+ziell seit Mitte 3056 in der nur unzureichend beschriebenen Position eines
+"Adjutanten" - in Wahrheit handelt es sich um Victors ma�geblichen Berater
+f�r Geheimdienstfragen, wobei diese Funktion allerdings geheimgehalten
+wurde, um seine T�tigkeit als Spion nicht zu behindern. Dieser Umstand hat
+sich mit seiner Ernennung zum Chef der F�hrungsstelle des SBVS-Nachrich-
+tendienstes im Jahr 3061 er�brigt. Laut seinen offiziellen Unterlagen stammt
+Jerrard Cranston von der Welt Callison in der Isle of Skye. Nach einer kurzen
+Stippvisite bei der 11. Lyranischen Garde bat er erfolgreich um die Verset-
+zung zur 1. Lyranischen Garde RKG, mit der im Jahr 3051 auf Maestu gegen
+die Clans k�mpfte. In den darauffolgenden sechs Jahren l��t sich sein Wer-
+degang nicht mehr so einfach verfolgen; kurz nach dem Sieg ComStars auf
+Tukayyid im Jahr 3052 nahm er seinen Abschied vom Milit�r, nur um vier Jah-
+re sp�ter als Adjutant des damaligen Prinzen Victor aus dem Vereinigten
+Commonwealth wieder aufzutauchen.
+
+      Erst k�rzlich erhaltene Informationen deuten auf eine wahrscheinliche
+Erkl�rung f�r diese L�cke in Jerrard Cranstons offiziellen Unterlagen hin.
+Obwohl wir noch keine Best�tigung daf�r erhalten konnten, deuten bestimm-
+te Beweise darauf hin, da� es sich bei Jerrard Cranston um Galen Cox, den
+Held aus dem Clankrieg, handeln k�nnte, von dem bislang angenommen
+wurde, da� er im April 3056 bei einem von Terroristen ausgef�hrten Bombenanschlag auf Solaris VII ums Leben kam.
+Cranston tauchte kurz darauf erstmalig in Victors Gefolge auf und konnte seitdem bei verschiedenen �ffentlichen Anl�s-
+sen auffallend oft an seiner Seite beobachtet werden. Andererseits ist die Quelle, aus der diese Informationen stammen,
+ber�chtigt f�r ihre Neigung, die Wahrheit entsprechend ihren eigenen Vorstellungen zu beugen, und k�nnte sich aus
+diesem Grund als wenig zuverl�ssig erweisen.
+
+      Rein �u�erlich weist Cranston eine gewisse �hnlichkeit mit Galen Cox auf, allerdings nicht in einem Ma�e, da�
+irgend jemand automatisch Verdacht sch�pfen k�nnte. Beide M�nner sind blond und von durchschnittlicher K�rper gr�-
+�e, jedoch mit wenig aussagekr�ftigen Gesichtsz�gen, so da� eine einfache Identifikation unm�glich ist.
+
+     Jerrard Cranston tr�gt einen Bar t, w�hrend Cox f�r gew�hnlich rasiert war. Der Bart k�nnte ein T�uschungsversuch
+sein oder auch lediglich die pers�nlicheVorliebe eines vollkommen Unschuldigen. Beide M�nner sind Clankriegsveteranen.
+Unsere Agenten werden in den n�chsten Wochen und Monaten versuchen, n�her an Cranston heranzukommen, um
+einen unabh�ngigen Versuch zur Kl�rung seiner wahren Identit�t zu unternehmen. [Danke f�r die Warnung ... - JC]
+
+BARON TANCRED SANDOVAL
+
+Rang/Position: Baron von Robinson
+Geburtsjahr: 3019 (42 Jahre)
+
+Profil:
+Als gro�er und behender Mann mit verbl�ffend gutem Aussehen und einem au�erordentlichen Geschick in der uralten
+Kunst des Fechtens geh�rt der Baron von Robinson zu den begehrtesten Junggesellen des Vereinigten Commonwealth.
+
+                                           35
+
+
+Es �berrascht demnach nicht, da� er die Aufmerksamkeit von Yvonne Steiner-
+Davion erregt hat, der vormaligen Regentin des Vereinigten Commonwealth. Er
+ist allerdings alles andere als blo� ein Sch�nling. Tancred Sandoval ist politisch
+gewieft und steht ungl�cklicherweise treu zum ehemaligen Prinzen dieses Reichs.
+In Abkehr von dem traditionellen Ha� seiner Familie auf das Draconis-Kombinat
+h�lt Tancred entgegen Victors positiver Einstellung zum Kombinat und sogar
+trotz der Ger�chte um dessen Liebesbeziehung zu Omi Kurita an seiner Loyali-
+t�t ihm gegen�ber fest.
+
+      Bis vor kurzem hat Baron Sandoval noch dem VerCom-Sekretariat f�r Inne-
+re Angelegenheiten angeh�rt und nebenbei Fechtunterricht am NAIW gegeben.
+W�hrend Yvonne Steiner-Davions kurzer Regentschaft diente Sandoval inoffizi-
+ell als ihr politischer Berater, bis sich Yvonne durch um sich greifende und ge-
+gen das Kombinat gerichtete Unruhen in der Mark Draconis dazu veranla�t sah,
+ihn als ihren pers�nlichen Abgesandten in diese unruhige Region zu schicken.
+Im Moment h�lt er sich noch immer dort auf und ist gl�cklicherweise zu sehr mit
+den dortigen Geschehnissen besch�ftigt, um �rger zu Victors Gunsten zu verur-
+sachen. Falls sich das �ndern sollte, wird er sich nach seiner R�ckkehr zuerst
+einmal mit dem Widerstand auseinandersetzen m�ssen, den seine eigene Fa-
+milie einer R�ckkehr Victors entgegensetzt. Die restlichen Sandovals haben dem
+Nichtangriffspakt mit dem Kombinat nie v�llig getraut, und Victors deutliche Neigung zu diesem Reich hat ihn ihre politi-
+sche und milit�rische Unterst�tzung gekostet. Baron Sandovals Vater f�hrt noch immer das Kommando �ber die Vertei-
+digung der Mark Darconis, und man darf erwarten, da� er lieber Archontin Katrinas Herrschaft akzeptieren wird als einen
+Prinzen, der dem Kombinat zugetan ist.
+
+HERZOGIN YVONNE STEINER-DAVION
+
+Rang/Position: Herzogin von New Avalon
+Geburtsjahr: 3039 (22 Jahre)
+
+Profil:
+Mit ihren 22 Jahren hat Yvonne Steiner-Davion bereits mehr politische Feuer-
+taufen hinter sich gebracht, als viele Abk�mmlinge von Adelsh�usern in ihrem
+ganzen Leben bew�ltigen m�ssen. Als j�ngstes von Hanse Davion und Melis-
+sa Steiners f�nf Kindern wurde sie allein der Umst�nde halber aus der relati-
+ven Anonymit�t ihres Lebens als Jurastudentin am NAIW gerissen und mit der
+Regierung des Vereinigten Commonwealth betraut, nur um dann miterleben
+zu m�ssen, wie ihr der Thron wieder entrissen wird. Als Prinz Victor Steiner-
+Davion sich auf den Weg machte, um gegen die Clans zu k�mpfen, bestimm-
+te er f�r die Zwischenzeit Yvonne als Regentin, anstatt einen ihrer �lteren
+Br�der (Peter stand nicht zur Verf�gung, und Arthur war einer solch schweren
+Verantwortung nicht gewachsen). Obwohl begabt und intelligent, wurdeYvonne
+letztendlich das Opfer ihrer eigenen Unerfahrenheit. Nachdem man ihr vorge-
+spiegelt hatte, da� es im gesamten Commonwealth zu zivilen Unruhen kam,
+begingYvonne den zwar verst�ndlichen, aber nichtsdestotrotz schweren Feh-
+ler, ihre Schwester Katherine nach New Avalon einzuladen, damit sie das
+scheinbare unaufhaltsame Abrutschen des VerComs ins Chaos aufhalte. Seit-
+dem ist Katherine Alleinherrscherin �ber das VerCom, obwohl sie es noch
+nicht gewagt hat, die Wiedervereinigung seiner beiden H�lften offiziell zu ver-
+k�nden. Yvonne floh nach Luthien, weil sie wu�te, da� Victor dort bei seiner
+R�ckkehr ein Heldenempfang bereitet werden w�rde. Danach hat sie sich wieder nach Tharkad begeben, wo sie sich,
+offenbar zutiefst von ihrer eigenen Unf�higkeit �berzeugt, seitdem bedeckt h�lt.
+
+      Trotz ihrer momentan schlechten seelischen Verfassung ist Yvonne noch immer eine intelligente junge Frau, die
+�ber gr��ere F�higkeiten verf�gt, als sie sich selbst eingestehen mag. Falls es gelingt, ihr Selbstbewu�tsein wieder
+aufzurichten, k�nnte sie gerade nach den Lehren, die ihr von Katherine aus erster Hand vermittelt wurden, zu einer noch
+wertvolleren Verb�ndeten werden. Neben dem r�tlichen Haar und den grauen Augen ihres Vaters hat sie au�erdem
+auch noch seine Geduld geerbt und seine F�higkeit, sich auf das Wesentliche zu konzentrieren; was ihr jetzt noch fehlt,
+ist das notwendige Vertrauen in ihre eigene Urteilskraft, das "Fuchs" Hanse Davion die Durchf�hrung seiner wagemuti-
+gen Schachz�ge erlaubt hat, die ihm seinen Spitznamen eingebracht haben. W�hrend Yvonnes kurzem Gastspiel auf
+dem Thron des VerComs kn�pfte sie enge Beziehungen zu Tancred Sandoval, dessen politisches Geschick ihre Uner-
+fahrenheit zumindest teilweise wieder ausgleichen konnte. Falls es einmal notwendig wird, Katherine vom Thron zu
+entfernen, k�nnte sich die Verbindung zwischen den beiden noch einmal als n�tzlich erweisen.
+
+                                                           36
+
+
+CADET ARTHUR STEINER-DAVION
+
+Rang/Position: Cadet
+Geburtsjahr: 3037 (24 Jahre)
+
+Profil:
+Arthur hat als j�ngster der drei Steiner-Davion-S�hne ungl�cklicherweise den
+Ruf, mehr Herz als Verstand zu besitzen. Er neigt zu impulsiven Handlungen,
+l��t sich eher von seinen Emotionen als von Vernunftgr�nden leiten und un-
+terwirft sich allzu rasch den gerade vorherrschenden Meinungsstr�mungen.
+Nach seinem Abschlu� der Kriegsakademie von Robinson im Jahr 3062 wird
+er wahrscheinlich einer in der Mark Draconis stationierten Milit�reinheit bei-
+treten.
+
+      Bez�glich eines Versuchs der Entthronung Katherines mu� man Arthur
+als unsicheren Kantonisten einstufen. Victors enge Verbindungen zum
+Draconis-Kombinat k�nnten ihn in den Augen eines Bruders, der in den letz-
+ten paar Jahren ausschlie�lich der dem Kombinat feindlich gesinnten Atmo-
+sph�re in der Mark Draconis ausgesetzt war, verd�chtig erscheinen lassen.
+Hinzu kommt noch, da� Arthur zu einer Anlaufstelle f�r all diejenigen gewor-
+den ist, die glauben, da� Victor sie ihren alten Feinden ausgeliefer t hat, als er
+sich aufmachte, um gegen die Clans zu k�mpfen. Diese Gef�hle wurden unterdr�ckt, solange die Clans noch die gr��e-
+re Gefahr darstellten, doch nun treten die alten �ngste vor dem Kombinat wieder in den Vordergrund. Da er die Kriegs-
+akademie besucht, ist Arthur der Sandoval-Familie nahegekommen, die das Kombinat fast durchweg als den einzigen
+Feind betrachtet, vor dem es auf der Hut zu sein gilt. Dies macht ihn zu einem Problemfall, falls sich die Vorbehalte
+gegen das Kombinat bis zu einem Punkt steigern, an dem sie die neu gefundene Einheit des Sternenbundes gef�hrden.
+Gegen das Kombinat eingestellte Elemente in der Mark Draconis k�nnten dann versuchen, Arthur als Galionsfigur zu
+benutzen - und ehrlich gesagt ist Arthur auch emotional genug, um auf solche Manipulationen hereinzufallen. Falls
+irgend m�glich, sollte man ihn einer Einheit zuteilen, die weit von der Mark Draconis entfernt stationiert ist - am besten
+einer, bei der er es t�glich mit Kombinatsb�rgern zu tun bekommt, damit er Gelegenheit erh�lt, seinen geistigen Horizont
+ein bi�chen zu erweitern.
+
+LEFTENANT PETER STEINER-DAVION
+
+Rang/Position: Leftenant/Duke of Tharkad
+Geburtsjahr: 3035 (26 Jahre)
+
+Profil:
+Peter Steiner-Davion, der als begnadeter MechKrieger und manchmal auch als Hitz-
+kopf bekannt ist, hat in den letzten sechs Jahren einige traumatische Erfahrungen
+machen m�ssen, die ihn hoffentlich zum Positiven ver�nder t haben. W�hrend er 3056
+auf Lyons in der Isle of Skye stationiert war, wurde Peter zum Ziel eines Bombenan-
+schlages der Skye-Befreiungsmiliz (SBM). Gut eine Woche darauf tappte Peter in eine
+Falle, die von Herzog Ryan Steiner ausgelegt worden war, der damals noch die trei-
+bende Kraft hinter Skyes Separatistenbewegung war. Herzog Ryan hatte das Ger�cht
+ausgestreut, da� SBM-Terroristen sich in Bellerive versteckt h�tten, einer kleinen Kir-
+chengemeinde auf Lyons. In der Gewi�heit, da� Peter sich zusammen mit seiner Miliz-
+Lanze auf den Weg machen w�rde, um das St�dtchen zu befreien, verminte Ryan ihr
+auff�lligstes Geb�ude: die Kirche. Als Reaktion auf einen Raketenangriff aus dem Kirch-
+turm er�ffnete Peter das Feuer aus seiner Autokanone, wobei er lediglich den Werfer
+im Turm ausschalten wollte, ohne den Rest des Geb�udes zu besch�digen. Im selben
+Moment, als er scho�, detonierten vorbereitete Sprengladungen, von denen die Kirche
+zerrissen und die gesamte Siedlung in Schutt und Asche gelegt wurde. Ryans Agenten hielten den gesamten Vorfall mit
+der Kamera fest, um ihn als "Davion-Massaker" an Unschuldigen zu ver�ffentlichen und Peter zu diskreditieren - und
+somit auch seinen Buder Victor. Dieser Plan w�re auch beinahe aufgegangen, wenn ComStar diese Aufzeichnung nicht
+abgefangen und in einen Trailer f�r Holovid-Unterhaltung umetikettiert h�tte.
+
+      Im Bem�hen um eine Schadensbegrenzung zog Victor die Lanze Peters von Lyons ab, um sie dann als VerCom-
+Liaison f�r Tormano Liao einzuteilen. Erneut fand sich Peter in der Rolle einer blo�en Schachfigur wieder, als er von Liao
+auf dem Planeten Hsien zu einer Selbstmordattacke gegen eine mit Capella in Verbindung stehende S�ldnereinheit
+verleitet wurde. Wenn Kai Allard-Liao nicht rechtzeitig eingegriffen h�tte, um diesen Angriff zu verhindern, w�re Victor
+gezwungen gewesen, der Konf�deration Capella als Rache f�r Peters Tod den Krieg zu erkl�ren.
+
+      Diese beiden Begegnungen mit dem Tod, seine eigene Verwicklung in das Bellerive-Gemetzel und das erniedrigen-
+de Wissen darum, wie leicht man ihn hatte benutzen k�nnen, veranla�ten Peter dazu, sich in das St. Marinus-Haus auf
+dem Planeten Zaniah zur�ckzuziehen - einen Zufluchtsort, der durch den S�ldner Morgan Kell ber�hmt geworden war,
+der dort einige Jahre seines Lebens verbracht hatte, bevor er schlie�lich wieder auftauchte, um die F�hrung der Kell
+Hounds zu �bernehmen. Peter befindet sich auch jetzt noch auf Zaniah, wo er sich inzwischen in jeder Beziehung
+gewandelt hat. Sein Talent als MechKrieger ist unbestritten; wenn ein paar Jahre ernsthafter Kontemplation ihm nun
+ebenso gro�e F�higkeiten im Umgang mit Menschen und in der Kontrolle seines Temperamentes einbringen, k�nnte er
+zu einem wertvollen Verb�ndeten Prinz Victors werden.
+
+                                                           37

@@ -1,0 +1,1704 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2023.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_23_pdf_20261218.pdf
+TITLE: Terra Post 23.pdf
+
+Ausgabe 23
+                                                                               Verkaufspreis 2,50 EUR
+
+Terra Post
+
+                                                         Vereinszeitung der MechForce Germany
+
+
+
+
+                                Vorwort
+
+Hallo MechForce Mitglieder,
+Wie versprochen, hier ist schon die n�chste TP.
+Neben den umfangreichen News zu dem sehr aktiven MechWarrior: Dark Age enth�lt diese
+TP auch den Bericht zum MechForce Con, sowie �nderungen bei den Chapterregeln.
+
+Ein Beitrag zu Fusionsreaktoren, eine kleine Timeline und andere interessante Artikel
+Runden den Inhalt mal wieder ab.
+
+Schon mal ein kleiner Hinweis f�r die nicht mehr allzu ferne Zukunft. Am 05.03.2005 findet
+wieder die ordentliche Mitgliederversammlung der MechForce Germany e.V. statt.
+Veranstaltungsort wird wieder Hamburg sein, diesmal im WTB von 1861 (Kneesestr.7, 22041
+Hamburg). Das Programm f�r die Versammlung wird in einer der kommenden TP's
+ver�ffentlicht. Ich darf hoffen das unsere Mitglieder wieder zahlreich erscheinen werden.
+
+Ansonsten freue ich mich auf mehr und weitere interessante Artikel f�r die Terra
+Post. Kritik, Leserbriefe o.�. sind nat�rlich auch erw�nscht.
+Markus Kerlin
+
+                            www.mechforce.de
+
+                        News - Forum - Downloads - Links - und mehr...
+                                                           Terra Post 23
+                                                                 - 1 -
+
+
+                                 Inhaltsverzeichnis
+
+Interna                                 MechWarrior Konzept Szenarien
+
+         Vorwort                 1                  MW-Konzept Ranking    24
+
+         Impressum               2
+
+         Kontaktadressen         3      Chapter
+
+         Vereinsnews             4                  Gr�ndung und Erhaltung 8
+
+         Die Arena               21                 Chapfterfightbericht  10
+
+         Chapterranking 04 / 05  21
+
+         �nderung Chapterregeln 25      Technisches
+
+         Chapterliste            25                 Der Fusionsreaktor
+
+         Spielcenter             27                 ,,Wendelstein X-7"    13
+
+         MechForce Shop          28
+
+         Mitgliedsantrag         30     Timeline
+
+                                                    Romans ,Measure of a Hero' 14
+
+News & Reviews                                      Gray Death Legion     19
+
+         Newsticker              4
+
+         Kurzbericht Spiel 2004  6      Projekte
+                                                 Neues vom BT Kurzfilm 22
+
+Veranstaltungen
+
+         Cons und Turniere       7
+
+                                 Impressum
+
+Verleger: MechForce Germany e.V.        Ausgaben der Vereinszeitschrift k�uflich
+                                        erwerben. Der St�ckpreis dieser Ausgabe
+Adresse der Redaktion (Chefredakteur):  betr�gt 2,50.
+Markus Kerlin                           Alle Artikel au�er den hier aufgef�hrten
+Cesar-Klein-Ring 22                     wurden von Markus Kerlin verfasst. Ein
+22309 Hamburg                           gro�es Dankesch�n an alle weiteren
+                                        Mitarbeiter. Im einzelnen sind dies:
+Layout:                                 Kurzbericht Spiel 2004 - Christian
+Susanne Neubecker                       Waidner
+                                        Gr�ndung und Erhaltung eines Chapters -
+Versand:                                Dustin Bracker
+Markus Kerlin                           Chapterfightbericht - Gerd R�hling
+                                        Der Fusionsreaktor ,,Wendelstein X-7" -
+Die Zeitschrift Terra Post dient der    Heiko Petersen
+MechForce Germany e.V. als              Timeline Romans ,Measure of a Hero` -
+Informationsorgan. Sie wird an          Bj�rn Drewes
+ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag  � MechForce Germany 2004
+gedeckt. Nichtmitgliedern k�nnen die
+
+                                     Terra Post 23
+                                           - 2 -
+
+
+Kontaktadressen
+
+   MechForce Germany e.V.
+         Litzowstrasse 17
+          22041 Hamburg
+
+   email: info@mechforce.de
+homepage: www.mechforce.de
+
+                Vorstand                                                  Arbeitskreise
+
+Vorsitzender:                                                Arbeitskreise sind Strukturen innerhalb der MechForce, die
+Der Vorsitzender ist Repr�sentant der Vereins nach           konzentriert ein bestimmtes Thema behandeln und dieses
+au�en, vor allem gegen�ber den offiziellen                   versuchen f�r den Verein zu erschlie�en. MechForce
+Rechteinhabern wie Wizkids oder FanPro.                      Mitglieder k�nnen jederzeit in einen Arbeitskreis ein- und
+Jens Mohrmann                                                austreten. Eine Mitarbeit w�re z.B. wenn man h�ufiger auf
+Tannenweg 3                                                  Cons Szenarien und Turniere anbietet, wodurch man
+27232 Sulingen                                               automatisch ein Mitglied des Arbeitskreises Cons und
+Tel.: 04271/952623                                           Turniere wird, oder man arbeitet an der Terra Post mit in
+email: jmohrmann@mechforce.de                                dem man Beitr�ge einsendet, wodurch man automatisch
+                                                             Mitglied f�r den Arbeitskreis Zeitschrift wird. Arbeitskreise
+Mitgliederbetreuer:                                          k�nnen nur auf der Jahreshauptversammlung er�ffnet
+Der Mitgliederbetreuer ist f�r Kontakte zu den Mitgliedern   bzw. geschlossen werden. Die Arbeitskreisleiter werden
+innerhalb des Vereins zust�ndig. Dazu geh�rt die F�hrung     durch den zust�ndigen Vorstand bestimmt.
+der Mitgliederdatenbank und auch z.B. das Zuteilen neuer
+Mechs. Wenn ihr Fragen zur Mitgliedschaft habt, wendet       AK Homepage - Hier k�mmert man sich, wie unschwer zu
+Euch zuerst einmal an ihn.                                   erraten ist, um die Vereinshomepage.
+Ingolf Tews                                                  Leiter: Christian Waidner, Mainz-Kastel, Tel.:
+Litzowstr. 17                                                06134/188703, email: cwaidner@mechforce.de
+22041 Hamburg
+Tel.: 040/2278628                                            AK Zeitschrift - Der AK ist zust�ndig f�r alle Arbeiten im
+email: itews@mechforce.de                                    Zusammenhang mit der Vereinszeitschrift.
+                                                             Leiter: Markus Kerlin, Hamburg, Tel.: 040/6323350, email:
+Gesch�ftsf�hrer:                                             mkerlin@mechforce.de
+Der Gesch�ftsf�hrer ist f�r alle Geldfl�sse innerhalb des
+Vereins zust�ndig. Beispielsweise kontrolliert er den        AK Chapter & Ranking - Zust�ndig f�r die Chapter der
+Eingang der Mitgliedsbeitr�ge, den Versand der Ausweise      MechForce und die Ranglisten des Ranking-Systems.
+oder die Ausgaben der Projekte.                              Leiter: Ingolf Tews, Hamburg, Tel.: 040/2278628, email:
+Volker Simon                                                 itews@mechforce.de
+Friedrich-Ebert-Str. 37
+22459 Hamburg                                                AK Cons & Turniere - Zust�ndig f�r Cons und Turniere.
+Tel.: 040/584075                                             Projekt MW-Konzept Szenarien, unter der Leitung von
+email: vsimon@mechforce.de                                   Sven Bossmann, ist dem AK untergeordnet
+                                                             Leiter: Henning Schramm, 22083 Hamburg, Tel.:
+Projektleiter:                                               040/20006112, email: hschramm@mechforce.de
+Der Projektleiter ist f�r den Spielbetrieb in der MechForce
+zust�ndig. Er kann beispielsweise neue Spielkonzepte         AK Akademien & Spielcenter - Verantwortlich f�r die
+erarbeiten und den Mitgliedern pr�sentieren.                 Errichtung von Spielzentren, sowie Organisation der
+Markus Kerlin                                                Akademien.
+Cesar-Klein-Ring 22                                          Leiter: Marco Nikolay, Schleswig, Tel.: 0160/99640938,
+22309 Hamburg                                                email: mnikolay@mechforce.de
+Tel.: 040/6323350
+email: mkerlin@mechforce.de                                  AK Technik & Design - Wer selbst gerne Mechs bastelt
+                                                             oder wilde Fahrzeuge kreiert ist hier richtig.
+�ffentlichkeitsarbeit                                        Leiter: unbesetzt
+Der Vorstandsposten f�r �ffentlichkeitsarbeit umfasst alle
+Au�enkontakte, die nicht vom Vorsitzenden abgedeckt          AK Computer - Der AK ist zust�ndig f�r Computerspiele
+werden. Dazu geh�ren beispielsweise Kontakte zu              jeglicher Art mit Bezug zu BattleTech.
+Spielefirmen oder potenziellen Werbepartnern. Er ist auch    Leiter: unbesetzt
+f�r die Erstellung von Werbematerialien wie Poster und
+Aufkleber zust�ndig.                                         AK MechWarrior: Dark Age - Dieser Arbeitskreis
+Henning Schramm                                              k�mmert sich um MW: Dark Age.
+Adolf-Sch�nfelder-Str. 63                                    Leiter: Roger Witte, Hamburg, Tel.: 040/53780006, email:
+22083 Hamburg                                                novacats@t-online.de
+Tel.: 040/20006112
+email: hschramm@mechforce.de
+
+Terra Post 23
+      - 2 -
+
+
+               Vereinsnews
+
+�berarbeitung der Chapterregeln,               Dringend Gesucht        MechForce Termine
+Rankingregeln, MW-Konzept und
+
+Turnierregeln                                  Arbeitskreisleiter      05.03.2005
+
+Im Moment gibt es ein paar interessante f�r den Arbeitskreis           JHV 2005, Hamburg
+
+Vorschl�ge in den einzelnen f�r die MechForce             Computer.        28.-29.05.05
+wichtigen Regelsystemen.                                               NordCon, Hamburg
+Die ersten �nderungen f�r die Chapterregeln                Helfer f�r
+findet ihr in dieser Ausgabe auf Seite XX.               Conventions
+
+Wer sich an den jeweiligen Diskussion beteiligen m�chte bzw. selbst Ideen und Vorschl�ge
+
+hat, wendet sich bitte an die jeweils Verantwortlichen:
+
+F�r Chapterregeln und Ranking = Ingolf Tews (ites@mechforce.de)
+
+F�r die Turnierregeln = Henning Schramm (hschramm@mechforce.de)
+
+F�r das Mechwarrior Konzept = Sven Bossmann (svenbossi@web.de)
+
+�nderung der Satzung sowie Best�tigung des Vorstandes amtlich
+Seit kurzem hat der Verein endlich die amtliche Best�tigung bez�glich der
+Satzungs�nderung und den Mitgliedern des neuen Vorstandes.
+Dem ging eine Prozedur �ber mehrere Jahre voraus, die erst Anfang dieses Jahres mit der
+allerersten beschlussf�higen Mitgliederversammlung dieses Vereines mehr oder weniger
+gel�st werden konnten. Einige formale, rechtliche und auch zeitliche Schwierigkeiten
+z�gerten dann noch eine amtliche Best�tigung hinaus, bis kurz nach dem MechForce Con
+beim Vorsitzenden das wichtige Schreiben ankam.
+Die g�ltige Version der Satzung vom 25.04.2004 inklusive aller �nderungen findet ihr auf der
+Vereinshomepage.
+
+                       BattleTech Newsticker
+
+Die in der letzten Ausgabe nicht genannten News in Sachen MWDA und Romane findet ihr
+in dieser TP.
+
+MechWarrior: Dark Age
+    Seit 25.08.04 ist weltweit die n�chste Expansion zu MechWarrior Dark Age, Falcon's
+    Prey, in den L�den erh�ltlich. Mit Clan Jade Falcon und den Sea Foxes gibt es zwei neue
+    Fraktionen, die wie die anderen auch mit reichlich neuen Einheiten bedacht werden.
+    Beim Kauf von 12 Falcon's Prey-Booster gibt es wieder Promofiguren. Einfach Schnipsel
+    sammeln und einschicken!
+    ! Auf mwuniverse.de gibt es auch die �bersetzung der doch schon einige Tagen alten
+    Regeln und FAQ f�r MechWarrior Dark Age.
+    Im September Gestern fand der Chat mit den MWDA-Entwicklern statt und es gibt fette
+    Neuigkeiten: Im Januar erscheint ein neues Basisset, Retirement kommt tats�chlich, es
+    gibt Pilotenkarten und Wetterbedingungen, man kann in Basenkontakt feuern, Vierbeiner
+    und manches mehr.
+    Mehr dazu auf http://www.wizkidsgames.com
+    Mit dem 2. Game Mechanics Artikel f�r Age of Destruction geht Wizkids auf den Assault
+    Befehl ein. Nach langem Betteln der Spieler wird Bewegen&Schie�en nun auch f�r
+    Mechs m�glich.
+    Deutsche Version: http://www.mwuniverse.de/index.php?go=1&ix=1096568910
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 4 -
+
+
+    Auf MWUniverse sorgt Com Raven daf�r, dass �bersetzungen f�r die Artikel der
+    Wizkids-Page zur Verf�gung stehen. Die h�ngen zwar immer gut eine Woche zur�ck,
+    sind aber sicherlich f�r viele deutlich einfacher zu lesen.
+    http://www.mwuniverse.de/
+    Nachdem schon in der Anzeige der Scrye auf die neuen Pilotenkarten hingewiesen
+    wurde, gibt es nun auch von Wizkids einen Artikel dazu, der auch eine Liste aller Piloten
+    enth�lt. Nach erstem lesen scheinen die Karten f�r relative wenige Punkte sehr effektiv
+    zu werden.
+    http://www.wizkidsgames.com/mwdarkage/mw_article.asp?cid=39373&frame=products
+    Ein Artikel zu MW:AoD besch�ftigt sich mit den Allianzen, best�tigt Haus Davion und
+    Steiner im neuen Set und weist mit der Mystery Fraktion auf das sp�ter bekannt
+    gewordene Haus Kurita hin, das ebenfalls kommen soll.
+    Im Sneak Peak f�r Age of Destruction erkl�rt die restlichen Kartensorten f�r das Game.
+    Und es sieht in der Tat so aus, als w�rde das Spiel durch die Karten deutlich mehr
+    Varianten bieten, als ohne.
+    http://www.wizkidsgames.com/mechwarrior/mw_article.asp?cid=39383&frame=products
+    Bei Wizkids gibt es im Downloadbereich die Liste der LEs f�r Falcon's Prey.
+    Wichtig: Wizkids haben die kompletten Regeln, die Spezielausr�stungskarte und ein
+    Preview f�r die neue Grundbox Age of Destruction ver�ffentlicht.
+    http://www.wizkidsgames.com/mechwarrior/mw_article.asp?cid=39289&frame=products
+
+Romane / Kurzgeschichten
+    Im August BattleChat von Randill Bills geht er ausf�hrlich darauf ein, warum die CBT
+    Roman Reihe (z.B. die Clangr�nder Trilogie) nur auf Deutsch erscheint. Hier kurz die
+    Stichworte: RoC, der Produzent der englischen Romane, hat nur einen Vertrag f�r sechs
+    MW:DA Romane im Jahr (auf Deutsch von Heyne verlegt). Dadurch, das in Deutschland
+    die CBT Reihe so au�ergew�hnlich erfolgreich lief, entschied FanPro letztes Jahr auf der
+    Spielemesse Essen, das auf eigenes Risiko rein deutsche Romane erscheinen. Sind die
+    Romane in Deutschland sehr erfolgreich, besteht die Chance, das sie auch in anderen
+    Sprachen erscheinen.
+    Auf den Webseiten von Ph�nix wird ein neuer Roman von Michael Diel (�ber dem
+    Gesetz) angek�ndigt. Soll im Januar 2005 kommen. Au�erdem ist der n�chste Teil der
+    Clangr�ner-Trilogie (Traum) dort aufgez�hlt.
+    Mit Target of Opportunity ist ein MWDA-Roman von Blaine Lee Pardoe f�r den Februar
+    2005 angek�ndigt.
+    Mit Hunters of the Deep ist der n�chste Roman der MechWarrior Dark Age Serie im
+    Oktober erschienen.
+    Au�erdem ist f�r November diesen Jahres "�ber dem Gesetz" von Michael Diel
+    angek�ndigt, der die Classic Fans bedient.
+    Auf der Vereinshomepage findet ihr mal wieder den Anfang einer neuen Story. Diesmal
+    schreibt Benjamin Prengel �ber die Anf�nge der Claninvasion. Titel der Geschichte ist
+    ,,Vernichtete Heimat"
+    Eines der meistgesuchten BattleTech-Romane ist inzwischen vom Phoenix Verlag neu
+    aufgelegt worden. Das Schwert und der Dolch von Ardath Mayhar war lange nur
+    gebraucht zu bekommen und daher ziemlich teuer.
+    Die Nummern 15 und 16 der Dark Age Serie sind angek�ndigt. "Sword of Sedition"
+    stammt wieder einmal von Coleman und "Daughter of the Dragon" l�sst vom
+    Erscheinungszeitpunkt vielleicht darauf hoffen, dass in der dann kommenden
+    Erweiterung Haus Kurita eine Rolle spielt.
+    "�ber dem Gesetz" sowie die weiteren B�nde der Clangr�nder-Trilogie sind verschoben
+    worden.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 5 -
+
+
+              Die Spiel 2004 - Was gab's f�r BT ?
+
+Vom 21. bis 24.10 fand mit der Spiel 2004 die gr��te Spielemesse der Welt f�r
+Endverbraucher statt. Wie immer gab es auch dieses Jahr neben den Hallen f�r "normale"
+Gesellschaftsspiele wie Siedler, Carcassonne oder Mensch �rgere dich nicht auch wieder
+eine Halle f�r die Rollenspieler. Hier dominierten dieses Jahr eindeutig die St�nde mit Bedarf
+f�r Live-Rollenspieler und auch die Magic-H�ndler waren zahlreich vertreten. Generell hebt
+sich die Spielebranche viele Neuerscheinungen eines Jahres f�r dieses Event auf, und auch
+dieses Jahr war keine Ausnahme. Aber was gab's nun f�r uns BattleTech- und MechWarrior-
+Spieler?
+
+Highlight numero uno war sicherlich die neue BattleTech-Grundbox, die endlich, nach gut
+eineinhalb Jahren Versp�tung, erschienen ist. Auf der Messe wurde die Limited Edition
+gezeigt, die neben dem neuen Regelwerk, den Karten, dem Hintergrundband und den
+Pappaufstellern auch eine bemalte Zinnfigur enth�lt. Meiner pers�nlichen Meinung nach
+sollte man sich aber lieber die normale Ausgabe zulegen, da der beigelegte Whitworth eher
+in die Abteilung amateurbemalt einzustufen ist. Weiter ging es mit der limitierten Edition der
+Master Rules in edles Kunstleder gebunden. Sicherlich ein nettes Sammlerst�ck, da
+tendenziell an Wert zulegen wird.
+
+Master Rules, Lederausgabe  neue deutsche Grundbox
+
+F�r MechWarrior Dark Age war die Neuigkeitenausbeute eher bescheiden, auf Infos zu Age
+of Destruction hoffte man vergeblich. Nur eine kleine Vitrine zeigte Figuren aus der aktuellen
+Edition. Auch die Spielrunden konzentrierten sich dieses Jahr auf Heroclix und sehr viel
+Pirates of the Spanish Main.
+
+                                              zweimal die MW-Virtine
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 6 -
+
+
+Cons und Turniere
+
+Habt ihr Fragen zu diesen Cons und Turnieren bzw. ben�tigt ihr Hilfen und Material f�r
+Veranstaltungen, wendet Euch einfach an Henning. (hschramm@mechforce.de).
+Es werden immer Leute zur Ausrichtung von Veranstaltungen gesucht!
+
+Deutsche Classic BattleTech Meisterschaft 2004:
+Ist erfolgreich beendet worden. Deutscher Meister 2004 wurde Torsten H�rter. von der
+BattleTech Spielegemeinschaft.
+
+Wichtige Veranstaltungshinweise:
+
+Datum: 11.2.2005 bis 13.2.2005
+Convention: Adventure Convention
+Ort: Eidelstedter B�rgerhaus, Alte Elbgaustrasse 5, Hamburg
+Kontakt: http://www.sdnv.de
+Eintritt: 3 bis 5 Euro
+Info: Pen & Paper, Table Top, Trading Cards und live Angebot. Das Spielen ist nonstop nur der
+Einlass zu bestimmten Zeiten.
+
+Datum: 28. und 29.05.2005
+Convention: NordCon
+Ort: Hamburg-Haus, Hamburg
+Kontakt: www.nordcon.de
+Eintritt: noch nicht bekannt
+Info: Gr��ter unabh�ngiger Con Europaweit. Seit 1999 mit Beteiligung der MechForce.
+
+Datum: 11.6.2005 bis 11.6.2005 durchgehend ge�ffnet
+Convention: Play Day
+Ort: Fritz-Hen�ler-Haus/Haus der Jugend, Geschwister-Scholl-Str 33-37, Dortmund
+Kontakt: http://playday.info
+Eintritt: Besucher 2,-, Spieler FREI, Spielgruppe Mitglieder FREI
+Info: - Warhammer / 40K- Confrontation- Bloodbowl- Mechwarrior Darkage- Battetech- Armalion-
+Fearless- Starship Troopers- Klassische Brettspiele (Sieder von Catan, Civilization, Axis & Allies,
+Shogun usw...) Biete dein Lieblingsspiel an! Werde Spielleiter und erhalte kostenlosen Eintritt!!!
+
+Datum: 9.7.2005 bis 10.7.2005
+Convention: FeenCon 2005
+Ort: Stadthalle Bad Godesberg, Koblenzer Stra�e 80, 53177 Bonn, Bad Godesberg
+Kontakt: http://www.feencon.de
+Eintritt: Ein Tag: 5 Euro Beide Tage: 9 Euro
+Info: Diesmal mit: Rollenspielen, gro�es Vampire LARP, TableTops, KoSins und TCG aller Art,
+Zahlreichen Workshops, Vortr�ge, Lesungen, Gewandungswettbewerb, Durchgehend ge�ffneter
+K�che, mit Rollenspiel- & Ambientezelte in gro�en Au�engel�nde, Mittelaltermusik, Tombola, Bring &
+Buy, Filmnacht, Gro�e Versteigerung, Brettspielen, Turnieren, St�nden vieler Vereine, Verlage und
+H�ndler, K�nstlern, Autoren, �bernachtungsm�glichkeit im Untergeschoss der Halle Gastgeschenk an
+Besucher (solange Vorrat reicht) Biete dein Lieblingsspiel oder ein Workshop an! Werde Spielleiter
+und erhalte kostenlosen Eintritt !!!
+
+Datum: 19.11.2005 bis 20.11.2005                                                      Fantasy und
+Convention: 15 DreieichCon                                                            zum gr��ten
+Ort: B�rgerhaus Dreieich-Sprendlingen, Dreieich-Sprendlingen, Baden-W�rtemberg
+Kontakt: http://dreieichcon.de/
+Info: Rollenspieler, Trading Card Gamer, Table Toper und allen anderen Fans von
+Science Fiction. �ber 1000 Besucher j�hrlich haben das Dreieicher Rollenspieltreffen
+Genretreff Deutschlands s�dlich der Mainlinie gemacht.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 7 -
+
+
+          Gr�ndung und Erhaltung eines Chapters
+
+Nichts ahnend sa� ich bei der Neuer�ffnung vom Atlantis (Fantasy und Tabletop und diverse
+andere Systeme in Hamburg) mit Paul zusammen bei einer
+netten Partie BT-Tradingcards (ja es gibt Leute die spielen das noch) als mich Coki
+ansprach, wie so oft in seiner charmanten aber manchmal etwas fordernden Art (Du machst
+jetzt, am besten sofort), �ber die Gr�ndung eines Chapters zu sprechen.
+
+Ich wei� zwar nicht ob ich daf�r der richtige bin, bzw. ob ich es �berhaupt wei� (es gibt ja
+keinen Paradefall wie es abzulaufen hat), aber ich denke mir so den einen oder anderen
+Tipp kann ich mal versuchen zu geben (Hoffe ich).
+
+Die, die mich kennen wissen, dass ich urspr�nglich von den Hamburger Husaren (Cokis
+Chapter) gekommen bin.
+Durch aktives werben und beschnacken von Freunden, hatten wir vor ein kleineres
+aber lokales Chapter in Norderstedt zu gr�nden, nachdem der eine zus�tzlich noch in die
+Mechforce eingetreten war hatten wir eine angenehme Gr��e f�r das eigene Chapter.
+
+Um Individualit�t herzustellen mussten nun noch 3 Chapternamen und Einheiter her, am
+besten mit etwas Witz und Charme, da wir ja auf allen 3 Ebenen der Mechforce spielen
+wollten.
+
+Nach einigem hin und her �berlegen beschlossen wir auf aktueller Zeitschiene ein
+traditionelles Davion Chapter ,,The Sword", die 2nd New Ivaarsen Chaussers, zu gr�nden um
+einen Verbund zur eigentlichen BT-Geschichte zu erhalten und um ein wenig Spa� zu
+haben, da wir gr��tenteils Davionanh�nger sind (Nieder mit Katherina).
+Gerade diese Direktheit mit dem Hintergrund macht es einfach (Laut Hintergrund ein neues
+Regiment (ideal um eigene Ideen einzubringen) mit haupts�chlich neuen Maschinen).
+Einfaches Taktieren mit neuen Maschinen, was m�chte man mehr?
+.
+Auf der IS-Alt Zeitschiene wollten wir etwas individuelles, aber keine S�ldner spielen, was
+das ganze dann wieder mit der Individualit�t einschr�nkte, da Einheiten ja doch ihre eigene
+Geschichte hatten.
+Die Idee kam uns dann bei dem Film Gladiator (besser G�tz kam diese super Idee) und wir
+nannten unser Chapter fortan Pr�torianer Garde einer der Eliteeinheiten des alten Roms. Um
+nun den Bezug zu Terra herzustellen beschlossen wir ComStar zu spielen was uns dann
+eigentlich auch Sinnig schien, da die Einheiten ComStars Ihre Anlagen und Terra sch�tzten
+genauso wie die Pr�torianer fr�her den Kaiser. Seitdem sind wir die 312 Pr�torianer Garde,
+was allerdings oftmals nicht auff�llt, da wir kaum eine ComStar Maschine in unseren Reihen
+haben.
+
+Ja mit Clan taten wir uns dann etwas schwerer.
+Am liebsten w�ren wir ein Wolf- oder ein Geisterb�renchapter geworden. Das Problem:
+Von denen gab es mehr als genug, so wie Sand am Meer (ganz so schlimm ist es nicht
+gewesen, komischerweise sind das allerdings die beliebtesten Clans).
+Also schauten wir uns weiter um. Von den starken Clans blieb einzig und allein die
+Diamanthaie. Positiver Nebeneffekt, es gab noch keine W�rfelliste und keine Akademie, was
+
+Jens und Rene dazu brachte diese beiden Bereiche neu zu erstellen (und das in Rekordzeit).
+Somit war unsere Clanchapter gegr�ndet. Jetzt noch die Einheitsbezeichnung:
+Klar wollten wir Alpha Galaxy sein, wenn schon niemand anderes diesen Titel beanspruchte
+dann mussten wir den dann doch greifen. Gut der Rest war einigerma�en egal, also kamen
+wir auf einen tollen Namen den Flashing Ivorys, 27th Cruiser Cluster. Klingt toll ist es auch
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 8 -
+
+
+bisher allerdings von der Tonnage und den Mechs sind wir wohl eher ein Striker Cluster,
+aber man kann nicht alles haben ;-).
+
+Wie kamen wir jetzt zu neuen Mitgliedern.
+Wir sprachen einfach direkt mit Freunden und Bekannten die spielebegeistert waren.
+Machten den einen oder anderen ,,�berraschenden" Battletech Spieleabend und versuchten
+so direkt zu werben. Allerdings sollte man auch ein klares nein akzeptieren k�nnen, denn
+nicht jeder m�chte in einen Verein hinein, nur weil ihn ein bestimmtes Spiel interessiert.
+Naja und dann gab es ja auch noch Mechforcemitglieder die keinem Chapter angeh�ren,
+oder auf einmal ohne Chapter dastanden und so noch Anschluss zum spielen suchen.
+
+Der Knackpunkt an der ganzen Geschichte und auch wichtigster Punkt ist, dass man offen
+und aktiv auf weiter potenzielle Mitglieder zugehen muss um �berhaupt mehr Mitglieder
+zu erhalten. Das nimmt zwar im sp�teren Verlauf schon eine eigen Dynamik an, aber
+am Anfang muss das noch aktiv betrieben werden.
+
+Wie halte ich jetzt ein Chapter am Laufen? Wie bekomme ich die unterschiedlichen Leute auf
+einen gemeinsamen Nenner?
+
+Die einfachste M�glichkeit sind nat�rlich Chapterfights, aber wie viele sollte man machen.
+Nun ich wei� nicht wie es anderen Chaptern (was ist eigentlich die Mehrzahl von Chapter?)
+geht, aber wir haben festgestellt, das ein Fight pro Monat Maximum ist und auch dieser
+eine Fight ist mit Vorlauf und Organisation fast nicht einzuhalten.
+Mittlerweile sind wir relativ aktiv geworden und kommen auf eine stattliche Anzahl von 11
+Fights in dieser Saison (2003-2004) und die n�chsten sind schon geplant.
+
+Das n�chste w�ren Akademien die man machen k�nnte. Allerdings besteht da nur die
+M�glichkeit, wenn man jemanden hat der diese auch abnehmen darf. Man sollte auch in
+Betracht ziehen das der Gegner des Pr�flings von Mitgliedern des Chapters gespielt werden
+k�nnen, so beteiligen sich gleich mehrere Personen an der Pr�fung eines einzelnen.
+
+Da gibt es nat�rlich auch noch die allgemeinen beliebten Spieleabende (kann auch
+Chapter�bergreifend sein, oder auch mit Freunden s.o.) an denen man dann Neuerungen
+und Ideen testen kann, sei es nun mit Mechs, oder Fahrzeugen, Clan oder IS, vielleicht
+sogar
+Aerospace. Die M�glichkeiten stehen einem da offen, denn der Spa� steht ja im
+Vordergrund. Eine gepflegte Unterhaltung und Ausgelassenheit dazu und das Chapter wird
+sich im nu verstehen und erfolgreich sein.
+
+Als eine weitere M�glichkeit gibt es auch noch das Spielen in sogenannten Spieletreffs wie
+z.B. dem Atlantis oder dem Drachenei in Hamburg, wo dann meist Kampagnen oder
+Gro�k�mpfe bzw. etwaige Turniere stattfinden, mit denen man dann evtl. auch wieder neue
+Spieler kennenlernen kann, aber auf jeden Fall eine Menge Spa� hat.
+
+Ja, hmm ich wei� zwar nicht ob es euch weiterbringt, ob es euch �berhaupt interessiert,
+mich w�rde aber interessieren wie die Chaptergr�ndung bei euch vonstatten gegangen ist
+und ob ihr auch noch weitere Ideen f�r eine Chapterbelebung habt.
+Schreibt mir dies an Dustin.Bracker@gmx.de oder Padre-Gerom@gmx.de.
+
+THX und Cu
+Dustin alias Padre-Gerom
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 9 -
+
+
+P.S. Nachdem ich mir nun diese Wahnsinnstext ausgedacht und aus den Fingern gezogen
+habe, hat mir doch Coki gesagt, dass er diesen Text gar nicht so gemeint hatte, sondern
+eher ,,Wie gr�nde ich ein Chapter nach den Richtlinien der MechForce und aus welcher
+Motivation heraus Gr�nde ich dies".
+Die Motivation war allerdings f�r mich klar, neue Leute mit denselben Interessen kennen
+lernen und die Richtlinien kann man denke ich ebenfalls nachlesen.
+So hoffe ich einen etwas ungew�hnlichen Weg geschaffen zu haben aus dem man vielleicht
+eine zus�tzlich Motivation ziehen kann ein Chapter zu gr�nden.
+Richtlinien kann man immer nachlesen steht zumindest auf der Homepage (sollte er da nicht
+stehen, schreib ich gerne noch einen).
+
+ ,,Die Pr�torianer" CCCXII Einsatzregiment vs. Hanover
+                                Regulars
+
+                                                                                                  Chapterfightbericht.
+
+Die Steiner Einheiten der Hanover Regulars wussten schon, dass sie einen recht
+zusammenge-w�rfelten Maschinenpark hatten, aber bewaffnet mit ihrem Enthusiasmus und
+ihrer Zuversicht betraten sie den Sektor mit der zuletzt bekannten Position der ComStar-
+Truppen. Es war ein warmer Sommertag und auf Terra verzeichnete man den 24. Juli 3032.
+Das Wetter war schw�l und es flimmerte, wenn man in die Ferne schaute.
+
+Die erste Strecke bestand aus leicht h�geligem und leicht bewaldetem Gebiet, das sich
+voraus und im Osten lichtete und mit einigen Baumgruppen zu einer Ebene erstreckte. Im
+Westen gab es einige weitere und h�here H�gel mit einem kleinen Kratersee. Die
+Steinertruppen teilten sich, um das Gebiet vollst�ndig zu �berpr�fen. Eine Lanze mit zwei
+Greifen und einem Feuerfalken �bernahm den Osten, w�hrend die Mitte von den schweren
+Maschinen durchk�mmt wurde. Ein Lancelot, ein Battlemaster, ein Zeus und als zus�tzliche
+Unterst�tzung ein Blackjack bildeten diese Einheit. Der Westen hatte eine gemischte Einheit
+von einem Commando, einem Hermes, einem Javelin und einem Ostroc �bernommen.
+Nachdem die Regulars etwa ein Drittel des Sektors durchquert hatte, tauchten auf den
+Sensoren die ersten Kontakte hinter der Ebene auf. Dort erstreckten sich im Osten und im
+Westen die Ausl�ufer des Marama-Meeres und diese umsp�lten eine ausgetrocknete
+Schluchtengegend, die vor tausenden Jahren durch die letzte Eiszeit zu einer bizarren und
+steilen Felsformation geformt worden war. Auf diesen Felsen gruppierten sich nun die
+eingekesselten ComStar-Mechs unter der Deckung der urzeitlichen Felsen.
+
+Was die Sensoren zeigten, konnte die Steiner-Scout-Kompanie kaum schnell genug durch
+direkte Sichtbest�tigung glauben. Im Briefing wurde eine etwa gleich starke, versprengte und
+von der Hauptstreitmacht abgeschnittene Kompanie erw�hnt, die in ihrer Moral und
+Kampfkraft geschw�cht gegen die Flanke der Hauptstadt in Marsch gesetzt worden war.
+Was sich dort in den Felsen in Position stellte war eine schwere und �berschwere
+Angriffseinheit, die geeignet war, gegen die massiven Verteidigungsstellungen der
+Hauptstadt anzugehen. Nur mit dem Mut der Verzweiflung und mit dem Wissen, dass, wenn
+diese Einheit durchbrechen w�rde, die Hauptstadt fallen k�nnte, warfen sich die Steiner-
+Mannen in den aussichtlosen Kampf. Die leichten Mechs versuchten mit der Deckung der
+westlichen H�gel nahe genug an die Feindeinheiten heranzukommen um ihr
+Nahkampfpotential effektiv einzusetzen. Die schweren Einheiten positionierten sich auf
+einem H�gel in einiger Entfernung, um nicht in das LSR- und PPK-Feuer der ComStar-
+Mechs zu rennen und die �stlichen Gebiete wurden von den Greifen und dem Feuerfalken
+schnell �berwunden um den Gegnern rasch und m�glichst von hinten schwere Treffer
+zuzuf�gen.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 10 -
+
+
+Die ComStar-Mechs stellten sich unter effektivster Nutzung der Felsendeckung wie folgt auf:
+Im Westen standen unter dem Schutz einer KSR-Whitworth zwei LSR-Whitworth und
+feuerten einen steten Langstreckenbeschuss auf jedes sich bietende Ziel. Im Zentrum
+standen hinter f�nf Meter hohen Felsen ein Kriegshammer, ein Kreuzritter, ein Todesbote,
+ein Black Knight und ein Pirscher. Der Osten wurde durch einen AK10-Kampfsch�tzen und
+einen Centurion gedeckt.
+
+Bereits bei der Ann�herung der �stlichen Einheiten verloren die Steiner-Truppen ihren
+Feuerfalken durch einen pr�zisen Treffer einer PPK, der das Cockpit des Mechs v�llig
+ausweidete. Die beiden Greife konnten zwar im Laufe des Gefechts Treffer landen, dennoch
+gelang es ihnen kaum, noch Druck auszu�ben. Die Mitte des Schlachtfeldes wurde
+gemieden, da jede Vorw�rtsbewegung der schweren Einheiten eine Vernichtung durch
+geballtes PPK- und LSR-Feuer bedeutet h�tte. Insgesamt kamen dort in Reichweite 6 PPKs,
+3 AK10, 2 schwere Laser, 2 LSR 10er-, 2 LSR 15er- und 2 LSR 20er-Lafetten, die Tod und
+Vernichtung auf die mittigen Einheiten im Zentrum des Sektors werfen konnten.
+
+Lediglich der Blackjack konnte mit seiner �berragenden Reichweite mit den AK2 einiges an
+Schaden an einem Whitworth und anderen Mechs des Gegners verteilen, ohne allerdings
+ernsthafte Sch�den zu verursachen. Im Westen entbrannte die einzig echte Schlacht, da hier
+die Schnelligkeit der Scouts gegen�ber der �berlegenden Feuerkraft des Gegners Paroli
+bieten konnte. Eine schwere Besch�digung des Whitworth und die erzwungene
+Positionsaufgabe der Artilleriemechs waren aber die sp�rliche Ausbeute.
+
+Nach einiger Zeit kamen der Black Knight,
+gefolgt vom Todesboten und dem
+Pirscher von den Felsen herunter und
+versuchten den bedr�ngten Whitworth zu
+unterst�tzen und dabei zus�tzlich in
+Richtung der schweren Steinereinheiten
+vorzusto�en. Nachdem der Commando
+und der Hermes zerst�rt worden waren
+und der Ostroc schwere Sch�den davon
+trug, wich die Westflanke zur�ck, lediglich
+der Pilot des Javelin sah einen taktischen
+Fehler des Whitworthpiloten und sprang
+auf h�heres Gel�nde, um diesen Mech
+mit seinen KSR zu besch�digen und ihn
+dann mit einem beherzten Tritt endg�ltig
+auszuschalten. Diese Taktik bemerkte
+zum Leidwesen des Javelin der Jockey
+des Kriegshammers und er feuerte alles,
+was er sich erlauben konnte auf den
+leichten Mech. Nach einem PPK-
+Doppeltreffer und weiteren Treffern
+wurden das Gyroskop und der Reaktor
+des Scouts getroffen und nach dem Sturz
+des Javelin verlor der Pilot das
+Bewusstsein. Einige gezielte Treffer des
+Whitworth mit den Lasern, wurde er im
+Cockpit bewusstlos ger�stet.
+
+Die schweren und �berschweren Mechs der ComStar-Truppe wandten sich nun s�dw�rts
+und marschierten gegen die schweren Einheiten der Steiner. Der Pirscher und der
+Todesbote betraten ein kleines Waldgebiet im Zentrum und der Black Knight marschierte
+weiter direkt auf das Zentrum der Steinereinheiten zu. Der Battlemaster wagte sich mit
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 11 -
+
+
+Unterst�tzung des Lancelots vor und griff den Pirscher an. Beschossen vom Pirscher, dem
+Todesboten, dem Kampfsch�tzen, dem Centurion st�rzte der Battlemaster schlie�lich und
+explodierte mit vier Reaktortreffern, zwei Gyroskoptreffern und einer Hitze von 29. Dieser
+Verlust diente dem geordneten R�ckzug der verbliebenen Steinereinheiten. Von den
+angetretenen elf Battlemechs der Steinerverteidiger zogen sich schlie�lich lediglich sechs
+Mechs zur�ck und die ComStar-Einheiten konnten den begonnenen Marsch auf die
+Hauptstadt fortsetzen. Die Steinereinheiten konnten nur Panzersch�den verursachen und
+keinen Mech der Gegner so besch�digen, dass es zu internen Sch�den kam. Der Pirscher
+hat zwar seine Munition abgeworfen und f�llt dabei bei dem weiteren Vormarsch weg,
+dennoch ein eindeutiger Sieg f�r die wei�en Mechs.
+
+Aufstellungen:       Comstar:
+Steiner:             WTH-1S Whitworth
+COM-2D Commando      WTH-1 Whitworth
+HER-1S Hermes        WTH-1 Whitworth
+JVN-10N              CN9-A Centurion
+BJ-1 Blackjack       RFL-3C Rifleman
+PXH-1 Phoenix Hawk   CRD-3R Crusader
+GFR-1N Griffin       WHM-6R Warhammer
+GFR-1S Griffin       BL-7 KNT Black Knight
+LNC25-02 Lancelot    AWS-8Q Awesome
+OSR-2C Ostroc        STK-3H Stalker
+ZEU-6T Zeus
+BLR-1G Battlemaster
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 12 -
+
+
+Der Fusionsreaktor ,,Wendelstein X-7"
+
+   Im normalen Betrieb der heutigen Kernkraftwerken wird lediglich die Energie der
+Kernspaltung genutzt. Anders bei Fusionsreaktoren. Hier werden unter sehr gro�er Hitze
+Wasserstoff-Atome angeregt, deren Atomkerne in der gro�en Hitze verschmelzen und dabei
+ungeheure Energiemengen freigeben. Nichts anderes findet im Inneren der Sonne oder bei
+der Explosion einer Wasserstoffbombe statt. Und hier kommt das Hauptproblem beim
+Betrieb einer solchen Anlage ins Spiel.
+
+   Die Temperatur, die erzeugt werden muss, um dieses Fusionsfeuer zu starten, liegt bei
+etwa 100 Mio. �C. Selbst modernste keramische Werkstoffe haben aber lediglich eine
+Hitzebest�ndigkeit von max. 1700 �C. Dieses Problem wird gel�st, indem lediglich ein sehr
+d�nnes Wasserstoffplasma ber�hrungslos mit der H�lle im Reaktor zirkuliert. Dies wird durch
+sehr starke Magnetfelder erreicht, den ber�chtigten ,,Magnetflaschen" eines BattleMechs.
+
+Anlagenschema eines Tokamak           Derzeit gibt es zwei Arten von m�glichen Bauformen
+                                  f�r Fusionsreaktoren: Die sogenannten ,,Tokamak"-
+                                  Reaktoren und die neuen Stellaratoren vom Typ
+                                  ,,Wendelstein X-7", wovon derzeit der Prototyp in
+                                  Greifswald am dortigen Max-Planck-Institut f�r
+                                  Plasmaphysik (IPP) montiert wird. Selbige Gesellschaft
+                                  betreibt in Garching �brigens auch schon einen
+                                  Tokamak vom Typ ,,ASDEX Upgrade".
+
+                                      Nach Aussage der Physiker haben die Tokamaks
+                                  derzeit in der Entwicklung noch einen leichten
+                                  Vorsprung gegen�ber dem Wendelstein X-7, jedoch
+                                  auch einen ganz entscheidenden Nachteil: Tokamaks
+                                  erzeugen n�mlich im Gegensatz zu Stellaratoren einen
+                                  Teil des Magnetfeldes durch einen im Plasma
+
+                                  flie�enden Strom, der dort pulsweise per Transformator
+                                  getrieben wird. Tokamaks k�nnen deshalb ohne
+                                  Zusatzeinrichtungen nur in Pulsen arbeiten.
+
+                                     Stellaratoren dagegen sind f�r den Dauerbetrieb
+                                  ausgelegt, ihr magnetischer K�fig entsteht allein durch
+                                  Magnetspulen au�erhalb des Plasmabereichs. Das Ziel
+                                  ist es, eine 30min. dauernde Entladung zu erreichen.
+                                  Dazu werden lediglich 5mg (!) Wasserstoff auf 30m3 (!)
+                                  Gef��volumen ben�tigt, die erwartete Fusionsleistung
+                                  betr�gt etwa 500MW, und somit etwa einem Drittel
+
+Schema eines Stellarators (�16m)  heutiger
+
+mittelgro�er Kernkraftwerke. Allerdings ist dies noch
+nicht die m�gliche Nutzleistung, da diese noch durch
+Verluste z. B. in der Dampferzeugung oder den
+Turbinen geringer ausfallen wird.
+
+   Um den Dauerbetrieb des Wendelstein X7 zu
+erm�glichen, werden die Magnete aus supraleitenden
+Stromkabeln gewickelt, anstatt wie bisher aus normalen
+Kupferkabeln. Dazu werden die Magnete im Betrieb
+durch fl�ssiges Helium bis auf 3,5K (ca. -269�C)
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 13 -
+
+
+heruntergek�hlt, um den supraleitenden Effekt zu nutzen. Dies ist kurz vor dem absoluten
+Nullpunkt von -273,15�C. Bei diesen niedrigen Temperaturen entstehen bei Stromfl�ssen
+keinerlei Verluste innerhalb der Leitungen, man spricht von Supraleitung.
+
+   Insgesamt werden derzeit aus 60km Kabel die 50 verschlungenen Spulen hergestellt, die
+f�r den Betrieb n�tig sind. Hier liegt die Herausforderung besondern in der hohen
+Wickelgenauigkeit von wenigen Millimetern, bei den Abmessungen und der komplizierten
+Form der einzelnen Spulen wahrlich keine einfache Aufgabe. Zur Isolation werden die
+Spulen danach mit Glasfaser umwickelt und in Epoxidharz getr�nkt.
+
+   Das eigentliche Plasmagef�� besteht wiederum aus 20 Sektoren, die am Ende
+zusammengesetzt an einen fast luftleeren Fahrradschlauch erinnern werden. Zum Schluss
+wird die ganze Anlage einen Durchmesser von etwa 12m besitzen. Auch hier ist die Toleranz
+sehr gering, stellenweise betr�gt sie maximal 3 mm. Sobald alle Magnetspulen auf das
+Gef�� aufgezogen worden sind, werden sie von einer 16m durchmessenden Au�enh�lle
+
+                                                  umgeben werden. Der Raum zwischen Au�enh�lle und
+                                                  Plasmagef�� wird anschlie�end luftleer gepumpt.
+
+                                                      Wer jetzt aber glaubt, der Stellerator w�re komplett
+                                                  in sich geschlossenes, der irrt gewaltig. Insgesamt 299
+                                                  L�cher lassen ihn wie einen Schweizer K�se wirken.
+                                                  Mehr war nicht m�glich, da jeder Durchbruch
+                                                  aufwendig w�rmeisoliert und luftdicht mit der
+                                                  Au�enh�lle verbunden werden muss. Durch diese
+                                                  L�cher werden sp�ter im Betrieb Forscher und
+                                                  Studenten das Hochtemperaturplasma im Betrieb
+                                                  beobachten und erforschen k�nnen. Hier noch ein Bild
+                                                  eines ma�stabsgetreuen Models:
+
+                                                      Insgesamt belaufen sich die Baukosten auf etwa
+                                                  300 Mill. Euro und werden von der Europ�ischen
+                                                  Union, dem Bund sowie dem Land Mecklenburg-
+Vorpommern getragen. Der geplante Betriebsbeginn ist 2010 und h�ngt vor allem von der
+termingerechten Fertigung der einzelnen Bauteile ab. Ihr seht also, vom ersten
+funktionst�chtigen Fusionsreaktor bis hin zum gefechtsfeldtauglichen Antrieb f�r BattleMechs
+ist es noch ein weiter Weg. Aber der Anfang ist schon einmal gemacht.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 14 -
+
+
+         Timeline des Romans ,Measure of a Hero'
+
+08.04.3060 Huntress, Kerensky Cluster, Clan Space
+Major Archer Christifori (10th Lyran Guard) schie�t sechs Clan Mechs und drei Elementare
+ab. Daf�r wird er von Prinz Victor Steiner-Davion mit dem Star League Medal of Honor
+ausgezeichnet. Bei dem Einsatz wird er schwer verletzt.
+
+23.10.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Leutnant Colonel Archer Christifori, der die Torin Militia kommandiert, trifft Colonel Felix
+Blucher, der die Fifteenth Acturan Guards kommandiert und damit den Befehl �ber alle
+Streitkr�fte auf Thorin hat. In diesem Treffen mach Colonel Felix Blucher klar, da� es seine
+Aufgabe ist, den Willen des Archons durchzusetzen, wenn dieses notwendig sein sollte.
+
+01.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Es wird ein Anschlag auf ein Restaurant ver�bt, da� ein Stammlokal von Mitgliedern der
+Fifteenth Acturan Guards ist. Dabei wird ein Mitglied der Fifteenth Acturan Guards get�tet
+und drei verletzt. Zus�tzlich werden acht Zivilisten get�tet und zwei verletzt.
+
+06.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Es findet ein Man�ver zwischen der Torin Militia und den Fifteenth Acturan Guards statt. Das
+Man�ver geht unentschieden aus.
+Leutnant Colonel Archer Christifori wird von Colonel Felix Blucher informiert, da� die
+Schwester Archers auf der offiziellen Liste derer steht, die Stellung gegen den Archon
+bezogen haben.
+
+09.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Andrea Christifori, die Schwester von Archer, soll zum Verh�r abgeholt werden. Dabei wird
+sie, Aufgrund einer Fehleinsch�tzung, von Leutnant Luther Fisk, der der Adjutant von
+Colonel Felix Blucher ist, erschossen.
+Leutnant Colonel Archer Christifori fordert von Colonel Felix Blucher den Kopf von Leutnant
+Luther Fisk, f�r den Tod seiner Schwester.
+
+12.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Colonel Felix Blucher macht Leutnant Luther Fisk klar, da� er f�r sein Fehlverhalten, bei der
+Verhaftung von Andrea Christifori, vor ein Kriegsgericht kommt.
+Colonel Felix Blucher teilt Leutnant Colonel Archer Christifori die Verhaftung und Anklage
+von Leutnant Luther Fisk mit.
+Andrea Christifori wird beerdigt und Leutnant Colonel Archer Christifori fa�t den Beschlu�,
+einen angefangenen Zeitungsartikel von Andrea Christifori zuende zu schreiben und zu
+ver�ffentlichen.
+
+16.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Leutnant Luther Fisk wird vom Kriegsgericht zu 30 Jahren Haft verurteilt. Der Archon hebt
+das Urteil auf und Leutnant Luther Fisk mu� als Adjutant wieder eingesetzt werden. Colonel
+Felix Blucher degradiert Leutnant Luther Fisk zum Senior Warrant Officer und gibt ihm
+Strafdienste.
+Die Begnadigung f�hrt dazu, da� das Bataillon der Torin Militia hinter Leutnant Colonel
+Archer Christifori steht und jeden Weg mit ihm gehen w�rde. Sie fassen den Plan, die
+Fifteenth Acturan Guards von Thorin zu vertreiben. Die Munitionslieferungen an die Fifteenth
+Acturan Guards sollen manipuliert werden.
+
+30.11.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Es gibt ein weiteres Man�ver zwischen der Torin Militia und den Fifteenth Acturan Guards.
+Hier treffen Senior Warrant Officer Luther Fisk und Leutnant Colonel Archer Christifori
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 15 -
+
+
+aufeinander. Leutnant Colonel Archer Christifori t�tet Senior Warrant Officer Luther Fisk nicht
+- falscher Moment.
+
+05.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Der Bericht von Andrea Christifori, den Leutnant Colonel Archer Christifori zuende
+geschrieben hat, wird ver�ffentlicht, unter dem Titel: ,Die erste B�rgerpflicht' (A Time for
+Conviction).
+Es wird ein Anschlag auf Colonel Felix Blucher ver�bt - seine Schweber explodiert. Er wird
+dabei verletzt. Leutnant Colonel Archer Christifori und Colonel Felix Blucher versuchen alle
+zu beruhigen. Senior Warrant Officer Luther Fisk wird wieder zum Leutnant bef�rdert und
+�bernimmt die Ermittlungen.
+Durch die Nachrichten geht die Meldung, da� der Tod von Arthur Steiner-Davion auf
+Robinson Archon Katrina Steiner-Davion zu verantworten hat und nicht das Draconis
+Combine. Victor Ian Steiner-Davion will Bewei�e f�r diese Behauptung haben.
+
+06.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Die manipulierte Munitionsladung kommt an.
+Colonel Felix Blucher wird wieder gesund und kommt wieder auf die Beine.
+Als Reaktion auf die Geschehnisse soll die Miliz in die Garde integriert werden. Zus�tzlich
+sollen Verd�chtige verh�rt werden. Darauf hin wird der Plan Leutnant Colonel Archer
+Christifori ausgef�hrt.
+
+08.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Die Torin Militia verschwindet im Untergrund und stellt sich gegen den Archon.
+Colonel Felix Blucher verh�ngt nach den Geschehnissen eine Ausgangssperre.
+
+15.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Leutnant Colonel Archer Christifori organisiert den Wiederstand auf dem Planeten. Es
+werden Zellen gebildet, um die Sicherheit der einzelnen Mitglieder zu erh�hen.
+
+23.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Im Gauley River Tal wird ein Hinterhalt f�r die Garde gelegt. Es werden vier Mechs erbeutet
+und einer zerst�rt, indem die Talsperre ge�ffnet wurde und so der kleine Flu� zu einem
+rei�endem Strom wurde.
+
+26.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Drei Stromstationen werden zerst�rt, wodurch die HPG Station ComStars ohne Strom ist.
+Dadurch kann Colonel Felix Blucher sein zweites Bataillon auf Muphrid nicht mehr erreichen.
+Leutnant Colonel Archer Christifori erh�lt von Victor Ian Steiner-Davion das Angebot in die
+AFFC (Armed Forces of the Federated Suns) einzutreten, was er annimmt. Er erh�lt dadurch
+den Rank eines Colonel und die Einheit wird unter First Thorin Regiment ,Archer's Avengers'
+gef�hrt.
+
+28.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Am Soldtag erleichtern die First Thorin Regiment ,Archer's Avengers' Teile der Garde um
+ihren Monatssold. Der Sold wird unter den B�rgern Thorins verteilt, nach dem Motiv von
+Robin Hood.
+
+29.12.3062 Thorin, Isle of Sky Province, Lyran Alliance
+Auf die Sternenbundfestung, die als Hauptquartier der Garde dient, wird ein
+Bombenanschlag ver�bt, der das Tor zerst�rt. Bei diesem Anschlag werden 12 Zivilisten
+get�tet. Der Anschlag wurde ohne das Wissen von Colonel Archer Christifori durchgef�hrt.
+Colonel Felix Blucher bekommt, wie alle Kommandeure der Lyran Alliance, eine Nachricht
+vom Archon. Die Nachricht enth�lt die Aufforderungen, alle Rebellionen niederzuschlagen
+und die Rebellierenden als Terroristen zu betrachten und entsprechend zu behandeln.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 16 -
+
+
+02.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Das First Torin Regiment `Archer's Avengers' erbeutet einen Gallowglas und einen Lancelot.
+Colonel Archer Christifori �bergibt Rufus King, der f�r den Anschlag auf die
+Sternenbundfestung verantwortlich ist, an Colonel Felix Blucher Einheiten.
+
+06.10.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Durch geschickte Peilsender erf�hrt Colonel Felix Blucher die Position des Hauptquartiers
+des First Torin Regiment `Archer's Avengers'. Der Geheimdienst des First Torin Regiment
+`Archer's Avengers' erf�hrt davon, durch Ihren Spion ,,Prinz John", der in Colonel Felix
+Blucher Stab sitzt.
+
+07.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Die Fifteenth Acturan Guards greifen das Hauptquartier des First Torin Regiment `Archer's
+Avengers' an. Dabei kommt die manipulierte Munition zum Einsatz. Die Truppen des First
+Torin Regiment `Archer's Avengers' zerst�ren die Bodenstationen des Satellitensystems, um
+Colonel Felix Blucher ,,blind" zu machen und so ihren R�ckzug zu decken.
+Hauptmann Katya Chaffee, die an den Bodenanschl�gen beteiligt war, wird vermi�t.
+
+08.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Colonel Felix Blucher wird klar, wer und wann die Munition manipuliert wurde. Die
+Manipulation wurde beim Transport durchgef�hrt, die durch die Firma Christifori Express
+durchgef�hrt wurde.
+Die Garde erkennt, da� die Hauptmann Katya Chaffee in Gewahrsam haben. Sie liegt in der
+Krankenstation und soll als K�der f�r die Ergreifung von Colonel Archer Christifori.
+
+10.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Hauptmann Katya Chaffee erwacht aus dem Koma.
+
+11.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Colonel Archer Christifori wird der Marschbefehl des zweiten Bataillon der Garde zugespielt.
+
+13.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Gro�e Teile des First Torin Regiment `Archer's Avengers' fliegen nach Muphrid ab, wo das
+zweite Bataillon der Garde ist. Die zur�ckgebliebenen Einheiten werden versuchen, da�
+Colonel Felix Blucher glaubt, alle Einheiten des First Torin Regiment `Archer's Avengers'
+noch auf Thorin sind. ,Prinz John', der in Wirklichkeit Leutnant Sherwood ist, wird das ganze
+versuchen zu decken. Der Plan ist, das zweite Bataillon beim verladen auf Muphrid zu
+erwischen.
+
+22.01.3063 Muphrid, Isle of Sky Province, Lyran Alliance
+Der Angriff auf Muphrid erfolgt. Ein Landungsschiff des zweiten Bataillons der Garde wird
+dabei zerst�rt. Das zweite Bataillon wird besiegt.
+
+23.01.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Es wird ein Versuch gestartet Hauptmann Katya Chaffee zu befreien. Die Befreiung klappt
+nicht, aber Colonel Felix Blucher glaubt, da� der Angriff von Colonel Archer Christifori
+gef�hrt wurde.
+
+02.02.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Die r�ckkehrenden Einheiten des Thorin, Isle of Sky Province, Lyran Alliance landen auf
+Thorin und Colonel Archer Christifori fordert Colonel Felix Blucher auf, sich zu ergeben.
+Leutnant ,,Prinz John" Sherwood �bernimmt die Kommunikationszentrale der Garde.
+Dadurch bricht der Wiederstand zusammen und Colonel Felix Blucher kapituliert.
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 17 -
+
+
+09.02.3063 Thorin, Isle of Sky Province, Lyran Alliance
+Commodore Alain Beresick �berbringt den Dank von Precentor Martial Victor Ian Steiner-
+Davion's und die Bef�rderung Colonel Archer Christifori zum Leftenant General.
+Hauptcharaktere:
+Colonel Felix Blucher (Kommandeur der Fifteenth Acturan Guards)
+Leutnant ,,Prinz John" Sherwood (Stabsmitglied von Blucher)
+Leutnant Colonel Archer Christifori (Kommandeur der Torin Militia)
+Colonel Archer Christifori (Kommandeur des Thorin, Isle of Sky Province, Lyran Alliance)
+Andrea Christifori (Schwester von Archer Christifori)
+Leutnant Luther Fisk (Adjutant Colonel Feilx Blucher's)
+Commodore Alain Beresick (Abgesandter Victor Ian Steiner-Davion's)
+Hauptmann Katya Chaffee (Archer Christifori Vertraute und Chefin des Nachrichtendienst
+des Regiments)
+Orte, wo die Geschichte spielt:
+Huntress, Kerensky Cluster, Clan Space
+Muphrid, Isle of Sky Province, Lyran Alliance
+Thorin, Isle of Sky Province, Lyran Alliance
+Beteiligte/genannte Milit�reinheiten:
+10th Lyran Guard
+Fifteenth Acturan Guards
+Torin Militia (sp�ter First Thorin Regiment ,Archer's Avengers')
+Aus dem folgenden Buch wurde diese Timeline erstellt (in eckigen Klammern das englische
+Original):
+Die erste B�rgerpflicht (Heyne 3-453-18778-4) [Measure of a Hero (Roc 0-451-45798-6)]
+Geschrieben von Blaine Lee Pardoe
+Timeline zusammengestellt von: Bj�rn Drewes
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 18 -
+
+
+                   Gray Death Legion Timeline
+
+3021
+Regul�re Milit�reinheit des Lyran Commonwealth (Carlyle Commando) f�r eine Garnision
+nach Trell I gesendet
+
+3024
+Winter: Herzog Ricol (Draconis Combine) greift (getarnt als Banditen) Trell I an, Grayson
+Death Carlyles Vater wird get�tet, Carlyle Commando zerschlagen, Grayson �bernimmt den
+Aufbau der Trellwan-Lanciers (Kern der sp�teren Gray Death Legion),
+11.November:Schlacht am Thunder Rift, Entscheidung des Trell I Feldzuges von Herzog
+Ricol zu seinen Ungunsten
+
+3025
+Hassan Ali Khaled, Delmar Clay, Davis Montgomery McCall, Piter Debrowski und Jaleg
+Yorulis treten der Gray Death Legion auf dem S�ldnerplaneten Galatea bei. September:
+Vertrag mit der verthandischen Befreiungsfront auf Galatea unterschrieben, 25.Oktober:
+Durchbruch durch die DC Blockade �ber Verthandi
+
+3026
+23.August: Waffenstillstandsabkommen von Verthandi, Ende 3026 R�ckkehr nach Galatea
+und gleich Neuabschlu� eines Kontrakts mit der Free World League (Preis des Ruhm)
+
+3027
+Gray Death Legion f�hrt einen �berfall gegen Shiro III durch
+
+3027-3028
+Eroberung des Capellan Conferderation Planeten Sirius V mit Hilfe der Gray Death Legion
+durch Free World League Einheiten
+
+3028
+Anfang 3028: Sirius V Massaker durch als Gray Death Legion - getarnte BattleMechs der
+Free World League, 24.M�rz: Zerst�rung der Gray Death Legion-Basis auf Helm durch Free
+World League-Einheiten, Rachefeldzug der Gray Death Legion gegen das "Hammerschlag"-
+Regiment, 1.April: Entdeckung eines Kernspeicher vom der Star League durch die Gray
+Death Legion auf Helm, Verteidigung desselben und Flucht von Helm mit Herzogs Ricol
+(Draconis Combine) Hilfe.
+
+3029
+Die GDL ist jetzt mit die bekannteste S�ldnereinheit in der Inner Sphere, Gray Death Legion
+erreicht Regimentsstatus, Lyran Commonwealth nimmt Gray Death Legion zu Beginn des
+Oreste-Feldzugs unter Kontrakt, Wird von 3029 bis 3030 auf folgenden Planeten eingesetzt:
+Baldur; Caldrea; Trolloc Primus; Otho; Dyev; Lothan; Shionoha; Nox und Darius.
+
+3030
+Gray Death Legion erh�lt als Belohnung f�r Ihre Leistungen Landbesitz auf Sudeten
+
+3036
+27.Juli: Alexander Carlyle auf Sudeten geboren
+
+3039
+29.April: Gray Death Legion k�mpft auf Altais gegen das erste Genyosha - Regiment des
+Draconis Combine, 29.Oktober: Gray Death Legion verl��t siegreich auf Befehl des
+Oberkommandos Altais
+_________________________________________________________________________________
+
+                                                           Terra Post 23
+                                                                 - 19 -
+
+
+3050
+15.September: Erster Kampf der Gray Death Legion gegen die Clans (124th Striker Cluster,
+Jade Falcon) auf Sudeten
+
+3051
+3.Oktober: Vertreibung der Gray Death Legion von Sudeten durch Clan Jade Falcon
+
+3052
+30.M�rz: Angriff der 1.Falken J�ger vom Clan Jade Falcon gegen die Gray Death Legion auf
+Pandorra, Gray Death Legion gewinnt den Kampf
+
+3053
+Gray Death Legion deklassiert s�mtliche S�ldnereinheiten bei den Kriegsspielen der Mark
+Sarna w�hrend der Operation Freya
+
+3055
+Charles Bear verl��t kurz die Legion, um in den folgenden zwei Jahre noch einmal f�r
+Legion zu k�mpfen um danach endg�ltig seinen Abschied zu nehmen.
+
+3056
+April 3056: Gray Death Legion erh�lt Landbesitz auf Glengarry durch einen Treueschwur von
+Grayson Death Carlyle auf Victor Steiner-Davion, 3056: Skye Rebellion, Gray Death Legion
+k�mpft gegen die 4th Skye Guards auf Glengarry.
+
+3057
+Nach Spaltung des Ferderate Commonwealth bleibt die Gray Death Legion in Diensten des
+Lyran Alliance, Katherina Steiner-Davion erkl�rt die Gray Death Legion zu Caledonia -
+Rebellen und enteignet Sie Ihrer G�ter auf Glengarry, die Gray Death Legion k�mpft und
+gewinnt gegen regul�re Lyran Alliance Einheiten auf Caledonia, Grayson Death Carlyle wird
+auf Caledonia durch einen Verr�ter schwer verwundet, Gray Death Legion erh�lt Ihre G�ter
+gegen einen Treueschwur auf Katrina Steiner zur�ck, Alexander Carlyle wird gezwungen in
+die Lyran Alliance - Armee einzutreten. Die Gray Death k�mpfte auf Hesperus II erfolgreich
+unter anderem gegen die 15th Lyran Guard und die Defiance Schutztruppen. Es gelingt ihr in
+die Fabrikanlagen einzudringen und zu erobern. Lori Carlyle �bernimmt die praktische
+F�hrung der Gray Death. Stellvertreter wird Davis McCall.
+
+3065
+Hassan Ali Khaled erh�lt ein Milit�rbegr�bnis. 22.Mai: Grayson Death Carlyle stirbt an Krebs.
+Alexander Carlyle befindet sich bei der 2. Hofgarde. Juni: Stationierung der Gray Death
+zusammen mit der 15th und der 36th Lyran Guard auf Hesperus II. Juni / Juli: �berfall durch
+Skye Separatisten in Form der 4th und 22nd Skye Ranger, sowie sp�ter die 32nd Lyran Guard
+und die 17th Skye Ranger. 18.Juli: Endschlacht um Hesperus II zu Gunsten der Lyran
+Alliance. Lori Carlyle sowie McCall als auch ein Gro�teil der Gray Death Legion werden im
+Rahmen dieser Schacht wie bei auch bei den vorigen K�mpfe get�tet. Mit dem Tot von
+McCall und Lori gibt es kein aktives Gr�ndungsmitglied der Gray Death mehr. Die
+�berlebenden Angeh�rigen in St�rke einer Mechkompanie werden in die Defiance Self
+Protection Force integriert. 25. August: Ein Antrag von Alexander Carlyle zur Befreiung vom
+Milit�rdienst um die Gray Death Legion Wiederaufzubauen wird vom Archon abgelehnt.
+
+(Timeline by Markus Kerlin)
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 20 -
+
+
+                                      Die Arena
+
+Seit 02. 02. 2003 ist der Beta-Test f�r ein Online Einzelranking innerhalb der MechForce am
+laufen. Im entsprechenden Arena-Bereich innerhalb der Mitgliederbereiches auf der
+Vereinshomepage k�nnt ihr direkt online die Ergebnisse eurer Mechforce-K�mpfe
+auswerten. Im Moment betrifft dies nur einem Einzelranking. Weitere Ausbaustufen sind
+m�glich.
+
+                                      Das System funktioniert so, da� ihr den Kampf
+                                      wie gehabt gegeneinander austragt. Ob dies
+                                      offline oder online per MegaMek geschieht, ist
+                                      v�llig unerheblich. Wenn der Kampf beendet ist,
+                                      mu� ihn einer der beiden Kontrahenten
+                                      eintragen. Sobald sein Gegner ihm das
+                                      Ergebnis best�tigt, wird der Kampf in die
+                                      Rangliste aufgenommen.
+
+                                      Die Rangliste setzt sich derzeit wie beim
+                                      Fu�ball zusammen: Ein Sieg gibt 3 Punkte,
+                                      Unentschieden gibt 1 Punkt und Verlierer
+                                      erhalten nichts. Weitere Bedingung bei diesem
+                                      Ranglistensystem ist, da� ihr pro Saison nur
+                                      maximal 3x gegen den gleichen Gegner spielen
+                                      d�rft.
+
+                                                            Folgende Spielsysteme sind im Moment
+                                                            Ranking relevant: Standard IS 3031, Standard
+                                                            IS Aktuell, Standard Clan, Mixed Tech Clan vs
+                                                            IS, Solaris VII, MegaMek und MechWarrior Dark
+Age. Als n�chste Erweiterung ist geplant das Ranking nach Spielsystemen (Classic und Dark
+Age) zu trennen
+
+Aktueller Stand: Projekt ruht, da das Interesse bisher sehr gering war. In 1,5 Jahren wurden
+gerade einmal 14 Spiele eingetragen! Dies l��t nur auf einen geringen Bedarf schlie�en,
+was sehr verwundert, da eigentlich jedes Jahr nach einem Einzelranking gefragt wurde.
+
+Wenn Euch ein Einzelranking interessiert, dann nutzt es Bitte und gibt dem Ersteller,
+Christian Waidner, einen entsprechenden Feedback. Ansonsten wird das Angebot wegen
+geringen Interesse genauso den Weg in die Versenkung gehen, wie es bei der Solaris VII
+Liga passierte.
+
+Hier das aktuelle Ranking:
+
+        Vorname             Nachname  Siege      Unentschieden  Niederlagen  Spiele
+                                         3                 0           0        3
+Michael          Rieck                   3                 0           1        5
+                                         3                 1           2        5
+Markus           Kerlin                  2                 0           1        3
+                                         2                 0           2        4
+Alexander        Eppler                  1                 0           0        1
+                                         0                 1           0        1
+Sven             Bo�mann
+                                         0                 0           1        1
+Michael          Brockhaus               0                 0           1        1
+                                         0                 0           1        1
+Marco            Nikolay                 0                 0           1        1
+                                         0                 0           2        2
+Martin           Hartmud
+
+Bj�rn            Drewes
+Ingolf           Tews
+Henning          Schramm
+Michael Andr�    Arnemann
+Ren�             Wenzel
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 21 -
+
+
+      Chapterranking (Saison 04/05)
+
+Rank                                     Innere Sph�re 3031              Spiele  Punkte
+  1.                                                                        2       20
+                                              Chaptername                   2       20
+  2.  CCCXII Einsatzregiment; "Die Pr�torianer"                             1       10
+  3.  151.Light Horses; "Doompatrons"                                       2        5
+  4.  214. Divison Comstar / 3. Armee / "Black Sheeps"                      1       -5
+      Eiserne Wache; Zweites Batallion; "Sturmfalken von Heide"             1       -5
+  8.  20th Arcturan Guards / 2nd Battalion; Hannover Regulars               1       -5
+      2. Deathcommandos; 1Reg.; 2.Batt; "Pride of the Cancellor"            2      -10
+      5th Brigade "Oriente Fussiliers
+      21st Century Lancers; Reg. Com. Lance; The Hells Lancers
+
+Rank                                   Innere Sph�re Aktuell             Spiele  Punkte
+  1.                                                                        2       20
+  2.                                          Chaptername                   1       10
+  3.  17.Aufkl�rungsregiment; "Desperados"                                  2        5
+  4.  Bravehearts, 1st Agyll Lanciers Fed Com                               1       -5
+  5.  1st Marik Legionaires; "Eagle of Atreus"                              2      -10
+      The Prince�s Men 244. Division 7.Armee Com Star
+      Startroopers
+
+Rank                                                Clan                 Spiele  Punkte
+  1.                                                                        2       20
+  2.                                          Chaptername                   1       10
+  3.  Rho Galaxy; 5th Scorpion Cuirassiers; "The Scorpion's Deathsting"     1       -5
+  4.  2nd Wolf Legion; 352nd Assault Cluster; "Lone Wolves"                 2      -10
+      JadeFalcon Command Cluster; "Turkina Keshik"
+      "Dorsai's Peacemakers"
+
+       BattleTech Kurzfilm Projekt ,,Expect no Mercy"
+
+In dem Projekt von Jens Mackowiak und des Projektleiter der MechForce, Markus Kerlin, gibt
+es einiges neues zu vermelden. So sind unter anderem die 3D-Modelle des Marauder und
+des Warhammer bis auf Kleinigkeiten fertig. Als n�chstes ist der Thug dran.
+Bilder der 3D Modelle vom Crusader, Rifleman, Stinger und Shadow Hawk k�nnt ihr auf de
+�berarbeiteten Seite von www.battetech-movie.com (englisch) bewundern oder im Forum
+der MechForce.
+
+Hier mal zwei Bilder von den neuesten Modellen:
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 22 -
+
+
+Akademien
+
+hr habt als MechForce Mitglieder die     Terra  aus einem schriftlichen Test
+M�glichkeit durch Pr�fungen an den              (Hintergrundwissen) und einer praktische
+Akademien einen h�heren Rang zu                 Pr�fung (Spielfertigkeiten) besteht.
+erhalten und damit, als zus�tzlicher            Sollte eine Akademie zu weit fern sein
+Ansporn, eine schwerere Maschine oder           oder noch gar nicht existieren, nimm
+mehr Konfigurationen f�r den OmniMech           einfach Kontakt mit dem Arbeitskreisleiter
+sich zu verdienen.                              f�r Akademien und Spielcenter, Michael
+Einfach dazu Kontakt mit dem jeweiligen         Wandrei, auf. Der findet sicher eine
+Akademieleiter aufnehmen und einen              L�sung.
+Termin f�r eine Pr�fung abmachen, die
+Keine neue Absolventen seit der letzten         Post
+
+Adressen:
+Haus Steiner: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Haus Davion: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Haus Marik: Roger Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Haus Kurita: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+ComStar: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Rasalhague: Michael Rehfeldt, Flintbeck, Tel.: 04347/909944, emali: krell@gmx.net
+St. Ives Compact: Alexander Eppler, Hamburg, Tel.: 0162/5727501, email: talamar@gmx.net
+Wolfs Dragoner: Christian Waidner, Mainz-Kastel, Tel.: 06134/188703, email:
+cwaidner@mechforce.de
+S�ldnerakademie: Andre F�ssel, L�neburg, Tel.: 04131/247785, email: hunchiic@hivesnest.de
+Gray Death Legion: Markus Kerlin, Hamburg, Tel.: 040/6323350, email: webmaster@kerlin.de
+Kell Hounds: Daniel Albrecht, Kiel, Tel.: 0431/8866620, email: kelsor@kelsor.de
+Peripherie: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Taurian Concordat: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+
+Clan Ghost Bear: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Clan Nova Cat: Robert Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Clan Blood Spirit: Olaf Heins, Reinbek, Tel.: 040/7229722, email: akademie@bloodspirit.de
+Clan Snow Raven: Andreas Dommen, Ganderkesee, Tel.: 04222/400821, email: webmaster@clan-
+snow-raven.de
+Clan Diamond Shark: Jens Brouwer, Norderstedt, Tel.: 040/5217392, email:
+theodorekurita@hotmail.com
+Clan Ice Hellion: Michael Rehfeldt, Flintbek, Tel.: 04347/909944, email: krell@gmx.net
+Clan Hell's Horses: Falk Kalamorz, G�ttingen, Tel.: 05524/2886, email: fk.desaster@gmx.net
+Clan Smoke Jaguar: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Clan Steel Viper: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+Clan Goliath Scorpion: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 23 -
+
+
+            MechWarrior Konzept Ranking
+
+Im MechWarrior Konzept spielt ihr statt eines BattleMech einen Krieger.
+Dessen Werte k�nnt ihr bei MW-Konzept Szenarien verbessern und es
+besteht die M�glichkeiten erweiterte F�higkeiten zu erlernen. Regeln und
+Formulare des Systems findet ihr auf der Homepage.
+Verantwortlich f�r das MW-Konzept ist Sven Bossmann, Osterfeld 7, 31749
+Auetal/Borstel, svenbossi@web.de. Wenn Ihr also Fragen habt oder selbst
+ein Konzept Szenario veranstalten wollt, ist er euer Ansprechpartner.
+
+Ma�stab f�r das Ranking ist die Summe der gesammelten Erfahrungspunkte
+(EP�s).
+KIA = Killed in action (-> schon verstorbener Charakter)
+
+                       Ranking (Stand 11. 11. 2004)
+
+Rang  EP�s  IS / Clan  Charaktername                 Spielername             KIA
+  1.   77       IS         Herr Mess
+  2.   66       IS         Zeronimus                 Henning Schramm         -
+  3.   50       IS           Rainbow
+  4.   44       IS                                   Sven Bo�mann            -
+  5.   35       IS     Takeo Yamamoto
+  6.   34       IS     Endre Mosorske                Thomas Bredau           -
+  7.   32       IS
+  8.   30       IS         Headhunter                Jens Mohrmann           -
+       30       IS         Jason Vale
+ 10.   28       IS                                   Markus Kerlin           -
+                              Mr. Ice
+                               Tros                  Andreas Baumann         -
+
+                        Nathan Amaris                Michael Andre Arnemann  -
+
+                                                     Thomas B�sener          -
+
+                                                     Gerd R�hling            KIA
+
+                                                     Michael Brockhaus       -
+
+                                                      Funniges 
+                   Logo der NYS Battletech League (New York Battletech League)
+
+                                          http://atlas7d.freeservers.com/
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 24 -
+
+
+           �nderungen in den Chapterrfightregeln
+
+Mit sofortiger Wirkung sind folgende �nderungen/Erg�nzungen zu den Chapterfightregeln
+g�ltig (1.2 und 1.6 -> statt 4 jetzt nur noch 2 Wochen; 3.3.2 komplett neu).
+
+Die neue Version 3.2 der Chapterfightrregeln k�nnt ihr auf der Vereinshomepage
+downloaden.
+
+Hier die neue Versionen der ge�nderten Punkte:
+
+1.2 Reparaturen bei HausMechs
+Alle Mechs sind nach einem Chapterfight sofort wieder Einsatzbereit. Zerst�rte Mechs, die
+aus dem eigenen Pool ersetzt werden, stehen auch sofort zur Verf�gung (siehe auch 2.3.2).
+Zerst�rte Mechs, die vom Mitgliedsbetreuer ausgew�rfelt werden, stehen 2 Wochen nach
+dem Chapterfight zur Verf�gung.
+
+1.6 Festhalten der Sch�den
+Auf jedem Formular zur Chapterfightbestimmung gibt es eine Spalte mit der �berschrift:
+,,Level".
+Sollte ein Mech als zerst�rt gelten, so schreibt bei der Levelbeschreibung einfach ,,zerst�rt"
+auf, damit wei� der Mitgliedsbetreuer, da� ein neuer Mech ausgew�rfelt werden mu�. Ein
+zerst�rter Mech wird nach einer Dauer von 2 Wochen ersetzt oder kann/muss durch einen
+PoolMech ersetzt werden. (siehe 2.3.2.)
+Da das Formular zur Chapterfightbestimmung von beiden Kontrahenten unterschrieben wird,
+sollte jeder darauf achten, da� auch beim Gegner der Level korrekt eingetragen wird, so
+k�nnen falsche Beschreibung vermieden werden.
+
+3.3.2 Offiziell korrigierte Mechs
+Mechs f�r die es eine offizielle Errata gibt, d�rfen entweder in der ver�ffentlichten Version
+gespielt werden mit den entsprechenden BattleValue oder in der korrigierten Version mit
+dem angepa�ten BattleValue.
+
+Chapter der MechForce Germany
+
+          Innere Sph�re 3031                    3. Konf�derations Reserve                      5th Brigade F�silliers of Oriente;
+                                                Kavallerie, 2. Battalion 3.                    2nd Bataillon, "Kerensky's
+                                    Comstar     Kompanie, "Die schwarzen Schafe"               Gatecrushers"
+Die Pr�torianer CCCXII                          Markus Klein, Viersen, Tel.:                   Ralf Belling, Aschendorf, Tel.:
+Einsatzregiment,                                02162/560925, email:                           049626553
+Jens Brouwer, Norderstedt, Tel.:                biokleinhazard@aol.com
+040/5217392, email:                                                                                                                 S�ldner
+theodorekurita@hotmail.com                      2. Deathcommandos; 1.Reg.;                     Northwind Highlanders,
+                                                2.Batt, "Pride of the Chancellor"              McCormacks Fussiliers, 1st
+Return to Serenity, 6th Army V-                 Marcel Evers, Hamburg, Tel.:                   Battalion
+Kappa, 102nd Division, IV, III-Nu               040/41451221, email:                           Roger Witte, Hamburg, Tel.:
+Martin Peters, Hannover, Tel.:                  mordian@gmx.de                                 040/53780006, email: novacats@t-
+0174/1612156, email:                                                                           online.de
+inccubus_mp@yahoo.de                                                                    Marik
+                                                1. Sturmfalken von Heide, Eiserne              "Doompatrons", Leichte Eridani
+3. Armee 214. Division Com Star,                Wache; Zweites Batallion                       Reiterei, 151th Light Horses
+"Black Sheeps"                                  Alexander Eppler, Heide, Tel.:                 Oliver Senkel, Kiel, Tel.:
+Rehfeldt Michael, Flintbek, Tel.:               0162/5727501, email:                           04321/939080, email:
+04347/908445, email:                            talamar@gmx.net, website:                      ilka.ulshofer@gmx.de:
+krell@gmx.net                                   http://www.brockhaus.sddb.de/chap              http://www.kelsor.de/Thor/TESMen
+                                                ter/index.html                                 ue.html
+                                          Liao
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 25 -
+
+
+McCarron�s Armored Cavalry,                    2nd Confederation Reserve                      "The Black Bears", 50th Striker
+Barton�s Regiment, 3. Battalion, 3.            Cavalry; 1.Reg.; 3.Batt., "Second              Cluster, Alpha Galaxy
+Kompanie "Das dreckige Dutzend"                Sight"                                         Bj�rn Drewes, Hamburg, Tel.:
+Thomas Bredau, Stolzenau, Tel.:                Marcel Evers, Hamburg, Tel.:                   040/69794036, email:
+05761/865, email:                              040/41451221, email:                           drewes@bigfoot.de
+thomas.bredau@gmx.net                          mordian@gmx.de
+                                                                                              "Black Claws"
+MechWarrior Gewerkschaft                                                               Marik  Michael Brockhaus, Hannover, Tel.:
+Olaf Heins, Reinbek, Tel.:                     1st Marik Legionnaires, "The                   0511/792083, email:
+040/7229722, email: ohc@gmx.de                 Eagles of Atreus"                              blackclaws@battletech-
+                                               Henning Schramm, Hamburg, Tel.:                hannover.de, website:
+Hell's Lancers,Reg.Com.Lance,                  040/20006112, email:                           http://www.battletech-
+21st Century Lancers                           HenningSchramm@web.de                          hannover/chapter/
+Jens Koopmann, Hamburg, Tel.:
+040/6772949, email:                                                                S�ldner                          Goliath Scorpions
+koopmann.jens@freenet.de                       "Desperados", 4th Company, 17th                ,,The Scorpions Death Sting", Rho-
+                                               Recognition RKG, "Camacho�s                    Galaxy 5th Scorpian K�rassiers
+                                      Steiner  Caballeros"                                    Marcel Evers, Hamburg, Tel.:
+32te Lyranische Garde, "Killing                Oliver Senkel, Kiel, Tel.:                     040/41451221, email:
+Shadows"                                       04321/939080, email:                           mordian@gmx.de
+Bj�rn Drewes, Hamburg, Tel.:                   ilka.ulshoefer@gmx.de, website:
+040/69794036, email:                           http://www.kelsor.de/Thor/TESMen                                             Jade Falcon
+drewes@bigfoot.de                              ue.html                                        Bloodclaw, 5th BattleCluster
+                                                                                              Oliver Senkel, Kiel, Tel.:
+Hanover Regulars                               Startroopers                                   04321/939080, email:
+Michael Brockhaus, Hannover, Tel.:             Jens Koopmann, Hamburg, Tel.:                  ilka.ulshoefer@gmx.de, website:
+0511/792083, email:                            040/6772949, email:                            http://www.kelsor.de/Thor/TESMen
+hanoverregulars@battletech-                    koopmann.jens@freenet.de                       ue.html
+hannover.de, website:
+http://www.battletech-                                                           Perpherie                                       Nova Cat
+hannover.de/chapter/                           1st Taurian Lancers, "Battlefield              XI Provisional Galaxy; 1st Garrison
+                                               Brethren"                                      Cluster, "Mystic Light"
+Innere Sph�re Aktuell                          Marco Nikolay, Schleswig, Tel.:                Roger Witte, Hamburg, Tel.:
+                                               04621/949635, email:                           040/53780006, email: novacats@t-
+                                    Comstar    Jarlaxle_Baenre@web.de                         online.de
+"Der Erste Kreis"
+Jens Mohrmann, Sulingen, Tel.:                                         Wolfs Dragoon�s                  Smoke Jaguar Renegades
+04271/952623, email:                           "Killing Shadows", Able Battalion;             1st Renegade Cluster, Alpha
+jmohrmann@mechforce.de                         Alpha Regiment                                 Galaxy, "The Scourge of Edo"
+                                               Bj�rn Drewes, Hamburg, Tel.:                   Markus Klein, Viersen, Tel.:
+Shark Bait IV-phi, 2nd Army V-Mu,              040/69794036, email:                           02162/560925, email:
+301st Division, Focht Gladiators               drewes@bigfoot.de                              biokleinhazard@aol.com
+Martin Peters, Dorotheenstra�e 5A
+- 381, 30419 Hannover, Tel.:                                               Word of Blake      Dorsai's Peacemaker
+0174/1612156, email:                           9th Division III-Gamma; III-Delta,             Jens Koopmann, Hamburg, Tel.:
+sharkbait@battletech-hannover.de,              "Enforcers of the True Vision"                 040/6772949, email:
+website: http://www.battletech-                Ralf Belling, Aschendorf, Tel.:                koopmann.jens@freenet.de
+hannover.de/chapter/                           049626553
+                                                                                                                              Steel Viper
+7. Armee, 244. Division, "Des                                      Clan                       Gamma Galaxy "Striking Serpent
+Prinzen Mannen"                                                                               Galaxy", 57th Striker Cluster "The
+Thorsten Christiansen, Kiel, Tel.:                                            Blood Spirit    Fangs of Death"
+0431/2478070, email:                           Beta Galaxy, 79th Blood Hussars                Marco Nikolay, Schleswig, Tel.:
+teewuher@gmx.de                                Olaf Heins, Reinbek, Tel.:                     04621/949635, email:
+                                               040/7229722, email:                            Jarlaxle_Baenre@web.de
+                                      Davion   chapter@bloodspirit.de, website:
+"The Steel Beasts", Davion Assault             http://www.bloodspirit.de                                                               Wolf
+Guards RCT, 2nd Bat.                                                                          Smiling Rats, Alpha Galaxy; 1st
+Falk Kalamorz Bad Lauterberg,                                                        Coyote   Wolf Assault Cluster
+Tel.: 05524/2886, email:                       Delta Galaxy; 34th Striker Cluster,            Martin �hler, Ludwigshafen, Tel.:
+fk.desaster@gmx.net                            "Rabid Coyotes"                                0621/622121, email:
+                                               Christian Blau, Papenburg, Tel.:               martin.oehler@gmx.net
+The Sword, 2nd New Ivaarsen                    049612202
+Chasseurs                                                                                                                   Wolf in exile
+Dustin Bracker, Norderstedt, Tel.:                                       Diamond Shark        Beta Galaxy, "The Wolf
+040/5229211, email: padre-                     Flashing Ivory, 27th Cluster, Alpha            Marauders", 16th Wolf Guard Battle
+gerom@gmx.de                                   Galaxy                                         Cluster, "The Golden Marauders",
+                                               Rene Thomschke, Norderstedt,                   4th Trinary
+                              Liao             Tel.: 040/53530438, email:                     Martin Peters, Hannover, Tel.:
+                                               Arcast01@gmx.de                                0174/1612156, email:
+Kriegerhaus Ma-Tsu Kai                                                                        inccubus_mp@yahoo.de
+Markus Klein, Viersen, Tel.:                                                 Ghost Bears
+02162/560925, email:
+biokleinhazard@aol.com
+
+_________________________________________________________________________________
+                                                           Terra Post 23
+                                                                 - 26 -
+
+
+                                      Spielcenter
+
+Spielcenter sind Orte an denen ihr BattleTech spielen, Neuigkeiten austauschen und neue Leute
+kennenlernen k�nnt. Der Zugang hierzu ist grunds�tzlich kostenlos und ben�tigt nur im Einzelfall
+zeitliche Absprachen.
+
+Das Drachenei                         Kontakt: Andr� Bronswijk vom          Haus der Jugend
+L�becker Strasse 127, 22087           Auenland                              Nordstr. 15, 58452 Witten
+Hamburg, Tel: 040 - 227 86 28,                                              Programm: Ab November findet im
+Homepage: www.drachenei.de            Battletech Treff Braunschweig         Haus der Jugend jeden ersten
+Programm: Regelm��ig finden           Jugendzentrum M�hle, an der           Sonntag im Monat ein
+hier Turniere, Kampagnen und          Neustadtm�hle 3, im Gruppenraum       Battletechspieler-Treff statt, in der
+Szenarien statt. Bitte Aushang        2, in 38100 Braunschweig              Zeit von 15.00 bis 20.00 Uhr.
+beachten oder einen der               Programm: 1x die Woche wird           Ausreichend Kartenmaterial und
+Ladenmitarbeiter ansprechen.          Battletech gespielt. Abwechseld       Platz ist vorhanden, alles andere
+Kontakt: Markus Kerlin, email:        Mo.& Di. ab 18.30 Uhr                 mu� mitgebracht werden. Der Treff
+mkerlin@mechforce.de                  Kontakt: Jan F. Rehse, email:         findet im Rahmen des Wittener
+                                      jan_f_rehse@yahoo.de                  Spielecaf�s statt. Turniere mit
+                                                                            Preisen gibt es auch regelm��ig.
+Atlantis                              Jukuz Aschaffenburg                   Kontakt: Holger Schmidt, email:
+Litzowstra�e 17, 22041 Hamburg        Kirchhofweg 2, Gruppenraum 1,         HolgerSchmidt@knuut.de
+Programm: Spielfl�chen und            63741 Aschaffenburg
+Spielm�glichkeiten zu MW:DA und       Programm: Hier findet jeden           Mystery Land
+Classic Battletech. Einfach           Donnerstag ab 18 Uhr bis 24 Uhr+      Leibnizstr.17, 10625 Berlin-
+Mitarbeiter ansprechen bzw.           i.d.R. eine 3062er Kampagne statt     Charlottenburg (Direkt Ecke
+Aushang beachten.                     Kontakt: Michael Kullmann,            Schillerstra�e), (030) 31800-235
+Kontakt: Ingolf Tews, email:          Kinzigstr. 16, 63741 Aschaffenburg,   Programm: Hallo Alle zusammen.
+info@atlantis-hamburg.de              Tel.: 06021/920561, email:            Wir bieten als Rollenspiel-
+                                      cpt.ultra@gmx.net                     Internetladen auch die M�glichkeit
+Fantasy-Reich Magictreff                                                    BT bei uns zu Spielen. Es besteht
+Europaplatz (Ostseehalle)             WTB von 1861                          eine kleine Gruppe die alle 4
+Termin: Wir treffen uns jeden 2.                                            Wochen BT spielt. Jeder der gerne
+Samstag im Monat ab 12:00 Uhr. 1.     Kneesestr.7, 22041 Hamburg, Tel.:     BT spielt ist willkommen und
+Termin 8.5.2004                                                             eingeladen mal reinzuschauen. Wir
+Kontakt: Michael Wandrei, email:      Mo 19:00 bis 21:00 040 - 68 54 82     haben eine selbstgebaute Karte
+tankster22@gmx.de                                                           (styropor) die mit Hexagonfelder
+                                      Programm: Regelm��ig wird hier        ausgestattet ist.
+                                                                            Kontakt: Tox, email: tox@mystery-
+                                      BattleTech       und  andere          island.de oder tox@snafu.de,
+                                                                            homepage: www.mystery-island.de
+                                      Strategiespiele       veranstaltet.
+
+BT-Treff Hannover                     Gespielt wird fast jeden Montag ab
+
+Studentenwohnheim                     19:15 bis open end (vorher anrufen
+
+Dorotheenstra�e             "Silo",   ob jemand da ist , Volker Simon
+
+Dorotheenstra�e 5-7, 30419            oder Jens Koopmann).
+
+Hannover,        (im        flachen   Anmerkung : Der WTB ist ein
+
+Verwaltungsgeb�ude, 1. Stock,         Verein und erfordert eine
+
+ausgeschildert ab Eingang)            Mitgliedschaft bei regelm��iger       BattleTechTreff in Bremen
+
+Termin: Einmal im Monat, jeweils      Nutzung der R�umlichkeiten. Aber      B�rgerhaus Mahndorf
+
+3. Sonntag im Monat, treffen sich     man mu� nicht sofort Mitglied         Wann: alle 14 Tage Sonntags ab
+
+hier Battletechspieler, um ein wenig  werden , erstmal ist jeder neuer      15.00. Rythmus bitte unten in der
+
+zu zocken. Unter Anderem haben        Spieler Gast und kann durch           Kontaktadresse erfragen, u.U kann
+
+wir ein Einzelrankingsystem, zu       pers�nlichen Kontakt sp�ter sich      man auch bei jemandem von uns
+
+dem Gefechte auch au�erhalb des       entscheiden, ob er die Leistungen     mitfahren
+
+Treffs statt finden k�nnen, und       des Vereins weiter in Anspruch        Programm: Auch wir geben
+
+spielen eine gr��ere Kampagne.        nehmen m�chte.                        Einf�hrungsrunden,         spielen
+
+Jeder BT-Spieler, und jeder, der es   Kontakt: Volker Simon oder Jens       Mechwarrior und quasi jede
+
+werden will, kann vorbeigucken.       Koopmann, Telefon: siehe oben,        Zeitschiene ist bei uns vertreten.
+
+Material ist in ausreichender Menge   email: battletech@vsimon.de           Kontakt: Markus Hohmann, email:
+
+vorhanden.                                                                  Info@erste-Hofgarde
+
+Kontakt: Michael Brockhaus,           Ladenlokal neben dem Games-In
+                                      (wird immer ausgeschildert)
+Quantelholz 33, 30419 Hannover,       Karlsstrasse 43 (Innenhof), 80333     Cafe Untouchables
+                                      M�nchen                               Schulgasse 7, A-1180 Wien
+email:      sc_michael@battletech-    Programm: Wir sind eine               Zu erreichen mit U6 Station
+                                      Spielerkreis von ca. 30 Personen      W�hringerstrasse/Volksoper
+hannover.de,          Homepage:       (darunter auch Frauen!). Unser        Programm: Jeden Sonntag von
+                                      Treffen findet jeden 2. Samstag       17:00 bis ? Hier findet ihr
+www.battletech-hannover.de            eines Monats statt (Beginn 10.00      Spielm�glichkeiten zu Classic
+                                      Uhr, bis ca. 19.00 Uhr). Es gibt ein  BattleTech.
+Auenland                              Liga-System (2 Ligen) und eine        Kontakt: Johann Haderer, email:
+Gutenbergstr. 38, 44139 Dortmund,     Kampagne. Der Eintritt kostet 11,-    jhaderer@hotmail.com
+Tel.: 0231-529855, FAX: 0231-         DM, darin enthalten sind 6,-DM
+529859, email: mail@auenland.de       Verzehrguthaben. Figuren und          Spieleland Hamburg
+Programm: Hier findet regelm��ig      Datenbl�tter werden gestellt, falls   Dammtorstr.12, 20354 Hamburg,
+ein w�chentlicher Donnerstags-        jemand keine eigenen Figuren hat.     Wann: Jeden dritten Do. im Monat
+Treff statt. Jeden Donnerstag ca.     Kontakt: Holger Rogozinski, email:    findet ein CBT Treffen von 16:00 -
+ab 15 Uhr finden sich nach und        H-Rogo@t-online.de                    22:00 Uhr statt. Kontakt: Marcel
+nach immer mehr BT-Spieler ein                                              Evers, email: Mordian@gmx.de
+und w�rfeln bis wir um 20 Uhr den
+Laden schlie�en. Also schaut mal
+vorbei...
+
+                                      Terra Post 23
+                                           - 27 -
+
+
+                                      MechForce Shop
+
+In folgenden L�den erh�lt man gegen unaufgeforderte Vorlage des MechForce Ausweises einen Rabatt von 10%
+gegen alle nicht preisgebundenen BattleTech Artikeln (sprich so ziemlich alles was nicht deutsches Schriftwerk
+ist).
+
+Fantasy En'Counter Essen                              L�becker Stra�e 127, 22087 Hamburg, Tel.: 040
+Rellinghauser Str. 104, 45128 Essen, Tel.: 0201       2278628, email: webmaster@drachenei.de,
+786877, email: fanen@fanen.com, Homepage:             Homepage: www.drachenei.de
+www.fanen.com
+                                                      Spieleland Hamburg
+Atlantis
+Litzowstra�e 17, 22041 Hamburg, Tel.: 040             Dammtorstr.12, 20354 Hamburg, Tel.: 040
+60081286, email: info@atlantis-hamburg.de ,
+Homepage: www.atlantis-hamburg.de                     35713997,    Homepage:   www.spieleland-
+
+Das Drachenei                                         hamburg.org
+
+                                                      MechKontor.de (reiner Onlineh�ndler)
+                                                      Michael Kunze, email: webmaster@mechkontor.de,
+                                                      Homepage: www.mechkontor.de
+
+Generell kann man immer versuchen mit fast jeden H�ndler dar�ber zu sprechen ob man als MechForce Mitglied
+10% Rabatt erh�lt. Wenn er diesem zustimmt wird sowohl in der Terra Post wie auch auf der Homepage auf ihn
+verwiesen.
+In so einem Fall bitte die Information an den AK Leiter Zeitschrift weiterleiten.
+
+Folgende Produkte von der MechForce Germany e.V. sind erh�ltlich:
+
+Record Sheets der MechForce Germany e.V.
+
+Folgende RS k�nnen bei Bj�rn Drewes ( bjoern.drewes@web.de ) bestellt werden:
+
+1101: BattleSpace Record Sheet Band 1: Warships 3057               EUR 6,50
+
+1301: BattleMech Record Sheet Band 1: Member Mechs                 EUR 7,00
+
+1302: BattleMech Record Sheet Band 2: Nachschub                    EUR 7,00
+
+Porto und Verpackung (B�chersendung)                               EUR 0,80
+
+MechForce Mitglieder Zahlen f�r 1101 1,50 und 1301, sowie 1302 je 2,00 Euro weniger. Band 1101 nur solange
+
+der Vorrat reicht.
+
+MechForce Merchandising
+Seit August 2004 findet ihr im Online-Shop auf der Homepage Merchandising Fanartikel. Die Artikel sind
+bedruckt mit unserem Vereinsloge bzw. Schriftzug.
+Aktuelle Auswahl: T-Shirt, Sweetshirt, Aufkleber, Schl�sselband, Baseballcap und Kaffeetasse.
+
+MechForce Mech
+Erh�ltlich ist der BattleMech im Fantasyladen Atlantis (Litzowstra�e 17, 22041 Hamburg) bzw. per Versand von
+Volker Simon (siehe unter Vorstand).
+Preis:
+
+      Direktabholung (im Atlantis) = 2,50 Euro
+      Versand (bei Volker) = 4,00 Euro (inklusive Porto und Verpackung)
+Wichtig: Jedes MechForce Mitglied erh�lt maximal eine Figur, solange der Vorrat reicht.
+
+MechForce Logo Illustration
+Das ist ein hochwertiger Digitaldruck des Vereinslogo direkt ab Datei auf einem etwas schwereren, rein wei�em
+DIN A4 Papier. Hinzu kommt das es vom Designer Franz Vohwinkel signiert und auf 50 Exemplare numeriert
+(und somit limitiert) ist.
+Preis 7 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+MechForce MechKrieger Handbuch
+44seitiges DIN A6 Heft, speziell f�r MechForce Mitglieder. Hier habt ihr alle relevanten Daten in einem Heft
+zusammen gefa�t und somit immer parat.
+Preis 2 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+                                          Terra Post 23
+                                               - 28 -
+
+
+
+
+                                                            Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte offizieller         Der Jahresmitgliedsbeitrag betr�gt 24  zzgl. einer einmaligen Aufnahmegeb�hr in
+                                   H�he von 6 . Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende eines Jahres
+                                   automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns
+                                   eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige Mitgliedsbeitrag
+                                   bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als offizieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031      Aktuelle Zeitschiene IS              Zeitschiene Clan
+                                   � Davion                 � Davion                             � Wolf
+Schlie�e dich mit Freunden zu      � Kurita                 � Kurita                             � Wolf-in-exile
+                                   � Steiner                � Steiner                            � Jade Falcon
+einer Einheit zusammen und         � Marik                  � Marik                              � Ghost Bear
+                                   � Liao                   � Liao                               � Smoke Jaguar
+trage Gefechte gegen andere        � St. Yves Compact       � St. Yves Commonality
+                                   � ComStar                � ComStar                               Renegades
+Chapter aus, oder versuche in den  � Wolf`s Dragoons        � Wolf`s Dragoons                    � Diamond Shark
+                                   � Kell Hounds            � Kell Hounds                        � Nova Cats
+Arenen von Solaris VII alleine     � Gray Death Legion      � Gray Death Legion
+                                   � andere S�ldnereinheit  � andere S�ldnereinheit                 ( Star League )
+dein Gl�ck.                        � Banditen               � Rasalhague                         � Snow Raven
+                                   � Peripherie             � Banditen                           � Fire Mandrill
+Weiterhin kannst du Akademien                               � Peripherie                         � Goliath Scorpion
+                                                            � Word Of Blake                      � Hell Horses
+besuchen, um dein Wissen und                                                                     � Coyote
+                                                                                                 � Cloud Cobra
+deine        Fertigkeiten  zu                                                                    � Star Adder
+                                                                                                 � Ice Hellion
+verbessern.                                                                                      � Blood Spirit
+                                                                                                 � Steel Viper
+Egal f�r was du dich entscheidest
+
+- MechForce wants you!
+
+Die Mitgliedschaft enth�lt:        Meine Hauptzeitschiene: __________________________________________
+�Mitgliedsausweis
+�Hauszertifikat                    Unterschrift:
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-  (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+
+  schrift                          MechForce Germany e. V. - Litzowstr. 17 - 22041 Hamburg
+�Regelerl�uterungen                 Website: www.mechforce.de - email: info@mechforce.de
+�Spielhilfen & News
+�die M�glichkeit, an Blood-            Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024
+
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-
+
+  Cons
+�10% Preisnachla� auf nicht
+
+  preisgebundene BT-Artikel

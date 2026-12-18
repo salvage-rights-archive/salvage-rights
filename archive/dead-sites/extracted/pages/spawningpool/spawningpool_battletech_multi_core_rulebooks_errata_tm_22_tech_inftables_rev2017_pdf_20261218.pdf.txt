@@ -1,0 +1,886 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Core%20Rulebooks/errata/TM_22-Tech-InfTables-Rev2017.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_core_rulebooks_errata_tm_22_tech_inftables_rev2017_pdf_20261218.pdf
+TITLE: TM_22-Tech-InfTables-Rev2017.pdf
+
+22 Tech-Equipment Tables                                                           1
+
+       Word Count: ---
+
+Revised Infantry Equipment tables for TechManual (Revised 9
+December 2017)
+
+<<<Begin Table>>>
+
+Conventional Infantry Weapons
+
+                                      Tech               Class/ Type         Base Damage   Weight of Weapon
+                                                      (Damage Type)         Range (each)     / Ammo (Shots)
+Weapon                                (Rating)                                                                     Crew
+                                                      Small / Melee (B)                    1.0 kg / 0.07 kg (1)
+Archaic Weapons                                       Small / Melee (B)                    1.0 kg / 0.07 kg (1)      1
+                                                      Small / Melee (B)                    1.5 kg / 0.07 kg (1)      1
+Bow (Compound)                        IS / Clan (C)   Small / Melee (B)     0  0.01        0.8 kg / 0.06 kg (1)      1
+                                                      Small / Melee (B)                    0.8 kg / 0.06 kg (1)      1
+Bow (Daikyu)                          IS / Clan (A)  Small / Melee (P)N     0  0.01                                  1
+                                                      Small / Melee (P)                      1.0 kg / NA (NA)        1
+Bow (Longbow)                         IS / Clan (A)   Small / Melee (P)     0  0.01          2.0 kg / NA (NA)        1
+                                                      Small / Melee (B)                     6.0 kg / 0.3 kg (7)      1
+Bow (Shortbow)                        IS / Clan (A)   Small / Melee (B)     0  0           2.0 kg / 0.05 kg (1)      1
+                                                      Small / Melee (P)                    4.0 kg / 0.06 kg (1)      1
+Bow (Hankyu)                          IS / Clan (A)  Small / Melee (P)N     0  0             4.0 kg / NA (NA)        1
+                                                      Small / Melee (P)                      2.0 kg / NA (NA)        1
+Club (Blackjack/Sap)                  IS / Clan (A)   Small / Melee (P)     0  0.05          3.0 kg / NA (NA)        1
+                                                      Small / Melee (P)                       0 kg / NA (NA)         1
+Club (Club/Improvised)                IS / Clan (A)   Small / Melee (P)     0  0.02          1.0 kg / NA (NA)        1
+                                                      Small / Melee (P)                      2.5 kg / NA (NA)        1
+Club (Vibro-Mace)                     IS (D)          Small / Melee (P)     0  0.26         0.25 kg / NA (NA)        1
+                                                      Small / Melee (P)                      4.5 kg / NA (NA)        1
+Crossbow (Basic)                      IS / Clan (A)   Small / Melee (P)     0  0.01          3.0 kg / NA (NA)        1
+                                                      Small / Melee (P)                      0.2 kg / NA (NA)        1
+Crossbow (Heavy)                      IS / Clan (A)   Small / Melee (P)     0  0.02        5.0 kg / 0.3 kg (15)      1
+                                                      Small / Melee (P)                   0.35 kg / 0.3 kg (30)      1
+Blade (Axe)                           IS / Clan (A)   Small / Melee (P)     0  0.11        3.0 kg / 0.3 kg (30)      1
+                                                      Small / Melee (P)                    4.0 kg / 0.3 kg (30)      1
+Blade (Bokken)                        IS / Clan (A)   Small / Melee (P)     0  0.04       4.0 kg / 0.28 kg (15)      1
+                                                     Small / Melee (P)N                      1.5 kg / NA (NA)        1
+Blade (Dao)                           IS / Clan (A)   Small / Melee (P)     0  0.04          2.5 kg / NA (NA)        1
+                                                     Small / Melee (P)N                      6.0 kg / NA (NA)        1
+Blade (Carbon-Reinforced Nails)       IS (D)         Small / Melee (P)N     0  0.02        3.0 kg / 0.3 kg (30)      1
+                                                     Small / Melee (P)N                    3.0 kg / 0.3 kg (15)      1
+Blade (Hatchet/Tomahawk)              IS / Clan (A)  Small / Melee (P)N     0  0.04       0.2 kg / 0.25 kg (20)      1
+                                                      Small / Melee (P)                   0.15 kg / 0.15 kg (15)     1
+Blade (Katana/Scimitar)               IS / Clan (A)   Small / Melee (P)     0  0.07          0.01 kg / NA (1)        1
+                                                      Small / Melee (P)                       1.0 kg / NA (1)        1
+Blade (Knife/Dagger/Bayonet)          IS / Clan (A)   Small / Melee (P)     0  0.02          0.25 kg / NA (1)        1
+                                                      Small / Melee (P)                       5.0 kg / NA (1)        1
+Blade (No-Dachi)                      IS / Clan (A)  Small / Melee (P)N     0  0.05           0.1 kg / NA (1)        1
+                                                      Small / Melee (P)                     0.35 kg / NA (NA)        1
+Blade (Sword)                         IS / Clan (A)  Small / Melee (P)N     0  0.07       0.25 kg / 0.15 kg (15)     1
+                                                     Small / Melee (P)N                   0.45 kg / 0.15 kg (20)     1
+Blade (Wakizashi)                     IS / Clan (A)  Small / Melee (P)N     0  0.02       0.1 kg / 0.15 kg (15)      1
+                                                                                          0.3 kg / 0.25 kg (20)      1
+Blade (Vibro-axe)                     IS / Clan (E)                         0  0.42
+                                                                                                                     1
+Blade (Vibro-blade)                   IS / Clan (D)                         0  0.21                                  1
+                                                                                                                     1
+Blade (Vibro-katana)                  IS (E)                                0  0.32                                  1
+                                                                                                                     1
+Blade (Vibro-sword, IS)               IS (E)                                0  0.32                                  1
+                                                                                                                     1
+Blade (Vibro-sword, Clan)             Clan (F)                              0  0.37                                  1
+                                                                                                                     1
+Nunchaku                              IS / Clan (A)                         0  0.02                                  1
+                                                                                                                     1
+Staff                                 IS / Clan (A)                         0  0.04                                  1
+                                                                                                                     1
+Staff (Pole Arm)                      IS / Clan (A)                         0  0.04                                  1
+                                                                                                                     1
+Staff (Stun Staff, Single-End)        IS / Clan (C)                         0  0.07
+
+Staff (Stun Staff, Double-End)        IS / Clan (C)                         0  0.07
+
+Stunstick                             IS / Clan (C)                         0  0.07
+
+Stunstick (Mini)                      IS / Clan (C)                         0  0.05
+
+Thrown (Dart)                         IS / Clan (A)                         0  0
+
+Thrown (Hatchet/Tomahawk)             IS / Clan (A)                         0  0.01
+
+Thrown (Knife)                        IS / Clan (A)                         0  0
+
+Thrown (Spear)                        IS / Clan (A)                         0  0.01
+
+Thrown (Shuriken)                     IS / Clan (A)                         0  0
+
+Whip                                  IS / Clan (A)                         0  0.05
+
+Whip (Monowire)                       IS / Clan (E)                         0  0.35
+
+Whip (Medusa)                         Clan (E)                              0  0.16
+
+Whip (Neural Lash)                    IS / Clan (D)                         0  0.09
+
+Whip (Neural Whip)                    IS (D)                                0  0.09
+
+Pistols                               IS / Clan (C)  Small / Standard (B)   0  0.21       0.5 kg / 0.14 kg (10)
+Auto-Pistol                               IS (C)
+Auto-Pistol (Hawk Eagle)                             Small / Standard (B)   0  0.27       0.5 kg / 0.11 kg (15/5)
+Auto-Pistol (Magnum)                  IS / Clan (C)
+Auto-Pistol (M&G)                     IS / Clan (C)  Small / Standard (B)   0  0.21       0.5 kg / 0.14 kg (8)
+Auto-Pistol (Nambu)                   IS / Clan (C)
+Auto-Pistol (Serrek 7875D)                           Small / Standard (B)   0  0.17       0.65 kg / 0.11 kg (8)
+Auto-Pistol (Sternsnacht Python)          IS (C)
+Dart Gun                                  IS (C)     Small / Standard (B)   0  0.21       0.45 kg / 0.16 kg (12)
+Flare Pistol                          IS / Clan (C)
+Gauss Pistol                          IS / Clan (C)  Small / Standard (B)   0  0.16       0.4 kg / 0.16 kg (16)
+Gauss Pistol (Hold-Out [Mandrake])      Clan (F)
+Gyrojet Pistol                            IS (E)     Small / Standard (B)   0  0.28       0.75 kg / 0.16 kg (12)
+Gyrojet Pistol (Coventry Handrocket)  IS / Clan (D)
+Gyrojet Pistol (Hold-Out)                 IS (D)     Small / Standard (B)N  0  0.01       0.65 kg / 0.01 kg (1)
+Harpoon Gun (Pequod Mk. I)            IS / Clan (D)
+                                      IS / Clan (B)  Small / Support (E)    0  0.09       0.4 kg / 0.02 kg (5)
+
+                                                     Small / Standard (B)   0  0.14       1.0 kg / 0.01 kg (4)
+
+                                                     Small / Standard (B)   0  0.02       0.1 kg / 0.01 kg (1)
+
+                                                     Small / Standard (B)   0  0.04       2.5 kg / 0.18 kg (2)
+
+                                                     Small / Standard (B)   1  0.14       3.1 kg / 0.24 kg (5)
+
+                                                     Small / Standard (B)   0  0.04       0.05 kg / 0.02 kg (2)
+
+                                                     Small / Standard (B)   0  0.02       2.3 kg / 0.14 kg (1)
+
+
+22 Tech-Equipment Tables                                                              2
+Word Count: ---
+
+Laser Pistol                           IS / Clan (D)  Small / Standard (E)   1  0.21  1.0 kg / 0.3 kg (16)     1
+Laser Pistol (Blazer)                  IS / Clan (D)
+Laser Pistol (ER)                                     Small / Standard (E)   1  0.26  2.0 kg / 0.3 kg (8)      1
+Laser Pistol (Hold-Out)                  Clan (F)
+Laser Pistol (Hold-Out [White Dwarf])  IS / Clan (D)  Small / Standard (E)   1  0.21  1.0 kg / 0.3 kg (10)     1
+Laser Pistol (Nakjima)
+Laser Pistol (Sunbeam)                     IS (D)     Small / Standard (E)   0  0.14  0.05 kg / 0.02 kg (6)    1
+Laser Pistol (Sunbeam Nova)                IS (D)
+Needler Pistol                             IS (D)     Small / Standard (E)   0  0.02  0.25 kg / NA (1-D)       1
+Needler Pistol (Hold-Out)                  IS (E)
+Needler Pistol (M&G Flechette)         IS / Clan (D)  Small / Standard (E)   1  0.18  1.0 kg / 0.3 kg (30)     1
+Needler Pistol (Sea Eagle)             IS / Clan (D)
+Paint Gun (LGB-46R)                    IS / Clan (D)  Small / Standard (E)   1  0.28  1.0 kg / 0.3 kg (7)      1
+Pistol (Flamer)                            IS (D)
+Pistol (Hold-Out)                      IS / Clan (C)  Small / Standard (E)   0  0.26  1.5 kg / 0.3 kg (3)      1
+Pistol (Makeshift)                     IS / Clan (C)
+Pistol (TK Enforcer Semi-Automatic)    IS / Clan (D)  Small / Standard (B)N  0  0.23  0.3 kg / 0.07 kg (10)    1
+Pistol (Spitball Gas Weapon)               IS (B)
+Pistol (Sternsnacht Heavy [Claymore])      IS (C)     Small / Standard (B)N  0  0.11  0.05 kg / 0.03 kg (5)    1
+Pulse Laser Pistol (Clan)                  IS (C)
+Pulse Laser Pistol (IS)                    IS (C)     Small / Standard (B)N  0  0.11  0.5 kg / 0.17 kg (15/3)  1
+Revolver                                 Clan (F)
+Revolver (Magnum)                          IS (D)     Small / Standard (B)N  0  0.11  0.35 kg / 0.1 kg (10/2)  1
+Sonic Stunner                          IS / Clan (B)
+Tranq Gun                              IS / Clan (C)  Small / Standard (E)   0  0     1.8 kg / 0.64 kg (15)    1
+                                       IS / Clan (D)
+Rifles                                 IS / Clan (C)  Small / Standard (E)   0  0.34  1.2 kg / 0.8 kg (10)     1
+Auto-Rifle
+Elephant Gun                           IS / Clan (C)  Small / Standard (B)   0  0.03  0.2 kg / 0.02 kg (2)     1
+Gauss Rifle (Thunderstroke)            IS / Clan (B)
+Gauss Rifle (Thunderstroke II)                        Small / Standard (B)   0  0.02  1.0 kg / 0.01 kg (1)     1
+Gyroslug Carbine                           IS (E)
+Gyroslug Carbine (Star King)               IS (E)     Small / Standard (B)   0  0.20  1.6 kg / 0.20 kg (20/5)  1
+Gyroslug Rifle                         IS / Clan (D)
+Gyrojet Gun (Heavy)                        IS (D)     Small / Standard (B)   0  0     1.0 kg / 0.04 kg (25)    1
+Gyrojet Rifle                          IS / Clan (D)
+Harpoon (Pequod Mk. 2)                 IS / Clan (D)  Small / Standard (B)   0  0.09  2.5 kg / 0.09 kg (3)     1
+Laser Rifle                            IS / Clan (D)
+Laser Rifle (Blazer)                   IS / Clan (C)  Small / Standard (E)   1  0.20  1.0 kg / 0.3 kg (10/2)   1
+Laser Rifle (Ebony Assault)            IS / Clan (D)
+Laser Rifle (ER)                       IS / Clan (D)  Small / Standard (E)   0  0.14  1.0 kg / 0.3 kg (15/3)   1
+Laser Rifle (ER, Starfire)                 IS (F)
+Laser Rifle (Federated-Barrett M61A)     Clan (F)     Small / Standard (B)   0  0.17  0.5 kg / 0.06 kg (6)     1
+Laser Rifle (Intek)                        IS (E)
+Laser Rifle (Magna)                        IS (D)     Small / Standard (B)   0  0.18  0.5 kg / 0.06 kg (5)     1
+Laser Rifle (Marx XX)                      IS (D)
+Laser Rifle (Mauser 960 Assault Sys.)  IS / Clan (D)  Small / Standard (E)N  0  0.07  0.6 kg / 0.3 kg (30)     1
+Laser Rifle (Mauser 1200 LSS)          IS / Clan (D)
+Laser Rifle (Mauser IIC)                   IS (E)     Small / Standard (B)N  0  0.14  1.5 kg / 0.04 kg (10)    1
+                                           IS (E)
+   (Non-Inferno Ammo)                                 Small / Standard (B)   1  0.52  4.0 kg / 0.48 kg (30/2)  1
+   (Inferno Ammo)                        Clan (F)
+Laser Rifle (Maxell PL-10)               Clan (F)     Small / Standard (B)   1  0.11  5.0 kg / 0.04 kg (2)     1
+Needler Rifle                              IS (D)
+Needler Rifle (Shredder Heavy)         IS / Clan (D)  Small / Standard (B)   1  0.26  7.0 kg / 0.33 kg (5)     1E
+Needler Rifle (M&G Flechette)              IS (D)
+Pulse Laser Rifle (Clan)               IS / Clan (D)  Small / Standard (B)   2  0.53  6.5 kg / 0.42 kg (20)    1
+Pulse Laser Rifle (IS)                   Clan (F)
+Rifle (Bolt-Action)                        IS (D)     Small / Standard (B)   1  0.28  4.0 kg / 1.84 kg (20)    1
+Rifle (Federated-Barrett M42B)         IS / Clan (B)
+Rifle (Federated Long)                     IS (C)     Small / Standard (B)   1  0.35  5.2 kg / 2.3 kg (20)     1
+Rifle (Imperator AX-22 Assault)            IS (C)
+Rifle (M&G G-150)                          IS (C)     Small / Standard (B)   1  0.35  8.0 kg / 5.8 kg (50)     1
+Rifle (Makeshift)                          IS (C)
+Rifle (Minolta 9000 Adv. Sniper Sys.)                 Small / Standard (B)   2  0.21  10.0 kg / 1.0 kg (5)     1
+Rifle (Radium Sniper)                      IS (B)
+Rifle (Sniper)                             IS (D)     Small / Standard (B)   1  0.35  7.0 kg / 1.3 kg (10)     1
+Rifle (TK Assault)                         IS (E)
+Rifle (Zeus Heavy)                     IS / Clan (B)  Small / Standard (B)   1  0.06  4.1 kg / 0.36 kg (2)     1
+                                           IS (C)
+                                       IS / Clan (C)  Small / Standard (E)   2  0.28  5.0 kg / 0.3 kg (6)      1
+
+                                                      Small / Standard (E)   2  0.35  7.0 kg / 0.3 kg (3)      1
+
+                                                      Small / Standard (E)   2  0.21  10.0 kg / 0.3 kg (3)     1
+
+                                                      Small / Standard (E)   3  0.28  5.0 kg / 0.3 kg (6)      1
+
+                                                      Small / Standard (E)   3  0.28  5.0 kg / 0.3 kg (5)      1
+
+                                                      Small / Standard (E)   2  0.75  6.0 kg / 0.3 kg (6)      1
+
+                                                      Small / Standard (E)   3  0.21  5.0 kg / 0.3 kg (15)     1
+
+                                                      Small / Standard (E)   2  0.26  6.0 kg / 0.3 kg (6)      1
+
+                                                      Small / Standard (E)   3  0.26  6.0 kg / 0.3 kg (5)      1
+
+                                                      Small / Standard (E)   2  0.93  10.8 kg / 0.3 kg (15/2)  1
+
+                                                      Small / Standard (E)   2  1.04  11.0 kg / 0.3 kg (6/1)   1
+
+                                                      Small / Standard (E)   3  1.37  12.0 kg / 0.3 kg (6)     1E
+
+                                                      Small / Standard (E)F  3  0.90  12.0 kg / 0.3 kg (6)     1E
+
+                                                      Small / Standard (E)   2  0.26  6.5 kg / 0.3 kg (3)      1
+
+                                                      Small / Standard (B)N  0  0.23  1.0 kg / 0.2 kg (20)     1
+
+                                                      Small / Standard (B)N  0  0.34  1.0 kg / 0.24 kg (10)    1
+
+                                                      Small / Standard (B)N  0  0.11  1.5 kg / 0.24 kg (30)    1
+
+                                                      Small / Standard (E)   2  0.33  5.0 kg / 0.3 kg (8/1)    1
+
+                                                      Small / Standard (E)   1  0.25  5.0 kg / 0.3 kg (6/1)    1
+
+                                                      Small / Standard (B)   1  0.14  3.0 kg / 0.06 kg (5)     1
+
+                                                      Small / Standard (B)B  1  1.02  6.0 kg / 0.24 kg (50/5)  1
+
+                                                      Small / Standard (B)   1  0.35  5.0 kg / 0.15 kg (10)    1
+
+                                                      Small / Standard (B)   1  0.52  3.5 kg / 0.24 kg (15/1)  1
+
+                                                      Small / Standard (B)   2  0.32  3.5 kg / 0.15 kg (9/3)   1
+
+                                                      Small / Standard (B)   1  0.03  6.0 kg / 0.02 kg (1)     1
+
+                                                      Small / Standard (B)   2  0.35  6.0 kg / 0.12 kg (10)    1
+
+                                                      Small / Standard (E)   3  0.36  12 kg / 0.33 kg (5)      1
+
+                                                      Small / Standard (B)   2  0.18  10.0 kg / 0.06 kg (5)    1
+
+                                                      Small / Standard (B)   1  0.44  5.5 kg / 0.32 kg (20/2)  1
+
+                                                      Small / Standard (B)   1  0.22  8.0 kg / 0.08 kg (5)     1
+
+
+22 Tech-Equipment Tables                                                            3
+Word Count: ---
+
+Shotguns                             IS / Clan (C)  Small / Standard (B)   0  0.23  5.0 kg / 0.27 kg (12/3)  1
+Auto-Shotgun                             IS (D)
+Ceres Arms Crowdbuster                   IS (C)     Small / Standard (E)N  0  0.11  1.0 kg / 0.3 kg (15)     1
+Gel Gun (Buccaneer)
+Shotgun (Avenger CCW)                  Clan (C)     Small / Standard (B)   0  0.07  2.5 kg / 0.85 kg (5)     1
+Shotgun (Combat)                     IS / Clan (C)
+Shotgun (Double-Barrel)              IS / Clan (B)  Small / Standard (B)   0  0.33  5.5 kg / 0.4 kg (15/5)   1
+Shotgun (Double-Barrel, Sawed-Off)   IS / Clan (B)
+Shotgun (Pump-Action)                IS / Clan (B)  Small / Standard (B)   0  0.27  4.5 kg / 0.14 kg (8)     1
+Shotgun (Pump-Action, Sawed-Off)     IS / Clan (B)
+                                                    Small / Standard (B)   0  0.03  4.0 kg / 0.04 kg (2)     1
+Submachine Guns                      IS / Clan (C)
+Auto-Pistol (Mydron)                     IS (D)     Small / Standard (B)   0  0.03  3.0 kg / 0.04 kg (2)     1
+Auto-Pistol (Stetta)
+Gauss Submachine Gun                   Clan (E)     Small / Standard (B)   0  0.08  4.0 kg / 0.12 kg (6)     1
+Machine Pistol (Martial Eagle)           IS (D)
+Submachine Gun                                      Small / Standard (B)   0  0.08  3.0 kg / 0.12 kg (6)     1
+SMG (Gunther MP-20)                  IS / Clan (C)
+SMG (Imperator 2894A1)                   IS (C)     Small / Standard (B)   0  0.14  1.5 kg / 0.14 kg (20/4)  1
+SMG (KA-23 Subgun)                       IS (C)
+SMG (Rorynex RM-3/XXI)                   IS (D)     Small / Standard (B)   0  0.17  2.0 kg / 0.68 kg (100/10) 1
+SMG (Rugan)
+                                     IS / Clan (D)  Small / Standard (B)   1  0.45  4.5 kg / 0.52 kg (30/10) 1
+Grenades (Thrown)                    IS / Clan (C)
+Grenade                                             Small / Standard (B)   0  0.25  1.8 kg / 0.25 kg (30/3)  1
+                                     IS / Clan (C)
+   (Non-Inferno)                     IS / Clan (C)  Small / Standard (B)   0  0.25  3.0 kg / 0.57 kg (50/5)  1
+   (Inferno)                         IS / Clan (C)
+Grenade (Micro)                                     Small / Standard (B)   0  0.33  2.5 kg / 0.34 kg (30/6)  1
+Grenade (Mini)                       IS / Clan (C)
+   (Non-Inferno)                     IS / Clan (C)  Small / Standard (B)   0  0.22  4.0 kg / 0.38 kg (50/5)  1
+   (Inferno)
+Grenade (Rocket-Assisted)                IS (C)     Small / Standard (B)   0  0.22  2.5 kg / 0.3 kg (40/4)   1
+
+Support Weapons                      IS / Clan (D)  Small / Standard (B)   0  0.20  3.0 kg / 0.76 kg (100/6) 1
+AA Weapon (Mk. 1 Light AA)           IS / Clan (D)
+AA Weapon (Mk. 2 Man-Portable AA)                   Small / Standard (B)   0  0.20  3.5 kg / 0.61 kg (100/7) 1
+Autocannon (Bearhunter Super-Heavy)    Clan (D)
+Autocannon (Semi-Portable)           IS / Clan (C)  Small / Support (B)    0  0.48  0.6 kg / NA (1-D)        1
+Flamer (Heavy)                       IS / Clan (C)
+Flamer (Man-Portable)                IS / Clan (C)  Small / Support (B)F   0  0.19  0.6 kg / NA (1-D)        1
+Gauss Cannon (Grand Mauler)
+Gauss Rifle (Magshot)                    IS (E)     Small / Support (B)    0  0.16  0.2 kg / NA (1-D)        1
+Gauss Rifle (Tsunami Heavy)              IS (E)
+Gauss Rifle, Light (David)               IS (E)     Small / Support (B)    0  0.27  0.45 kg / NA (1-D)       1
+Gauss Rifle, Light (King David)          IS (E)
+Grenade Launcher                         IS (E)     Small / Support (B)F   0  0.11  0.45 kg / NA (1-D)       1
+
+   (Non-Inferno Ammo)                IS / Clan (C)  Small / Support (B)    1  0.30  0.6 kg / NA (1-D)        1
+   (Inferno Ammo)                    IS / Clan (C)
+Grenade Launcher (Automatic)                        Small / Support (B)A   1  0.23  5.0 kg / NA (1-D)        1
+   (Non-Inferno Ammo)                IS / Clan (C)
+   (Inferno Ammo)                    IS / Clan (C)  Medium / Support (B)A 2   0.81  35.0 kg / 14 kg (4)      2
+Grenade Launcher (Compact)           IS / Clan (C)
+Grenade Launcher (Heavy)                            Medium / Support (B)B 0   2.33  40.0 kg / 9 kg (180/6)   2
+   (Non-Inferno Ammo)                    IS (C)
+   (Inferno Ammo)                        IS (C)     Medium / Support (B)   1  0.77  25.0 kg / 8 kg (200/8)   2
+Grenade Launcher (Heavy Auto)
+   (Non-Inferno Ammo)                  Clan (D)     Medium / Support (E)F  0  0.79  25.0 kg / 2.9 kg (3)     2
+   (Inferno Ammo)                      Clan (D)
+Laser (Hellbore Assault)                            Medium / Support (E)F  0  0.55  15.0 kg / 8.4 kg (12)    1E
+LRM Launcher (Corean FarShot)            IS (E)
+   (Non-Inferno Ammo)                               Medium / Support (B)   2  0.63  14.0 kg / 4.5 kg (5)     1E
+   (Inferno Ammo)                        IS (D)
+Machine Gun (Light)                      IS (D)     Medium / Support (B)   2  0.74  45.0 kg / 16.5 kg (20)   2
+Machine Gun (Portable)               IS / Clan (C)
+Machine Gun (Semi-Portable)          IS / Clan (C)  Medium / Support (B)   2  0.63  12.5 kg / 4.5 kg (5)     1E
+Machine Gun (Support)                IS / Clan (C)
+Mortar (Heavy)                       IS / Clan (C)  Medium / Support (B)   3  0.56  18 kg / 2.0 kg (8/2)     1E
+   (Non-Inferno Ammo)
+   (Inferno Ammo)                    IS / Clan (B)  Medium / Support (B)   3  0.68  30 kg / 16.0 kg (80/16)  2
+                                     IS / Clan (B)
+                                                    Small / Support (B)    1  0.81  5.0 kg / 4.5 kg (10)     1
+
+                                                    Small / Support (B)F   1  0.34  5.0 kg / 4.5 kg (10)     1
+
+                                                    Medium / Support (B)   1  1.49  12.0 kg / 9 kg (20/4)    1
+
+                                                    Medium / Support (B)F  1  0.41  12.0 kg / 9 kg (20/4)    1
+
+                                                    Small / Support (B)    1  0.16  3.0 kg / 0.2 kg (1)      1
+
+                                                    Medium / Support (B)   1  1.76  18.0 kg / 12.0 kg (20/4) 1E
+
+                                                    Medium / Support (B)F  1  0.69  18.0 kg / 12.0 kg (20/4) 1E
+
+                                                    Medium / Support (B)   1  1.93  20.0 kg / 12.0 kg (20/3) 1E
+
+                                                    Medium / Support (B)F  1  0.96  20.0 kg / 12.0 kg (20/3) 1E
+
+                                                    Medium / Support (E)   2  0.63  10.0 kg / 3 kg (15)      1E
+
+                                                    Medium / Support (M)   3  0.48  30.0 kg / 8.3 kg (1)     1E
+
+                                                    Medium / Support (M)F 3   0.19  30.0 kg / 8.3 kg (1)     1E
+
+                                                    Medium / Support (B)   1  0.49  7.0 kg / 2 kg (45/3)     1
+
+                                                    Medium / Support (B)B 1   0.65  11.5 kg / 3 kg (75/5)    1E
+
+                                                    Medium / Support (B)B 1   0.75  20.0 kg / 4 kg (80/4)    2
+
+                                                    Medium / Support (B)B 2   0.94  44.0 kg / 5 kg (100/5)   2
+
+                                                    Medium / Support (B)   3  0.57  220.0 kg / 4 kg (1)      3
+
+                                                    Medium / Support (B)F  3  0.34  220.0 kg / 4 kg (1)      3
+
+
+22 Tech-Equipment Tables                                                                          4
+
+Word Count: ---
+
+Mortar (Light)
+
+(Non-Inferno Ammo)                    IS / Clan (B)  Medium / Support (B)   1  0.53               50.0 kg / 2 kg (1)      2
+
+(Inferno Ammo)                        IS / Clan (B)  Medium / Support (B)F  1  0.26               50.0 kg / 2 kg (1)      2
+
+MRM Launcher
+
+(Non-Inferno Ammo)                    IS (D)         Medium / Support (M)   2  0.53               30.0 kg / 5 kg (1)      1
+
+(Inferno Ammo)                        IS (D)         Medium / Support (M)F 2   0.26               30.0 kg / 5 kg (1)      1
+
+Needler, Support (Firedrake)          IS (D)         Medium / Support (B)F  1  1.20               25 kg / 3 kg (30/3)     2
+
+Particle Cannon (Semi-Portable)       IS / Clan (D)  Medium / Support (E)   2  0.72               40.0 kg / 3 kg (25)     2
+
+Particle Cannon (Support)*            IS / Clan (D)  Medium / Support (E)   3  1.58               1,800.0 kg / 25 kg (150) 5
+
+Plasma Rifle, Man-Portable            IS (E)         Medium / Support (E)F  2  1.58               30 kg / 18 kg (10)      1E
+
+Pulse Laser (Dragonsbane Disp.)       IS (E)         Medium / Support (E)   3  0.16               7.0 kg / NA (1-D)       1E
+
+Recoilless Rifle (Heavy)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Medium / Support (B)   2  0.57               60.0 kg / 4 kg (1)      3
+
+(Inferno Ammo)                        IS / Clan (C)  Medium / Support (B)F  2  0.34               60.0 kg / 4 kg (1)      3
+
+Recoilless Rifle (Light)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Small / Support (B)    2  0.48               8.0 kg / 0.6 kg (1)     1E
+
+(Inferno Ammo)                        IS / Clan (C)  Small / Support (B)F   2  0.19               8.0 kg / 0.6 kg (1)     1E
+
+Recoilless Rifle (Medium)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Medium / Support (B)   2  0.53               32.0 kg / 2 kg (1)      2
+
+(Inferno Ammo)                        IS / Clan (C)  Medium / Support (B)F  2  0.26               32.0 kg / 2 kg (1)      2
+
+Rocket Launcher (LAW)                 IS / Clan (C)  Small / Support (M)    2  0.53               4.0 kg / NA (1-D)       1
+
+Rocket Launcher (V-LAW)               IS / Clan (C)  Small / Support (M)    1  0.48               2.2 kg / NA (1-D)       1
+
+SRM Launcher (Standard, Two-Shot)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Medium / Support (M)   2  1.14               30.0 kg / 20 kg (2)     1E
+
+(Inferno Ammo)                        IS / Clan (C)  Medium / Support (M)F 2   0.68               30.0 k / 20 kg (2)      1E
+
+SRM Launcher (Heavy)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Medium / Support (M)   2  0.57               20.0 kg / 18 kg (1)     1E
+
+(Inferno Ammo)                        IS / Clan (C)  Medium / Support (M)F 2   0.34               20.0 kg / 18 kg (1)     1E
+
+SRM Launcher (Light)
+
+(Non-Inferno Ammo)                    IS / Clan (C)  Medium / Support (M)   2  0.57               10.0 kg / 9 kg (2)      1
+
+(Inferno Ammo)                        IS / Clan (C)  Medium / Support (M)F 2   0.34               10.0 kg / 9 kg (2)      1
+
+Support Laser                         IS / Clan (D)  Medium / Support (E)   3  0.84               72.0 kg / 3 kg (15)     2
+
+Support Laser (ER, IS)                IS (E)         Medium / Support (E)   4  0.84               110.0 kg / 3 kg (10)    2
+
+Support Laser (ER, Clan)              Clan (F)       Medium / Support (E)   4  1.05               100.0 kg / 3 kg (10)    2
+
+Support Laser (ER Heavy, IS)          IS (E)         Medium / Support (E)   6  1.05               250.0 kg / 3 kg (7)     4
+
+Support Laser (ER Heavy, Clan)        Clan (F)       Medium / Support (E)   7  1.26               240.0 kg / 3 kg (7)     3
+
+Support Laser (ER, Semi-Portable)     Clan (F)       Medium / Support (E)   3  0.70               25.0 kg / 3 kg (15)     2
+
+Support Laser (Heavy)                 IS / Clan (D)  Medium / Support (E)   5  1.47               300.0 kg / 3 kg (7)     3
+
+Support Laser (Heavy, Semi-Portable)  Clan (F)       Medium / Support (E)   3  1.05               150.0 kg / 3 kg (10)    3
+
+Support Laser (Semi-Portable)         IS / Clan (D)  Medium / Support (E)   3  0.61               40.0 kg / 3 kg (21)     2
+
+Support Laser (Ultra-Heavy)           Clan (F)       Medium / Support (E)   5  1.72               250.0 kg / 3 kg (5)     4
+
+Support Pulse Laser                   IS / Clan (E)  Medium / Support (E)B 3   0.81               150.0 kg / 3 kg (21/4)  2
+
+Support Pulse Laser (Heavy)           IS / Clan (E)  Medium / Support (E)B 4   0.98               300.0 kg / 3 kg (18/3)  4
+
+Support Pulse Laser (Semi-Portable)   Clan (F)       Medium / Support (E)   2  0.55               40.0 kg / 3 kg (25/2)   2
+
+* The Support Particle Cannon is considered to be a vehicle in itself, with an effective MP of 2 (Tracked); it may thus only be employed by
+
+Motorized/Mechanized (Tracked) infantry platoons.
+
+A = Anti-Air capable; B = Burst-Fire Capable; F = Flame-based weapon; N = Non-Penetrating Weapon
+
+<<<End Table>>>
+
+ <<<begin table>>>                    BV Table
+
+  Conventional Infantry Weapons        BV
+
+Weapon                                0.01
+Archaic Weapons                       0.01
+Bow (Compound)                        0.01
+Bow (Daikyu)
+Bow (Longbow)                           0
+Bow (Shortbow)                          0
+Bow (Hankyu)                          0.05
+Club (Blackjack/Sap)                  0.02
+Club (Club/Improvised)                0.24
+Club (Vibro-Mace)                     0.01
+Crossbow (Basic)                      0.02
+Crossbow (Heavy)                      0.10
+Blade (Axe)                           0.04
+Blade (Bokken)                        0.04
+Blade (Dao)                           0.02
+Blade (Carbon-Reinforced Nails)
+
+
+         22 Tech-Equipment Tables            5
+
+         Word Count: ---
+
+Blade (Hatchet/Tomahawk)               0.04
+
+Blade (Katana/Scimitar)                0.06
+
+Blade (Knife/Dagger/Bayonet)           0.02
+
+Blade (No-Dachi)                       0.05
+
+Blade (Sword)                          0.06
+
+Blade (Wakizashi)                      0.02
+
+Blade (Vibro-axe)                      0.39
+
+Blade (Vibro-blade)                    0.19
+
+Blade (Vibro-katana)                   0.29
+
+Blade (Vibro-sword, IS)                0.29
+
+Blade (Vibro-sword, Clan)              0.34
+
+Nunchaku                               0.02
+
+Staff                                  0.04
+
+Staff (Pole Arm)                       0.04
+
+Staff (Stun Staff, Single-End)         0.06
+
+Staff (Stun Staff, Double-End)         0.06
+
+Stunstick                              0.06
+
+Stunstick (Mini)                       0.05
+
+Thrown (Dart)                          0
+
+Thrown (Hatchet/Tomahawk)              0.01
+
+Thrown (Knife)                         0
+
+Thrown (Spear)                         0.01
+
+Thrown (Shuriken)                      0
+
+Whip                                   0.05
+
+Whip (Monowire)                        0.32
+
+Whip (Medusa)                          0.15
+
+Whip (Neural Lash)                     0.08
+
+Whip (Neural Whip)                     0.08
+
+Pistols
+
+Auto-Pistol                            0.19
+
+Auto-Pistol (Hawk Eagle)               0.25
+
+Auto-Pistol (Magnum)                   0.19
+
+Auto-Pistol (M&G)                      0.16
+
+Auto-Pistol (Nambu)                    0.19
+
+Auto-Pistol (Serrek 7875D)             0.15
+
+Auto-Pistol (Sternsnacht Python)       0.26
+
+Dart Gun                               0.01
+
+Flare Pistol                           0.08
+
+Gauss Pistol                           0.13
+
+Gauss Pistol (Hold-Out [Mandrake])     0.02
+
+Gyrojet Pistol                         0.04
+
+Gyrojet Pistol (Coventry Handrocket)   0.43
+
+Gyrojet Pistol (Hold-Out)              0.04
+
+Harpoon Gun (Pequod Mk. I)             0.02
+
+Laser Pistol                           0.64
+
+Laser Pistol (Blazer)                  0.79
+
+Laser Pistol (ER)                      0.61
+
+Laser Pistol (Hold-Out)                0.13
+
+Laser Pistol (Hold-Out [White Dwarf])  0.02
+
+Laser Pistol (Nakjima)                 0.55
+
+Laser Pistol (Sunbeam)                 0.86
+
+Laser Pistol (Sunbeam Nova)            0.24
+
+Needler Pistol                         0.21
+
+Needler Pistol (Hold-Out)              0.10
+
+Needler Pistol (M&G Flechette)         0.10
+
+Needler Pistol (Sea Eagle)             0.10
+
+Paint Gun (LGB-46R)                    0
+
+Pistol (Flamer)                        0.31
+
+Pistol (Hold-Out)                      0.03
+
+Pistol (Makeshift)                     0.02
+
+Pistol (TK Enforcer Semi-Automatic)    0.18
+
+Pistol (Spitball Gas Weapon)           0
+
+Pistol (Sternsnacht Heavy [Claymore])  0.08
+
+Pulse Laser Pistol (Clan)              0.61
+
+Pulse Laser Pistol (IS)                0.13
+
+Revolver                               0.16
+
+Revolver (Magnum)                      0.17
+
+Sonic Stunner                          0.06
+
+
+        22 Tech-Equipment Tables             6
+
+        Word Count: ---
+
+Tranq Gun                              0.13
+
+Rifles
+
+Auto-Rifle                             1.59
+
+Elephant Gun                           0.34
+
+Gauss Rifle (Thunderstroke)            0.79
+
+Gauss Rifle (Thunderstroke II)         2.71
+
+Gyroslug Carbine                       0.86
+
+Gyroslug Carbine (Star King)           1.07
+
+Gyroslug Rifle                         1.07
+
+Gyrojet Gun (Heavy)                    1.07
+
+Gyrojet Rifle                          1.07
+
+Harpoon (Pequod Mk. 2)                 0.18
+
+Laser Rifle                            1.43
+
+Laser Rifle (Blazer)                   1.79
+
+Laser Rifle (Ebony Assault)            1.07
+
+Laser Rifle (ER)                       2.01
+
+Laser Rifle (ER, Starfire)             2.01
+
+Laser Rifle (Federated-Barrett M61A)   3.83
+
+Laser Rifle (Intek)                    1.51
+
+Laser Rifle (Magna)                    1.33
+
+Laser Rifle (Marx XX)                  1.86
+
+Laser Rifle (Mauser 960 Assault Sys.)  4.75
+
+Laser Rifle (Mauser 1200 LSS)          5.32
+
+Laser Rifle (Mauser IIC)
+
+(Non-Inferno)                          9.82
+
+(Inferno)                              6.45
+
+Laser Rifle (Maxell PL-10)             1.33
+
+Needler Rifle                          0.21
+
+Needler Rifle (Shredder Heavy)         0.31
+
+Needler Rifle (M&G Flechette)          0.10
+
+Pulse Laser Rifle (Clan)               1.69
+
+Pulse Laser Rifle (IS)                 0.76
+
+Rifle (Bolt-Action)                    0.43
+
+Rifle (Federated-Barrett M42B)         3.12
+
+Rifle (Federated Long)                 1.07
+
+Rifle (Imperator AX-22 Assault)        1.59
+
+Rifle (M&G G-150)                      1.64
+
+Rifle (Makeshift)                      0.09
+
+Rifle (Minolta 9000 Adv. Sniper Sys.)  1.79
+
+Rifle (Radium Sniper)                  2.58
+
+Rifle (Sniper)                         0.92
+
+Rifle (TK Assault)                     1.34
+
+Rifle (Zeus Heavy)                     0.67
+
+Shotguns
+
+Auto-Shotgun                           0.21
+
+Ceres Arms Crowdbuster                 0.10
+
+Gel Gun (Buccaneer)                    0.06
+
+Shotgun (Avenger CCW)                  0.30
+
+Shotgun (Combat)                       0.25
+
+Shotgun (Double-Barrel)                0.03
+
+Shotgun (Double-Barrel, Sawed-Off)     0.03
+
+Shotgun (Pump-Action)                  0.07
+
+Shotgun (Pump-Action, Sawed-Off)       0.07
+
+Submachine Guns
+
+Auto-Pistol (Mydron)                   0.13
+
+Auto-Pistol (Stetta)                   0.16
+
+Gauss Submachine Gun                   1.38
+
+Machine Pistol (Martial Eagle)         0.23
+
+Submachine Gun                         0.23
+
+SMG (Gunther MP-20)                    0.30
+
+SMG (Imperator 2894A1)                 0.20
+
+SMG (KA-23 Subgun)                     0.20
+
+SMG (Rorynex RM-3/XXI)                 0.18
+
+SMG (Rugan)                            0.18
+
+Grenades (Thrown)
+
+
+22 Tech-Equipment Tables                    7
+
+Word Count: ---
+
+Grenade                              0.44
+   (Non-Inferno)                     0.17
+   (Inferno)                         0.15
+
+Grenade (Micro)                      0.25
+Grenade (Mini)                       0.10
+                                     0.92
+   (Non-Inferno)
+   (Inferno)                         0.70
+Grenade (Rocket-Assisted)            4.14
+                                     2.13
+Support Weapons                      2.35
+AA Weapon (Mk. 1 Light AA)           0.72
+AA Weapon (Mk. 2 Man-Portable AA)    0.50
+Autocannon (Bearhunter Super-Heavy)  3.22
+Autocannon (Semi-Portable)           3.78
+Flamer (Heavy)                       3.22
+Flamer (Man-Portable)                4.01
+Gauss Cannon (Grand Mauler)          4.87
+Gauss Rifle (Magshot)
+Gauss Rifle (Tsunami Heavy)          2.48
+Gauss Rifle, Light (David)           1.04
+Gauss Rifle, Light (King David)
+Grenade Launcher                     4.55
+                                     1.25
+   (Non-Inferno Ammo)                0.49
+   (Inferno Ammo)
+Grenade Launcher (Automatic)         5.38
+   (Non-Inferno Ammo)                2.11
+   (Inferno Ammo)
+Grenade Launcher (Compact)           5.90
+Grenade Launcher (Heavy)             2.93
+   (Non-Inferno Ammo)                3.22
+   (Inferno Ammo)
+Grenade Launcher (Heavy Auto)        3.44
+   (Non-Inferno Ammo)                1.36
+   (Inferno Ammo)                    1.50
+Laser (Hellbore Assault)             1.99
+LRM Launcher (Corean FarShot)        2.29
+   (Non-Inferno Ammo)                4.80
+   (Inferno Ammo)
+Machine Gun (Light)                  4.09
+Machine Gun (Portable)               2.44
+Machine Gun (Semi-Portable)
+Machine Gun (Support)                1.62
+Mortar (Heavy)                       0.79
+   (Non-Inferno Ammo)
+   (Inferno Ammo)                    2.71
+Mortar (Light)                       1.33
+   (Non-Inferno Ammo)                6.13
+   (Inferno Ammo)                    3.68
+MRM Launcher                         11.32
+   (Non-Inferno Ammo)                8.08
+   (Inferno Ammo)                    0.82
+Needler, Support (Firedrake)
+Particle Cannon (Semi-Portable)      2.91
+Particle Cannon (Support)*           1.74
+Plasma Rifle, Man-Portable
+Pulse Laser (Dragonsbane Disp.)      2.45
+Recoilless Rifle (Heavy)             0.97
+   (Non-Inferno Ammo)
+   (Inferno Ammo)                    2.71
+Recoilless Rifle (Light)             1.33
+   (Non-Inferno Ammo)                2.71
+   (Inferno Ammo)                    1.47
+Recoilless Rifle (Medium)
+   (Non-Inferno Ammo)                5.83
+   (Inferno Ammo)
+Rocket Launcher (LAW)
+Rocket Launcher (V-LAW)
+SRM Launcher (Standard, Two-Shot)
+   (Non-Inferno Ammo)
+
+
+22 Tech-Equipment Tables                     8
+
+Word Count: ---
+
+   (Inferno Ammo)                     3.48
+SRM Launcher (Heavy)
+                                      2.91
+   (Non-Inferno Ammo)                 1.74
+   (Inferno Ammo)
+SRM Launcher (Light)                  2.91
+   (Non-Inferno Ammo)                 1.74
+   (Inferno Ammo)                     6.02
+Support Laser                         8.21
+Support Laser (ER, IS)                10.27
+Support Laser (ER, Clan)              13.88
+Support Laser (ER Heavy, IS)          18.52
+Support Laser (ER Heavy, Clan)        5.02
+Support Laser (ER, Semi-Portable)     17.35
+Support Laser (Heavy)                 7.53
+Support Laser (Heavy, Semi-Portable)  4.37
+Support Laser (Semi-Portable)         20.31
+Support Laser (Ultra-Heavy)           5.81
+Support Pulse Laser                   9.58
+Support Pulse Laser (Heavy)           2.81
+Support Pulse Laser (Semi-Portable)
+
+ <<<end table>>>

@@ -1,0 +1,1363 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Republic%20I.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_republic_i_pdf_20261218.pdf
+TITLE: XTRO Republic I.pdf
+
+INTRODUCTION
+
+                                                                              [Dear Elijah, as my last act before retiring, I let Baker compile a brief summary of significant current MilTech units. She's still got it. But my, hasn't her self-control
+                                                                       improved since you let me stick her in the Political Liaison Department? It's these little triumphs that make me feel like all the years were worth it. --AH]
+
+                                                                              Troops, this one is for you. As we thank General Albrecht Hoft for his decades of dedicated work in the RAF Department of Military Intelligence, it has been my
+                                                                       honorable duty to compile his parting gift. Following, you will find a summary of current battlefield developments with direct ties to or affecting on our military.
+
+                                                                              We have seen peace for almost a decade now, after Stone's great experiment got off to a rocky start. There were Capellan predations, the Sandoval Civil
+                                                                       War, the tragedy of the Combine-Dominion War, and the renewed aggression from House Liao. The Wolves, Falcons and Ravens remain very fickle partners,
+                                                                       with a threat of renewed hostilities ever-present. Yet the Republic has prevailed not only as a realm, but as peacekeeper of the Inner Sphere.
+
+                                                                              Of course, in many cases, the compromises and sacrifices have been fierce. Republic intervention in the Second Combine-Dominion War was too late to
+                                                                       prevent the near-genocide of innocent people. Whereas these atrocious deeds were faceless and thus too-easily forgotten--to the shame of the entire Inner
+                                                                       Sphere--the Capellan Crusades saw the fall of some of the Inner Sphere's greatest heroes, reminding everyone of the terrible price of war. During all these
+                                                                       tribulations, the Republic bore the responsibility of being a moral compass. In this role, its military arm, the RAF, has relied on the excellent quality of its troops
+                                                                       and its equipment. In striving for the best possible materiel, the Federated Suns has been among the Republic's most reliable allies, but the Nova Cats and Sea
+                                                                       Foxes have also been invaluable partners.
+
+                                                                              The late 3090s saw the dawn of a new technological revolution, albeit one that has stumbled at times. First and foremost, no Inner Sphere realm has yet
+                                                                       to fully master the production of Clan technology, despite rumors to the contrary. The Draconis Combine may be able to squeeze the last resources from the
+                                                                       remnants of the Nova Cats, and the Federated Suns are prepared to invest shocking amounts of resources on occasion, but no practical widescale solution has
+                                                                       yet been found. Any Clan-grade equipment seen in Inner Sphere use today has either been directly purchased from the Sea Foxes (or other Clan contacts) or
+                                                                       painstakingly reverse-engineered at immense cost. That this situation remains mostly unchanged seventy years after the Clan Invasion only lets us guess at
+                                                                       the inhuman hardships the lower castes were forced to endure at the hands of the warriors in early Clan history.
+
+                                                                              Organically grown technology seems to be much easier to implement. Through the strategic planning of the Department of Requisition and Replacement
+                                                                       (DR&R), the Republic is well placed to stay ahead in the arms proliferation race. And with its Procurement Division, and the influx of thankful Nova Cat refugees
+                                                                       aiding our technological efforts, there is a real chance of the RAF soon being able to field home-grown BattleMechs with Clan tech that will put the righteous
+                                                                       fear into anyone who would oppose peace.
+
+                                                                              General Hoft was there at the start of the RAF. Without his groundwork, we would not be able to fulfill our destiny as the Inner Sphere's watchful conscience.
+
+                                                                              --Andrea Baker, Director
+                                                                              RAF Department of Political Liaison
+                                                                              30 September, 3120
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                              The 'Mechs, combat vehicles and aerospace craft described in Experimental Technical Readout: Republic Volume I provide players with a sampling of
+                                                                       developments by the Republic and its allies during the early thirty-second century. With the exception of the Beowulf IIC, the designs featured in this book
+                                                                       reflect units entering full production.
+
+                                                                              The rules for using 'Mechs, vehicles, and DropShips in BattleTech game play can be found in Total Warfare, while the rules for their construction can be
+                                                                       found in TechManual. However, the nature of these designs also draws upon the Advanced- and Experimental-level rules presented in Tactical Operations, Jihad:
+                                                                       Final Reckoning, and reflects their evolution as presented in the Jihad Technology Advancement Table starting p. 206, Technical Readout: Prototypes. As a result,
+                                                                       while fielding them is entirely appropriate in games set after 3090, no unit featured in this volume is considered tournament legal under standard game play,
+                                                                       and their use in introductory games is discouraged.
+
+1
+
+
+   INTRODUCTION
+
+   CREDITS                                                                                     Factchecking/Playtesting: Joel Bancroft-Connors, Brent Ezell,
+                                                                                         William Gauthier, Keith Hann, Jan Prowell, Luke Robertson, Lance Scarinci,
+         Project Development                                                             Mike Timbers, Chris Wheeler, Matt Wilsbacher, Patrick Wynne.
+                Johannes Heidler
+                Development Assistance                                                         Special Thanks: I'd like to thank: Herb Beas for his trust
+                       Joel Bancroft-Connors                                             and patience; Patrick Wynne for pitching this one back at
+                       Herbert A. Beas II                                                me; Brent Evans for his guidance on DA aesthetics
+                                                                                         (and a reality check on the Enforcer III); Patrick
+         BattleTech Line Developer                                                       (again) and Joel Bancroft-Connors for letting me
+                Randall Bills                                                            salvage the Strix and Hexareme after they had
+                Assistant Line Developer                                                 to be cut from 3145 at the last minute; Luke
+                        Ben H. Rome                                                      Robertson and Matt Wilsbacher for on-spec
+                                                                                         design assistance and inspiration when I
+         Primary Writing                                                                 really needed it; William Gauthier
+                Johannes Heidler                                                         for his invaluable assistance in
+                Editing:                                                                 production site planning. Last
+                       Herbert Beas                                                      but not least, thank you Lance
+                       Aaron Cahall                                                      Scarinci and Keith Hann, for the
+                                                                                         guidance in making me a better writer,
+         Art Direction                                                                   and Ray Arrastia for helping me retain my passion.
+                Brent Evans
+                Assistant Art Director                                                         Dedicated to: The fans of the 3145 setting. This
+                        Ray Arrastia                                                     project was a labor of love to complement the big
+                                                                                         "DA TRO" endeavor--old little tidbits found here and
+         Production Staff                                                                there seemed more important than any imperative
+                Cover Design and Layout                                                  to ramp up the "X" in "XTRO". I hope you'll enjoy it
+                       Ray Arrastia                                                      for what it is!
+                Original Illustrations
+                       Matt Plog
+                Record Sheets
+                       Sebastian Brocks
+                       Johannes Heidler
+                       Craig Gulledge
+
+                                                                                         �2015 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Republic Volume I, Classic BattleTech,
+                                                                                         BattleTech, BattleMech, 'Mech and the
+                                                                                      �  Topps logo are registered trademarks and/or
+                                                                                         trademarks of The Topps Company, Inc., in the
+                                                                                         United States and/or other countries. Catalyst  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Game Labs and the Catalyst Game Labs logo
+                                                                                         are trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT021
+
+2
+
+
+RD-1R Roadrunner (Emerald Harrier)
+
+Field Testing Summation: Reproduction Ultralight Chassis                         Type: Emerald Harrier                                 Weapons and Ammo  Location  Critical  Tonnage
+Producer/Site: Auxiliary Production Site #11, Capolla                            Inner Sphere Designation: Roadrunner                  ER Medium Laser       RA       1           1
+Supervising Technician: Scientist Quint                                          Technology Base: Clan                                 ER Medium Laser       LA       1           1
+Project Start Date: 3112                                                         Tonnage: 15
+Non-Production or Recently Introduced Equipment Analysis:                        Battle Value: 888                                     Notes: Features the following Design Quirk: Easy to Pilot, No/Minimal Arms,
+                                                                                                                                             No Torso Twist.
+      Ultralight BattleMech
+                                                                                 Equipment                  Endo Steel           Mass
+Overview                                                                         Internal Structure:          210 XL               1
+      The Roadrunner is a tiny but blisteringly fast scout 'Mech and harasser    Engine:                         14               4.5
+                                                                                                                 21
+which now serves exclusively with the RAF. It is notable for being the                 Walking MP:               0                 0
+first pure ClanTech machine built for standard service in an Inner Sphere              Running MP:            10 [20]              3
+state, produced onsite at Capolla and kept in use by a long-term service               Jumping MP:                                 3
+agreement with Clan Sea Fox.                                                     Heat Sinks:                     28               1.5
+                                                                                 Gyro:                       Internal   Armor
+      The BattleMech is by no means a new design. It originally debuted          Cockpit:                    Structure  Value
+as Clan Jade Falcon's Emerald Harrier during the Golden Century. ROM             Armor Factor (Ferro):                     3
+operatives spotted it on occupied Lyran planets in the early 3050s                                               3         3
+and appropriately code-named it Roadrunner, but because it was out                     Head                      5         2
+of production by that point, and was only sparsely deployed against                    Center Torso                        2
+the Inner Sphere, it soon drifted into obscurity. Its specs resurfaced in              Center Torso (rear)       4         2
+negotiations between then-ovKhan Mori Hawker of the Sea Fox ilKhanate                  R/L Torso                           3
+(shortly before his rise to Khanship), and Lieutenant General Dennis                   R/L Torso (rear)          2         3
+Avicenna of the Procurement Division for a pilot project on acquiring                  R/L Arm                   3
+ClanTech equipment. Apparently, the brief alliance between Clans Jade                  R/L Leg
+Falcon and Diamond Shark at the time Operation REVIVAL included
+sharing the Emerald Harrier, but even after the relationship soured, the
+merchant Clan never bothered to produce it. Interested in introducing
+Clan equipment and expertise at an affordable price, the Republic was
+eager to invest in the little BattleMech.
+
+      The complicated deal saw the Republic finance the construction of
+a manufacturing facility on Capolla. Inaugurated in 3112, this complex
+operates under complete control of Clan Sea Fox until 3127, at which time it
+is to become an independent enterprise, subject to the Republic's economic
+jurisdiction. Until then, the Foxes on Capolla are to supply the Procurement
+Division with the minute BattleMech--which has been codified under its
+old ComStar intelligence name as the RD-1R Roadrunner--under provisions
+of individual, annual contracts. The accompanying service agreements
+include regular training of RAF support staff so that increased autonomy
+in the construction and maintenance of similar Clan technologies can be
+achieved within the decade.
+
+      The Roadrunner is useful as a flexible harasser. With its high speed
+and respectable weaponry, it can range ahead of formations, performing
+flanking support and even headhunting missions. Due to its lack of jump
+jets, dedicated electronics or anti-infantry weaponry, it is of limited use as
+a true reconnaissance 'Mech. But the Roadrunner does shine as a training
+BattleMech, with simple controls that are very easy to handle even for
+novices. Indeed, it is likely that the Emerald Harrier was originally built for
+that same purpose, given that its last recorded Jade Falcon deployment
+was with Eyrie units on Coventry in 3058.
+
+      The Roadrunner may be a strategic milestone in the RAF's TO&E, but
+it will serve for many years to come simply based on good performance
+in its dual roles.
+
+    3
+
+
+VLT-3E Valiant
+
+Field Testing Summation: Production Valiant Variant                              Type: Valiant                                            Weapons and Ammo     Location  Critical  Tonnage
+Producer/Site: Johnston Industries, Addicks                                      Technology Base: Inner Sphere (Advanced)                 Light AC/5               RA       2           5
+Supervising Technician: Chief Design Operator Margaret Florence                  Tonnage: 30                                              Ammo (Light AC) 20       RA       1           1
+Project Start Date: 3098                                                         Battle Value: 1,019                                      ER Medium Laser          RT       1           1
+Non-Production or Recently Introduced Equipment Analysis:                                                                                 Targeting Computer       RT       2           2
+                                                                                 Equipment                    Composite             Mass  ER Medium Laser          H        1           1
+      Composite Structure                                                        Internal Structure:            210 XL               1.5  ER Medium Laser          LT       1           1
+                                                                                 Engine:                            7                4.5  Fluid Gun                LA       2           2
+Overview                                                                                                           11                     Ammo (Fluid Gun) 20      LA       1           1
+      The Valiant is a common light 'Mech in the Republic, and its                     Walking MP:                  0                 0
+                                                                                       Running MP:              10 [20]              1.5
+popularity and demand in the newly founded RAF resulted in an                          Jumping MP:                                    3
+additional production line. This spawned the current VLT-3E, turning the         Heat Sinks:                      105                5.5
+melee 'Mech into a ranged striker.                                               Gyro (XL):
+                                                                                 Cockpit:                                  Armor
+      When Johnston Industries was forced to evacuate its Benet factory          Armor Factor (Heavy Ferro):               Value
+in the mid-3090s due to the so-called Death Mist, Margaret Florence, the
+factory's CDO, relocated to the Addicks facility. With her, she brought the      Head                         Internal        9
+Valiant to the Republic. Though the reason to create new production lines        Center Torso                 Structure      15
+on Addicks may have been tragic, the timing was fortuitous for the RAF.          Center Torso (rear)                          5
+Only a few years prior, the First Kearny Highlanders quartermaster chose         R/L Torso                        3          10
+VEST's V4-LNT-K7 (labeled VLT-1A within Republic forces) for a large order       R/L Torso (rear)                10           4
+to shore up ranks. Due to the First Kearney's exemplary status, former           R/L Arm                                     10
+Highlander members serving in line brigades such as the Fourth Principes         R/L Leg                          7          14
+Guard or the Tenth Hastati Sentinels suddenly clamored for the Valiant.
+                                                                                                                  5
+      Though the light BattleMech was more suited for Solaris melees                                              7
+than RAF line duty, VEST--despite being unable to fulfill larger orders
+anyway--took this opportunity to go on the offensive in their decade-old
+legal struggle for the rights to the design. In order to resolve the situation,
+the DR&R brokered a deal between VEST and Johnston, allowing the latter
+to start production, which involved an undisclosed one-time settlement fee
+and a symbolic license fee per unit delivered to the RAF by the new facility.
+[Elijah, I wish that the rumors of the settlement being funded by the MMRP were
+greatly exaggerated.--AH]
+
+      Another incentive for VEST's agreement was the RAF's requirement
+that the new Valiant would focus on ranged combat, forcing Johnston
+to abandon the experimental VAL-NT-JX-series (and, with it, any direct
+competition to the Solaran company's intended market). While Florence
+was on Solaris VII to close the deal with VEST, she witnessed a now-infamous
+tag team battle in which a Dig Lord MiningMech fantastically defeated
+a Daishi through the innovative use of paint ammunition to disable its
+sensors and sprayers to destabilize its footing with oil slicks. This is why,
+when she redesigned the VLT-2B (RAF designation of the Johnston V4-
+LNT-J3) to ensure a long-term contract model focused on ranged combat,
+it featured a fluid gun on its left arm.
+
+      Test pilot Cassius Soltan demonstrated the resulting VLT-3E under fire
+in a demonstration match against a VLT-1A. By placing oil slicks between him
+and his foe, he was able to pick apart the older design with his 3E's improved
+medium-range firepower. Adding the bulky weaponry necessitated a
+vulnerable composite structure; considering its role as a striker that fades
+away rather than engages in stand-up combat, this was deemed reasonable.
+
+      With its impressive firepower, the Valiant VLT-3E has become popular
+both with MechWarriors and commanders, and is found in most standing
+RAF regiments.
+
+    4
+
+
+   Beowulf IIC-PR
+
+Field Testing Summation: Prototype Beowulf IIC Refit                     military threat to peace in the thirty-second century. On the
+Producer/Site: Odin Manufacturing, Orestes (Beowulf IIC chassis,         other hand, the deal entailed shifting the blame for Ghost Bear
+destroyed April 3099), Bergan Industries, Alshain (C3i refit)            atrocities to the Black Dragons, enabling the true perpetrators of
+Supervising Technician: Scientist Ian                                    this inhuman campaign to go unpunished.
+Project Start Date: 3086
+Non-Production or Recently Introduced Equipment Analysis:                      By heralding doom to a people, the Beowulf IIC-PR laid the
+                                                                         seeds of its own destruction.
+      ER Medium Pulse Lasers
+      Watchdog CEWS                                                      Type: Beowulf IIC
+      Mixed Technology Base (Inner Sphere Improved C3 Computer)          Technology Base: Mixed Clan (Advanced)
+                                                                         Tonnage: 45
+Overview                                                                 Battle Value: 1,992
+      The Rasalhague Dominion Beowulf IIC-PR could have been
+                                                                         Equipment                   270 XL               Mass
+the most serious threat to Inner Sphere ground formations in the         Internal Structure:            6                  4.5
+thirty-second century. Entering testing as a second Dominion             Engine:                                           7.5
+'Mech to mount C3i next to the Ursus-PR (currently in service as the                                  9 (12)
+C3i-less Ursus 3), its success initiated the technology's proliferation        Walking MP:              6                   2
+in OmniMech configurations. Only with massive political pressure               Running MP:                                  3
+was this dangerous development halted.                                         Jumping MP:           12 [24]                3
+                                                                         Heat Sinks:                                        8
+      In the late 3080s, General Albrecht Hoft called "a Clan Star       Gyro:                         153       Armor
+equipped with...C3i systems...our nightmare scenario." Combined          Cockpit:                   Internal     Value
+with the Clans' intrinsically superior weapon technology, the C3         Armor Factor (Ferro):      Structure       9
+system would not only create a flexible and superior fighting force,                                               20
+but also encourage a cooperative combat style, that, if cemented               Head                     3           8
+into a touman-wide doctrine, would be an unstoppable force for                 Center Torso            14          16
+any foe. However, it was the Republic's closest ally on the Council            Center Torso (rear)                  6
+of Six who experimented with the technology, and so political                  R/L Torso               11          14
+pressure was exerted on the Bears to abandon it.                               R/L Torso (rear)                    22
+                                                                               R/L Arm                  7
+      The butcher's bill for this lack of diligence was paid by Clan           R/L Leg                 11
+Nova Cat. In the disgraceful Las Cabreas incident on Labrea in
+'99, a binary of Ursus-PRs backed by several Beowulf IIC-PRs set         Weapons and Ammo           Location     Critical  Tonnage
+the tone for the Dominion's campaign against the Nova Cats. The          ER Large Laser                 RA          1           4
+Beowulf IICs ranged ahead and fed targeting data to the slower           MASC                           RT          2           2
+Ursus 'Mechs, which used it to engage hapless civilian victims           Watchdog CEWS                  CT          2         1.5
+with anti-personnel weapons at extreme ranges. Of course, the            Improved C3 Computer (IS)      LT          2         2.5
+pilots of these units were the Inner Sphere warriors of the First        2 ER Medium Pulse Lasers       LA          4           4
+Drak�n, but their inhuman efficiency apparently impressed the            Jump Jets                      RT          3         1.5
+Clan warriors of the Dominion. In the final, murderous assault on        Jump Jets                      LT          3         1.5
+Irece, Omega Galaxy deployed not only the Ursus and Beowulf, but
+also numerous OmniMech configurations that were clearly linked           Notes: Features the following Design Quirks: Extended Torso Twist,
+into C3i networks.                                                             Bad Reputation, EM Interference, Exposed Actuators.
+
+      When the Republic finally intervened without further
+escalating the conflict in 3101, the politics that followed were
+both a triumph and a tragedy. The technology was first spread
+by the Bears' arch-nemesis, the Word of Blake, and the Republic
+gained leverage by suggesting what might happen if a reminder of
+this was spread among the trueborn warriors. As a result, Republic
+inspectors were allowed into the Alshain plant, extracting critical
+C3i manufacturing equipment and thereby removing a great
+
+5
+
+
+   HCT-7R Hatchetman
+
+Field Testing Summation: Production Hatchetman Variant                      The new Hatchetman is still undergoing field testing with
+Producer/Site: Johnston Industries, Addicks                           Stone's Brigades. It is already shaping up to be enough of a success
+Supervising Technician: Dr. Bartholomew Banzai II                     that AES technology is projected for incorporation in Star Corps'
+Project Start Date: 3114                                              new flagship OmniMech currently under development on Terra.
+Non-Production or Recently Introduced Equipment Analysis:
+                                                                      Type: Hatchetman
+      Actuator Enhancement Systems                                    Technology Base: Inner Sphere (Experimental)
+      Medium X-Pulse Laser                                            Tonnage: 45
+                                                                      Battle Value: 1,521
+Overview
+      The HCT-7R is the RAF's own Hatchetman. Entering service        Equipment                  225 Light                   Mass
+                                                                      Internal Structure:             5                       4.5
+only recently, it showcases the Republic's ability to adopt an        Engine:                         8                       7.5
+enemy's weapon systems in order to enhance its own arsenal.                                           5
+                                                                            Walking MP:                                        2
+      Whereas the Second Combine-Dominion War highlighted                   Running MP:           12 [24]                      3
+the Republic's skill as a peacemaker, the Capellan Crusades proved          Jumping MP:                                        3
+that the RAF can wage war without parallel. Even when facing the      Heat Sinks:                   152                       8.5
+Chancellor's heir on Sarna, backed by his elite Warrior House Lu      Gyro:                       Internal          Armor
+Sann, Stone's Brigades showed their prowess exceeded that of any      Cockpit:                   Structure          Value
+fanatic. Though the Capellans struck like a rabid animal, the steely  Armor Factor (Ferro):                            9
+resolve and combined might of the Republic Armed Forces left                                          3               21
+no doubt about the Republic's ability to defend its own borders.            Head                     14                6
+                                                                            Center Torso                              16
+      But superiority to its foes did not stop the RAF from learning        Center Torso (rear)      11                6
+from its enemies. When the doomed Warrior House unleashed                   R/L Torso                                 14
+their new Mortis on Sarna, the unerring accuracy of its PPC and             R/L Torso (rear)          7               22
+the uncanny ability of its hatchets to reach targets in impossible          R/L Arm                  11
+positions initially shocked Brigade MechWarriors. In hindsight,             R/L Leg
+the Mortis may not be the most balanced heavy BattleMech
+in existence, but it illustrated the merits of flexible actuator      Weapons and Ammo           Location  Critical  Tonnage
+enhancement systems (AES), and the Capellans were the first to        Medium X-Pulse Laser           RA       1           2
+deploy them on line units. [The few cobbled-together Mongrels         6 Medium Lasers                RA       6           6
+deployed by the Dominion shouldn't count, so I'm not worried about    Actuator                       RA       2         1.5
+this little oversight.--AH]
+                                                                         Enhancement System          LA       3           3
+      The Hatchetman was the obvious match for a similar load         Hatchet                        LA       2         1.5
+out. Looking to expand their Republic operations after relocating     Actuator
+the Benet III design staff, molds for the HCT-7S were imported                                       RL       2           1
+to Addicks from the New Syrtis plant, where the 'Mech is being           Enhancement System          CT       1          .5
+produced for the RAF. Similar to Johnston's own Valiant and           Jump Jets                      LL       2           1
+Defiance's AXM-6T Axman, the companies' joint venture shifted         Jump Jet
+focus to line combat instead of melee. Unlike the others, dropping    Jump Jets
+the hatchet was never an option for this iconic BattleMech. Instead,
+when the DR&R called for AES designs following the Crusades,          Notes: Features Full-Head Ejection System. Features the following
+Johnston decided it was time to return the Hatchetman to its roots.         Design Quirks: Anti-Aircraft Targeting, Rumble Seat.
+
+      The resulting HCT-7R is a visual departure. Lacking prior AES
+experience, Johnston created individual solutions, bracing the
+elbow of the ranged weapon arm, while grafting the reshaped
+hatchet directly onto the hand actuator. In order to maximize its
+effectiveness, the`Mech's ranged weaponry was optimized for knife
+fighting ranges and the cluster of lasers, now identified as primary
+weapon, was moved to the right arm--though it is still possible
+to order a variation with swapped arms directly from the factory.
+
+6
+
+
+   ENF-7D Enforcer III
+
+Field Testing Summation: Production Enforcer III Variant                        Type: Enforcer III                                       Weapons and Ammo   Location  Critical  Tonnage
+Producer/Site: Achernar BattleMechs, New Avalon                                 Technology Base: Inner Sphere (Advanced)                 LB 10-X AC             RA       6          11
+Supervising Technician: Dr. Evan Brynn                                          Tonnage: 50                                              Ammo (LB-X) 20         RT       2           2
+Project Start Date: 3104                                                        Battle Value: 1,495                                      CASE II                RT       1           1
+Non-Production or Recently Introduced Equipment Analysis:                                                                                Small Pulse Laser      LT       1           1
+                                                                                Equipment                    Endo Steel            Mass  ER PPC                 LA       3           7
+      CASE II                                                                   Internal Structure:            250 XL               2.5  Jump Jets              RL       2           1
+      Torso-Mounted Cockpit                                                     Engine:                           5                 6.5  Jump Jet               RT       1          .5
+                                                                                                                  8                      Jump Jets              LL       2           1
+Overview                                                                              Walking MP:                 5                  0
+      The Enforcer III is an iconic BattleMech in use by the Republic's Davion        Running MP:              10 [20]               3   Notes: Features the following Design Quirks: Battlefist, Command
+                                                                                      Jumping MP:                                    4         BattleMech, Hyper-Extending Actuators, Non-Standard Parts.
+allies, but also sees wide use in the RAF. Its command variant, the ENF-7D, is  Heat Sinks:                      161                9.5
+frequently deployed to elite regiments, such as Stone's Liberators.             Gyro:                         Internal    Armor
+                                                                                Cockpit (Torso-Mounted):      Structure   Value
+      When it was released in 3107, the ENF-7D was long overdue. The            Armor Factor (Light Ferro):                  9
+experiences of the Victoria War showed that the standard Enforcer III's                                           3         23
+prominent humanoid head was vulnerable when targeted by hunter                        Head                        16         7
+killers. The obvious solution was a redesign of the torso section to house            Center Torso                          19
+the cockpit, retaining the head as a largely functionless dummy. The torso-           Center Torso (rear)         12         5
+mounted cockpit protects the pilot from outside force, but puts him in                R/L Torso                             15
+dangerous proximity of the large engine and the autocannon ammo bin.                  R/L Torso (rear)            8         22
+On account of the 'Mech's delicacy, the major torso modification of the               R/L Arm                     12
+ENF-7D not only included the cockpit, but an upgrade of the ammunition                R/L Leg
+bin to CASE II. This addition proved so elaborate that it could not easily be
+performed on standard Enforcer IIIs, which retain the normal CASE.
+
+      Possibly even more noticeable than the new torso are the large
+fairings on the arms, which protect the weaponry against battle armor
+attacks. These enhancements include special joints that allow the Enforcer
+III to flip its lower arms--as an added surprise, a hand was attached to the
+left elbow, to be used when the PPC is pointed backwards. "If you can't
+shoot `em, smash `em" was the laconic reply of Dr. Brynn when questioned
+about the change by test pilots. The weaponry itself, while versatile and
+effective, is no different to most Enforcers in its match of a large energy
+weapon and an autocannon. The ENF-7D's return to the old ENF-5D's
+Mydron Excel LB-10X, in fact, caused Dr. Brynn to quip, "if it ain't broke, it
+ain't need fixin'."
+
+      The new Enforcer III was quickly disseminated to lance and company
+commanders among Davion cavalry units. The Republic's close ties with
+the Federated Suns ensured that the RAF was soon able to field test the
+enhanced abilities of the ENF-7D--and in earnest, once the Capellan
+Crusades started. During a pivotal engagement in the battle for Quemoy,
+Captain Richard Shaw was cornered by a Thunder. The Liao pilot deliberately
+aimed at the Enforcer III's head--hoping to strike a blow to the chain of
+command--and disintegrated it. The Stone's Lament 'Mech was partially
+blinded, but did not falter, and instead flipped its left arm and landed a
+punch on the Thunder's head, knocking its pilot unconscious.
+
+      Successes such as these prompted a continuous contract with
+Achernar and will guarantee maximal effectiveness of RAF formations and
+a strengthened bond with the Republic's closest ally.
+
+7
+
+
+   Quaestor Mobile Tactical Command HQ
+
+Field Testing Summation: Production Chassis                                     Type: Quaestor                               Equipment                   96           Mass
+Producer/Site: Duncan Enterprises, Moore                                        Technology Base: Inner Sphere                Turret:                   Armor            0
+Supervising Technician: Pierre Neuville                                         Movement Type: Tracked                       Sponson Turrets:          Value            .5
+Project Start Date: 3095                                                        Tonnage: 30                                  Armor Factor:                              6
+Non-Production or Recently Introduced Equipment Analysis:                       Battle Value: 437                                                        35
+                                                                                                                                   Front               23/23
+      Sponson Turrets                                                           Equipment                       180    Mass        R/L Side
+                                                                                Internal Structure:            Fusion    3         Rear                  15
+Overview                                                                        Engine:
+      The Praetorian and the Tribune mobile HQs allowed for great                                                 6    10.5  Weapons and Ammo             Location    Tonnage
+                                                                                      Type:                       9          ER Small Laser                 Front         .5
+battlefield coherency among RAF units fighting the Capellans immediately              Cruise MP:                 10      0   Machine Gun                                  .5
+following the formation of the Republic. Their success generated great                Flank MP:                         1.5  Machine Gun               Right Sponson      .5
+interest throughout the Inner Sphere, but the RAF was reluctant to share        Heat Sinks:                              0   Ammo (MG) 100             Left Sponson       .5
+the advanced equipment of either vehicle. Sensing a business opportunity,       Control Equipment:                       0   Communications Equipment                      5
+Duncan Enterprises submitted a plan to license components of both               Lift Equipment:                              Guardian ECM Suite              Body        1.5
+vehicles to create an export-friendly mobile HQ vehicle in record time.         Power Amplifier:                                                             Body
+                                                                                                                                                             Body
+      The resulting Quaestor looked like a Praetorian, but shared the
+Tribune's mass and basic ECM and communications suites while lacking                                                         Notes: Features the following Design Quirks: Poor Performance.
+the proprietary Bloodhound probe and laser point defense system.
+Design investment was minimized by sharing the superstructure of the
+Praetorian--albeit sheathed in much weaker (and cheaper) standard
+plating--and the resulting vehicle was vastly oversized, yet comfortably
+spacious. The huge superstructure unfortunately resulted in poor
+acceleration, despite efforts to keep the Quaestor as fast as the Tribune.
+In essence, buyers would find themselves at the controls of a seemingly
+mighty command vehicle with middling protection, surprising speed but
+sluggish handling, very rudimentary defenses and robust communication
+relay abilities. Still, buyers were eager to snatch up what seemed like the
+best the Republic could offer.
+
+      Because the Quaestor offers the same communication abilities as the
+Tribune, and is cheaper and much easier to maintain, the Republic also
+purchased it. While the RAF's lance-strength Praetorian-Tribune setup
+worked for the Brigades, the required logistical tail would have been a
+liability to line regiments. The Quaestor enabled RAF Standing Guard units
+to be equipped with mobile HQ assets as well.
+
+      The Capellan Crusades changed Republic export policies regarding
+the mobile HQ series, thanks to the cenotaph of a burnt-out Death
+Commando Quaestor resting at the site of Kai Allard-Liao's last stand.
+Clearly a tool of the Republic had helped to orchestrate the doom of the
+Inner Sphere's greatest hero. The realization that the Quaestor had fully
+proliferated throughout the Inner Sphere informed the decision to also
+make the Praetorian and Tribune available to the open market (at least to
+all realms friendly to the Republic).
+
+      While the three main mobile HQs built in the Republic have
+proliferated throughout virtually all Inner Sphere realms, it is the Quaestor,
+with its ease of maintenance and inherent ruggedness, that has become
+truly ubiquitous.
+
+8
+
+
+   Strix Stealth VTOL
+
+Field Testing Summation: Production Hybrid Chassis                               Republic residents were actively encouraged to help their arriving brethren     Clan-grade equipment could be produced locally, and integrated with Inner
+Producer/Site: Wayne Station, Shitara                                            by crediting aid efforts with citizenship service time. The planet Shitara, in  Sphere components. The resulting vehicle was ideal in support of light attack
+Supervising Technician: Technician P�draig                                       Prefecture II, has been the Nova Cats' main safe haven.                         forces and featured several technologies previously not associated with that
+Project Start Date: 3117                                                                                                                                         role, such as the stealth armor powered by a Watchdog system.
+Non-Production or Recently Introduced Equipment Analysis:                              The Republic, in turn, used this relatively local and inexpensive policy
+                                                                                 to generate political impetus for their military goals as peacemakers on the          These four handcrafted Strix are currently undergoing testing with
+      Mixed Technologies (IS Stealth Armor)                                      Combine-Dominion front. Shitara became its best example. The Nova Cat           the Second Triarii Protectors. Star Corps of Terra has licensed the VTOL for
+      VTOL Chin Turret                                                           enclaves were carefully spared jurisdictional over-regulation, to avoid any     production next year, and P�draig's team is onsite for retooling of the line.
+      VTOL Jet Booster                                                           unfortunate parallels to the heinous, Combine-style "reservations." Unlike      Star Corps is also eager to utilize their mixed technology expertise for an
+      Watchdog CEWS                                                              on most other Republic planets, neither personal nor "caste-specific" goods     ongoing project to create the ultimate assault OmniMech for the RAF.
+                                                                                 (beyond military vehicles of all kinds) were regulated, while local civilian
+Overview                                                                         industry was awarded high subsidies for employing Nova Cat residents.           Type: Strix
+      The Strix is a milestone for RAF technology and Republic society. The      Various cultural community programs were financed by the Republic itself,       Technology Base: Mixed Clan (Advanced)
+                                                                                 and recruitment of further personnel from all castes to the Second Triarii      Movement Type: VTOL
+VTOL is the product of the displaced Nova Cat people who found a safe            Protectors was prioritized. In the end, everyone in Prefecture II was happy     Tonnage: 30
+haven within the Republic. Embracing their new status, they have created         with the arrival of the new Nova Cat residents, and the Republic was able to    Battle Value: 688
+a vehicle for their adoptive home that marries premium Inner Sphere              advertise another triumph in its role as humanity's guiding light.
+technologies with Clan weaponry.                                                                                                                                 Equipment                  70           Mass
+                                                                                       A program not guided by the Republic's authority was the Strix. A lance   Internal Structure:      Fusion           3
+      The genocide of the Nova Cat civilians during Second Combine-              of these helicopters was unexpectedly presented to Colonel Hyeon Rhee as        Engine:                                   3
+Dominion War resulted in a wave of refugees seeking asylum within the            a gift by Technician P�draig, who started to organize Nova Cat know-how                                     7
+Republic. While it is general Republic policy to foster a new national identity  and Shitaran infrastructure a few years before, hoping to combine the best            Type:              11 (14)          4
+in immigrants, the exceptional plight of these people awarded them a             technologies the Clans and the Inner Sphere had to offer. By handcrafting             Cruise MP:                         1.5
+special status. The refugees were allowed to join already existing enclaves      all required components from Shitaran resources, his team proved that                 Flank MP:            14             3
+that had retained a certain degree of cultural autonomy. Prior Nova Cat                                                                                          Heat Sinks:                               0
+                                                                                                                                                                 Control Equipment:         64             .5
+                                                                                                                                                                 Lift Equipment:          Armor            4
+                                                                                                                                                                 Power Amplifier:         Value
+                                                                                                                                                                 VTOL Chin Turret:
+                                                                                                                                                                 Armor Factor (Stealth):    18
+                                                                                                                                                                                          13/13
+                                                                                                                                                                       Front
+                                                                                                                                                                       R/L Side             10
+                                                                                                                                                                       Rear                  8
+                                                                                                                                                                       Chin Turret           2
+                                                                                                                                                                       Rotor
+
+                                                                                                                                                                 Weapons and Ammo          Location      Tonnage
+                                                                                                                                                                 2 ER Small Lasers        Chin Turret         1
+                                                                                                                                                                 Ultra AC/2                                   5
+                                                                                                                                                                 Ammo (Ultra) 45             Front            1
+                                                                                                                                                                 Watchdog CEWS               Body           1.5
+                                                                                                                                                                 Targeting Computer          Body             2
+                                                                                                                                                                 VTOL Jet Booster            Body            .5
+                                                                                                                                                                                             Body
+
+                                                                                                                                                                 Notes: Features the following Design Quirks: VTOL Rotor Arrangement
+                                                                                                                                                                       (Dual), Non-Standard Parts.
+
+9
+
+
+    Diggs Drone Control Tank
+
+Field Testing Summation: Production MHI Amphibious APC Variant                 Type: Diggs                                     Equipment                      148       Mass
+Producer/Site: Michaelson Heavy Industries, Terra                              Technology Base: Inner Sphere (Advanced)        Turret:                       Armor        .5
+Supervising Technician: Arthur Wilsbacher                                      Movement Type: Wheeled                          Armor Factor (Heavy Ferro):   Value        7.5
+Project Start Date: 3101                                                       Tonnage: 35
+Non-Production or Recently Introduced Equipment Analysis:                      Battle Value: 785                                     Front                     38      Tonnage
+                                                                                                                                     Front R/L Side          29/29          1
+      Angel ECM Suite                                                          Equipment                 190             Mass        Rear                                   1
+                                                                               Internal Structure:  Light Fusion          3.5        Turret                    23          .5
+Overview                                                                       Engine:                                     9                                   29          .5
+      The Diggs is a simple, but effective, mobile drone control station able                             6                                                                 2
+                                                                                     Type:                9                0   Weapons and Ammo              Location       4
+to coordinate a lance of Zephyr OmniDrones or old Shugosha DroneMechs.               Cruise MP:           10               2   ER Medium Laser                 Turret     3.5
+It is the lynchpin of a flexible network that should become a standard in            Flank MP:                             0   2 Light Machine Guns            Turret
+the Republic's pursuit to reduce the loss of human life in situations where    Heat Sinks:                                 0   Ammo (Light MG) 100             Body
+combat is unavoidable.                                                         Control Equipment:                              CASE                            Body
+                                                                               Lift Equipment:                                 Angel ECM Suite                 Body
+      The Diggs takes its name from the RAF strategist Norman Diggs, who       Power Amplifier:                                Drone Carrier
+first proposed the theory at the turn of the century. After the impressive                                                                                     Body
+resistance of the Word of Blake's intelligent drone networks during the                                                           Control System (4 Drones)      --
+final liberation of Terra both in space and on the ground, the Republic                                                        Fully Amphibious Equipment
+planned from the start to incorporate unmanned combat units into
+its newly founded RAF. But, since "intelligent" is a relative term when
+pertaining to combat with battle-hardened veterans, Diggs proposed
+reverting to simpler, millennia-old remote-operated drone technology.
+By having a man behind the curtain, RAF drones would benefit from
+individual combat expertise. To that end, ComStar drones and remote-
+control prototypes were purchased after the Jihad and run through
+decade-long tests alongside LAW's Shugosha "Q-'Mechs". When the
+RAF introduced its first homegrown drone vehicle, Grumman's Zephyr
+OmniDrone, in the late thirty-first century, it was clear that a modernized
+control unit was also needed.
+
+      The Diggs is a heavily modified MHI Amphibious APC that was
+commissioned from Michaelson Terra upon that vehicle's 3101 release.
+In order to fulfill the projected requirements, the engine, armor and self-
+defense weaponry were all upgraded slightly, while the drone command
+station was installed in the infantry compartment. The un-christened core
+vehicle remained structurally unchanged, but received an appropriate name.
+
+      An important doctrinal innovation, adopted from ComStar's Fury
+CX-17 drone command vehicle, was the inclusion of an extremely advanced
+Angel Suite for strong ECCM coverage. As an effective countermeasure
+against the Word's improved C3 wunderwaffen, standardized ECM
+proliferated like never before in the wake of the Jihad. This battlefield
+ECM saturation makes drone actions precarious at times, as the required
+communications channels may be easily blocked. The inclusion of the
+Angel provides a partial solution by giving the carrier unit some of the
+strongest possible countermeasures against such interference.
+
+      The Diggs is important for its very lack of flashy extravagance. Not
+special on its own, the simple fact of its mobility means the RAF's drone
+networks need not act merely as defensive elements, tied to fixed positions,
+but can also work to supplement offensive missions and recon operations
+as needed.
+
+10
+
+
+    Zephyr Hovertank (OmniDrone)
+
+Field Testing Summation: Production Zephyr Variant                                     Grumman, meanwhile, plans to set a new production record next            Fixed Equipment                Location  Tonnage
+Producer/Site: Grumman Industries, Terra                                         year, in time for the demi-millennial anniversary of the Zephyr. Future plans  Drone Operating System           Body       4.5
+Supervising Technician: Oliver Chatham                                           entail adapting Omni technology for the manned Zephyr, which will likely       Angel ECM Suite                  Body         2
+Project Start Date: 3096                                                         result in an entirely new vehicle, showcasing the most modern armor and        SRM 2 (i-OS)                      Rear       .5
+Non-Production or Recently Introduced Equipment Analysis:                        engine systems the Republic has to offer.
+                                                                                                                                                                                                         Tonnage
+      Angel ECM Suite                                                                                                                                           Weapons and Ammo               Location       3
+      PPC Capacitor (Primary Weapons Configuration)                                                                                                                                                           1
+      Bloodhound Active Probe (Alternate Configuration B)                        Type: Zephyr OmniDrone                                                         Primary Weapons Configuration
+                                                                                 Technology Base: Inner Sphere (Advanced)                                                                                     3
+Overview                                                                         Movement Type: Hover                                                           Light PPC                      Turret         1
+      The Zephyr is quite possibly the combat vehicle with the most              Tonnage: 40
+                                                                                 Battle Value: 676                                                              PPC Capacitor                  Turret         2
+successful service history in the entire Inner Sphere, built by Grumman                                                                                                                                       1
+now to effectively the same specs it possessed when it first came off the        Equipment                                 Mass                                 Alternate Configuration A      Turret         1
+assembly line centuries ago. Its performance and reliability made it the         Internal Structure:                         4                                  3 Medium Lasers                Turret
+vehicle of choice when the RAF Procurement Division issued a contract for        Engine:                                                                        TAG                                           4
+a second-generation drone vehicle.                                                                                         11.5
+                                                                                       Type:                                                                       Battle Value: 686
+      The Zephyr was easily modified. The vehicle's original raison d'�tre, its        Cruise MP:                            0
+Guardian ECM suite, was upgraded to an Angel system after data supplied                Flank MP:         185                 2                                  Alternate Configuration B      Turret
+by ComStar test vehicles showed that its strong ECCM field would be critical     Heat Sinks:            Fusion               4                                  Bloodhound Active Probe        Turret
+for viable drone operations on thirty-first century battlefields. Early testing  Control Equipment:                          0                                  ER Flamer                      Body
+with Zephyrs proved that their deployment in waves was most effective,           Lift Equipment:           9                 .5                                 C3 Slave Unit
+so that the staggered ECCM coverage formed a chain back to controlling           Power Amplifier:         14                 7
+units. This formation has since become standard RAF tactical drone               Turret:                  10                                                       Battle Value: 509
+doctrine. Since the new Zephyr lost a majority of its weaponry to extensive      Armor Factor (Ferro):
+electronic systems, the turret was upgraded with modular technology,                                     125                                                    Alternate Configuration C      Turret
+allowing the remaining payload to be tailored to specific missions. Current            Front            Armor                                                   4 M-Pods
+configurations can serve as light line unit, spotter, or EW and ambush units.          Front R/L Side   Value
+                                                                                       Rear                                                                        Battle Value: 478
+      The Zephyr OmniDrone played a key role in the Fifth Principes Guards'            Turret             29
+initially successful defense of Second Try at the start of the Capellan                                 24/24
+Crusades. The regiment enthusiastically incorporated drone technology, so
+when the Sixth Confederation Reserve Cavalry attacked, screens of Zephyr                                  19
+Drones guarded armor formations and fortifications. The drones proved                                     29
+ideal for the local terrain, as they were able to weave around the low foliage
+providing cover for the Capellan landing zone at the city of Fat Chance.
+Armed with their reconnaissance data, the RAF tailored later waves with the
+appropriate payload for the threats they faced in combat. Though attrition
+was high among the Zephyrs, the Guards' morale was unaffected, since no
+personnel were lost when a mere drone was destroyed. When the Fifth was
+at last forced to retreat, the two remaining Zephyrs ferried out remnants of
+regiment's battle armor forces for a last stand at the capital of Messhorn.
+There, the two drones were destroyed, alongside their controlling unit.
+
+      Nevertheless (or, more accurately, because of this very action) the
+Zephyr OmniDrone has been considered a resounding success, both as
+a showcase of what unmanned remotes can achieve, and for Grumman's
+hovercraft program itself. As a result, the Republic recently started to
+allocate funding for the needed infrastructure to produce the exceedingly
+complex Celerity. Should this endeavor come to fruition during the coming
+decades, the good experience with the Zephyr will likely result in similar
+DroneMechs being updated to Omni technology, as well.
+
+11
+
+
+    Condor Multi-Purpose Tank (Reactive)
+
+Field Testing Summation: Production Condor Variant                              Type: Condor                                    Weapons and Ammo  Location  Tonnage
+Producer/Site: Quikscell Company, Oliver                                        Technology Base: Inner Sphere (Advanced)        LRM 15              Turret       7
+Supervising Technician: Coinneach Tusk                                          Movement Type: Tracked                          Ammo (LRM) 16       Body         2
+Project Start Date: 3083                                                        Tonnage: 50                                     LB 5-X AC           Front        8
+Non-Production or Recently Introduced Equipment Analysis:                       Battle Value: 963                               Ammo (LB-X) 40      Body         2
+                                                                                                                                2 Machine Guns      Front        1
+      Reactive Armor                                                            Equipment                                 Mass  Ammo (MG) 100       Body        .5
+                                                                                Internal Structure:                         5
+Overview                                                                        Engine:                      300
+      The Condor Multi-Purpose Tank is a spinoff from its famous hover tank                               XL Fusion       14.5
+                                                                                      Type:
+namesake. It serves as a general medium tank in the Republic Standing                 Cruise MP:               6            0
+Guards and, with upgraded armor, even in elite regiments. Despite a                   Flank MP:                9           2.5
+questionable provenance, it admirably fulfills its role as the Republic's       Heat Sinks:                   10            0
+replacement for the Vedette.                                                    Control Equipment:                          0
+                                                                                Lift Equipment:              104            1
+      At the inception of the RAF, an unlikely deficit manifested: the          Power Amplifier:            Armor          6.5
+complete lack of any tracked medium tanks in the vein of the famous             Turret:                     Value
+Vedette. NETC's original New Earth factory which produced the vehicle had       Armor Factor (Reactive):
+been completely demolished in the Jihad, leaving the iconic tank's only                                       31
+manufacturers outside of Republic borders. When the DR&R called for a new             Front                 21/21
+unit to be manufactured within the Republic, an unlikely bid was placed               Front R/L Side
+by Quikscell's Oliver plant. When acquiring complete plans for the Condor             Rear                    14
+in the 3060s, Quikscell had also received documentation on the infamous               Turret                  17
+Trans-Track project. In the submission to General Grau's department,
+Supervising Technician Tusk argued that, though fundamentally flawed, the
+Condor Trans-Track functioned normally in tracked mode and that a fixed
+configuration could be easily adopted for Quikscell's upgraded incarnation.
+The removal of the lift equipment would allow for installation of a more
+powerful engine, resulting in a tracked vehicle that, compared to a standard
+Vedette, would be both faster and better armed.
+
+      Despite a steep price tag that put the Condor in the vicinity of the
+expensive Vedette V-G7X, the DR&R decided it was a good package.
+Quikscell was required to fulfill various RAF quality protocols when
+opening their new line on Oliver to ensure the new medium tank was
+more reliable than the company's other offerings, but the large order
+justified their expenses. The protocols contained not only standards for
+production, but also for the vehicle's maintenance and adaptability to
+modification, prompting Quikscell to revert back to standard armor on
+the tracked Condor.
+
+      The Condor Multi-Purpose Tank functions admirably in any role. When
+deployed to the Standing Guards, it serves typical militia duty, carrying out
+patrols or supporting police actions. In the Brigades, on the other hand, it
+serves in cavalry formations, often flanking larger MBTs. Admittedly, the
+tank leans towards mobility and firepower over protection. To ensure the
+Condor's viability in frontline duty, most of the Brigades have begun to refit
+these tanks with reactive armor supplied by Aldis, who likewise started
+upgrading the Kinnol MBT. This"after-market"refit has become increasingly
+popular of late, to the point that the DR&R has been considering formalizing
+it under any subsequent orders to Quikscell.
+
+      The Condor (Reactive) may be more mundane in performance than its
+biography would suggest, but that is a good thing. It is the quiet backbone
+of RAF armored formations.
+
+12
+
+
+Hexareme HQ Hovercraft
+
+Field Testing Summation: Production Superheavy Hovercraft Chassis                       Type: Hexareme                                      Weapons and Ammo      Location             Tonnage
+Producer/Site: Michaelson Heavy Industries, Ruchbah                                     Technology Base: Inner Sphere (Advanced)                                                            6
+Supervising Technician: Spydre Connors                                                  Movement Type: Hover                                Snub-Nose PPC         Turret                    6
+Project Start Date: 3115                                                                Tonnage: 90                                                                                         1
+Non-Production or Recently Introduced Equipment Analysis:                               Battle Value: 1,408                                 LB 2-X AC             Turret                   .5
+                                                                                                                                                                                           .5
+      Sponson Turrets                                                                                                                       Ammo (LB-X) 45        Body                     .5
+      Super-Heavy Combat Vehicle                                                                                                                                                           .5
+                                                                                                                                            Light Machine Gun     Right Front Sponson      .5
+Overview                                                                                                                                                                                    2
+      Faster than the Praetorian, tougher than the Tribune, and better than                                                                 Anti-Missile System   Right Front Sponson       3
+                                                                                                                                                                                          1.5
+the Quaestor: the Hexareme is the last word in hovercraft HQ technology.                Equipment                                     Mass  Light Machine Gun     Left Front Sponson       .5
+While useful as a tactical command unit, its swiftness and size also allow              Internal Structure:                            18                                                   4
+it to directly support reconnaissance and even spec ops missions. The                   Engine:                                        18   Anti-Missile System   Left Front Sponson        0
+Hexareme has already entered service with the Republic in both ground
+and blue water naval formations.                                                              Type:                     305             0   Ammo (Light MG) 100   Body
+                                                                                              Cruise MP:             XL Fusion         4.5
+      In the late thirty-first century, the success of the very large Trireme Infantry        Flank MP:                                 9   Ammo (AMS) 24         Body
+Transport played no small part in rescuing Michaelson Heavy Industries from             Heat Sinks:                       7             0
+insolvency and returning it to the forefront of Republic vehicle manufacturers.         Control Equipment:               11            1.5  Communications Equipment Body
+A resulting interest in superheavy vehicles spawned the Hexareme, originally            Lift Equipment:                  10             .5
+conceived as a hovering MBT. Before the craft even left the drawing board,              Power Amplifier:                               12   Guardian ECM Suite    Body
+it became clear that marrying sufficient armor and weaponry to the motive               Turret:                         238
+system was impractical, but the design's large flotation hull was ideally suited        Sponson Turrets:               Armor                CASE                  Body
+for a special operations vehicle. As a result, it was redesigned to carry purely        Armor Factor (Heavy Ferro):    Value
+defensive weaponry, a small command station, and an infantry compartment.                                                                   Infantry Compartment  Body
+                                                                                              Front                      40
+      Testing of the Hexareme focused on further defining its mission role.                   Front R/L Side           34/34                Flotation Hull        --
+On land, the large hovercraft was much too sluggish and vulnerable to                         Rear R/L Side            34/34
+serve as a traditional IFV, and early proving ground missions were largely                    Rear
+disappointing. The Hexareme shaped up as a niche vehicle for special                          Turret                     30
+operations, where its unlimited range and good electronic array serve                                                    32
+well. As chance would have it, Michaelson's chief vehicle test commander,
+Captain Daffyde Gwythe, had started his career in the blue water navy                   Notes: Features the following Design Quirks:
+on Chara III (Pacifica). It was he who suggested that the vessel was ideal              Poor Performance
+for water engagements, where it can either range ahead to supply larger
+ships'artillery with vector data, or be used for classic boarding actions. Clan
+warrior volunteers have been using Undine battle armor to deploy directly
+into underwater battle from the Hexareme. Combining the experience of
+both elements, the hovercraft is ideally suited to long-range patrols and as
+a fast and well-protected tactical HQ.
+
+      The RAF deploys the Hexareme sparingly as HQ vessels in cavalry
+commands, though it is no secret that various outfits of the SpecOps Command
+now field it almost exclusively. Many line regiments employ the hovercraft in
+coastal patrol duties, with such notable examples as the Leander IIs of Athenry,
+and the two Wyrms of Terra formations, each of which maintains a lance of
+Hexaremes. But the most unlikely partner to the Hexareme has been the
+Davions'Sea Fox battle armor--when matched up, they are a formidable team
+for ship-to-shore assaults. Still, blue water offensive battles are infrequent, and
+this capability once again places the Hexareme into a niche role. Nevertheless,
+it is one that birthed yet another trade agreement on limited scale.
+
+      The Hexareme is a testament to the RAF's ability to think outside the
+box: a vehicle that initially seemed to have no role is now projected to
+excel in a multitude.
+
+    13
+
+
+    "Surat" (Gray Death) Solahma Suit
+
+
+Field Testing Summation: Customized GD Standard (typical)                     Heavy lasers are terrible battle armor weapons--while they
+Hybrid Refit                                                            can be equipped with power packs for infantry use, they weigh no
+Producer/Site: Various                                                  less on battlesuits than when mounted on a BattleMech. But unlike
+Supervising Technician: N/A                                             standard Inner Sphere battle armor, Gray Death suits can support
+Project Start Date: ca 3090                                             them once lightened by the Clan refit, and doing so wastes no
+Non-Production or Recently Introduced Equipment Analysis:               resources for frontline suits.
+
+      Mixed Technologies (Clan armor and Heavy Small Laser)                   Obviously, the suit's whole concept and usage earns nothing
+                                                                        but disdain from "real Elementals" in the Clans toumans, which is
+Overview                                                                why the derogatory name has stuck so persistently to this and any
+      "Surat" is a Clan epithet that, when applied to infantry,         similar designs. This does not change the fact that any aggressor on
+                                                                        a Clan planet should be aware of garrison infantry forces deploying
+often refers to captured or requisitioned Inner Sphere battle suits     truly devastating levels of firepower.
+refit with Clan armor and weaponry and pressed into service in
+solahma formations. It is a worrying development that the fanatical     Type: Surat (GD)
+"firepower over everything"doctrine witnessed in such formations        Manufacturer: various
+should go beyond that already used in its BattleMech designs.
+                                                                              Primary Factory: n/a
+      Yet these kinds of refits make sense given the morbid             Equipment Rating: F/X-X-X-D
+doctrine of the Clans: even now, solahma troops remain possessed
+of a death wish. Using HarJel on the suits of such expendable forces    Tech Base: Mixed Inner Sphere (Advanced)              Maintain,
+makes no sense in that regard, especially when the material (much       Chassis Type: Humanoid
+like Elemental suits themselves) has become a rare resource in past     Weight Class: Medium
+decades. When refitting standard spheroid suits with simple Clan        Maximum Weight: 1,000 kg
+armor plating and eschewing any other upgrades, the omission            Battle Value: 51
+of HarJel sealing technology frees room for massive weaponry            Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+surpassing that of any other medium battle armor. A further boon        Notes: Features the following Design Quirks: Easy to
+for these field-customized suits is that, despite being an ill-fitting  Bad Reputation, Poor Workmanship.
+hodgepodge of scrounged-up parts, they can be easily adapted to
+all physiques--from hulking Elementals to recruited Inner Sphere        Equipment                         Slots               Mass
+garrisons--and are obviously cheaper to maintain.                       Chassis:                                              175 kg
+                                                                        Motive System:                       3
+      One of the most prolific series of suits in the Inner                                                  0                80 kg
+Sphere is the Gray Death line of products. Of these, the simple,              Ground MP:                                       0 kg
+ground-bound Standard and Strike armors seem to be ideal for                  Jump MP:                    None
+conversion. The first indication of these refits occurred during        Manipulators:                  Battle Claw             0 kg
+an ill-fated raid by pirates on Ramora in 3091. Footage relayed               Right Arm:              Standard (C)             0 kg
+to the civilian DropShip that shipped in the pirates (and then                Left Arm:              9 + 1 (Trooper)          225 kg
+immediately lifted off when it received said footage) shows the         Armor:
+lance leader's Jenner running into a formation of what looked like            Armor Value:
+GD Standard suits. But when swarmed, the cockpit was doused
+in the intense energies only seen with heavy lasers. After the          Weapons and Equipment        Location     Slots       Mass
+weapons' flash, not only the cockpit, but a large portion of the        Heavy Small Laser (20) (C)       RA    (Capacity)     500 kg
+center torso assembly simply vanished.                                  Anti-Personnel Weapon Mount      LA
+                                                                                                                    3          5 kg
+                                                                                                                    1
+
+14
+
+
+    Castrum Pocket WarShip
+
+
+Field Testing Summation: Production Hull                                                They have not had to do so. In the Capellan Crusades, the Castrums of       Weapons:                           Capital Attack Values (Standard)
+Producer/Site: Boeing Interstellar, New Earth                                     the Fifth and Sixth Border Fleets proved their worth as a deterrent--as the       Arc (Heat) Type                 Short Medium Long Extreme Class
+Supervising Technician: Luke Gecko                                                scourge of the Confederation's Feng Huang was not seen on their watch.            Nose (144 Heat)
+Project Start Date: 3082 (entered service 3097)                                   Still, in the interests of avoiding escalation on a naval scale, the Fleets held                                  12  12     12               -- Capital AC
+Non-Production or Recently Introduced Equipment Analysis:                         back these most powerful assets from many engagements, and all battles             6 Light Sub-Capital Cannons
+                                                                                  were generally only accompanied by fighter skirmishes.                                  (120 rounds)              12  12     12               -- Capital AC
+      Improved Heavy Gauss Rifle
+      Naval C3                                                                    Type: Military Spheroid                                                            6 Light Sub-Capital Cannons    *   *      *                * Capital Missile
+                                                                                  Use: Assault DropShip                                                                   (120 rounds)                                          * Capital Missile
+Overview                                                                          Tech: Inner Sphere (Experimental)                                                                                 *   *      *                -- Capital AC
+      The Castrum is the largest combat DropShip ever built. A "Pocket            Introduced: 3097                                                                  FR/FL (389 Heat)
+                                                                                  Mass: 100,000 tons                                                                 4 AR/10 (20 KW, 20 WS, 40 B)   20  20     --
+WarShip"in the truest sense, it is one of the Republic Navy's best deterrents     Battle Value: 67,223                                                               4 AR/10 (20 KW, 20 WS, 40 B)
+against any outside predations.                                                                                                                                      4 Medium Sub-Capital Cannons   13 (132) 13 (132) 13 (132)  -- Autocannon
+                                                                                                                                                                          (60 rounds)
+      The Castrum project was immediately put into motion after the                                                                                                  6 Improved Heavy Gauss Rifles  13 (132) 13 (132) 13 (132)  -- Autocannon
+establishment of the Republic. With its small fleet of three WarShips                                                                                                     (120 rounds)
+concentrated in an independent command, and WarShip manufacturing                                                                                                    6 Improved Heavy Gauss Rifles  --  --     --               --  Screen
+across the Inner Sphere in ruins, it was clear that the Republic Navy would                                                                                               (120 rounds)
+need to rely on Pocket WarShips for the bulk of its defense forces. The           Dimensions                                                                         1 Screen Launcher              2 (15) --  --               --  AMS
+activation of three Word-designed assault DropShips formed a solid core                 Length: 114 meters                                                                (20 rounds)
+superior to that of the Great Houses, but these ships were initially assigned           Width: 124 meters                                                            5 AMS (180 rounds)             12  12     12               -- Capital AC
+to support ground forces. The Border Fleet's scarcity in cutting edge                   Height: 321 meters
+equipment was exacerbated by the lack of truly large vessels, especially                                                                                            AR/AL (144 Heat)                12  12     12               -- Capital AC
+with Prefectures V and VI facing the persistent threat of WarShip-backed                                                                                             6 Light Sub-Capital Cannons
+Liao incursions.                                                                  Fuel: 1,000 tons (10,000 points)                                                        (120 rounds)              13 (132) 13 (132) 13 (132) -- Autocannon
+                                                                                  Tons/Burn-day: 1.84                                                                6 Light Sub-Capital Cannons
+      Vice Admiral Christoff Brennan Wright was not content with this             Safe Thrust: 3                                                                          (120 rounds)              13 (132) 13 (132) 13 (132) -- Autocannon
+situation. New Earth's facilities were refit for military production in the late  Maximum Thrust: 5
+3070s and featured enough spare production capacity to begin R&D on               Heat Sinks: 600 (1,200)                                                           Aft (29 Heat)                   --  --     --               --  Screen
+a truly titanic vessel. Projected at a maximum mass of 100,000 tons, the          Structural Integrity: 150                                                          6 Improved Heavy Gauss Rifles
+giant craft was planned as a purely space-faring ship from the outset. Like                                                                                               (120 rounds)
+the civilian Behemoth, the Castrum's size meant that it would require dual                                                                                           6 Improved Heavy Gauss Rifles  2 (15) --  --               --  AMS
+docking collars to be transported on JumpShips.                                                                                                                           (120 rounds)
+                                                                                                                                                                     1 Screen Launcher
+      Its powerful, long-range weaponry is arranged in traditional WarShip                                                                                                (20 rounds)
+fashion, allowing for bracket-firing and even orbital bombardment--                                                                                                  5 AMS (180 rounds)
+though this latter option is categorically off-limits in the Republic Navy. The
+Castrum is also equipped to serve as the central anchor to the Border Fleets'     Armor
+naval C3 networks and the effectiveness of their mutual support recently                Nose: 1,305
+saw Interdictors and Tiamats being similarly equipped as well.                          Sides: 1,153
+                                                                                        Aft: 1,003
+      The Castrum's main strategic role of a peacemaker was tested early
+in its service life, during the Second Combine-Dominion War. The Republic         Cargo                                      6 Doors
+investigation teams sent into the Irece Prefecture in early 3101 were                   Bay 1: Small Craft Cubicle (18)      1 Door
+accompanied by a special fleet presence, invited by the Nova Cats--a fully              Bay 2: Battle Armor Bay (12 Squads)  2 Doors
+recognized sovereign people in a time prior to their compliance to Draconis             Bay 3: Cargo (9,242.5 tons)
+governance. Under pressure from the Dominion's own people, there were
+actually fewer protests from the Clan aggressors than the DCA. By the             Life Boats: 50
+time that public opinion was turned against the Black Dragons, it was the         Escape Pods: 0
+Castrums stationed over Labrea and Irece that caused Khan Kabrinski not           Crew: 20 officers, 20 enlisted/non-rated, 70 gunners, 162 bay personnel
+to pursue her madness. These Castrums rrejoined the WarShip Command
+in mid-3103 after the official peace had lasted for a year, all without ever      Notes: Equipped with 540 tons of heavy ferro-aluminum armor and Naval
+needing to fire a single shot.                                                          C3 (2,741.5 tons). Features the following Design Quirks: Improved
+                                                                                        Targeting/Long, Large DropShip, Un-streamlined.
+
+15
+
+
+       Castrum Pocket WarShip
+
+
+16
+
+
+
+
+
+
+
+
+
+
+
+
+   OO O O O O O OO
+          OO O O O O
+      O      OO OO O
+          O OO O
+      O O OO O O
+   O         OO O        O
+          O OO O O
+   O         OO          O
+             OO
+      O               O
+                   O     O
+   O      O           O
+      O
+O                           O
+                      O
+      O                     O
+O
+   O                     O
+                      O
+      O
+
+O                           O
+
+O                           O
+
+O                            O
+       O              O
+
+O                            O
+       O              O
+
+O                            O
+   O                       O
+
+   OOO       OO
+   OOO       OO
+   OOO       OO
+
+
+                   OOOOO
+                   OOO
+
+                    OOOOO
+                   OOOOOOO
+
+                     OOOOOO
+
+              O                  O
+              OO               OO
+              OOO            OOO
+              OOO            OOO
+              OOO            OOO
+              O
+O                                O
+                                              O
+
+                   O
+                   O
+                   O
+                   O
+                   O
+                   O
+                   O
+                   O
+                   O
+                   O
+
+
+   OO O O O O O O
+          O O O O O OO
+      O OOO OO O
+           OO OO
+   O OO OOO O
+        O     OOO      O
+   OO         OO O O O
+              OO          O
+      O       OOO O O
+OO
+   O       O       O         O
+                       OO
+   OO                        O
+   O
+      O                   O
+                                O
+O                         O
+      O
+O                               O
+                                O
+O                               O
+O
+
+O            OO O O           O
+  O        OO O O O         O
+     O                   O
+     O       O O O OO    O
+           OO O O O    OO
+OO                          O
+  O          O O O OO       O
+   O       OO O O O         O
+   O
+
+   OOOOO OOO
+   OO OOOO OO
+
+     OOO OOOO
+
+
+   O OO O O O                O
+      O     O O OO         O
+   O OO OO OO O            O
+   OO OO OO OO
+         O OO O              O
+      O     OO             O
+            OO O O
+   O  O                      O
+                           O
+O        O              O
+                                O
+O  O                        O
+
+   O                             O
+                            O
+
+O                          O
+                           O
+O
+
+O             OO O O             O
+  O         OO O O O           O
+ O                             O
+    O         O O O OO       O
+ O          OO O O O           O
+      O                    O
+              O O O OO
+O           OO O O O              O
+  O                            O
+
+   OO O OO O O
+     O O OO O O
+
+   O O OO O O
+
+
+   O OO O O O                O
+      O     O O OO         O
+   O OO OO OO O            O
+   OO OO OO OO
+         O OO O              O
+      O     OO             O
+            OO O O
+   O  O                      O
+                           O
+O        O              O
+                                O
+O  O                        O
+
+   O                             O
+                            O
+
+O                          O
+                           O
+O
+
+O             OO O O             O
+  O         OO O O O           O
+ O                             O
+    O         O O O OO       O
+ O          OO O O O           O
+      O                    O
+              O O O OO
+O           OO O O O              O
+  O                            O
+
+   OO O OO O O
+     O O OO O O
+
+   O O OO O O
+
+
+   O OO O O O                O
+      O     O O OO         O
+   O OO OO OO O            O
+   OO OO OO OO
+         O OO O              O
+      O     OO             O
+            OO O O
+   O  O                      O
+                           O
+O        O              O
+                                O
+O  O                        O
+
+   O                             O
+                            O
+
+O                          O
+                           O
+O
+
+O             OO O O             O
+  O         OO O O O           O
+ O                             O
+    O         O O O OO       O
+ O          OO O O O           O
+      O                    O
+              O O O OO
+O           OO O O O              O
+  O                            O
+
+   OO O OO O O
+     O O OO O O
+
+   O O OO O O
+
+
+   O OO O O O                O
+      O     O O OO         O
+   O OO OO OO O            O
+   OO OO OO OO
+         O OO O              O
+      O     OO             O
+            OO O O
+   O  O                      O
+                           O
+O        O              O
+                                O
+O  O                        O
+
+   O                             O
+                            O
+
+O                          O
+                           O
+O
+
+O             OO O O             O
+  O         OO O O O           O
+ O                             O
+    O         O O O OO       O
+ O          OO O O O           O
+      O                    O
+              O O O OO
+O           OO O O O              O
+  O                            O
+
+   OO O OO O O
+     O O OO O O
+
+   O O OO O O
+
+
+   O OO O O O                    O
+       O O O O OO
+               OO O
+      O OO O O O
+        O O O O OO
+               OO
+               OO O
+   O                OO             O
+         O  O OO              O
+                           O          O
+O                             O
+       O
+   O        O           O        O
+                              O
+       O
+
+   O                             O    O
+
+O
+
+O                                    O
+    O                            O
+
+O             OOO                    O
+     O          OOO             O
+
+  O         OOO                    O
+       O        OOO           O
+
+O           OOO                      O
+                OO
+      O                         O
+
+   OO          OO             O
+       OO      O        OO
+       O       OO          O
+
+
+   O OO O O O                    O
+       O O O O OO
+               OO O
+      O OO O O O
+        O O O O OO
+               OO
+               OO O
+   O                OO             O
+         O  O OO              O
+                           O          O
+O                             O
+       O
+   O        O           O        O
+                              O
+       O
+
+   O                             O    O
+
+O
+
+O                                    O
+    O                            O
+
+O             OOO                    O
+     O          OOO             O
+
+  O         OOO                    O
+       O        OOO           O
+
+O           OOO                      O
+                OO
+      O                         O
+
+   OO          OO             O
+       OO      O        OO
+       O       OO          O
+
+
+   OO       OO OO
+   OO           OOOO
+        O
+   OO       OOO O
+      O       O OOO
+   OO
+O       O   OOOO
+              OO OO
+O
+            O O O OO
+                               OO
+
+OO                      OO
+OO O                O OO
+
+  OO                  OO
+
+OO O                O OO
+  OO                  OO
+
+OO O                O OO
+
+    OO                OO
+  OO O              O OO
+OOO                 OOO
+
+O OO         OOOO   OO O
+O OO         OOOO   OO O
+OO O         OOOO   O OO
+           OOOO O
+OO O         OOOOO  O OO
+OO O         OOOOO  O OO
+OO O       OOOOO    O OO
+OO O                O OO
+OO O                O OO
+OO O                O OO
+OO O                O OO
+OO O                O OO
+
+OO O                O OO
+OO O                O OO
+OO O                O OO
+
+OO                  OO
+         O          O
+        OOOO
+OOOOOO
+   O OO O O
+OOOOOO
+   OOOOO
+
+
+
+
+                               OOOOO              OOOOOOOOOOOOOOOOOOOOO  OOOOO
+                               OOOOO              OOOOOOOOOOOOOOOOOOOOO  OOOOO
+                               OOOOO              OOOOOOOOOOOOOOOOOOOOO  OOOOO
+                          OOOOOOO                 OOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+                          OOOOOOO                 OOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+                OOOOOOOOOOO                       OOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOO
+                OOOOOOOOOOO                       OOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOO
+                OOOOOOOOOOO                       OOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOO
+                OOOOOOOOOOO                       OOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOO
+            OOOOOOOOOOOOO             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOO
+            OOOOOOOOOOOOO             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOO
+            OOOOOOOOOOOOO             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOO
+         OOOOOOOOOOOOOO               OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+         OOOOOOOOOOOOOO               OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOO                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOO                   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOO                OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+         OOOOOOOOOOOOOO               OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+            OOOOOOOOOOOOO             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOO
+              OOOOOOOOOOOO            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOOO
+                OOOOOOOOOOO           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOOO
+                   OOOOOOOOOO         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOOO
+                     OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOOO
+                        OOOOOOOO      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO    OOOOOOOO
+                          OOOOOOO     OOOOOOOOOOO                        OOOOOOO
+                            OOOOOO                                       OOOOOO
+                               OOOOO                                     OOOOO

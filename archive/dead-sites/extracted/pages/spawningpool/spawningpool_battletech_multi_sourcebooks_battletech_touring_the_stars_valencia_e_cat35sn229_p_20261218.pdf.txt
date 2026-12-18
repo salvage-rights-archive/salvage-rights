@@ -1,0 +1,1362 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Touring%20The%20Stars%20-%20Valencia%20%7BE-CAT35SN229%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_touring_the_stars_valencia_e_cat35sn229_p_20261218.pdf
+TITLE: BattleTech - Touring The Stars - Valencia {E-CAT35SN229}.pdf
+
+TOURING THE STARS
+
+ VALENCIA
+
+                                                                                   A BATTLETECH SOURCEBOOKS COMPANION
+
+
+  TOURING THE STARS
+
+                                                                                                                                                   TM
+
+VALENCIA
+
+Under License From                                                                                                                                                   E-CAT35SN229
+
+                                                                             �
+
+                                      �2020 The Topps Company Inc. All rights Reserved. Touring the Stars: Valencia, Classic BattleTech, BattleTech, BattleMech and
+                                       'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+                                                   Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater
+majority of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and
+filled with rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Dr. Herbert Redburn, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds
+        of the Inner Sphere, Periphery and beyond.
+     The background information contained in the Atlas section gives players a world's geography, history, notable events and
+other tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and
+details for the planet's more notable events. These plot seeds can serve as stand-alone games, can be weaved into an existing
+game, or become part of a larger ongoing campaign.
+
+     The Rules Annex section explains planetary information for use in gameplay, as well as optional terrain tables, weather
+and flora/fauna rules. Terrain tables serve as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can enhance your game
+experience. All players should agree whether to use any of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                               STAR LEAGUE CLAN INVASION         JIHAD
+
+Project Development: Joshua C. Perian              SUCCESSION WARS CIVIL WAR  DARK AGE         ILCLAN
+
+BattleTech Line Developer: Ray Arrastia
+
+Writing: Mike Miller
+
+BattleTech Line Editor: Aaron Cahall
+
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber
+   Record Sheets: David Nawton, Carl Spain
+
+Factchecking/Playtesting: Chris Wheeler, Luke
+   Robertson, Joshua C. Perian
+
+Special Thanks: Chris Wheeler, for the early and
+   frequent fact checking, and for the Conestoga.
+
+                                                   3
+
+
+                                                     Atlas
+
+VALENCIA
+
+Star Type (Recharge Time): M0V (201 hours)
+Position in System: 1st (of 5)
+Time to Jump Point: 3.14 days
+Number of Satellites: None
+Surface Gravity: 1.05
+Atm. Pressure: Standard (Breathable)
+Equatorial Temperature: 25�C (Temperate)
+Surface Water: 75 percent
+Recharging Station: None
+HPG Class Type: A
+Highest Native Life: Mammals
+Population: 69,837,000 (3140)
+Socio-Industrial Levels: B-B-B-C-A
+Landmasses (Capital City): Alboraya (Godella),
+
+   Meliana, Massanassa, Rocafort, Moncada, Torrent,
+   Loriguilla, Calicanto
+
+                                                     VALENCIA
+
+   Nueva Castile was settled in 2392 by a group of Terran expatriates             Despite retaining a small squadron of jump-capable vessels, the
+from the Hegemony provinces of Portugal and Spain fleeing the                  Castilians soon cut off contact with the Inner Sphere. Their large
+increasing feudalization of the Inner Sphere. By the 2380s, these              expedition raised substantial attention from acquisitive Hegemony
+individuals felt Terra was discarding the republican promise of the early      leadership, which alarmed the colonists.
+Hegemony in favor of feudalism, and had become dominated by North
+American interests, as the Terran Alliance had been before it. At the             The weak central government and quiet early years of the Castilian
+time, all Hegemony Director-Generals had been from North America.              settlements caused political power to accumulate in the hands of major
+                                                                               landowners, who also tended to own the flexible colonial factories that
+   The Castilian movement was initially stymied by the price of a              produced everything from luxuries to farm tools. While the original
+decent, distant colony world, but that changed when a scion of the             settlers had passionate republican attitudes, their descendants did not
+Chaffins clan, one of the richest families in the twenty-fourth century        share their sentiments. The grandchildren of the larger landowners
+thanks to their vast colonial real estate holdings, ran afoul of Spanish       were happy to exploit their positions. By the middle of the twenty-sixth
+police in 2381. The police were nonplussed at a mountain of illegal            century, the Nueva Castile worlds were in the grip of a feudal society
+intoxicants and several dead bodies, but the Chaffins offered an out-          more blatant and autocratic than the one their ancestors had fled.
+of-court solution. The Castilian movement found itself with the secret
+coordinates of not just a single, merely adequate Periphery planet, but           The relatively high quality of worlds in the Nueva Castile cluster
+an entire cluster of prime worlds, plus a squadron of colonial transports.     allowed each a high growth rate. Clean water rarely required more than
+The Chaffins Colonial Development Corporation had been keeping the             desalination or sand filtration. Most Castilian worlds were relatively
+worlds secret until such a distant cluster could be profitable.                mineral-rich. Though declining medical standards (due to ailing
+                                                                               colonial medical equipment and sliding levels of higher education)
+   After several more years spent mustering colonists, supplies, and           caused average lifespans to drop under a century and resulted in an
+funds, the Castilians launched their colonial expedition to the nine           increase in infant mortality, Castilian populations boomed. Indeed,
+worlds, which they dubbed Asturias, Cordoba, Granada, Leon, Castile,           as the old Hegemony cultural values and technology gave way to an
+Aragon, Navarre, Valencia, and Galicia. The inauguration of the Castilian      agrarian culture with few labor-saving devices or contraception, family
+Parliament on Granada occurred on 17 March 2392 and is considered              sizes grew substantially. Valencia's initial ten thousand settlers grew
+the traditional founding date of Nueva Castile, but some lengthy               to nearly seventy million by 3140, and it was not the fastest-growing
+round trips from Terra to the Castilian worlds were required; the first-in     Castilian world.
+pioneer teams arrived as early as 2388 and the last deliveries did not
+arrive until 2398.                                                                The decline in educational standards was a symptom of the emerging
+                                                                               feudal system. The landlords of Nueva Castile had little patience with
+
+                                                                            4
+
+
+                                                                                                                                             Atlas
+
+higher learning, which might remind their subjects of the dangerous                                                                                                            While turbulent on a small scale, the Castilian socio-political
+ideals of Karl Marx, Thomas Jefferson, or Elias Liao. While this attitude                                                                                                   structure was unlikely to change without outside influence. Anyone
+stabilized their control over their fiefdoms, the isolationism of the                                                                                                       who clawed their way to the top enjoyed too many benefits to
+nine worlds and prevailing anti-intellectualism led to a slow decline                                                                                                       consider reforming the existing system. Indeed, Castilian society
+in technology. The Castilians were barely able to maintain their few                                                                                                        was so stable that even the 2830 arrival of just such an outside
+remaining JumpShips when the Umayyads arrived in 2830. (After the                                                                                                           influence--who the Castilians dubbed "Umayyads" after an ancient
+Umayyad arrival, both factions worked to acquire additional, modern                                                                                                         Iberian foe--did not measurably change it. The Umayyads arrived
+JumpShips from the limited Deep Periphery market. The subsequent                                                                                                            on one JumpShip with BattleMechs (new to the isolated Castilians)
+invasion by the Goliath Scorpions substantially increased the number                                                                                                        and the promise of a more democratic society, which generated
+of functional K-F drive vessels in the region.)                                                                                                                             support from the Castilian subjects they conquered. However, the
+                                                                                                                                                                            handful of Umayyads, who numbered not more than a few hundred
+   While civil rights gradually withered away, for almost two hundred                                                                                                       soldiers and some thousands of civilians, soon found their courses
+years the Castilians rarely endured larger conflicts than feuds                                                                                                             of action dictated by their tens of millions of "liberated" subjects. By
+between the landlords-cum-nobles and the decadal interstellar futbol                                                                                                        the thirtieth century, the Umayyads remained politically separate
+championship, leaving most subjects complacent and undisturbed by                                                                                                           from the remaining Castilian worlds but had long lost any cultural
+the political changes. When the original Castilian central government                                                                                                       distinctiveness through intermarriage, destruction of their own
+collapsed in 2637 over rigged censuses and gerrymandered districts that                                                                                                     history, and upbringing among their Castilian subjects.
+allowed some planets to pack Parliament, a "war" ensued that almost
+exclusively involved assassins and small groups of noble guardsmen.                                                                                                            The twenty-ninth century brought another faction to the Castilian
+                                                                                                                                                                            worlds: the newly founded Hanseatic League, which was created by
+   During this first of many little wars, the already-aloof Castilian                                                                                                       Lyrans fleeing the Succession Wars. The trade-oriented Hansa found
+aerospace "Flotilla" announced a strict neutrality policy. It depended                                                                                                      both profit and risk in the fast-growing Castilian worlds. The risk was
+on too many hand-built parts from too many worlds to pick a side.                                                                                                           that the fast-growing Castilians and Umayyads possessed sufficient
+Neutrality aside, the Flotilla was a strong check on subsequent Nueva                                                                                                       technology and the aggressive, avaricious mindset to burst forth as
+Castile wars--there simply weren't enough ships available to transport                                                                                                      a new interstellar power if they ever halted their fractious little wars.
+a large military force between systems. Instead, the infrequent Castilian                                                                                                   The Hansa felt they lacked the population and military to deal with
+interplanetary conflicts were a Machiavellian stew of favor trading,                                                                                                        such a threat, so they kept the Castilian worlds tied up in conflict by
+dynastic ties, assassination, and delivery of small teams of soldiers and                                                                                                   selectively aiding both sides with weapons, access to mercenaries,
+armored vehicles to assist local allies.
+
+                                                                                                                                             Castillo de
+                                                                                                                                                Hielo
+
+           MUNDO DE HIELO                                                                                             LOR                                                                                                                 Monte                                       Hava
+                                   Perdidos                                                                                   IG                                                                                                       Talarrubias                                    Hamlet
+
+                                                                                                                            Casaloca U I L                                                               Puerto de                                     Fuerte       GRAN MAR
+                                                                                                                                            LA                                                              Real                                       Batalla     DE CHAFFIN
+
+                                                                                                                                                   Cuidad de Loriguilla                            ROCAFORT                                                        MAJORCA           Uthman
+                                                                                                                      Tormenta del Norte
+
+                                                                         GRAN MAR                                                                                                                                      Capela                                      PICOS DE FUSI�N                New Kalingrad
+                                                                        DE CHAFFIN
+Castillo de                                                                                                 Devastada                                                    FORMIG                          ISLAS DE                                                  MASSANASSA
+ Vihuela                                                                                                                                                                         UEIR                    ARBOLES
+ PICO                                                                                                                            Monte                                                O
+                                                                                                                                 Campanario                                                                                                                                                                    Alc�ntara
+          Mina de Oro
+                                                                                                          TORRENT                                                                                                                                                                            QURAYSH
+
+S RIZADOS                                                                                                                                                                                Mina de Mouriz                                Cicada                      Castillo de               SEA
+
+                                                                                                                                                                                                                                                          Colmena  Oasis
+
+                                                                                                                                                                                         M O N NA C A D A                                                                                    Punto de
+                                                                                                                                                                                                                                                                                             Entrega
+                                                                                                                                                                                                                                   ARE
+                                                                                                            UERA                                                                                                                                                                                               PICOS BAY OF ENDS
+                                             Puerto de                                                                                                                                                                                                                                                                                                                DE SOLAgurain
+                                              Primera
+                                                                                                                                                                                                                                                                                                                                                                                       TAL
+                                             GUAYACAN             Bahab�n              ESTRECHO CENTRE                                                                                   Nabeiros          VALLE               Evora                                OC�ANO DE
+                                                                                                                                                                                                         PROFUNDO                                                   INVITADAS
+
+                                             GROVES LMA                     Puerto de                                                                     OC�ANO DEL                                                                                                    Castillo de                                                                                                       Traspinedo
+                                                                             Patatas                                                                                                                                                                                    Centinela
+                                                       MAR EN CA
+                       A S O M O S I E R R A                                                                                                              PIONEROS                                                                                                       BAH�A DE                                                                                                           Castell de
+                        Y Capsia                                            Monte      CAMPOS DE PATATAS                                                                                                                    Ciudad de                                     MINERO                                                                                                            Escorpi�n
+                                             Godella                        Mont�n                                                                                                                                           Meliana                                   Monte Nieve
+                                                                                                                                                                                                                                                                   Tarifa
+                         R A Futbol                                                    OC�ANO DEL                     Pueblo de Paz                                                                   NA                                                                                                       ALBO                                                                                        Nobleza
+                       A L B O Stadium Center                                          HORIZONTE                                                                                                 I DO A RA
+                                                                                                                                                                                              L CORRE                                                                                                                 Vallelado                                                             RAYA
+                                                                                                                                                                                            E
+                       Ciudad de                                                                                      NTO                                                Cuartillos      M                                                                                                              Jesus               Monta�a                                                         Beij�s E V EWAT R E Y R O S N E ' S
+                       Comercios                                                                                                                                                                                                                                                                       Hogar                Llorando                                                                    Arca
+                                                                  Pi�u�car                                Arag�n                                                                                                  ORRIENDO
+                                                                                                                                                                                                          AGUA C                                                                                               MONTA�AS DE ME                                                                SHARED
+                                                                                       COSTA ENCONTR�             CA                                                                                                                                                                                                                                                                           BAY
+                                                                                                          LI
+                                                             SAN PEDRO                 C APICOS CAST                                                                                                                                                                                                           T I E R R CA A L A N Pueblo
+                                                       PICOS                                                                                                                                                                                                                                                    B Pesquero
+
+                                                                                                                                                                         5
+
+
+Atlas
+
+and even JumpShips (which also undermined Castilian aerospace                     are rarely predictable or stable. Valencia's short, fast dive past Ascua
+production, another Hansa goal.)                                                  at its periapsis produces a five-day summer that natives call "Desartre
+                                                                                  Caliente"--"Hot Mess." The planet warms rapidly but superficially,
+   As a result, worlds like Valencia changed hands several times                  producing unsettled winds, severe thunderstorms, flash floods from
+over the next few centuries at the whims of noble marriages, noble                melting snowpacks, and high temperatures that can exceed 60� C at
+assassinations, and small-scale conflicts between noble guards                    the equator. The turbulent weather of summer continues into the nine-
+that alternately wore "Castilian" and "Umayyad" badges, conflicts                 day autumn ("Calmante"--"Calming") as Valencia swings farther from
+nudged along by the Hansa. But life changed little among the nine                 its sun and begins to cool. Heavy rains are common in Calmante as
+worlds until the conquest and formation of the Escorpion Imperio.                 water evaporated in summer condenses. A twenty-three-day cool, dry
+The limited democracy in the form of caste councils granted by the                winter follows as Valencia reaches the most distant, slowest part of its
+Scorpions was novel in that it has lasted for years and its impacts are           orbit, usually getting quite frosty (depending on latitude) by the end
+still rippling through Castilian society. Similarly, the ability to advance       of winter. The short winter is rarely enough to produce deep colds, but
+into the warrior and scientist castes by ability rather than by birth have        vast fogs and lake-effect snows billow from still-warm bodies of water
+profoundly altered Castilian society. The civilians have truly fallen in line
+behind their new leadership not                                                                                                 into the chilling air. A nine-day
+simply for their new civil rights,                                                                                              spring follows, featuring gradual
+but because of the revelation of                                                                                                warming and a little snowpack
+the role that Hansa skullduggery                                                                                                melting before Desartre Caliente
+(and Word of Blake lies) played                                                                                                 strikes again.
+in their previous lives. Decades
+of peace, the end of blood feuds                                                                                                   The short year and strong
+among nobles, freedom from                                                                                                      seasons have an interesting
+abuse by those nobles, and a                                                                                                    impact on the world's calendar
+blooming technological base all                                                                                                 and agriculture. Valencia's
+helped the Scorpions eventually                                                                                                 local calendar fits eight orbits
+win the adoration of the Castilian                                                                                              (local months) per Terran year,
+people. (Two generations have                                                                                                   requiring one leap day per 40
+passed since Clan warriors                                                                                                      Terran years to keep calendars
+regularly burned entire Castilian                                                                                               aligned. Some areas of Valencia
+villages to the ground for minor                                                                                                have sufficiently mild weather
+resistance, allowing those                                                                                                      year-round to reliably plant
+wounds to heal somewhat.)                                                                                                       durable, engineered plants
+                                                                                                                                (notably potatoes, winter
+   Valencia is a satisfactory                                                                                                   barley, and olive trees) that
+colony world of reasonable size and water coverage, certainly better              produce crops every two to six Valencian months. Other regions favor
+than many of the poisonous or dehydrated worlds of the Inner Sphere,              greenhouses to shelter imported plants from the weather, particularly
+but it has significant differences from Terra. Valencia orbits a small red        the turbulent winds of Desartre Caliente and the heavy rains of
+dwarf star ("Ascua"), which, like Ovan's primary, can loom in the sky as a        Calmante. The third way of dealing with the short years is native plants:
+large white disk dangerous to observe for its high infrared output. Low           some are almost safe for humans, though, like terrestrial rhubarb and
+ultraviolet-C emissions mean Valencia has a weak ozone layer, making              taro, they require simple treatments to remove mild poisons. The
+the surface surprisingly awash with skin-burning UV-A and UV-B                    final approach to raising food on the world is to use smarter food
+radiation from the cool star. The dark purple and black foliage of native         that can handle the weather on its own: terrestrial grazing animals
+Valencian plants can create an eerie landscape, while crops introduced            with adjusted gut flora, notably goats and sheep, have done well
+by early colonists required engineering to protect them from high                 on Valencia, though traditionally they are fed Terran plants for a
+UV levels. The residents of Valencia favor wide-brimmed hats, scarfs,             week before slaughter to supposedly remove accumulated native
+and robes to protect them from the harsh sunlight. The Scorpions'                 pollutants. While Valencia's native land animals are unpalatable, the
+free distribution of polarized sunglasses, cataract operations, and skin          seas and lakes provide a variety of flavorful fish and shellfish.
+cancer treatments helped secure the loyalty of commoners as much as                  The system is almost six billion years old, enough time for Ascua to
+the prospect of vengeance on the Hansa.                                           move past a violent, flare-spewing youth which stripped Valencia of its
+                                                                                  primordial atmosphere and globe-drowning ocean. In the last three
+   Beyond the oddity of a red dwarf primary, Valencia is in a sharply             billion years, Valencia has dried out to resemble Terra, with seventy-
+elliptical, 45.6-Terran day orbit that ranges from 15 to 45 million               five percent saltwater coverage, eight scattered continents, and
+kilometers distance around the star. This orbit and Valencia's 25-hour            (thanks to native life) a very terrestrial atmosphere. The world is a bit
+rotation seem stabilized by the influence of the system's second planet,          larger than Terra, some 14,254 kilometers in diameter and possessing
+the imaginatively named gas giant Titanico. Such extremes in orbit                a surface gravity of 1.05 G. On the other hand, it is somewhat less
+mean Valencian seasons are defined by the world's distance from its               dense than Terra, having a proportionally large silicate mantle and
+star rather than planetary tilt, and are so short that weather patterns
+
+                                                                               6
+
+
+Atlas
+
+less metal. However, the internal heat of the borderline "super Terra"        which form the upper ranks of the civilian castes. These features made
+created a number of now-quiescent volcanic provinces rich in metals           Valencia the Scorpions' favored choice, even ahead of Castilian and
+and valuable minerals (one of the reasons that the Imperio selected           Umayyad worlds with more advanced industry.
+Valencia as its capital.) Polar continents (Loriguilla in the north and
+Calicanto in the south) and negligible axial tilt results in relatively          Decades after becoming the Imperio's capital, Valencians are
+large ice caps, which moderate global temperatures during the short           embracing the new industries and ways of life. The caste-climbing
+summer. (The equatorial continents of Moncada and Torrent are nearly          bureaucrats and booming consumer goods industry (one of the
+uninhabitable during summer and fall.)                                        unClanlike reforms of the Imperio) has created a hardworking
+                                                                              urban population. The Scorpions' heavy investment in military and
+   The Imperio gradually changed the population distribution of               aerospace industries on Valencia and recent legalization of sub-caste
+Valencia, which was formerly scattered across the four temperate              organizations (banks, companies, and guilds) are producing something
+continents (Alboraya, which includes the capital city Godella, Meliana,       novel to the Clans: spinoff industries. While the Trueborn warrior
+Massanassa, and Rocafort). Decades of industrialization and improving         caste glances askance at the civilian innovations starting to emerge
+education have triggered urbanization. By the thirty-second century,          from merchant and technician castes (scientists remaining busy in
+a mere dozen cities hold half of Valencia's population, while the             government-owned businesses), the civilian industry is profitable and
+countryside depopulates. The Empire's warrior leadership has found            seems to be stimulating both economic growth and civilian loyalty.
+itself unready for this urbanization--Valencia's population alone             Even the surviving Castilian nobles are finding their places in the new
+singlehandedly exceeds Clan Goliath Scorpion's former Homeworld               society. Many are members of the merchant caste, where they are
+population--so the new cities are ringed with shoddy housing blocks           managers and factory overseers, and their youth are climbing through
+and slums. The remnants of the Castilian nobility of Valencia which           the Imperio's freeborn warrior programs.
+survived and transitioned into the Imperio's merchant caste are
+addressing urbanization's problems better than the warrior caste. The            Modern Valencia hardly compares with an Inner Sphere core
+nobles' ingrained desire to rule and exploit the peasants (the "laborer       world or Clan homeworld, but several decades of effort to rebuild
+caste," or whatever the new Scorpion Dons prefer) benefits from access        Clan Goliath Scorpion's industry has sharply advanced the world. Its
+to Clan libraries, which included late Terran Hegemony managerial             contributions to the Imperio's industry are making it possible for the
+techniques and urban planning.                                                Scorpions to sustain Clan levels of military technology. The Valencians
+                                                                              also build a trickle of HPGs which knit the Imperio together. (Whether
+   Another factor that led to Valencia becoming the Imperio's                 because they are newly built or because of local improvisations in the
+capital was its infrastructure. The world had been knitted together           HPG design, the region's HPGs have not been affected by the Blackout.)
+by numerous, well-maintained seaports and large oceangoing,
+petrochemical-powered vessels with an associated industrial base of              If there is unrest to be found on Valencia, it is in religious and
+some sophistication. The capital continent of Alboraya possesses an           linguistic circles. The Castilians (and Umayyads) followed an isolated
+extensive and reliable rail network. These assets efficiently brought         form of Catholicism, which the nobles had long used to help keep the
+together Valencia's mineral and human resources. The university that          population quiet. However, the Goliath Scorpions brought a wealth of
+supported Valencia's small aerospace industry, though lacking in the          new ideas which are causing schisms in the church and the birth of
+social sciences and arts, was one of the better institutions in Castilian     new sects. The violence surrounding these shifts in belief, particularly
+space, with organization and instructional techniques preserved               attacks on new sects, bedevils Valencian police. Further, the attempt to
+from its Terran ancestors. The University of Valencia has since proven        impose Star League Standard English as the official planetary language
+invaluable to the Imperio after it has added managerial and business          has faltered in the face of widespread resistance. Since 3110, the
+degrees, which gives the Empire vital, professional middle managers           Scorpions have grudgingly allowed resumption of Castilian Spanish
+                                                                              schooling and media programming.
+
+                                                                           7
+
+
+                a Time of War Adventure Seeds
+
+UNCOVERED
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military
+Recommended Skill Levels: Green-Elite (Key Skill levels of 2-8)
+
+   As the threat of war with the Imperio loomed, the Hanseatic League's covert operation teams working within the Scorpions' borders were willing to
+deploy all the cards they had up their sleeves, among them a treasure trove of ancient Umayyad BattleMechs found on Valencia.
+
+   The Hansa stumbled over the 'Mechs decades earlier, slowly excavating and repairing them with varying intentions; salvage for the Hansa's own forces,
+or perhaps reinforcement for Umayyads or Castilians to prolong their conflict. The Imperio's obvious war preparations decided the matter: the 'Mechs
+would be used by the Hansa to destroy as much of Valencia's growing military industry as possible.
+
+   Unfortunately, the increased activity to the remote site caught the attention of the Imperio. Second-line freebirths from Omega Galaxy were dispatched
+with aging hardware looking for bandits, but they stumbled into a camp of Hanseatic League personnel hurriedly readying their recovered units. Some
+of the finest Hanseatic MechWarriors were assigned to the covert operation, though their 'Mechs left something to be desired.
+Complications: A few obstacles for players to tackle.
+Chewing Gum and Duct Tape: Though the Hansa mustered only a lance of battered SLDF Royal BattleMechs, their technicians work furiously to get
+
+   other rusted scrapheaps into battle. These would likely be a plot-appropriate quantity of decrepit SLDF combat vehicles drawn from Record Sheets:
+   Operation Klondike, but players (or GMs) are encouraged to have fun with more pucker-inducing complications.
+Breaking Bid: If the initial garrison Star of geezers and freebirths might be overmatched by the Hanseatic troops, the capital of the Imperio certainly has
+   additional troops that can arrive at a dramatic moment in battle.
+   Tips: For Total Warfare scenarios, this is an opportunity to use the Pre-Existing Damage rules (see p. 21, IO) to represent the partly-repaired Hansa
+'Mechs. Record Sheets: Operation Klondike has an excellent selection of appropriate 'Mechs that can be tailored to the campaign.
+
+                                                    RECONQUISTA
+
+                                                                         Recommended Group Size: 2-4 player characters
+                                                                         Recommended Group Type: Military
+                                                                         Recommended Skill Levels: Green-Elite (Key Skill levels of 4-8)
+
+                                                                            When the initial Umayyad invasion slowed, the Castilians had a chance (aided by bribed and
+                                                                         kidnapped Umayyad technicians) to develop BattleMech technology. What they developed
+                                                                         made the MSK-5S Mackie look like the latest thirty-second-century ClanTech product, but the
+                                                                         optimistically named Reconquista BattleMech did help the Castilians turn the tide of battle--
+                                                                         if only because the Castilians could build 'Mechs at the time, and the Umayyads could not.
+
+                                                                            The battle for Valencia in 2841 was a high-water point in the Castilian effort to liberate
+                                                                         their planets. The Hanseatic League had not yet begun interfering, the Umayyads had not
+                                                                         established BattleMech production capabilities, and the Castilians were able to deploy
+                                                                         'Mechs in company strength that could march as far as 150 kilometers between breakdowns.
+                                                                         They found, however, that the Umayyads had distributed industrial technology to their new
+                                                                         subjects and had some "advanced" vehicles available in company strength: basically, copies of
+                                                                         the KVN-2 Korvin. After this battle for Valencia, the liberation process stagnated.
+
+                                                                            To this day, elder Castilian nobles reminiscence about the Battle of Valencia and what
+                                                                         might have been: if only their scouts had succeeded in blowing up the repair depot that
+                                                                         kept the last of the Umayyad's advanced 'Mechs in the field; if only their second company of
+                                                                         Reconquistas hadn't been caught unloading from a DropShuttle by Umayyad fighters; if, if, if.
+                                                                         Then, no doubt, the Castilians would've been able to throw out the Scorpions two centuries
+                                                                         later. Of course, players can get a different result from the battle.
+
+                                                                            Tips: This battle is an exercise in primitive units (see p. 120, IO), particularly the primitive
+                                                                         tanks fielded on both sides and the primitive Reconquista 'Mechs fielded by the Castilians
+                                                                         (see p. 11). The Umayyads are still able to field some aged, patchwork SLDF-era 'Mechs (see
+                                                                         Pre-Existing Damage, p. 21, IO).
+
+                                                 8
+
+
+Rules Annex
+
+   The following section will assist players and gamemasters in creating             In night combat situations, worlds with one or more moons or rings
+games or campaigns based on the world described in this product.                  may produce lighting effects caused by solar reflections off the lunar
+The following rules rely on the core game rules found in Total Warfare            surfaces (depending, of course, on lunar phases), while worlds without
+(TW), Tactical Operations: Advanced Rules (TO:AR), Tactical Operations:           any moons at all may present equally distracting effects. To reflect
+Advanced Units and Equipment (TO:AUE) and A Time of War (AToW) but                these possible effects, consult the Full Moon Night, Moonless Night, or
+additional references may be made to Strategic Operations (SO) and                Pitch Black rules (see Light, p. 58, TO:AR).
+other rulebooks.
+                                                                                  SURFACE GRAVITY
+   Players and gamemasters alike should realize that these rules are                 Surface Gravity has a distinct game play effect on the performance
+substantially less rigid than the core rules. Players creating tracks
+and scenarios using the material in this Rules Annex are encouraged               of virtually all combat units. Values higher than 1.00 reflect worlds
+to accept, modify, or even completely ignore these guidelines if they             where units are significantly heavier than they are under normal Terran
+prove too cumbersome.                                                             gravity, while values lower than 1.00 reflect worlds where units are
+                                                                                  significantly lighter. For the full effects of gravity on combat, see High/
+USING PLANETARY DATA                                                              Low Gravity, p. 53, TO:AR.
+   This product included a block of basic planetary data describing the
+
+featured world and providing key details that players can use to tailor
+their games to the unique features of the world. The following rules will
+help players implement the world data.
+
+   Across the Ages: Data for many of the worlds presented in this series
+changes greatly across the BattleTech Eras. Players and gamemasters
+should account for the Era in which their games are set when using
+worlds that have such variable data values.
+
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT
+
+   These lines are most pertinent to the advanced aerospace aspects
+of gameplay defined in Strategic Operations and will generally have no
+impact on games that focus entirely on ground combat.
+
+   Star Type identifies the color, size, and stability of the world's primary
+star, as well as how long an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail). Particularly large and/
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares (see Light, p. 58, TO:AR)
+
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other
+planets or asteroid belts.
+
+   The Time to Jump Point indicates how many days' worth of travel
+a DropShip accelerating at 1 G, the same acceleration produced by
+gravity on Terra, would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1 G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.
+
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world
+
+has, and their names if applicable. Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+between the planet and its moon or moons cancel each other out),
+and some of these same points (specifically, places near the L-1 points)
+are occasionally used as "pirate points" by daring raiders who wish to
+radically cut down transit times and local defensive preparations.
+
+                                                                               9
+
+
+Rules Annex
+
+ATMOSPHERIC PRESSURE                                                         forces. (Attacking an HPG is still considered a crime against humanity
+   This detail describes the relative density and breathability of the       by most civilized realms, even in the post-Clan Invasion eras.) Class A
+                                                                             stations reflect major interstellar communications hubs, while Class B
+local atmosphere and can have a profound impact on game play                 stations usually send transmissions in massive bundles less frequently.
+if the atmosphere is anything but "Standard (Breathable)". Thinner           Although any HPG can send an emergency signal to a nearby system
+or thicker atmospheres can affect the use of several unit types              within hours of an attacking force's discovery, many raiders target
+and may even have an impact on weather conditions. Likewise,                 worlds with Class B stations (or no stations at all), in the hopes that
+atmospheres classified as Tainted or Toxic can affect how various            their arrival will raise the alarm among nearby systems more slowly.
+combat units function and suffer damage in game play. For the                Assault forces, meanwhile, may target Class A worlds in an attempt
+effects of pressure variations, see Atmospheric Pressure (Density),          to secure a region's communications hub and disrupt responses to a
+p. 52, TO:AR. For the effects of breathability, see Tainted and Toxic        border-wide campaign.
+Atmospheres, p. 54, TO:AR.
+                                                                                Native Life describes (in very basic terms) the highest level of
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     native-born life forms the world possesses. Barren worlds in the Inner
+   A world's Equatorial Temperature helps define whether the world can       Sphere may be home only to microbes or plants, while more evolved
+                                                                             planets often host their own species of animal life up to and including
+be broadly classified as hot, warm, or cold by indicating the temperate      mammals. Though this rarely impacts a planetary campaign, it cannot
+(in degrees Celsius) it averages at the equator--typically the warmest       be ignored that many local creatures can pose a threat--or a boon--
+region on the planet's surface. Temperatures at the north and south          to raiders and invaders in some circumstances, ranging from being a
+pole of most worlds may average as much as 30 degrees colder than            source for local food in the event of supply shortage, or a hazard to
+at the world's equator, but it is always important to know that local        establishing secure perimeters while operating outside of vehicular
+conditions such as weather and terrain can vary these averages               protection. This detail, however, does not include any species the
+somewhat. Nevertheless, the equatorial temperature helps players             human population may have imported to the world; while a target
+gauge whether much of the world will likely be arctic, tropical, desert,     world may be host only to native-born trees, horses originally raised
+and so forth. If gameplay falls in regions where temperatures are            on Terra may yet make an appearance.
+extreme (below -30� Celsius or above 50� Celsius), Extreme Temperature
+rules (see p. 60, TO:AR), will apply.                                           Population defines the number of humans estimated to be living
+                                                                             on-world. Worlds with particularly high populations numbering
+   Surface Water reflects the percentage of the world's surface that is      in the billions are often highly developed, with many major cities.
+covered in water, and essentially defines whether the world might be         Sparsely populated worlds with populations in the millions or less
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      are more likely to have only small towns or even tiny outposts and
+islands. Worlds with low surface water values (50 percent or less)           domed arcologies. Because a more densely populated world often
+will rarely see much rainfall or snowfall weather effects, and water or      increases the threat of local armed resistance or merely more eyes to
+woods features on terrain maps may instead be considered sinkholes,          spot incoming aggressors and more voices to raise an alarm, raiders
+craters, and rough terrain instead to reflect the lack of significant water  tend to target less populated worlds, while invaders often attempt
+sources and vegetation. Worlds with higher surface water values,             to secure the greater manpower and infrastructure found on highly
+meanwhile, will much more likely have active, precipitation-heavy            populated worlds.
+weather patterns, and support more water and woods terrain features.
+                                                                             SOCIO-INDUSTRIAL LEVELS
+RECHARGING STATION, HPG CLASS,                                                  The world's Socio-Industrial Level is a five-letter code used to broadly
+NATIVE LIFE, AND POPULATIONS
+                                                                             define the world's level of wealth and development using a series of
+   These details describe other noteworthy features of a target system       classic A-F letter grades. The more "A"s and "B"s that appear in this
+that could affect campaigns.                                                 code versus "D"s and "F"s will generally denote a world that is more
+                                                                             self-sufficient, technologically sophisticated, and resource wealthy
+   Recharging Stations describes whether a system has any space              than the average. Many of these factors can be used to enhance role-
+station capable of recharging a JumpShip's K-F drive, and, if so, at         playing aspects of game play; for an in-depth explanation of this code
+which of the two standard Jump Points they are located. Recharging           structure, see pp. 366-373, AToW.
+stations are often small and lightly armed, but also act as spaceborne
+hubs of trade and communication to the local world. Raiders often            LANDMASSES AND CAPITAL CITIES
+avoid these stations by using non-standard jump points so their arrival         The major landmasses (continents, regions, and/or island chains)
+cannot be blown to the locals, but more significant invasions often
+begin by seizing the local recharge stations instead, to secure some         identified on each world are listed, with the planetary capital city listed
+measure of strategic control over the jump point.                            (in parentheses) beside the name of the landmass where it is located.
+                                                                             Traveling between landmasses often requires the use of high-speed
+   HPG Class defines the presence of a local hyperpulse generator on         rails (overland), aerospace transit (via DropShips, airships, and other
+the planet, indicating its ability to transmit signals to other systems      aerospace craft), or seagoing vessels.
+nearby. Such stations are always located on the planetary surface, and
+are generally considered inviolate by all but the most serious attack
+
+                                                                             10
+
+
+Optional Rules
+
+   The following additional special rules are intended to provide                Most importantly, the Castilians could build the Reconquista. The
+further flavor to games set on the world featured in this product. For        Umayyads would not be able to build new BattleMechs for another
+the most part, these rules may be considered advanced and optional,           ten years after their invasion. Every one of the Umayyad `Mechs was
+as they primarily reflect conditions and/or features unique to this one       starved for parts and any destroyed by the Castilians were irreplaceable.
+planet or planetary system.
+                                                                                 In a war of attrition, the Reconquista was adequate. However, its low
+RECONQUISTA                                                                   speed and limited agility made it vulnerable to Umayyad artillery and
+                                                                              armored forces, particularly their Korvin clones produced in captured
+Mass: 75 tons                                                                 factories.
+Chassis: Iron Core 1
+Power Plant: Fury Turbines 180 ICE                                            DEPLOYMENT
+Cruising Speed: 21 kph                                                           Over twenty-five years, the Castilians deployed almost two battalions
+Maximum Speed: 32 kph
+Jump Jets: None                                                               of the hand-built Reconquistas, though no more than two companies
+                                                                              were ever fielded together. Slowing their deployment were the huge
+      Jump Capacity: None                                                     support teams needed to keep the balky 'Mechs running; in the early
+Armor: Iron Hide Heavy                                                        2860s, the Reconquistas averaged 150 kilometers between breakdowns,
+Armament:                                                                     far short of their nominal 600-kilometer range.
+
+      1 Venganza del Rey Autocannon/10                                           Eventually, the Reconquistas were replaced when more reliable (and
+      1 Venganza del Rey LRM 10                                               mobile) primitive 'Mechs entered production.
+      1 Furia del Vulcan Machine Gun
+Manufacturer: Asturias Royal BattleMech Yard                                  NOTABLE UNITS
+      Primary Factory: Asturias
+Communications System: Standard Talk-1                                        Captain Louisa Prospera: This Castilian noble and platoon commander
+Targeting and Tracking System: Standard Track-1                               was notable for her singlehanded destruction of five Umayyad
+                                                                              BattleMechs. Admittedly, three were in repair scaffolds in a field depot,
+   The Reconquista was built by Nueva Castile in response to the twenty-      but the tally makes her the only Castilian MechWarrior to defeat more
+ninth-century invasion of the Umayyads. While the isolated Castilians         than two enemy BattleMechs in a Reconquista. Like many Reconquista
+had never seen BattleMechs before, battlefield salvage and bribed             MechWarriors, she died in her 'Mech, crippled by actuator failure and
+Umayyad technicians helped them produce their first native designs            surrounded by Umayyad tanks.
+in just five years. The buggy, short-lived Reconquista was named in
+the hope that it would lead to the ultimate defeat of the Umayyads.
+However, the backward, JumpShip-starved Castilians never managed
+to field Reconquistas in sufficient numbers to crush the Umayyads, who
+were swiftly harnessing the industries of their conquered planets to
+build 'Mechs and thanks of their own.
+
+CAPABILITIES
+   The Reconquista is an utterly primitive BattleMech with an anemic
+
+internal combustion engine, balky myomers, fatigue-prone internal
+structure, hand-built and non-interchangeable parts, and crude
+controls with unreliable software.
+
+   However, it was not without merits. Its primitive armor was credibly
+robust and its heat sinks were adequate for its weapons. While the
+Reconquista's weaponry was a bit light for its tonnage, the loadout was
+a useful mix. The weapons were reliable, employing a missile system
+and 25-millimeter machine gun in production for centuries for Castilian
+militias. The class-10 autocannon was scaled up from a Castilian class-5
+based on Umayyad examples. To simplify the design, ammunition was
+kept close to the weapons and avoided feeding through actuators. The
+turboelectric engine, unlike the myomers and actuators, was nearly
+immortal, as it was based on a colonial heavy earthmover genset.
+
+                                                                          11
+
+
+                                                  Optional Rules
+
+Type: Reconquista                                                              The Valencian Government House's Guayacan parquet flooring was
+Technology Base: Inner Sphere (Primitive)                                   considered a priceless artistic marvel known throughout Castilian
+Tonnage: 75                                                                 worlds, resistant to centuries of foot traffic until Goliath Scorpion
+Battle Value: 927                                                           Elementals irreparably scuffed it with their battle armors' steel-shod
+                                                                            feet in the early thirty-second century. The aesthetic debacle enraged
+Equipment                                         Mass                      the entire planet, and the Scorpions had to divert substantial funding
+                                                                            to both replace the damaged flooring and fund new Guayacan groves.
+Internal Structure:                               7.5                       As a peace gesture, the Imperio also redecorated the capital building's
+                                                                            interior with a light and airy "Valencian Gothic" (similar to the ancient
+Engine:               180 Primitive ICE           14                        Terran "Art Nouveau") that makes extensive use of Valencian Guayacan.
+
+Walking MP:                     2                                           Creature Name: Valencian Guayacan Tree
+                                                                            Mass: N/A
+Running MP:                     3                                           Size Class (Modifier): Large-Very Large (+1)
+                                                                            BOD: 11-40 (depending on size)
+Jumping MP:                     0                                           STR: 0
+                                                                            Damage (AP/BD): 0
+Heat Sinks:                     7                 7                         Move (W/R/S): 0
+                                                                            Traits: Armor +5 (5/4/3/4), Hardy
+Gyro:                                             2                         Skills: None
+
+Cockpit (Primitive):                              5                         VALENCIA MAPSHEET AND TERRAIN CONDITIONS
+                                                                               The Valencia Master Terrain Table presented here reflects the nature
+Armor Factor (Primitive):  187                    17.5
+                                                                            of the dominant terrain within Valencia's most inhabited regions.
+                           Internal Armor                                      While oddly colored by the native flora, the wilderness terrain on
+
+                           Structure Value                                  Valencia is just as diverse as any found on Terra, and a reasonable
+                                                                            representation of most of the world's landscape is found on p. 263,
+Head                            3             9                             Total Warfare. However, the cities are the hubs of activity on-planet,
+                                                                            and the following terrain table may be used to represent the urban
+Center Torso                    23            28                            areas of Valencia.
+
+Center Torso (rear)                           10
+
+R/L Torso                       16            20
+
+R/L Torso (rear)                              8
+
+R/L Arm                         12            20
+
+R/L Leg:                        16            22
+
+Weapons               Location      Critical      Tonnage
+and Ammo                  RA           7              12
+AC/10                     RA           2               2
+Ammo (AC) 20              LT           2               5
+LRM 10                    LT           2               2
+Ammo (LRM) 24             LA           1              .5
+Machine Gun               LA           1              .5
+Ammo (MG) 100
+
+Notes: Features the following Design Quirks: Hard to Maintain,                  VALENCIA URBAN  2d6 Result                 Terrain Type
+      Prototype, Obsolete (2898).                                                                    2                Military Base #1 (MS7)
+                                                                                                     3      City (Hills/Residentials) #2 (MS3, MSC1)
+VALENCIAN GUAYACAN TREES                                                                             4           City (Residential) (MS6, MSC2)
+   These smooth-barked, black-leafed trees are popular with carpenters                               5             City (Suburbs) (MS6, MSC2)
+                                                                                                     6       City (Skyscraper) (MS6, MSC2, HPCR)
+across Nueva Castile. The trees appear in a variety of species and sizes,                            7       City Street Grid/Park #2 (MS4, MSC1)
+but have a common feature of very dense wood reinforced with a fair                                  8           City (Downtown) (MS6, MSC2)
+amount of quartz in their cellular structure, akin to terrestrial diatoms.                           9
+Not only does this make the wood nearly twice as dense as water, but                                10                  Drop Port #2 (MS7)
+it also makes it very wear-resistant, hard, and strong. While carpenters                            11                     Seaport (MS7)
+must use tools more suited for fiberglass than traditional wood,                                    12
+Valencian Guayacan is resistant to splitting and cracking, carves in a                                                Military Base #2 (MS7)
+mannerly fashion, and polishes to a high luster. Untreated, the wood                                                    Drop Port #1 (MS7)
+is white to gray, but a variety of stains have been developed that can
+durably color the dense wood.
+
+   Early settlers of Valencia engineered some Guayacans that grow
+faster and benefit from artificial fertilizers, but the trees are mostly
+small and slow-growing. Furniture and cabinetry thus usually have
+to make do with small strips, dowels, and planks, with only the
+wealthiest nobles able to afford larger pieces. Blood feuds have
+occurred over groves.
+
+                                                                            12
+
+
+Optional Rules
+
+CONESTOGA                                                                    Conestoga-class Transport JumpShip
+                                                                             Tech: Inner Sphere (Primitive)
+TRANSPORT JUMPSHIP                                                           Introduced: 2310
+                                                                             Mass: 700,000 tons
+   Launched by Boeing Interstellar in 2310, the Conestoga Transport          Length: 400 meters
+JumpShip was one of a dying breed of ships built with what are               Sail Diameter: 1,097 meters
+now considered "primitive" construction methods. Boeing based                Fuel: 5,000 tons (12,500)
+the Conestoga's design on the Cruiser-class' frame and engines,              Tons/Burn-day: 39.52
+which it had been developing in a desultory, on-and-off fashion for          Safe Thrust: 1
+decades. While the Cruiser would not launch until 2325 when James            Maximum Thrust: 2
+McKenna championed the "beercan battleship," Boeing sought to                Sail Integrity: 5
+defray the research costs for it by launching a simplified, civilian         KF Drive Integrity: 21
+hull: the Conestoga.                                                         Heat Sinks: 250
+                                                                             Structural Integrity: 20
+   A simple design, the Conestoga's vast cargo bays were designed            Battle Value: 2,464
+for easy reconfiguration to customer specifications. Common
+configurations ranged from 20,000 steerage-class quarters for short-         Armor
+haul colonist transport from Terra to New Dallas, to dedicated cargo            Nose: 15
+vessels. The Conestoga proved to be a rugged long-haul transport as             Fore-Sides: 13
+well, in some instances capable of hauling up to 10,000 steerage-class          Aft-Sides: 11
+passengers and over 90,000 tons of cargo at once.                               Aft: 7
+
+   Four large grav decks provided the comfort of planetary gravity           Cargo                          4 Doors
+during short transports. However, for longer trips such as colony start-        Bay 1: Small Craft (8)      1 Door
+ups, much bigger solutions were required. Boeing addressed this in              Bay 2: DropShuttle Bay      2 Doors
+the basic design of the vessel, making it a cylinder that could easily be       Bay 3: Cargo (47,839 tons)  1 Door
+spun to provide some "gravity" in the cargo bays during months-long             Bay 4: DropShuttle Bay      2 Doors
+parking orbits over colonies, or while charging the K-F drive without           Bay 5: Cargo (47,830 tons)  1 Door
+using a jump sail. The vast cargo bays were easily capable of storing           Bay 6: DropShuttle Bay      2 Doors
+the additional large quantities of bulky liquid hydrogen required for           Bay 7: Cargo (47,839 tons)
+charging by engine rather than sail.
+                                                                             DropShip Capacity: 0
+   While the Conestoga's armor was only considered adequate, its             Grav Decks: 4 (250-meter diameter)
+weaponry was revolutionary with the inclusion of then-new large              Escape Pods: 20
+and medium lasers. Though principally designed for meteor defense,           Life Boats: 40
+they could be employed as an anti-boarding measure to deter pirates.         Crew: 32 officers, 153 enlisted/non-rated, 5 gunners,
+Eight Small Craft and three DropShuttle bays allowed the Conestoga to
+deploy its passengers and cargo in relatively short periods for a vessel           40 bay personnel
+of its size and era. Boeing later designed its own 5,000-ton Mingo-class
+DropShuttle in an effort to corner the market. Able to carry more            Notes: Equipped with 240 tons of primitive armor. Features 200
+than 2,500 tons of cargo, the Mingo further expedited loading and                  Second-Class Passenger Quarters (1,400 tons). Primitive K-F Drive
+unloading times, and allowed a Conestoga carrying six such craft to                range is limited to 20 light-years per jump.
+haul an extra 15,000 tons of cargo.
+                                                                             Weapons:               Capital Attack Values (Standard)    Class
+   More advanced production techniques and the introduction of the           Arc (Heat) Type    Short Medium Long Extreme               Laser
+DropShip/JumpShip combination would soon kill off the Conestoga.             Nose (22 Heat)
+The Reunification War proved to be the last hurrah for the Conestoga         2 Large Lasers     3 (26) 2 (16)        --             --
+and many other primitive vessels like it, after the Periphery states
+attempted to employ up-gunned versions against the might of the Star          2 Medium Lasers   3 (26) 2 (16)        --             --  Laser
+League navy and failed. By 2600, these ancient relics of early interstellar  FL/FR (22 Heat)
+travel were virtually extinct, with the occasional derelict found among      2 Large Lasers     3 (26) 2 (16)        --             --  Laser
+orbital junk yards or abandoned around distant Periphery stars. The
+last of the Conestogas--and perhaps the last primitive K-F drive              2 Medium Lasers   2 (18)      1 (8)    --             --  Laser
+vessels in use anywhere--were scrapped from Nueva Castilian service          LBS/RBS (22 Heat)
+in 2935, when the Castilian factions had acquired enough modern              2 Large Lasers     2 (18)      1 (8)    --             --  Laser
+replacements via "gracious" Hansa merchants.
+                                                                              2 Medium Lasers
+   The Conestoga Transport JumpShip is typical of many other primitive       AL/AR (14 Heat)
+JumpShips built by the Terran Alliance, Terran Hegemony, and others          1 Large Laser
+during the early Age of War era, and can be used as a template for
+games played in these time periods.                                           2 Medium Lasers
+                                                                             Aft (14 Heat)
+                                                                             1 Large Laser
+
+                                                                              2 Medium Lasers
+
+                                                                             13
+
+
+                                                                                                                                 ARMOR DIAGRAM
+
+                                                                                                                                       Head ( 9 )
+
+                                                                                                                        Left Torso                  Right Torso
+                                                                                                                              ( 20 )               ( 20 )
+
+                          PRIMITIVE BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                         WARRIOR DATA
+
+Type: Reconquista               Tonnage: 75                          Name:                   Piloting Skill:
+                                                                     Gunnery Skill:
+ Movement Points:               Tech Base: Inner Sphere
+ Walking: 2
+ Running: 3                     Rules Level: Experimental                   Hits Taken 1 2 3 4 5 6
+ Jumping: 0                                                          Consciousness # 3 5 7 10 11 Dead
+                                Role:       Brawler
+
+Weapons & Equipment Inventory                     (hexes)
+
+Qty Type                  Loc Ht Dmg        Min Sht Med Lng
+
+1 Machine Gun             LA -- 2 [DB,AI]         --123
+
+1 AC/10                   RA 3 10 [DB,S]          -- 5 10 15                                                                           Center
+                                                                                                                                       Torso
+1 LRM 10                  LT 4 1/Msl [M,C,S] 6 7 14 21                                                        Left Arm                 ( 28 )                    Right Arm
+                                                                                                                ( 20 )                                              ( 20 )
+
+                                                                                                              Left                     Center                          Right
+                                                                                                              Leg                      Torso                            Leg
+                                                                                                              ( 22 )                    ( 10 )                         ( 22 )
+
+Ammo: (AC/10) 20, (LRM 10) 24, (Machine Gun) 100                                                                   Left                                Right
+                                                                                                              Torso Rear                           Torso Rear
+ BV: 927
+                                                                                                                   ( 8 )                                ( 8 )
+
+CRITICAL TABLE                                                                                                        INTERNAL STRUCTURE DIAGRAM                       Heat
+                                                                                                                                                                       Scale
+                                                                                                                                 Head
+                                                                                                                                                                       Overflow
+                                         Head                                                                 Left Torso ( 16 )                    Right Torso ( 16 )
+
+       Left Arm                        1. Life Support                        Right Arm                                                                                30*
+                                       2. Sensors
+1-3  1. Shoulder                       3. Primitive Cockpit                  1. Shoulder                                                                               29
+     2. Upper Arm Actuator             4. Roll Again                         2. Upper Arm Actuator
+     3. Lower Arm Actuator             5. Sensors                            3. Lower Arm Actuator                                                                     28*
+     4. Hand Actuator                  6. Life Support
+     5. Machine Gun                                                  1-3 4. AC/10
+     6. Ammo (Machine Gun) 100                                                                                Left                                 Right 27
+                                                                             5. AC/10                         Arm
+                                                                             6. AC/10                         ( 12 )
+
+         1.  Roll Again                  Center Torso                        1.  AC/10                              Left                           Arm                 26*
+         2.  Roll Again                                                      2.  AC/10                              Leg                             ( 12 )             25*
+         3.  Roll Again                1. Primitive I.C.E. Engine            3.  AC/10                                ( 16 )
+             Roll Again                2. Primitive I.C.E. Engine                AC/10                                                 Center                          24*
+4-6 4.       Roll Again                3. Primitive I.C.E. Engine    4-6 4.      Ammo (AC/10) 10                                       Torso
+             Roll Again         1-3    4. Gyro                                   Ammo (AC/10) 10                                         ( 23 )                        23*
+         5.                            5. Gyro                               5.
+         6.                            6. Gyro                               6.                                                                    Right               22*
+                                                                                                                                                    Leg                21
+                                        1.  Gyro                                                                                                    ( 16 )             20*
+                                        2.  Primitive I.C.E. Engine                                                                                                    19*
+       Left Torso                       3.  Primitive I.C.E. Engine           Right Torso
+                                            Primitive I.C.E. Engine                                                                                                    18*
+     1. LRM 10                  4-6 4.      Roll Again                       1. Roll Again
+     2. LRM 10                              Roll Again                       2. Roll Again                                                                             17*
+     3. Ammo (LRM 10) 12                5.                                   3. Roll Again
+1-3  4. Ammo (LRM 10) 12                6.                                                                    HEAT DATA                            Heat Sinks:         16
+     5. Roll Again                                                   1-3 4. Roll Again
+     6. Roll Again                                                                                            Heat                                                     15*
+                                                                             5. Roll Again                                                         7 14*
+                                             Engine Hits                     6. Roll Again                    Level*          Effects
+                                               Gyro Hits
+         1.  Roll Again                                                      1.  Roll Again                   30 Shutdown                                              13*
+         2.  Roll Again                     Sensor Hits                      2.  Roll Again
+         3.  Roll Again                     Life Support                     3.  Roll Again                   28 Ammo Exp, avoid on 8+                                 12
+             Roll Again                                                          Roll Again
+4-6 4.       Roll Again                                              4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                          Roll Again
+         5.                                                                  5.                               25 -5 Movement Points                                    11
+         6.                                                                  6.
+                                                                                                              24 +4 Modifier to Fire                                   10*
+
+                                                                                                              23 Ammo Exp, avoid on 6+                                 9
+
+                                                                                                              22 Shutdown, avoid on 8+                                 8*
+
+                                                                                                              20 -4 Movement Points
+
+                                                                                                              19 Ammo Exp, avoid on 4+                                 7
+
+       Left Leg                                                        Right Leg                              18 Shutdown, avoid on 6+                                 6
+
+     1. Hip                                                          1. Hip                                   17 +3 Modifier to Fire                                   5*
+     2. Upper Leg Actuator                                           2. Upper Leg Actuator
+     3. Lower Leg Actuator                                           3. Lower Leg Actuator                    15 -3 Movement Points                                    4
+     4. Foot Actuator                                                4. Foot Actuator
+     5. Roll Again                                                   5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                   6. Roll Again
+                                                                                                              13 +2 Modifier to Fire                                   3
+
+                                                  Damage Transfer                                             10 -2 Movement Points                                    2
+                                                       Diagram
+                                                                                                              8 +1 Modifier to Fire                                    1
+
+                                                                                                              5 -1 Movement Points                                     0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                         ARMOR DIAGRAM
+
+                                                                                                                                                               Standard Scale
+
+                       SPHEROID DROPSHIP RECORD SHEET                                                                     Nose Damage
+                                                                                                                            Threshold
+
+                                                                                                                          (Total Armor)
+                                                                                                                             10 ( 92 )
+
+DROPSHIP DATA
+
+Type: Mingo
+
+Name:                           Tonnage: 5,000
+                                Tech Base: Inner Sphere
+Thrust:                         Rules Level: Standard
+
+SafeThrust:         3
+
+Maximum Thrust: 5
+
+Weapons & Equipment Inventory
+
+Standard Scale                      (1-6) (7-12) (13-20) (21-25)         Left Side                                                                         Right Side
+                                                                         Damage                                                                             Damage
+Qty Type                        Loc Ht SRV MRV LRV ERV                  Threshold                                                                          Threshold
+                                                                      (Total Armor)                                                                      (Total Armor)
+1 AC/5 (20 rounds)              NOS 1 1 (5) 1 (5) -- --                  8 ( 80 )                                                                           8 ( 80 )
+
+2 Medium Laser                  NOS 6 1 (10) -- -- --
+
+1 AC/5 (20 rounds)              FLS/FRS 1 1 (5) 1 (5) -- --
+
+2 Medium Laser                  FLS/FRS 6 1 (10) -- -- --
+
+1 AC/5 (20 rounds)              ALS/ARS 1 1 (5) 1 (5) -- --
+
+1 Medium Laser                  ALS/ARS 3 1 (5) -- -- --
+
+2 Medium Laser                  AFT 6 1 (10) -- -- --
+
+Cargo:                                                                                                        Structural Integrity: 8
+Bay 4: Cargo (2,855) (4 Doors)
+
+Fuel Points: 8,571                                                Advanced F            A
+
+ BV: 1,290                                                        Movement                 B                   Aft Damage
+                                                                                                                Threshold
+                                                                  Compass E                C                  (Total Armor)
+
+                                                                                        D                        7 ( 65 )
+
+                                                                      PILOT DATA                              CRITICAL DAMAGE
+
+                                                                  Gunnery Skill:         Piloting Skill:                               +1 +2 +5          Landing Gear +5
+                                                                                                                                       24D
+                                                                      Hits Taken 1 2 3 4 5 6                  Avionics                 +1 +2 +5
+                                                                                                              FCS
+                                                                          Modifier +1 +2 +3 +4 +5 Incp.       Sensors                                    Life Support +2
+                                                                                                              Thrusters
+                                                                  Crew:              8 Marines:           0                                                        D
+
+                                                                  Passengers: 10 BattleArmor: 0                                                          K-F Boom
+
+                                                                  Other:             0
+
+                                                                          Life Boats/Escape Pods: 0/6                                                    Docking Collar D
+
+VELOCITY RECORD                                                                                                    Left                +1 +2 +3 D
+                                                                                                                   Right               +1 +2 +3 D
+Turn #                 1        2   3   4                    5    6       7          8        9           10  Engine                   -1 -2 -3 -4 -5 D
+Thrust
+Velocity
+Effective Velocity
+Altitude
+
+                                                                                                              HEAT DATA
+
+Turn #                 11       12  13  14                   15   16      17         18       19          20  Heat Sinks:              Heat Generation Per Arc:
+Thrust
+Velocity                                                                                                          45                   Nose:             7
+Effective Velocity
+Altitude                                                                                                                               Left/Right Fore:  7/7
+
+                                                                                                                                       Left/Right Aft:   4/4
+
+                                                                                                                                       Aft:              6
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                           ARMOR DIAGRAM
+
+                                                                                                                                                                  Capital Scale
+
+                                                                                                                   Nose Damage Threshold
+                                                                                                                          (Total Armor)
+                                                                                                                              2 ( 15 )
+
+                                        WARSHIP RECORD SHEET
+
+WARSHIP DATA                                                                         Fore-Left Damage                                        Fore-Right Damage
+                                                                                 Threshold (Total Armor)                                  Threshold (Total Armor)
+Type: Conestoga Transport Jumpship
+                                                                                           2 ( 13 )                                                 2 ( 13 )
+
+Name:                                Tonnage: 700,000
+
+Thrust:                              Tech Base: Inner Sphere
+
+SafeThrust:          1               Rules Level: Advanced
+
+Maximum Thrust: 2
+
+Weapons & Equipment Inventory
+
+Standard Scale                             (1-6) (7-12) (13-20) (21-25)
+                                          SRV MRV LRV ERV
+Qty Type                      Loc Ht      3 (26)2 (16) -- --
+
+2 Medium Laser,               NOS 22      3 (26)2 (16) -- --
+
+2 Large Laser                             3 (26)2 (16) -- --                                                          Structural
+                                                                                                                       Integrity:
+2 Medium Laser,               FLS/FRS 22  2 (18) 1 (8) -- --
+                                                                                                                           20
+2 Large Laser                             2 (18) 1 (8) -- --
+                                                                                                                       K-F Drive
+2 Medium Laser,               LBS/RBS 22                                                                               Integrity:
+
+2 Large Laser                                                                                                              21
+
+2 Medium Laser,               ALS/ARS 14                                                                             Sail Integrity:
+                                                                                                                            5
+1 Large Laser
+                                                                                                                   Docking Collars:
+2 Medium Laser,               AFT 14                                                                                        0
+
+1 Large Laser
+
+Grav Decks:                          Grav Deck #3: 250-meters
+Grav Deck #1: 250-meters             Grav Deck #4: 250-meters
+Grav Deck #2: 250-meters
+
+Cargo:
+Bay 1: Small Craft (8) (4 Doors)
+Bay 2: Dropshuttle Bay (2) (1 Door)
+Bay 3: Dropshuttle Bay (2) (1 Door)
+Bay 6: Dropshuttle Bay (2) (1 Door)
+Bay 8: Cargo (47,828) (2 Doors)
+Bay 9: Cargo (47,827) (2 Doors)
+Bay 10: Cargo (47,827) (2 Doors)
+
+                                                                                      Aft-Left Damage                                                          Aft-Right Damage
+                                                                                 Threshold (Total Armor)                                                   Threshold (Total Armor)
+
+                                                                                           2 ( 11 )                                                                  2 ( 11 )
+
+Fuel Points: 12,500                                                      Advanced F         A                      Aft Damage Threshold
+                                                                                                                        (Total Armor)
+ BV: 2,464                                                               Movement              B                             1 ( 7 )
+
+                                                                         Compass E             C
+
+                                                                                            D
+
+                                                                             PILOT DATA                            CRITICAL DAMAGE
+
+                                                                         Gunnery Skill:      Piloting Skill:                             +1 +2 +5 Life Support +2
+
+                                                                             Hits Taken 1 2 3 4 5 6                Avionics              24D
+                                                                                                                   CIC                   +1 +2 +5
+                                                                                 Modifier +1 +2 +3 +4 +5 Incp.     Sensors
+                                                                                                                   Thrusters
+                                                                         Crew:           230 Marines:           0
+
+                                                                         Passengers: 200 BattleArmor: 0
+
+                                                                         Other:          0
+
+                                                                                 Life Boats/Escape Pods: 40/20
+
+VELOCITY RECORD                                                                                                         Left             +1 +2 +3 D
+                                                                                                                        Right            +1 +2 +3 D
+Turn #                    1          2    3   4                5         6       7       8        9           10   Engine                -1 -2 -3 -4 -5 D
+Thrust
+Velocity
+Effective Velocity
+Altitude
+
+                                                                                                                   HEAT DATA
+
+Turn #                    11         12   13  14               15        16      17      18       19          20   Heat Sinks:           Heat Generation Per Arc:
+Thrust
+Velocity                                                                                                              250                Nose:               22
+Effective Velocity                                                                                                                       Left/Right Fore:  22/22
+Altitude                                                                                                                                 Left/Right Aft:   14/14
+                                                                                                                                         Aft:
+                                                                                                                                                             14
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                        17
+
+                                                                                                                                             VALENCIA
+
+                                                                                                                                             Castillo de
+                                                                                                                                                Hielo
+
+           MUNDO DE HIELO                                                                                             LOR                                                                                                                 Monte                                       Hava
+                                                                                                                              IG                                                                                                       Talarrubias                                    Hamlet
+                                   Perdidos
+                                                                                                                            Casaloca U I L                                                                                                             Fuerte       GRAN MAR
+                                                                                                                                            LA                                                           Puerto de                                     Batalla     DE CHAFFIN
+                                                                                                                                                                                                            Real
+
+                                                                                                                                                   Cuidad de Loriguilla                            ROCAFORT                                                        MAJORCA           Uthman
+                                                                                                                      Tormenta del Norte
+
+                                                                         GRAN MAR                                                                                                                                      Capela                                      PICOS DE FUSI�N                New Kalingrad
+                                                                        DE CHAFFIN
+Castillo de                                                                                                 Devastada                                                    FORMIG                          ISLAS DE                                                  MASSANASSA
+ Vihuela                                                                                                                                                                         UEIR                    ARBOLES
+ PICO                                                                                                                            Monte                                                O
+                                                                                                                                 Campanario                                                                                                                                                                    Alc�ntara
+          Mina de Oro
+                                                                                                          TORRENT                                                                                                                                                                            QURAYSH
+
+S RIZADOS                                                                                                                                                                                Mina de Mouriz                                Cicada                      Castillo de               SEA
+
+                                                                                                                                                                                                                                                          Colmena  Oasis
+
+                                                                                                                                                                                         M O N NA C A D A                                                                                    Punto de
+                                                                                                                                                                                                                                                                                             Entrega
+                                                                                                                                                                                                                                   ARE
+                                                                                                            UERA                                                                                                                                                                                               PICOS BAY OF ENDS
+                                             Puerto de                                                                                                                                                                                                                                                                                                                DE SOL
+                                              Primera                                                                                                                                                                                                                                                                                           Agurain
+                                                                                                                                                                                                                                                                                                                                                                                       TAL
+                                             GUAYACAN             Bahab�n              ESTRECHO CENTRE                                                                                   Nabeiros          VALLE               Evora                                OC�ANO DE
+                                                                                                                                                                                                         PROFUNDO                                                   INVITADAS
+
+                                             GROVES LMA                     Puerto de                                                                     OC�ANO DEL                                                                                                    Castillo de                                                                                                       Traspinedo
+                                                                             Patatas                                                                                                                                                                                    Centinela
+                                                       MAR EN CA
+                       A S O M O S I E R R A                                                                                                              PIONEROS                                                                                                       BAH�A DE                                                                                                           Castell de
+                        Y Capsia                                            Monte      CAMPOS DE PATATAS                                                                                                                    Ciudad de                                     MINERO                                                                                                            Escorpi�n
+                                             Godella                        Mont�n                                                                                                                                           Meliana                                   Monte Nieve
+                                                                                                                                                                                                                                                                   Tarifa
+                         R A Futbol                                                    OC�ANO DEL                     Pueblo de Paz                                                                   NA                                                                                                       ALBO                                                                                        Nobleza
+                       A L B O Stadium Center                                          HORIZONTE                                                                                                 I DO A RA
+                                                                                                                                                                                              L CORRE                                                                                                                 Vallelado                                                             RAYA
+                                                                                                                                                                                            E
+                       Ciudad de                                                                                      NTO                                                Cuartillos      M                                                                                                              Jesus               Monta�a                                                         Beij�s E V EWAT R E Y R O S N E ' S
+                       Comercios                                                                                                                                                                                                                                                                       Hogar                Llorando
+                                                                  Pi�u�car                                Arag�n                                                                                                  ORRIENDO                                                                                                                                                                              Arca
+                                                                                                                                                                                                          AGUA C                                                                                               MONTA�AS DE ME
+                                                                                       COSTA ENCONTR�             CA                                                                                                                                                                                                                                                                         SHARED
+                                                                                                          LI                                                                                                                                                                                                                                                                                   BAY
+                                                             SAN PEDRO                 C APICOS CAST
+                                                       PICOS                                                                                                                                                                                                                                                   T I E R R CA A L A N Pueblo
+                                                                                                                                                                                                                                                                                                                B Pesquero
+
+
+                                                                                A01
+
+              1                                                            B01  B06                                                3
+
+                                                      C01 E02 G02 O S I02            C03  C06                                                                         C06
+
+                                                                           MUNDO DE HIELO
+
+                                            D01                            D03                 D04  D06                                                     D06
+
+                          E01                                                        E04       Perdidos  E05  E06                                 E06                 E07
+
+                     F01                    F02                            F03                 F04                     F05              F06                 F07
+
+                          G01            Castillo de                                 G03                 G04                  G05                 G06 GRAN
+                                          Vihuela                                                                                                    DE CHA
+                                                                                                                                                                      G07
+                                          PICO
+
+                                            H02S RIZAD                     H03                 H04                     H05              H06                 H07
+
+                                                 Mina de Oro
+
+                                                                                                                   Puerto de
+                                                                                                                    Primera
+
+                                                                                     I03                 I04                  I05                 I06                 I07
+
+                                                                                                              GUAYACAN                       Bahab�n
+
+                                                                                                              GROVES LMA                                              Puer
+                                                                                                                            MAR EN CA                                  Pata
+
+                                                                           J03                 J04                     J05              J06                 J07
+                                                                                A S O M O S I E R R A
+                                                                                 Y Capsia
+                                                                                                                   Godella
+
+              N                                                                      K03  R A Futbol     K04                  K05                 K06                 K07
+                                                                                        A L B O Stadium Center
+
+                                                                                               L03                     L05              L06                 L07  L08
+                                                                                2 Ciudad de
+KEY KEY                                                                                                     Comercios                   Pi�u�car
+
+          PLAINS          WATER                                                                          M03                      SAN PEDROM05    M06  M08
+                                                                                                                            PICOS
+      Plains              DESERT &
+                          SALT FLATS                                                                                   N03              N06  N08
+          FOREST
+                          ARCTIC
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                               O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                                         P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 25,000,000
+
+
+                                                                                                                        Mina de Mo       Nabeiros                                                                                                N18
+
+                                                                                              F16                            MH16          OC�ANO DELJ16                                               L16                                       N16
+                                                                                                                                               PIONEROS
+     7                                                                                                                                                                                                                                                O18  P01
+                                                                                                                                                        Cuartillos M E 6
+                                                                                                          G15                       I15                                      K15                                                    M15               O13
+                                                                                                                                                        LI
+                                                                                              F15  O R M E I R O I G U  H15                          J15                                               L15                                       N13
+                                                                                                   F                                                                                          A
+                                     LLAE16
+                                  Casaloca U I
+                                 E14                                                                      G14                       I14                                      K14                                                    M13
+                                 G
+                            D16RI
+                            LO
+                            D14                                                               F14                       H14                          J14                                               L13
+                                                                       Cuidad de Loriguilla
+                       C16                                                  Tormenta del Norte
+
+                       C13       E13                                                                      G13                       I13                                      K13
+
+A01  B16  Castillo de
+             Hielo
+     B11                    D13                                                               F13                       H13                          J13
+
+                       C11       E12                                                                      G12                       I12                                      K12
+                                                                                                                                                                             Pueblo de Paz
+                                                                                                   Devastada                                                                                           O
+                                                                                                              Monte                                                                                    L13
+                                                                                                                 Campanario
+                            D11                                                               F12                       H12                          J12                                               L12  NT
+                                                                                                           TORRENT
+                                                                                                                                                                                                                                    M13
+
+                                 E11                                                                      G11                       I11                                      K11                                                    M11
+
+                                                                                                                                                                                                                    CA                           N13
+
+                                      F11                                                                               H11                          J11                                               L11                                       N11
+
+     5                                                                                                                              ESTRECHO CENTRE                             OC�ANO DEL  HORIZONTE       Arag�n                  UERA              O13  P01
+                                                                                                                                                                                                                    LI               C PICOS CA
+                                                                                                          G10                       I10                                      K10                                                    M10A ST           O08
+
+                                                                                              F10                       H10                          J10  CAMPOS DE PATATAS                            L10          COSTA ENCONTR�               N08
+
+                                 E11
+
+                                 E09                                                               G09                              I09                                      K09                                                    M08
+
+                            D11
+
+                            D09                                                               F09                       H09                          J09                                               L08
+
+                       C11
+
+                       C08       E08                                                               MA R   G08                       I08                                      K08
+                                                                                                      FFIN
+A01  B11                                                                                                                                                  Monte                                        4
+                                                                                                                                                             Mont�n
+     B06                    D08                                                               F08                       H08              rto de      J08
+                                                                                                                                            atas
+
+
+                                                                                                                                                               0110
+
+                                  A01                                                                                            A01
+
+                                  B16  B21                                       9                                               B21  B01
+
+                      C16                   C18  C21                                                                        C21            C23  C01
+
+            D16                   D18                 D19  D21                                                               HavaD21D23              D24  D01
+                                                                                                                             Hamlet
+                                               Monte
+                                            Talarrubias                                                    GRAN MAR
+                                                                                                          DE CHAFFIN
+E16              Puerto deE17               E18            Fuerte E19  E21                           E21                    E22            E23                 E24   E01
+                    Real                                   Batalla
+
+ROCAFORT    F17                                                             F20                                F22MAJORCA        Uthman              F24
+                                  F18                 F19                                  F21                                   F23
+
+                          Capela                                                                               PICOS DE FUSI�N                            New Kalingrad
+
+            ISLAS DE                                                                       MASSANASSA
+            ARBOLES                                                                                                                                                                    A
+
+G16                   G17                   G18                  G19             G20                 G21                    G22            G23QURAYSH          G24
+
+ouriz                                                 Cicada                                                   Castillo de                           SEA
+
+                                                        Colmena                                                Oasis
+
+ONCADA      H17                   H18                 H19                   H20            H21                 H22               H23       Punto de  H24
+                                                                                                                                           Entrega
+                                   ARENA
+                                                                                                                                                                     PICOS
+
+I16           VALLE   I17                   I18                  I19             I20                 I21                    I22            I23                 I24
+            PROFUNDO
+                                  Evora                                          OC�ANO DE
+                                                                                 INVITADAS
+            J17                   J18                 J19                   J20            J21                 J22               J23                 J24
+
+K16NA                 K17Ciudad de          K18                  K19             K20                 K21                    K22            K23                 AK24
+A                         Meliana
+            L17  L18                                  L18                   L20       Castillo deL21           L22  L23          10                  L23   Jesus
+      EDORA                 8                                                         Centinela                                                           Hogar
+CORR
+                                                                                       BAH�A DE                                                                     MO
+      CORRIENDO                                                                         MINERO
+AGUA
+M16    M18                                                       M18             M20                 M21  M23                                                  M23
+
+                                                                                     Monte Nieve                                                                     TIER
+                                                                                 Tarifa                                                                               BLA
+
+                                                                            N18            N21  N23
+
+                                                                                 O18  O23
+
+                                                                                 P01
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701       0801         P+6 +6 +60901                                      1001                 1101                            1201                           1301                               1401                       1501
+  0102  0202  0302  0402     0502        0602           0702       0802                  0902                                      1002                 1102                            1202                           1302                               1402                       1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703       0803                  0903                          P           1003+6 +6            1103                            1203                           1303                               1403                       1503
+  0104  0204  0304  0404     0504        0604           0704       0804                  0904                                      1004                 1104                            1204                           1304                               1404                       1504
+  0105  0205  0305  0405   +60505        0605  P        0705       0805         P        0905                                      1005               +61105                            1205                           1305                               1405                       1505
+  0106  0206  0306  0406  P  0506        0606           0706       0806                  0906                                                        P                                                                 1306                               1406                       1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                                                                                         1507
+  0108  0208  0308  0408     0508  P                                                                                   P
+  0109  0209  0309                                                                                                                                                                                                                                                                   O03
+                                               P                                P                                                                                                                                                                                                    O23
+
++0                                                                                                                                                                                                                                                                                 +0
+                                                                                                                                                                                                                                                                                  N
+
+                                                                                                                    J03                Castell de      Vallelado AK03                       WATERS           Arca                                         M03
+                                                                                                                    J02                   Escorpi�n  BORAY        K02                    EVERYON                                                          M01
+                                                                                                 I02
+                                                                                                 I01                                                 AL                              L03E'S                                                                                  N03
+                                                                                                                                                     Nobleza                         L02                                                                                     N01
+                                                                           H02  BAY OF ENDS                         J01Traspinedo                                                       Beij�s                         SHARED
+                                                                           H01                                                                                    K01                                                     BAY                             M25
+                                                                                          AgurainI25
+                                                        G01                   DE SOL                                                                                                 L01            Monta�a  Llorando  ONTA�AS DE ME                                         N23           P01
+                                                        G25                                                                                     TALJ25
+                                         F01            Alc�ntara                                                                                                 K25                                                                             Pesquero
+                                         F25                               H25
+                                                                                                                                                                                     L25                                                A N Pueblo
+                                                                                                                                                                                                                                      CA
+
+                                                                                                                                                                                                                                   R A

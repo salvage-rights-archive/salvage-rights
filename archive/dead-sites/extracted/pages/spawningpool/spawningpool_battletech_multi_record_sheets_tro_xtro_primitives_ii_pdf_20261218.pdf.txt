@@ -1,0 +1,2080 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Primitives%20II.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_primitives_ii_pdf_20261218.pdf
+TITLE: XTRO Primitives II.pdf
+
+INTRODUCTION
+
+                                                                         With the discovery of the New Dallas memory core and the expanded opening of Clan historical archives, interest in the history of the so-called
+                                                                  Age of War and the early Star League era has exploded, especially among the "average" Inner Spheroid. Some are undoubtedly looking to find solace
+                                                                  in tales of how their long-past forebears coped with the ongoing violence and devastation of the era while others are simply looking for answers on
+                                                                  how such terrible inhumanity could strike over and over again, how to stop the terrible cycle of violence once and for all. Many, of course, are simply
+                                                                  interested in the history of Mankind, taking advantage of the many new resources suddenly opened to them.
+
+                                                                         No matter your reasons, we hope that this treatise will help provide you some historical perspective upon the Age of War, that little-understood
+                                                                  era which led directly to Mankind's greatest of achievements: the Star League. In some ways, this work could be considered a technical readouts
+                                                                  of firsts--the BattleAxe, Gladiator and Icarus were the very first BattleMechs produced by the Federated Suns, Draconis Combine and Free Worlds
+                                                                  League, respectively, while the Wasp was the very first 'Mech that could jump. The Banshee and the Crossbow, meanwhile, were the first 'Mechs
+                                                                  produced by their manufacturers. And the LTV-4 Hovertank was, near as our research could determine, the one design that seemingly revolutionized
+                                                                  the state of the art and ushered in the "modern" technological era of the twenty-fifth century.
+
+                                                                         Meanwhile, this work continues to unravel the "truth" of the state of technology during the Age of War. While we have known for some time
+                                                                  now that many of the so-called "facts" presented by ComStar in their popular Technical Readouts were simply suppositions crossed with well-
+                                                                  regarded legends and at least a few manufactured "truths" about the almost-mythical Terran Hegemony. For example, many military historians have
+                                                                  long assumed that aerospace and naval construction technology had somehow advanced faster than land-based vehicles, a "fact" we now aim to
+                                                                  correct with the inclusion of the Black Eagle DropShip and the Ares Mk. I Landing Craft.
+
+                                                                         This Experimental Technical Readout: Primitives is certainly not the final or most definitive work on military technology of the era. No doubt, as
+                                                                  historians continue to delve into the new sources open to them, we will see more and more publications such as this. Taken as a whole, they will
+                                                                  give you a better, if not complete, picture of the advancing state of the art in the final decades of the Age of War and leading into the formation of
+                                                                  the Star League.
+
+                                                                         --Dr. Saga Brest, 19 June 3079
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Primitives, Volume 2 provide players with a sampling of
+                                                                  designs from the period of time covered by the Age of War and the rise of the First Star League. While the focus of the designs featured in this book
+                                                                  is historical, many of the designs have modern counterparts detailed in other Technical Readouts.
+
+                                                                         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+                                                                  can be found in TechManual. However, the primitive nature of these designs also utilized the RetroTech construction rules found in Jihad Secrets: The
+                                                                  Blake Documents, supplemented by the Experimental-level rules presented in Tactical Operations.
+
+                                                                         Special additions to the Primitive construction rules have also been introduced in this book. For reference, a special Additional Game Rules
+                                                                  section follows the design specs provided in these pages.
+
+                                                                  Developer's Addendum
+                                                                         Astute readers may notice that several of the designs that will appear in this and other volumes of the XTR: Primitives mini-series have appeared
+
+                                                                  in previous Record Sheets books such as Record Sheets: 3075. This redundancy is intentional, both as a means of correcting minor errors in the original
+                                                                  Primitive units' stats (where conflict arises, the Primitives XTRs supersede) and as a means of providing a clearer and more focused treatment of the
+                                                                  primitive machines that were contemporaries during the Age of War.
+
+1
+
+
+   INTRODUCTION
+
+   CREDITS                                                                                                                                            Record Sheets
+                                                                                                                                                             Joel Bancroft-Connors
+         Project Development                                                                                                                                 "BV Smasha!" Sebastian Brocks
+                Herbert A. Beas II                                                                                                                           Christopher "Chunga" Smith
+                Development Assistance                                                                                                                       "Techno Wizard" Jason Tighe
+                       Randall N. Bills
+                       Jason Schmetzer                                                                                                                BattleTech Logo Design
+                                                                                                                                                             Shane Hartley, Steve Walker
+         BattleTech Line Developer                                                                                                                           and Matt Heerdt
+                Herbert A. Beas II
+                Assistant Line Developer                                                                                                       Factchecking/Playtesting: Joel Bancroft-Connors, Joshua
+                        Ben H. Rome                                                                                                      "NCKestrel" Franklin, William "Mad Capellan" Gauthier, Keith "Xotl"
+                                                                                                                                         Hann, Johannes "jymset" Heidler, Daniel "DarkISI" Isberner, Chris
+         Primary Writing                                                                                                                 "Alexander Knight" Marti, Luke "Jellico" Robertson, Chris "Chunga"
+                Christoffer "Bones" Trossen                                                                                              Smith, Peter Smith, Chris Wheeler, Patrick Wynne.
+
+         Art Direction                                                                                                                         Dedicated to: My Historicals cohort Chris Hartford, along with
+                Brent Evans                                                                                                              Herb and Randall--had we not written Historical: Reunification War, I
+                                                                                                                                         probably wouldn't have wrapped my head around the pre-history of
+         Production Staff                                                                                                                the BattleMech as much as I did, leading me directly into finishing off
+                Cover Design and Layout                                                                                                  this series of XTROs.
+                       Ray Arrastia
+                Illustrations
+                       Doug Chaffee
+                       Chris Lewis
+                       Duane Loose
+                       Slawomir Maniak
+                       Justin Nelson
+
+                                                                                         �2012 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Primitives Volume 2, Classic BattleTech,
+                                                                                         BattleTech, BattleMech, 'Mech and the
+                                                                                      �  Topps logo are registered trademarks and/or
+                                                                                         trademarks of The Topps Company, Inc., in the
+                                                                                         United States and/or other countries. Catalyst  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Game Labs and the Catalyst Game Labs logo
+                                                                                         are trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT002
+
+2
+
+
+WSP-1 Wasp
+
+Field Testing Summation: Original Wasp Primitive Chassis                 Type: Wasp
+Producer/Site: General Mechanics, Inc., Mars                             Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Soren Iishi                                        Tonnage: 20
+Prototype Introduction Date: 2464
+Non-Production Equipment Analysis:                                       Equipment                  120 Primitive            Mass
+                                                                         Internal Structure:               5                   2
+      Primitive Armor                                                    Engine:                           8                   4
+      Primitive Cockpit                                                                                    5
+      Primitive Engine                                                         Walking MP:                10                   0
+      Prototype Jump Jets                                                      Running MP:                                     2
+                                                                               Jumping MP:                37                   5
+Overview                                                                 Heat Sinks:                   Internal               3.5
+      The mid-twenty-fifth century BattleMech was the undeniable         Gyro:                        Structure     Armor
+                                                                         Cockpit (Primitive):                       Value
+king of the battlefield, but was a lumbering beast compared to the       Armor Factor (Primitive):         3           4
+tanks it had supplanted. Conventional vehicles were still needed                                           6           6
+as scouts and flankers, a paradigm Terran Hegemony generals                    Head                                    3
+were more than willing to accept, at least until they learned that             Center Torso                5           4
+the Lyran Commonwealth was pursuing its own home-grown                         Center Torso (rear)                     2
+BattleMech, one designed from the ground up as a scout.                        R/L Torso                   3           3
+                                                                               R/L Torso (rear)            4           3
+      When the Hegemony Armed Forces released its requirements                 R/L Arm
+for a "highly mobile fast reconnaissance BattleMech", General                  R/L Leg
+Mechanics, Incorporated jumped at the opportunity. The company
+was one of the primary subcontractors involved in the design and         Weapons and Ammo           Location  Critical  Tonnage
+production of both the Mackie and the Banshee and was looking            Medium Laser                   RA       1           1
+to expand its operations and profile. General Mechanics gave Dr.         Jump Jet                       RT       1          .5
+Soren Iishi the mandate to win that contract.                            Jump Jet                       LT       1          .5
+                                                                         Jump Jet                       CT       1          .5
+      The company spared no expense in supporting Soren, who             Jump Jet                       RL       1          .5
+recruited an expansive talent pool and built an advanced research        Jump Jet                       LL       1          .5
+department, known as "The Hive", dedicated to the project. The
+design of a fast BattleMech was no problem for Soren's engineers,        Notes: Features the following Design Quirks: Weak Legs, Hard to Pilot
+who had baseline plans and models ready for approval within weeks.
+Their challenge, however, was in realizing Dr. Soren's vision--a 'Mech
+that could fly, giving it truly unsurpassed mobility and survivability.
+
+      The Hive's combined brainpower and resources were
+ultimately unable to quite reach that lofty goal (indeed, the state
+of the art would require more than two centuries of advancement
+to replicate Dr. Soren's vision in the form of the Land-Air 'Mech),
+but they came close--in doing so also indelibly leaving their own
+mark upon the very nature of the BattleMech. When WSP-1X-02
+first appeared during its preliminary trials, landing in front of the
+HAF High Command after jetting over the top of its hangar, the
+competition was over. General Mechanics' Wasp had won.
+
+      Not, of course, that development of the Wasp was complete.
+"Jumping" the twenty-ton machine was a dangerous prospect that
+often left the Wasp a mangled wreck and its pilot traumatized.
+The 'Mech's gyroscope could not maintain stability through the
+maneuver, requiring absolute concentration and deft reflexes from
+its pilot to land safely. It would be almost a decade--and hundreds
+of damaged HAF Wasps and injured MechWarriors--before The
+Hive's engineers solved the jump "problem". The company went on
+to construct countless thousands of Wasps for the Hegemony and
+Star League, making it one of the most iconic of 'Mechs in existence.
+
+    3
+
+
+   ICR-1X Icarus
+
+
+Field Testing Summation: Original Icarus Primitive Chassis            Type: Icarus
+Producer/Site: Corean Enterprises, Stewart                            Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Abrahim Chiu                                    Tonnage: 40
+Prototype Introduction Date: 2470
+Non-Production Equipment Analysis:                                    Equipment                      Mass           4
+                                                                      Internal Structure                            8
+      Primitive Armor                                                 Engine:                    195 Primitive
+      Primitive Cockpit                                                                                 4           0
+      Primitive Engine                                                      Walking MP:                 6           2
+                                                                            Running MP:                 0           5
+Overview                                                                    Jumping MP:                10         10.5
+      The Free Worlds League's "acquisition" of the BattleMech        Heat Sinks:                                Armor
+                                                                      Gyro:                           112        Value
+in 2462 brought a tremendous technological leap to the                Cockpit (Primitive):          Internal        9
+relative handful of premier military manufacturers the League         Armor Factor (Primitive):    Structure       15
+government entrusted with those secrets. The first goal was, of                                                     4
+course, to replicate the Mackie and bring it into service within the        Head                        3          13
+League's military as quickly as possible. A close, but unspoken,            Center Torso               12           4
+second was the debut of the League's first native 'Mech design.             Center Torso (rear)                     9
+                                                                            R/L Torso                  10          16
+      Corean Enterprises was intent on winning that competition,            R/L Torso (rear)
+tasking two separate development teams with designing the new               R/L Arm                     6
+"standard" for the FWLM. The Icarus, a mid-weight design meant to           R/L Leg                    10
+support both heavy Mackie lances as well as conventional armor
+and infantry formations alike, was the first to reach prototype       Weapons and Ammo           Location  Critical  Tonnage
+status. The FWLM was impressed by Corean's speed in delivering        2 Machine Guns                 RA       2           1
+an operational prototype, and likewise showed significant             Ammo (MG) 200                  RT       1           1
+enthusiasm at the design--especially as the Icarus mounted a          2 SRM 2                        LT       2           2
+large laser on a frame less than half the Mackie's mass, allowing     Ammo (SRM) 50                  LT       1           1
+more 'Mechs to be carried on military transports. Unfortunately,      Large Laser                    LA       2           5
+the rushed nature of the project led to a long series of problems     Small Laser                    LA       1          .5
+and delays that ultimately doomed the design. While the Icarus
+design team worked furiously to correct the 'Mech's numerous          Notes: Features the following Design Quirks: Prototype, Poor
+design flaws, Corean's other design team unveiled their own           Performance, Difficult to Maintain, Obsolete/2470, Extended
+'Mech prototype--the Hector--a year after the first Icarus walked     Torso Twist
+out of the lab. Utilizing lessons learned from the Icarus' numerous
+problems, the Hector team presented the FWLM an operational
+BattleMech that was quickly accepted for production.
+
+      Corean Enterprises naturally shifted the bulk of its resources
+towards the Hector, though a handful of the Icarus team members
+remained on project, fixing the design flaws and upgrading the six
+prototype models with refinements made possible by the Hector's
+development. Four of the six Icarus prototypes saw limited, but
+favorable, service with the FWLM during the Age of War, which
+provided Corean engineers enough data and support to keep
+the Icarus project alive as a research and advanced technology
+demonstration testbed. The Icarus prototypes served Corean
+Enterprises well for years, ultimately prompting the company
+to revisit the design in the twenty-sixth century as the much-
+upgraded Icarus II.
+
+4
+
+
+GLD-1R Gladiator
+
+
+Field Testing Summation: Original Gladiator Primitive Chassis         Type: Gladiator
+Producer/Site: New Samarkand Armor Works, New Samarkand               Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Mikimoto Hibiki                                 Tonnage: 55
+Prototype Introduction Date: 2468
+Non-Production Equipment Analysis:                                    Equipment                  265 Primitive            Mass
+                                                                      Internal Structure:               4                  5.5
+      Primitive Armor                                                 Engine:                           6                   14
+      Primitive Cockpit                                                                                 0
+      Primitive Engine                                                      Walking MP:                14                   4
+                                                                            Running MP:                                     3
+Overview                                                                    Jumping MP:               176                   5
+      The Draconis Combine's 2461 raid on Coventry may have           Heat Sinks:                   Internal              16.5
+                                                                      Gyro:                        Structure     Armor
+netted the technical specifications needed to construct the           Cockpit (Primitive):                       Value
+BattleMech, but that was just one--albeit critical--piece in the      Armor Factor (Primitive):         3           9
+massive puzzle that the Combine needed to solve in order to enter                                      18          26
+the BattleMech era. The Dragon attempted to steal and purchase              Head                                    9
+what it could, but nonetheless relied heavily upon the skill and            Center Torso               13          19
+ingenuity of its own engineers and technicians to solve many of             Center Torso (rear)                     6
+the problems inherent in the fielding of a brand-new technology.            R/L Torso                   9          17
+                                                                            R/L Torso (rear)           13          24
+      Coordinator Kozo Von Rohrs set up New Samarkand Armor                 R/L Arm
+Works specifically to oversee the design and production of                  R/L Leg
+the Combine's first BattleMech. It took the Combine's best and
+brightest minds seven full years to build the Gladiator, which        Weapons and Ammo           Location  Critical  Tonnage
+Von Rohrs immediately accepted into service despite numerous          Large Laser                    RA       2           5
+mechanical and technical problems with the 'Mech (problems            2 Medium Lasers                LA       2           2
+that could cause the Gladiator to suddenly topple over or which
+prompted its electronic systems to spontaneously restart,             Notes: Features the following Design Quirks: Bad Reputation, Poor
+crippling the 'Mech for a minute or longer).                          Sealing, Poor Workmanship, Unbalanced, Obsolete/2488, Cowl
+
+      Despite these problems, New Samarkand Armor Works
+pushed a steady stream of Gladiators off of its production lines
+as fast as it could, sending techs and "upgrade kits" into the field
+to solve the "minor technical difficulties" as soon as work-arounds
+and fixes could be made. Not every 'Mech-equipped unit received
+those on a timely basis however, which was the excuse given
+by the elite Second Sword of Light when the regiment failed to
+secure Nox in 2475--despite having accepted delivery of a full
+complement of refit kits two months before the Nox invasion.
+
+      Following the Nox invasion, the Gladiator design fell out
+of favor with Coordinator Von Rohrs and the Combine's military.
+While the 'Mech was well armed and well armored, it could not
+stand against the Terran Hegemony's massive behemoths like the
+Mackie or the Banshee, and its MechWarriors did not yet possess
+the skill to stand toe-to-toe with their more experienced Davion
+or Steiner counterparts. New Samarkand Armor Works officially
+ceased production of the Gladiator in 2488 after the Von Rohrs
+was accepted as the Combine's new standard BattleMech over
+the high-tech GLD-2R Gladiator offering. The Gladiator lingered
+briefly in the Combine's second line and militia services before
+becoming extinct, but thanks to salvaged models and second-
+hand markets, the -1R survived within militaries across the Inner
+Sphere and Periphery for many decades longer, finally reaching
+virtual extinction following the Reunification War.
+
+    5
+
+
+   CRS-X Crossbow
+
+
+Field Testing Summation: Original Crossbow Primitive Chassis           Type: Crossbow
+Producer/Site: Arcturan Arms, Arcturus                                 Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Durna Godel Kann                                 Tonnage: 60
+Prototype Introduction Date: 2468
+Non-Production Equipment Analysis:                                     Equipment                  290 Primitive          Mass
+                                                                       Internal Structure:               4                 6
+      Primitive Armor                                                  Engine:                           6
+      Primitive Cockpit                                                                                  0               17.5
+      Primitive Engine                                                       Walking MP:                10
+                                                                             Running MP:                                   0
+Overview                                                                     Jumping MP:               123                 3
+      While the Coventry Defense Conglomerate experienced year         Heat Sinks:                                         5
+                                                                       Gyro:
+after year of record profits thanks to their contracts with the Lyran  Cockpit (Primitive):       Internal        Armor
+government to produce both the Mackie and the Commando,                Armor Factor (Primitive):  Structure       Value
+dozens of other military contractors lined up to win their own         11.5
+pieces of the massive military spending pie. Arcturan Arms                                            3              8
+positioned itself as a viable contender with the CRS-X Crossbow.             Head                    20             16
+                                                                             Center Torso                            7
+      As originally envisioned, the Crossbow was a fast cavalry              Center Torso (rear)     14             14
+BattleMech capable of delivering heavy ranged missile fire upon              R/L Torso                               5
+opponents before engaging at mid- and close-ranges with                      R/L Torso (rear)        10             12
+directed energy weapons. To provide the maximum possible firing              R/L Arm                 14             15
+arcs, the primary weapons systems--paired five-tube long range               R/L Leg
+missile launchers and a medium-class laser--were mounted in
+each arm, while the heavy laser was mounted within the torso,          Weapons and Ammo           Location   Critical  Tonnage
+where the 'Mech's cooling system could best dissipate its waste        2 LRM 5                        RA        2           4
+heat buildup.                                                          Ammo (LRM) 24                  RA        1           1
+                                                                       Medium Laser                   RA        1           1
+      In reality, the Crossbow failed to live up to the designers'     Large Laser                    RT        2           5
+expectations. Barrages of a mere twenty missiles, less than half       2 LRM 5                        LA        2           4
+of which could regularly hit their target, were unable to deliver      Ammo (LRM) 24                  LA        1           1
+significant enough ranged damage, while the 'Mech's cooling            Medium Laser                   LA        1           1
+system was unable to keep up with a constant fusillade of laser
+fire. Moreover, penetrating fire against an arm-mounted pod was        Notes: Features the following Design Quirks: Prototype, Poor
+likely to knock all of that pod's weapons off-line--or worse, cause    Targeting/Long Range, Poor Cooling Jacket (Large Laser),
+a catastrophic ammunition explosion.                                   Obsolete/2490
+
+      Less than a dozen prototype Crossbows were constructed
+before the Lyran government rejected the 'Mech, but Arcturan
+Arms' efforts did convince the government to award the company
+a supplemental contract that allowed them to produce Banshees
+for the Lyran military. This gave them the expertise needed to
+eventually upgrade the Crossbow to a faster 'Mech with a better-
+ranged and harder-hitting PPC instead of the heavy laser. This,
+combined with a changed political climate, won Arcturan Arms a
+long-term contract to build the CRS-6B Crossbow in 2485.
+
+      Arcturan Arms found itself quickly over-extended however,
+thanks to widespread labor disputes and the planetary recession
+that followed with the relocation of the Lyran capital from Arcturus.
+Instead of the hundred Crossbows planned for production in the
+first year, followed by hundreds more in the following years, just
+twenty left Arcturan's plant in the first year, followed by forty the
+next year. The Lyran government cancelled the Crossbow order in
+2490 after just 337 had been built.
+
+6
+
+
+   BKX-1X BattleAxe
+
+Field Testing Summation: Original BattleAxe Primitive Chassis         Type: BattleAxe
+Producer/Site: Achernar BattleMechs, New Avalon                       Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Urgham St. Croix                                Tonnage: 70
+Prototype Introduction Date: 2459
+Non-Production Equipment Analysis:                                    Equipment                       Mass          7
+                                                                      Internal Structure:                          13
+      Primitive Armor                                                 Engine:                    255 Primitive
+      Primitive Cockpit                                                                                 3           8
+      Primitive Engine                                                      Walking MP:                 5           3
+                                                                            Running MP:                 0           5
+Overview                                                                    Jumping MP:                18         13.5
+      Within months of receiving the first technical documentation    Heat Sinks:                                Armor
+                                                                      Gyro:                           144        Value
+on the design and manufacture of the BattleMech from the              Cockpit (Primitive):          Internal        9
+Lyran Commonwealth, the Federated Suns was already building           Armor Factor (Primitive):    Structure       20
+components that would later be assembled into finished Mackies.                                                     7
+That of course was merely the first step in becoming a true                 Head                        3          18
+BattleMech power. Work on the BattleAxe, the Federated Suns' first          Center Torso               22           6
+native BattleMech design and the next technological step, began             Center Torso (rear)                    14
+shortly thereafter.                                                         R/L Torso                  15          16
+                                                                            R/L Torso (rear)
+      With the BattleAxe, the combined Achernar and AFFS design             R/L Arm                    11
+team settled upon a paired primary weapon scheme. The Mackie's              R/L Leg                    15
+medium autocannon was deemed too weak a weapon, while
+its PPC was both expensive and difficult to manufacture. They         Weapons and Ammo           Location  Critical  Tonnage
+settled upon a pairing of Bright Star Heavy Lasers, one mounted       Large Laser                    RA       2           5
+in each arm. The designers also included a series of secondary        LRM 5                          RT       1           2
+weapons, allowing BattleAxe pilots to effectively engage a variety    SRM 6                          RT       2           3
+of targets--from infantry to armor to other 'Mechs--at all ranges.    Ammo (SRM) 15                  RT       1           1
+Moreover, this first BattleAxe possessed sufficient heat dissipation  Machine Gun                    H        1          .5
+capacity to selectively fire either the two primary lasers or one     Machine Gun                    CT       1          .5
+supported by the remaining secondary weapons.                         LRM 5                          LT       1           2
+                                                                      Ammo (LRM) 24                  LT       1           1
+      The Federated Suns' BattleAxe performed well in the earliest    Ammo (MG) 100                  LT       1          .5
+years of BattleMech warfare, but suffered the same primary            Large Laser                    LA       2           5
+complaints as did the Mackie--namely that it was a lumbering
+beast. Unfortunately there was little the team could do without       Notes: Features the following Design Quirks: Prototype, Poor
+dramatically altering the design, at least until they learned of the  Performance, Hard to Pilot
+Terran Hegemony's first jumping 'Mech, the Wasp. Four years later,
+the jump-capable BattleAxe-4X debuted; though unstable and
+hard to control during jumps, it was a welcome upgrade, albeit at
+a cost of heat capacity. Three more models followed in fairly rapid
+order: the first a year later which finally replaced the two heavy
+lasers with PPCs, the second six years after that which resulted in
+a complete re-engineering of the 'Mech to increase its speed and
+jump capacity by a third, and the final coming in 2478 to make the
+'Mech a completely stable jumping platform.
+
+      These continual upgrades kept the BattleAxe in continuous
+production for decades longer, while older models that could not
+be easily upgraded were sold or transferred to reserve and militia
+units. The 'Mech served well throughout the Reunification War,
+but by war's end was quickly supplanted by newer 'Mechs like the
+Hammerhands and the later Warhammer.
+
+7
+
+
+   BNC-1E Banshee
+
+Field Testing Summation: Original Banshee Primitive Chassis         Type: Banshee
+Producer/Site: Hegemony Weapons Research, New Earth                 Technology Base: Inner Sphere (Primitive)
+Supervising Engineer: Irina Bendakov                                Tonnage: 95
+Prototype Introduction Date: 2445
+Non-Production Equipment Analysis:                                  Equipment                      Mass         9.5
+                                                                    Internal Structure:                         28.5
+      Primitive Armor                                               Engine:                    345 Primitive
+      Primitive Cockpit                                                                               3           6
+      Primitive Engine                                                    Walking MP:                 5           4
+      Prototype PPC                                                       Running MP:                 0           5
+                                                                          Jumping MP:                16         22.5
+Overview                                                            Heat Sinks:                                Armor
+      After the Mackie was accepted into service, many of the       Gyro:                           240        Value
+                                                                    Cockpit (Primitive):          Internal
+contractors involved in the design and development of the Mackie    Armor Factor (Primitive):    Structure       40
+began working on design proposals of their own. Hegemony                                                         17
+Weapons Research of New Earth won the second follow-on 'Mech        Head 3                            9          30
+design competition with their close assault Banshee (having lost    Center Torso                     30          10
+to Martinson Armaments' Kyudo a few years earlier). Five tons       Center Torso (rear)                          21
+lighter than the Mackie, and with a similar primary weapons load-   R/L Torso                        20          26
+out--a PPC and a medium autocannon--the hardy and easily            R/L Torso (rear)
+maintained Banshee boasted heavier armor protection as well         R/L Arm                          16
+as several lasers to provide a better close-ranged damage profile   R/L Leg                          20
+than the Mackie. Just as significantly, the Banshee was a true
+anthropomorphic design, featuring fully articulated arms with       Weapons and Ammo           Location  Critical  Tonnage
+hands--an important consideration as Hegemony MechWarriors          PPC                            RT       3           7
+were already employing physical attacks, including "punches"        Small Laser                    H        1          .5
+that more often than not left their heavy arm-mounted weapons       2 Medium Lasers                CT       2           2
+seriously damaged. What impressed the Hegemony government           AC/5                           LT       4           8
+most, however, was the speed that the company could produce         Ammo (AC) 40                   LT       2           2
+the Banshee coupled with a significantly lower cost per unit than
+the Mackie.                                                         Notes: Features the following Design Quirks: Bad Reputation, Easy
+                                                                    to Maintain, Distracting
+      The appearance of an HAF Banshee, with its signature death's
+head, was often enough to cause panic in opposing MechWarriors
+in the early years of 'Mech combat, but the Banshee's reputation
+ultimately faded as more capable designs took to the battlefield.
+Three decades after its introduction, Hegemony Weapons
+Research debuted the BNC-3E, an upgrade that significantly
+increased the Banshee's top speed, though at a cost of most of its
+close-range firepower.
+
+      The HAF immediately accepted this model, which soon
+became the standard with over 5,000 units produced over a ten-
+year span (not counting the countless more converted from -1E
+models). The Banshee's heyday was already over however; it was
+undergunned when compared to other assault 'Mech counterparts
+and never regained popularity with HAF MechWarriors. By the
+beginning of the twenty-sixth century, the Banshee had long
+been removed from the HAF's frontlines, though it (and its clones,
+by way of salvage and corporate espionage) remained in varying
+levels of service with the five Great Houses throughout the Star
+League era, and even into the Succession Wars.
+
+8
+
+
+   Strike Falcon Attack VTOL
+
+Field Testing Summation: Common Primitive Attack VTOL
+Producer/Site: Grand Union Battle Works, Tikonov
+Supervising Engineer: P.L. Tupolev
+Prototype Introduction Date: 2371
+Non-Production Equipment Analysis:
+
+      Primitive Combat Vehicle
+
+Overview                                                                        Type: Strike Falcon
+      The helicopter has been an integral feature on the battlefield since the  Technology Base: Inner Sphere
+                                                                                Movement Type: VTOL (Medium)
+late twentieth century. Though many tried during the following centuries        Equipment Rating: D/C-X-X/E
+to replace this intrinsically fragile combat unit, it remained just as vital a  Mass: 30 tons
+player during the Age of War as it did in the twentieth and twenty-first
+centuries. Some were configured to carry cargo or passengers, while others      Equipment                Mass      7.5   Weapons and Ammo       Location                       Tonnage
+were dedicated gunships that carried a powerful arsenal of guns and             Chassis:                             6   2 SRM 4                  Front                             4
+missiles. A few, like the Strike Falcon, were designed to do both.              Engine/Controls:          ICE            Machine Gun              Front                            .5
+                                                                                                           7         0   Machine Gun              Right                            .5
+      When the Capellan Confederation formed in 2367, it subsumed                     Type                 11        1   Machine Gun               Left                            .5
+a number of smaller powers, each which lent its own strengths to the                  Cruise MP:           0         0   Ammo (SRM) 25            Body                              1
+new nation. In the case of the Tikonov Grand Union, it provided the                   Flank MP:        1,666 km    1.5   Ammo (MG) 100            Body                             .5
+Confederation a strong industrial base and powerful military. Tikonov's         Heat Sinks:                       Armor  Advanced Fire Control    Body                              1
+primary attack helicopter, the OT-22 Bird of Prey, was showing its age and      Fuel:                      33     Value
+due to be replaced. Four years after the Confederation was born, the Strike     Turret:                Internal     10
+Falcon Attack VTOL debuted. Designed to carry a strong infantry force into      Armor Factor (BAR 7):  Structure   8/8
+battle and then support them, the Strike Falcon was built around a large                                             5
+transport bay that could comfortably carry one heavily armed platoon (or              Front:               3         2
+two light platoons in cramped conditions). Its wings carried its primary              R/L Side:           3/3
+weaponry--an SRM 4 on each--but despite their stubby appearance                       Rear:                3
+also provided significant aerodynamic lift in forward flight, which gave              Rotor:               2
+the vehicle an operational range of well over 1,500 kilometers. The Strike
+Falcon also carried three machine guns, one mounted side-by-side with a
+sensor suite in the chin and one each on the helicopter's flanks, for anti-
+infantry support.
+
+      When the Strike Falcon debuted, it was hailed by its operators and
+feared by its opponents. Both relatively speedy and well-armored in its
+heyday, few opponents could hope to take one down with a single shot--
+which led many other powers to copy the design, with varying levels
+of success. Like any high-tech marvel, however, the Strike Falcon was
+eventually superseded by lighter, faster and better armored designs; by
+the end of the Age of War, the only Strike Falcons still flying were those
+stripped of weapons and sold to civilian operators.
+
+                                                                                                                         Crew: 5 (1 officer, 2 enlisted/non-rated, 2 gunners)
+
+                                                                                                                         Cargo:
+
+                                                                                                                         6 tons infantry        3 Doors (Right, Left, Rear)
+
+                                                                                                                         Notes: Features the following Design Quirks: Easy to Pilot, Obsolete/2510
+
+9
+
+
+    Randolph Support Vehicle
+
+Field Testing Summation: Common Primitive Tracked Vehicle                         Type: Randolph                           Weapons and Ammo    Location              Tonnage
+Producer/Site: Various                                                            Technology Base: Inner Sphere            Machine Gun           Front                   .5
+Supervising Engineer: Unknown                                                     Movement Type: Tracked (Medium)          Machine Gun           Right                   .5
+Prototype Introduction Date: Circa 2300                                           Equipment Rating: D/B-X-X/E              Machine Gun            Left                   .5
+Non-Production Equipment Analysis:                                                Mass: 35 tons                            Ammo (MG) 100         Body                    .5
+                                                                                                                           Basic Fire Control    Body                    .5
+      Primitive Combat Vehicle
+                                                                                  Equipment                Mass      6.5   Crew: 2 (1 enlisted/non-rated, 1 gunner)
+Overview                                                                          Chassis:                            14   Cargo:
+      Every military, paramilitary and "private military contract" (or            Engine/Controls:          ICE
+                                                                                                             4         0         9 tons 1 Door (Rear)
+mercenary) organization is filled with many time more support personnel                 Type                 6         1
+and vehicles than those assigned strictly to combat operations, many times              Cruise MP:           0         0   Notes: Features Tractor Chassis Modification. Features the following Design
+at a five-to-one--or even greater--ratio. These support units keep the                  Flank MP:        714 km        2         Quirks: Easy to Maintain, Modular Weapons, Obsolete/2500
+combat forces supplied, paid, fed and maintained, among other services.           Heat Sinks:                       Armor
+Though classified as non-combatants, their assignments often take these           Fuel:                     62      Value
+support troops directly into the thick of the fighting, or at least to its just-  Turret:                Internal     16
+slightly-less-dangerous periphery. To better protect them in their tasks,         Armor Factor (BAR 5):  Structure  16/16
+they are commonly provided lightly armed and armored vehicles capable                                                 14
+of traversing a wide variety of terrain.                                                Front:               4
+                                                                                        R/L Side:           4/4
+      The Randolph is just one of those armored support vehicles                        Rear:                4
+manufactured for military and private concerns, common upon the
+battlefields and line of communications controlled by every power
+throughout the Age of War and Reunification War. It relied upon both
+oversized self-sealing tires for outstanding maneuverability as well as wide
+tracks for superior traction. The vehicle carried relatively heavy armor all
+around that provided exceptional protection to its crew and cargo, and also
+featured three universal mounts that could fit any large-caliber machine
+guns the user chose.
+
+      Additionally, it boasted a large interior cargo bed and a standard
+trailer coupler. The Randolph could carry more than forty tons of cargo
+itself, or if the cargo was too large to fit inside the vehicle, it could pull
+a trailer--be it a common wheeled trailer or a sled--or even a disabled
+vehicle.
+
+      Given its versatility, the Randolph, along with other vehicles like it,
+were purchased en masse by militaries, governments and private concerns
+across the Inner Sphere, assigning them to both support and combat units
+alike. Though typically assigned to priority missions where personnel and
+valuable cargoes had to traverse dangerous regions, Randolphs were also
+often used to haul field artillery pieces, mobile repair gantries, or even
+converted into ambulances or command posts.
+
+10
+
+
+                   LTV-4 Hover Tank
+
+
+Field Testing Summation: Common Hovertank                                     Type: Hover Tank                           Weapons and Ammo  Location  Tonnage
+                                                                                                                         PPC                 Turret       7
+Producer/Site: Lucas Technologies, Outreach                                   Technology Base: Inner Sphere              SRM 4               Turret       2
+                                                                                                                         Ammo (SRM) 25       Body         1
+Supervising Engineer: Harrison Lucas                                          Tonnage: 50
+
+Prototype Introduction Date: 2464
+
+Non-Production Equipment Analysis:                                            Equipment                      Mass
+
+Prototype Standard-Grade Armor                                                Internal Structure                    5    Notes: Features the following Design Quirks: Easy to Maintain, Low Profile,
+                                                                                                                               Obsolete/2700
+                                                                              Engine:                        115    10
+
+Overview                                                                      Type:                          ICE
+
+Lucas Technologies proposed its series of fast hovertanks to the HAF          Cruise MP:                     7
+
+in 2458 in response to the proliferation of BattleMech technology as well     Flank MP:                      11
+
+as evolving HAF doctrine that indicated formations of fast, maneuverable Heat Sinks:                         10     10
+
+tanks could be used to effectively swarm a 'Mech force and hold it in place Control Equipment:                      2.5
+
+until 'Mechs or heavy armor could be brought to bear. The HAF didn't bite, Lift Equipment:                          5
+
+however; the LTV-2 hovertank, while fast, utilized armor that was easily Power Amplifier:                           1
+
+penetrated by most modern weapons, making the vehicle very fragile Turret:                                          1
+
+indeed. Its primary weapon, a heavy laser, made it popular with some Armor Factor:                           88     5.5
+
+smaller buyers though, which kept the hovertank line open into the next                                      Armor
+
+decade.                                                                                                      Value
+
+Meanwhile, Lucas Technologies bought out several smaller firms                Front                          24
+
+in an effort to expand its operations, in the process acquiring one that      R/L Side                       16/16
+
+had developed a revolutionary process for manufacturing heat and EM           Rear                           16
+
+shielding for consumer products. Recognizing the incredible value of this     Turret                         16
+
+process, Lucas Technologies' CEO and President Harrison Lucas himself
+
+took charge of the hovertank design team and within a year debuted
+
+the LTV-4--a tank with superior armor lighter than any currently utilized,
+
+incredible maneuverability thanks to a smaller but more powerful engine,
+
+and which mounted the mighty particle cannon alongside a four-tube
+
+missile launcher.
+
+While it took the HAF two more years of testing before they accepted
+
+the tank for mass production, Lucas made billions by refining the new
+
+armor and shielding alloys he had developed--instantly revolutionizing
+
+the production of military-grade armor as well as other subsystems,
+
+licensing this technology to dozens of other Hegemony contractors. Within
+
+two years, he was listed among the twenty richest Hegemony citizens, and
+
+by the end of the decade Lucas Technologies had merged with General
+
+Mechanics, forming the arguably largest and most important military
+
+contractor in the Terran Hegemony--and further boosting Lucas' own
+
+personal wealth.
+
+These developments may have been Harrison Lucas' most enduring
+
+legacy, followed by the LTV series of military-grade fusion engines designed
+
+during the same era, but the LTV-4 Hovertank is without a doubt a close
+
+third. Lucas Arms and General Mechanics produced tens of thousands of
+
+these simple, cheap and powerful tanks for both the HAF and later the
+
+SLDF, while production was later licensed within each of the Star League
+
+Member-States, who kept what is now commonly known simply as the
+
+"Hover Tank" in service throughout the Succession Wars.
+
+11
+
+
+    LRM/SRM/AC Carrier
+
+
+Field Testing Summation: Common Armored Combat Vehicles                        emplacements, area denial weapons and in shock attacks, they can easily        LRM Carrier (Primitive)  Location                       Tonnage
+Producer/Site: Various                                                         be the tipping point in a battle, and can provide significant supporting fire  Weapons and Ammo           Front                            21
+Supervising Engineer: Unknown                                                  to commanders who lack artillery or air support.                               3 LRM 15                   Body                              5
+Prototype Introduction Date: Circa 2440                                                                                                                       Ammo (LRM) 40              Body                            2.5
+Non-Production Equipment Analysis:                                             Type: LRM/SRM/AC Carrier                                                       Advanced Fire Control
+                                                                               Technology Base: Inner Sphere
+      Primitive Combat Vehicle                                                 Movement Type: Tracked (Medium)                                                Crew: 9 (2 officers, 1 enlisted/non-rated, 6 gunners)
+                                                                               Equipment Rating: D/C-X-X/E                                                    Cargo:
+Overview                                                                       Mass: 55 tons
+      The concept of the "weapons carrier" was not new to the armies of                                                                                             None
+
+the Inner Sphere during the Age of War. After all, armored war machines        Equipment                    ICE     Mass                                      SRM Carrier (Primitive)  Location                       Tonnage
+had been used since the era of the ancient Greeks and Romans millennia         Chassis/Controls:             3       8.5                                      Weapons and Ammo           Front                            18
+before. While the "tank"--a heavily armored vehicle that carried one or        Engine/Trans:                 5        14                                      9 SRM 4                    Body                              8
+more heavy weapons in a turret--certainly became the most iconic of                                          0                                                Ammo (SRM) 200             Body                              2
+combat vehicle since the onset of the twentieth century's World Wars, a              Type                714 km        0                                      Advanced Fire Control
+whole host of different types and configurations debuted over the course             Cruising MP:                      1
+of the next three centuries.                                                         Flank MP:              78         0                                      Crew: 7 (1 officer, 1 enlisted/no-rated, 5 gunners)
+                                                                               Heat Sinks:               Internal      3                                      Cargo:
+      The utter simplicity and utility of the"weapons carrier"concept is hard  Fuel:                     Structure  Armor
+to ignore, and has been employed throughout the modern era by both             Turret:                              Value                                           None
+high-tech and low-tech combatants. The first such vehicles were known          Armor Factor (BAR 6):         6        22                                      Notes: Carries 1.5 tons of fuel (1,071 km total range)
+as "tank destroyers" and typically mounted a single heavy-caliber weapon                                    6/6     22/22
+designed to penetrate the armor of even the most powerful tank. Others               Front:                  6        12
+evolved from simplistic artillery vehicles that were little more than a mass         R/L Side:
+of rockets mounted on the back of a truck. Those simple concepts advanced            Rear:
+only with the introduction of new technologies in the twenty-fourth
+century, followed by better fire control systems in the twenty-fifth century.  Notes: All of these Carriers feature the following Design Quirks: Easy to
+                                                                                     Maintain, Low Profile, Fast Reload, Poor Performance, Obsolete/2580
+      Representing a large family of similar vehicles employed by every
+power throughout the Age of War, the weapons carrier is typically a            AC/2 Carrier (Primitive)  Location                     Tonnage
+tracked vehicle, capable of traversing a wide variety of terrain types, but    Weapons and Ammo            Front                          24
+mounts only enough armor to protect its crew from light counterattack. It      4 AC/2                      Body                            2
+is also a large, ungainly beast incapable of anything but moderate speeds.     Ammo (AC) 90                Body                          2.5
+Rather than speed or armor, weapons carriers must site themselves in           Advanced Fire Control
+ambush positions and rely wholly upon a surprise mass attack from their
+numerous heavy weapons to protect them from enemy forces. Should they          Crew: 9 (2 officers, 1 enlisted/non-rated, 6 gunners)
+be outnumbered or flanked, they will likely be fodder, their crews lucky to    Cargo:
+escape with their lives.
+                                                                                     None
+      On the other hand, weapons carriers are cheap and easy to produce
+"force multipliers" and are often fitted with weapons captured or stolen
+from the very enemies they will face in battle. Used as mobile gun
+
+12
+
+
+    Mosquito Light Fighter
+
+Field Testing Summation: Primitive Conventional Fighter                 Type: Mosquito Light Fighter
+Producer/Site: AeroTech Industries, Andurien                            Technology Base: Inner Sphere
+Supervising Engineer: Guenther Hamm                                     Movement Type: Fixed Wing (Medium)
+Prototype Introduction Date: 2302                                       Equipment Rating: D/D-X-X/E
+Non-Production Equipment Analysis:                                      Mass: 20 tons
+
+      Primitive Conventional Fighter                                    Equipment                        Mass
+                                                                        Chassis:
+Overview                                                                Engine/Controls:                              2
+      The late twenty-third century was a golden age for military
+                                                                              Safe Thrust:               Fusion       8
+industries across the Inner Sphere. While the five Great Houses               Max Thrust:
+slowly consolidated power to form their own interstellar nations,       Structural Integrity:            6
+smaller powers throughout the Inner Sphere battled each other           Heat Sinks:
+for possession of single worlds, many important only because            Fuel:                            9
+a supposed enemy desired it. Of course, each of these powers            Armor Factor (BAR 6):
+needed a steady supply of military hardware to equip their armies                                        6
+and few were particular on who supplied that hardware.                        Nose:
+                                                                              Wings:                     0            0
+      AeroTech Industries was just one of hundreds of mid-sized               Aft:
+concerns across the stars that supplied conventional military                                            150          3
+aircraft. Headquartered on beleaguered Andurien, the company
+had the dual benefits of witnessing firsthand the capabilities of                                        24           1
+its designs as well as a built-in customer base of defenders that
+desperately needed additional fighters. While the company built                                          Armor
+numerous different airframes, the Mosquito light fighter was,
+without a doubt, its best-selling and most popular offering.                                             Value
+
+      Designed primarily as an interceptor, the Mosquito's designers                                     9
+used simple, proven engineering techniques that made the fighter
+inexpensive, easy to build and just as easy to maintain. The only                                        6/6
+"modern" concession made was the inclusion of a fusion power
+plant, giving the fighter the ability to carry more weapons and                                          3
+ordnance than other similar airframes. A single five-tube missile
+launcher and a pair of miniguns comprised the Mosquito's main           Weapons and Ammo Location Tonnage Heat SRV             MRV  LRV                                  ERV
+armament, making it just as capable of taking down enemy fighters                                                                3
+and bombers as providing close air support fire missions. A pair of     LRM 5                  Nose               2      0  3       3                                    --
+hardpoints also gave operators the option of carrying additional                                                                --
+ordnance or fuel, dependent upon mission requirements.                  Ammo (LRM) 24          --                 1             --
+
+      AeroTech Industries sold tens of thousands of Mosquitos           Machine Gun            RW                 .5     0  2       --                                   --
+to armies and militias throughout what are now the Capellan
+Confederation and Free Worlds League, additionally licensing it         Machine Gun            LW                 .5     0  2       --                                   --
+for production in almost a dozen other minor powers of the time.
+While the Mosquito is almost unknown today, its massive success         Ammo (MG) 200          --                 1
+led directly to the formation of one of the largest military suppliers
+in the Inner Sphere--by the end of the twenty-fourth century the        2 External Stores Hardpoints --           .5
+company had merged with several other interstellar corporations
+to form Andurien AeroTech in the years just before the formation        Advanced Fire Control  --                 .5
+of the Star League.
+                                                                        Crew: 3 (2 enlisted/non-rated, 1 gunner)
+
+                                                                        Cargo:
+                                                                              None
+
+                                                                        Notes: Features the following Design Quirks: Atmospheric Flyer, Easy to Maintain, Obsolete/2510
+
+13
+
+
+    Ares Landing Craft
+
+
+Field Testing Summation: Combat Landing Craft                           Type: Military Aerodyne
+Producer/Site: IncStar Dynamics                                         Use: Armed Cargo Transport
+Supervising Engineer: Orastar Antonin                                   Tech: Inner Sphere
+Prototype Introduction Date: 2438                                       Introduced: 2438
+Non-Production Equipment Analysis:
+                                                                        Dimensions
+      Primitive Landing Craft                                                 Length: 27 meters
+                                                                              Width: 24 meters
+Overview
+      The Ares Landing Craft evolved from a number of earlier           Fuel: 6 tons (480 points)
+                                                                        Safe Thrust: 3
+designs to become the standard HAF orbit-to-surface combat              Maximum Thrust: 5
+transport in the twenty-fifth century, replacing designs that           Heat Sinks: 16
+were simple cargo movers or which sacrificed cargo capacity for         Structural Integrity: 6
+additional armor and self-defense weaponry. The only way these
+ships could hope to pierce a concerted enemy fighter screen was         Armor
+with sheer numbers--knowing full well that a loss of just twenty-             Nose: 76
+five percent would be a "good" mission.                                       Sides: 75
+                                                                              Aft: 55
+      The Ares was born to correct those inadequacies while also
+delivering up to a sixty-five ton tank to the battlefield. Armed        Cargo                               2 Doors
+with two heavy long-range missile racks as well as both fore-                 Bay 1: Cargo (65 tons)
+and aft-facing lasers, the Ares could cut a swath through almost
+any conventional fighter screen. Moreover, after delivering their       Crew: 3 enlisted/non-rated, 1 gunner
+cargoes, the Ares landing craft could return to the skies to establish
+aerial superiority with their heavy arsenals, destroying opposing       Notes: Equipped with 24 tons of primitive armor, all crew quarters assigned as Steerage-class (5 tons per
+fighters and delivering powerful air-to-ground strikes against                crewman). Features the following Design Quirks: Atmospheric Flyer, Easy to Maintain, Obsolete/2476
+enemy positions. Following the success of the "Mark I" Ares, the
+HAF constructed a modified Mk. II "Close Attack Landing Craft"          Weapons and Ammo Location Tonnage Heat SRV            MRV  LRV  ERV
+which traded cargo capacity for an additional array of three heavy                                                             --
+lasers and extra fuel, assigning one or two of these per landing craft  2 Medium Lasers               Nose           2  3  5    9  --   --
+squadron to provide heavy support to landing operations. A third                                                                9
+variant designed to directly engage enemy fighters--the Mk. III         LRM 15                        RW             7  5  9       9    --
+Ares Assault Craft--debuted a few years later; this model mounted                                                              --
+a heavy laser in place of one of the nose-mounted medium lasers,        LRM 15                        LW             7  5  9       9    --
+along with additional heat sinks, a beefed up structure with heavier
+armor and sported a more powerful engine that provided nearly           Ammo (LRM) 32                 --             4
+double the Ares' normal maximum acceleration--all while still
+retaining enough cargo space to deliver up to two platoons of           2 Medium Lasers               Aft            2  3  5       --   --
+marines or infantry.
+
+      The Ares served for more than three centuries in various
+capacities within the HAF and the Star League nations, even after
+being operationally replaced in 2476 by a more advanced base
+frame (the newer Mk. IV/V/VI models were ten tons lighter and
+slightly smaller but nonetheless featured the same cargo capacity
+and armaments, and almost exactly the same armor profiles as
+the Mk. I/II/III). These new models were finally replaced by today's
+common Mk. VII (and its sister-designs) after the fall of the Star
+League and the dawn of the Succession Wars.
+
+14
+
+
+    Black Eagle DropShip
+
+
+Field Testing Summation: Primitive Military DropShip                             Type: Military Spheroid
+Producer/Site: Mikoyan Aerospace Consortium, Terra                               Use: 'Mech Carrier
+Supervising Engineer: Hans Sulimar                                               Tech: Inner Sphere
+Prototype Introduction Date: 2453                                                Introduced: 2458
+Non-Production Equipment Analysis:                                               Mass: 4,500 tons
+
+      Primitive DropShip                                                         Dimensions
+                                                                                       Length: 77 meters
+Overview                                                                               Width: 77 meters
+      The employment of the BattleMech in combat during the first half                 Height: 90 meters
+
+of the twenty-fifth century forced the Terran Hegemony to develop new            Fuel: 250 tons (7,500 points)
+battlefield tactics and new logistical methods to effectively employ this new    Tons/Burn-Day: 1.84
+weapon. Of critical importance was a way to transport these behemoths to         Safe Thrust: 4
+and from battlefields on distant worlds. While a Mackie could walk under its     Maximum Thrust: 6
+own power onto the cargo deck of the largest of spheroid DropShips and           Heat Sinks: 156
+then be secured, the loading and unloading process was extremely time            Structural Integrity: 16
+consuming--certainly not conducive to surprise strikes. Worse still, while
+the 'Mech could be carried by many of the numerous aerodyne cargo ships          Armor
+in existence, they could only be loaded while laying on their backs (typically         Nose: 191
+on a flatbed trailer), requiring even more precious time to offload and then           Sides: 171
+right the 'Mech for start-up.                                                          Aft: 120
+
+      Many different extant DropShip designs were considered for                 Cargo                          2 Doors
+transformation into the first true BattleMech carriers. The Manatee was          Bay 1: BattleMechs (12)        2 Doors
+the first ship so modified and employed a unique cubicle structure that
+a 'Mech could easily enter and exit under its own power. These cubicles,               Bay 2: Cargo (540 tons)
+which included integral hardpoints that could keep a standing 'Mech
+secure under high-G maneuvers, could even be used to repair and rearm            Life Boats: 1                                                            WeaponsCapital Attack Values (Standard)
+the 'Mech. Unfortunately, the Manatee could only carry a single lance of         Escape Pods: 8
+BattleMechs, far too few to support major combat operations.                     Crew: 5 officers, 14 enlisted/non-rated, 9 gunners, 24 bay personnel
+
+      The Black Eagle, on the other hand, represented a far more ideal carrier.                                                                           Arc (Heat) Type Heat Short Medium        Long    Extreme  Class
+Originally constructed as a military transport, it featured a strengthened                                                                                                                         2 (24)      --   LRM
+structure and heavy armor, along with a powerful self-defense arsenal. The       Ammunition: 144 rounds LRM 20 Ammo (24 tons)                             Nose (28 heat)                                       --   Laser
+base design featured three cargo decks that could carry either a battalion of                                                                                                                        --        --   LRM
+light armor or more than a company of heavy armor, along with sufficient                                                                                  2 LRM 20         12 2 (24) 2 (24)        2 (24)      --   Laser
+consumables to supply that armor through the first stages of an invasion.                                                                                                                                      --   LRM
+While the Mackie could not stand upright on any one of those decks, the          Notes: Equipped with 55 tons of primitive armor. Features the following  (36 rounds)                                --        --   Laser
+Black Eagle could be constructed without the mid-deck, creating more than              Design Quirks: Easy to Maintain, Obsolete/2545                                                              1 (12)
+enough room for twelve of the behemoths and their transit cubicles.                                                                                       2 Large Lasers   16 2 (16) 2 (16)                    --   Laser
+                                                                                                                                                                                                     --
+      Though the transport of entire BattleMech battalions was still left to                                                                              FR/FL (28 heat)
+large bulk cargo ships, the HAF began to assign Black Eagles to its primary                                                                                                                          --
+assault companies, units that would quickly secure a spaceport or landing                                                                                 2 LRM 20         12 2 (24) 2 (24)
+zone where the lengthy disembarkation process could happen. Of course,
+the Black Eagle became the standard for BattleMech assault carriers,                                                                                      (36 rounds)
+ultimately spawning the Lion and later the Union. So successful was the
+Black Eagle design that the HAF also reworked it into the slightly lighter but                                                                            2 Large Lasers   16 2 (16) 2 (16)
+much faster and heavily armed Pentagon assault ship in the mid-twenty-
+sixth century.                                                                                                                                            AR/AL (26 heat)
+
+                                                                                                                                                          LRM 20 (18 rounds) 6 1 (12) 1 (12)
+
+                                                                                                                                                          Large Laser      8 3 (28) 1 (8)
+
+                                                                                                                                                          4 Medium Lasers 12
+
+                                                                                                                                                          Aft (20 heat)
+
+                                                                                                                                                          Large Laser      8 3 (28) 1 (8)
+
+                                                                                                                                                          4 Medium Lasers 12
+
+15
+
+
+    Additional Game Rules
+
+
+          This Experimental Technical Readout Incorporates a few new and expanded rules to better cover                 Introduction of "Modern" Tech
+    certain technologies that existed at this point in the Age of War, but received little attention prior to this        "Modern"technology--which utilizes
+    volume. These rules build on those found in TechManual (TM), Tactical Operations (TO), Strategic Operations
+    (SO), and the special Primitive Tech construction rules found in Jihad Secrets: The Blake Documents.            the standard construction rules for BattleM-
+                                                                                                                    echs, combat vehicles and aerospace units
+    Prototype Jump Jets                                                                                             as found in the Tech Manual--debuted in
+          Standard production model jump jets (along with their required BattleMech gyroscope                       each of the major Inner Sphere and Periph-
+                                                                                                                    ery powers in the years listed below.
+    modifications and control software upgrades) debuted in 2471 within the Terran Hegemony (later, in
+    each of the other Inner Sphere and Periphery nations). Prototype jump jet models were introduced                       Year Realm
+    in 2464 with the debut of the Wasp BattleMech (prototype jump jets were later included in the                          2470 Terran Hegemony
+    BattleAxe and the Shadow Hawk).                                                                                        2475 Federated Suns
+
+          While prototype jump jets have the same mass and take up the same critical space as standard                             and Lyran Commonwealth
+    jump jets, their use was problematic and induced instability within the jumping BattleMech. These                      2487 Draconis Combine
+    problems were later cleared up within the production model jump jets.                                                  2501 Free Worlds League
+                                                                                                                           2503 Rim Worlds Republic
+          Any BattleMech mounting prototype jump jets that jumps must make a Piloting Skill Roll with                      2504 Capellan Confederation
+    a TN of +3 (in addition to any other modifiers) to avoid falling when it lands (see Piloting/Driving Skill             2505 Taurian Concordat
+    Rolls, p. 59, TW).
+
+    Prototype PPC
+          While the Terran Hegemony did not "perfect" the design and manufacture of the particle projection cannon until 2460, the Hegemony utilized
+
+    PPCs on designs such as the Mackie and the Banshee BattleMechs for more than two decades before advances in miniaturization and manufacturing
+    processes allowed the debut of the "standard" model PPC.
+
+          A Prototype PPC follows the standard rules for the PPC, but costs five times as much (1,000,000 C-Bills).
+
+    Primitive Aerospace Unit Construction
+          Primitive aerospace fighters, small craft and DropShips are built using the standard Aerospace Unit Construction rules (see pp. 180-199, TM),
+
+    with the changes described below (based on Primitive BattleMech Construction rules found in Jihad Secrets: The Blake Documents). All of these
+    aerospace units designed and constructed prior to the introduction of "modern" technology in each of the major Inner Sphere and Periphery powers
+    will adhere to these construction rules.
+
+    Primitive Aerospace Fighter Construction
+          The primitive aerospace fighters shown in this Experimental Tech Readout are constructed using the rules found on p. 146 of Jihad Secrets: The
+
+    Blake Documents.
+
+    Primitive Small Craft and DropShip Construction
+          The primitive small craft and DropShips shown in this Experimental Tech Readout are constructed using the standard rules found in TechManual,
+
+    but employ armor identical to the armor used by primitive BattleMechs (see p. 145, The Blake Documents), which is mounted using the standard
+
+    limits for small craft and DropShips (see pp. 190-191, TM).
+
+16
+
+
+                                                                                                                   (4)
+
+                                                                                             (4)                           (4)
+
+                                                                               O             OO                   O     OO            O
+                                                                             O               OO              OOO        OO             O
+                                                                            O                                                            O
+                                                                                                               O
+
+Wasp WSP-1                     20                                                                       OO OO
+
+           5                    Inner Sphere
+           8
+           5                   (Primitive)
+
+                         Era:  Star League
+
+                                                                                                     O       O          O
+
+1 Medium Laser  RA 3 5 [DE]    3 69
+
+                                                                            (3)                                                             (3)
+                                                                                                             (6)                O
+
+                                                                                             O
+
+                                                                            (3)                                 (3) (3)
+                                                                                          O                                           O
+
+                                                                                             OO              OOO           OO
+
+                                                                            (2)                                                       (2)
+
+     Shoulder                  Life Support             Shoulder                             (5)        O                        (5)
+     Upper Arm Actuator        Sensors                  Upper Arm Actuator
+     Lower Arm Actuator        Primitive Cockpit        Lower Arm Actuator                               OO                O
+     Hand Actuator             Sensors                  Medium Laser               O OOO OOO OOO
+     Roll Again                Life Support             Roll Again                                                          O
+     Roll Again                Roll Again               Roll Again                                O             O
+     Roll Again                                                                                                              O (3)
+     Roll Again                Primitive Fusion Engine  Roll Again               O
+     Roll Again                Primitive Fusion Engine  Roll Again
+     Roll Again                Primitive Fusion Engine  Roll Again                                   O       O
+     Roll Again                Gyro                     Roll Again
+     Roll Again                Gyro                     Roll Again                                      OOO
+                               Gyro                     Roll Again
+     Heat Sink                                                              (3) O                 O               O
+     Heat Sink                 Gyro                     Heat Sink
+     Heat Sink                 Primitive Fusion Engine  Heat Sink                            O                     O
+     Prototype Jump Jet        Primitive Fusion Engine  Heat Sink
+     Roll Again                Primitive Fusion Engine  Prototype Jump Jet                              (6)
+     Roll Again                Prototype Jump Jet       Roll Again
+     Roll Again                Roll Again               Roll Again                         O                         O
+     Roll Again
+     Roll Again                                         Roll Again          (4)                                                  (4)
+     Roll Again                                         Roll Again
+     Roll Again                                         Roll Again                       O                             O
+     Roll Again                                         Roll Again
+                                                        Roll Again                                                      10 (10)
+     Hip                                                Roll Again                                                      Single
+     Upper Leg Actuator
+     Lower Leg Actuator                                 Hip                                                             O
+     Foot Actuator                                      Upper Leg Actuator                                              O
+     Prototype Jump Jet                                 Lower Leg Actuator                                              O
+     Roll Again                                         Foot Actuator                                                   O
+                                                        Prototype Jump Jet                                              O
+2012                                                    Roll Again                                                      O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+
+
+                                                                                                                          (9)
+
+                                                                                        O           (13)                O           (13)       O
+                                                                                        O                              OO                      O
+                                                                                       O            OO               OOO           OO          O
+                                                                                       O            OO               OOO           OO           O
+                                                                                      O             O               OOOOO                       O
+                                                                                      O             OO                                  O
+Icarus ICR-1X                                                                        O                                             OO            O
+                                                                                     O                                                           O
+           4                        40                                               O                              OOOOO                         O
+           6                                                                                                                                      O
+           0                         Inner Sphere                                                   OOO                        OOO
+                                                                                                    OOO                        OOO
+                                    (Primitive)
+
+                         Era:       Star League
+
+                                                                                                        O O OOOOO O O
+
+2 SRM 2        LT 2 2/Msl           3 69                                                                OO                     OO
+2 Machine Gun              [M,C,S]  1 23
+1 Large Laser                       5 10 15                                          (9)            OO                             OO          (9)
+1 Small Laser  RA 0 2               1 23
+                           [DB,AI]                                                                  OO              (15)
+                                                                                                                                   OO
+               LA 8 8 [DE]
+               LA 1 3 [DE]
+
+                                                                                                    OO                             OO
+
+                                                                                                    OO                                OO
+                                                                                     (16)                              (4) O O (16)
+
+                                                                                                   OO
+
+                                                                                               OO                      O                   OO
+
+                                                                                                                 O             O
+
+                                                                                                    OO O O O O OO
+
+                                                                                          (4)                          O                       (4)
+
+     Shoulder                       Life Support             Shoulder                            O  (10)           O    OOO              (10)
+     Upper Arm Actuator             Sensors                  Upper Arm Actuator                  O                OO    OO
+     Lower Arm Actuator             Primitive Cockpit        Lower Arm Actuator                 O    OOO         OOO    OO         O
+     Large Laser                    Heat Sink                Hand Actuator                      O    OO                O           O
+     Large Laser                    Sensors                  Machine Gun                       O                 OOO                O
+     Small Laser                    Life Support             Machine Gun                                OO                          O
+     Roll Again                                                                      (6) O                 O                         O
+     Roll Again                     Primitive Fusion Engine  Roll Again
+     Roll Again                     Primitive Fusion Engine  Roll Again                   (10)                O  OOO   O             O (6)
+     Roll Again                     Primitive Fusion Engine  Roll Again                                    O     OOO     O
+     Roll Again                     Gyro                     Roll Again                                                               (10)
+     Roll Again                     Gyro                     Roll Again                                   O      (12)     O
+                                    Gyro                     Roll Again                                  O                O
+     SRM 2                                                                                               O                 O
+     SRM 2                          Gyro                     Ammo (Machine Gun) 200                     O                   O
+     Ammo (SRM 2) 50                Primitive Fusion Engine  Roll Again                                O
+     Roll Again                     Primitive Fusion Engine  Roll Again                               O                      O
+     Roll Again                     Primitive Fusion Engine  Roll Again                               O                      O
+     Roll Again                     Roll Again               Roll Again                              O                        O
+     Roll Again                     Roll Again               Roll Again                             O                          O
+     Roll Again                                                                                     O
+     Roll Again                                              Roll Again                                                         O
+     Roll Again                                              Roll Again                                                         O
+     Roll Again                                              Roll Again
+     Roll Again                                              Roll Again                                                            10 (10)
+                                                             Roll Again                                                            Single
+     Hip                                                     Roll Again
+     Upper Leg Actuator                                                                                                            O
+     Lower Leg Actuator                                      Hip                                                                   O
+     Foot Actuator                                           Upper Leg Actuator                                                    O
+     Heat Sink                                               Lower Leg Actuator                                                    O
+     Roll Again                                              Foot Actuator                                                         O
+                                                             Heat Sink                                                             O
+2012                                                         Roll Again                                                            O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+
+
+                                                                                                            (9)
+
+                                                                                         (19)                           (19)
+
+Gladiator GLD-1R              55                                             OO          OO               O         OO           OO
+                                                                                         OO              OO         OO
+           4                  Inner Sphere                                   OO          OO            OOO          OO           OO
+           6                                                                OO           OO            OOO          OO           OO
+           0 Era:            (Primitive)                                    OO           OO           OOOOO         OO            OO
+                              Star League                                  O             OOOO             O      OOOO             O
+                                                                           OO            OOOOO        OO OO      OOOOO             OO
+                                                                          OO                              O
+                                                                          OO                          OO OO                        OO
+                                                                                                          O                         OO
+                                                                          OO                          OO OO
+                                                                                                          O                         OO
+                                                                                                      OOOOO
+1 Large Laser   RA 8 8 [DE]  5 10 15                                                             OO              OO
+2 Medium Laser  LA 3 5 [DE]  3 69                                                               OO       (26)     OO
+                                                                                              OO                   OO
+                                                                              (17)           OO             (9)
+                                                                          (24)              OO          OOO         O O (17)
+                                                                                           OO                        OO
+                                                                                          OO                           OO
+                                                                                        OO
+                                                                                       OO                               OO
+                                                                                      OO                                 OO
+                                                                                     OO                                   OO
+                                                                                    OO
+                                                                                                                           O O (24)
+                                                                                                                             OO
+                                                                                                                              OO
+
+                                                                                         OO                      OO
+
+                                                                                           OO O       OOO        O OO
+                                                                                         O                               O
+
+                                                                          (6)                         OOO                           (6)
+
+     Shoulder                Life Support             Shoulder                        O  (13)           O     OO              (13)
+     Upper Arm Actuator      Sensors                  Upper Arm Actuator              O                OO        OO
+     Lower Arm Actuator      Primitive Cockpit        Lower Arm Actuator             O     OO         OOO               O
+     Hand Actuator           Sensors                  Hand Actuator                  O        OO      OOO     OO        O
+     Medium Laser            Life Support             Large Laser                    O                OOO     OO        O
+     Medium Laser            Roll Again               Large Laser                    O     OO         OOO     O         O
+     Roll Again                                                                     O      OO         OOO    O           O
+     Roll Again              Primitive Fusion Engine  Roll Again                    O                 OOO   O            O
+     Roll Again              Primitive Fusion Engine  Roll Again                                O           O
+     Roll Again              Primitive Fusion Engine  Roll Again          (9) O                  O    (18)               O
+     Roll Again              Gyro                     Roll Again                                   O             O        O
+     Roll Again              Gyro                     Roll Again               (13)                O
+                             Gyro                     Roll Again                              O                O          O (9)
+     Heat Sink                                                                                 O               O
+     Roll Again              Gyro                     Heat Sink                                O                O          (13)
+     Roll Again              Primitive Fusion Engine  Roll Again                              O                 O
+     Roll Again              Primitive Fusion Engine  Roll Again                             O
+     Roll Again              Primitive Fusion Engine  Roll Again                             O                   O
+     Roll Again              Roll Again               Roll Again                            O                    O
+     Roll Again              Roll Again               Roll Again                            O                     O
+     Roll Again                                                                            O                      O
+     Roll Again                                       Roll Again                           O
+     Roll Again                                       Roll Again                          O                        O
+     Roll Again                                       Roll Again                          O                         O
+     Roll Again                                       Roll Again                         O                          O
+                                                      Roll Again                         O                           O
+     Hip                                              Roll Again
+     Upper Leg Actuator                                                                                              O
+     Lower Leg Actuator                               Hip
+     Foot Actuator                                    Upper Leg Actuator                                                14 (14)
+     Heat Sink                                        Lower Leg Actuator                                                Single
+     Roll Again                                       Foot Actuator
+                                                      Heat Sink                                                         OO
+2012                                                  Roll Again                                                        OO
+                                                                                                                        OO
+                                                                                                                        OO
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+
+
+                                                                                                                          (8)
+
+                                                                                                   (14)                            (14)
+
+                                                                                       OO          OO                 OO           OO       OO
+                                                                                       OO          OO               OOO            OO       OO
+                                                                                      OO           OO               OOO            OO        OO
+                                                                                     OO            OO              OOOOO           OO
+                                                                                    OO                                                        OO
+Crossbow CRS-X                     60                                               OO                                 O                       OO
+                                                                                                                                               OO
+           4                       Inner Sphere                                                                    OO OO
+           6
+           0 Era:                 (Primitive)                                                      OOO                 O       OOO
+                                   Star League
+                                                                                                   OOO                         OOO
+
+                                                                                                   O O OOOOO O O
+
+1 Large Laser   RT 8 8 [DE]       5  10 15                                                             OO                          OO
+2 LRM 5         RA 2 1/Msl 6 7       14 21
+1 Medium Laser           [M,C,S]     69                                                              OO                              OO
+2 LRM 5                              14 21                                              (12)       O                                       O    (12)
+1 Medium Laser  RA 3 5 [DE]       3  69                                             (15)                           (16)                            (15)
+                LA 2 1/Msl 6 7                                                                         O              (7)              O
+                         [M,C,S]                                                                 O                                           O
+                                                                                               OO
+                LA 3 5 [DE]       3                                                                                                      OO
+                                                                                              OO
+                                                                                                                                           OO
+
+                                                                                              OO                   OOO                   OO
+
+                                                                                                                O              O
+
+                                                                                                   OOO O O O OOO
+
+                                                                                    (5)                            OOO                          (5)
+
+     Shoulder                     Life Support                  Shoulder                        O  (14)           O      OO              (14)
+     Upper Arm Actuator           Sensors                       Upper Arm Actuator              O                OO         OO
+     Lower Arm Actuator           Primitive Industrial Cockpit  Lower Arm Actuator              O    OO         OOO                O
+     Medium Laser                 Sensors                       Medium Laser                   O        OO      OOO      OO        O
+     LRM 5                        Life Support                  LRM 5                          O                OOO      OOO       O
+     LRM 5                        Roll Again                    LRM 5                          O     OO         OOOOO    O         O
+     Ammo (LRM 5) 24                                                                          O         OO      OOO                 O
+     Roll Again                   Primitive Fusion Engine       Ammo (LRM 5) 24               O           O     OOO     O           O
+     Roll Again                   Primitive Fusion Engine       Roll Again                    O           O            O            O
+     Roll Again                   Primitive Fusion Engine       Roll Again                                 O    (20)
+     Roll Again                   Gyro                          Roll Again          (10) O                   O           O          O
+     Roll Again                   Gyro                          Roll Again                                O                 O        O
+                                  Gyro                          Roll Again               (14)           O
+     Roll Again                                                                                          O                O          O (10)
+     Roll Again                   Gyro                          Large Laser                              O                O
+     Roll Again                   Primitive Fusion Engine       Large Laser                             O                  O          (14)
+     Roll Again                   Primitive Fusion Engine       Roll Again                              O                  O
+     Roll Again                   Primitive Fusion Engine       Roll Again                             O
+     Roll Again                   Roll Again                    Roll Again                             O                    O
+     Roll Again                   Roll Again                    Roll Again                            O                     O
+     Roll Again                                                                                                              O
+     Roll Again                                                 Roll Again                            O                      O
+     Roll Again                                                 Roll Again                           O
+     Roll Again                                                 Roll Again                           O                        O
+     Roll Again                                                 Roll Again                          O                         O
+                                                                Roll Again                          O                          O
+     Hip                                                        Roll Again                         O                           O
+     Upper Leg Actuator                                                                            O
+     Lower Leg Actuator                                         Hip                                                             O
+     Foot Actuator                                              Upper Leg Actuator                                              O
+     Roll Again                                                 Lower Leg Actuator
+     Roll Again                                                 Foot Actuator                                                      10 (10)
+                                                                Roll Again                                                         Single
+2012                                                            Roll Again
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+                                                                                                                                   O
+
+
+                                                                                                                      (9)
+
+BattleAxe BKX-1X                                                                      OO          (18)                 O           (18)  OO
+                                                                                      OO          OO                  OO          OO     OO
+           3                                                                         OO           OO                OOO           OO      OO
+           5                                                                        OO            OO                OOO           OO      OO
+           0 Era:                                                                   OO            OO               OOOOO          OO
+                                                                                   OO             OO                              OO       OO
+                                                                                   OO                              OOOOO                    OO
+                                       70                                                                                                   OO
+                                                                                                  OOOO             OOOOO   OOOO
+                                       Inner Sphere
+                                                                                                  OOOO                     OOOO
+                                      (Primitive)
+                                       Star League
+
+                                                                                                      O O OOOOO O O
+
+1 Machine Gun  HD 0 2                 1  23                                                           OO                   OO
+1 Machine Gun                            23
+1 LRM 5                      [DB,AI]     14 21                                                    OO                              OO
+1 SRM 6                                  69
+1 LRM 5        CT 0 2                 1  14 21                                     (14)                                                       (14)
+1 Large Laser                [DB,AI]     10 15
+1 Large Laser                            10 15                                                                     (20)
+               RT 2 1/Msl 6 7                                                                     OO                              OO
+                           [M,C,S]
+
+               RT 4 2/Msl             3                                                           OO                              OO
+                             [M,C,S]
+
+               LT 2 1/Msl 6 7                                                                     OO                                 OO
+                           [M,C,S]                                                 (16)                               (7) O O (16)
+
+               RA 8 8 [DE]            5                                                          OO
+               LA 8 8 [DE]            5
+
+                                                                                         OO                        OOO                OO
+                                                                                                   O                              O
+                                                                                                                O          O
+
+                                                                                                      OO O O O OO
+
+                                                                                                  O                               O
+
+                                                                                   (6)                             OOO                        (6)
+
+     Shoulder                         Life Support             Shoulder                        O    (15)          O     OOO             (15)
+     Upper Arm Actuator               Sensors                  Upper Arm Actuator              O                 OO     OO
+     Lower Arm Actuator               Primitive Cockpit        Lower Arm Actuator              O      OOO       OOO               O
+     Heat Sink                        Machine Gun              Heat Sink                      O       OO        OOO        OO     O
+     Heat Sink                        Sensors                  Heat Sink                      O                 OOO     OO        O
+     Large Laser                      Life Support             Large Laser                    O         OO      OOOO    O         O
+     Large Laser                                                                              O       OO        OOO     O          O
+     Roll Again                       Primitive Fusion Engine  Large Laser                   O                  OOO                O
+     Roll Again                       Primitive Fusion Engine  Roll Again                    O             O    OOO    O           O
+     Roll Again                       Primitive Fusion Engine  Roll Again                    O             O          O            O
+     Roll Again                       Gyro                     Roll Again                                       (22)
+     Roll Again                       Gyro                     Roll Again          (11) O                   O           O           O
+                                      Gyro                     Roll Again               (15)                 O             O        O
+     Heat Sink                                                                                             O
+     Heat Sink                        Gyro                     Heat Sink                                O              OO           O (11)
+     LRM 5                            Primitive Fusion Engine  SRM 6                                    OO              OO
+     Ammo (LRM 5) 24                  Primitive Fusion Engine  SRM 6                                   OO                OO          (15)
+     Ammo (Machine Gun) 100           Primitive Fusion Engine  LRM 5                                  OO
+     Roll Again                       Heat Sink                Ammo (SRM 6) 15                       OO                   OO
+     Roll Again                       Machine Gun              Roll Again                           OO                      OO
+     Roll Again                                                                                    OO                        OO
+     Roll Again                                                Roll Again                         OO
+     Roll Again                                                Roll Again                          O                          OO
+     Roll Again                                                Roll Again                                                      O
+     Roll Again                                                Roll Again
+                                                               Roll Again                                                     18 (18)
+     Hip                                                       Roll Again                                                     Single
+     Upper Leg Actuator
+     Lower Leg Actuator                                        Hip                                                            OO
+     Foot Actuator                                             Upper Leg Actuator                                             OO
+     Roll Again                                                Lower Leg Actuator                                             OO
+     Roll Again                                                Foot Actuator                                                  OO
+                                                               Roll Again                                                     OO
+2012                                                           Roll Again                                                     OO
+                                                                                                                              OO
+                                                                                                                              OO
+                                                                                                                              O
+                                                                                                                              O
+
+
+                                                                                                                   (9)
+
+                                                                                               (30)                            (30)
+
+                                                                                 OO            OOOOO           O        OOOOO         OO
+                                                                                 OO                           OO                      OO
+                                                                                 OO            OOOOO         OOO                      OO
+                                                                                OO                           OOO                       OO
+                                                                               OO O            OOOOO                                   OO O
+Banshee BNC-1E                    95                                           OO                     OO     OOOOO       OOOOO
+                                                                               OO                      OO    OOOOO                      OO
+           3                      Inner Sphere                                OO                       OO    OOOOO       OOOOO          OO
+           5                                                                  OO                        OO   OOOOO       OO              OO
+           0 Era:                (Primitive)                                  OO                             OOOOO      OO               OO
+                                  Star League                                                     OOOO       OOOOO      OO               OO
+                                                                                                  OOO        OOOOO      OO
+                                                                                                                        OOOO
+                                                                                                                        OOO
+
+                                                                                                     OO      OOOOO O O
+                                                                                                    OO
+                                                                                                   OO                   OO
+                                                                                                  OO
+1 Small Laser   HD 1 3 [DE]      1  23                                                          OO                      OO
+2 Medium Laser                      69                                                         OO
+1 PPC           CT 3 5 [DE]      3  12 18                                                     OO                         OO
+1 AC/5          RT 10 10 [DE] 3 6   12 18                                                    OO              (40) O O (21)
+                LT 1 5 3 6                                                        (21)      OO
+                         [DB,S]                                               (26)         OO                               OO
+                                                                                          OO
+                                                                                         OO                                    OO
+                                                                                        OO
+                                                                                                                               OO
+
+                                                                                                                               OO
+
+                                                                                                                                   OO
+                                                                                                                   (17) O O (26)
+
+                                                                                                                                      OO
+
+                                                                                                             OOO                      OO
+
+                                                                                               OOO O         OOO        O OOO
+                                                                                                             OO
+                                                                                               OO O                     O OO
+                                                                                               OOO             O            OOO
+                                                                                                             OO
+                                                                                                             OOO
+
+                                                                                    (10)                     OOO                              (10)
+
+     Shoulder                    Life Support             Shoulder                          O    (20)          O     OOO       O      (20)
+     Upper Arm Actuator          Sensors                  Upper Arm Actuator              O                   OO     OOO         O      (16)
+     Lower Arm Actuator          Primitive Cockpit        Lower Arm Actuator                       OOO       OOO     OOO
+     Hand Actuator               Small Laser              Hand Actuator                     O      OOO       OOO     OOO       O
+     Roll Again                  Sensors                  Roll Again                      O        OOO       OOO     O           O
+     Roll Again                  Life Support             Roll Again                               OOO       OOO     O
+     Roll Again                                                                            O                 OOO    O          O
+     Roll Again                  Primitive Fusion Engine  Roll Again                     O              O    OOO    O            O
+     Roll Again                  Primitive Fusion Engine  Roll Again                                    O    OOO   O
+     Roll Again                  Primitive Fusion Engine  Roll Again                       O             O   OOO   OO           O
+     Roll Again                  Gyro                     Roll Again                     O               O   OOO                  O
+     Roll Again                  Gyro                     Roll Again                                         OOO        O
+                                 Gyro                     Roll Again                       O              O         OO          O
+     Heat Sink                                                                           O              OO   (30)    OO           O
+     AC/5                        Gyro                     PPC                                        O                OO
+     AC/5                        Primitive Fusion Engine  PPC                             O          OO                         O
+     AC/5                        Primitive Fusion Engine  PPC                           O           OO                OO          O
+     AC/5                        Primitive Fusion Engine  Roll Again                                OO                 OO
+     Ammo (AC/5) 20              Medium Laser             Roll Again                      O        OO                   OO       O
+     Ammo (AC/5) 20              Medium Laser             Roll Again                    O         OO                     OO        O
+     Roll Again                                                                                  OO
+     Roll Again                                           Roll Again                      O      OO                      OO      O
+     Roll Again                                           Roll Again                    O       OO                        OO       O
+     Roll Again                                           Roll Again                           OO                          OO
+     Roll Again                                           Roll Again          (16)             OO
+                                                          Roll Again
+     Hip                                                  Roll Again                (20)                                       (20)
+     Upper Leg Actuator
+     Lower Leg Actuator                                   Hip                                                           16 (16)
+     Foot Actuator                                        Upper Leg Actuator                                            Single
+     Heat Sink                                            Lower Leg Actuator
+     Roll Again                                           Foot Actuator                                                 OO
+                                                          Heat Sink                                                     OO
+2012                                                      Roll Again                                                    OO
+                                                                                                                        OO
+                                                                                                                        OO
+                                                                                                                        OO
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+                                                                                                                        O
+
+
+                                                           BAR: 7      (10)
+
+Support                                                 O               OOOOO
+                                                                       OOOOO
+
+                                                                   O           O
+                                                                   OO          OO
+Strike Falcon Attack VTOL                                          OO          OO
+                                                                   OO          OO
+                                                                   O           O
+                                          30
+      7                                                                            (2)
+                                          Inner Sphere                                  O
+      11                  Era:            Star League
+
+      I.C.E.
+
+1 Advanced Fire Control   BD [E]                        (8)
+1 Machine Gun             FR 2
+2 SRM 4                                   1 23                         O           (8)
+1 Machine Gun                    [DB,AI]  3 69                         O
+1 Machine Gun                             1 23
+                          FR 2/Msl        1 23
+Cargo, Infantry (6 tons)
+                                 [M,C,S]                               O
+
+                          RS 2
+
+                                 [DB,AI]
+
+                          LS 2
+
+                                 [DB,AI]
+
+                                                                       O
+                                                                       O
+
+Ammo: (SRM 4) 25, (Machine Gun) 100                                    (5)
+                 2012
+
+2012
+
+
+                                                              BAR: 5             (16)
+
+Randolph Support Vehicle                                               O      OO O         O                O
+                                                                                   O                 O
+      4                                         35                     O             O                      O
+                                                                       O                O    O              O
+      6                         Era:            Inner Sphere                                    O
+                                                Star League             O       OO                O         O
+                                                                    O                O                        O
+                                                                    O                      O                   O
+                                                                    O           O            O                 O
+                                                                                                OO           O
+                                                                      O                               O      O
+                                                                      O
+         Tracked                                                       O                                    O
+
+      I.C.E.                                                  (16)
+
+1 Basic Fire Control            BD [E]          1 23                                                               (16)
+1 Machine Gun                   FR 2            1 23
+1 Machine Gun                                   1 23                  O                                      O
+1 Machine Gun                          [DB,AI]                      O                                           O
+
+Cargo Space - 9 tons            RS 2                                       O                             O
+Chassis Modifications: Tractor         [DB,AI]                            O                                O
+
+                                LS 2
+                                       [DB,AI]
+
+                                                                    OO           OO                      O
+                                                                           OO              O  OO
+                                                                              O  OO           O
+
+Ammo: (Machine Gun) 100                                                          (14)
+                 2012
+
+2012
+
+
+                                                                       (24)
+
+                                                       O      O O O O O OOO        O
+                                                                 O     OO
+                                                       O      O        OO          O
+Hover Tank                                             O            O        O     O
+                                                                 O     OO
+           7                                             O             O           O
+           11                   50                   O        OO             OO      O
+                                                    O                                 O
+              Hover             Inner Sphere        O               O        O        O
+           I.C.E.                                                                   O
+                       Era:     Star League            O      O                 O
+                                                      O
+                                              (16)     O
+
+                                                      O          (16)
+                                                    O
+                                                                                   O
+                                                           O
+1 PPC                  T 10 [DE] 3 6  12 18               O                        O
+1 SRM 4                               69
+                       T 2/Msl  3
+                       [M,C,S]
+                                                                   OOO                       (16)
+                                                                     OO
+                                                                     OOO               O
+                                                                                          O
+                                                                   OOO
+                                                                 OO O              O
+                                                                                     O
+                                                                     OO
+
+                                                    OOOOOO
+                                                         OOOOO
+
+                                                      OOOOO
+
+Ammo: (SRM 4) 25                                                       (16)
+                 2012
+
+         2012
+
+
+                                                         BAR: 6                   (22)
+
+                                                               OO                 O O OO OO O
+                                                                        O         O     O
+
+AC/2 Carrier (Primitive)                                          OO              O O O O O O
+                                                                    O                O     O
+
+                                         55                    O                  O O O O O O
+                                                               O            O
+                       3                 Inner Sphere                    O        O     OO
+                                         Star League
+                       5           Era:                        O            O                 O        O
+
+                          Tracked                              O     O                           O  O
+
+                       I.C.E.                            (22)  O                                    O
+
+                                                                 O                                  O
+                                                               O                                      O
+
+                                                                 O                                  O
+
+1 Advanced Fire Control            BD [E]         16 24        O                                    O
+4 AC/2                             FR 2 4 8
+
+                                          [DB,S]                 O                                    O    (22)
+                                                                      O                          O
+
+                                                               O                                        O
+                                                                      O                          O
+
+                                                               O                                        O
+
+                                                                  O                                 O
+
+                                                                  O            O     O     O
+                                                                  O            O     O     O
+                                                                  O            O     O     O
+
+Ammo: (AC/2) 90                                                                   (12)
+                 2012
+
+2012
+
+
+                                                      BAR: 6                   (22)
+
+                                                            OO                 O O OO OO O
+                                                                     O         O     O
+
+LRM Carrier (Primitive)                                        OO              O O O O O O
+                                                                 O                O     O
+
+                                      55                    O                  O O O O O O
+                                                            O            O
+      3                               Inner Sphere                    O        O     OO
+                                      Star League
+      5                         Era:                        O            O                 O        O
+
+                       Tracked                              O     O                           O  O
+
+      I.C.E.                                          (22)  O                                    O
+
+                                                              O                                  O
+                                                            O                                      O
+
+                                                              O                                  O
+
+1 Advanced Fire Control         BD [E]         14 21        O                                    O
+3 LRM 15                        FR 1/Msl 6 7
+
+                                      [M,C,S]                 O                                    O    (22)
+                                                                   O                          O
+
+                                                            O                                        O
+                                                                   O                          O
+
+                                                            O                                        O
+
+                                                               O                                 O
+
+                                                               O            O     O     O
+                                                               O            O     O     O
+                                                               O            O     O     O
+
+Ammo: (LRM 15) 40                                                              (12)
+                 2012
+
+2012
+
+
+                                                             BAR: 6                   (22)
+
+                                                                   OO                 O O OO OO O
+                                                                            O         O     O
+
+SRM Carrier (Primitive)                                               OO              O O O O O O
+                                                                        O                O     O
+
+                                               55                  O            O     O O O O O O
+                                                                   O
+      3                                        Inner Sphere                  O        O     OO
+                                               Star League
+      5                         Era:                               O            O                 O        O
+
+                       Tracked                                     O     O                           O  O
+
+      I.C.E.                                                 (22)  O                                    O
+
+                                                                     O                                  O
+                                                                   O                                      O
+
+                                                                     O                                  O
+
+1 Advanced Fire Control         BD [E]         3 69                O                                    O
+9 SRM 4                         FR 2/Msl
+
+                                      [M,C,S]                        O                                    O    (22)
+                                                                          O                          O
+
+                                                                   O                                        O
+                                                                          O                          O
+
+                                                                   O                                        O
+
+                                                                      O                                 O
+
+                                                                      O            O     O     O
+                                                                      O            O     O     O
+                                                                      O            O     O     O
+
+Ammo: (SRM 4) 200                                                                     (12)
+                 2012
+
+2012
+
+
+     FIXED WING SUPPORT VEHICLE RECORD SHEET
+
+     Mosquito Light Fighter                        BAR: 6                              O
+                                                                                            O
+                                     20
+                 6
+                                     Inner Sphere
+                 9             Era:  Star League
+
+                                                                   1 (9)
+
+1 LRM 5 [M,C,S]          N 0 33      3                                              O          O
+
+1 Machine Gun [DB,AI] LW 0 2                                                   O               O
+1 Machine Gun [DB,AI] RW 0 2                                                O                          O
+                                                                          O
+1 Advanced Fire Control
+
+[E]                      BD 0
+2 External Stores Hardpoint
+
+[E]                      BD 0
+
+                                                                                       6
+
+Ammo: (LRM 5) 24, (Machine Gun) 100                        1 (6)                    O          O          1 (6)
+Fuel: 150 Points                                                O
+                                                                             O
+                                                                                    O               O
+                                                                                                          O
+                                                                        O
+                                                                        OO                        O
+                                                                   O                                        O
+                                                                        O                                         O
+
+                                                                                       1 (3)
+
+     2012
+
+
+                                                                           8 (76)
+
+                                                                      OOO
+                                                                      OO
+Mk. I Ares Landing Craft                                              OO
+
+                                       200                            OO
+                                                                      OO
+                   3                   Inner Sphere                   OO
+                                       Star League                    OO
+                   5             Era:                                 OO
+
+                                                                        O OOO O
+                                                                      O OO OO
+                                                                      OOO OO O
+                                                                        O OO OO
+                                                                      O OO OO
+                                                                      OO OO OO
+2 Medium Laser [DE] N 0 5                                           O OO OO OO
+                                                                      OOO OO OO
+1 LRM 15 [M,C,S]      LW 0 9 9         9                              OO OOO OO
+1 LRM 15 [M,C,S]      RW 0 9 9         9
+                                                                      OO OO OO
+2 Medium Laser [DE] A            05
+
+Cargo:                                                       OO                  OO
+Cargo Space - 65 tons (2 doors)                              OO                  OO
+                                                             OO                  OO
+                                                             OO                  OO
+                                                             OO                  OO
+                                                                 O    6              O
+                                                             OO                  OO
+                                                             OO                  OO
+                                                             OO                  OO
+                                                             O OO O O            OO
+                                                     8 (75)  O OO O O            OO         8 (75)
+                                                                 O    O O OO
+Ammo: (LRM 15) 32                                            OO       OO         OO
+Fuel: 480 Points                                             O OO O O O O
+                                                               OO O O O OO
+                                                             O OO O O O O
+                                                             O O O O OO O
+                                                             O OO OOOO O OO OO O OO OOOO
+                                                             O O OO O O O O O OO
+                                                             O OO     O O O O OO
+                                                             OO OO OOOO O OO OO OO OO OOOO
+                                                                 OOO  O O O OOO
+                                                             O O OO     O O OO O O O
+                                                             OO OO OOO O OO OO OO OO OOO
+                                                             OO OO OO O OO OO O OO OO OO O
+
+                                                                                 6 (55)
+
+                                                                                          16 (16)
+                                                                                          Single
+
+                                                                                          OO
+                                                                                          OO
+                                                                                          OO
+                                                                                          OO
+                                                                                          OO
+                                                                                          OO
+                                                                                          O
+                                                                                          O
+                                                                                          O
+                                                                                          O
+
+2012
+
+
+                                                                           8 (76)
+
+                                                                      OOO
+                                                                      OO
+Mk. II Ares Close Assault Landing Craft                               OO
+
+                                       200                            OO
+                                                                      OO
+                     3                 Inner Sphere                   OO
+                                                                      OO
+                     5           Era:  Star League                    OO
+
+                                                                        O OOO O
+                                                                      O OO OO
+                                                                      OOO OO O
+                                                                        O OO OO
+                                                                      O OO OO
+                                                                      OO OO OO
+1 Large Laser [DE]      N 0 88                                      O OO OO OO
+                                                                      OOO OO OO
+2 Medium Laser [DE]     N0       5                                    OO OOO OO
+1 Large Laser [DE]      LW 0     88                                   OO OO OO
+
+1 LRM 15 [M,C,S]        LW 0 9 9            9
+
+1 Large Laser [DE]      RW 0 8 8                             OO                  OO
+1 LRM 15 [M,C,S]        RW 0 9 9            9
+                                                             OO                  OO
+2 Medium Laser [DE] A            05                          OO                  OO
+
+Cargo:                                                       OO                  OO
+Cargo Space - 15 tons (2 doors)                              OO                  OO
+                                                                 O    6              O
+                                                             OO                  OO
+                                                             OO                  OO
+                                                             OO                  OO
+                                                             O OO O O            OO
+                                                     8 (75)  O OO O O            OO         8 (75)
+                                                                 O    O O OO
+Ammo: (LRM 15) 32                                            OO       OO         OO
+Fuel: 720 Points                                             O OO O O O O
+                                                               OO O O O OO
+                                                             O OO O O O O
+                                                             O O O O OO O
+                                                             O OO OOOO O OO OO O OO OOOO
+                                                             O O OO O O O O O OO
+                                                             O OO     O O O O OO
+                                                             OO OO OOOO O OO OO OO OO OOOO
+                                                                 OOO  O O O OOO
+                                                             O O OO     O O OO O O O
+                                                             OO OO OOO O OO OO OO OO OOO
+                                                             OO OO OO O OO OO O OO OO OO O
+
+                                                                                 6 (55)
+
+                                                                                          38 (38)
+                                                                                          Single
+
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOOO
+                                                                                          OOO
+                                                                                          OOO
+
+2012
+
+
+                                                                               10 (91)
+
+Mk. III Ares Assault Craft                                              OOOOO
+                                                                        OOOOO
+                                          200                           OOOOO
+                    3                                                   OOOOO
+                                          Inner Sphere
+                    5           Era:      Star League
+
+                                                                        OOO OOO
+                                                                        OOOOOOO
+                                                                        OOOOOOOOOOOOO
+                                                                        OOOOOOOOOOOO
+1 Large Laser [DE]              N 0 88                          OOOOOOOOO
+                                                                  OO OOOOOO
+1 Medium Laser [DE] N 0 5                 9                     OOOOOOOOOOOOOOOO
+1 LRM 15 [M,C,S]                LW 0 9 9
+
+1 LRM 15 [M,C,S]                RW 0 9 9  9
+
+2 Medium Laser [DE] A           05                              OOO            OOO
+                                                                  OO             OO
+Cargo:                                                          OO                     OO
+Infantry - 2 platoons (1 door)                                  OO             OO
+
+                                                                OO      6      OO
+                                                                OOO            OOO
+                                                                OO                     OO
+                                                                OO                     OO
+                                                                OOOO O O O OOOO
+                                                        9 (90)  O O OO O O O O O               9 (90)
+                                                                  O OO O O O O
+Ammo: (LRM 15) 32                                               OO      OO             OO
+Fuel: 640 Points                                                OO O O O               OO
+                                                                OO O O O OO
+                                                                O O O O O OO O O
+                                                                    OO O O O OO
+                                                                OOOO OOOOO O OO OO OOOO OOOOO
+                                                                  OOOO  O O O OOOO
+                                                                OOO O     O O O OOO O
+                                                                OOOOO OOOO O OO OO OOOOO OOOO
+                                                                O O O O O O O OO O O O O
+                                                                OOOO    O O O OOOO
+                                                                OOOOOO OOO O OO OO OOOOOO OOO
+                                                                OO OOOOOO OO OO O OO OOOOOO
+
+                                                                               6 (55)
+
+                                                                                             20 (20)
+                                                                                             Single
+
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+                                                                                             OO
+
+2012
+
+
+                                                                                       20 (191)
+
+        Black Eagle                4500                                       OOO                                   OOO
+                                   Inner Sphere                               OOO                                   OOO
+                          4 Era:   Star League                                OOO                                   OOO
+                          6                                                   OOO                                   OOO
+                                      0 / 0                                   OOO                                   OOO
+                            0 / 0                                             OOO                                   OOO
+                                                                              OOO                                   OOO
+Standard Scale                    (1-6) (7-12) (13-20) (21-25)                OOO                                   OOO
+                                                                              OOO                                   OOO
+Bay             Loc Ht            SRV MRV LRV ERV               18 (171)      OOO                                   OOO  18 (171)
+                                                                              OOO                                   OOO
+2 Large Laser   N 16              1 (16)1 (16)                                OOO                                   OOO
+                                  2 (24)2 (24) 2 (24)                         OOO                                   OOO
+2 LRM 20        N 12                                                          OOO                                   OOO
+                                  1 (16)1 (16)                                OOO                                   OOO
+[36 misl]                         2 (24)2 (24) 2 (24)                         OOO                                   OOO
+                                                                              OOO                                   OOO
+2 Large Laser FL/FR 16            1 (12)1 (12) 1 (12)                         OOO                                   OOO
+                                                                              OOO                                   OOO
+2 LRM 20        FL/FR 12          0 (8)0 (8)                                  OOO   OOOOOOOOOOO                     OOO
+                                                                              OOO   OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOO
+[36 misl]                         2 (20)                                            OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+                                                                                OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+1 LRM 20        AL/AR 6           0 (8)0 (8)                                    OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+                                                                                OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+[18 misl]                         2 (20)                                        OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+                                                                                OO                                  OO
+1 Large Laser AL/AR 8                                                           OO                              16  OO
+                                                                                OO                                  OO
+4 Medium Laser AL/AR 12                                                         OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+                                                                                OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+1 Large Laser   A8                                                              OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+                                                                                OO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OO
+4 Medium Laser A 12                                                             OO                                  OO
+                                                                                OO                                  OO
+Cargo:                                                                          OO                                  OO
+                                                                                OO                                  OO
+Mech - 12 units (2 doors)                                                       OO                                  OO
+                                                                                OO                                  OO
+Cargo Space - 540 tons (2 doors)                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO                                  OO
+                                                                                OO
+
+                                                                                                                         12 (120)
+
+                                                                          52        0
+
+                                                                          0
+
+                                                                          0         0
+
+                                                                              1/8
+
+                                                                                       Single 156 (156) 28 20
+
+                                                                                                                    28   26
+
+                                                                                                                    28   26
+
+        2012

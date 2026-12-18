@@ -1,0 +1,888 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN207%20Battletech%20-%20Touring%20The%20Stars%20-%20Promised%20Land%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn207_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN207 Battletech - Touring The Stars - Promised Land [OEF][2016].pdf
+
+TOURING THE STARS
+
+PROMISED LAND
+
+                                                                                                     A BATTLETECH SOURCEBOOKS COMPANION
+
+
+      BATTLETECHTM
+
+            TOURING THE STARS
+
+PROMISED LANDTM
+
+Under License From                                                                                                                                               E-CAT35SN207
+
+                                                                             �
+
+                                            �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Promised Land, Classic BattleTech, BattleTech,
+                                       BattleMech and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or
+
+                                           other countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                               STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                 SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+   Layout: Ray Arrastia
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Geoff Swift, Chris Wheeler
+
+Special Thanks: A special thanks to Chris Wheeler
+for pre-checking all my Touring the Stars entries
+and preventing me from saying excessively dumb
+things in them.
+
+                                                      3
+
+
+                                                           Atlas
+
+PROMISED LAND
+
+Star Type: G8V (189 hours)
+Position in System: 2 (of 10)
+Number of Moons: 1 (Mana)
+Days to Jump Point: 6.19
+Surface Gravity: 1.7
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 19 oC (Desert)
+Surface Water: 50 percent
+Highest Native Life: Mammal
+Recharging Station: Zenith, Nadir
+HPG Class: A
+Population: 123,000,000
+Socio-Industrial Levels: B-B-A-B-B
+Landmasses (Capital City): Avalon, Camelot,
+
+  Eden, El Dorado, Elysium, Hyberborea, Jannah,
+  Mahoroba, Shambhala, Shangri La, Utopia,
+  Valhalla, Xanadu, and Zion (Chaffinsopolis)
+
+                                                 ATLAS: PROMISED LAND
+
+Shortly after reaching the stars, humanity discovered that Terra the highest gravity (1.7Gs) of any settled planet. It was near the limit (or
+
+set a high standard of habitability. For land speculators this was perhaps beyond) that healthy humans could endure for long periods
+
+a challenge to be overcome, and selling colonial land started and was challenging for twenty-third century DropShuttles. This and its
+
+by carefully naming the planet. There were hundreds and soon fast spin (producing eighteen-hour days) produced numerous Hadley
+
+thousands of colony worlds. A would-be emigrant might dismiss cells and a powerful Coriolis Effect, which sometimes produced dense,
+
+a silly or unappealing name when researching a new home. With powerful cyclones over the oceans and incredible wind storms on the
+
+a borderline world to populate in 2273, the Chaffins Colonial low, flat continents.
+
+Development Corporation selected the name "Promised Land," and           True, native life was no threat, if one had appropriate vaccines, anti-
+
+began an emigrant recruiting campaign on Terra.                          allergy medications, training, firearms, and body armor. The higher
+
+The Chaffins CDC spoke the truth as it extolled the virtues of Promised orders of animals showed disturbingly high intelligence (on par with
+
+Land. It was a big world, with more water than Terra, more than found terrestrial primates, but with differences), though most avoid human
+
+on any other settled world. Temperatures were moderate and the air communities after a few encounters. An entire class of animals is
+
+was breathable, sweet and clean. The soil was rich and terrestrial crops sometimes dubbed by popular media as "post-mammals" for having
+
+thrived. Land was cheap and plentiful. None of the native life was a physiological traits derived from and improved in comparison to
+
+threat. The moon was named Mana for its bounty of metals.                mammals. (Xenobiologists, of course, lament the use of terrestrial
+
+But the Chaffins CDC did not speak the whole truth. Promised classifications for extraterrestrial life.) The entire ecosystem had
+
+Land had moderate temperatures, clean air, and good soil, but entered its multi-cellular state over a billion years before Terra. This
+
+only in some areas of the planet, proportionally less than Terra. The extra evolutionary period meant everything from microbes to animals
+
+bountiful water was also mostly saline, like Terra, and the record- were tougher and more adaptable than terrestrial life, though not
+
+setting land area included vast continental interiors isolated from particularly vicious. Terra's most tenacious invasive species like
+
+any hint of water, though their hyper-aridity had many rivals in cockroaches and rats, which had sundered native ecosystems on
+
+the Inner Sphere. The low tilt produced large ice caps and narrow hundreds of planets, only survive in zoos on Promised Land. Cargo
+
+temperate zones.                                                         and passengers departing Promised Land have always been subject to
+
+Size was an issue: Promised Land was the largest habitable planet vigorous biological screening.
+
+yet found by humanity (a title it retains to this day). The planet's     This caution did lead to fictional exaggerations about Promised
+
+diameter was nearly twice that of Terra (24,007 kilometers), which was Land's ecosystems, even depicting it as a"death world."In fact, camping,
+
+near the limit a rocky world could achieve before core compression hiking, and other outdoor activities were popular with residents and
+
+limited further growth. Promised Land did have 2.5 times the water no more dangerous than most worlds. However, the precautions
+
+area and five times the land area of Terra, but this bounty came with wilderness visitors required were unusual. Examples included toy
+
+                                                                      4
+
+
+                                                                                                       Atlas
+
+rifles over a shoulder to scare off would-be predators (who learned to                                                            ranges faster than on Terra and powered aggressive erosion. The
+recognize human weapons by sight); shiny trinkets or food in easily-                                                              world thus has more flat land than Terra, endless flat lands.
+opened pouches (steering animal thieves away from valuable goods);
+and awareness of some herbivores' pre-agricultural gardens, which                                                                    Its bright, white moon Mana is a wonderful mineral resource for
+were messy affairs that could be mistaken for undergrowth but were                                                                those who can afford vacuum mining operations of inexpensive
+defended vigorously.                                                                                                              metals like iron. Mana has a nearly record density at 7.3 times that
+                                                                                                                                  of water because it is the denuded, 3,119-kilometer nickel-iron core
+   Promised Land has dangerous volcanism. The total quantity is                                                                   of a planetesimal. Astronomers suspect a superterrestrial planet
+proportionally similar to Terra by area, but Promised Land has more                                                               ("proto-Mana") collided with "proto-Promised Land" and prevented the
+area to create extremes. The planet's age (six billion years) and small                                                           resulting world from developing into a gas or ice giant. Accordingly,
+core help temper volcanism, but the large continents and their slow                                                               Promised Land is surprisingly dry for a superterrestrial.
+drift (from an under-hydrated crust) mean Promised Land is prone to
+hot spot supervolcanoes akin to the Tharsis Bulge of Mars. Because                                                                   Further, the planet presented health issues to settlers. The average
+of the large sulfur dioxide and ash outbursts from such volcanoes                                                                 lifespan of "Landers" was decades less than the Terran Alliance norm.
+Promised Land has seen its ozone layer destroyed once during human                                                                The adaptable microbes of the world presented an endless series of
+habitation (around 2400), an event that seems to happen every few                                                                 ailments that are still issues for visitors, while the aggressive immune
+millennia. Further, a percentage of its land is inhospitable from sulfur                                                          systems of vertebrate animals produce unpredictable allergic
+deposits, acidic lakes as large as some seas, and quake activity. Rifting                                                         reactions. The first settlers spent a decade living in sealed camps and
+under the centers of continents creates some dry depressions several                                                              sweating in protective clothing until new drugs could temper some
+kilometers below sea level where air pressure is more than doubled                                                                of the reactions and infections, though these were insufficient. And
+and temperatures reach uninhabitable extremes. (The planetary militia                                                             the gravity is unhealthy.
+does like such areas, though, because they are hard to attack.)
+                                                                                                                                     This battery of threats had been wearing on the population for some
+   The planet also had some aesthetic challenges for early settlers,                                                              decades, eroding the population with emigration and death. The final
+though their descendants find beauty in the world. Any waves on                                                                   insult was the rapid destruction of the ozone layer by volcanic gases.
+water were short, flat, and fast moving, which seem frantic rather                                                                The already-ailing settlement's terrestrial crops collapsed, while native
+than relaxing. Air thinned out rapidly with altitude, so clouds                                                                   life shrugged off the geologically common occurrence. Shortly on
+seem oppressively close overhead. While Promised Land had some                                                                    the heels of triumph over a Lyran invasion in 2395, the Free Worlds
+impressively tall volcanoes, its high gravity flattened mountain                                                                  garrison and remaining colonists evacuated 2405 and Promised Land
+                                                                                                                                  was marked off the maps for nearly two centuries.
+
+                                                            ELYSIUM                              H PAEANY
+                                                      VALHALLA
+                                                                                                    P     BAY
+
+                                                                                                       E  Apollonos
+
+                                                                                                          R    B
+
+            Rahat al-Shams                                                                                        O  R                                                       ZIO                                Karsten                                                                                                                   PI         A
+                                                                                                                                                                                     N
+        NAH                                                                                                                 E                                                                              UTO                                                                                                                               Bliss          Mount Parnassus
+JAN                                                                                                                                                                          Chaffinsopolis
+                                                                                                                                                                                                         Mount Helicon
+                                                                                    SH                                         A                                                             River City
+                                                                                       AN
+                            ENCLOSED SEA                                                  GR                                                                                                                                                                                                                                              Vermilion  South Slope
+                                                      SHAMBHALA                               I-L                                                                                                                                                                                                                                            Point
+                                                                                                  A                                                                                                                                                                                                                                                         JANNAH
+Dar as-Salam                                                                                                                      Ker Kolonnek           ER SEA                                                                                                                                                                                                                     Jannat
+                                                                                                                                                                                                                                       UR MOUN
+       Mount                                                                                                                                                                                                                                  TAINSPastoralia
+     Kuyuncuk                                                                                                                                                                                                                                                                                                                   VERM
+                                                                                                                                                                                                                                                                                                                                    B ILIO
+                                                                                                                                                                                                                                                                                                                                      AY N
+                                                                                                                                                                                                                                                       ENFortress
+                                                                                                                                                                                                                                                   EDI N N DR Camulodunum AGONVEHOTSP
+                                                                                                                                  CO
+                       PITS
+                   NACE                                             Helena          Glastonbury
+             THE FUR
+                            ISLE OF
+
+                            SOLITUDE                  Maho no mori          AVALON
+
+             E                                                                                                          Ker Govenek                      Eupraxis
+
+                D E T Mount Kres                                                                                                                                   Tradertown
+
+                N MAHOROBA                                                                                AMELO                                                                                                                                                                                                                                                                             Tigris
+
+                                                                    SEA OF                                                                                                                               RECTITUDE
+
+                            Tenshi no                                                                  C       Mount Lelder                              Mount Zion
+                             kodachi
+                                                                            MEDITA
+                                       Martyr's Rest                                TION            Ker Kerenja Tintagel AY                                                                              GREAT SEA
+                                                                                                                                                ISTED B
+                                                                                                                                      TW                           Kingston
+
+                                                         Kaiping                                                                                         Otisberg                                                                                                                                                                                    LO N E LY
+                                                                                                                                                                                                                                                                                                                                                      ISLE
+                                          U Tem�r                                                                                                                                   Point Kane
+                                                D                                                                                                                                                                                                                                                                                                                                 OTTEN
+                                                                                                                                                                                                 E D L O                                                                                                                                                                      FOR IG SLE
+                                              A                                                                                                                                             DORA
+                                           N
+                                         A
+                                       X
+
+                                                                                                                        5
+
+
+Atlas
+
+   That invasion, allegedly launched to acquire Promised Land's                tendons. They have fewer circulatory, joint, and back problems than
+widely ridiculed champagne for Archon Robert Marsden, was actually             the human norm, and are tolerant of Promised Land allergens and
+a demonstration of Lyran all-environment military equipment. In                infections. Promised Landers tend to be short, averaging 1.6 meters,
+an era where many militaries still struggled with the wide range of            and are athletic like gymnasts or equestrian jockeys. Free World
+environments found in human space this would have been impressive.             depictions of them as goblin-like, hunchbacked boogiemen have no
+The LCAF sensibly aimed to start by decapitating the garrison, but the         basis in reality.
+militia headquarters was in a deep rift valley. High gravity, 2.7 bars of
+oxygen-rich atmosphere, and temperatures averaging ninety degrees                 There have been advantages to the ecosystem and high gravity:
+Celsius proved the Lyrans wrong about their equipment. Over half the           Promised Land was rarely attacked during the Succession Wars and later
+force was lost to DropShuttle crashes caused by the dense valley air.          eras. The Lyrans destroyed Promised Land's fusion engine factories and
+Many armored vehicles were lost to engine fires and the elite jump             orbital shipyards. After the vicious fighting in the Bolan Thumb faded,
+infantry could not jump in the high gravity. The surprised defenders           Promised Land served as an entrep�t for Lyran merchants and thus was
+mopped up the incapacitated invaders.                                          not attacked by the LCAF. Instead, SAFE and LIC struggled amongst their
+                                                                               interstellar merchants in the system's space stations. Until the thirty-
+   The Star League Accords brought a reduction in border tensions, so          second century, the only major conflict on Promised Land was a failed
+in 2574 a group of Free Worlds and Lyran historians visited the world          pro-Lyran coup in 3056 that saw part of the world's militia destroyed by
+to study the 2395 battlefield. The expedition's landing site (well outside     the Third Brigade of the Fusiliers of Oriente. Promised Land's union with
+the pressure and temperature extremes of the rift valley, naturally)           the Duchy of Tamarind-Abbey (3078) was quickly regarded as a mistake,
+found itself beset by starving, ill humans. The 2405 evacuation had            something done out of historical inertia. Promised Land began looking
+apparently abandoned thousands of rural settlers who managed to                to the Lyran Commonwealth when the Duchy tightened restrictions on
+survive in small, feuding communities. The Landers prompted a major            Promised Land's exports (allegedly because of biological contamination
+relief effort by the new Star League, which wanted to demonstrate its          risks) and then the Duchy's public began airing miscegenation bills. Its
+peaceful and humanitarian nature, especially to the Periphery. The             3101 entry to the Commonwealth happened with minimal collateral
+League did work wonders on Promised Land, bringing peace and                   damage when the Tamarind-Abbey garrison was destroyed in a short,
+creating genetic therapies for humans that would make residents                sharp battle - the planetary government had helped Lyran invaders
+more tolerant of the high gravity and native life. It also helped              sneak into position outside the garrison's base. The current Lyran
+domesticate the plants and animals Landers had been surviving upon.            garrison concentrates on space stations for a reason: unlike other
+New colonists even began settling the unusual world.                           Lyran/Free Worlds border trade systems, trade does not flow through
+
+   (The public relations oppor-                                                                                                planetary warehouses but
+tunity was squandered on the                                                                                                   rather large recharge stations.
+Periphery as the Star League                                                                                                   As far as the Commonwealth is
+made overly-direct compar-                                                                                                     concerned, the most important
+isons between the wretched                                                                                                     part of the star system is just
+Landers and the Periphery.)                                                                                                    inside the proximity limit of the
+                                                                                                                               zenith and nadir points. The
+   A drawback to the genetic                                                                                                   Landers have long supported
+engineering is that only the                                                                                                   a large space infrastructure.
+Free Worlds League's revulsion                                                                                                 Space stations always served
+for bionics exceeded their                                                                                                     as biological screening points
+revulsion for the Landers. The                                                                                                 and (at the Promised Land-
+arrival of the Clans further                                                                                                   Mana L4 and L5 points) low
+amplified that bigotry. The                                                                                                    gravity resorts and residences.
+bigotry is amusing outside                                                                                                     Prefabricated space stations
+the Free Worlds League                                                                                                         are a major Lander export,
+because the changes to                                                                                                         delivered for final assembly
+Promised Landers are rarely                                                                                                    by DropShips. The recharge
+recognizable even with                                                                                                         and cargo stations at the
+advanced medical scanners.                                                                                                     jump points are some of the
+The strong heart and high                                                                                                      largest outside the Terran
+blood pressure do not exceed                                                                                                   asteroid belt and have thriving
+human extremes, nor do the                                                                                                     trade bazaars.
+toughened ligaments and
+
+                                                                            6
+
+
+Atlas
+
+   Governance of the world is an unusual representative democracy.             abundant. Two communities are situated on ancient, dead volcanic
+The basic government is a conventional three-branch system of a                provinces where deep mantle plumes have put mineral riches within
+presidency, senate, and judiciary. Citizenship is acquired by buying           easy reach of human mining equipment.
+into the planetary government, or by being born on the planet.
+Citizenship shares may only be purchased if citizenships to other                 Other than an unusual environment, Promised Land is a typical,
+political entities are abandoned, and may only be owned by a person,           well-off Inner Sphere planet. It has a diverse industrial base to suit the
+not legal entities like corporations. Two shares are created for each          needs of its population, a productive agricultural sector, and a high
+person born in Promised Land, with one given to the child and one              standard of living. The population is concentrated in a few dozen
+put on the market. Shares are deleted when the "share founder" dies,           large metropolises, which leaves the unique ecosystem and endless
+so they are not normally inheritable. A citizen may sell all their shares,     landscape mostly undeveloped. Despite the threats sometimes posed
+reducing their status to a ward of the state similar to a resident             by the ecosystem, citizens have consistently backed conservation laws,
+alien. On the current market, a share costs about 15,000 C-bills. In           which favors the compact cities. Contrary to expectations, those cities
+an exception to the share inheritance rules, some noble titles hold            are not squat. Kilometer-tall skyscrapers are common since modern
+thousands of votes beyond their share founders' deaths. Because                materials are more than sufficient to defeat Promised Land's gravity. It
+the government rarely uses referenda and some taxes are based on               is actually a point of pride for locals to build tall structures.
+numbers of shares held, having large numbers of shares offers little
+authority except social prestige.                                                 Gravity and the planet's scale has always thwarted easy long-
+                                                                               distance travel. Jet aircraft (conventional or fusion) and airships are at a
+   Today, settlements are concentrated on the four of the fourteen             loss, so air travel is either by expensive small craft and DropShip flights,
+continents (Camelot, Mahoroba, Utopia, and Xanadu) in the temperate            or by much slower fusion-powered propeller-driven aircraft.. Ocean
+zones where the climate was genuinely pleasant and fresh water was             transport is popular for cargo due to its low cost and the vast oceans,
+                                                                               while electrified railways are utilized for overland transport.
+
+                                                                            7
+
+
+A Time of War Adventure Seeds
+
+IS IT JUST ME, OR DO YOU FEEL WARM?                                      RUDE AWAKENING
+
+Recommended Group Size: 2 to 4 player characters                         Recommended Group Size: 2 to 8 player characters
+
+Recommended Group Type: Military, Security                               Recommended Group Type: Military
+
+Recommended Skill Levels: Regular-Elite (Key Skill levels of 2-8)        Recommended Skill Levels: Veteran (Key Skill levels of 4-6)
+
+   The Landers always made use of space stations at their standard          After decades of racial abuse by its supposed ally, the Duchy of Tamarind-
+jump points, primarily to screen planetary exports of biological         Abbey, Promised Land discreetly contacted the Lyran Commonwealth. While
+threats. These recharge stations were perfect to serve as screening      the Commonwealth had many faults, bigotry about minor genetic therapies
+points for international trade during the Succession Wars, and           was not among them. Also, it offered better tax brackets.
+allowed Promised Land to lobby into the position of one of the
+Free World's border crossings despite pervasive League bigotry.             The planetary government was confident it could deport the civilian
+The Landers had another reason to open their space stations to           personnel who represented the Duchy on the planet. The problem was the
+Lyran visitors: the stations at the Promised Land-Mana L4 and            Seventh Tamarind Regulars, who significantly outgunned the infantry-heavy
+L5 points were residential, maternity, and vacation platforms.           planetary militia. However, the government had no problem working with
+By allowing Lyrans to frequent the stations with few restrictions,       several local transportation companies to conceal the movement of the Third
+the Landers let their enemies know the stations were not worth           Lyran Regulars and some Lyran mercenaries to the major seaport just outside
+attacking. This strategy worked throughout the Succession Wars;          the main Tamarind garrison base.
+the Lyrans only destroyed shipyards and used carefully targeted
+nuclear weapons on planetary industrial targets.                            But the garrison was on the edge of a major city and too close to civilian
+                                                                         residences to consider orbital bombardment or artillery. The Lyrans accepted
+   When the Free Worlds League reconquered Promised Land in              that limitation, and that they would have to wade their heavy and assault
+3144, it found pervasive hatred from Landers who had sought              forces into close combat with (hopefully) unprepared defenders.
+Commonwealth suzerainty in 3056 and 3101. In the face of
+textbook nonviolent civil disobedience, the few regiments of             Complications: A few obstacles for players to tackle.
+Marik troops abandoned the high gravity planet and concentrated
+on the many recharge stations at the zenith and nadir points,            Meter Maids: Because there were some mixed loyalties among Landers,
+which were the important parts of the system in the League's                the government did not alert all of its personnel to the Lyran infiltration.
+eyes. If the planet ever violently revolted against the League              It would only take one diligent Parking Authority Enforcer (PAEr, local
+bureaucrats and security personnel toiling on Promised Land, the            pronunciations of the acronym include "payer" and "spawn of Satan") filing
+troops could arrive in mere days to crush the revolt as easily as           an emergency request for extra tickets after finding a Lyran Atlas II idling in
+they had crushed the militia.                                               a subcompact spot to prematurely alert the Tamarind garrison.
+
+   The Landers have exhibited a laudable unity in ignoring and           Ever Vigilant: The Duchy troops have sensibly warded their facility with an
+avoiding League personnel to the point the Free Worlds had                  array of electronic monitoring systems. The handful of personnel awake
+no effective authority on the planet. However, a population of              monitoring those systems might buy enough time to get critical companies
+over 100 million humans is never fully unified in any situation.            of troops into their `Mechs and tanks before the Lyrans could put screens
+Hotheads have not given up their dream of seeing the FWLM                   of anti-personnel units between the hangars and barracks. The Lyrans are
+driven out of the system, and they've recognized that the League's          quite interested in disabling such systems - the player characters could
+combatants are concentrated in recharge stations that depend on             easily be Lyran, Marik, or planetary personnel trying to prevent that or
+station-keeping fusion engines to avoid plummeting into the sun.            make it happen.
+
+Complications: A few obstacles for players to tackle.                       Tips: The scenario presents some excellent opportunities to use sneak suits.
+                                                                         Also, it is an exercise in Tactical Operations' high gravity rules (see p. 55, TO).
+Tickets, Please: Player characters interested in reprogramming
+   station-keeping drives for a very gentle, unnoticeable burn
+   toward a star (either to stop it or make it happen) must, of course,
+   be wary of local personnel who want proof the characters
+   belong on the station. Even solidly anti-League personnel who
+   might help do not want to be labeled as terrorists.
+
+Women and Children First: It is unlikely the stations will make
+   much progress toward the star before someone aboard notices.
+   The fall will take weeks at the peak (and noticeable) acceleration
+   of the station, and less noticeable acceleration will take months.
+   But to trap the FWLM troops, one needs an excuse to remove
+   the transports: like evacuating civilians.
+
+   Tips: For A Time of War scenarios, brush up on the Strategic
+Operations descriptions (see pp. 122 and 244, SO) and rules of
+space stations. Familiarity with zero-G combat (see pp. 159 and
+237, AToW) will also be important. After all, space stations are not
+single, large gravdecks.
+
+                                                                         8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                   between the planet and its moon or moons cancel each other out),
+gamemasters in using this series to create games and/or campaigns                 and some of these same points (specifically, places near the L-1 points)
+based on the worlds described herein. The following rules primarily               are occasionally used as "pirate points" by daring raiders who wish to
+rely on the players' understanding of the core game rules found in                radically cut down transit times and local defense preparations.
+Total Warfare (TW), Tactical Operations (TO), and A Time of War (AToW)
+but additional references may be made to Strategic Operations (SO) and               In night combat situations, worlds with one or more moons or rings
+other rulebooks.                                                                  may produce lighting effects caused by solar reflections off the lunar
+                                                                                  surfaces (depending, of course, on lunar phases), while worlds without
+   Players and gamemasters alike should realize that these rules are              any moons at all may present equally distracting effects. To reflect
+substantially less rigid than core rules. Players creating tracks and             these possible effects as applicable, see the Full Moon Night, Moonless
+scenarios using the material in this annex are encouraged to accept,              Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+modify, or even completely ignore these guidelines if they prove
+too cumbersome.                                                                   SURFACE GRAVITY
+                                                                                     Surface Gravity has a distinct effect on the performance of virtually
+USING PLANETARY DATA
+                                                                                  all combat units in game play. Values higher than 1.00 reflect worlds
+   The world featured in this product was presented with a block of               where units are significantly heavier than they are under normal Terran
+basic planetary data. This data provides key details that players can use         gravity, while values lower than 1.00 reflect worlds where units are
+to further tailor their game play, reflecting the unique features of the          significantly lighter. The full effects of gravity on combat may be found
+world. The following rules identify the core rules that apply, based on           on p. 55 of Tactical Operations.
+the indicated world data.
+                                                                                  ATMOSPHERIC PRESSURE
+   Across the Ages: It should also be noted that many of the worlds                  This detail describes the relative density and breathability of the
+presented in this series will have data that actually changes greatly
+over time--as in the case of Lone Star, which radically changes                   local atmosphere, and can have a profound impact on game play if the
+between 2822, 2825, and beyond. Players and gamemasters should                    atmosphere is anything but "Standard (Breathable)". Thinner or Thicker
+thus account for the time period their games are set in when using                atmospheres can affect the use of several unit types in gameplay
+worlds that have such variable data values.                                       and may even have an impact on weather conditions. Likewise,
+                                                                                  atmospheres classified as Tainted or Toxic can affect how various
+STAR TYPE, POSITION IN SYSTEM,                                                    combat units' function and suffer damage in game play. For rules
+TIME TO JUMP POINT                                                                covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+                                                                                  for pressure variations, and p. 56 of Tactical Operations for Tainted and
+   These lines are most pertinent to the advanced aerospace aspects               Toxic Atmosphere effects.
+of gameplay defined in Strategic Operations, and will generally have no
+impact on games that focus entirely on ground combat.                             EQUATORIAL TEMPERATURE AND SURFACE WATER
+                                                                                     A world's Equatorial Temperature helps define whether the world can
+   Star Type identifies the color, size, and stability of the world's primary
+star, as well as how long an arriving JumpShip requires to charge its K-F         be broadly classified as hot, warm, or cold by indicating the temperate
+drive while in system (using only its jump sail). Particularly large and/         (in degrees Celsius) it averages at the equator--typically the warmest
+or unstable stars can be prone to odd lighting effects that can affect            region on the planet's surface. Temperatures at the north and south
+combat, such as glares and solar flares. Rules for Glare and Solar Flare          pole of most worlds may average as much as 30 degrees colder than
+effects may be found in Tactical Operations (see p. 58, TO).                      at the world's equator, but it is always important to know that local
+                                                                                  conditions such as weather and terrain can vary these averages
+   Position in System indicates how many orbital positions away from              somewhat. Nevertheless, the equatorial temperature helps players
+the star the world orbits; an "orbital position" may be held by other             gauge whether much of the world will likely be arctic, tropical, desert,
+planets or asteroid belts.                                                        and so forth. If gameplay falls in regions where temperatures are
+                                                                                  extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature
+   The Time to Jump Point indicates how many days' worth of travel                rules (see p. 62, TO), will apply.
+DropShips accelerating (at 1 G, the same acceleration produced by
+gravity on Terra) would take to travel from the system's standard zenith             Surface Water reflects the percentage of the world's surface that is
+or nadir jump points to the world. This transit time includes a mid-point         covered in water, and essentially defines whether the world might be
+turnover and 1-G deceleration rate as well, which are standard transit            covered in vast, lifeless wastelands, lush forests, or miniscule, rocky
+rates to and from most worlds. Longer distances between the world                 islands. Worlds with low Surface Water values (50 percent or less)
+and its local jump point mean longer transit times for incoming vessels           will rarely see much rainfall or snowfall weather effects, and water or
+and thus more time for local defenders to arrange defenses once they              woods features on terrain maps may instead be considered sinkholes,
+realize there are inbound attackers.                                              craters, and rough terrain instead to reflect the lack of significant water
+                                                                                  sources and vegetation. Worlds with higher Surface Water values,
+NUMBER OF SATELLITES                                                              meanwhile, will much more likely have active, precipitation-heavy
+   This line indicates how many natural satellites (moons) the world              weather patterns, and support more water and woods terrain features.
+
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+
+                                                                               9
+
+
+Rules Annex
+
+RECHARGING STATION, HPG CLASS,                                               source for local food in the event of supply shortage, or a hazard to
+NATIVE LIFE, AND POPULATIONS                                                 establishing secure perimeters while operating outside of vehicular
+                                                                             protection. This detail, however, does not cover introduced species the
+   These details describe other noteworthy features of a target system       human population may have imported to the world, so while a target
+that could affect campaigns to greater or lesser degree.                     world may be host only to native-born trees, horses originally raised on
+                                                                             Terra may yet make an appearance.
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which       Population defines the number of humans estimated to be living on
+of the two standard Jump Points they are located). Recharging stations       world. Worlds with particularly high populations--those numbering
+are often small and fairly unarmed, but also act as spaceborne hubs of       in the billions--are often highly developed, with many major cities.
+trade and communication to the local world. Raiders often avoid these        Sparsely populated worlds--with populations in the millions or
+stations by taking non-standard jump points, so their arrival cannot         less--are less likely to have major cities than they are small towns
+be blown to the locals, but more significant invasions often begin by        or even tiny outposts and domed arcologies. As a more densely
+seizing the local recharge stations instead, to secure effective strategic   populated world often raises the threat of local armed resistance or
+control over the jump point.                                                 merely more eyes to spot incoming invaders and more voices to raise
+                                                                             an alarm, raiders tend to target less populace worlds, while invaders
+   HPG Class defines the presence of a local hyperpulse generator on         often attempt to secure the greater manpower and infrastructure
+the planet, indicating its ability to transmit signals to other systems      reflected in high population worlds.
+nearby. Such stations are always located on the planetary surface,
+and are largely considered inviolate by all but the most serious attack      SOCIO-INDUSTRIAL LEVELS
+forces. (Attacking an HPG is still considered a crime against humanity          The world's Socio-Industrial Level is a five-letter code used to
+by most civilized realms, even in the post-Clan Invasion eras.) Class A
+stations reflect major interstellar communications hubs, while Class B       broadly define the world's level of wealth and development using a
+stations usually send transmissions in massive bundles less frequently.      series of classic A-F letter grades. The more "A"s and "B"s that appear
+Although any HPG can send an emergency signal to a nearby system             in this code versus "D"s and "F"s will generally denote a world that is
+within hours of an attacking force's discovery, many raiders target          more self-sufficient, technological sophisticated, and resource wealthy
+worlds with Class B stations (or no stations at all), in the hopes that      than the average. As many of these factors can be used to enhance
+their arrival will raise the alarm among nearby systems more slowly.         role-playing aspects of game play, an in-depth explanation of this code
+Assault forces, meanwhile, may target Class A worlds in an effect to         structure may be found on pp. 366-373 of A Time of War.
+secure a realm's communications hub and disrupt responses to a
+border-wide campaign.                                                        LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Native Life describes (in very basic terms) the highest level of native-
+born life forms the world has. More life-barren worlds in the Inner          identified on each world are then listed, with the planetary capital city
+Sphere may be host only to microbes or plants, while more evolved            listed (in parentheses) beside the name of the landmass where it is
+planets often host their own species of animal life up to and including      located. Traveling between landmasses often requires the use of high-
+mammals. Though this rarely impacts a planetary campaign, it cannot          speed rails (overland), aerospace transit (via DropShips, airships, and
+be ignored that many local creatures can pose a threat--or a boon--          other aerospace craft), or seagoing vessels.
+to raiders and invaders in some circumstances, ranging from being a
+
+                                                                             10
+
+
+Optional Rules
+
+   The following additional special rules are intended to provide                 identify individuals, per the animal skill Animal Communication (see
+further flavor to games set on the world featured in this product. For            p. 114, AToWC). Despite being from a completely different world, post-
+the most part, these rules may be considered advanced and optional,               mammals and some mammals are usually able to understand human
+as they primarily reflect conditions and/or features unique to this one           gestures as well as dogs, a feat rare on Terra. Cooperative problem
+planet or planetary system.                                                       solving and deceit are common among such animals, indicating that
+                                                                                  many are able to model the minds of other animals. Several species
+PROMISED LAND FLORA AND FAUNA                                                     have death rituals akin to Terran elephants.
+
+   Promised Land has one of the few cases of an ecosystem older and                  Three-tier social interactions (personal; group; and inter-group)
+significantly more advanced than Terra's. It is not particularly lethal, but      are also common on Promised Land, but only otherwise seen among
+the differences are noteworthy, at least for xenobiologists.                      humans and dolphins. Non-instinctive interspecies cooperation is also
+                                                                                  noted. For example, small tree-dwelling foragers may serve as scouts
+   The so-called Lander "post-mammals" receive the most attention,                for large, ground-dwelling gardening herbivores, who protect the
+perhaps because of the widely exported"cuddle bear"pet. Post-mammals              foragers from their predators. Predators may arrange to be "shepherds"
+are evolutionary descendants of Promised Land's mammals (which are                for a prey herd: providing protection against other predators, even
+still quite extant). They have 5-chambered hearts, including a smaller            culling rivals to the herd's alpha, in exchange for regular food. But
+ventricle specifically for the brain, and the major veins of the limbs have       these relations are cultural, not instinctive: different regions may have
+peristaltic muscular actions to boost blood flow back to the heart. (Certain      different interactions between species that vary year by year.
+carnivorous post-mammals have fully developed this feature into two-
+chambered hearts in each limb.) Their lungs are uni-directional circulatory       CUDDLE BEARS
+lungs rather than bellows-type lungs of terrestrial mammals, with the air            Cuddle bears are post-mammals and one of the few animal exports of
+entering and exiting through separate tracheal ports, fully utilizing the
+lungs' volume. Rather than a single diaphragm, sheets of muscle contract          Promised Land. They have been described as "miniature pandas" or "zebra-
+different lobes of the lungs in sequence (keeping chest volume constant           furred koala bears."Most consider them adorable animals who seem happy
+while minimizing dead space in the lungs.) This also aids post-mammals in         to do nothing more than cuddle with their owners all day, and appear
+clearing their lungs of foreign matter. The combination of efficient lungs        very attentive. They will perform simple, insipidly cute tricks on command,
+and circulatory systems makes post-mammal carnivores capable of feats             which they pick up easily (and they toilet train). Unlike many bright animals,
+of great endurance, though this demands a lot of food.                            they seem to require little stimulus and sleep most of the day.
+
+   While human-level sentience does not exist in any Lander animal,                  However, studies of brain activity show their pleasure centers rarely light
+terrestrial crows, raccoons, dolphins, and chimpanzees would find                 up when interacting with humans, despite making similar cooing noises
+their intelligence the norm, not exceptions. Animal traits like Animal            and expressions as when they are with their packs. The interpretation is
+Cognition, Tool User, and Fast Learner are appropriate (see pp. 106-              that they are very mercenary. This is supported by their selfish behavior
+112, AToWC). Some post-mammals exhibit additional specialized                     out of humans' sight (as captured by hidden cameras). When underfed,
+brain centers compared to terrestrial animals. Carnivores and some                they steal food from neighbors (apparently to avoid alerting their owner
+omnivores have exhibited a spatial memory center that appears to                  and being punished). They readily circumvent physical security with
+remember 15 to 20 objects, their positions, and their velocity vectors            their climbing ability and dexterous paws, and learn human schedules to
+separate of their working memory, which gives them an excellent                   plan their mischief. Abused cuddle bears are dangerous and will arrange
+situational awareness during hunts and fights, like the animal trait              premeditated traps, like trip hazards at the tops of stairs or broken glass in
+Combat Sense (see p. 113, AToWC). Like terrestrial mammals, their                 bedding. Some abusive owners have documented cuddle bears causing
+brain is bifurcated. However, post-mammals are distinguished by                   emotional duress and strife among humans, such as by planting stolen
+a "super-prefrontal cortex" that seems to support superior cross-                 toys on a sibling or a neighbor's underwear with a spouse.
+hemisphere coordination while allowing multi-tasking by allowing
+each hemisphere to work on different problems simultaneously.                     STR BOD DEX RFL INT WIL EDG
+
+   Many Lander vertebrates show a third type of immune system,                    3  4  6  4  8  7  4
+"fortification immunity," in addition to the "innate" and "adaptive"
+immune systems of terrestrial chordates, making the animal trait Hardy            Mass: 15-20 kg
+common (see p. 111, AToWC). This immune system rapidly adjusts cell               Size Class (Modifier): Small (-1)
+membranes of animals in response to pathogens, and also attempts                  BAR (M/B/E/X): 1/0/0/0 (Furred Hide)
+to "counterattack" parasites like biological weapons. This may produce            Damage (AP/BD): 1M/1
+allergic reactions in humans exposed to Lander animals, per the                   Move (W/R/S): 4/12/35
+diseases rules in A Time of War (see p. 245, AToW).                               Traits: Animal Cognition, Hardy, Patient, Tool User
+                                                                                  Skills: Animal Language (+4), AniMelee (+3), Perception (+8), Tracking (+4)
+   Animal behaviors are sophisticated. Lander "termites" build blade-
+shaped mounds over decades that are actively heated and cooled,                   PROMISED LAND TERRAIN
+and arranged to exploit or retard solar heating. They farm fungi and
+catalytically trigger methane flames in winter to maintain constant                  The terrain on Promised Land is just as diverse as any found on Terra,
+mound temperatures. Many post-mammals exhibit pseudo-languages                    and so p. 263 of Total Warfare is a reasonable representation of most of
+able to convey numeracy, name threats, provide locations, and                     the world's terrain.
+
+                                                                              11
+
+
+                                                                                                                                                                                                                           12
+
+                                                                                                 PROMISED LAND
+
+                                                            ELYSIUM                              H PAEANY
+                                                      VALHALLA
+                                                                                                    P     BAY
+
+                                                                                                       E  Apollonos
+
+                                                                                                          R    B
+
+            Rahat al-Shams                                                                                        O  R                                                       ZIO                                Karsten                                                                                                                   PI         A
+                                                                                                                                                                                     N
+        NAH                                                                                                                 E                                                                              UTO                                                                                                                               Bliss          Mount Parnassus
+JAN                                                                                                                                                                          Chaffinsopolis
+                                                                                                                                                                                                         Mount Helicon
+                                                                                    SH                                         A                                                             River City
+                                                                                       AN
+                            ENCLOSED SEA                                                  GR                                                                                                                                                                                                                                              Vermilion  South Slope
+                                                      SHAMBHALA                               I-L                                                                                                                                                                                                                                            Point
+                                                                                                  A                                                                                                                                                                                                                                                         JANNAH
+Dar as-Salam                                                                                                                      Ker Kolonnek           ER SEA                                                                                                                                                                                                                     Jannat
+                                                                                                                                                                                                                                       UR MOUN
+       Mount                                                                                                                                                                                                                                  TAINSPastoralia
+     Kuyuncuk                                                                                                                                                                                                                                                                                                                   VERM
+                                                                                                                                                                                                                                                                                                                                    B ILIO
+                                                                                                                                                                                                                                                                                                                                      AY N
+                                                                                                                                                                                                                                                       ENFortress
+                                                                                                                                                                                                                                                   EDI N N DR Camulodunum AGONVEHOTSP
+                                                                                                                                  CO
+                       PITS
+                   NACE                                             Helena          Glastonbury
+             THE FUR
+                            ISLE OF
+
+                            SOLITUDE                  Maho no mori          AVALON
+
+             E                                                                                                          Ker Govenek                      Eupraxis
+
+                D E T Mount Kres                                                                                                                                   Tradertown
+
+                N MAHOROBA                                                                                AMELO                                                                                                                                                                                                                                                                             Tigris
+
+                                                                    SEA OF                                                                                                                               RECTITUDE
+
+                            Tenshi no                                                                  C       Mount Lelder                              Mount Zion
+                             kodachi
+                                                                            MEDITA
+                                       Martyr's Rest                                TION            Ker Kerenja Tintagel AY                                                                              GREAT SEA
+                                                                                                                                                ISTED B
+                                                                                                                                      TW                           Kingston
+
+                                                         Kaiping                                                                                         Otisberg                                                                                                                                                                                    LO N E LY
+                                                                                                                                                                                                                                                                                                                                                      ISLE
+                                          U Tem�r                                                                                                                                   Point Kane
+                                                D                                                                                                                                                                                                                                                                                                                                 OTTEN
+                                                                                                                                                                                                 E D L O                                                                                                                                                                      FOR IG SLE
+                                              A                                                                                                                                             DORA
+                                           N
+                                         A
+                                       X
+
+
+                                                                            A01
+
+              1                                                        B01  B06                                          3
+
+                                                       C01                       C03  C06                                                                     C06
+                                            D01
+                                                                       D03                 D04  D06                                                 D06ELY
+
+                          E01                           Rahat al-ShamsE02        E04                               VALHAE05E06          E06                   E07
+                                            F02                                                 ENCLOSED SEA
+                     F01                      NAH                      F03                 F04                 F05            F06                   F07
+                                     JAN
+
+                                  Dar as-Salam
+                          G01                               ITS                  G03                 G04            G05                 G06                   G07
+                                                       G02 NACE I02 P
+                                              Mount                                                                           H06                      SHA
+                                            KuyuncukTHE FUR            H03                 H04                 H05                                  H07
+                                            H02
+                                                                                                 ISLE OF                                Maho no mori
+                                                                                                SOLITUDE
+
+                                            EDE                                  I03                 I04            I05                 I06                   I07
+                                                    N
+                                                                                                    MAHOROBA
+                                                                       J03                 J04                 J05            J06                   J07
+                                                                                                Tenshi no
+                                                                                                 kodachi
+
+              N Martyr's Rest                                                                                                                                 K07
+                                                                                 K03                 K04            K05                 K06
+
+KEY KEY 2                                                                                  L03                 L05                           KaipingL06L07L08
+
+PLAINS                    WATER                                                                      M03            M05     U Tem�r     M06  M08
+                          DESERT                                                                                                  D
+  Plains
+                                                                                                                               A
+FOREST                                                                                                                       N
+                                                                                                                           A
+MOUWNTAoINoSds ARCTIC                                                                                          N03      X     N06  N08
+
+ITEM OF                                                                                                                P01
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                     O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                       INNE                                                     TWISTED BAY                           N18
+
+                                               F16                                     H16               J16                                      L16       N16
+
+     7                                                   Ker Kolonnek                                                                                                      O18  P01
+
+                                                    G15                                             I15                                      K15       M15                 O13
+
+                                               F15                        D COVE       H15             Ker GovenekJ15                             L15       N13
+                                                                        RAG
+                                               REA                                                           M C A ount Lelder
+                                                                       O N                                  M
+                                                                                                         ELOT
+                                          E16                          Fortress                                                 Tintagel
+                                                                          Camulodunum                       Mount Kres
+                                          E14       G14                                             I14                                      K14       M13
+
+                          D16
+
+                          D14Apollonos  BO     F14                                     H14               J14                                      L13
+
+          C16                                                                                                                   Ker Kerenja
+
+          C13  P A E A N Y            ER  E13       G13                                             I13                                      K13
+                  BAY
+A01  B16                                                                                                                                          6
+
+     B11                  D13                  F13                                     H13               J13
+                          P
+
+          C11  H                          E12       G12                                             I12                                      K12                    SH
+                                                                                                                                                               AN
+                                                                                            Glastonbury                                           L13     GR
+
+                          D11                  F12                                     H12    AVALON     J12                                      L12I-LA
+
+                                                                                                                                                       M13
+
+                                          E11       G11                                             I11                                      K11       M11
+
+                                                                                                         S E A O F T A T I O N M E D I                                N13
+
+                                               F11                                     H11               J11                                      L11                 N11
+
+     5                                                                                                                                                                     O13  P01
+
+                                                    G10                                             I10                                      K10       M10                 O08
+
+                                               F10                     AMBHALA         H10               J10                                      L10       N08
+
+                                          E11
+
+                                          E09       G09                                             I09                                      K09       M08
+
+                          D11
+
+               SIUM       D09                  F09                                     H09               J09                                      L08
+                            ALLA
+          C11
+
+          C08                             E08       G08                                             I08                                      K08
+
+A01  B11                                                                                    Helena                                                4
+
+     B06                  D08                  F08                                     H08               J08
+
+
+                          E01                                                                      JAN
+                                                                                                                Ja
+0110                      E24                                                           G24                         I24                        K24                                                         M23
+
+                     D01                                                   South Slope                                                              LO N E LY
+                                                                                                                                                       ISLE
+                     D24     A                                 F24                                             H24                        J24                L23
+                                                Mount Parnassus
+                C01
+
+                C23       E23                                                           G23                         I23                        K23
+
+      A01  B01                                                                                                                                                 10
+
+           B21       D23                                       F23                                             H23                        J23
+
+                C21       E22PI                                            Vermilion    G22                         I22                        K22
+                                        Bliss                                 Point
+                                                                                              UR MO                                                 L23
+                                                                                     UNTAINS
+                     D21                                       F22                                             H22                        J22                L22
+                          Karsten                                     VER
+                                                               M B IA LY I O N                                                            RECTITUDE                                                        M23
+                           UTO
+                          E21                                                           G21                         I21                          GREAT SEAK21                                              M21
+                                             Mount Helicon                                                                                                                                                      DORADO
+                                                                                                   Pastoralia                                                                                  Point Kane     E LN23
+
+                                                               F21                                             H21                        J21                L21                                                N21
+
+           9                                                                                                                                                                                                            O23  P01
+
+                                                                                        G20                         I20                        K20                                                         M20          O18
+
+                                                               F20                                             H20                        J20                L20                                                N18
+
+                          E21                                  River City
+
+                          E19                                                           G19                         I19                        K19                                                         M18
+
+                     D21
+
+                     D19                                       F19                                             H19                        J19                L18
+
+                C21       ZION
+
+                C18       E18                    Chaffinsopolis                         G18                         I18                        K18
+
+      A01  B21                                                                             HO E TS R S E A P                  Tradertown     Mount Zion
+                                                                                                                                                             Kingston
+           B16       D18                                       F18                                             H18                        J18
+                                                                                                                                                                            Otisberg
+                C16       E17                                                           G17                         I17                        K17
+                                                                                                                                                         8
+                                                                                                                                                             L18
+
+                     D16                                       F17                                             H17  Eupraxis              J17                L17
+
+                                                                                                                                                                                                           M18
+
+                          E16                                                           G16                         I16                        K16                                                         M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701                  0801  P+6 +6 +60901                         1001          1101  1201  1301                  1401     1501
+  0102  0202  0302  0402     0502        0602           0702                  0802           0902                         1002          1102  1202  1302                  1402     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703                  0803           0903                        P1003+6 +6     1103  1203  1303                  1403     1503
+  0104  0204  0304  0404     0504        0604           0704                  0804           0904                         1004          1104  1204  1304                  1404     1504
+  0105  0205  0305  0405   +60505        0605  P        0705                  0805  P        0905                         1005        +61105  1205  1305                  1405     1505
+  0106  0206  0306  0406  P  0506        0606           0706                  0806           0906                                    P              1306                  1406     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                       1507
+  0108  0208  0308  0408     0508  P                                                                                     P
+  0109  0209  0309                                                                                                                                                                 O03
+                                               P                                    P                                                                                              O23
+
++0                                                                                                                                                                               +0
+                                                                                                                                                                                N
+
+                                                                                                                                     NK03
+                                                                                                                                        K02
+                                                                                                                              J03D E L03
+                                                                                                                         EJ02                 L02
+
+                                                                              annat N A H    I02                                                    M03
+                                                                              N                                                                     M01
+                                                                                             I01                                        K01
+                                                                                                                 Tigris                                                N03
+                                                                           H02                                                J01             L01                      N01
+                                                                           H01
+                                                                                             I25                                        K25         M25                       FOR IG SO LE
+                                                        G01                                                                                                               TTE
+                                                        G25                                                                                                            N23N
+
+                                                                           H25                                                                                                                                   P01
+
+                                         F01                                                                                  J25             L25
+                                         F25

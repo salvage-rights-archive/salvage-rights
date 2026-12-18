@@ -1,0 +1,2713 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2018.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_18_pdf_20261218.pdf
+TITLE: Terra Post 18.pdf
+
+Ausgabe 18
+                                                                               Verkaufspreis 2,50 EUR
+
+Terra Post
+
+                                                         Vereinszeitung der MechForce Germany
+
+
+
+
+                                Vorwort
+
+Hallo Vereinsmitglieder,
+Mit dieser Ausgabe habe ich meinen Einstand als Chefredakteur der Terra Post. Ich hoffe ich
+werde den Anforderungen gerecht und erhalte von Euch zuk�nftig die entsprechende
+Unterst�tzung.
+Schwerpunkt dieser Ausgabe ist die Jahreshauptversammlung mit dem entsprechenden
+Protokoll welcher von Euch aufmerksam gelesen werden sollte, vor allem im Bezug auf die
+Satzungs�nderung. Es hat uns sehr gefreut das die Mitglieder so zahlreich in Hamburg
+erschienen sind und wir somit beschlu�f�hig waren.
+Auch wurde auf der JHV ein neuer Vorstand gew�hlt deren neuen Mitglieder sich in den
+kommenden Ausgaben der Terra Post noch vorstellen werden.
+Ein Highlight dieses Jahr wird sicher die MechForce Veranstaltung Ende des Jahres,
+welches neben MW-Konzept Szenarien und Angebote f�r MW: Dark Age mit je einem
+Gunslinger- und Bloodname Turnier ein herausforderndes Treffen f�r BattleTech Fans sein
+kann. Ein wenig Vorabinfos dazu findet ihr ebenfalls in dieser TP.
+In Sachen Classic BattleTech scheint es erfreulicherweise weiter voran zu gehen. Der
+Output an Material ist erheblich und l�sst sch�ne Produkte wie eine Neuauflage der alten
+Hausb�cher zu erwarten. MW: Dark Age scheint sich auf einem hohen Niveau eingependelt
+zu haben und im Computerbereich machen die ersten Bilder von MechAssault 2, dem
+Nachfolger des erfolgreichen XBox Spieles, einen guten Eindruck..
+Auf einen Wehrmutstropfen sei noch hingewiesen. Unser langj�hriger Kooperationspartner,
+der Sternenbund e.V., hat sich anscheinend im Laufe der letzten 12 Monaten aufgel�st. Von
+daher sei noch einmal ein Dank ausgesprochen f�r die tolle Zusammenarbeit in den ganzen
+Jahren.
+
+Markus Kerlin
+
+                            www.mechforce.de
+
+                        News - Forum - Downloads - Links - und mehr...
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 1 -
+
+
+                                Inhaltsverzeichnis
+
+Interna                                   Regeln
+
+         Vorwort                1                  Chapterfightregeln     26
+
+         Impressum              2
+
+         Vereinsadressen        3
+
+         Arbeitskreise          4         Fiction
+
+         Vereinsnews            5                  Operationsbericht      14
+
+         Die Terra Post         7                  Entwicklungsschlacht   17
+
+         JHV Protokoll          8                  Fr�hliche Weihnachten  31
+
+         Akademien              13
+
+         Chapterliste           24
+
+         Abschlussranking 2003  26        Szenarien / Turnierideen
+
+         Aktuelle Rangliste     27                 BattleCrap             23
+
+         Spielecenter /-treffs  30                 Tank Wars              23
+
+         Mitgliedsantrag        36
+
+                                          Veranstaltungen
+
+News & Reviews                                     Cons & Turniere        28
+         Newsticker
+                                5                  MechForce Con 2004     29
+
+                                                   NordCon Bericht        29
+
+                                Impressum
+
+Verleger: MechForce Germany e.V.          Alle Artikel au�er den hier aufgef�hrten
+                                          wurden von Markus Kerlin verfasst. Ein
+Adresse der Redaktion (Chefredakteur):    gro�es Dankesch�n an alle weiteren
+Markus Kerlin                             Mitarbeiter. Im einzelnen sind dies:
+Cesar-Klein-Ring 22
+22309 Hamburg                             Operationsbericht - Michael Brockhaus
+                                          Entwicklungsschlacht - Heiko Petersen
+Layout:                                   Tank Wars - unbekannt
+Susanne Neubecker                         BattleCrap - Christian Waidner
+                                          Fr�hliche, friedliche Weihnachten - Jens
+Versand:                                  Coosmann
+Markus Kerlin
+
+Die Zeitschrift Terra Post dient der
+MechForce Germany e.V. als
+Informationsorgan. Sie wird an
+ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag
+gedeckt. Nichtmitgliedern k�nnen die
+Ausgaben der Vereinszeitschrift k�uflich
+erwerben. Der St�ckpreis dieser Ausgabe
+betr�gt 2,50.
+
+                                          � MechForce Germany 2004
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 2 -
+
+
+Anschrift des Vereins
+
+   MechForce Germany e.V.
+         Litzowstrasse 17
+          22041 Hamburg
+
+   email: info@mechforce.de
+homepage: www.mechforce.de
+
+Vereinsadressen
+
+Vorsitzender:                               Projektleiter:
+Der Vorsitzender ist Repr�sentant der       Der Projektleiter ist f�r den Spielbetrieb in
+Vereins nach au�en, vor allem gegen�ber     der MechForce zust�ndig. Er kann
+den offiziellen Rechteinhabern wie Wizkids  beispielsweise neue Spielkonzepte
+oder FanPro. Weiterhin obliegt ihm die      erarbeiten und den Mitgliedern
+Kontrolle des Restvorstandes sowie der      pr�sentieren. Auch Cons und Turniere
+Arbeitskreise Homepage und TerraPost,       fallen in sein Aufgabengebiet. Er ist f�r die
+sowie MW: Dark Age.                         AK�s Cons und Turniere, Akademien und
+Jens Mohrmann                               Spielcenter�s zust�ndig.
+Tannenweg 3                                 Markus Kerlin
+27232 Sulingen                              Cesar-Klein-Ring 22
+Tel.: 04271/952623                          22309 Hamburg
+email: jmohrmann@mechforce.de               Tel.: 040/6323350
+                                            email: mkerlin@mechforce.de
+Mitgliederbetreuer:
+Der Mitgliederbetreuer ist f�r Kontakte zu  �ffentlichkeitsarbeit:
+den Mitgliedern innerhalb des Vereins
+zust�ndig. Dazu geh�rt die F�hrung der      Der           Vorstandsposten       f�r
+Mitgliederdatenbank und auch z.B. das
+Zuteilen neuer Mechs. Wenn ihr Fragen       �ffentlichkeitsarbeit      umfasst  alle
+zur Mitgliedschaft habt, wendet Euch
+zuerst einmal an ihn. Weiterhin befinden    Au�enkontakte, die nicht vom
+sich die AK�s Technik und Design, sowie
+Chapter und Ranking unter seiner            Vorsitzenden abgedeckt werden. Dazu
+Kontrolle.
+Ingolf Tews                                 geh�ren beispielsweise Kontakte zu
+Litzowstr. 17
+22041 Hamburg                               Spielefirmen     oder          potenziellen
+Tel.: 040/2278628
+email: itews@mechforce.de                   Werbepartnern. Er ist auch f�r die
+
+                                            Erstellung von Werbematerialien wie
+
+                                            Poster und Aufkleber zust�ndig.
+
+                                            Henning Schramm
+
+                                            Adolf-Sch�nfelder-Str. 63
+
+                                            22083 Hamburg
+
+                                            Tel.: 040/20006112
+
+                                            email: hschramm@mechforce.de
+
+Gesch�ftsf�hrer:
+Der Gesch�ftsf�hrer ist f�r alle Geldfl�sse
+innerhalb des Vereins zust�ndig.
+Beispielsweise kontrolliert er den Eingang
+der Mitgliedsbeitr�ge, den Versand der
+Ausweise oder die Ausgaben der Projekte.
+Volker Simon
+Friedrich-Ebert-Str. 37
+22459 Hamburg
+Tel.: 040/584075
+email: vsimon@mechforce.de
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 3 -
+
+
+Arbeitskreise
+
+Arbeitskreise sind Strukturen innerhalb der MechForce, die konzentriert ein bestimmtes
+Thema behandeln und dieses versuchen f�r den Verein zu erschliessen. Jeder Arbeitskreis
+hat einen Leiter, der als Ansprechsperson fungiert und, wenn m�glich und notwendig, den
+jeweiligen Aufgabenbereich aktiv gestaltet.
+MechForce Mitglieder k�nnen jederzeit in einen Arbeitskreis ein- und austreten. Eine
+Mitarbeit w�re z.B. wenn man h�ufiger auf Cons Szenarien und Turniere anbietet, wodurch
+man automatisch ein Mitglied des Arbeitskreises Cons und Turniere wird, oder man arbeitet
+an der Terra Post mit in dem man Beitr�ge einsendet, wodurch man automatisch Mitglied f�r
+den Arbeitskreis Zeitschrift wird.
+Arbeitskreise k�nnen nur auf der Jahreshauptversammlung er�ffnet bzw. geschlossen
+werden. Die Arbeitskreisleiter werden durch den zust�ndigen Vorstand bestimmt.
+
+AK Homepage                                AK Akademien & Spielcenter
+Hier k�mmert man sich, wie unschwer zu     Verantwortlicher AK f�r die Errichtung von
+erraten ist, um die Vereinshomepage.       Spielzentren, sowie Organisation der
+Leiter: Christian Waidner                  Akademien.
+Wiesbadener Str. 51                        Leiter: Christian Waidner
+55252 Mainz-Kastel                         Wiesbadener Str. 51
+Tel.: 06134/188703                         55252 Mainz-Kastel
+email: cwaidner@mechforce.de               Tel.: 06134/188703
+                                           email: cwaidner@mechforce.de
+AK Zeitschrift
+Der AK ist zust�ndig f�r alle Arbeiten im  AK Technik & Design
+Zusammenhang mit der Vereinszeitschrift.   Wer selbst gerne Mechs bastelt oder wilde
+Leiter: Markus Kerlin                      Fahrzeuge kreiert ist hier richtig.
+Cesar-Klein-Ring 22                        Leiter: Frank Roloff
+22309 Hamburg                              Gerauer Str. 36a
+Tel.: 040/6323350                          64546 M�rfelden-Walldorf
+email: mkerlin@mechforce.de                Tel.: 0561/9893958
+                                           email: frank.roloff@epost.de
+AK Chapter & Ranking
+Zust�ndig f�r die Chapter der MechForce    AK Computer
+und die Ranglisten des Ranking-Systems.    Der AK ist zust�ndig f�r Computerspiele
+Leiter: Ingolf Tews                        jeglicher Art mit Bezug zu BattleTech.
+Litzowstr. 17                              Leiter: unbesetzt
+22041 Hamburg
+Tel.: 040/2278628                          AK MechWarrior: Dark Age
+email: itews@mechforce.de                  Dieser Arbeitskreis k�mmert sich um das
+                                           neue Spiel von WizKids, MW: Dark Age.
+AK Cons & Turniere                         Leiter: Roger Witte
+Zust�ndig f�r Cons und Turniere. Projekt   Hasloher Kehre 14
+MW-Konzept Szenarien, unter der Leitung    22417 Hamburg
+von Sven Bossmann, ist dem AK              Tel.: 040/53780006
+untergeordnet.                             email: novacats@t-online.de
+Leiter: Henning Schramm
+Adolf-Sch�nfelder-Str. 63
+22083 Hamburg
+Tel.: 040/20006112
+email: hschramm@mechforce.de
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 4 -
+
+
+                             Vereinsnews
+
+Jahreshauptversammlung 2004
+Am 29.04.2004 fand etwas versp�tet die Jahreshauptversammlung der MechForce Germany
+wieder in Hamburg statt. Neben der Wahl f�r einen neuen Vorstand war vor allem die
+Satzungs�nderung der Schwerpunkt dieser JHV. Mehr hierzu im JHV Protokoll in dieser TP.
+
+Neue Regeln f�r BeuteMechs
+Wie schon auf der Homepage bekannt gegeben, gibt es seit Januar diesen Jahres eine
+Erg�nzung im Chaptersystem. Weiteres hierzu im Regel-Bereich auf Seite 26.
+
+Neue Akademien
+Im letzten Jahr wurden neue Akademien gegr�ndet bzw. wiederer�ffnet. Dies sind die
+ComStar Akademie unter der Leitung von Dustin Bracker und die St. Ives Pakt Akademie
+gef�hrt von Alexander Eppler.
+Sprich hier gibt es wieder �berarbeitete Fragenkataloge und Szenarien, sodass t�chtig
+Pr�fungen abgelegt werden k�nnen. 
+
+                       BattleTech Newsticker
+
+WizKids / FanPro / Heyne
+
+Zur Hammernachricht von Anfang des Jahres - MechWarrior wird als Film erscheinen - gibt
+es bisher noch keine weiteren Neuigkeiten. Man darf gespannt sein, was Produzent Dean
+Devlin aus dem Material machen wird. Als Studio ist Paramount im Gespr�ch, aber erst
+einmal abwarten.
+
+F�r alle, die des englischen nicht ganz so m�chtig sind, legt sich mwda.de ins Zeug und
+pr�sentiert nach und nach �bersetzte Versionen der Einheitendossiers der MechWarrior:
+Dark Age Einheiten.
+
+Wahnsinn und Methode - Classic-Roman aus dem Jahr 2598 - erschienen
+Technical Readout 3026 revised - �berarbeitete Ausgabe des TR 3026 - erschienen
+Technology of Destruction - Ein Technical Readout f�r MechWarrior Dark Age - erschienen
+Fortress of Lies - Ein MWDA-Roman von Steven York - erschienen
+Field Manual: Mercenaries (revised) - Update f�r das erste FM mit mehr RPG-Material -
+erschienen
+Classic BattleTech Box - Die neue Grundbox auf deutsch - Oktober 2003 (verschoben auf
+2004)
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 5 -
+
+
+A Guide to Covert Ops - Infos zu Geheimdiensten und verdeckten Operationen - Fr�hjahr
+2004
+Classic BattleTech Map Set Compilation 2 - 22 verschiedene Karten aus alten Sets und
+Boxen - 2004
+Patriot's Stand - Ein MWDA-Roman von Mike Moscoe - April 2004
+Technical Readout 3057 revised - �berarbeitete Ausgabe des TR 3057 - Fr�hjahr 2004
+Master Rules HardCover - Eine limitierte Auflage des Regelwerkes - 2004
+Master Rules lim. edition leather bound - Eine streng limitierte, in leder gebundene Ausgabe
+zum 20 j�hrigen Jubil�um - 2004, wird nur auf dem GenCon verkauft
+Clangr�nder - Classic-Roman von Randall Bills �ber Aleksandr Kerensky. 1. Teil der
+"Founding the Clans" Trilogie - 2004
+AeroTech 2 rev. - �berarbeitete Ausgabe von AeroTech 2 - Februar 2004
+Historicals: War of 3039 - Ein Hintergrundband �ber den Krieg von 3039 - M�rz 2004
+Map Pack Solaris VII - Eine Sammlung aller Solaris Karten - Mai 2004
+Mercenaries Supplemental - Ein Band �ber die eher weniger bekannten S�ldnereinheiten -
+Juni 2004 Combat Equipment - Noch mehr Ausr�stung f�r das RPG - Juli 2004
+Handbook: House Steiner - Die Neuauflage des Housebook Steiner! - August 2004
+A Guide to the BattleTech Universe - Ein Rundumschlag �ber die Geschichte des
+BattleTech-Universums - Oktober 2004
+Die Abkehr - Roman - Juni 2004
+Der Himmel schweigt - MechWarrior-Roman von Martin DelRio - September 2004
+Ruinen der Macht - �bersetzung von Ruins of Power, einem MWDA-Roman von Robert
+Vardeman - Juni 2004
+
+Ral Partha / Ironwind Metals
+Abgesehen von der �blichen langen Release-Liste, nichts neues (und das klingt
+vielversprechend)
+www.ralparthaeurope.co.uk
+www.ironwindmetals.com
+www.lordsofbattlefield.com
+
+Microsoft
+Die Point Release 1 von MechWarrior 4: Mercenaries steht seit geraumer Zeit auch schon
+auf deutsch zum Download bereit.
+Wie auf dropshipcommand zu lesen war, scheint allerdings die Entwicklung von MechWarrior
+5 erst einmal eingestellt worden zu sein.
+www.microsoft.com
+
+RCW Enterprises
+Bis auf ein Update f�r registrierte Nutzer gibt es leider nichts besonderes von Rick zu
+vermelden.
+www.heavymetalpro.com
+
+Joyride Studios
+Soweit uns bekannt ist, gibt es immer noch keinen deutschen Wiederverk�ufer f�r die
+MechWarrior-Actionfiguren von Joyride Studios. Fans m�ssen sich Forestry Mech.
+Legionnaire, Jupiter und Mad Cat immer noch aus den USA importieren.
+www.joyridestudios.com
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 6 -
+
+
+                        Die Terra Post
+
+,,Auch der l�ngste Weg beginnt mit           hergeschoben wurden. Das trotzdem die
+dem ersten Schritt"                          Ausgaben ein hohes Niveau erreichten lag
+                                             neben den vereinzelten Einsendungen von
+Das waren die erste Worte, geschrieben       Vereinsmitgliedern vor allem an der Arbeit
+von Detlef ,,Der Major" Howe, in der ersten  von Christian.
+Ausgabe der Life Support, dem damaligen      Nun ist der Zeitpunkt gekommen wo
+Magazin der MechForce Germany GbR.           Christian diese Aufgabe an jemanden
+Damit wurde eine Tradition begr�ndet, die    weitergeben musste und mit mir, Markus
+mittlerweile in einen Zeitraum von �ber      Kerlin, erh�lt der Verein einen neuen
+zehn Jahren sich als ein Ausdruck            Chefredakteur.
+organisierter Fan Arbeit herausstellte.
+In der ersten MechForce Germany gab es       Wie schon auf der JHV angesprochen,
+mit acht verschiedenen Auflagen den Life     werde ich die Terra Post versuchen so
+Support. Im folgenden Verein der             weiterzuf�hren wie es Christian vorgelegt
+MechForce Germany erschienen vier            hat. An gewisse �nderungen werden wir
+Ausgaben der Mech Quartely, bis 1998 mit     nicht vorbeikommen. Eines der wichtigsten
+der ersten Terra Post die dritte und         wird sein, das ich nicht bereit bin alle
+aktuelle MechForce Germany ihre              Texte selbst zu schreiben. Wollt ihr neben
+Zeitschrift fand.                            Vereinsinternas noch andere Inhalte
+Mit der Euch jetzt vorliegenden              haben, m�sst ihr daf�r sorgen das sie
+achtzehnten Ausgabe, welche bis zur          enthalten sind, sprich schreibt selbst
+sechsten Ausgabe noch als Loseblattform      etwas oder motiviert andere hierzu.
+erschien, h�lt ihr das letzte existierende   Meine Aufgabe sehe ich darin die
+BattleTech Magazin dieser Art in der         wichtigsten Grundlagen zu erstellen und
+Hand.                                        die Terra Post in regelm��igen Abst�nden
+                                             zu Ver�ffentlichen. Alles dar�ber hinaus ist
+Um dieser Aufgabe bzw. Verpflichtung, in     ein Bestandteil der Vereinsarbeit zu dem
+                                             jedes Vereinsmitglied beitragen kann.
+der wir uns sehen, erfolgreich erf�llen zu
+                                             Als neuer Chefredakteur bitte ich deshalb
+k�nnen, wird eure Mitarbeit ben�tigt. Sei    noch einmal dringend darum, das ihr mich
+                                             bei meiner Arbeit unterst�tzt, und diese
+es in Form von Fangeschichten,               Bitte richtet sich an ALLE Neuen wie
+                                             Veteranen. Denn ihr habt alle etwas, was
+Chapterfightberichte,   Reviews,             ihr der Terra Post beitragen k�nnt.
+
+Hintergrundgeschichten  und         -        Wer Hilfe dazu braucht bzw. sich nicht
+                                             sicher ist, einfach Kontakt mit mir
+beschreibungen, Conberichte, Grafiken,       aufnehmen (mkerlin@mechforce.de).
+
+Sketches, Tabellen, MechDesigns und          In diesem Sinne,
+
+alles weiteres was mit BattleTech und der                       Markus Kerlin
+
+MechForce zu tun hat. Auch Feedback in
+
+Form von Leserbriefen und E-Mails sind
+
+erw�nscht. Es kann einfach nicht sein, das
+
+in einem Jahr gerade Mal vier bis f�nf
+
+Texte die Redaktion der Terra Post
+
+erreicht. Das langt f�r eine Ausgabe und
+
+dann war's es.
+
+Diese Situation war f�r den bisherigen
+Chefredakteur Christian Waidner, welcher
+1999 f�r den eigentlichen Redakteur Rene
+Kriest provisorisch eingesprungen ist,
+neben der Leitung der Homepage und
+sp�ter des Vereines eine permanente
+Belastung die unter anderem dazu f�hrte
+das einige Ausgaben versp�tet erschienen
+bzw. wie eine Bugwelle vor sich
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 7 -
+
+
+                        Protokoll der JHV 2004
+
+Protokoll zur Mitgliederversammlung der MechForce Germany e.V. im Klubhaus Clipper e.V.,
+Heinrich Hertz-Str. 24, 22085 Hamburg
+
+Beginn: 12:20 Uhr                           Seit der Gr�ndung der aktuellen
+
+                                            MechForce gab es keine beschlussf�hige
+
+TOP1: Begr��ung, �berblick                  Jahreshauptversammlung. Dadurch war
+
+                                            der Vorstand und somit der Verein an sich,
+
+12:20                                       z.B. in Sachen Kontof�hrung, permanent
+
+Feststellung der Beschlussf�higkeit         gehemmt bzw. Handlungsunf�hig, da nach
+
+Es sind 28 stimmberechtigte Mitglieder      der gesetzlichen Auslegung immer noch
+
+(STM) anwesend, sowie 15 Vollmachten.       der Gr�ndungsvorstand, unter dem Vorsitz
+
+Diese Summe betr�gt exakt die               von Coung Loi, aktiv ist. Nun sind die
+
+notwendigen        25%  von          einer  Mitglieder des Gr�ndungsvorstand nicht
+
+Mitgliedergr��e         von          112    mehr MechForce Mitglieder und alle
+
+stimmberechtigten Mitgliedern.              Entlastungen der bisherigen JHV�s sowie
+
+Hiermit ist die Jahreshauptversammlung      Satzungs�nderungen,
+
+beschlussf�hig.                             Arbeitskreisaufl�sungen, usw. sind somit
+
+                                            nicht rechtens mit allen entsprechenden
+
+Der 1. Vorsitzende Christian Waidner        Folgen.
+begr��t die Anwesenden und gibt einen
+kurzen �berblick �ber das JHV               Die in den letzten Jahren versuchten
+Programm. Bei Nachfrage von Antr�gen
+im Bereich Sonstiges wurden folgende        L�sungen des Problems (zb. per
+Vorschl�ge get�tigt:
+- �nderung bei den W�rmetauscher des        Briefentscheidung)   wurden       vom
+Blackjacks (-> Verwiesen an den
+Arbeitskreis Technik & Design)              zust�ndigen Amt nicht anerkannt und die
+- Wunsch nach mehr
+Beteiligungsm�glichkeit bei der Homepage    heutige beschlussf�hige JHV ist die
+(-> Verwiesen an den Arbeitskreis
+Homepage)                                   allererste M�glichkeit um dieses
+- Wunsch nach allgemeine Aussprache
+bez�glich des letzten Jahres. (->           grunds�tzliche Problem zu l�sen.
+Verwiesen auf den Tagungspunkt
+T�tigkeits- und Finanzbericht)              In der darauffolgenden Diskussion wird die
+                                            Gefahr angesprochen, das mit der neuen
+12:30                                       Version sich der Vorstand unter widrigen
+Christian Waidner �bergibt die Leitung der  Umst�nden immer wieder selbst
+Versammlung an Jens Mohrmann. Markus        best�tigen k�nnte, indem er den
+Kerlin f�hrt das Protokoll der              Veranstaltungsort und Zeitpunkt f�r die
+Versammlung.                                meisten Mitglieder ung�nstig legt.
+                                            Diese Gefahr wurde gew�rdigt und es
+TOP2: Satzungs�nderung in �7, Abs. 5        wurde vorgeschlagen f�r die n�chste JHV
+Zwei STM�s betreten den Raum: 30            eine entsprechende Korrektur zu erstellen,
+                                            da diese heute nicht beschlossen werden
+12:30                                       kann. Trotzdem wurde festgestellt das wir
+Jens Mohrmann liest sowohl die alte, als    heute die beantragte �nderung
+auch die beantragte ge�nderte Fassung       beschliessen, damit die n�chste JHV
+des �7, Abs.5 vor.                          ebenfalls beschlussf�hig ist und das
+Christian Waidner wies auf die              Problem nicht noch einmal f�nf Jahre
+Problematik der aktuellen Satzung hin.      ungel�st bleibt.
+                                            An diesem Punkt wurde die Diskussion
+                                            beendet und eine Abstimmung (�ffentlich)
+                                            durchgef�hrt.
+
+                                            Ja: 25
+                                            Nein: 3
+                                            Enthaltungen: 2
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 8 -
+
+
+Damit wird die �nderung der Satzung
+
+angenommen.                                         Die in der TerraPost #17 versendeten Pins
+
+                                                    wurden von Bj�rn Drewes besorgt. Des
+
+                                                    weiteren weist er auf die Zusammenarbeit
+
+TOP3: Bericht des Kassenpr�fers                     mit dem L�denverein Ash hin. Ausserdem
+
+                                                    ist ein Aufn�her in Vorbereitungen,
+
+12:45                                               welcher als Beilage in einer der
+
+Der Bericht des Kassenpr�fers wird durch            kommenden TerraPost versendet werden
+
+Michael Brockhaus vorgetragen. Die                  soll.
+
+Kasse der MechForce Germany e.V.
+
+wurde gepr�ft und bis auf eine fehlende             Christian Waidner wies ebenfalls darauf
+
+Stables Rechnung f�r B�romaterial von 95            hin, das er zeitlich im letzten Jahr stark
+
+Euro, die wegen fehlendem Zugang zum                gebunden war und durch die mangelhafte
+
+Konto (siehe TOP2 Satzungs�nderung)                 Beteiligung der MechForce Mitglieder bei
+
+nicht anders exakt nachvollzogen werden             der TerraPosts deren entsprechende
+
+konnte, nicht beanstandet.                          P�nktlichkeit nicht gew�hrleistet werden
+
+Der Kassenstand betr�gt zu diesem                   konnte. Ein weiterer wichtiges Thema
+
+Zeitpunkt: 12.544,22 Euro                           letztes Jahr war das Problem was unter
+
+Der schriftliche Bericht liegt dem Vorstand         TOP2 angesprochen wird, welcher vor
+
+vor.                                                allem ein st�ndiger Kontakt zum
+
+                                                    entsprechenden Amt ben�tigte. Die
+
+Michael Brockhaus empfiehlt die                     Homepage l�uft gut und wird im hohen
+
+Entlastung des Vorstandes (Offene                   Ma�e frequentiert. Eine �berarbeitung ist
+
+Abstimmung):                                        in absehbaren Zeit geplant. Der Bereich
+
+Ja: 27                                              Akademien l�uft je nach Situation mehr
+
+Nein: 0                                             oder weniger aktiv vor sich hin.
+
+Enthaltungen: 3
+
+                                                    Roger Witte stellte fest, dass es mit der
+
+                                                    Mitgliederverwaltung nicht so geklappt hat,
+
+TOP4: T�tigkeitsbericht und Entlastung              wie er es sich vorstellte. Aus diesem
+
+des Vorstands                                       Grunde trete er auch nicht wieder f�r den
+
+                                                    Vorstand an.
+
+12:50
+
+Markus Kerlin wies darauf hin das bei ihm           Jens Mohrmann hat ausser von
+
+durch pers�nliche / berufliche Gr�nde die           Schwierigkeiten mit der Deutschen Bank
+
+Aktivit�t auf das notwendigste beschr�nkt           (siehe TOP2) nichts besonderes zu
+
+war, was aber seit kurzem erledigt ist. Im          berichten.
+
+Projektbereich haben bis auf zwei Projekte
+
+alle andere dadurch geruht. Der Film von            12:55
+
+Jan Mackowiak ist langsam aber sicher in            STM Marco Mikolay beantragt die
+
+der Umsetzung, wobei in den n�chsten                Entlastung des Gesamtvorstandes (Offene
+
+Wochen die letzten Grundlagen f�r den               Abstimmung)
+
+Realdreh gelegt werden, welcher im
+
+Sommer/Herbst erfolgen sollte. Markus               Ja: 18
+
+wies darauf hin, das wer Interesse hat in           Nein: 1
+
+dem Film zu erscheinen aufmerksam die               Enthaltungen: 11
+
+kommenden TerraPosts bzw. Homepage
+
+verfolgen sollte um den entsprechenden              Damit ist der Vorstand entlastet.
+
+Aufruf nicht zu verpassen. Ansonsten ist
+
+seit Mitte letzten Jahres ein Programm in
+
+Arbeit welches eine Mischung aus                    TOP5: Kassenpr�ferwahl
+
+Kampagne, Ranking und Browsergame
+
+ist. In den letzten 15 Monaten war die              13:00
+
+MechForce auf 5-6 Cons vertreten, unter             Es wurde festgestellt, das aufgrund der
+
+anderem auf dem NordCon.                            nicht anwesenden normalen Mitgliedern
+
+__________________________________________________________________________
+
+                                 TerraPost 18
+
+                                             - 9 -
+
+
+auf der letzten JHV, es keinen             Bis auf Dustin Bracker werden die
+Kassenpr�fer mehr gibt, sodass wieder      Nominierungen angenommen.
+zwei Neue gew�hlt werden m�ssen.
+Hiervon sollte der mit den meisten         Die �ffentlich durchgef�hrte Abstimmung
+Stimmen f�r zwei Jahre der mit den         ergibt dabei folgendes Ergebnis:
+zweitmeisten Stimmen f�r ein Jahr          Michael Wandrei: 1 Stimme
+gew�hlt werden.                            Bj�rn Drewes: 1 Stimme
+                                           Jens Morhmann: 27 Stimmen
+F�r den Posten des Kassenpr�fer wurden
+von der Mitgliederversammlung folgende     Die Wahl wird angenommen. Neuer 1.
+Personen vorgeschlagen:                    Vorsitzender ist Jens Mohrmann;
+Michael Brockhaus, Marco Nikolei,          Tannenweg 3; 27232 Sulingen.
+Henning Schramm, Hille Barbick.
+                                           13:25
+Die Vorgeschlagenen stellten sich vor. In  Die Versammlung beschliesst die
+der Abstimmung (�ffentlich) erhielten sie  restlichen Vorstandsposten mit einfacher
+folgende Ergebnisse:                       Mehrheitsabstimmung zu besetzen, die
+                                           per Geheimwahl auf Antrag von Henning
+Michael Brockhaus: 29 Stimmen              Schramm durchgef�hrt wird.
+Marco Nikolay: 12 Stimmen                  F�r die restlichen Vorstandsposten sind
+Henning Schramm: 12 Stimmen                von der Versammlung vorgeschlagen:
+Hille Barbick: 9 Stimmen                   Markus Kerlin, Olaf Heins, Alexander
+In der folgenden Stichwahl zwischen        Eppler, Volker Simon, Ingolf Tews,
+Henning und Marco setzte sich Marco mit    Henning Schramm, Dirk H�mberg
+11 zu 10 durch.                            Die Nominierungen werden angenommen
+                                           und jeder stellte sich vor.
+Damit ist Michael Brockhaus (Quantelholz
+33, 30419 Hannover) f�r zwei Jahre und     In der folgenden Geheimabstimmung kam
+Marco Nikolay (Waldemarsweg 14, 24837      es zu diesem Ergebnis:
+Schleswig) f�r ein Jahr Kassenpr�fer.      Markus Kerlin: 18 Stimmen
+                                           Olaf Heins: 10 Stimmen
+Beide nehmen die Wahl an.                  Alexander Eppler: 11 Stimmen
+                                           Ingolf Tews: 11 Stimmen
+TOP6: Vorstandswahl                        Henning Schramm: 19 Stimmen
+                                           Dirk H�mberg: 7 Stimmen
+13:15                                      Volker Simon: 19 Stimmen
+STM verl�sst den Raum: 29
+                                           In der folgenden Stichwahl, welche per
+Jens Mohrmann und Christian Waidner        Handabstimmung durchgef�hrt wurde,
+weisen nochmal auf die Wichtigkeit und     setzte sich Ingolf Tews gegen Alexander
+Ablauf der Wahl hin. Zudem wird darauf     Eppler mit 14 zu 6 Stimmen durch.
+hingewiesen das Christian Waidner und
+Roger Witte nicht mehr zur Verf�gung       Alle gew�hlten Kandidaten nehmen die
+stehen und Bj�rn Drewes nur, wenn kein     Wahl an und damit sind:
+Anderer den Posten �bernimmt.              Markus Kerlin, Cesar-Klein-Ring 22,
+                                           22309 Hamburg
+STM betritt den Raum: 30                   Volker Simon, Friedrich-Ebert-Str. 37,
+                                           22459 Hamburg
+Zuerst wurde der Vorsitzende gew�hlt. Die  Ingolf Tews, Litzowstr. 17, 22041
+Mitgliederversammlung schl�gt folgende     Hamburg
+Personen vor:                              Henning Schramm, Adolf-Sch�nfelder-Str.
+Jens Mohrmann, Dustin Bracker, Bj�rn       63, 22083 Hamburg
+Drewes, Michael Wandrei                    neue Mitglieder des Vorstandes.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 10 -
+
+
+Die neugew�hlten Mitglieder �bernehmen             TOP9: Vereinsprogramm 2004
+
+die Pl�tze der ausscheidenden
+
+Vorstandsmitglieder.                               14:05
+
+                                                   Markus Kerlin beginnt das Programm f�r
+
+                                                   den Bereich Projekte vorzustellen. Nach
+
+TOP7: Beirat                                       einigen Hinweisen auf BattleTech Film und
+
+                                                   PHP Programm wird die Tagung nach
+
+13:50                                              Absprache mit der Leitung durch eine
+
+Der Vorstand schl�gt nach einer kurzen             Mittagspause unterbrochen.
+
+Diskussion        die     ausscheidenden
+
+Vorstandsmitglieder f�r den Beirat vor.            14:10
+
+Dies sind im Einzelnen Bj�rn Drewes,               Beginn der Pause
+
+Christian Waidner und Roger Witte.
+
+Alle drei nehmen die Nominierung an.               14:35
+
+                                                   Zwei STM verlassen den Raum: 28
+
+Die Abstimmung (�ffentlich) wird zur               Ein STM erh�lt zwei Vollmachten.
+
+Vereinfachung f�r alle drei gleichszeitig
+
+durchgef�hrt.                                      14:45
+
+                                                   Ende der Pause.
+
+Ja: 43
+
+Nein: 0                                            14:50
+
+Enthaltungen: 2                                    Markus Kerlin listet noch einmal kurz die
+
+                                                   Projekte auf die in der Umsetzung sich
+
+Die Drei nehmen die Wahl an und sind               befinden:
+
+jetzt Beiratsmitglieder.                           - BattleTech Film: geplant Realdreh dieses
+
+                                                   Jahr. Beendigung zeitlich nicht festzulegen
+
+STM verl�sst den Raum: 29                          - Online
+
+                                                   Ranking/Kampagnen/Browserspiel: Spiel
+
+                                                   ist zu 60% fertig programmiert. Seit
+
+TOP8: Gr�ndung und Aufl�sung von                   einigen Monaten ruht das Projekt, da der
+
+Arbeitskreisen                                     bisherige Programmierer aus Zeitmangel
+
+                                                   nicht mehr weitermachen konnte. Michael
+
+13:55                                              Brockhaus bietet sich an zu pr�fen ob er
+
+Kurze Erl�uterung durch Christian                  es vollenden kann.
+
+Waidner und Markus Kerlin zu den                   - MechForce Mech: Durch die geringe
+
+Arbeitskreisen, deren Funktion und die             Beteiligung bei den Umfragen wird der
+
+Auflistung der vorhandenen Arbeitskreise.          Gewinner Mech des Kontest von 2002
+
+                                                   (Nightwatch) als Vorlage genommen und
+
+STM betritt den Raum: 30                           innerhalb der kommenden sechs Wochen
+
+                                                   als limitierte Mechfigur zur Verf�gung
+
+Antrag durch Dustin Bracker, Leiter des            gestellt.
+
+Arbeitskreis Regeln, zu der Aufl�sung des          - MechForce Con / Veranstaltung: Im
+
+Arbeitskreis Regeln, da in den Jahren              letzten Quartal 2004 soll im
+
+seiner Existenz gerade mal eine                    Jugendherberge Horn (Hamburg) ein von
+
+Regelanfrage kam.                                  der MechForce organisiertes BattleTech
+
+                                                   Wochenende stattfinden. Hierbei soll je ein
+
+Abstimmungsergebnis (�ffentlich):                  Gunslinger- und Bloodname Turnier
+
+Ja: 24                                             stattfinden. Andere Angebote werden noch
+
+Nein: 0                                            gepr�ft.
+
+Enthaltungen: 21
+
+                                                   Eine weitere Aussprache gab es bez�glich
+
+Damit ist der Arbeitskreis Regeln                  der TerraPost die nach aktueller Planung
+
+aufgel�st.                                         Markus Kerlin �bernehmen wird. Dabei
+
+                                                   wies er darauf hin, dass die Qualit�t der
+
+                                                   TerraPost als Magazin nicht gehalten wird,
+
+__________________________________________________________________________
+
+                                         TerraPost 18
+
+                                           - 11 -
+
+
+wenn nicht genug Beitr�ge durch die         TOP10: Sonstiges
+Mitglieder erfolgen. Ansonsten wird sich
+die TerraPost prim�r mit Vereininterna      15:00
+befassen. Ziel soll es sein, die fehlenden  Es wurde angefragt, was im Bereich
+Ausgaben noch zu ver�ffentlichen und        Kooperation mit anderen Vereinen
+eine p�nktliche Auslieferung der TerraPost  und/oder Organisatoren l�uft.
+zu gew�hrleisten.                           Darauf antwortete zuerst Christian
+                                            Waidner, das mit Trueborn e.V. Kontakt
+Durch die Versammlung kamen noch            wegen ihrer Chaptersystem gibt und
+Vorschl�ge f�r das Programm auf:            ansonsten sich alles auf kleiner Ebene
+                                            bewegt, was zum Teil auch an der
+N�chste JHV sollte mit einem Con            zeitweilig geringen Aktivit�t der
+verbunden werden. In der folgenden          Gespr�chspartner liegt. Unter anderem
+Diskussion stellten vorallem die Nice Dice  wird darauf hingewiesen das z.B.
+e.V. erfahrenen Mitglieder fest, das zwar   Chapterfights mit Nice Dice Chaptern oder
+dadurch mehr Mitglieder anwesend sind,      anderen Gruppierungen stattfinden.
+diese aber zum Gro�teil nicht an der        Markus Kerlin erg�nzte, das der
+eigentlichen JHV teilnehmen sondern         Sternenbund e.V. anscheinend nicht mehr
+erfahrungsgem�� an den Spieltischen         existent ist. Mit battletech.de h�tte es eine
+verharren. Davon ist abzuraten.             Kooperation in Hamburg gegeben, die
+                                            trotz Nachfragen nicht richtig angelaufen
+Turniere auf Cons durch die MechForce.      ist. Mit MAC44th gab es letztes Jahr
+Dies wurde anscheinend nachgefragt. Der     postives Gespr�che, aber die Kooperation
+neue Arbeitskreisleiter f�r Cons und        bel�uft sich auf Newsaustausch sowie auf
+Turniere Henning Schramm, sowie Markus      die Zusage bei einem gro�en MechForce
+Kerlin wiesen auf die entsprechenden        Con eine entsprechende LAN Session
+Erfahrungen mit geringer Beteiligung hin,   anzubieten.
+das aber grunds�tzlich nichts dagegen
+spricht, solange immer jemand sich findet   15:05
+der dies organisiert.
+                                            Die    Versammlung  wird  vom
+Kampagnenszenario�s a la MegaTechs
+wurden gew�nscht, welches aber sofort       Versammlungsleiter um 15:05 Uhr
+wieder verworfen wurde, weil der
+organisatorischer Aufwand sehr hoch und     geschlossen.
+bundesweit schwer durchf�hrbar ist.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 12 -
+
+
+                          Akademien
+
+Ihr habt als MechForce Mitglieder die    aus einem schriftlichen Test
+M�glichkeit durch Pr�fungen an den       (Hintergrundwissen) und einer praktische
+Akademien einen h�heren Rang zu          Pr�fung (Spielfertigkeiten) besteht.
+erhalten und damit, als zus�tzlicher     Sollte eine Akademie zu weit fern sein
+Ansporn, eine schwerere Maschine oder    oder noch gar nicht existieren, nimm
+mehr Konfigurationen f�r den OmniMech    einfach Kontakt mit dem Arbeitskreisleiter
+sich zu verdienen.                       f�r Akademien und Spielcenter, Christian
+Einfach dazu Kontakt mit dem jeweiligen  Waidner, auf. Der findet sicher eine
+Akademieleiter aufnehmen und einen       L�sung.
+Termin f�r eine Pr�fung abmachen, die
+
+   Absolvent      Punkte   Neuer Rang     Haus / Clan   Zeitschiene
+
+G�tz Hasenm�ller     74        Leutnant        Davion     IS Aktuell
+Michael Rehfeldt     54   Kompanief�hrer   Kell Hounds      IS 3031
+Michael Wandrei      63   Kompanief�hrer   Kell Hounds      IS 3031
+                     61   StarCommander     Ghost Bear
+    Ingolf Tews      86   StarCommander    Jade Falcon        Clan
+  Mike Petersen      67                    Kell Hounds        Clan
+  Mike Petersen      72        Leutnant    Jade Falcon      IS 3031
+                     64      StarCaptain   Jade Falcon        Clan
+    Lars Lange      68,5  StarCommander   Smoke Jaguar        Clan
+     Bj�rn Burk      64   StarCommander    Kell Hounds        Clan
+  Dirk H�mberg       62                    Jade Falcon      IS 3031
+   Marco Hopp        53        Leutnant    Kell Hounds        Clan
+   Marco Hopp        61   StarCommander                     IS 3031
+  Mike Petersen      54   Kompanief�hrer     ComStar      IS Aktuell
+Michael Rehfeldt                             ComStar      IS Aktuell
+   Marco Hopp                  Leutnant
+                               Leutnant
+
+Adressen:
+
+Haus Steiner: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Haus Davion: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Haus Marik: Roger Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Haus Kurita: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+ComStar: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+St. Ives Compact: Alexander Eppler, Flensburg, Tel.: 0162/5727501, email: talamar@gmx.net
+Wolfs Dragoner: Christian Waidner, Mainz-Kastel, Tel.: 06134/188703, email:
+cwaidner@mechforce.de
+S�ldnerakademie: Andre F�ssel, L�neburg, Tel.: 04131/247785, email: hunchiic@hivesnest.de
+Gray Death Legion: Markus Kerlin, Hamburg, Tel.: 040/6323350, email: webmaster@kerlin.de
+Kell Hounds: Daniel Albrecht, Kiel, Tel.: 0431/8866620, email: kelsor@kelsor.de
+Peripherie: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Taurian Concordat: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+
+Clan Ghost Bear: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Clan Nova Cat: Robert Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Clan Blood Spirit: Olaf Heins, Reinbek, Tel.: 040/7229722, email: akademie@bloodspirit.de
+Clan Snow Raven: Andreas Dommen, Ganderkesee, Tel.: 04222/400821, email: webmaster@clan-
+snow-raven.de
+Clan Jade Falcon: Michael Wandrei, Kiel, Tel.: 0431/6613242, email: tankster22@gmx.de
+Clan Diamond Shark: Jens Brouwer, Norderstedt, Tel.: 040/5217392, email:
+theodorekurita@hotmail.com
+Clan Ice Hellion: Michael Rehfeldt, Flintbek, Tel.: 04347/909944, email: krell@gmx.net
+Clan Hell's Horses: Falk Kalamorz, Bad Lauterberg, Tel.: 05524/2886, email: fk.desaster@gmx.net
+Clan Smoke Jaguar: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Clan Steel Viper: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+Clan Goliath Scorpion: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 13 -
+
+
+                               Operationsbericht
+
+Oberstleutnant Reval,
+Leutnant Brockhaus,
+Kommandeur 2. Batallion,
+20th Arcturan Guards
+
+Launam-System: 3029-08-27
+
+Sehr geehrter Herr Oberstleutnant,
+Ihre Bedenken im Bezug auf die St�rke der Marikstreitkr�fte auf dem Planeten Launam
+haben sich gl�cklicherweise als unberechtigt erwiesen.
+Die Einheit, die wir auf Launam angetroffen haben, scheint nach meinem Ermessen eine
+Erkundungseinheit der Liga freier Welten gewesen zu sein, keine volle Invasionsstreitmacht,
+wie Sie anfangs bef�rchtet hatten.
+Daher war es uns m�glich, die Marikeinheit relativ z�gig zu beseitigen; wir befinden uns
+derzeit wie befohlen auf dem R�ckflug nach Arcturus.
+Trotzdem sollten wir im Bezug auf das Launam-System wachsam bleiben, da das Auftreten
+einer Erkundungseinheit eine bevorstehende Invasion andeuten k�nnte.
+Im Anhang finden sie meinen kompletten Bericht zu unserer Operation auf Launam.
+
+Mit kameradschaftlichen Gr��en,
+
+Lt. Michael Brockhaus
+Kommandeur 3. Kompanie
+
+Anhang I
+Operationsbericht
+
+25.08.3029 - Landung und Erkundung der     Unser Vormarsch auf die Stadt wurde
+
+Feindlage                                  umgehend von Marikeinheit bemerkt,
+
+Bei unserer Ankunft auf dem Planeten       woraufhin sich diese in die Sicherheit der
+
+konnten wir mit der "Zamian" unbehelligt   Stadt zur�ckzog.
+
+landen, und wie geplant einen ersten       Meine Einheit bezog auf einem H�gel
+
+Br�ckenkopf        errichten.    Die       nahe der Stadt Stellung, woraufhin unsere
+
+Marikstreitkr�fte haben in der Phase der   Einheiten mit vereinzeltem Feuer aus den
+
+Landung und der Gel�ndeerkundung           Strassen der Stadt heraus belegt wurde.
+
+jeglichen Kontakt vermieden, daher waren   Offensichtlich war die Neigung der
+
+wir gezwungen, in die Offensive zu gehen.  Ligisten, sich auf einen Kampf in offenem
+
+Als wir mit unseren Streitkr�ften          Gel�nde ein zu lassen, sehr gering, da
+
+anr�ckten, zogen sich die Marikmechs in    dieser Status einige Zeit beibehalten
+
+eine Ortschaft zur�ck.                     wurde. Welche Einheit von diesen
+
+Um den Feindkr�ften die M�glichkeit zu     Feuerwechseln profitieren w�rde,
+
+nehmen, ihre Stellung in dieser Stadt      war lange unklar, allerdings war mir in
+
+weiter auszubauen, musste ich unsere       dieser Phase das Risiko, mich mit den
+
+beiden schwersten Mechs zur�cklassen,      schnelleren       Maschinen         der
+
+und musste also den Kampf ohne unsere      Marikstreitkr�fte auf einen Strassenkampf
+
+Battlemaster antreten.                     in der Stadt einzulassen, zu hoch.
+
+                                           Einem Locust der Marikeinheiten gelang
+
+26.08.3029 - Gefecht                       es in dieser Phase, uns zu umgehen, und
+In den Morgenstunden erreichten wir die
+Stadt, in der sich die Liga-Mechs          einige mutige Vorst�sse in unseren
+aufhielten.
+                                           R�cken zu unternehmen, ohne allerdings
+
+                                           gr�sseren    Schaden  anzurichten.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 14 -
+
+
+Ausserdem hielt sich eine Wyvern der                 der Marodeur und der Lancelot Wache
+
+Ligisten in einem Wald in einiger                    hielten, zur�ck. Leutnant Baumann
+
+Entfernung zur Stadt versteckt. Leider war           versuchte, den Schock, den die Ligisten
+
+es nicht m�glich, diese beiden                       durch den Kopftreffer an ihrem
+
+Feindeinheiten zu stellen und zu                     Kommandeur erlitten haben mussten,
+
+vernichten, da das unter Umst�nden den               auzunutzen, und wagte sich in den
+
+Verlust des strategisch wertvollen H�gels            Strassenzug, durch den schon der
+
+vor der Stadt bedeutet h�tte, einige                 Leutnant R�lings Warhammer und der
+
+Versuche, den Locust mit meinem Hermes               Zeus den feindlichen Osroc und Centurion
+
+abzufangen, schlugen aufgrund der                    unter Feuer genommen hatten. Allerdings
+
+Wendigkeit der Feindmaschine fehl.                   war der Schock der Marik-Mechkrieger
+
+Anstatt uns auf die beiden versprengten              offensichtlich nicht so gro� wie
+
+Feindeinheiten zu konzentrieren, gingen              angenommen, sofort nach seinem
+
+die Regulars gegen die Hauptstreitmacht              Auftauchen in der Strasse wurde er
+
+der Ligisten in der Stadt vor. W�hrend der           jedenfalls vom Centurion, vom Osroc und
+
+Lancelot und der Marodeur auf dem H�gel              einem Rifleman der Ligisten beschossen.
+
+ihre Stellung hielten, gingen Leutnant               Die Panzerung seines Griffin hielt den
+
+Baumanns Griffin und mein Hermes
+
+von S�den, Leutnant R�lings
+
+Warhammer und unser Zeus von
+
+Osten gegen die Stadt vor. Leutnant
+
+Baumann gelang es, in die ersten
+
+Strassen der Stadt vorzudringen,
+
+allerdings zwangen ihn drei
+
+Feindmechs, darunter auch die
+
+schwerste Einheit des Gegners, eine
+
+Guillotine, sich wieder aus der Stadt
+
+zur�ck zu ziehen. W�hrend dessen
+
+konnte Leutnant R�ling mit
+
+Unterst�tzung des Zeus einigen
+
+Schaden an einem Feindlichen Osroc
+
+und einem Centurion anrichten,
+
+allerdings mussten sich auch diese
+
+beiden Mechs wieder zur�ck ziehen,
+
+da vor allem Leutnant R�lings
+
+Warhammer starke Besch�digungen
+
+davon trug.
+
+In dieser Phase des Kampfes
+
+ereignete sich ein wichtiger
+
+Wendepunkt, der sicher zu der
+
+Tatsache beigetragen hat, das wir
+
+ohne Mechverlust aus der Operation
+
+zur�ck kehren, als Leutnant
+
+Bo�manns Marauder aus einiger
+
+Entfernung mit einer PPK den Kopf der                Breitseiten der drei Feindmaschinen
+
+feindlichen Guillotine traf. Obwohl die              allerdings stand, so dass er sich sofort
+
+Guillotine diesen Treffer �berstand, und im          wieder aus dem Strassenzug
+
+Kampf blieb, geht aus unseren                        zur�ckziehen konnte.
+
+GefechtsROMs deutlich hervor, das ab
+
+diesem Zeitpunkt die Trefferquote der                W�hrenddessen begann sich die
+
+Guillotine deutlich sank, offensichtlich             versprengte Wyvern der Marikstreitkr�fte
+
+hatte die Entladung des Partikelstrahls              in Richtung der Stadt zu bewegen,
+
+ihre Sensoren in Mitleidenschaft gezogen.            offensichtlich, um einerseits dort Schutz zu
+
+Unsere besch�digten Mechs zogen sich                 suchen, aber auch die mittlerweile
+
+zun�chst an den Fu� des H�gels, auf dem              angeschlagene Hauptstreitmacht zu
+
+__________________________________________________________________________
+
+                                       TerraPost 18
+
+                                             - 15 -
+
+
+entsetzen. Sie musste dabei eine                     kampfunf�hig, und Leutnant Baumann
+
+Freifl�che �berqueren, allerdings konnte             musste seine Maschine verlassen.
+
+unser Feuer ihr dabei nur                            Nachdem der Osroc zerst�rt war,
+
+Panzerungssch�den zuf�gen.                           verliessen der Lancelot und der Marauder
+
+Auf der Seite der Stadt versuchte ein                den H�gel, und die gesamte Einheit drang
+
+Phoenix Hawk der Liga, ein �hnliches                 in die Stadt vor, um die verbliebenen
+
+Man�ver wie zuvor Leutnant Baumann auf               Gegner zu vernichten. Der Centurion und
+
+unserer Seite durchzuf�hren, indem er                der Rifleman der Ligastreitkr�fte
+
+�ber ein Geb�ude vor Leutnant R�lings                versuchten, die erste Kreuzung gegen den
+
+Warhammer sprang. Der Warhammer                      Vormarsch zu halten, allerdings sah
+
+wurde zwar von der vollen Breitseite des             der Pilot der Rifleman bald ein, das dieses
+
+Phoenix Hawks weiter besch�digt,                     Vorhaben zum Scheitern verurteilt war,
+
+allerdings gelang es dem Liga-Mech nicht,            und zog sich in s�dwestlicher Richtung
+
+ihn abzuschiessen. Im Gegenzug musste                von der Kreuzung zur�ck. Dabei drehte er
+
+der Phoenix Hawk allerdings so schwere               allerdings meinem Hermes, den ich von
+
+Sch�den einstecken, dass es dem Piloten              S�den aus in die Stadt bewegte, den
+
+nicht m�glich war, seine Maschine                    R�cken zu, und bewegte sich zus�tzlich in
+
+aufrecht zu halten. Dadurch wurde der                das Schussfeld des Zeus. Kombinierte
+
+Mech f�r eine kurze Zeit seiner                      Treffer der Beiden Maschinen
+
+Sprungf�higkeit beraubt. Diese Zeit reichte          durchschlugen sehr schnell die Panzerung
+
+aus, um ihm ein Bein und beide Arme zu               auf dem linken Bein des Rifleman und
+
+zerst�ren, danach zog es der Pilot vor,              liessen eine H�fte des Rifleman
+
+seinen Mech zu verlassen.                            blockieren, der daraufhin st�rzte.
+
+Der Osroc der Marikstreitkr�fte versuchte,           Der Centurion der Marikeinheit erhielt
+
+seinem verlorenen Lanzenkameraden                    noch einmal Unterst�tzung vom Locust
+
+noch zur Hilfe zu eilen, und als das                 der Einheit, der versuchte, unseren
+
+misslang, dessen Abschuss an unserem                 Lancelot zu rammen. Nachdem der
+
+Warhammer zu r�chen. Wieder hielt die                Versuch fehlgeschlagen war, versuchte
+
+mittlerweile kaum noch vorhandene                    der Locust, sich schleunigst nach Norden
+
+Panzerung an Leutnant R�lings Maschine               zur�ck zu ziehen. Allerdings rutschte er
+
+einer kompletten Breitseite stand, im                auf der Strasse, die er entlang laufen
+
+Gegenzug lag auch der Osroc im Feuer                 wollte, aus, und rammte in ein Geb�ude.
+
+fast unserer gesamten Einheit. Durch                 Dabei traf er das Geb�ude so ungl�cklich,
+
+diesen schweren Beschuss verlor die                  das er sich ein schon vorher besch�digtes
+
+Maschine zun�chst ein Bein, kurze Zeit               bei abriss. Zus�tzlich zum Locust
+
+sp�ter auch beide Seitentorsi. Auch dieser           versuchte auch die mittlerweile in der
+
+Pilot verliess seine kampfunf�hige                   Stadt angekommene Wyvern, den
+
+Maschine.                                            Centurion zu unterst�tzen. Bevor die
+
+Unterdessen hatte der Pilot der Guillotine           Wyvern allerdings noch effektiv in den
+
+einen Kommunikationskanal zu Leutnant                Kampf eingreifen konnte, kontaktierte mich
+
+Baumann ge�ffnet, und diesen zu einem                der Kommandeur der Marikeinheit, ein
+
+Duell herausgefordert. Leutnant Baumann              Colonel Eppler, und bot mir seine Aufgabe
+
+nahm dieses Angebot an. Diese beiden                 an, sofern er seine Besch�digten
+
+Maschinen griffen also nicht mehr in das             Einheiten mit vom Planeten nehmen d�fte.
+
+Hauptgefecht ein, sondern duellierten sich           Da auch die Battlemechs der Hanover
+
+auf dem Raumhafen s�dlich der Stadt.                 Regulars recht stark besch�digt waren,
+
+Beide Gegner hatten mit den Sch�den an               nahm ich sein Angebot an.
+
+ihren Maschinen zu k�mpfen, da der
+
+Griffin auf seinen Torsi kaum noch �ber              27.08.3029 - Abzug der Feindeiheit
+
+Panzerung verf�gte und die Guillotine                Die Marikstreitkr�fte hielten sich an die
+
+ihren schnelleren Gegner aufgrund ihres              getroffene Vereinbarung, und zogen ihre
+
+Sensortreffers kaum erfassen konnte.                 Einheiten schnellstm�glich zu ihrem
+
+Trotzdem gelang es dem Marik-Krieger,                Landungsschiff zur�ck, mit dem sie den
+
+ein Bein und die komplette linke Seite des           Planeten verliessen.
+
+Griffin zu zerst�ren. Damit war dieser
+
+__________________________________________________________________________
+
+                            TerraPost 18
+
+                                             - 16 -
+
+
+                           Entwicklungsschlacht
+
+        Nachdenklich tippte Brandon             Standard-Zulieferteil von Krupp. Ich
+                                                glaube nicht, dass die extra f�r uns das
+Marngo einige Zahlen in den                     komplette Layout umschmei�en werden."
+                                                Diringer fluchte lautlos. ,,Dann muss ich
+Taschenrechner und dr�ckte auf die              mir was anderes �berlegen, Dreck
+                                                verdammter!"
+Ergebnistaste.            Niedergeschlagen
+                                                         ,,Und wenn du die Leitungen f�r
+betrachtete er das Ergebnis. Mist, die          das K�hlmittel der K�hlweste auslagerst?"
+                                                �berlegte Marngo laut.
+Materialspannungen waren immer noch
+                                                         ,,Da ist ja nichts dran, was EMP-
+viel zu hoch. Also wieder zur�ck in die         gesch�tzt sein muss, oder? Leg sie doch
+                                                einfach neben diesen Tr�ger hier, und
+Entwurfsberechnungen.                           dann f�hrst du sie an dieser Verstrebung
+                                                vorbei weiter durch die vordere
+        Marngo war Entwicklungsingenieur        Abdeckung." Er zeichnete einige d�nne
+                                                Linien in die Pl�ne. ,,Sobald du da drin
+bei Coventry Metal Works. Dort war in der       bist, ist das Thema vom Tisch." Diringer
+                                                strahlte.
+Konstruktion t�tig, speziell f�r Teile der
+                                                         ,,Jens, du bist ein Genie! Darauf
+Cockpitgestaltung sowie der allgemeinen         w�re ich nie gekommen."
+
+Auslegung von Komponenten und f�r Teile                  ,Du kommst ja auch frisch vom
+                                                NAIW. Was bringen die euch da eigentlich
+der Exoskelett der BattleMechs.                 bei? Einfach keine Praxiserfahrung mehr,
+                                                die Jungs' dachte Marngo betr�bt. Er
+Insgesamt eine hochinteressante                 selbst hatte noch als AsTech in der
+                                                Fertigung gearbeitet, bevor er sich in
+T�tigkeit, aber bisweilen auch sehr             Abendkursen zum Tech weitergebildet
+                                                hatte und von dort aus die
+frustrierend. Vor allem, sobald andere          Ingenieursschule besucht hatte. Auf dem
+                                                Papier kam er damit nat�rlich nicht gegen
+Abteilungen mit ihren Forderungen kamen         Diringer und Konsorten an. Aber solche
+                                                Momente wie eben best�tigtem ihm immer
+oder sich die Entwicklung eines neuen           wieder, dass Papier eben nicht alles
+                                                bedeutete.
+Mechs dem Ende n�herte. Dann waren
+                                                         ,,Na siehst du. Problem erkannt,
+16-Stunden-Tage normal, so wie es im            Problem gebannt", antwortete er
+                                                stattdessen.
+Augenblick wieder einmal der Fall war.
+                                                         ,,Ich schulde dir einen Kaffee."
+        ,,Brandon, hast du mal kurz Zeit?"               ,,Nichts da, diesmal bist du mit dem
+                                                Mittagessen dran." Marngo grinste b�se.
+vernahm er eine Stimme hinter sich. Er          ,,Den Kaffee aus eurer Maschine da
+                                                dr�ben kann ich so langsam nicht mehr
+drehte sich um und sah in das sorgenvolle       sehen."
+                                                         ,,Nun stell dich mal nicht so an",
+Gesicht von Jens Diringer, einem seiner         entr�stete sich Diringer. ,,Das ist bester
+                                                Firmenkaffee!"
+Kollegen aus der Elektroabteilung.                       ,,Deshalb ja. Von rechts wegen
+                                                m�sste dich f�r die Suppe der Blitz
+        ,,Zeit hab ich prinzipiell nie, aber    erschlagen, und �berhaupt..."
+                                                         Er hielt inne und lauschte
+egal", antwortete er. ,,Um was geht es          gespannt. Durch die sternf�rmige
+                                                Anordnung der einzelnen Abteilungen in
+denn?"
+
+        Diringer breitete ohne weitere
+
+Kommentare eine gro�e Computer-
+
+Zeichnung auf seinem Schreibtisch aus.
+
+Die Ecken fixierte er mit einigen braun
+
+angelaufenen Kaffeetassen und einem
+
+geschliffenen Brocken Ferrofibrit-
+
+Panzerung,      den        Marngo       als
+
+Briefbeschwerer benutzte.
+
+        ,,Dein Entwurf f�r den Pilotensitz ist
+
+ja sch�n und gut, aber die Treibs�tze f�r
+
+den Schleudersitz sitzen da doch sehr
+
+ung�nstig. Ich bekomme die optischen
+
+Sensor-Leitungen vom Reaktor einfach
+
+nicht nach vorne vorbei gelegt, ohne die
+
+Kabelkan�le komplett voll zu stopfen. Hast
+
+du da irgend eine Idee?"
+
+        Marngo       kratzte            sich
+
+gedankenverloren am Kopf, w�hrend er
+
+�ber den Pl�nen br�tete. ,,Ich w�sste jetzt
+
+so auf Schlag nicht, was man da �ndern
+
+k�nnte." Er kramte in seinen Unterlagen
+
+herum. ,,Der Schleudersitz ist ein
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 17 -
+
+
+der Etage konnte man rasch zwischen                  Auch wenn sie das gar nicht gern h�rte,
+
+ihnen hin- und her wandern. ,Kurze Wege'             da konnte sie sehr schnell ziemlich sauer
+
+war hier das Zauberwort, st�rende T�ren              werden.
+
+gab es hier nicht. Die wurden                        Das �u�ere Design des Mechs war
+
+aufgeschlossen und dann offen stehend                insoweit exzellent. Doch sobald man sich
+
+fixiert. In den noch verbleibenden St�cken           n�her mit dem Innenleben besch�ftigte,
+
+kurzen Flures der einzelnen Fachbereiche             konnte er einen in den Wahnsinn treiben.
+
+waren nur noch die Spinde der Ingenieure             Langsam zehrte er an den Nerven aller
+
+untergebracht. Und gerade von dort                   Beteiligten. Kaum war ein Problem gel�st,
+
+n�herten sich in diesem Moment schwere               da tauchten gleich drei neue auf. Es war
+
+Stiefelschritte.                                     schlichtweg zum verr�ckt werden Marngos
+
+Marngo und Diringer tauschten                        Arbeitsbereich lag rechts neben der T�r
+
+vielsagende Blicke aus, Sekunden bevor               und war nach hinten versetzt, so das er
+
+Eva Haber, eine der Testpilotinnen von               vor unmittelbaren Blicken aus dem
+
+CMW, den Raum betrat. Sie trug den                   Eingangsbereich gesch�tzt war. Wer zu
+
+klassischen       MechKrieger-Dress                  ihm wollte, musste schon direkt zu ihm
+
+bestehend aus K�hlweste und Shorts,                  herum kommen.
+
+dazu noch schwere Stiefel. Auf Messer
+
+und Pistole hatte sie wohlweislich
+
+verzichtet, auch wenn es ihr als ehemalige
+
+MechKriegerin sichtlich schwer fiel.
+
+Manche Gewohnheiten beh�lt man halt
+
+ein Leben lang. Aber der Werkschutz
+
+reagierte in letzter Zeit sehr nerv�s auf
+
+Handfeuerwaffen, egal wer sie trug. Einige
+
+ihrer blonden Haare klebten verschwitzt
+
+auf der Stirn, und die sauber ausrasierten
+
+Schl�fen gl�nzten feucht. Auf den
+
+Schulterpolstern lagen noch Reste von
+
+Schneeflocken.                                                Aufmerksam beobachteten die
+         Haber hatte eine ganze Weile bei            beiden die MechKriegerin, wie sie
+                                                     zielstrebig einen Platz weiter hinten im
+der 11. Lyranischen Garde in der ,,Thors             Raum ansteuerte. Sie drehte sich nicht
+Hammer" - Kompanie gedient. Dort war                 einmal zu ihnen herum.
+sie jedoch bald negativ aufgefallen, weil
+sie mit ihrem Mech nie zufrieden war, und                     ,,Na, was denkst du?" fragte
+die Techs immer wieder angetrieben hatte,            Diringer neugierig.
+ihn weiter zu verbessern. Und das nicht
+immer auf die ganz feine Art. Schlie�lich                     ,,Das sie jetzt erst mal Tom ganz
+wurde sie nach Coventry versetzt, wo man             kr�ftig zusammenfalten wird. Hab mich
+immer gute Testpiloten suchte, und die               schon gewundert, dass sein Konsolen-
+sich auch nicht scheuten den Mund                    Entwurf so durchgegangen ist." Er schaute
+aufzumachen. In beiden Disziplinen war               Diringer mit einem schr�gen Seitenblick
+sie erstklassig.                                     an, w�hrend er sich an die Stirn tippte.
+                                                     ,,Die Reaktor-Schnellabschaltung so dicht
+         Anscheinend kam sie jetzt direkt            neben die Zielerfassungsmodi zu legen,
+vom Testgel�nde, wo sie gerade den                   der blanke Wahnsinn! Einmal in der Hektik
+aktuellen Prototypen eines neuen                     daneben gedr�ckt und ssst.... liegt deine
+ArtillerieMechs auf Herz und Nieren pr�fte.          ganze Kiste still. So etwas mag sie ja nun
+Die offizielle Projekt-Bezeichnung lautete           �berhaupt nicht."
+CMW-AM-6/20, doch intern nannten sie
+ihn nur noch Succubus II. Es war eine                         Diringer nickte zustimmend. ,,Ich
+Anspielung auf den Mech im Allgemeinen,              wei�. Mich hat sie mal wegen der
+auch wenn er mit seinem                              Helligkeit der Hitzedisplays zur Schnecke
+Namensvorg�nger nicht das Geringste                  gemacht. ,Da kann ich nachts ja gleich
+gemeinsam hatte, und f�r Haber als                   Leuchtturm spielen' meinte sie. Konnte
+
+zugeh�rige Testpilotin ganz im Speziellen.
+
+__________________________________________________________________________
+
+                  TerraPost 18
+
+                                             - 18 -
+
+
+man wohl noch auf einhundert Meter                  Entfernung haben, auch wenn sich
+
+au�erhalb des Cockpits gl�hen sehen."               Marngo immer wieder fragte, was das bei
+
+,,Und wie habt ihr's gel�st?" fragte                einem ArtillerieMech sollte. Entweder er
+
+er interessiert.                                    blieb hinten, oder er war verloren. Da
+
+,,Wir haben die Sichtblenden                        w�rde dann auch so ein einsamer Laser
+
+ringsum vergr��ert".                                nicht mehr viel n�tzen. Marngo h�tte ihn
+
+Er zuckte mit den Schultern. ,,Was                  am liebsten ganz weggelassen, die
+
+willst du machen? An der Helligkeit der             Tonnage h�tte er sinnvoller verwenden
+
+LCD kannst du doch eh nichts drehen.                k�nnen.
+
+Fr�her soll das mal geklappt haben, sogar            ,,Na gut, dann gehe ich mal wieder
+
+bei tragbaren Telefonen. Aber jetzt wei�            r�ber. Ich sehe dich dann nachher in der
+
+keiner mehr, wie so etwas funktioniert.             Kantine?"
+
+War mir im nachhinein aber auch egal. Sie            ,,Aber hundertprozentig. Hab schon
+
+hat es akzeptiert, auch wenn sie mir nicht          den ganzen Morgen noch nichts
+
+gerade freudetrunken um den Hals                    gegessen."
+
+gefallen ist."                                       ,,Fein, dann bis nachher." Diringer
+
+,,W�re aber sch�n gewesen, was?"                    verschwand und lies Marngo allein �ber
+
+fragte Marngo keck und zwinkerte ihm                seinen Problemen br�ten. Immer wieder
+
+vielsagend zu.                                      suchte der in seinen B�chern, Tabellen
+
+,,Och, na ja. Sagen wir mal so: Ich                 und Diagrammen nach Werten, die er
+
+w�rde mich nicht wehren." Diringer                  ben�tigte. Viel leichter machten sie ihm
+
+grinste.                                            die Arbeit aber auch nicht. Seit am NAIW
+
+,,Du k�mmere dich mal lieber                        immer mehr ClanTech erforscht wurde,
+
+wieder um deine Reaktorstrippen, damit              kamen alle paar Monate neue
+
+du auf andere Gedanken kommst."                     Berechnungsvorschriften und Normen
+
+,,Hey, was verlangst du? Ich hab                    heraus, mit dem Ziel den Konstrukteuren
+
+mein zu Hause schon seit drei Tagen nicht           noch mehr Freiheiten bei ihrer Arbeit zu
+
+mehr gesehen. Mein derzeitiges Leben                geben. Marngo hatte allerdings das
+
+dreht sich derzeit ausschlie�lich um                Gef�hl, dass sie nur noch alles
+
+meinen          Computer    und        die          schwieriger machten. Kaum hatte man
+
+danebenstehende Pritsche."                          sich an etwas Neues gew�hnt, da kam
+
+,,Wem sagst du das", brummte                        schon die n�chste �berarbeitung. Das
+
+Marngo. ,,Ich wei� auch schon gar nicht             Endergebnis        solcher
+
+mehr, welche Farbe meine Tapeten                    ,Verschlimmbesserungen' stand nun auf
+
+haben. Bl�des Drecks-Teil." Ob er jetzt             der Teststrecke und weigerte sich
+
+seinen Rechner, den neuen Mech oder                 beharrlich, richtig zu funktionieren. Sch�ne
+
+schlichtweg die Kaffeemaschine meinte,              neue Welt eben...
+
+die im Nebenraum seit Tagen                          Er war so vertieft in seine Arbeit,
+
+�berstunden leistete, sagte er nicht.               dass er seinen neuen Besuch gar nicht
+
+Er wandte sich wieder seinem                        bemerkte.
+
+Computer zu und konstruierte weiter an               ,,Na, wie sieht's aus? Flei�ig bei
+
+der Aufh�ngung des linken Arms herum.               der Arbeit?"
+
+Das Problem war, dass der eingebaute                 Marngo drehte sich langsam auf
+
+mittlere Laser dort immer wieder sehr               seinem Stuhl um und sah Haber direkt in
+
+schnell �berhitzte, weil einfach kein               ihre grauen Augen. Sie hatte sich halb auf
+
+Tonnage mehr f�r ausreichend dicke                  seinen Schreibtisch gesetzt und ihn
+
+K�hlleitungen vorhanden war.                        scheinbar schon eine ganze Weile bei der
+
+Und wenn er sie dicker machte,                      Arbeit beobachtet. Ihre offensichtliche
+
+w�rde im Gegenzug die Mechanik des                  Freundlichkeit machte ihn misstrauisch.
+
+Arm instabil werden. Das Ganze war ein               ,,Geht so. Was kann ich denn
+
+einziger Teufelskreis. Der Arm an sich war          sch�nes f�r dich tun? Du kommst doch
+
+f�r ihn sowieso mehr ein Witz als ein               nicht nur zum plaudern vorbei, oder?"
+
+ernstgemeintes System. Aber das                      Sie sprang vom Tisch herunter und
+
+Oberkommando wollte dort eben noch                  kam zu ihm her�ber. Dann lehnte sie sich
+
+etwas zur Verteidigung auf mittlere                 gegen die Wand und verschr�nkte die
+
+__________________________________________________________________________
+
+                                       TerraPost 18
+
+                                            - 19 -
+
+
+muskul�sen Arme hinter dem R�cken.                   ,,Wei�t du, was das hei�t?" Sie
+
+Deutlich war die schwere Verbrennung auf             spie�te ihn mit ihrem Blick geradezu auf,
+
+ihrem rechten Oberarm zu sehen, wo tiefe             und das gefiel ihm ganz und gar nicht.
+
+und gro�fl�chige Narben eine T�towierung             ,,Ich kann es mir im Groben
+
+komplett entstellt hatten. Was es einmal             vorstellen", brachte er gepresst hervor.
+
+dargestellt hatte, konnte niemand mehr               ,,Die verdammten Dinger sind mir
+
+sicher sagen. Und sie selber schwieg.                fast geschmolzen, alle Werte lagen etwa
+
+     ,,Wir m�ssen noch mal �ber die                  f�nfzehn Grad �ber den zul�ssigen
+
+K�hlung der Raketenlafetten und des                  Planungswerten!" platzte sie heraus.
+
+Reaktors reden."                                     ,,Habt ihr das neue Mittel schon
+
+     Er sah sie gequ�lt an. ,,Schon                  getestet?" fragte er wenig hoffnungsvoll.
+
+wieder? Das haben wir doch erst vor zwei             Sie nickte. ,,Selbstverst�ndlich. Das
+
+Wochen getan. Daraufhin haben wir die                neue Zeug mag ja noch so klasse sein,
+
+physische Reaktord�mmung verst�rkt und               aber wenn die Taresha-Verdichter in den
+
+die  Leitungsquerschnitte      erh�ht.               W�rmetauschern das einfach nicht
+
+Au�erdem haben wir noch das neue                     packen, dann n�tzt auch das beste
+
+K�hlmittel verwendet und st�rkere                    K�hlmittel nichts. Diese bl�den
+
+Pumpen eingebaut. Langt dir das denn                 Spielzeugdinger, die haben einfach nicht
+
+immer noch nicht?"                                   genug Leistung."
+
+     ,,Was ich pers�nlich will interessiert          Marngo sah sie verdutzt an.
+
+nicht", antwortete sie unwirsch. ,,Aber die          ,,Taresha-Verdichter? Noch die alten
+
+Truppen haben ein Anrecht auf das beste              12kW-Teile?"
+
+Material, was sie nur irgendwie kriegen              ,,Ja, wieso?"
+
+k�nnen. Immerhin riskieren die Jungs und             ,,Die hab ich doch schon l�ngst
+
+M�dels da drau�en ihren Arsch in den                 durch die 25er von Crimson Inc. ersetzt."
+
+Kisten, die wir hier zusammenschustern.              Haber blickte ihn �berrascht an.
+
+Und solange ich sogar hier noch auf                  ,,Nein, davon hat Stibbens mir noch nichts
+
+Coventry in der derzeitigen Eisesk�lte               erz�hlt. Ich w�sste auch nicht, dass wir sie
+
+schon fast im Leerlauf einen Hitzekoller             schon eingebaut h�tten."
+
+bekomme, kann das ja wohl noch nicht                 Marngo fluchte innerlich. Dieser
+
+ganz das Wahre sein!"                                verdammte                 abteilungsinterne
+
+     Haber machte es sich auf einem                  Nachrichtenfluss! Stibbens war der
+
+Stuhl neben ihm bequem. ,,Ich komme                  Fertigungsleiter und somit daf�r
+
+gerade von einem Waffentest auf der                  verantwortlich, dass die �nderungen der
+
+Bahn. Sechs Stunden Raketen-                         Konstruktion dann auch nachher beim Bau
+
+Dauerbeschuss, eine Lafette nach der                 umgesetzt wurden. Irgendwo blieb halt
+
+anderen hab ich durchgejagt."                        immer etwas h�ngen. Sie schien seine
+
+                                                     Gedanken erraten zu haben.
+
+                                                     ,,Schon gut, ich werde mich mal
+
+                                                     darum k�mmern. N�chstes Thema. Wie
+
+                                                     weit seit ihr mit der �berarbeitung von den
+
+                                                     oberen Torso-Aktivatoren?"
+
+                                                     Margons winkte gelangweilt ab.
+
+                                                     ,,Kein Chance, da haben wir schon alles
+
+                                                     ausgereizt."
+
+                                                     ,,Aber es muss gehen!" Sie funkelte
+
+                                                     ihn an, und in ihrem Augen konnte er
+
+                                                     wieder die Kampfeslust von MechKriegern
+
+                                                     flackern sehen, die sie noch immer in sich
+
+                                                     trug. ,,Die sind noch viel zu langsam!"
+
+         Sie legte die F��e hoch. Marngo                      ,,Boomer, glaub mir doch."
+musste sich zwingen den Blick von ihren              Unwillk�rlich nannte er sie bei ihrem
+Beinen zu l�sen.                                     Rufzeichen, in der Hoffung sie ein wenig
+                                                     zu beruhigen. ,,Wenn wir die Aktivatoren
+
+                                                     noch weiter verst�rken, haut es die
+
+__________________________________________________________________________
+
+                                       TerraPost 18
+
+                                             - 20 -
+
+
+Stromaufnahmen endg�ltig aus den                      den Hals trug, merkte er gar nicht. Es war
+
+Fassungen. Der obere Torso ist einfach zu             ein Totenkopf, komplett aus verchromten
+
+schwer f�r sie."                                      Edelstahl und etwa von der Gr��e eines
+
+       ,,Und wie sieht es mit zus�tzlicher            Daumennagels. In den Augenh�hlen
+
+Hydraulikunterst�tzung aus?" hakte sie                waren rot funkelnde Edelsteine eingesetzt
+
+nach.                                                 worden, und es schien Marngo fast so, als
+
+       ,,Wo soll die denn bitte sch�n                 ob er ihn h�misch angrinste.
+
+herkommen? Etwa vom Nachladesystem                             ,,Sag mal, sind die eigentlich echt?"
+
+f�r die Rake..." Er stockte, und Haber sah            fragte er sie auf einmal vertr�umt.
+
+ihn wissend an.                                                Haber sah ihn fragend an, folgte
+
+       ,,Mensch, das ist �berhaupt die                seinem Blick und atmete dann scharf ein.
+
+Idee." Rasch kramte er einige Unterlagen              ,,Ich w�sste nicht, was dich das angeht",
+
+und gro�e Pl�ne aus einem Regal neben                 antwortete sie ruppig, und ein drohender
+
+sich hervor, w�hrend sie hinter ihn trat und          Unterton schwang in ihrer Stimme mit. Bei
+
+ihm interessiert �ber die Schultern blickte.          dem Klang erwachte er aus seiner Trance
+
+       ,,Hmm,         mal     schauen."               und sah sie verwirrt an.
+
+Nachdenklich betrachtete er die                                ,,Was? Wieso? War doch nur eine
+
+Konstruktionszeichnungen und kreiste                  Frage."
+
+schlie�lich einen Bereich mit einem                            Energisch richtete sie sich auf und
+
+Bleistift ein. ,,Das hier ist das zentrale            zog die K�hlweste bis zum Kragen hin zu.
+
+Hydraulikaggregat. Was h�ngt da                       ,,Ich glaube, du bist schon zu lange hier.
+
+eigentlich alles dran?" Er bl�tterte weiter.          Fahr mal wieder nach Hause!"
+
+,,Nicht sehr viel, so wie ich das sehe.                        Langsam d�mmerte es ihm, dass
+
+Nachlademechanismus,                                  sie ihn missverstanden hatte.
+
+Cockpitverriegelung und noch ein                               ,,Moment mal kurz, bevor hier
+
+bisschen Kleinkram. D�rften noch reichlich            irgend welche falsche Vermutungen
+
+Reserven drin sein."                                  aufkommen." Er hob abwehrend die
+
+       ,,Alles Niederdruck?"                          H�nde. ,,Ich meinte lediglich die Edelsteine
+
+       ,,Selbstverst�ndlich, deshalb auch             in deinem Halsanh�nger!"
+
+der gro�e Tank hier." Er skizzierte rasch                      Ler �rger in ihrem Gesicht hielt
+
+ein wenig in den Pl�nen herum. ,,Aber hier,           sich noch zwei Sekunden, dann
+
+zwischen den Anschl�ssen f�r die                      entspannte sie sich wieder ein wenig.
+
+Myomer-Muskeln der Beine, da ist noch                          ,,Ach so, den meintest du." Ihre
+
+ein bisschen Platz. Da bauen wir noch                 Stimme hatte wieder den gewohnten
+
+einen weiteren Tank rein und dann hier die            Klang, un` ein L�cheln spielte um ihre
+
+Leitungen mit den Verteilerventilen..."               Z�ge. ,,Ja, das sind echte Rubine. Ein
+
+       Fl�chtig machte er ein paar weitere            Abschiedsgeschenk meines letzten
+
+Striche. ,,...und am Ende das Ganze �ber              Kompanief�hrers. Machen sich doch ganz
+
+zwei weitere Leitungen auf die Triebr�der.            gut, oder?"
+
+Dann noch mit der Aktivatorsteuerung                           Marngo nickte zustimmend. ,,Auf
+
+synchronisieren und fertig."                          jmden Fall, erstklassige Lage."
+
+       Er warf den Stift hin und lehnte sich                   Sie lachtm und klopfte ihm auf die
+
+zur�ck, w�hrend er fieberhaft nachdachte.             Schulter. ,,Fahr trotzdem mal wieder nach
+
+,,Bis auf die Steuerung d�rfte das alles              Hause, kleiner Tipp meinerseits."
+
+eigentlich nicht so das gro�e Problem                          Er sch�ttelte den Kopf. ,,Geht nicht,
+
+darstellen. Nat�rlich vorausgesetzt, ich              zuviel zu tun. Ich muss den Kram bis
+
+bekomme die Leitungen irgendwie da                    �bermorgen fertig haben. Und dann noch
+
+oben reingezogen..."                                  die �nderungen von dem, was wir eben
+
+       Haber hatte sich inzwischen                    besprochen haben." Er schwieg ein paar
+
+interessiert �ber die Pl�ne gebeugt und               Sekunden. ,,Was liegt denn bei dir jetzt
+
+sah sie sich an. In Gedanken versunken                noch an?"
+
+ging Marngos im Kopf rasch einige                              Sie sah auf die Uhr. ,,Gleich noch
+
+�berschlagswerte durch. Dass er dabei                 einen        Reaktor�berlasttest       unter
+
+wie gebannt auf ihren Anh�nger stierte,               Man�verbedingungen und dann noch
+
+den sie an einer d�nnen Silberkette um                Nachtschie�en, sobald es dunkel wird.
+
+__________________________________________________________________________
+
+                                         TerraPost 18
+
+                                              - 21 -
+
+
+Wird noch ein langer Tag heute." Sie         nicht mehr an? Riecht ja �u�erst komisch,
+                                             irgendwie so leicht muffig. Rei� doch hin
+blickte nachdenklich auf die Pl�ne.          und wieder mal das Fenster auf."
+
+,,Hoffentlich h�lt er diesmal besser als              Marngo schnupperte pr�fend.
+                                             Dann sch�ttelte er den Kopf.
+beim letzten Test." Sie deutete mit den
+                                                      ,,Ne, das kommt nicht von hier." Er
+H�nden eine Explosion an. ,,Boom!            grinste.,,Seit wann steckst du jetzt schon
+                                             wieder in deiner K�hlweste?" ,,Welchen
+Zweifacher Kondensatorbrand und              Tag haben wir denn heute?" antwortete
+                                             sie wie aus der Pistole geschossen.
+dadurch   versagen                     der
+                                                      ,,Sieh blo� zu, dass du hier weg
+Magnetfeldeind�mmung.  Verdammte             kommst..."
+
+Sauerei, so etwas. Das Mistding hat den               Sie tippte gr��end an die Stirn.
+                                                      ,,Aye, bis morgen."
+kompletten Teststand mitgenommen!"                    Dann drehte sich um, und er
+                                             konnte noch ihre Schritte eine Weile im
+,,Klingt eklig."                             Flur und auf der Treppe h�ren. Schlie�lich
+                                             war sie weg.
+Sie nickte heftig. ,,Ist es auch.                     Am�siert sch�ttelte er den Kopf.
+                                             Was f�r eine Frau! Und auch wenn einige
+Letztes mal war er aber nur ferngesteuert.   ihren Abschiedsgru� als bisweilen
+                                             durchaus gerechtfertigte Drohung
+Heute hab ich das Teil direkt unter mir.     angesehen h�tten, so w�nschte er sich
+                                             doch im Augenblick nichts Sehnlicheres.
+Wollen mal hoffen, das Diringer und sein     Einen �berlasttest mit dem Reaktor von
+                                             Diringer.
+Haufen den Fehler korrigiert haben, sonst             Das konnte ja noch was werden!
+                                             Nachdenklich tippte er wieder Zahlen in
+k�nnen die nachher noch was erleben!"        den Taschenrechner. Verdammt, schon
+                                             wieder zu hoch. Er blickte auf die Uhr. Das
+Marngo musste an sein Gespr�ch               schien ja wieder ein ganz normaler Tag zu
+                                             werden. Langsam wurde es Zeit f�r ihn,
+von gerade eben denken. Diringer war f�r     endlich wieder an die Arbeit zu gehen...
+
+die Reaktorabschirmung zust�ndig? Na
+
+dann gute Nacht. Das nachher sollte es
+
+dann auch erst einmal f�r sie noch
+
+geben...
+
+W�hrend Marngo noch nach
+
+seinem Taschenhandbuch der Hydraulik
+
+griff, streckte sich Haber ein letztes Mal
+
+und wandte sich zum gehen ab.
+
+Dann blieb sie doch noch einmal
+
+stehen. ,,Brandon, mal ganz im Vertrauen
+
+unter uns", fing sie leise an zu sprechen.
+
+Das sie ihn beim Vornamen nannte kam
+
+h�chst selten vor, und es lies ihn erstaunt
+
+aufhorchen. ,,Sag mal, kommt die
+
+Rauml�ftung hier hinten in deiner Ecke
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 22 -
+
+
+                                     BattleCrap
+
+Zur Abwechslung bringe ich hier eine                   zusammen, die seine Sammlung hergibt.
+Turnieridee f�r MechWarrior: Dark Age,                 Ein paar einfache Regeln sind zu
+die in unserem Venue extrem gutes                      beachten:
+Feedback bekommen hat. Der Spa�faktor                  - mindestens eine Infanterie-Formation
+war riesig, f�r viele Lacher war gesorgt.              von min. 30 Punkten muss m�glich sein
+Probiert's mal aus.                                    - nicht mehr als ein Reparaturfahrzeug,
+                                                       Mobile HQ oder Einheit ohne positiven
+                                              Vorwort  Schadenswert pro Armee
+Die �bereinheiten wie Arrow IV, diverse                - mindestens 1 Mech
+Chargemonster, Schmitt Tankdrop und                    - mindestens 1 Fahrzeug
+andere machen euch das Leben schwer?
+Ihr wisst nicht, wann ihr Cpt. Cesar Spano                                     Das Spiel
+oder Kaul Petrone spielen sollt? Dann gibt
+es jetzt die Gehegenheit. Im BattleCrap                Das Event wird als normales Turnier mit
+spielt ihr mit den schlechtesten Einheiten,
+die das Spiel hergibt.                                 gelostej Partien gespielt. Sobald zwei
+
+                                      Vorbereitung     Spieler f�r eine Begegnung gefunden sind,
+Jeder Spieler baut eine 450 Punkte
+Armee, aus den schlechtesten,                          tauschen sie ihre Armeen und spielen
+ineffektivsten und sinnlosesten Einheiten
+                                                       nach normalen Regmln. Das bedeutet,
+
+                                                       jeder Spieler trifft in jeder Runde auf seine
+
+                                                       selbst zusammengestellte, hoffentlich
+
+                                                       grottenschlechte                        Armee.
+
+                                     Tank Wars
+
+Tief in der Perpherie, ganz tief, nahe der Hanseatischen Liga liegt der unbedeutende Planet
+Nowgorod. Bisher blieb der Planet unbeachtet von den Clans, obwohl ihre
+Versorgungsrouten durch nahegelegene Systeme f�hren.
+Die S�ldnerkompanie ,,Tank Boys" und eine Lanze Gl�cksritter aus der Hanseatischen Liga
+dachten sich daher auch, das dieser Garnisonsdienst leicht verdientes Geld sein wird und
+au�erdem Zeit gibt, sich f�r ihre gemeinsame Zukunft als gemischte S�ldnerkompanie zu
+formieren. Doch die Hell Horses haben auch ein Auge auf diesen Planet geworfen. Eine
+Garnisons-Trin�rstern soll diesen Planet als Nachschubbasis sichern. Allerdings ahnten sie
+nichts von den S�ldner und kommen nur mit den geplanten Garnisonstruppen.
+Die Hell Horses konnten mit einer wagemutigen Landung die beiden Einheiten trennen und
+haben die Panzer auf einem H�gel festgenagelt. Kurz vor dem Angriff der Clanner k�nnen
+die IS-Mechs dazusto�en.
+
+Aufstellung:      Sturmfeuer         Mantikor          Maxim                   KSR - Infanterie
+                  Heavy LRM-Carrier  Brutus            Heavy Wheeled APC       KSR - Infanterie
+IS:               Heavy LRM-Carrier  Zhukov            Heavy Tracked APC       MG - Infanterie
+Rifleman-3C       Bulldog (LRM)      Behemoth          Heavy Tracked APC       Laser - Infanterie
+Dervish-GM
+Crusader-3D
+Warhammer-6K
+
+Clan:             Athena                               3x Standard Clan Armor  Wyvern IIC
+Hunchback IIC     2x Gnome Armor                       Locust IIC              Hachiman
+Ishtar            Griffin IIC                          Ares                    Lancelot-25-01
+3x Flatbed Truck
+Zorya
+
+Karten:           Thalassia 2 kleine Seen              Large Mountain 2
+Rolling Hills 1   Thalassia 1 kleiner See im Tal       Thalassia 2 gro�e Seen
+Grundkarte
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 23 -
+
+
+Chapter der MechForce Germany
+
+Innere Sph�re 3031                             5th Brigade F�silliers of Oriente;             Martin Peters, Dorotheenstra�e 5A
+                                               2nd Bataillon, "Kerensky's                     - 381, 30419 Hannover, Tel.:
+                                    Comstar    Gatecrushers"                                  0170/1832144, email:
+Die Pr�torianer CCCXII                         Ralf Belling, Aschendorf, Tel.:                sharkbait@battletech-hannover.de,
+Einsatzregiment,                               049626553                                      website: http://www.battletech-
+Jens Brouwer, Norderstedt, Tel.:                                                              hannover.de/chapter/
+040/5217392, email:                                                                 S�ldner
+theodorekurita@hotmail.com                     "Hamburg Husaren"                              7. Armee, 244. Division, "Des
+                                               Markus Kerlin, Hamburg, Tel.:                  Prinzen Mannen"
+Return to Serenity, 6th Army V-                040/6323350, email:                            Thorsten Christiansen, Kiel, Tel.:
+Kappa, 102nd Division, IV, III-Nu              webmaster@kerlin.de, website:                  0431/2478070, email:
+Martin Peters, Hannover, Tel.:                 http://www.kerlin.de                           teewuher@gmx.de
+0170/1832144, email:
+inccubus_mp@yahoo.de                           Northwind Highlanders,                                                               Davion
+                                               McCormacks Fussiliers, 1st                     "The Steel Beasts", Davion Assault
+3. Armee 214. Division Com Star,               Battalion                                      Guards RCT, 2nd Bat.
+"Black Sheeps"                                 Roger Witte, Hamburg, Tel.:                    Falk Kalamorz Bad Lauterberg,
+Rehfeldt Michael, Flintbek, Tel.:              040/53780006, email: novacats@t-               Tel.: 05524/2886, email:
+04347/908445, email:                           online.de                                      fk.desaster@gmx.net
+krell@gmx.net
+                                               "Doompatrons", Leichte Eridani
+                                      Davion   Reiterei, 151th Light Horses                   The Sword, 2nd New Ivaarsen
+1. Davion Claymores                            Oliver Senkel, Kiel, Tel.:                     Chasseurs
+Thorsten Matz, Pirmasens, Tel.:                0179/5117926, email:                           Dustin Bracker, Norderstedt, Tel.:
+06331/94654, email:                            shooter.senkel@web.de, website:                040/5229211, email: padre-
+tmatz1234@aol.com, website:                    http://www.kelsor.de/Thor/TESMen               gerom@gmx.de
+http://www.gbstormbringers.de                  ue.html
+                                                                                              1st Davion Claymores
+                              Kell Hounds      McCarron�s Armored Cavalry,                    Thorsten Matz, Pirmasens, Tel.:
+Smiling Rats, 1st 'Mech Battalion,             Barton�s Regiment, 3. Battalion, 3.            06331/94654, email:
+2nd Company                                    Kompanie "Das dreckige Dutzend"                tmatz1234@aol.com
+Martin �hler, Ludwigshafen, Tel.:              Thomas Bredau, Stolzenau, Tel.:
+0621/622121, email:                            05761/865, email:                                                   Gray Death Legion
+martin.oehler@gmx.net                          thomas.bredau@gmx.net                          "Death Bringer", 2nd BattleMech
+                                                                                              Battalion
+                                       Kurita  MechWarrior Gewerkschaft                       Markus Kerlin, Hamburg, Tel.:
+Bloody Ghosts, 8. Schwert des                  Olaf Heins, Reinbek, Tel.:                     040/6323350, email:
+Lichts, 3. Bataillon                           040/7229722, email: ohc@gmx.de                 webmaster@kerlin.de, website:
+Alexander von M�ller, Berlin, Tel.:                                                           http://www.kerlin.de
+030/8618553, email: freakjr@team-              Hell's Lancers,Reg.Com.Lance,
+gamestar.de                                    21st Century Lancers                                                         Kell Hounds
+                                               Jens Koopmann, Hamburg, Tel.:                  Smiling Rats, The Wild Hunters,
+                             Liao              040/6772949, email:                            2nd Battalion
+                                               koopmann.jens@freenet.de                       Martin �hler, Ludwigshafen, Tel.:
+Todeskommandos                                                                                0621/622121, email:
+Andreas Golz, Berlin, Tel.:                                                          Steiner  martin.oehler@gmx.net
+030/40372205, email:                           32te Lyranische Garde, "Killing
+andragon@lycos.de                              Shadows"                                                                         Liao
+                                               Bj�rn Drewes, Hamburg, Tel.:
+3. Konf�derations Reserve                      040/69794036, email:                           Kriegerhaus Ma-Tsu Kai
+Kavallerie, 2. Battalion 3.                    drewes@bigfoot.de                              Markus Klein, Viersen, Tel.:
+Kompanie, "Die schwarzen Schafe"                                                              02162/560925, email:
+Markus Klein, Viersen, Tel.:                   Hanover Regulars                               biokleinhazard@aol.com
+02162/560925, email:                           Michael Brockhaus, Hannover, Tel.:
+biokleinhazard@aol.com                         0511/792083, email:                            Todeskommandos
+                                               hanoverregulars@battletech-                    Alexandro Gallone, Berlin, Tel.:
+                                               hannover.de, website:                          030/4031301
+                                               http://www.battletech-
+2. Deathcommandos; 1Reg.; 2.Batt,              hannover.de/chapter/                           2nd Confederation Reserve
+"Pride of the Chancellor"                                                                     Cavalry; 1.Reg.; 3.Batt., "Second
+Marcel Evers, Hamburg, Tel.:                           Innere Sph�re Aktuell                  Sight"
+040/41451221, email:                                                                          Marcel Evers, Hamburg, Tel.:
+mordian@gmx.de                                                                     Comstar    040/41451221, email:
+                                               "Der Erste Kreis"                              mordian@gmx.de
+                                        Marik  Jens Mohrmann, Sulingen, Tel.:
+1. Sturmfalken von Heide, Eiserne              04271/952623, email:                                                                   Marik
+Wache; Zweites Batallion                       jmohrmann@mechforce.de                         1st Marik Legionnaires, "The
+Alexander Eppler, Heide, Tel.:                                                                Eagles of Atreus"
+0162/5727501, email:                           Shark Bait IV-phi, 2nd Army V-Mu,              Henning Schramm, Hamburg, Tel.:
+talamar@gmx.net, website:                      301st Division, Focht Gladiators               040/20006112, email:
+http://www.brockhaus.sddb.de/chap                                                             HenningSchramm@web.de
+ter/index.html
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 24 -
+
+
+                                    S�ldner   Rene Thomschke, Norderstedt,                           Smoke Jaguar Renegades
+"Desperados", 4th Company, 17th               Tel.: 040/53530438, email:                   1st Renegade Cluster, Alpha
+Recognition RKG, "Camacho�s                   Arcas01@gmx.de                               Galaxy, "The Scourge of Edo"
+Caballeros"                                                                                Markus Klein, Viersen, Tel.:
+Oliver Senkel, Kiel, Tel.:                                                  Ghost Bears    02162/560925, email:
+0179/5117926, email:                          Cave Bears, 2. Angriffscluster,              biokleinhazard@aol.com
+shooter.senkel@web.de, website:               Omega Galaxy
+http://www.kelsor.de/Thor/TESMen              Alexander von M�ller, Berlin, Tel.:          Dorsai's Peacemaker
+ue.html                                       030/8618553, email: freakjr@team-            Jens Koopmann, Hamburg, Tel.:
+                                              gamestar.de                                  040/6772949, email:
+Startroopers                                                                               koopmann.jens@freenet.de
+Jens Koopmann, Hamburg, Tel.:                 "The Black Bears", 50th Striker
+040/6772949, email:                           Cluster, Alpha Galaxy                                                      Snow Raven
+koopmann.jens@freenet.de                      Bj�rn Drewes, Hamburg, Tel.:                 "The Ravenbeak", Beta Galaxy;
+                                              040/69794036, email:                         14th Raven Battle Cluster
+                                  Perpherie   drewes@bigfoot.de                            Christian Schreiber, Bremen, Tel.:
+1st Taurian Lancers, "Battlefield                                                          0421/5967955, email:
+Brethren"                                     "Stormbringers"                              clanschneerabe@aol.com
+Marco Nikolay, Schleswig, Tel.:               Thorsten Matz, Pirmasens, Tel.:
+04621/949635, email:                          06331/94654, email:                                                          Steel Viper
+Jarlaxle_Baenre@web.de                        tmatz1234@aol.com, website:                  "Triasch Keshik", Alpha Galaxy
+                                              http://www.gbstormbringers.de                Holger Tolkmit, Berlin, Tel.:
+                        Wolfs Dragoon�s                                                    030/7417468
+"Killing Shadows", Able Battalion;            "Black Claws"
+Alpha Regiment                                Michael Brockhaus, Hannover, Tel.:           Gamma Galaxy "Striking Serpent
+Bj�rn Drewes, Hamburg, Tel.:                  0511/792083, email:                          Galaxy", 57th Striker Cluster "The
+040/69794036, email:                          blackclaws@battletech-                       Fangs of Death"
+drewes@bigfoot.de                             hannover.de, website:                        Marco Nikolay, Schleswig, Tel.:
+                                              http://www.battletech-                       04621/949635, email:
+                            Word of Blake     hannover.de/chapter/                         Jarlaxle_Baenre@web.de
+9th Division III-Gamma; III-Delta,
+"Enforcers of the True Vision"                                              Jade Falcon                                             Wolf
+Ralf Belling, Aschendorf, Tel.:               Bloodclaw, 5th BattleCluster                 Smiling Rats, Alpha Galaxy; 1st
+049626553                                     Oliver Senkel, Kiel, Tel.:                   Wolf Assault Cluster
+                                              0179/5117926, email:                         Martin �hler, Ludwigshafen, Tel.:
+                    Clan                      shooter.senkel@web.de, website:              0621/622121, email:
+                                              http://www.kelsor.de/Thor/TESMen             martin.oehler@gmx.net
+                               Blood Spirit   ue.html
+Beta Galaxy, 79th Blood Hussars                                                            "The Reivers", Alpha Galaxy, 4th
+Olaf Heins, Reinbek, Tel.:                    Jadefalcon Command Cluster,                  Striker Cluster
+040/7229722, email:                           "Turkina Keshik"                             Markus Kerlin, Hamburg, Tel.:
+chapter@bloodspirit.de, website:              Michael Wandrei, Kiel, Tel.:                 040/6323350, email:
+http://www.bloodspirit.de                     0431/2478071, email:                         webmaster@kerlin.de, website:
+                                              tankster22@gmx.de, website:                  http://www.kerlin.de
+                                      Coyote  http://www.turkinakeshik.de.vu
+Delta Galaxy; 34th Striker Cluster,                                                                                      Wolf in exile
+"Rabid Coyotes"                                                                  Nova Cat  Beta Galaxy, "The Wolf
+Christian Blau, Papenburg, Tel.:              XI Provisional Galaxy; 1st Garrison          Marauders", 16th Wolf Guard Battle
+049612202                                     Cluster, "Mystic Light"                      Cluster, "The Golden Marauders",
+                                              Roger Witte, Hamburg, Tel.:                  4th Trinary
+                          Diamond Shark       040/53780006, email: novacats@t-             Martin Peters, Hannover, Tel.:
+Flashing Ivory, 27th Cluster, Alpha           online.de                                    0170/1832144, email:
+Galaxy                                                                                     inccubus_mp@yahoo.de
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 25 -
+
+
+                       Abschlussranking 2003
+
+Innere Sph�re 3031
+
+1. Platz       32te Lyrannische Garde; "Killing Shadows"
+
+2. Platz       Eiserne Wache; Zweites Batallion; "Sturmfalken von Heide"
+
+3. Platz       Northwind Highlanders; "McCormack's F�ssilliere"
+
+Innere Sph�re Aktuell
+
+1.Platz        17.Aufkl�rungsregiment; "Desperados"
+
+2.Platz        Davion Assault Guards RCT; 2nd Battalion; "The Steal Beasts"
+
+          und 2nd New Ivaarsen Chasseurs; "The Sword"
+
+Clan           Beta Galaxy; 16th Wolf Guard Cluster; 4th Trinary; "The Golden Marauders"
+1.Platz        Jade Falcon Guards; Pryde's Pryde
+2.Platz        JadeFalcon Command Cluster; "Turkina Keshik"
+
+          und
+
+               Regel�nderung im Chaptersystem
+
+Bei den Beutemaschinen im Chaptersystem gibt es eine Regel�nderung. Folgende Punkte
+werden in den Chapterregeln erg�nzt:
+
+2.2.2 Beutemechs bei Clan gegen Innere Sph�re Chapterfights
+Jedes Second-line Chapter, darf Mechs aus der Inneren Sph�re als Beute beanspruchen.
+Front-line Chapter d�rfen keine Inneren Sph�re Mechs als Beute beanspruchen.
+Chapter der Inneren Sph�re dagegen, bekommen einen Mech der selben Gewichtsklasse,
+ihrer Fraktion entsprechend, zugew�rfelt.
+
+2.3.3 Besitztests um Poolmechs
+Jedes Clanchapter hat die M�glichkeit, bei Clan gegen Clan Chapterfights, einen Besitzttest
+auf Poolmechs auszusprechen. Ein Besitztest darf nur auf die H�lfte aller Poolmechs eines
+Chapters, abgerundet, ausgesprochen werden. Beide Chapterf�hrer m�ssen dem Besitztest
+zu stimmen. Mechs die Objekt eines Besitztestes sind d�rfen im Chapterfight nicht
+eingesetzt werden.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 26 -
+
+
+      Aktuelle Rangliste Innere Sph�re 3031
+
+Rank                                    Chaptername                        Spiele  Punkte
+  1.  1st Battalion; McCormack's F�ssilliers                                  4       40
+  2.  32te Lyrannische Garde; "Killing Shadows"                               3       15
+      CCCXII Einsatzregiment; "Die Pr�torianer"                               3       15
+  3.  6th Army V-Kappa, 102nd Division, IV, III-Nu; Return to Serenity        1       10
+
+       151.Light Horses; "Doompatrons"                                      1      10
+4. 20th Arcturan Guards / 2nd Battalion; Hannover Regulars
+5. Kell Hounds;1. Regiment; 1. Battalion; "Dragon Dogs"                     2      5
+
+       2. Deathcommandos; 1Reg.; 2.Batt; "Pride of the Cancellor"           1      -5
+6. 21st Century Lancers; Reg. Com. Lance; The Hells Lancers
+                                                                            1      -5
+       Eiserne Wache; Zweites Batallion; "Sturmfalken von Heide"
+                                                                            3      -15
+
+                                                                            3      -15
+
+      Aktuelle Rangliste Innere Sph�re Aktuell
+
+Rank                Chaptername                                            Spiele  Punkte
+                                                                              4       40
+1. 1. Taurian Lancers; "Battlefield Brethren"                                 3       30
+                                                                              2        5
+2. 1st Marik Legionaires; "Eagle of Atreus"
+
+3. Able Battalion; Alpha Regiment; "Killing Shadows"
+
+      Startroopers                                                          2      5
+
+4. 2nd New Ivaarsen Chasseurs; "The Sword"                                  3      0
+
+5. 11. Legion Vega; 1. Battaillon; "Dragon Rats"                            1      -5
+
+      2nd Army V-Mu; 301st Division; Shark Bait IV-phi; "Focht              1      -5
+      Gladiators"
+
+      Davion Assault Guards RCT; 2nd Battalion; "The Steel Beasts"          1      -5
+
+6. 17.Aufkl�rungsregiment; "Desperados"                                     3      -15
+
+Rank             Aktuelle Rangliste Clan                            Spiele         Punkte
+  1.                                                                   2              20
+                                Chaptername                            2              20
+  2.  Alpha Galaxy; 27th Cluster; "Flashing Ivory"
+  3.  XI Provisional Galaxy; 1st Garrison Cluster; "Mystic             1              10
+      Light"                                                           2               5
+      JadeFalcon Command Cluster; "Turkina Keshik"
+      Alpha Galaxy; 50th Striker Cluster; The Black Bears
+
+4.    Beta Galaxy; 14th Battle Cluster; "Black Claws"                   1          -5
+
+      Gamm Galaxy; 57th Striker Cluster; "The Fangs of                  1          -5
+
+      Death"
+
+      Omega Galaxy; 79th Blood Hussares; "79th Blood                    1          -5
+
+      Hussares"
+
+5.    "Dorsai's Peacemakers"                                            2          -10
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 27 -
+
+
+                         Cons und Turniere
+
+Wie schon unter Arbeitskreis aufgef�hrt, ist seit kurzem Henning Schramm zust�ndig f�r den
+Arbeitskreis Cons und Turniere der MechForce Germany.
+Habt ihr also Fragen zu diesen Thema bzw. ben�tigt ihr Hilfen und Material f�r
+Veranstaltungen, wendet Euch einfach an Henning (hschramm@mechforce.de).
+
+Deutsche Classic BattleTech Meisterschaft 2004:
+Wie gehabt wird die Meisterschaft von dem Team von battletech.de organisiert. Diese findet,
+wie auch im letzten Jahr, auf gro�en Veranstaltungen statt. Das Finalturnier findet fast immer
+auf dem RatCon statt.
+Weitere Informationen zu den entsprechenden Vorausscheidungen und den Regeln auf
+www.battletech.de.
+
+Deutsche MechWarrior Dark Age Meisterschaft 2004:
+Zu diesem Zeitpunkt wo ihr dieses hier liesst d�rfte die Meisterschaft schon ausgetragen
+sein und es verbleibt nur noch den Gewinnern zu gratulieren und ihnen viel Gl�ck bei der
+Weltmeisterschaft auf dem GenCon Indianapolis vom 19.08. bis 22.08.04 zu w�nschen.
+
+Wichtige Veranstaltungshinweise:
+
+Datum: 31.7.2004 bis 1.8.2004 (von Sa. 10:00 bis So. 18:00)
+Convention: FeenCon 2004
+Ort: 53177 Bonn, Bad Godesberg, Nordrhein-Westfalen, Stadthalle Bad Godesberg, Koblenzer
+Stra�e 80, 53177 Bonn
+Kontakt: Reiner "Hai" Heep, email: orga@feencon.de, www: http://www.feencon.de
+Eintritt: Ein Tag: 5 Euro Beide Tage: 9 Euro
+Infos: Einer der gro�en Spielecons in Deutschland. Rund um TableTops, RPG�s, LARP, KoSims und
+TCG�s. Hier soll eine der Vorausscheidung zur CBT Meisterschaft stattfinden.
+
+Datum: 31.7.2004 bis 1.8.2004 (Sa 10:00 - So 16:00)
+Convention: LimesCon
+Ort: 73457 Essingen, Baden-W�rtemberg, Remshalle
+Kontakt: Stefan Kruppa, email: numbercruncher@gmx.net, www: http://www.khammer.de
+Eintritt: 3 (2 mit Voranmeldung), teilweise Startgeb�hr f�r Turniere
+Infos: Bisher ist folgendes geplant:- Warhammer 40k - Turnier- MechWarrior: Dark Age - Turnier-
+Magic - Turnier- Shadowrun - Spielrunden- DSA - Spielrunden- Classic BattleTech.
+
+Datum: 10.09. - 12.09.2004 (Freitag ab 18.00 Uhr / Ende: Sonntag um 18.00 Uhr)
+Convention: RatCon 2004
+Ort: Fritz-Hen�ler-Haus, Geschwister-Scholl-Str. 33-37, Dortmund-Mitte
+Kontakt: http://www.fanpro.de
+Eintritt: 10,- Euro (f�r alle 3 Tage)
+Info: HausCon von FanPro. Neben vielen anderen Veranstaltungen findet hier auch das Finale zur
+CBT Meisterschaft statt.
+
+Datum: 21.10.2004 bis 24.10.2004 (10:00 bis 19:00 Uhr, So von 10:00 bis 18:00 durchgehend
+ge�ffnet)
+Convention: Spiel Messe Essen
+Ort: Essen
+Kontakt: http://www.merz-verlag.com/spiel/
+Info: Wer kennt nicht die Spiel? Eine riesige Messe die sich nur Spiele dreht. Sicher wird FanPro auch
+dieses Jahr einen gro�en Stand haben. Ansonsten l�sst sich gerade auf der Spiel immer wieder mal
+ein Schn�ppchen finden.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 28 -
+
+
+                       MechForce Con 2004
+
+Hier ein Hinweis in eigener Sache.
+Dieses Jahr wird zum ersten Mal neben der Jahreshauptversammlung eine weitere
+Veranstaltung der MechForce stattfinden. Diese Veranstaltung wird voraussichtlich in einem
+der ersten Wochenenden im November 2004 in einer Jugendherberge in Hamburg-Horn
+veranstaltet.
+Diese Information ist erst einmal noch unverbindlich. Anmeldem�glichkeit inklusive der
+Preise wird bei Festlegung mit der n�chsten Terra Post und auf der Homepage ver�ffentlicht.
+
+Rahmenbedingungen:
+    Begrenzung auf 60 Teilnehmer (f�r das ganze Wochenende).
+    Teilnahme nur mit Voranmeldung m�glich.
+    �bernachtung und Verpflegung mit Aufpreis m�glich..
+
+Programm (geplant):
+    Bloodname Turnier f�r Classic BattleTech
+    MechForce Germany Meisterschaft f�r Classic BattleTech
+    Mechwarrior Konzept Szenarien
+    MechWarrior Dark Age Turnier
+
+                       NordCon Bericht 2004
+
+Am 05.06. und 06.06. fand wieder einmal der gr��te unabh�ngige Con Europa�s in Hamburg
+statt und wie in fast allen Jahren auch mit einem MechForce-Stand.
+Im Gegensatz zum letzten Jahr, wo wir gro� vertreten waren, sorgte die kurze Vorbereitung
+daf�r, das diesmal nur MechWarrior Konzept Szenarien durch Henning Schramm angeboten
+wurden. Diesbez�glich einen Dank an Henning f�r sein kurzfristiges Einspringen und
+selbstst�ndigen Organisieren.
+
+Angeboten wurde je am Samstag und Sonntag ein gro�es Innere Sph�re Szenario f�r 3031.
+Das Samstag Szenario ging um den 4th Nachfolgekrieg mit den Kontrahenten Steiner und
+Kurita. In diesem Fall musste eine angreifende schwere Einheit der Steiner eine durch
+Mech�s besch�tzte Flak - Stellung der Kuritisten zerschlagen. Dies gelang den blauen
+Truppen unter schweren Verlusten.
+Am Sonntag gab es ein Szenario zwischen Liao und dem Magistrat. Hier ging es um ein
+R�ckzugsgefecht der Peripherietruppen, den Liao klar f�r sich entscheiden konnten.
+
+Die Beteiligung war aufgrund der kurzen Zeit und der dadurch geringen Bekanntmachung
+eher mager. So nahmen am Samstag zehn und am Sonntag sechs Spieler an den Szenarien
+teil, wovon ca. 50-60% MechForce Mitglieder waren, welche ihre Charaktere erfolgreich
+pushen konnten.
+Am Samstag fanden des weiteren noch zwei MechForce Chapterfights statt, sowie ein
+normales BattleTech Spiel.
+
+F�r�s n�chstes Jahr ist es geplant auf dem Con wieder st�rker pr�sent zu sein. Hierzu wird
+aber auch die Hilfe von MechForce Mitgliedern ben�tigt, die sich an der Organisation und
+Durchf�hrung beteiligen. Wer Lust und Interesse hat die MechForce auf den NordCon zu
+vertreten und bei Turnieren, Szenarien und/oder dem Infostand zu unterst�tzen, m�ge sich
+bei Henning Schramm melden.
+Eintritt ist in dem Fall nat�rlich kostenlos.
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 29 -
+
+
+                               Spielecenter / Spieletreffs
+
+Spielecenter und -treffs sind Orte an denen ihr BattleTech spielen, Neuigkeiten austauschen
+und neue Leute kennenlernen k�nnt. Der Zugang hierzu ist grunds�tzlich kostenlos und
+ben�tigt nur im Einzelfall zeitliche Absprachen.
+
+Das Drachenei                     haben       wir             ein  Gamers Guide
+L�becker Strasse 127, 22087                                        Stifstra�e 21, 44135 Dortmund
+Hamburg, Tel: 040 - 227 86 28,    Einzelrankingsystem, zu dem      Programm: Hier findet jeden
+Homepage: www.drachenei.de                                         Freitag ab 17Uhr was statt?
+Termin: Am letzten Fr. und        Gefechte auch au�erhalb des      Nat�rlich BattleTech!!
+zweiten Sa. des Monats finden                                      Kontaktperson: Alexander
+Kampagnen statt.                  Treffs statt finden k�nnen, und  Sch�lling, Neckarstr. 10, 58097
+Turniere: entsprechend der                                         Hagen, Tel.: 0177/5787175,
+Aush�nge entnehmen.               spielen     eine       gr��ere   email:
+Kontakt: Markus Kerlin, email:                                     schoelling@operamail.com
+mkerlin@mechforce.de              Kampagne. Jeder BT-Spieler,
+
+                                  und jeder, der es werden will,
+
+                                  kann vorbeigucken. Material ist
+
+                                  in ausreichender Menge
+
+                                  vorhanden.
+
+                                  Kontakt: Michael Brockhaus,
+
+                                  Quantelholz 33, 30419            WTB von 1861
+
+JFH "Die Burg"                    Hannover, email:                 Kneesestr.7, 22041 Hamburg,
+Freidrich-Wilhelm-Platz 11,
+12161 Berlin, Homepage:           sc_michael@battletech-           Tel.: Mo 19:00 bis 21:00 040 -
+www.nexus-berlin.de
+Termin: Hier findet jeden 2ten    hannover.de, Homepage:           68 54 82
+Sonntag ab 15 Uhr eine Solaris
+VII Liga in statt.                www.battletech-hannover.de       Programm: Regelm��ig wird
+Kontaktperson: Dirk Zelwis,
+030 / 453 19 77, email:                                            hier BattleTech und andere
+DZelwis@01019freenet.de
+                                  Auenland                         Strategiespiele veranstaltet.
+                                  Gutenbergstr. 38, 44139
+                                  Dortmund, Tel.: 0231-529855,     Gespielt wird fast jeden Montag
+                                  FAX: 0231-529859, email:
+                                  mail@auenland.de                 ab 19:15 bis open end (vorher
+                                  Programm: Hier findet
+                                  regelm��ig ein w�chentlicher     anrufen ob jemand da ist ,
+                                  Donnerstags-Treff statt. Jeden
+                                  Donnerstag ca. ab 15 Uhr         Volker Simon oder Jens
+                                  finden sich nach und nach
+                                  immer mehr BT-Spieler ein und    Koopmann).
+                                  w�rfeln bis wir um 20 Uhr den
+Gazometer A                       Laden schlie�en. Also schaut     Anmerkung : Der WTB ist ein
+Gugglgasse 10, 1110 Wien,         mal vorbei...
+TOP 3/5/1, �sterreich             Kontakt: Andr� Bronswijk vom     Verein und erfordert eine
+Termin: jeden ersten Sonntag      Auenland
+im Monat, 12 Uhr. Dar�ber                                          Mitgliedschaft bei regelm��iger
+hinaus gibt es seit Februar
+auch eine Wiener Liga.                                             Nutzung der R�umlichkeiten.
+Kontakt: Johann Haderer,
+Pater-Theresius-Siedlung 18,                                       Aber man mu� nicht sofort
+A-2433 Margarethen am Moos,
+Tel.: (+43)2230/3656, email:                                       Mitglied werden , erstmal ist
+jhaderer@hotmail.com und
+Mex Wehringer, Gugglgasse                                          jeder neuer Spieler Gast und
+10, 1110 Wien, Handy: +43-
+664/4833522                                                        kann durch pers�nlichen
+
+                                                                   Kontakt       sp�ter  sich
+
+                                                                   entscheiden, ob er die
+
+                                                                   Leistungen des Vereins weiter
+
+                                  Battletech Treff                 in Anspruch nehmen m�chte.
+                                  Braunschweig
+                                  Jugendzentrum M�hle, an der      Kontakt: Volker Simon oder
+                                  Neustadtm�hle 3, im
+                                  Gruppenraum 2, in 38100          Jens Koopmann, Telefon: siehe
+                                  Braunschweig
+                                  Programm: 1x die Woche wird      oben, email:
+                                  Battletech gespielt. Abwechseld
+                                  Mo.& Di. ab 18.30 Uhr            battletech@vsimon.de
+                                  Kontakt: Jan F. Rehse, email:
+Fantasy-Reich Magictreff          jan_f_rehse@yahoo.de             Ladenlokal neben dem
+Europaplatz (Ostseehalle)                                          Games-In (wird immer
+Termin: Wir treffen uns jeden                                      ausgeschildert)
+2. Samstag im Monat ab 12:00                                       Karlsstrasse 43 (Innenhof),
+Uhr. 1. Termin 8.5.2004                                            80333 M�nchen
+Kontakt: Michael Wandrei,                                          Programm: Wir sind eine
+email: tankster22@gmx.de                                           Spielerkreis von ca. 30
+                                                                   Personen (darunter auch
+BT-Treff Hannover                 Jukuz Aschaffenburg              Frauen!). Unser Treffen findet
+                                  Kirchhofweg 2, Gruppenraum       jeden 2. Samstag eines Monats
+Studentenwohnheim                 1, 63741 Aschaffenburg           statt (Beginn 10.00 Uhr, bis ca.
+                                  Programm: Hier findet jeden      19.00 Uhr). Es gibt ein Liga-
+Dorotheenstra�e "Silo",           Donnerstag ab 18 Uhr bis 24      System (2 Ligen) und eine
+                                  Uhr+ i.d.R. eine 3062er          Kampagne. Der Eintritt kostet
+Dorotheenstra�e 5-7, 30419        Kampagne statt                   11,-DM, darin enthalten sind 6,-
+                                  Kontakt: Michael Kullmann,       DM Verzehrguthaben. Figuren
+Hannover, (im flachen             Kinzigstr. 16, 63741             und Datenbl�tter werden
+                                  Aschaffenburg, Tel.:             gestellt, falls jemand keine
+Verwaltungsgeb�ude, 1. Stock,     06021/920561, email:             eigenen Figuren hat.
+                                  cpt.ultra@gmx.net
+ausgeschildert ab Eingang)
+
+Termin: Einmal im Monat,
+
+jeweils 3. Sonntag im Monat,
+
+treffen  sich               hier
+
+Battletechspieler, um ein wenig
+
+zu zocken. Unter Anderem
+
+__________________________________________________________________________
+                                                     TerraPost 18
+                                                           - 30 -
+
+
+Kontakt: Holger Rogozinski,         in der Zeit von 15.00 bis 20.00    ist willkommen und eingeladen
+email: H-Rogo@t-online.de                                              mal reinzuschauen. Wir haben
+                                    Uhr.                 Ausreichend   eine selbstgebaute Karte
+BurningHands                                                           (styropor) die mit
+Goethestr. 51, 19053 Schwerin,      Kartenmaterial und Platz ist       Hexagonfelder ausgestattet ist.
+Tel: 0385/5812980, 80333                                               Kontakt: Tox, email:
+M�nchen                             vorhanden, alles andere mu�        tox@mystery-island.de oder
+Programm: Spieler: ca. 15.                                             tox@snafu.de, homepage:
+Wann?: Samstags ab 12.00            mitgebracht werden. Der Treff      www.mystery-island.de
+Uhr. Die Jungs spielen hier
+zwar eher unregelm��ig, aber        findet im Rahmen des Wittener      BattleTechTreff in Bremen
+Samstags sind meistens                                                 B�rgerhaus Mahndorf
+welche hier. Au�erdem h�ngt         Spielecaf�s statt. Turniere mit    Wann: alle 14 Tage Sonntags
+auch eine Liste mit den                                                ab 15.00. Rythmus bitte unten
+Spielern aus.                       Preisen gibt es auch               in der Kontaktadresse erfragen,
+Kontakt: Nico Beier (Hells                                             u.U kann man auch bei
+Horses, Black Watch und IS),        regelm��ig.                        jemandem von uns mitfahren
+email: BurningHands@gmx.de                                             Programm: Auch wir geben
+                                    Kontakt: Holger Schmidt,           Einf�hrungsrunden, spielen
+Haus der Jugend                                                        Mechwarrior und quasi jede
+Nordstr. 15, 58452 Witten           email:                             Zeitschiene ist bei uns
+Programm: Ab November                                                  vertreten.
+findet im Haus der Jugend           HolgerSchmidt@knuut.de             Kontakt: Markus Hohmann,
+jeden ersten Sonntag im Monat                                          email: Info@erste-Hofgarde
+ein Battletechspieler-Treff statt,  Mystery Land
+                                    Leibnizstr.17, 10625 Berlin-
+                                    Charlottenburg (Direkt Ecke
+                                    Schillerstra�e), (030) 31800-
+                                    235
+                                    Programm: Hallo Alle
+                                    zusammen. Wir bieten als
+                                    Rollenspiel-Internetladen auch
+                                    die M�glichkeit BT bei uns zu
+                                    Spielen. Es besteht eine kleine
+                                    Gruppe die alle 4 Wochen BT
+                                    spielt. Jeder der gerne BT spielt
+
+               Fr�hliche, friedliche Weihnachten!
+
+Irgend etwas war anders...                               stoppte Er. In dem Wald war Bewegung.
+
+                                                         sicher, in jedem Wald war Bewegung,
+
+Aber Er konnte sich nicht besinnen was.                  aber noch nie hatte Er auf diese
+
+                                                         Entfernung etwas erkennen k�nnen.
+
+Er hatte geschlafen... lange geschlafen.                 Geschweige denn etwas, das sich hinter
+
+                                                         den B�umen befand.
+
+Doch jetzt war Er wach, aber etwas war                   Erneut schauderte er. Er konnte erkennen,
+
+anders.                                                  dass dort Gestalten im Wald waren.
+
+                                                         Menschen mit Waffen. Sie benahmen
+
+Er lief durch eine verschneite Landschaft.               sich, als wollten sie nicht entdeckt werden,
+
+Er konnte sich nicht entsinnen jemals so                 aber scheinbar konnte Ihm nichts
+
+schnell gelaufen zu sein. Sein Atem                      entgehen. Vorsichtig n�herte er sich weiter
+
+bildete graue Dampfwolken hinter Ihm, so                 dem Wald. Was sollten die schon von Ihm
+
+kalt war es. Aber die K�lte konnte Ihm                   wollen.
+
+nichts anhaben. Er hatte noch nie
+
+gefroren.                                                Ein neuer Fetzen Erinnerung.
+
+                                                         Webster, sein Freund. Der Ihn immer mit
+
+Jetzt konnte Er vor sich einen Wald                      in den Wald genommen hatte.
+
+erkennen. DA! Ein Fetzen Erinnerung.
+
+                                                         Er konzentrierte sich wieder auf den Wald
+
+Fliegende Sp�ne. St�rzende B�ume.                        vor sich. Irgend etwas irritierte Ihn an der
+
+�berall Wald.                                            Bewegung der Gestalten im Wald. Er war
+
+                                                         inzwischen so nah gekommen, das Er
+
+Ein Schauder lief Ihm knisternd �ber den                 erkennen konnte wie einige der Gestalten
+
+R�cken. Irgend etwas war geschehen.                      scheinbar ziellos hin und her huschten,
+
+Wenn Er sich doch nur erinnern k�nnte!                   andere starr am Platz verweilten.
+
+                                                         Zweifellos hatten Sie Ihn auch entdeckt. Er
+
+So vertieft war Er in seine �berlegungen,                war schwer zu �bersehen.
+
+dass Ihm eine Kleinigkeit v�llig entging.
+
+Als sie in sein Bewusstsein durchsickerte,
+
+__________________________________________________________________________
+
+                                            TerraPost 18
+
+                                                 - 31 -
+
+
+Er erhielt eine Nachricht von seinem
+
+Taktik Computer. Die Gestalten vor Ihm               Ein Piepsen riss Ihn aus seinen
+
+waren mit Kurzstreckenraketen und                    Gedanken. Der TakCom meldete, dass
+
+Flammenwerfern bewaffnet.                            eine der Gestalten n�her gekommen war
+
+Das          TakCom     machte    Ihm                und eine Kurzstreckenrakete auf Ihn
+
+unmissverst�ndlich klar, das die Gestalten           abgeschossen hatte. Mit ein paar
+
+auf Ihn warteten. Damit blieb nur noch               schnellen Schritten sprang Er aus dem
+
+eine Frage offen. Seit wann zum Teufel               Weg. Die Rakete verfehlte Ihn und die
+
+hatte er einen TakCom?                               Gestalt zog sich wieder in den Wald
+
+                                                     zur�ck. Ehe Er sich versah, hatte Er den
+
+Er blieb wieder stehen, beobachtete und              linken Arm gehoben und ihr eine Salve
+
+dachte nach. Er sah Websters Gesicht vor             aus seiner Autokanone hinterher
+
+sich, sah wie er traurig zu Ihm aufblickte.          geschickt.
+
+Eine Flut von Erinnerungen brach �ber Ihn            Erschrocken erstarrte Er.
+
+herein.
+
+                                                     Dort wo sich seine linke Hand befunden
+
+Webster war immer auf seinem R�cken                  hatte, war der Lauf einer Autokanone zu
+
+geritten...                                          sehen. Klasse 5, meldete sein TakCom.
+
+Auch an jenem Tag als die M�nner                     Sofort ordnete er einen vollen
+
+kamen. Webster war sehr aufgeregt. Er                Systemcheck an. Im grauste vor der
+
+hatte Ihm gesagt, dass ein gro�er Tag                Analyse, aber er musste jetzt Sicherheit
+
+bevorstehe. Wie immer waren Sie in den               haben. Konnte es sein, dass Webster Ihm
+
+Wald gegangen. Er hatte Webster bei                  DAS angetan hatte?
+
+seiner Arbeit geholfen bis die M�nner                Wieder meldete sich der TakCom. Bebend
+
+kamen. Zwei waren es gewesen. Jetzt, im              las er das Ergebnis. Sein rechter Arm
+
+Nachhinein, wusste Er dass die beiden                endete      weiterhin      in  einer
+
+Milit�rs gewesen waren. Sie hatten lange             Hochleistungskettens�ge. Dies war aber
+
+mit Webster geredet.                                 auch die einzige gute Nachricht. Man hatte
+
+Dann war Webster zu Ihm gekommen und                 Ihm seinen Greifarm genommen und
+
+hatte sich verabschiedet. ,,Auf                      durch eine Autokanone ersetzt. seine
+
+Wiedersehen mein Freund. Geh ruhig mit               Au�enhaut war verst�rkt worden und er
+
+den beiden mit. Sie werden auf Dich                  hatte einen TakCom, sowie weitere
+
+aufpassen    und             Dir  mein               Milit�rische Systeme. Au�erdem hatte
+
+Weihnachtsgeschenk geben. Ich hoffe,                 man Ihm einen neuen Namen gegeben.
+
+dass es Dir gefallen wird."
+
+Anschlie�end hatte Webster sich schnell              Webster hatte ES Ihm tats�chlich angetan!
+
+umgedreht und war in den Wald                        Als Weihnachtsgeschenk! Er war nicht
+
+gegangen. Trotzdem hatte Er die Tr�nen               mehr der harmlose, gutm�tige Holzf�ller-
+
+auf Websters Gesicht gesehen. Er wollte              Mech der Er einmal gewesen war.
+
+nicht das Webster traurig war. Er w�re               Webster hatte Ihn in eine Mordmaschine
+
+gerne geblieben. Da es aber Websters                 verwandeln lassen.
+
+Wunsch war das Er die M�nner begleitete,             Sein neuer Name war: Forestry Mech
+folgte er ihm nicht.                                 MOD.
+Die beiden waren auf seinen R�cken
+
+geklettert und mit Ihm fortgegangen. Weit
+
+weg.                                                 Fr�hliche, friedliche Weihnachten
+
+Dann war Er eingeschlafen.                           Webster. Ich werde dich nie wieder sehen.
+
+Dunkel erinnerte Er sich, dass Er
+
+manchmal in einer Art D�mmerzustand                  Mit diesem Gedanken st�rmte er in den
+
+gewesen war. Er war nicht wach gewesen,              Wald.
+
+hatte aber auch nicht geschlafen. Die
+
+M�nner waren fort, aber es waren andere
+
+da. Diese M�nner hatten Ihn beobachtet,
+
+Ihm auch weh getan. Warum hatten sie
+
+das getan? Wo war Webster wohl jetzt?
+
+__________________________________________________________________________
+
+                                       TerraPost 18
+
+                                             - 32 -
+
+
+
+
+                                                            Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte offizieller         Der Jahresmitgliedsbeitrag betr�gt 24  zzgl. einer einmaligen Aufnahmegeb�hr in
+                                   H�he von 6 . Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende eines Jahres
+                                   automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns
+                                   eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige Mitgliedsbeitrag
+                                   bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als offizieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031      Aktuelle Zeitschiene IS              Zeitschiene Clan
+                                   � Davion                 � Davion                             � Wolf
+Schlie�e dich mit Freunden zu      � Kurita                 � Kurita                             � Wolf-in-exile
+                                   � Steiner                � Steiner                            � Jade Falcon
+einer Einheit zusammen und         � Marik                  � Marik                              � Ghost Bear
+                                   � Liao                   � Liao                               � Smoke Jaguar
+trage Gefechte gegen andere        � St. Yves Compact       � St. Yves Commonality
+                                   � ComStar                � ComStar                               Renegades
+Chapter aus, oder versuche in den  � Wolf`s Dragoons        � Wolf`s Dragoons                    � Diamond Shark
+                                   � Kell Hounds            � Kell Hounds                        � Nova Cats
+Arenen von Solaris VII alleine     � Gray Death Legion      � Gray Death Legion
+                                   � andere S�ldnereinheit  � andere S�ldnereinheit                 ( Star League )
+dein Gl�ck.                        � Banditen               � Rasalhague                         � Snow Raven
+                                   � Peripherie             � Banditen                           � Fire Mandrill
+Weiterhin kannst du Akademien                               � Peripherie                         � Goliath Scorpion
+                                                            � Word Of Blake                      � Hell Horses
+besuchen, um dein Wissen und                                                                     � Coyote
+                                                                                                 � Cloud Cobra
+deine        Fertigkeiten  zu                                                                    � Star Adder
+                                                                                                 � Ice Hellion
+verbessern.                                                                                      � Blood Spirit
+                                                                                                 � Steel Viper
+Egal f�r was du dich entscheidest
+
+- MechForce wants you!
+
+Die Mitgliedschaft enth�lt:        Meine Hauptzeitschiene: __________________________________________
+�Mitgliedsausweis
+�Hauszertifikat                    Unterschrift:
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-  (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+
+  schrift                          MechForce Germany e. V. - Litzowstr. 17 - 22041 Hamburg
+�Regelerl�uterungen                 Website: www.mechforce.de - email: info@mechforce.de
+�Spielhilfen & News
+�die M�glichkeit, an Blood-            Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024
+
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-
+
+  Cons
+�10% Preisnachla� auf nicht
+
+  preisgebundene BT-Artikel

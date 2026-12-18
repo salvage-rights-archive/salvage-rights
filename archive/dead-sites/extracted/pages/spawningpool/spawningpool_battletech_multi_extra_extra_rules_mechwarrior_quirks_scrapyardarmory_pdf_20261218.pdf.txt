@@ -1,0 +1,756 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/Extra%20Rules/Mechwarrior-Quirks-ScrapYardArmory-.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_extra_rules_mechwarrior_quirks_scrapyardarmory_pdf_20261218.pdf
+TITLE: Mechwarrior-Quirks-ScrapYardArmory-.pdf
+
+MechWarrior Quirks
+
+        A Fan Made BattleTech Resource for Creating
+Unique Mechwarriors.
+
+        Create Your Warriors, Command Your Troops, and
+Rule the Day!
+
+        Visit www.ScrapYardArmory.com for more great
+BattleTech Content.
+
+
+Mechwarrior, BattleTech, 'Mech and AeroTech
+     are registered trademarks of The Topps
+        Company, Inc. All Rights Reserved.
+
+
+INTRODUCTIONS                                                       HOW TO USE THIS PDF
+
+             With the debut of Strategic Operations, the                         This PDF presents a wide variety of MechWarrior
+BattleTech community was treated to 'Mech Design Quirks             abilities or Quirks that can be used to enhance your games.
+(Strategic Operations page 193). These optional traits
+bring fiction to life in the form of actual game rules for the                   As always, these rules are designed to be optional.
+peculiarities of the many BattleMech models available.              Make sure you and your opponent agree to use them
+                                                                    before including them in your games.
+             Ever since, I have been thinking about doing the
+same for Mechwarriors. 'Mechs are not the only ones who                          The first section lists all of the available Quirks and
+deserve a little character. We need look no further than the        their game rules. Quirks derived from Tactical Operations
+Starterbook series for inspiration. Each character had              and A Time of War are only referenced. You can buy the
+his/her own bio including game changing special abilities.          PDFs from BattleCorps for only $15 each.
+
+             The RPG book A Time of War raised the stakes and                    The Creating Random MechWarriors section is
+introduced a full list of positive pilot abilities.                 devoted to providing advanced rules to complement those
+                                                                    available in Total Warfare page 273. Tables are provided to
+             It is in this spirit that encouraged the ScrapYard to  randomly select Quirks for your MechWarriors.
+pull this new tome together. Here you will find a list of all
+Quirks and Abilities we already have from A Time of War                          Additional tables are provided to create random
+and Tactical Operations including many new abilities                Manei Domini warriors. Full rules for Manei Domini and their
+inspired by the Starterbook series and our own imagination.         augmentations are found in Jihad Hot Spots 3072 starting
+                                                                    on page 120.
+             Whether you are building up a force for your next
+Chaos Campaign or simply fleshing out a one-off scenario                         The final section gives advanced rules to upgrade
+for your gaming group these abilities are yours to help you         your MechWarriors with Quirks. The rules are based on the
+add character to your heroes and villains alike. Use it all or      Skill Improvement section in Total Warfare page 39-40.
+just the parts you like.
+
+No matter what, have fun and keep the dice rolling! ADD TO THE FUN
+
+Brian Compter                                                                    As the crew here at the ScrapYard began coming
+www.ScrapYardArmory.com
+                                                                    up with new Quirks it was hard to stop. Even now there are
+CREDITS                                                             at least a dozen more great Quirks that didn't make it into
+
+                                                                    the final version. But we had to draw a line in the sand to
+                                                                    get it done and into your hands.
+
+Mechwarrior Quirks                                                               I expect this document to be updated in the future
+      � Inspiration from the Following                              with new Quirks, refinements, and reader contributions.
+              A Time of War
+              Strategic Operations                                               If you have an idea for a new Quirk leave a
+              Tactical Operations                                   comment on the blog or email me directly. I'll make sure
+              Starterbook: Sword and Dragon                         that the best are included in any future revision.
+              Starterbook: Wolf and Blake
+      � Brian "Specter83" Compter                                                I look forward to seeing what you come up with!
+      � Ellis "Saxywolf" Farmer
+                                                                                 Send submissions to:
+Proof Reading                                                                    brian@scrapyardarmory.com
+      � Ellis "SaxyWolf" Farmer
+
+
+Positive Mechwarrior Quirks                                      Brawler
+                                                                       "Nothing like a little left right combo to take the fight
+Ace in the Hole
+      "Sometimes you have to make your own luck."                out of another 'Mech."
+
+      Automatically win initiative once per mission. Must be           Multiply non-weapon physical combat damage by 1.15,
+declared before rolling. Your opponent may do the same           rounding down.
+any one turn after that.                                         (Experience: 8)
+(Experience: 4)
+                                                                 Brawlers (Commander)
+Air Watch I
+      "If it flies, I can bring it down."                              See Tactical Operations, page 191-193.
+                                                                 (Experience: 12)
+      -2 to Gunnery when firing at airborne units.
+(Experience: 6)                                                  Caffeine Junky
+                                                                       "One shot of this and you'll be more alert than you ever
+Air Watch II
+      "What goes up, must come down!"                            thought possible!"
+
+                                                                       +2 to consciousness rolls.
+                                                                 (Experience: 3)
+
+      -1 to Gunnery when firing at airborne units or units that  Communications Disruption (Commander)
+used jumping movement this turn.
+(Experience: 6)                                                        See Tactical Operations, page 193.
+                                                                 (Experience: 9)
+Anti-Aircraft Specialists (Commander)
+                                                                 Concentration
+      See Tactical Operations, pages 191-193.                          "All it takes is a little focus."
+(Experience: 4)
+                                                                       -1 to Gunnery if Alpha-Striking.
+Bad Habits Die Hard                                              (Experience: 6)
+      "I swear, it's ancient history."
+                                                                 Courage
+      Ignore one negative quirk unless injured.                        "Lead by example and your comrades will always be
+(Experience: 3)
+                                                                 there for you when you need them most."
+Balance I
+      "As easy as NOT falling off a log."                              While this Mechwarrior is active and conscious, friendly
+                                                                 forces may ignore Forced Withdrawal.
+      -1 to Piloting when checking for falling.                  (Experience: 3)
+(Experience: 2)
+                                                                 Cover Fire
+Balance II                                                             "I've got your back, make a run for it!"
+      "Steady as she goes."
+                                                                       This Mechwarrior may chose to lay down cover fire
+      -2 to Piloting when walking or stationary.                 during the Weapons Attack phase. Must attack a single
+(Experience: 4)                                                  target with at least half of all in-range weapon systems at a
+                                                                 +2 modifier. The target of the attack receives a +1 to
+Banking Initiative (Commander)                                   Gunnery rolls this turn.
+                                                                 (Experience: 6)
+
+      See Tactical Operations, pages 191-193.                    Crack Shot I
+(Experience: 8)                                                        "I only need one shot."
+
+Black Widow                                                            -2 to Gunnery when firing a single weapon system.
+      "I'll show them a thing or two about the weaker sex."      (Experience: 8)
+
+      Female only. -1 to Gunnery when firing on males.           Crack Shot II
+When firing on a target roll 2D6. On an 8+, she learns the
+sex of the target pilot.                                               "It's not impossible. I used to bullseye Nolans with my
+                                                                 TK-Assault Rifle back home. Hitting your sorry ass with my
+(Experience: 5)
+                                                                 PPC is cake by comparison. "
+
+Blood Stalker                                                          Once per mission, may automatically succeed with one
+                                                                 ranged combat attack with a to-hit number of 12 or less.
+      See A Time of War, pages 219.                              The target must be in range of the weapon system used and
+(Experience: 5)                                                  have line of sight.
+
+                                                                 (Experience: 12)
+
+
+Demoralizer                                                      Ground Attack Specialists (Commander)
+
+      See A Time of War, pages 225. Use opposed piloting               See Tactical Operations, pages 191-193.
+check.                                                           (Experience: 22)
+(Experience: 9)
+                                                                 Heavy Lifter
+Dodge
+                                                                       See A Time of War, page 223.
+      See A Time of War, pages 222.                              (Experience: 1)
+(Experience: 5)
+                                                                 Hot Dog (I/II)
+Double Time It
+      "Just a little faster, hold together for me!"                    See A Time of War, page 222. Apply a +1 or +2
+                                                                 modifier depending on the level taken.
+      May run as though +1 to walking. At the end of             (Experience: 2/3)
+movement roll 2D6. If less than 4 both legs take one
+critical hit each. May not be combined with MASC or Super        Intimidation
+Chargers.                                                              "So punk, do you feel lucky?"
+(Experience: 5)
+                                                                       If this Mechwarrior's primary target is within 6 hexes,
+Familiarity ('Mech Class/Chassis/Variant)                        the target receives a +1 to Gunnery rolls this turn.
+      "Been in my family for generations. I aim to keep it       (Experience: 7)
+
+that way."                                                       Jumping Jack
+
+      -1 to Piloting when piloting the specified 'Mech                 See A Time of War, page 223.
+Class/Chassis/Variant.                                           (Experience: 12)
+(Experience: 3/2/1)
+
+Fancy Feet                                                       Know Your Guns
+      "I can make any 'Mech dance in place."                           "Check your ammo bins and keep your loaders clean.
+
+      Once per turn, may expend 2 MP for a +1 target             Best advice you'll ever hear."
+movement modifier. This does not count as movement
+unless additional movement points are spent during the                 May cancel one weapon jam result per mission.
+turn.                                                            (Experience: 2)
+(Experience: 8)
+                                                                 Lone Wolf
+Fast Hands                                                             "It's nothing personal, but I work alone."
+      "Spreading the love around."
+                                                                       Will not voluntarily end movement within 6 hexes of a
+      May fire on multiple targets in the forward arc without    friendly unit. When firing on a target alone, apply a -1 to
+penalty.                                                         Gunnery.
+(Experience: 5)                                                  (Experience: 4)
+
+Fist Fire                                                        Maneuvering Ace
+
+      See A Time of War, pages 220.                                    See A Time of War, pages 223.
+(Experience: 3)                                                  (Experience: 7)
+
+Forcing the Initiative (Commander)                               Marksman
+
+      See Tactical Operations, pages 191-193.                          See A Time of War, pages 220.
+(Experience: 7)                                                  (Experience: 5)
+
+Friendly Down                                                    Melee Master
+      "Mech down! Make them pay!"
+                                                                       See A Time of War, page 223.
+      -1 to Gunnery if Alpha-Striking the turn after a friendly  (Experience: 10)
+unit is destroyed.
+(Experience: 2)                                                  Melee Specialist (I/II)
+
+Graceful Fall                                                          See A Time of War, page 224. The applied Piloting
+      "Just roll with it, like this..."                          bonus is 1 or 2 depending on the quirk level.
+                                                                 (Experience: 3/6)
+
+      Halve falling damage, rounding up. +1 to Piloting when     Multi-Tasker
+checking for pilot damage as a result of a fall.
+                                                                       See A Time of War, page 220.
+(Experience: 2)                                                  (Experience: 6)
+
+
+Natural Grace                                                    Range Specialist
+                                                                       "Right where I want you!"
+      See A Time of War, page 224.
+(Experience: 12)                                                       -1 to Gunnery when the target is in a specific range
+                                                                 bracket.
+Oblique Attacker                                                 (Experience: 5)
+
+      See A Time of War, page 221. Ignore sensor operations      Resilient
+check.                                                                 "What that? Just a flesh wound I swear."
+(Experience: 10)
+                                                                       Ignore the first pilot hit. The second pilot hit does two
+Off-Map Movement (Commander)                                     damage.
+                                                                 (Experience: 2)
+      See Tactical Operations, pages 191-193.
+(Experience: 8)                                                  Revenge
+                                                                       "You son of a bitch! You're going to die for that!"
+Off-Map Movement Specialist
+      "Were you expecting me somewhere else?"                          When a friendly unit is destroyed this Mechwarrior is -1
+                                                                 to Gunnery and +1 to initiative until an opposing unit is
+      When using Off-Map Movement, this Mechwarrior may          crippled or destroyed.
+change their arrival hex up to three hexes.                      (Experience: 8)
+(Experience: 1)
+                                                                 Scrounge I
+On a Roll                                                              "If you don't ask me how I got it, then I don't have to
+      "I'm just getting warmed up."
+                                                                 tell you where it came from."
+
+      -1 to Gunnery the turn after this Mechwarrior destroys           +2 modifier to Obtain Replacement Parts between
+an enemy unit.                                                   missions. May only be used once per completed mission.
+
+(Experience: 4)                                                  (Experience: 2)
+
+Opportunistic                                                    Scrounge II
+      "It only knocks once, so keep your PPC ready."                   "To get the best bargains all you have to do is know
+
+      May automatically win initiative once per mission. Must    how to ask."
+be declared before rolling.
+(Experience: 10)                                                       10% discount when purchasing new equipment between
+                                                                 tracks. May only be used once per completed mission.
+Overrun Combat (Commander)                                       (Experience: 3)
+
+      See Tactical Operations, pages 193.                        Sharpshooter
+(Experience: 16)
+                                                                       See A Time of War, page 221.
+Pain in the ...                                                  (Experience: 6)
+      "I really hate those things. Don't ask why..."
+                                                                 Sharpshooters (Commander)
+      Re-roll near miss results against Protomechs. -1 to
+Gunnery when shooting at BattleArmor.                                  See Tactical Operations, pages 191-193.
+(Experience: 2)                                                  (Experience: 14)
+
+Precision I                                                      Shoot from the Hips
+      "A good grouping at the right moment will trump                  "Shoot first and ask questions later."
+
+accuracy any day."                                                     May fire one arm mounted weapon and resolve damage
+                                                                 before movement. Apply a +2 to-hit modifier to the attack.
+      Each turn, note the first hit location rolled against the  (Experience: 7)
+primary target. Every other hit location is modified by +1 if
+it is under the noted location and -1 if it is over the noted    Situational Awareness (I/II)
+location.                                                              "Eyes open, mind sharp and and keep an open comm
+(Experience: 8)
+                                                                 channel to the CO."
+
+Precision II                                                           +1/+2 to initiative rolls while active and conscious.
+      "Just move a little bit to the left... and there!"         Does not stack with other Situational Awareness abilities
+                                                                 within the same force.
+      This pilot may adjust the hit location roll by 1. A hit    (Experience: 14/20)
+may never be shifted to the head or a through armor
+critical.                                                        Sniper
+(Experience: 10)
+                                                                       See A Time of War, page 221.
+Range Master                                                     (Experience: 12)
+
+      See A Time of War, page 221.
+(Experience: 14)
+
+
+Speed Demon                                                   Watch Your Back
+                                                                    "The first time you get gutted from behind, you make
+      See A Time of War, page 224.
+(Experience: 7)                                               damn sure it never happens again."
+
+Speed Walker                                                        +1 to Target Movement modifier if an opposing unit is
+      "It's all in the hips."                                 in rear arc with line of sight.
+                                                              (Experience: 7)
+
+      +1 movement when walking.                               Weapon Specialist (Generic)
+(Experience: 4)
+                                                                    See A Time of War, page 221. Applies to a weapon
+Steady                                                        type (AutoCannons, PPCs, LRMs, etc.)
+      "Staying upright is easy if you keep it simple."        (Experience: 12)
+
+      -1 to Piloting when not running or jumping.             Weapons Specialist (Specific)
+(Experience: 2)
+                                                                    See A Time of War, page 221. Applies to a specific
+Subtle Movement                                               weapon system (Light AC-5, Snub-nose PPC, LRM-5, etc.)
+      "Did that Atlas just move?"                             (Experience: 10)
+
+      May turn one hex face per turn for free so long as the  Zone of Control (Commander)
+'Mech is standing with no leg criticals. This does not count
+as moving unless additional movement points are spent               See Tactical Operations, pages 191-193.
+during the turn.                                              (Experience: 10)
+
+(Experience: 6)
+
+Tactical Genius (Commander)                                   Negative Mechwarrior Quirks
+
+      See A Time of War, page 225.                            Addiction
+(Experience: 24)                                                    "Just one hit and I'll be right as rain..."
+
+Team Work                                                           Before the start of any battle roll 2D6 and apply the
+      "I've worked with him so long I just know what he's     following result: 12, -1 Gunnery and Piloting; 10-11, No
+                                                              Effect; 6-9, +1 Gunnery and Piloting; 2-5 +1 Gunnery and
+thinking."                                                    +2 Piloting.
+                                                              (Experience: 12)
+      -1 to Gunnery when firing on your buddy's primary
+target. This Mechwarrior may only have one buddy for the      Agoraphobia
+purposes of this Quirk and may be determined randomly               "I got to get out of here!"
+when the Quirk is assigned.
+(Experience: 5)
+
+Tough as Nails                                                      +1 to Gunnery and Piloting rolls if in open terrain.
+      "Is that all you got?"                                  (Experience: 7)
+
+      Ignore the first pilot hit.                             Blabber Mouth
+(Experience: 4)                                                     "Why won't he shut the hell up?!"
+
+Track and Field                                                     -1 to initiative rolls while this Mechwarrior is active and
+      "You can make as many enemies as you want so long       conscious.
+
+as none of them can catch you."                               (Experience: 14)
+
+      -1 to Gunnery when running.                             Blind Spot (right/left)
+(Experience: 6)                                                     "Don't sneak up on me like that!"
+
+Trail Blazer                                                        Any attack from the blind side arc has a -1 to hit
+      "You ever heard of the Boy Scouts?"                     modifier.
+                                                              (Experience: 5)
+      -1 to Gunnery and +1 to Target Movement modifier
+when in woods.                                                Claustrophobia
+(Experience: 10)                                                    "The walls! They're closing in on me!"
+
+Two Hands, Two Guns                                                 +1 to Gunnery and Piloting rolls if in woods or buildings.
+      "Is it not as Kerensky intended?"                       Will not use a small cockpit.
+
+      May fire on multiple targets with arm mounted weapons   (Experience: 4)
+without the secondary target penalty. One target per arm.
+(Experience: 4)
+
+
+Compassion                                                         Sissy
+      "Never again."                                                     "That's a little too close for comfort!"
+
+      Re-roll head hits made by this Mechwarrior. Keep the               +1 to Gunnery for all attacks at short range. +2 to-hit
+second result if it is also a head hit.                            for melee attacks.
+(Experience: 3)                                                    (Experience: 5)
+
+Confusion                                                          Sore Loser
+      "Was that on three or after three?"                                "Damn them! Just one more shot, I need one more
+
+      -1 to any initiative roll over 7 while this Mechwarrior is   shot!"
+active and conscious.
+(Experience: 10)                                                         When operating under Forced Withdrawal, this
+                                                                   Mechwarrior will not retreat until he cripples or destroys one
+Coward                                                             more enemy unit.
+      "Game over man, game over!"                                  (Experience: 8)
+
+      Operates under Forced Withdrawal once crippled no            Survivor
+matter what.                                                             "Some injuries never heal."
+(Experience: 2)
+                                                                         1 permanent pilot hit.
+Fat Fingers                                                        (Experience: 7)
+      "Damn thing must have slipped again!"
+                                                                   Sweaty Hands
+      +1 to Gunnery rolls when firing at multiple targets.               "The damn thing slipped!"
+(Experience: 1)
+                                                                         +1 to Gunnery when running or jumping.
+Friendly Fire                                                      (Experience: 4)
+      "Ouch, sorry. My bad."
+                                                                   Two Left Feet
+      If a friendly unit is adjacent to this Mechwarrior's target        "This 'Mech doesn't dance."
+and the to-hit roll has a margin of failure of 3 or more, apply
+damage to the friendly unit as if hit by the attack.                     +1 to Piloting when running or jumping.
+(Experience: 3)                                                    (Experience: 2)
+
+Frustration                                                        Vertigo
+      "Hey! Try not to take it personally. That's an order!"             "Get me down from here!"
+
+      When this Mechwarrior takes a pilot hit as a result of             Will not use jump jets. Will not voluntarily end
+enemy action, he will attack that target to the exclusion of       movement on a hex that is adjacent to any other hex 2
+all others until destroyed. A force commander may cancel           levels lower that it.
+this effect so long as they are present and within 4 hexes.        (Experience: 2)
+(Experience: 3)
+
+Hydrophobia
+      "Never learned to swim and somehow I let it get to my
+
+head."
+
+      Will not voluntarily end movement in water of depth 1
+or greater.
+(Experience: 1)
+
+Ladies Man
+      "Never met a lady I didn't like."
+
+      Male only. +1 to-hit against female pilots. Each turn
+this Mechwarrior targets an enemy, roll 2D6. On an 8+ he
+learns that they are female. (male only)
+(Experience: 2)
+
+Loner
+      "Screw the mission, screw you, and screw the rest of
+
+the lance! I work alone."
+
+      Loners will not voluntarily end their movement within 6
+hexes of any friendly unit.
+(Experience: 6)
+
+
+Creating Random MechWarriors                                                 After determining how many Quirks a MechWarrior
+                                                                has, roll on the Random Quirk table (provided at the end of
+             Why random MechWarriors? Why not! Whether          this PDF).
+you are making Opposing forces for your friend's Chaos
+Campaign, creating a unique scenario, or simply trying to                    Two tables are provided. The first is a linearly
+attract new talent for your Mercenary outfit, there are ample   weighted table. Each Quirk has the same probability of any
+good reasons to add a little unpredictability to your           other Quirk.
+BattleTech experience.
+                                                                             The second table has the probability weighted by
+Determine Random Experience Level                               the strength of the Quirk. A very powerful quirk has a lower
+                                                                probability of getting picked while less powerful Quirks are
+             Total Warfare provides a Random Experience         more common. It is up to your gaming group to determine
+Rating Table on page 273 for players wanting completely         which table will work best for them.
+random skill levels.
+                                                                INCREASED RARITY
+
+Determine Random Skill Levels                                                Players who would like to see Quirks be less
+
+             Also on page 273 is the Random Skills Table. Once  common may roll 2D6 when generating a random
+you know what experience level your MechWarrior is, use         MechWarrior. On a roll of 10+ (or whatever target number
+this table to generate their piloting and gunnery skills.
+                                                                you prefer), this MechWarrior has a Quirk and should roll
+                                                                once on the Random Quirks table.
+
+Determine Random Quirks                                         Manei Domini
+
+             Roll once on the Random Quirks table to determine               Manei Domini provide additional opportunities to
+how many Quirks the pilot has.                                  customize. Not all Manei Domini are alike. Each will have
+                                                                varying degree of augmentation depending on their rank
+                      RANDOM QUIRKS                             and class.
+
+      2D6 Roll  Positive Quirks     Negative Quirks                          Full rules for Manei Domini and BattleTech game
+            2               -                   2               rules for all implants are found in Jihad Hot Spots 3072.
+            3               -                   1               Rules for the Triple Core Processor are in Starterbook Wolf
+            4               -                   1               and Blake. Additional customization based on the class of
+            5              1                    1               Manei Domini (Specter, Ghost, Wraith, etc.) are great
+            6              1                    -               additions.
+            7              1                    -
+            8              1                    -                            Use the Manei Domini MechWarrior Implants table
+            9              1                    1               to determine the rank and the available implants for your
+                                                                custom Manei Domini.
+
+                                                                             Not all of the available Manei Domini implants and
+                                                                cybernetics are covered here because not all of them do
+                                                                something within the framework of a BattleTech game.
+
+      10                  1               -
+
+      11                  2               -
+
+      12                  2*              -
+
+      * 1 Random Quirk and one free pick
+
+                             MANEI DOMINI MECHWARRIOR IMPLANTS
+
+2D6      Rank      Pain   Comms.    Multi-Modal  VDNI           Boosted  Myomer   Buffered  Enhanced  Triple Core
+Roll              Shunt                Eye/Ear                  Comms.   Dermal     VDNI     Eye/Ear  Processor
+        Alpha               Pick 1                  -
+2-3     Beta      Pick 1  Included          -       -                -        -        -          -          -
+4-5   Omega     Included                    -    Pick 2              -        -        -          -          -
+6-7      Tau                Pick 2      Pick 2   Pick 2              -        -        -          -          -
+8-9     Delta     Pick 2    Pick 2      Pick 2   Pick 3          Pick 2   Pick 2       -          -          -
+ 10    Sigma      Pick 2    Pick 3      Pick 3   Pick 4          Pick 3   Pick 3       -          -          -
+ 11   Omicron     Pick 3    Pick 4      Pick 4   Pick 5          Pick 4   Pick 4       -          -          -
+ 12               Pick 4    Pick 5      Pick 5                   Pick 5   Pick 5   Pick 5     Pick 5     Pick 5
+                  Pick 5
+
+
+Experience and Advancement                                         Recruitment
+
+             In my humble opinion there is no better experience                 Recruiting new MechWarriors is a common in long
+and advancement system for BattleTech than that presented          haul campaigns. The 31st century is a dangerous place and
+in Total Warfare, page 39-41. Using this framework players         sometimes even the best pilots find themselves on the
+can advance their MechWarriors by obtaining new positive           wrong end of a PPC shot to the face.
+Quirks and removing negative ones.
+                                                                                Field Manual Mercenaries Revised (pages 175-176)
+             Each Quirk has an experience point value. Between     contains a recruitment table that can be used to generate a
+missions, MechWarriors may purchase new Quirks for the             rough number of offers available between missions.
+listed experience cost. The experience cost for negative
+Quirks is the amount of experience required to remove it.                       After determining how many recruits are available,
+                                                                   their particular stats can be randomly generated using these
+             Care should be taken to prevent the abuse of this     rules.
+system and the creation of uber-MechWarriors that will
+wreak havoc on the battlefield. An impartial game master           Warchest System
+should hold veto-power over any combination of Quirks
+deemed too powerful for their campaign.                                         For those using the Chaos Campaign system, new
+                                                                   MechWarriors with other than green skills can be hired using
+             Alternatively, Quirks may be selected at random to    the following Recruitment Cost Table. These costs are
+eliminate the temptation of munchiness. When a player              based loosely on those provided in the Starterbook series.
+decides they want a new Quirk, they should pay experience
+points equal to the highest level they would like to obtain.                    Quirks may be added to this table by summing the
+Roll on the Random Quirk tables until a Quirk with the             total experience of all quirks and finding the lowest
+desired experience level or lower is found. The purchasing         equivalent skill level the Warrior would have if those
+Player may select the chosen Quirk or roll again. No more          experience points were devoted to gunnery and piloting
+than three re-rolls are allowed.                                   upgrades.
+
+             It is highly recommended that a hard limit be set     Chaos Campaign Recruitment Cost Table
+for the number of Quirks a MechWarrior may have. We
+suggest for simpler games that a single Quirk be allowed                                 Gunnery
+per MechWarrior. However, if players agree, higher Quirk
+limits may be allowed.                                                          0     1  2  3     4              5  6
+
+Point Based MechWarriors                                                     0 640 400 400 240 200 -                -
+
+             The experience point value for the Quirks can be      Piloting  1 480 320 200 200 120 100 -
+used to generate MechWarriors based on points alone. All
+MechWarriors begin the game as 4/5 pilots. Determine an                      2 320 240 160 120 100 60 50
+experience level available to each MechWarrior to purchase
+skills and Quirks with.                                                      3 240 160 120 80 60 50 30
+
+             Negative Quirks are allowed to be taken as                      4  - 120 80 60 40 30 25
+experience sinks. The experience cost of a negative Quirk is
+added to the available experience pool.                                      5  -     -  60 40 30 20 15
+
+Example:                                                                     � All costs are in WarChest points
+             Ellis is rolling up a force to use in a campaign and
+                                                                             Manei Domini WarChest Multiplier
+is allowed 12 experience points per MechWarrior. If Ellis
+wants to play it safe he can use his experience to upgrade                     Rank         WC Multiplier
+Gunnery and Piloting by one each making his entire force                       Alpha              1.25
+3/4 pilots.                                                                    Beta               1.50
+                                                                             Omega                2.25
+             However, if he wants a force with more character                   Tau               2.50
+he can use some of his experience to buy Quirks (either                        Delta              2.75
+randomly generated or selected manually as his gaming                         Sigma               3.00
+group allows).                                                               Omicron              3.50
+
+             Ellis decides for his first MechWarrior to use 8
+experience points to upgrade the Piloting skill by two and
+then purchase a random Quirk with the remaining 4
+experience.
+
+             His new MechWarrior will begin the campaign as a
+4/3 pilot with the 'On a Roll' Quirk.
+
+
+Random Quirk Tables                    39 Lone Wolf            4       81 Zone of Control            10
+
+    Uniform Distribution               40 Maneuvering Ace      7       82- Roll again...           Exp.
+                                                                       100
+                                       41 Marksman             5                                    12
+                                                                                                     7
+D100         Positive Quirk       Exp  42 Melee Master         10                                   14
+ Roll                               .                                                                5
+       Ace in the Hole              4  43 Melee Specialist I   3       D20         Negative Quirk    4
+   1   Air Watch I                  6                                  Roll                          3
+   2   Air Watch II                 6  44 Melee Specialist II  6             Addiction              10
+   3   Anti-Aircraft Specialists    4                                    1   Agoraphobia             2
+   4   Bad Habits Die Hard          3  45 Multi-Tasker         6         2   Blabber Mouth           1
+   5   Balance I                    2                                    3   Blind Spot              3
+   6   Balance II                   4  46 Natural Grace        12        4   Claustrophobia          3
+   7   Banking Initiative           8                                    5   Compassion              1
+   8   Black Widow                  5  47 Oblique Attacker     10        6   Confusion               2
+   9   Blood Stalker                5                                    7   Coward                  6
+  10   Brawler                      8  48 Off-Map Movement     8         8   Fat Fingers             5
+  11   Brawlers                    12                                    9   Friendly Fire           8
+  12   Caffeine Junky               3  49 Off-Map Movement     1        10   Frustration             7
+  13   Communications               9                                   11   Hydrophobia             4
+  14   Disruption                      Specialist                       12   Ladies Man              2
+       Concentration                6                                   13   Loner                   2
+  15   Courage                      3  50 On a Roll            4        14   Sissy
+  16   Cover Fire                   6                                   15   Sore Loser
+  17   Crack Shot I                 8  51 Opportunistic        10       16   Survivor
+  18   Crack Shot II               12                                   17   Sweaty Hands
+  19   Demoralizer                  9  52 Overrun Combat       16       18   Two Left Feet
+  20   Dodge                        5                                   19   Vertigo
+  21   Double Time It               5  53 Pain in The...       2        20
+  22   Familiarity (Class)          3
+  23   Familiarity (Chassis)        2  54 Precision I          8
+  24   Familiarity (Variant)        1
+  25   Fancy Feet                   8  55 Precision II         10
+  26   Fast Hands                   5
+  27   Fist Fire                    3  56 Range Master         14
+  28   Forcing the Initiative       7
+  29   Friendly Down                2  57 Range Specialist     5
+  30   Graceful Fall                2
+  31   Ground Attack               22  58 Resilient            2
+  32   Specialists
+       Heavy Lifter                 1  59 Revenge              8
+  33   Hot Dog I                    2
+  34   Hot Dog II                   3  60 Scrounge I           2
+  35   Intimidation                 7
+  36   Jumping Jack                12  61 Scrounge II          3
+  37   Know Your Guns               2
+  38                                   62 Sharpshooter         6
+
+                                       63 Sharpshooters        14
+
+                                       64 Shoot from the Hips  7
+
+                                       65 Situational Awareness I 14
+
+                                       66 Situational Awareness II 20
+
+                                       67 Sniper               12
+
+                                       68 Speed Demon          7
+
+                                       69 Speed Walker         4
+
+                                       70 Steady               2
+
+                                       71 Subtle Movement      6
+
+                                       72 Tactical Genius      24
+
+                                       73 Team Work            5
+
+                                       74 Tough as Nails       4
+
+                                       75 Track and Field      6
+
+                                       76 Trail Blazer         10
+
+                                       77 Two Hands, Two Guns  4
+
+                                       78 Watch Your Back      7
+
+                                       79 Weapon Specialist    12
+
+                                       (Generic)
+
+                                       80 Weapon Specialist    10
+
+                                       (Specific)
+
+
+Random Quirk Tables 532-548 Lone Wolf                         4         991-995 Weapon Specialist   10
+                                                                                     (Specific)
+Weighted Distribution 549-556 Maneuvering Ace 7                                                     10
+                                                                        996-1000 Zone of Control
+                                 557-571 Marksman             5                                    Exp.
+
+D1000 Positive Quirk Exp. Roll 572-576 Melee Master 10                                              12
+                                                                                                     7
+1-17 Ace in the Hole         4 577-594 Melee Specialist I 3             D100   Negative Quirk       14
+                                                                         Roll                        5
+18-31 Air Watch I            6 595-608 Melee Specialist II 6                                         4
+                                                                        1-2 Addiction                3
+32-45 Air Watch II 6 609-622 Multi-Tasker 6                                                         10
+                                                                        3-5 Agoraphobia              2
+46-62    Anti-Aircraft       4 623-627 Natural Grace 12                                              1
+         Specialists                                                                                 3
+                                 628-632 Oblique Attacker     10        6-7 Blabber Mouth            3
+                                                                                                     1
+63-80 Bad Habits Die Hard    3   633-639 Off-Map Movement     8         8-12 Blind Spot              2
+                                                                                                     6
+81-101   Balance I           2   640-662 Off-Map Movement     1         13-17 Claustrophobia         5
+102-118  Balance II                                                                                  8
+119-125  Banking Initiative  4 Specialist                               18-23 Compassion             7
+126-140  Black Widow                                                                                 4
+141-155  Blood Stalker       8 663-679 On a Roll 4                      24-25 Confusion              2
+156-162  Brawler                                                                                     2
+163-167  Brawlers            5 680-684 Opportunistic 10                 26-33 Coward
+168-185  Caffeine Junky
+186-189  Communications      5 685-689 Overrun Combat 16                34-41 Fat Fingers
+         Disruption
+                             8 690-710 Pain in The... 2                 42-47 Friendly Fire
+
+                             12 711-717 Precision I 8                   48-53 Frustration
+
+                             3 718-721 Precision II 10                  54-61 Hydrophobia
+
+                             9 722-725 Range Master 14                  62-68 Ladies Man
+
+                                 726-740 Range Specialist     5         69-71 Loner
+
+190-203 Concentration        6   741-761 Resilient            2         72-76 Sissy
+
+204-221 Courage              3   762-768 Revenge              8         77-78 Sore Loser
+
+222-235 Cover Fire           6   769-789 Scrounge I           2         79-81 Survivor
+
+236-242 Crack Shot I         8   790-807 Scrounge II          3         82-86 Sweaty Hands
+
+243-247 Crack Shot II        12  808-821 Sharpshooter         6         87-93 Two Left Feet
+
+248-251 Demoralizer          9   822-825 Sharpshooters        14        94-100 Vertigo
+
+252-266 Dodge                5   826-833 Shoot from the Hips  7
+
+267-280 Double Time It       5   834-838 Situational Awareness 14
+
+281-298 Familiarity (Class)  3   I
+
+299-319 Familiarity (Chassis) 2 839-842 Situational Awareness 20 II
+
+320-342 Familiarity (Variant) 1 843-847 Sniper 12
+
+343-349 Fancy Feet           8   848-854 Speed Demon          7
+
+350-364 Fast Hands           5   855-871 Speed Walker         4
+
+365-382 Fist Fire 3 872-892 Steady 2
+
+383-390 Forcing the Initiative 7 893-906 Subtle Movement 6
+
+391-411 Friendly Down        2   907-910 Tactical Genius      24
+
+412-432 Graceful Fall 2 911-925 Team Work 5
+
+433-436 Ground Attack 22 Specialists 926-942 Tough as Nails 4
+
+437-459 Heavy Lifter         1 943-956 Track and Field 6
+
+460-480 Hot Dog I            2 957-960 Trail Blazer 10
+
+481-498 Hot Dog II           3 961-977 Two Hands, Two Guns 4
+
+499-505 Intimidation         7 978-985 Watch Your Back 7
+
+506-510 Jumping Jack         12 986-990 Weapon Specialist 12 (Generic)
+
+511-531 Know Your Guns       2

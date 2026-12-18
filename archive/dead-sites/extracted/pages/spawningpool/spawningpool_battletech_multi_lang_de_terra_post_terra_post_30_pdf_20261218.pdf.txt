@@ -1,0 +1,2445 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2030.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_30_pdf_20261218.pdf
+TITLE: Terra Post 30.pdf
+
+Vorwort
+
+Hallo MechForce Mitglieder,
+Nach langer Zeit ist nun die Ausgabe 30 der TerraPost letztendlich fertig geworden. Seit dem
+Erscheinen der Ausgabe 29 sind viele Dinge passiert im Bereich BattleTech, von dem
+Verkauf der Lizenz an Catalyst Games und der Ank�ndigung eines neuen MechWarrior
+Computerspiels, bis zu dem kurzen Drama �ber die R�ckkehr der Unseen.
+Ich verabschiede mich mit dieser Ausgabe als Leiter des Arbeitskreises TerraPost und gebe
+diesen Posten vertrauensvoll an Andreas Warnatsch weiter, der sicher etwas mehr Zeit in das
+Amt investieren kann, als es mir in den letzten Jahren m�glich war. Es war mir eine Ehre den
+Posten f�r eine Zeit ausf�llen zu k�nnen, auch wenn ich die TerraPost nicht in der Anzahl
+herausbringen konnte, wie ich es eigentlich am Anfang gewollt hatte.
+Andreas hat mich auch gebeten, die Leser aufzurufen Ihm Material f�r zuk�nftige TerraPosts
+zu schicken. Ihr k�nnt Ihn �ber seine E-Mail Adresse andreas.warnatsch@gmx.de erreichen.
+Als abschlie�endes Wort hoffe ich, da� unser Hobby mit dem neuen Publisher und dem
+zuk�nftigem Computerspiel wieder eine Renaissance erleben kann. Es liegt zwar nicht nur an
+uns, aber wir k�nnen einen ma�geblichen Teil dazu beitragen.
+Alles Gute und f�r Clan Wolf-im-Exil!
+
+Magnus Knoblauch
+
+                                                            TerraPost 30
+                                                                  - 1 -
+
+
+                                 www.mechforce.de
+
+                        News - Forum - Downloads - Links - und mehr...
+
+                                Inhaltsverzeichnis
+
+Interna                                         Meinungen, Stories und Fun
+
+1      Vorwort                                  26 - 29 Timeline Haus Davion
+                                                30 - 31 Kolumne von Gerd R�ling
+2      Inhaltsverzeichnis                       32 Zweite Kolumne von Gerd R�ling
+                                                33 Konzeptszenario Ranking
+2      Impressum                                34 - 36 Ein Blick auf Gefechtsr�stungen
+
+3      Vereinsadressen                          MechLab
+
+Infos                                           37 - 38 137-A Omega
+                                                39 - 40 FCR-1 Officer
+4      Chapterranking
+                                                Formulare
+5 - 9 Protokoll der JHV 2009
+                                                41 - 42 Chapterfightprotokoll
+10 - 15 Protokoll der JHV 2010                  43 Mechwarrior Konzeptcharakterbogen
+                                                44 Mitgliedsantrag
+16 - 21 Chapterliste
+
+22 BattleTech Spielecenter
+
+23-24 Clan Ehrenregeln f�r Chapterfights
+
+25 NordCon 2010: BattleTech Turnier
+
+                                        Impressum
+
+Verleger: MechForce Germany e.V.                gedeckt. Nichtmitglieder k�nnen die Ausgaben
+                                                der Vereinszeitschrift k�uflich erwerben.
+Adresse der Redaktion (Chefredakteur):
+Magnus Knoblauch                                Der St�ckpreis dieser Ausgabe betr�gt 2,50.
+Othmarscher Kirchenweg 103a, Z. 122
+22763 Hamburg
+
+Layout:                                         Alle Artikel wurden von Kontributoren und
+Magnus Knoblauch                                Mitarbeitern verfasst.
+Versand:
+Magnus Knoblauch, Marcel Evers                  Ein gro�es Dankesch�n an alle weiteren
+                                                Mitarbeiter und Kontributoren. Im einzelnen
+Die Zeitschrift Terra Post dient der MechForce  sind dies:
+Germany e.V. als Informationsorgan. Sie wird    Marcel Evers, Gerd R�ling, Michael
+ordentlichen Mitgliedern des Vereins            Arnemann, Kolja B�hring, Johannes Heidler,
+ausgegeben und �ber den Vereinsbeitrag          Jochen Wenzel, Bj�rn Pelzer
+
+                                                � MechForce Germany 2010
+
+                                          TerraPost 30
+                                                - 2 -
+
+
+                                  MechForce Germany e.V.
+                                        c/o Gerd R�ling
+                                        Maschwiesen 5
+
+                                    31275 Lehrte / Ahlten
+                                 Email: info@mechforce.de
+                               Homepage: www.mechforce.de
+
+                               Vereinsadressen
+
+Vorsitzender:                  �ffentlichkeitsarbeit:
+
+Jens Mohrmann                  Marcel Evers
+Tannenweg 3                    Koldingstra�e 1b
+27232 Sulingen                 22769 Hamburg
+Tel: 04271 / 952623            Tel: 040 / 41451221
+Email: jmohrmann@mechforce.de  Email: mordian@gmx.de
+
+Gesch�ftsf�hrer:               Projektleiter AK TerraPost:
+
+Volker Simon                   Aktuell noch:
+Friedrich-Ebert-Str. 37        Magnus Knoblauch
+22459 Hamburg                  Othmarscher Kirchenweg 103a, Z. 122
+Tel: 040 / 584075              22763 Hamburg
+Email: vsimon@mechforce.de     Tel: 040 / 64224130
+                               Email: magnusk_98@yahoo.com
+Mitgliederbetreuer:
+
+Michael Arnemann
+Humboldtstra�e 18
+29313 �velg�nne
+Tel: 05084 / 4000081
+Email: marnemann@mechforce.de
+
+                               TerraPost 30
+                                     - 4 -
+
+
+Chapterranking der Mechforce Germany e.V. 2009
+
+IS alt                          Name      Spieleanzahl      Punkte
+         1. Norddeutsche Mechbrigade                     8        16
+  Rang   Concordats Commandos                            5        15
+     1.  40th Dieron Regulars                            3         6
+     2.  69ten Sittenstrolche                            2         6
+     3.  21th Centauri Lancers                           3         4
+     4.  MacCarron�s Armored Cavalry                     1         3
+     5.  AnTing Legion                                   1         3
+     8.  A-Team                                          1         3
+     8.  McCalls Revenge                                 1         1
+     8.  WWC Immenstadt MCM                              1         1
+    15.  Blackwind Lanciers                              1         1
+    15.  DS Rangers                                      1         1
+    15.  Pride of the Chancellor                         1         1
+    15.  Headhunter                                      1         1
+    15.  Die Namenlose 13                                1         1
+    15.
+    15.
+
+IS aktuell
+
+Rang          Name                        Spieleanzahl      Punkte
+                                                         3         9
+1. 1. Kestrel Grenadiers                                 2         6
+                                                         1         3
+2. 2nd Confed. Reserve Cavalry                           2         2
+                                                         1         1
+3. Kriegerhaus Ma-Tsu Kai                                1         1
+                                                         1         1
+4. WWC-13th Donegal Guards                               1         1
+
+8. Nightmare of Diana
+
+8. Wuddies Wild Chickens
+
+8. Wildcards
+
+8. 11. Lyranische Garde "Sabre Troopers"
+
+Es gab keine Clanfights im Jahr 2009. Strengt Euch mal an!
+
+_________________________________________________________________________________Terr
+                                                              Terra Post 30
+                                                                 - 4 -
+
+
+Protokoll der Mitgliederversammlung der MechForce Germany e.V. am 01.03.2009 im
+Vereinshaus des WTB 1861 (Wandsbeker Turner Bund), Kneesestra�e 7, 22041 Hamburg
+
+Beginn: 12:20 Uhr
+Top1: Begr��ung
+
+12:20: Jens Mohrmann er�ffnet die Versammlung und begr��t s�mtliche
+Anwesenden. Die Leitung der Versammlung �bernimmt Jens Mohrmann,
+der Kolja B�hring zum Protokollf�hrer bestimmt.
+
+12:22: Die Beschlussf�higkeit der Versammlung wird festgestellt. Es sind 10
+stimmberechtigte Mitglieder (STM) anwesend, f�r 4 weitere Mitglieder
+liegen Vollmachten vor.
+Die Versammlung ist damit beschlussf�hig.
+Volker Simon weist auf die �rtlichen Gegebenheiten (Rauchverbot im Vereinshaus
+etc.) hin.
+
+Top2: Preisverleihung an die Sieger Chapter der letzten Saison
+
+12:25: Jens Mohrmann gibt die Sieger der letzten Chapterfightsaison bekannt. Die Gewinner
+
+sind:        2nd Death Commandos
+IS alt:      2nd Confederation Reserve Cavalry
+IS aktuell:  12th Mechanized Cavalry
+Clan:
+
+Zwischenfrage: Wieviele Chapter sind zur Zeit aktiv?
+Antwort: IS alt 14, IS aktuell 8, Clan 4
+
+Da die Pokale noch nicht fertig sind, werden diese zu einem sp�teren Zeitpunkt �berreicht.
+
+Top3: T�tigkeitsbericht des Vorstandes
+
+12:29: Jens Mohrmann umrei�t kurz seine Aktivit�ten als Vorstand w�hrend des letzten
+Jahres. Besonders wird die gute Zusammenarbeit mit anderen Battletech-Organisationen
+hervorgehoben, zu denen sowohl offiziell als auch pers�nlich gute Kontakte bestehen. Es
+liegen offizielle Einladungen von den Syrtis Fusiliers zum Kittery-Con 2009 und von Team
+Trueborn zum BattleCon 2009. Da die schriftliche Einladung von Team Trueborn sehr
+freundschaftlich formuliert ist, wird sie von Jens Mohrmann vorgelesen. Des Weiteren
+informiert Jens Mohrmann die Anwesenden dar�ber, dass Chapterfights gegen Team
+Trueborn-Chapter jetzt f�r das Chapterranking gewertet werden.
+
+_________________________________________________________________________________Terr
+                                                              Terra Post 30
+                                                                 - 5 -
+
+
+12:35: 2 weitere STM treffen ein. Damit sind 12 STM anwesend.
+Jens Mohrmann schl�gt vor, die Einladung von Team Trueborn auf der Vereinshomepage zu
+ver�ffentlichen, es gibt keine Einw�nde.
+Auch dieses Jahr liegt wieder das Angebot zur Mitorganisation der Battletech-Convention in
+Braunschweig vor.
+Gerd R�ling erl�utert N�heres zur Hannover spielt (Eintrittspreise, welche G�ste, Angebote
+etc.) Letztes waren dort insgesamt 35 Battletech-Spieler vor Ort, was als ein guter Erfolg
+gewertet werden darf.
+
+12:42: 1 STM trifft ein, damit sind jetzt 13 STM anwesend.
+Jens Mohrmann und Markus Kerlin teilen mit, dass die MechForce Germany vom Halter der
+BattleTech Lizenz eine E-Mail mit einer Unterlassungsaufforderung bez�glich des Verkaufs
+der MechForce-Mechs erhalten hat. Begr�ndet wird dies mit der potenziellen St�rung des
+deutschen Marktes.
+Zwischen den anwesenden Mitgliedern entspinnt sich eine Diskussion zu diesem Thema.
+Markus Kerlin erl�utert die Umst�nde, unter denen die E-Mail erhalten wurde und betont die
+freundliche Formulierung.
+Jens Mohrmann erkl�rt, dass die MechForce der Unterlassungsaufforderung -obwohl diese
+in Form einer E-Mail nicht rechtskr�ftig ist -nachkommen wird. Die MechForce-Mechs
+werden also offiziell nicht mehr zum verkauf stehen.
+
+12:52: Marcel Evers (Vorstandsmitglied f�r �ffentlichkeitsarbeit) gibt seinen Bericht �ber die
+Pr�senz und die Angebote der Mechforce auf den Convention des letzten Jahres (u.a.
+NordCon, Hannover Spielt, RatCon) ab. Die Aufnahme der Angebote war unterschiedlich,
+besonders gut auf der NordCon, der Hannover Spielt und dem FeenCon.
+Zwischenfrage: Warum ist die MechForce nicht auf der Tactica Hamburg vertreten?
+Antwort: Aufgrund des mangelnden Interesses und der ablehnenden Haltung des
+Veranstalters
+Ein Negativpunkt ist, dass der neue Organisator der RatCon kein Interesse an einer
+Zusammenarbeit mit der MechForce oder anderen BattleTech-Organisationen hat.
+Fazit: Battletech ist auf der RatCon nicht mehr erw�nscht.
+Als Folge dessen zieht die deutsche Battlttech-Meisterschaft auf die Battletech-Convention in
+Anr�chte um.
+Ansonsten ist geplant, auch 2009 alle gr��eren Conventions in Deutschland abzudecken.
+Marcel Evers stellt au�erdem das Konzept einer auseinandernehmbaren Stellwand mit
+integriertem Monitor zu Pr�sentationszwecken vor. Die Kosten werden auf 200 bis 300 Euro
+gesch�tzt.
+
+12:56: Gerd R�ling (Vorstandsmitglied f�r Mitgliederbetreuung) umrei�t die Entwicklung des
+letzten Jahres:
+Seit 2007 gab es wenig bis keine Austritte, daf�r sind mehrere Neuzug�nge zu verzeichnen.
+Diese wurden haupts�chlich auf den Conventions geworben.
+Es erfolgt eine Diskussion und Erl�uterungen �ber die Probleme, Nutzen und
+Unw�gbarkeiten von Merchandisingprodukten (Kugelschreiber mit Vereinslogo, W�rfel etc.)
+
+13:02: STM verl�sst den Raum.
+Gerd R�ling gibt die Einrichtung einer Hotline f�r Regelfragen bekannt. Unter der Nummer
+0152 / 0905162 k�nnen Anrufer bei Regelfragen, bei Fragen zum Verein oder auch bei
+allgemeinen BattleTech Hilfe finden.
+
+13:03: STM verl�sst den Raum.
+
+_________________________________________________________________________________Terr
+                                                              Terra Post 30
+                                                                  - 6 -
+
+
+13:05: 2 STM betreten den Raum.
+Als n�chsten Punkt erl�utert Gerd R�ling die "Problematik" von Einzelpersonen-Chaptern,
+die urspr�nglich dazu gedacht waren isoliert wohnenden Battletechspielern die Teilnahme an
+Chapterfights zu erm�glichen. Es kommt zu einer Diskussion dar�ber, ob man diese
+"Einzelchapter" generell zulassen sollte. Es werden mehrere Pro-und Contra-Punkte
+angef�hrt. Ein entsprechender schriftlicher Antrag von Carsten Fegel ging nicht mehr
+fristgerecht beim Vorstand ein, um in die Tagesordnung aufgenommen zu werden.
+
+13:18: Der Antrag von Carsten Fegel (Einzelchapter werden generell erlaubt, auch das
+"Aufbrechen" bestehender Chapter zur Bildung mehrerer Einzelchapter wird erlaubt.)wird
+unter Vorbehalt zur Abstimmung gestellt. Gerd R�ling ruft in seiner Funktion als AK-Leiter
+Chapter zur Abstimmung per Handzeichen auf:
+
+Ja-Stimmen: 16 Nein-Stimmen: 0 Enthaltungen: 1
+
+Damit ist der Antrag unter Vorbehalt angenommen.
+13:21: 1 STM, f�r das eine Vollmacht vorliegt, trifft ein. Damit sind 14 STM anwesend, f�r 3
+weitere sind Vollmachten vorhanden.
+Gerd R�ling stellt das neue Design der Chapterliste vor.
+
+13:25: STM verl�sst den Raum.
+Zwischenfrage: Sollte es m�glich gemacht werden, vorhandene Pool-Mechs durch andere
+Mechs einer geringeren Gewichtsklasse auszutauschen?
+Aus dieser Zwischenfrage entwickelt sich eine Diskussion um das f�r und wider einer
+solchen L�sung, aber auch um das derzeitige Konzept des Mechpools als solchen und
+m�gliche Alternativen.
+
+13:34: STM betritt den Raum.
+
+13:36: Jens Mohrmann unterbricht die Diskussion, da keine Ergebnisse in Sicht sind und die
+Diskussion den Zeitrahmen der Versammlung zu sprengen droht .
+
+13:37: STM verl�sst den Raum.
+Gerd R�ling weist noch einmal daruf hin, dass neue Mitglieder in erster Linie auf den
+Conventions geworben werden und bittet alle Mitglieder, sich dementsprechend zu bem�hen
+und auf den Conventions die Werbetrommel zu r�hren.
+Au�erdem wird die neu designte Chapterfightregel�bersicht vorgestellt.
+Gerd R�ling schl�gt vor im Forum der MechForce Unterforen f�r die einzelnen Chapter
+einzurichten und fragt Markus Kerlin, ob das ohne zu gro�en Aufwand realisierbar ist.
+
+13:40: STM betritt den Raum.
+Markus Kerlin antwortet, dass dieses ohne gr��eren Aufwand zu machen ist.
+
+13:43: STM verl�sst den Raum.
+Markus Kerlin beantwortet mehrere Fragen dazu, was ohne gr��ere Probleme an
+�nderungen oder sonstigen Projekten auf der MechForce-Homepage zu verwirklichen ist.
+
+_________________________________________________________________________________Terr
+                                                              Terra Post 30
+                                                                  - 7 -
+
+
+13:45: STM betritt den Raum.
+Gerd erw�hnt, dass evtl. die Anr�chte-Convention erst wieder 2010 stattfinden wird, da
+zurzeit nach einem anderen Ausrichtungsort gesucht wird.
+Jens Mohrmann verk�ndet, dass Eberhard von Massenbach zugestimmt hat, die Deutsche
+Battletechmeisterschaft unter dem Mantel der MechForce auszurichten.
+Gerd R�ling weist auf Nachfrage darauf hin, dass Anfragen an ihn in seiner Funktion als
+Mitgliederbetreuer auf jeden Fall abgearbeitet werden und nach erfolgter Abarbeitung auch
+eine Best�tigung per E-Mail verschickt wird. Je nach Menge der Anfragen kann es auch mal
+l�nger dauern.
+Ein wichtiges das f�r dieses Jahr geplant ist, ist die Zusammenstellung einer CD-ROM, auf
+der alle wichtigen Formulare, Listen und Hilfsmittel der Mechforce zusammengefasst sind.
+
+Top4: Finanzbericht des Gesch�ftsf�hrers
+
+13:56: Michael Brockhaus gibt seinen Bericht zur finanziellen Entwicklung des Jahres 2008
+ab.
+Das aktuelle Vereinsguthaben bel�uft sich auf 4307,14 EUR. Die Einnahmen beliefen sich
+auf 968,13 EUR, denen stehen Ausgaben in H�he von 1718,46 EUR gegen�ber. Das macht
+f�r das letzte Jahr einen Verlust von 750,33 EUR.
+Auch dieses Jahr hat der Verein nicht kostendeckend gearbeitet, was aber entsprechend der
+Beschl�sse des Vorstandes abgesegnet ist.
+Trotzdem wird dar�ber diskutiert, wo man sparen k�nnte.
+
+Top5: Bericht des Kassenpr�fers
+
+14:15: Der anwesenden Kassenpr�fer, Volker Simon best�tigt den Bericht des Gesch�ftsf�hrers. Es gibt
+keine Beanstandungen an der Buchf�hrung. Der Kassenpr�fer empfieht die Entlastung des Vorstandes.
+Carsten Fegel stellt den Antrag auf die Entlastung des Vorstandes. Es gibt keine geheime Wahl. Es wird
+per Handzeichen abgestimmt.
+
+Ja-Stimmen: 11 Nein-Stimmen: 0 Enthaltungen: 6
+
+14:20: STM verl�sst den Raum.
+Damit ist der Vorstand entlastet.
+14:21: STM betritt den Raum.
+
+Top6: Neuwahl eines Kassenpr�fers
+
+Da Sven Bossmann die MechForce verlassen hat, muss ein neuer Kassenpr�fer gew�hlt werden. Es
+werden Henning Schramm und Carsten Fegel vorgeschlagen, beide lehnen ab. Robert Serafin wird
+vorgeschlagen und stimmt zu.
+14:24: Es erfolgt eine offne Abstimmung per Handzeichen.
+
+Ja-Stimmen: 14 Nein-Stimmen: 1 Enthaltungen: 2
+
+Robert Serafin akzeptiert die Wahl und ist somit zum Kassenpr�fer auf 2 Jahre gew�hlt.
+
+_________________________________________________________________________________Terr
+                                                              Terra Post 30
+                                                                  - 8 -
+
+
+Top7: Ernennung neuer Arbeitkreismitglieder sowie Gr�ndung und Aufl�sung von
+Arbeitskreisen
+
+14:26: Magnus Knoblauch teilt mit, dass Johannes Heidler den Arbeitskreis Technik & Design
+�bernehmen m�chte. Der Vorstand erl�utert auf Nachfrage die T�tigkeit des Arbeitskreises und
+stimmt der Neubesetzung zu.
+14:29: 2 STM verlassen den Raum.
+14:30: 1 STM verl�sst den Raum.
+
+Top8: Vereinsprogramm
+
+14:31: Es wird noch einmal darauf hingewiesen, dass die Battletech-Convention in Anr�chte
+dieses Jahr evtl. nicht stattfindet. Es wird n�heres �ber die Engagements auf der Hannover
+Spielt und der NordCon besprochen.
+
+14:32: STM betritt den Raum.
+Es wird �ber die M�glichkeiten von Werbung per Flyer dikutiert und wie diese verteilt werden
+k�nnten. Der Laden Fantasy 'Ncounter hat zugestimmt Flyer auszulegen und zu verteilen,
+weitere m�gliche Kandidaten werden gesucht und vorgeschlagen.
+Auch wird dar�ber gesprochen, ob dieses Jahr ein MechForce-Con stattfinden soll oder nicht
+und falls ja, was dort angeboten werden soll.
+
+14:39: 2 STM betreten den Raum.
+Als Zeitraum f�r den MechForce-Con wird der September angepeilt, da man nicht mit
+anderen Veranstaltungen kollidieren m�chte.
+Markus Kerlin fragt nach der M�glichkeit von Sammelbestellungen, die institutionalisiert vom
+Verein aus Angeboten werden. W�re so etwas m�glich/rentabel? W�rde jemand sich darum
+k�mmern? Nach kurzer Diskussion stimmt Jens Mohrmann diesem Vorschlag zu.
+Magnus Knoblauch gibt bekannt, dass die n�chste Terra Post so gut wie fertig ist. Es fehlen
+noch die aktuellen Chapter-Listen und das Protokoll dieser JHV.
+
+14:50: Michael Brockhaus verl�sst die JHV.
+Marcel Evers fragt, ob die neuen Mechdesigns aus dem 3075er Technical Readout in die
+Mechzuteilungslisten f�r die IS-aktuell Chapter aufgenommen werden sollten. Die Resonanz
+auf diese Anfrage ist gemischt, es gibt mehrere Pros und Contras, u. a. dass keine andere
+Battletech-Organisation mit diesen Designs spielt.
+
+15:03: Jens Mohrmann schlie�t die Versammlung.
+
+                                                           Terra Post 30
+                                                                  - 9 -
+
+
+Protokoll der Mitgliederversammlung der MechForce Germany e.V. am 07.02.2010 im
+Vereinshaus des WTB 1861 (Wandsbeker Turner Bund), Kneesestra�e 7, 22041 Hamburg
+
+Beginn: 13:00 Uhr
+
+Begr��ung
+
+Jens Mohrmann er�ffnet die Versammlung und begr��t s�mtliche Anwesenden und dankt Volker
+Simon f�r die Organisation der R�umlichkeiten. Die Leitung der Versammlung �bernimmt Jens
+Mohrmann, der Michael-Andr� Arnemann zum Protokollf�hrer bestimmt.
+
+Die Beschlussf�higkeit der Versammlung wird festgestellt. Es sind 10 stimmberechtigte Mitglieder
+(STM) anwesend, f�r 4 weitere Mitglieder liegen Vollmachten in schriftlicher Form vor.
+Die Versammlung ist damit beschlussf�hig.
+
+Preisverleihung an die Sieger Chapter der letzten Saison
+
+Gerd R�ling gibt die Sieger der letzten Chapterfightsaison bekannt.
+
+Die Sieger sind:
+
+IS alt:    1.Norddeutsche Mechbrigade
+
+IS aktuell: 1.Kestrel Grenadiers
+
+Clan:      kein Gewinner, da es keine K�mpfe auf dieser Zeitschiene gab
+
+T�tigkeitsbericht des Vorstandes
+
+Jens Mohrmann umrei�t seine Aktivit�ten als Vorstand. Die Kontakte zu Mechworld, New-Syrtis-
+
+F�siliere und der S�ddeutschen Battletechliga wurden weiter gepflegt, w�hrend der Kontakt zu Team
+Trueborn komplett abgebrochen ist. Jens Mohrmann hat im letzten Jahr 3 Cons in Osnabr�ck besucht,
+
+sowie Hspielt in Hannover und der Nordcon im Hamburg.
+Es wurden 3D Gel�nde und Geb�ude f�r Veranstaltungen f�r 120  erworben, der Kontakt wurde von
+Markus Kerlin vermittelt.
+
+Jens Mohrmann gibt einen kurzen T�tigkeits- und Finanzbericht, da der Gesch�ftsf�hrer Michael
+Brockhaus nicht anwesend ist. Im vorletzten Jahr erfolgte der offizielle Eintrag von Michael
+Brockhaus ins Vereinsregister in Duisburg als Gesch�ftsf�hrer.
+
+Der Verein ist mit ca. 4.300  noch gut aufgestellt, auch wenn die R�cklagen um 500  geringer
+wurden. Die Hauptkosten waren der Erwerb der Mechforcewand, die 3D-Gel�nde und Fahrtkosten zu
+
+Cons. Auf Einwurf des Kassenwarts Volker Simon muss noch erw�hnt werden, dass ca. 600  aus
+dem Vereinsguthaben zum Anr�chteveranstaltungsguthaben geh�ren.
+
+Marcel Evers (Vorstandsmitglied f�r �ffentlichkeitsarbeit) gibt seinen Bericht �ber seine Anwesenheit
+auf den Convention des letzten Jahres. Auf dem Feencon wurde die Mechforcewand das erstmal
+eingesetzt und wurde von den Besuchern der Veranstaltung sehr begr��t. Ein Video oder eine
+
+                                                           Terra Post 30
+                                                                 - 10 -
+
+
+Bilderserie �ber den Verein und �ber Battletech soll noch erstellt werden, da das bisher gezeigte
+Material mehr �ber die Computerspiele handelte.
+Das Turnier auf dem Nordcon wurde sehr begr��t und wurde f�r dieses Jahr wieder angemeldet. Der
+Ratcon ist nun nur noch f�r Rollenspieler interessant. Es wurde auf die Nachfrage nach
+R�umlichkeiten seitens der Conorga / Ulisses Spiele mitgeteilt, dass man dort auf BattleTech
+verzichten wolle. Man sei schlie�lich nicht der Rechteinhaber f�r BattleTech. Man wolle keine
+Fremdspiele auf dem Hauscon promoten.
+Marcel Evers hat im vergangenen Jahr vier neue Mitglieder geworben.
+Die Merchandisingartikel h�ngen im Vertrieb.
+
+Gerd R�ling (Vorstandsmitglied f�r die Mitgliederverwaltung) umrei�t die Entwicklung des letzten
+Jahres.
+Es ist viel Arbeit, die etwa � Stunde pro Tag in Anspruch nimmt.
+Viele der Ver�nderungen wurden angenommen und funktionieren. Die gesamte Chapterverwaltung
+und der Chapterfightbogen wurden erneuert, die W�rfellisten m�ssten aber noch �berarbeitet werden.
+Das Ziel eine Reaktionszeit auf Anfragen, Neuanmeldungen, Chapterfightprotokolle und das
+Ausw�rfeln von Ersatzmaschinen von 2 Tagen wurde nicht erreicht.
+Es wurden in den letzten vier Jahren 76 neue Mitglieder gewonnen, von denen aber nur wenige dabei
+blieben. Es gab nun auch neue Mitglieder, die aus reiner Sympathiebekundung und Unterst�tzung
+eingetreten sind. �ber deren Status und was man diesen Mitgliedern bieten k�nne sollte man sich aber
+noch Gedanken machen.
+Die Aktivit�t der Chapterfights mit Ausnahme der Clanchapterfights, die es in diesem Jahr gar nicht
+mehr gab ist wieder gestiegen.
+Es wurden neue Kontakte gekn�pft und alte erneuert, wie zum Beispiel durch den Besuch der
+Convention der New-Syrtis-F�siliere. Es wurden dort auch gleich neue Freundschaften geschlossen.
+Mehrere Versuche der Anr�chte-Truppe zu einem Anlauf f�r den Mechworld und Mechforce-Con zu
+kommen sind gescheitert, da Spieler der anderen Organisationen nicht zu motivieren waren. Es soll in
+diesem Jahr ein Mechforce-Con organisiert werden. Geplanter Zeitraum und Ort sollen im 3. Quartal
+im Raum Hannover sein.
+Das Projekt Mitglieder-CD l�uft noch, da es eine gute Sammlung werden soll und an alle Alt- und
+Neumitglieder verteilt wird.
+Die Hotline wurde nicht so gut angenommen und wurde wieder eingestellt. Jens Mohrmann erkl�rte,
+dass nur vier Telefongespr�che im letzten Jahr aufgelaufen seien. Die Kosten-Nutzen-Relation stimmt
+nicht.
+Das Layout der Chapterseiten wurde verbessert.
+Die Mitgliederausweise sind aus Zeitmangel noch nichtfertig aber die Produktion wurde begonnen.
+Kontakte sollen wieder forciert werden und auf dem geplanten Mechforce-Con soll wieder eine
+Deutsche Meisterschaft angeboten werden, evtl. Vorrunden sollen im Vorfeld auf anderen
+Conventionen angeboten werden.
+Con-Planung mit Jan F. Rehse laufen bereits f�r die Veranstaltung im November in Braunschweig.
+Insgesamt gab es einen professionelleren Auftritt bei Conventions. In der Battletechszene hat die
+MechForce weiterhin die Aufmerksamkeit als aktiver und innovativer Verein.
+
+Danach kam eine Diskussion auf ob sich die MechForce auf der Tactica in Hamburg pr�sentieren
+solle. Es wurde darauf hingewiesen, dass es sich um eine Pr�sentationsconvention handelt und man ein
+sehr professionelles Auftreten dort erwarte. Es wurde vorgeschlagen mit einer Planung f�r das Jahr
+2011 zu beginnen.
+
+                                                           Terra Post 30
+                                                                 - 11 -
+
+
+Finanzbericht des Gesch�ftsf�hrers
+
+Der Bericht von Michael Brockhaus als Gesch�ftsf�hrer wurde vorgezogen, da er vom Posten
+zur�ckgetreten ist und nun nur noch als ordentliches Mitglied in der MechForce verbleiben will. Ein
+neu zu w�hlender Gesch�ftsf�hrer muss sich mittels eines Notares und des neuen Protokolls seine
+Eintragung ins Vereinsregister veranlassen.
+
+Bericht der Kassenpr�fer
+
+Volker Simon berichtet von seiner Kassenpr�fung. Michael Brockhaus hat die n�tigen Unterlagen an
+Volker Simon gesandt. Dieser konnte, in Absprache mit dem sich leider auf einem Lehrgang
+befindlichen zweiten Kassenpr�fer Robert Serafin, in Ruhe pr�fen. Alle bei der Pr�fung fehlenden
+Belege konnten noch vor Beginn der JHV durch die entsprechenden Vorstandsmitglieder vorgelegt
+werden. Sie waren haupts�chlich nicht rechtzeitig zur Kassenpr�fung an Michael Brockhaus versandt
+worden. Der Vorstand versprach hier Besserung. Alle Unstimmigkeiten konnten auf Nachfragen
+gekl�rt werden.
+
+Abstimmung zur Entlastung des Vorstandes
+
+Abstimmung zur Entlastung erfolgt �ffentlich
+13 Ja Stimmen - 0 Nein Stimmen - 1 Stimmenthaltung.
+
+Wahl eines neuen Kassenpr�fers
+
+Volker Simons Amtszeit endet nach zwei Jahren. Robert Serafin bleibt noch bis zum Jahr 2011
+Kassenpr�fer.
+
+Markus Kerlin stellt sich freiwillig zur Verf�gung
+Die Abstimmung erfolgt �ffentlich
+13 Ja Stimmen - 0 Nein Stimmen - 1 Stimmenthaltung.
+
+Jens Mohrmann bedankt sich bei Volker Simon f�r seine gute Arbeit und gratuliert Markus Kerlin zur
+Wahl als neuer Kassenpr�fer f�r die Jahre 2011 und 2012.
+
+Wahl des Vorstandes
+
+Die Vorstandsmitglieder, Vorsitzender, Mitgliederverwalter und �ffentlichkeitsarbeit treten aus
+Tradition geschlossen zur�ck. Der Gesch�ftsf�hrer Michael Brockhaus war, wie bereits in der
+Einladung zur JHV bekannt gegeben, bereits Anfang des Jahres schriftlich mit Wirkung zur JHV von
+seinem zur�ck getreten.
+
+Magnus Knoblauch schl�gt Jens Mohrmann f�r den Vorstand vor und Markus Kerlin schl�gt Volker
+Simon f�r den Vorstand vor.
+
+Die Abstimmung erfolgt auf Wunsch der Versammlung �ffentlich und einzeln pro Kandidat.
+
+Es kommt ein Einwurf ob f�r die gesamte Veranstaltung nicht alle Abstimmungen �ffentlich sein
+k�nnten. Dieses ist, so wird vom Versammlungsf�hrer Jens Mohrmann erkl�rt, aus rechtlichen
+Gr�nden nicht m�glich.
+
+Jens Mohrmann wird mit
+11 Ja Stimmen - 0 Nein Stimmen - 3 Stimmenthaltungen
+
+                                                           Terra Post 30
+                                                                 - 12 -
+
+
+wieder zum Vorsitzenden gew�hlt bzw. in seinem Amt best�tigt.
+
+Volker Simon wird mit
+11 Ja Stimmen - 0 Nein Stimmen - 3 Stimmenthaltungen gew�hlt.
+Volker Simon �bernimmt den Posten des Gesch�ftsf�hrers. Er wird noch mal darauf hingewiesen,
+dass die Eintragung beim zust�ndigen Amtsgericht zu �ndern ist.
+
+Volker Simon und Jens Mohrmann nehmen die Wahlen an und bedanken sich f�r das Vertrauen.
+
+Wahl des Restvorstandes
+
+Magnus Knoblauch schl�gt Marcel Evers vor und Gert R�ling schl�gt Michael - Andr� Arnemann vor.
+Die Wahl findet �ffentlich statt.
+Beide Kandidaten werden zusammen gew�hlt
+
+12 Ja Stimmen - 0 Nein Stimmen - 2 Stimmenthaltungen.
+
+Beide nehmen die Wahl an.
+Begr��ung der neuen Vorstandsmitglieder durch den Gesch�ftsf�hrer Volker Simon und den
+Vorsitzenden Jens Mohrmann.
+Der Gesch�ftsf�hrer und der Vorsitzende verteilen, mit R�cksicht auf die W�nsche der Gew�hlten,
+den Posten f�r �ffentlicharbeit wieder an Marcel Evers und den Posten als Mitgliedsverwalter an
+Michael - Andr� Arnemann.
+
+Ernennung neuer Arbeitskreise sowie Gr�ndung und Aufl�sung von Arbeitskreisen
+
+Auf die Anfrage ob neue gegr�ndet oder alte Arbeitskreise geschlossen werden sollten wird dieses
+verneint.
+
+Berichte der Arbeitskreisleiter
+
+Magnus Knoblauch gibt als Arbeitskreisleiter der Terrapost sein Bericht ab. Es ist seit eineinhalb
+Jahren keine Zeitung erschienen, da mangelnde Motivation geherrscht h�tte und es keinen Druck
+seitens des Vorstandes gegeben h�tte. Die letzte Aussage bestreitet der Vorstand vehement, da es
+mehrfach Anfragen und Aufforderungen zum Erscheinen der Zeitung gegeben h�tte. Diese k�nnen
+notfalls auch schriftlich belegt werden.
+Die neue Terrapost soll nun endlich in zwei Wochen erscheinen. Die Fertigstellung des Protokolls
+k�nnte dies allerdings um eine Woche verz�gern.
+Es wurde nachgefragt ob zum 25 j�hrigen Bestehen von Battletech eine Jubil�umsausgabe erstellt
+werden soll, Die Diskussion verlief ins Leere.
+
+Magnus Knoblauch tritt nach der n�chsten ver�ffentlichten Ausgabe der Terrapost von seinen Posten
+als Arbeitskreisleiter Terrapost zur�ck. Er schl�gt als Nachfolger Andreas Warnatsch vor. Dieser
+m�chte den Arbeitskreis auch �bernehmen.
+Jens Mohrmann beruft Andreas Warnatsch zum Arbeitkreisleiter Terrapost und begr��t ihn in seiner
+neuen Position.
+
+Markus Kerlin gibt seinen Bericht �ber die Homepage der MechForce e.V. ab. Es gibt von ihm die
+Anfrage ob er Hilfe bei den News bekommt, besonders bei B�cher und Support. Es gibt keine
+Freiwilligen.
+Es wurden neue Kurzgeschichten auf der Homepage eingef�gt und es gibt immer noch positives
+Feedback.
+Die Datenbanken besonders f�r die Chapter und des Mechwarrior Konzept sind noch in Arbeit.
+
+                                                           Terra Post 30
+                                                                 - 13 -
+
+
+Es m�ssen noch Exmitglieder aus dem internen Bereich des Forums ausgeschlossen werden.
+Der Gesch�ftsf�hrer Volker Simon konnte best�tigen, dass sich die Homepage durch die Verlinkung
+mit Amazon und die hieraus entstehenden Umsatzprovisionen weiterhin selbst tr�gt. Es wurde erneut
+darauf hingewiesen, wenn man etwa bei Amazon einkaufen m�chte, dies doch �ber den Link auf der
+Homepage der MechForce tun solle.
+Von Webspace der Homepage sind ca. 7 GB Volumen belegt. Es ist noch Platz vorhanden. Aber nicht
+mehr viel. Des Weiteren wurde noch berichtet, dass wir im Internet gut gelistet sind.
+Markus Kerlin hat eine Anfrage von Nichtmitgliedern bekommen wie sich die Entwicklung bei
+Mechwarrior Dark Age im Verein gestaltet.
+Mechwarrior Dark Age ist zurzeit als Arbeitskreis der MechForce eingestellt. Ein Support findet
+zurzeit nicht statt. Es wurde diesen Personen angeboten Mitglied zu werden und an der Neugestaltung
+von Machwarrior Dark Age mitzuwirken.
+
+14:36 Uhr 1 STM verl�sst den Raum.
+
+Markus Kerlin will dieses Jahr die Linkliste �berarbeiten.
+
+14:38 Uhr 1 STM betritt den Raum.
+
+Auf die Anfrage von Markus Kerlin wegen Vorschl�ge und W�nsche kommt keine Antwort.
+
+Der Arbeitskreisleiter f�r Cons und Turniere Marcel Evers schl�gt Gert R�ling als seinen Nachfolger
+vor und tritt von seinen Amt zur�ck. Jens Mohrmann ernennt Gert R�ling zum Arbeitskreisleiter f�r
+Cons und Turniere.
+
+Michael - Andr� Arnemann, Leiter des Mechwarriorkonzepts, berichtet, dass er die Datenbank
+komplett �berarbeitet hat, so dass diese auf den neuesten Stand ist.
+Der Datenbogen und das Auswertungsformular wurden �berarbeitet.
+
+Geplante Aktionen des Vorstands
+
+Jens Mohrmann m�chte folgende Conventions besuchen:
+SAGA, Sommercon und Wintercon in Osnabr�ck sowie Nordcon in Hamburg und Hspielt in
+Hannover. Den Ph�nixcon in Braunschweig und den KitteryCon der New-Syrtis-F�siliere bei
+G�ttingen wird er sich vormerken. Die Planungen zum Jahresende sind noch nicht fertig.
+
+14:44 Uhr 1 STM verl�sst die Veranstaltung, da keine Abstimmung erwartet wird gibt es keine
+schriftliche Vollmacht.
+
+Jens Mohrmann m�chte die Kontakte zu den offiziellen Kontaktpersonen f�r Battletech wieder
+herstellen. Die bisherigen Kontakte sind wegen dem Lizenzwirrwar der letzten Jahre abgebrochen.
+Besonderer Hinweis: ,,Uns gibt es noch".
+
+Es gibt eine Anfrage, ob man f�r den Verein nicht die die Gemeinn�tzigkeit anstreben soll. Dieses
+wird durch Jens Mohrmann und einige andere Teilnehmer als nicht sinnvoll abgelehnt. Die ben�tigten
+Rahmenbedingugnen sind nicht alle gegeben. Der Mehraufwand f�r Steuererkl�rungen und
+Eintragungen w�rde die Vorteile bei m�glichen Raummieten oder Spaenden nicht rechtfertigen.
+
+Marcel Evers plant den Feencon in Bonn, Hspielt sowie den Nordcon zu besuchen. Vom Ratcon
+wurde er offiziell ausgeladen, da Battletech auf dieser Con, wie vorstehend bereits erw�hnt, nicht mehr
+angeboten werden soll. Planungen zu einem MechForce Con werden angesprochen. Im Zeitraum
+August/September 2010 soll dieser angeboten werden. In diesem Zeitraum finden nach bisherigem
+Wissen der Versammlungsteilnehmer im norddeutschen Raum keine Veranstaltungen statt. Gerd
+R�ling soll �berpr�fen, ob die Veranstaltung in Hannover angeboten werden kann.
+
+                                                           Terra Post 30
+                                                                 - 14 -
+
+
+Es gab eine erneute Anfrage wegen eines Aufn�hers. Dieses ist aber erst m�glich wenn das
+Farbspektrum des Logos sinnvoll gesenkt wird. Michael - Andr� Arnemann schlug vor sich darum zu
+k�mmern.
+Es m�ssen Plakate, da die Best�nde aufgebraucht sind, neu gedruckt werden. Da es die bisherige
+Druckerei nicht mehr gibt muss eine neue kosteng�nstige Druckerei gefunden werden. Es soll dann
+dort, wenn es kostenm��ig im Rahmen bleibt, auch ein Tischbanner bestellt werden. Der Hersteller
+der MechForce-Tshirts ist weiterhin nicht erreichbar.
+Michael - Andr� Arnemann plant folgende Cons zu besuchen. Nordcon, Hspielt und den Ph�nixcon.
+Des Weiteren m�chte er auch die Einladung der Cerberusgarde annehmen. Diese hat er in
+S�ddeutschland kennen gelernt. Dies dient auch zur Belebung von Kontakten im s�ddeutschen Raum.
+
+Sonstiges
+Es gibt die Anfrage �ber Sammelbestellungen in die USA. Dies war bereits im letzten Jahr
+beschlossen worden. Eine Bestellung kam aber leider nicht zustande. Hier es muss noch gekl�rt
+werden, wie es mit Einfuhrzoll, Kosten f�r Transport und Verpackung, die Abrechnungsmodalit�ten
+und ein m�glicher Preisnachlass / Mengenrabatt bei HeavyMetalPro bestellt ist.
+Es wird erneut angefragt welche Projekte wir den passiven Mitgliedern anbieten k�nnen. Die Frage
+bleibt unbeantwortet im Raum.
+Geohex existiert nicht mehr.
+Es sollen Kontakte zu Tabletopzeitschriften in Papier und digital geschlossen werden um sich in der
+�ffentlichkeit zu pr�sentieren. Insbesondere sollten wir versuchen im Br�ckenkopf zu erscheinen, da
+es zum Zeitpunkt die am meisten gelesene Zeitung ist. Es wurde auch vorgeschlagen Szenarien und
+Turniere auf Conventions mittels Webcam auf Livestreams anzubieten.
+Es wurde die Frage gestellt wie die aktuellen Chapteraufstellungen aussehen. Diese wurden von
+Michael - Andr� Arnemann verteilt.
+15:42 Uhr Die Veranstaltung wird durch Jens Mohrmann geschlossen.
+
+                                                           Terra Post 30
+                                                                 - 15 -
+
+
+Chapterliste der Mechforce Germany e.V.
+
+A01                          A28                            A33
+
+      Killing Shadows              1. Norddeutsche               Hell's Lancer
+                                    Mechbrigade
+   32. Lyranische Garde                                     21st Centauri Lancer
+                                  Martin Sachse                   Volker Simon
+      Bj�rn Drewes            Telemannstra�e 41
+ Schwalbenplatz 19                                          Friedrich-Ebert-Str. 37
+                                 20255 Hamburg                  22459 Hamburg
+    22307 Hamburg
+
+A35                          A38                            A39
+
+    Pride of the Chancellor       Namenlose 13                    Concordats
+  2. Deathcommandos                                               Commandos
+                              Michael Brockhaus
+        Marcel Evers         Schaumburger Str. 26c                 Gerd R�ling
+    Koldingstra�e 1 b                                           Maschwiesen 5
+                                 30419 Hannover
+      22769 Hamburg                                               31275 Lehrte
+
+A41                          A42                            A43
+
+    Legions of Vega           MacCarron's Armored Cavalary            Wolfs Dragoons
+                                        1. Nachtreiter
+    Ole Zimmermann                                             Martin Heinrichs
+        Dipfelweg 34              Christian Blau            Gerhard-Hauptmann-
+                                  Kirchstra�e 69
+      30537 Hamburg             26871 Papenburg                          Platz
+                                                             24537 Neum�nster
+
+
+Chapterliste der Mechforce Germany e.V.
+
+A44                           A45                       A46
+
+      1st Prosperina Hussars          Hamburg Hussaren         40th Dieron Regulars
+        The Blood Suckers                                    The Shield of true belief
+                                    Markus Kerlin
+   Johannes Heidler            Cesar-Klein-Ring 22             Frank Bolus
+      Neugasse 26                                        Schulte�damm 16 b
+       07743 Jena                 22309 Hamburg
+                                                            22391 Hamburg
+
+A47                           A48                       A49
+
+        Pr�torianer                  Headhunter                2nd Nightstalkers
+      Markus Klein                  Stephan Wei�
+     Felderseite 4 a            Buschdorfer Str. 7         Mirco Sch�nstein
+  41366 Schwalmtal
+                                     53117 Bonn         Ernst-Bergeest-Weg 38C
+
+                                                            21077 Hamburg
+
+   Wolltest du schon immer mal einen Omni-Mech mit mehreren
+    Konfigurationen oder einen besseren schwereren IS-Mech?
+
+Werde Lanzenf�hrer oder Kompanief�hrer!
+
+       F�r jedes Mitglied gibt es die M�glichkeit einer Akademie-Pr�fung:
+Jeder Akademie-Leiter kann f�r jedes Haus und jede Timeline eine Pr�fung abnehmen.
+Hierzu braucht Ihr euch lediglich an Carsten Fegel, Harmsweg 11e, 22179 Hamburg
+(cfegel@freenet.de) wenden und euch anmelden. Alles Weitere werden wir dann
+veranlassen. Der Pr�fer nimmt dann zu euch Kontakt auf und ihr vereinbart Ort und Tag der
+Pr�fung. Dann k�nnt ihr eurer Wissen und eure spielerischen F�higkeiten in Sachen Davion
+oder Kurita oder Jade Falke oder was immer ihr spielt unter Beweis stellen.
+
+
+Chapterliste der Mechforce Germany e.V.
+
+B01                          B13                    B18
+
+      Killing Shadows             The Steel Beasts         Shark Bait IV-phi
+
+           Able Battalion         Benjamin Hoherz   2nd Army V-Mu, 301 Div.
+      Bj�rn Drewes                 Ropraredder 77
+ Schwalbenplatz 19                 21031 Hamburg     Michael Brockhaus
+    22307 Hamburg                                   Schaumburger Str. 26c
+
+                                                        30419 Hannover
+
+B29                          B32                    B33
+
+     Startroopers                 Second Sight              M. O. D.
+
+     Volker Simon            2.Conf.Res.Cav.1.Reg.      Wolfgang Schmidt
+Friedrich-Ebert-Str. 37                                       M�hlweg 2
+                                   Marcel Evers
+   22459 Hamburg               Koldingstra�e 1 b    06255 Schaftst�dt
+
+                                 22769 Hamburg
+
+B34                          B35                    B36
+
+       Life through Service   Westfalia Dragoons           1. Kestrel Grenadiers
+
+6th Ghost,3rd Battalion         Martin Brehmer           Christian Blau
+                              Heinz-Baak-Weg 6           Kirchstra�e 69
+     Jens Mohrmann           33758 Schlo� Holte     26871 Papenburg
+        Tannenweg 3
+
+      27232 Sulingen
+
+
+     Chapterliste der Mechforce Germany e.V.
+
+B37                      B38                        B39
+
+         Wolfs Dragoons       11. Lyranische Garde             Ryuken-Omo
+                                                          Schwerter des Drachen
+   Martin Heinrichs          Denis Bl�ser               Christian Bl�ser
+Gerhard-Hauptmann-          Felderseite 4a               Felderseite 4a
+                         41366 Schwalmtal           41366 Schwalmtal
+             Platz
+ 24537 Neum�nster                                   B42
+
+B40                      B41                                1st Prosperina Hussars
+
+         Wildcards                 Kriegerhaus          The Blood Suckers
+                                   Ma-Tsu Kai          Johannes Heidler
+R�diger Lennartz
+Kastanienweg 6               Markus Klein                 Neugasse 26
+ 22395 Hamburg             Felderseite 4 a                 07743 Jena
+                         41366 Schwalmtal
+
+B43                      B44                        B45
+
+    2nd Hobo Cavalry              Headhunter              Ryoken-yon
+11th Legion of Vega
+                            Stephan Wei�              Mirco Sch�nstein
+Patrick Kl�tzke          Buschdorfer Str. 7
+Lindenallee 52A                                     Ernst-Bergeest-Weg 38C
+20259 Hamburg                 53117 Bonn
+                                                       21077 Hamburg
+
+
+     Chapterliste der Mechforce Germany e.V.
+
+C01                                 C10                               C14
+
+    The Black Bears                  79th Blood Hussars                   Bloodclaw
+                                          Omega Galaxy
+     50th Striker Cluster                                                  5th Battle Cluster
+                                    Benjamin Hoherz
+    Bj�rn Drewes                     Ropraredder 77                   Markus Klebowski
+Schwalbenplatz 19                    21031 Hamburg                         Sternstr.10
+                                                                            24113 Kiel
+  22307 Hamburg
+
+C17                                 C28                               C33
+
+      Black Claws                     The Ravenbreak                       Dorsai's Peacemaker
+
+         14th Battle Cluster, Beta         14th Raven Battle Cluster       Volker Simon
+                                                                      Friedrich-Ebert-Str. 37
+ Michael Brockhaus                    Andreas Dommen
+Schaumburger Str. 26c               Auf dem Goldberge 7                  22459 Hamburg
+                                    27777 Ganderkesse
+   30419 Hannover
+
+C37                                 C38                               C39
+
+      Wolf Spiders                   Dawn Riders                            13th Wolfsgarde
+
+          Wolf Marauders             52th Striker Cluster                  Thomas Reichel
+
+Magnus Knoblauch                     Carsten Fegel
+                                    Harmsweg 11e
+Othmarscher Kirchenweg 103A         22179 Hamburg
+             Zimmer 122
+
+   22763 Hamburg
+
+
+Chapterliste der Mechforce Germany e.V.
+
+C40                           C41                         C41
+
+      Battlecluster Omega IV         1. NovaCat Guards          21th Cruiser Cluster
+                              Alpha Galaxy: Hand of Fate
+   Martin Heinrichs                                         Mirco Sch�nstein
+Gerhard-Hauptmann-                 Christian Blau         Ernst-Bergeest-Weg
+                                   Kirchstra�e 69
+             Platz            26871 Papenburg                          38C
+24537 Neum�nster                                             21077 Hamburg
+
+Hier k�nnte dein                                                                 Quelle: http://iscs.teamspam.net/
+Chapter stehen!
+
+     Gr�nde dein eigenes
+Chapter und melde dich bei
+
+                mir:
+
+      Mitgliedsverwalter
+ Michael-Andr� Arnemann
+
+      Humboldtstra�e 18
+      29313 Hamb�hren
+
+M�chtest du ein Chapter       A666                        B666
+gr�nden? Hast du keine
+                                    Der erste Kreis             Der erste Kreis
+      oder nur wenige
+Mitglieder in deiner N�he          Vorstand-Chapter            Vorstand-Chapter
+                                   Jens Mohrmann               Jens Mohrmann
+         zu fighten?
+                                      Tannenweg 3                 Tannenweg 3
+Dann gr�nde ein eigenes             27232 Sulingen              27232 Sulingen
+Ein-Mann-Chapter in der
+
+         Mechforce!
+
+    Setze deine Haus-
+   maschine mit einem
+   eigenen Pool gegen
+    deine Gegner ein!
+
+
+BT-Spielecenter Deutschland Stand: Februar 2010
+
+                     Fantasy-Reich                                                Atlantis
+
+                     Europaplatz (Ostseehalle)                                      Litzowstra�e 17
+                                      Kiel                                           22041 Hamburg
+                                                                   Homepage: www.atlantis-hamburg.de
+ Termin: Wir treffen uns jeden 2. Samstag im Monat
+             ab 12:00 Uhr. 1. Termin 17.12.2005                  Fantasyladen mit vielen Spielfl�chen und
+                                                        Spielm�glichkeiten zu MW:DA und Classic Battletech.
+  Kontakt: Michael Meeves email: garde@TerHeg.de
+                  Kommen auch ohne Einladung                  Einfach Mitarbeiter ansprechen bzw. Aushang
+                                                                                         beachten.
+       Battletech Treff Braunschweig
+                                                              Kontakt: Ingolf Tews, email: info@atlantis-
+  Jugendzentrum M�hle, an der Neustadtm�hle 3, im
+          Gruppenraum 2, in 38100 Braunschweig                                         hamburg.de
+
+Programm: 1x die Woche wird Battletech gespielt.                                 Auenland
+Abwechseld Mo.& Di. ab 18.30 Uhr
+Kontakt: Jan F. Rehse, email: jan_f_rehse@yahoo.de          Gutenbergstr. 38, 44139 Dortmund, Tel.: 0231-
+                                                                     529855, FAX: 0231-529859, email:
+     Ladenlokal neben dem Games-In                                                mail@auenland.de
+
+                   (wird immer ausgeschildert)                              WTB von 1861
+       Karlsstrasse 43 (Innenhof), 80333 M�nchen
+                                                          Kneesestr.7, 22041 Hamburg, Tel.: 040 - 68 54 82
+    Programm: Wir sind eine Spielerkreis von ca. 30                               Mo 19:00 bis 21:00
+   Personen (darunter auch Frauen!). Unser Treffen
+  findet jeden 2. Samstag eines Monats statt (Beginn       Programm: Regelm��ig wird hier BattleTech und
+     10.00 Uhr, bis ca. 19.00 Uhr). Es gibt ein Liga-   andere Strategiespiele veranstaltet. Gespielt wird fast
+  System (2 Ligen) und eine Kampagne. Figuren und       jeden Montag ab 19:15 bis open end (vorher anrufen
+    Datenbl�tter werden gestellt, falls jemand keine
+                                                                 ob jemand da ist, Volker Simon oder Jens
+                         eigenen Figuren hat.                                          Koopmann).
+     Kontakt: Holger Rogozinski, email: H-Rogo@t-
+                                                           Anmerkung: Der WTB ist ein Verein und erfordert
+                                  online.de                eine Mitgliedschaft bei regelm��iger Nutzung der
+                                                         R�umlichkeiten. Aber man mu� nicht sofort Mitglied
+          BattleTechTreff in Bremen                        werden, erstmal ist jeder neuer Spieler Gast und
+
+                        B�rgerhaus Mahndorf                    kann durch pers�nlichen Kontakt sp�ter sich
+                                                        entscheiden, ob er die Leistungen des Vereins weiter
+   Wann: alle 14 Tage Sonntags ab 15.00. Rythmus
+bitte unten in der Kontaktadresse erfragen, u.U kann                      in Anspruch nehmen m�chte.
+                                                        Kontakt: Volker Simon oder Jens Koopmann, Telefon:
+        man auch bei jemandem von uns mitfahren
+    Programm: Auch wir geben Einf�hrungsrunden,                  siehe oben, email: battletech@vsimon.de
+spielen Mechwarrior und quasi jede Zeitschiene ist bei
+                                                                     Jugendzentrum Pappes
+                              uns vertreten.
+     Kontakt: Markus Hohmann, email: Info@erste-                                        Meerbusch
+                                                                                    www.pappes.de
+                                  Hofgarde
+                                                                        Jeden ersten Samstag im Monat
+                Spieleland Hamburg                      Kontaktperson: Andreas Wallmeier zu erreichen unter
+
+                Dammtorstr.12, 20354 Hamburg                           blackbattalion@blackbattalion.de
+
+Jeden dritten Do.im Monat findet ein CBT Treffen von                     Cafe Untouchables
+                      16:00 - 22:00 Uhr statt.
+                                                                            Schulgasse 7, A-1180 Wien
+    Kontakt: Marcel Evers, email: Mordian@gmx.de                           Zu erreichen mit U6 Station
+                                                                           W�hringerstrasse/Volksoper
+Spielertreff f�r Battletech N�rnberg
+                        TheBeanBar                                       Jeden Sonntag von 17:00 bis ?
+                                                               Hier findet ihr Spielm�glichkeiten zu Classic
+Zerzabelshofstr. 23
+90478 N�rnberg                                                                          BattleTech.
+Tel: 0911/2127299                                                  Johann Haderer (FANPRO Commando)
+Ansprechpartner:
+yasokuuhl@gamemaster-nuernberg.de                                         email: jhaderer@hotmail.com
+
+                                                                         BT-Treff-Hannover
+
+                                                         Kontakt: Michael Brockhaus, Quantelholz 33, 30419
+                                                                 Hannover, email: sc_michael@battletech-
+                                                                hannover.de, Homepage: www.battletech-
+                                                                                       hannover.de
+
+Terra Post 30
+     - 22 -
+
+
+Clan Ehrenregeln f�r Chapterfights
+
+Da es bisher immer wieder zu Mi�verst�ndnissen und Unklarheiten bei den Ehrenregeln f�r
+Clan Chapterfights kam, hat Marcel Evers, mit Hilfe von Magnus Knoblauch, die folgenden
+Regelungen f�r Clan Chapterfights aufgestellt, welche ab sofort verbindlich sind.
+
+Einleitung:
+
+Nach den von den Clans "Zellbrigen" genannten Regeln f�r Einzelduelle muss jeder Clanspieler
+f�r jeden seiner Mechs ein bestimmtes Ziel ansagen. Eine solche Ansage h�rt sich in etwa so an:
+,,Ich bin Sterncaptain Hagan Pyre vom Clan Jadefalken. Ich steuere den einzelnen Daishi der
+Delta Nova. Hiermit fordere ich den Piloten des Battle Masters mit dem Einheitsabzeichen "11"
+zu einem Zweikampf zwischen Kriegern nach den Regeln des Zellbrigen. Niemand mag sich in
+diesen ernsten Handel einmischen."
+Im Verlaufe eines solchen Duells darf kein Clankrieger einen der daran beteiligten Mechs
+angreifen. Sollte ein Innere Sph�re Mech in den Zweikampf eingreifen, so steht es dem
+duellierenden Clankrieger frei, zus�tzlich auch diesen noch anzugreifen - immer vorausgesetzt, das
+noch kein anderer Clankrieger den eingreifenden Mech bereits gefordert hat.
+
+Ein Duell gilt als beendet, sobald einer der beiden Kontrahenden zerst�rt, kampfunf�hig oder
+vom Schlachtfeld (Spielplan) geflohen ist.
+
+Die Zellbrigen-Ehrenstufen werden wie folgt definiert:
+
+Auf Ehrenstufe 1 befolgt der Clankrieger strikt alle vorgegebenen Regeln, egal, wie sich sein
+Gegner verh�lt. Der Clankrieger feuert keinem Mech in den R�cken, so lange nicht dieser in der
+gleichen Runde auf ihn feuert. Er selbst dreht einem Gegner niemals den R�cken zu. Der Clankrieger
+bricht niemals von sich aus die Sichtlinie und er�ffnet das Feuer auf seinen Gegner erst, sobald er in
+seines Gegners Waffenreichweite kommt.
+
+Auf Stufe 2 befolgt der Clankrieger die Ehrenregeln, solange sein Gegner keine unehrenhaften
+Handlungen vollf�hrt, die dem Clankodex widersprechen (eine dritte Partei mischt sich ein, eine an
+dem Zweikampf beteiligte Partei feuert auf eine Einheit, welche an einem anderen Zweikampf
+teilnimmt. ). In diesem Falle darf der Clankrieger auf alle Einheiten feuern, die ihn unter Beschu�
+nehmen, unabh�ngig davon ob sich die Einheit in einem Duell mit einem anderen Clankrieger
+befindet. Auf Level 2 darf der Clankrieger gegnerischen Mechs in den R�cken feuern, aber er darf sich
+nicht, wenn er nach dem gegnerischen Mech in der Initiative zieht, sich in den R�cken des Gegners
+bewegen ( es sei denn er verzichtet dann auf seinen Angriff ). Alle anderen Clankrieger feuern
+weiterhin nur auf ihren direkten Duellgegner. Der Clankrieger unterbricht die Sichtlinie f�r h�chstens
+drei Runden und versucht danach schnellstm�glichst die Sichtlinie wieder herzustellen. Der
+Clankrieger darf das Feuer er�ffnen, sobald sein Gegner in Reichweite seiner Waffen ist.
+
+Auf Stufe 3 schlie�lich l�sst ein unehrenhaftes Handeln von gegnerischen Mechs das gesamte
+Zellbrigen-Ritual null und nichtig werden. Alle Clanmechs d�rfen ihre Gegner bis zum Ende des
+Szenarios nach Gutd�nken angreifen. Clanmechs d�rfen, schon bevor unehrenhafte Handlungen
+begangen wurden, dem Gegner in den R�cken feuern, das Feuer auf jede Reichweite er�ffnen und
+beliebig lange die Sichtlinie unterbrechen. Sie d�rfen jedoch nicht auf andere Mechs au�er ihrem
+direkten Gegner feuern, bis eine unehrenhafte Handlung von ihrem Gegner ausgef�hrt wird.
+
+Auf Stufe 4 kommen die Duellregeln gar nicht erst zum Einsatz.
+
+                                                           Terra Post 30
+                                                                 - 23 -
+
+
+Nahkampfattacken
+
+Im Gegensatz zu den formalen Regelungen, die f�r ein Zweikampfduell gelten, entspringt die
+Abneigung der Clans gegen�ber durch Mechs ausgef�hrten Nahkampfattacken wohl eher einem
+weitverbreiteten Brauch. Es gibt keine feststehende Begr�ndung hierf�r.
+
+Die vier Stufen der Beschr�nkungen f�r Nahkampfangriffe gliedern sich wie folgt:
+
+Auf Ehrenstufe 1 wird ein Clankrieger unter keinen Umst�nden einen Nahkampfangriff im Verlauf
+von Mechk�mpfen ausf�hren.
+Auf Stufe 2 wird ein Clankrieger unter keinen Umst�nden einen Nahkampfangriff im Verlauf
+von Mechk�mpfen ausf�hren.
+Auf Stufe 3 d�rfen Mechs, die selber einen Nahkampfangriff durchgef�hrt haben, auch das Ziel von
+Nahkampfangriffen werden.
+Auf Stufe 4 wird das Verbot von Nahkampfattacken von Anfang an ignoriert.
+
+R�ckzug
+
+Clankrieger verachten ihre Gegner aus der Inneren Sph�re, weil sie sie f�r nichts anderes als
+dahergelaufene Freigeburten in minderwertigen Mechs halten. Wenn es sich nicht gerade um den
+direkten Befehl eines Vorgesetzten handelt, gilt der R�ckzug aus einem Gefecht mit einem solch
+unw�rdigem Gegner f�r einen Clankrieger als so ehrlos, dass Worte es kaum auszudr�cken verm�gen.
+Lie�e man ihnen bei einer verlorengegebenen Schlacht die Wahl, sich zur�ckzuziehen oder
+weiterzuk�mpfen, w�rden sich die meisten wohl eher f�r einen Tod im Kampf entscheiden.
+
+Die vier Stufen der R�ckzugsverweigerung ergeben sich wie folgt:
+
+Auf Ehrenstufe 1 wird sich ein Clankrieger niemals zur�ckziehen.
+Auf Stufe 2 darf sich der Clankrieger nur dann zur�ckziehen, wenn er sich Mechs mit
+Sternenbund-Technologie ( Techlevel 2 ) gegen�bersieht - jedoch nicht, wenn es sich bei seinen
+Gegnern um Infanterie, konventionellen Fahrzeugen, oder Mechs mit einer Technologie der "3025er
+Zeitschiene"( Techlevel 1) handelt.
+Auf Stufe 3 darf sich ein Clankrieger zur�ckziehen, wenn er gegen Mechs jeglicher Art k�mpft -
+aber nicht vor Infanterie oder konventionellen Fahrzeugen.
+Bei Stufe 4 darf sich ein Clankrieger zur�ckziehen, wann immer er dies f�r richtig h�lt.
+
+Gel�nde
+
+Auf Ehrenstufe 1 rodet der Clankrieger keine W�lder und steckt sie auch nicht in Brand. Er
+verschanzt sich nicht in Geb�uden und schie�t auch nicht auf diese ( jedoch kann er auf Einheiten in
+Geb�uden schie�en, jedoch nicht direkt auf das Geb�ude ).
+Auf Stufe 2 verh�lt sich der Clankrieger wie auf Stufe 1, au�er sein Gegner hat vorher W�lder
+gerodet oder in Brand gesteckt oder Geb�ude direkt beschossen.
+Auf Stufe 3 sind dem Clankrieger jedes m�gliches taktisches Mittel erlaubt, inklusive W�lder roden
+oder in Brand schie�en und Geb�ude beschie�en.
+Auf Stufe 4 gelten die gleichen Regeln wie auf Stufe 3.
+
+                                                           Terra Post 30
+                                                                 - 24 -
+
+
+Gro�es Open Battletechturnier auf dem NordCon 2010
+
+Es ist wieder soweit!
+
+Vom 04.06. - 06.06. findet in Hamburg der NordCon statt.
+Wie jedes Jahr so m�chte die MechForce Germany e.V. auch dieses Jahr wieder ein gro�es Open
+Battletechturnier auf dem NordCon anbieten.
+Mitspielen kann jeder der Lust auf einen spannenden Tag voller Battletech Herausforderungen hat.
+Start ist Samstag den 04.06., um 11:00 Uhr
+
+Regeln:
+
+Jeder Spieler baut sich eine Aufstellung mit beliebig vielen Mechs aus allen Zeitschienen (Tech LV 1,
+2 und Clan) f�r Maximal 5000 BV (BV1).
+Diese Aufstellung spielt er in mindestens 4 Runden nach Schweizer System gegen die Aufstellungen
+seiner Gegner.
+Gespielt wird nach Total Warfare Regeln.
+Zus�tzlich bekommt jeder Spieler pro Kampf 2 Wiederholungsw�rfe, die er passiv (d.h. auf Ereignisse
+die den eigenen Mech betreffen) benutzen kann.
+Sondermunition nach Total Warfare ist erlaubt (Tech LV 1+2).
+Eine Abweichung von den Total Warfare Regeln ist die Initiative, welche nach den alten Kompendium
+Regeln abgehandelt wird. (Initiative Gewinner bewegt den einen letzten Mech. Wann immer ein
+Spieler doppelt so viele, oder mehr, Einheiten hat wie sein Gegner muss er eine Einheit bewegen).
+W�lder haben einen halbierten CF.
+Es wird ohne Feuer und Rauch gespielt.
+Alle Mechs haben Pilot: 5 Gunnery: 4 (egal welcher Tech LV)
+Gespielt wir auf 2 Battletechkarten nach Einigung der Spieler (Falls keine Einigung erzielt wird 2
+Grundkarten Berge au�en).
+Die Runde dauert 1 � Std.
+Ende ist voraussichtlich Sa. 22:00 Uhr
+----------------
+Au�erdem wird ein Nachtszenario angeboten.
+
+Start 23:30 Uhr
+Gespielt wird ein spannendes Mechwarrior Konzeptszenario in der Zeitschiene 3025 (also Tech LV 1).
+In den Wirren des zweiten Nachfolgekrieges kommt es zu einem massiven Angriff auf den Palast des
+Himmels auf Sian. Mit einem Trick und einer eingeschleusten Technologie erhofft sich Haus Davion
+den entscheidenden Vorteil bei der Extraktion ihres Agenten.
+Jedoch haben sie die Rechnung ohne die Kampfmoral der Todeskommandos gemacht, die den Palast
+verteidigen.
+Ende sp�testens 08:00 Uhr
+-----------------
+Konzeptszenarien
+
+Start 10:30
+
+�ber den Tag verteilt bietet die MechForce Germany e.V. verschiedene Mechwarrior
+Konzeptszenarien verschiedener Zeitschienen an. Lasst euch �berraschen.
+
+Die NordCon Homepage findet ihr unter www.Nordcon.de
+Wenn ihr noch Fragen habt schreibt mir einfach eine Mail an: Mordian@gmx.de
+
+In fine Liao
+
+                                                           Terra Post 30
+                                                                 - 25 -
+
+
+                      House Davion Timeline
+
+2213: New Avalon besiedelt
+2237: Kornrebellion
+2239: Abkommen von New Avalon ratifiziert, Jason Hasek als erster Ministerpr�sident
+gew�hlt
+2255: Zweites Abkommen von New Avalon ratifiziert, Sandra Lockhart als erste
+Ministerpr�sidentin auf Lebenszeit gew�hlt
+2271: Liga Freier Welten gegr�ndet
+2293: Erster auf New Avalon gebauter Frachter eingeweiht
+2315: Terranische Hegemonie gegr�ndet
+2317: Crucispakt unterzeichnet, Lucien Davion zum ersten Pr�sidenten der Vereinigten
+Sonnen ernannt
+2319: Draconiskombinat gegr�ndet; Ministerium des Milit�rgeheimdienstes gegr�ndet
+2332: Lucien Davion tritt zur�ck, Charles Davion zum Pr�sidenten ernannt, Lucien Davion
+stirbt
+2340: Charles Davion stirbt, Reynard Davion zum Pr�sidenten ernannt
+2341: Lyranisches Commonwealth gegr�ndet
+2345: Acalapakt unterzeichnet
+2346: Almachabkommen unterzeichnet
+2366: Konf�deration Kapella gegr�ndet
+2371: Reynard Davion stirbt, Etien Davion zum Pr�sidenten ernannt
+2373: Magistratsbeh�rde gegr�ndet
+2378: Etien Davion begeht Selbstmord, Paul Davion zum Pr�sidenten ernannt
+2394: Paul Davion stirbt, Marie Davion zum Pr�sidenten ernannt
+2398: Zeitalter der Kriege beginnt
+2399: Novaya Zemlya - Zwischenfall
+2402: Marie Davion stirbt, Edmund Davion zum Pr�sidenten ernannt
+2412: Areskonventionen unterzeichnet
+2415: Edmund Davion stirbt, Edward Davion zum Pr�sidenten ernannt
+2417: Novemberverschw�rung beginnt, Edward Davion ermordet, Simon Davion zum
+Pr�sidenten ernannt; F�rstent�mer gegr�ndet
+
+                                                           Terra Post 30
+                                                                 - 26 -
+
+
+2418: Simon Davion zum ersten Prinz der Vereinigten Sonnen ernannt
+
+2457: Vereinigte Sonnen gelangen in Besitz von Pl�nen f�r BattleMechs, Simon Davion
+stirbt, James Davion zum Prinzen ernannt
+
+2467: James Davion ermordet, Ellen Davion zur Prinzessin ernannt
+
+2473: Nachfolgeakt erlassen
+
+2502: Ellen Davion tritt zur�ck, William Davion zum Prinzen ernannt
+
+2510: Ellen Davion stirbt
+
+2512: William Davion stirbt, Alexander Davion zum Prinzen ernannt; Cassandra Varnay,
+David Varnay, Nikolai Rostov, Laura Davion, and Carmen Davion zu Regenten ernannt
+
+2518: Verratsgerichts - Verhandlungen beginnen
+
+2520: Verratsgerichts - Verhandlungen enden
+
+2524: Davion B�rgerkrieg beginnt
+
+2537: Davion B�rgerkrieg endet, F�rstent�mer aufgel�st
+
+2567: New Avalon - Abkommen unterzeichnet
+
+2571: Sternenbund gegr�ndet
+
+2577: Vereinigungskriege beginnen
+
+2597: Vereinigungskriege enden
+
+2600: Alexander Davion stirbt, Zane Davion zum Prinzen ernannt
+
+2659: Zane Davion stirbt, Sarah Davion zur Prinzessin ernannt
+
+2681: Sarah Davion stirbt, Samuel Davion zum Prinzen ernannt
+
+2696: Samuel Davion stirbt, Roger Davion zum Prinzen ernannt
+
+2703: Roger Davion stirbt, Joseph Davion zum Prinzen ernannt
+
+2728: Krieg der Davion - Nachfolge beginnt
+
+2729: Krieg der Davion - Nachfolge endet, Joseph Davion stirbt im Kampf, Richard Davion
+zum Prinzen ernannt
+
+2735: Vorbereitungsakt erlassen
+
+2745: Richard Davion stirbt, John Davion zum Prinzen ernannt
+
+2751: Simon Cameron stirbt
+
+2760: Grenzkrieg beginnt
+
+2762: Grenzkrieg endet, Exekutivbefehl 156 erlassen
+
+2766: Amaris Coup
+
+                                   Terra Post 30
+                                        - 27 -
+
+
+2781: Sternenbund aufgel�st
+2784: Operation Exodus findet statt
+2785: Towne Debakel
+2786: Erster Nachfolgekrieg beginnt
+2787: Kriegszonenaktionen werden zum Gesetz
+2796: Kentares IV Massaker
+2797: John Davion ermordet, Paul Davion zum Prinzen ernannt
+2798: Erneuerung beginnt
+2801: Erneuerung endet
+2821: Erster Nachfolgekrieg endet
+2825: Thomas Halder-Davion zum Feldmarschall ernannt
+2829: Colonel Damien Hasek zum Herzog von New Syrtis ernannt
+2830: Zweiter Nachfolgekrieg beginnt
+2842: Paul Davion stirbt
+2843: Michael Davion zum Prinzen ernannt
+2846: Ministerpr�sident Peter Davion weigert sich Rebellion anzuf�hren
+2854: Marathon - Offensive beginnt
+2861: St. Ives �berraschungsangriff findet statt
+2864: Zweiter Nachfolgekrieg endet
+2866: Dritter Nachfolgekrieg beginnt, Operation Pendragon beginnt
+2873: Michael Davion stirbt, Carl Davion zum Prinzen ernannt
+2876: Carl Davion stirbt im Kampf, Melissa Davion zur Prinzessin ernannt, Reform des
+Vereinigten Sonnen Milit�rs findet statt
+2892: Melissa Davion stirbt, Joseph Davion II zum Prinzen ernannt
+2905: Waffenstillstand von Van Diemen IV unterzeichnet
+2931: Joseph Davion II gibt den Thron auf, Peter Davion II zum Prinzen ernannt
+2935: Joseph Davion II stirbt
+2961: Peter Davion II ermordet, Andrew Davion zum Prinzen ernannt
+2999: Andrew Davion stirbt, Ian Davion zum Prinzen ernannt
+3003: Michael Hasek heiratet Marie Davion-St. Claire
+
+                                                           Terra Post 30
+                                                                 - 28 -
+
+
+3013: Ian Davion get�tet, Hanse Davion zum Prinzen ernannt, Michael Hasek-Davion zum
+Herzog von of New Syrtis ernannt
+3015: New Avalon Institut der Wissenschaften gegr�ndet
+3022: McCarron's Krieg beginnt, Vereinigtes Commonwealth Allianz - Dokument
+unterzeichnet
+3025: McCarron's Krieg endet, dritter Nachfolgekrieg endet
+3026: Operation Galahad 3026 findet statt
+3027: Operation Galahad 3027 findet statt
+3028: Hanse Davion heiratet Melissa Steiner, Vierter Nachfolgekrieg beginnt, Vereinigtes
+Commonwealth inoffiziell gegr�ndet
+3029: St. Ives Kompakt gegr�ndet, Freie Republik Tikonov gegr�ndet, Michael Hasek-
+Davion get�tet, ComStar - Interdikt der Vereinigten Sonnen
+3030: Vierter Nachfolgekrieg endet
+3031: Freie Republik Tikonov absorbiert
+3034: Raselhaag Republok gegr�ndet, Skye - Krise
+3039: Krieg von of 3039 beginnt
+3040: Krieg von 3039 endet
+3041: Vereinigtes Commonwealth Milit�r gegr�ndet
+3050: Klans invadieren die Innere Sph�re
+3052: Schlacht von Tukayyid, Hanse Davion stirbt
+3055: Melissa Steiner Davion ermordet
+3056: Ryan Steiner ermordet, Vereinigtes Commonwealth offiziell gegr�ndet, Archon-Prinz
+Victor Steiner-Davion �bernimmt die F�hrung des Vereinigten Commonwealth
+3057: Lyranische Allianz gegr�ndet, Konf�deration Kapella und Liga Freier Welten
+invadieren das Vereinigte Commonwealth
+3058: Invasion von Coventry
+
+                                                           Terra Post 30
+                                                                 - 29 -
+
+
+Kolumne von Gerd R�ling
+
+Wieder einmal haben wir die Battletech-Convention in Anr�chte geschafft, viel Arbeit und
+Computerstunden damit zugebracht, alles unter einen Hut zu bringen. Die Frau genervt und sein Kind
+teilweise vernachl�ssigt. Aber dann doch eine gute Veranstaltung auf die Beine gestellt. Diesmal mit
+mehr Mechforce-Teilnehmer als letztes Mal, daf�r aber leider die Gesamtzahl erheblich geringer. Da
+fragt man sich als Orga, was fehlte um die Couch-Potatoes hinter dem Sofa hervor zu locken? Am
+Programm kann es nach meiner Einsch�tzung nicht gelegen haben. Der Termin war eher als letztes
+Mal bekannt und das Essen war bis auf eine zerkochte K�sesauce richtig lecker. Wir haben uns einiges
+einfallen lassen und sind an alle Foren und Communities herangetreten.
+Ich m�chte hier nicht meckern, da ich selber ja bei den letzten Cons auch nicht anwesend war. Konnte
+ich meiner Familie auch kaum verkaufen, dass ich nun schon wieder f�r ein Wochenende irgendwo
+hin muss, um stundenlang zu w�rfeln und dann gegen Morgen in irgendwelchen Ecken zu versuchen,
+wenigstens soviel Schlaf zu bekommen, um unfallfrei wieder am n�chsten Nachmittag v�llig
+zerschlagen, nach Hause zu kommen. Die Erlebnisse kann ich nicht erz�hlen, da mich dann die
+Familie nur ungl�ubig und kopfsch�ttelnd mit einem halben Ohr zu h�ren w�rde und ich sowieso zu
+m�de bin um das alles zu berichten.
+
+Nun stehen hoffentlich bessere Zeiten an, da die Lizenz zu mindestens in
+den Staaten vergeben ist und es weiter gehen soll. Dark Age scheint das
+Zeitliche zu segnen und wir werden die DA-Mechs als Minis in unser
+System einbauen k�nnen. Die Republik der Sph�re als Tummelplatz der
+alten Mechs, die von Infanterie und leichten Panzern zerlegt werden.
+Nicht zu vergessen die Baumf�ller, Ackerpfl�ger, Stollenmechs und
+Industriemechs, die mit Kettens�ge und Co. einem echten Battlemech
+nur wenig Spa� bringen.
+
+Ich habe im �brigen (das wollte ich eigentlich erz�hlen) eine Abhandlung
+�ber Battletech in berechneter physikalischer Ausfertigung erhalten. Ein Physiker aus Berlin (Name
+nenne ich noch nicht) hat mir einen ersten Abriss seiner Ideen und seiner Umsetzbarkeit von
+Battlemechs zu gesandt.
+
+                                                           Terra Post 30
+                                                                 - 30 -
+
+
+Ich habe zwar kaum Ahnung von Physik, aber ich glaube, wenn er von Effektivit�tsformeln, einer
+,,Marginalen Physik-Engine" und funktionsbehafteten internen Bauteilen, die auch brennen k�nnen,
+spricht, dann ist das f�r Experten. Hier spielen auch das derzeitige ECM-Wetter und Formeln wie:
+T=TGZ+TGA+GU+Pziel+B eine Rolle. Die Mechs erhalten drei Schichten: Panzerung, alles tragende
+Zwischenschicht und interne Struktur. Das W�rmeaufkommen wird auf zwei separaten B�gen
+bearbeitet und hat daher Auswirkungen auf das gesamte Verhalten des Mechs und es kann nur bis zu
+eine bestimmten Geschwindigkeit gefeuert werden, da dann der Mechs keine engen Kurve mehr
+laufen kann. Alles insgesamt recht ausf�hrlich und sicherlich physikalisch korrekt berechnet. Doch
+wer kann sich da rein denken und diese Regeln umsetzen? Solaris VII-
+Regeln finde ich schon gew�hnungsbed�rftig. Vielleicht hat jemand von
+euch daran Interesse, dann nehme er bitte Kontakt mit mir auf.
+Ansonst hat keiner einen L�sungsvorschlag der letzten R�tselfrage
+geschickt, vielleicht f�r euch Landeier zu schwer. Daf�r bekommt ihr
+auch jetzt keine L�sung. Das habt ihr nun davon. Dennoch hier die n�chst
+R�tselfrage: Welche Einheit tr�gt dieses Anzeichen?
+Es gibt vielleicht was zu gewinnen, kommt auf euch an, wie nett ihr seid!
+
+                    Gerd R�ling, Mitgliedsbetreuer Mechforce Germany e.V.
+
+                                                           Terra Post 30
+                                                                 - 31 -
+
+
+Zweite Kolumne von Gerd R�ling
+
+Seien wir ehrlich, die Zeiten sind miserabel: Wizkids wurde von Topps dicht gemacht und unser
+geliebte Battletech vielleicht eingestampft, die BT-Szene br�ckelt und wir als Mechforce stehen nicht
+wirklich besser da. Als Mitgliedsbetreuer habe ich nicht wirklich was zu tun. Soweit die wirklich
+�blen Nachrichten.
+
+Aber Freunde! Ich lasse von meinem Hobby nicht
+ab. Etwa einmal die Woche treffe ich mich mit
+Spielern, die eine Szenario-Kampagne spielen und
+neben dem ganzen Unsicherheiten weiter spielen.
+Wir haben kaum Interesse an der Entscheidung
+von Amerikanern, die cBT f�r tot erkl�ren, denn
+bei uns auf der Platte lebt Battletech weiter und
+wir bestimmen, was gespielt wird. Eigene Mechs
+wie den Tauros k�nnen wir selber entwerfen und
+auf die Miniatur dazu produzieren. Dazu braucht
+es nat�rlich einen Verein wie die Mechforce um
+solche Projekte zu realisieren und BT weiter voran
+zu treiben. Ich denke da an den Anr�chte-Con, der
+zum zweiten Mal in Folge veranstaltet und
+erfolgreich war. Das war kein Treffen von
+Historikern, sondern ein Zusammenkommen
+diversester Spieler, die einfach Freude und
+Vergn�gen am Spiel Battletech hatten.
+In diesen Wochen werden neue Spieler im Raum
+Aachen und Karlsruhe ,,rekrutiert" zum denen
+auch alte Hasen sto�en, die dieses Spiel nie
+wirklich aufgegeben haben. Auch ohne
+Lizenznehmer in Deutschland werden auf der Spiele - Messe in Essen mit mir Fachgespr�che �ber BT
+gef�hrt. Ich war in diesem Jahr hoch erfreut, dass es immer noch diverse St�nde gab, die Battletech-
+Artikel f�hrten. Zinnfiguren wurden kartonweise angeboten und nat�rlich habe ich wieder mal
+zugegriffen. Auch der bei uns beliebte Holger Willert mit dem Fantasy - Encounter hatte ein volles
+Regal mit Zinnminiaturen und diverse Technical Handouts, Karten und Regelwerken. Wie bekannt f�r
+Mechforce-Mitglieder mit Rabatt.
+
+Fazit: Battletech ist nicht durch eine Firma oder durch Jordan Weisman bestimmt, sondern durch uns
+Spieler, die das Spiel erst ber�hmt und gro� gemacht haben. Daher der immer w�hrende Appell: H�rt
+nicht auf! Ich freue mich auch weiterhin �ber Chapterfights (auch wenn ich dann etwas arbeiten
+muss). Unsere �berlegungen m�ssen nur in die Richtung gehen, dass wir festlegen, was wir innerhalb
+der Mechforce tun bzw. �ndern k�nnen, um wieder mehr Schwung in den Spielbetrieb zu bekommen.
+Beteiligt euch an dem Prozess und wendet euch an den Vorstand, der ist da und h�rt euch zu.
+In diesem Sinne
+
+Gerd R�ling
+Mitgliedesverwalter Mechforce Germany e.V.
+
+                                                           Terra Post 30
+                                                                 - 32 -
+
+
+Mechforce - Konzeptcharakter IS 3025
+
+Total EP  Charactername                                                                Spielername     Mechforce-Nummer  erhaltene Eps  ausgegebene Eps  Gunnery  Piloting
+                                                                                                                                                   54         3       3
+50        Endre "Gl�ckskind" Morsorske                                                Markus Kerlin               137            62                54         3       3
+                                                                               Michael Andr� Arnemann             523            58                40         3       3
+46                                 Jason Vale                                                                     448            49                54         3       3
+                                                                                   Andreas Baumann                604            54                34         4       3
+37                                 Headhunter                                          Volker Simon               449            44
+                                                                                                                  xxx            42                66         3       3
+42        Ricky Henderson                                                          Michael Brockhaus              303            70
+                                                                                       Oliver Mundt               600            34                30         3       3
+32        Nathan Amaris                                                               Carsten Fegel               xxx            53                30         3       4
+                                                                                                                  xxx            43                28         4       4
+30                                    Xiu Jin                                       Thomas B�sener                654            30                30         3       3
+                                                                                     Sven Behrmann                xxx            30                24         3       4
+58                                    Forger                                         Jens Koopmann                117            31                26         3       3
+                                                                                                                  575            28                24         5       4
+22                                    Mr.Ice                                           Peter Kl�tzke              xxx            26                24         4       5
+                                                                                     Bj�rn Reimann                xxx            25
+41        Maximilian Hoth                                                            Jens Mohrmann                635            21                16         4       4
+                                                                                                                  606            16
+31                                    Mr.XXX                                           Gerd R�ling                599            15                12         5       6
+                                                                                     Bj�rn Reimann                xxx            14                16         4       4
+18        Xing Dao San                                                               Thorsten Elfers              xxx            16                12         4       5
+                                                                                     Hannes Vorholt               xxx            14
+18                                    UGH!                                             Marcel Evers               xxx            13
+                                                                                     Alexander Krajc              637            13
+19        Mino Tetsuhara                                                            Sebastian M�ller
+                                                                                     Nicole Mahnke
+16                                 Reminger                                          Sebastian Wulf
+                                                                                     Sven Bo�mann
+14                                       Joe                                         Nils Nordmeyer
+
+13                                    Elric 3
+
+9                                  unbekannt
+
+4                                  Ken Lin Do
+
+3                                     Cobra
+
+2                                  unbekannt
+
+4                                  Dark Angel
+
+2                                     Danial
+
+1                                  Zeronimus
+
+1         Angus McTodd
+
+Mechforce - Konzeptcharakter IS aktuell
+
+Total EP    Charactername                                                              Spielername     Mechforce-Nummer  erhaltene Eps  ausgegebene Eps  Gunnery  Piloting
+                                                                                                                                                   74         2       2
+    72     Takeo Yamamoto                                                            Jens Mohrmann                117            84
+    44        Homer Tifflor                                                          Sven Bo�mann                 xxx            56                54         3       3
+    44         Yin Shi Lon                                                                                        606            56                24         3       4
+    20            Archer                                                               Marcel Evers               303            32                30         3       3
+    20           Asmodai                                                              Carsten Fegel               xxx            32                30         3       3
+    20       Justin Credible                                                         Jens Koopmann                xxx            32                28         4       4
+    19                                                                               Sven Behrmann                604            31                28         4       4
+    17      Yankee Clipper                                                             Volker Simon               615            29                24         3       4
+    15    Zebediah Killgrave                                                       Magnus Knoblauch               xxx            27                22         3       4
+    14                                                                               Bj�rn Reimann                713            26                22         4       3
+    10              Rip                                                                Frank Bolus                523            22                16         4       4
+     7           Hewisch                                                       Michael Andr� Arnemann             xxx            19                16         4       4
+     7      Simon Phoenix                                                             Dirk H�mburg                xxx            19                14         5       3
+     5       Kene Ahnung                                                             Thorsten Elfers              448            17                16         4       4
+     4         Cordum 01                                                           Andreas Baumann                575            16                16         4       4
+     4     Demolitian Dimitri                                                          Gerd R�ling                xxx            16                16         4       4
+     4       Damon Squire                                                                                         714            16
+     3                                                                                  Adrian Otto               599            15                12         4       5
+     3             Crade                                                           Norbert Siggelkow              558            15                12         4       5
+     2          Nor Drage                                                                                         449            14
+     2                                                                               Alexander Krajc              600            14                12         4       5
+     1             Cobra                                                              Martin Sachse               xxx            13                12         5       6
+     0          Kai Hagen                                                          Michael Brockhaus              137            12
+          Aslaion Linneweber                                                        Thomas B�sener
+                 John Do                                                               Felix Martins
+                                                                                      Markus Kerlin
+                 Callen 6
+               Alex Meier
+
+Mechforce - Konzeptcharakter Clan
+
+EP Total  Charactername                                                        Spielername             Mechforce-Nummer  erhaltene Eps  ausgegebene Eps  Gunnery  Piloting
+
+26                                    Hector                                   Oliver Mundt                       xxx            38                28         3       1
+                                                                                                                  523            31                24         3       3
+19                                    Matrim                                   Michael Andr� Arnemann             117            26                24         2       4
+                                                                                                                  xxx            25                16         2       3
+14                                    Olaf                                     Jens Mohrmann                      137            23                16         4       4
+                                                                                                                  604            22                           3       3
+13                                 Don Jimbo                                   Jens Koopmann                      xxx            20                20
+                                                                                                                  303            20                           2       4
+11                                 Markus Coki                                 Markus Kerlin                      599            17
+                                                                                                                  xxx            16
+10                                 Cy Young                                    Volker Simon                       449            15
+                                                                                                                  xxx            15
+8                                  Kenny II.                                   Sven Bo�mann                       575            14
+                                                                                                                  xxx            14
+8         Fairy McConnor                                                       Carsten Fegel                      575            12
+
+5                                  unbekannt                                   Alexander Krajc
+
+4                                  Vladimir                                    Andreas Baumann
+
+3                                     Perry                                    Michael Brockhaus                                                         5        4
+
+3                                        Arg                                   Bj�rn Reimann                                            12               3        4
+
+2                                     Taros                                    Gerd R�ling
+
+2                                     M�rvi                                    Torsten Elfers                                           12               3        4
+
+0                                     Norg                                     Gerd R�ling                                              12               4        3
+
+                                               = maximale Punktezahl erreicht
+
+
+                              Ein Blick auf Gefechtsr�stungen
+
+                                           Johannes Heidler
+
+Mit dem Erscheinen von Technical Readout: 3075 gibt es nun nach 3058U das zweite
+
+Hardware-Handbuch mit einem Abschnitt Gefechtsr�stungen.
+
+       Zu den treuen alten Elementaren aus3050 haben sich mittlerweile ja ganze Horden
+
+anderer Kampfanz�ge - aus Reihen der Clans sowie der FIS- gesellt. Nachdem erst die
+
+zwei R�stungen der Somerset Strikerserschienen, lieferte bald auch die Field Manual Serie
+
+eine Vielzahl neuer Modelle. Um den �berblick zu behalten, entstanden dann vor 3 Jahren
+
+in Combat Equipment offizielle Regeln zum Erstellen von Kampfanz�gen. Diese waren so
+
+gestaltet, dass tats�chlich alle davor erschienenen Einheiten ber�cksichtigt wurden.
+
+       Das TechManual druckte die Regeln erneut ab, w�hrend Total Warfare ihren Einsatz
+
+noch um eine Nuance erweiterte (zur Vertiefung aller Regeln sind diese B�cher unbedingt
+
+zu empfehlen). Zusammen ergibt dies nun die M�glichkeit einer standardisierten
+
+Ver�ffentlichung in den Hardware-Handb�chern. Dieses Format soll hier kurz
+
+�berblickartig behandelt werden. Dazu werden die zwei Kampfanz�ge aus der TerraPost
+
+15  h  eran  g  ezog  en   1
+
+                          .
+
+       Die Waffendaten f�r Gefechtsr�stungen sind in Total Warfare, S.305, zu finden.
+
+Zu schlecht um wahr zu sein: die BEARHUNTERSUPERHEAVY AC
+Die relativ neue Waffe ,,Bearhunter" Superheavy AC, mit der die Golem-R�stung in TRO:3075 aufwartet, ist eine reine
+RPG-Kreation ohne gro�en CBT-Nutzen. Sie funktioniert wie ein schweresMG, mit den Ausnahmen:
+
+Reichweite: HMG(1/2/-), Bearhunter (0/1/2). Dadurch resultierender Trefferwurf:  HMG Bearhunter
+
+                                                                        Reichweite 0: 3+    6+
+
+Erl�uterung:          die Bearhunter-Kanone unterliegt einem Malusvon Reichweite 1: 3+      6+
+
+                      +1, vgl TW, S.305. Wiederum besagt TW, S.218: ,,All Reichweite 2: 5+  8+
+
+                      weapon attacksagainst unitsin the same hex asthe
+
+                      battle armor unit are considered to be at Range 1'' -- dementsprechend ist die Bearhunter also
+
+                      immer mindestens im Bereich der mittleren Reichweite! Der einzige Vorteil gegen�ber des HMGist
+
+                      im normalen Spiel der Schaden an konventioneller Infanterie -- 3W6 im Vergleich zu 2W6. Vgl. S.217
+
+1 Urspr�nglich von Jochen Wenzel, dem ich auch hier zu Dank verpflichtet bin, nach Regeln von BT-Autor
+David L. McCulloch. Diese stellten dann auch die Grundlage der aktuellen, offiziellen Regeln dar. F�r die
+komplette Beschreibung der beiden Kampfanz�ge siehe TerraPost 15, S.31f. Online archiviert unter
+http://www.mechforce.de/1/verein/terrapost_01.php
+
+
+Hardware Handbuch-Zusatz zur TP#15:
+
+GRUNT: Die Gefechtsr�stungen aus dem Hause Eclipse Metal Works sind auf dem freien
+Markt sehr begehrt. Der Grunt ist sehr kosteng�nstig und besitzt dank seiner hohen
+Bodenbewegung ein in Stadtgebieten bestechende Mobilit�t. Der Anzug ist jedoch nicht
+nur bei Milizeinheiten beliebt.
+
+        Dem Grunt fehlen zwar die Tarnf�higkeiten der leichten Kampfanz�ge Nighthawk
+und Tornado [TRO:3075,S.12-15]von Blakes Worte und ComStar, er ist aber im Vergleich
+�berdurchschnittliche bewaffnet. Dank der begrenzten Sprungf�higkeit ist er auch sehr
+wohl tauglich f�r den Einsatz von spezialisierten Kommandos, wie z.B. Luftlandetruppen.
+
+Type: Grunt
+Manufacturer: Eclipse Metal Works
+
+           Primary Factory: New Earth
+
+Tech Base: Inner Sphere
+ChassisType: Humanoid
+Weight Class: Power Armor (Light)
+Maximum Weight: 400 kg
+
+Battle Value (BV2):
+           16
+
+Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+Notes: None.
+
+Equipment                3                       Slots       Mass
+                         1                       0           80 kg
+Chassis:
+Motive System:           Armored Glove                       50 kg
+                         Armored Glove                       25 kg
+           Ground MP:    Standard
+           Jump MP:      2 + 1 (Trooper)                     0 kg
+Manipulators:                                                0 kg
+           Left Arm:                                         100 kg
+           Right Arm:
+Armor:                                                       Mass
+           Armor Value:
+                                                             5 kg
+Weapons and Equipment        Location            Slots       100 kg
+                                                 (Capacity)
+Standard                     LA
+Anti-Personnel Weapon Mount  RA                  1
+Machine Gun                                      1
+
+SPECTRE: Der sehr viel teurere Spectre sucht dank der sensationellen Tarnf�higkeiten
+seinesgleichen. Die beeindruckende Leistung und h�chste Verarbeitungsqualit�t
+(Kindheitskrankheiten der modularen Antipersonenwaffe beim Prototyp sind l�ngst
+gel�st) bedeuteten andauernde Bestellungen aus allen Nachfolgestaaten. Im Laufe des
+vergangen Jahrzehnts gab es viele neue Waffenkonfigurationen, von MGs und
+Raketenwerfern [dieim Arm keineEinschr�nkung der Sprungf�higkeit bedeuten] bis hin zu
+
+
+Sonderkonfigurationen der H�user Davion, Kurita und Marik, die exklusive Gauss-
+Bewaffnung einsetzen.
+Dass Eclipse Metal Works solch hochqualitative Produkte dem freien Markt zug�nglich
+gemacht hat, war sicherlich der Grund, warum Blakes Wort zu Beginn des Jihads beim
+Angriff auf New Earth einen ganzen Level III einsetzte, um EMW zu zerst�ren. Der
+zuk�nftige Status von Grunt und Spectreist deshalb ungewiss.
+
+Type: Spectre
+Manufacturer: Eclipse Metal Works
+
+           Primary Factory: New Earth
+
+Tech Base: Inner Sphere
+ChassisType: Humanoid
+
+Weight Class: Medium
+Maximum Weight: 1000 kg
+
+Battle Value:
+           42 (Flamer)
+           42 (Machine Gun)
+           35 (Light TAG)
+           44 (Heavy Machine Gun)
+           46 (SRM)
+           42 (MRM)
+           45 (Marik)
+           44 (Davion)
+           44 (Kurita)
+
+Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+Notes: None.
+
+Equipment                1                       Slots       Mass
+Chassis:                 3                       5           175 kg
+Motive System:
+                         Battle Claw                         0 kg
+           Ground MP:    None                                150 kg
+                         Improved Stealth
+           Jump MP:      8 + 1 (Trooper)                     15 kg
+Manipulators:                                                0 kg
+                                                             480 kg
+           Left Arm:
+           Right Arm:                                        Mass
+Armor:
+           Armor Value:                                      5 kg
+                                                             10 kg
+Weapons and Equipment                Location    Slots       150 kg
+Standard                                                     100 kg
+Anti-Personnel Weapon Mount          LA          (Capacity)  35 kg
+                                     RA                      150 kg
+Modular Weapon Mount                 --          1           100 kg
+           Flamer                    --          1 (2)       80 kg
+           Machine Gun               --          1           100 kg
+           Light TAG                 --          1           125 kg
+           Heavy Machine Gun         --          1           125 kg
+           SRM 1 (4 shots)           --          1
+           MRM 1 (4 shots)           --          2
+           David Light Gauss Rifle   --          2
+           Grand Mauler Gauss Rifle  --          1
+           Tsunami Gauss Rifle                   2
+                                                 2
+
+
+Erl�uterungen zur standardisierten Darstellung:
+
+                                                 1
+
+Type: Grunt                                         2345
+Manufacturer: Eclipse Metal Works
+
+          Primary Factory: Ne6w Earth
+
+Tech Base: Inner Sphere
+
+ChassisType: Humanoid
+
+Weight Class: Power Armor (Light)                   7
+
+Maximum Weight: 400 kg
+
+Battle Value (BV2):
+
+16
+
+Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes Notes: None. 8
+
+Equipment                                 3         Slots9      Mass
+                                          1                     80 kg
+Chassis:                                            0
+Motive System:               Armored Glove                      50 kg 10
+                             Armored Glove
+             Ground MP:      Standard                           25 kg
+             Jump MP:        2 + 1 (Trooper)
+Manipulators:                                                   0 kg
+             Left Arm:                                          0 kg
+             Right Arm:                                         100 kg
+Armor:
+             Armor Value:
+
+Weapons and Equipment                  Location     Slots              Mass
+Standard                                            (Capacity)
+Anti-Personnel Weapon Mount            LA                              5 kg
+Machine Gun                            RA           1                  100 kg
+                                                    1
+                                                                6 Zusatzregeln. Durch die standardisierten
+1 Gewichtsklasse. Wird unterteilt in: PA(L) (bis                     Regeln ist dieser Eintrag eigentlich redundant,
+     400 kg), Light (bis 750 kg), Medium (bis 1000                   wird in den HH jedoch z. T. bei komplizierten
+                                                                     Regeln zur Erinnerung hinzugezogen
+     kg), Heavy (bis1500 kg) und Assault (bis2000
+     kg). Werden unabh�ngig davon im normalen                   7 Bewegung - erkl�rt sich von selbst! Aber zur
+     CBT-Spiel als 1 Tonne schwer berechnet (z.B.                    Erinnerung: FIS-Einheiten mit KSR-Werfer
+     f�r Transportzwecke)                                            k�nnen erst nach Abfeuern ihrer Raketen die
+2 Zeigt die F�higkeit zum Schwarmangriff an.                         Sprungbewegung benutzen. Der ,,detachable
+     Diese ergibt sich durch das Gewicht und die                     weapon pack" ausTacOps, S.287, reduziert die
+     Ausr�stung der H�nde. Faustregel: schwere                       Bewegung pauschal auf ,,1", solange die
+     und �berschwere Einheiten (sowie                                Waffe(n) nicht abgelegt wurde
+     Unterwassergefechtsr�stungen) k�nnen
+     keine Schwarmangriffe durchf�hren                          8 Typ der Handaktivatoren, bzw Handschuhe.
+3 F�higkeit zu Angriffen auf Mechbeine. Siehe                        Bestimmt, in Relation zur R�stungsgr��e, die
+     ,,2", meist sind diese zwei Angaben homogen                     Punkte 2-5
+4 Zeigt die F�higkeit an, auf OmniMechs
+                                                                9 Panzerungstyp & -menge. Von Interesse sind
+     mittransportiert zu werden                                      hierbei die verschiedenen Stealth- bzw.
+5 Die aktuelle Total Warfare-Neuerung: erstmals                      Tarnpanzerungen, vgl. Total WarfareS.228,
+                                                                     bzw. TechManual S.169
+     wird nun auch im standardisierten CBT-Spiel
+     die Infanteriebewaffnung von                               10 Die Maschinen mit ,,Modular Weapon Mount"
+     Gefechtsr�stungen ber�cksichtigt. D.h. ein                      k�nnen �hnlich wie OmniMechs
+     Strahl bzw. Zug mit dieser F�higkeit z�hlt                      missionsorientiert ausger�stet werden. Die
+     zus�tzlich zu seinen anderen Waffen auch als                    Gesamtmasse der Gefechtsr�stung darf
+     mit Sturmgewehren ausger�stet. Jeder Anzug                      jedoch nicht �berschritten werden, au�erdem
+     mit ,,Armored Gloves" hat automatisch diese                     gibt es eine Platzbegrenzung (Zahl in
+     F�higkeit. Auch wenn eine Gefechtsr�stung                       Klammern) - zum �berblick der
+     theoretisch mehrere dieser Waffen tragen                        Waffenkonstruktionsregeln siehe TechManual
+     kann (wie z.B. eben der Grunt), z�hlt dennoch                   S.346ff
+     jeder Anzug zur Schadensermittlung einfach
+
+
+Dies ist eine Fortsetzung des BattleTechnology-Artikels aus TerraPost 29, s.44ff. Ausf�hrliche Informationen zu dem
+atemberaubenden Magazin wurden dort abgedruckt, es sei aber noch einmal auf die Website des Verlagshauses
+verwiesen. Dort sind alte Ausgaben noch erh�ltlich: http://www.justplain.com/BattleTechnology/bt.html
+
+John Gammon erstellte diesen zwar kurzen, aber mit wundersch�nem Bild versehenen Artikel f�r die BattleTechnology
+#14, sp�ter lieferte er noch das zweite Bild f�r den Sonderband TheLost Issues.
+
+�bersetzung und kursiver Text: JohannesHeidler; die LSR-Variante war in den urspr�nglichen Daten angedeutet.
+
+137-A OMEGA                                        Im Jahre 2765 vergab der Erste Lord Richard Cameron
+                                                   den Auftrag an Renault-Prime Industries mit der
+Typ: 137-A Omega                                   Testphase eines neuen Sturmklasse-Mech anzufangen.
+ErstesBaujahr: 2765                                Der Omega benannte Mech sollte auf dem Flashman
+Masse: 100 Tonnen                                  derselben Firma aufbauen. Kurz nach Fertigstellung des
+Rumpf: OMA/HATX                                    Prototyps riss jedoch Stefan Amaris die Herrschaft der
+Antrieb: Vlar 300 Fusionsreaktor                   Terranischen Hegemonie an sich. Amarisbefahl sofort,
+Reisegeschwindigkeit: 32,4 km/h                    dass das Projekt Omega nun auf Terra, unter Leitung
+H�chstgeschwindigkeit: 54 km/h                     loyaler Wissenschaftler, weitergef�hrt werden sollte.
+Sprungd�sen: Pitban LFT-100                        Nach der Befreiung Terrasblieb keine Spur desOmegas
+Sprungreichweite: 90 Meter                         zur�ck. Es wird angenommen, dass Kerenskys Truppen
+Panzerung: Kemplar X9000                           den Prototyp mit in den Exodus nahmen.
+Bewaffnung:
+                                                              Jedoch kursiert dasGer�cht,Renault-Primehabe
+           4 Schwere Selitex Radionic Laser        Kopien der Blaupausen behalten.Somit ist esdurchaus
+           12 Mittelschwere Ichiba 3000 Laser      m�glich, dasseszu einer Zeit da sich der Sternenbund
+Hersteller: Renault-Prime Industries               seinem Enden�herte, doch noch einekleineSerie137-A
+Hauptherstellungsort: Wasat/ Terra                 und 137-Bproduziert wurde. LetztereVariantewurde
+Funksystem: Duoteck 200XT                          entwickelt um dem Mech zumindest d�rftigen Schutzauf
+Ortungs-/Zielerfassungssystem: Faust/Shinji AT/TS  gr��ereReichweiten zu gew�hren. Bei der 137-Bwurden
+                                                   dielinken Arm-Laser mit einer LSR10 ersetzt.
+
+                                                              Solltesich diesesGer�cht bewahrheiten, ist es
+
+                                                   wahrscheinlich, dassDefianceIndustriesim Zugeder
+                                                   Lizenzvereinbarungen kurzvor Zerst�rung Renault-Primes
+                                                   Endedes28. Jahrhundertsauch dieBlaupausen des
+                                                   Omegaserhielten. Im Folgeschlussw�reeineerneute
+                                                   Produktion diesesModellszu erwarten.
+
+
+Typ: 137-A Omega                            Tonnen
+
+Tonnage: 100                                10
+                                            19
+Kampfwert [BV2]: 2407
+                                            8
+Interne Struktur:                           3
+                                            3
+Reaktor:                 Vlar 300           19
+
+           BP Gehen:     3                  10
+                                            10
+           BP Laufen:    5                  6
+                                            6
+           BP Sprung:    3                  2
+                                            2
+W�rmet �uscher:          18 [36]            2
+
+Gyroskop:
+
+Cockpit:
+
+Panzerwert :             304
+
+                         Interne   Panzer-
+                                   wert
+                         Struktur  9
+                                   47/14
+           Kopf:         3         32/10
+                                   34
+           Torso Mitte:  31        41
+
+           Lk/Rt Torso:  21        Zeilen
+                                   4
+           Lk/Rt Arm:    17        4
+                                   6
+           Lk/Rt Bein:   21        6
+                                   1
+Bewaffnung und Munition:           1
+                                   1
+Art                      Zone
+
+2 S-Laser                LT
+
+2 S-Laser                RT
+
+6 M-Laser                LA
+
+6 M-Laser                RA
+
+Sprungd�se               TM
+
+Sprungd�se               LB
+
+Sprungd�se               RB
+
+                                                    Auch der Omega wurde schon einmal gebaut. Bj�rn Pelzer
+                                                    erschuf ihn in Handarbeit mit Modellknetmasse. Somit gibt es
+                                                    hierzu keine Bauanleitung, lediglich dasBild. Au�erdem m�sst
+                                                    Ihr unbedingt Bj�rnsBildergalerie besuchen! Neben anderen
+                                                    Bildern des Omegas(auch in Formation!) gibt es dort weitere
+
+                                                    Augenweiden.
+                                                    http://www.uni-koblenz.de/~bpelzer/gallery/gallery.html
+
+
+FCR-1 OFFICER                                                            ,,Officer" - Heavy Gear FlammJager
+
+Typ: Officer SecurityMech
+Einsatzgebiet: Polizeimech
+ErstesBaujahr: 3005
+Masse: 15 / 20 Tonnen
+Rumpf: Vandelay Type 23-O / Type 28-O
+Antrieb: Martinson 45 / 60 Brennstoffzelle
+Reisegeschwindigkeit: 32,4 km/h
+H�chstgeschwindigkeit: 54 km/h
+Sprungd�sen: Keine
+Sprungreichweite: 0 Meter
+Panzerung: ProTec Mk. X Basic / Mk. XI Special
+Bewaffnung:
+
+           1 Vulcan Wasserwerfer
+           1 leichtes ScatterGun-Maschinengewehr
+           1 Bical KSR-Lafette
+Hersteller: Vandelay Mechanics
+Hauptherstellungsort: Tawas
+Funksystem: Basix 100
+Ortungs-/Zielerfassungssystem: BlazeFire Sightlock / BlazeFire Surelock
+
+�bersicht:
+Der Officer ist einer der bekanntesten IndustrialMechs, der in der Inneren Sph�re von Polizei und - leicht abgewandelt -
+Feuerwehr eingesetzt wird. Vandelay Mechanics entwickelte dasOriginal 3005 - in einer Zeit als IndustrialMechs fast so
+selten waren wie BattleMechs- f�r den Dienst in Tawasplanetaren Ordnungskr�ften. Ein modifiziertesModell zur
+Brandbek�mpfung wurde auf besonderen Wunsch hergestellt.
+
+           Die billige Herstellung des g�nstigen, von einer Brennstoffzelle angetriebenen IndustrialMechs bedeutete, dass
+die Nachfrage entgegen desallgemeinen Markttrendsimmer sehr hoch blieb. So wurde der Officer bereits wenige Jahre
+sp�ter in vielen Teilen der Inneren Sph�re in Lizenz gefertigt und eingesetzt.
+
+           Mit Hinblick auf die vielfach noch von Unruhen gebeutelten frisch eingegliederten neuen Planeten desjungen
+Vereinigten Commonwealths stellte Vandelay 3030 den �berarbeiteten Officer MK. II vor, der neben verbesserten
+Kontrollen auch mit st�rkeren Aktivatoren und Myomermuskeln ausgestattet wurde.
+
+           Im Gegensatz zum Mk. I wurde diesesModell zun�chst weder lizensiert, noch im lyranischen Teil desVerCom
+vertrieben, da VandelaysGesch�ftsf�hrung auspolitischen und wirtschaftlichen Gr�nden eine direkte Konfrontation mit
+dem Marktf�hrer Coventry Metal Worksund deren Peacekeeper-Serie als f�r nicht sinnvoll erachtete.
+
+M�glichkeiten:
+
+DasBasismodell ist f�r Eins�tze bei Demonstrationen konzipiert. Die Hauptwaffe des Officersist ein tankgespeister
+Wasserwerfer, der bei l�ngeren Eins�tzen auch �ber einen Adapter an eventuell vorhandene Hydranten angeschlossen
+werden kann. Dieser wird unterst�tzt von einem leichten Maschinengewehr und einem KSR-Werfer, die beide im
+Regelfall mit nichtt�dlichen Munitionsarten wie Gel- oder Gummigeschossen, beziehungsweise Tr�nengasbest�ckt sind.
+Zur Beseitigung von Barrikaden besitzt der Mech zwei voll modellierte dreifingrige H�nde w�hrend die relativ dicke
+Panzerung nach Industriestandard den Piloten an Bord zuverl�ssig vor Steinen, Molotov-Cocktailsund auch den nicht
+ganz so harmlosen Waffen Aufst�ndischer sch�tzt.
+
+           Die f�r den Einsatz in heftigeren Konflikten gedachte, f�nf Tonnen schwerere Mk.II-Variante investiert die
+
+h�here Nutzlast in bessere W�rmeableitung und mehr Panzerung industriellen Typs. Au�erdem wurde die Sightlock-
+Zielerfassungselektronik durch die f�r BattleMechstaugliche Surelock ersetzt.
+
+Kampfgeschichte:
+Der Officer ist weder mit einem BattleMech noch einem fusionsbetriebenen MilitiaMech (f�r den Kampfeinsatz
+entwickelter IndustrialMech) wie der QUA-51TQuasit desTaurus-Konkordats vergleichbar. Selbst mittelschwere Laser -
+
+die Standardwaffe auch leichtester, milit�rischer Maschinen - besitzen eine verheerende Durchschlagskraft gegen alle
+Versionen diesesSecurityMechs.
+
+           Im Einsatz in zivilen Situationen brilliert der Officer jedoch. Zu den genannten M�glichkeiten kommt auch noch
+der psychologische Faktor, den ein Polizeiaufgebot besitzt sobald eine mech�hnliche Maschine in seinen Reihen
+auftaucht. Ein Grund wieso die Bev�lkerung der Vereinigten Sonnen alsfriedlich gilt, ist, dass Officersin Krisensituationen
+sofort die �ffentliche Ruhe wiederherstellen k�nnen. Da diese Eins�tze jedoch weder besondersglorreich sind, noch
+Berichte dar�ber jemals der �ffentlichkeit zur Verf�gung gestellt werden, ist an dieser Stelle kein besonderer
+Kampfeinsatz hervorzuheben.
+
+Varianten:
+
+Der Officer Mk.I ist auf besonderen Wunsch auch alsreine Feuerwehr-Maschine lieferbar. Das Wegfallen des KSR-Werfers
+erm�glicht eine komplette hermetische Isolierung desMechs. Dadurch ist esdem FCR-1FFireOfficer m�glich auch
+Aufgaben in gef�hrlicher Umgebung oder, dank der Brennstoffzelle, sogar unter Wasser (z.B. bei Reparaturarbeiten an
+
+
+D�mmen) durchzuf�hren. Selbstverst�ndlich ersetzt in dieser Version ein zweiter Wasserwerfer dasMaschinengewehr,
+was die L�schkraft verdoppelt.
+
+           Auch der Officer Mk. II kann in einer weiteren Version geliefert werden: als noch weiter entwickeltes
+,,Kampfmodell". Der FCR-2BCombatOfficer wurde soweit verst�rkt, dass er in Extremsituationen auch gegen leichte
+Kampffahrzeuge bestehen sollte. Dazu wurde der Wasserwerfer entfernt, ein zweites MGhinzugef�gt und der KSR-Werfer
+vergr��ert. Um die �berlebenschance desMechszu erh�hen wurde schwere industrielle Panzerung angebracht, die aus
+st�rkeren Metalllegierungen besteht welche aber in den gleichen Gussformen hergestellt werden [Heavy Industrial,
+Panzerwert - K: 6, TM: 9/1,L/RT:6/1, L/RA: 6, L/RB: 7]. Ausmehreren Gr�nden ist diese Variante sehr selten: Zum einen
+�berschreitet der gro�e Raketenwerfer die Norm der interstellaren IndustrialMech-Gesetzgebung, was ein Einsatz in
+Polizeiaufgeboten nur mit Sondergenehmigung desjeweiligen planetaren Gouverneursm�glich macht. Zum anderen
+ist auch diese neue Variante im Normalfall immer noch keine Bedrohung f�r einen echten BattleMech.
+
+Bemerkenswerte Mechsund Mechkrieger:
+Joaquin Fara
+Fara war nicht nur Testpilot, Anteilseigner Vandelays und einer der lautst�rkesten Bef�rworter desOfficer-Projektes,
+sondern auch bis zu seinem R�ckzug insPrivatleben 3032 in allen Entscheidungen rund um die verschiedenen Mech-
+Modelle involviert. Die genauen Umst�nde f�r seine Pensionierung im besten Alter sind nicht bekannt, Ger�chten
+zufolge wurde er dem Rest der Firmenleitung mit seinen permanenten Forderungen nach einer aggressiveren Haltung
+gegen�ber Coventry und kostspieligen Weiterentwicklungen der Officer-Baureihe - besondersim Hinblick auf
+ambitionierte Pl�ne den Officer noch leichter zu gestalten - zu unbequem.
+
+F�r sofortigesSpiel ben�tigte Regeln [nicht aufgef�hrte Ausr�stung bedarf keiner zus�tzlichen Erkl�rung]:
+Sprayer (Wasserwerfer): Waffe
+Gewicht / Zeilen: 0,5 / 1
+Hitze: 0
+Reichweite: -/-/1
+Schaden: 0 / 3W6 gegen Infanterie
+Munition: 10/Tonne
+Regelbuch: TechManual, S. 248f und 344
+Zusatzregeln: Zielsysteme funktionieren nicht = +2 auf den Trefferwurf.
+[Ja,dieReichweiteist 1,der Treffermalusimmer +6. Diesist keineguteWaffe,sondern ein Rollenspiel-Zusatz! Regeln zum
+L�schen von Feuern werden in TacOpsS.45 behandelt.TacOpsS.360ff behandelt unterschiedlicheFl�ssigmunition. ]
+BasicFire Control:
++1 auf den Trefferwurf (nicht kumulativ mit MalusdesWasserwerfers)
+Regelbuch: Total Warfare, S.206
+Commercial Grade Armor: BAR5
+Treffer mit 6+ Schaden f�hren zu m�glichem kritschem Treffer
+[kein Effekt f�r Officer Mk I, da keineStellebesser als4 gepanzert ist]
+Regelbuch: Total Warfare, S.206; TechManual, S.205f
+Fuel Cell:
+keine Hitze durch Motortreffer, aber Explosionsm�glichkeit auf 2W6 - 1.=10+, 2.=7+, 3. = 4+ (Mech au�er Gefecht)
+Regelbuch: Total Warfare, S.126
+
+Quellen:
+Officer Mk.II UtilityMech: TerraPost 16, S.33
+CPK-65 Copper(bzw. Peacekeeper-Serie): Technical Readout: Vehicle Annex, S.222f
+QUA-51TQuasit: Technical Readout: 3075, S.300f
+
+Autoren:
+Idee: JohannesHeidler
+Urspr�nglicheFassung, TerraPost 16: Jochen Wenzel
+Neubearbeitung: Johannes Heidler & Jochen Wenzel
+
+
+Typ: FCR-1 Officer Mk I                           Tonnen
+
+Tonnage: 15                                       15
+Erh�ltlichkeit: D/X-D-D/E                         3
+Kampfwert (BV2): 74                               1,5
+
+Interne Struktur:              IndustrialMech     1
+Reaktor:                       45 Fuel Cell       1
+                               3                  3
+           BP Gehen:           5                  1
+           BP Laufen:          0
+           BP Sprung:          2
+W�rmet�uscher:
+Gyroskop:                      24        Panzer-
+Cockpit [Basic Fire Control]:  Interne   wert
+Panzerwert [Commercial]:       Struktur  3
+                               3         4/1
+           Kopf:               5         2/1
+           Torso Mitte:        4         2
+           Lk/Rt Torso:        2         3
+           Lk/Rt Arm:          3
+           Lk/Rt Bein:
+
+Bewaffnung und Munition:
+
+Art                            Zone      Zeilen
+
+KSR2                           LT        1        1
+
+Munition (SRM) 50              LT        1        1
+
+MG                             RT        1        0,5
+
+Munition (MG) 100              RT        1        0,5
+
+Wasserwerfer                   RA        1        0,5
+
+Munition (Wasser) 10           RA        1        1
+
+Typ: FCR-2 Officer Mk II                          Tonnen
+Tonnage: 20
+Erh�ltlichkeit: D/X-D-D/E                         20
+Kampfwert (BV2): 166                              4
+                                                  2
+Interne Struktur:              IndustrialMech
+                                                  2
+Reaktor:                       60 Fuel Cell       1
+                                                  3
+          BP Gehen:            3                  3,5
+
+          BP Laufen:           5
+
+          BP Sprung:           0
+
+W�rmet�uscher:                 3
+
+Gyroskop:
+
+Cockpit [Advanced Fire Control]:
+
+Panzerwert [Industrial]: 37
+
+                               Interne Panzer-
+
+                               Struktur wert
+
+          Kopf:                3         3
+
+          Torso Mitte:         6         7/1
+
+          Lk/Rt Torso:         5         6/1
+
+          Lk/Rt Arm:           3         3
+
+          Lk/Rt Bein:          4         3
+
+Bewaffnung und Munition:
+
+Art                            Zone      Zeilen
+
+KSR2                           LT        1        1
+
+Munition (SRM) 50              LT        1        1
+
+MG                             RT        1        0,5
+
+Munition (MG) 100              RT        1        0,5
+
+Wasserwerfer                   RA        1        0,5
+
+Munition (Wasser) 10           RA        1        1
+
+
+Chapterfightprotokoll 2009                       Datum: ___________
+
+               Seite 1
+Bitte in Druckbuchstaben ausf�llen! Bei mehr als 10 Einheiten bitte R�ckseite verwenden.
+
+Chapter 1: ________________________              Chapterf�hrer: _______________
+                                                 Community: _________________
+Mechforce-ID:           ______ oder
+
+Chapter 2: ________________________              Chapterf�hrer: _______________
+                                                 Community: _________________
+Mechforce-ID:           ______ oder
+
+Chapterfight-Gewinner ist Chapter-Nr.            unentschieden:
+
+eingesetzte Einheiten des Chapters 1:       Spielernamen         Mechforce zerst�rt                                Beute
+     Einheitsbezeichnungen Battlevalue                                                                              J/N
+                                       1 2                                                -ID  J/N
+
+eingesetzte Gesamt-BV:                           ____________________________________
+
+                                                 Unterschrift Chapterf�hrer Chapter-Nr. 1
+
+-----------------------------------------------------------------------------------------------------------------
+
+eingesetzte Einheiten des Chapters 2:
+
+Einheitsbezeichnungen Battlevalue           Spielernamen         Mechforce zerst�rt Beute
+
+                        1 2                                                               -ID  J/N                 J/N
+
+eingesetzte Gesamt-BV:                           ____________________________________
+
+                                                 Unterschrift Chapterf�hrer Chapter-Nr. 2
+
+-----------------------------------------------------------------------------------------------------------------
+
+gespielt wurde nach (Classic) Battletech-Regeln  Total Warfare-Regeln
+
+                          Clan-Ehrenregel Stufe
+
+ausgef�llt bitte senden an: G. R�ling, Mechforce Germany e.V., Maschwiesen 5, 31275
+Lehrte oder eingescannt per Email an GRoeling@mechforce.de
+
+
+Chapterfightprotokoll                                              Datum: ___________
+                Seite 2
+
+R�nge in der Mechforce:
+
+Rang       Innere Sphere                          Clan
+1          Mechkrieger                            Mechkrieger
+2          Lanzenf�hrer, Stellvertr. AK-Leiter    Starcommander, Stellvertr, AK-Leiter
+3          Kompanief�hrer, AK-Leiter              Starcaptain, AK-Leiter
+
+Bitte entsprechende Zahl beim Rang des Spielers in das Chapterfightprotokoll eintragen:
+    ------------------------------------------------------------------------------------------------------------------------------------------------
+
+                          Zuteilung von Poolmaschinen an einen Spieler als Verlustausgleich
+
+Chapter 1
+
+           Spielername            Mechforce-ID Rang Neuer Mech                               BV des Mechs
+
+Chapter 2                         Mechforce-ID Rang Neuer Mech                               BV des Mechs
+             Spielername
+
+Vor Spielbeginn bitte ausf�llen:
+
+Tech-Level: _______ floating Crits              R�ckzug �ber alle Seiten  die eigene Seite
+                                                                          Infernoraketen
+Gl�ckspunkteanzahl:               W�lderrodung    Wetterbedingungen
+
+Erlaubt sind: Battlemechs           Kettenpanzer             Radpanzer    Luftkissenpanzer
+
+           Proto-Mechs              Industrie-Mechs          VTOL         WIGE
+
+           Schiffe                  U-Boote                               konventionelle Infanterie
+
+           Sprungtruppen            motorisierte Infanterie               Elementare/Battle Armor
+
+           Luft-/Raumj�ger          konventionelle J�ger                  Landungsschiffe
+
+Wird nur vom Mitgliedsverwalter ausgef�llt!     Community Chapter 1:      Community Chapter 2:
+         Wertung erfolgt:
+
+         Ranking bewertet:
+
+         Aufstellung aktualisiert:
+
+ausgef�llt bitte senden an: G. R�ling, Mechforce Germany e.V., Maschwiesen 5, 31275
+Lehrte oder eingescannt per Email an GRoeling@mechforce.de
+
+
+              MechWarrior Konzept der MechForce Germany e.V. Version 3.1
+
+                     Datenblatt f�r Teilnehmer beim MechWarrior Konzept (zu den Szenarien mitbringen !!!)
+IS 3031
+
+IS 3067
+
+Clan
+
+(zu w�hlen bei 20 Erfahrungspunkten inkl. der 12 Startpunkte)
+
+Name des Spielers : ___________________
+MFG Nummer des Spielers : _____________
+Name des MechKriegers : ___________________
+
+                  Pilot          Erfahrungspunkte                Erweiterte F�higkeiten  Unterschrift des Organisators
+                        Gunnery                                                                      mit Datum
+                                 erhalten / ausgegeben / Gesamt  erhalten
+                                                                                         Michael-Andr� Arnemann, 01.02.10
+Startwerte:                      +12 / 0 / 12
+f�r Szenario 1:
+f�r Szenario 2:
+f�r Szenario 3:
+f�r Szenario 4:
+f�r Szenario 5:
+f�r Szenario 6:
+f�r Szenario 7:
+f�r Szenario 8:
+f�r Szenario 9:
+f�r Szenario 10:
+f�r Szenario 11:
+f�r Szenario 12:
+f�r Szenario 13:
+f�r Szenario 14:
+f�r Szenario 15:
+f�r Szenario 16:
+f�r Szenario 17:
+f�r Szenario 18:
+f�r Szenario 19:
+f�r Szenario 20:
+
+                                                erstellt von Markus Kerlin
+
+                                                Arbeitskreisleiter f�r Cons und Turniere
+
+                                    �berarbeitet von Michael-Andr� Arnemann
+
+                                               Zust�ndiger f�r das MechWarrior Konzept
+
+                  Deutsche Bank 24, Neuss * BLZ 300 700 24 * Kto.-Nr. 903 62 86 * Vorstandsvorsitzender Jens Mohrmann
+                                               Internet: http://www.mechforce.de * email: info@mechforce.de
+
+
+                                        Mitgliedsantrag
+
+                                        Ja, ich m�chte Mitglied der Mechforce Germany e.V. werden!
+
+                                        Vorname & Nachname: _________________________
+
+                                        Anschrift:               _________________________
+
+                                                                 _________________________
+
+                                        Telefon:                 _________________________
+
+                                        Handy-Nummer:            _________________________
+
+                                        Email-Adresse:           _________________________
+
+Ich m�chte offizieller                  Der Jahresmitgliedsbeitrag betr�gt 12,- zzgl. einer einmaligen Aufnahmegeb�hr in
+Mechkrieger werden...                   H�he von 6,- (entf�llt bei Cons und sonst. Veranstaltungen). Erfolgt der Beitritt
+                                        w�hrend des laufenden Gesch�ftsjahres (1.1. bis 31.12.) so wird der Mitgliedsbeitrag
+Als offizieller Mechkrieger be-
+kommt du auf drei Zeitschienen          nach Restmonaten berechnet. (Bsp.: Beitritt am 1.8.  5,- Beitrag f�rs laufende
+jeweils einen pers�nlichen Mech         Jahr).
+nach Hausverf�gbarkeit zuge-            Die Mitgliedschaft verl�ngert sich 3 Monate vor Ablauf eines Jahres automatisch
+teilt. Schlie�e dich mit Freunden       um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns eintrifft. Die
+zu einer Einheit zusammen und           Mitgliedschaft wird erst wirksam, wenn der vollst�ndige Mitgliedsbeitrag bei uns
+trage Chapterfights gegen               eingegangen ist.
+andere Chapter aus oder trete           Zahlungen an das Konto der Mechforce Germany e.V., Deutsche Bank 24
+
+         o Kurita                                                          Neuss(BLZ: 300 700 24), Kontonr.: 90 36 286
+als Mechwarrior mit anderen bei
+                                        W�hle f�r jede Zeitschiene ein Haus bzw. deinen Clan:
+         o Steiner
+KonzepotszenMaarireink an. Weiterhin    IS alt                   IS aktuell                      Clan
+kannst o duLiaoAkademien ab-
+                                        o Davion                 o Davion            o         Wolf
+         o St. Yves Pakt                                                                       Wolf-in-exile
+solviereon, uCmomdeSintaWr issen und    o Kurita                 o Kurita            o         Jade Falcon
+deine oF�hWigkoelfi�tesnDrazguoonvser-                                                         Ghost Bear
+besserno, daKnenllkHaonnusntdsdu auch   o Steiner                o Steiner           o         Smoke Jaguar
+                                                                                               Diamond Sharks
+         o Gray Death Legion            o Marik                  o Marik             o         Nova Cats
+einen obesSse�rlednnereMinehch be-                                                             Snow Raven
+kommen. In Bloodname-                   o Liao                   o Liao              o         Fire Mandrill
+Turnieren kannst einen der Clan-                                                               Goliath Scorpion
+Blutnamen erringen und eben-            o St. Yves Compact       o St. Yves          o         Hell Horses
+falls einen besseren Mech                                                                      Coyote
+steuern.                                o ComStar                Commonality         o         Cluod Cobra
+                                                                                               Star Adder
+                                        o Wolf�s Dragoons        o ComStar           o         Ice Hellion
+                                                                                               Blood Spirit
+                                        o Kell Hounds            o Wolf�s Dragoons   o         Steel Viper
+
+                                        o Gray Death             o Kell Hounds       o
+
+                                        Legion                   o Gray Death        o
+
+                                        o S�ldnereinheit         Legion              o
+
+                                        o Banditeneinheit        o S�ldnereinheit    o
+
+                                        o Pirateneinheit         o Banditeneinheit   o
+
+                                        o Taurus Konkordat       o Pirateneinheit    o
+
+                                        o sonstige               o Rasalhaque        o
+
+                                        Peripherie               o Word of Blake     o
+
+                                                                 o Taurus Konkordat
+
+                                                                 o sonstige
+
+                                                                 Peripherie
+
+Mechforce-Mitglieder haben              Meine Hauptzeitschiene:  IS alt              IS aktuell     Clan
+
+einen Mitgliedsausweis                  Mein Wunschmech ist: ______________________
+
+ein Hauszertifikat
+
+eine        halbj�hrliche               Bankeinzugserm�chtigung:
+                                        Kontonummer:_________________ Bankleitzahl: ________________
+Vereinszeitung
+
+Regelerl�uterungen
+
+Spielhilfen & News                      Kontoinhaber: _________________ Bank: ______________________
+
+die M�glichkeit an
+
+Bloodname-Turnieren                     Hiermit erm�chtige ich die Mechforce Germany e.V. gem�� den
+                                        internationalen Zahlungsverkehrsregeln bis auf schriftlichen Widerruf den
+teilzunehmen
+                                        Jahresvereinsbetrag vom oben genannten Konto abzubuchen.
+die Teilnahme am
+
+Chapterranking und
+
+Mechwarrior Ranking
+
+der Mechforce
+
+10% Preisnachlass auf                   Unterschrift: __________________________________________________
+
+nicht preisgebundene                    (f�r Mitgliedschaft und Bankeinzug, bei Minderj�hrigen Unterschrift der Erziehungsberechtigten)
+
+BT-Artikel                                     MechForce Germany e.V. - Maschwiesen 5 - 31275 Lehrte
+                                            www.mechforce.de - Email: GRoeling@mechforce.de

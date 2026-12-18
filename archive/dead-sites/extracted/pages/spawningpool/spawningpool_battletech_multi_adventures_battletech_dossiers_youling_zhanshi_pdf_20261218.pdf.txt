@@ -1,0 +1,1296 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Adventures/BattleTech%20-%20Dossiers%20-%20Youling%20Zhanshi.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_adventures_battletech_dossiers_youling_zhanshi_pdf_20261218.pdf
+TITLE: BattleTech - Dossiers - Youling Zhanshi.pdf
+
+JIHAD PLOT SUPPLEMENT
+
+
+DOSSIERS     Youling Zhanshi
+
+                   TO: Talon Zahn, Sang-jiang-jun, Capellan Confederation Armed Forces
+                   FROM: Sang-shao Lyle Crawford, CO, Third Capellan Reserve Cavalry
+                   SUBJECT: Status Report: The Youling Zhanshi
+
+  Like most of the nation, the Third CRC has come under fire in recent years. They
+were still very much in the process or replacement and reorganization even once
+they reached their posting on Homestead. Facing a massive incursion of Federated
+Suns forces, the commanders of the Third CRC found their communications network
+disrupted, and in many cases neutralized. Much like the darkest days of the Fourth
+Succession War, they were in the line of fire and had no practical way of receiv-
+ing orders. However, the wisdom of hard-earned lessons served us well.
+
+  In the first hours of the attack, the Third CRC made a decision to abort its
+structure and splinter down to individual lance-sized elements. The forces were
+freed up, so to speak, to strike targets of opportunity and to conduct guerilla
+actions. At the same time, a rag-tag regimental command system was established
+through informants, dead drops, and passwords. Semi-regular check-ins were re-
+quired to allow for the dispersal of any new intelligence or orders in the event
+that regimental commands were issued or interplanetary communications were re-
+established.
+
+  This radical approach allowed the Third CRC to take the fighting to the invaders
+from the moment they made landfall. Of all these roaming lances, Sang-wei Chin's
+Youling Zhanshi served with the most prominence. He was instrumental in develop-
+ing the de-centralized strategy and showed remarkable intuition in finding the
+best times and places to strike at invading forces. Time and again, Sang-sei Chin
+struck at occupying forces. In fact, the lance's moniker, Youling Zhanshi trans-
+lates as "Ghost Warriors" and was the name given them by the resistance army on
+Homestead for their infamous ability emerge suddenly, strike with impunity and
+fade back into the landscape.
+
+          1
+
+
+DOSSIERS                                                                       Youling Zhanshi
+
+                 HOW TO USE THIS PDF                                              Players are encouraged to check out the Dossiers: Jason Zaklan PDF, as
+                                                                               it is designed as a companion product intended to enhance gameplay.
+                             Dossiers: Youling Zhanshi provides players        Do note that this will affect the difficulty level as well.
+                         with the character sheets of a small independent
+                      lance of MechWarriors, as well as record sheets             If you enjoy using miniatures in your games, be sure to check out Iron
+                   for their BattleMechs. Along with the provided back-        Wind Metals' companion products: Liao Lance Pack Light/Medium and
+            ground material, players can use the Youling Zhanshi in            Liao Lance Pack Heavy/Assault.
+their own campaign, either as the opposition, allies, or as ready-for-
+use player characters.
+   The Unit Profile section includes a brief background on each of the
+MechWarriors, as well as Design Quirk suggestions for use with the op-
+tional Design Quirk rules as found in Strategic Operations pp. 193-199.
+These Design Quirks are optional, and can affect the difficulty level of
+the Missions.
+   The Missions section provides Tracks for a mini-campaign using
+Lamenkov's Liability, using rules found in Chaos Campaign Rulebook
+and A Time Of War. The Chaos Campaign Rulebook can be found here,
+while an abbreviated Quick Start version of A Time of War can be found
+here.
+   The Record Sheets section provides character sheets and record
+sheets for the MechWarriors and their BattleMechs. To convert a char-
+acter's relevant Gunnery or Piloting Skill in A Time of War over to Total
+Warfare, simply subtract the character's Skill Level from the Skill's Base
+Target Number (TN) as listed in the Skills block of the Character Sheet.
+For example, Russell "Bulldog" Murphy's Piloting Skill Level of 5 in A
+Time of War would have a Total Warfare Piloting Skill Rating of 3; Base
+TN 8 - 5 = 3.
+
+CREDITS                                          Factchecking/Playtesting: Paul Sjardijn.
+
+Project Development: Herbert A. Beas II          Special Thanks: To Russ and the guys for teaching me BattleTech all those years
+                                                 ago. To Paul, for helping me improve my skills and lastly to Herb Beas for giving me
+BattleTech Line Developer: Herbert A. Beas II    a chance to contribute to the game and universe I love so much.
+
+Writing: Craig K. Erne                             �2011 The Topps Company Inc. All Rights Reserved. BattleTech Dossiers: Youling
+                                                     Zhanshi, Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered
+Product Editing: Herbert A. Beas II                 trademarks and/or trademarks of The Topps Company Inc. in the United States
+
+Production Staff                                   and/or other countries. Catalyst Game Labs and the Catalyst Game Labs logo are
+Art Direction: Brent Evans                                               trademarks of InMediaRes Productions, LLC.
+Cover Design and Layout: Ray Arrastia
+Original Illustrations: Jarrod Owen
+Miniatures Painting & Photography:
+
+   Mike Raper
+Unit design and Record Sheets: Ray Arrastia,
+
+   Joel Bancroft-Connors, Chris Smith
+
+STAR LEAGUE ERA CLAN INVASION ERA  JIHAD ERA
+
+                                                                                                                                       �
+
+SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+
+                                                                            2
+
+
+DOSSIERS                                                                        On My Signal
+
+                           Troba Pass                                              Time slowed to the point Arthur could feel individual drops of sweat
+                           Mt. Shalla, near Otter Lake                          falling down his cheek and over the tip of his nose. The enemy formation
+                           Homestead, Capellan Confederation                    crawled along the slush-like mountain road, inching to the point where
+                           21 September 3068                                    the trap could be sprung. The Raven turned and walked a few strides
+                                                                                down the road, and then paused as it began to turn its sensors towards
+                   "Are we going to move or just let them pass us by?"          Arthur and his lance mates. The rearguard Po wasn't quite yet in posi-
+          The voice crackling quietly in his neurohelmet belonged to            tion, but they had run out of time. Arthur tapped a button on his console
+Sao-wei McDade. Arthur could hear the venom in his voice, the bitter            twice, forcing his BattleMech's night operation lights to flicker on and off.
+adrenaline coursing through McDade's veins and screaming to be un-
+leashed on a foe. Any foe. He turned his eyes towards the tuft of lofty,           Seconds later, up ahead of the entire column, a Sha Yu exploded from
+ancient pines where the MechWarrior's Duan Gung laid in wait. He could          a snow bank. Even as the clusters of tree, rock, and snow tumbled down
+see the BattleMech's fully articulated hands clenching and unclenching          the slope, the machine was in full stride. Twisted sharply at the waist
+in preparation                                                                  to the left, its twin arms lanced out brilliant flashes of green-laced la-
+   Beyond him, however, he could see writhing ribbons of armored ve-            ser beams that tore small gashes across the right side tracks of the lead
+hicles snaking their way through the high mountain pass towards the el-         Po tank. The turret whipped towards the Sha Yu joined in chorus with
+evated nest at Otter Lake. Winter's chill had come early, already covering      the Autocannon on the Centurion's raised right arm. A startled defensive
+the pass in a thick blanket of fresh snow. A lance of mercenary BattleM-        burst of auto cannon shells only found the space where the Sha Yu had
+echs straddled the roads as well, acting as shepherds guarding a flock.         been. All along the column, the vehicles and BattleMechs were steeling
+If the mercenaries could take the lake area, they would have an excel-          themselves for attack, but it was too late.
+lent base of operations from which to strike down at the Capellan forces.
+They would also have ample supplies of potable water and a highly de-              Already, Hark's Men Shen was blasting away at the Raven with a quar-
+fensible position. Arthur was simply not going to allow that to happen.         tet of lasers. Armor leaked down its thin, back-canted legs and left en-
+   He flicked his comm channel to tight beam and pointed the array at           tire patches of internal structure exposed to the chill air. The light Bat-
+the Duan Gung.                                                                  tleMech launched into a run, trying to get fast enough to make a follow
+   "I know what you want to do Vaughn," he reassured the younger, vola-         up volley much less accurate. However, a cloud of pinwheeling long-
+tile MechWarrior, "And you will. You have to wait a minute more though,         range-missiles slammed into its side before it could reach a full sprint.
+or this is all for nothing. Just breathe."                                      Explosions rippled across the right side of the Raven and at least one of
+   While no answer sparked back to him through his helmet's speakers,           the warheads detonated on the now-exposed leg. The Raven's right leg
+he could see Sao-wei McDade crouch the 'Mech down just a touch more.            locked up at the hip and despite the best efforts of the MechWarrior,it
+He was a tiger, waiting to spring. Coiled in anticipation and thirsting for     spun awkwardly and crashed to the ground.
+the kill. Rotating his Snake torso to his right, Arthur next directed his
+tight beam query to the Men Shen that was all-but-invisible tucked into            The Duan Gung was already charging into the fray. A pair of bright
+a snow bank and sitting on shunted idle.                                        emerald flashes from its twin lasers streaked down at the Javelin. Even
+   "How close are we? I fear our roaring Tiger might not be able to wait        though the shots were taken at a long range, they managed to strike
+much longer to pounce."                                                         true, as did the volley of long-range missiles erupting from the Duan
+   "If they keep coming?" Sao-wei Hark answered in a low, subdued               Gung's chest. The Javelin was lit up with a flare of laser beams and rippled
+voice, "Thirty-three seconds. I have fifteen vehicles, five of them combat      by small warheads exploding along its upper body. At least one of the
+class in some way and obviously four BattleMechs. There's no sign of re-        weapons found the BattleMech's head. The cockpit glass fractured and
+inforcements and no extended communication traffic either."                     the machine stumbled a step and the warrior within was dazed from the
+   "Then sit tight," Arthur keyed back, "Wait for my signal."                   impact. The Javelin backed up two steps and fired its own short-range
+   Once more his eyes turned to his sensors and to the line of vehicles         missiles from its chest. The shots were in vain however, as the Duan Gung
+writhing through the pass some two hundred meters down the slope.               was already moving at its impressive top speed. McDade angled slightly
+Painted in an alpine camouflage, they were mostly white, with dark              to its left and the incoming missiles simply impacted along the hillside
+green swatches. Only a handful of the vehicles were actual armor units.         behind him. As it closed the final few strides to its target, the Duan Gung
+Mostly, they were coolant trucks, and supply vehicles. Two flatbed haul-        raised its right arm and cut a gash of laser fire over the Javelin to further
+ers were carrying massive field construction vehicles used to create for-       harry the MechWarrior piloting it. The Javelin raised its arms in a reflex-
+ward operating areas. Po tanks were stationed at the vanguard and rear-         ively defensive manner, but a second later the coiled fist of the Guan
+guard of the column. Interspersed within the column's length were three         Dung smashed squarely into the fractured cockpit glass. What little ar-
+Goblin tanks, although any attending infantry forces weren't in sight. It       mor was left gave way instantly and the armor-covered fingers pulver-
+was a standard deployment, which made Arthur feel a touch more con-             ized the cockpit, killing the MechWarrior within. The machine fell utterly
+fident that this plan would succeed.                                            lifeless to the ground causing the entire area to shake.
+   The largest issue would of course be the escorting BattleMechs. A
+gangly Garm, with its massive right shoulder auto cannon was the                   Confident the plan was unfolding as conceived, Arthur eased his
+last machine in the column. A human-looking Javelin stood a little              own Snake to the left just past the trees he had been using as cover. He
+further ahead in the column, its helmet-like head turning back and              dropped his targeting reticule on the treads of the Po tank that was last
+forth warily. The plume-crested Centurion led the pack, also travers-           in the line of vehicles. Its turret was tracking, spewing autocannon fire
+ing its Auto cannon in anticipation of an attack. The fourth mercenary          at McDade's streaking Duan Gung. Arthur unleashed his extended range
+'Mech, a squat and avian Raven, paused in the road in the column's              particle cannon, and long-range missiles and watched both weapons
+heart. It was turning back and forth at the waist and using its ad-             strike the track wheels on the Po's left side. Springs and fragments burst
+vanced sensors to sweep the slope opposite the one where Arthur's               from the machine, leaving it immobilized and cutting off any chance for
+lance was lying in wait.                                                        the vehicles to retreat. A moment later Murphy's Sha Yu raked another
+                                                                                laser volley along the lead Po's right tread and then smashed a foot into
+                                                                                the tank with such force that it caved in the armored vehicle's entire right
+                                                                                side. Now they couldn't advance either. Their only choice was to fight
+                                                                                where they stood.
+
+                                                                             3
+
+
+DOSSIERS     Unit Profile
+
+            ARTHUR CHIN
+
+                                                                                              mando. It was this close relationship that helped Arthur curb his intense
+                                                                                              need to criticize himself and freed him of such self-destructive behavior.
+                                                                                              Arthur blossomed into an excellent officer-in-training as well as highly
+                                                                                              competent MechWarrior. His marksmanship scores at the extreme ranges
+                                                                                              of the BattleMech firing range set SCMD records during his attendance.
+
+                                                                                                 Upon graduation, Arthur was assigned a lance command intended
+                                                                                              to reinforce battle losses within the Third Capellan Reserve Cavalry. The
+                                                                                              high number of reinforcements required to bring the Third up to full
+                                                                                              strength effectively created a pool of young MechWarriors to select from.
+                                                                                              Arthur eschewed kill totals or commendations and instead stressed the
+                                                                                              same factors that the SCMD instructors had instilled within him: focus,
+                                                                                              fitness, and dedication. He wanted warriors who were capable in or out
+                                                                                              of a BattleMech and who had a mesh of specialties that complimented
+                                                                                              one another effectively.
+
+                                                                                                 Arthur Chin has proven to be a shining example of the new breed of
+                                                                                              Capellan officer. He is intelligent, skilled, and possesses both the drive to
+                                                                                              fulfill his orders and the cunning and initiative to operate independently
+                                                                                              if necessary.
+
+                                                                                              SNK-1V Snake Arthur
+                                                                                                 Arthur's Snake has the following Vehicle Quirks: It has been modified
+
+                                                                                              to function as a Command BattleMech (see p.193, SO) and also is armed
+                                                                                              with a particularly Accurate Extended Range Particle Projection Can-
+                                                                                              non (see p.193, SO), but its radical customization has made it Difficult to
+                                                                                              Maintain (see p. 198, SO) and the weapons load out makes it equivalent
+                                                                                              to possessing Non-Standard Parts (see p. 198, SO). An untraceable flaw in
+                                                                                              the heat dissipation from the particle cannon has caused a glitch in the
+                                                                                              life support system (see Poor Life Support, p.199, SO).
+
+Rank/Position: Sang-wei / Youling Zhanshi CO
+Born: 3048 (20 in 3068)
+Affiliation: Capellan Confederation
+Home Planet: Sian
+'Mech: SNK-1V Snake Arthur
+
+MechWarrior Profile
+   The oldest son of a successful Capellan merchant, Arthur aspired to
+
+the MechWarrior life from a very early age. His interest was noted by
+Colonel Peter Horne, a close family friend and retired MechWarrior who
+had served with honor in several front line Capellan regiments. With
+their blessing he began to guide Arthur towards a career in the CCAF as
+early as age four.
+
+   Academically and socially, Arthur was at the top of his classes. He dis-
+played a focus and maturity in vast excess of his years. His worst flaw, as
+noted by several instructors, was his own high standards. Arthur was a
+perfectionist and any perceived stumble or failure to excel caused him
+to be critical of himself with a sharpness that bordered on being self-
+destructive. While he rarely failed in anything, when he did, it resulted in
+a sharp and sudden period of self-loathing.
+
+   His achieved the lofty goal of acceptance to the vaunted Sian Center for
+Martial Disciplines. On those hallowed grounds he met many of the men
+he had studied and admired throughout his life. He would become closest
+to one instructor in particular, Sao-Shao Jusu Park, a retired Death Com-
+
+          4
+
+
+DOSSIERS                                                                   Unit Profile
+
+LI                                                                         HARK
+
+                                                                           Happily, his CO agreed to nominate him for the MechWarrior candidate
+                                                                           school. The graduation rate for the school was notoriously low and he
+                                                                           expected to have his communications and sensor ace back within a mat-
+                                                                           ter of weeks. Li Hark excelled with sheer perseverance and managed
+                                                                           to complete the demanding course. Without the pedigree of academy
+                                                                           training to bolster his options, his first MechWarrior assignment was
+                                                                           with the Third Capellan Reserve Cavalry as a scout lance pilot.
+
+                                                                              Sang-wei Arthur Chin did not believe service academy MechWarriors
+                                                                           were inherently superior. Noting Hark's considerable skills with sensors
+                                                                           and communications suites, he was more than happy to accept Sao-wei
+                                                                           Hark within his newly formed lance. Beyond the gratitude Hark feels
+                                                                           for his commander, the two have a genuine friendship. They are both
+                                                                           very intense, studious, and dedicated to the Celestial Throne. During the
+                                                                           darkest days on Homestead, Li Hark helped to keep Arthur Chin focused
+                                                                           and optimistic. His endless analysis of enemy transmissions and intelli-
+                                                                           gence data helped identify most of the targets the lance attacked during
+                                                                           their infamous guerilla campaign.
+
+                                                                           MS1-O Men Shen Li
+                                                                              Li's Men Shen has the following Vehicle Quirks: Improved Communica-
+
+                                                                           tions (see p. 195, SO) and Improved Sensors (see p.195, SO). It also has
+                                                                           Exposed Actuators (see p. 198, SO), and irreparable flaws in its motive
+                                                                           and stabilization systems make it Hard to Pilot (see p. 198, SO).
+
+Rank/Position: Sao-wei / Youling Zhanshi Communications Officer
+Born: 3042 (26 in 3068)
+Affiliation: Capellan Confederation
+Home Planet: Corey
+'Mech: MS1-O Men Shen Li
+
+MechWarrior Profile
+   Raised in the shadows of the Hollis Industries plant on Corey, Li Hark
+
+was raised to believe deeply in the Capellan cause. He joined the CCAF
+at the age of majority, and quickly displayed an aptitude for sensor
+operations that vaulted him to the top of his class during advanced
+training. He was equally adept at communications and his service dur-
+ing his early career was generally with command posts or working on
+command staffs.
+
+   When his CO offered to recommend him for officer candidacy, he
+instead asked to be considered for MechWarrior training. He had seen
+Huron Warriors rolling off the assembly lines during his entire child-
+hood and secretly dreamed of one day piloting such a machine himself.
+
+                                             5
+
+
+DOSSIERS                                                                        Unit Profile
+
+VAUGHN MCDADE
+
+                                                His skill as a scout brought him to the attention of his regimental com-
+                                             mander. Noting McDade's natural athletic ability and coordination, the
+                                             CO pushed to have McDade trained as a MechWarrior. It was hoped that
+                                             his natural scouting abilities would mesh with MechWarrior training to
+                                             create an excellent reconnaissance pilot. Many young MechWarriors
+                                             disdained light scouting `Mechs, making such a combination of abili-
+                                             ties rare. McDade, while initially reluctant, found the role to his liking.
+                                             He completed the MechWarrior training program and returned to duty
+                                             within the Third Capellan Reserve Cavalry's recon lances. McDade is the
+                                             only member of Chin's lance that was assigned to Third Reserve Cavalry
+                                             as a MechWarrior before Chin arrived.
+
+                                             D9-G9 Duan Gung Vaughn
+                                                Vaughn's Guan Dung has the following Vehicle Quirks: Protected Ac-
+
+                                             tuators (see p. 195, SO) and Non-Standard Parts (see p. 198, SO).
+
+Rank/Position: Sao-wei / Youling Zhanshi Recon Specialist
+Born: 3044 (24 in 3068)
+Affiliation: Capellan Confederation
+Home Planet: Sian
+'Mech: D9-G9 Duan Gung Vaughn
+
+MechWarrior Profile
+   Vaughn McDade was not a classically trained academy graduate. His
+
+family was poor and he lacked the athletic or academic achievements to
+warrant a scholarship. In fact, his enlistment in the CCAF was as much an
+effort to improve his station in life as it was to fulfill his mandatory legal
+service requirements.
+
+   Once in the military however, he found a climate where his natural curi-
+osity and observational skills would serve him well. He was quickly identi-
+fied for scout training, and proved to be a natural in the role. He preferred
+to operate independently and found the cat-and-mouse challenge of
+gathering battlefield intelligence to be an exhilarating experience.
+
+                                             6
+
+
+DOSSIERS                                                                    Unit Profile
+
+RUSSELL  "BULLDOG" MURPHY
+
+                             dation for valor, which Murphy utilized to gain acceptance in the Mech-
+                             Warrior Training Program.
+
+                                The decision to become a MechWarrior paid off. When the Third Re-
+                             serve Cavalry shed their infantry support to create a Home Guard Regi-
+                             ment for Denbar, Murphy was elevated to a MechWarrior position and
+                             given a place within the Third Company's Reconnaissance lance. In his
+                             first taste of combat, he earned the callsign "Bulldog". Piloting a thirty-
+                             five ton Raven, he encountered a fifty-ton Enforcer. Despite being se-
+                             verely outgunned, Murphy doggedly pursued and circled the enemy
+                             `Mech until he eventually scored a destructive shot against its weaker
+                             back armor.
+
+                                Murphy serves as the weapons master for the lance, as well as the voice
+                             of experience. These duties include working with technicians to ensure the
+                             various weapon systems of the lance work at peak efficiency, establishing
+                             and maintaining the lance's training schedule, ensuring proper ammuni-
+                             tion types are utilized to satisfy mission objectives and maintaining any
+                             small arms or support weapons the lance requires. Bulldog's knowledge
+                             of infantry and anti-BattleMech tactics offer a valuable perspective that
+                             Arthur Chin can call upon when developing his battle plans.
+
+                             SYU-2B Sha Yu Russell
+                                "Bulldog" Russell's Sha Yu has been retro-fitted with older laser weap-
+
+                             ons. While unique, the conversion has yet to exhibit any Vehicle Quirks.
+
+Rank/Position: Sao-wei / Youling Zhanshi Master-at-Arms
+Born: 3036 (32 in 3068)
+Affiliation: Capellan Confederation
+Home Planet: Old Kentucky
+'Mech: SYU-2B Sha Yu Russell
+
+MechWarrior Profile
+   Sao-wei Murphy is the oldest and most experienced of the Youling
+
+Zhanshi. Most of that experience came as an infantryman. Raised as a
+gang fighter on Old Kentucky, he took part in numerous street wars un-
+til circumstances pushed him to enlist in order to escape the wrath of
+rival gangs. Years of urban warfare made him an excellent close quarters
+fighter. He was even aggressive enough to learn and attempt anti-Bat-
+tleMech tactics.
+
+   Assigned to the rebuilt Third Capellan Reserve Cavalry, he rose quickly
+to the position of squad leader. When civil uprisings supported by mer-
+cenary BattleMechs threatened Denbar in 3059, his squad assisted in
+two BattleMech kills. His actions in that conflict earned him a commen-
+
+                                             7
+
+
+DOSSIERS                                                                         Missions
+
+THIEVESINTHENIGHT
+
+SITUATION                                                                        OBJECTIVES
+Firebase Delta                                                                      1. Gather Supplies. Each ton of crated supplies successfully extracted
+Homestead, Occupied Capellan Confederation
+14 July 3068                                                                     off the same edge that the Attacker deployed on earns 5 WP for the At-
+                                                                                 tackers. (Reward: up to 55 WP)
+   The suddenness of the Federated Suns incursion into Capellan space
+caught many of the border worlds completely off guard. But the Fourth               2. Hit and Run. Make it into the firebase and back off the deployment
+Succession War had taught the CCAF painful lessons and certain forc-             edge of the map with all four 'Mechs active. (Reward: 150 WP)
+es had been trained for just such an event. While the local militia was
+quickly overwhelmed, the Third Capellan Reserve Cavalry adopted a                SPECIAL RULES
+highly unconventional tactic. The regiment broke down into individual               The following rules are in effect for this track:
+lance-sized cells and melted into the landscape to begin harassing their
+attackers.                                                                       Night Combat
+                                                                                    Unless specified as a daytime attack using the bonus option above,
+   As one of the plan's leading proponents, Sang-wei Arthur Chin's first
+priority was to secure enough supplies. Fortunately, the Rangers were            a random level of darkness fighting rules are in effect (Specific rules for
+completely unaware that enemy forces were lurking in their midst.                varying levels of darkness can be found on p. 58, TO). The level of dark-
+                                                                                 ness is determined by a 1d6 roll made by the attacker and consulting the
+GAME SETUP                                                                       Random Darkness Table.
+   The Defender sets up all maps during this mission, using a minimum
+                                                                                                      RANDOM DARKNESS TABLE
+of two maps (and a maximum of four) Two of the maps must contain
+pavement of some kind, to serve as the firebase (Such as Military Base                                 D6 Roll Darkness Level
+1 and Military Base 2 from Classic BattleTech Maps Set 7). These maps                                    2-5 Full Moon Night/Glare
+should be placed side by side (see method 1, p.263, TW). The other two                                    6 Moonless Night/Solar Flare
+maps (if used) should be selected from the flatlands table and placed
+beneath the firebase maps. Hexpacks may be used as well, with maps               Cargo Snatching
+modified to better match a firebase in an arable plains setting.                    The Defending player must select 3 pavement hexes to be marked as
+
+   The Defender will begin within the firebase perimeter. The Attacker           cargo stockpiles. Large crates are considered to weigh five tons and reg-
+will enter the map from the bottom edge of the playing area.                     ular crates are considered to weigh three tons. The Snake may only carry
+                                                                                 one Large or Small Crate, while the Duan Gung can carry up to two Small
+Attacker                                                                         Crates. The full effects and rules for carrying cargo are in effect during
+   The Attacker consists of all 4 'Mechs of the Youling Zhanshi.                 the scenario (see Cargo Carriers, p.261, TW).
+
+Defender                                                                            When determining what supplies have been liberated, the Game Mas-
+   The Defender consists of forces from the Ninth Illician Rangers merce-        ter may designate the available components, let the players request cer-
+                                                                                 tain items, or utilize the Random Cargo Table.
+nary regiment. The security forces for the firebase consist of one platoon
+of mechanized infantry, one lance of armor, and one squad of Battle Ar-                                  RANDOM CARGO TABLE
+mor. None of the armored units may weigh more than sixty tons.
+                                                                                                       D6 Roll Cargo
+   Use the Federated Suns Assignment Tables (see p. 267, TW) as a guide                                   1-2 Armor
+when generating the Rangers' units. Their vehicle crews and MechWar-                                       3 Ammunition
+riors are rated regular, but one out of every four has Veteran-rated skills.                               5 Actuators and Electronics
+The Battle Armor and Mechanized infantry are Veteran status.                                                        (Cockpit & Controls)
+
+WARCHEST                                                                         AFTERMATH
+   Track Cost: 150 WP                                                               With a series of lightning night raids executed all across the rear area
+   Optional Bonuses:
+   The listed Warchest Points (WPs) are awarded if at least one Objective        of the Rangers' landing zone, the Youling Zhanshi quickly built up a
+                                                                                 stockpile of consumables, ammunition and repair parts that would be
+is completed with the following optional rules (all bonuses cumulative):         needed for the long road that laid ahead. Other lances from the Third
+   +100 Daylight Raid: For conducting the raid in full daylight visibility.      CRC were rarely as successful in their own attempts to secure supplies.
+   +150 Unexpected Foe: A Random medium BattleMech with a regu-                  Security around all Illician Rangers' facilities would increase, and an ac-
+                                                                                 tive campaign to hunt down the Guerilla fighters would ensue.
+lar pilot is present at the firebase.
+
+                                                                              8
+
+
+DOSSIERS                                                                        Missions
+
+THELASTBESTHOPE
+
+Mission Briefing                                                                Opposition
+   Once the Rangers seized Westfall, the Third CRC chose to break up the           The Ninth Illician Rangers possess a full BattleMech regiment with
+
+regiment and launch into a lance-by-lance guerilla campaign. The com-           full armor, aerospace and infantry support. They possess many cutting
+mand and support staffs formed a network of partisans and informants            edge designs gifted to them by contacts with the AFFS. They are a vet-
+by infiltrating population centers and identifying citizens who were will-      eran unit well versed in combined operations and they have brought
+ing and able to assist in this effort.                                          enough supplies for a lengthy campaign. The Rangers also have the
+                                                                                support of a puppet government of unpopular locals who see a chance
+   The Illician Rangers thought they had scored a rapid victory. Rang-          to get in good with the Federated Suns. While these local officials can
+ers' command began to focus on preparing for the next phase of the              only offer green infantry, they can also utilize the police and pressure
+invasion plan. They expected civil unrest, and even took steps to fortify       average citizens in the effort to locate the rogue MechWarriors of the
+key positions but their focus was on preparing for the next jump into           Third CRC.
+Capellan space. The sudden wave of hit-and-run attacks caught them
+completely off guard. As they attempted to locate and identify their at-        Tactical Analysis
+tackers several scouting elements simply never returned. Their easy vic-           The Youling Zhanshi must find ways to keep the Iillican Rangers off-
+tory was turning into a bloody occupation.
+                                                                                balance and disrupt their activities until reinforcements arrive. The Third
+   It was during these weeks and months that the Third CRC's strategy           CRC is forced into mobile, hit-and-run tactics while the Rangers enjoy
+yielded results. The regiment's officers experienced varying levels of suc-     ample supplies and control of Homestead's infrastructure. Furthermore,
+cess conducting the rogue and unconventional operations the strategy            in order for the Third CRC's organized resistance to be effective, it must
+required. Arthur Chin, in particular, excelled in this new role. Through        demonstrate the ability to achieve meaningful results. The citizens need
+this campaign of organized resistance, Chin and his infamous "Youling           to able to see tangible results if they are expected to take hazardous risks
+Zhanshi" would become local legends. Time and again, they were able to          that aid the Resistance cause. Word of Youling Zhanshi victories would
+discover and neutralize important Illician operations. They became folk         be distributed through underground channels to further embolden and
+heroes to many of the local citizens, and stood in defiance of another          reassure the populace.
+Federated Suns invasion. Soon the Rangers' CO was committed to trap-
+ping these "terrorists" and destroying them in a very public way.               Objectives
+                                                                                   Erode the invaders: The Rangers may have ample supplies, but they
+Assets
+   The Youling Zhanshi are poorly supplied, having only what they stole         are not endless. Any time the Zhanshi can steal supplies, or utterly de-
+                                                                                stroy a combat unit, they are affecting the Rangers' ability to conduct
+in their initial raids. They can attempt to make contact with the resis-        future combat operations within the Confederation.
+tance in order to acquire more support. When repairs are needed, the
+members of the Youling Zhanshi may either attempt them with their                  Become the Legend. The symbolic nature of the Zhanshi's actions
+own rudimentary technical skills or make contact with the Third CRC re-         cannot be understated. At all times, the Youling Zhanshi must strive to
+sistance command and request a team of technicians. Contacting the              avoid losing their BattleMechs, or an engagement. Any significant defeat
+resistance exposes the lance to discovery by Rangers' forces or sympa-          will force a substantial portion of the resistance to go into hiding, further
+thizers.                                                                        isolating the Capellan Guerilla effort.
+
+   Additionally, the members of the Youling Zhanshi have the hearts and         Mission Success Conditions
+minds of nearly the entire civilian population. A handful of lackeys have          By October of 3068, a Warrior House will arrive to help counter-attack
+sworn fealty to the invaders, but most bitterly resent the occupation of
+the mercenary troops. Arthur Chin and his troops can often find shelter,        the Federated Suns Invasion forces. If the Youling Zhanshi can keep oper-
+medical aid, support or just news and information in a city or town. How-       ating and making raids until that time, they can join the ref-formed Third
+ever, to reach this support they must slip past guarding Rangers forces.        CRC and partake in the counter-attack effort.
+
+                                                                             9
+
+
+DOSSIERS                                                                     Missions
+
+GM-ONLY SECTION
+
+Campaign Approach                                                               Since a direct attack would likely result in another Capellan defeat,
+   For a streamlined approach, the War Tracks system can be utilized to      the Youling Zhanshi look for military targets that are left with minimal
+                                                                             security. They accomplish this through a wide variety of means. Li hark
+select scenarios and utilize a simplified support system (see Chaos Cam-     constantly monitors communications traffic looking for breakable codes
+paign). For a more role-playing oriented approach, a system of support       or snippets of unprotected transmission that hint at the Rangers' move-
+or intel requests can be made to reflect the Youling Zhanshi's efforts       ments and strategies. They also rely on tips from the resistance, and oc-
+during their guerilla war. For example, when the Youling Zhanshi ask for     casional intel provided by the scattered command staff.
+technical repair assistance, the gamemaster could utilize the Battlefield
+Tech archetype (see p.101, A Time of War) and the detailed rules for re-        The targets attacked are chosen carefully by Sang-wei Chin. While
+pairs and rearming (see p.181-187, Strategic Operations). The GM should      supplies are always a boon the real value of a successful raid is to cre-
+also feel free to alter the sample character as needed or create entirely    ate chaos and insurrection. If the citizens can see important mercenary
+original characters of his own.                                              assets being destroyed, they will continue to believe in the eventual
+                                                                             freedom of Homestead. Targets near cities, supply depots, or command
+Enemies                                                                      and control elements are the highest priority while they avoid heavily
+   While the Rangers were surprised by the emergence of the Third Ca-        defended areas.
+
+pellan Reserve Cavalry, they were certainly capable of adjusting to the      Aftermath
+conditions and engaging in an aggressive campaign. Their aversion to            If the Youling Zhanshi is still operating when October rolls around, the
+harming civilians allowed the scouts and sympathizers of the Third CRC
+to freely roam the cities and highways, tracking the movements and lo-       Warrior House Lu Sann arrives in full force and takes the war to the occu-
+cations of many Ranger units. The Rangers would try again and again to       pying mercenary forces. The rest of the Third CRC emerges from hiding
+lure the Third CRC out of hiding to engage in a single decisive battle, to   as well, and the guerilla war ends. If the Youling Zhanshi is neutralized,
+no avail. They were left to rely on superior numbers and pressure applied    the counter attack will face fortified and prepared resistance.
+through local political partnerships.
+                                                                                The Rangers are not willing to simply take the abuse. They monitor
+Local Conditions                                                             suspected resistance members and question others. While they won't
+   Homestead was aptly named. The largest two continents, Westland           harm civilians they are willing to threaten them. They will even resort to
+                                                                             baiting traps with poor security and apparently valuable targets while
+and Greenrange are rich, river-latticed expanses of arable land. While       reinforcements hide nearby waiting to pounce.
+both have significant mountain ranges and sterling coastlines, the vast
+and fertile soil is what drew settlers to the planet. The weather is no-     Additional Complications
+ticeably seasonal, with cold winters and hot summer and temperatures            Also present on Homestead is Jason Zaklan, a Death Commando
+that vary between zero and forty. Nearly sixty-five percent of the planet's
+surface is water. While the planet lacks a notable industrial base, it does  NOC (Non-Official Cover operative). On extended assignment, he was
+serve as a major food grower within the Confederation.                       stranded on Homestead when the Rangers invasion force landed and
+                                                                             seized the planet. While Zaklan is a skilled MechWarrior, he is trained in
+Objectives                                                                   a very different style of warfare with radically different objectives. He
+   Arthur Chin is painfully aware of the precarious situation the Third      has knowledge of House Lu Sann's impending arrival and works towards
+                                                                             aiding their counter attack. He occasionally uses the Youling Zhanshi to
+CRC is facing. His lifelong study of the painful losses of the Fourth Suc-   assist him with hazardous combat missions against important military
+cession War make him a dangerous and dedicated foe. While he lacks the       targets. When Zaklan is involved in a mission, double the Rangers' forces
+army to throw the intruders off world, he does have capable and skilled      involved in the scenario.
+warriors with whom to serve as a thorn in the Ninth Illician Rangers' paw.
+The key, in his eyes, is to seem both invisible and invincible.
+
+          10
+
+
+DOSSIERS                                                                           Missions
+
+THEHEADOFTHESERPENT
+
+SITUATION                                                                          Defender
+Rangers Command Post Westfall                                                         The Defender consists of one BattleMech lance and one light armor
+Occupied Homestead, Capellan Confederation
+                                                                                   lance of Illician Rangers. One of the BattleMechs must be a CP-11A Cy-
+   As usual, Sang-wei Zaklan seemed certain that his information was               clops which serves as the communications center for this Rangers' Bat-
+accurate. Arthur couldn't help but think that the firebase looked small            talion. Two of the three remaining Illician BattleMechs must be Light and
+given that it was the main Command Post for the region around Home-                none can be Assault class. All armor vehicles must weigh 45 tons or less.
+stead's planetary capital. And yet, with only a handful of BattleMechs             The Defenders must identify one BattleMech on the board as the force
+and a smattering of light armor in view, it certainly seemed as if the Com-        commander. The armor forces are regular (Gunnery 4, Drive 5) while the
+mand Post lacked any substantial security.                                         MechWarriors are veterans (Gunnery 3, Piloting 4).
+
+   "What's your plan, Sang-wei?" he asked the Death Commando with a                WARCHEST
+wary edge to his voice.                                                               Track Cost: 500
+                                                                                      Optional Bonuses:
+   "Simple," the man answered as he pushed to his feet, "We hit `em hard,             The listed Warchest Points (WPs) are awarded if at least one Objective
+and we hit `em fast, and we do it right now."
+                                                                                   is completed with the following optional rules (all bonuses cumulative):
+   Standing as well, Arthur fired a stern look at the man, "I hope it's more          +300 It's a Trap: The Rangers expect the attack and have a second
+detailed than that."
+                                                                                   lance of light and medium BattleMechs en route to reinforce their posi-
+   "You think too much,"Zaklan replied,"My information tells me that one           tion starting on turn 4.
+of their battalion commanders and a Cyclops are down there. We destroy
+them and cripple their ability to hunt you all down. We're moving in five,         OBJECTIVES
+mount up and tell your people to mount up as well."                                   1. Blind them. Cripple or destroy the enemy Cyclops BattleMech. (Re-
+
+   "They'll cut us off before we ever reach the base," Chin countered.             ward: 200)
+   "Let them," Zaklan laughed, breaking into a jog as he called back over             2. Cutting off the head. Cripple or destroy the enemy commander's
+a shoulder," I want to go through them, Sang-wei, not around them!"
+                                                                                   BattleMech. (Reward: 150)
+GAME SETUP                                                                            3. Hammer. Cripple/destroy over half of the opposing force. (Reward:
+   The Defender sets up all maps during this mission, using a minimum
+                                                                                   300)
+of two maps, and a maximum of four. Use maps with significant amounts
+of grasslands and trees. Consider using the Flatland, Hill, and Wooded             SPECIAL RULES
+Terrain Tables (see p. 263, TW). Alternatively, use a Hexpack to modify               The following rules are in effect for this track:
+maps to better match this guideline, treating all Rough hexes as Light
+Woods.                                                                             Commander
+                                                                                      One of the units in the Defender's force is a Battalion commander. The
+   The Defender selects his starting edge. The Attacker will enter the
+map from the opposite side of the Defender.                                        Defender chooses a BattleMech and reduces by 1 all of its Gunnery and
+                                                                                   Piloting skill roll target numbers.
+Attacker
+   The attacking force consists of the Youling Zhanshi and Jason Zaklan.           AFTERMATH
+                                                                                      The strike on the Command Post proved to be a lethal blow to the Illi-
+Any efforts they have taken to create this decisive battle (through role-
+playing actions in The Last Best Hope) should dictate the Rangers' level of        cian Rangers. It robbed them of one of their three primary communica-
+readiness. If the players skipped The Last Best Hope, then have the Capel-         tions and control centers and created a hole in their defenses. This hole
+lan `Mechs roll 2d6 for every ton of ammunition carried in each BattleM-           was exploited by the subsequent landing of Warrior House Lu Sann. The
+ech. On a 4 or less, the entire ton of ammunition is empty. On a result of         warriors of House Lu Sann quickly forced the Rangers around Westfall to
+5 or 6, half of the rounds are missing due to supply issues. A result of 7 or      retreat and then turned their attention on the rest of Homestead. While
+higher indicates the ton of ammunition is full.                                    House Lu Sann marched into battle, the Third Capellan Reserve Cavalry
+                                                                                   re-formed and charged in to serve as reinforcements. The combined
+                                                                                   might of a reconstituted Third CRC and a zealous Warrior House proved
+                                                                                   to be an overwhelming foe.
+
+                                                                               11
+
+
+                                                   TM
+
+                                                                        ARTHUR CHIN
+
+ PERSONAL DATA                     Weight: 71 kg          Player:
+Name: Arthur Chin                  Eyes: Brown            Affiliation: Capellan Confederation
+Height: 168 cm                                            Extra:
+Hair: Brown
+
+ATTRIBUTES                                          COMBAT DATA
+                                                   Condition Monitor
+Attribute       Score           Link        XP     Standard Damage:
+
+STR                4            0                  Fatigue Damage:
+BOD
+RFL                5            0
+DEX
+INT                5            0
+WIL
+CHA                6            0                  Stun:                       Unconscious:
+EDG
+                   6            0                  Movement (Meters per Turn)
+
+                   5            0                  Walk:           10          Climb:               6
+
+                   5            0
+
+                   3            -1                 Run/Evade: 21               Crawl:               3
+
+                                                   Sprint:         42          Swim:                10
+
+ TRAITS (PERSONAL)                                 Personal Armor (Loc)      Armor Type             BAR (M/B/E/X)
+Trait                                                           ( Torso    ): Cooling Vest           (1 /2 / 0/ 1)
+Citizen/Capellan                TP Page Ref. XP    Main                    ):Neurohelmet, Standard
+Combat Sense                    2 p. 109                                   ): Plasteel Boots         (4 /4 / 3/ 2)
+Connections                     4 p. 110           Helmet       ( Head     ):
+Good Vision                     2 p. 111                                                             (4 /6 / 4/ 4)
+Patient                         1 p. 118           Boots        ( Feet                               ( / / / )
+Rank                            1 p. 121
+Pilot Special Ability: Sniper   5 p. 123                        (
+
+                                        p. 221     Weapon Skill AP/BD Range Ammo Notes
+                                                   Martial Arts +2 0 / 1 ( Melee ) N/A
+
+                                                   Rifle (Imperator AX-22) +3 4B / 4B (30/80/185/435) 15 Burst: 15; Recoil: -1
+
+                                                   Auto-Pistol  +3 3B / 4 ( 5 /20/45/105) 10 Jam on Fumble
+
+                                                   Knife        +2 1M/ 1 ( /Me/lee/ ) N/A
+
+SKILLS
+
+Skill                           Lvl Links TN/C XP  Skill                       Lvl Links TN/C XP
+Administration                  +2 INT+WIL 8//SA   Perception                  +3 INT 7//SB
+                                                   Piloting/'Mech
+Career/Soldier                  +3 INT      7//SB  Protocol/Capellan           +4 RFL+DEX 8//SA
+Climbing                        +2 DEX             Running                     +2 WIL+CHA 9//CA
+Comms/Conventional              +2 INT      7//SB  Sensor Operations           +2 RFL 7/SB
+Computers                       +2 INT      7/SB   Small Arms
+Gunnery/'Mech                   +5 RFL+DEX         Stealth                                           /
+Interest/Famous Battles         +4 INT         /   Strategy                    +2 INT+WIL 8/SA
+Interest/Fourth Succession War  +5 INT      8/CB   Survival/Forest
+Interest/AFFS History           +4 INT             Survival/Jungle                                   /
+Language/Chinese                +2 CHA         /   Swimming                    +3 DEX 7/SB
+Language/English                +2 CHA      8/SA   Tactics/Land
+                                                   Technician/Electronics                            /
+                                               /   Technician/Mechanical       +2 RFL+INT 8/SA
+                                            8/CB   Technician/Weapons
+                                                   Training                                          /
+                                               /                               +2 DEX+INT 9/CA
+                                            8/CB
+                                                                                                     /
+                                               /                               +2 BOD+INT 9/CA
+                                            8/CB                               +2 BOD+INT 9//CA
+                                            8//SA                              +2 STR 7//SB
+
+                                            8//SA                              +4 INT+WIL 9//CA
+
+Leadership                      +2 WIL+CHA 8//SA                               +1 DEX+INT 9//CA
+
+Martial Arts                    +2 RFL 7//SB                                   +2 DEX+INT 9//CA
+
+MedTech/General                 +2 INT 7//SB                                   +1 DEX+INT 9//CA
+                                                                               +2 INT+WIL 9//CA
+Melee Weapons                   +2 DEX 7//SB
+
+Navigation/Ground               +2 INT 7//SB
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                             TM
+
+                                                                       LI HARK
+
+ PERSONAL DATA         Weight: 84 kg                Player:
+Name: Li Hark          Eyes: Brown                  Affiliation: Capellan Confederation
+Height: 180 cm                                      Extra:
+Hair: Brown
+
+ ATTRIBUTES  Score  Link  XP                  COMBAT DATA
+
+Attribute       4   0                        Condition Monitor
+                4                            Standard Damage:
+STR             6
+BOD             6   0                        Fatigue Damage:
+RFL             6
+DEX             4   0
+INT             3
+WIL             2   0                        Stun:                       Unconscious:
+CHA
+EDG                 0                        Movement (Meters per Turn)
+
+                    0                        Walk:           10:         Climb:              5
+
+                    -1
+
+                    -2                       Run/Evade: 20               Crawl:              3
+
+                                             Sprint:         40          Swim:               10
+
+ TRAITS (PERSONAL)                           Personal Armor (Loc)     Armor Type             BAR (M/B/E/X)
+Trait                                                     ( Torso   ): Cooling Vest           (1 /2 / 0/ 1)
+Citizen/Capellan    TP Page Ref. XP          Main                   ):Neurohelmet, Standard
+Connections         2 p. 109                                        ): Plasteel Boots         (4 /4 / 3/ 2)
+Rank                1 p. 111                 Helmet       ( Head    ):
+                    5 p. 123                                                                  (4 /6 / 4/ 4)
+                                             Boots        ( Feet                              ( / / / )
+
+                                                          (
+
+                                             Weapon Skill AP/BD Range Ammo Notes
+                                             Martial Arts +3 0 / 1 ( Melee ) N/A
+
+                                             Auto-Pistol  +3 3B / 4 ( 5 /20/45/105) 10 Jam on Fumble
+
+                                             Knife        +2 1M/ 1 ( /Me/lee/ ) N/A
+
+                                                                  / (///)
+
+ SKILLS             Lvl Links TN/C XP        Skill                       Lvl Links TN/C XP
+Skill               +3 INT 7 /SB             Perception                  +4 INT 7 / SB
+Career/Soldier      +1 DEX 7 /SB             Piloting/'Mech              +4 RFL+DEX 8 / SA
+Climbing            +5 INT 7 /SB             Protocol/Capellan           +1 WIL+CHA 9 / CA
+Comms/Conventional  +4 INT+DEX 8 /CB         Running                     +2 RFL 7 / SB
+Computers/Advanced  +5 INT+WIL 9 /CA         Sensor Operations           +4 INT+WIL 8 / SA
+Cryptography        +4 RFL+DEX 8 /SA         Small Arms                  +3 DEX 7 / SB
+Gunnery/'Mech       +3 CHA 8 /SA             Stealth                     +1 RFL+INT 8 / SA
+Language/Chinese    +2 CHA 8 /SA             Strategy                    +1 INT+WIL 9 / CA
+Language/English    +1 CHA 8 /SA             Support Weapons             +2 DEX 7 / SB
+Language/Farsi      +1 CHA 8 /SA             Survival/Forest             +2 BOD+INT 9 / CA
+Language/Russian    +3 RFL 7 /SB             Survival/Mountain           +2 BOD+INT 9 / CA
+Martial Arts        +2 INT 7 /SB             Swimming                    +1 STR 7 / SB
+MedTech/General     +2 DEX 7 /SB             Tactics/Land                +2 INT+WIL 9 / CA
+Melee Weapons       +3 INT 7 /SB             Technician/Mechanical       +1 DEX+INT 9 / CA
+Navigation/Ground
+                                          /                                                    /
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                            TM
+
+                                                              VAUGHN MCDADE
+
+ PERSONAL DATA              Weight: 86 kg          Player:
+Name: Vaughn McDade         Eyes: Brown            Affiliation: Capellan Confederation
+Height: 182 cm                                     Extra:
+Hair: Black
+
+ ATTRIBUTES  Score       Link  XP            COMBAT DATA
+                                            Condition Monitor
+Attribute       4        0                  Standard Damage:
+                4
+STR             4        0                  Fatigue Damage:
+BOD             4
+RFL             5        0
+DEX             5
+INT             4        0                  Stun:                        Unconscious:
+WIL             3
+CHA                      0                  Movement (Meters per Turn)
+EDG
+                         0                  Walk:            8           Climb:             5
+
+                         0
+
+                         -1                 Run/Evade: 17                Crawl:             2
+
+                                            Sprint:          34          Swim:              9
+
+ TRAITS (PERSONAL)                          Personal Armor (Loc)     Armor Type             BAR (M/B/E/X)
+Trait                                                     ( Torso  ): Cooling Vest           (1 /2 / 0/ 1)
+Citizen/Capellan         TP Page Ref. XP    Main                   ):Neurohelmet, Standard
+Compulsion/Paranoid      2 p. 109                                  ): Plasteel Boots         (4 /4 / 3/ 2)
+Fit                      -1 p. 110          Helmet        ( Head   ):
+Rank                     2 p. 117                                                            (4 /6 / 4/ 4)
+                         5 p. 123           Boots         ( Feet                             ( / / / )
+
+                                                          (
+
+                                            Weapon Skill AP/BD Range Ammo Notes
+                                            Martial Arts +3 0 / 1 ( Melee ) N/A
+
+                                            Sniper Rifle  +4 5B / 4 ( 45 /150/340/700) 5       p. 266
+
+                                            Auto-Pistol   +4 3B / 4 ( 5 /20/45/105) 10 Jam on Fumble
+
+                                            Knife         +3 1M/ 1 ( /Me/lee/ ) N/A
+
+ SKILLS                  Lvl Links TN/C XP  Skill                        Lvl Links TN/C XP
+Skill                    +3 INT 7 /SB       Piloting/'Mech               +4 RFL+DEX 8 / SA
+Career/Soldier           +3 DEX 7 /SB       Running                      +3 RFL 7 / SB
+Climbing                 +2 INT 7 /SB       Security Systems/Electronic  +3 DEX+INT 9 / CA
+Comms/Conventional       +2 INT+WIL 9 /CA   Sensor Operations            +2 INT+WIL 8 / SA
+Cryptography             +3 CHA 7 /SB       Small Arms                   +4 DEX 7 / SB
+Disguise                 +5 RFL+DEX 8 /SA   Stealth                      +3 RFL+INT 8 / SA
+Gunnery/'Mech            +3 INT 8 /CB       Streetwise/Capellan          +2 CHA 8 / SB
+Interest/Extreme Sports  +3 CHA 8 /SA       Support Weapons              +3 DEX 7 / SB
+Language/Chinese         +2 CHA 8 /SA       Survival/Arctic              +1 BOD+INT 9 / CA
+Language/English         +3 RFL 8 /SA       Survival/Desert              +2 BOD+INT 9 / CA
+Martial Arts             +2 INT 7 /SB       Survival/Jungle              +2 BOD+INT 9 / CA
+MedTech/General          +3 DEX 8 /SA       Swimming                     +3 STR 7 / SB
+Melee Weapons            +2 INT 7 /SB       Tactics/Land                 +2 INT+WIL 9 / CA
+Navigation/Ground        +1 CHA 8 /CB       Thrown Weapons               +2 DEX 7 / SB
+Negotiation              +4 INT 7 /SB       Tracking/Wilds               +3 INT+WIL 8 / SA
+Perception
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                  TM
+
+                                                                              RUSSELL
+                                                                     "BULLDOG" MURPHY
+
+PERSONAL DATA
+
+Name: Russell "Bulldog" Murphy                           Player:
+                                                         Affiliation: Capellan Confederation
+Height: 235 cm                     Weight: 107 kg        Extra:
+
+Hair: Black/Shaved                 Eyes:  Blue
+
+ATTRIBUTES                                         COMBAT DATA
+                                                  Condition Monitor
+Attribute         Score  Link             XP      Standard Damage:
+
+STR               6             0                 Fatigue Damage:
+BOD
+RFL               6             0
+DEX
+INT               5             0
+WIL
+CHA               5             0                 Stun:                                  Unconscious:
+EDG
+                  4             0                 Movement (Meters per Turn)
+
+                  4             0                 Walk:                          11      Climb:                     8
+
+                  3      -1
+
+                  2      -2                       Run/Evade: 24                          Crawl:                     3
+
+                                                  Sprint:                        48      Swim:                      11
+
+TRAITS (PERSONAL)                                 Personal Armor (Loc)                     Armor Type               BAR (M/B/E/X)
+                                                               ( Torso                   ): Cooling Vest             (1 /2 / 0/ 1)
+Trait                    TP Page Ref. XP          Main                                   ):Neurohelmet, Standard
+                                                                                         ): Plasteel Boots           (4 /4 / 3/ 2)
+Citizen/Capellan         2 p. 109                 Helmet       ( Head                    ):
+                                                                                                                     (4 /6 / 4/ 4)
+Compulsion/Hates FedSuns -1 p. 110                Boots        ( Feet                                                ( / / / )
+
+Fit                      2 p. 117                              (
+
+Rank                     5 p. 123                 Weapon Skill AP/BD                     Range Ammo                 Notes
+
+                                                  Martial Arts +4 0 //2                  ( MMeeleleee )) NN//A      Burst: 15; Recoil: -1
+
+                                                  Rifle (Imperator AX-22) +4     4B//4B  (30/80/185/435)        15           --
+                                                                                         ( / / / )              10
+                                                  Auto-Pistol  +4                3B/4    (5 / 2 0 / 4 5 /105)   10   Burst: 5; Recoil: -2
+                                                                                         ( / / / )
+                                                  Automatic Grenade-Launcher +3      /   (20/ 45/110/180)      N/A
+                                                                                         (( M/ e/lee/ ))
+                                                  Knife        +4                (B)
+
+                                                                                 1M//1
+
+ SKILLS                  Lvl Links TN/C XP         Skill                                 Lvl Links TN/C XP
+                                                   Piloting/'Mech
+Skill                    +2 REF 7//SB              Running                               +4 RFL+DEX 8//SA
+Acrobatics/Free Fall     +1 INT+WIL 8//SA          Sensor Operations                     +2 RFL 7//SB
+Artillery                +5 INT 7/SB               Small Arms                            +1 INT+WIL 8/SA
+Career/Soldier                                     Stealth
+Climbing                                       /   Streetwise/Capellan                                         /
+Comms/Conventional       +2 DEX 7/SB               Support Weapons                       +4 DEX 7/SB
+Demolitions              +2 INT 7//SB              Survival/Jungle                       +1 RFL+INT 8//SA
+Driving                  +3 DEX+INT 9//CA          Swimming                              +1 CHA 8//SB
+Gunnery/Ground Vehicles                            Tactics/Infantry
+Gunnery/'Mech            +3 RFL+DEX 8//SA          Tactics/Land                          +3 DEX 7//SB
+Gunnery/Turret           +4 RFL+DEX 8//SA          Technician/Electronics                +3 BOD+INT 9//CA
+Interest/Combat Sports   +5 RFL+DEX 8/SA           Technician/Mechanical                 +2 STR 7/SB
+Language/Chinese                                   Technician/Myomers
+Language/English                               /   Technician/Weapons                                          /
+Martial Arts             +2 RFL+DEX 8/SA           Thrown Weapons                        +4 INT+WIL 9/CA
+MedTech/General          +3 INT 8//CB              Tracking/Wilds                        +1 INT+WIL 9//CA
+Melee Weapons            +1 CHA 8//SA                                                    +2 DEX+INT 9//CA
+Navigation/Ground
+Perception               +1 CHA 8//SA                                                    +2 DEX+INT 9//CA
+
+                         +4 RFL+DEX 8//SA                                                +2 DEX+INT 9//CA
+                         +3 INT 7/SB                                                     +3 DEX+INT 9/CA
+
+                                               /                                                               /
+                         +4 DEX+RFL 8/SA                                                 +3 DEX 7/SB
+
+                                               /                                                               /
+                         +2 INT 7/SB                                                     +2 INT+WIL 8/SA
+                         +3 INT 7//SB
+                                                                                                               /
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                             (9)
+
+                                                                                           (10)                        (10)
+                                                                                                                      OO
+                                                                         O                               O            OO           O
+                                                                                                        OO            OO           O
+                                                                         O                 OO         OOO             OO            O
+                                                                                           OO         OOO             OO            O
+                                                                                           OO        OOOOO
+                                                                         O                 OO                                        O
+                                                                                                                                      O
+Duan Gung Vaughn                                                      O OO                                                            O
+
+7                               25                                    O                              OO
+
+11                  Era:        Inner Sphere                          O
+
+                                Jihad
+
+6                                                                     O
+
+                                                                                                 O   OOOOO O
+
+                                                                                                 O                    O
+
+2 LRM 5            CT 2 1/Msl 6 7       14 21                                             O                           O
+1 ER Medium Laser              [M,C,S]  8 12                          (7)                                                             (7)
+1 ER Medium Laser                       8 12
+                   RA 5 5 [DE]  4                                                       O
+                   LA 5 5 [DE]  4
+                                                                                                     (12)                O
+
+                                                                                           O                             O
+
+                                                                                     O                                       O
+
+                                                                                        O                                      O
+                                                                      (9)                                    (3) (9)
+
+                                                                                      O                                          O
+
+                                                                            O                                                   O
+
+                                                                                           OO        OOO                 OO
+
+                    851
+
+                                                                      (2)                                                          (2)
+
+Shoulder                        Life Support      Shoulder                        O        (6)         O     OO             (6)
+Upper Arm Actuator              Sensors           Upper Arm Actuator             O                   OO        O
+Lower Arm Actuator              Cockpit           Lower Arm Actuator            O           OO                 O      O
+Hand Actuator                   Roll Again        Hand Actuator                                O     OOO              O
+ER Medium Laser                 Sensors           ER Medium Laser     (4) O                    O                       O
+Endo Steel                      Life Support      Endo Steel
+Endo Steel                                                                 (6)                   OOOO                   O (4)
+Endo Steel                      XL Fusion Engine  Endo Steel
+Endo Steel                      XL Fusion Engine  Endo Steel                                      O       O              (6)
+Roll Again                      XL Fusion Engine  Endo Steel
+Roll Again                      Gyro              Roll Again                                         OOO
+Roll Again                      Gyro              Roll Again
+                                Gyro              Roll Again                                  O              O
+XL Fusion Engine
+XL Fusion Engine                Gyro              XL Fusion Engine                            O              O
+XL Fusion Engine                XL Fusion Engine  XL Fusion Engine
+Double Heat Sink                XL Fusion Engine  XL Fusion Engine                            O (8)             O
+Double Heat Sink                XL Fusion Engine  Double Heat Sink
+Double Heat Sink                LRM 5             Double Heat Sink                         O                    O
+Double Heat Sink                LRM 5             Double Heat Sink
+Double Heat Sink                                                                           O                       O
+Double Heat Sink                                  Jump Jet
+Jump Jet                                          Jump Jet                           O                             O
+Jump Jet                                          Jump Jet
+Jump Jet                                          Ammo (LRM 5) 24                                                     10 (20)
+                                                  Endo Steel                                                          Double
+Hip                                               Endo Steel
+Upper Leg Actuator                                                                                                    O
+Lower Leg Actuator                                Hip                                                                 O
+Foot Actuator                                     Upper Leg Actuator                                                  O
+Endo Steel                                        Lower Leg Actuator                                                  O
+Endo Steel                                        Foot Actuator                                                       O
+                                                  Endo Steel                                                          O
+  2011                                            Endo Steel                                                          O
+                                                                                                                      O
+                                                                                                                      O
+                                                                                                                      O
+
+
+                                                                                                              (9)
+
+                                                                                           (15)                           (15)
+
+Sha Yu SBYulUld-2ogB                                                           OO          OO                  O      OO           OO
+                                                                               OO          OO                 OO      OO           OO
+7                                   40                                        OO           OO               OOO       OO            OO
+                                                                             OO            OO               OOO       OO
+11                          Era:    Inner Sphere                            OO                             OOOOO                     OO
+                                                                            OO             OOO                     OOO                OO
+                                    Jihad                                                  OOOO            OO      OOOO               OO
+                                                                                                             OOO   OO
+0                                                                                             OO
+                                                                                                           OO
+
+                                                                                                           OOOOO
+
+                                                                                           OO                      OO
+
+1 Guardian ECM Suite  CT     [E]                  6                                        OO                             OO
+1 Medium Laser        RT 3  5 [DE]  3 69
+1 Medium Laser        LT 3  5 [DE]  3 69                                    (12) O O (17) O O (12)
+1 Large Laser         RA 8  8 [DE]  5 10 15
+1 Large Laser         LA 8  8 [DE]  5 10 15                                                OO                             OO
+
+                                                                                           OO                             OO
+
+                                                                                           OO                             OO
+
+                                                                            (20)       OO                     (6) O O (20)
+                                                                                                                               OO
+                                                                                       OO
+
+                                                                                       OO                  OOO                  OO
+
+                                                                                                        O          O
+
+                                                                                           OOO O                   O OOO
+
+                            1,419
+
+                                                                                  (5)                      OOO                        (5)
+
+Shoulder                            Life Support        Shoulder                        O  (10)           O     OOO             (10)
+Upper Arm Actuator                  Sensors             Upper Arm Actuator              O                OO     OOO
+Lower Arm Actuator                  Cockpit             Lower Arm Actuator             O     OOO        OOO     O         O
+Large Laser                         Roll Again          Large Laser                    O     OOO        OOO    O          O
+Large Laser                         Sensors             Large Laser                   O                 OOO   O            O
+Endo Steel                          Life Support        Endo Steel                                O     OOO     O          O
+                                                                            (6) O                  O                        O
+Endo Steel                          XL Fusion Engine    Endo Steel                                   O  (12)     O
+Endo Steel                          XL Fusion Engine    Endo Steel               (10)             O              O          O (6)
+Endo Steel                          XL Fusion Engine    Endo Steel                                                O
+Stealth                             Gyro                Stealth                                  O                 O         (10)
+Stealth                             Gyro                Stealth                                 O
+Roll Again                          Gyro                Roll Again                              O                   O
+                                                                                               O                    O
+XL Fusion Engine                    Gyro                XL Fusion Engine                      O                      O
+XL Fusion Engine                    XL Fusion Engine    XL Fusion Engine                     O                        O
+XL Fusion Engine                    XL Fusion Engine    XL Fusion Engine                     O
+Medium Laser                        XL Fusion Engine    Double Heat Sink                    O                          O
+Endo Steel                          Guardian ECM Suite  Double Heat Sink                   O                           O
+Endo Steel                          Guardian ECM Suite  Double Heat Sink                   O
+
+Endo Steel                                              Medium Laser                                                      12 (24)
+Stealth                                                 Endo Steel                                                        Double
+Stealth                                                 Endo Steel                                                        OO
+Roll Again                                              Endo Steel                                                        OO
+Roll Again                                              Stealth                                                           O
+Roll Again                                              Stealth                                                           O
+                                                                                                                          O
+Hip                                                     Hip                                                               O
+Upper Leg Actuator                                      Upper Leg Actuator                                                O
+Lower Leg Actuator                                      Lower Leg Actuator                                                O
+Foot Actuator                                           Foot Actuator                                                     O
+Stealth                                                 Stealth                                                           O
+Stealth                                                 Stealth
+
+  2011
+
+
+                                                                                                                (9)
+
+Snake Arthur                                                                 OO           (16)                O           (16)    OO
+                                                                            OO                               OO                   OO
+           5                                                                OO            OO               OOO           OO        OO
+           8 [10]                                                          OO             OO               OOO           OO        OO
+           5                                                               OO             OO              OOOOO          OO
+                                                                                          OO                             OO         OO
+                                                                                                          OOOOO
+                                     45
+
+                            Era:     Inner Sphere                          OO                             OOOOO                      OO
+                                     Jihad                                 OO                                                        OO
+                                                                                          OOOO                       OOOO
+                                                                                          OOOO                       OOOO
+
+                                                                                              O O OOOOO O O
+
+                                                                                              OO                     OO
+
+1 Guardian ECM Suite  RT    [E]                   6
+1 AMS                 LT 1                  14 21                                           OO                           OO
+1 LRM 5               LT 2 1/Msl 6 7        14 23                          (14)                                                             (14)
+1 ER PPC                    [M,C,S]
+                                                                                          OO              (20)           OO
+                      RA 15 10       7
+                            [DE,X]
+                                                                                          OO                             OO
+
+                                                                                          OO                             OO
+
+                                                                                          OO                                 OO
+                                                                           (18)                              (7) (18)
+
+                                                                                        OO                                    OO
+
+                                                                                OO                        OOO                OO
+                                                                                          O                              O
+                                                                                                       O             O
+
+                                                                                              OO O O O OO
+
+                            1,477                                                         O                              O
+
+                                                                           (6)                            OOO                        (6)
+
+Shoulder                             Life Support      Shoulder                        O  (11)           O     OO              (11)
+Upper Arm Actuator                   Sensors           Upper Arm Actuator              O                OO     OO
+Lower Arm Actuator                   Cockpit           Lower Arm Actuator             O     OO         OOO               O
+Hand Actuator                        Roll Again        Double Heat Sink               O     OO         OOO        O      O
+Double Heat Sink                     Sensors           Double Heat Sink              O                 OO      OO        O
+Double Heat Sink                     Life Support      Double Heat Sink              O         O       OOO                O
+Double Heat Sink                                                                            OO         OOO     O          O
+Double Heat Sink                     XL Fusion Engine  ER PPC              (7) O
+Double Heat Sink                     XL Fusion Engine  ER PPC                                    O     (14)   O            O
+Double Heat Sink                     XL Fusion Engine  ER PPC                   (11)
+Stealth                              Gyro              Stealth                                    O          O             O (7)
+Stealth                              Gyro              Stealth                                                    O
+                                     Gyro              Roll Again                                   O                       (11)
+XL Fusion Engine                                                                               O                O
+XL Fusion Engine                     Gyro              XL Fusion Engine                                         O
+XL Fusion Engine                     XL Fusion Engine  XL Fusion Engine                         O                O
+Jump Jet                             XL Fusion Engine  XL Fusion Engine                        O                  O
+Jump Jet                             XL Fusion Engine  Double Heat Sink                        O
+LRM 5                                Jump Jet          Double Heat Sink                       O                   O
+AMS                                  Ammo (AMS) 12     Double Heat Sink                      O                     O
+Ammo (LRM 5 Artemis) 24                                                                      O                      O
+MASC                                                   Jump Jet                             O                       O
+MASC                                                   Jump Jet                            O
+Stealth                                                Guardian ECM Suite                  O                         O
+Stealth                                                Guardian ECM Suite                 O                           O
+                                                       Stealth                            O                           O
+Hip                                                    Stealth
+Upper Leg Actuator                                                                                                       13 (26)
+Lower Leg Actuator                                     Hip                                                               Double
+Foot Actuator                                          Upper Leg Actuator
+Stealth                                                Lower Leg Actuator                                                OO
+Stealth                                                Foot Actuator                                                     OO
+                                                       Stealth                                                           OO
+  2011                                                 Stealth                                                           O
+                                                                                                                         O
+                                                                                                                         O
+                                                                                                                         O
+                                                                                                                         O
+                                                                                                                         O
+                                                                                                                         O
+
+
+                                                                                                                    (9)
+
+                                                                                                 (20)                           (20)
+
+Men Shen Li                         55                                               OO          OO               O         OO           OO
+                                                                                                 OO              OO         OO
+           6                        Inner Sphere                                     OO          OO            OOO          OO           OO
+           9 [12]          Era:     Jihad                                           OO           OO            OOO          OO           OO
+           0                                                                        OO           OO           OOOOO         OO            OO
+                                                                                   O             OOOOO            O      OOOOO            O
+                                                                                   OO            OOOOO        OO OO      OOOOO             OO
+                                                                                  OO                              O
+                                                                                  OO                          OO OO                        OO
+                                                                                                                  O                         OO
+                                                                                  OO                          OO OO
+                                                                                                                  O                         OO
+                                                                                                              OOOOO
+1 Beagle Active Probe  CT  [E]                   4                                                       OO              OO
+1 LRM 15               RT 5 1/Msl 6 7      14 21                                                        OO       (26)     OO
+                           [M,C,S]         46                                                         OO                   OO
+     w/Artemis IV FCS                      46                                         (17)           OO             (7)
+2 Medium Pulse Laser   RA 4 6 [P]   2                                             (24)              OO          OOO         O O (17)
+2 Medium Pulse Laser   LA 4 6 [P]   2                                                              OO                        OO
+                                                                                                  OO                           OO
+                                                                                                OO
+                                                                                               OO                               OO
+                                                                                              OO                                 OO
+                                                                                             OO                                   OO
+                                                                                            OO
+                                                                                                                                   O O (24)
+                                                                                                                                     OO
+                                                                                                                                      OO
+
+                                                                                                 OO                      OO
+
+                                                                                                 OO O O O OO
+
+                           1,550                                                                 O                              O
+
+                                                                                  (6)                         OOO                           (6)
+
+Shoulder                            Life Support         Shoulder                             O  (13)           O     OO              (13)
+Upper Arm Actuator                  Sensors              Upper Arm Actuator                   O               OO         OO
+Medium Pulse Laser                  Cockpit              Medium Pulse Laser                  O     OO         OOO               O
+Medium Pulse Laser                  Roll Again           Medium Pulse Laser                  O        OO      OOO     OO        O
+Endo Steel                          Sensors              Endo Steel                          O                OOO     OO        O
+Endo Steel                          Life Support         Endo Steel                          O     OO         OOO     O         O
+Endo Steel                                                                                  O      OO         OOO    O           O
+Endo Steel                          XL Fusion Engine     Endo Steel                         O                 OOO   O            O
+Endo Steel                          XL Fusion Engine     Endo Steel                                     O           O
+Roll Again                          XL Fusion Engine     Endo Steel               (9) O                  O    (18)               O
+Roll Again                          Gyro                 Roll Again                                        O             O        O
+Roll Again                          Gyro                 Roll Again                    (13)                O
+                                    Gyro                 Roll Again                                   O                O          O (9)
+XL Fusion Engine                                                                                       O               O
+XL Fusion Engine                    Gyro                 XL Fusion Engine                             O                 O          (13)
+XL Fusion Engine                    XL Fusion Engine     XL Fusion Engine                             O                 O
+MASC                                XL Fusion Engine     XL Fusion Engine                            O
+MASC                                XL Fusion Engine     LRM 15                                      O                   O
+MASC                                Beagle Active Probe  LRM 15                                     O                    O
+Roll Again                          Beagle Active Probe  LRM 15                                     O                     O
+Roll Again                                                                                         O                       O
+Roll Again                                               Artemis IV FCS                            O
+Roll Again                                               Ammo (LRM 15 Artemis) 8                  O                        O
+Roll Again                                               Roll Again                               O                         O
+Roll Again                                               Roll Again                              O                          O
+                                                         Roll Again                              O                           O
+Hip                                                      Roll Again
+Upper Leg Actuator                                                                                                           O
+Lower Leg Actuator                                       Hip
+Foot Actuator                                            Upper Leg Actuator                                                     10 (20)
+Endo Steel                                               Lower Leg Actuator                                                     Double
+Endo Steel                                               Foot Actuator
+                                                         Endo Steel                                                             O
+  2011                                                   Endo Steel                                                             O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O
+                                                                                                                                O

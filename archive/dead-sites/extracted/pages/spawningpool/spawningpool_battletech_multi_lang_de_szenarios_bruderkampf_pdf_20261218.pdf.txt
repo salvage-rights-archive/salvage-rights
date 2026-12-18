@@ -1,0 +1,591 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Szenarios/Bruderkampf.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_szenarios_bruderkampf_pdf_20261218.pdf
+TITLE: Bruderkampf.pdf
+
+Einleitung                                              erinnerungsw�rdige Momente und spannende             Copyright
+                                                        Abenteuer. Und hier kommt Bruderkampf ins Spiel.
+ Bruderkampf                                                                                                 �2007-2010 The Topps Company, Inc. Alle
+                                                        Wir wollen euch mit diesem kleinen Kampagnenbuch     Rechte Vorbehalten. Classic BattleTech,
+    Dieser Begriff weckt Emotionen. Zuerst wird         eine Sammlung an unterhaltsamen Szenarien an die     BattleTech, 'Mech, BattleMech und
+    man an Br�der denken, an enge Freunde, an           Hand geben, die durch eine Story zusammengehalten    MechWarrior sind eingetragene Warenzeichen
+    Waffengef�hrten, die Seite an Seite stehen          werden, aber nat�rlich auch jedes einzeln f�r sich   bzw. Warenzeichen der Topps Company, Inc. in
+    und jedweder Gefahr trotzen. M�nner, die man        spielbar sind.                                       den United States und/oder anderen L�ndern.
+    in Zeiten des Krieges gern neben sich wei�.                                                              Kein Teil dieser Arbeit darf repliziert werden,
+    Doch Bruderkrieg kann auch die Ausein-              DIE UMSETZUNG                                        in einem Informationssystem gespeichert oder
+    andersetzung zwischen zwei Br�dern sein.                                                                 in jeglicher Form �bertragen werden oder in
+    Kein trautes Miteinander, sondern die               Bruderkampf verwendet nur Grundregeln f�r die        einer anderen Form als in der hier publizierten
+    verbissene Auseinandersetzung, bei der              Zeitschiene 3025, also Classic Battletech, wie sie   weitergegeben werden ohne die ausdr�ckliche
+    aus freundschaftlichem Wettstreit erst              auch in der Box zu finden sind. Infanterie, Panzer,  schriftliche Genehmigung des Copyright
+    Konkurrenz, dann Fehde, schlie�lich Kampf bis       Artillerie etc. kommen nicht zur Anwendung. Die      Eigent�mers.
+    aufs Blut wird.                                     Szenarien wachsen stetig in ihrer Komplexit�t.
+    Liebe und Hass liegen eng beieinander und           Besondere Regeln werden dort erkl�rt, wo ihr sie     Herausgegeben durch Catalyst Game Labs, ein
+    unter der Maske der Zivilisation sind wir alle nur  braucht, und sollten leicht nachzuvollziehen sein.   Unternehmen der InMediaRes Productions, LLC.
+    Tiere. Wenn die Schranken eingerissen sind,                                                              PMB 202 � 303 91st � Ave NE � G701 � Lake
+    eingerissen durch Missgunst und Neid, durch         Bruderkampf verwendet nur die Spielpl�ne, welche     Stevens, WA 98258
+    Rache, Angst und Wut, zeigt sich die wahre          der Box auch beiliegen. Ihr m�sst euch keine
+    Natur des Menschen.                                 Kartenpacks kaufen oder braucht doppelte Pl�ne.      �2012 Deutsche Ausgabe Ulisses Spiele
+    Dann kann es zu allem kommen, selbst zum            Bruderkampf ben�tigt ausschlie�lich bereits          GmbH, Waldems, unter Lizenz von The Topps
+    Kampf Bruder gegen Bruder. Zum Bruderkampf.         enthaltene Mechminiaturen.                           Company, Inc., USA. Alle Rechte vorbehalten.
+
+DIE IDEE Ihr seid stolze Besitzer der neuen Classic     Wir haben darauf geachtet, dass ihr keine            IMPRESSUM
+                                                        zus�tzlichen Modelle besorgen oder eine zweite
+Battletech Starterbox. Ihr habt euch mit dem Inhalt     Starterbox einsetzen m�sst. Seid ihr mit den         Entworfen im Auftrag der Ulisses Spiele GmbH
+vertraut gemacht, Regeln geb�ffelt oder auch schon      beteiligten Einheiten in einem Szenario unzufrieden  von Michael Engel und Thomas Kunert von
+einigen der Miniaturen Farbe angedeihen lassen.         oder m�chtet andere Modelle einsetzen, so f�hlt      www.Tabletopblog.de
+Erste Tutorials sind gespielt, was nun?                 euch frei, die Szenarien mit Abwandlungen zu
+Nat�rlich kann man sich mit einigen Freunden            spielen.                                             Layout: Viola Pl�tz
+zusammensetzen, einen Mech w�hlen und einfach
+loslegen.                                                 Viel Spa� beim Nachspielen w�nschen                Redaktionelle Betreuung: Clemens Schnitzler
+Doch jede Action braucht Handlung. Jede Handlung        Ulisses & das Team des Tabletopblog.de
+einen roten Faden. Jede Geschichte braucht Helden,
+
+
+Protagonisten                                             Der TBT erg�nzt Leons Naturell perfekt und gew�hrt        Vom Vater abgelehnt und gering sch�tzt, muss
+                                                          ihm die n�tige taktische Flexibilit�t zur Umsetzung       Hernando sehr fr�h lernen, seinen Wert zu beweisen.
+LEON GARCIA                                               seiner Ziele.                                             Und dennoch, vier Jahre nach Ausbildungsbeginn
+                                                                                                                    steht er voller Stolz gemeinsam mit seinem gro�en
+ALTER: 22                                                                                                           Bruder zur Pr�fung bereit, an der Schwelle zur
+                                                                                                                    Mechkriegerkarriere.
+HERKUNFT: Shiro III, Herzogtum Andurien, Liga Freier
+Welten                                                                                                              HUNCHBACK
+
+EINHEIT: Apoyo Lanza, Compania A, segundo                                                                           Der HBK ist kein besonders filigranes Mechmodell.
+Batallon, 5th Defenders of Andurien                                                                                 Geschaffen, um kompromisslos den Nahkampf zu
+                                                                                                                    suchen und dabei st�rksten feindlichen Beschuss
+BATTLEMECH: Trebuchet TBT-5N                                                                                        zu ertragen, ist der HBK genau die richtige
+                                                                                                                    Maschine f�r Hernando. Gegen allen Widerstand
+PROFIL Leon ist der Erstgeborene des                      HERNANDO GARCIA                                           vorankommen, alles erdulden und schlie�lich die
+                                                                                                                    schwerste existente Mechwaffe zum Einsatz
+angesehenen Industriellen Alfredo Garcia, Mitbesitzer     ALTER: 20                                                 bringen. That`s it.
+und Gesch�ftsf�hrer von Grumman Amalgamated,
+einem bedeutenden Hersteller von gepanzerten              HERKUNFT: Shiro III, Herzogtum Andurien, Liga Freier
+Fahrzeugen und Lieferanten der Marikstreitkr�fte.         Welten
+Von Kindheit an wuchs Leon auf mit den Geschichten
+�ber Tradition, Ehre und Pflicht. F�r seine Eltern, sein  EINHEIT: Attack Lance, Steel Brothers, Mercenaries
+Umfeld, stand au�er Frage, dass Leon den Weg zum
+Milit�r gehen und Offizier werden w�rde.                  BATTLEMECH: Hunchback HBK-4G
+
+Und so war es der bis dato sch�nste Augenblick in         PROFIL Hernando ist Leons Bruder. Doch obwohl
+seinem Leben, als Leon als Mechkriegerkadett und
+Offiziersanw�rter aufgenommen wurde.                      sie die gleichen Eltern haben, das gleiche Blut in ihren
+                                                          Adern fliest, sind sie komplett unterschiedlich. Das
+Leon ist hochintelligent, entschlossen, verbissen,        betrifft nicht nur Hernandos Charakter, sondern auch
+ehrgeizig und berechnend. Sein Antrieb ist die Suche      die Umst�nde, unter denen er aufw�chst.
+nach Ruhm, nach Anerkennung. Er will und wird
+seiner Familie, seiner Einheit und seinem Volk zur        W�hrend Leon von klein auf der Liebling des Vaters
+Ehre gereichen.                                           ist, jegliche Unterst�tzung bekommt und so viel
+                                                          an Liebe und Zuneigung, wie es Eltern Kindern
+TREBUCHET                                                 geben sollten, wird Hernando als ungewollter
+                                                          ,,Nachk�mmling" betrachtet.Sensibel, einf�hlsam
+Leon sch�tzt den TBT wegen seiner Beweglichkeit           und (zu) neugierig zu sein, gilt wenig im Hause
+und Feuerkraft. Bewaffnet mit m�chtigen                   Garcia.
+Langstreckenraketenwerfern und einem Trio
+mittelschwerer Laser kann sich dieser Mechtyp jeder
+Gefechtssituation stellen.
+
+
+SZE..NARIO 01                                         SITUATION Trotz der martialischen Ansprache            SIEGBEDINGUNGEN Die Kadetten
+Prufung
+                                                      h�lt man auch im Herzogtum Andurien nichts davon       siegen, wenn der AWESOME des Ausbilders
+    Kadetten!                                         die jungen Anw�rter in einen aussichtslosen oder       kampfunf�hig ist. Dazu haben sie maximal 12
+                                                      potenziell t�dlichen Kampf zu schicken. Nat�rlich ist  Runden Zeit. Die Kadetten unterliegen, wenn
+    Die Zeit eurer Pr�fung ist gekommen. Vier         ein solcher f�r Liga-Soldaten niemals ausgeschlossen,  sie die Zeit �berschreiten, oder ihre(n) Mech(s)
+    ereignisreiche und auch anstrengende Jahre        doch die vielversprechenden (und kostenintensiv        verlieren. Aus kampfunf�hige Mechs gelten unter
+    als Anw�rter liegen hinter euch. Die unerwartet   ausgebildeten) Offiziersanw�rter sollen vor            Pr�fungsbedingungen Maschinen, die beide
+    guten Ergebnisse in den theoretischen             allem mit Mut und Kampfgeist in Ihre Pr�fung           Arme und/oder ein Bein und/oder 2 Drittel Ihrer
+    Pr�fungen zeigten, dass ihr eure Zeit im H�rsaal  gehen. Um Risiken zu minimieren sind Nahk�mpfe         Hauptwaffen und/oder die komplette Sensorik
+    gut genutzt habt. Doch ein Mechpilot wird nicht   traditionsgem�� verboten und die K�mpfe zeitlich       verloren haben. 2 Reaktortreffer und ein zerst�rtes
+    am Schreibpult geboren!                           begrenzt. Als Gegner stehen den jungen M�nnern         Gyroskop erf�llen dieselben Kriterien.
+                                                      und Frauen dieselben Ausbilder gegen�ber, die sie
+    Heute wird es sich entscheiden, ob ein K�mpfer    in den letzten Jahren unterrichtet haben und somit      Kartenlegende
+    in euch steckt, ein Teamplayer, ein Anf�hrer.     St�rken, Schw�chen und Verhalten Ihrer Sch�tzlinge
+    Heute wird sich entscheiden, ob ihr euch in       am besten einsch�tzen und auswerten k�nnen.                          Aufstellungszone von Leon
+    einem Gefecht dem Feind stellen und ihn                                                                                Garcia
+    bezwingen k�nnt.                                  KARTENAUFBAU / AUFSTELLUNG
+                                                                                                                           Aufstellungszone des Ausbilders
+    Den Grundstein f�r eure sp�tere Zuteilung zu      Verwende die Karten: ,,Offenes Gel�nde 2" und
+    Garnisions- oder Fronteinheiten und f�r den       ,,Battletech" wie in der Abbildung gezeigt. Die                      Aufstellungszone von Hernando
+    Respekt, den man euch entgegenbringen wird,       Aufstellungszonen und szenariorelevanten Bereiche                    Garcia
+    legt ihr hier und jetzt!                          sind farbig markiert.
+
+    Eure Pr�fungen werdet ihr in vollst�ndig          ANGREIFER
+    aktivierten Maschinen mit scharfer Munition
+    beginnen. Denkt daran, auch eure Ausbilder        Shiro III Regional Training Academy - Kadetten
+    und heutigen Gegner, werden von ihren
+    Waffen Gebrauch machen. Wer dem nicht             Trebuchet TBT-5N [Leon Garcia] (Pilot:6/Sch�tze:5)
+    gewachsen ist, hat auch auf einem echten
+    Schlachtfeld nichts zu suchen! Noch eines:        Hunchback HBK-4G [Hernando Garcia] (Pilot:6/
+    Nahkampfattacken sind ausdr�cklich untersagt,     Sch�tze:5)
+    bezwingt euer Gegen�ber mit Feuer und Geist,
+    nicht roher Gewalt.                               VERTEIDIGER
+
+    Nun geht hinaus und kommt als echte               Shiro III Regional Training Academy - Ausbilder
+    Mechkrieger zur�ck, oder gar nicht!
+                                                      Awesome AWS-8Q (Pilot:4/Sch�tze:3)
+
+                                                      BESONDERE REGELN Nahkampfattacken
+
+                                                      sind nicht gestattet. Werden diese von einer der
+                                                      Parteien dennoch eingesetzt, so verliert diese das
+                                                      Szenario.
+
+
+Hernando Garcia konnte es nicht glauben. Er      SZENARIO 02                                         Doch Piraten der Peripherie haben schon lange
+sollte der Akademie verwiesen werden, er? Er     Piraten!                                            auf solch eine Chance gewartet, und nutzen die
+habe einen unverzeihlichen Fehler gemacht,                                                           Gelegenheit, nur schwach gesch�tzte Ersatzteile
+warf man ihm vor. Einen Fehler? Waren die           An Lieutenant - Junior Grade Leon Garcia!        und Munition zu erbeuten.
+hohen Herren der Akademie schon derart              Senor, Ihnen wird aufgetragen, Ihre
+erblindet, dass sie einen Sieg nicht erkannten,     Lanze nach Ihrem Gutd�nken aufzuteilen           Ist Lt. Garcia deren Angriff gewachsen?
+nicht anerkannten. Es nicht wollten?                um die Supportlager des 2. Batallon
+                                                    (blaue Partei) bis zu deren vollst�ndigen        KARTENAUFBAU /AUFSTELLUNG
+Und Leon? Dessen Dank hatte er erwartet,            R�umung zu sichern. Feindliche Einheiten
+gemeinsame Freude �ber den Erfolg. Doch             (rote Partei, 1. Batallon) befinden sich         Verwende die Karten: ,,Seegebiet" und
+es hatte nur Vorw�rfe gehagelt. Er habe die         unseres Wissens nicht im Gebiet, k�nnten         ,,Battletech" wie in der Abbildung gezeigt. Die
+Regeln gebrochen, Traditionen missachtet.           aber dennoch versuchen, Ihnen den                Aufstellungszonen und szenariorelevante Bereiche
+Ha! Statt seinem Sturmlauf Beifall zu zollen,       Nachschub streitig zu machen.                    sind farbig markiert.
+der den AWESOME des Ausbilders �berrascht           Tun Sie, was n�tig ist, um die weitere
+und mit einem markersch�tterten Aufprall            Verwendung unserer Supportlager                  ANGREIFER Peripherie-Piraten
+zu Boden geworfen hatte, wandte sich sein           sicherzustellen.
+eigener Bruder von Ihm ab. Verstand der             gez. Captain A. Costa                            Clint CLNT-2-3T (Pilot:5/Sch�tze:3)
+Narr nicht, dass seine eigene Vernichtung           Comandante de la Compania A, segundo
+bevor gestanden hatte? Alle 3 Kreuss-PPK            Batallon, 5th Defenders of Andurien              Commando COM-2D (Pilot:5/Sch�tze:4)
+des Ausbilders beraubten in einem seltenen
+Schauspiel von Erfahrung und Treffsicherheit     SITUATION Die 5th Defenders of Andurien             Panther PNT-9R (Pilot:4/Sch�tze:4)
+dem TREBUCHET s�mtliche Torsopanzerung
+und �ffneten die Reaktorabschirmung.             befinden sich auf ausgedehnten Man�vern. Um viele   Spider SDR-5V (Pilot:4/Sch�tze:4)
+                                                 unterschiedliche Gefechtssituationen zu testen,
+Nur eine Verzweiflungstat konnte noch den        wurden weitr�umig verteilt mehrere Feldlager mit    VERTEIDIGER 5th Defenders of Andurien
+Sieg bringen. Und was sonst, als das z�hlte auf  Nachschub angelegt. Leichte Mechkr�fte unter dem
+den Schlachtfeldern der Nachfolgerstaaten?       frischgebackenen Lieutenant Leon Garcia sind dazu   Trebuchet TBT-5N  [Leon  Garcia]  (Pilot:5/
+                                                 abgestellt diese bis zum Abtransport vor anderen    Sch�tze:5)
+Demonstrativ hatte er das Zeichen seiner         ,,feindlichen" Man�verteilnehmern zu sichern. Die
+Akademieangeh�rigkeit, die purpurne Sch�rpe,     passende - langweilige & ungef�hrliche - Aufgabe    Quickdraw QKD-4G (Pilot:5/Sch�tze:4)
+in den Staub geworfen.                           f�r einen Jungoffizier, so sieht es zumindest sein
+                                                 Comandante.                                         BESONDERE REGELN Der flache See auf
+Er w�rde seinen eigenen Weg gehen, seinen
+Wert beweisen.                                                                                       der �stlichen Karte existiert nicht. Alle betroffenen
+                                                                                                     Hexfelder werden als offenes Gel�nde, H�henlevel
+                                                                                                     0 behandelt.
+
+                                                                                                     Auf den markierten Feldern befinden sich insgesamt
+                                                                                                     4 Nachschubkisten. Ein Mech mit 2 intakten
+                                                                                                     Handaktivatoren kann eine Versorgungskiste
+                                                                                                     (massive Ausf�hrung, f�r den Mechtransport
+                                                                                                     geeignet) aufnehmen und sich in der n�chsten Runde
+                                                                                                     damit bewegen. Ein Pilot darf die Sprungd�sen nicht
+                                                                                                     einsetzen, solange sein Mech Kisten transportiert.
+
+
+Au�erdem ist die Bewegung auf Gehen begrenzt und        Kartenlegende                                     Transportgut / Nachschub
+Pilotenw�rfe sind w�hrenddessen um +2 erschwert.
+                                                                    Aufstellungszone der Peripherie-
+Beim Transport k�nnen nur noch Kopf- oder                           Piraten
+schultermontierte Waffen eingesetzt werden. Die
+Verteidiger d�rfen Piraten, die Kisten transportieren,              Aufstellungszone der
+nicht frontal beschie�en, um deren Unversehrtheit                   angreifenden S�ldner
+zu gew�hrleisten.
+                                                        ,,Verdammt, verdammt!" Leon lief w�tend auf      Auch die verbeulte SPIDER der Piraten konnte
+Erlaubt sind jedoch alle Arten von Nahkampfaktionen     und ab. Das h�tte nicht passieren d�rfen. Sein   nach konzentriertem Laserfeuer nur noch vom
+(au�er dem Todessprung), Feuer in den R�cken der        erstes Kommando, gescheitert.                    Schlachtfeld humpeln, Ihrer Panzerung und
+Feindmechs und gezielte Sch�sse auf stillgelegte                                                         Sprungd�sen beraubt.
+feindliche Maschinen. Transportierende Mechs, die       Er, Leon Garcia, von Piraten gedem�tigt.
+Nahkampfsch�den erleiden oder denen Pilotenw�rfe        Was w�rde Commandante Costa, was w�rde           Doch das wog keinesfalls die Schande
+misslingen, verlieren ihr Transportgut, welches         sein Vater von ihm denken? Sicher, dem           der Niederlage auf, nicht f�r den jungen
+von jedem anderem Mech mit 2 funktionierenden           Banditenpack war es nur gelungen mit der         Leon. Als Abg�nger einer Mechkrieger-
+Handaktivatoren aufgenommen werden kann.                H�lfte der Nachschubkisten zu entkommen          Akademie erwartete man von ihm fehlerfreies
+                                                        und sie hatten einen hohen Preis f�r ihre        Funktionieren.
+SIEGBEDINGUNGEN Haus Marik siegt,                       Frechheit bezahlt.
+                                                                                                         Leon straffte die Schultern. Er w�rde sich in
+wenn es eine der folgenden Bedingungen erf�ll:          Mit grimmiger Genugtung dachte er an den         Zukunft noch mehr anstrengen, Reglements
+                                                        Moment, als eine volle Raketenbreitseite seines  buchstabengetreu folgen und ALLES tun, was
+� Alle angreifenden Piraten vernichtet                  TREBUCHET den Piraten-CLINT in Einzelteile       n�tig war, um diese Scharte auszumerzen. Er
+� Mindestens 3 Nachschubkisten vor dem Ab-              zerfetzt hatte.                                  war es seiner Familie, sich selbst, schuldig!!
+transport gerettet
+
+Die Piraten siegen, wenn sie eine der folgenden
+Bedingungen erf�llen:
+
+� Alle Verteidiger vernichtet
+� Mindestens 3 Nachschubkisten �ber die westliche
+Spielfeldkante transportiert
+
+Alle anderen Ergebnisse gelten als unentschieden.
+
+
+SZENARIO 03                                            Soldaten ausb�geln d�rfen. Piratenjagd und              kartenspielend zu deren F��en. Es dauert 4 Runden
+                                                       Kistentransport mag sich wenig spannend anh�ren,        den dritten Mech und 6 Runden den letzten Mech
+First Blood                                            doch die ber�chtigten Sandst�rme der Region             der Lanze vollst�ndig zu aktivieren. Um welche es
+                                                       werden die Mission weitaus schwieriger machen,          sich dabei handelt, entscheidet der Piratenspieler.
+    Guten Morgen ihr Gr�nschn�bel!                     als erwartet. Ach ja, und dann w�ren da noch die
+                                                       Piraten, wenig umg�ngliche Gestalten, die nichts        Au�erdem tobt ein schwerer Sandsturm, der die
+    Unl�ngst wurde wichtiger Nachschub der 5th         zu verlieren haben und schon lange Groll auf die        Maximalsicht- und Waffenreichweite auf 15 Felder
+    Defenders of Andurien w�hrend deren j�hrli-        Steel Brothers hegen.                                   begrenzt und folgende Aufschl�ge f�r Fernangriffe
+    chen Herbstman�ver durch Piraten entwendet.                                                                bewirkt: nah +1, mittel +2, weit +3. Ein weiterer
+    Die Piraten befinden sich Aufkl�rungsberichten     KARTENAUFBAU / AUFSTELLUNG                              Nebeneffekt ist die gesteigerte W�rmeentwicklung
+    zufolge in unserem Sektor. Da regul�re Einhei-                                                             f�r Bewegungen, welche bei +1 f�r Gehen, +2 f�r
+    ten nicht zur Verf�gung stehen, wurden - wie-      Verwende die Karten: ,,Seegebiet" und ,,Battletech"     Laufen und +3 f�r Springen liegt.
+    der einmal - die Steel Brothers damit beauf-       wie in der Abbildung gezeigt. Die Aufstellungszonen
+    tragt, deren Versorgungsg�ter sicherzustellen.     und Szenariorelevante Bereiche sind farbig markiert.    SIEGBEDINGUNGEN Die Piraten siegen,
+
+    Es handelt sich um 2 schwere Stahlcontainer,       ANGREIFER Steel Brothers            (Pilot:5/           wenn sie eine der folgenden Bedingungen erf�llen:
+    die zum Mechtransport geeignet und von ih-
+    ren Maschinen problemlos wegzutragen sind.         Hunchback HBK-4G [Hernando Garcia]                      � Alle angreifenden S�ldner vernichtet
+    Rechnet mit mittlerem Widerstand durch leich-      Sch�tze:5)                                              � Beide Nachschubkisten vor dem Abtransport
+    te Feindmaschinen. Aufgrund eurer massiven         Banshee BNC-3E (Pilot:4/Sch�tze:4)                      gerettet
+    Bewaffnung und Panzerung solltet aber selbst
+    ihr Neulinge problemlos in der Lage sein, diese    VERTEIDIGER Peripherie-Piraten                          Die S�ldner siegen, wenn sie eine der folgenden
+    Aufgabe zu erf�llen.                                                                                       Bedingungen erf�llen:
+                                                       Enforcer ENF-4R (Pilot:4/Sch�tze:4)
+    Macht mich und damit unseren Auftraggeber          Commander COM-2D (Pilot:5/Sch�tze:4)                    � Alle Verteidiger vernichtet
+    gl�cklich, und lasst mich nicht glauben, die fal-  Panther PNT-9R (Pilot:4/Sch�tze:4)                      � Alle Nachschubkisten �ber die westliche
+    schen Piloten angeworben zu haben!                 Withworth WTH-1 (Pilot:5/Sch�tze:5)                     Spielfeldkante transportiert
+
+    Wegtreten!                                         BESONDERE REGELN Alle auf den                           Alle anderen Ergebnisse gelten als unentschieden.
+
+  SITUATION Die Steel Brothers sind eine               Karten verzeichneten Wasserfl�chen stellen
+                                                       ausgetrocknete Seen dar. Deren Boden wird als
+    kleine S�ldnereinheit in Kompaniegr��e, die seit   offenes Gel�nde betrachtet, die Tiefenlevel gelten
+    einigen Monaten vom Herzogtum Andurien zur         als Senken.
+    Sicherung der Grenzen und f�r Sondereins�tze
+    herangezogen wird. Der anhaltend gute Ruf der      Auf den markierten Feldern befinden sich insgesamt
+    Einheit sorgt daf�r, dass es auch diesmal S�ldner  4 Nachschubkisten. F�r den Transport gelten
+    sein werden, die den Fehler der herzoglichen       dieselben Grundlagen wie im Szenario ,,Piraten!".
+
+                                                       Da die Piraten nicht mit dem schnellen Auftauchen
+                                                       von Feindeinheiten rechnen, sind nur 2 ihrer Mechs
+                                                       hochgefahren und kampfbereit. Die beiden anderen
+                                                       befinden sich im ,,Leerlauf", und deren Piloten sitzen
+
+
+ Kartenlegende                                hatte ziemlich untertrieben. Die Piraten waren  SZENARIO 04
+                                              nicht so schwach wie erwartet, und erst
+              Aufstellungszone der            nach hartem Gefecht davon zu �berzeugen         PFADFINDER
+              Peripherie-Piraten              gewesen, das gestohlene Gut zur�ckzugeben.
+                                              Hernando spuckte aus.                             An Lieutenant-Junior Grade Leon Garcia!
+              Aufstellungszone der Marik
+              Verteidiger                     Er vermeinte den allgegenw�rtigen Sand der        Wie Sie wissen, gelang es unserem ersten
+                                              letzten Stunden zwischen den Z�hnen zu            Batall�n heute Mittag durch massierten
+  Transportgut / Nachschub                    sp�ren, doch selbstverst�ndlich hatte den         Beschuss die Befehlslanze der Capellaner zu
+                                              Mechpiloten im versiegelten Cockpit kein          zerst�ren.
+Knackend k�hlte sich das aufgeheizte Metall   einziges Korn erreicht. Der HUNCHBACK
+des HUNCHBACK ab. Kaum das die Maschine       dagegen w�rde sich ausgedehnten                   Das wird Sie zwar nicht vom Weiterk�mpfen
+ganz zum Stehen gekommen war, �ffnete sich    Wartungsarbeiten unterziehen m�ssen, denn         abhalten, aber wenn es uns gelingen sollte ihre
+mit dem Zischen entweichender, verbrauchter   der heftige Sturm hatte jede Spalte und Ritze     Codes und Kommunikationsprotokolle aus dem
+Luft die Cockpitluke am Hinterkopf des        mit gelblichem Staub gef�llt.                     zerst�rten ZYKLOP zu laden, d�rfte die Abwehr
+50-Tonners. Hernando Garcia, j�ngster                                                           der Invasoren f�r uns deutlich leichter werden.
+Lanzenf�hrer der Steel Brothers, kletterte    Und dennoch, wer wei�, was ohne dessen
+so rasch es ihm m�glich war, die ausgerollte  Hilfe passiert w�re? Hernando war froh die        Da Sie bei Ihrer letzten Aufgabe sowohl Umsicht
+Strickleiter zum Boden hinunter. Schwitzend   BANSHEE eines Veteranens�ldners an seiner         als auch Entschlossenheit bewiesen haben,
+und fluchend warf er die nunmehr nutzlose     Seite gehabt zu haben. Am Ende hatte unter        m�chte ich Sie auf einen ganz besonderen
+K�hlweste von den Schultern und lies sich im  den schlechten Wetterbedingungen nicht            Auftrag schicken:
+Schatten des Mechs zu Boden sinken.           Feuerkraft, sondern brachiale Gewalt den
+                                              Ausschlag gegeben.                                Nullzweihundert nachts r�cken Sie zum
+Puh, war das knapp gewesen! Von wegen                                                           Schlachtfeld vor. Begeben Sie sich dann
+problemlos! Major Steel, sein neuer Chef      COMMANDO und WHITWORTH waren unter                mit �u�erster Vorsicht direkt zwischen
+                                              den Schl�gen des 95-Tonners gefallen und          die zerst�rten Maschinen, dringen Sie
+                                              auch die schwere Tomodozuru-Autokanone            bis zum ZYKLOP vor und bergen Sie das
+                                              seines Mechs hatte ihr erstes Opfer gefunden.     Kommunikationsmodul. Sichern Sie diese
+                                              Der feindliche PANTHER tat das einzig Richtige    wertvolle Fracht auf dem R�ckweg zur Basis
+                                              und floh.                                         der Defenders.
+
+                                              Es war richtig gewesen den Reglements der         Achtung: Die Zone wurde vermint und liegt
+                                              Akademie und regul�rem Milit�r den R�cken         unter Feindfeuer.
+                                              zu kehren.
+                                                                                                gez. Captain A. Costa,
+                                              Hernando grinste. First Blood, gutes Gef�hl!
+                                                                                                Comandante de la Compa��a A, segundo
+                                                                                                Batall�n, 5th Defenders of Andurien
+
+
+SITUATION In den letzten Monaten haben               ANGREIFER 5th Defenders of Andurien                 12 Pkt. Schaden aus, bevor es zerst�rt und das
+                                                                                                         Szenario damit f�r beide Seiten verloren ist.
+sich die Wege der beiden Br�der kaum gekreuzt.       TBT-5N [Leon Garcia] (Pilot:5/Sch�tze:5)
+Beide sind dabei, ihren Wert in den jeweiligen                                                           Das Schlachtfeld ist mit Minen �bers�ht. Der
+Einheiten unter Beweis zu stellen und Erfahrung      VERTEIDIGER Steel Brothers                          Bereich umfasst die markierte Zone in der
+zu sammeln. Doch w�hrend der wilden K�mpfe                                                               Kartenmitte. Antipersonenminen stellen f�r
+um Shiro III spielt das Schicksal Ihnen einen b�sen  HBK-4G [Hernando Garcia] (Pilot:5/Sch�tze:5)        die Mechs keinerlei Gefahr dar. Anders schaut
+Streich.                                                                                                 es mit Vibrominen aus, die explodieren, sobald
+                                                     BESONDERE REGELN Das Szenario                       ein Mech das betroffene Hexfeld betritt. Dabei
+Es war es den beteiligten Streitkr�ften so gut wie                                                       verursacht jede Mine 5 Pkt. Schaden und erfordert
+                                                     findet unter Nachtkampfregeln statt. Da beide       einen Mechpilotenwurf. Massives Waffenfeuer
+nie m�glich, verlorene Ausr�stung, insbesondere      Mechs zudem Liao nicht auf Ihre Aktion aufmerksam   (20 Schadenspunkte und mehr je Hex) kann die
+                                                     machen wollen, nutzen sie prim�r passive Sensoren,  Minen vorzeitig zur Explosion bringen, wird aber
+aufgegebene  oder      bewegungsunf�hige             Normaloptik und keinerlei Scheinwerfer. Damit       mit Sicherheit den Feind auf den Plan locken.
+                                                     reduziert sich die Sichtweite auf 8 Hex und         Stattdessen empfiehlt sich eine behutsame
+Battlemechs zu bergen. In der Nacht auf              rennende Mechs m�ssen Pilotenw�rfe ablegen.         Vorgehensweise. Bewegt sich ein Mech mit nicht
+                                                                                                         mehr als 3 BP/Runde, so kann er Minen in 1 Hex
+den letzten Zusammensto� der andurischen             Das Kommunikationsmodul kann durch den              Umkreis orten und betroffene Felder meiden. F�r
+                                                     vorsichtigen Einsatz eines Mechlasers und etwas     jedes angrenzende Hex wird mit W6 gew�rfelt. Bei
+Verteidiger und Liao-Invasoren, bekommen             roher Gewalt vom zerst�rten ZYKLOP getrennt         5+ liegen Minen im Feld.
+                                                     werden. Dies dauert eine Runde, in der der
+beide Br�der Garcia, unabh�ngig und unwissend        ausf�hrende Mechpilot keine anderen Aktionen        Sich normal bewegende Mechs m�ssen bei jedem
+                                                     unternehmen kann. Das separate Modul kann           betretenen Feld ebenfalls auf Minenbefall testen
+voneinander, den Auftrag, sich zwischen die Linien   danach mit einer Mechhand getragen und jederzeit    und l�sen bei Vorhandensein die Minen aus.
+                                                     abgelegt werden.
+zu begeben. Das verlockende Ziel der Aktion ist                                                          Immer wenn eine Mine ausgel�st wurde und/
+                                                     Um das Modul nicht zu besch�digen, wird sich        oder die Mechs einander beschie�en, besteht
+das unbesch�digte Kommunikationsmodul eines          der tragende Mech nur mit Gehgeschwindigkeit        die Chance, dass die Capellaner aufmerksam
+                                                     bewegen und nur die Waffen der dem getragenen       werden. W�rfeln Sie mit W6. Bei einer ,,6" wird
+ZYKLOP-Kommandomechs.                                Modul entgegengesetzten Seite zur Verteidigung      das Schlachtfeld (vorsorglich) unter Artilleriefeuer
+                                                     zum Einsatz bringen. Au�erdem verbietet Ihm         genommen. 1 Runde nach dem Alarm schlagen
+Das komplette Schlachtfeld ist mit konventionellen   der gesunder Menschenverstand den Einsatz von       3 Artilleriegranaten in die markierte Zone ein.
+Anti-Infanterie- und Anti-Mech-Streuminen            Nahkampfattacken, abgesehen von Tritten und         Diese verursachen jeweils 10 Pkt. Schaden am
+regelrecht verseucht, ein Umstand, der den           einh�ndigen Schl�gen. Der nicht im Besitz des       Einschlagspunkt und 5 Pkt. Schaden in allen
+Einsatz von Infanterie und Panzerfahrzeugen          Moduls befindliche Mech kann aus gleichem Grund     angrenzenden Hexen. Die Aufschlagspunkte
+verhindert und die n�chtliche Mission sehr           nur Nahkampfattacken einsetzen, sich aber normal    werden einfach durch 3 W�rfel bestimmt, welche
+erschweren d�rfte.                                   bewegen.                                            von der Kartenkante in Richtung markierte Zone
+                                                                                                         gerollt werden. Erleiden Mechs Schaden durch
+Die ,,Sucher" werden sich in eigenem Interesse       Bei Schadenswirkung gegen den Arm, welcher das      Beschuss, dann ist ein Pilotenwurf f�llig.
+so vorsichtig und unauff�llig wie m�glich            Modul tr�gt (auch durch St�rze etc.) wird mit W6
+verhalten. Dem ,,Finder" winken Anerkennung          gew�rfelt. Bei 5+ ist das gepanzerte Modul von der
+und Belobigung, dem Erfolglosen nur Spott und        halben Schadensmenge betroffen. Maximal h�lt es
+Strafe. Diese Tatsache wird dem schlechten
+Verh�ltnis der Garcia-Br�der sicherlich weiteren
+Z�ndstoff geben.
+
+KARTENAUFBAU /AUFSTELLUNG
+
+Verwende die Karten: ,,Offenes Gel�nde 2"
+und ,,Battletech" wie in der Abbildung gezeigt.
+Die Aufstellungszonen und szenariorelevanten
+Bereiche sind farbig markiert.
+
+
+SIEGBEDINGUNGEN Es gewinnt, wer das              Ged�chtnis geblieben waren. Noch immer                Hernando Garcia beobachtete konzentriert
+                                                 glaubte er das Klirren von Splittern auf der          das n�rdliche Ufer des Hell`s Lake.
+Kommunikationsmodul aus dem Minenfeld bergen     Starshield-Panzerung seines TREBUCHET zu
+und in die eigene Aufstellungszone zu bringen    sp�ren. F�r Sekundenbruchteile erhellten              Sollte es schon so weit sein?
+vermag.                                          immer wieder Explosionen die rabenschwarze
+                                                 Nacht und tauchten den HUNCHBACK seines               Die flimmernde Hitze machte es ihm schwer
+Kartenlegende                                    Bruders in blutrotes Schattenlicht.                   klare Konturen zu erkennen. Er kniff die
+                                                                                                       Augen zusammen. Doch, er hatte sich nicht
+  Eintrittsbereich der Steel                     Schlimm genug, dass er versucht hatte das             geirrt. Hernando seufzte. Wie sehr, wie oft,
+  Brothers                                       Kommunikationsmodul zu bergen, ach was,               hatte er sich etwas anderes gew�nscht!
+                                                 zu stehlen. Doch sich Ihm zu widersetzen und
+  Eintrittsbereich der 5th                       das rechtm��ige Bergungsgut Haus Mariks mit           Doch es war zu sp�t, Andurien, sein Bruder,
+  Defenders of Andurien                          Gewalt erbeuten zu wollen, nein, das ging zu          Leon, kam um ihn zu holen.
+                                                 weit. Viel zu weit!
+  zerst�rter ZYKLOP                                                                                    Warum nur war sein eigen Fleisch und Blut
+  Battlemech                                     Das anschlie�ende Zerw�rfnis am Morgen                ein solcher Dickkopf? Pflichtbesessen,
+                                                 danach brachte endg�ltig Klarheit �ber den            h�ndisch ergeben w�rde er nicht ruhen, die
+  Minenfeldbegrenzung                            Charakter seines Bruders. Die Steel Brothers          verleumdeten S�ldner f�r ihren vermeintlichen
+                                                 zeigten sich beleidigt, k�ndigten mitten im Krieg     Verrat zu bestrafen, ihn zu bestrafen und in
+Verrat! Lieutenant Leon Garcia konnte es         ihren Kontrakt und flogen ab. Ungeheuerlich!          den Tod zu schicken.
+nicht fassen. W�hrend sich die Defenders of
+Andurien heldenhaft dem Feind stellten und       Feigheit vor dem Feind, nichts anderes war            Hernando sch�ttelte den Kopf. Wenn es denn
+ihr Blut f�r die Heimat gaben, stahlen sich      es. Er war nicht so weit gekommen, hatte              sein sollte. ,,Komm nur," fl�sterte er, ,,ich bin
+die S�ldner feige vom Feld. Die S�ldner und      nicht so hart gearbeitet, das Vertrauen seiner        bereit f�r Dich, mein Bruder."
+Hernando. Sein eigener Bruder!                   Vorgesetzten erlangt, um jetzt von seinem
+                                                 Bruder verraten, hintergangen und in Misskredit    SITUATION Hell's Lake, Cursa, Herzogtum
+Da war zuerst die verungl�ckte Nachtaktion,      gebracht zu werden. Sein Vater hatte immer
+von der ihm vor allem detonierende Minen         Recht gehabt, Zweitgeborene taugen nichts!         Andurien, Liga freier Welten
+und Einschl�ge von Artilleriegranaten im
+                                                 Verr�ter verdienten keine Schonung, kein           Nach dem Eklat w�hrend der K�mpfe um Shiro
+                                                 Erbarmen. Er w�rde sie jagen, sie finden, sie      III k�ndigten die Steel Brothers alle Vertr�ge mit
+                                                 zerst�ren. IHN zerst�ren.                          dem Herzogtum Andurien und machten sich auf
+                                                                                                    die Heimreise ins Magistrat Canopus. Voller Hass
+                                               SZENARIO 05                                          und Verachtung f�r die ,,Verr�ter" begab sich die
+                                                                                                    Compa��a A, segundo Batall�n, 5th Defenders
+                                               FEUER AUS                                            of Andurien auf die Verfolgung und stellte die
+                                                                                                    S�ldner hart am Rande des Herzogtums, auf
+                                               DER TIEFE                                            Cursa. Lange hatte es nur gebrodelt, doch jetzt
+                                                                                                    eskalierte der schwelende Konflikt und der Kampf
+                                                                                                    der Br�der gegeneinander entbrannte vollends.
+
+
+Falsche Zeit, falscher Ort. Denn der S�dkontinent   � Runde 12, schweres Beben: Es gelten die Regeln      Kartenlegende
+von Cursa, ber�chtigt f�r seine aktiven             wie f�r Runde 10. Au�erdem rei�t die Erde auf.
+tektonischen Verschiebungen, zeigt seine feurige    Es bilden sich W6 Risse mit 6 Hex L�nge, die                      Eintrittszone der Marik Angreifer
+Natur.                                              1 Level tief sind. Die W�rfel"spitze" bestimmt
+                                                    deren Ausrichtung. Jeder Mech, der sich auf einem                 Eintrittszone der S�ldner
+KARTENAUFBAU /AUFSTELLUNG                           betroffenen Feld befindet, oder sich hineinbewegt,
+                                                    st�rzt im Spalt zu Boden.                             Cursa war die H�lle. Zwischen kochenden Seen
+Verwende die Karten: ,,Battletech" und              � Runde 15, Feuer aus der Tiefe: Es bilden sich 2W6   und zischenden Erdspalten prallten die Feinde
+,,Seegebiet" wie in der Abbildung gezeigt. Die      neue Spalten. Alle Spalten f�llen sich mit fl�ssigem  aufeinander. Die Br�der schenkten sich nichts
+Aufstellungszonen und szenariorelevanten            Gestein. Jeder Mech, der sich in einer Spalte         und versuchten verbissen sich gegenseitig
+Bereiche sind farbig markiert.                      befindet, sich hineinbewegt oder bewegt wird, ist     auszul�schen. St�rker werdende Beben lie�en
+                                                    vernichtet. Alle Bewegungen und Pilotenw�rfe          den Kampf der Mechs schnell in den Hintergrund
+ANGREIFER 5th Defenders of Andurien                 werden mit +5 modifiziert.                            treten. Immer mehr Maschinen st�rzten zu
+                                                                                                          Boden, zerst�rt, zerschmettert.
+Trebuchet TBT-5N [Leon Garcia] (Pilot:5/            Da sich unvers�hnliche Feinde gegen�berstehen,
+Sch�tze:4)                                          werden sich deren Einheiten fr�hestens nach 8         Als der Boden �berall aufriss und Magma
+Hermes HER-2S (Pilot:5/Sch�tze:4),                  Runden Richtung Aufstellungskante zur�ckziehen.       ans Tageslicht quoll, mussten sich die
+Cicada CDA-2A (Pilot:4/Sch�tze:5)                   Die Br�der, verstrickt in ihren Zweikampf werden      Kampfkolosse voneinander l�sen. Auflodernde
+Awesome AWS-8Q (Pilot:4/Sch�tze:3)                  sich nicht vor Runde 10 zur�ckziehen.                 Flammen lie�en die �berlebenden beider Seiten
+                                                                                                          unwillig die Flucht ergreifen. Kein Kampf der
+VERTEIDIGER Steel Brothers            (Pilot:5/     Die Seen sind mit siedend hei�em Wasser gef�llt.      Welt war es wert den Feuertod zu sterben! Voll
+                                                    Pro durchquertem Wasserfeld erleidet ein Mech         ungestilltem Hass wandte sich der TREBUCHET
+Hunchback HBK-4G [Hernando Garcia]                  zus�tzliche 3 W�rmepunkte. Dies gilt auch f�r         vom Inferno ab und humpelte zum wartenden
+Sch�tze:4)                                          Stehenbleiben in einem Wasserfeld. Au�erdem           Landungsschiff. Dieses Mal war ihm Hernando
+Banshee BNC-3E (Pilot:4/Sch�tze:4)                  tobt ein schwerer Sandsturm, der die Maximalsicht-    noch entkommen. ,,Warte nur Br�derchen,"
+Jaegermech JM6-S (Pilot:4/Sch�tze:5)                und Waffenreichweite auf 15 Felder begrenzt und       dachte Leon w�tend, ,,n�chstes Mal stirbst du!"
+Commando COM-2A (Pilot:5/Sch�tze:3)                 folgende Aufschl�ge f�r Fernangriffe bewirkt: nah
+                                                    +1, mittel +2, weit +3. Ein weiterer Nebeneffekt ist
+BESONDERE REGELN Das Schlachtfeld                   die gesteigerte W�rmeentwicklung f�r Bewegungen,
+                                                    welche bei +1 f�r Gehen, +2 f�r Laufen und +3 f�r
+wird von st�ndig st�rker werdenden Erdst��en        Springen liegt.
+ersch�ttert, die auch Mechs gef�hrlich werden
+k�nnen und folgende Auswirkungen haben:             SIEGBEDINGUNGEN Es siegt die Seite,
+
+� Runde 2 & 4, leichte Beben: alle Pilotenw�rfe +2  die nach maximal 16 Runden die meisten Feinde
+� Runde 6 & 8, mittlere Beben: Rennen und           vernichtet oder zu Boden geschickt hat. Jeder
+Springen erfordern Pilotenw�rfe, die wie alle       zu Boden gegangene Feind (�ber alle Runden
+anderen diese Runde mit +3 modifiziert werden.      addiert) gibt 1 Siegpunkt, jeder ausgeschaltete
+� Runde 10, heftiges Beben: Jedes Betreten eines    5 Siegpunkte. Wer als Letzter noch �ber einen
+Hexfeldes erfordert vorab einen bestandenen         stehenden Mech auf dem feurigen Schlachtfeld
+Pilotenwurf +2. Bei Versagen st�rzt der Mech.       verf�gt, erh�lt 10 Extrapunkte.
+Springen f�hrt automatisch zum Sturz. Jeder
+sonstige Pilotenwurf wird mit +4 modifiziert.
+
+
+SZENARIO 06                                         Geduldig auf den richtigen Moment wartend, waren   Dervish DV-6M (Pilot:5/Sch�tze:3), Sch�den:
+                                                    ihnen die Reste der Liao-Angreifer von Shiro III   � 3 Pkt. Panzerung LT
+Ruf des Blutes                                      gefolgt. Jetzt war deren Zeit der Rache gekommen.  � Sprungd�se TM zerst�rt
+                                                    Und w�hrend auf dem Boden der blutige H�hepunkt    � Munition LSR10 nur je 8 Salven je Zeile
+  Stille. Minutenlang.                              des Bruderkampfes naht, �ffnen sich �ber den
+                                                    nichtsahnenden Kontrahenten die Schleusentore      Atlas AS7-D (Pilot:5/Sch�tze:4), Sch�den:
+  Dann, scheinbar unwillig, kam Bewegung in die     eines capellanischen Union-Landungsschiffes.       � 15 Pkt. Panzerung RA
+  Schlachtreihen. Doch keine gl�nzenden, stol-      Showdown.                                          � 5 Pkt. Panzerung RT
+  zen Battlemechs, keine K�nige des Schlacht-                                                          � Munition KSR6 nur 5 Salven
+  felds liefen aufeinander zu, sondern 6 sichtlich  KARTENAUFBAU /AUFSTELLUNG
+  gezeichnete Maschinen, die Panzerung ver-                                                            ANGREIFER Konf�deration Capella
+  kocht und voller Flicken �ber hastig reparier-    Verwende die Karten: ,,Stadth�gel 2" und
+  ten Einschussl�chern, setzten sich, langsam,      ,,Seegebiet" wie in der Abbildung gezeigt. Die     Elemente der 1.Liao Reserve, 2nd Bataillon
+  humpelnd, in Bewegung.                            Aufstellungszonen und szenariorelevanten Bereiche
+                                                    sind farbig markiert.                              Catapult CPLT-C1 (Pilot:5/Sch�tze:4), Sch�den:
+  Angeschlagen, verwundet und t�dlich.                                                                 � 8 Pkt. Panzerung RT
+                                                    ANGREIFER 5th Defenders of Andurien                � 6 Pkt. Panzerung LT
+SITUATION Nach dem apokalyptischen                                                                     � Munition LSR15 LT nur 4 Salven
+                                                    Trebuchet TBT-5N [Leon Garcia] (Pilot:5/
+Aufeinandertreffen auf Cursa flohen die Reste       Sch�tze:3), Sch�den:                               Clint CLNT-2-3T (Pilot:4/Sch�tze:4), Sch�den:
+der Steel Brothers weiter Richtung Magistrat.       � 5 Pkt. Panzerung TM                              � Fu�aktivator LB zerst�rt
+Doch Leon war nicht bereit, sich absch�ttelt        � 7 Pkt. Panzerung LB                              � BP Gehen: 5 / Rennen: 8
+zu lassen. Ohne Schonung von Mensch und             � 1 Laser am RA defekt                             � Munition AK5 nur 12 Salven
+Material peitschte er die Maschinen unter seinem
+Kommando vorw�rts.                                  Awesome AWS-8Q (Pilot:4/Sch�tze:3), Sch�den:       Grasshopper GRH-5H (Pilot:5/Sch�tze:4),
+                                                    � 10 Pkt. Panzerung RB                             Sch�den:
+Hart vor der Grenze zum Magistrat stellten sich     � 5 Pkt. Struktur                                  � 8 Pkt. Panzerung LT
+die gebeutelten S�ldner zum letzten Gefecht.        � 2 W�rmetauscher RB ausgefallen                   � 5 Pkt. Struktur LT
+Ersch�pft und besch�digt waren beide Seiten                                                            � 3 W�rmetauscher LT zerst�rt
+nicht l�nger f�hig und willens wegzulaufen.         Quickdraw QKD-4G (Pilot:5/Sch�tze:3), Sch�den:
+                                                    � 7 Pkt. Panzerung RT(R)                           Vindicator VND-1R (Pilot:5/Sch�tze:3), Sch�den:
+Jetzt w�rde es sich entscheiden. Leon oder          � 4 Pkt. Struktur RT                               � 3 Pkt. Panzerung TM
+Hernando, nur einer der Beiden, und nur eine        � 2 Laser RT(R) ausgefallen                        � Munition LSR5 nur 9 Salven
+Lanze w�rde lebend - und siegreich - nach Hause
+zur�ckkehren.                                       VERTEIDIGER Steel Brothers          (Pilot:4/      Cyclops CP-10-Z (Pilot:3/Sch�tze:3), Sch�den:
+                                                                                                       � keine
+Doch was die Br�der nicht wissen ist, dass ihre     Hunchback HBK-4G [Hernando Garcia]
+Fehde eine dritte Partei auf den Plan gerufen hat.  Sch�tze:4), Sch�den:                               Enforcer ENF-4R (Pilot:4/Sch�tze:4), Sch�den:
+                                                    � 9 Pkt. Panzerung LA
+                                                    � 3 Pkt. Struktur LA                               �  5 Pkt. Panzerung LB
+                                                    � Handaktivator LA au�er Funktion
+                                                    � 1 Laser am LA defekt                             �  5 Pkt. Panzerung RB
+
+                                                                                                       �  Munition AK10 nur 7 Salven
+
+
+BESONDERE REGELN Alle Stra�enfelder                    Treibs�tze, die nach der Landung ausgebrannt und   Hernando weinte. Das erste Mal seit seiner
+                                                       nicht mehr nutzbar sind.                           Kindheit, die ihm solange her zu sein
+sind als nicht existent zu betrachten.                 Die Landezone umfasst einen Bereich von 11 Hex     schien, rannen ihm salzige Tr�nen �ber die
+                                                       Durchmesser genau in Schlachtfeldmitte. Mechs      schmutzigen Wangen.
+Ab Runde 8 besteht die Chance, dass die Liao           w�hlen ein gew�nschtes Landefeld und m�ssen
+Reserve in den Kampf eingreift.                        einen Pilotenwurf +1 bestehen, um nach dem         War es Schmerz, war es Erleichterung? Er
+                                                       Aufprall nicht zu st�rzen. Alle Maschinen haben    wusste es nicht. Es war ihm egal. Am Leben
+RUNDE  BEN�TIGTER WURF (W6)                            aus den vorangegangenen Konflikten Sch�den         zu sein, trotz allem, das allein z�hlte. Am
+                                                       davongetragen, die nur teilweise repariert werden  Leben und vereint, vereint mit Leon, seinem
+8      6                                               konnten. Fehlende Ausr�stung usw. sind bei jedem   Bruder.
+                                                       Beteiligten einzeln vermerkt.
+9      5                                                                                                  Noch vor einer Stunde f�hlte er Verzweiflung,
+                                                        Kartenlegende                                     Angst, Bitternis tief im Herzen, weil sein
+10     4                                                                                                  Bruder gekommen war um ihn zu t�ten, weil
+                                                                      Aufstellungszone der Marik          sie alle des Todes waren.
+11     3                                                              Angreifer
+                                                                      Aufstellungszone der S�ldner        Und dann?
+12     1
+                                                                      Landezone der Konf�rderierten       Die Schlacht begann und Gegner prallten
+SIEGBEDINGUNGEN Haus Mariks Mechs                                                                         aufeinander. Tonnenschwere Panzerbrocken
+                                                                                                          regneten zu Boden, K�hlfl�ssigkeit tropfte
+gelingt ein taktischer Sieg, wenn sie sich gegen alle                                                     wie hei�es Blut aus tiefen Stahlwunden,
+Feinde behaupten, d.h. mehr Mechs ausschalten                                                             abgerissene Gliedma�en krachten zu Boden.
+als verlieren. Schaltet Leon Garcia seinen Bruder im
+Zweikampf aus, so ist ein glorreicher Sieg erreicht.                                                      Es war kein normaler Kampf, keine taktischen
+                                                                                                          Man�ver, keine schnellen Vorst��e, kein
+Den S�ldnern gelingt ein taktischer Sieg, wenn                                                            �berlegter Waffeneinsatz.
+sie sich gegen alle Feinde behaupten, d.h. mehr
+Mechs ausschalten als verlieren. Schaltet Hernando                                                        M�de Krieger pr�gelten aufeinander ein,
+Garcia seinen Bruder im Zweikampf aus, so ist ein                                                         schlugen, traten, rissen Waffen-m�ndungen
+glorreicher Sieg erreicht. Haus Liao geht es um die                                                       ab und feuerten aus n�chster Distanz ohne
+Vernichtung aller feindlichen Kr�fte. Bruderzwist                                                         Gnade. Metzelei.
+und Rivalit�t sind ihnen egal, Andurianer und
+Steel Brothers gilt es gleicherma�en zu zerst�ren.                                                        Und als alles verloren schien, als es nicht
+Verlieren Sie dabei weniger Mechs, als sie                                                                schlimmer kommen konnte, kam es
+vernichten, so siegen sie taktisch. Gelingt es ihnen                                                      schlimmer.
+beide Lanzenkommandanten, Leon und Hernando
+zu zerst�ren, gilt dies als glorreicher Sieg.                                                             Pl�tzlich, unerwartet, aus heiterem Himmel,
+                                                                                                          regneten neue Mechs aufs Schlachtfeld.
+Die Capellaner bringen ihre Maschinen mittels                                                             Liao-gr�ne Kampfkolosse landeten mitten
+Gefechtsabsprung aus einem Landungsschiff                                                                 zwischen den Kontrahenten und begannen
+direkt ins Spiel. Mechs die normalerweise nicht �ber
+Sprungd�sen verf�gen, nutzen daf�r abwerfbare
+
+
+ohne Unterschied auf alles zu feuern.            zersplitterte, riss ihm die Wange auf. Blut
+Andurier und S�ldner wurden gleicherma�en        lief in den Kragen seiner K�hlweste und sein
+getroffen.                                       linker Fu� f�hlte sich seltsam verdreht an.
+                                                 Egal.
+Als Hernando sah, wie die schwere
+Autokanone des ZYKLOP Granate um Granate         Er richtetet sich auf, so gut es ging und warf
+in H�fte, Torso und Kopf des TREBUCHET           einen Blick durch das Transplex des Cockpits.
+seines Bruders schleuderte und schlussendlich    Der Pilot des ZYKLOP w�rde nie wieder
+dessen Kanzeldach aufriss, erwachte er wie       jemandem ein Leid antun.
+aus einem b�sen Traum.
+                                                 Die Liege war samt dessen Piloten nur noch
+Was auch immer zwischen ihnen stehen             ein Haufen Stahl, Plast und Fleisch, zerdr�ckt
+mochte, was auch immer in den letzten            durch die gepanzerte Abdeckung der
+Wochen geschehen war, Leon war sein Blut,        Tomodozuru-Autokanone.
+seine Familie!
+                                                 Und sein Bruder? Auch dessen Mech war am
+Er wollte verdammt sein, wenn er zulie�, dass    Boden, zerschlagen, tot. Leon? Blass, blutig
+ein dreckiger Liao, ein Ausl�nder, ein Feind     und, Maria sei Dank, am Leben!
+aller Marik-Welten, seinen Bruder t�tete.
+                                                 Ihre Blicke begegneten sich, ersch�pft,
+Er f�hlte sich zur�ckversetzt, zur�ckversetzt    schuldbewusst, aber ohne den Hass der
+zum Tag ihrer Pr�fung.                           letzten Wochen. Hernando wusste, dies war
+                                                 der sch�nste Tag seines Lebens und lies
+Und wieder gab es nur eine M�glichkeit, nur      seinen Tr�nen freien Lauf. Er war wieder zu
+Eines, was er tun konnte. D�j�-vu.               Hause.
+
+Der HUNCHBACK visierte den ZYKLOP an                                           ***
+und lief los. Erst schwerf�llig, dann immer      Sp�ter erfuhr Hernando, dass sein Sturmlauf
+schneller und schneller stampften die            den Ausschlag gegeben hatte. Wie ein
+F��e der Kampfmaschine vorw�rts. Immer           Mann hatten sich die Mariks voneinander ab
+vorw�rts!                                        und dem gemeinsamen Feind zugewandt,
+                                                 gek�mpft, gew�tet wie noch nie. Am Ende
+Mit einem Schrei, der all seine Wut, all seinen  stand nur noch ein einziger Battlemech auf
+�rger, allen Hass, alle Angst ausdr�ckte         eigenen F��en, einer von zw�lf.
+und der vollen Wucht von 50 Tonnen Stahl
+krachte der HUNCHBACK seitlich in den                                          ***
+gr�nen ZYKLOP.
+                                                 Stunden danach starteten zwei LEOPARD-
+Ineinander verkeilt schlugen die Battlemechs     Landungsschiffe, auf gemeinsamem Kurs,
+auf den Boden. Der Aufprall nahm ihm fast        einer gemeinsamen Zukunft entgegen.
+die Besinnung. Das Visier des Neurohelms
+
+
+Karte / Szenario 01  Karte / Szenario 02
+
+Karte / Szenario 03  Karte / Szenario 04
+
+
+Karte / Szenario 05
+Karte / Szenario 06
+
+                     Pr�ludium- Andurien-Kriege 1
+
+                             Autor: Bernard Craw
+                               Sprache: Deutsch
+                                Art.Nr.: US41020
+
+                        ISBN: 978-3-86889-164-5
+                                   Preis: 10,00

@@ -1,0 +1,935 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN225%20BattleTech%20-%20Touring%20The%20Stars%20-%20Stotzing%20%5B2018%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn225_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN225 BattleTech - Touring The Stars - Stotzing [2018].pdf
+
+TOURING THE STARS
+
+ STOTZING
+
+                                                                                      A BATTLETECH SOURCEBOOKS COMPANION
+
+
+ BATTLETECHTM
+
+   TOURING THE STARS
+
+STOTZINGTM
+
+Under License From                                                                                                                                                   E-CAT35SN225
+
+                                                                             �
+
+                                      �2018 The Topps Company Inc. All rights Reserved. Touring the Stars: Stotzing, Classic BattleTech, BattleTech, BattleMech and
+                                       'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                           STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian             SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Brent Evans
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Michael Miller
+BattleTech Line Editor: Aaron Cahall
+Production Staff
+
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber
+
+Factchecking/Playtesting: Chris Wheeler
+
+Special Thanks: Alex Kaempen and the entire Demo
+Agent Team for bringing a BattleTech Worldwide
+Event to tabletop MechWarriors everywhere!
+Chris Wheeler, for the last-minute reviewing and
+fact-checking.
+
+                                                  3
+
+
+                                            Atlas
+
+STOTZING
+
+Star Type (Recharge Time): K5V (196 hours)
+Position in System: 2
+Time to Jump Point: 4.12 days
+Number of Satellites: None
+Surface Gravity: 0.85
+Atm. Pressure: Standard (Breathable)
+Equatorial Temperature: 22�C (Temperate)
+Surface Water: 52%
+Recharging Station: None
+HPG Class: B
+Highest Native Life: Bacteria (extinct)
+Population: 53,000,000
+Socio-Industrial Levels: B-C-A-C-B
+Landmasses (Capital City): Burgenland,
+
+  Mattersburg, Oberwart (Sophia), Umgebung
+
+                                            STOTZING
+
+   Modern inhabitants of Stotzing would describe its history as one of       the Inner Sphere in the twenty-fourth century. Late thirty-first century
+ongoing manipulation by ComStar and the constant threat of invasion          archeological expeditions discovered that the original colony was
+by the slave-raiding Marian Hegemony. Practically speaking, however,         funded by an odd group of Terran Hegemony and Free Worlds League
+the world almost never saw violence during the Succession Wars or            "post-humanists" who wanted to engineer both crops and humans to
+Jihad, and the deadliest period in Stotzing's history occurred when          survive in harsh environments. The group apparently lacked sufficient
+its own government bungled the response to the planet's collapsing           skill in genetic engineering to create crops that could resist the native
+environment.                                                                 bacteria, and lost backers over ethical concerns with failures during
+                                                                             simulations of their proposed human genetic engineering. The near-
+   Stotzing was identified and roughly mapped by Terran Alliance             universal hatred for human genetic engineering, extant since at least
+telescopes more than a generation before a JumpShip reached                  the Terran Alliance years, encouraged secrecy among the group and
+it. That JumpShip, the TAS Peekaboo, did not need long to verify             the destruction of its own records.
+the astronomer's findings: Stotzing was a fourth-rate colonization
+prospect, interesting only to hungry terraforming corporations. Such            Eventually, a new effort funded by Regulan bankers in the 2400s
+an uninteresting system had no investors to appease nor astronomical         initiated terraforming efforts to "build a perfect colony," but the
+guidelines for names, so Stotzing's name comes from a district on            project went broke in the early twenty-sixth century. Several financial
+Terra's European continent, about which the Peekaboo's captain was           rescue efforts were made after the bankers' assets were picked up
+writing a report for a correspondence-based history course.                  inexpensively at bankruptcy proceedings, but each failed in turn.
+                                                                             Meanwhile, the army of on-planet terraforming personnel became a
+   Assorted scientific missions maintained a small but near-permanent        colony in all but name, and eventually appealed for help to the new Star
+human presence on the world beginning in 2250. Researchers                   League in the 2580s. When the end of the Reunification War freed up
+studied the native ecosystem, sometimes for potential bioweapons,            substantial funds in the Star League's budget, Stotzing, like Promised
+until twenty-fifth century terraforming sterilized the bacteria. A first     Land, became a public relations charity project for the League.
+colony at Eisenstadt was founded in 2345, but failed when genetically
+engineered crops did not thrive in the harsh environment of high                The Star League declared the colony founded in 2598 when it broke
+ultraviolet light, a nitrogenous atmosphere of only 5 percent oxygen,        ground on Alt-Eisenstadt. Terraforming work continued until 2650, by
+and voracious native bacteria. The world was considered officially           which time the world was truthfully advertised as a paradise where land
+settled in 2598, when its new capital of Alt-Eisenstadt--now known as        was cheap and fruitful. However, the race to develop the Periphery in
+Sophia--was founded.                                                         the Star League's golden age meant that Stotzing had trouble finding
+                                                                             colonists, and its population numbered barely ten million by 2700. Not
+   The harsh environment made the original Eisenstadt colony                 until the tensions of the mid-twenty-eighth century did Free Worlds
+anomalous because there were many superior colonization choices in
+
+                                                                          4
+
+
+                                                                                                                                                        Atlas
+
+citizens look closer to home for new worlds to settle, and Stotzing                                                                                                                                 into a wasteland. Badly-managed greenhouse yields hovered just
+finally entered a period of sustained growth that continued even after                                                                                                                              above starvation levels, though inequitable distribution by nobles led
+the Amaris Coup.                                                                                                                                                                                    to continuous famine. The planetary population decreased every year
+                                                                                                                                                                                                    from 2883 to 2977, when it sat at a quarter of its First Succession War
+   The beginning of the First Succession War benefited Stotzing                                                                                                                                     peak of fifty-nine million.
+somewhat. As a water-rich world with a terrestrial ecosystem, it was
+attractive to anyone who wanted to leave the war-torn Lyran and                                                                                                                                        The collapse of Stotzing's population mirrored that of many worlds
+Capellan borders. Stotzing did not have "nuke magnet" industries--                                                                                                                                  rendered uninhabitable by the Succession Wars, killed by destruction
+or much industry at all, except the service industry. This meant that                                                                                                                               of industry and technology in distant systems. Stotzing's situation,
+some of its most vital systems, such as fusion power plants and                                                                                                                                     however, was relatively correctable. The declining population made
+stratospheric ozone generators, were imported. Stotzing's star Austria                                                                                                                              labor more precious and eventually empowered the planetary
+emitted enough ultraviolet light to be dangerous to terrestrial life,                                                                                                                               parliament's lower house, the House of Commons, and ended the
+but not enough in the ultraviolet C-band to generate ozone, so it was                                                                                                                               mismanagement of the nobility. Though the Commons-dominated
+dependent on continuous, artificial ozone generation. When worlds                                                                                                                                   government would commit many missteps of its own, they
+such as Karachi lost their advanced industries to the First or Second                                                                                                                               accomplished at least one useful thing: acquiring aid from ComStar by
+Succession War, planets like Stotzing were placed in difficult situations.                                                                                                                          hiring the organization for recovery assistance in 2943.
+
+   The required technology was not impossible for Stotzing to                                                                                                                                          ComStar found enormous success on Stotzing, though its definition
+duplicate with effort, but local leaders concentrated on building their                                                                                                                             of "success" differs from those of modern Stotzingites. While the
+militia instead. It was thought that the First Succession War would not                                                                                                                             surviving urban populations were resistant to ComStar's pseudo-
+be repeated, the Inner Sphere's industry would recover, and there were                                                                                                                              religious doctrines, the planet at large embraced most of its programs
+still decades until Stotzing's ozone layer became dangerously thin.                                                                                                                                 and eventually provided many proselytizing acolytes to spread word
+When the Second Succession War began, the government erred again                                                                                                                                    of ComStar's great deeds. Its telecommunications business restored
+and focused on greenhouses, which were cheaper and simpler than                                                                                                                                     services to most of the planet, albeit in a limited and censorious form.
+fusion-powered ozone aerostats. But the greenhouses were awarded                                                                                                                                    Its rebuilt schools refurbished Stotzing's underfunded educational
+to the planetary duke's allies rather than competent managers and                                                                                                                                   system, though graduates were heavily indoctrinated in ComStar
+farmers.                                                                                                                                                                                            beliefs. And its ecological restoration program put much of the
+                                                                                                                                                                                                    population to work, if for a pittance and at ComStar's behest. This
+   A generation into the Third Succession War, the entire imported                                                                                                                                  program was made possible with "xenological plants from distant
+ecology of Stotzing was collapsing and turning the former paradise
+
+            Rumored                                                                     THE NORTH
+        ComStar Depot                                                              DEEP PEAKS OF
+
+                                                                                                                                                                                                                                                                                                                             BROKEN
+                                                                                                                                                                                                                                                                                                                              BAYS
+
+               ERS                                                                                                                                NOONOO                                                                                                            WALKEL
+        SPARKSTRIK                                                                                                                                 OCEAN                                                                                                               SEA
+                                                                                 CLEPA                                                                                                                  HTERBER
+HEBLIN                                                                                SS                                                                                                            W�C                                                                                            THE
+OCEAN                                                                                                                                                                                                                                                                                        HARSH SIGHT
+                                      SCHOMIK                                                                                        INS                                                                         THE                                                                  THE
+        B�chelk�hn                      OCEAN                                                                                                                                                                RAUNBEENTBRITTLE                                                   OLD BARRENS
+                                                                                                                                                                                                                    RGST O R RS T R A I TGROUNDS
+                                                                                                                                                                                                                                            GS                       Western                                                            Port
+                                                                                                                                                                               OBERWART                                                                             Metropolis                                                       Loadroad
+
+                    MATTERSBURG                                                                    THE   Verbpunkt                                                 Bridgetown                                                                   S T RP A C I F I C              BURGENLAND
+                                                                                               GRITMAZE                                                                                                                                            AIT
+                                                                                                               STILL                               Landingburg                                                                                                                                Restland
+                                                                           PING                                  SEA                       Militia
+                                                                         GA AY                                                        Headquarters
+
+                                              MITSTRA TE ITL                B                                                                                                                                                                                       Sophia
+                       SILBERBERGES
+                       Obertraubling                                                   RHORNS                                                                                                                                                                                NOONOO                                          DEE                                                HEBLIN
+                                                                                 MATTE                                                                                                                                                                                                                                                S OF THE EAST                             OCEAN
+                                                                                                             The                                                                        T                                                                                                                                        K
+                                                                                                         Lordstone                                      Zweitebr�cke                                                                                                                                                          PEA
+                                                                                                                                                                                   ENT                                                                                                                                       P
+                                                                                                                   SCHWA                                                     T O R RS T R A I T
+                                      Tunnelpoint                            CIR        RED                               RTZSTEI                 GRAUSTEINS
+                                                                                   S T I SR E A                                   NS
+                                                                            The
+                                                              Zurnblund  Overseer                        MATTERSBURG                                                                                                                                                OCEAN
+
+                              OSS                                                                        S W E ET PH SE I LT          STEINMISCHEN                                                                                                                                                                                                   E A S TC RT R A I T O S S  Harge
+                           TCR IT                                                                                                           Cremdirtze                                                                                                                                                                                                   S
+                       WES STRA                                                                                                                                                                                                                                                                                                                           Trumdroldt
+
+                                      SCHOMIK                                                  RadReise                               MAT LT FER                                                                                                                                                                                                     Strongpoint
+                                        OCEAN                                                                                            GU                                                                                                                                                                                                           Mountain
+
+                            PTY                                                                                                                                                                     Pro-Word                                                                    UMGEBUNG
+                       E ML A N D S                                                                                                                                                                 Rebel Base
+
+                                                                                                                                                                                                                     Lundelandet
+
+                                                                                                          O U N Divinghole TA                                                                           Rumored                                                                                                  Eisenstadt
+                                                                                                                ER M                                                                                ComStar Depot
+                                                                                                                                                                                                                                                                                             Peekaboo
+                                                                                                         PROVID                                                                                                                                                                                 Peak
+
+                                                                                                                                                                                                 5
+
+
+Atlas
+
+Periphery worlds," which was half true: ComStar found many species               Key to the restoration of domestic peace was the resumption of the
+for the restoration program on distant, UV-blasted worlds, though they        ecological restoration project, with many of the defeated rebel soldiers
+were actually re-engineered Terran species that the under-educated            and civilians employed as laborers. This employment--including better
+Stotzingites did not recognize for decades.                                   pay, better tools, and better housing--undermined revolutionary
+                                                                              attitudes. More subtle was the replacement of the old, ComStar-
+   ComStar's low-tech, labor-intensive ecological reconstruction is now       based educational system. Over the course of a few generations, the
+sometimes derided as a "manual terraforming program," but it worked.          pro-Word attitude on the former rebel continents was almost entirely
+Food production was an early beneficiary of the effort, with bumper           erased.
+crops ending the slow decline of Stotzing's population by 2977. The
+restoration program continues to the current day, though at slower               Stotzing emerged from its civil war to find the Free Worlds League
+pace and with much more automation.                                           sundered, and accepted its independence with little complaint, as the
+                                                                              League had done nothing for the world during the planetary civil war.
+   For all its success in re-greening Stotzing, ComStar's restoration         However, the lack of foreign trade hindered Stotzing's long-term goal
+program also led to the greatest violence the world experienced in its        of developing a profitable, advanced technological sector. Several
+entire, largely peaceful history. Millions of migrant laborers working to     successive governments continued supporting this goal for decades,
+restore rural Umgebung loudly sided with the Word of Blake during
+the ComStar Schism, while                                                                                                     influenced by enthusiastic
+the urban elite accepted                                                                                                      lobbying from domestic
+Focht's revelations about                                                                                                     businesses that hoped to profit
+ComStar's dark history. The                                                                                                   from the eventual trade.
+urban-leaning majority in the
+Commons took the Schism as                                                                                                       The League's restoration
+a cue to deregulate Stotzing's                                                                                                in 3139 came at a time when
+telecommunications industry,                                                                                                  Stotzing's further growth
+open the ComStar-run postal                                                                                                   required better off-world trade.
+service to competing bids,                                                                                                    With modest debate, Stotzing
+and begin importing new                                                                                                       petitioned the new League's
+technology and teachers.                                                                                                      Parliament for admission in
+However, when the Word's hold                                                                                                 3140 and was accepted.
+within the Free Worlds League
+strengthened, opposition                                                                                                         Stotzing is typical of worlds
+to the government's steady                                                                                                    with moderate amounts of
+reforms grew among migrant                                                                                                    ocean cover such as Arcturus,
+restoration workers.                                                                                                          with its four continental
+                                                                                                                              masses surrounded by bands
+   While none of the major powers in the Free Worlds' Jihad-era civil                                                         of saltwater oceans. The small,
+war touched Stotzing directly, domestic pro-Word unrest turned into           eight million-kilometer island continent of Oberwart hosts the capitol
+a terrorist problem in 3068, and then a well-armed revolution when            of Sophia, formerly Alt-Eisenstadt, and almost bridges the narrowest
+some militia forces defected to the rebels. Disastrous loyalist militia       point of the Neu Neusiedler Sea ("Noonoo Ocean," in modern
+defeats in 3069 greatly emboldened the rebels, but also hardened              Stotzingite parlance) between Mattersburg and Eisenstadt. Large
+the majority of Stotzing's population against them and the Blakist            bridges and tunnels link Oberwart to the neighboring landmasses,
+aid which the loyalists imagined the rebels received. (Despite these          making about eighty percent of Stotzing's land area accessible to
+beliefs, all evidence indicates that the Word never directly intervened       ground transport. Only Umgebung, site of so much violence during
+on unimportant Stotzing.)                                                     the world's civil war, is not connected to the great road and railway
+                                                                              web of the planet.
+   A no-confidence vote brought a new government into Parliament,                The compact landmasses have very arid and underpopulated
+and this wartime government took a methodical, long-term approach             interiors, while the better-watered coastal regions are rich with
+to dealing with the rebels. First, it bottled them up on Umgebung             imported plant life and support most of the population. There are no
+with blockades of the local ports. Second, it recognized the rebels           seasons on Stotzing, which has a negligible tilt and year only sixty-five
+represented a small, acceptable loss to the economy and initiated             standard days long (or fifty-two of the local thirty-hour days). The low
+total war against them, destroying Umgebung's infrastructure,                 tilt makes the world's polar regions and ice caps relatively large, since
+transportation nexuses, and industry. Third, it raised numerous               they never experience a warmer season, but there is no shortage of
+regiments of light infantry to occupy retaken territory. The particularly     temperate land for the small human population.
+bloody Mountain Campaign devastated the rebel heartland in 3075,                 That population, slowly recovering toward its First Succession
+breaking the spirit of rebel civilians and leading to the final surrender     War peak, is concentrated in a 1,000-kilometer strip of cities along
+of the rebel government in 3076. The collapse of the rebels was so            the western coast of Burgenland, which stretches from temperate
+thorough that the militia safely demobilized to half of its wartime           to subarctic climates. These nine cities, collectively "The Western
+strength by 3080.                                                             Metropolis," lie across the "Pacific Strait" of the Noonoo Ocean from
+
+                                                                           6
+
+
+Atlas
+
+Sophia. With Sophia and surrounding suburbs, they account for forty-          Entrepreneurs have imported rabbits, poultry, and guinea pigs--
+five million inhabitants and most of the planet's industry. Though            animals that can be raised in UV-shielded barns--in hopes of further
+core cities of the Metropolis are mostly well-planned examples                diversifying the Stotzing diet. There are several regionally-famous
+of Star League "Exuberance" and Succession Wars-era "Guerra                   luxury food exports from Stotzing: seafood gumbo, whale chili, and
+Brutale" architecture, their interlocking and sprawling suburbs are           cherry cider.
+unpredictable mixtures of architectural styles and roads that range
+from efficient to nightmarish gridlock. Despite the dense population,            Despite the coastal populations, water travel on Stotzing is mostly
+the region draws immigrants from across the planet because of its             limited to cargo. The ring roads enable fast, long-distance travel by
+beautiful climates. A warm current running through the Torrent Strait         common battery- and fuel-cell powered cars; other than natural gas,
+moderates temperatures and brings plentiful rain, particularly to the         Stotzing is deficient in fossil fuels. However, most travel beyond a few
+cooler northern cities of the Metropolis.                                     hundred kilometers tends to use extremely fast maglev trains, which
+                                                                              have been steadily displacing rolling stock for several generations. The
+   The only other city with more than a million inhabitants, Bridgetown,      convenience of maglev transit has kept air transport limited to airships
+is on the far side of Oberwart from Sophia. As the name suggests,             providing inland freight services. In fact, small-craft aerospace flights
+Bridgetown sits on a peninsula that nearly closes the "Torrent Strait"        to Stotzing's limited orbital infrastructure carry more passengers than
+between Oberwart and Mattersburg, and hosts numerous bridges                  long-ranged airplane companies. Since joining the revived Free Worlds
+and tunnels. While the Metropolis and Sophia rely on primitive fusion         League, the nine little spaceports of the Western Metropolis, one
+reactors built by local technology, Bridgetown (which ironically houses       in each component city, have been expanding to handle larger and
+the planet's fusion industry) is powered by the tides and fierce winds        heavier DropShips. Stotzing is not the most advanced or industrious
+of the Torrent Strait.                                                        world in its region of space, but it is able to export some of its
+                                                                              technological goods to worse-off neighbors.
+   The remainder of the world's population dwells in small cities
+and towns along the coasts of the landmasses, or sometimes inland                Stotzing's government remains on its first constitution, dated
+at particularly rich mineral veins. These coastal cities are linked by        to 2598, but the constitutional monarchy has evolved enormously
+capacious "ring roads" and "ring railways," greatly expanded in the           with a few amendments. Laborer strikes in the twenty-ninth century
+past fifty years by automated construction efforts. Many of these             saw the Parliamentary House of Lords forced to rely on the House of
+coastal cities are well-planned, manicured contrasts to the convoluted        Commons to introduce legislation and tax bills. The planetary Duke
+Metropolis, built as turn-key cities for the flood of immigrants at the       is now a nigh-powerless head of state; the Commons-elected Prime
+end of the Star League.                                                       Minister is the head of government, and responsible for selecting
+                                                                              representatives for the League Parliament. Since the civil war, new
+   The planet's steadfast reclamation of technology despite ComStar           educational requirements and civil service testing given to House of
+interference, the loss of interstellar trade, and the civil war has begun     Lords candidates has eliminated most nobles from that institution.
+to bear fruit. Stotzing's colleges might not see many interstellar            Instead, numerous professional civil servants have been introduced,
+exchange students, but they are doing an adequate job of educating            and shifted the tone of government again. Now less populist than in
+locals in early Star League-era science. The world's native industrial        the thirty-first century, Stotzing is run by rival technocratic parties
+sector is lagging behind due to the expense of building advanced              interested in further stimulating technology and industry.
+factories, but its output of commercial goods is enough to give its
+citizens a reasonably high standard of
+living and there are bountiful mineral
+resources to draw on. Whatever
+hindrance ComStar's presence may have
+been, the organization reconstructed
+Stotzing's water, electrical, and
+telecommunication utilities, all of which
+have been modernized steadily since
+the thirtieth century. (Though, in some
+cases, the modernization programs
+were carried out solely to eliminate
+imagined "backdoor systems" installed
+by ComStar.)
+
+   The presence of land animals suited
+for human consumption remains rare
+due to governmental resistance to
+bringing in engineered, UV-resistant
+breeds, but Stotzing's oceanic ecological
+recovery puts a diverse abundance
+of seafood on tables. Likewise, farms
+and greenhouses yield a cornucopia.
+
+                                                                           7
+
+
+                a Time of War Adventure Seeds
+
+BRIDGE OVER THE TORRENT STRAIT
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military, Covert Ops
+Recommended Skill Levels: Green-Elite (Key Skill levels of 2-8)
+
+   In 3069, Stotzing's pro-Word rebels were at the height of their military success and sought an offensive to knock loyalist government forces out
+of the war. Having secured ports and freighters at Umgebung, they brought a force of defector BattleMechs and rebel infantry to the unprotected,
+lightly defended coast of Mattersburg near the Torrent Strait. They planned to cross the great bridges to Bridgetown on Oberwart, link up with rebel
+sympathizers in the blue-collar workforce of that industrial city, and secure a sizable portion of the planet's industry for the rebel cause. From there, they
+could march on the planetary capital on the far side of Oberwart. The plan hinged on avoiding the heavy coastal patrols near Sophia and the Western
+Metropolis, instead making the conflict as land-based as possible.
+
+   The rebels' poor communications security, combined with the obvious vulnerability of Bridgetown, the closest major city to Umgebung, led the
+government to secretly deploy a significant portion of its surviving BattleMech forces to Bridgetown. Unfortunately, the surprise appearance of
+government 'Mechs only made the fight fairly equal; the government's earlier defeats on Umgebung left it short of 'Mechs.
+
+   Historically, the Battle of the Bridge turned in favor of the government. Thirty-second century "Lost Cause" enthusiasts like to imagine how the Battle
+of the Bridge could have turned in favor of the rebels if one charge had gone better or the government troops had been less stalwart. Then, they say,
+Stotzing would be a Word of Blake paradise to this day. The outcome of the Jihad rarely impinges on the counterfactual musings of these romantics.
+Complications: A few obstacles for players to tackle.
+Why are BattleMechs Hiding in the Warehouse?: Among all the turning points of the Battle of the Bridge, an oft-overlooked one is the attack of a
+
+   government force of 'Mechs hidden in a warehouse which struck the rebel command lances from behind. Their premature discovery would have
+   trapped them in a thick-walled warehouse with limited exits.
+They've Got My Family: The defectors forming the core of the rebel BattleMech force often left family behind, a fact which the government was not
+   above exploiting by threat or bribe. At the peak of the Battle of the Bridge, up to a quarter of the rebels may retire from the battlefield to surrender to
+   the government to save their families--or guarantee an offer of wealth.
+   Tips: For Total Warfare scenarios, this adventure is an opportunity to use urban maps and bridge rules (see p. 116, Tactical Operations). The bridges
+across the Torrent Strait are up to five kilometers long and two hexes wide, and should be considered heavy bridges.
+
+GREEN GHOSTS AND FRANKENFREAKS
+
+Recommended Group Size: 2-8 player characters
+Recommended Group Type: Military, Covert Ops
+Recommended Skill Levels: Regular-Elite (Key Skill levels of 4-8)
+
+   The original Stotzing colony of Eisenstadt was thought lost for seven hundred years until its
+re-discovery in 3068, just before the planetary civil war erupted. (Despite the timing, the two
+events appear unrelated.) The city was located in the center of the Umgebung continent far
+from later settlements on the world, and today is in the middle of a harsh desert.
+
+   Early findings by Stotzing's archeologists revealed that large-scale human genetic
+engineering had been planned by colonists. The "post-humanists" had selected this
+inhospitable, low-oxygen world because no one else would bother them, and because the
+environment gave them a focused challenge for their experimentation. The news might have
+produced outrage if Eisenstadt had been found at any other time than during the early days of
+the Jihad. Still, the planetary government expected a raid by the archeologist-hunting "Green
+Ghosts" and deployed both FWLM and militia troops to protect the excavation site. Within two
+months, the Green Ghosts dropped as expected on the dig site and into the ready defenders.
+Complications: A few obstacles for players to tackle.
+But It's a Dry Heat: The Green Ghosts did not consult local weather advisories before
+
+   launching their raid into the middle of local wasteland heat wave; temperatures are in
+   the fifties and windstorms drive scouring sand. It's a situation that suits the prepared
+   defenders.
+   Tips: A Time of War rules for Stotzing's "Desert Scorpions" are found on p. 11. The
+environment of the dig is a hyper-arid wasteland readily depicted by desert maps and wind,
+sand, and high temperature conditions (see p. 36, TO).
+
+                                                 8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                   SURFACE GRAVITY
+gamemasters with guidelines and reference tables for using Objectives                Surface Gravity has a distinct affect on the performance of virtually
+to create games and/or campaign based on the target systems,
+factories, or cities described herein. The following rules primarily rely         all combat units in game play. Values higher than 1.00 reflect worlds
+on the players' understanding of the core game rules found in Total               where units are significantly heavier than they are under normal Terran
+Warfare (TW) and Tactical Operations (TO), but additional references              gravity, while values lower than 1.00 reflect worlds where units are
+may be made to Strategic Operations (SO).                                         significantly lighter. The full effects of gravity on combat may be found
+                                                                                  on p. 55 of Tactical Operations.
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and             ATMOSPHERIC PRESSURE
+scenarios using the material in this annex are encouraged to accept,                 This detail describes the relative density and breathability of the
+modify, or even completely ignore these guidelines if they prove
+too cumbersome.                                                                   local atmosphere, and can have a profound impact on game play if the
+                                                                                  atmosphere is anything but "Standard (Breathable)." Thinner or Thicker
+USING PLANETARY DATA                                                              atmospheres can affect the use of several unit types in gameplay
+   The planet in this supplement is presented with a block of basic               and may even have an impact on weather conditions. Likewise,
+                                                                                  atmospheres classified as Tainted or Toxic can affect how various
+planetary data. This data provides key details that players can use to            combat units' function and suffer damage in game play. For rules
+further tailor their game play, reflecting the unique features of the             covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+world. The following information identifies the core rules that apply,            for pressure variations, and p. 56 of Tactical Operations for Tainted and
+based on the indicated world data.                                                Toxic Atmosphere effects.
+
+STAR TYPE, POSITION IN SYSTEM,                                                    EQUATORIAL TEMPERATURE AND SURFACE WATER
+TIME TO JUMP POINT                                                                   A world's Equatorial Temperature helps define whether the world can
+
+   These lines are most pertinent to the advanced aerospace aspects               be broadly classified as hot, warm, or cold by indicating the temperate
+of gameplay defined in Strategic Operations, and will generally have no           (in degrees Celsius) it averages at the equator--typically the warmest
+impact on games that focus entirely on ground combat.                             region on the planet's surface. Temperatures at the north and south
+                                                                                  pole of most worlds may average as much as 30 degrees colder than
+   Star Type identifies the color, size, and stability of the world's primary     at the world's equator, but it is always important to know that local
+star, as well as how long an arriving JumpShip requires to charge its K-F         conditions such as weather and terrain can vary these averages
+drive while in system (using only its jump sail). Particularly large and/         somewhat. Nevertheless, the equatorial temperature helps players
+or unstable stars can be prone to odd lighting effects that can affect            gauge whether much of the world will likely be arctic, tropical, desert,
+combat, such as glares and solar flares. Rules for Glare and Solar Flare          and so forth. If gameplay falls in regions where temperatures are
+effects may be found in Tactical Operations (see p. 58, TO).                      extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature
+                                                                                  rules (see p. 62, TO), will apply.
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other                Surface Water reflects the percentage of the world's surface that is
+planets or asteroid belts.                                                        covered in water, and essentially defines whether the world might be
+                                                                                  covered in vast, lifeless wastelands, lush forests, or miniscule, rocky
+   The Time to Jump Point indicates how many days' worth of travel                islands. Worlds with low Surface Water values (50 percent or less)
+DropShips accelerating (at 1 G, the same acceleration produced by                 will rarely see much rainfall or snowfall weather effects, and water or
+gravity on Terra) would take to travel from the system's standard zenith          woods features on terrain maps may instead be considered sinkholes,
+or nadir jump points to the world. This transit time includes a mid-point         craters, and rough terrain instead to reflect the lack of significant water
+turnover and 1-G deceleration rate as well, which are standard transit            sources and vegetation. Worlds with higher Surface Water values,
+rates to and from most worlds. Longer distances between the world                 meanwhile, will much more likely have active, precipitation-heavy
+and its local jump point mean longer transit times for incoming vessels           weather patterns, and support more water and woods terrain features.
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.                                              RECHARGING STATION, HPG CLASS,
+                                                                                  NATIVE LIFE, AND POPULATIONS
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world                 These details describe other noteworthy features of a target system
+                                                                                  that could affect campaigns to greater or lesser degree.
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces                 Recharging Stations describes whether a system has any space
+between the planet and its moon or moons cancel each other out),                  station capable of recharging a JumpShip's KF drive (and, if so, at which
+and some of these same points (specifically, places near the L-1 points)          of the two standard Jump Points they are located). Recharging stations
+are occasionally used as "pirate points" by daring raiders who wish               are often small and fairly unarmed, but also act as spaceborne hubs of
+to radically cut down transit times and local defense preparations.               trade and communication to the local world. Raiders often avoid these
+In night combat situations, worlds with one or more moons or rings                stations by taking non-standard jump points, so their arrival cannot
+may produce lighting effects caused by solar reflections off the lunar            be blown to the locals, but more significant invasions often begin by
+surfaces (depending, of course, on lunar phases), while worlds without            seizing the local recharge stations instead, to secure effective strategic
+any moons at all may present equally distracting effects. To reflect              control over the jump point.
+these possible effects as applicable, see the Full Moon Night, Moonless
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+                                                                               9
+
+
+Rules Annex
+
+   HPG Class defines the presence of a local hyperpulse generator on         major cities. Sparsely populated worlds--with populations in the
+the planet, indicating its ability to transmit signals to other systems      millions or less--are less likely to have major cities than they are
+nearby. Such stations are always located on the planetary surface,           small towns or even tiny outposts and domed arcologies. As a more
+and are largely considered inviolate by all but the most serious attack      densely populated world often raises the threat of local armed
+forces. (Attacking an HPG is still considered a crime against humanity       resistance or merely more eyes to spot incoming invaders and more
+by most civilized realms.) Class A stations reflect major interstellar       voices to raise an alarm, raiders tend to target lower populace worlds,
+communications hubs, while Class B stations usually send transmissions       while invaders often attempt to secure the greater manpower and
+in massive bundles less frequently. Although any HPG can send an             infrastructure reflected in high population worlds.
+emergency signal to a nearby system within hours of an attacking
+force's discovery, many raiders target worlds with Class B stations (or      SOCIO-INDUSTRIAL LEVELS
+no stations at all), in the hopes that their arrival will raise the alarm       The world's Socio-Industrial Level is a five-letter code used to
+among nearby systems more slowly. Assault forces, meanwhile, may
+target Class A worlds in an effect to secure a realm's communications        broadly define the world's level of wealth and development using a
+hub and disrupt responses to a border-wide campaign.                         series of classic A-F letter grades. The more "A"s and "B"s that appear
+                                                                             in this code versus "D"s and "F"s will generally denote a world that is
+   Native Life describes (in very basic terms) the highest level of native-  more self-sufficient, technological sophisticated, and resource wealthy
+born life forms the world has. More life-barren worlds in the Inner          than the average. As many of these factors can be used to enhance
+Sphere may be host only to microbes or plants, while more evolved            role-playing aspects of game play, an in-depth explanation of this code
+planets often host their own species of animal life up to and including      structure may be found on pp. 366-373 of A Time of War.
+mammals. Though this rarely impacts a planetary campaign, it cannot
+be ignored that many local creatures can pose a threat--or a boon--          LANDMASSES AND CAPITAL CITIES
+to raiders and invaders in some circumstances, ranging from being a             The major landmasses (continents, regions, and/or island chains)
+source for local food in the event of supply shortage, or a hazard to
+establishing secure perimeters while operating outside of vehicular          identified on each world are then listed, with the planetary capital city
+protection. This detail, however, does not cover introduced species the      listed (in parentheses) beside the name of the landmass where it is
+human population may have imported to the world, so while a target           located. Traveling between landmasses often requires the use of high-
+world may be host only to native-born trees, horses originally raised on     speed rails (overland), aerospace transit (via DropShips, airships, and
+Terra may yet make an appearance.                                            other aerospace craft), or seagoing vessels.
+
+   Population defines the number of humans estimated to be
+living on world. Worlds with particularly high populations--those
+numbering in the billions--are often highly developed, with many
+
+                                                                             10
+
+
+Optional Rules
+
+DESERT SCORPION LIGHT TANK                                                    overland several hundred kilometers to assault the less-defended
+                                                                              landward side of the rebels' coastal capital city. While not a swift
+Mass: 25 tons                                                                 knockout punch - the civil war continued until 3076 - it devastated
+Movement Type: Tracked                                                        the rebels' last `Mech forces. The government, meanwhile, was usually
+Power Plant: 125 GM Fusion                                                    able to replace losses in its armored and infantry forces.
+Cruising Speed: 54 kph
+Maximum Speed: 86 kph                                                         NOTABLE UNITS
+Armor: ProtecTech 9 Standard with CASE
+Armament:                                                                     Captain Prospera Lewis: This Stotzing militia company commander
+                                                                              used his Desert Scorpion, the sole survivor of its lance, to rally and
+      1 Bulldog Large Laser                                                   support a broken infantry battalion that was besieged by rebels. The
+      2 Bulldog Minigun Machine Guns                                          tank's engine powered water condensers, recharged laser batteries,
+Manufacturer: Stotzing Coastal Shipyards                                      and even ran air conditioning that allowed the militia to outlast
+      Primary Factory: Stotzing                                               the rebels in the scorching Great Desert of Umgebung. The rebels
+Communications System: Scarborough Talky-1                                    eventually retreated, but were defeated in detail when they crossed
+Targeting and Tracking System: Scarborough Track-1-1                          paths with the government relief force.
+
+   Bitterly disappointed by the performance and reliability of Quikscell      Type: Desert Scorpion
+products throughout the Third Succession War, Stotzing became                 Technology Base: Inner Sphere
+proficient at almost entirely rebuilding those vehicles. The "Desert          Movement Type: Tracked
+Scorpion" conversions of the planetary militia's original armored             Tonnage: 25
+regiments proved so popular that Stotzing regularly purchases more            Battle Value: 554
+Scorpions for conversion.
+                                                                              Equipment                       125    Mass
+CAPABILITIES                                                                  Internal Structure:            Fusion   2.5
+   The "Desert Scorpion" retains virtually nothing of the Scorpion            Engine:                                  6
+                                                                                                                5
+except the original's chassis and turret ring. The rebuilt tank reflects             Type:                      8      0
+the Stotzing militia's need to operate across the mostly-empty planet                Cruise MP:                10     1.5
+by employing an up-rated version of a common light `Mech fusion                      Flank MP:                         0
+engine and an energy-based main weapon. Better electronics were                      Heat Sinks:              112      0
+also imported for the tank.                                                   Control Equipment:             Armor     1
+                                                                              Lift Equipment:                Value     7
+   Stotzing engineers also equipped the tanks with external power             Power Amplifier:
+connections, allowing them to support the militia's laser infantry and        Turret:                          32
+fuel cell-powered troop transports, and keep the entire combined              Armor Factor:                  20/20
+arms militia as light on logistics as possible.
+                                                                                     Front                     20
+DEPLOYMENT                                                                           R/L Side                  20
+   Stotzing's industry is not up to the task of building many of the                 Rear
+                                                                                     Turret
+Desert Scorpion's systems, but can assemble, alter, and maintain them.
+Oddly, the primary conversion contractor is a shipyard, as Stotzing           Weapons and Ammo     Location          Tonnage
+Coastal Shipyards often worked with similarly advanced imports for            Large Laser            Turret               5
+luxury yachts and the militia's coast guard. The conversion of existing       Machine Gun            Turret             0.5
+militia Scorpion regiments was accomplished in the 3050s, giving              Machine Gun            Front              0.5
+the planetary government a large, well-trained armored force when             Ammo (MG) 100          Body               0.5
+Stotzing's civil war began in 3068.                                           CASE                   Body               0.5
+
+   The opening eighteen months of Stotzing's civil war devastated             Notes: Features the following Design Quirks: Easy to Maintain
+the world's `Mech forces, leaving a sizable loyalist tank corps to lead
+the counterattack. Much of the Desert Scorpions' work was at the
+lance scale, or even individual tanks, in support of the numerous light
+infantry regiments deployed by the government to retake and occupy
+the rebel-dominated continent of Umgebung.
+
+   However, in 3070, two full regiments of the converted tanks were
+deployed on an undefended coastline of Umgebung. This brigade
+then demonstrated the strengths of the Desert Scorpion by advancing
+
+                                                                          11
+
+
+                                                                        (32)
+
+                                                               O OO O OO O O O O OO O
+                                                                           O OO O
+                                                               O        O OO     O
+Desert Scorpion (Standard)                                              O OO O
+                                                                    O O OO O
+                                     25                        O        OO       O
+                                                                  O     O OO     O
+               5                     Inner Sphere              O        OO          O
+                                     Clan Invasion
+               8               Era:                            O     O        O     O
+                                                               OO                OO
+                  Tracked
+
+               Fusion Engine                          (20)  O                          O
+
+                                                               O (20)            O
+                                                               O                 O
+
+1 Machine Gun                  FR 2 -- 1       23           O                          O
+1 Large Laser                        [DB,AI]   10 15
+1 Machine Gun                                  23              O       OO O        O      (20)
+                               TU 8 [DE] -- 5                 O      O O OO        O
+                               TU 2 -- 1                      O                    O
+                                                            OO         O OO      OO
+                                     [DB,AI]                           OO OO     O
+                                                                 O     OO O
+                                                                       OO O
+
+                                                               OO OO OO O
+                                                               O OO O OO O
+
+                                                                 O OO OO O
+
+Ammo (CASE):(Machine Gun) 100                                           (20)
+    BV: 554
+                 2018
+
+2018
+
+
+                                                                                                                                                                                                                                                                          13
+
+                                                                                                                                                        STOTZING
+
+            Rumored                                                                     THE NORTH
+        ComStar Depot                                                              DEEP PEAKS OF
+
+                                                                                                                                                                                                                                                                                                                             BROKEN
+                                                                                                                                                                                                                                                                                                                              BAYS
+
+               ERS                                                                                                                                NOONOO                                                                                                            WALKEL
+        SPARKSTRIK                                                                                                                                 OCEAN                                                                                                               SEA
+                                                                                 CLEPA                                                                                                               HTERBER
+HEBLIN                                                                                SS                                                                                                         W�C                                                                                               THE
+OCEAN                                                                                                                                                                                                                                                                                        HARSH SIGHT
+                                      SCHOMIK                                                                                        INS                                                                         THE                                                                  THE
+        B�chelk�hn                      OCEAN                                                                                                                                                                RAUNBEENTBRITTLE                                                   OLD BARRENS
+                                                                                                                                                                                                                    RGST O R RS T R A I TGROUNDS
+                                                                                                                                                                                                                                            GS                       Western                                                            Port
+                                                                                                                                                                               OBERWART                                                                             Metropolis                                                       Loadroad
+
+                    MATTERSBURG                                                                    THE   Verbpunkt                                                 Bridgetown                                                                   S T RP A C I F I C              BURGENLAND
+                                                                                               GRITMAZE                                                                                                                                            AIT
+                                                                                                               STILL                               Landingburg                                                                                                                                Restland
+                                                                           PING                                  SEA                       Militia
+                                                                         GA AY                                                        Headquarters
+
+                                              MITSTRA TE ITL                B                                                                                                                                                                                       Sophia
+                       SILBERBERGES
+                       Obertraubling                                                   RHORNS                                                                                                                                                                                NOONOO                                          DEE                                                HEBLIN
+                                                                                 MATTE                                                                                                                                                                                                                                                S OF THE EAST                             OCEAN
+                                                                                                             The                                                                        T                                                                                                                                        K
+                                                                                                         Lordstone                                                                                                                                                                                                            PEA
+                                                                                                                                                        Zweitebr�cke                                                                                                                                                         P
+                                                                                                                   SCHWA                                                           ENT
+                                      Tunnelpoint                            CIR        RED                               RTZSTEI                                            T O R RS T R A I T
+                                                                                   S T I SR E A                                   NS              GRAUSTEINS
+                                                                            The
+                                                              Zurnblund  Overseer                        MATTERSBURG                                                                                                                                                OCEAN
+
+                              OSS                                                                        S W E ET PH SE I LT          STEINMISCHEN                                                                                                                                                                                                   E A S TC RT R A I T O S S  Harge
+                           TCR IT                                                                                                                                                                                                                                                                                                                        S
+                       WES STRA                                                                                                             Cremdirtze                                                                                                                                                                                                    Trumdroldt
+
+                                      SCHOMIK                                                  RadReise                               MAT LT FER                                                                                                                                                                                                     Strongpoint
+                                        OCEAN                                                                                            GU                                                                                                                                                                                                           Mountain
+
+                            PTY                                                                                                                                                                  Pro-Word                                                                       UMGEBUNG
+                       E ML A N D S                                                                                                                                                              Rebel Base
+
+                                                                                                                                                                                                                  Lundelandet
+
+                                                                                                          O U N Divinghole TA                                                                        Rumored                                                                                                     Eisenstadt
+                                                                                                                ER M                                                                             ComStar Depot
+                                                                                                                                                                                                                                                                                             Peekaboo
+                                                                                                         PROVID                                                                                                                                                                                 Peak
+
+
+                                                           A01
+
+              1                                       B01  B06                                                                                                          3
+
+                                                 C01            C03  C06                                                                                                                                                     C06
+
+                                                               Rumored
+                                                           ComStar Depot
+
+                                            D01       D03                 D04     D06 S I L B E R B E R G E S                                                                                                      D06
+
+                          E01                    E02              R                                          E05  E06                                                                                   E06                  E07
+                                                                S PEA 04
+                                                                KST
+
+                                                                          RIKERS
+
+                     F01  HEBLIN            F02       F03                 F04                                               F05 H05 J05 L05 E M P D T S L A N N03                             F06                  F07
+                          OCEAN
+                                                           B�chelk�hn                                                                                                                       SCHOMIK
+                                                                                                                                                                                              OCEAN
+                          G01                    G02            G03                                          G04                                                      G05 M I T T E I TL O08            G06                  G07
+
+                                            H02       H03                 H04MATTERSBURG                                                                         STRA                         H06                  H07
+
+                                                                                                                                               PING
+                                                                                                                                            GA AY
+
+                                                                                                                                                B
+
+                                                                                     Obertraubling
+
+                                                 I02            I03                                          I04                                                   I05                                  I06                  I07
+
+                                                                                                                              Tunnelpoint                                                                                         CCIR
+
+                                                      J03                 J04                                                                                                                 J06                  J07
+
+                                                                                                                                                                                                        Zurnblund               The
+                                                                                                                                                                                                                             Overs
+
+              N                                                            L03    K04                                    OSS                                       K05                                  K06                  K07
+                                                                K03                                                   TCR IT
+                                                                                                                  WES STRA                                                                  SCHOMIK
+
+                                                           2                                                                                                                                  OCEANL06             L07  L08
+
+KEY KEY                                                                                                                       Y
+
+          PLAINS          WATER                                                   M03                                                                              M05                                  M06  M08
+                          DESERT
+      Plains              ARCTIC                                                                                                                                                              N06  N08
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                                                                                    O03
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                                                                                 P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                       NOONOO                    GROUNDS                    T                                                                                        Rumore        N18
+                                          O C E A N W�CHT    BRITTLE                                                                                                                    ComStar D
+                                       F16                 THE                         H16                                                                       Pro-WordJ16L16                    N16
+                                                                                                                                                                    Rebel Base
+     7                                                           OBERWAR                                                                                                                                O18  P01
+                                                                                                                                                                         Lu
+                                                           G15                              I15                     K15                                                         M15                     O13
+
+                                       F15                                                                            CLEPASSH15J15                                L15                             N13
+
+                                  E16                                                                                                                           INS
+
+                                  E14                      G14                               RAUNI14                K14                                                         M13
+                                                                                       BERGS
+                             D16                     F14                      H14                          EJN1T 4                                                   L13
+                             D14  E13                      G13                                           RR IT                                    K13
+
+          C16                                                                                                A
+          C13                                                                                         TO STR
+
+                                                                                            I13
+                                                                                                 Zweitebr�cke
+A01  B16                                                   T  Bridgetown                                                                                               M GUL
+                                                                     Landingburg                         SBURG                                                       AT F
+     TO R B11 D13 F13 RT R AE IN T                                      Militia        H13       J13                                                               TER
+                                                                           Headquarters                               STEINMISCHEN
+                                                                                                                                                                      6
+                                                                                                                                        Cremdirtze
+                                                           S N S K12
+          G R A C11 E12 G12 I12 U S T E I
+
+                                                                                                                                                                   L13
+
+          D11                          F12                                             H12       J12                                                               L12
+
+                                                                                                                                                                                M13
+
+                                  E11                      G11                              I11                     K11                                                         M11
+                                                                                            Th e
+                                                                                               Lordstone                                                                                           N13
+
+                                       F11                      Verbpunkt              H11            ARTZSTEINSJ11                                                L11                             N11
+                                                                                                 SCHW
+     5                                                               SEA                                                                                                               PROVIDER         O13  P01
+                                                                 STILL                                 MATTER                                                                     MOUN
+                                                           G10                              I10                     K10                                                         M10                     O08
+                                                                                                                            SWEEPSILT                                           Divinghole TA
+                                       F10                                H10                                             THEJ10                                   L10                             N08
+
+                                  E11
+
+                                  E09                      G09                              I09                     K09                                                         M08
+
+                             D11                                              H09GRITMAZE                      J09                     L08
+                                                           G08THE                           I08                     K08
+                        O F T D09 H E N O R T H F09
+          C08 D E E P P C11 E A K S E08                                            MATTERHO
+                                                                                RNS
+A01  B11
+                                                                                              S T I SR E A
+     B06  D08                          F08                                                 REH08 J08
+                                                                                          D
+
+                                                                                                                                e
+                                                                                                                                   seer
+
+                                                                                                                                                         RadReise
+
+                                                                                               4
+
+
+                              E01                                                                                                       EA STRA
+                                                                                                                                      STC IT
+0110                          E24                                                G24                           I24                 ROSSK24                                                              M23
+
+                     D01                                                                                                                        Trumdroldt
+                                                                                                                                                        Strongpo
+                     D24                      F24                                                 H24                         J24                          Mountai  L23
+
+                C01                                                                                            S OF THE EAST
+
+                C23           E23                                                G23                           I23                 K23
+                                                                  Port
+      A01  B01                                                       Loadroad         BURGENLAND                                                                    10
+
+           B21       D23                      F23                                                 H23                         J23
+
+                C21 E22 G22 P P E I22 K22 A KBROKEN
+                        BAYS                                                                      Restland
+
+                                                                                                      DEE                                                           L23
+
+                     D21                      F22                                                 H22                         J22                                   L22
+                                              THE
+                                                HARSH SIGHT                                                                   NOONOO                                                                    M23
+                                                                                                                                 OCEAN
+                              E21                                                G21                           I21                 K21                                                                  M21
+                                                                                                                                             8 UMGEBUNG
+                                                                                                                                                                                            Eisenstadt                 N23
+
+                                              F21                                                 H21                         J21                                   L21                                                N21
+
+           9                                                                                                                                                                                                 Peekaboo       O23  P01
+                                                                                                                                                                                                                Peak
+                                                                                 G20                           I20                 K20                                                                  M20                 O18
+
+                                              F20                                                 H20                         J20                                   L20                                                N18
+
+                              E21                  THE
+                                                     OLD BARRENS
+                              E19                                                G19                           I19                 K19                                                                  M18
+
+                     D21
+
+                     D19                      F19                                                 H19                         J19                                   L18
+
+                C21           WALKEL                              Western
+                                 ERBER S E A                         Metropolis
+                C18           E18                                                G18                           I18                 K18
+
+      A01  B21
+
+           B16       D18                      F18                                                 H18                         J18
+
+                C16           E17                                                G17                   Sophia  I17                 K17
+
+                                                                                      AIT                                                                           L18
+
+                     D16                      F17                                T STR IFIC       H17                         J17                                   L17  undelandet
+                                                                                 PAC
+                                   GS                                                                                                                                                                   M18  e d
+                                                                                                                                                                                                                Depot
+                              E16                                                G16                           I16                 K16                                                                  M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101                            1201                    1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102                            1202                    1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103                            1203                    1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104                            1204                    1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105                            1205                    1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                                                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                                                         O03
+                                               P                                P                                                                                                                          O23
+
++0                                                                                                                                                                                                   P01 +0
+                                                                                                                                                                                                    N
+                                                                           H02  HEBLIN                      J03                                     K03                     M03
+                                         F01                               H01     OCEAN                    J02                                     K02                     M01
+                                         F25                                             I02
+                                                        G01                                                                         HargeI01                           L03                     N03
+                                                        G25                                                                                    oint                    L02                     N01
+                                                                                                                                                  inJ01
+                                                                           H25                                                                      K01                     M25
+                                                                                         I25
+                                                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                                                    K25
+
+                                                                                                                                                                       L25

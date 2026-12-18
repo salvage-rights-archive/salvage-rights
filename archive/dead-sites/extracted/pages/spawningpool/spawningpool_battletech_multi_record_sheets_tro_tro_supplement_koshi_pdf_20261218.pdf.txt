@@ -1,0 +1,107 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/TRO%20Supplement%20-%20Koshi.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_tro_supplement_koshi_pdf_20261218.pdf
+TITLE: TRO Supplement - Koshi.pdf
+
+KOSHI
+
+                                                   A BATTLECORPS EXCLUSIVE TRO SUPPLEMENT
+
+
+               Koshi                                                DEPLOYMENT
+                                                                      Though all major--and several minor--powers have pur-
+Type/Model: Koshi
+Mass: 25 tons                                                       chased the Koshi design, it is particularly popular amongst the
+Chassis: Type 2 Standard Endo Steel                                 Republic of the Sphere and the Capellan Confederation. The
+Power Plant: Type II 175 XL                                         former has assigned these `Mechs for use mainly in scout units,
+Walking Speed: 75 kph                                               with a high concentration also found in the ranks of the plan-
+Maximum Speed: 118 kph                                              etary militia garrisons. The Capellans, by contrast, have issued
+Jump Jets: GrandThrust Mk I                                         the Koshi to its fast-strike frontline units, such as McCarron's
+                                                                    Armored Cavalry or the Tau Ceti Lancers, where it has deliv-
+   Jump Capacity: 180 meters                                        ered reliable and effective service for many decades.
+Armor Type: Forging ZM7 Ferro-Fibrous
+Armament:                                                           VARIANTS
+                                                                      Though it hardly differs much from the base design, the Sea
+  4 Type 1 Cross-Pattern SRM-4 Launchers
+Manufacturer: Manufacturing Plant SFF-IT3                           Foxes have introduced a variant to the Koshi in recent years.
+                                                                    The Koshi 2 removes two of the SRM 4 launchers as well as the
+   Primary Factory: CSF Poseidon Mobile Production Facility         head-mounted Active Probe in favor of upgrading the two
+Communications System: Neil 9000                                    remaining missile systems to Streak six-tube models. At the
+Targeting & Tracking System: RCA Instatrac Mk VI                    same time, the ammunition load for the missile racks is sig-
+                                                                    nificantly decreased, raising the definite possibility of the pilot
+OVERVIEW                                                            running out of shots in an extended conflict.
+  Inspired by the success of the Black Hawk design, the Dia-
+                                                                    NOTABLE WARRIORS
+mond Sharks began looking around for other older Clan Om-             Star Commander Yves Kalasa: As a supporter of saKhan
+niMechs that could be converted to fixed-configuration vari-
+ants for sale to the Inner Sphere. The Mist Lynx, with the loss of  Hawker, Star Commander Kalasa found himself relegated to
+access to its remaining Homeworld factories, was seen as the        undesirable assignments, such as performing test pilot duties
+perfect candidate and a conversion project began in the late        on the Koshi project. Contrary to his expectations, however,
+3080s. Spearheaded by Spina Fleet and championed by ristar          Kalasa fell in love with the design and chose to continue using
+Xoc Hammond, the renamed Koshi made its debut in 3091.              it when he was reassigned to a garrison Trinary in the Twycross
+                                                                    system. It was while stationed on Jonah's Reach that he took
+  The fact that, unlike the Nova that was transformed into the      part in Hawker's Challenge and was one of the few conserva-
+Black Hawk, the Mist Lynx was still a popular and active part of    tive Sharks to prevail in their Trial, a feat which Kalasa directly
+the Clans' toumans caused a minor uproar among the more             attributed to his rapport with his Koshi. Assigned to a solahma
+conservative members of the Shark Clan. Star Colonel Ham-           cluster with the rise of Khan Hammond, Kalasa spent his final
+mond soon found himself pressed into duty as Khan Nagasa-           years hunting pirates in the region now known as The Barrens.
+wa's proxy in several Trials of Refusal disputing the sale of the
+design to House militaries. Though he won every challenge,            Sang-wei Ruddy Stautzenberger: Thrown into action as
+these repeated delays meant that the first sales were not actu-     a rookie in the initial attacks of the Capellan Crusades, Staut-
+ally made until 3093.                                               zenberger--Stautzie to his comrades--survived the next
+                                                                    two years on sheer luck, grim determination and the obses-
+  Even moreso than with the Black Hawk, Shark scientists            sive maintenance and care he bestowed upon his Koshi. His
+decided to alter the external appearance of the Koshi to give       signature moment came during the fighting on Hunan when
+it more character and appeal to Inner Sphere sensibilities.         he used the last of his dwindling Streak ammo to protect his
+Whereas the Black Hawk is at least partially recognizable as        fallen commander long enough for reinforcements to arrive.
+deriving from the Clan Nova, the Koshi bears little resemblance     His almost loving devotion to his machine served him well
+to its forebear the Mist Lynx, having what one analyst has de-      and Stautzie rose through the ranks of the Fifth Confederation
+scribed as "more personality, less utilitarian mediocrity".         Reserves until he received command of a company in Second
+                                                                    Battalion.
+CAPABILITIES
+  Following in the footsteps of the Nova/Black Hawk proj-
+
+ect, the Koshi replicates the design of the original Mist Lynx
+nearly exactly. Even the components used are, for the most
+part, identical to their OmniMech counterparts. The biggest
+internal change, of course, is the removal of the modular
+pod-based mountings and the installation of fixed hardware.
+The downgrading of the electronics to use off-the-shelf Inner
+Sphere systems was seen as a way to protect the superior Clan
+operating software from unwanted replication by non-Clan
+manufacturers.
+
+
+                                                                                                    3
+
+Type: Koshi                                                            Internal  Armor
+Technology Base: Clan                                                            Value
+Tonnage: 25                                                         Structure
+Battle Value: 749                                                                   9
+                                                  Head                 3            10
+                                                                                    6
+                                                  Center Torso         8            7
+
+                                                  Center Torso (rear)               4
+                                                                                    5
+Equipment                                   Mass  R/L Torso            6
+                                            1.5
+Internal Structure:             Endo Steel  3.5   R/L Torso (rear)     5
+                                175 XL
+Engine:                                     3.0   R/L Arm              4
+                                67          0
+       Walking MP: 7                        2.0   R/L Leg              6
+                                            3.0
+       Running MP: 11                       3.5
+
+       Jumping MP: 6                              Weapons and Ammo  Location     Critical  Tonnage
+                                                  Active Probe         HD           1        1.0
+Heat Sinks:            10 [20]                    Light TAG            RT           1          .5
+                                                  2 SRM 4              RA           2        2.0
+Gyro:                                             2 SRM 4              LA           2        2.0                                BATTLECORPS STABLE ROSTER
+                                                  Ammo (SRM ) 50       RA           2        2.0
+Cockpit:                                          Ammo (SRM ) 25       LA           1        1.0
+
+Armor Factor (Ferro-Fibrous):
+
+                                                                                                    BATTLECORPS TRO SUPPLEMENT

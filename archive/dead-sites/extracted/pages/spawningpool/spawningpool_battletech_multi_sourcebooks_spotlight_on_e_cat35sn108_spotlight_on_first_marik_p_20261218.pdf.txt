@@ -1,0 +1,672 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN108_Spotlight_On_First_Marik_Protectors.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn108_spotlight_on_first_marik_p_20261218.pdf
+TITLE: E-CAT35SN108_Spotlight_On_First_Marik_Protectors.pdf
+
+Spotlight On:
+
+FIRST MARIK PROTECTORS
+
+
+First Marik Protectors
+
+Introduction                                                                                                                    Credits
+
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                                    Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of enough.                        Joshua C. Perian � Ray Arrastia
+Sure, the glory hounds who make the evening tri-vid news are movers and shakers, and can change
+national borders whenever they want, but they're not the only ones. For every Eridani Light Horse,                                      Writing
+there is a house, mercenary or Clan crew with a storied battlefield history just as spectacular. These are                           Lance Scarinci
+the unit commands that have gone largely unnoticed in the long, bloody history of the Inner Sphere,
+their stories untold or nearly forgotten. Take a closer look at the battles and events that have shaped                     BattleTech Line Developer
+the human sphere, and you'll find even two-bit troops like Wilson's Hussars have made a difference.                                   Brent Evans
+
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                          Assistant Line Developer
+                                                                                                                                      Ray Arrastia
+How to Use This Book
+                                                                                                                               BattleTech Line Editor
+  Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity                                            Aaron Cahall
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,
+and beyond.                                                                                                                  Graphic Design & Layout
+                                                                                                                                      Ray Arrastia
+  The background information contained in the Unit History and Description section gives players                                     David Kerber
+the unit's history, notable events, tactics, traditions, organization, unique goals, and traits to
+create an unlimited number of BattleTech games, while the Personalities section details some                                      AS/SBF/ACS Data
+of the unit's more famous, interesting, or notorious members. Each character entry includes                                 Chris Marti, Joshua Franklin
+additional gameplay and scenario-building material, as well as special abilities that set these
+warriors apart from the rank and file. The Personnel Roster offers a complete vehicle listing for                            Factchecking/Playtesting
+the outfit at particular points in BattleTech history. The Personnel Roster can be used to create                      David Kerber, Joshua C. Perian, Geoff
+stand-alone games, to weave into an existing game, or as part of a larger ongoing campaign.                             Swift, Chris Wheeler, Patrick Wynne
+
+  The Mission Tracks section presents key battles that occurred in the unit's history, though they                                  Special Thanks
+are not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign                            Alex Kaempen and the entire Demo
+campaigns should use the Warchest Points (WP) listed in brackets. Each track contains gameplay                         Agent Team for bringing a BattleTech
+information, such as terrain suggestions, weather, and special conditions rules. Each track also
+contains a list of optional features that can be used to enhance your game experience. For the                              Worldwide Event to tabletop
+best results, all players should agree whether to use these bonus features before play.                                      MechWarriors everywhere!
+
+  Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO),
+Alpha Strike Companion (ASC), Combat Manual: Kurita (CM:K), Campaign Operations (CO), and
+A Time of War (AToW).
+
+  Lastly, Special Command Abilities (p. 83, CO or p. 44, ASC) and Formation Abilities (p. 60, CO or p.
+147, ASC) for the unit is listed, along with corresponding Alpha Strike cards and unique record sheets
+(if applicable). Special Command Abilities, Special Pilot Abilities, and Formations can be used both
+in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                     JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                                    E-CAT35SN108
+
+�  �2018 The Topps Company Inc. All rights Reserved. Spotlight On: First Marik Protectors,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+First Marik Protectors
+
+Unit History                                                              to more prestigious units. Those that did remained just as proud as
+and Description                                                           any Atrean Hussar or Dragoon. Alpha Company, the CO's personal
+                                                                          command, was always staffed by these lifers. When Kawamura
+  The Jihad tore apart millions of families, but none so profoundly       assembles his command company, he reminds them of their
+as the former Free Worlds League. Not the largest Successor State,        heritage and the prestige which they must live up to. One major
+nor particularly heaped with glory, the League was nonetheless the        departure from the traditions of the Tenth lies in the unit's battlefield
+oldest alliance in the Inner Sphere, a realm whose diverse peoples        role. Renowned as a vanguard and shock-trooper unit, the Tenth
+had long suffered their differences for the common good. Even in          spearheaded many of the League's most pivotal assaults. The Marik
+the midst of the Jihad, the League ended not from the stress of           Protectors sit on the opposite end of the spectrum, excelling in
+war, but a loss of faith. Blake's minions played their part--notably      defensive operations.
+by first planting, then exposing the false Thomas Marik--but in the
+end they only exploited preexisting fractures in the League's crust.        In late 3082, repeated raids on the world of Sackville left the
+When the doors of the House of Parliament closed for the last time        planetary government begging for outside help. Tamarind declined,
+on 28 January 3079, many worlds were left alone in the darkness.          feeling that Sackville offered nothing to the District in return.
+Into this void came Yoshio Kawamura of the Tenth Marik Militia.           Colonel Kawamura answered Sackville's plea immediately, and even
+Kawamura joined the FLWM to protect the people of his realm, and          sent a sternly-worded rebuke to Duchess Brett-Marik about duty.
+those people did not cease to exist when their nation did. When           Arriving with a combined-arms battalion, Kawamura refused the
+voices called in the dark, Kawamura answered.                             fanfare and parades the planetary government wished to throw him,
+                                                                          and set to planning a defense. Most of Sackville's troubles came from
+  The seeds of Kawamura's Marik Protectors were planted in 3077,          one group of former Circinian pirates, whose attacks had become
+when Caesar O'Reilly exploited the turmoil of the Jihad to welcome        so frequent and predictable that local gambling houses gave odds
+League worlds into the Marian fold at gunpoint. Already en route to       on their return date and targets. Kawamura placed his own bet
+subdue the rebellious Rim Commonality, Kawaumura, then a Force            and prepared.
+Commander in the Tenth Marik Militia, faced a devil's choice: target
+wayward Free Worlds citizens as ordered, or defend their brothers           The pirates, a rag-tag group known collectively as Lincoln's Rotting
+from an outside threat. Honor bested duty, and Kawamura deposed           Corpse, landed their rough battalion outside the city of Tighfield
+his CO, turned his back on Corrine Marik and League politics, and         and proceeded toward the warehouse district for their usual
+took the Tenth to Kendall. Through a brief but bloody campaign
+that brought the worst of war to the idyllic breadbasket world,
+Kawamura forged a unit whose dedication to safeguarding the lives
+of their countrymen is nearly unmatched in the Inner Sphere.
+
+  Without central support, the Tenth Marik Militia began to
+disintegrate as provincial loyalties called home Kawamura's warriors.
+Those who remained were loyal to the ideals set down by their
+commander. By merging this core of veteran troops with other like-
+minded but splintered commands, and using the resources of
+a grateful Kendall, Colonel Kawamura created a powerful,
+pseudo-mercenary force dedicated to the protection of
+all independent worlds formerly under the FWL banner.
+Contracts were plentiful in a region of space now wild
+and attractive to pirates. With the mercenary
+market in turmoil, the Marik Protectors
+presented a dependable alternative
+to paid warriors whose loyalty might
+change with the drop of a coin.
+
+  Though the League's central
+authority is gone and the
+regiment's colors have changed,
+Colonel Kawamura keeps alive the
+esprit de corps of the Tenth Marik
+Militia. Few officers chose to make
+a career in the Marik Militias, using
+them instead as stepping stones
+
+                                                                       2
+
+
+First Marik Protectors
+
+smash-and-grab routine. Collecting on his bet, Colonel Kawamura               Ambushed and forced into the open by a company of heavy
+positioned the First's armor and infantry inside several hastily-           armor, the Marian BattleMechs suffered heavy casualties from
+emptied warehouses. When the pirates broke open the first door,             artillery bombardment. Marian aerospace fighters embarked on
+they were greeted by a barrage from a Demolisher tank. Protector            strafing runs to relieve their ground forces, only to face flak from
+infantry opened fire from cover, while the rest of the Protectors'          Partisan AA tanks. Prefect Alberich Winograd realized he'd been
+armor company emerged to confront the Corpse 'Mechs. Colonel                trapped and ordered a retreat. Impressed by the Legio's tight
+Kawamura moved the Protectors' 'Mech company to block the                   coordination and orderly withdrawal under fire, Colonel Kawamura
+pirates' retreat, while MechWarrior Sadie Banner raced her Wraith           allowed them to return to their DropShips. In a brief parley with
+under the guns and into the yawning hold of a pirate Mule,                  Prefect Winograd, Kawamura established a state of detente between
+capturing the DropShip nearly intact. The surviving pirates went            Lahti and the Hegemony, and a mutual respect between the two
+to ground when their remaining DropShips abandoned them. The                officers. Subsequent encounters between the First and IV's Tertia
+Sackville ruling council named Colonel Kawamura an honorary                 Cohorts have been almost cordial, ceremonial affairs ending with
+citizen, and paid the Protectors a hefty bonus that helped add a            little bloodshed.
+new hovertank company to the command. Though Lincoln's Rotting
+Corpse continues to plague systems along the Marik-Steiner border,            Business is brisk for the First Marik Protectors, and that is both
+their infrequent raids are severely reduced in scope.                       a good and a bad thing. Kawamura's troops are becoming more
+                                                                            seasoned by the day, but burnout and post-traumatic stress run
+  The Marik Protectors' foes have not always come from the                  high. The First faces a high turnover rate, especially in its infantry
+Periphery. Angered by Protector resistance to Regulan interests             brigade, where deployments can last more than a year. Garrison
+on Lengkong, Prince Titus Cameron-Jones sent the Eighth Regulan             duty is often a lazy soldier's dream assignment, but in an area of
+Hussars to Kendall in 3083 to teach the upstart Kawamura to keep            space rife with raiding, no man rests. The Marik Protectors exist
+his nose out of Regulan affairs. Given years to prepare the world's         to offer a single hope to the citizens of these outcast worlds: that
+defenses against a repeat of the Marian invasion of 3077, the two           when darkness closes in, there will be a light shining for them, a
+companies of the First Protectors on world joined with the Kendall          hammer and anvil to smite any who would disrupt their peace, a
+Militia to run the Regulans through hell. Bunkers dotted fertile            shield against all the ills the Periphery holds. Protectors, behind
+fields of Kendall Wheat like groundhog burrows, artillery missiles          whom they may rest.
+hid in false grain silos, and waves of low-flying conventional fighters
+waited to pick off stray targets. The Regulans made little progress           Special Unit Abilities: Colonel Kawamura stresses the importance
+towards the First's command facilities in the city of Lakeland, and         of knowing the terrain in any engagement. As a result, the First
+they retreated after two harrowing days of nonstop attacks. A               possesses the Off-Map Movement Special Command Ability (see
+parting strike by pilot Winston Scagnetti's Mechbuster cored Force          p. 192, Tactical Operations). As their primary role is defensive, the
+Commander Gleeson's Tempest, sending the Regulan commander                  Protectors receive a +1 modifier to their Initiative rolls for the first
+home humiliated.                                                            five turns of any scenario in which they are the Defender. Conversely,
+                                                                            in any scenario in which the Protectors are the Attacker, they suffer
+  The Protectors will accept the occasional offensive contract,             a -1 modifier to Initiative rolls for the first five turns. Excelling in
+but only against non-FWL worlds. Sick of constant harassment                ambush tactics, the First may deploy any number of their forces as
+from the IV Legio, the world of Lahti hired the First Protectors in         Hidden Units (see p. 259, Total Warfare), even in clear hexes.
+3084 for a punitive raid on the Legio's base world of Trondheimal.
+Unwilling to provoke the Marian Hegemony but sympathetic to                 EQUIPMENT AND TACTICS
+Lahti's predicament, Colonel Kawamura subcontracted a somewhat
+disreputable mercenary company called Havoc, Inc. to tweak the                One of Colonel Kawamura's first acts upon forming the Protectors
+Legio's nose. Unimpressed with the hired mercs after their drunken          was to secure a long-term agreement with both Kali Yama ATC and
+arrival on Lahti, Colonel Kawamura prepared to scrap the plan until         Brooks, Inc. on Kendall, ensuring that his new brigade would be
+Lieutenant Fiona san Marcos presented an alternative. Repainting a          well supplied at reasonable cost. Kali Yama Herculeses and Orions
+company of `Mechs in Havoc colors and using their transport assets,         dominate the Protectors' 'Mech units, resulting in a heavy force well-
+she conducted a lightning raid on Trondheimal, bloodying the Legio          suited to defense and nicely complimented by Brooks' Pegasus and
+and planting clear evidence that the attack originated from Lahti.          Galleon recon tanks. Each battalion maintains an artillery battery,
+                                                                            and at least one lance of VTOLs and fast hovercraft to act as both
+  Initially uneasy with the deception, Kawamura let his preference          scouts and spotters. Unarmored infantry comprises the bulk of the
+for fighting a defensive campaign sway him, and deployed the First          Protectors' combat contingent, and are outfitted with the best field
+Protectors to hidden fortifications to await the eventual Marian            equipment Kawamura can secure. Each company fields a squad of
+reprisal. The IV Legio did not disappoint, arriving in force to raze        Achileus Battle Armor, and a squad of either Longinus or Phalanx
+Lahti for their insolence. The new Marian Ravager battle armor              suits for assaults.
+initially tore through the Protector line and savaged the unarmored
+infantry holding the First's rear position, until Captain Doris Calhoun       The Protectors are organized along similar lines as the Federated
+air-dropped her own company of Kopis suits into the fray, pushing           Suns' Light Combat Teams. Armor and infantry assets are often
+the Marians back in a cloud of smoke and blood.                             incorporated at the company level, with an overstrength wing of
+
+                                                                         3
+
+
+First Marik Protectors
+
+aerospace fighters providing cover. Units can be further broken                  from the glory days of the Free Worlds League, consisting of a
+down to suit the mission. It is not uncommon to see a Protectors                 simple olive green jumpsuit with the warrior's name stenciled on
+force led by a Battle Armor company, with perhaps a lance of tanks               the left breast. The unit's equipment still sports the hammer and
+and 'Mechs in support. Every grade of officer down to Lieutenants                anvil crest of the Tenth Militia, though the traditional Marik purple
+are expected to act independently and assume command if the                      has given way to a charcoal gray, with steel piping in place of the
+need arises. Much leeway is given to forces in the field, where the              red accents. This dour palate may be an allegory for the death of
+boots on the ground can assess local terrain and plan accordingly.               the League, or just the betrayal of the Marik name by the man
+                                                                                 now known as Thomas Halas. Colonel Kawamura has offered no
+  All Force Commanders are required to be familiar with the basic                comment.
+geography of every world within their unit's sphere of protection.
+Transit times are used to familiarize personnel with the area they                 Unit morale is maintained via a system of recognition and rewards
+will defend, including weather patterns and the disposition of the               for exemplary service. A monthly checklist of duties is maintained
+populace. Care is always taken to avoid fighting within population               at the company level, including simple tasks such as equipment
+centers; if a city is a likely target, then evacuation protocols are put         maintenance, tidiness, uniform presentation, etc. The soldier with
+in place to minimize casualties should violence come to call. Colonel            the highest score at the end of the month receives an extra day
+Kawamura takes the unit's designation as Protectors seriously. If                of paid leave. Campaign ribbons are crafted for each operation,
+death comes for their charges, then it is their duty to stand in front           incorporating the flag of the world into their design. Veteran
+of it and offer their own lives instead. If even one civilian life is spared     warriors often have difficulty squeezing all of their ribbons onto
+this way, then the sacrifice is justified.                                       their dress uniform. Warriors who perform with exceptional valor
+                                                                                 and risk themselves for the protection of others are awarded the
+UNIFORMS AND CUSTOMS                                                             Kendali Bloodstone, a teardrop-shaped, deep red garnet found only
+                                                                                 on Kendall. Soldiers so honored wear the award with pride, even on
+  The spirit of the Marik Militia still runs in the First Protectors,            the battlefield.
+manifesting in their customs. Their uniforms remain unchanged
+
+                                                                              4
+
+
+First Marik Protectors
+
+Personalities                                                                 that she hoped to attend crushed her dreams, leaving her bitter
+                                                                              and sullen. Keris' rise to command the armor brigade's scout
+YOSHIO KAWAMURA                                                               company surprised even her. Her Pegasus, dubbed the Cressida,
+Title/Rank: Colonel                                                           is adorned with quotes from all the famous plays in which she will
+Born: 3021                                                                    never perform.
+
+  Born to parents who fled the former Combine world of Yorii                  ELSIE EUBANK
+after the Fourth Succession War rather than live under Steiner rule,          Title/Rank: Lieutenant
+young Yoshio grew up between the conflicting beliefs of Free Worlds           Born: 3057
+League freedom and his father's strict dictates of bushido. Almost
+predestined for a military career, Kawamura's stoic professionalism             Fresh from Allison MechWarrior Institute when Parliament
+and MechWarrior skills earned him a posting to the prestigious                dissolved the nation she hoped to serve, Elsie fell into a deep
+Tenth Marik Militia. Though he chafed for years under the leadership          depression. Listlessness and bouts with alcoholism followed, until
+of Cindy Meyers, his formation of the Marik Protectors gave him a             Colonel Kawamura announced his formation of the Marik Protectors.
+new appreciation for the difficulties of command, and a respect for           Elsie made the choice to abandon the path of ruin and once again
+the woman he once loathed. His bias against women has eased in                serve a cause, if Kawamura would have her. Impressed by her energy
+recent years, though he still demands absolute professionalism from           and leadership skills, the notoriously biased colonel hired her on,
+both men and women under his command.                                         perhaps because he saw a spark of his old commander in her. Elsie
+                                                                              has never failed to deliver outstanding results, leading to a quick
+  Special Abilities: When Colonel Kawamura is on the field, the               rise through the ranks. The rumor mill has her slated for the next
+Protectors receive a +1 modifier to all Morale checks. During                 company command to come available.
+any scenario in which the Protectors are the Defender, they are
+not subject to Forced Withdrawal unless Kawamura is killed or                   Special Abilities: At the end of the Movement Phase, Elsie may
+incapacitated.                                                                "bank" any unused Walking Movement Points from all friendly units
+                                                                              within three hexes of her unit. At the state of the next Movement
+ARLEN MANDALAY                                                                Phase, she may then reallocate that MP to any number of friendly
+Title/Rank: Force Commander                                                   units within three hexes of her unit. The reallocated MP may not
+Born: 3041                                                                    increase a unit's movement beyond twice its Walking MP. Units
+                                                                              utilizing the reallocated MP are considered to be walking for the
+  Mandalay has served as Yoshio Kawamura's aide for nearly two                purposes of Attacker Movement Modifier.
+decades. Once an ambitious man, over the years he has come to
+recognize his own deficiencies in command, and resigned himself to            MICHAEL MOORCROFT
+the XO role. Content to serve a better officer, he carries out his duties     Title/Rank: MechWarrior
+effortlessly, predicting Colonel Kawamura's orders, reactions and             Born: 3066
+even moods. He has twice attempted to retire to spend time with
+the family he barely knows, but both times Kawamura implored him                An expatriate from the Marian Hegemony, Moorcroft was left
+to stay, citing no suitable replacement. Mandalay has recently begun          behind by the II Legio during their raid on Kendall in 3077. Just
+grooming Lieutenant LaVoie to take over his duties, an interesting            a young astech with no concept of interstellar politics, Moorcroft
+choice given his familiarity with Kawamura's biases. Unfortunately,           little understood the hostility with which his captors treated him.
+he has become romantically entangled with LaVoie, calling into                His youth and an innate desire to please led to clemency from the
+question any chance of retirement and return to his estranged wife            Kendall military courts. Upon reaching his majority, Moorcroft
+and children.                                                                 renounced all ties to the Hegemony and became a Kendall
+                                                                              citizen. Enlisting in the Protectors as a tech, he showed a natural
+KERIS LAVOIE                                                                  affinity for BattleMech piloting and was given an accelerated
+Title/Rank: Captain                                                           apprenticeship. His ability to coax agility from the most sluggish
+Born: 3048                                                                    machines impressed Force Commander Mandalay, who assigned
+                                                                              him a Wraith for strike duty. The youngest MechWarrior serving in
+  The LaVoie family has a long and storied history of service in the          the Protectors, Moorcroft is the butt of many pranks and frequently
+Marik Militia. With her parents and siblings all on the rolls, young          draws undesirable assignments. Colonel Kawamura disapproves of
+Keris felt pressured to join even though her heart belonged to                this hazing, but acknowledges that it could toughen up Moorcroft
+the arts. Cochlear damage from an untreated ear infection as an               for future assignments.
+infant prevented her from piloting a BattleMech, so she enlisted
+in the armor corps, intending to serve only long enough to satisfy              Special Abilities: Moorcroft possesses the Natural Grace Special
+her family dictates. The Jihad extended her service long past her             Pilot Ability (see p. 78, Campaign Operations).
+projections, and the destruction of the theater school on Atreus
+
+                                                                           5
+
+
+First Marik Protectors
+
+REISS                                                                             the planetary government and dreamt of interstellar expansion. She
+Title/Rank: Staff Sergeant                                                        has resigned herself to her role, knowing as Kawamura does that
+Born: 3033                                                                        no officer in the Protectors is more suited to it. Yet, she does desire
+                                                                                  more traditional combat assignments.
+  Born to an unremarkable sibko on Ironhold, Reiss is a Jade Falcon
+exile who abandoned his Clan rather than suffer the indignity of                  LILITH WEAVER
+being branded solahma. Considered barely competent by Clan                        Title/Rank: MechWarrior
+standards, his skills never earned him a rank higher than Star                    Born: 3044
+Commander, which he lost to a younger warrior after only a year.
+Nonetheless, surviving Operation REVIVAL, the Refusal War and the                   Daughter of Li Weaver, one-time speaker of Parliament, Lilith
+Coventry campaign gave Reiss invaluable experience that the Jade                  shared her father's staunch support of Thomas Marik. The revelation
+Falcons squandered. When he simply left his comrades during a                     that the man whose ideals aligned so closely with her own was in
+visit to Solaris in 3067, no one cared. A brief stint with Huntsmen               truth a deceiver infuriated Lilith, but in time she accepted that it
+Stables led to an encounter with a Free Worlds League recruiter,                  was Thomas' actions and not his name which mattered. Rather than
+and a meeting with Colonel Kawamura. Kawamura respects Reiss'                     follow Thomas to Oriente, she chose to stay with Colonel Kawamura
+experience and uses him in the role such a warrior excels at--that                when he formed his Protectors. Third of five children, Lilith always
+of a grizzled, war-wise sergeant. No longer concerned with legacy                 felt invisible and strove to stand out. Her dedication and laser-focus
+or glory, Reiss is content knowing that he will die in a cockpit, not             on performance earned her a spot in Kawamura's command lance,
+as a nursemaid.                                                                   where she has stayed despite many offers of advancement.
+
+JEREMY BARBAROSSA                                                                   Special Abilities: Lilith's family still holds great power on
+Title/Rank: MechWarrior                                                           the world of Bowang. On any deployments to that world, all
+Born: 3055                                                                        rolls required for support receive a +2 modifier, and all supplies
+                                                                                  purchased receive a twenty percent discount.
+  A former mercenary, Barbarossa joined the Protectors as part of a
+plea deal. His ragtag unit was sent by Regulus to disrupt Tamarind-               JONATHON BLACK
+Abbey interests on the planet Home. Failing spectacularly, the                    Title/Rank: Corporal
+surviving mercs were on their way back to their DropShip when                     Born: 3061
+Barbarossa turned on them, surrendering their location to First
+Protector forces on-planet and offering to defect with his Stalker.                 A native of Kendall, Black lost most of his family during the Marian
+He claimed a guilty conscience and a wish to atone for past sins by               invasion of 3077. His father and eldest brother were killed in the
+serving in the Protectors. Suspicious but unwilling to turn down a                world's defense, while his mother and younger siblings fled the
+new assault 'Mech, Force Commander Mandalay accepted him on                       invaders only to perish in nuclear annihilation at the hands of their
+the condition that Barbarossa sign over his 'Mech to the Protectors               own militia. Only Jonathon and one sister remained from a family
+for a five-year period. Considered the least trustworthy soldier in the           of nine. Embracing a fanatical hatred of the Hegemony, Jonathon
+First, Barbarossa is never given solo assignments and is rarely left to           enlisted in the Protectors specifically to kill Marians. On the field, he
+his own devices. Colonel Kawamura assigned him to the command                     enjoys sniping enemies from his Hawk Moth Gunship, and closing
+company under the old adage of keeping your friends close, but                    after a unit goes down to ensure the death of its pilot. Colonel
+your enemies closer.                                                              Kawamura remains ignorant of this bloodthirstiness, as Black keeps
+                                                                                  his emotions well hidden.
+  Special Abilities: If the Protectors suffer more than seventy-five
+percent casualties, roll 2D6. On a result of 2 or 3, Barbarossa will                Special Abilities: When facing Marians, Black will always shoot to
+retreat from the field if he is still active. On a result of 12, he will turn     kill. He possess the Marksman ability (see p. 77, CO), and will target
+on his allies and attempt to join the opposing force in exchange for              the head of Marian BattleMechs. Unless an allied officer of Force
+passage off world.                                                                Commander or higher rank is on the battlefield, Black will target
+                                                                                  ejected Marian MechWarriors and tank crews.
+FIONA SAN MARCOS
+Title/Rank: Lieutenant                                                            GUPTA "SHIV" SHIVPURI
+Born: 3042                                                                        Title/Rank: MechWarrior
+                                                                                  Born: 3044
+  Fiona once applied to the Knights of the Inner Sphere, but was
+rejected due to her misspent youth. Though her days of gang-related                 "Shiv" never met a meal he didn't like. Weighing more than 150
+crime are far behind her, Fiona has never escaped their shadow. She               kilos, the running joke is that his Sirocco suffers more damage from
+is almost always tasked with defensive assignments, particularly on               the stress of carrying him than it does in battle. The jolly Buddha of
+worlds struggling with deep internal strife. On Westover, she helped              the Protectors, Shivpuri is gregarious, bold, and rarely dressed in
+bring down the powerful Dillingham family, which had corrupted                    uniform, preferring flowing, comfortable robes even for formal dress
+                                                                                  occasions. Kawamura allows this because the one time he forced
+
+                                                                               6
+
+
+First Marik Protectors
+
+Shiv into a dress uniform, he was displeased with the result. Shiv acts                       Personnel Roster
+as the unit's communications officer, coordinating the Protectors'
+actions with aid from the Tacticon B-2000 battle computer grafted                             early jihad Era
+into his 'Mech from a salvaged Cyclops.
+                                                                                              ALPHA COMPANY, FIRST MARIK PROTECTORS (3082)
+KIM DAESHIM                                                                                     Alpha Company Command
+Title/Rank: MechWarrior                                                                            Colonel Yoshio Kawamura, Veteran, HRC-LS-9000 Hercules
+Born: 3062                                                                                         Force Commander Arlen Mandalay, Veteran, BLR-5M BattleMaster
+                                                                                                   Lilith Weaver, Elite, BLR-5M BattleMaster
+  Daeshim often jokes that even when humanity is gone the                                          Gupta "Shiv" Shivpuri, Regular, SRC-3C Sirocco
+Kim name will remain, carried on by whatever race succeeds man
+in dominion (his money is on the Engadine Nolan). Kim harbors                                   Alpha Company Support
+dreams of becoming an exozoologist, discovering and categorizing                                   Lieutenant Fiona san Marcos, Veteran, EGL-2M Eagle
+new species on alien worlds, and sees the Protectors as a chance                                   Staff Sergeant Reiss, Veteran, ON1-M Orion
+to travel and indulge his hobby. Every planet the Protectors visit                                 Jolanda Green, Green, ON1-MB Orion
+presents new opportunities, and he has already published research                                  MacAvoy "Mac" MacAvoy, Regular, MR-5M Cerberus
+on several previously unknown species on Prato and Kogl. Kim has
+requested a year's furlough to visit Hunter's Paradise in the Rim                               Alpha Company Striker
+Collection, but Colonel Kawamura does not share his enthusiasm                                     Lieutenant Elsie Eubank, Regular, SHD-5M Shadow Hawk
+and has yet to approve. Others suggest that Kim should promise the                                 Monroe Salazar, Regular, WVR-9M Wolverine
+colonel a rare pelt or other trophy to grease his palms, a prospect                                Sadie Banner, Regular, TR1 Wraith
+Kim finds horrifying--not only for the senseless loss of animal life,                              Maria Blankenship, Green, SDR-7M Spider
+but for the impugning of Kawamura's honor.
+                                                                                              late jihad Era
+           H
+                                                                                              ALPHA COMPANY, FIRST MARIK PROTECTORS (3087)
+        First Marik Protectors Alpha Company                                                    Alpha Company Command
+                                                                                                   Colonel Yoshio Kawamura, Veteran, HRC-LS-9000 Hercules
+           A                                                                                       Force Commander Arlen Mandalay, Veteran, BLR-5M BattleMaster
+                                                                                                   Lilith Weaver, Elite, BLR-5M BattleMaster
+      HM                                                                                           Gupta "Shiv" Shivpuri, Regular, SRC-3C Sirocco
+
+                            H                                                                   Alpha Company Support
+                                                                                                   Lieutenant Fiona san Marcos, Veteran, EGL-2M Eagle
+                                                     First Marik Protectors Alpha Company          Staff Sergeant Reiss, Veteran, ON1-M Orion
+                                                                                                   Jeremey Barbarossa, Regular, STK-6M Stalker
+                           A                                                                       MacAvoy "Mac" MacAvoy, Veteran, T-IT-N10M Grand Titan
+
+                       HM                                                                       Alpha Company Striker
+                                                                                                   Lieutenant Elsie Eubank, Regular, SHD-5M Shadow Hawk
+                                                                                                   Upton Aldrich, Green, SHD-7M Shadow Hawk
+                                                                                                   Sadie Banner, Veteran, TR1 Wraith
+                                                                                                   Michael Moorcroft, Green, TR1 Wraith
+
+                                                                                                Armor Brigade First Company Scout
+                                                                                                   Captain Kerris Lavoie, Regular, Harasser (Standard)
+                                                                                                   Jonathon Black, Regular, Hawk Moth Gunship (Standard)
+                                                                                                   Vaughn Morse, Veteran, Pegasus Scout Hovertank (Missile)
+                                                                                                   Lelani Kaiwi, Elite, Saladin Hovertank (LBX)
+
+                                                                                           7
+
+
+First Marik Protectors
+
+Bug Stomp                                                                                            Mankind is capable of great
+                                                                                                  things. Constructs to rival heaven's
+GAME SETUP                                                                                        own design, poetry to sing in the
+                                                                                                  halls of the soul, governments to
+  Recommended Terrain: Box Canyon, Desert Hills                                                   bring light and prosperity to the
+  Arrange at least four maps in a 4-by-1 row, joined at their short ends. The Box Canyon map      furthest reach of human endeavor.
+should be at one end. At the far end, the Crana's Assault Triumph-class DropShip is landed,       Cosmic balance insists that this
+and may be used in the battle.                                                                    greatness must be met with evil
+                                                                                                  so pure and unrelenting that the
+Attacker                                                                                          struggle against the dark will endure
+  Recommended Forces: Alpha Company, First Marik Protectors (3082), 4 Thumper Artillery.          until the last living man draws his
+  The Attacker enters the Box Canyon map on Turn 1.                                               final breath. Some men serve the
+                                                                                                  darkness willingly, pathetic souls
+Defender                                                                                          who contribute nothing, and can
+  Recommended Forces: The Crana, consisting of a Level II of BattleMechs, two Level IIs of light  do naught but break that which
+                                                                                                  better men built. History calls them
+armor and one Level II of infantry.                                                               pirates. I call them insects, to be
+  The Defender deploys on the Canyon map, within six hexes of the edge. The Crana will            ground under my boot.
+
+attempt to escape by boarding their DropShip. Any unit that successfully boards the DropShip                 --Private journal of Yoshio
+is considered to have escaped, unless the DropShip itself is destroyed. When all of the Crana                  Kawamura, 18 April 3082
+have either boarded the DropShip or been destroyed, the ship will liftoff and the scenario
+ends.                                                                                             SITUATION
+
+WARCHEST                                                                                          Toki Canyon
+                                                                                                  Albert Falls,
+  Track Cost: 800                                                                                 Former Free Worlds League
+                                                                                                  11 September 3082
+Optional Bonuses
+  +200 Godforsaken Desert: An Extreme temperature of 62 degrees Celsius is in effect, as          The Crana were a pirate band
+                                                                                                  comprised of former Blakist
+well as Blowing Sand (see p. 62, TO).                                                             Protectorate Militia centered around
+  +300 No Escape!: Destroy the Crana's DropShip.                                                  the world of Pollux. Facing increasing
+                                                                                                  pressure from the nascent Republic
+OBJECTIVES                                                                                        of the Sphere, they fled their raiding
+                                                                                                  grounds for purpler pastures. A
+  Ground Underfoot. Destroy as many Crana units as possible. [25 per Level I unit]                predictable path of attacks led them
+  Better Than You. At least 75% of the Marik Protectors must survive the mission. [150]           to Albert Falls, and a waiting Colonel
+                                                                                                  Kawamura. The Crana tried to evade
+SPECIAL RULES                                                                                     pursuit inside the steep walls of Toki
+                                                                                                  Canyon and flee to their waiting
+  If the DropShip is destroyed, any surviving Crana will attempt the exit their current map       DropShip, but the Marik Protectors
+from any edge. If they are unable to do so by the end of the second turn after the DropShip's     were ready.
+destruction, they will surrender and the scenario ends.
+
+AFTERMATH
+
+  After an exhausting chase, the Crana emerged from the canyon to find that the Protectors
+had outflanked them. A running battle across a kilometer of relatively open terrain whittled
+down the pirates, who surrendered when artillery fire destroyed their DropShip. The survivors
+were extradited to the Republic of the Sphere to face trial, raising regard for the Marik
+Protectors in Devlin Stone's new nation.
+
+8
+
+
+First Marik Protectors
+
+Caesaris Inferno                                                                           Intercepted transmission, translated from Latin:
+
+GAME SETUP                                                                                 "They should have sold to us, not the Magistracy.
+                                                                                        Then we would be here with LoaderMechs instead of
+  Recommended Terrain: Hill Terrain, Light Urban Terrain                                BattleMechs. Principes, I'm getting movement to the
+  Arrange four maps with two Light Urban maps touching and adjacent to two              northeast. Go see if it's something we need to shoot."
+Hill maps. The Defender chooses a home edge on the Urban sector; the Attacker's
+home edge is the farthest from the Defender's. On the Light Urban maps, place six          "Copy, legatus." Static. "...a battle armor squad.
+single-hex, level 1 buildings with a CF of 30 to represent the fuel storage tanks, and  Achileus...BattleMech support! Ambush!"
+another ten buildings of various types to represent the supporting facility.
+                                                                                           "Of course. Militia or mercenary?"
+Attacker                                                                                   "Stand by. Neither, legatus. Marik Protectors."
+  Recommended Forces: Elements of I Legio, Marian Hegemony.                                "Ah, the rogue Kuritan rat. Good. Live-fire training
+  The Attacker equals 75% of the Defender's forces. The Marians will attempt to         is the best kind. Send him to protect the dead."
+                                                                                           Twenty-two minutes of shouted orders, static,
+destroy all the fuel tanks, then withdraw off their home edge.                          weapons fire and swearing.
+                                                                                           "Where are my infantry centuries, principes? They
+Defender                                                                                should have emptied at least one of those tanks by
+  Recommended Forces: Alpha Company and Armor Brigade First Company Scout               now!"
+                                                                                           "The infantry is bogged down, or--or gone.
+(3087), 1 squad of Achileus Battle Armor, 1 squad of Kopis Battle Armor, First Marik    They're not going to reach the tanks."
+Protectors.                                                                                "Gah! Enough. Destroy it all."
+                                                                                           "Legatus?"
+  Up to 50% of the Defender's units may be deployed as Hidden Units (see p. 259,           "We can't win. Neither can they. Light it up, and let
+TW).                                                                                    Kawamura know what it means to defy the Caesar.
+                                                                                        He will regret this..."
+WARCHEST
+                                                                                        SITUATION
+  Track Cost: 700
+                                                                                        Sindh
+Optional Bonuses                                                                        Goth Khakar,
+  +100 Winds of Hell: Goth Khakar has whipped up a moderate gale for the                Former Free Worlds League
+                                                                                        8 November 3086
+festivities (see p. 61, TO).
+  +300 Overwhelmed: The Attacker's force equals 150% of the Defender's.                    Known throughout local space as a reliable
+                                                                                        source of both hydrocarbons and hydrogen
+OBJECTIVES                                                                              fuels, Goth Khakar suffered frequent attacks
+                                                                                        from fuel-hungry enemies. Acting on a tip
+  Unexploded. Prevent destruction of the fuel tanks. [100 per surviving tank]           about incoming Marian raiders, Governor
+  A Lesson Taught. Destroy 75% of the Attacker's forces. [300]                          Eshan Bajwa quickly contracted the First Marik
+                                                                                        Protectors. Seeking to test his men against
+SPECIAL RULES                                                                           the storied I Legio, Colonel Kawamura led the
+                                                                                        defense personally. Unable to carry off the
+  The Attacker is subject to Forced Withdrawal. (see p. 258, TW).                       fuel they had come for, the Marians resorted
+  A destroyed fuel tank will ignite its hex. (see Fire, p. 43-48, TO).                  to destroying it in a fit of pique.
+
+AFTERMATH
+
+  Though they took heavy casualties, the Marians destroyed the fuel depot. The
+resulting fires burned for days, with the disruption to the Goth Khakar economy
+lasting for months. Governor Bajwa cited the loss of the depot as failure on Colonel
+Kawamura's part to fulfill his obligations, and refused to pay the balance of the
+Protectors' contract. An angry but humbled Kawamura conceded. The Goth Khakar
+debacle marked a low point for the Protectors, one Kawamura aims to rectify when
+next the Khakari need him.
+
+9
+
+
+                            First Marik Protectors
+
+            TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+Off-Map Movement, +1 modifier to Initiative rolls for the first five turns of any scenario in which they are the Defender, -1 modifier to Initiative rolls
+  for the first five turns of any scenario in which they are the Attacker, May deploy any number of their forces as Hidden Units, even in clear hexes.
+
+Formation                                   STRATEGIC BATTLEFORCE FORMATION
+
+Alpha Company, First Marik  Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Protectors (3082)
+                            3   5l  1   --  1   5   7  4  164 --
+Units
+                            Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Alpha Company Command
+Alpha Company Support       BM  4   4l  0   --  1 20 5 5 3 3      71 ECM
+Alpha Company Striker
+                            BM  3   4l  1   --  1 13 5 5 3 4      46 IF1,TAG
+Formation
+                            BM  2   6l  3   --  2 11 3 4 1 4      47 RCN
+Alpha Company, First Marik
+Protectors (3087)           Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                       3   6h  1   --  2   3   6  3  219 RCN
+
+Alpha Company Command       Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Alpha Company Support
+Alpha Company Striker       BM  4   4l  0   --  1 20 5 5 3 3      71 ECM
+Armor Brigade
+First Company Scout         BM  3   4l  1   --  1 16 6 5 6 3      62 IF1,TAG
+
+                            BM  2   6l  3   --  2 12 3 3 1 4      51 IF1,RCN
+
+                            V   1   9h  0   --  3   5330 3        35 RCN
+
+Combat Team                            ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+
+Alpha Company, First Marik  Type Size Move JUMP T. Move TMM Arm S M L Skill PV Combat Team Specials
+Protectors (3082)
+                            BM  3   5l  1   --  1 15 4 5 2 4      55 --
+Alpha Company, First Marik
+Protectors (3087)           BM  3   6h  1   --  2 18 6 5 4 3      73 RCN
+
+                                                10
+
+
+            First Marik Protectors
+     Alpha Company command (3082)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Command Lance (CO p. 63, ASC p.153)
+Yoshio Kawamura (Hercules) Special Pilot Abilities: Espirit de Corps (CM:K p. 84), never subject to Forced Withdrawal or Morale checks
+Lilith Weaver (BattleMaster) Special Pilot Abilities: Supply Master: 10% Support Point (SP) discount on repair/rearm costs
+BV: 7,247 (Not adjusted for Skill Ratings)
+PV: 211 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+      Alpha Company support (3082)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Support Lance (CO p. 66, ASC p. 153)
+BV: 5,743 (Not adjusted for Skill Ratings)
+PV: 146 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+      Alpha Company striker (3082)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Striker Lance (CO p. 66, ASC p. 151)
+Elsie Eubank (Shadow Hawk) Special Pilot Abilities: Speed Commander: May select one unit with Speed Demon SPA to lose the
+
+     bonus Move and apply to another unit in the same Formation instead. This may stack with Speed Demon SPA on that unit for a
+     total of +4" Move.
+BV: 4,955 (Not adjusted for Skill Ratings)
+PV: 137 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+     Alpha Company command (3087)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Command Lance (CO p. 63, ASC p.153)
+Yoshio Kawamura (Hercules) Special Pilot Abilities: Espirit de Corps (CM:K p. 84), never subject to Forced Withdrawal or Morale checks
+Lilith Weaver (BattleMaster) Special Pilot Abilities: Supply Master: 10% Support Point (SP) discount on repair/rearm costs
+BV: 7,247 (Not adjusted for Skill Ratings)
+PV: 211 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+      Alpha Company support (3087)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Jeremy Barbarossa (Stalker) Special Pilot Abilities: If the Protectors suffer more than seventy-five percent casualties, roll 2D6. On a
+
+     result of 2 or 3, Barbarossa will retreat from the field if he is still active. On a result of 12, he will turn on his allies and attempt to join
+     the opposing force.
+Formation: Support Lance (CO p. 66, ASC p. 153)
+BV: 6,060 (Not adjusted for Skill Ratings)
+PV: 177 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+      Alpha Company striker (3087)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Striker Lance (CO p. 66, ACS p. 151)
+Elsie Eubank (Shadow Hawk) Special Pilot Abilities: Speed Commander: May select one unit with Speed Demon SPA to lose the
+
+     bonus Move and apply to another unit in the same Formation instead. This may stack with Speed Demon SPA on that unit for a
+     total of +4" Move.
+Michael Moorcroft (Wraith) Special Pilot Abilities: Moorcroft possesses the Natural Grace Special Pilot Ability (CO p. 78).
+BV: 5,451 (Not adjusted for Skill Ratings)
+PV: 152 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.
+
+
+            First Marik Protectors
+        Alpha Company scout (3087)
+
+Special Command Abilities: Off-Map Movement, Tactical Specialization (Defense), Tactical Specialization (Hidden Units)
+Formation: Pursuit Lance (CO p. 65, ASC p. 152)
+Jonathon Black (Hawk Moth Gunship) Special Pilot Abilities: When facing Marian Hegemony units, Black possesses the Marksman
+
+     ability (CO p. 77, ASC p. 54), and will target the head of Marian BattleMechs. Unless an allied officer of Force Commander or higher
+     rank is on the battlefield, Black will target ejected Marian MechWarriors and tank crews.
+BV: 2,251 (Not adjusted for Skill Ratings)
+PV: 94 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire First Marik Protectors Alpha Company.
+Formation Bonus Abilities apply to this lance only.

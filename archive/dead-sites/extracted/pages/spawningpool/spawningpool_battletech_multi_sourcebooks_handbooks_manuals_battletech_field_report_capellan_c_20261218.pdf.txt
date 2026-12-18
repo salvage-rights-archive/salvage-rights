@@ -1,0 +1,1674 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Handbooks%20%26%20Manuals/BattleTech%20-%20Field%20Report%20-%20Capellan%20Confederation%202765.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_handbooks_manuals_battletech_field_report_capellan_c_20261218.pdf
+TITLE: BattleTech - Field Report - Capellan Confederation 2765.pdf
+
+TM
+
+STAR LEAGUE PLOT SUPPLEMENT
+
+
+GATHERING FORCES...
+In 2765, the Star League Defense Force was
+unparalleled in numbers and technolo                      the greatest military ever assembled,
+and the rules of the Territorial Stat  gical prowess--but it was not alone. The House Lords
+
+none of these powers alone c es in the Periphery each amassed armies of their own. Whileo
+ready to defend their own uld challenge in t t h e e re s s h ts ee a r g s a i i z n e st a t n h d e m av ig a h ri t ce of o t f h th e e S i L r D ne F, ig e h ac b h o stood
+                                                                                         rs.
+
+2765 Field Report: CCAF describes the state               of House Liao's Capellan
+Confederation just before the event
+(Part 1), including the                   s described in Historical: Liberation of Terra
+                                       overall military and logistical condition of one of th
+Houses that
+age of endless war. would eventually survive the collapse of the Star League and face a new e Great
+
+                                                              STAR LEAGUE ERA CLAN INVASION ERA       JIHAD ERA
+
+                                                          �
+
+�2013 The Topps Company Inc. All Rights Reserved. Battle  SUCCESSION WARS ERA CIVIL WAR ERA DARK AGE ERA
+
+and 'Mech are registered trademarks and/or trade        Tech 2765 Field Report: CCAF, Classic BattleTech, BattleTech, Ba
+Catalyst Game Labs and the Catalyst             marks of The Topps Company Inc. in the United States                    ttleMech,
+                                       Game Labs logo are trademarks of InMediaRes Productions, LLC. and/or other countries.
+
+
+TO: Aleksandr Kerensky                                                TO: All RAF Brigade Commands
+FROM: Aaron DeChavilier                                               FROM: Brigadier General Evan Falange
+Date: 2 April 2765                                                    Date: 23 October 3090
+
+      Alex,                                                                 As a follow-up to the SLDF readiness report
+                                                                      forwarded to all general officers, we will also be
+      Here is the first of the member-state defense overviews         providing this series of military intelligence overviews
+you requested. Barbara may like to rattle a good saber but            prepared for SLDFCOM shortly afterward. The purpose
+she's just the same as her old man--all bark and no bite. I don't     of this is twofold: to provide historical perspective for
+expect any trouble from the Capellans, at least not directly.         the earlier SLDF report and to allow our commanders
+With how wild and wooly things have been getting lately, I            to better counter the military forces they may face
+can't fault your desire for a clear picture of what all the players'  through understanding the events that have shaped
+cards are, though.                                                    them. Armies, like nations, develop their own cultures
+                                                                      and values. Understanding the enemy can mean the
+      Liao likes to talk tough because they're the weakest            difference between survival and total destruction. For
+member-state on the block and they know it. We'll just have to        the CCAF, this is a lesson they've learned the hard way
+watch them to make sure they don't feel cornered and lash out.        once too many times. Let's take care not to follow their
+                                                                      example, eh, ladies and gentlemen?
+      -Aaron
+                                                                            -Brigadier General Evan Falange, for the RAFHQ
+P.S.: That joke yesterday was terrible. Don't ever quit the service.
+
+HOW TO USE THIS BOOK
+
+      Field Report 2765: CCAF is a BattleTech supplement designed to provide players with information about the state of the Capellan Confederation
+Armed Forces (CCAF) just prior to the fall of the Star League. This supplement is designed in conjunction with Field Manual: Star League Defense
+Force and other volumes of the Field Report 2765 series to follow in order to provide a snapshot of the militaries of the Inner Sphere just prior to
+the Amaris Coup.
+
+      This first section of this book--the Confederation Overview--is divided into two broad sections, a Strategic Update and the Goals of the State.
+Strategic Update is a brief overview of the CCAF's historical condition and perceived objectives, while Goals of the State presents the political and
+suspected military aims the Capellans were believed to be pursuing.
+
+      The next chapter, Logistical Status, covers the state of Academies and Command Centers throughout the Confederation, while Infrastructural
+Integrity will present an overview of the state of CCAF military industry in 2765.
+
+      The final chapter, Military Readiness, will present a brief overview on the status, officers, and notable events that shaped the various brigades
+of the CCAF. Included are ratings for the experience and estimated combat strengths of each regiment within the subject brigade.
+
+CREDITS
+
+      Project Development: Herbert A. Beas II
+      BattleTech Line Developer: Herbert A. Beas II
+      Writing: William Gauthier
+
+            Strategic Assistance: �ystein Tvedten
+      Production Staff
+
+            Cover Design and Layout: Ray Arrastia
+            Evolved Faction Logos Design: Jason Vargas
+            Map: �ystein Tvedten
+      Additional WarShip Designs: Jason Donahue, T�rence Harris
+
+      Factchecking/Playtesting: Joel Bancroft-Connors, Nicholai Duda, Joshua Franklin, William Gauthier, Keith Hann, Johannes Heidler, Daniel
+Isberner, Chris Marti, Luke Robertson, Andreas Rudolph, Chris Wheeler, Patrick Wynne
+
+      Special Thanks: To Peter Smith, who cursed Herb with me. To Herb, who keeps letting me play in his sandbox. Most importantly, to my wife, who
+puts up with me and enjoys playing a giant robot game with a grown man.
+
+                                     1
+
+
+2
+
+
+FRAGILE D�TENTE                                     CONFEDERATION OVERVIEW
+
+      "To generations of the Inner Sphere's               Created from the sudden and drastic merger of several smaller states, the Capellan
+inhabitants, the Star League has meant peace        Confederation experienced almost constant turmoil throughout the Age of War. Only after
+and prosperity. These twin fundamental values       Terrence Liao accepted Ian Cameron's offer of alliance in the mid-twenty-sixth century was
+of such powerful benefit to mankind are all too     the Capellan state able to put the threat of foreign invasion behind it and build an increasingly
+easily taken for granted by those who have          stable and peaceful nation. House Liao's support for the League is strong, because the benefits
+benefited from them the whole of their lives.       of the League are readily visible to every Capellan. Care must be taken to not confuse this
+Though we will not bend to those who would          support for loyalty, however. Throughout the history of the Liao dynasty, the friendship or
+oppress us, or bear responsibility for the false    animosity of House Liao is a function of purely which will be of greater benefit to them.
+accusations of those who have provoked their
+own suffering, we will not carelessly throw         STRATEGIC UPDATE
+aside the spirit of unity and cooperation which
+has brought succor and comfort to billions. It is         The repeal of Council Edict 2650 has seen the size of the military expand precipitously
+in this spirit that I have agreed with Prince John  in every member-state. Ever wary of their neighbors, House Liao has scrambled to keep the
+Davion of the Federated Suns to suspend our         CCAF on par with other member-state militaries by any means necessary. Given that the
+current hostilities.                                Confederation lacks the raw industrial might of the Free Worlds League or the technological
+                                                    expertise of the Federated Suns, this has proven no easy task.
+      The Capellan people are all students of
+Korvin. Unlike our neighbors, we instinctively            Chancellor Barbara Liao has largely continued her father's policy of using quality training
+understand and embrace the importance               and Terran aid to compensate for Capellan material weakness. The culture of the Confederation
+of working together with our fellow man. It         gears its people to accept constant personal sacrifice for the good of society, and CCAF
+was in the spirit of the Greater Humanity that      personnel tolerate harsh physical training and repetitive skill familiarization exercises which
+Terrence Liao extended his hand in friendship       would drive other troops to mutiny. The average Capellan soldier scores higher in such tasks
+to Ian Cameron and Albert Marik, men who at         as marksmanship, physical training, and �Mech hand actuator operation than that of any
+the time could easily have been considered his      other League member-state. Unfortunately for House Liao, this same conditioning affects
+enemies. It was that act of brave magnanimity       the commissioned officers of the CCAF as well. Joint SLDF-CCAF exercises have revealed
+that brought the Star League into being, an act     many Capellan officers readily consider massive casualties a natural cost of combat, and will
+that extended the Greater Humanity beyond           throw away huge sums of manpower and equipment to make only meager gains. A Capellan
+the Capellan borders to touch and influence         colonel is likely to throw their regiment headlong into a frontal assault that will kill half their
+every corner of space.                              troops if it means accomplishing their assigned objective, where an SLDF officer would hold
+                                                    fast and await reinforcements or some other form of tactical advantage.
+      On this day, as Richard Cameron reaches
+his majority and assumes his rightful place as            Ultimately, the Capellan Confederation Armed Forces are a military with limited power
+First Lord of the Star League, I know that it is    projection and offensive potential, ideally suited to halting a hostile invasion and forcing
+my duty to carry forward the spirit of Terrence     its eventual withdrawal. A shortage of fleet assets, poor strategic initiative, and insufficient
+Liao. As it was his power to prevent the deaths     reserves make the CCAF only able to accomplish the most limited offensive objectives.
+of millions with the touch of his hand and the      The threat posed to the Hegemony by the CCAF has been virtually nonexistent since the
+stroke of his pen so too is it mine. I shall be an  twenty-fifth century, and House Liao is wholly aware how much it depends upon the SLDF
+example to the masses of the Inner Sphere,          to protect its sovereignty. The recent tribulations the League has experienced has led to a
+so that they may know the just nature of the        somewhat panicked attempt by the CCAF to achieve true military parity with its neighbors,
+Capellan people, and the righteousness of our       but thus far the best they've been able to accomplish is avoiding falling further behind.
+cause. I extend my hand now, with a challenge
+to Prince Davion and First Lord Cameron to          GOALS OF THE STATE
+clasp it in friendship, and to accept the sincere
+and peaceful desire of Capellans everywhere to            Enlightened self-interest has long been the guiding principle of House Liao's foreign
+have our worlds recompensed."                       policy. Their alliance with the Terran Hegemony has paid major dividends over the past two
+                                                    centuries. Membership in the Star League has secured the borders of the Capellan state, halted
+      --Chancellor Barbara Liao, speaking at the    threats to its sovereignty, invigorated its economy, and has increased the standard of living
+celebration of Richard Cameron's majority, 2762.    for the average Capellan citizen. With Terran support, the Confederation has even achieved
+                                                    its major goal of having Andurien restored to their control, long the focus of Capellan military
+                                                    action. This continued positive association is reflected in the strong support shown to the Star
+                                                    League by Chancellor Barbara Liao and the Capellan people. Possessing a naturally insular
+                                                    society, the Confederation is largely content with the unprecedented stability and prosperity
+                                                    afforded them by the alliance of all the Inner Sphere powers.
+
+                                                    3
+
+
+      However, it would be unwise to misconstrue this arrangement as guaranteed. The              GUNS FOR HIRE: THE CCAF
+continued support of House Liao for the League and House Cameron are wholly contingent            DURING THE STAR LEAGUE YEARS
+on the association remaining beneficial for them. A number of events have shaken House
+Liao's traditional cooperation with Terra. Our inability to suppress the simmering hostilities          One thing DeChavilier left out of his
+between House Kurita and House Steiner led Chancellor Warex Liao to advocate the                  review of Capellan military assets was House
+abolition of Council Edict 2650. Despite our reassurances, Warex remained unconvinced of          Liao's numerous "independent defense
+the SLDF's ability to protect his nation's sovereignty. More idealistic than her father, Barbara  contractors", a euphemism commonly used in
+Liao has come to possess similar doubts following the Demeter incident that sparked a             the twenty-eighth century for mercenaries.
+brief war between the Confederation and Federated Suns. Richard's recent attempt at               House Liao became a major employer of
+disbanding the house militaries has further soured our relationship with the Chancellor.          mercenaries almost immediately following
+                                                                                                  the birth of the Confederation. Numerous
+      Perhaps the biggest Capellan objective left unfulfilled and perpetual thorn in Capellan-    internecine power struggles played out within
+Terran relations has been House Liao's refusal to drop their territorial claims to Chesterton,    the new Capellan government, and many
+Sonnia and Demeter. The Capellan Chancellor has proposed a motion to return control of the        troops loyalty to the Chancellor was considered
+worlds to the Confederation at every Star League Council session since the induction of the       suspect. As a bulwark against aspiring usurpers,
+Federated Suns. Since 2582, the council has refused to hear the motion. Attempts by the council   Franco Liao hired a number of regiments of
+to adjudicate the Demeter incident broke down when Barbara Liao insisted that the political       Terran and Commonwealth mercenaries at his
+status of the worlds be reviewed alongside the investigation. House Liao has long regarded the    own expense to keep the balance of power
+Camerons' refusal to support their claims to Chesterton as inconsistent with their support for    firmly in his favor. This arrangement continued
+Liao control of Andurien and blatant pandering to the Davions. For our part, we've generally      throughout the Age of War, with mercenaries
+avoided antagonizing the Liaos over the ludicrous nature of their claim to a world that wasn't    forming a veritable second guard corps for the
+originally part of the Confederation, in the interest of continued good relations.                Chancellor, supplementing the CCAF in combat
+                                                                                                  while simultaneously discouraging insurrection
+LOGISTICAL STATUS                                                                                 by the same troops.
+
+      The Confederation has never been known for the depth of their resources, but                      By the twenty-sixth century any
+continued efforts to expand the industrial and military infrastructure of the state have          internal threat to House Liao had been
+yielded significant returns.                                                                      neutralized long ago, but the employment of
+                                                                                                  independent defense contractors had become
+ACADEMIES AND COMMAND CENTERS                                                                     institutionalized. With peace settling in across
+                                                                                                  known space and opportunities drying up, the
+      In addition to hosting the regional government, nearly every commonality capital            Capellan Confederation became the favored
+boasts its own military academy and brigade military headquarters. All of the CCAF forces         customer of many remaining mercenaries.
+assigned to a commonality report to the senior colonel of the commonality, with the               Supplied from the CCAF supply chain, paid
+exception of the Capellan Hussars, who fall under the direct command of the Chancellor.           by the Capellan treasury and in many cases
+                                                                                                  wearing barely modified CCAF uniforms,
+      The oldest and most highly regarded academy in the Confederation is Capella War             several regiments of mercenaries became
+College. Established centuries ago just after the creation of the Capellan Hegemony,              virtually indistinguishable from Capellan line
+the school is easily one of the best MechWarrior training centers in the Star League, and         troops. Many served on long-term retainer
+many of the SLDF's finest BattleMech pilots got their start on its rolling training fields and    contracts that automatically rolled over unless
+extensive simulators. The school's faculty is dominated by adherents of the Lorix Order. As       one party or the other cancelled it. Others were
+a result, curriculum outside of the realm of BattleMech operation and company level tactics       part of a revolving door of small time groups
+are somewhat wanting.                                                                             with considerable combat experience brought
+                                                                                                  in to pass their skills on to the line regiments.
+      Sarna Martial Academy turns out large numbers of disciplined graduates every year.          This integration of contractors into the CCAF
+SMA cadets spend days performing rote drills and mastering tasks instinctively, all under         was so widespread and seamless that few in
+the harsh oversight of their cane wielding instructors. Graduates follow orders to the letter,    the CCAF even really thought much of the
+but are noticeably lacking in individual initiative. Few are accepted to the SLDF except as       distinction. By 2765, House Liao employed
+armor crewmen and support personnel.                                                              no less than nine regiments of "independent
+                                                                                                  BattleMech specialists" and an even larger host
+      Unsurprisingly, political orthodoxy is one of the most important qualities expected of      of contractors with various other skill sets.
+a student of the Sian Center for Martial Excellence. The pride of the Confederation capital
+requires the center to turn out well trained, capable officers, but the achievements of the
+school's alumni rarely match those of the Inner Sphere's other most prestigious military
+academies. Many graduates of the center nevertheless go on to serve in the Capellan
+Hussars, owing to their virtually unquestionable loyalty.
+
+4
+
+
+THE HOME GUARD                                                 Most of the attendees of the St. Ives Martial Academy hail from the upper crust of
+                                                         Capellan society, and compared to the students of other academies, the young men and
+      One unique aspect of the CCAF is the               women attending the SIMA are treated with relative kid gloves by the faculty. In large part,
+Home Guard, a force of intermediate defensive            this serves the academy well, as most of the students value their personal and family honor
+regiments which falls between the CCAF's line            too highly to act out, and the freedom afforded the attendees actually cultivates some of
+BattleMech regiments and the local planetary             the Confederation's better tactical minds.
+militias. The Age of War taught the Capellan
+Strategios that no matter how quickly news of                  The Tikonov Martial Training Institute is known for instilling a stoic and practical
+an invasion arrived it would take significant time       outlook in its graduates. The school's extensive military history courses strive to impress
+to organize a counterattack which could drive            upon students a pragmatic outlook on military strategy that encourages coordinated
+the attackers from the besieged world. Unable            execution over complicated planning. This solid core doctrine has seen many cadets go on
+to garrison every system one jump from a border          to serve both the CCAF and SLDF with distinction.
+with a full BattleMech regiment, the Home Guard
+was created as a corps of regiments that contained       INFRASTRUCTURAL INTEGRITY
+the absolute bare-minimum forces necessary for
+a world to hold out until reinforcements could                 The Capellan Confederation has never possessed a reputation as a major manufacturing
+arrive. Each regiment possesses a battalion of           power, but the state's economic alliance with the Terran Hegemony has seen a steady
+mixed light 'Mechs and heavy tanks, two to three         increase in both the volume and quality of Capellan industry, both civilian and military.
+battalions of anti-BattleMech trained infantry, an       League trade policies have allowed many of the Hegemony's largest manufacturing
+artillery company and a squadron of conventional         concerns to take advantage of lower Capellan labor costs and construct large assembly and
+fighters. On average, each Capellan duchy boasts         fabrication plants within the Confederation. Terran industrial giants such as Ceres Metals,
+three such regiments, although this number               HildCo Interplanetary and StarCorps Industries have all set up factories in Capellan space to
+fluctuates depending upon the perceived threats          produce bulk manufactured goods for export throughout the League.
+to the area.
+                                                               This cost savings has seen a number of SLDF manufacturing contracts assigned to
+GUARDING THE VAULT                                       Capellan manufacturers or Terran companies with Capellan production centers. Hegemony
+OF HEAVEN                                                laws prevent the exporting of classified manufacturing methods, but the overall savings
+                                                         achieved is significant enough to warrant the cost of shipping completed components
+      The current Capellan Navy consists                 to the Confederation for final assembly. HildCo's St. Ives plant, for example, relies on
+of thirty-seven WarShips: five Du Shi Wang               imported parts for assembly of their signature Pillager BattleMech. Native manufacturer
+battleships, a vintage Black Lion battle cruiser;        Hollis Incorporated requires similar arrangements for the manufacture of some of the more
+ten of the new Soyal and six older Aegis cruisers;       advanced models of their BattleMaster.
+three Baron, two Carson, two Lola I and two
+Essex I destroyers; and six corvettes; three                   These arrangements have not been without benefit for the CCAF. Most of the combat
+Vincent and three Vigilant class.                        equipment issued to the CCAF comes from the very same factories, and are of the same or
+                                                         similar models. Thunderbolts, Griffins and Thugs coming off Earthwerks'Tikonov production
+      Organizationally, the fleet is divided into six    lines serve in both the SLDF and CCAF. Ceres Metals factory on Indicass supplies Galleon
+squadrons, one for each of the five commonalities,       and Goblin tanks to the CCAF between production runs for the Star League Regular Army.
+and a reserve squadron. Each of the commonality          Kallon Industries' decision to open multiple plants in the Confederation has made their
+squadrons is built around one of the ancient but         Crusader as likely to appear bearing the dao-wielding arm of Liao as the Cameron star.
+still formidable battleships, a pair of cruisers,
+and two to three smaller WarShips. In contrast,                While this reliance on foreign manufacturing companies has allowed the Confederation
+the reserve squadron consists of the CNS Typhon          to increase their military infrastructure at a significantly reduced cost, it also saddles them
+battle cruiser purchased from the Hegemony,              with a severe strategic weakness. Terran companies aren't interested in shipping parts any
+reinforced by six cruisers and three smaller vessels.    further than is absolutely necessary to gain the cost benefits they desire. As a result, most of
+As most of the commonality squadrons are made            the Confederation's major military industry is clustered near the borders of the Tikonov and
+up of relics of the Age of War, it falls to the reserve  St. Ives Commonalities, with only a handful of small time local manufacturers like Hellspont
+squadron to reinforce the commonality fleets in          in the safely guarded interior. If a conflict were to break out between the Confederation and
+the event of major military action.                      another member-state, the Capellan's essential supply apparatus is virtually indefensible
+                                                         and heavily dependent upon components imported from the Hegemony.
+      This naval vulnerability is well understood
+by House Liao, who are currently compensating                  Unfortunately, this arrangement has also accelerated the rate at which our advanced
+with increased purchases of assault DropShips            technologies are gradually reverse-engineered by the member-states. Corporate interests
+and fighter carriers while desperately attempting        continue to lobby in favor of moving component manufacturing to the Confederation to
+to acquire WarShip hulls however they can.               decrease their production overhead, and Maskirovka agents and industrial spies have ready
+                                                         access to advanced materials and weapons systems stockpiled awaiting assembly.
+
+                                                         5
+
+
+6
+
+
+                                         CAPELLAN HUSSARS
+
+                                               Created at the Confederation's founding as a symbol of its unity, the Capellan Hussars have
+                                         represented the Confederation's unbreakable resolve and the Chancellor's ultimate authority ever
+                                         since. Each of the Confederation's member-states gifted their foremost combat regiment to the
+                                         Hussars, and each Hussars regiment has been symbolically linked to a commonality ever since. This
+                                         assignment shouldn't be misunderstood to construe the Hussars regiments possess primarily regional
+                                         loyalties. Every Hussars regiment possesses MechWarriors from each commonality, all of whose fealty
+                                         is owed only to the Confederation as embodied in the Chancellor.
+
+                                      CONDITION
+
+                                                         When an elite Sianese Lancers regiment crushed the mutinous Merik's Grenadiers, they were
+                                                   elevated to the role of permanent companion guard of the Chancellor. Only the most fervently loyal
+and expert soldiers of the CCAF are inducted into the Red Lancers to guard the person of the Confederation's head of state. Constant training,
+cycling of personnel, and war games with CCAF and other SLDF member-states ensure the Red Lancers never lose their combat edge.
+      Blandford's Grenadiers and Gryff's Hussars are the only surviving regiments that have been a part of the Capellan Hussars since their
+creation. Formed from the merger of the Fourth and Seventh Tikonov Union Guards, the Grenadiers first opponents ironically were also Tikonov
+natives. Ever since Colonel Blandford forcibly disarmed several armed noble bands that challenged Franco Liao's authority, the Grenadiers have
+been the hammer successive chancellors have unleashed against any threat of insurrection. Transferred to the Sarna Commonality, many CCAF
+MechWarriors who are made barduc are transferred to the Grenadiers, making it one of the most highly experienced Liao regiments.
+      Gryff's Hussars are an amalgamation of three regional St. Ives military units: the Knights of Glamorgan, the Royalston Cavaliers, and the St. Ives
+Mounted Guard. During the Age of War, Gryff's regiment became renowned for their swift deployment and high speed slashing attacks. Lighter
+than all the Hussars regiments save the Guardians, Gryff's MechWarriors are known for their aristocratic air and flippant regard for their own safety.
+      The Ares Titans were formed in celebration of the Ares Convention, the first new Hussars regiment since the founding of the Confederation.
+Honorable to a fault, the Titans are dedicated to martial excellence while upholding the tenants of the Convention. This utter dedication to the
+craft of war has caused the Titans to somewhat overshadow their fellow Capella Commonality regiment, the Prefectorate Guard.
+      Following the destruction of Merik's Grenadiers, the Prefectorate Guard was raised to replace them as Capella's Hussar regiment. Loyal to the
+core, the Guard hasn't seen combat since the twenty-sixth century. Many of the Guard's MechWarriors are elderly officers awaiting retirement,
+their primary duties consisting of guarding the halls of government and providing security details for the various Prefects.
+      The Marshals of Tikonov were created as the dedicated garrison of their namesake world. Tikonov's strategic location and industrial might
+make it the lynchpin of the Confederation's coreward defenses. Defending the planet's numerous, massive fortresses, only a handful of the
+Marshal's BattleMechs weigh less than 75 tons. The Andurien Heavy Guard perform a similar function for their own home world, but Andurien's
+unique environment means the Heavy Guard favors lighter units dispersed across the world, engaging the enemy from a distance.
+      In the late twenty-fifth century, Hendrik Liao ordered the creation of a regiment specializing in unconventional warfare and special
+operations. A far cry from the powerful guard formations of the rest of the brigade, the Chesterton Guardians spent a nearly a century
+running black ops on Davion-occupied Chesterton worlds, gun-running for rebels, sabotaging AFFS military depots and evacuating Capellan
+sympathizers. A high-profile operation in which the Guardians broke several Hargreaves relatives out of a Davion prison in 2563 earned them
+the nickname "the Scarlet Pimpernels". During the brief Demeter conflict, the Guardians jumped the border and hammered a number of AFFS
+supply depots, an action which prevented a major Davion offensive and allowed time for the current cease-fire to take hold.
+
+MORALE
+
+      The Capellan Hussars are fervent and attentive in all their duties. The Chancellor would tolerate nothing less. The men and women of the
+Hussars are selected specifically for their loyalty and pride in their duties, and those who fail to continue to exhibit the traits expected of them
+are quickly transferred.
+
+REGIMENTAL              STATUS
+
+Regiment                        Exp/Loy  Homeworld      Regiment              Exp/Loy  Homeworld
+Red Lancers                       E/F       Sian        Prefectorate Guard      R/F     Capella
+Blandford's Grenadiers            E/F      Sarna        Marshals of Tikonov     V/R     Tikonov
+Gryff's Hussars                   V/F                   Chesterton Guardians    V/F      Conwy
+Ares Titans                       V/R      St. Ives     Andurien Heavy Guard    V/R    Andurien
+                                            Ares
+
+                                                     7
+
+
+                              ANDURIEN HUSSARS
+
+                                            In 2556, a Terran brokered peace agreement ended the Third Andurien War and handed
+                                    control of Andurien and its neighboring systems back to House Liao. Previously part of the Sian
+                                  Commonality, Terrence Liao awarded the region full commonality status as a sign of reconciliation.
+
+                                     While the Hussars are ostensibly the military of the Andurien Commonality, only little more than
+                             half of their personnel are actually native to the region. Sianese and Capellans were initially recruited
+                          to ensure enough loyal troops, but their persistence in the ranks leads even the most loyal Anduriens to
+                        regard the Hussars as somewhat foreign. In spite of this, the regiments are generally well regarded by the
+                      populace, the result of efforts by numerous commanders to establish the brigade as guardians of the peace.
+
+                             CONDITION
+
+                                          Andurien's already failing law enforcement agencies rapidly collapsed in the early years of the Commonality,
+causing many cities to fall to gangs and criminal organizations. One of the initial tasks assigned the First Hussars (The New Guardians) was the
+elimination of these criminal elements and the restoration of public order. Far from the heavy-handed suppression many expected, the deep
+respect for the Korvin Doctrine held by Colonel Nathaniel Yong inspired his troops to place the greater good of the people over their own lives.
+Empowered to take the law into their own hands, The Hussars nevertheless endeavored to investigate each crime fully and never use more than
+the minimum amount of force necessary. Soldiers of the First are still often seen on patrol in major Andurien cities, armed with nothing more
+than their ceremonial daos and their well-honed negotiation skills.
+
+      The recent vigorous expansion of the CCAF has seen the efforts of the First joined by three newly raised regiments. Recruited entirely
+from native Anduriens, the Third Hussars (The Clasped Hands) have already managed to become a stain on the brigade's reputation, with
+rumors circulating that they have been compromised by local mafia. The Fourth (The White and Tans) are of stronger character, but extremely
+green. Limited in practical peace-keeping or combat experience, their greatest strength is drill and ceremony. The Fifth Hussars (The Corsican
+Marshals) best take after the First, but their peace-keeping operations have been plagued with complaints of excessive force. During a recent
+hostage situation at the First Bank of Leyda, Colonel Leona Weiqi responded by ordering a lance of Stingers to punch through the building to get
+between the terrorists and the hostages. Miraculously, only two of the twenty-nine hostages were killed.
+
+      Formed to serve as the Commonality's rapid-response unit, the Second Hussars (The Villanuevan Jinetes) are experienced skirmishers and
+raiders. Equipped primarily with swift, light 'Mechs, the Jinetes have spent the majority of their history smashing pirate hideouts along the
+Periphery border. With increasing lawlessness encroaching upon the Commonality, the Second has been reinforced by the Hussars two newest
+regiments, the Sixth (The Wild Cats) and the Seventh (the Great Beast Hunters). Colonel Momomiya's Wild Cats have rapidly proven tenacious
+hunters of the brigands plaguing the Commonality's borders, but the Seventh is almost more trouble than its worth. Colonel Peelson's passion
+for hunting exotic animals has been adopted by the bulk of his troops, who spend more time stalking wild predators than pirates. Their recent
+unannounced safari to hunt Tigons on Antipolo nearly sparked a war between the Confederation and the FWL.
+
+MORALE
+
+      On the surface, the morale of the Andurien Hussars is high, but tension bubbles just below the surface. The populace of the Commonality
+still sees the Hussars as a foreign military force. Ironically, efforts to assuage this belief by increasing native-borne troops have backfired. The
+populace regard Hussars from the rest of the Confederation as imposed upon them but generally honorable, whereas native Hussars are seen
+as pandering opportunists and undisciplined thugs. As a result, there is significant friction both within the Hussars and between them and the
+population.
+
+REGIMENTAL STATUS
+
+Regiment              Exp/Loy  Homeworld     Regiment              Exp/Loy  Homeworld
+                                 El Giza     5th Andurien Hussars    R/R      Kalmar
+1st Andurien Hussars  V/F       Banfora      6th Andurien Hussars    R/R
+                                Viribium     7th Andurien Hussars   G/Q     Fagerholm
+2nd Andurien Hussars  V/R        Pernik                                     Andurien
+
+3rd Andurien Hussars  G/Q
+
+4th Andurien Hussars  G/F
+
+                                          8
+
+
+                       CAPELLAN CHARGERS
+
+                             Just as the star Capella shines at the heart of the Confederation, so do the Chargers form the
+                       heavily armored core of the CCAF, firmly adhering to the traditions and ideals of the Capellan state.
+                       More members of the Lorix Order serve with the Capellan Chargers than with any other brigade, and
+                       combat excellence and proper decorum are considered the mere minimum expected of a Chargers'
+                       MechWarrior, or cavalier, as they are called. One of the first CCAF brigades to receive BattleMechs, the
+                       Capellan Chargers have never been a large formation, but have always maintained that their quality
+                       more than made up for any numerical limitations. Active across the entire Confederation during the Age
+                       of War, diving into the thick of every major offensive, this tireless campaigning earned the Chargers the
+                       occasionally heard nickname "the Rangers"
+
+CONDITION
+
+      With the creation of the Star League Defense Force, House Liao transferred a number of their best military personnel into League service,
+deactivating all but two of the Capellan Charger regiments. Many of those personnel went on to serve with distinction during the Reunification
+War, including Yuri Bykov, whose gallantry won him the Medal of Valor at the siege of Pinard. Following the dissolution of Council Edict 2650,
+the CCAF has reactivated the Third and Fourth Chargers. Continued expansion of the Chargers is expected, but the demanding standards of the
+Brigade have made rebuilding slow.
+
+      Always amongst the premier offensive formations of the CCAF, and of the Capellan Hegemony Armed Forces before that, the First Chargers
+(Greeks Bearing Gifts) have been drastically restructured as the brigade has expanded. Colonel Juliano Papadakis has further enhanced the
+regiment's already well-honed training regimen, transferring those personnel who haven't been able to keep up along with most of the regiment's
+lighter equipment to the First's new sister regiments. Top graduates of Capella War College and experienced MechWarriors transferred in from
+Chesterton and the Periphery border replaced lost personnel. The result is a muscular heavy BattleMech regiment with a significant amount of
+skill for a unit with so few recent battle honors.
+
+      Formed as a heavy guard for the defense of the Library of the Capellan Republic, the Second Chargers (Custodes Librorum) are no longer
+tied exclusively to the defense of that institute, but still maintain an honor guard at the site. Much like the First Chargers, the Second has
+maintained their fighting prowess through constant drill, despite several decades of quiet garrison duty.
+
+      Most of the equipment and personnel split from the First Chargers were assigned to the newly reactivated Third. Nicknamed the "Bithinian
+Stratiotai", the Third is made up of mostly light and medium 'Mechs, and its cavaliers carry a large chip on their shoulder for the slight of being
+discharged from the First.
+
+      A Knight Commander of the Lorix Order, Colonel Erica Bagliani has made membership in that organization a prerequisite for joining the
+Fourth Chargers. The largest assemblage of Lorixian MechWarriors anywhere, The Knights of the Copper Cross are all skilled one-on-one fighters,
+but hamstrung by their own inflated bravado and sense of personal honor. Lacking in "a proper war" to sate their lust for combat, many have
+taken to dueling to let off steam, both against one another and other CCAF soldiers.
+
+MORALE
+
+      The morale of the Capellan Chargers is beyond excellent, perhaps best communicated by the arrogant swagger affected by many of the
+brigade's cavaliers. So deeply indoctrinated are the unit's personnel in their own mythos that many of the soldiers see themselves as virtual gods
+amongst men, particularly in the newer, less experienced regiments. While the Chargers are quite skilled soldiers overall, their increasing belief
+in their own invincibility will likely only lead them to ruin should they find themselves embroiled in an actual war.
+
+REGIMENTAL STATUS      Exp/Loy  Homeworld
+                         V/F      Vanra
+Regiment                 R/R
+1st Capellan Chargers    R/R    Les Halles
+2nd Capellan Chargers    R/F     Cammal
+3rd Capellan Chargers
+4th Capellan Chargers               Aer
+
+                                            9
+
+
+                         CHESTERTON REGULARS
+
+                                                         The history of the Chesterton Regulars can be traced directly to the military of the Chesterton
+                                                   Trade League. When Chesterton joined Tikonov and Hamal in forming the Tikonov Grand Union, the
+                                                   Chesterton Army was restructured as the Chesterton Regulars. Despite the capture of the capital by
+                                                   the Federated Suns in 2357, the remaining worlds of the Chesterton province have remained the
+                                                   semi-autonomous holdings of the Hargreaves family, with the region accorded many of the rights and
+                                                   privileges of a full commonality by the Confederation government.
+
+                                                         Repeated attempts to reclaim Chesterton during the Age of War destroyed most of the brigade's
+                                                   regiments. Twice Capellan troops managed to seize control of the world, but both times failed to hold
+                                                   it for much longer than a year, the surviving forces easily swept away by Davion relief forces. Repeated
+                                                   House Liao appeals to the Star League council have failed to alter the status quo, but several Star
+                                                   League acts have caused subtle changes in the Chesterton region, both strengthening and weakening
+                                                   Capellan interests there.
+      Increased trade and the easing of visitation and immigration restrictions has kept the people of the Chesterton region culturally and
+economically united, and many Chesterton firms, such as McCarron's Interstellar, have become extremely successful importing inexpensive
+Capellan bulk and industrial goods into the Federated Suns. Yet this unprecedented prosperity has also served to undermine the appeal of
+returning to the Confederation. Chestertonians are well aware they live better than their cousins inside the Confederation, and those still
+interested in returning to the Confederation can easily do so by simply immigrating. Unfortunately, none of this stopped the Chesterton issue
+from flaring into a two-year long skirmish following a terror attack on Demeter.
+
+CONDITION
+
+      The Third (The Lightfoot Lancers) and Eighth (The Cheshire Cats) Chesterton Cavalry regiments, along with the Chesterton Cuirassiers (The
+Swordbreakers), are all that remains of the original Chesterton Army. The Third's specialization in long-range reconnaissance and the Eighth's
+in guerilla operations allowed them to escape the meat grinders that resulted from the Confederation's desperate campaigns to win back
+Chesterton, whereas the Cuirassiers have survived mostly through absorbing several shattered commands and giving as good as they received.
+The remains of the second-tier Chesterton Border Guards were amalgamated into the Ariana Fusiliers. Never particularly impressive to begin
+with, the Fusiliers have done little to raise their skills beyond their militia predecessors.
+
+      The preeminent fighting force of the Regulars is most certainly the Ariana Grenadiers (Men of Harlech). Part of the recent expansion of
+the CCAF, the Grenadiers were formed from the addition of a number of Tikonov home guard troops to a group of expatriate Chesterton free
+companies. The result is a battle hardened unit that has proven more than effective at fending off cross border raids, repulsing a Davion attack
+on the capital of Halloran V in 2761. House Davion sees the Grenadiers as little more than border-hopping rebels, and has demanded the
+Confederation turn over many of them to face criminal charges.
+
+      The same goes for Tristram's Avengers, a formation of expatriate Chestertonians led by Colonel Tristram Sterne. The Capellan government
+has allowed soldiers to enlist in the Avengers under pseudonyms to "protect their kin back home from unjust retribution by Chesterton's illegal
+occupiers", and it is widely suspected that the Colonel is none other than Lawrence Fenlon, nephew of Duke Charles of Chesterton who fled the
+world after implicating the Duke in his mother's murder. The death of Duchess Fenlon remains unsolved, and rumors circulate in the Capellan
+March the boy has made a deal with the devil to exact his revenge.
+
+MORALE
+
+      Two or three decades ago the Regulars were typical garrison troops content to sit on their hands, but the recent series of clashes with the
+AFFS has tempered them into an experienced fighting force. The cease-fire negotiated by the Chancellor and Prince Jon Davion has held thus
+far, but without some form of solid resolution, passions could easily boil over into open conflict once again.
+
+REGIMENTAL STATUS
+
+Regiment                Exp/Loy   Homeworld      Regiment                Exp/Loy  Homeworld
+                                 New Aragon      8th Chesterton Cavalry    R/R    Mesartim
+Chesterton Cuirassiers  V/F                      Ariana Fusiliers         G/R
+                                   Almach        Tristram's Avengers      R/Q        Mira
+Ariana Grenadiers       V/F          Algot                                          Conwy
+
+3rd Chesterton Cavalry  R/F
+
+                                             10
+
+
+                            LIAO GUARDS
+
+                                                              Raised for the defense of the Republic of Liao, the original Liao Guards were little more than
+                                                      two regiments of mixed infantry and light armor. As the wealth and clout of the Liao family grew
+                                                     exponentially, pride demanded that the troops associated with their family demesne reflect this
+                                                   greater prestige. Equipment grew more lavish, parade paint schemes became more extravagant, and
+                                                  military training took a backseat to playing court and conducting ceremony. By the time Chancellor
+                                                Androsar Liao passed away, the Liao Guard had become so denuded as to become a virtual circus act.
+                                               Soldiers of the Guard strutted up and down the squares of Liao with white gloves, giant fur hats, and gold
+                                             plastic rifles. BattleMechs had had their missile launchers modified to deliver timed fireworks displays. When
+                                            criminals attempted to kidnap the Chancellor's second cousin at gunpoint during an inspection ceremony,
+                                          the Highlanders dove for cover while local police subdued the culprits. Chancellor Warex Liao would have
+                                         none of it. The regiments existing officers were cashiered and the Guards were sent on an extended tour along
+the Periphery. After eight years of grueling training and fighting pirates on the Capellan frontier, the Liao Guards remained a decent parade
+outfit, but the surviving personnel are significantly more competent.
+
+CONDITION
+
+      Over forty years of harsh training has finally hardened the First Guard (The Cynthiana Highlanders) into a formidable fighting force. To some
+degree, the Guards reputation amongst the rest of the CCAF as a pack of prancing ninnies has only helped to motivate the Highlanders to live
+down their unit's former shame. The First Guard placed sixth in the last pan-CCAF exercises. Nevertheless, cat calls of "hey, ballerina!" remain
+behind many a brawl wherever the Guard is posted alongside other units. Soldiers of the First always wear kilts in place of trousers, whether on
+combat or parade duty.
+
+      The Second Guards (The Duke's Own Horse) has also increased in competence but continues to lag behind the First. A vestige of Victor
+Liao's chronic love of anachronism, every soldier of the Second is issued an actual white horse, and is expected to be proficient in the riding,
+care, and grooming thereof. The regiment's MechWarriors cut a beautiful image on horseback at state and ceremonial functions, but the need
+to transport over a hundred live animals when the Second changes duty stations adds a significant logistical burden.
+
+      The Chancellor's younger brother, Colonel Sigismund Liao, was given permission to form a third regiment of Guards (Blades of Justice) in
+2759. Fresh from the academy and holding field officer rank only by dint of his family name, the Third is regularly at the mercy of the whims of
+the young Liao scion. Sigismund insisted on the construction of an underground bunker complex to serve as the Third's base of operation, and
+at one point tried to convince the pilots of the unit's lance of LAMs that they could lift his Clint aloft so that he could be carried into combat "in
+a fashion sufficiently dramatic for a hero like me." Luckily for the Third, Major Da Ying Hwang handles most of the actual duties of command,
+leaving Sigismund an amusing and slightly frustrating figure head.
+
+      Realizing they'd be unlikely to get any real value out of the Third, the Strategios ordered the creation of the Fourth Guards shortly thereafter.
+All business and with none of the pomp and splendor of the rest of the Guards brigade, the Fourth were christened the "Asuncion Halberdiers"
+after their first posting guarding the valuable manufacturing centers of that coreward world.
+
+MORALE
+
+      With the exception of the Fourth, the Liao Guards are still shaking off a legacy of superficiality and incompetence. With every step forward,
+the Guards are reminded of how far they still have to go to gain the respect of their fellow soldiers. Without a conflict in which to prove
+themselves, it is likely the acceptance they seek will be long in coming.
+
+REGIMENTAL STATUS
+
+Regiment           Exp/Loy  Homeworld
+                               Liao
+1st Liao Guards    V/F         Sian
+
+2nd Liao Guards    R/Q      Gan Singh
+                             Snailzar
+3rd Liao Guards    G/R
+
+4th Liao Guards    R/R
+
+                                       11
+
+
+                            LIAO LANCERS
+
+                                                              Every state participating in the conflicts collectively known as the Age of War were
+                                                        responsible for their share of atrocities, but none surpassed those of the Sarna Sabers in terms
+                                                        of sheer savagery. The mutilation of prisoners, chaining of civilian captives to 'Mechs as shields
+                                                        and the decimation of rebellious, conquered populaces are but their most commonly known
+                                                        crimes. They were the favorite brigade of Kalvin Liao, who expanded the Sabers and deployed
+                                                        them liberally against his enemies, both in the Free Worlds League and at home. When the final
+                                                        Sabers regiment was shattered in a suicidal assault on Andurien in 2529, not a thought was
+                                                        given to their restoration. The Strategios regarded them as an undisciplined and unprofessional
+                                                        embarrassment, and Salicia Liao once remarked that had they not died in the war she'd have
+                                                        executed the vile lot of them anyway.
+
+                                                              In their place it was decided to raise a more conventional and less controversial brigade in
+                                                        Sarna Commonality, built more around time honored military traditions and less around Sarnese
+theo-political indoctrination. The Liao Lancers, while still heavily recruited from Sarna Commonality, draw personnel from across the Capellan
+Confederation. The resulting force has become the workhorse formation of the CCAF, and one of its largest formations.
+
+CONDITION
+
+      Traditionally, roughly a third of the unit's personnel hail from each unit's namesake world. As the brigade of Sarna Commonality, the first
+regiment of the new formation was raised at the capital. To the relief of the Confederation's neighbors, the First are by every assessment a respectable
+unit devoid of the callous bloodlust of their forbearers, albeit fanatically loyal and unquestioning of orders in the typical Sarn fashion.
+
+      Six other regiments existed just prior to the recent expansion of the CCAF. The Second distinguishes itself by a thistle pinned to the breast of
+their uniform, also taken as the unit's symbol. The Third is most notable for the absence of anti-Davion agitators in a unit raised on a Chesterton
+world. MechWarriors of St. Andre's regiment, inspired by tales from a past age of chivalry, typically wear cravats provided by their lovers, and are
+allowed to let their significant other decorate a panel on their 'Mech's upper torso. The Fifth Lancers were formed around a core of eco-terrorists
+who fled Demeter after they failed to halt Davion industrialization of the garden world. The Zion Lancers still harbor a smoldering resentment for
+the Terran Hegemony developed in conflicts long past. The Seventh, on the other hand, is more strongly associated with opposition to House Marik.
+
+      Since the Repeal of Council Edict 2650, the Lancers have been rapidly expanding. Numerous home guard formations have been elevated
+to the front line brigade and then expanded into full BattleMech regiments, starting with a unit from Old Kentucky. Many were selected for
+their successful repulsion of bandit and terrorist attacks along the Confederation's borders, meaning that they possessed more actual combat
+experience then the existing, established regiments.
+
+MORALE
+
+      It is hard to generalize regarding the morale of regional units as large and diverse as the Liao Lancers. The older, established units are well
+supplied and confident in their training. Cultural indoctrination leads Sarns to be unquestioning of orders and both they and Chestertonian
+troops regard failure or desertion as unconscionable. The newly forming regiments are lacking in many of the aforementioned qualities, however,
+as haphazard assembly and the rapid retraining are taking their toll on soldiers not accustomed to the expectations of a front line combat unit.
+
+REGIMENTAL STATUS           Exp/Loy   Homeworld        Regiment                 Exp/Loy  Homeworld
+                              R/F         Bora         9th "Hassad" Lancers      R/Q      Hassad
+Regiment                      R/R                      10th "Jasmine" Lancers    G/R      Jasmine
+1st "Sarna" Lancers          G/R       Glasgow         11th "Paches" Lancers     G/Q       Paches
+2nd "Glasgow" Lancers         G/F        Anaea         12th "Lee" Lancers         V/R        Lee
+3rd "Mira" Lancers            R/F      St. Andre       13th "Jonathan" Lancers   G/Q        Bell
+4th "St. Andre" Lancers       R/R      Angelsey        14th "Zurich" Lancers      V/R       Liao
+5th "Demeter" Lancers        G/R          Zion         15th "Styk" Lancers        G/F       Styk
+6th "Zion" Lancers            V/R      Asuncion        16th "Valexa" Lancers     G/R       Valexa
+7th "Asuncion" Lancers               Old Kentucky
+8th "Old Kentucky" Lancers
+
+                                                   12
+
+
+                           SIAN DRAGOONS
+
+                                 Created when thirty-six of the first WAM-Bs were assigned to provide BattleMech support to the tanks of
+                           the Sianese Lancers, the BattleMech eclipsed the role of conventional armor on the battlefield and the Sian
+                           Dragoons grew to become the largest Capellan 'Mech formation, providing the bulk of the CCAF's fighting
+                           force during the Age of War even as more colorful, elite formations stole the spotlight. Most of the Dragoons'
+                           regiments were deactivated with the formation of the SLDF Regular Army, but recent events have seen many
+                           reactivated. Once again, the Sian Dragoons are largest brigade of the CCAF.
+
+                                CONDITION
+
+                                                 Most of the Sian Dragoon regiments have colorful histories from before the Star League. While the Red
+Lancers are the traditional guards of the Chancellor, the responsibility for protecting the capital in the Chancellor's absence traditionally falls
+upon the First Dragoons (Tianlong Immortals). The Fifth and Sixth Dragoons have similar associations with successful defensive actions; the
+Fifth (Guards of the Five Points) a floating defensive unit that repulsed the Free Worlds Guards assault on Shiro III in 2529, the Sixth (Grand Base
+Grenadiers) blunting no less than six raids by the Fusiliers of Oriente on their namesake industrial world.
+
+      The brigade's best MechWarriors have long been assigned to The Second Dragoons, christened "the Undefeated of the Rim". True to their
+boast, the Second has never lost a battle, although much of that likely stems from the way the Confederation has rarely deployed them in combat
+save to exploit an obvious enemy weak point. As a result, the responsibility for breaking through the enemy's main force has generally fallen to
+the highly mobile Third (Guan Yu's Jade Cavalry), the adaptive and swift striking Seventh (The Torchbearers of Zanzibar), and the heavy-weight
+Ninth (The Red Legion). In 2528, Colonel Fei Lin landed the Ninth just outside Amur on Oriente and proceeded to flatten much of the south side
+in a two hour bombardment, heavily damaging Oriente Weapon Works' main production plant. The feint drew League forces coreward, allowing
+the Third and Seventh to rout weakened Marik garrisons on El Giza and Mosiro. Colonel Randolph Raleigh's Tenth Dragoons later led a spirited but
+ultimately doomed defense of El Giza, tying down three Regulan Hussar regiments for six months in the remote deserts away from the planet's core
+habitations. The campaign claimed the lives of all but six of the regiment's soldiers, earning them the nickname "the Desert Giants".
+
+      Alarmed protests by the Confederation's neighbors were sparked when the newly reactivated regiments revived their historical doctrines and
+traditions. Throughout the early twenty-sixth century, the Twelfth (Maledictors), Thirteenth (Red Riding Hoods), Fourteenth (The Needless Blades)
+and Fifteenth Dragoons (The Emerald Horde) were utilized in what the Strategios termed"strategic asset suppression", described less euphemistically
+as the destruction or looting of anything of perceived military value. These attacks sapped the offensive momentum of the Confederation's
+opponents, but inflicted significant suffering on the local populations. In order to cow enemy civilians into cooperation, these regiments began
+playing up their reputations as pirates, barbarians, and black magicians, making it difficult today to separate their real crimes from the rumors they
+themselves perpetuated. Fourteenth Dragoons CO Adam Delacruz's retort to a reporter's question regarding his command's combat readiness
+("We're ready to slit throats, torch hospitals and devour Davion kids.") led to the temporary recall of the Federated Sun's ambassador.
+
+MORALE
+
+      The breakneck speed at which the Dragoons regiments have been reactivated has placed considerable strain on the logistical and command
+structure of the brigade. The Strategios is doing their utmost to match incoming recruits with officers best able to engender good performance.
+The Eleventh Dragoons commander Ying has regularly clashed with her XO Xiangri over whether training doctrine should emphasize field
+exercises or task-specific drills. Yet Strategios reviews indicate the Lily Light Horse rank the highest amongst reactivated regiments in both,
+so many academy graduates are being assigned to their command. Discipline cases are being transferred to the Fourth (Ever Endure) and re-
+christened Sixteenth (Seekers of Good Fortune) where it is hoped new commanding officers can turn them around. Harsh discipline enacted in
+those regiments make them almost akin to penal units.
+
+REGIMENTAL         STATUS
+
+Regiment                   Exp/Loy   Homeworld        Regiment            Exp/Loy  Homeworld
+1st Sian Dragoons            V/F        Lukla         10th Sian Dragoons   G/R        Payia
+2nd Sian Dragoons            E/F                      11th Sian Dragoons    V/R       Sian
+3rd Sian Dragoons            V/R      Ipswitch        12th Sian Dragoons    R/R
+4th Sian Dragoons           G/Q       Aquagea         13th Sian Dragoons   G/Q      Zanzibar
+5th Sian Dragoons            R/R                      14th Sian Dragoons    R/R       Yuris
+6th Sian Dragoons            R/R        Vard          15th Sian Dragoons   G/R
+7th Sian Dragoons           G/R       Holloway        16th Sian Dragoons   G/Q     Mendham
+8th Sian Dragoons            R/R      Smithon         17th Sian Dragoons    G/F     Lyreton
+9th Sian Dragoons           R/Q                                                        Arn
+                                        Itrom                                      New Troy
+                                        Kern
+                                    Buenos Aires
+
+                                                  13
+
+
+   ST. IVES ARMORED CAVALRY
+
+              The St. Ives Mercantile Association rarely involved itself in the inter-Capellan conflicts of the twenty-third and
+        twenty-fourth centuries, but when they did so, their lavishly equipped and exceptionally able Armored Cavalry earned
+       the respect of friend and foe. The decentralized nature of the Association meant each member world raised their own
+      regiments, often led and paid for by local nobles or corporate magnates. This independent nature generated strong
+    esprit de corps and keen tactical acumen, but poor strategic coordination meant St. Ives was often forced to cede worlds
+   to better organized attackers. The formation of the Capellan Confederation placed the direction of the SIAC in the hands
+ of the Capellan Strategios, and the brigade quickly became a lead element of the CCAF. The dash and �lan of the SIAC have
+seen it deployed more often outside of its commonality than any other Capellan regional combat command.
+
+CONDITION
+
+      Since its inception, the hard-hitting core of the Armored Cavalry has been the St. Ives Lancers. Raised at the expense of wealthy St. Ives
+aristocrats, the Lancers drew personnel from their founders' household guards, and wanted for nothing in terms of supplies. Even today, most of
+the members of the Lancers are of minor noble lineage or well-connected with major business interests, ensuring that the regiments continue
+to be well provided for. One might think a unit made up of the children of lords and wealthy financiers would possess less than rudimentary
+combat skills, but the Lorix-inspired culture of chivalric duty, a deep pride in their abilities, and regular, public training duels have kept the skills
+of the Lancers honed to a fine edge.
+
+      Traditionally the Lancers have gathered their most experienced and talented MechWarriors in the First regiment (Steadfast Alabaster),
+while assigning the brashest young duelists to the Second (The Ivory Stallions). Except for missions of the utmost importance, the First is
+seldom pulled away from the Commonality, leaving most offensive operations to the Second and the ill-fated Third (the Gae Bolg). The Third
+Lancers have the ignominious distinction of having been destroyed no less than four times, each time in an action where they killed the enemy
+commander. Two new regiments have recently been added. Dubbed "the Knights of the Pearl" in a media-blitz, the attractive young bluebloods
+of the Fourth have caused quite a stir at court and in the local tabloids, but their combat skills are considered suspect. The Fifth Lancers, "Gale
+Force", are a creation of wealthy heiress Qianyuan Ti's personal passion for BattleMechs. Not content to study them from afar, financing the
+regiment has given Ti an excuse to impose on the unit to regularly entertain her. The success of the St. Ives Lancers prompted Chancellor
+Stephan Liao to order the creation of an elite regiment following identical principles, but recruiting from the whole Confederation. Dubbed the
+Capellan Cuirassiers, the resulting shock assault regiment has proved a resounding success.
+
+      Soon after Confederation's birth, St. Ives raised the Cheveau Legers as a medium regiment for service outside the Commonality. Not as well
+connected as the Lancers, the MechWarriors of the Cheveau Leger compensate with intense pride and somewhat foolhardy bravado. The unit retains
+the distinction of being the only regiment to have fought in every conflict in the history of the Confederation, and against every neighboring state.
+
+      Most of the independent planetary regiments were disbanded with the creation of the SLDF. Those personnel who refused transfer to the
+SLDF were amalgamated into the new Centauri Guards. Named after the constellation which rests between St. Ives and Terra, this arrangement has
+remained perpetually unpopular, further exacerbated by the exemption granted to the Teng Hussars. The influential Teng Clan put considerable
+pressure on the Strategios and Prefectorate to preserve their household guard, sparing the Sixth (Coiled Serpent) Hussars deactivation.
+
+MORALE
+
+      Regional rivalries and resentment continue to fester in the First (Companions of Chiron) and Second Centauri Guards (The Tauros of Uruk).
+The recently raised Third Guards (The Tortoise-Shield Borderers) are significantly less affected, but still suffer from internal power struggles. As a
+result, the Strategios has requested local St. Ives rulers to once again raise their own regiments for CCAF service, a call which has already achieved
+significant results. Redfield's First Regiment (The Palatine Archers) has ironically excelled in close range combat in Cavalry-wide exercises, and
+the proficiency of the Second Regulars and Sharpe Rifles are developing rapidly. Concerned the Sixth Teng Hussars are more loyal to the Teng
+Clan than the Confederation, significant Maskirovka oversight has been placed on the newly forming Seventh. Thus far the Diving Serpent
+Hussars have been the model of Capellan patriotism.
+
+REGIMENTAL STATUS        Exp/Loy  Homeworld          Regiment               Exp/Loy  Homeworld
+                           E/F        Atlas          2nd Centauri Guards     R/Q      Hadnall
+Regiment                   V/R                       3rd Centauri Guards      R/R      Bacum
+1st St. Ives Lancers       R/R      Knutdor          1st Redfield Regulars    R/R      Bethel
+2nd St. Ives Lancers      G/Q       St. Ives         2nd Redfield Regulars   G/R      Redfield
+3rd St. Ives Lancers       R/R      St. Ives         Sharpe Rifles           G/R       Sharpe
+4th St. Ives Lancers       R/R       Laong           6th Teng Hussars        V/Q        Beid
+5th St. Ives Lancers       E/F       Hurgh           7th Teng Hussars        G/R        Teng
+St. Ives Cheveau Legers   R/Q     Capricorn III
+Capellan Cuirassiers               Kumqwat
+1st Centauri Guards
+
+                                                 14
+
+
+                             TIKONOV LANCERS
+
+                                        Tradition is the heart of the Tikonov Lancers. Nothing matters more to the men and women
+                                of the Tikonov Commonality's BattleMech brigade. Maintaining continuity with customs and
+                              duties reaching back five-hundred years, this participation in living history is more important to the
+                            Tikonov MechWarrior than life itself. Each of the Lancers regiments prides themselves on a heritage
+                         that stretches back to the earliest mechanized infantry formations of the Tikonov Union. No other
+                       Capellan regiments have so long a history or such established identities. No other Capellan regiments
+                     are as rigid in their doctrine and inflexible in their character, either.
+
+                               CONDITION
+
+                                             Although a number of the Tikonov Lancers regiments were deactivated and folded into the SLDF, it would
+                                     be unthinkable to create a new Lancers regiment when the traditions of a previously active unit could be revived.
+                                   Ergo, all of the Lancer regiments serving today claim direct descent from some of the first military units formed
+outside of the Terran Alliance. The First Lancers possess battle honors from every Tikonov victory in Diana's War against the long vanished
+Marlette Association. With the introduction of BattleMechs, the First transitioned from a garrison infantry formation into a shock assault unit.
+Provided the most powerful of Earthwerks' locally produced war machines, the First Lancers became the preferred hammer for every perceived
+nail. During the Age of War, they answered nearly every challenge to the Confederation's sovereignty with a rapid counter-strike, earning the
+nickname "Heaven's Swift Retribution". The Second "Winged" Lancers are the rapier to the First Lancers' mace. Probing the enemy's defenses is a
+task that has traditionally fallen to the Seconds light-weight, jump-capable BattleMechs.
+      The families of the Tetrarchs and local sheng nobility once dominated the whole of the Lancers, but Franco Liao's purging of the noble
+trained bands also saw many driven from the CCAF. The majority that remained were concentrated in the Third, a state of affairs that continues
+to this day. Despite half-hearted attempts by the Strategios to liberalize the Third's recruiting standards, the regimental command staff have
+mostly insured that only descendants of old Union noble families join the unit, those with the "Blood of the Boyars".
+      Centuries ago the task of evicting competing foreign settlements from Tikonov colonies fell to the Fourth Lancers. Expected to expel
+civilians from Tikonov worlds at gunpoint, only the most callous and uncompassionate soldiers were assigned to the Fourth. By the Age of War,
+the "Coreward Reapers" were regularly massacring populations suspected of harboring anti-Capellan guerillas or forcing "undesirables" onto
+cargo DropShips bound outside the Confederation. The signing of the Ares Conventions ended the worst of the Fourth's crimes, but forced
+relocations continued right up into the 2560s.
+      The brutality of the Reapers stood in marked contrast to the clemency granted captive soldier and civilian alike by the Seventh Lancers (The
+Righteous Horde). When called to battle, the Seventh was possessed by a terrible fury that would allow no hostile to escape, but once combat
+had ceased those who surrendered found soldiers of the Seventh extended them every courtesy. When high command desired to reign in the
+excessive behavior of the Fourth Lancers, the Seventh was often deployed alongside them.
+
+MORALE
+
+      History and tradition shape the identity of every Lancers MechWarrior. The powerful legacy of each regiment engenders a sense of purpose
+and belonging which fires the spirit of the rank and file. Soldiers of the Fifth Lancers take fierce pride in the desperate defensive actions that
+won them the appellation "Invincible Uhlans", even though no living person remembers those battles. The new recruits who make up the Jolly
+Poznan Lancers have reveled in playing and singing the traditional polkas of the Sixth.
+
+      Unfortunately, this strong sense of identity has not always been beneficial. The unfair reputation for cowardice the skirmishers of the Ilmachna
+Yellow Jackets garnered three centuries ago returned to burden the fresh recruits of the Eighth almost immediately. New MechWarriors are frustrated
+by enlisting with a strike already against them hundreds of years after the person who first jeered "Yellow Jackets, White Flags" passed away.
+
+REGIMENTAL STATUS
+
+Regiment             Exp/Loy    Homeworld        Regiment             Exp/Loy   Homeworld
+1st Tikonov Lancers    R/F        Tikonov        5th Tikonov Lancers    R/R      Ibstock
+2nd Tikonov Lancers    R/F    Kristiandsund      6th Tikonov Lancers   G/R       Myrvoll
+3rd Tikonov Lancers   V/Q     Second Chance      7th Tikonov Lancers   G/R
+4th Tikonov Lancers   R/Q        Alrescha        8th Tikonov Lancers   G/Q     New Hessen
+                                                                                   Jilin
+
+                                             15
+
+
+ CONFEDERATION RESERVE CAVALRY
+
+    The Confederation Reserve Cavalry is the newest formation of the CCAF, created to provide a ready pool of trained
+      MechWarriors and BattleMechs to serve as rapid reinforcements and replacement personnel for frontline regiments.
+         Part training cadre, part militia, part volunteer corps, it would be easy to dismiss the viability of the CRC in combat
+        as trivial, but it would be foolish to do so. The Cavalry's regiments are equipped to a similar standard as the rest
+       of the CCAF, and standard doctrine directs the junior Colonels of the CRC regiments to place their forces at the full
+
+    disposal of any front-line regimental commander they are operating alongside of. This synergy between the CRC and
+  the rest of the CCAF allows Reserve Cavalry and frontline regiments to operate as a single entity without being plagued
+by the typical power-struggles and doctrinal conflicts that often mar such joint-operations.
+
+                  CONDITION
+
+                            The Reserve Cavalry regiments are primarily made up of medium and light BattleMechs, with the exception of the First
+                   (Korvin's Fasces) and the Fifth (The Xieng Khouang Tigers), which both possess significant numbers of heavies. Whereas the First
+has drawn personnel from various home guard formations, making them experienced but somewhat slow to assume initiative, the Fifth is made
+up almost entirely of fiery new trainees.
+      The other regiments were left to specialize in more traditional light cavalry roles. The Second Reserve Cavalry (the Peltasts) are equipped
+to serve as skirmishers, and a number of the regiment's light 'Mechs have been modified to mount LRM racks. The Third, raised on Sarna, is
+dedicated to practicing the role of lightning raiders. Already having seen a small amount of action out in the Periphery, "the Sarnese Light
+Horse" has thus far performed well, although rumors have begun to circulate that link the Third to an obscure, modern-day death cult. The CRC's
+dedicated reconnaissance regiment, the Fifth (Dawn Trekkers) recruits from the Confederation's marginally habitable worlds of the rimward
+reaches. The hearty pioneers hailing from the Capellans' newest colony worlds are no strangers to harsh environments and long periods of
+isolation, making them excellent scouts.
+      The wave of Capellan nationalism that followed the public ceremony investing Barbara Liao with the title of Chancellor inspired Kareem
+Birzah, local commonality president, to deliver a rousing speech to caste members employed at Firmir Commercial, urging them to enlist in
+the CCAF. Rallying to cries of "give your all for the Capellan people!", a crowd of over nine-hundred citizens from three different castes marched
+through downtown Kingston and swamped the office of the local CCAF liaison. Most were ultimately turned away or inducted into the home
+guard, but enough qualified for CCAF service to warrant the creation of the Sixth Reserve Cavalry, immediately dubbed "The Firmir Yeomanry".
+      Not to be outdone by Firmir, Lady Elena Zou, a primary shareholder in Mujika Aerospace, approached the Chancellor with an offer to fund
+the creation of a seventh Reserve Cavalry regiment. Her petition was quickly granted. Mary Zou, Elena's daughter then serving with the Eleventh
+Sian Dragoons, was promoted to colonel and directed to recruit the best possible candidates for the new regiment. As the top graduates of the
+Confederation's military academies were all already slated to join established BattleMech regiments, Zou gathered together talented individuals
+from a variety of unorthodox and overlooked sources. This eclectic troupe of former monks, gladiators, gymnasts, and computer programmers
+turned MechWarriors hardly looks the part of a CCAF regiment, but after besting the Second CRC in their first operational exercise, few still
+question the capabilities of "Zou's Finest".
+
+MORALE
+
+      The men and women of the Confederation's newest formation are filled to the brim with patriotism and vigor. Neither their meager
+experience nor their role as fill-ins and place-holders has done anything to diminish their enthusiasm. Considering the high esteem bordering
+on worship the average Capellan affords any MechWarrior, it is easy to understand the excitement and energy of the CRC, despite their
+comparatively low status within the CCAF.
+
+REGIMENTAL STATUS                  Exp/Loy  Homeworld       Regiment                           Exp/Loy   Homeworld
+                                     R/R    Westphalia      5th Confederation Reserve Cavalry   G/R        Repulse
+Regiment                            G/R      Sakhalin       6th Confederation Reserve Cavalry    G/F       Merdal
+1st Confederation Reserve Cavalry    R/F                    7th Confederation Reserve Cavalry    R/R
+2nd Confederation Reserve Cavalry    R/R      Propus                                                    Mattisskogen
+3rd Confederation Reserve Cavalry           Ambergrist
+4th Confederation Reserve Cavalry
+
+                                                        16
+
+
+ 2765 CCAF RULES ANNEX
+
+The following special rules are designed to work in conjunction
+
+with those presented in Field Manual: SLDF (see pp. 240-248,                        RECORD SHEET SOURCE TABLE
+FM:SLDF), while presenting game material more suitable to forces
+
+generated for the Capellan Confederation. As such, they generally
+
+focus on special Random Assignment Tables (RATs) tailored to the                      Product
+
+late Star League-era CCAF, while also providing data on the Black            Abbr.    Number Source
+
+Lion I and Soyal-class WarShips that played a significant role in the        3039     BC212p Record Sheets: 3039 Unabridged
+
+Capellan navy.                                                               3050U-C BC205           Record Sheets: 3050 Upgrade, Clan and Star League
+
+For additional rules appropriate to the era, players should                  3057R FPR35007p Technical Readout: 3057 Revised
+
+consult both Field Manual: SLDF and Era Report: 2750. The two                3058U-C BC-203Ap Record Sheets: 3058 Upgrade, Clan and Star League
+
+volumes of Historical: Liberation of Terra may also prove enlightening,      3058U-I BC-203Bp Record Sheets: 3058 Upgrade, Inner Sphere
+
+as it details events that unfold soon after the point in history             3075     CAT35167p      Record Sheets: 3075
+described by this book.                                                      3085     CAT35168p      Record Sheets: 3085
+                                                                             3085-PP   BC-214p       Record Sheets 3085: Project Phoenix
+
+RANDOM ASSIGNMENT TABLES                                                     Klondike CAT35230ap     Record Sheets: Operation Klondike
+                                                                             Klondike CAT35230       Historical: Operation Klondike
+
+Random Assignment Tables (RATs) are designed to aid players                  XTRPrim2 CAT35XT002p Experimental Technical Readout: Primitives V2
+
+who wish to quickly generate diverse forces for game play, but can           Battlecorps.com: The Record Sheet sources listed above may be ordered on-line at the
+also be used as a guide when determining the likely equipment used           BattleCorps BattleShop (https://www.battlecorps.com/catalog/)
+by a given faction during a campaign set in the late-Star League
+
+period. Players are not required to use these tables, but they can be
+
+immensely helpful in a pinch when generating Capellan military
+
+forces. If used, the following tables and rules replace those presented
+
+in the core rulebooks, such as Total Warfare and A Time of War.
+
+USING THE RANDOM ASSIGNMENT TABLES                                                    2765 MASTER EQUIPMENT
+                                                                                       LEVEL TABLES (CAPELLAN
+      The Random Assignment Tables (RATs) presented here are more
+extensive than those seen in the core rulebooks, and are meant to                           CONFEDERATION)
+reflect the various levels of equipment quality and types that forces
+may draw upon based on their prestige, reliability, and so forth. They                DICE ROLL MODIFIERS BY COMMAND TABLE
+are used when determining the specific units fielded as part of a
+given force, after the determination of weight classes of each force's                Command                        Modifier
+components lances or companies.
+                                                                                      Capellan Hussars                   +4
+      When using these advanced RATs to identify the specific units,
+first determine the appropriate Dice Roll modifier for the force                      St. Ives Armored Cavalry           +3
+being generated via the Dice Roll Modifiers by Command Table. This
+reflects the equipment quality assigned to the brigade the force                      Capellan Chargers                  +3
+hails from (as noted in this book). The modifier is then applied to all
+2D6 dice rolls used to generate specific BattleMech, Combat Vehicle,                  Chesterton Regulars                +2
+and Aerospace assignments for that force.
+                                                                                      Andurien Hussars                   +2
+
+                                                                                      Liao Guards                        +1
+
+                                                                                      Liao Lancers                       +1
+
+                                                                                      Sian Dragoons                      +1
+
+                                                                                      Tikonov Lancers                    +1
+
+                                                                                      Confederation Reserve Cavalry      +0
+
+Record Sheets                                                                         DICE ROLL MODIFIERS FOR DROPSHIPS
+      Record Sheets for these units may be found in their respective
+                                                                                      Command                        Modifier
+Record Sheet books (be they in PDF-exclusive format or print). A list
+of these sources (as abbreviated in each Random Assignment Table                      Fleet                          +4
+presented here) is given in the Record Sheet Source Table.
+                                                                                      Transport                      +0
+      When randomly assigning pilot quality, the appropriate tables
+in Total Warfare (see p. 273, TW) still apply.
+
+                                                                         17
+
+
+      CAPELLAN CONFEDERATION RANDOM ASSIGNMENT TABLES
+
+Roll  Light BattleMechs                    Medium BattleMechs                  Heavy BattleMechs                                 Assault BattleMechs
+
+2     OTT-7J Ostscout [35] (3039)           TRC-4B Chameleon [50] (3058-C)         ARC-2R Archer [70] (3039)                       CGR-1A1 Charger [80] (3039)
+                                               CDA-2A Cicada [40] (3039)           OSR-2C Ostroc [60] (3039)                       STC-2C Striker [80] (3058U-C)
+3     FS9-H Firestarter [35] (3039)           SCP-1N Scorpion [55] (3039)          KSC-3I Koschei [65] (3075)                      XNT-3O Xanthos [100] (3075)
+                                                                                  CRD-3L Crusader [65] (3039)                     PLG-1N Pillager [100] (3058U-C)
+4     WSP-1A Wasp [20] (3039)              SHD-2H Shadow Hawk [55] (3039)      WHM-6R Warhammer [70] (3039)                        AWS-8Q Awesome [80] (3039)
+                                           PXH-2 Phoenix Hawk [45] (3085-PP)    TDR-5S Thunderbolt [65] (3039)
+5     STG-3R Stinger [20] (3039)                                                  CPLT-C1 Catapult [65] (3039)                       VTR-9B Victor [80] (3039)
+                                               CLNT-2-3T Clint [40] (3039)        KSC-3L Koschei [65] (3075)                      BLR-1G BattleMaster [85] (3039)
+6 UM-R60 UrbanMech [30] (3039)                 GRF-1N Griffin [55] (3039)         CRD-2R Crusader [65] (3075)                     EMP-5A Emperor [90] (3058U-C)
+                                             WVR-6R Wolverine [55] (3039)       CHP-1N Champion [60] (3050-C)
+7     LCT-1V Locust [20] (3039)              HBK-4G Hunchback [50] (3039)       GLT-3N Guillotine [70] (3050-C)                      STK-3F Stalker [85] (3039)
+                                             WVE-5N Wyvern [45] (3050-C)       CHP-1N2 Champion [60] (3050-C)                       THG-11E Thug [80] (3050-C)
+8     FRB-2E Firebee [35] (3075)               CRB-27 Crab [50] (3050-C)           KSC-4I Koschei [65] (3075)                     EMP-6A Emperor [90] (3058U-C)
+                                             HOP-4B Hoplite [55] (3050-IS)     WHM-6Rb Warhammer [70] (3075)                     BLR-1Gc BattleMaster [85] (3075)
+9     STG-3G Stinger [20] (3039)              GRF-2N Griffin [55] (Klondike)      KSC-4L Koschei [65] (3075)                      PLG-3Z Pillager [100] (3058U-C)
+                                              GLH-1D Galahad [50] (3075)                                                         HGN-732 Highlander [90] (3050-C)
+10    FS9-K Firestarter [35] (3039)            OSP-15 Osprey [55] (3085)                                                         BLR-1Gb BattleMaster [85] (3075)
+
+11 MCY-99 Mercury [20] (3050-C)
+
+12    SDR-5V Spider [30] (3039)
+
+13 HER-1S Hermes [30] (3050-C)
+
+14    FLC-4N Falcon [30] (3039)
+
+15    PNT-8Z Panther [35] (3039)
+
+16    FFL-3A Firefly [30] (Klondike)
+
+Roll  Light Vehicles                       Medium Vehicles                     Heavy Vehicles                                    Assault Vehicles
+
+2 Beagle Hover Scout [15] (3050U-C) Prowler Multi-Terrain Vehicle [55] (3085)  SRM Carrier [60] (3039)                           Alacorn Tank Mk III [95] (3058U-C)
+                                                                                                                                 Alacorn Tank Mk IV [95] (3058U-C)
+3 Tracked APC (LRM) [10] (3039)            Thor Artillery Vehicle [55] (3050U-C) Thumper Artillery Vehicle [60] (3075)
+                                                                                                                                    Fury Tank II [80] (3050U-C)
+4 Packrat LPRV PKR-T5 [20] (3039)          Condor Hovertank [50] (3039) Gallant Urban Assault Tank [70] (Hist:RW)                  Mobile Long Tom [95] (3039)
+                                                                                                                                  Rhino Tank (MG) [80] (3050U-C)
+5     Hover APC (SRM) [10] (3039)          Maxim Hover Transport [50] (3039)   Burke Tank [75] (3050U-C)                         Puma Tank PAT-005 [95] (3050U-C)
+                                                                                                                                    Rhino Tank [80] (3050U-C)
+6 Heavy Wheeled APC [25] (3060)            Goblin Tank [45] (3039)             Magi ISV [75] (3050U-C)                           Puma Tank PAT-005 [95] (3050U-C)
+                                                                                                                                    Fury Tank II [80] (3050U-C)
+7 Galleon Tank GAL-100 [30] (3058U-I)      Tiger Tank T-12 [55] (Hist:RW)      Bulldog Tank [60] (3039)                          Puma Tank PAT-005 [95] (3050U-C)
+                                                                                                                                  Rhino Tank (ML) [80] (3050U-C)
+8 J. Edgar Hovertank [25] (3039)           LTV-4 Hover Tank [50] (XTRPrim2)    LRM Carrier [60] (3039)                           Alacorn Tank Mk VI [95] (3058U-C)
+                                                                                                                                    Fury Tank II [80] (3050U-C)
+9 Cyrano Gunship [30] (3050U-C)            Turhan UCV [50] (3075)              Marsden Tank II-A [60] (3075)                       Mobile Long Tom [95] (3039)
+                                                                                                                                    Rhino Tank [80] (3050U-C)
+10    Ripper VTOL [10] (3050U-C)           Zephyr Hovertank [40] (3050U-C)     Manticore Tank [60] (3039)
+
+11    Chevalier Tank [35] (3060)           Prowler Multi-Terrain Vehicle [55] (3085) Von Luckner Tank VNL-K65N [75] (3075)
+
+12 Beagle Hover Scout [15] (3050U-C) Maxim Hover Transport [50] (3039)         Demon Tank [60] (3050U-C)
+
+13 Lightning Attack Hovercraft [35] (3050U-C) Chaparral Artillery Tank [50] (3050U-C) Marksman Artillery Vehicle [65] (3050U-C)
+
+14 Gabriel Recon Hovercraft [5] (3050U-C)  Goblin Tank (SRM) [45] (3039) Von Luckner Tank (Star League) [75] (Klondike)
+
+15 Maultier Hover APC [15] (3058U-C)       Condor Hovertank [50] (3039)        Manticore Tank [60] (3039)
+
+16 Packrat LPRV PKR-T5 [20] (3039)         Tiger Tank T-12 [55] (Hist:RW)      LRM Carrier [60] (3039)
+
+Roll  Light Fighters                       Medium Fighters                     Heavy Fighters                                    DropShips
+
+2     TR-5 Thrush* [25] (3039)               TR-9 Transit** [50] (3039)         TRB-D36 Thunderbird [100] (3075)                    Colossus (2660) (3075)
+                                            HCT-213D Hellcat [60] (3075)            EGL-R6 Eagle [75] (3075)                        Leopard (2537) (3057R)
+3     F-10 Cheetah [25] (3039)             LTN-G15 Lightning [50] (3075)           STU-K5 Stuka [100] (3039)                     Black Eagle (2453) (XTRPrim2)
+                                             SL-25 Samurai [50] (3039)
+4     SB-27 Sabre [25] (3075)              GTHA-100 Gotha [60] (3050-C)          CHP-W5 Chippewa [90] (3039)                         Fury (2638) (3057R)
+                                             TR-9 Transit** [50] (3039)             EGL-R9 Eagle [75] (3075)                      Confederate (2703) (3057R)
+5 THK-43 Tomahawk [45] (3050-C)             HCT-213 Hellcat [60] (3075)
+                                            HCT-213S Hellcat [60] (3075)         CHP-W5 Chippewa [90] (3039)                        Gazelle (2351) (3057R)
+6     TR-5 Thrush* [25] (3039)             GTHA-500 Gotha [60] (3050-C)             EGL-R6 Eagle [75] (3075)                        Dictator (2600) (3075)
+                                                                                                                                   Triumph (2593) (3057R)
+7     F-10 Cheetah [25] (3039)                F-90 Stingray [60] (3039)         TRB-D36 Thunderbird [100] (3075)                  Leopard CV (2581) (3057R)
+                                           IRN-SD1 Ironsides [65] (3050-C)     HMR-HD Hammerhead [75] (3050-C)                       Union (2708) (3057R)
+8 RGU-133E Rogue [40] (3050-C)                                                                                                     Overlord (2762) (3057R)
+                                              F-90 Stingray [60] (3039)          CHP-W7 Chippewa [90] (3039)                        Achilles (2582) (3057R)
+9     TRN-3T Trident [20] (3050-C)         GTHA-500 Gotha [60] (3050-C)           AHB-443 Ahab [90] (3050-C)                        Intruder (2655) (3057R)
+                                           IRN-SD2 Ironsides [65] (3050-C)     HMR-HE Hammerhead [75] (3050-C)                       Titan (2647) (3057R)
+10 THK-53 Tomahawk [45] (3050-C)           HCT-214 Hellcat II [50] (3050-C)        STU-K5 Stuka [100] (3039)                      Vengeance (2682) (3057R)
+                                                                                 CHP-W7 Chippewa [90] (3039)
+11 RGU-133F Rogue [40] (3050-C)                                                 TRB-D46 Thunderbird [100] (3075)
+
+12 RGU-133L Rogue [40] (3050-C)
+
+13 THK-63 Tomahawk [45] (3050-C)
+
+14    ZRO-114 Zero [35] (3050-C)
+
+15    F-10 Cheetah [25] (3039)
+
+16 RGU-133Eb Rogue [40] (3050-C)
+
+      *TR-5 Thrush uses ferro-aluminum armor. Identical to TR-7 with 1 additional armor point per wing
+      *TR-9 Transit uses ferro-aluminum armor. Identical to TR-10 with 2 additional armor points aft and 15 AC ammo
+
+                                                                    18
+
+
+BLACK LION I                                                                 new innovations like docking collars became commonly available.
+(BATTLE CRUISER)                                                             This would lead to attempts to replace the Black Lion with newer
+                                                                             designs like the Quixote-class, yet these original Black Lions would
+      After the success of the Dreadnought-class, Admiral McKenna            continue to serve for years to come.
+felt that his new Terran Hegemony required vessels more mobile
+and affordable to supplement its battleships. While the Dart-class                 Ultimately, the need for more modern heavy cruisers led to
+cruisers arguably already filled this role, the admiral wanted more.         the decision to refit the more numerous and advanced Aegis-class
+                                                                             ships, and the original first-block Black Lions finally passed into
+      Legend has it that Admiral McKenna designed the Black Lion             mothballs, with most sold to the Great Houses in the lead up to the
+himself. While there is little doubt that McKenna knew ships, it             Reunification War. Here, these venerable ships served well, but many
+was mainly the skill of the Hegemony design teams that made it               were returned to mothballs during the Golden Age as the Great
+possible to add the multitude of features McKenna requested into             House navies streamlined and modernized their assets. Most would
+a single, living WarShip. In an effort to keep costs down, the original      be stripped for their germanium cores, though a few would remain
+Black Lions hared a large number of components in common with                to see service in the Succession Wars.
+the Dreadnought.
+                                                                                   The legacy of the original Black Lions did not end with the
+      In service, the Black Lion defined the very nature of the              scrapyards, however. In the 2600s, Boeing Interstellar introduced
+Hegemony battle cruiser. Massing more than contemporary                      a new Black Lion-class for the Star League Navy, based in no small
+cruisers, it served as a command asset for cruiser squadrons, and as         part on the original ship's specs. This larger version, which sported
+a scouting wing for battleships. Admiral McKenna himself would use           heavier armor and weaponry as well as the ability to transport
+the lead ship as his flagship, preferring its maneuverability over the       supporting DropShips, would build a reputation that eventually
+Dreadnought. As a class, these first Black Lions dated quickly, when         eclipsed that of its predecessor.
+
+                                                                         19
+
+
+BLACK LION I-CLASS               BATTLE  CRUISER                            Weapons:               Heat     Capital Attack Values (Standard)
+                                                                            Arc (Heat) Type              Short Medium Long Extreme Class
+Tech: Inner Sphere                                                          Nose (376 Heat)        180
+Introduced: 2315                                                                                   180   60  60  60         -- Capital AC
+Mass: 720,000 tons                                                           3 NAC/20 (45 rounds)                           -- Capital AC
+Length: 743                                                                  3 NAC/20 (45 rounds)    4   60  60  60         -- Autocannon
+Sail Diameter: 1,105                                                         4 AC/5 (80 rounds)      4                      -- Autocannon
+Fuel: 4,000 tons (10,000)                                                    4 AC/5 (80 rounds)      4   2 (20) 2 (20) --   -- Autocannon
+Tons/Burn-day: 39.52                                                         4 AC/2 (90 rounds)      4                      -- Autocannon
+Safe Thrust: 3                                                               4 AC/2 (90 rounds)          2 (20) 2 (20) --
+Maximum Thrust: 5                                                           FL/FR (196 Heat)       120
+Sail Integrity: 5                                                            2 NAC/20 (30 rounds)   60   1 (8) 1 (8) 1 (8)
+KF Drive Integrity: 16                                                       3 Killer Whale
+Heat Sinks: 1,954                                                                                    4   1 (8) 1 (8) 1 (8)
+Structural Integrity: 75                                                          (30 missiles)      4
+Battle Value: 119,805                                                        4 AC/5 (80 rounds)      4   40  40  40         -- Capital AC
+                                                                             4 AC/5 (80 rounds)      4
+                                                                             4 AC/2 (90 rounds)          12  12  12         12 Capital Missile
+                                                                             4 AC/2 (90 rounds)    180
+                                                                            LBS/RBS (376 Heat)     180   2 (20) 2 (20) --   -- Autocannon
+                                                                             3 NAC/20 (45 rounds)        2 (20) 2 (20) --   -- Autocannon
+                                                                             3 NAC/20 (45 rounds)    4   1 (8) 1 (8) 1 (8)  -- Autocannon
+                                                                             4 AC/5 (80 rounds)      4   1 (8) 1 (8) 1 (8)  -- Autocannon
+                                                                             4 AC/5 (80 rounds)      4
+                                                                             4 AC/2 (90 rounds)      4   60  60  60         -- Capital AC
+                                                                             4 AC/2 (90 rounds)                             -- Capital AC
+                                                                            AL/AR (196 Heat)       120   60  60  60         -- Autocannon
+                                                                             2 NAC/20 (30 rounds)   60                      -- Autocannon
+                                                                             3 Killer Whale              2 (20) 2 (20) --   -- Autocannon
+                                                                                                     4                      -- Autocannon
+                                                                                  (30 missiles)      4   2 (20) 2 (20) --
+                                                                             4 AC/5 (80 rounds)      4
+                                                                             4 AC/5 (80 rounds)      4   1 (8) 1 (8) 1 (8)
+                                                                             4 AC/2 (90 rounds)
+                                                                             4 AC/2 (90 rounds)    180   1 (8) 1 (8) 1 (8)
+                                                                            Aft (376 Heat)         180
+Armor                                                                        3 NAC/20 (45 rounds)        40  40  40         -- Capital AC
+      Nose: 72                                                               3 NAC/20 (45 rounds)    4
+      Fore-Sides: 84                                                         4 AC/5 (80 rounds)      4   12  12  12         12 Capital Missile
+      Aft-Sides: 84                                                          4 AC/5 (80 rounds)      4
+      Aft: 72                                                                4 AC/2 (90 rounds)      4   2 (20) 2 (20) --   -- Autocannon
+                                                                             4 AC/2 (90 rounds)          2 (20) 2 (20) --   -- Autocannon
+                                                                                                         1 (8) 1 (8) 1 (8)  -- Autocannon
+                                                                                                         1 (8) 1 (8) 1 (8)  -- Autocannon
+
+Cargo                                                                                                    60  60  60         -- Capital AC
+     Bay 1: Small Craft (12)                                                                                                -- Capital AC
+     Bay 2: Small Craft (12)     2 Doors                                                                 60  60  60         -- Autocannon
+     Bay 3: Cargo (93,688 tons)  2 Doors                                                                                    -- Autocannon
+                                 2 Doors                                                                 2 (20) 2 (20) --   -- Autocannon
+                                                                                                                            -- Autocannon
+                                                                                                         2 (20) 2 (20) --
+
+                                                                                                         1 (8) 1 (8) 1 (8)
+
+                                                                                                         1 (8) 1 (8) 1 (8)
+
+DropShip Capacity: 0
+Grav Decks: 2 (150-meter diameter each)
+Escape Pods: 36
+Life Boats: 36
+Crew: 99 officers, 394 enlisted/non-rated, 104 gunners, 120 bay
+
+     personnel, 20 first class passengers, 50 second class passengers,
+     140 marines
+
+Notes: Equipped with 1,080 tons of Standard Armor
+
+                                                                        20
+
+
+SOYAL (HEAVY CRUISER)                                                              Ironically, the weapon that made the Soyal so fearsome also
+                                                                             proved it to be something of a "white elephant" in the end. Beyond
+      In 2725, tenders went out for a replacement for the Hegemony's         some periodic test-firings in the decades after its launch (with results
+aging Avatar-class cruisers. For Delhi WarShips, it was an opportunity       the Confederation invariably classified), these unique ships would
+to hit the big time with a revolutionary new type of combat vessel.          not see true action until the Succession Wars. When finally sent into
+Key to their plans was the development of a secret weapon system             real combat, the all-or-nothing nature of the mass drivers swiftly led
+that had just reached its maturity at the time: the mass driver.             to a few spectacular successes for the Capellans--but at the cost of
+Though relatively awkward for pitched battles, mass drivers offered          many even more embarrassing defeats. The mass driver's incredibly
+the ability to deliver massive opening volley damage, totally                limited field of fire quickly became the ship's Achilles ' heel, and the
+changing the dynamics of naval combat. The designers' proposal to            Soyals would eventually all fall prey to faster, more maneuverable
+employ such a revolutionary technology in a new ship class offered           vessels that could easily avoid its fire.
+Delhi a chance to gain a leg up on their competitors in the bidding
+for a new Star League vessel.                                                SOYAL-CLASS HEAVY            CRUISER
+
+      In practice, Delphi's access to mass driver technology and             Tech: Inner Sphere
+research proved far more limited than they accounted for, and the            Introduced: 2731
+company specs heavily over-engineered the proposed cruiser to                Mass: 1,500,000 tons
+handle the anticipated stresses of firing such a powerful weapon.            Length: 1,100 meters
+At over a million tons, the resulting cruiser design rivaled a Farragut      Sail Diameter: 1,200 meters
+battleship in sheer size, but the mass driver demanded it. Secondary         Fuel: 25,000 tons (62,500)
+weapons were skimped on, but this was considered acceptable                  Tons/Burn-day: 39.52
+as the ship's bow-on combat profile would leave "little need" for            Safe Thrust: 3
+broadside weapons. After combat modeling, Delhi representatives              Maximum Thrust: 5
+felt confident that their ship, though expensive, was competitive            Sail Integrity: 7
+and entered their tender as the Soyal-class.                                 KF Drive Integrity: 30
+                                                                             Heat Sinks: 779 (1,558)
+      When Mitchell Vehicles' Luxor-class won the contract, few              Structural Integrity: 120
+were surprised. While scuttlebutt suggested the CEO of Blue Nose             Battle Value: 130,574
+Clipperships had called in some favors for his business allies at
+Mitchell Vehicles, few could deny the Soyal was oversized and                Armor
+excessively radical. A review of the SLDF's internal records revealed              Nose: 140
+more fundamental problems. The SLDF had already ruled out                          Fore-Sides: 138
+mass drivers as incompatible with SLDF doctrine, especially since                  Aft-Sides: 138
+classified targeting advancements had made traditional weapons                     Aft: 132
+far more accurate at longer ranges than mass drivers. Of course, as
+this was classified information, unavailable to Delhi engineers and          Cargo                                3 Doors
+executives at the time, the result was a great deal of energy spent on            Bay 1: Fighter Cubicle (12)     1 Door
+designing what was, fundamentally, an unsuitable ship.                            Bay 2: Small Craft (2)          2 Doors
+                                                                                  Bay 3: BattleMech Cubicle (48)  2 Doors
+      At least, as far as the Star League Navy was concerned.                     Bay 4: Cargo (184,422 tons)
+      The Soyal would have gone no further were it not for the
+Capellan Confederation. Seeking to modernize its own fleet,                  DropShip Capacity: 3
+the Confederation saw in Delhi's pitch a modern ship with                    Grav Decks: 2 (145-meter diameter each)
+many similarities to their familiar Du Shi Wang-class. After some            Escape Pods: 21
+modifications (mostly to remove SLDF-proprietary technology and              Life Boats: 21
+add quarters for a Maskirovka detachment), the Capellans placed an           Crew: 70 officers, 345 enlisted/non-rated, 46 gunners, 130 bay
+order for four ships.
+      Once the first Soyals in Confederation colors launched,                     personnel, 28 marines
+their unique design caused something of a stir, enough for the
+neighboring Free Worlds League to place its own orders for the               Notes: Equipped with 1,880 tons of Standard Armor
+cruiser. Meanwhile the seemingly successful deployment of a
+mass driver would create uninformed public demands for a SLDF
+equivalent that ultimately led to the SLS Surprise trials in the 2750s.
+
+                                                                         21
+
+
+Weapons:            Capital  Attack Values (Standard)                                   (60 missiles)       Capital  Attack Values (Standard)
+                              Short Medium Long                                   Weapons:               Heat         Short Medium Long
+Arc (Heat) Type     Heat                               Extreme Class              Arc (Heat) Type                                              Extreme Class
+                                                                                  AL/AR (200 Heat)       100                                       -- Capital AC
+Nose (96 Heat)                                             -- Capital AC                                  60                                       -- Capital AC
+                                                                                   1 NAC/30 (20 rounds)   40                                       8 Capital Missile
+1 Medium Mass Driver 60      100 100 100                   60 Capital Gauss        1 NAC/20 (20 rounds)              30  30  30
+                                                                                   2 Killer Whale         36                                       60 Capital Gauss
+(15 rounds)                                                -- Capital AC                                             20  20  20                    18 Capital Laser
+                                                           -- Capital AC                (60 missiles)    280
+2 Heavy N-Gauss     36       60  60  60                    18 Capital Laser       Aft (316 Heat)                     8   8   8
+
+(40 rounds)                                                -- Capital AC           2 Heavy N-Gauss
+                                                           -- Capital AC             (40 rounds)
+FL/FR (440 Heat)                                           8 Capital Missile       4 NL45
+
+1 NAC/30 (20 rounds) 100     30  30  30                                                                              60  60  60
+
+1 NAC/20 (20 rounds) 60      20  20  20
+
+4 NL45              280      18  18  18                                                                              18  18  18
+
+LBS/RBS (200 Heat)
+
+1 NAC/30 (20 rounds) 100     30  30  30
+
+1 NAC/20 (20 rounds) 60      20  20  20
+
+2 Killer Whale      40       8   8   8
+
+                                                                              22
+
+
+huru                  Rochelle               Chertan Callison Castor Devil's Rock                                            New Hom Carver VEepsilon Eridani Sheratan         RuchbahHean                                       Schedar Kentares IV                                       Chota             La
+
+                       Kalidasa                                            New Dallas Tyrfing Hechnar Brownsville                                          Fletcher              Basalt              Tybalt             Mirach                 Waycross Johnsondale
+                                                                                                                                                                                            Tigress
+rd                    Alkes Aquileia                  Bordon                                                        Outreach                                      Kawich                        MarshRailos of Tikonov                        Edwards
+               Capellan Confederation Armed Forces                                                                             Terra Firma Woodstock                                                                                                            Avawatz
+                                                                                                                                                                                 Nopah Achernar                                                                                               Cholame
+                                    Remulac
+               New Hope         DCeatprlooxyxment Map 2765Connaught                              Van Diemen IV                                                                                      Angol                 Ca1ssetltToinkonov Lancers                               Rosamond
+                                                                                                                                                                        Bharat 4HtahmTailkYoannogtvzeLancers                                Logandale
+                                                                                                                                        Capolla Acamar                                                                                                             Barstow
+                                                                                                                                                                                                                       Tikonov
+                                                      NathanCoreward                                                         Chisholm Nanking Be7x th TikAozhnaov Lancers                            Alrescha Mira      Ariana FusilliersMarlette
+                      Tania Borealis Savannah                   AcubensAnti-spinward   Spinward            Wasat Hall                              Arboris                                                                          Tawas Goderich                                         Beecher
+            Nation Capital Province CapiAtalpl hard                                                                                    Hsien 14th Liao Lancers Slocum Kansu
+      Stewart                                                                                                                                                                                        Mesartim                   8th Chesterton Cavalry Wroxeter
+               0 1A0dhafe2r0a 30 40 lightyears                                       Irian                          Mandal 1stZLuiraicohGAuldaerbdarsan Genoa                                                                                                                                 Batavia
+                                                 Miaplacidus                                                                                                                              New Hessen                    AriaTnedaibGyhrer nadiers
+                                                                                                 Blue Sava                     Tall Trees                                      Algol                                                                   Sanilac
+                                                            Pliska                                                                                                                                          Almach
+             Merak                                                         Rimward                                  Berenson 3rdNLeiwSaaoCipaGhntuoanrds                                                                Tristram's Avengers
+                                                                                                                                                                                                                        Chesterton GuardiansListowel
+                                Grobin                                                                                                                            Liao Ningpo Conwy Buchlau                                                                              Bristol              Flushing
+
+      Bedeque                              Marik Bhaktapur Elbing 2nd TiAkuognuostvinLeancers Menkalinan Gan Singh Pleione Poznan                                                                        Demeter Chesterton Ulan Batar                                                     Manteno
+                                                                                                                                                                                                     Algot 3rd Chesterton Cavalry
+                                                                Hamilton Kristiandsund                                                       Zion Chesterton Cuirassiers Halloran V                           Tianamon Angelsey Farwell
+                                                          A6vetlhlanTeikdaonov Lancers                                       Belluevue                                                                                                                                                        Versailles
+
+               Lancaster                         St Gall                          Bonaire                           Myrvoll              6th LL Manennaia                      Shensi     New Aragon Menkar Valexa 5tGhoLshiaeno Lancers Amiga McHenry
+                                                                                                                                                                                                                Jonathan 16th Liao LancersEverett                                                            Tis
+                                                                                                 Bernardo 7th LL                    Kyrkbacken                  Styk 15th LL                Hunan
+                                                                                                                                                                                          St. Andre                           Westphalia 1st CRC                    Muskegon Scudder
+               Ariel               Sarkel Abadan                                                                    Asuncion                              4th Liao Guards                                   Foochow
+                                                    5th Tikonov LHaolnt cers                                                                                                      4th LL
+     Keystone                                       Pavia                                                Ibstock                        Snailzar                                                     Foot Fall Ashkum                    Tecumseh3rd LiaoBeLtaenn cKeairtsos Reinhardstein
+
+             August                                                                                      Park Place Ilmachna Suzano Sichuan Tsitsang Wei Shipka                                             13th LLBell Undra Axton Anaea
+                                                                           8th Tikonov Lancers Jilin                                                                                      New Macao
+                                                                                                                                                          Second Try Palos                                                                         Genf             Emerson
+                                        Lungdo Ling Sor3urnddaTikonoGvoLmaeniscaers Ohrensen Ventabren Zaurak Highspire Elnath Yunnah Plataea Menkib Mandate Acala Caria
+      Drusibacken                       Nova Roma McKenna Second Chance Shui-p�o Achilles Harsefeld Wazan Phact New Athens Matsu                                                                                        Moravian                   Mytilene                                         Talcott
+                                                                                                                                                                                                                        Aosia                 Lacadon
+                                                                                                                                                                                                                                                                       Smolensk
+                                                                                                                                                                                                                                                                   Boeotia
+                                                                           New Delos                                                         Corey Ulan Bator Sakhalin 2nd CRC                                                   Perkasie Paches 11th Liao Lancers
+               J�szber�ny Emris IV                                                                                  Old Kentucky 8th LL                                                                     Remshield
+
+                                             Fuentes 9thKLiieavoanLuar ncers Ramen II Tsinghai                                                                    Blandford's Grenadiers                              Kek Lee
+                                                                                                                                         Chamdo Quemoy                                        Heligoland                  12th LL Oli Vintru 3rd Capellan ChaOrgrbeisrosnia Kathil
+      Tiber            Kyeinnisan                                                                                                                  Bora                          Kaifeng Truth                                                                                                Meinhof
+
+                                             1st Capellan Chargers                                         Campertown
+                                                                                  Vanra Raballa 1st LL Sarna Sarmaxa Tsingtao Gallitzin Bahl's Retreat
+             Avior Semenyih                                                                      Hassad                      Lesalles    Prefectorate Guard                            Minnacora Lhasa Ares Titans Cammal                     St Ives Cheveau Legers Stockpoll Salem
+                                                                                                          Gorki                                                                                                                                           Monongahela
+                                  Kiyev Matheran Carbonis Chengdu Ingersoll Chitwan Capella                                                                               Ilmar Randar Ares
+                                                                                                                                                                                                                                       Hurgh           Noh-wan Hohm                           Branzoll
+                                                                                                                                                          No Return                                                                           Andro 1st Redfield RNoevgauyalaZresmlya
+                      New Praha                                                              Bithinia               Propus Bandora           4th Capellan Chargers                     New Sagan Capricorn III NecromoStaffin Gahral
+                                                                                    Les Halles
+      Elektrougli                  Daneshmand                                                            Eom Masterson 3rd CRC Cordiagr Geifer                                 Aer                                            Monhegan Bethel          2nd STutrIkvoes Lancers Herat
+                                    2SnadluCrapellan Chargers                                                                                                           Aldertaine Relevow                                    Daniels                                     Brabent
+                                                                                                                                                                                                                        Alto
+                             Ragusa                   Calloway VI Aodh Boardwalk                                                    Kohlman               New Crete              Capellan Cuirassiers                                    Alcyone Knutdor Stein's Folly                        Kluane Ag
+               Dayr Khuna                                                                Kashilla
+                                                                                                                                                          Ovan          Gei-Fu                                Nashuar                                                               Helixmar
+rd Exedor Preston Loeches 1F0lethtchLeiaro Lancers Jasmine Kurragin Overton Sharpe Taga Armaxa Redfield Brighton Dowles Khi 2nd Redfield RegularsSmythe
+                                                                           Anegasaki                                         Haerhbin                     2nd LL Rhodos Vestallas                           St. Ives Shoreham                                Adler
+                      Jouques Maritgues Oriente
+                                            Fujidera                       Lukla Shuen Wan               Calpaca             2nd Liao Guards Glasgow                           Sharpe Rifles                Scituate                          Gryff's Hussars Namen                        Fortymile
+
+                                Shen1wsatnSian Dragoons                                                             Krin                     Harbin                     Milos             Kittery      Weekapaug                Laong         3rRdoySatlsItvoens LanQcueitrtsacas                            S
+                                                                                                                                                                                                   Gurnet                                     4th St Ives Lancers Wappingers
+               Dalton                                                                                    Pella II 11th Sian              Red Lancers Harloc Bhykov                                              5th St Ives Lancers                                                                 Ogilvie
+                                                                                                                                    Sian Hexare                           Lamu
+                                   2nd Sian Dragoons                                             Goodna                                                                                                                                                Maharet
+                                  Milnerton                                   Ipswich                               Bentley                                     New Westin Hustaing Denbar Spica St. Loris                   Mentasta                                  Blida Carmacks
+                                                                           Sappho                                       Klayne Java                                                 Indicass                            Maladar               Haappajarvi          1st St IvWeesizLancersKigamboni
+                                                                                                                                             Imalda                                                         Zindao
+                                Tintavel
+                                             Nam Dinh                                            Cronulla                         Castrovia               Mumbai Decus                                      Tantara                    Beid Corella Atlas
+      Chilung                                                                                                 Frondas        Fronde                       Florarda
+                                                                           Iknogoro                                                                                              Bogerth    4th CRC                    6th Teng Hussars
+                                                                                                                                                                        Purvo Ambergrist Warlock Hadnall Bodnath Narellan Jenet
+      Vikindu                   Mansu-ri         Kwamashu                              17th Sian Dragoons
+
+                                                      New Troy                                                      Altorra                               Carmen Sendalor                   Uravan Patan 7th Teng Hussars Kumqwat                                                  Cumberland
+                                                             Dalian                                                                                                                                                                                             1st Centauri GTauzaardaksi
+El Giza Wallacia n Barlaston 1sAtnAtipnodlourien Hussars Kujari Scarborough Claxton Ito                                                                                          Ziliang                                Tallin
+                                                                                                                                                                                                                                              2nd Centauri Guards Beenleigh
+                                                                                                                                                                                                   Oligar Texlos                 Teng                               Jaipur
+
+on Kearny                               Hudeiba                            Kupang                          Furud WesterhandJungar Qi                      Housekarle Y�n-hu� Velhas Immenstadt                Weatogue           Blandou                 Avigait                              Crawford
+    Yanchep                                                                                                                                                                                                    Ikast
+                       Guangzho                    Mosiro                                                                                                                                                                                     Dhaulgiri            3rd CentaurPiieGteuramradrsitzburg
+                                                                                                                                                                  Sumy Homestead Ife Manapire Tetschner Kafr Silim Safe Port Bacum Chouli
+     Cole Harbour 5th Andurien Hussars Kalmar                                          Konopiste                Palladaine
+                                                                                  Karlstejn                               D�-fang Latice Wright                                        Belamor
+                                                                                                         Shiro III                                     Grand Base                       Holloway Wantorill                        Pentvar
+                                                                                                                                                                                                                        Jonzac                         Cotocallao        Aucara               Taygeta
+                                Deschenes                                  Dili
+                                                                                                             Conquista              Betelgeuse                                                                                                           Abruzzi Mandaree H�-sh�
+                                             Andurien Heavy Guard                                        Ullieri                                Brest                   5th Sian Dragoons                     Verlo Yongd
+
+      Cap Rouge Kanata                                 Tengil                                    7th Andurien Hussars                                           Nihal                      Xieng Khouang      Braum             Sirdar         Courcellete Ashley                                       Ple
+                                                 Dansur                                                                                                                                Kirkv�g                                                                                                Ridgebrook
+ale                                                                                                                 Nukus Sigma Mare Kasdach                            Raphael
+                                                                           Andurien                                                                                                                                   Gardnaus Glentworth
+                                                                                                                                                  Dicon Primus                            Madras Mazdru
+      4th Andurien Hussars Ryerson                                         Borka                                    Aomen                                               Shaun                 Menke                     Mitchel                   Shaunavon Wrentham
+                                                                                                                                                                                                                                         Lochmantle
+      Watermael Granera                   Pernik Xanthe III                 Lopez                          Lurgatan Shiba                               Prix                                                                                       Daol                                       Flintoft
+                                                                           Rosendal                                                          Pell                                                                                             Mendham
+                                                                                                              9th Sian Dragoons                                                Decatur Lucknow                         Sindalin   Frazer                                                     Diefenbaker
+
+      2nd Andurien Hussars Ingonish                                        Katla                                                                          Amu Darya                         Columbine                                                               Robsart
+                                                                                                           Sadurni Niomede Buenos Aires Kurvasa Krakatau
+                                                                                                                                                                                                            Victoria Weitinger                         14th Sian Dragoons                                    Lin
+      Gouderak Banfora Villanueva Leyda Cursa                                                                                                                                  Bellatrix                              Jacson
+                                                                                                                                                                                                                                        Yuris 13th Sian Dragoons Carmichael
+                                                                                                                    Principia                     Barras
+      Umka Piriapolis 7th CRC Mattisskogen Naryn Athna                                                                                                          4th Sian Dragoons Vard                                  Alexandria                                                         Desolate Plains
+                                                                                Calseraigne                                                                                                                 12th Sian                         Maldive Horsham
+
+                                                                                                                                                                       Ordino               Quimberton
+      6th Andurien Hussars Fagerholm                                                                                                                                                   Hansii                         Kazu Zanzibar Non Diz                         Merlin Midale
+                                                                                  Claybrooke                                   Chennai Turin                                             Egress                                                                                       New Vallis
+                                                                                                                                                                               Borden
+                       Butzfleth                          Itica                                               Pilpala Sax                           Drozan                               Midthun      Valdives          Bergtatt Corodiz               Bromhead Jansen's Hold                       New Gany
+                                                                                                                                         Jacomarle Gunthar                                           Pojos                                             Rollis
+               Aspropirgos Thurrock                                                              Antias                                                                        Murris                                                                                              Parian           Samanth
+                                                                           Viribium                                                                                              Cavalor Merdal Muridox Kern 8thMaSciLaenodD'sraLagnodons Ishtar
+                                                                                                                               Andarmax                                                                                                                                                             Jamesto
+                                                                                                         Espia                                                                                                                                                                                        Ina
+                                           Zathras                                                                                       Repulse                                                   Hurik 6th CRC                                                   Pinard                             Taurus
+                                                                                                                             5th CRC                                                                                                                                                       Menion Megaris
+               Fanardir                   3rd Andurien Hussars Salardion                                                     New Roland                   Renown                                                                 Larsha       Laconis
+                                                                                                                                                                                                                                              Brisbane
+                                                                                                                                         10th Sian Dragoons Sunnywood Fjaldr Ichlangis                                                                             Landmark         Flannagan's Nebulea
+
+                                           Hastur                          Aquagea                                           Adrar Ghorepani                      Payia Kimi Ward Weldry                                         Zangul
+
+                                   3rd Sian Dragoons                                                    Segerica                                                                                            Bringdam Enkra                    Brinton New Vandenburg
+                                                                                                 Hibuarius                                                                                                                                                                   Flaum
+      Adherlwin Borgan's Rift                                                                                                                                           Lyreton
+                                                                                                         Arn              Shaobuon                        Thamel                                            Ryans Fate                                                                     Burton
+                                                                                                                                         Linhauiguan
+                                                                                                                             Zhaomaon                                 Untran                                                     Umgard                  Girondas
+                                                                                                                                                          Huanghuadian                 15th Sian Dragoons
+                                   Early Dawn                              16th Sian Dragoons                                                                                                                   Mechdur Smithon
+                                                                                                                                                                          Herotitus Panzyr Mangzhangdian 6th Sian Dragoons Paf
+      Lockton
+
+                                                                                                                                                                                                                                                             Qalzi
+
+     Joyz Brixtana                                                                                                                                Detroit                                               Itrom                   Tyrlon
+                                  New Abilene                                                                                                                                  7th Sian Dragoons                                             Katinka
+
+             Adhara                                                                                                                                                                                                     Guldra
+
+
+                                                                                                                TM                            ARMOR DIAGRAM
+
+                                                                                                                       Nose Damage Threshold             Capital Scale
+                                                                                                                               (Total Armor)
+                                                                                                                                    8 (72)
+
+                              WARSHIP RECORD SHEET
+
+WARSHIP DATA
+
+Type: BLACK LION I
+
+Name:                                Tonnage: 720,000                              Fore-Left Damage                                              Fore-Right Damage
+                                     Tech Base:Inner Sphere                    Threshold (Total Armor)                                        Threshold (Total Armor)
+Thrust:
+                                     Launch Rate: 8                                         9 (84)                                                         9 (84)
+
+Safe Thrust:        3
+
+Maximum Thrust: 5
+
+DropShip Capacity: 0
+
+Fighters/Small Craft: 0 /24
+
+Weapons & Equipment Inventory
+
+Capital Scale                              (1-12) (13-24) (25-40) (41-50)
+
+Bay                             Loc Ht     SRV  MRV   LRV  ERV                                                      Structural
+3 NAC/20 (45 rounds)               N 180    60    60   60    --                                                      Integrity:
+3 NAC/20 (45 rounds)               N 180    60    60   60    --
+2 NAC/20 (30 rounds)                        40    40   40    --                                                           75
+3 Killer Whale (30 missiles)   FL/FR 120    12    12   12  12
+3 NAC/20 (45 rounds)           FL/FR 60     60    60   60    --                                                      K-F Drive
+3 NAC/20 (45 rounds)          LBS/RBS 180   60    60   60    --                                                      Integrity:
+2 NAC/20 (30 rounds)          LBS/RBS 180   40    40   40    --
+3 Killer Whale (30 missiles)   AL/AR 120    12    12   12  12                                                             16
+3 NAC/20 (45 rounds)           AL/AR 60     60    60   60    --
+3 NAC/20 (45 rounds)                        60    60   60    --                                                   Sail Integrity:
+                                   A 180                                                                                   5
+                                   A 180
+                                                                                                                Docking Collars:
+Standard Scale                             (1-6) (7-12) (13-20) (21-25)                                                    3
+
+Bay                           Loc Ht SRV MRV LRV           ERV                                                                                                                 Aft-Right Damage
+4 AC/5 (80 rounds)                                           --                                                                                                           Threshold (Total Armor)
+4 AC/5 (80 rounds)            N      4 2 (20) 2 (20) --      --
+4 AC/2 (90 rounds)                                           --                                                                                                                        9 (84)
+4 AC/2 (90 rounds)            N      4 2 (20) 2 (20) --      --                                                                                                     Aft Damage Threshold
+4 AC/5 (80 rounds)                                           --
+4 AC/5 (80 rounds)            N      4 1 (8) 1 (8) 1 (8)     --                                                                                                            (Total Armor)
+4 AC/2 (90 rounds)                                           --                                                                                                                 8 (72)
+4 AC/2 (90 rounds)            N      4 1 (8) 1 (8) 1 (8)     --
+4 AC/5 (80 rounds)                                           --
+4 AC/5 (80 rounds)            FL/FR 4 2 (20) 2 (20) --       --
+4 AC/2 (90 rounds)                                           --
+4 AC/2 (90 rounds)            FL/FR 4 2 (20) 2 (20) --       --
+4 AC/5 (80 rounds)                                           --
+4 AC/5 (80 rounds)            FL/FR 4 1 (8) 1 (8) 1 (8)      --
+4 AC/2 (90 rounds)                                           --
+4 AC/2 (90 rounds)            FL/FR 4 1 (8) 1 (8) 1 (8)      --
+4 AC/5 (80 rounds)                                           --
+4 AC/5 (80 rounds)            LBS/RBS 4 2 (20) 2 (20) --     --
+4 AC/2 (90 rounds)                                           --
+4 AC/2 (90 rounds)            LBS/RBS 4 2 (20) 2 (20) --     --
+
+Grav Decks:                   LBS/RBS 4 1 (8) 1 (8) 1 (8)
+
+Grav Deck #1: 150-meter       LBS/RBS 4 1 (8) 1 (8) 1 (8)
+
+Grav Deck #2: 150-meter       AL/AR 4 2 (20) 2 (20) --
+
+                              AL/AR 4 2 (20) 2 (20) --
+
+                              AL/AR 4 1 (8) 1 (8) 1 (8)
+
+                              AL/AR 4 1 (8) 1 (8) 1 (8)
+
+                              A      4 2 (20) 2 (20) --
+
+                              A      4 2 (20) 2 (20) --
+
+                              A      4 1 (8) 1 (8) 1 (8)
+
+                              A      4 1 (8) 1 (8) 1 (8)
+
+                              Cargo:                                                Aft-Left Damage
+                              Bay 1: Small Craft (12) (2 Doors)                Threshold (Total Armor)
+                              Bay 2: Small Craft (12) (2 Doors)
+                              Bay 3: Cargo (93,688 tons) (2 Doors)                          9 (84)
+
+BV: 119,805
+
+                                                                               CREW DATA                        CRITICAL DAMAGE
+
+                                                                           Gunnery Skill:      Piloting Skill:  Avionics +1 +2 +5 Life                  +2
+                                                                                                                                               Support
+
+                                                                               Hits Taken 1 2 3 4 5 6           CIC  +2 +4 D
+
+                                                                               Modifier +1 +2 +3 +4 +5 Incp.    Sensors +1 +2 +5
+                                                                                                                Thrusters
+                                                                           Crew:        717    Marines:    140
+                                                                           Passengers:  70                          Left +1 +2 +3 D
+                                                                           Other:       0      Elementals: XX
+
+                                                                                               Battle Armor: 0
+
+                                                                               Life Boats/Escape Pods: 36/36
+
+VELOCITY RECORD                                                                                                 Right +1 +2 +3 D
+
+Turn #                   1       2         3          4    5               6   7           8            9  10   Engine -1 -2 -3 -4 -5 D
+Thrust
+Velocity                                                                                                        HEAT DATA
+Effective Velocity
+
+                                                                                                                Heat Sinks:  Heat Generation Per Arc
+                                                                                                                   1,954
+Turn #                   11      12        13   14         15              16  17          18  19          20                Nose:             376
+Thrust
+Velocity                                                                                                                     Left/Right Fore:  196 / 196
+Effective Velocity
+                                                                                                                             Left/Right Broadside: 376 / 376
+
+                                                                                                                             Left/Right Aft:   196 / 196
+
+                                                                                                                             Aft:              376
+
+2013
+
+
+                                                                                                               TM                            ARMOR DIAGRAM
+
+                                                                                                                      Nose Damage Threshold             Capital Scale
+                                                                                                                              (Total Armor)
+                                                                                                                                 14 (140)
+
+                             WARSHIP RECORD SHEET
+
+WARSHIP DATA
+
+Type: SOYAL
+
+Name:                            Tonnage: 1,500,000                               Fore-Left Damage                                              Fore-Right Damage
+                                 Tech Base:Inner Sphere                       Threshold (Total Armor)                                        Threshold (Total Armor)
+Thrust:
+                                 Launch Rate: 6/2                                       14 (138)                                                       14 (138)
+
+Safe Thrust:          3
+
+Maximum Thrust: 5
+
+DropShip Capacity: 3
+
+Fighters/Small Craft: 12/ 2
+
+Weapons & Equipment Inventory
+
+Capital Scale                             (1-12) (13-24) (25-40) (41-50)
+
+Bay                          Loc Ht       SRV  MRV   LRV  ERV                                                      Structural
+                                          100   100  100   --                                                       Integrity:
+1 Medium Mass Driver         N 60
+                                           60    60   60  60                                                            120
+(15 rounds)                                30    30   30   --
+                                           20    20   20   --                                                       K-F Drive
+2 Heavy N-Gauss (40 rounds) N 36           18    18   18  18                                                        Integrity:
+                                           30    30   30   --
+1 NAC/30 (20 rounds)         FL/FR 100     20    20   20   --                                                            30
+                                            8     8    8    8
+1 NAC/20 (20 rounds)         FL/FR 60      30    30   30   --                                                    Sail Integrity:
+                                           20    20   20   --                                                             7
+4 NL45                       FL/FR 280      8     8    8    8
+                                           60    60   60  60                                                   Docking Collars:
+1 NAC/30 (20 rounds) LBS/RBS 100           18    18   18   18                                                             3
+
+1 NAC/20 (20 rounds) LBS/RBS 60
+
+2 Killer Whale (60 missiles) LBS/RBS 40
+
+1 NAC/30 (20 rounds)         AL/AR 100
+
+1 NAC/20 (20 rounds)         AL/AR 60
+
+2 Killer Whale (60 missiles) AL/AR 40
+
+2 Heavy N-Gauss (40 rounds) A 36
+
+4 NL45                       A 280
+
+Grav Decks:
+Grav Deck #1: 145-meter
+Grav Deck #2: 145-meter
+
+Cargo:
+Bay 1: Fighter Cubicle (12) (3 Doors)
+Bay 2: Small Craft (2) (1 Door)
+Bay 3: BattleMech Cubicle (48) (2 Doors)
+Bay 4: Cargo (184,422 tons) (2 Doors)
+
+                                                                                   Aft-Left Damage                                                     Aft-Right Damage
+                                                                              Threshold (Total Armor)                                              Threshold (Total Armor)
+
+                                                                                        14 (138)                                                              14 (138)
+
+BV: 130,574                                                                                                                                  Aft Damage Threshold
+                                                                                                                                                   (Total Armor)
+                                                                                                                                                      14 (132)
+
+                                                                              CREW DATA                        CRITICAL DAMAGE
+
+                                                                          Gunnery Skill:      Piloting Skill:  Avionics +1 +2 +5 Life                            +2
+                                                                                                                                                    Support
+
+                                                                              Hits Taken 1 2 3 4 5 6           CIC                +2 +4 D
+
+                                                                              Modifier +1 +2 +3 +4 +5 Incp.    Sensors +1 +2 +5
+                                                                                                               Thrusters
+                                                                          Crew:        591    Marines:    28
+                                                                          Passengers:  0                           Left +1 +2 +3 D
+                                                                          Other:       0      Elementals: XX
+
+                                                                                              Battle Armor: 0
+
+                                                                              Life Boats/Escape Pods: 21/21
+
+VELOCITY RECORD                                                                                                Right +1 +2 +3 D
+
+Turn #                   1   2            3          4    5               6   7           8            9  10   Engine -1 -2 -3 -4 -5 D
+Thrust
+Velocity                                                                                                       HEAT DATA
+Effective Velocity
+
+                                                                                                               Heat Sinks:        Heat Generation Per Arc
+                                                                                                                    779
+Turn #                   11  12           13   14         15              16  17          18  19          20                      Nose:                      96
+Thrust                                                                                                           (1,558)
+Velocity                                                                                                                          Left/Right Fore:  440 / 440
+Effective Velocity
+                                                                                                                                  Left/Right Broadside: 200 / 200
+
+                                                                                                                                  Left/Right Aft:   200 / 200
+
+                                                                                                                                  Aft:              316
+
+2013

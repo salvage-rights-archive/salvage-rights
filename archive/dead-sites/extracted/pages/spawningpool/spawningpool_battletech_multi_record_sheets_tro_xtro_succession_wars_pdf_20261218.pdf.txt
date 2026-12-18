@@ -1,0 +1,1930 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Succession%20Wars.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_succession_wars_pdf_20261218.pdf
+TITLE: XTRO Succession Wars.pdf
+
+INTRODUCTION
+
+                                                                         My Dearest Bertram,
+
+                                                                         I trust you're settling in nicely on Terra. I must admit that I was somewhat surprised to hear that you would not be returning to the new
+                                                                  Checkswa campus on Donegal, though I suppose the allure of humanity's home can be very great indeed.
+
+                                                                         I am pleased that ComStar found a role for you beyond that of a media pundit for Mister Stone's new Republic. I feared for a time that they
+                                                                  would transform you into some kind of cynical armchair politician had they kept you on INN much longer, and I know your passion has always been
+                                                                  the study of history. I can also relate to your choice to focus on military history, as your brother did (God rest his soul). On Tharkad, I have always
+                                                                  found that study immensely gratifying, and probably would even if it weren't the "family business". I'm sure Arastide would have been proud.
+
+                                                                         I especially applaud your recent contributions to the compilation of equipment seen in the early days of modern warfare, a research area that
+                                                                  I have personally been pursuing of late, especially with respect to the developments that took place during the dark days of the Succession Wars.
+                                                                  Contrary to the popular belief, of course, the destruction of knowledge and innovation during the twenty-ninth and thirtieth centuries was far from
+                                                                  complete. In fact, this very destruction that forced new innovation, inevitably culminating in the renaissance we saw just as the Clans invaded--or,
+                                                                  depending on how ironically one wishes to see it, the renaissance that inspired the Clans' decision to return to the Inner Sphere.
+
+                                                                         To whet your appetite, I have taken the liberty of compiling some of the Succession Wars' more remarkable records of experimental one-offs
+                                                                  and field variants that tried to overcome the declining tech standards of their day. Many of these were failures, admittedly; developmental dead-ends
+                                                                  that only served to prove a solution had to be sought elsewhere. Others were simply victims of the changing tides of warfare. But a few have left their
+                                                                  footprints on military history that persists to this very day.
+
+                                                                         I should note upfront that the nature of these articles varies quite wildly. I have chosen to present these reports to you in a largely unedited
+                                                                  form, to avoid tainting the primary sources. Thanks to my family's network of associates, I often find these tidbits quite fascinating, and far more
+                                                                  exciting than the often-dry official reports one often finds in our court archives. Secrets of the trade, eh?
+
+                                                                         Let me know if you would like to pursue this particular avenue of research further. I am confident that the study of Succession Wars-era
+                                                                  technological innovations is an area that won't fall under royal censorship.
+
+                                                                         And Bertram? Happy Birthday. I hope this reaches you on time.
+
+                                                                         Cordially yours,
+                                                                         Christopher Auburn
+                                                                         Tharkad, 22 January 3082 (sent via Priority HPG)
+
+                                                     How to Use tHis Book
+
+                                                                         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Succession Wars provide players with a sampling of
+                                                                  designs maintained or even newly constructed in the dark days of lostech. The designs featured in this book reflect both limited-run production
+                                                                  units and "one-offs" that never reached full factory production.
+
+                                                                         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+                                                                  can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+                                                                  Operations. While none of the units featured in this volume are considered tournament legal, their use in introductory games is appropriate due to
+                                                                  their Succession War status.
+
+1
+
+
+   INTRODUCTION
+
+   Credits                                                                                                                                 Production Staff
+                                                                                                                                                 Cover Design and Layout
+         Project Development                                                                                                                            Ray Arrastia
+                Herbert A. Beas II                                                                                                               Evolved Faction Logos Design
+                Development Assistance                                                                                                                  Jason Vargas
+                       Randall N. Bills                                                                                                          Illustrations
+                                                                                                                                                        Doug Chaffee
+         BattleTech Line Developer                                                                                                                      Chris Lewis
+                Herbert A. Beas II                                                                                                                      Duane Loose
+                Assistant Line Developer                                                                                                                Matthew Plog
+                        Ben H. Rome                                                                                                              Record Sheets
+                                                                                                                                                        Sebastian Brocks
+         Writing                                                                                                                                        Johannes Heidler
+                Joshua Franklin                                                                                                                  BattleTech Logo Design
+                William Gauthier                                                                                                                        Shane Hartley, Steve Walker
+                Keith Hann                                                                                                                              and Matt Heerdt
+                Johannes Heidler
+                Daniel Isberner                                                                                                                  Factchecking/Playtesting: Your MUL Team: Joel Bancroft-Connors,
+                Chris Marti                                                                                                                Joshua Franklin, William Gauthier, Keith Hann, Johannes Heidler, Daniel
+                Luke Robertson                                                                                                             Isberner, Chris Marti, Michael Miller, Luke Robertson, Chris Smith, Chris
+                Chris Smith                                                                                                                Wheeler, and Patrick Wynne
+                Chris Wheeler
+                                                                                                                                                 Special Thanks: This unique volume of the Experimental Tech
+         Editing:                                                                                                                          Readouts series was originally dedicated to me (Herbert A. Beas II) as a
+                Keith Hann                                                                                                                 birthday gift from the volunteers from the MUL Team and other noted
+                Johannes Heidler                                                                                                           above. Though presented to me as a complete (but entirely unofficial) PDF,
+                Michael Miller                                                                                                             it seemed only right to canonize these efforts and share the results with
+                Chris Wheeler                                                                                                              you, the reader, and the rest of the BattleTech community. To you--and to
+                Patrick Wynne                                                                                                              all of BattleTech's dedicated fans, volunteers, and players--I dedicate this
+                                                                                                                                           special volume of the Experimental Tech Readout series!
+         Art Direction
+                Brent Evans
+
+                                                                                         �2012 The Topps Company, Inc. All Rights          STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Succession Wars, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks of
+                                                                                         The Topps Company, Inc., in the United States
+                                                                                         and/or other countries. Catalyst Game Labs and    SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         the Catalyst Game Labs logo are trademarks of
+                                                                                         InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT016
+
+2
+
+
+   FLE-14 FLEa
+
+Field Testing Summation: Flea transitional model (ultralight)         Type: Flea
+Producer/Site: Earthwerks-FWL Incorporated                            Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Alexi Demidov                                 Tonnage: 15
+Project Start Date: 2516 (production 2519)
+Non-Production Equipment Analysis:                                    Equipment                     135                      Mass
+                                                                      Internal Structure:            9                        1.5
+      Ultralight BattleMech                                           Engine:                       14                        4.5
+                                                                                                     4
+overview                                                                    Walking MP:             10                         0
+      Over the past twenty years, the Clans have spent a lot                Running MP:                                        2
+                                                                            Jumping MP:             16                         3
+of development time on the ProtoMech, introducing modern              Heat Sinks:                Internal                      1
+battlefields to 'Mech-like units far lighter in mass than today's     Gyro:                      Structure          Armor
+standards. Yet the Clans' efforts are far from unique; many times     Cockpit:                                      Value
+since the dawn of the BattleMech have seen a smattering of efforts    Armor Factor:                  3                 2
+to introduce the notion of an "ultralight" 'Mechs to the armies of                                   5                 3
+the Inner Sphere. One of the very first attempts was the FLE-14 Flea        Head                                       1
+Ultralight BattleMech, developed by Earthwerks Incorporated as a            Center Torso             4                 1
+low cost alternative scout to the twenty-ton FLE-4, and a superior          Center Torso (rear)                        1
+scout to the Wasps and Stingers of the day.                                 R/L Torso                2                 1
+                                                                            R/L Torso (rear)         3                 2
+      The FLE-14 featured a fifty percent speed increase over the           R/L Arm
+heavier FLE-4 and an added short-range jump capability. Between             R/L Leg
+these features and the single medium laser carried in the 'Mech's
+right arm, this left only a single ton's worth of armor to cover the  Weapons and Ammo           Location   Critical  Tonnage
+entire frame, a meager level of protection for the battlefield.       Medium Laser                   RA        1           1
+                                                                      Jump Jets                      RL        2           1
+      Five hundred FLE-14s were originally produced--a small run      Jump Jets                      LL        2           1
+for that day and age--but the 'Mech's reviews were poor from
+the start. Despite impressive speed, the fact that just about any     Notes: Features the following Design Quirks: Easy to Maintain,
+weapon on the battlefield could cause a deadly armor breach did       Hard to Pilot, Narrow/Low Profile, No/Minimal Arms.
+not lend the design well to sales. House Marik purchased most of
+the first run on spec, but soon relegated the machine to backwater
+duty and urban crowd control. Even this duty was difficult for
+the ultralight Fleas as a single man-pack SRM 2 launcher could
+potentially deal devastating damage with a single hit.
+
+      Within a few years, the FLE-15 was released, returning the
+Flea to its twenty-ton weight specs and sacrificing speed for better
+armor and weaponry. Many pilots choose to modify their model 14s
+by removing the jump jets and adding armor to make them more
+resilient, and many model 14s remained in use throughout the Star
+League years--albeit in ever-dwindling numbers. After the fall of
+the Star League, FLE-14s once again returned to the battlefield as
+desperate Successor State armies found themselves in need of fast
+scouts. While these ultralights enjoyed some success in that role
+amid the decline of technology, most were easily defeated if ever
+caught in a fight. Generous estimates put the number of surviving
+FLE-14 units at less than twenty in the entire Inner Sphere and
+Periphery, though few remain in active service.
+
+3
+
+
+WSP-2a-X SUPER WaSP
+
+Field Testing Summation: Prototype Wasp chassis rebuild                    Type: Super Wasp
+      and testbed                                                          Technology Base: Inner Sphere (Experimental)
+                                                                           Tonnage: 25
+Producer/Site: Friden Aerospace Park, Hoff
+Supervising Technician: Dr. Jorge Belasco                                  Equipment                     150                      Mass
+Project Start Date: 3020                                                   Internal Structure:            6                        2.5
+Non-Production Equipment Analysis:                                         Engine:                                                 5.5
+                                                                                                        9 (12)
+      Supercharger                                                               Walking MP:              6                         0
+                                                                                 Running MP:             10                         2
+overview                                                                         Jumping MP:                                        3
+      [Had a stroke of luck here and managed to find two units for         Heat Sinks:                   64                         4
+                                                                           Gyro                       Internal           Armor
+the price of one. Came across these in some recently released NAIS         Cockpit:                   Structure          Value
+documents--declassified after some sixty-year secrecy rule or other. -CA]  Armor Factor:                                    6
+                                                                                                          3                10
+      An early effort by the NAIS and Team Banzai to build upon the              Head                     8                 4
+knowledge gleaned from the Halstead Collection, the"SuperWasp"was                Center Torso                               7
+an attempt to fully rebuild and redesign a proven war machine using              Center Torso (rear)      6                 2
+experimental technologies. Based at the Friden Aerospace Park on the             R/L Torso                                  6
+sleepy world of Hoff, the Super Wasp featured a hand-built chassis,              R/L Torso (rear)         4                 7
+constructed to match and surpass the capabilities of its progenitor.             R/L Arm                  6
+                                                                                 R/L Leg
+      Five tons heavier than the original Wasp, the Super Wasp
+mounted over thirty percent more armor, and a carried a second             Weapons and Ammo           Location   Critical  Tonnage
+arm-mounted Diverse Optics Type 2 medium laser to double                   2 Medium Lasers                RA        2           2
+its firepower. The most audacious addition, of course, was the             Supercharger                   CT        1           1
+inclusion of a supercharger. Capable of providing bursts of                SRM 2                          LL        1           1
+speed similar to myomer-accelerator signal circuitry--in an age            Ammo (SRM) 50                  LT        1           1
+where MASC had been long-forgotten casualty of the Succession              Jump Jet                       RL        1          .5
+Wars--only the real danger of engine damage from extensive use             Jump Jets                      RT        2           1
+curtailed the widespread use of this technology.                           Jump Jets                      LT        2           1
+                                                                           Jump Jet                       LL        1          .5
+      Although the two Super Wasps and the Super Griffin were
+built strictly as demonstration units, all three 'Mechs received their     Notes: Features the following Design Quirks: Prototype.
+baptism by fire on 13 May 3022, when House Kurita and the Wolf's
+Dragoons raided Hoff. With the Davion defending forces drawn off,
+the Black Widows recon lance expected to find little resistance at
+the research facility, but was surprised to find the park defended by
+the prototypes and their experimental technologies. The unusual
+configurations and conflicting after-action reports led to various
+rumors about the incident that have persisted to this day.
+
+      Although outgunned by the Widows' BattleMechs, the Super
+Wasps performed admirably, disabling a Dragoons Stinger before
+MechWarrior Annie Blaze's Super Wasp suffered severe shielding
+engine damage from a supercharger blowout. Swamped with
+heat, her 'Mech became an easy target for the Widows. Her fellow
+Super Wasp pilot, MechWarrior Oscar Meggie, fought on and nearly
+succeeded in taking down an enemy Phoenix Hawk before a large
+laser fired by the Dragoons'Rifleman cored his 'Mech's left torso and
+set off his SRM ammo, completely gutting the prototype.
+
+      Though all three experimental machines were destroyed,
+their delaying action won the Davion scientists enough time to
+successfully evacuate the facility and leave little of value for House
+Kurita to claim. Both Super Wasp pilots survived the battle and were
+eventually ransomed back to House Davion.
+
+    4
+
+
+GRF-2N-X SUPER GRIFFIN
+
+Field Testing Summation: Prototype Griffin chassis rebuilt                     While research into freezers would continue, House Davion's
+      and testbed                                                        work on improved jump jets was apparently canceled. It would
+                                                                         be nearly fifty years before far less volatile production-grade im-
+Producer/Site: Friden Aerospace Park, Hoff                               proved jump jets reached the battlefield--originating with Clan
+Supervising Technician: Dr. Jorge Belasco                                Wolf (in-Exile).
+Project Start Date: 3020
+Non-Production Equipment Analysis:                                       Type: Super Griffin
+                                                                         Technology Base: Inner Sphere (Experimental)
+      Experimental "Freezer" Double Heat Sinks                           Tonnage: 60
+      Prototype Improved Jump Jets
+                                                                         Equipment                     240                      Mass
+overview                                                                 Internal Structure:            4                         6
+      The Super Griffin concept was the pinnacle of the NAIS'            Engine:                        6
+                                                                                                        6                       11.5
+experimental efforts on Hoff, featuring more prototype technology              Walking MP:
+than the Super Wasp. Built on a custom sixty-ton chassis designed to           Running MP:           15 [20]                      5
+look like its medium-weight forebear, the Super Griffin's appearance           Jumping MP:                                        3
+was a deliberate effort to confuse would-be observers and draw           Heat Sinks:                   160                        3
+less attention to the project.                                           Gyro:                      Internal                      10
+                                                                         Cockpit:                   Structure          Armor
+      The additional mass allowed the Super Griffin's engineers to       Armor Factor:                                 Value
+boost its close-in defense with a medium and small laser, while the                                     3                 9
+'Mech's Starshield A armor was strengthened to improve protection              Head                    20                24
+across the torso. The CoreTek 275 fusion engine was downgraded                 Center Torso                               7
+to a 240-rated Pitban, but while this reduced the 'Mech's ground               Center Torso (rear)     14                22
+speed, the weight savings allowed the Davion techs to implement                R/L Torso                                  6
+the design's biggest changes.                                                  R/L Torso (rear)        10                14
+                                                                               R/L Arm                 14                18
+      The Super Griffin served as a testbed for the NAIS' first foray          R/L Leg
+into prototype double-strength heat sinks. To retain the weight
+and volume of standard sinks, these "freezers" used volatile, liquid-    Weapons and Ammo Location             Critical  Tonnage
+metal coolants instead of advanced radiators to increase their                                                    3           7
+efficiency, but would prove to be too dangerous and difficult to         PPC                        RA            2           5
+maintain in the field. With an estimated lifespan of only a few years                                             2           2
+before required replacements, these freezers would ultimately be         LRM 10                     RT            1          .5
+replaced with the Star League technologies recovered in the Helm                                                  1           1
+Memory Core, but at the time of the battle for Hoff, these freezers      Ammo (LRM) 24              RT            3           3
+were revolutionary. (Indeed, based on the promising results from                                                  3           3
+the Super Griffin's early trials, 'Mechs from the Eridani Light Horse's  Small Laser                CT
+Lightning Company were retrofitted with similar freezers that
+would be put to great use against the Black Widows at the battle         Medium Laser               LA
+for Johnston's Farm.)
+                                                                         Prototype Improved Jump Jets RT
+      Yet the Super Griffin's most ambitious improvement was its ex-
+perimental improved jump jet system. Developed to increase mobil-        Prototype Improved Jump Jets LT
+ity beyond the structural limitations of the day, these super-powered
+jets looked great on paper and provided greatly enhanced mobility        Notes: Features the following Design Quirks: Prototype,
+at no significant increase in thruster mass, but generated extreme       Rumble Seat.
+heat levels and were prone to violent explosions when damaged.
+
+      Along with the Super Wasps, the only working prototype
+Super Griffin was thrown into battle on 13 May 3022, and did not
+fare well. BattleROMs show the 'Mech using its extended jump
+range to surprise a Black Widows Rifleman and deliver a powerful
+attack, but the return fire from the Rifleman and a companion
+Phoenix Hawk penetrated the Super Griffin's right torso, striking a
+jump jet mounted there. The explosion in turn ignited the LRM
+magazine and destroyed the 'Mech utterly.
+
+    5
+
+
+CTF-0X CaTaPhRaCT
+
+Field Testing Summation: Cataphract command prototype                      Type: Cataphract
+Producer/Site: Earthwerks Limited, Tikonov                                 Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Unknown                                            Tonnage: 70
+Project Start Date: 3025
+Non-Production Equipment Analysis:                                         Equipment                     280                      Mass
+                                                                           Internal Structure:            4                         7
+      Electronic Warfare Equipment                                         Engine:                        6                         16
+                                                                                                          0
+overview                                                                         Walking MP:             14                         4
+      [A colleague sent me this tidbit while I was doing research for a          Running MP:                                        3
+                                                                                 Jumping MP:             176                        3
+paper on the Capellan March. His conclusion speaks for itself. -CA]        Heat Sinks:                Internal                      11
+                                                                           Gyro:                      Structure          Armor
+      Chris, you wanted to know about that Cataphract I was                Cockpit:                                      Value
+talking about? Well, here is all I got. A chat session transcript started  Armor Factor:                  3                 9
+it all. Some Capellan Succession Wars vet was bragging about how,                                        22                26
+one-on-one, the Capellans trashed the elite Kestrel Grenadiers.                  Head                                       9
+Wishful thinking? But look it up, the First Grenadiers were indeed               Center Torso            15                16
+destroyed. Took Hanse's personal intervention to keep them on                    Center Torso (rear)                        6
+the rolls. A recon raid that wipes out an entire 'Mech regiment?                 R/L Torso               11                22
+There had to be more to it. Why didn't the Capellan news jump all                R/L Torso (rear)        15                22
+over this story?                                                                 R/L Arm
+                                                                                 R/L Leg
+      Excerpt from AFFS debriefing of Sergeant-Major Nicholas
+Franklin: 27 May 3026                                                      Weapons and Ammo           Location   Critical  Tonnage
+                                                                           PPC                            RA        3           7
+      "The raid was Hasek-Davion's idea. We were getting shifted to        Medium Laser                   RA        1           1
+the Capellan front, and Michael thought he could use us to hit the         AC/5                           RT        4           8
+Cappies before they knew we were in theater. Make the Cappies              Ammo (AC) 20                   RT        1           1
+look weak, and give fuel to Hasek's call for war.                          Remote Sensor Dispenser                  1          .5
+                                                                           EW Equipment                 CT (R)      4         7.5
+      "The raid went to plan at first. We landed with minimal              Medium Laser                   LT        1           1
+interference, complete surprise at our numbers. We split into                                             LA
+detachments and went to hit them hard. We got the orders to move
+on to the secondary targets, when everything fell apart.                   Notes: Features the following Design Quirks: Command
+                                                                           BattleMech, Obsolete (3028), Rumble Seat.
+      "Even after we lost contact with the drop site, we proceeded
+with the plan. We were tearing up the [CENSORED] barracks when
+the first garbled comms came through. We went to hightail it back
+to the drop site ASAP.
+
+      "By the time we got there, command was a rubble. Cappies
+were everywhere. They saw us and we ...ran. Nothing else to do.
+A few stragglers from other detachments, they had been swarmed
+by [CENSORED]. Those new Ravens were everywhere. We finally
+arranged a landing zone and fortunately there were just enough
+DropShips left to get us out of there. You know the rest. Less
+than a battalion made it back. They say the Grenadiers are being
+deactivated. [CENSORED]."
+
+      So, why would the Capellans keep this quiet? I found a note in
+Tikonov's files. Their request for more EW components was denied.
+Tikonov never made the Raven, but the Cataphract? They'd be right
+on top of the enemy before anybody saw them--and, unlike the
+Raven, they could stay there. Several months before the raid, there
+is a record of a shipment of prototype Cataphracts to Sian. The rest
+is the Kestrel Grenadiers' nightmare.
+
+    6
+
+
+   MaD-4X MaRaUDER
+
+Field Testing Summation: Marauder experimental refit                            In the end, the MAD-4X was ahead of its time. Its advanced
+Producer/Site: Ronin Incorporated, Wallis                                 systems proved finicky and failed stress-testing under field
+Supervising Technician: Arlo Fenster                                      conditions, while the computer systems took up so much space
+Project Start Date: 3039                                                  inside the Marauder's cockpit that the ejection system had to be
+Non-Production Equipment Analysis:                                        removed and test pilots complained of the cramped working
+                                                                          space.
+      Binary Laser Cannon
+      Freezers                                                                  While the MAD-4X Marauder never appeared outside of
+      Prototype Endo Steel                                                Ronin's proving grounds, its basic design theory was still sound
+                                                                          and would be revived roughly forty years later as the MAD-9M (and
+overview                                                                  -9M2) Marauder upgrades that served so well during the Jihad.
+      [Bertram, this passed my desk just as I was about to send the file
+                                                                          Type: Marauder
+off to you. I love Marauders, my team loves Marauders, and I assume       Technology Base: Inner Sphere (Experimental)
+you love Marauders. Any Marauder is a good Marauder, right? If you        Tonnage: 75
+do consider publishing this document, I suggest omitting this entry, as
+I had no way to fact-check it. File it under "rumors".                    Equipment                     300                      Mass
+                                                                          Internal Structure:            4                        3.5
+      If confirmed by fact-check, this one is a perfect example of        Engine:                        6                         19
+"almost there" on the track set by Super Griffin and Starfire. -CA]                                      0
+                                                                                Walking MP:                                        8
+      The MAD-4X was one of two advanced technology designs                     Running MP:           18 [24]                      3
+that Ronin Inc. considered for production after the secrets of the              Jumping MP:                                        3
+Helm Core were unlocked. Pitted against the design that eventually        Heat Sinks:                   200                      12.5
+would become the MAD-5M, its creators tried to take a different           Gyro:                      Internal           Armor
+tack. With PPCs still in short supply throughout the Free Worlds          Cockpit:                   Structure          Value
+League (and most of those earmarked for Awesomes), the -4X team           Armor Factor:                                    9
+sought an alternative energy weapon that carried the same punch,                                         3                35
+but which languished in obscurity for much of the Succession Wars:              Head                    23                10
+the binary laser cannon.                                                        Center Torso                              23
+                                                                                Center Torso (rear)     16                 8
+      Nestling the lasers inside the weapons pods of a Marauder's               R/L Torso                                 22
+arms was easy, but insulating them with advanced Star League-                   R/L Torso (rear)        12                20
+style cooling jackets and locally produced knock-offs of the NAIS               R/L Arm                 16
+experimental freezers proved far more challenging. In the end,                  R/L Leg
+the technicians had to remove the secondary lasers normally
+found within the MAD's arm pods, commandeering their emitter              Weapons and Ammo           Location   Critical  Tonnage
+housings for the blazers.                                                 Binary Laser Cannon            RA        4           9
+                                                                          SRM 6                          RT        2           3
+      To make up for this loss of the secondary firepower, the            Ammo (SRM) 15                  RT        1           1
+design team replaced the Marauder's signature dorsal cannon               SRM 6                          LT        2           3
+with a pair of six-tube Thunderstroke SRM launchers, intending to         Ammo (SRM) 15                  LT        1           1
+both augment total short range firepower, and take advantage of           Binary Laser Cannon            LA        4           9
+the holes the MAD-4X was expected to create with its main guns.
+This offered the added bonus of eliminating the fragile connection        Notes: Features the following Design Quirks: Improved Cooling
+point between the Whirlwind autocannon and the hull.                      Jackets (Binary Lasers), Combat Computer, Cramped Cockpit,
+                                                                          Difficult to Maintain, No Ejection System.
+      Even with the additional cooling jackets, the MAD-4X still
+ran far too hot. Lead technician Arlo Fenster's solution was two-
+pronged. A total of six freezer heat sinks were installed in the
+machine, along with an advanced computer monitoring system
+derived from the venerable Stalker.
+
+      To accommodate the increased load, the MAD-4X was built
+around a custom-made endo steel frame, which allowed for slightly
+more armor to protect the vulnerable waist rotator.
+
+7
+
+
+   ZEU-6Y ZEUS
+
+Field Testing Summation: Zeus limited production variant                     [The above evaluation (courtesy of ComStar) was too harsh--
+Producer/Site: Defiance Industries, Hesperus II                        or, perhaps, deliberately misleading--as the -6Y is an example of
+Supervising Technician: Gerhard Hoffman                                a fairly successful, albeit inefficient experiment. This 'Mech was,
+Project Start Date: 2922                                               in fact, produced (albeit in limited numbers), thanks to Defiance's
+Non-Production Equipment Analysis:                                     ability to completely manufacture them on-site with no "lostech"
+                                                                       components. The -6Y's omission from Technical Readout: 3025
+      Binary Laser Cannon                                              speaks volumes about ComStar's dedication to free and accessible
+                                                                       information. -CA]
+overview
+      The Zeus was a reliable, roomy platform, with spare parts        Type: Zeus
+                                                                       Technology Base: Inner Sphere (Experimental)
+available in quantity and many chassis on-hand for tinkering. This     Tonnage: 80
+made it the perfect testbed for a host of Defiance projects over the
+centuries, most of questionable utility. The ill-fated -6Y was one     Equipment                     320                      Mass
+such project. The -6Y did not originate out of any great love for the  Internal Structure:            4                         8
+long-languishing blazer cannon, but rather from a desire to create     Engine:                        6
+a Zeus that was easier to maintain than the standard -6S--an issue                                    0                       22.5
+of increasing importance as the technological dark age known as              Walking MP:             17
+the Third Succession War progressed.                                         Running MP:                                        7
+                                                                             Jumping MP:             184                        4
+      The -6Y's concept began first with the downgrade of its          Heat Sinks:                Internal                      3
+missile launcher. Ad hoc battlefield repairs over the past century     Gyro:                      Structure                   11.5
+had demonstrated that the housing for the troublesome fifteen-         Cockpit:                                      Armor
+tube Coventry Star Fire missile launcher could easily adapt to take    Armor Factor:                  3              Value
+a more conventional ten-tube launcher instead. This eliminated the                                   25                 9
+only maintenance headache on a design otherwise almost as tech-              Head                                      26
+friendly as the Orion. Considering a variant model Zeus that would           Center Torso            17                 9
+adopt this improvisation as standard, Defiance engineers explored            Center Torso (rear)                       18
+the notion further with the -6Y, when the discussion turned to the           R/L Torso               13                 6
+issue of what to do with the weight thus saved.                              R/L Torso (rear)        17                22
+                                                                             R/L Arm                                   24
+      Where most suggestions favored increased armor or                      R/L Leg
+ammunition, some designers argued instead for anti-infantry
+weapons. At some point, a particularly charismatic engineer            Weapons and Ammo           Location   Critical  Tonnage
+remembered the unloved binary laser cannon, and successfully           LRM 10                         RA        2           5
+petitioned for its use in place of the 'Mech's Thunderbolt large       Ammo (LRM) 12                  RT        1           1
+laser mount in the left torso. Given that the Thunderbolt was slow     Binary Laser Cannon            RT        4           9
+to manufacture at the time and there were fears that it too might      AC/5                           LA        4           8
+join the ranks of lostech in the near future, the bulkier and brutish  Ammo (AC) 20                   LA        1           1
+blazer cannon seemed a good choice that would also provide
+the long-desired punch of a PPC without any of the troublesome         Notes: Features the following Design Quirks: Easy to Maintain,
+technical issues that prompted the PPC to be removed from the          Improved Cooling Jacket (Binary Laser), Rumble Seat.
+original Zeus specs in the first place.
+
+      Unfortunately, initial optimism soon turned to frustration
+as it was learned that repeated firing of the blazer often resulted
+in catastrophic myomer bundle failures. Not even a redesign of
+the left torso area to improve its heat dissipation could resolve
+the matter, nor could the final solution of moving the blazer to a
+right-shoulder mount. As this engineering nightmare completely
+negated the other maintenance benefits the -6Y was specifically
+built to address, the project was abandoned after only a few
+prototypes were built.
+
+8
+
+
+   K-3N-KRhQ KISO COMMaNDMECh
+
+Field Testing Summation: Kiso support refit                                  And here my own speculations begin. The Kiso was a marvel
+Producer/Site: Unknown                                                 of engineering, but only few existed in the Succession Wars era. I
+Supervising Technician: Unknown                                        would argue that based on the low numbers and military use only
+Project Start Date: speculated 2820s, based on Kiso and CCM            at the regimental level, any Kisos they employed would almost have
+availability                                                           to be refitted to the HQ standard to make them viable assets. I have
+Non-Production Equipment Analysis:                                     sent one of my PhD students to Proserpina for further research. I
+                                                                       trust her paper will shed more light on this intriguing unit.
+      Collapsible Command Module
+
+overview                                                               Type: Kiso CommandMech
+      The following is my own summary; primary sources consisted       Technology Base: Inner Sphere (Experimental)
+                                                                       Tonnage: 100
+of the attached factory specs as well as various intelligence
+fragments. No coherent piece of information on this Industrial         Equipment                                              Mass
+CommandMech exists to my knowledge.                                                                                             20
+                                                                       Internal Structure:         IndustrialMech              8.5
+      The 'Mech-carried mobile field HQ known as the "Collapsible
+Command Module" was made famous by being an intrinsic part of          Engine:                     200 Fusion                   0
+the Cyclops assault 'Mech. This module, essentially a container for                                                             2
+equipment that a regimental command unit can carry on a 'Mech's               Walking MP:                   2                   6
+torso like a giant backpack, was seen as a revolutionary concept                                                              15.5
+by some, but to others, a folly--especially when the use of the               Running MP:                   3        Armor
+technology passed into obscurity through the Succession Wars.                                                        Value
+Indeed, while the Cyclops brought this particular technology to fame,         Jumping MP:                   0           9
+the HQ Cyclops--an assault-weight BattleMech--was left almost                                                          23
+unarmed to offset the weight of its cargo. That the CCM effectively    Heat Sinks:                         10          16
+turned a potentially powerful combatant into a non-combatant by                                                        22
+its very presence made it more a liability in the increasingly 'Mech-  Gyro:                                           14
+starved armies of the Successor States, so many military designers                                                     32
+proposed that the use of such equipment would best be served by        Cockpit (Command Console):                      32
+mounting them on non-combat units in the first place.
+                                                                       Armor Factor (Heavy Industrial): 248
+      Apparently, for the Draconis Combine, at least one answer
+to the HQ Cyclops was a specifically modified Kiso. I only have one                                Internal
+holopic and the attached stats that were relayed to me when I
+probed my academic contacts at the University of Proserpina                                        Structure
+about a wonderfully successful delaying action on Paris in 2967.
+(Dr. Michael Miller says "hi", by the way.)                                   Head                          3
+
+      Orchestrated by Sho-sa Logan Kurita, a distant cousin of the            Center Torso                 31
+Combine's ruling family and commander of third battalion in the
+now-deceased First Proserpina Hussars, the DCMS force held off a              Center Torso (rear)
+vastly superior Davion invasion on the southern continent. In an
+environment that consisted of hundreds of square kilometers of                R/L Torso                    21
+rolling hills and light woods, the Kuritan headquarters was never
+detected, despite countless headhunter sweeps.                                R/L Torso (rear)
+
+      I suspect the pictured Kiso--nicknamed "The Dog" in what                R/L Front Leg                21
+was probably fond mockery--featured the HQ refit and supplied
+its battalion command with all necessary resources. Indeed, there is          R/L Rear Leg                 21
+hardly a more appropriate platform for the CCM than this big quad.
+With superior communications to all other WorkMechs in existence,      Weapons and Ammo Location               Critical  Tonnage
+a stable platform, lift hoists and cargo containers to support the                                                2           1
+command module, the Kiso is simply ideal to bear the sixteen-ton       2 Searchlights              RFL            2           1
+weight of a collapsible module during a mobile campaign.                                                          12         16
+                                                                       2 Searchlights              RRL (R)        2          20
+                                                                                                                  2           1
+                                                                       Collapsible Command Module RT              1          .5
+                                                                                                                  1          .5
+                                                                       2 Cargo Containers          CT             3           3
+                                                                                                                  3           3
+                                                                       2 Machine Guns              LT             2           1
+                                                                                                                  2           1
+                                                                       Machine Gun                 LT (R)
+
+                                                                       Ammo (MG) 100               LT
+
+                                                                       Communications Equipment LT
+
+                                                                       Lift Hoist                  LT
+
+                                                                       2 Searchlights              LFL
+
+                                                                       2 Searchlights              LRL (R)
+
+                                                                       Notes: Features the following Design Quirks: Improved
+                                                                       Communications, Non-Standard Parts, Stable.
+
+9
+
+
+    J. EDGaR LIGhT hOvER TaNK (CELL)
+
+Field Testing Summation: J. Edgar field refit                                    Type: J. Edgar Light Hover Tank (Cell)        Weapons and Ammo  Location  Tonnage
+Producer/Site: Scarborough, Al Na'ir                                             Movement Type: Hover                          Light Rifle         Turret       3
+Supervising Technician: Unknown                                                  Tonnage: 25                                   Ammo (Rifle) 18     Body         1
+Project Start Date: 2998                                                                                                       2 Machine Guns      Turret       1
+Non-Production Equipment Analysis:                                               Equipment                               Mass  Ammo (MG) 100       Body        .5
+                                                                                 Internal Structure:                      2.5
+      Light Rifle (Cannon)                                                       Engine:                145                6   Notes: Features the following Design Quirks: Non-Standard Parts.
+                                                                                                      Fuel Cell
+overview                                                                               Type:                               0
+      War stirs up all manner of unusual finds. For example one of my                  Cruise MP:        11               1.5
+                                                                                       Flank MP:         17               2.5
+archives from the FedCom era tells of a fascinating piece of what-might-         Heat Sinks:              1                0
+have-been that the Davions came across during a data raid on Quentin. It         Control Equipment:                        .5
+turns out our neighbors in the Draconis Combine were looking to re-engine        Lift Equipment:        104               6.5
+their J. Edgars back before the turn of the century. Only, in this case, unlike  Power Amplifier:      Armor
+that ICE modification everyone seemed to be using, Scarborough, Ltd. on          Turret:               Value
+Al Na'ir sought to employ fuel cells back in 2998.                               Armor Factor:
+                                                                                                         30
+      It is often hard to remember that the Inner Sphere was facing complete           Front           19/19
+technological collapse barely sixty years ago. For decades before that, fusion         R/L Side
+engines were harder to produce and grew increasingly rare, so it became                Rear              12
+standard practice to appropriate them for use in BattleMechs rather than               Turret            24
+vehicles. Scarborough was familiar enough with the specs that made the
+standard combustion engine refit for the J. Edgar so common, but opted to
+seek alternatives to retain the performance curve of a fusion engine.
+
+      Their fuel cell refit offered a number of advantages, the most important
+of which being the ability to attain greater engine power for less weight
+lighter than a comparable ICE, thus making it possible for the J. Edgar to
+go fusion-free without a significant loss in land speed. Unfortunately, the
+rest of the refit graphically revealed the state-of-the-art at the time. In a
+highly questionable move, the successful Type 18 laser and Harvester SRMs
+were replaced with a light rifle and a pair of machine guns--armament that
+was all but ineffective against modern armor. Just what the designers were
+thinking is unclear as better weapons were available even then. Perhaps,
+as with the Pike Support Tank, they were anticipating a time in the near
+future when military vehicles had degraded even further--or perhaps
+the vehicle was being considered for sale to paramilitary organizations
+below the DCMS. Whatever the case, it was not the weapons choice that
+doomed the tank, but rather the engine. A poor choice of catalyst and a
+faulty reclamation system saw it produce excessive heat and insufficient
+power, while its more limited endurance compared to a standard IC engine
+was a further drawback.
+
+      Though flawed, the fuel cell-modified J. Edgars did show promise and
+funds were allocated for further development, only to see then-Coordinator
+Hohiro Kurita divert spending to pay for the Combine's lavish millennial
+celebrations. The stalled program would not long outlive the Coordinator.
+As part of Coordinator Takashi's military reforms, "marginal" programs like
+military fuel cell research were cut in favor of proven technologies, leaving
+this vehicle a footnote in the annals of military history.
+
+10
+
+
+    KESTREL SCOUT vTOL
+
+Field Testing Summation: Kestrel scout variant                                     Type: Kestrel Scout VTOL                 Turret:                             0
+Producer/Site: Blackwell, Outreach                                                 Movement Type: VTOL                      Armor Factor:
+Supervising Technician: Unknown                                                    Tonnage: 25                                                        24        1.5
+Project Start Date: 3030                                                                                                          Front
+Non-Production Equipment Analysis:                                                 Equipment                                      R/L Side            Armor
+                                                                                   Internal Structure:                            Rear
+      VTOL Jet Booster                                                             Engine:                                        Rotor               Value
+
+overview                                                                                 Type:                        Mass                            8
+      [As my friend Benjamin Morrison (of what is left of Wolfnet) sent me               Cruise MP:                    2.5
+                                                                                         Flank MP:                     12                             5/5
+various pieces of requested information on the Buffalo and Starfire, we got        Heat Sinks:
+talking about various other experimental Succession Wars-era designs. This         Control Equipment:         160       0                             4
+is his recount of a specialized variant of a specialized helicopter. Of course,    Lift Equipment:             ICE     1.5
+the Dragoons are completely outside of the box in terms of lostech; they were,     Power Amplifier:            12      2.5                            2
+after all, working from a tech base that most Houses have yet to reach even                                  18 (24)    0
+today. -CA]                                                                                                     0           Weapons and Ammo          Location  Tonnage
+                                                                                                                            2 Machine Guns              Front        1
+                                                                                                                            Ammo (MG) 100               Body        .5
+                                                                                                                            Communications Equipment    Body         1
+                                                                                                                            VTOL Jet Booster            Body       1.5
+                                                                                                                            VTOL Mast Mount             Rotor       .5
+                                                                                                                            Remote Sensor Dispenser      Rear       .5
+
+      Quite possibly the rarest VTOL variant in the Inner Sphere, the Kestrel                                               Notes: Features the following Design Quirks: Difficult to Maintain.
+Scout was developed by Blackwell Industries for use by Wolf's Dragoons'
+Seventh Kommando and Special Recon Group. Intended to serve as a
+highly mobile and unseen reconnaissance platform, only a handful of these
+vehicles was ever built before the Dragoons' reorganization folded the SRG
+into the new Home Guards.
+
+      The Kestrel Scout is ideally configured to gather information without
+being detected and relay it to friendly forces. It accomplishes this by
+incorporating a sophisticated camera system in a special mast mount above
+the main rotor assembly, enabling the craft to remain safely concealed
+behind hills or trees, to observe an area without being exposed to hostile
+fire. In addition to this, an aft dispenser allows the Kestrel to "seed" a target
+zone with air-dropped remote sensors as it passes. The high-powered
+communications equipment carried within the helicopter itself not only
+enables its crew to keep in touch with these remotes, but also offers
+superior ability to cut through most ambient ECM and report its findings.
+
+      Of course, for any recon vehicle, speed is of critical importance. The
+design team was unable to increase the Kestrel's thin armor shell without
+compromising its capabilities as a scout. Thus, they turned towards
+improving the pilot's ability to escape and evade enemy fire by installing
+turbojet rockets in the VTOL's stubby wings. These jet boosters provided
+the Kestrel with enough short-term thrusts to achieve air speeds up to two
+hundred and sixty kilometers per hour, enough to outpace even the fastest
+hover tanks of its day.
+
+      All of these upgrades naturally came at a price. The large amount of
+radio gear, racks for the remote sensors and the jet boosters combined to
+eliminate the Kestrel's once-sizable troop compartment. Combined with
+its minimal armor and armament, this fact--more than anything--limited
+the variant's deployment in any mission not strictly focused on gathering
+intelligence.
+
+11
+
+
+    CONDOR hEavY hOvER TaNK (FISSION)
+
+Field Testing Summation: Condor fission engine test bed                                [Even from a less farcical standpoint, the fission engine Condors' failure  Turret:                          .5
+Producer/Site: Unknown                                                           makes sense. As a power source whose development has stagnated for                Sponson Turrets:
+Supervising Technician: Unknown                                                  centuries now, fission engines rated for combat duty simply cannot perform        Armor Factor:                    .5
+Project Start Date: Early thirty-first century                                   any better than a comparable internal combustion engine--while costing
+Non-Production Equipment Analysis:                                               more than their high-tech fusion equivalents. Even the Capellans reasoned               Front       136            8.5
+                                                                                 this one out in short order, and likely shelved the concept before wasting any          R/L Side
+      Sponson Turrets                                                            further effort on the folly of improving a dead technology. -CA]                        Rear        Armor
+                                                                                                                                                                         Turret
+overview                                                                                                                                                                             Value
+      [Sometimes, even the tabloids get it right. The following is an
+                                                                                                                                                                                     40
+"informational" clip taken from Bild von Tharkad. Yes, the old tabloid
+magazine. Humor me. A quick bit of research proved the essence of the article                                                                                                        25/25
+to be correct, although I've made a few amendments for clarity's sake. -CA]
+                                                                                                                                                                                     21
+      In the early thirty-first century, House Liao attempted to upgrade its
+Condor heavy hover tanks without tapping its dwindling reserves of fusion        Type: Condor Heavy Hover Tank (Fission)                                                             25
+plants. As fusion engines remained desperately needed for BattleMechs            Technology Base: Inner Sphere (Experimental)
+and heavy tanks, the Capellan engineers took some old Condor husks               Tonnage: 50                                                                       Weapons and Ammo     Location    Tonnage
+and replaced their damaged combustion engines with mothballed fission                                                                                              3 Medium Lasers        Turret         3
+models. How they could possibly think this was a good idea is probably           Equipment             165                     Mass                                Machine Gun                          .5
+even beyond the abilities of today's Capellans to explain, but it was a          Internal Structure:  Fission                    5                                 Vehicle Flamer    Right Sponson      .5
+different time, those Succession Wars.                                           Engine:                                        16                                 Machine Gun       Right Sponson      .5
+                                                                                                         8                                                         Vehicle Flamer    Left Sponson       .5
+      [Surprisingly insightful for Bild von Tharkad, but they soon return to           Type:            12                       4                                 Ammo (MG) 200     Left Sponson        1
+their usual standards. The following description is factually incorrect in its         Cruise MP:        9                      2.5                                Ammo (Flamer) 40                      2
+assumption that these modifications were undertaken on standard Condor                 Flank MP:                                 5                                                         Body
+bases. We believe instead that the fission engine "upgrades" more likely tested  Heat Sinks:                                     0                                                         Body
+on the urban combat flamer variants, which would have required far less          Control Equipment:
+structural alteration. -CA]                                                      Lift Equipment:                                                                   Notes: Features the following Design Quirks: Non-Standard Parts.
+                                                                                 Power Amplifier:
+
+      To make up for the additional weight consumed the engine shielding,
+the Capellans decided to remove the Condor's autocannon and replace it
+with a third medium laser. This choice, which traded tonnage for reach,
+demonstrated once again that the engineers had no idea what they were
+doing. After all, not only would this change force their fragile hover tank
+close in with its targets, the added heat sink needs would virtually offset the
+weight savings made possible by swapping the gun out in the first place.
+
+      [But then the Capellans have a history of modifying standard Condors
+with short-ranged lasers, so that's not news. -CA]
+
+      At this point someone with some brains must have chimed in, because
+they did decide to address protection with an additional two and a half tons
+of armor and some additional anti-personnel weaponry. A vehicle flamer
+and machine gun, one each mounted on side sponson turrets, gave this
+Condor better ability to defend itself against infantry forces at point-blank
+range--without distracting the main gunners at the same time.
+
+      Still, even these last two additions did not stave off the inevitable
+failure. The few tanks that could be put together from the old husks ran out
+of replacement fission engines after just a few years in operation.
+
+12
+
+
+    BUFFaLO DRONE BOMB
+
+Field Testing Summation: Low-tech defense solution                              Type: Buffalo                                             Weapons and Ammo          Location  Mass
+Producer/Site: Various                                                          Chassis Type: Hover (Large)                               Ammo (MG) 900               Body     4.5
+Supervising Technician: Field Technicians                                       Mass: 100 tons
+Project Start Date: N/A                                                         Equipment Rating: D/X-F-F (Experimental)
+Non-Production Equipment Analysis:
+                                                                                Equipment                                           Mass  Crew: 0 (Drone)                     1 Door (Rear)
+      Booby Trap                                                                Chassis:                                             30   Cargo:
+      Supercharger                                                              Engine/Controls:                                    23.5
+                                                                                                                                             1 Container (10 tons)
+overview                                                                              Cruise MP:                                      0
+      The history of warfare is littered with instances of civilian vehicles          Flank MP:        Electric (Fuel Cell)           6   Notes: Features Booby Trap (10 tons), Drone (Remote) Operating System
+                                                                                Heat Sinks:                      5                    3   (10.5 tons), Supercharger (2.5 tons).
+being turned into deadly booby traps for the opposing military. One             Fuel:
+infamous historic example of this is Anton Marik's "kitchen sink" defense       Armor Factor (BAR 5):         8 (10)         Armor
+of New Delos. While the battle itself was decided long before it even started                                    0           Value
+because of the discrepancy of skill and will between the combatants,                  Front
+transcripts recounting the decimation of Summer's Company (a part of                  Front R/L Side        1,702 km           18
+Charlie Battalion, in Wolf's Dragoons' Delta Regiment) were used in several           Rear R/L Side             93           15/15
+media broadcasts following the end of the rebellion, to emphasize the                 Rear                                   15/15
+terror tactics Anton's forces pursued as their desperation mounted.                                          Internal
+                                                                                                            Structure          15
+      In the transcripts, elements of Summer's Company were securing
+a convoy of rebel hovertanks, when several of the vehicles detonated.                                           10
+The blasts were so intense that they vaporized the nearby Dragoons'                                             10
+BattleMechs, briefly convincing the mercenaries that the rebels were                                            10
+employing tactical atomics against them. The company sustained heavy                                            10
+casualties and nearly routed in panic.
+
+      After-action investigations revealed that the entire incident had been
+a trap. The vehicles in question were large Buffalo hovercraft, operating
+under remote control and fitted with packed with enough explosives
+to rival a tactical weapon's force--if not its area of effect. Many of these
+vehicles also carried tons of munitions such as surplus machine gun ammo
+or Inferno missiles specifically to increase their devastating blasts. The use
+of these support vehicles as Trojan horses offered not only the highest
+destructive potential given their payload capacity, but virtually guaranteed
+the enemy would get in close enough to suffer damage, as the capture of
+logistical vehicles was a key part of the loyalists' strategy.
+
+      In the recent Word of Blake Jihad, Buffalos once again became the
+favored vessels for suicide bombers, likely inspired by tales from the Marik
+Civil War. During the battle for Terra, in fact, many reports demonstrated
+Buffalo drone hovertrucks that were equipped for ECCM work, with some
+sporting thicker, military-grade armor and even actual nuclear payloads.
+
+      Fortunately, most drones are the work of a desperate force already
+strapped for resources, and most have historically been jammed and
+rendered harmless by even the simplest of electronic countermeasures.
+While this does not negate the possibility of living suicide drivers make up
+for the lack of remote operations, modern technology at least offers some
+defense against this more insidious use of technology.
+
+13
+
+
+    oarece Superheavy MBT
+
+Field Testing Summation: House Marik limited production                         Type: oarece Superheavy MBT                         Weapons and Ammo  Location       Tonnage
+Producer/Site: Earthwerks-FWL Inc., Keystone                                    Technology Base: Inner Sphere (Experimental)                                             14
+Supervising Technician: Tavian Vladimirescu                                     Movement Type: Tracked                              AC/20             Turret              6
+Project Start Date: 2881                                                        Tonnage: 175                                                                             12
+Non-Production Equipment Analysis:                                                                                                  Ammo (AC/20) 30   Body                3
+                                                                                                                                                                          6
+      Super-Heavy Vehicle                                                                                                           AC/10             Turret              2
+                                                                                                                                                                         .5
+overview                                                                                                                            Ammo (AC/10) 30   Body                1
+      [Pulled this one from some of my Marik associates. While the loss of                                                                                                7
+                                                                                Equipment                                     Mass  AC/2              Turret
+technology was a very real threat, it does seem ironic rather that this over-   Internal Structure:                            35
+specialized design was chosen to combat it. -CA]                                Engine:                                        7.5  Ammo (AC/2) 90    Body
+
+      The devastation of the Second Succession War left the Free Worlds               Type:             350                     0   Machine Gun       Front
+League with a severe shortage of combat vehicle manufacturers. With                   Cruise MP:      Fuel Cell                 9
+the loss of Bainsville's Vickers-Shellingford Armor Company, the FWLM                 Flank MP:                                 0   Ammo (MG) 200     Body
+lost its last reliable source of battle tanks and spelled the end of the Tiger  Heat Sinks:               2                     0
+medium tank. Worse, with the increasing loss of sophisticated engineering       Control Equipment:        3                    4.5  Limited Amphibious Equipment --
+knowledge, some speculated that the ability to design and construct new         Lift Equipment:           1                   40.5
+BattleMechs could be lost within the next three or four generations, thus       Power Amplifier:                                    Notes: Features the following Design Quirks: Accurate Weapon (AC/2),
+imperiling the realm's entire defense.                                          Turret:                 648                         Difficult to Maintain, Non-Standard Parts, Obsolete/2915, Poor Performance.
+                                                                                Armor Factor:          Armor
+      Knowing the FWLM needed a heavy-hitting armored vehicle to regain                                Value
+its edge, Captain-General Philippa Marik tasked Earthwerks Incorporated               Front
+with developing a new combat vehicle both less sophisticated and more                 R/L Front Side    110
+survivable than a BattleMech. The ideal vehicle would also need to be                 R/L Rear Side    92/92
+capable of rapid mass-production, to fill out the League's thinning military          Rear             92/92
+ranks and boost its defenses as quickly as possible.                                  Turret
+                                                                                                         60
+      Initial design goals called for a vehicle with twice the frontal armor                            110
+of any existing design, able to handle all-types of terrain, and built around
+a non-fusion engine. The original prototype, dubbed Soarecar (in honor
+of Helios' chariot), was a mundane vehicle sporting a pair of class five
+autocannons. While its armor protection was stellar, this tank still fell well
+short of the BattleMech-level firepower and durability the LCCC demanded.
+
+      For the next two decades, Earthwerks repeatedly reworked its designs
+to meet the increasingly impossible demands of the League's procurement
+office, each time increasing the vehicle's weight. The final design--unveiled
+at last in 2904--was gargantuan, so much so that the Romanian-speaking
+designers had long since abandoned its original name for "oarece"
+(mouse), as an ironic pun.
+
+      Built around a specially developed, battlefield-grade fuel cell engine,
+the oarece featured three classes of autocannons in its turret, including
+an Imperator Zeta to shatter the limbs of enemy 'Mechs and a Smoothie-2
+for anti-aircraft work. Though its ground speed was slow, the vehicle was
+placed into limited production to fill the desperate need for heavy armor.
+Little over a hundred had been built by the time House Marik finally
+captured Shiro III, home of Grumman Amalgamated. With the capture of
+the factory that still produced the venerable (and, ultimately, far superior)
+Ontos tank, orders for the oarece plummeted. A few years later, production
+of the superheavy vehicle was finally cancelled.
+
+14
+
+
+SF-1X STaRFIRE
+
+Field Testing Summation: Experimental airframe                        Starfires were still reportedly flying even during the occupation
+Producer/Site: Banzai Weapons Design Company, New Avalon              of the FedSuns capital. Of course, by then, with their production
+Supervising Technician: Dr. B. Banzai                                 lines long destroyed and technology advanced well beyond their
+Project Start Date: 3028                                              capabilities, these fighters had become relics of a bygone age.
+Non-Production Equipment Analysis:
+                                                                      Type: Starfire
+      Prototype Ultra Autocannon/5                                    Technology Base: Inner Sphere (Experimental)
+      Prototype Ferro-Aluminum Armor                                  Tonnage: 55
+
+overview                                                              Equipment                   275                     Mass
+      The discovery of the Helm Memory Core was, of course, the       Engine:                       7                     15.5
+                                                                                                   11
+watershed event that sparked the Inner Sphere's technological               Safe Thrust:            7                      10
+renaissance. Though other discoveries and research were gradually           Max Thrust:            20               5
+dragging us out of the technology dark age of the Succession          Structural Integrity:
+Wars were being made, the so-called Gray Death Core kicked            Heat Sinks:                 125                       3
+this recovery into overdrive, especially in the military fields.      Fuel: 400                  Armor                      7
+With manufacturing still limited by centuries of decline, the first   Cockpit:                   Value
+beneficiaries of this revival were, naturally, the older and proven   Armor Factor (Ferro):
+machines that still remained on the modern battlefield. Newly                                      42
+developed machines, in the meantime, found use as test beds, and            Nose                 31/31
+survived more often than not only in a niche role.                          Wings
+                                                                            Aft                    21
+      The Starfire is an example of these test beds. As basic as its
+airframe is when reviewed today, the craft was groundbreaking for
+being one of the first new designs of its day--albeit one devised
+specifically for testing. Wolfnet reached this same understanding
+when they included the fighter in their update of ComStar's original
+3026 Technical Readout. The following was Wolfnet's abstract:
+
+      The Starfire was an early upgraded technology project of
+the NAIS, following the dissemination of the Gray Death Memory
+Core. Based on the Star League's Hellcat II frame, the newly created
+Starfire was the aviation research project running alongside the
+development of the Axman and Caesar BattleMechs. Unlike the
+'Mechs, the aerospace fighter never saw widespread deployment,
+as its construction was archaic and did not offer advantages
+over line units. It was, however, an exemplary testbed, and easily
+modified to trial a slew of new weapons, armor and heat sink
+systems.
+
+      The Starfire was exemplary, but I find it interesting that      Weapons and Ammo Location Tonnage Heat SRV                             MRV  LRV  ERV
+Wolfnet's coverage shows discrepancies. In their 3050 Inner Sphere                                                                             7
+brief, they noted that the fighter reached actual production, while   Prototype Ultra AC/5   Nose       9           2                    7        7    --
+the TR 3026 revision essentially called it a stillborn concept.                                                                               --
+                                                                      Ammo (UAC-P) 20        --         1                                     --
+      As always, the truth is somewhere in the middle: while most                                                                             --
+rediscovered Star League weapons were tested on the Starfire,         2 Medium Lasers        RW         2           3                    5        --                   --
+the Ultra autocannon was of most interest (in typical Davion
+fashion). While the initial Starfires were hand-built custom craft,   2 Medium Lasers        LW         2           3                    5        --                   --
+each with a different payload, the SF-1X that featured the Ultra
+AC/5 entered limited production until the mid-3040s. Most of          Small Laser            Aft        .5          --                   --       --   --
+these ultimately appeared in the ranks of the NAIS Training Cadre.
+While the prototype featured in the NAIS museum did not survive       Notes: Features the following Design Quirks: Atmospheric Flyer, Modular Weapons, Obsolete/3045.
+the Word of Blake's New Avalon rampage, a few of the Cadre's
+
+    15
+
+
+TSURU vIP aIRCRaFT
+
+Field Testing Summation: Military VIP Transport                           Type: Tsuru                                     Weapons and Ammo
+Producer/Site: Wakazashi Enterprises, Kervil                              Chassis Type: Fixed Wing (Medium)               None
+Supervising Technician: Unknown                                           Mass: 100 tons
+Project Start Date: 3021                                                  Equipment Rating: D/X-E-E (Experimental)        Crew: 6 (1 officer, 5 enlisted/non-rated)
+Non-Production Equipment Analysis:
+                                                                                                                          Cargo:
+      Chaff Pods
+                                                                          Equipment                                 Mass  15 tons standard                           1 Door (Aft)
+overview                                                                  Chassis:                                  22.5
+      The details on this one come through some corporate                 Engine/Controls:        Fusion             29   Notes: Features Armored and STOL Chassis Modifications, 4 Chaff Pods (4 tons, RW/LW/2 Aft),
+                                                                                                     5                    Communications Equipment (3 tons), 6 crew and 14 passenger ejection seats (2 tons), 1 first-class
+contacts at Avanti Industries. When their highly luxurious Zanadu               Safe Thrust:         8                0   quarters (10 tons).
+Air Bus debuted in 3004, it spawned a number of imitators from                  Max Thrust:          5                8
+rival states. One of the more successful copies was Wakazashi             Structural Integrity:      0               6.5
+Enterprises' Graceful Crane, which first appeared in 3007. While a        Heat Sinks:
+mere luxury airliner is not remarkable, this special VIP variant did      Fuel:                    400
+catch some interest.                                                      Armor Factor (BAR 10):   103
+                                                                                                  Armor
+      Soon after Vasily Cherenkoff was promoted to Warlord of the               Nose              Value
+Dieron Military District, Wakazashi received orders to create a new             Wings               24
+military transport specifically for his use. The brief stated that the          Aft               24/24
+warlord required a swift aircraft, capable of carrying himself and his                              31
+senior staff safely, yet with the luxury afforded by one of his rank.
+
+      Working from an existing airframe to ensure a speedy delivery,
+Wakazashi set about modifying the Graceful Crane. Deciding to use a
+more traditional name, the Tsuru (Japanese for crane) was the result.
+Its structure was heavily reinforced, allow it to mount the strongest
+possible armor, which was thickened to maximum tolerances. Three
+tons of military grade communications equipment was installed, so
+the warlord could be kept abreast of all developments even in flight,
+and enabling the aircraft to serve as a basic headquarters unit if
+necessary. In a pinch, the comms gear could also be used to project
+an ECCM field around the aircraft, to combat hostile electronic warfare.
+
+      For the Tsuru's passengers, the Graceful Crane's lavish fittings
+were retained, and even enhanced with the addition of purpose-
+built luxury quarters catering to the warlord's every whim. As a
+further safety measure, ejection seats were provided for all the
+passengers and crew. (Lurid rumors suggest that Cherenkoff
+required an extra large seat built to accommodate his bulk, but
+no proof of this has ever arisen.) To ensure the warlords safety
+even upon landing, the cargo bay was expanded to hold a variety
+of armored limousines, so Cherenkoff could transit from his air
+transport to his motorcade without exposing himself to sniper fire.
+
+      The Tsuru's final feature is its most intriguing. Taking
+precautions to the extreme, Wakazashi installed primitive chaff
+pods in the aircraft's wings and aft quarters of. Though the
+technology had existed since the earliest days of powered flight in
+one form or another, these pods had become a rarity by the thirty-
+first century, thanks to continual advances in missile targeting
+technology. Nevertheless, Wakazashi thought included them as a
+"spare no expense" measure to guarantee Cherenkoff's approval.
+The decision clearly paid off; pleased with the resulting design,
+Cherenkoff requested only one final touch, and ordered his Tsuru
+painted red, to match the color of his Atlas.
+
+    16
+
+
+    GaME RULES
+
+                                                                   design Quirks
+                                                                          Every prototype and primitive unit described in this Experimental Technical Readout has one or more listed positive and/or negative Design
+
+                                                                   Quirks (see p. 193, SO). These quirks are included to give each design a unique flavor based upon its history and use in the post Star League era
+                                                                   known as the Succession Wars. Use of these quirks is optional and should be agreed upon by all players before play begins.
+                                                                   Prototype improved Jump Jets
+
+                                                                          The concept of the improved-range jump jet technology finally reached fruition in the late 3060s, but had previously been attempted at various
+                                                                   stages of Succession Wars history. The most famous near-breakthrough was House Davion's experiments on Hoff in the early 3020s. While prototype
+                                                                   improved jump jets were lighter and smaller than their modern incarnations, they ran hotter and were prone to exploding when damaged. After
+                                                                   the project's destruction in the midst of the Wolf's Dragoons' raid on Hoff, further development was halted. Compared to the old system, modern
+                                                                   improved jump jets feature additional shielding and cooling circuits, making them bulkier and heavier, but ultimately safer and much more reliable.
+
+                                                                          Prototype improved jump jets have identical construction and game rules as standard jump jets (see p. 225, TM), but--like modern improved
+                                                                   jump jets--the offer a maximum Jump MP equal to the 'Mech's maximum Running MP. Heat generated by these jets is also doubled, at 2 heat points
+                                                                   per hex jumped, with a minimum cost of 6 heat points.
+
+                                                                          To reflect the volatility of these experimental jets, a critical hit to a prototype improved jump jet destroys the extra capacitor banks powering
+                                                                   the electron beam emitters used to ignite the jets. This results in a catastrophic discharge of the capacitor's stored energy that is identical to a
+                                                                   10-point internal ammunition explosion in the location containing the jet.
+                                                                   Primitive Chaff Pods
+
+                                                                          Chaff is one of the earliest forms of electronic countermeasures in modern warfare. Though the technology is rarely used, its effectiveness has
+                                                                   been updated just as frequently as has most modern electronic warfare technology.
+
+                                                                          To represent this parity of technological advances, primitive chaff pods work identically to standard chaff pods (see p. 299, TO) both in terms
+                                                                   of game play and construction.
+                                                                   Prototype Ferro-Aluminum Armor
+
+                                                                          The aerospace fighter equivalent of early ferro-fibrous armor, prototype ferro-aluminum armor takes up 1 slot in the fighter's wings and aft for
+                                                                   a total of 3 slots (see p. 192, TM).
+
+17
+
+
+                                                                                                           (2)
+
+                                                                                 (1)                            (1)
+
+Flea FLE-14                        15
+
+            9                      Inner Sphere
+            14
+            4                      (Experimental)
+
+                             Era:  Star League
+
+1 Medium Laser  RA 3 5 [DE] -- 3 6 9
+
+                                                                            (1)                                                             (1)
+                                                                       (2)                                 (3)
+
+                                                                                                                                             (2)
+                                                                                                             (1)
+
+                                                                       (1)                                                      (1)
+
+         Shoulder                  Life Support    Shoulder                            (4)                              (4)
+         Upper Arm Actuator        Sensors         Upper Arm Actuator
+         Heat Sink                 Cockpit         Medium Laser        (2)                                                 (2)
+         Roll Again                Roll Again      Roll Again                                         (5)
+         Roll Again                Sensors         Roll Again                                                        (3)
+         Roll Again                Life Support    Roll Again               (3)
+         Roll Again                                                                                             10 (10)
+         Roll Again                Fusion Engine   Roll Again                                                   Single
+         Roll Again                Fusion Engine   Roll Again
+         Roll Again                Fusion Engine   Roll Again
+         Roll Again                Gyro            Roll Again
+         Roll Again                Gyro            Roll Again
+                                   Gyro            Roll Again
+         Heat Sink
+         Heat Sink                 Gyro            Heat Sink
+         Roll Again                Fusion Engine   Heat Sink
+         Roll Again                Fusion Engine   Roll Again
+         Roll Again                Fusion Engine   Roll Again
+         Roll Again                Roll Again      Roll Again
+         Roll Again                Roll Again      Roll Again
+         Roll Again
+         Roll Again                                Roll Again
+         Roll Again                                Roll Again
+         Roll Again                                Roll Again
+         Roll Again                                Roll Again
+                                                   Roll Again
+         Hip                                       Roll Again
+         Upper Leg Actuator
+         Lower Leg Actuator                        Hip
+         Foot Actuator                             Upper Leg Actuator
+         Jump Jet                                  Lower Leg Actuator
+         Jump Jet                                  Foot Actuator
+                                                   Jump Jet
+2012                                               Jump Jet
+
+
+                                                                                                                 (6)
+
+                                                                                       (7)                            (7)
+
+Super-Wasp WSP-2A-X
+
+                6                      25
+
+                9 [12]       Era:     Inner Sphere
+
+                6                  (Experimental)
+
+                                        Succession Wars
+
+2 Medium Laser     RA 3 5 [DE] -- 3 6 9
+1 SRM 2            LL 2 2/Msl -- 3 6 9
+
+                                 [M,C,S]                                          (6)                                                             (6)
+                                                                             (7)                                 (10)
+
+                                                                                                                                                   (7)
+                                                                                                                   (4)
+
+                                                                             (2)                                                      (2)
+
+         Shoulder                  Life Support          Shoulder                            (6)                              (6)
+         Upper Arm Actuator        Sensors               Upper Arm Actuator
+         Lower Arm Actuator        Cockpit               Lower Arm Actuator  (4)                                                 (4)
+         Hand Actuator             Roll Again            Medium Laser                                       (8)
+         Roll Again                Sensors               Medium Laser                                                      (6)
+         Roll Again                Life Support          Roll Again               (6)
+         Roll Again                                                                                                   10 (10)
+         Roll Again                Fusion Engine         Roll Again                                                   Single
+         Roll Again                Fusion Engine         Roll Again
+         Roll Again                Fusion Engine         Roll Again
+         Roll Again                Gyro                  Roll Again
+         Roll Again                Gyro                  Roll Again
+                                   Gyro                  Roll Again
+         Heat Sink
+         Heat Sink                 Gyro                  Heat Sink
+         Jump Jet                  Fusion Engine         Heat Sink
+         Jump Jet                  Fusion Engine         Jump Jet
+         Ammo (SRM 2) 50           Fusion Engine         Jump Jet
+         Roll Again                Supercharger          Roll Again
+         Roll Again                Roll Again            Roll Again
+         Roll Again
+         Roll Again                                      Roll Again
+         Roll Again                                      Roll Again
+         Roll Again                                      Roll Again
+         Roll Again                                      Roll Again
+                                                         Roll Again
+         Hip                                             Roll Again
+         Upper Leg Actuator
+         Lower Leg Actuator                              Hip
+         Foot Actuator                                   Upper Leg Actuator
+         Jump Jet                                        Lower Leg Actuator
+         SRM 2                                           Foot Actuator
+                                                         Jump Jet
+2012                                                     Roll Again
+
+
+                                                                                                                  (9)
+
+                                                                                        (22)                           (22)
+
+Super-Griffin GRF-2N-X
+
+                4                      60
+
+                6            Era:     Inner Sphere
+
+                6                  (Experimental)
+
+                                        Succession Wars
+
+1 Small Laser      CT 1 3 [DE] -- 1 2 3                                           (14)        (24)                                      (14)
+1 LRM 10           RT 4 1/Msl 6 7 14 21                                      (18)               (7)                                      (18)
+
+1 PPC                            [M,C,S]
+1 Medium Laser
+                   RA 10 10 [DE] 3 6 12 18
+                   LA 3 5 [DE] -- 3 6 9
+
+                                                                             (6)                                                        (6)
+
+         Shoulder                  Life Support          Shoulder                            (14)                              (14)
+         Upper Arm Actuator        Sensors               Upper Arm Actuator
+         Lower Arm Actuator        Cockpit               Lower Arm Actuator  (10)                                                 (10)
+         Hand Actuator             Heat Sink             Hand Actuator                                      (20)
+         Medium Laser              Sensors               Double Heat Sink                                                   (14)
+         Roll Again                Life Support          Double Heat Sink         (14)
+         Roll Again                                                                                                    15 (20)
+         Roll Again                Fusion Engine         Double Heat Sink                                              Double
+         Roll Again                Fusion Engine         PPC
+         Roll Again                Fusion Engine         PPC
+         Roll Again                Gyro                  PPC
+         Roll Again                Gyro                  Roll Again
+                                   Gyro                  Roll Again
+         Double Heat Sink
+         Double Heat Sink          Gyro                  Double Heat Sink
+         Double Heat Sink          Fusion Engine         Double Heat Sink
+         Double Heat Sink          Fusion Engine         Double Heat Sink
+         Double Heat Sink          Fusion Engine         Jump Jet
+         Double Heat Sink          Small Laser           Jump Jet
+         Double Heat Sink          Roll Again            Jump Jet
+         Double Heat Sink
+         Double Heat Sink                                LRM 10
+         Jump Jet                                        LRM 10
+         Jump Jet                                        Ammo (LRM 10) 12
+         Jump Jet                                        Ammo (LRM 10) 12
+                                                         Roll Again
+         Hip                                             Roll Again
+         Upper Leg Actuator
+         Lower Leg Actuator                              Hip
+         Foot Actuator                                   Upper Leg Actuator
+         Roll Again                                      Lower Leg Actuator
+         Roll Again                                      Foot Actuator
+                                                         Roll Again
+2012                                                     Roll Again
+
+
+                                                                                                                                    (9)
+
+                                                                                                          (16)                           (16)
+
+Cataphract CTF-0X                                 70
+
+            4                                    Inner Sphere
+            6
+                                              (Experimental)
+                                 Era:
+                                                   Succession Wars
+
+1 Remote Sensor Dispenser(R) CT --    [E]     --------
+
+1 AC/5          RT 1                     5    3 6 12 18
+                                      [DB,S]
+                                                                                                    (22)                                                  (22)
+1 Electronic Warfare Equipment LT --  [E]     ------6                                          (22)             (26)                                       (22)
+                                                                                                                  (9)
+1 Medium Laser  RA 3 5 [DE] -- 3 6 9
+
+1 PPC           RA 10 10 [DE] 3 6 12 18
+
+1 Medium Laser  LA 3 5 [DE] -- 3 6 9
+
+                                                                                               (6)                                                        (6)
+
+        Shoulder                              Life Support                 Shoulder                            (15)                              (15)
+        Upper Arm Actuator                    Sensors                      Upper Arm Actuator
+        Lower Arm Actuator                    Cockpit                      Lower Arm Actuator  (11)                                                 (11)
+        Hand Actuator                         Heat Sink                    PPC                                                (22)
+        Medium Laser                          Sensors                      PPC                                                                (15)
+        Roll Again                            Life Support                 PPC                      (15)
+                                                                                                                                         14 (14)
+        Roll Again                            Fusion Engine                Medium Laser                                                  Single
+        Roll Again                            Fusion Engine                Roll Again
+        Roll Again                            Fusion Engine                Roll Again
+        Roll Again                            Gyro                         Roll Again
+        Roll Again                            Gyro                         Roll Again
+        Roll Again                            Gyro                         Roll Again
+
+        Electronic Warfare Equipment          Gyro                         AC/5
+        Electronic Warfare Equipment          Fusion Engine                AC/5
+        Electronic Warfare Equipment          Fusion Engine                AC/5
+        Electronic Warfare Equipment          Fusion Engine                AC/5
+        Roll Again                            Remote Sensor Dispenser (R)  Ammo (AC/5) 20
+        Roll Again                            Roll Again                   Roll Again
+
+        Roll Again                                                         Roll Again
+        Roll Again                                                         Roll Again
+        Roll Again                                                         Roll Again
+        Roll Again                                                         Roll Again
+        Roll Again                                                         Roll Again
+        Roll Again                                                         Roll Again
+
+         Hip                                                               Hip
+         Upper Leg Actuator                                                Upper Leg Actuator
+         Lower Leg Actuator                                                Lower Leg Actuator
+         Foot Actuator                                                     Foot Actuator
+         Heat Sink                                                         Heat Sink
+         Roll Again                                                        Roll Again
+
+2012
+
+
+                                                                                                                        (9)
+
+                                                                                              (23)                           (23)
+
+Marauder MAD-4X                            75
+
+            4                             Inner Sphere
+            6
+                                       (Experimental)
+                                 Era:
+                                            Succession Wars
+
+1 SRM 6          RT 4 2/Msl -- 3 6 9                                                    (22)        (35)                                      (22)
+                               [M,C,S]                                             (20)               (10)                                     (20)
+1 SRM 6
+                 LT 4 2/Msl -- 3 6 9
+1 Blazer Cannon                [M,C,S]
+1 Blazer Cannon
+                 RA 16 12 [DE] -- 5 10 15
+                 LA 16 12 [DE] -- 5 10 15
+
+                                                                                   (8)                                                        (8)
+
+         Shoulder                      Life Support          Shoulder                              (16)                              (16)
+         Upper Arm Actuator            Sensors               Upper Arm Actuator
+         Lower Arm Actuator            Cockpit               Lower Arm Actuator    (12)                                                 (12)
+         Double Heat Sink              Roll Again            Double Heat Sink                                     (23)
+         Double Heat Sink              Sensors               Double Heat Sink                                                     (16)
+         Double Heat Sink              Life Support          Double Heat Sink           (16)
+         Blazer Cannon                                                                                                       18 (24)
+         Blazer Cannon                 Fusion Engine         Blazer Cannon                                                   Double
+         Blazer Cannon                 Fusion Engine         Blazer Cannon
+         Blazer Cannon                 Fusion Engine         Blazer Cannon
+         Endo Steel Prototype          Gyro                  Blazer Cannon
+         Endo Steel Prototype          Gyro                  Endo Steel Prototype
+                                       Gyro                  Endo Steel Prototype
+         Double Heat Sink
+         Double Heat Sink              Gyro                  Double Heat Sink
+         Double Heat Sink              Fusion Engine         Double Heat Sink
+         Double Heat Sink              Fusion Engine         Double Heat Sink
+         Double Heat Sink              Fusion Engine         Double Heat Sink
+         Double Heat Sink              Endo Steel Prototype  Double Heat Sink
+         SRM 6                         Endo Steel Prototype  Double Heat Sink
+         SRM 6
+         Ammo (SRM 6) 15                                     SRM 6
+         Endo Steel Prototype                                SRM 6
+         Endo Steel Prototype                                Ammo (SRM 6) 15
+         Endo Steel Prototype                                Endo Steel Prototype
+                                                             Endo Steel Prototype
+         Hip                                                 Endo Steel Prototype
+         Upper Leg Actuator
+         Lower Leg Actuator                                  Hip
+         Foot Actuator                                       Upper Leg Actuator
+         Endo Steel Prototype                                Lower Leg Actuator
+         Endo Steel Prototype                                Foot Actuator
+                                                             Endo Steel Prototype
+2012                                                         Endo Steel Prototype
+
+
+                                                                                                               (9)
+
+                                                                                     (18)                           (18)
+
+Zeus ZEU-6Y                          80
+
+            4                        Inner Sphere
+            6
+                                     (Experimental)
+
+                             Era:    Succession Wars
+
+1 Blazer Cannon  RT 16 12 [DE] -- 5 10 15
+1 LRM 10
+                 RA 4 1/Msl 6 7 14 21                                          (22)                                                  (22)
+1 AC/5                         [M,C,S]                                    (24)                                                        (24)
+
+                 LA 1           5    3 6 12 18                                             (26)
+                             [DB,S]                                                          (9)
+
+                                                                          (6)                                                        (6)
+
+         Shoulder                    Life Support     Shoulder                            (17)                              (17)
+         Upper Arm Actuator          Sensors          Upper Arm Actuator
+         Lower Arm Actuator          Cockpit          Lower Arm Actuator  (13)                                                 (13)
+         AC/5                        Roll Again       LRM 10                                             (25)
+         AC/5                        Sensors          LRM 10                                                             (17)
+         AC/5                        Life Support     Roll Again               (17)
+         AC/5                                                                                                       17 (17)
+         Ammo (AC/5) 20              Fusion Engine    Roll Again                                                    Single
+         Roll Again                  Fusion Engine    Roll Again
+         Roll Again                  Fusion Engine    Roll Again
+         Roll Again                  Gyro             Roll Again
+         Roll Again                  Gyro             Roll Again
+                                     Gyro             Roll Again
+         Heat Sink
+         Heat Sink                   Gyro             Blazer Cannon
+         Heat Sink                   Fusion Engine    Blazer Cannon
+         Heat Sink                   Fusion Engine    Blazer Cannon
+         Heat Sink                   Fusion Engine    Blazer Cannon
+         Roll Again                  Roll Again       Ammo (LRM 10) 12
+         Roll Again                  Roll Again       Roll Again
+         Roll Again
+         Roll Again                                   Roll Again
+         Roll Again                                   Roll Again
+         Roll Again                                   Roll Again
+         Roll Again                                   Roll Again
+                                                      Roll Again
+         Hip                                          Roll Again
+         Upper Leg Actuator
+         Lower Leg Actuator                           Hip
+         Foot Actuator                                Upper Leg Actuator
+         Roll Again                                   Lower Leg Actuator
+         Roll Again                                   Foot Actuator
+                                                      Roll Again
+2012                                                  Roll Again
+
+
+                                                                                                                                             (9)
+
+                                                                                                                        OO O                          OO O
+
+                                                                                                                        OOO                           OOO
+
+                                               (Industrial)                                                               OO            OOOO            OO
+                                                                                                                        OOO              OOO          OOO
+                                                                                                                        OOO                OO         OOO
+
+                                                                                                                          OO            OO O            OO
+                                                                                                                        OOO               OO          OOO
+
+Kiso K-3N-KRHQ CommandMech                                                                                                 OO           OO                OO
+
+                                                                                                                           O            O OO
+
+                                                   100                                                                                  OO O
+                                                                                                          (22)                          OO                         (22)
+               2                                   Inner Sphere                                                                O        OOO
+                                                                                                                     OO        O                       O   OO
+                                                                                                                     OO O               O O O OO
+               3                                   (Experimental)                                                       O O O OOO                             O
+
+               0 Era: Succession Wars                                                                                OO           OO O                O OO
+
+                                                                                                                        O OO                      OO          O
+                                                                                                                     OO           O                   O OO
+                                                                                                                        O OO
+                                                                                                                   OO                             OO          O
+                                                                                                                                                      O OO
+                                                                                                                                  O
+                                                                                                                        O OO                      OO          O
+2 Cargo Container (10 tons) CT --         [E]      --------                                                       OO              O                   O       OO
+                                                                                                                     O OO
+1 Collapsible Command Module RT --        [E]      --------                                                       OO                    (23) OO               O
+                                                                                                                                                              OO
+1 Communications Equipment (3 ton) LT --  [E]      --------                                                       O               O                   O
+
+1 Lift Hoist      LT --                   [E]      --------                                                       OO           OO                 OO          O
+                                                                                                                               O                  O           OO
+2 Machine Gun     LT 0                    2        --123                                                          O            OO                 OO          O
+                                          [DB,AI]
+                                                                                                                  OO                                          OO
+1 Machine Gun(R)  LT 0                    2        --123                                                                       O                  O
+                                                                                                                  O            OO                 OO          O
+                                          [DB,AI]                                                                 OO
+                                                                                                                               O                  O           OO
+2 Mounted Searchlight FRL --              [E]      -- -- -- 170                                                   O        OOO                    OOO         O
+2 Mounted Searchlight FLL --
+2 Mounted Searchlight(R) RRL --           [E]      -- -- -- 170                                                 OO             OOO                OOO OO
+2 Mounted Searchlight(R) RLL --
+                                          [E]      -- -- -- 170                                                 O                                             O
+
+                                          [E]      -- -- -- 170
+
+BV: 940                                                                                                   (32)                   (32)   OO          (32)              (32)
+                                                                                                            (14)                  O       OO      O                (14)
+                                                                                                                                OO        OO      OO
+                                                                                                                                OO
+                                                                                                                             OO         OO          OO
+                                                                                                                           OO                O      OO
+                                                                                                                                OO                  OO
+                                                                                                                             OO           OO      OO
+                                                                                                                                        OO          OO
+                                                                                                                                     O  OO        O
+
+                                                                                                                                             O
+
+                                                                                                                                                     (16)
+
+Hip                                                Life Support               Hip                           (21)        OOOO          O    OOOO            (21)
+Upper Leg                                          Sensors                    Upper Leg                    (21)         OOOO        OO     OOOO            (21)
+Lower Leg                                          Command Console            Lower Leg                   (21)          OOOO      OOOO     OOOO              (21)
+Foot                                               Command Console            Foot                                      OOOO      OOOO     OOOO
+Mounted Searchlight                                Sensors                    Mounted Searchlight                       OOOO      OOOO     OOOO
+Mounted Searchlight                                Life Support               Mounted Searchlight                                 OOOO
+                                                                                                                        OO     O  OOOO    OOO
+Heat Sink                                          Fusion Engine              Collapsible Command Module                          OOOO
+Heat Sink                                          Fusion Engine              Collapsible Command Module             O      O     OOOO    O       O
+Machine Gun                                        Fusion Engine              Collapsible Command Module               O   O       OOO     O      O
+Machine Gun                                        Gyro                       Collapsible Command Module             O         O          O        O
+Machine Gun (R)                                    Gyro                       Collapsible Command Module                OO          (31)   OO
+Ammo (Machine Gun) 100                             Gyro                       Collapsible Command Module             O      O             O       O
+                                                                              Collapsible Command Module               O   O               O      O
+Communications Equipment (3 ton)                   Gyro                       Collapsible Command Module             O         O          O        O
+Communications Equipment (3 ton)                   Fusion Engine              Collapsible Command Module                   O               O
+Communications Equipment (3 ton)                   Fusion Engine              Collapsible Command Module                O   O             O       O
+                                                   Fusion Engine              Collapsible Command Module             O                              O
+Lift Hoist                                         Cargo Container (10 tons)  Collapsible Command Module               O   O               O      O
+Lift Hoist                                         Cargo Container (10 tons)                                                O             O
+Lift Hoist                                                                    Hip                                    O     O               O      O
+                                                                              Upper Leg                                O                          O
+                                                                              Lower Leg                              O         O          O         O
+                                                                              Foot                                         O               O
+                                                                              Mounted Searchlight (R)                   O   O             O       O
+                                                                              Mounted Searchlight (R)                O                             O
+                                                                                                                      O    O               O      O
+                                                                                                                            O             O
+                                                                                                                     O     O               O         O
+                                                                                                                       O                          O
+                                                                                                                     O         O          O         O
+
+                                                                                                                     O                            O
+
+Hip                                                                                                                                               10 (10)
+Upper Leg                                                                                                                                         Single
+Lower Leg                                                                                                                                         O
+                                                                                                                                                  O
+Foot                                                                                                                                              O
+Mounted Searchlight (R)                                                                                                                           O
+                                                                                                                                                  O
+Mounted Searchlight (R)                                                                                                                           O
+                                                                                                                                                  O
+                                                                                                                                                  O
+                                                                                                                                                  O
+                                                                                                                                                  O
+
+2012
+
+
+                                                                                         (30)
+
+                                                                          O OO O O O                    O
+                                                                             O           OOO      O
+                                                                                   OO O O
+                                                                                         OOO
+                                                                             O     OO O O            O
+J. Edgar Light Hover Tank (Cell)
+                                                                                OO O O            O
+                                                                                O OO              O
+                                               25                                        OO          O
+               11                                                            O           OO
+               17                              Inner Sphere                  O                       O
+                                           (Experimental)                                      O
+                  Hover Era:                                                       O           O           O
+               Fuel Cell Engine                 Succession Wars        O           O
+
+                                                                 (19)           O                 O
+
+                                                                          O           (24)              O
+
+                                                                       O                                   O
+                                                                                                        O
+                                                                       O
+
+1 Light Rifle  T                           3 -- 4 8 12                    O                             O
+2 Machine Gun     [DB,S]
+
+               T                           2 --1 2 3                                    OOOO                  (19)
+                  [DB,AI]                                                               OO OO
+                                                                                        OOOO
+                                                                       O              O OOO               O
+                                                                            O           OO OO        O
+                                                                                      OOOO
+                                                                         O                             O
+                                                                         O                             O
+                                                                                                     O
+                                                                             O
+
+                                                                          O           O     O  O
+                                                                          O           O     O  O
+                                                                          O           O     O  O
+
+Ammo: (Light Rifle) 18, (Machine Gun) 100                                                (12)
+                 2012
+
+2012
+
+
+                                                                            (8)
+
+                                                                             OOOOO
+                                                                            OOO
+
+                                                                        O           O
+                                                                        OO          OO
+Kestrel Scout VTOL                                                      OO          OO
+
+      12                                      25                                        (2)
+
+      18 [24]                       Era:      Inner Sphere      O                            O
+                                          (Experimental)
+      I.C.E.
+                                               Succession Wars
+
+                                                                   (5)
+
+1 Communications Equipment (1 ton)  BD [E] -- --    ----
+1 VTOL Jet Booster                  BD [E] -- --    ----
+2 Machine Gun                       FR 2 -- 1       23
+
+1 Remote Sensor Dispenser                  [DB,AI]  ----
+1 Mast Mount                                        ----
+                                    RR [E] -- --
+                                    RO [E] -- --
+
+                                                                            O           (5)
+                                                                            O
+                                                                            O
+                                                                            O
+
+                                                                            (4)
+
+Ammo: (Machine Gun) 100, (Remote Sensors) 30
+                 2012
+
+2012
+
+
+                                                                                  (40)
+
+                                                                      O OOOOO                        O
+                                                                           O OO O O O OOO
+                                                                         O OOOO                   O
+                                                                                  OOOOO
+                                                                         O O OOOO O
+Condor Heavy Hover Tank (Fission)                                        O        OOO             O
+
+                                            50                              O     OOO O
+                                                                                  OOO             O
+      8                                     Inner Sphere                 O     O OO O O
+      12                                                           O                                    O
+                                            (Experimental)                                  O           O
+         Hover                                                     O           O
+                                      Era:  Succession Wars                 O                  O
+
+                                                             (25)  O                              O     O
+
+      Fusion Engine                                                      O
+                                                                   OO (25) OO
+                                                                      O                              O
+                                                                                                  O
+                                                                      O
+
+1 Machine Gun     RSpo 2 -- 1                   23                    O                              O
+                         [DB,AI]
+1 Sponson Turret                                ----               O                OOOO               O   (25)
+1 Vehicle Flamer  RS [E] -- --                  23                      O           OOOO          O
+                  RSpo 2 -- 1                                           O         OOOOO           O
+1 Machine Gun                                   23
+                         [DE,S]                                      O                OOOO          O
+1 Sponson Turret  LSpo 2 -- 1                   ----                    O           OOOO          O
+1 Vehicle Flamer                                23                                OOOO
+                         [DB,AI]                                   O                                   O
+3 Medium Laser    LS [E] -- --                  69                    O                             O
+                  LSpo 2 -- 1
+
+                         [DE,S]
+                  T 5 [DE] -- 3
+
+                                                                      OOO         OO        OO
+                                                                      OOO         OO        OO
+                                                                      OOO         OO        OO
+
+Ammo: (Machine Gun) 200, (Flamer) 40                                              (21)
+                 2012
+
+2012
+
+
+                                                       BAR: 5               (18)
+
+                                                                  O         O            O
+LARGE GROUND SUPPORT VEHICLE RECORD SHEET                               O      O
+                                                                  O         O            O
+                                                                        O         O
+                                                                  O         O            O
+                                                                      O           O
+                                                       (15)  OO             O            OO
+
+Buffalo Drone Bomb                                           O                                    O
+                                                                                                O
+                                   100                       O    O
+                                                             O                                    O
+              5                    Inner Sphere                                                   O
+                                                                                            OO
+              8 [10]               (Experimental)            OO                             O
+                                                                                              O
+                 Hover Era: Succession Wars OO                                                O
+              Fuel Cell Engine OO                                                               O
+                                                             OO                             OO        (15)
+                                                                  O                             O     (15)
+                                                             O                                    O
+                                                             OO                               OO
+1 Booby Trap                       BD [E] -- -- -- --           O                               O
+                                                                                                   O
+1 Cargo Container (10 tons)        BD [E] -- -- -- --          O                            OO
+                                                             O                                  O
+1 Drone (Remote) Operating System  BD [E] -- -- -- --  (15)          O                             O
+                                                                                            OO
+                                                             O  O                               O
+                                                                                                   O
+                                                             OO                             OO
+                                                               O                              O
+                                                             O
+                                                             OO
+                                                                  OO
+                                                                         O
+                                                                        O           O
+                                                             O              O            O
+                                                                     O                     O
+                                                                      O       O                O
+                                                                         O        O
+                                                                                      O
+
+Ammo: (Machine Gun) 900                                                     (15)
+
+2012
+
+2012
+
+
+                                                                                                                                                                                                                                                                             ARMO(R11D0IA) GRAM
+
+                                                                                                                                                                                                                                                                          OOOOOO OOOOOO OOOO Front
+SUPER-HEAVY COMBAT VEHICLE RECORD SHEET Soarece SSuUpePrhEeRav-yHMEBATVY VEHICLE RECORD SHEET                                                                                                                    BAR: O OOOOFrOoOnt OAOrmOOorO OOTuOrret Armor
+                                                                                                                                                                                                                                                                          OO OOOOOO OOOOO OO( )
+                                                                                                                                                                                                                                                                          OOOO OOO( OO )OOOOOO
+                                                                                                                                                                                                                                                                          OOOOO OOOOOO OOOOO
+                                                                                                                                                                                                                                                                     O OOOOOO OOOOOO OOO O
+                                                                                                                                                                                                                 (92) O OO OOOOOO OOOOO O
+                                                                                                                                                                                                                                                                     O    OO                    OO         O
+                                                                                                                                                                                                                                                                     OO                                  OO       Front Right Side Armor ( ) Rear Right Side Armor ( )
+                                                                                                                                                                                                                 Rear Left Side Armor ( ) Front Left Side Armor ( )  OOO O                               OOO
+ VEHICLE DATA                                                                          CREW DATA                                                                                                                                                                     OOOO                              OOOO
+                                              175                                                                                                                                                                                                                    OOOOO                      OOOOO
+Type: 2                                                                                                                                                                                                                                                              OOOOO                      OOOOO
+                                              Inner Sphere                                                                                                                                                                                                           OOOOO                      OOOOO
+                3                         (Experimental)                               Crew:                                                                                                                                                                         OOOOO                      OOOOO
+  Movement Points:              EraT:onnage: Succession Wars
+                                                                                       Gunnery Skill:               Driving Skill:                                                                                                                                   OOOOOO                     OOOOOO
+                    Tracked        Tech Base:                                                                                                                                                                                                                        OOOOOO                     OOOOOO
+    Cruising: Fuel Cell Engine       Clan                                                                                                                                                                                                                            OOOOOO                     OOOOOO
+    Flank:                                                                                                                                                                                                                                                           OOOOOO                     OOOOOO
+                                     Inner Sphere                                      Commander Hit +1                              Driver Hit +2                                                                                                                   OOOOOO                     OOOOOO
+  Movement Type:                                                                                                                                                                                                                                                     OOOOOO                     OOOOOO
+                                                                                       Modifier to all Skill rolls                   Modifier to Driving                                                                                                             OOOOOO                     OO O OO O (92)
+                                                                                                                                                                                                                                                                     OOOOOO                     OOOOOO
+                                                                                                                                     Skill rolls                                                                                                                     OOOOOO                     OOOOOO
+
+Engine Type:                                                                                                                                                                                                                                                         OOOOOO OOOOOOOOOO OOOOOO
+                                                                                                                                                                                                                                                                                OOOOOOOOOO
+1 Machine Gun            FR 2 -- 1 2 3                                                                                                                                                                                                                               OOOOOO OOOOOOOOOOOO OOOOOO
+                                                                                       CRITICAL DAMAGE                                                                                                                                                               OOOOOO OOOOOOOOOOOO OOOOOO
+Weapons & Equipment Inv[DeBn,AtIo] ry (hexes)                                                                                                                                                                                                                        OOOOOO OOOOOOOOOOOO OOOOOO
+1 AC/10                  T        10 -- 5 10 15                                                                                                                                                                  (92) O O O O O O OOOOOOOOOOOO O O O O O O
+Qty Type                        Lo[cDBD,Sm] g Min Sht Med Lng  Front Turret Locked Engine Hit                                                                                                                                                                        OOOOOO OOOOOOOOOOOOOO OOOOOO
+                                                                                                                                                                                                                                                                     OOOOOO OOOOOOOOOOOOOO OOOOOO
+1 AC/2                   T        2 4 8 16 24                                                                                                                                                                                                                        OOOOOO OOOOOOOOOOOOOO OOOOOO
+                                  [DB,S]                       Rear Turret Locked                                                                                                                                                                                    OOOOOO                            OOOOOO
+
+1 AC/20                  T        20 -- 3 6 9                  Sensor Hits                                                           +1 +2 +3 D                                                                                                                      OOOOOO                            OOOOOO
+                                                                                                                                                                                                                                                                     OOOOOO                            OOOOOO
+                                  [DB,S]                                                                                                                                                                                                                             OOOOOO                            OOOOOO
+                                                               Motive System Hits                                                    +1 +2 +3                                                                                                                        OOOOOO                            OOOOOO
+                                                                                                                                                                                                                                                                     OOOOOO                            OOOOOO
+Chassis Modifications: Limited Amphibious                                                          Stabilizers                                                                                                                                                       OOOOO                             OOOOO
+
+                                                               Front                               Left                              Right                                                                                                                           O OO O OO                         O OOOO
+                                                                                                                                                                                                                                                                     OOO    OO                              OOO
+                                                                                                                                                                                                                                                                     OO
+                                                                                                                                                                                                                                                                                                O O OO
+                                                               Rear                           Ft. Turret Rr. Turret                                                                                                                                                       OOOOOOOOO
+                                                                                                                                                                                                                                                                     O O O O O O O O O O O (92)
+                                                                                                                                                                                                                                                                     O O O OO O O O O O O
+                                                                                                                                                                                                                                                                     OOOOOOOOOOO
+                                                                                                                                                                                                                                                                     OOOOOOOOOOO
+                                                                                       NOTES
+
+Ammo: (AC/2) 90, (Machine Gun) 200, (AC/20) 30                                                                                                                                                                                                                                  (60)
+         (AC/10) 30
+
+         2012                                                                                                                                                                                                       (110)                                                       Rear Armor
+                                                                                                                                                                                                                                                                                    ( )
+                                                                                                                                                                                                                       Rear
+Cost:                             BV:                                                                                                                                                                            Turret Armor
+
+                                                                                                                                                                                                                      ( )
+
+               SUPER-HEAVY VEHICLE HIT LOCATION TABLE                                                                                          MOTIVE SYSTEM DAMAGE TABLE
+
+2D6 Roll            FRONT                           ATTACK    DIRECTION                  REAR SIDE                                          2D6 Roll                                                             EFFECT*
+    2*         Front (critical)                  REAR                FRONT SIDE        Side (critical)�                                         2-5                                                              No effect
+     3                                     Rear (critical)          Side (critical)�                                                            6-7                                                              Minor damage; +1 modifier to all Driving Skill Rolls
+     4           Right Side                   Left Side                  Front               Rear                                               8-9                                                              Moderate damage; -1 Cruising MP, +2 modifier to all
+     5              Front                        Rear                     Side               Side                                                                                                                Driving Skill Rolls
+     6              Front                        Rear                      Side               Side                                            10-11                                                              Heavy damage; only half Cruising MP (round fractions up),
+     7               Front                        Rear                     Side               Side                                                                                                               +3 modifier to all Driving Skill Rolls
+     8               Front                        Rear                     Side               Side                                              12+                                                              Major damage; no movement for the rest of the game.
+     9               Front                        Rear              Side (critical)*   Side (critical)*                                                                                                          Vehicle is immobile.
+    10              Front                        Rear                     Side               Side
+    11               Turret                      Turret                   Turret             Turret                                  Attack Direction Modifier:                                                                                                                 Vehicle Type Modifiers:
+   12*               Turret                      Turret                   Turret             Turret
+                                           Turret (critical)        Turret (critical)  Turret (critical)                             Hit from rear                                                                                                                   +1         Tracked, Naval                +0
+               Turret (critical)
+                                                                                                                                     Hit from the sides                                                                                                              +2         Wheeled                       +2
+
+                                                                                                                                                                                                                                                                                Hovercraft, Hydrofoil         +3
+
+                                                                                                                                                                                                                                                                                WiGE                          +4
+
+*A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or     *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls        modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 194 in Total Warfare for more information).              a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has      has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                            inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in                  to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192 in             addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information). Apply damage at the end of the phase in which the damage takes effect.                          occurred. For example, if two units are attacking the same Combat Vehicle during the
+�If the attack hits the front right or left side, all Front side results strike the front armor, while Rear Side results strike the  Weapon Attack Phase and the first unit inflicts motive system damage and rolls a 12, the -4
+rear right or rear left side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.               immobile target modifier would not apply for the second unit. However, the -4 modifier would
+                                                                                                                                     take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                     over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                                SUPER-HEAVY VEHICLE CRITICAL HITS TABLE
+
+                                                                                                   LOCATION HIT
+
+               2D6 Roll                  FRONT                                         SIDE                                                 REAR                                                                                                                                  TURRET
+                  2-5               No Critical Hit                                                                                                                                                                                                                           No Critical Hit
+                    6                                          No Critical Hit                                                       No Critical Hit
+                    7                  Driver Hit                                                                                                                                                                                                                                 Stabilizer
+                    8           Weapon Malfunction             Cargo/Infantry Hit                                                    Weapon Malfunction                                                                                                                         Turret Jam
+                    9                                                                                                                                                                                                                                                     Weapon Malfunction
+                   10                   Stabilizer             Weapon Malfunction                                                    Cargo/Infantry Hit                                                                                                                        Turret Locks
+                   11                   Sensors                                                                                                                                                                                                                            Weapon Destroyed
+                   12              Commander Hit               Crew Stunned                                                                 Stabilizer                                                                                                                        Ammunition**
+                                 Weapon Destroyed                                                                                                                                                                                                                            Turret Blown Off
+                                      Crew Killed                                      Stabilizer                                    Weapon Destroyed
+
+                                                               Weapon Destroyed                                                      Engine Hit
+
+                                                                                       Engine Hit                                    Ammunition**
+
+                                                                                       Fuel Tank*                                    Fuel Tank*
+
+         2012 *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit. **If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+� 2012 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+Starfire SF-1X                      55               5 (42)
+                                                         OOOOOOO
+                  7                 Inner Sphere            OOOOOO
+                  11                                          OOOOOO
+                                    (Experimental)              OOOOOO
+                                                         OOOOOOO
+                              Era:  Succession Wars         OOOOOO
+                                                              OOOO
+1 Ultra AC/5 Prototype
+
+[DB,R/C]                N1    77        7--
+                              5--       ----
+2 Medium Laser [DE] LW 3      5--       ----
+                              3--       ----
+2 Medium Laser [DE] RW 3
+
+1 Small Laser [DE]      A  1
+
+                                                                      7
+
+                                                     4 (31)        O     O        4 (31)
+
+Ammo: (Ultra AC/5) 20                                        O     O     OO
+Fuel: 400 Points
+                                                                O  O          O
+                                                             O           OO
+                                                             OOO         O OOO
+                                                             OO
+                                                     OO            O          OOO
+                                                     OO OO OO O O        O       OOO
+                                                                         O O OO OO OO
+                                                     OO OO OO O O        O O OO OO OO
+                                                     OO OO OO O O
+                                                                         O       OOO
+                                                     OO                       OO
+
+                                                                   O     O
+
+                                                                   O     O
+
+                                                                      3 (21)
+
+                                                                                   20 (20)
+                                                                                   Single
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+                                                                                   OO
+
+2012
+
+
+     FIXED WING SUPPORT VEHICLE RECORD SHEET
+
+     Tsuru VIP Aircraft                                             BAR: 10                                  O
+                                                                                                          O
+                      5                           100                                                     O
+
+                      8                           Inner Sphere                                               O
+                                              (Experimental)                                                 O
+                      STOL  Era:                                                     3 (24)
+                                                   Succession Wars                                       O
+
+                                                                                                                O
+
+                                                                                                      O            O
+                                                                                                      O                  O
+1 Chaff Pod [E]          LW 0 -- --           ----                                                    O                  O
+                                              ----
+1 Chaff Pod [E]          RW 0 -- --           ----
+
+2 Chaff Pod [E]          A  0 ----            ----                                                 O                  O
+                                              ----
+1 Communications Equipment (3 ton)                                                           O        O            O           O
+
+[E]                      BD 0 -- --                                                             O                                 O
+
+14 Ejection Seat [E]     BD 0 -- --                                                             O                                 O
+
+Chassis Modifications: Armored Chassis, STOL                                                    O
+Cargo:
+1st Class Quarters - 1                                                                                   5
+Cargo Space - 15 tons (1 door)
+
+Fuel: 400 Points                                                             3 (24)                   O  OO O            O           3 (24)
+                                                                                                              OO
+                                                                                                O             OO         O
+                                                                                             OO               OO         OO
+                                                                                                O             OO               O
+                                                                                        OO                    OO         OO
+                                                                                     O          O             OO         O        O
+                                                                                OOO                           OO         OOO
+                                                                                OOO                           OO            OOO
+                                                                             O          OO                    OO            O        OO
+                                                                             OOO                              OO            OOO
+                                                                             OOO                              OO         OOO
+                                                                                                                 O
+                                                                                                              O
+
+                                                                                                           OO
+                                                                                                                 O
+
+                                                                                                              O
+
+                                                                                                         4 (31)
+
+     2012

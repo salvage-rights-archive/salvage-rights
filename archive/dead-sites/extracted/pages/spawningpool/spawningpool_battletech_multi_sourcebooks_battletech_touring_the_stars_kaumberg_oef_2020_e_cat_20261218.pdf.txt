@@ -1,0 +1,1848 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Touring%20The%20Stars%20-%20Kaumberg%20%5BOEF%5D%5B2020%5D%20%7BE-CAT35SN227%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_touring_the_stars_kaumberg_oef_2020_e_cat_20261218.pdf
+TITLE: BattleTech - Touring The Stars - Kaumberg [OEF][2020] {E-CAT35SN227}.pdf
+
+TOURING THE STARS
+
+KAUMBERG
+
+                                                                                   A BATTLETECH SOURCEBOOKS COMPANION
+
+
+     TOURING THE STARS
+
+KAUMBERGTM
+
+Under License From                                                                                                                                                E-CAT35SN227
+
+                                                                             �
+
+                                       �2020 The Topps Company Inc. All rights Reserved. Touring the Stars: Kaumberg, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+                                            Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater
+majority of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and
+filled with rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Dr. Herbert Redburn, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds
+        of the Inner Sphere, Periphery and beyond.
+     The background information contained in the Atlas section gives players a world's geography, history, notable events and
+other tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and
+details for the planet's more notable events. These plot seeds can serve as stand-alone games, can be weaved into an existing
+game, or become part of a larger ongoing campaign.
+
+     The Rules Annex section explains planetary information for use in gameplay, as well as optional terrain tables, weather
+and flora/fauna rules. Terrain tables serve as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can enhance your game
+experience. All players should agree whether to use any of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                        STAR LEAGUE CLAN INVASION         JIHAD
+
+Project Development: Joshua C. Perian       SUCCESSION WARS CIVIL WAR  DARK AGE         ILCLAN
+BattleTech Line Developer: Ray Arrastia
+Writing: Herbert A. Beas II
+BattleTech Line Editor: Aaron Cahall
+Production Staff
+
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber
+   Record Sheets: David Nawton, Carl Spain
+Special Thanks: To Ray, who insisted.
+
+                                            3
+
+
+                                                   Atlas
+
+KAUMBERG
+
+Star Type (Recharge Time): G5V (186 hours)
+Position in System: 4th (of 7)
+Time to Jump Point: 7.47 days
+Number of Satellites: One (Grobot)
+Surface Gravity: 1.01
+Atm. Pressure: Standard (Breathable)
+Equatorial Temperature: 36�C (Warm-Temperate)
+Surface Water: 81 percent
+Recharging Station: None
+HPG Class Type: B
+Highest Native Life: Mammals
+Population: 2,016,000,000 (3150)
+Socio-Industrial Levels: C-D-C-B-A
+Landmasses (Capital City): Regenwald (Stuttgart),
+
+   Eingeschneit, K�hlschrank
+
+                                                   KAUMBERG
+
+   Similar to Terra in so many ways, but possessing a less turbulent          assuming the noble titles to match. By situating each barony a
+climate than humanity's birthplace, Kaumberg is a pleasant world              significant distance from the others, the families ensured that they
+near the outer reaches of Lyran space which is best known for its             could pursue their own business affairs without coming into conflict
+lumber products. First surveyed in the early 2340s--shortly after the         over turf, and a central embassy of sorts--eventually dubbed the
+formation of the Lyran Commonwealth--the planet drew settlers from            House of Lords--was built in neutral territory in the heart of the
+a collective of Donegal Pact families who mostly hailed from German           heavily wooded lands of Regenwald. Around this embassy rose the
+and Austrian origins. Finding the low mountains and sprawling                 city of Stuttgart. As more and more political and economic activity
+woodlands of Kaumberg's largest landmasses reminiscent of their               gathered around the House of Lords, the embassy building and the
+ancestors' terrestrial homelands, these first colonists established           barons who met there evolved into a proper planetary government
+several footholds around the world. The largest of these was a                over a few decades. By 2450, Stuttgart was formally recognized
+spaceport city of Neu-Salzburg, built on the semi-tropical southern           as Kaumberg's capital city, and the nine barons of the House of
+coast of the continent they came to call Regenwald.                           Lords were recognized as the planet's ruling council, with each one
+                                                                              serving as council president (dubbed the First of Lords or simply
+   The first wave of settlers soon found that Kaumberg's tectonics were       First Lord) in rotating five-year terms. In 2465, the House of Lords
+nearly as mild as its global climate, resulting in reduced volcanism and      voted to gift a special barony--centered on Stuttgart itself--to
+generally lower mountain chains compared to those of Terra. A side            then-Archon Alistair Marsden-Steiner. Through this act, Kaumberg's
+effect of these milder geological conditions was a relative lack of heavy     barons received the appreciation of the emergent House Steiner,
+metals close to the planetary surface. Mining and manufacturing               and cemented their place within the Lyran Commonwealth's
+industries were thus slow to develop on Kaumberg, but a broad and             growing order of noble peerage.
+varied timber trade did take off as many worlds one or two jumps
+away proved comparatively harsher and more barren. Agriculture also              Throughout the days of the first Star League, little changed in the
+boomed on Kaumberg, further establishing the planet as a regional             daily life and businesses of Kaumberg. The Commonwealth's entry
+breadbasket, but exports of grains and produce from local farms rarely        into the League prompted the House of Lords to change the title of its
+outstripped trade in building materials and hand-crafted furnishings          council president to "Lord of Lords" to minimize political confusion, and
+over the centuries that followed.                                             the rise of the Rim Worlds Republic put an international customer on the
+                                                                              planet's proverbial doorstep. But neither of these developments much
+   While they cooperated to establish the first colonies on their new         impacted an otherwise mundane existence on a near-bucolic world,
+homeworld, Kaumberg's founding families soon staked their own                 whose ruling barons pledged undying loyalty to the Commonwealth.
+claims to select regions around the globe. These territories became           Stefan Amaris's coup would change everything.
+the first of the planet's baronial states, with their ruling families
+
+                                                                           4
+
+
+                                                                                                                                           Atlas
+
+   The Amaris Crisis and the ensuing war put Kaumberg and its                                                                                           tended to leave these interplanetary alliances hard-pressed to cover
+neighbor worlds on the front lines of a fast-rising wave of public                                                                                      all security needs.
+outrage against the nearby Rim Worlds. Tharkad's failure to respond
+to the Usurper's treachery shook even the House of Lords, most of                                                                                          A seismic shift in Kaumberg's security efforts finally occurred in 2804,
+whom joined the chorus of Lyrans demanding justice for the fallen                                                                                       when Archon Richard Steiner awarded a barony to Kommandant-
+Cameron family. Desperate to regain his people's support after years                                                                                    General Aric Hasseldorf, a Kaumberg native whose leadership against
+of LCAF inaction, Archon Robert Steiner II finally ordered an invasion                                                                                  the Free Worlds League had reclaimed most of the so-called Bolan
+of the shattered Republic, ostensibly in support of General Aleksandr                                                                                   Thumb--a swath of Lyran worlds conquered by House Marik toward
+Kerensky's SLDF, who departed those worlds in 2772. Though seen by                                                                                      the end of the Age of War. The land-grant awarded to Hasseldorf was
+Kerensky and others as little more than an opportunistic land grab,                                                                                     none other than the Stuttgart holdings gifted to Alistair Marsden-
+this brief military "police action" relieved enough political pressure                                                                                  Steiner almost 350 years before, and immediately established the new
+to forestall a complete revolt against the Archon. As the Steiner fist                                                                                  House Hasseldorf as a commanding presence in Kaumberg's House
+rose over more than seventy former Rim Worlds systems, Kaumberg's                                                                                       of Lords. Through the end of the First Succession War and into the
+merchants saw their nearest foreign trading partners become fellow                                                                                      inter-war period, Baron Hasseldorf used this clout and his connections
+Lyrans, while the Periphery border moved two jumps farther away.                                                                                        within the LCAF to found a military training school in Stuttgart and
+                                                                                                                                                        build up a small cadre of MechWarriors for his homeworld's defense.
+   Ironically, the fall of the Rim Worlds Republic and the shifting Lyran                                                                               The latter effort had the unanticipated side effect of igniting a low-
+boundaries weakened Kaumberg's security. After the SLDF Exodus,                                                                                         intensity arms race between the various baronies over the following
+the Inner Sphere descended into the Succession Wars. In order to                                                                                        centuries. By the end of the Third Succession War, Kaumberg's total
+partake in conflicts on its inward borders, the LCAF stripped much of                                                                                   'Mech strength far outstripped the combined militias of the nearest
+its Periphery regions of their long-standing defenses, exposing many                                                                                    eleven systems. Though nominally commanded by the House of Lords
+worlds to attacks by Periphery bandits--most of whom tended to                                                                                          through an appointed Defender-General, and thus committed to the
+be vengeance-minded leftovers from the shattered Rim Republic                                                                                           same mutual-defense pacts established between Kaumberg and its
+Army. In response, many of the Commonwealth's fringe worlds                                                                                             neighbors after the Star League's fall, most of the BattleMechs fielded
+increasingly relied on small mercenary outfits and conventional                                                                                         by this Kaumberg Defense Force were owned by the baronies. Of
+militias to protect themselves. To maximize these efforts, many even                                                                                    the sixteen baronial houses in existence in 3025, two in particular--
+formed mutual-defense coalitions with their nearest neighbors,                                                                                          Hasseldorf and LeSat--claimed the overwhelming majority of 'Mechs,
+though the dwindling number of JumpShips and BattleMechs                                                                                                with each able to field more than a company.
+
+                                                                                                                                                                                                               WEGPUNKTINSEL
+
+                                                                                                                                                                                                  HELIGO               Castle
+                                                                                                                                                                                                         LAND        Schroeder
+
+                                                                                                           E I T Castle Von Gradon                 R O Z E N W Brensbach A L D                    T R I B AY Graz    SYLT SHARED VORGEBIRGE
+                                                                                                      H N GRADON                                           F                                             BRAUNH�GEL                     BAY
+
+                                                                                                                                                     Castle                                  AST             Castle        Meeresmauer        Castle Ulsted
+                                                                                                                                                    Rhodes                                AGIC CO         Dekkerson
+                                                                                      E S CDOBB Mount IN                                                                             THE GREAT PEL                    Castle
+                                                                                    G Arritze                                                            HULGRATZ                                                    Sheridan
+
+                                                                                                                                     ALGAEFLOW                                                                                                   Freidenholm  ICEGR
+                                                                                                                                              COAST                                                                                                                AY SH
+DRAYLON SEA                                            I N Civil Defense                                                                                                                            Mount Kohlmann                                                      ORES
+                                                     E Headquarters
+                                                                                                                R A N G E Hernnwald                                                                                                                            Gipfelesburg
+                                                                                                                          T
+                                                                                                          HNE R A I M T MER                                                                            Castle                                                        OAKHEAP                   DRAYLON SEA
+                                                                                    EINGE             SC                                                                                            Hasseldorf                    AELON SEA                                            Castle
+                                                                                                                             Hinterwinkel                                                                                                                     ALD                  Bren-LeSat
+                                                                                                                                                                                                                Stuttgart          GENW
+                                                                                                          Eichenberger                                                                                                                                                     ROYAL  BAY
+                                                                                                                                                                                                        GREEN R E                      GRAUEWEITE
+                                                                                                          Castle Holtzen                                                                                           WALLE           Planetary Guard
+                                                                                                                                                                                                                         N          Headquarters
+                                                     Castle Elblanc                                                                                                             SEA
+                                                                                                                                                                                                                Castle Forsterin
+                                                                                    Erfurt
+                                                                                                                                                                                                                   Kalensberg
+N K Castle DuChambe                                        CO R N E B R A TY U R N  METIZZO           Choate    COAST
+                                                     CRUCE DE LEMN                          THE LONG  MANNHEIM
+  L S C H R A Bouleau PINLAND
+H LOP                                       Klarkov                                                                                                                                                                                           REGENWALD RAN                     Castle
+                                                                                                                                                                                                                                                                 G              Olsen
+                                                                                                                                                                                                                                             S
+                                                                                                                                                                                                                                      ELEAVE                        Neu Graz
+                                                                                                                                                                                                                                  STON
+  � Castle                         RANGE    Donau                                                                                                                                                                                                             E
+K Amberhaus                                 ST
+Wechsel Royal Ind. R A N K U F E R F O R                                                                                                                                                                                        Neu-Salzburg
+
+Castle Heidlmach  K�HL  S C H Sabrewood                                                                                                                                                                                                      ST
+                                                                                                                                                                                                                                        E COA
+                  Castle Howards                                                                                                                                                                                                  TRIMEDG        Preunschen A L                                FEHMARN
+                                                                                                                                                                                                                                                     GR�NESREG                                                    POEL
+Mount Bilze
+
+BURGFORST           Castle         BEACHES
+                  Leibowitz
+                                                                                                                                                                                                                                                                                               ORBERT
+                  H WA Pilsen S H
+                      SLUS
+
+                                                                                                                                                     5
+
+
+Atlas
+
+   Kaumberg's pre-eminence as a regional defense hub and center of           Planetary Guard. These efforts proved fortuitous when the Jihad
+the lumber and agriculture service trades continued unabated during          struck just over a decade later, forcing a disrupted Lyran Alliance
+House Steiner's political alliance with House Davion, and the Fourth         to re-establish an old policy which bestowed regional authority
+Succession War it precipitated. But in the House of Lords, political         on various lesser worlds in the form of Archonettes. As Kaumberg
+divides began to grow over the various baronies' attitudes toward            maintained the largest military force among its neighbors and thus
+the forming Federated Commonwealth. Most prominent among the                 held a commanding role in their mutual aid pacts, then-Lord of
+alliance's supporters were the heads of House Hasseldorf, many of            Lords Erich Sheridan was installed as the leader of the Kaumberg
+whom served in the nascent AFFC. House LeSat's masters, meanwhile,           Archonette--the first of four such organizations Archon Peter
+were among the Steiner-Davion union's most vocal opponents. At               Steiner-Davion created in 3072.
+first merely academic in nature, the debates rose in intensity after the
+perceived disaster of the War of 3039 and reached a near-fever pitch            The Kaumberg Archonette underwent an immediate trial by
+in the wake of the Clan Invasion. By the time the alliance formally          fire in the form of a multi-world conflict with Democracy Now. The
+collapsed with the Lyran secession in 3057, the political divide on          progressive political organization, opposed to the dynastic systems
+Kaumberg had grown so severe that warriors from opposing baronies            prevalent throughout much of the Inner Sphere, turned increasingly
+refused to even work with one another, complicating even the most            militant under its new leader, Lindon Ashley. Seizing the chaos of the
+mundane operations and exercises of the Kaumberg Defense Force.              Jihad as an opportunity to overthrow the governments on several
+                                                                             worlds near the Lyran Periphery, Ashley and his followers fomented
+   Political tensions hit their peak in 3063 amid a backdrop of              open rebellions and demanded the wholesale secession of the Alarion
+enraged rhetoric between the Baroness Sondra Hasseldorf and Baron            Province from the Alliance. Called to action, the KPG--augmented by
+Franklin LeSat over news that the Hasseldorfs' heir-apparent, Trent          mercenaries--engaged the militants on Enzesfled, Calafell, Batajnica,
+Hasseldorf, had resigned his LAAF commission in protest against              Akfata, Vermezzo, and Novara, before finally capturing Ashley on Virtue
+Archon Katherine Steiner-Davion. Assassins (later proved to have             in 3075. While Archonette Sheridan's leadership proved effective in
+been hired by Baron LeSat) killed
+numerous Stuttgart officials and                                                                                        maintaining order and putting
+fled into the night before the                                                                                          down the insurgency, his exemplary
+nearby Hasseldorf defenders could                                                                                       service to the Alliance was marred
+intervene. Accusing the Hasseldorfs                                                                                     by his refusal to formally relinquish
+of everything from neglectful                                                                                           his authority and return regional
+incompetence to overt treason,                                                                                          control back to Tharkad upon the
+LeSat and his supporters eventually                                                                                     end of the Jihad. Opposed by many
+swayed the House of Lords to place                                                                                      in both the House of Lords and
+the holders of the Stuttgart barony                                                                                     the Citizens Parliament, Sheridan's
+under arrest pending trial--an                                                                                          obstinance put Kaumberg back on
+act the Hasseldorfs violently                                                                                           the path to a full-blown political
+opposed. Soon, both sides hired                                                                                         and military crisis. The situation
+mercenaries to augment their                                                                                            was resolved in 3083, when LAAF
+respective portions of the KDF as                                                                                       troops retook Inarcs and arrested its
+the Hasseldorfs became fugitives                                                                                        own rebellious Archonette leader,
+on their own world, stalked by                                                                                          Duchess Tamari LaRue. Rather
+LeSat and his nationalist faction.                                                                                      than face execution for treason like
+The ensuing eight-month conflict,                                                                                       LaRue, Baron Sheridan resigned his
+known as the Kaumberg Civil War                                                                                         post and the Kaumberg Archonette
+(or the Hasseldorf-LeSat Conflict),                                                                                     promptly disbanded.
+tore through much of Regenwald, devastating the continent's
+woodlands and ravaging several cities. The casualties sustained by                                                         In the decades since the end of
+the warring baronies also left the KDF badly depleted by the time the        the Jihad, Kaumberg's political and cultural wounds have gradually
+fighting ended in the LeSats' defeat.                                        healed, though scars remain to this day. The lumber and agricultural
+                                                                             trades, fully recovered since the days of the Hasseldorf-LeSat conflict,
+   In the aftermath of the war, the victorious Hasseldorfs worked            have been joined by a low-level 'Mech industry centered on the city
+with the surviving members of the House of Lords to rebuild                  of Wechsel in the K�hlschrank continent. Wechsel Royal Industrial
+and reorganize both the planetary government and its defenses.               engineers briefly produced a series of low-tech BattleMechs during
+Reforms such as broadening the authority of the Citizens Parliament          the Jihad, and now manufacture and refit a host of WorkMechs sold
+provided a check on the executive authority of the baronial lords.           throughout the Buena Province. The KPG remains an active--if little
+Meanwhile, the Kaumberg Defense Act of 3065 established limits               used--regional defense force on which neighboring worlds can rely
+on how many defensive units could be raised and stabled by                   on in a crisis, though its equipment has become out-of-date since
+the various baronies, while a volunteer force--the Civil Defense             the Word of Blake's fall. Periodical spats between the world's various
+Reserve--would form the standing core of the new Kaumberg                    baronies still flare up from time to time, but thankfully these conflicts
+                                                                             are once more restricted to council chambers and courtrooms.
+
+                                                                          6
+
+
+                a Time of War Adventure Seeds
+
+NOBLE BLOOD
+
+"FOUR THINGS ARE ETERNAL HERE ON KAUMBERG:
+DEATH, TAXES, THE LUMBER TRADE, AND BARONIAL INFIGHTING."
+
+Recommended Group Size: 4-8 player characters
+Recommended Group Type: Civilian, Police, Military, Mercenary
+Recommended Skill Levels: Regular-Veteran (Key Skill levels of 3-6)
+
+   It is a truth known across the Inner Sphere that feudal lords get along about as well as a tribe of
+feral cannibals, and yet the lords and ladies of the Great Houses stand atop an ever-widening base of
+lesser nobles who nominally owe them their fealty. The result, naturally, is a political landscape packed
+with intrigue, jealousy, greed, and betrayal on every level--even when all is well. The array of baronies
+that collectively rule Kaumberg are no exception, with frequent political, business, and legal rivalries
+constantly coloring their interactions in the global government. While most of these conflicts are minor
+wars of words exchanged in media, inter-house debates, and courtrooms, every once in a great while,
+violence can erupt as opposing barons and their vassals turn against one another.
+Complications: A few obstacles for players to tackle.
+Escalation: Like a sad repeat of the Hasseldorf-LeSat Conflict, what started as another political spat
+
+   between two baronies escalates to open warfare. Desperate to bolster their side, one or both of the
+   houses involved resorts to either swaying local defense forces to their side or hiring mercenaries to do
+   the fighting for them. Either way, innocents may get caught in the crossfire.
+Wildcard Houses: Amid the latest drama, one (or more) of Kaumberg's other noble houses, for reasons
+   of their own, decides to get involved. This could be anything from allying with one of the warring sides
+   and attacking the other while it's distracted, to attempting to seize some advantage at the expense of
+   both combatants.
+Rogue Interference: A bandit group or some other off-world faction capitalizes on Kaumberg's latest
+   political crisis to strike a blow against one of the region's only functional defense forces. This could be
+   a prelude to an invasion of either a nearby neighbor that relies on KPG support, or an assault against
+   Kaumberg itself. Either way, the threat might be an impetus for feuding houses to set aside their
+   differences; nothing brings a nation back together quite like a mutual threat, after all!
+   Tips: By far the largest and most infamous of Kaumberg's internal rivalries is that between Houses
+LeSat and Hasseldorf, both of the Regenwald continent. Sparked as the sun set on the Federated
+Commonwealth alliance, this war was as much a microcosm of the FedCom Civil War as it was a case of
+baronial infighting gone out of control. The aftermath of that civil war resulted in reforms to Kaumberg's
+military organization (see The Kaumberg Planetary Guard, p. 11), and a broadening of powers given to the
+Citizens Parliament that serves as a check on the ruling House of Lords. Theoretically, these precautions
+would avert any future bloodshed on the global scale, but in truth, very little can stop the bullets from
+flying if push comes to shove.
+   This adventure seed can reflect anything from a series of legal and political challenges that escalates
+into a dueling exchange between baronial representatives, to a full-blown, continent-spanning war on par
+with the Hasseldorf-LeSat Conflict. Note that any participants in such events, regardless of their reasons
+for taking part, could find themselves facing backlash from Kaumberg's own citizens, who are fed up with
+such squabbles; or worse, direct intervention by the Lyran military.
+
+                                                 7
+
+
+a Time of War Adventure Seeds
+
+                                   NEIGHBORHOOD WATCH
+
+                                           "THARKAD'S GOT PROBLEMS OF ITS OWN. WE'VE GOT THIS."
+
+                                                  Recommended Group Size: 4-8 player characters
+                                                  Recommended Group Type: Military, Mercenary, Covert Ops
+                                                  Recommended Skill Levels: Regular-Veteran (Key Skill levels of 3-6)
+
+                                                     Within the Buena Province, the Kaumberg Planetary Guard remains one of the
+                                                  most important defense forces for Lyran worlds as far coreward as Akfata and
+                                                  Virtue, as far spinward as Kvistgard and Rijeka, and as far rimward as Mezzana and
+                                                  Venaria. The presence of the Guard has enabled the LCAF to more widely spread its
+                                                  own defense forces across the province and the Timbuktu Theater, and cover the
+                                                  Commonwealth's outer boundaries. While many worlds within its operational area
+                                                  support militias of their own, only the KPG boasts enough BattleMechs, transport,
+                                                  and training capacity to oppose any serious raiding force or major upheaval.
+                                                  Complications: A few obstacles for players to tackle.
+                                                  Teach a Man to Fish...: Not all of the KPG's off-world deployments are combat
+
+                                                     missions. To foster a more cohesive interstellar community during troubled
+                                                     times, Kaumberg's military barons have also been known to loan forces for
+                                                     local training purposes. Such cadre duties tend to consist of a small team of
+                                                     MechWarrior instructors, who provide insights on effective anti-'Mech tactics
+                                                     for non-'Mech forces, or limited combat training for the smattering of older
+                                                     BattleMechs and weaponized WorkMechs that some nearby worlds have
+                                                     managed to scrape together on their own.
+                                                  It Never Rains, but it Pours: Just as soon as your forces are ready to deploy, another
+                                                     military crisis arises on another world, forcing the KPG to split its resources. Now
+                                                     you're heading into a fight with less muscle than you expected.
+                                                  On Strike!: As if to make an already bad situation even worse, a local labor
+                                                     crisis reaches its boiling point and the workers go on strike. Poor handling
+                                                     by management prompts a slew of other unions to stage sympathy strikes,
+                                                     and the flow of vital supplies is disrupted across the globe and beyond. The
+                                                     workers' grievances are real, but their protest comes at a critical time. Of
+                                                     course, now the planetary government wants to send in the troops! Is this
+                                                     what you signed up for?
+                                                     Tips: Including Kaumberg itself, the KPG's operational area covers some nineteen
+                                                  worlds, several of which have notable features and industries that would either
+                                                  factor into or provide a focal point of any missions set on their landscapes.
+                                                     Virtue is home to Virtue Cartography, Communications, and Transport (VCCT,
+                                                  known simply as Virtue Cartography prior to the Blackout). VCCT's fleet of
+                                                  JumpShips--once devoted to mapping the Deep Periphery and working in loose
+                                                  partnership with various exploratory endeavors, such as Interstellar Expeditions--
+                                                  have focused on courier duties in the wake of Gray Monday. VCCT now services
+                                                  most of the Buena Province in the same capacity once claimed solely by ComStar.
+                                                     Novara is home to a TK Industries small arms factory that supplies weapons for
+                                                  police, militia, and military forces throughout the Commonwealth.
+                                                     Ferihegy is a mining world with a toxic nitrogen-cyanide atmosphere and
+                                                  corrosive weather patterns, forcing its populace to live in large arcologies. These
+                                                  self-contained cities can be easy prey for terrorists and saboteurs.
+                                                     Vermezzo is a major producer of petrochemicals, fueling the commercial and
+                                                  industrial needs of much of the region. Needless to say, oil wells, refineries, and
+                                                  storage depots can make for some explosive battlegrounds.
+                                                     Finally, of the worlds within the KPG's operational area, only Chiavenna, Calafell,
+                                                  and Nuneaton possess fully operational HPG stations after Gray Monday. All of
+                                                  these HPG stations are Class-B.
+
+                              8
+
+
+Rules Annex
+
+   The following section will assist players and gamemasters in creating             In night combat situations, worlds with one or more moons or rings
+games or campaigns based on the world described in this product.                  may produce lighting effects caused by solar reflections off the lunar
+The following rules rely on the core game rules found in Total Warfare            surfaces (depending, of course, on lunar phases), while worlds without
+(TW), Tactical Operations: Advanced Rules (TO:AR), Tactical Operations:           any moons at all may present equally distracting effects. To reflect
+Advanced Units and Equipment (TO:AUE) and A Time of War (AToW) but                these possible effects, consult the Full Moon Night, Moonless Night, or
+additional references may be made to Strategic Operations (SO) and                Pitch Black rules (see Light, p. 58, TO:AR).
+other rulebooks.
+                                                                                  SURFACE GRAVITY
+   Players and gamemasters alike should realize that these rules are                 Surface Gravity has a distinct game play effect on the performance
+substantially less rigid than the core rules. Players creating tracks
+and scenarios using the material in this Rules Annex are encouraged               of virtually all combat units. Values higher than 1.00 reflect worlds
+to accept, modify, or even completely ignore these guidelines if they             where units are significantly heavier than they are under normal Terran
+prove too cumbersome.                                                             gravity, while values lower than 1.00 reflect worlds where units are
+                                                                                  significantly lighter. For the full effects of gravity on combat, see High/
+USING PLANETARY DATA                                                              Low Gravity, p. 53, TO:AR.
+   This product included a block of basic planetary data describing the
+                                                                                  ATMOSPHERIC PRESSURE
+featured world and providing key details that players can use to tailor              This detail describes the relative density and breathability of the
+their games to the unique features of the world. The following rules will
+help players implement the world data.                                            local atmosphere and can have a profound impact on game play if
+                                                                                  the atmosphere is anything but "Standard (Breathable)". Thinner or
+   Across the Ages: Data for many of the worlds presented in this series          thicker atmospheres can affect the use of several unit types and may
+changes greatly across the BattleTech Eras. Players and gamemasters               even have an impact on weather conditions. Likewise, atmospheres
+should account for the Era in which their games are set when using                classified as Tainted or Toxic can affect how various combat units
+worlds that have such variable data values.                                       function and suffer damage in game play. For the effects of pressure
+                                                                                  variations, see Atmospheric Pressure (Density), p. 52, TO:AR. For the
+STAR TYPE, POSITION IN SYSTEM,                                                    effects of breathability, see Tainted and Toxic Atmospheres, p. 54, TO:AR.
+TIME TO JUMP POINT
+                                                                                  EQUATORIAL TEMPERATURE AND SURFACE WATER
+   These lines are most pertinent to the advanced aerospace aspects                  A world's Equatorial Temperature helps define whether the world can
+of gameplay defined in Strategic Operations and will generally have no
+impact on games that focus entirely on ground combat.                             be broadly classified as hot, warm, or cold by indicating the temperate
+                                                                                  (in degrees Celsius) it averages at the equator--typically the warmest
+   Star Type identifies the color, size, and stability of the world's primary     region on the planet's surface. Temperatures at the north and south
+star, as well as how long an arriving JumpShip requires to charge its K-F         pole of most worlds may average as much as 30 degrees colder than
+drive while in system (using only its jump sail). Particularly large and/         at the world's equator, but it is always important to know that local
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares (see Light, p. 58, TO:AR)
+
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other
+planets or asteroid belts.
+
+   The Time to Jump Point indicates how many days' worth of travel
+a DropShip accelerating at 1 G, the same acceleration produced by
+gravity on Terra, would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1 G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.
+
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world
+
+has, and their names if applicable. Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+between the planet and its moon or moons cancel each other out),
+and some of these same points (specifically, places near the L-1 points)
+are occasionally used as "pirate points" by daring raiders who wish to
+radically cut down transit times and local defensive preparations.
+
+                                                                               9
+
+
+Rules Annex
+
+conditions such as weather and terrain can vary these averages               protection. This detail, however, does not include any species the
+somewhat. Nevertheless, the equatorial temperature helps players             human population may have imported to the world; while a target
+gauge whether much of the world will likely be arctic, tropical, desert,     world may be host only to native-born trees, horses originally raised
+and so forth. If gameplay falls in regions where temperatures are            on Terra may yet make an appearance.
+extreme (below -30� Celsius or above 50� Celsius), Extreme Temperature
+rules (see p. 60, TO:AR), will apply.                                           Population defines the number of humans estimated to be living
+                                                                             on-world. Worlds with particularly high populations numbering
+   Surface Water reflects the percentage of the world's surface that is      in the billions are often highly developed, with many major cities.
+covered in water, and essentially defines whether the world might be         Sparsely populated worlds with populations in the millions or less
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      are more likely to have only small towns or even tiny outposts and
+islands. Worlds with low surface water values (50 percent or less)           domed arcologies. Because a more densely populated world often
+will rarely see much rainfall or snowfall weather effects, and water or      increases the threat of local armed resistance or merely more eyes to
+woods features on terrain maps may instead be considered sinkholes,          spot incoming aggressors and more voices to raise an alarm, raiders
+craters, and rough terrain instead to reflect the lack of significant water  tend to target less populated worlds, while invaders often attempt
+sources and vegetation. Worlds with higher surface water values,             to secure the greater manpower and infrastructure found on highly
+meanwhile, will much more likely have active, precipitation-heavy            populated worlds.
+weather patterns, and support more water and woods terrain features.
+                                                                             SOCIO-INDUSTRIAL LEVELS
+RECHARGING STATION, HPG CLASS,                                                  The world's Socio-Industrial Level is a five-letter code used to broadly
+NATIVE LIFE, AND POPULATIONS
+                                                                             define the world's level of wealth and development using a series of
+   These details describe other noteworthy features of a target system       classic A-F letter grades. The more "A"s and "B"s that appear in this
+that could affect campaigns.                                                 code versus "D"s and "F"s will generally denote a world that is more
+                                                                             self-sufficient, technologically sophisticated, and resource wealthy
+   Recharging Stations describes whether a system has any space              than the average. Many of these factors can be used to enhance role-
+station capable of recharging a JumpShip's K-F drive, and, if so, at         playing aspects of game play; for an in-depth explanation of this code
+which of the two standard Jump Points they are located. Recharging           structure, see pp. 366-373, AToW.
+stations are often small and lightly armed, but also act as spaceborne
+hubs of trade and communication to the local world. Raiders often            LANDMASSES AND CAPITAL CITIES
+avoid these stations by using non-standard jump points so their arrival         The major landmasses (continents, regions, and/or island chains)
+cannot be blown to the locals, but more significant invasions often
+begin by seizing the local recharge stations instead, to secure some         identified on each world are listed, with the planetary capital city listed
+measure of strategic control over the jump point.                            (in parentheses) beside the name of the landmass where it is located.
+                                                                             Traveling between landmasses often requires the use of high-speed
+   HPG Class defines the presence of a local hyperpulse generator on         rails (overland), aerospace transit (via DropShips, airships, and other
+the planet, indicating its ability to transmit signals to other systems      aerospace craft), or seagoing vessels.
+nearby. Such stations are always located on the planetary surface, and
+are generally considered inviolate by all but the most serious attack
+forces. (Attacking an HPG is still considered a crime against humanity
+by most civilized realms, even in the post-Clan Invasion eras.) Class A
+stations reflect major interstellar communications hubs, while Class B
+stations usually send transmissions in massive bundles less frequently.
+Although any HPG can send an emergency signal to a nearby system
+within hours of an attacking force's discovery, many raiders target
+worlds with Class B stations (or no stations at all), in the hopes that
+their arrival will raise the alarm among nearby systems more slowly.
+Assault forces, meanwhile, may target Class A worlds in an attempt
+to secure a region's communications hub and disrupt responses to a
+border-wide campaign.
+
+   Native Life describes (in very basic terms) the highest level of
+native-born life forms the world possesses. Barren worlds in the Inner
+Sphere may be home only to microbes or plants, while more evolved
+planets often host their own species of animal life up to and including
+mammals. Though this rarely impacts a planetary campaign, it cannot
+be ignored that many local creatures can pose a threat--or a boon--
+to raiders and invaders in some circumstances, ranging from being a
+source for local food in the event of supply shortage, or a hazard to
+establishing secure perimeters while operating outside of vehicular
+
+                                                                             10
+
+
+                          Optional Rules
+
+   The following additional special rules provide further flavor to                           Kaltenzeit (cold season). On average, Kaumberg's mild and cold seasons
+games set on the world featured in this product. For the most part,                           each last about three to four months, depending on where one lives.
+these rules are considered advanced and optional, as they primarily
+reflect conditions and/or features unique to this one planet or                                  To randomly reflect the weather conditions of a given scenario set
+planetary system.                                                                             on Kaumberg, roll 2D6 and consult the Kaumberg Weather Conditions
+                                                                                              Table below for the season in question. Like so many worlds across the
+TERRAIN AND WEATHER                                                                           Inner Sphere, Kaumberg's orbital cycle hardly matches that of a Terran-
+   While comparable in many ways to Terra itself, with the whole                              standard year (though it is close), so the seasons in play are not bound
+                                                                                              to any in-game calendar date players might use. For rules covering
+gamut of terrestrial biomes found across its surface, Kaumberg is a                           each of the conditions below, see Weather Conditions, p. 55-60, TO:AR.
+world noted for its moderate seasons and extensive woodlands--
+favored by its early settlers and current inhabitants alike. The following                    THE KAUMBERG PLANETARY GUARD
+rules describe terrain and weather conditions most common during                                 Under the Kaumberg Defense Act of 3065, each armed baronial
+scenarios set on this world.
+                                                                                              house force must maintain no more (or less) than two platoons of
+MAPSHEET AND TERRAIN CONDITIONS                                                               conventional infantry for planetary defense, with up to half this
+   The Kaumberg Master Terrain Table below reflects the dominant                              number available for off-world deployment at all times. In addition
+                                                                                              to these troops, each barony is permitted to maintain no more than
+terrain of Kaumberg's most inhabited regions. This table replaces the                         two complete companies/squadrons worth of BattleMechs, combat
+Mapsheet Table (see p. 262, TW) for games set on Kaumberg.                                    vehicles, aerospace fighters, and/or or blue-water capital ships. (For
+                                                                                              blue-water vessels, two capital ships are treated as a single naval
+   Most of Kaumberg's terrain is common enough to use the mapsheets                           lance.) Forces raised in excess of these limits must be redistributed to
+as presented. Players interested in some variety may wish to consider                         other Houses on an "indefinite loan" basis, under which the originating
+employing advanced terrain options. Planted Fields and/or Level 1                             House retains financial responsibility for the surplus units' upkeep,
+Foliage can represent farmland and untamed scrublands, Jungle and/                            while command of the units falls to the House that borrows them.
+or Ultra-Heavy Woods can represent particularly thick or tough patches                        To retain their legitimacy, all baronial military assets are collectively
+of Kaumberg's forests, and Rough/Ultra-Rough terrain types can reflect                        treated as intrinsic components of the Kaumberg Planetary Guard,
+wooded areas that have been recently "harvested," and are strewn with                         and are subject to the overall command of the planet's Weltmarschall
+jutting tree stumps and loose bits of felled lumber. For rules on these                       (World Marshall) during times of crisis.
+terrain options, see Terrain Modifications, p. 38, TO:AR.
+                                                                                                 As part of Kaumberg's ongoing pledge of military support to
+WEATHER AND LIGHTING CONDITIONS                                                               neighboring star systems, up to half of the total military strength of
+   Kaumberg is a pleasant world not unlike Terra itself, but with                             the KPG may be mustered to off-world duty, but only with the written
+                                                                                              approval of the Kaumberg House of Lords. Interstellar transport assets
+generally milder seasonal variations. The reasons for this are many, but                      for all KPG forces are maintained by Kaumberg's tax base. A fleet of
+include the planet's relatively minor axial tilt and orbital eccentricities                   twenty dedicated DropShips--mostly comprised of Leopard, Leopard
+compared to those of humanity's home, as well as a slightly stronger                          CV, Fury, and Gazelle-class transports--are divided across the planet's
+magnetosphere and the reduced tidal effects of its smaller moon. As                           twelve major spaceports year-round, while a pair of refurbished Unions
+a result, Kaumberg's temperate zones experience only three major                              and an aging Overlord typically reside at the Stuttgart Kapital DropPort
+seasons per year, compared to Terra's four. The longest of these is the                       for use in large-scale deployments.
+five-month stretch known simply as the Regenzeit, or wet season,
+during which time most of the planet's populace experiences varying                              The Kaumberg Baronial Forces Table presents a roster of Kaumberg's
+degrees of rainfall and gusting winds. Regenzeit follows the planet's                         eighteen major armed baronies and their military assets as of 3130.
+warmer and drier Mildezeit (mild season), and leads into the snows of                         When combined with the KPG's Civil Defense Reserve (comprising 24
+
+2d6 ResultKAUMBERGTerrain Type                                                            2d6 Result  Wet Season           Cold Season         Mild Season
+     2MASTER TERRAINBadlands                                                                                                                    Heavy Fog
+     3      Heavy Urban                                                                   2           Lightning Storm      Clear                 Light Fog
+     4                                                             KAUMBERGWetlands                                                           Moderate Gale
+     5                                                                WEATHER CONDITIONSLight Urban3  Clear                Light Gale           Light Gale
+     6        Flatlands
+     7        Wooded                                                                      4           Overcast*            Moderate Gale            Clear
+     8                                                                                                                                              Clear
+     9           Hills                                                                    5           Overcast*            Snow Flurries         Overcast*
+    10         Coastal                                                                                                                          Light Rain
+    11        Wooded                                                                      6           Light Rain           Light Snowfall      Gusting Rain
+    12        Flatlands                                                                                                                         Heavy Rain
+             Mountains                                                                    7           Light Rain           Sleet                   Storm
+
+                                                                                          8           Gusting Rain         Moderate Snowfall
+
+                                                                                          9           Heavy Rain           Heavy Snowfall
+
+                                                                                          10          Torrential Downpour  Blizzard
+
+                                                                                          11          Storm                Heavy Hail
+
+                                                                                          12          Tornado F1-F3        Light Hail
+
+                          * In gameplay terms, Overcast is considered Clear by day, and Moonless Night by night.
+
+                                                                                          11
+
+
+                                           Optional Rules
+
+'Mechs, 72 vehicles, 24 fighters, 2 infantry regiments, and 2 naval aircraft  only appear in single-lance formations, based in a few of the planet's
+carriers) and the infantry troops of the world's seven lesser houses, the     largest cities, and none existed prior to 3070.) If a non-military
+KPG can field a mixed force just shy of six regiments at full activation,     IndustrialMech group is required for the purposes of a scenario, the
+while a task force of 12 capital ships patrols Kaumberg's home seas.          Civil WorkMechs column can be used to reflect options typical to
+                                                                              Kaumberg's labor force.
+GENERATING KPG FORCES
+   The Kaumberg Planetary Guard is well-armed for what amounts to                Local Military Training: Though it is hardly on par with the major
+                                                                              state-run academies throughout Commonwealth space, Kaumberg
+a backwater Lyran world, but their equipment is hardly comparable to          claims one of the most comprehensive military training centers in its
+that of any LCAF regiment in service today. Indeed, the vast majority         immediate region. Founded by Aric Hasseldorf soon after his retirement
+of the KPG's BattleMechs, vehicles, and fighters are of late Succession       from the LCAF in 2821, the Stuttgart School of Defense initially
+War vintage, with many of the 'Mechs either inherited or salvaged from        trained warriors and officers in most aspects of planetary combat
+generations past. Supplementing these forces are low-cost imports             from infantry tactics to 'Mech warfare and aerospace interdiction.
+from elsewhere in Lyran space and--in some rare cases--variations on          Although bluewater warfare and DropShip operations courses were
+RetroTech machines or up-armed WorkMechs produced by Kaumberg's               added later, the majority of the SSD's courses and training emphasizes
+own industry. Beyond these assets are many other civilian 'Mechs used         ground and air combat. Training at the SSD is open to all citizens of
+extensively by Kaumberg's various agricultural and lumber trades, as          Kaumberg, regardless of their baronial house (or lack thereof ), so
+well as a few smaller operations.                                             long as the cadets have undergone some basic military training or
+                                                                              can demonstrate equivalent military proficiency. As recruitment rates
+   When generating forces for the KPG, players should restrict all            for Kaumberg's defense forces tend to run low (allowing only the
+vehicle and aerospace craft to units from 3052 and earlier (or 3030 and       maintenance of the KDF's strength as-is, rather than expanding), the
+earlier, if creating a Kaumberg-based force prior to the Clan Invasion).      SSD's graduating classes are typically quite small. The academy boosts
+Furthermore, such units must only be selected from those available            its utility by opening its halls to active service members for refresher
+to the Lyran Commonwealth/Alliance, as the various baronies and the           courses and supplemental exercises. In this way, the KDF's warriors
+Kaumberg government have no access to non-Lyran sources. If using             can maintain their overall readiness, even during extended periods of
+random assignment tables to select forces, simply reroll any results          military inactivity.
+that fail to comply with these restrictions.
+                                                                                 In game terms, if random experience ratings and skills are used
+   For BattleMech forces, the Random 'Mech Assignment Table:                  (see TW, pp. 271-273), any Green-rated Kaumberg unit that has been
+Kaumberg provided below can be used to generate a KPG 'Mech force             trained by the Stuttgart School of Defense receives a +2 modifier to
+fielded from 3075 and onward. Use the BattleMechs column of this              the Random Skills Table. Regular, Veteran, and Elite units receive no
+table for both baronial 'Mechs and those of the KPG's Civil Defense           additional modifiers from SSD training.
+Reserve, and roll on the Armed Militia 'Mechs column only when
+indicated by a BattleMechs column result, or when generating an                  For A Time of War campaigns, the Stuttgart School of Defense
+ad-hoc "police" force. (Note: 'Mech-armed police forces on Kaumberg           counts as a Family Training military school during character creation
+
+                               House       Barony                                 Continent               Military Strength (Nominal)
+
+KAUMBERG                       Amberhaus        Donau                                   K�hlschrank                      12 vehicles
+   BARONIAL FORCES (ca. 3130)  Bren-LeSat   Gipfelesburg                                 Regenwald           4 'Mechs, 8 vehicles, 6 fighters
+                               Dekkerson     Braunh�gel                                  Regenwald          8 'Mechs, 12 vehicles, 2 fighters*
+                               DuChambe                                                 K�hlschrank         4 vehicles, 4 fighters, 1 frigate**
+                                               Bouleau                                  Eingeschneit
+                                 Elblanc       Metizzo                                   Regenwald                8 vehicles, 2 cutters**
+                                Forsterin    Kalensberg                                  Regenwald                 4 'Mechs, 8 vehicles*
+                               Hasseldorf     Stuttgart                                 K�hlschrank         12 'Mechs, 8 vehicles, 2 fighters
+                               Heidlmach       Wechsel                                  Eingeschneit               12 'Mechs, 8 vehicles
+                                 Holtzen       Choate                                   K�hlschrank                8 vehicles, 4 fighters
+                                Howards      Sabrewood                                  K�hlschrank                4 'Mechs, 4 vehicles
+                                 Klarkov   Cruce de Lemn                                K�hlschrank                2 'Mechs, 8 vehicles
+                                Leibowitz       Pilsen                                   Regenwald                 8 vehicles, 4 fighters
+                                              Neu Graz                                  Eingeschneit               4 'Mechs, 4 fighters*
+                                  Olsen      Frozenwald                           Wegpunktinsel (Island)   10 vehicles, 2 fighters, 2 cutters**
+                                 Rhodes         R�gen                                    Regenwald        8 vehicles, 6 fighters, 2 destroyers**
+                                Schroeder  Meeresmauer                                   Regenwald         8 'Mechs, 10 vehicles, 2 cutters**
+                                Sheridan    Freidenholm                                 Eingeschneit               3 'Mechs, 6 vehicles
+                                  Ulsted       Gradon                                                            4 vehicles, 1 destroyer**
+                               Von Gradon
+
+* House Dekkerson's BattleMech force includes 4 "surplus" Hasseldorf 'Mechs; the BattleMech forces of Houses Olsen and Forsterin each include 2 "surplus" Bren-LeSat 'Mechs
+** Wet navy capital ships (never deployed off-world).
+
+                                                                              12
+
+
+                                                   Optional Rules
+
+but does not allow the character to take the Pilot/Battle Armor field,             armor replaces the original X4's commercial-grade plates for superior
+as such courses are not offered (see p. 73, AToW). At the player's                 protection, especially around the head, legs, and torso.
+option, bluewater training can be represented by taking the Pilot/
+DropShip, Marine, and Ship's Crew fields, and substituting all /Space                 COM-1AK Commando: WRI's variant take on the RetroTech
+and /Spacecraft subskills with /Sea and /Vehicle subskills, respectively.          Commando drops the solitary large laser and replaces it with a medium
+For bluewater service fields, the Swimming skill replaces all Zero-G               laser in each arm, and a small laser in the head. 2.5 tons of additional
+Operations skill.                                                                  low-grade BattleMech armor is then applied for maximum protection
+                                                                                   of the head, torso, and most of the legs.
+   Local 'Mech Production: Before the onset of the Jihad, the only
+'Mech-related industry on Kaumberg was that of Wechsel Royal                          PX-1KC Phoenix: The first of four main variants on WRI's RetroTech
+Industrial Repair and Heavy Machining (WRI, Inc.), located within                  Phoenix line swaps the right arm PPC for an Autocannon/5 and a ton of
+House Heidlmach's Barony of Wechsel. Although this complex served                  ammunition. Though it lacks the stopping power of the original 'Mech,
+primarily as an assembly and refurbishing plant for IndustrialMechs                this variant runs cool even with the loss of two heat sinks. Moreover,
+and vehicles, it underwent a crash-upgrade during the Word of Blake                the removal of the PPC has effectively eliminated the electronic
+Jihad, when desperation led many to revive older Age of War-era                    interference that so often plagued the original Phoenix.
+'Mech designs and to weaponize WorkMechs as cheap alternatives to
+mainstream BattleMechs. At that time, Wechsel's facilities were rapidly               PX-1KL Phoenix: The laser variant for the RetroTech Phoenix seeks to
+retooled to produce not only an armed variant of the ubiquitous                    maintain the original 'Mech's hitting power and battlefield endurance
+Crosscut ForestryMech, but also to manufacture "RetroTech" versions of             while reducing its heat load. Here, the right arm PPC and two heat sinks
+the Commando and Phoenix BattleMechs.                                              are dropped in favor of a large laser. In addition, the 'Mech's dual SRM
+                                                                                   2s and ammo are traded in for a single SRM 6 launcher, with two tons
+   In the wake of the Jihad, WRI ceased the production of militarized              of ammo for a total of 30 shots. While the removal of the PPC once
+Crosscuts and both RetroTech lines were effectively mothballed, with               again spares this variant the EM interference of its original progenitor,
+any new machines rolled out only to fulfil the occasional custom order             only a conservative MechWarrior would find this model a cooler ride.
+from local clients. When the aftermath of Gray Monday brought with
+it a resurgence in demand, however, WRI was quick to answer the                       PX-1KR Phoenix: The heavy rifle variant of the RetroTech Phoenix is
+call. The company has since reactivated its militarized product lines,             one that many pilots mockingly refer to as the"Double Throwback."Like
+introducing a few new variants in the process.                                     WRI's other Phoenix variants, this model drops the right arm PPC and
+                                                                                   two heat sinks in favor of a different main gun (again solving the EM
+SPECIAL VARIANTS                                                                   interference problems for which the original Phoenix was nicknamed
+   WRI, Inc. offers the following variant options for the Copper, Crosscut,        "Sparkly Bird"). But in this case, the trade-off also comes with the cost
+                                                                                   of the 'Mech's jump jets. In exchange, the 1KR carries a heavy rifle with
+Commando, and Phoenix 'Mech chassis:                                               two tons of ammo. The extra half ton of armor spread across its forward
+   CPK-65KM Copper: This field upgrade kit for Coventry Metal Works'               torso is small comfort to warriors who find the decidedly low-tech rifle
+                                                                                   lacking, but WRI engineers point out that this model still hits modern
+CPK-65 Copper swaps out the original model's machine guns and                      armor slightly harder than the 1KC variant.
+ammo in favor of a second SRM-2 with its own 1-ton ammo bin.
+                                                                                      PX-1KT Phoenix: The rarest of the RetroTech Phoenix variants is
+   ED-X4K Crosscut: This variation on the popular Crosscut                         the 1KT model. In this version, the right arm PPC and two heat sinks
+LoggerMechs built at WRI is an extensive refit that trades out the ED-             are traded in for a heavy Thunderbolt 10 launcher with 12 missiles.
+X4's internal combustion engine in favor of a lighter, equally-rated fuel          Boasting a superior heat profile for the same reach and hitting
+cell version with an additional heat sink. The right torso lift hoist is           power as the original, this variant might be WRI's best refit, were it
+then replaced by an SRM-4 with 25 shots, mated to an advanced fire                 not for the limited supply of Thunderbolt launchers and munitions
+control system for military-grade accuracy. Five tons of heavy industrial          in today's market.
+
+            2d6 Result KAUMBERG                              BattleMechs                   Armed Militia 'Mechs               Civil WorkMechs
+                   2      RANDOM 'MECH ASSIGNMENT
+                   3                               Reroll for Armed Militia 'Mech         CPK-65 Copper [25] (VA)      KIC-3 Harvester Ant [20] (VA)
+                   4                               Reroll for Armed Militia 'Mech      CPK-65KM Copper [25] (VA)*        RCL-1 Dig King [30] (VA)
+                   5                                                                    ED-X4K Crosscut [30] (VA)*       CON-7 Carbine [30] (VA)
+                   6                                  COM-2S Commando [25]         LM-4/P Lumberjack [70] (VA, 3075U)   ED-X4D Crosscut [30] (VA)
+                   7                                    AXM-1N Axman [65]                                                ED-X4 Crosscut [30] (VA)
+                   8                                    FS9-H Firestarter [35]            ATAE-70M Uni [70] (VA)         ED-X4 Crosscut [30] (VA)
+                   9                                                                COM-1A Commando [25] (Prim1)
+                  10                                 COM-2D Commando [25]                                              LM-4/C Lumberjack [70] (VA)
+                  11                                  HCT-3F Hatchetman [45]            PX-1R Phoenix [50] (Prim5)         ATAE-70 Uni [70] (VA)
+                  12                                 GHR-5H Grasshopper [70]           PX-1KL Phoenix [50] (Prim5)*        ATAE-70 Uni [70] (VA)
+                                                                                       PX-1KC Phoenix [50] (Prim5)*
+* See Special Variants.                                    ZEU-6S Zeus [80]            PX-1KR Phoenix [50] (Prim5)*      CPK-65 Copper [25] (VA)
+                                                        BNC-3S Banshee [90]            PX-1KT Phoenix [50] (Prim5)*    CPK-65KM Copper [25] (VA)*
+
+                                                          AS7-D Atlas [100]
+
+                                                                                   13
+
+
+                                                                                                                                ARMOR DIAGRAM
+
+                                                                                                                                           Head ( 9 )
+
+                                                                                                                             Left Torso                Right Torso
+                                                                                                                                    ( 8 )              ( 8 )
+
+                         PRIMITIVE BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                           WARRIOR DATA
+
+Type: Commando COM-1AK                                               Name:
+                                                                     Gunnery Skill:
+Movement Points:            Tonnage: 25                                                      Piloting Skill:
+
+Walking: 5                  Tech Base: Inner Sphere
+
+Running: 8                  Rules Level: Advanced                           Hits Taken 1 2 3 4 5 6
+                                                                     Consciousness # 3 5 7 10 11 Dead
+Jumping: 0                  Role:        Scout
+
+Weapons & Equipment Inventory                 (hexes)
+                                         Min Sht Med Lng
+Qty Type                 Loc Ht Dmg       --369
+                                          --369
+1 Medium Laser              LA 3 5 [DE]   --123
+
+1 Medium Laser           RA 3 5 [DE]                                                                                                       Center
+                                                                                                                                           Torso
+1 Small Laser            HD 1 3 [DE]                                                                          Left Arm                      ( 9 )                         Right Arm
+                                                                                                                 ( 6 )                                                        ( 6 )
+
+                                                                                                              Left                         Center                         Right
+                                                                                                              Leg                          Torso                           Leg
+                                                                                                              ( 12 )                         ( 4 )                        ( 12 )
+
+                                                                                                                   Left                                    Right
+                                                                                                              Torso Rear                               Torso Rear
+
+                                                                                                                   ( 3 )                                    ( 3 )
+
+BV: 533
+
+CRITICAL TABLE                                                                                                        INTERNAL STRUCTURE DIAGRAM                          Heat
+                                                                                                                                                                          Scale
+                                                                                                                                Head
+                                                                                                                                                                          Overflow
+                                           Head                                                               Left Torso ( 6 )                         Right Torso ( 6 )
+
+       Left Arm                          1. Life Support                      Right Arm                                                                                   30*
+                                         2. Sensors
+1-3  1. Shoulder                         3. Primitive Cockpit                1. Shoulder                                                                                  29
+     2. Upper Arm Actuator               4. Small Laser                      2. Upper Arm Actuator
+     3. Lower Arm Actuator               5. Sensors                          3. Lower Arm Actuator                                                                        28*
+     4. Hand Actuator                    6. Life Support
+     5. Medium Laser                                                 1-3 4. Hand Actuator
+     6. Roll Again                                                                                            Left                                     Right 27
+                                                                             5. Medium Laser                  Arm
+                                                                             6. Roll Again                    ( 4 )
+
+         1.  Roll Again                    Center Torso                      1.  Roll Again                         Left                               Arm 26*
+         2.  Roll Again                                                      2.  Roll Again                         Leg                                ( 4 ) 25*
+         3.  Roll Again                  1. Primitive Fusion Engine          3.  Roll Again                           ( 6 )
+             Roll Again                  2. Primitive Fusion Engine              Roll Again                                                Center                         24*
+4-6 4.       Roll Again                  3. Primitive Fusion Engine  4-6 4.      Roll Again                                                Torso
+             Roll Again     1-3          4. Gyro                                 Roll Again                                                  ( 8 )                        23*
+         5.                              5. Gyro                             5.
+         6.                              6. Gyro                             6.                                                                        Right              22*
+                                                                                                                                                        Leg               21
+                                    1.   Gyro                                                                                                           ( 6 )             20*
+                                    2.   Primitive Fusion Engine                                                                                                          19*
+       Left Torso                   3.   Primitive Fusion Engine              Right Torso
+                                         Primitive Fusion Engine                                                                                                          18*
+     1. Heat Sink           4-6 4.       Roll Again                          1. Heat Sink
+     2. Heat Sink                        Roll Again                          2. Heat Sink                                                                                 17*
+     3. Roll Again                  5.                                       3. Roll Again
+1-3  4. Roll Again                  6.                                                                        HEAT DATA                                Heat Sinks:        16
+     5. Roll Again                                                   1-3 4. Roll Again
+     6. Roll Again                                                                                            Heat                                                        15*
+                                                                             5. Roll Again                                                             10 14*
+                                          Engine Hits                        6. Roll Again                    Level*         Effects
+                                            Gyro Hits
+         1.  Roll Again                                                      1.  Roll Again                   30 Shutdown                                                 13*
+         2.  Roll Again                  Sensor Hits                         2.  Roll Again
+         3.  Roll Again                  Life Support                        3.  Roll Again                   28 Ammo Exp, avoid on 8+                                    12
+             Roll Again                                                          Roll Again
+4-6 4.       Roll Again                                              4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                          Roll Again
+         5.                                                                  5.                               25 -5 Movement Points                                       11
+         6.                                                                  6.
+                                                                                                              24 +4 Modifier to Fire                                      10*
+
+                                                                                                              23 Ammo Exp, avoid on 6+                                    9
+
+                                                                                                              22 Shutdown, avoid on 8+                                    8*
+
+                                                                                                              20 -4 Movement Points
+
+                                                                                                              19 Ammo Exp, avoid on 4+                                    7
+
+       Left Leg                                                        Right Leg                              18 Shutdown, avoid on 6+                                    6
+
+     1. Hip                                                          1. Hip                                   17 +3 Modifier to Fire                                      5*
+     2. Upper Leg Actuator                                           2. Upper Leg Actuator
+     3. Lower Leg Actuator                                           3. Lower Leg Actuator                    15 -3 Movement Points                                       4
+     4. Foot Actuator                                                4. Foot Actuator
+     5. Roll Again                                                   5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                   6. Roll Again
+                                                                                                              13 +2 Modifier to Fire                                      3
+
+                                                Damage Transfer                                               10 -2 Movement Points                                       2
+                                                     Diagram
+                                                                                                              8 +1 Modifier to Fire                                       1
+
+                                                                                                              5 -1 Movement Points                                        0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                    ARMOR DIAGRAM
+
+                                                                                                                                               Head ( 6 )
+
+                                                                                                                                 Left Torso                Right Torso
+                                                                                                                                        ( 8 )              ( 8 )
+
+                            INDUSTRIALMECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: Copper SecurityMech CPK-65KM                                       Name:
+                                                                         Gunnery Skill:
+Movement Points:            Tonnage: 25                                                          Piloting Skill:
+
+Walking: 4                  Tech Base: Inner Sphere
+
+Running: 6                  Rules Level: Standard                               Hits Taken 1 2 3 4 5 6
+                                                                         Consciousness # 3 5 7 10 11 Dead
+Jumping: 0                  Role:       Ambusher
+
+Weapons & Equipment Inventory                 (hexes)
+
+Qty Type                 Loc Ht Dmg     Min Sht Med Lng
+
+1 SRM 2                     LA 2 2/Msl [M,C,S] -- 3 6 9
+
+1 SRM 2                  RA 2 2/Msl [M,C,S] -- 3 6 9                                                                                           Center
+                                                                                                                                               Torso
+1 Searchlight               LT -- [E]   --------                                                                  Left Arm                     ( 10 )                         Right Arm
+                                                                                                                     ( 7 )                                                        ( 7 )
+1 Searchlight               RT -- [E]   --------
+
+                                                                                                                  Left                         Center                         Right
+                                                                                                                  Leg                          Torso                           Leg
+                                                                                                                  ( 10 )                         ( 6 )                        ( 10 )
+
+                                                                                                                  i Left R ght
+
+Ammo: (SRM 2) 100                                                                                                 Torso Rear                               Torso Rear
+
+ BV: 339                                                                                                          ( 4 )                                                       ( 4 )
+
+CRITICAL TABLE                                                                                                            INTERNAL STRUCTURE DIAGRAM                                 Heat
+                                                                                                                                                                                     Scale
+                                                                                                                                    Head
+                                                                                                                                                                                     Overflow
+                                        Head                                                                      Left Torso ( 6 )                         Right Torso ( 6 )
+
+       Left Arm                        1. Life Support                               Right Arm
+
+     1. Shoulder                       2. Sensors                        1. Shoulder
+     2. Upper Arm Actuator
+     3. Lower Arm Actuator             3. Industrial Cockpit (adv. FCS)  2. Upper Arm Actuator                                                                                       30*
+     4. SRM 2
+1-3  5. Ammo (SRM 2) 50                4. Roll Again                     3. Lower Arm Actuator
+     6. Roll Again                                                       1-3 4. SRM 2                                                                                                29
+                                       5. Sensors
+
+                                       6. Life Support                   5. Ammo (SRM 2) 50                                                                                          28*
+
+                                                                         6. Roll Again                            Left                                     Right 27
+                                                                                                                  Arm
+         1.  Roll Again                  Center Torso                            1.  Roll Again                   ( 4 )                                    Arm 26*
+         2.  Roll Again                                                          2.  Roll Again                                                            ( 4 ) 25*
+         3.  Roll Again                1. Fuel Cell Engine                       3.  Roll Again                         Left
+             Roll Again                2. Fuel Cell Engine                           Roll Again                         Leg                    Center                                24*
+4-6 4.       Roll Again                3. Fuel Cell Engine               4-6 4.      Roll Again                           ( 6 )                Torso
+             Roll Again     1-3        4. Gyro                                       Roll Again                                                  ( 8 )                               23*
+         5.                            5. Gyro                                   5.
+         6.                            6. Gyro                                   6.                                                                        Right                     22*
+                                                                                                                                                            Leg                      21
+                                    1.  Gyro                                                                                                                ( 6 )                    20*
+                                    2.  Fuel Cell Engine                                                                                                                             19*
+       Left Torso                   3.  Fuel Cell Engine                          Right Torso
+                                        Fuel Cell Engine                                                                                                                             18*
+     1. Searchlight         4-6 4.      Roll Again                               1. Searchlight
+     2. Roll Again                      Roll Again                               2. Roll Again                                                                                       17*
+     3. Roll Again                  5.                                           3. Roll Again
+1-3  4. Roll Again                  6.                                                                            HEAT DATA                                Heat Sinks:               16
+     5. Roll Again                                                       1-3 4. Roll Again
+     6. Roll Again                                                                                                Heat                                                               15*
+                                                                                 5. Roll Again                                                             3 14*
+                                         Engine Hits                             6. Roll Again                    Level*         Effects
+                                           Gyro Hits
+         1.  Roll Again                                                          1.  Roll Again                   30 Shutdown                                                        13*
+         2.  Roll Again                 Sensor Hits                              2.  Roll Again
+         3.  Roll Again                 Life Support                             3.  Roll Again                   28 Ammo Exp, avoid on 8+                                           12
+             Roll Again                                                              Roll Again
+4-6 4.       Roll Again                                                  4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                              Roll Again
+         5.                                                                      5.                               25 -5 Movement Points                                              11
+         6.                                                                      6.
+                                                                                                                  24 +4 Modifier to Fire                                             10*
+
+                                                                                                                  23 Ammo Exp, avoid on 6+                                           9
+
+                                                                                                                  22 Shutdown, avoid on 8+                                           8*
+
+                                                                                                                  20 -4 Movement Points
+
+                                                                                                                  19 Ammo Exp, avoid on 4+                                           7
+
+       Left Leg                                                            Right Leg                              18 Shutdown, avoid on 6+                                           6
+
+     1. Hip                                                              1. Hip                                   17 +3 Modifier to Fire                                             5*
+     2. Upper Leg Actuator                                               2. Upper Leg Actuator
+     3. Lower Leg Actuator                                               3. Lower Leg Actuator                    15 -3 Movement Points                                              4
+     4. Foot Actuator                                                    4. Foot Actuator
+     5. Roll Again                                                       5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                       6. Roll Again
+                                                                                                                  13 +2 Modifier to Fire                                             3
+
+                                                      Damage Transfer                                             10 -2 Movement Points                                              2
+                                                           Diagram
+                                                                                                                  8 +1 Modifier to Fire                                              1
+
+                                                                                                                  5 -1 Movement Points                                               0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                    ARMOR DIAGRAM
+
+                                                                                                                                               Head ( 9 )
+
+                                                                                                                                 Left Torso                Right Torso
+                                                                                                                                        ( 8 )              ( 8 )
+
+                            INDUSTRIALMECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: Crosscut ED-X4K LoggerMech                                         Name:
+                                                                         Gunnery Skill:
+Movement Points:            Tonnage: 30                                                          Piloting Skill:
+
+Walking: 3                  Tech Base: Inner Sphere
+
+Running: 5                  Rules Level: Standard                               Hits Taken 1 2 3 4 5 6
+                                                                         Consciousness # 3 5 7 10 11 Dead
+Jumping: 0                  Role:       Ambusher
+
+Weapons & Equipment Inventory                 (hexes)
+
+Qty Type                 Loc Ht Dmg     Min Sht Med Lng
+
+1 Chainsaw               RA -- 5        --------
+
+1 SRM 4                     RT 3 2/Msl [M,C,S] -- 3 6 9                                                                                        Center
+                                                                                                                                               Torso
+1 Cargo (2 tons)            CT -- [E]   --------                                                                  Left Arm                      ( 9 )                         Right Arm
+                                                                                                                     ( 7 )                                                        ( 7 )
+
+                                                                                                                  Left                         Center                         Right
+                                                                                                                  Leg                          Torso                           Leg
+                                                                                                                  ( 10 )                         ( 4 )                        ( 10 )
+
+                                                                                                                  i Left R ght
+
+Ammo: (SRM 4) 25                                                                                                  Torso Rear                               Torso Rear
+
+ BV: 367                                                                                                          ( 4 )                                                       ( 4 )
+
+CRITICAL TABLE                                                                                                            INTERNAL STRUCTURE DIAGRAM                                 Heat
+                                                                                                                                                                                     Scale
+                                                                                                                                    Head
+                                                                                                                                                                                     Overflow
+                                        Head                                                                      Left Torso ( 7 )                         Right Torso ( 7 )
+
+       Left Arm                        1. Life Support                               Right Arm
+
+     1. Shoulder                       2. Sensors                        1. Shoulder
+     2. Upper Arm Actuator
+     3. Lower Arm Actuator             3. Industrial Cockpit (adv. FCS)  2. Upper Arm Actuator                                                                                       30*
+     4. Hand Actuator
+1-3  5. Roll Again                     4. Roll Again                     3. Lower Arm Actuator
+     6. Roll Again                                                       1-3 4. Chainsaw                                                                                             29
+                                       5. Sensors
+
+                                       6. Life Support                   5. Chainsaw                                                                                                 28*
+
+                                                                         6. Chainsaw                              Left                                     Right 27
+                                                                                                                  Arm
+         1.  Roll Again                  Center Torso                            1.  Chainsaw                     ( 5 )                                    Arm 26*
+         2.  Roll Again                                                          2.  Chainsaw                                                              ( 5 ) 25*
+         3.  Roll Again                1. Fuel Cell Engine                       3.  Roll Again                         Left
+             Roll Again                2. Fuel Cell Engine                           Roll Again                         Leg                    Center                                24*
+4-6 4.       Roll Again                3. Fuel Cell Engine               4-6 4.      Roll Again                           ( 7 )                Torso
+             Roll Again     1-3        4. Gyro                                       Roll Again                                                  ( 10 )                              23*
+         5.                            5. Gyro                                   5.
+         6.                            6. Gyro                                   6.                                                                        Right                     22*
+                                                                                                                                                            Leg                      21
+                                    1.  Gyro                                                                                                                ( 7 )                    20*
+                                    2.  Fuel Cell Engine                                                                                                                             19*
+       Left Torso                   3.  Fuel Cell Engine                          Right Torso
+                                        Fuel Cell Engine                                                                                                                             18*
+     1. Roll Again          4-6 4.      Cargo                                    1. SRM 4
+     2. Roll Again                      Cargo                                    2. Ammo (SRM 4) 25                                                                                  17*
+     3. Roll Again                  5.                                           3. Roll Again
+1-3  4. Roll Again                  6.                                                                            HEAT DATA                                Heat Sinks:               16
+     5. Roll Again                                                       1-3 4. Roll Again
+     6. Roll Again                                                                                                Heat                                                               15*
+                                                                                 5. Roll Again                                                             2 14*
+                                         Engine Hits                             6. Roll Again                    Level*         Effects
+                                           Gyro Hits
+         1.  Roll Again                                                          1.  Roll Again                   30 Shutdown                                                        13*
+         2.  Roll Again                 Sensor Hits                              2.  Roll Again
+         3.  Roll Again                 Life Support                             3.  Roll Again                   28 Ammo Exp, avoid on 8+                                           12
+             Roll Again                                                              Roll Again
+4-6 4.       Roll Again                                                  4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                              Roll Again
+         5.                                                                      5.                               25 -5 Movement Points                                              11
+         6.                                                                      6.
+                                                                                                                  24 +4 Modifier to Fire                                             10*
+
+                                                                                                                  23 Ammo Exp, avoid on 6+                                           9
+
+                                                                                                                  22 Shutdown, avoid on 8+                                           8*
+
+                                                                                                                  20 -4 Movement Points
+
+                                                                                                                  19 Ammo Exp, avoid on 4+                                           7
+
+       Left Leg                                                            Right Leg                              18 Shutdown, avoid on 6+                                           6
+
+     1. Hip                                                              1. Hip                                   17 +3 Modifier to Fire                                             5*
+     2. Upper Leg Actuator                                               2. Upper Leg Actuator
+     3. Lower Leg Actuator                                               3. Lower Leg Actuator                    15 -3 Movement Points                                              4
+     4. Foot Actuator                                                    4. Foot Actuator
+     5. Roll Again                                                       5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                       6. Roll Again
+                                                                                                                  13 +2 Modifier to Fire                                             3
+
+                                                      Damage Transfer                                             10 -2 Movement Points                                              2
+                                                           Diagram
+                                                                                                                  8 +1 Modifier to Fire                                              1
+
+                                                                                                                  5 -1 Movement Points                                               0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                              ARMOR DIAGRAM
+
+                                                                                                                                    Head ( 9 )
+
+                                                                                                                     Left Torso                  Right Torso
+                                                                                                                           ( 14 )               ( 14 )
+
+                         PRIMITIVE BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                      WARRIOR DATA
+
+Type: Phoenix PX-1KC         Tonnage: 50                          Name:                   Piloting Skill:
+                                                                  Gunnery Skill:
+ Movement Points:            Tech Base: Inner Sphere
+ Walking: 4
+ Running: 6                  Rules Level: Advanced                       Hits Taken 1 2 3 4 5 6
+ Jumping: 3                                                       Consciousness # 3 5 7 10 11 Dead
+                             Role:       Brawler
+
+Weapons & Equipment Inventory             (hexes)
+
+Qty Type                 Loc Ht Dmg      Min Sht Med Lng
+
+1 AC/5                   RA 1 5 [DB,S]   3 6 12 18
+
+2 SRM 2                     LT 2 2/Msl [M,C,S] -- 3 6 9                                                                             Center
+                                                                                                                                    Torso
+                                                                                                           Left Arm                 ( 18 )                    Right Arm
+                                                                                                             ( 12 )                                              ( 12 )
+
+                                                                                                           Left                     Center                          Right
+                                                                                                           Leg                      Torso                            Leg
+                                                                                                           ( 16 )                     ( 7 )                         ( 16 )
+
+Ammo: (AC/5) 20, (SRM 2) 50                                                                                     Left                                Right
+                                                                                                           Torso Rear                           Torso Rear
+ BV: 766
+                                                                                                                ( 5 )                                ( 5 )
+
+CRITICAL TABLE                                                                                                     INTERNAL STRUCTURE DIAGRAM                       Heat
+                                                                                                                                                                    Scale
+                                                                                                                              Head
+                                                                                                                                                                    Overflow
+                                       Head                                                                Left Torso ( 12 )                    Right Torso ( 12 )
+
+       Left Arm                      1. Life Support                       Right Arm                                                                                30*
+                                     2. Sensors
+1-3  1. Shoulder                     3. Primitive Cockpit                 1. Shoulder                                                                               29
+     2. Upper Arm Actuator           4. Roll Again                        2. Upper Arm Actuator
+     3. Lower Arm Actuator           5. Sensors                           3. AC/5                                                                                   28*
+     4. Hand Actuator                6. Life Support
+     5. Roll Again                                                1-3 4. AC/5
+     6. Roll Again                                                                                         Left                                 Right 27
+                                                                          5. AC/5                          Arm
+                                                                          6. AC/5                          ( 8 )
+
+         1.  Roll Again                Center Torso                       1.  Ammo (AC/5) 20                     Left                           Arm 26*
+         2.  Roll Again                                                   2.  Roll Again                         Leg                            ( 8 ) 25*
+         3.  Roll Again              1. Primitive Fusion Engine           3.  Roll Again                           ( 12 )
+             Roll Again              2. Primitive Fusion Engine               Roll Again                                            Center                          24*
+4-6 4.       Roll Again              3. Primitive Fusion Engine   4-6 4.      Roll Again                                            Torso
+             Roll Again      1-3     4. Gyro                                  Roll Again                                              ( 16 )                        23*
+         5.                          5. Gyro                              5.
+         6.                          6. Gyro                              6.                                                                    Right               22*
+                                                                                                                                                 Leg                21
+                                     1.  Gyro                                                                                                    ( 12 )             20*
+                                     2.  Primitive Fusion Engine                                                                                                    19*
+       Left Torso                    3.  Primitive Fusion Engine           Right Torso
+                                         Primitive Fusion Engine                                                                                                    18*
+     1. Jump Jet             4-6 4.      Heat Sink                        1. Jump Jet
+     2. SRM 2                            Jump Jet                         2. Roll Again                                                                             17*
+     3. SRM 2                        5.                                   3. Roll Again
+1-3  4. Ammo (SRM 2) 50              6.                                                                    HEAT DATA                            Heat Sinks:         16
+     5. Roll Again                                                1-3 4. Roll Again
+     6. Roll Again                                                                                         Heat                                                     15*
+                                                                          5. Roll Again                                                         10 14*
+                                          Engine Hits                     6. Roll Again                    Level*          Effects
+                                            Gyro Hits
+         1.  Roll Again                                                   1.  Roll Again                   30 Shutdown                                              13*
+         2.  Roll Again                  Sensor Hits                      2.  Roll Again
+         3.  Roll Again                  Life Support                     3.  Roll Again                   28 Ammo Exp, avoid on 8+                                 12
+             Roll Again                                                       Roll Again
+4-6 4.       Roll Again                                           4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                       Roll Again
+         5.                                                               5.                               25 -5 Movement Points                                    11
+         6.                                                               6.
+                                                                                                           24 +4 Modifier to Fire                                   10*
+
+                                                                                                           23 Ammo Exp, avoid on 6+                                 9
+
+                                                                                                           22 Shutdown, avoid on 8+                                 8*
+
+                                                                                                           20 -4 Movement Points
+
+                                                                                                           19 Ammo Exp, avoid on 4+                                 7
+
+       Left Leg                                                     Right Leg                              18 Shutdown, avoid on 6+                                 6
+
+     1. Hip                                                       1. Hip                                   17 +3 Modifier to Fire                                   5*
+     2. Upper Leg Actuator                                        2. Upper Leg Actuator
+     3. Lower Leg Actuator                                        3. Lower Leg Actuator                    15 -3 Movement Points                                    4
+     4. Foot Actuator                                             4. Foot Actuator
+     5. Roll Again                                                5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                6. Roll Again
+                                                                                                           13 +2 Modifier to Fire                                   3
+
+                                          Damage Transfer                                                  10 -2 Movement Points                                    2
+                                               Diagram
+                                                                                                           8 +1 Modifier to Fire                                    1
+
+                                                                                                           5 -1 Movement Points                                     0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                              ARMOR DIAGRAM
+
+                                                                                                                                    Head ( 9 )
+
+                                                                                                                     Left Torso                  Right Torso
+                                                                                                                           ( 18 )               ( 18 )
+
+                         PRIMITIVE BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                      WARRIOR DATA
+
+Type: Phoenix PX-1KL        Tonnage: 50                           Name:                   Piloting Skill:
+                                                                  Gunnery Skill:
+ Movement Points:           Tech Base: Inner Sphere
+ Walking: 4
+ Running: 6                 Rules Level: Advanced                        Hits Taken 1 2 3 4 5 6
+ Jumping: 3                                                       Consciousness # 3 5 7 10 11 Dead
+                            Role:       Brawler
+
+Weapons & Equipment Inventory            (hexes)
+
+Qty Type                 Loc Ht Dmg     Min Sht Med Lng
+
+1 Large Laser            RA 8 8 [DE]    -- 5 10 15
+
+1 SRM 6                     LT 4 2/Msl [M,C,S] -- 3 6 9                                                                             Center
+                                                                                                                                    Torso
+                                                                                                           Left Arm                 ( 20 )                    Right Arm
+                                                                                                             ( 16 )                                              ( 16 )
+
+                                                                                                           Left                     Center                          Right
+                                                                                                           Leg                      Torso                            Leg
+                                                                                                           ( 18 )                     ( 7 )                         ( 18 )
+
+Ammo: (SRM 6) 30                                                                                                Left                                Right
+                                                                                                           Torso Rear                           Torso Rear
+ BV: 930
+                                                                                                                ( 5 )                                ( 5 )
+
+CRITICAL TABLE                                                                                                     INTERNAL STRUCTURE DIAGRAM                       Heat
+                                                                                                                                                                    Scale
+                                                                                                                              Head
+                                                                                                                                                                    Overflow
+                                        Head                                                               Left Torso ( 12 )                    Right Torso ( 12 )
+
+       Left Arm                       1. Life Support                      Right Arm                                                                                30*
+                                      2. Sensors
+1-3  1. Shoulder                      3. Primitive Cockpit                1. Shoulder                                                                               29
+     2. Upper Arm Actuator            4. Roll Again                       2. Upper Arm Actuator
+     3. Lower Arm Actuator            5. Sensors                          3. Large Laser                                                                            28*
+     4. Hand Actuator                 6. Life Support
+     5. Roll Again                                                1-3 4. Large Laser
+     6. Roll Again                                                                                         Left                                 Right 27
+                                                                          5. Roll Again                    Arm
+                                                                          6. Roll Again                    ( 8 )
+
+         1.  Roll Again                 Center Torso                      1.  Roll Again                         Left                           Arm 26*
+         2.  Roll Again                                                   2.  Roll Again                         Leg                            ( 8 ) 25*
+         3.  Roll Again               1. Primitive Fusion Engine          3.  Roll Again                           ( 12 )
+             Roll Again               2. Primitive Fusion Engine              Roll Again                                            Center                          24*
+4-6 4.       Roll Again               3. Primitive Fusion Engine  4-6 4.      Roll Again                                            Torso
+             Roll Again     1-3       4. Gyro                                 Roll Again                                              ( 16 )                        23*
+         5.                           5. Gyro                             5.
+         6.                           6. Gyro                             6.                                                                    Right               22*
+                                                                                                                                                 Leg                21
+                                    1.  Gyro                                                                                                     ( 12 )             20*
+                                    2.  Primitive Fusion Engine                                                                                                     19*
+       Left Torso                   3.  Primitive Fusion Engine            Right Torso
+                                        Primitive Fusion Engine                                                                                                     18*
+     1. Jump Jet            4-6 4.      Heat Sink                         1. Jump Jet
+     2. SRM 6                           Jump Jet                          2. Roll Again                                                                             17*
+     3. SRM 6                       5.                                    3. Roll Again
+1-3  4. Ammo (SRM 6) 15             6.                                                                     HEAT DATA                            Heat Sinks:         16
+     5. Ammo (SRM 6) 15                                           1-3 4. Roll Again
+     6. Roll Again                                                                                         Heat                                                     15*
+                                                                          5. Roll Again                                                         10 14*
+                                         Engine Hits                      6. Roll Again                    Level*          Effects
+                                           Gyro Hits
+         1.  Roll Again                                                   1.  Roll Again                   30 Shutdown                                              13*
+         2.  Roll Again                 Sensor Hits                       2.  Roll Again
+         3.  Roll Again                 Life Support                      3.  Roll Again                   28 Ammo Exp, avoid on 8+                                 12
+             Roll Again                                                       Roll Again
+4-6 4.       Roll Again                                           4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                       Roll Again
+         5.                                                               5.                               25 -5 Movement Points                                    11
+         6.                                                               6.
+                                                                                                           24 +4 Modifier to Fire                                   10*
+
+                                                                                                           23 Ammo Exp, avoid on 6+                                 9
+
+                                                                                                           22 Shutdown, avoid on 8+                                 8*
+
+                                                                                                           20 -4 Movement Points
+
+                                                                                                           19 Ammo Exp, avoid on 4+                                 7
+
+       Left Leg                                                     Right Leg                              18 Shutdown, avoid on 6+                                 6
+
+     1. Hip                                                       1. Hip                                   17 +3 Modifier to Fire                                   5*
+     2. Upper Leg Actuator                                        2. Upper Leg Actuator
+     3. Lower Leg Actuator                                        3. Lower Leg Actuator                    15 -3 Movement Points                                    4
+     4. Foot Actuator                                             4. Foot Actuator
+     5. Roll Again                                                5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                6. Roll Again
+                                                                                                           13 +2 Modifier to Fire                                   3
+
+                                         Damage Transfer                                                   10 -2 Movement Points                                    2
+                                              Diagram
+                                                                                                           8 +1 Modifier to Fire                                    1
+
+                                                                                                           5 -1 Movement Points                                     0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                     ARMOR DIAGRAM
+
+                                                                                                                                           Head ( 9 )
+
+                                                                                                                            Left Torso                  Right Torso
+                                                                                                                                  ( 16 )               ( 16 )
+
+                         PRIMITIVE BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                             WARRIOR DATA
+
+Type: Phoenix PX-1KR                Tonnage: 50                          Name:                   Piloting Skill:
+                                                                         Gunnery Skill:
+ Movement Points:                   Tech Base: Inner Sphere
+ Walking: 4
+ Running: 6                         Rules Level: Experimental                   Hits Taken 1 2 3 4 5 6
+ Jumping: 0                                                              Consciousness # 3 5 7 10 11 Dead
+                                    Role:       Brawler
+
+Weapons & Equipment Inventory                    (hexes)
+
+Qty Type                 Loc Ht Dmg             Min Sht Med Lng
+
+1 Rifle (Cannon, Heavy) RA 4 9 [DB,S]           2 6 12 18
+
+2 SRM 2                     LT 2 2/Msl [M,C,S] -- 3 6 9                                                                                    Center
+                                                                                                                                           Torso
+                                                                                                                  Left Arm                 ( 20 )                    Right Arm
+                                                                                                                    ( 12 )                                              ( 12 )
+
+                                                                                                                  Left                     Center                          Right
+                                                                                                                  Leg                      Torso                            Leg
+                                                                                                                  ( 16 )                     ( 7 )                         ( 16 )
+
+Ammo: (Heavy Rifle) 12, (SRM 2) 50                                                                                     Left                                Right
+                                                                                                                  Torso Rear                           Torso Rear
+ BV: 760
+                                                                                                                       ( 5 )                                ( 5 )
+
+CRITICAL TABLE                                                                                                            INTERNAL STRUCTURE DIAGRAM                       Heat
+                                                                                                                                                                           Scale
+                                                                                                                                     Head
+                                                                                                                                                                           Overflow
+                                             Head                                                                 Left Torso ( 12 )                    Right Torso ( 12 )
+
+       Left Arm                            1. Life Support                        Right Arm                                                                                30*
+                                           2. Sensors
+1-3  1. Shoulder                           3. Primitive Cockpit                  1. Shoulder                                                                               29
+     2. Upper Arm Actuator                 4. Roll Again                         2. Upper Arm Actuator
+     3. Lower Arm Actuator                 5. Sensors                            3. Rifle (Cannon, Heavy)                                                                  28*
+     4. Hand Actuator                      6. Life Support
+     5. Roll Again                                                       1-3 4. Rifle (Cannon, Heavy)
+     6. Roll Again                                                                                                Left                                 Right 27
+                                                                                 5. Rifle (Cannon, Heavy)         Arm
+                                                                                 6. Ammo (Heavy Rifle) 6          ( 8 )
+
+         1.  Roll Again                      Center Torso                        1.  Ammo (Heavy Rifle) 6               Left                           Arm 26*
+         2.  Roll Again                                                          2.  Roll Again                         Leg                            ( 8 ) 25*
+         3.  Roll Again                    1. Primitive Fusion Engine            3.  Roll Again                           ( 12 )
+             Roll Again                    2. Primitive Fusion Engine                Roll Again                                            Center                          24*
+4-6 4.       Roll Again                    3. Primitive Fusion Engine    4-6 4.      Roll Again                                            Torso
+             Roll Again             1-3    4. Gyro                                   Roll Again                                              ( 16 )                        23*
+         5.                                5. Gyro                               5.
+         6.                                6. Gyro                               6.                                                                    Right               22*
+                                                                                                                                                        Leg                21
+                                            1.  Gyro                                                                                                    ( 12 )             20*
+                                            2.  Primitive Fusion Engine                                                                                                    19*
+       Left Torso                           3.  Primitive Fusion Engine           Right Torso
+                                                Primitive Fusion Engine                                                                                                    18*
+     1. SRM 2                       4-6 4.      Heat Sink                        1. Roll Again
+     2. SRM 2                                   Roll Again                       2. Roll Again                                                                             17*
+     3. Ammo (SRM 2) 50                     5.                                   3. Roll Again
+1-3  4. Roll Again                          6.                                                                    HEAT DATA                            Heat Sinks:         16
+     5. Roll Again                                                       1-3 4. Roll Again
+     6. Roll Again                                                                                                Heat                                                     15*
+                                                                                 5. Roll Again                                                         10 14*
+                                                 Engine Hits                     6. Roll Again                    Level*          Effects
+                                                   Gyro Hits
+         1.  Roll Again                                                          1.  Roll Again                   30 Shutdown                                              13*
+         2.  Roll Again                         Sensor Hits                      2.  Roll Again
+         3.  Roll Again                         Life Support                     3.  Roll Again                   28 Ammo Exp, avoid on 8+                                 12
+             Roll Again                                                              Roll Again
+4-6 4.       Roll Again                                                  4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                              Roll Again
+         5.                                                                      5.                               25 -5 Movement Points                                    11
+         6.                                                                      6.
+                                                                                                                  24 +4 Modifier to Fire                                   10*
+
+                                                                                                                  23 Ammo Exp, avoid on 6+                                 9
+
+                                                                                                                  22 Shutdown, avoid on 8+                                 8*
+
+                                                                                                                  20 -4 Movement Points
+
+                                                                                                                  19 Ammo Exp, avoid on 4+                                 7
+
+       Left Leg                                                            Right Leg                              18 Shutdown, avoid on 6+                                 6
+
+     1. Hip                                                              1. Hip                                   17 +3 Modifier to Fire                                   5*
+     2. Upper Leg Actuator                                               2. Upper Leg Actuator
+     3. Lower Leg Actuator                                               3. Lower Leg Actuator                    15 -3 Movement Points                                    4
+     4. Foot Actuator                                                    4. Foot Actuator
+     5. Roll Again                                                       5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                       6. Roll Again
+                                                                                                                  13 +2 Modifier to Fire                                   3
+
+                                                 Damage Transfer                                                  10 -2 Movement Points                                    2
+                                                      Diagram
+                                                                                                                  8 +1 Modifier to Fire                                    1
+
+                                                                                                                  5 -1 Movement Points                                     0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                               ARMOR DIAGRAM
+
+                                                                                                                                     Head ( 9 )
+
+                                                                                                                      Left Torso                  Right Torso
+                                                                                                                            ( 14 )               ( 14 )
+
+                         PRIMITIVE BATTLEMECH RECORD SHEET
+
+  'MECH DATA                                                       WARRIOR DATA
+
+Type: Phoenix PX-1KT        Tonnage: 50                            Name:                   Piloting Skill:
+                                                                   Gunnery Skill:
+ Movement Points:           Tech Base: Inner Sphere
+ Walking: 4
+ Running: 6                 Rules Level: Advanced                         Hits Taken 1 2 3 4 5 6
+ Jumping: 3                                                        Consciousness # 3 5 7 10 11 Dead
+                            Role:       Missile Boat
+
+Weapons & Equipment Inventory            (hexes)
+
+Qty Type                 Loc Ht Dmg     Min Sht Med Lng
+
+1 Thunderbolt 10         RA 5 10[M]     5 6 12 18
+
+2 SRM 2                     LT 2 2/Msl [M,C,S] -- 3 6 9                                                                              Center
+                                                                                                                                     Torso
+                                                                                                            Left Arm                 ( 18 )                    Right Arm
+                                                                                                              ( 12 )                                              ( 12 )
+
+                                                                                                            Left                     Center                          Right
+                                                                                                            Leg                      Torso                            Leg
+                                                                                                            ( 16 )                     ( 7 )                         ( 16 )
+
+Ammo: (SRM 2) 50, (Thunderbolt 10) 12                                                                            Left                                Right
+                                                                                                            Torso Rear                           Torso Rear
+ BV: 857
+                                                                                                                 ( 5 )                                ( 5 )
+
+CRITICAL TABLE                                                                                                      INTERNAL STRUCTURE DIAGRAM                       Heat
+                                                                                                                                                                     Scale
+                                                                                                                               Head
+                                                                                                                                                                     Overflow
+                                         Head                                                               Left Torso ( 12 )                    Right Torso ( 12 )
+
+       Left Arm                        1. Life Support                      Right Arm                                                                                30*
+                                       2. Sensors
+1-3  1. Shoulder                       3. Primitive Cockpit                1. Shoulder                                                                               29
+     2. Upper Arm Actuator             4. Roll Again                       2. Upper Arm Actuator
+     3. Lower Arm Actuator             5. Sensors                          3. Thunderbolt 10                                                                         28*
+     4. Hand Actuator                  6. Life Support
+     5. Roll Again                                                 1-3 4. Thunderbolt 10
+     6. Roll Again                                                                                          Left                                 Right 27
+                                                                           5. Ammo (Thunderbolt 10) 6       Arm
+                                                                           6. Ammo (Thunderbolt 10) 6       ( 8 )
+
+         1.  Roll Again                  Center Torso                      1.  Roll Again                         Left                           Arm 26*
+         2.  Roll Again                                                    2.  Roll Again                         Leg                            ( 8 ) 25*
+         3.  Roll Again                1. Primitive Fusion Engine          3.  Roll Again                           ( 12 )
+             Roll Again                2. Primitive Fusion Engine              Roll Again                                            Center                          24*
+4-6 4.       Roll Again                3. Primitive Fusion Engine  4-6 4.      Roll Again                                            Torso
+             Roll Again     1-3        4. Gyro                                 Roll Again                                              ( 16 )                        23*
+         5.                            5. Gyro                             5.
+         6.                            6. Gyro                             6.                                                                    Right               22*
+                                                                                                                                                  Leg                21
+                                    1.  Gyro                                                                                                      ( 12 )             20*
+                                    2.  Primitive Fusion Engine                                                                                                      19*
+       Left Torso                   3.  Primitive Fusion Engine             Right Torso
+                                        Primitive Fusion Engine                                                                                                      18*
+     1. Jump Jet            4-6 4.      Heat Sink                          1. Jump Jet
+     2. SRM 2                           Jump Jet                           2. Roll Again                                                                             17*
+     3. SRM 2                       5.                                     3. Roll Again
+1-3  4. Ammo (SRM 2) 50             6.                                                                      HEAT DATA                            Heat Sinks:         16
+     5. Roll Again                                                 1-3 4. Roll Again
+     6. Roll Again                                                                                          Heat                                                     15*
+                                                                           5. Roll Again                                                         10 14*
+                                         Engine Hits                       6. Roll Again                    Level*          Effects
+                                           Gyro Hits
+         1.  Roll Again                                                    1.  Roll Again                   30 Shutdown                                              13*
+         2.  Roll Again                 Sensor Hits                        2.  Roll Again
+         3.  Roll Again                 Life Support                       3.  Roll Again                   28 Ammo Exp, avoid on 8+                                 12
+             Roll Again                                                        Roll Again
+4-6 4.       Roll Again                                            4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                        Roll Again
+         5.                                                                5.                               25 -5 Movement Points                                    11
+         6.                                                                6.
+                                                                                                            24 +4 Modifier to Fire                                   10*
+
+                                                                                                            23 Ammo Exp, avoid on 6+                                 9
+
+                                                                                                            22 Shutdown, avoid on 8+                                 8*
+
+                                                                                                            20 -4 Movement Points
+
+                                                                                                            19 Ammo Exp, avoid on 4+                                 7
+
+       Left Leg                                                      Right Leg                              18 Shutdown, avoid on 6+                                 6
+
+     1. Hip                                                        1. Hip                                   17 +3 Modifier to Fire                                   5*
+     2. Upper Leg Actuator                                         2. Upper Leg Actuator
+     3. Lower Leg Actuator                                         3. Lower Leg Actuator                    15 -3 Movement Points                                    4
+     4. Foot Actuator                                              4. Foot Actuator
+     5. Roll Again                                                 5. Roll Again                            14 Shutdown, avoid on 4+
+     6. Roll Again                                                 6. Roll Again
+                                                                                                            13 +2 Modifier to Fire                                   3
+
+                                         Damage Transfer                                                    10 -2 Movement Points                                    2
+                                              Diagram
+                                                                                                            8 +1 Modifier to Fire                                    1
+
+                                                                                                            5 -1 Movement Points                                     0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                                                                                                                                         21
+
+                                                                                                                                     KAUMBERG
+
+                                                                                                                                                                                                               WEGPUNKTINSEL
+
+                                                                                                                                                                                                  HELIGO               Castle
+                                                                                                                                                                                                         LAND        Schroeder
+
+                                                                                                           E I T Castle Von Gradon                 R O Z E N W Brensbach A L D                    T R I B AY Graz    SYLT SHARED VORGEBIRGE
+                                                                                                      H N GRADON                                           F                                             BRAUNH�GEL                     BAY
+
+                                                                                                                                                     Castle                                  AST             Castle        Meeresmauer        Castle Ulsted
+                                                                                                                                                    Rhodes                                AGIC CO         Dekkerson
+                                                                                      E S CDOBB Mount IN                                                                             THE GREAT PEL                    Castle
+                                                                                    G Arritze                                                            HULGRATZ                                                    Sheridan
+
+                                                                                                                                     ALGAEFLOW                                                                                                   Freidenholm  ICEGR
+                                                                                                                                              COAST                                                                                                                AY SH
+DRAYLON SEA                                            I N Civil Defense                                                                                                                            Mount Kohlmann                                                      ORES
+                                                     E Headquarters
+                                                                                                                R A N G E Hernnwald                                                                                                                            Gipfelesburg
+                                                                                                                          T
+                                                                                                          HNE R A I M T MER                                                                            Castle                                                        OAKHEAP                   DRAYLON SEA
+                                                                                    EINGE             SC                                                                                            Hasseldorf                    AELON SEA                                            Castle
+                                                                                                                             Hinterwinkel                                                                                                                     ALD                  Bren-LeSat
+                                                                                                                                                                                                                Stuttgart          GENW
+                                                                                                          Eichenberger                                                                                                                                                     ROYAL  BAY
+                                                                                                                                                                                                        GREEN R E                      GRAUEWEITE
+                                                                                                          Castle Holtzen                                                                                           WALLE           Planetary Guard
+                                                                                                                                                                                                                         N          Headquarters
+                                                     Castle Elblanc                                                                                                             SEA
+                                                                                                                                                                                                                Castle Forsterin
+                                                                                    Erfurt
+                                                                                                                                                                                                                   Kalensberg
+N K Castle DuChambe                                        CO R N E B R A TY U R N  METIZZO           Choate    COAST
+                                                     CRUCE DE LEMN                          THE LONG  MANNHEIM
+  L S C H R A Bouleau PINLAND
+H LOP                                       Klarkov                                                                                                                                                                                           REGENWALD RAN                     Castle
+                                                                                                                                                                                                                                                                 G              Olsen
+                                                                                                                                                                                                                                             S
+                                                                                                                                                                                                                                      ELEAVE                        Neu Graz
+                                                                                                                                                                                                                                  STON
+  � Castle                         RANGE    Donau                                                                                                                                                                                                             E
+K Amberhaus                                 ST
+Wechsel Royal Ind. R A N K U F E R F O R                                                                                                                                                                                        Neu-Salzburg
+
+Castle Heidlmach  K�HL  S C H Sabrewood                                                                                                                                                                                                      ST
+                                                                                                                                                                                                                                        E COA
+                  Castle Howards                                                                                                                                                                                                  TRIMEDG        Preunschen A L                                FEHMARN
+                                                                                                                                                                                                                                                     GR�NESREG                                                    POEL
+Mount Bilze
+
+BURGFORST           Castle         BEACHES
+                  Leibowitz
+                                                                                                                                                                                                                                                                                               ORBERT
+                  H WA Pilsen S H
+                      SLUS
+
+
+                                                           A01
+
+              1                                       B01  B06                                             3
+
+                                                 C01            C03  C06                                                                             C06
+
+                                            D01       D03                 D04  D06                                                         D06
+
+                          E01                    E02            E04                 E05  E06                                   E06                   E07
+
+                     F01                    F02       F03                 F04                 F05               F06                        F07
+
+                          G01                    G02            G03                 G04               G05                      G06                   G07
+
+                                                                                         DRAYLON SEA
+
+                                            H02       H03                 H04                 H05               H06                        H07
+
+                                                 I02            I03                 I04               I05                      I06                   I07
+
+                                                      J03                 J04                 J05  N K Castle DuChambeJ06                  J07
+
+              N                                                 K03                 K04         L S C H R A Bouleau PINLANDK05 K06                   K07
+                                                                                              H LOP
+                                                                                                                                                     Klark
+
+                                                                          L03         � CastleL05               L06                 RANGE  L07  L08Donau
+                                                                                    K Amberhaus
+                                                           2 Wechsel Royal Ind. R A N K U F E R F O R                                              ST
+
+KEY KEY                                                                             Castle Heidlmach       K�HL      S C H Sabrewood
+
+          PLAINS                                                                                           Castle Howards
+
+      Plains              WATER                                                     M03Mount Bilze    M05                      M06    M08
+                          DESERT
+          FOREST          ARCTIC                                                         BURGFORST      Castle       N06  N08BEACHES
+                                                                                              N03     Leibowitz
+    MOUWNTAoINoSds
+                                                                                                      H WA Pilsen S H
+ITEM OF                                                                                                   SLUS
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                       O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                 P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 25,000,000
+
+
+                                                                                                                                            SEA                                                                      N18
+
+                         F16                                     H16                                                                                                J16                                    L16       N16
+
+     7                                                                                                                                                                                                                    O18  P01
+
+                              G15                                                                             I15                                                                K15                            M15       O13
+
+                         F15FROZENWALD                           H15                                                                                                J15                                    L15       N13
+
+                    E16  Brensbach
+                                   Castle
+                    E14               RhodesG14                                                               I14                                                                   K14                         M13
+
+               D16                                       HULGRATZ
+
+               D14       F14                                     H14                                                                                                J14                                    L13
+
+          C16
+
+          C13       E13       G13                                                                             I13                                                                K13
+
+A01  B16                                                                                                                                                                                                   6
+
+     B11       D13       F13                                     H13                                                                                                J13
+                                                 ALG
+                                         AEFLOW                                                 Hinterwinkel
+                                   COAST
+          C11       E12  Castle E I N G E S C H N E I TVon GradonG12                                          I12                                                                K12
+                                        GRADON
+                                                                                                                                                                                                           L13
+
+               D11       F12                                     H12                                                                                                J12                                    L12
+                                                                 R A N G Hernnwald
+                                                                                                                                                                                                                M13
+
+                    E11       G11                                                 NEI M T MERT                I11           Castle Holtzen                                          K11                         M11
+
+                                                E                                                             Eichenberger
+
+                                                                                              EINGESCH RA                                                           COAST                                            N13
+
+                         F11           Arritze                   H11                                                                                                J11                                    L11       N11
+
+     5                             D O B Mount                                                                                                                      Choate                                                O13  P01
+                                 BIN
+                              G10                                                                             I10                                                      MANNHEIM  K10                            M10       O08
+
+                         F10                                     H10Civil Defense                                                                           Erfurt  J10METIZZO                             L10       N08
+                                                                    Headquarters                                                                                            THE LONG
+                    E11
+
+                    E09       G09                                                                             I09                                                                   K09                         M08
+
+               D11                                                                                                                          Castle Elblanc
+
+               D09       F09                                     H09                                                                                                    BAY RNJ09                          L08
+                                                                                                                                                                     NERTU
+          C11                                                                                                                                                       COR
+                                                                                                                                                                                    CRUCE DE LEMN
+          C08       E08       G08                                                                             I08                                                                                K08
+
+A01  B11                                                                                                                                                                                                   4
+
+     B06       D08       F08                                     H08                                                                                                J08
+
+                                                                                                                                                                                                      kov
+
+
+                                                                                                                                                                                 0110
+
+                                     A01                                                                                                           A01
+
+                                     B16  B21                                                     9                                                B21  B01
+
+                              C16                C18  C21                                                                                     C21            C23  C01
+
+          D16                        D18                   D19  D21                                                              D21               D23                 D24  D01
+
+                                               WEGPUNKTINSEL
+
+E16                           E17HELIGO          E18                            F20                                    E21                    E22            E23                 E24   E01
+                                        LAND       Castle                                                   F21
+                                                 Schroeder              E21
+                                                                     E19
+          F17                 T R I B AY GrazF18      SYLT SHARED VORGEBIRGEF19                                                  F22               F23                 F24
+                                     BRAUNH�GEL                          BAY
+
+             THE GREAT PELAGIC           Castle                  Meeresmauer                Castle Ulsted
+                                      Dekkerson
+G16                           G17                G18        Castle   G19                          G20            G21                          G22            G23                 G24
+                                                           Sheridan
+
+                                                                                            Freidenholm          ICEGR
+                                                                                                                      AY SH
+                                          Mount Kohlmann                                                                   ORES
+
+          H17                 COAST  H18                   H19                    H20                       H21                  H22               H23                 H24
+                                                                                                             Gipfelesburg
+                                        Castle                       AELON SEA                                                        Castle            DRAYLON
+                                     Hasseldorf                                                                    OAKHEAP        Bren-LeSat
+I16                           I17                I18                  GENWI19                     I20            I21                          I22            I23                 I24
+                                                 Stuttgart                                                  ALD                  BAY
+                                                                          GRAUEWEITE
+          J17                            GREEN R E         J19                    J20                                    ROYAL
+                                                    WALLEJ18          Planetary Guard                       J21                  J22               J23                 J24
+                                                          N            Headquarters
+
+                                                 Castle Forsterin
+
+                                                    Kalensberg
+
+K16                  K17                         K18                     ST                       K20                  K21            Castle  K22            K23                 K24
+                                                                                        REGENWALD RAN                                 Olsen
+             L18                                                     K19                                   G   E
+          L17                                                                                                             Neu Graz
+                                                                                ONEL L20                    L21
+                                     8 Neu-Salzburg        L18                            EAVE TS                                L22  L23                              L23
+
+                                                                                                                                                   10
+
+                                                                          G                                 Preunschen A L                                             FEHMARN
+                                                                     TRIM M18 ED                                GR�NESREG
+M16  M18                                                                        E COAS N18        M20                      M23                                                   M23
+                                                                                                                       M21
+
+                                                                                                               N23
+                                                                                                            N21
+
+                                                                                                  O18  O23
+
+                                                                                                  P01
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801                   P+6 +6 +60901   1001                1101  1201              1301  1401                 1501
+  0102  0202  0302  0402     0502        0602           0702  0802                            0902   1002                1102  1202              1302  1402                 1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                            0903  P1003+6 +6           1103  1203              1303  1403                 1503
+  0104  0204  0304  0404     0504        0604           0704  0804                            0904   1004                1104  1204              1304  1404                 1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805                   P        0905   1005              +61105  1205              1305  1405                 1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                            0906                    P                          1306  1406                 1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                1507
+  0108  0208  0308  0408     0508  P                                                                P
+  0109  0209  0309                                                                                                                                                          O03
+                                               P                                     P                                                                                      O23
+
++0                                                                                                                                                                        +0
+                                                                                                                                                                         N
+
+                                                                           H02                                   J03     K03                     M03
+                                                                           H01                                   J02     K02                     M01
+                                                                                              I02
+                                                        G01                                   I01                                           L03                     N03
+                                                        G25                                                                                 L02                     N01
+                                                                                                                 J01
+                                                                           H25                                           K01                     M25
+                                                                                              I25
+                                                                                                                                            L01                     N23
+                                         F01                                    SEA                              J25                             POEL
+                                         F25                                                                             K25                                             ORBERT
+
+                                                                                                                                            L25                                                   P01

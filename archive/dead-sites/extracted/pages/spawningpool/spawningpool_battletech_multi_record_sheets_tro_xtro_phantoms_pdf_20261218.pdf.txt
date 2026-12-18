@@ -1,0 +1,1843 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Phantoms.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_phantoms_pdf_20261218.pdf
+TITLE: XTRO Phantoms.pdf
+
+INTRODUCTION
+
+                                                                     In the past generation, mankind has seen a revolution in technology. Many expensive necessities like water and food have become
+                                                              considerably cheaper as new technologies--new, at least, to this century--have entered production at large scales. Water filters, JumpShips,
+                                                              and genetically modified crops derived from the Helm Memory Core have greatly eased life in the Inner Sphere since 3030. But one of the
+                                                              greatest impacts of the Helm Core is a subtle one: education.
+
+                                                                     In the first quarter of this century, even the elite technicians of the Great House armies were akin to witchdoctors when it came to
+                                                              maintaining the most advanced technology of the day. The most advanced items were "black boxes" or "lostech." Today, their children
+                                                              and grandchildren not only have a fair grasp of the equipment delivered to them, but can also improve upon it. This generation has seen
+                                                              innovation surpassing the military technologies of the first Star League, with more powerful weapons, more capable electronics, and more
+                                                              advanced structures being fielded.
+
+                                                                     Many of those innovations have not only seen the light of day, but their builders and buyers have put some of them in the limelight to
+                                                              trumpet their ever-improving military hardware.
+
+                                                                     But not all of them.
+                                                                     Some of the latest designs made possible using the latest technologies have been deliberately hidden in the shadows, kept as far as
+                                                              possible from the public eye and the awareness of hostile intelligence agencies. A war machine unknown to the enemy has--at the very
+                                                              least--the element of surprise. Naturally, such military phantoms are of deep interest to competitors and enemy military forces alike.
+                                                                     This publication addresses a number of such "phantoms" identified by Irian Technologies. It is hoped that the concepts presented
+                                                              herein may be duplicated, evaluated, or at least re-implemented on different chasses with facilities and subcontractors available to Irian.
+                                                              Even those unsuitable for production may inspire designs that open new markets to our company.
+                                                                     It should be noted that, because of the secretive nature of these designs, their specifications as presented herein are "best guesses." In
+                                                              a number of cases, conflicting reports (some found to be counterintelligence misinformation) had to be interpreted by the appropriate Irian
+                                                              engineering departments. Thus, should these units be encountered in the field, they may differ from the specifications in this publication.
+
+                                                                     --Brooke Lassinger, Irian Technologies, 7 June 3081
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                     The 'Mechs, combat vehicles, aerospace craft, and battle armor described in Experimental Technical Readout: Phantoms provide players
+                                                              with a sampling of the various black-project, disavowed-rumor designs of the Inner Sphere. The designs featured in this book reflect limited-
+                                                              run prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+                                                                     The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their
+                                                              construction can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level
+                                                              rules presented in Tactical Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in
+                                                              introductory games is discouraged. Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech
+                                                              campaign as a chance encounter, but the capture or destruction of any one of these prototypes could be potential objective for BattleTech
+                                                              scenarios, tracks and role-playing adventures.
+
+1
+
+
+   INTRODUCTION
+
+   Credits                                                                                                                                            Illustrations
+                                                                                                                                                             Doug Chaffee
+         Project Development                                                                                                                                 Brent Evans
+                Herbert A. Beas II                                                                                                                           Chris Lewis
+                Development Assistance                                                                                                                       Jim Nelson
+                       Randall N. Bills
+                       Jason Schmetzer                                                                                                                Record Sheets
+                                                                                                                                                             Joel Bancroft-Connors
+         BattleTech Line Developer                                                                                                                           Keith Hann
+                Herbert A. Beas II                                                                                                                           Johannes Heidler
+                Assistant Line Developer                                                                                                                     "BV Smasha!" Sebastian Brocks
+                        Ben H. Rome                                                                                                                          Christopher "Chunga" Smith
+                                                                                                                                                             "Techno Wizard" Jason Tighe
+         Primary Writing
+                Michael Miller                                                                                                                        BattleTech Logo Design
+                Writing Assistance:                                                                                                                          Shane Hartley, Steve Walker
+                       Herbert A. Beas II                                                                                                                    and Matt Heerdt
+
+         Art Direction                                                                                                                         Factchecking/Playtesting: Joel Bancroft-Connors, Keith Hann,
+                Brent Evans                                                                                                              Johannes Heidler, Luke Robertson, Peter Smith, Christopher Smith,
+                                                                                                                                         Chris Wheeler, Patrick Wynne.
+         Production Staff
+                Cover Design and Layout                                                                                                        Special Thanks: Chris Wheeler - thanks for the last minute fact
+                       Ray Arrastia                                                                                                      checking and reviewing.
+
+                                                                                         �2012 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Phantoms, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks of
+                                                                                         The Topps Company, Inc., in the United States
+                                                                                         and/or other countries. Catalyst Game Labs and  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         the Catalyst Game Labs logo are trademarks of
+                                                                                         InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT014
+
+2
+
+
+WGT-4NC Wight Dezgra
+
+Field Testing Summation: New WGT-4NC Hybrid Prototype                 Type: Wight Dezgra
+Producer/Site: Nova Cat / Unknown                                     Technology Base: Mixed Inner Sphere (Experimental)
+Supervising Technician: Unknown                                       Tonnage: 35
+Project Start Date: 3074?
+Non-Production Equipment Analysis:                                    Equipment                     Mass                2
+                                                                      Internal Structure:        Composite              8
+      Null Signature System                                           Engine:
+      Chameleon Light Polarization Shield                                                          280 XL               0
+      Watchdog CEWS                                                         Walking MP:                8                3
+      Composite Structure                                                   Running MP:               12                3
+      Clan Ferro-Fibrous                                                    Jumping MP:                7                6
+                                                                      Heat Sinks:                            Armor
+Overview                                                              Gyro:                        10 [20]   Value
+      In a class named for a stealthy, undead creature from           Cockpit:                                  9
+                                                                      Armor Factor (Ferro):        115 (C)     15
+twentieth century mythology, the WGT-4NC Wight earns its                                           Internal     5
+designation more than any other variant. As one of the stealthiest          Head                  Structure    11
+BattleMechs in production and an unabashed headhunter, it is a              Center Torso                        5
+BattleMech ideally tasked with "assassinating" command units, but           Center Torso (rear)        3       11
+also excels at ravaging poorly defended logistics elements and              R/L Torso                 11       16
+supply depots behind enemy lines.                                           R/L Torso (rear)
+                                                                            R/L Arm                    8
+      The WGT-4NC combines intelligent use of advanced materials,           R/L Leg
+such as a composite frame, ferro-fibrous armor manufactured to                                         6
+Clan specifications, and an Inner Sphere XL fusion engine to ensure                                    8
+it can carry over a quarter of its tonnage as combat payload. These
+components were selected carefully with an eye for availability:      Weapons and Ammo           Location  Critical       Tonnage
+the composite structure came from overlooked advanced civilian        Large Pulse Laser (C)          RT       2                6
+aerospace suppliers; the armor from functioning Clan Nova Cat         Medium Pulse Laser (C)         LT       1                2
+facilities; the engines from DCMS stockpiles; the gyroscopes          Watchdog CEWS                  LT       2              1.5
+common three-ton models. Given the small numbers of WGT-4NC's         Chameleon LPS                   *       6               --
+produced, the payload of lasers and electronics were also available   Null Signature System          **       7               --
+in sufficient quantity from Diamond Shark merchants and Nova Cat      Jump Jets                      RT       3              1.5
+facilities to meet demand. The only real gambles were the advanced    Jump Jet                       CT       1               .5
+stealth systems, which were produced by Combine contractors (with     Jump Jets                      LT       3              1.5
+extensive Nova Cat aid) to Star League specifications.
+                                                                      Notes: Features the following Design Quirks: Bad Reputation,
+      The resulting BattleMech has a high ground speed, a             Difficult to Maintain, Distracting, Improved Sensors; *Chameleon
+210-meter jump capacity, the ability to survive a brush with almost   Light Polarization Shield occupies 1 critical slot in the RA, RT, RL,
+any weapon (at least once), and mounts enough high-accuracy           LL, LT, and LA locations. **Null-Signature System occupies 1 critical
+pulse laser firepower to threaten most commanders outside of          slot in every location except for the head.
+their BattleMechs. (Commanders in their 'Mechs tend to require
+a Star of WGT-4NC Wights to ensure quick kills.) Key to these
+abilities is a combination of stealth systems virtually non-existent
+over last 300 years: a Null Signature System and Chameleon Light
+Polarization System--all backed with the new, powerful Watchdog
+Composite Electronic Warfare System.
+
+      The WGT-4NC Wight would be a welcome addition to the
+DCMS, let alone any number of House special forces units. It is
+extremely good as a raider and an excellent headhunter. Yet,
+amazingly, it is not a House BattleMech. Clan Nova Cat fields it
+instead for these tasks--tasks generally regarded as dezgra by
+Clan honor standards. The few WGT-4NCs observed to date have
+only been piloted by disgraced trueborn MechWarriors assigned
+to high-risk missions.
+
+    3
+
+
+CLN-7VQ Chameleon Q-'Mech
+
+Field Testing Summation: Custom CLN-7VQ Hybrid Refit                  There have been a handful of other attacks plausibly accredited
+Producer/Site: Unknown                                                to this "Q-'Mech," all striking at high-ranking officers (mostly of the
+Supervising Technician: Unknown                                       Lyran Alliance, Federated Suns, and Draconis Combine) in training
+Project Start Date: Unknown                                           areas in 3071-3072. While the "academy assassin" was never caught,
+Non-Production Equipment Analysis:                                    his (or her) success was poor: only one of the five victims in these
+                                                                      attacks was actually killed.
+      PPC Capacitor
+      Improved Heavy Lasers, Medium                                   Type: Chameleon Q-'Mech
+      Clan Targeting Computer                                         Technology Base: Mixed Inner Sphere (Experimental)
+      Angel ECM Suite                                                 Tonnage: 50
+
+Overview                                                              Equipment                     Mass               2.5
+      First purported to have appeared in the Draconis Combine        Internal Structure:        Endo Steel            9.5
+                                                                      Engine:
+in 3071 while attempting to assassinate a purported Black Dragon                                   300 XL               1
+officer, the tactically bizarre "Chameleon Q-'Mech" has since been          Walking MP:               6                 3
+purported to have attempted assassinations of all manner of high-           Running MP:               9                 3
+ranking officers at the finest surviving MechWarrior academies              Jumping MP:               6                 9
+around the Inner Sphere.                                              Heat Sinks:                            Armor
+                                                                      Gyro:                        11 [22]   Value
+      By 3074, the rumors of this wandering assassin using a Davion-  Cockpit:                                  9
+made Chameleon had grown to the point that Taurian officials          Armor Factor:                  144       24
+began imposing additional security regulations and special IFF                                    Internal      5
+equipment on their academy Chameleons and restricting the use of            Head                  Structure    16
+their combat Chameleons to the point they were almost locked in             Center Torso                        5
+their hangars. The Concordat determined this based on a statistical         Center Torso (rear)       3        16
+assessment of FedSuns communications traffic performed by                   R/L Torso                 16       16
+advanced media interpretation algorithms (software "liberated"              R/L Torso (rear)
+from an El Doradan computer company). Though an independent                 R/L Arm                   12
+3076 internal investigation noted that poorly trained Concordat             R/L Leg
+intelligence techs had incorrectly set the software filters up in a                                   8
+way that could more meaningfully separate fact from fiction, the                                      12
+Concordat was not alone in its paranoia. Indeed, most Houses
+carefully examined all academy Chameleons by 3073 as part of          Weapons and Ammo           Location  Critical       Tonnage
+an effort to watch out for the "academy assassin". Meanwhile, the     Heavy PPC                      RA       4               10
+idea of "Q-`Mechs" so enraptured the Federated Suns public that       PPC Capacitor                  RA       1                1
+several holovid serials of varying quality entertained audiences      Imp. Heavy Medium Laser        RA       2                1
+from 3071 to 3073 before the idea grew stale outside of niche         Angel ECM Suite                CT       2                2
+conspiracy shows.                                                     Imp. Heavy Medium Laser        LT       2                1
+                                                                      Targeting Computer (C)         LT       3                3
+      It was noted that reports of the "Q-'Mech" Chameleon, even      Imp. Heavy Medium Laser        LA       2                1
+by credible intelligence agencies, grew in the retelling until the    Jump Jets                      RL       2                1
+50-ton design was carrying paired heavy PPCs (or Clan PPCs)           Jump Jet                       RT       1               .5
+and three blazer cannons. Nevertheless, the most credible story       Jump Jet                       LT       1               .5
+remains an attack that took place on Luthien in 3071 against a        Jump Jets                      LL       2                1
+suspected Black Dragon officer. After apparently advancing within
+one hundred and fifty meters of the officer's BattleMech, which       Notes: Features the following Design Quirks: Easy to Pilot, Non-
+was operating in an urban training area, the Chameleon--aided         Standard Parts.
+by deceptive-mode ECM--launched its attack with an extremely
+potent, well-aimed PPC shot and followed with devastating laser
+volleys that, while suggestive of Clan-made heavy lasers, were
+not accompanied by the usual sensor static associated with such
+weapons. Naturally, this Chameleon showed no external differences
+from a conventional CLN-7V, and sported false weapon ports while
+exploiting a powerful ECM suite to prevent detailed scanning.
+
+    4
+
+
+   BLR-2XC Warlord
+
+
+Field Testing Summation: New BLR-2 Design                             Type: Warlord
+Producer/Site: General Motors / El Dorado                             Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Melissa Sanromea-Davion                       Tonnage: 75
+Project Start Date: 3075
+Non-Production Equipment Analysis:                                    Equipment                    Mass                       7.5
+                                                                      Internal Structure:                                     9.5
+      Angel ECM Suite                                                 Engine:                     300 XL
+      Bloodhound Active Probe                                                                        4                         7
+                                                                            Walking MP:              6                         3
+Overview                                                                    Running MP:              0                         3
+      While all public announcements by the El Doradan                      Jumping MP:                                        14
+                                                                      Heat Sinks:                 17 [34]           Armor
+Governor-Generalcy are pro-Davion and anti-Word, El Dorado's          Gyro:                                         Value
+elite are reportedly unhappy that so many of the Warlords from its    Cockpit:                      224                9
+expensively converted GM Camino 'Mech factory are being"stolen        Armor Factor:              Internal             38
+for foreign adventurism" by the ROaR program. El Dorado has thus                                 Structure             7
+reportedly designed a somewhat lighter, streamlined model that              Head                                      25
+could use more common parts than the 320-rated engine and                   Center Torso             3                 7
+four-ton gyroscope of prior Warlord models. The reported "BLR-              Center Torso (rear)     23                23
+2E" is supposedly stalled because of production problems with               R/L Torso                                 30
+"powder metallurgy endo steel" that can be built in a planetary             R/L Torso (rear)        16
+gravity well, but metallurgists interviewed for this report say such        R/L Arm
+a manufacturing approach simply cannot work for endo steel.                 R/L Leg                 12
+                                                                                                    16
+      While those production problems were addressed, a BLR-2
+prototype (-X) command `Mech (-C) using a conventional internal       Weapons and Ammo Location             Critical  Tonnage
+structure was seen among Davion forces during the recent                                                       3           7
+liberation of Terra, piloted by the talented Leftenant Melissa        ER PPC                     RA            2           2
+Sanromea-Davion and carrying a rotating cast of regimental                                                     2           2
+commanders. The 'Mech appeared to have a virtual laundry list         Angel ECM Suite            RT            1           1
+of modern command equipment, with exaggerated reports even                                                     1          .5
+claiming a ground mobile HPG. Better evidence acquired from           2 ER Medium Lasers         RT            1           3
+Terran public surveillance systems suggests a rather less exuberant                                            2           2
+(but still impressive) payload.                                       TAG                        RT            2         2.5
+                                                                                                               2           2
+      The BLR-2XC appears to be a hybrid of the BLR-2D and -2G        Remote Sensor Dispenser RL               3           2
+models on a slightly lighter scale. In lieu of the weight-savings                                              3           7
+from the so-called "planet-made endo-steel," it uses an XL engine     Cockpit Command Console H
+available from El Doradan manufacturers. Weaponry follows the
+pattern of the -2D: twin PPCs (ER rather than heavy to save mass)     2 ER Medium Lasers         CT
+and six ER medium lasers. State-of-the-art active probes (likely
+backed with El Dorado's famous software) and ECM give this            Improved C3 Computer       LL
+command unit outstanding sensor information and electronic
+protection from immediate threats, while a hip-mounted sensor         2 ER Medium lasers         LT
+dispenser and some form of C3 unit expand its view. The empty
+second seat position of the earlier BLR-2's was definitely occupied   Bloodhound Active Probe LT
+by an advanced command console and seems to be assisted by a
+battle computer at least on par with the Cyclops B-2000.              ER PPC                     LA
+
+      It is assumed that the planned production non-command           Notes: Features the following Design Quirks: Battle Computer,
+model, the -2E, will follow the El Doradan manufacturers'preference   Improved Communications.
+for endo steel and a standard engine, and trade the electronics for
+the weaponry of the 80-ton BLR-2G.
+
+5
+
+
+   T-IT-N14R Grand Titan Vengeance
+
+Field Testing Summation: Custom T-IT-N14R Refit                              As an artillery 'Mech, the Grand Titan "Vengeance" is a poor
+Producer/Site: Regulan Defense Force / Tiger Valley?                   alternative to the lighter, faster, better-armed Patriot, a domestic
+Supervising Technician: Kirc Cameron-Jones                             Regulan product. Given the other features, our analysis surmise
+Project Start Date: 3075                                               that that this 'Mech's ultimate mission is to deliver tactical nuclear
+Non-Production Equipment Analysis:                                     artillery shells, delivered via its Thumper artillery piece. These
+                                                                       warheads could possess yields comparable to a Davy Crockett,
+      Thumper Artillery Piece                                          Alamo or Santa Ana. If so, then the heavy protection on the
+      Clan ER Medium Lasers                                            ammunition bin makes more sense: modern nuclear munitions
+      Hardened Armor                                                   cannot explode when damaged (though the shells' propellant
+      Armored Components                                               may) and contain no radioactive material, but are expensive and
+      CASE II                                                          would require extra protections against attacks and theft.
+      Nuclear Munitions?
+
+Overview                                                               Type: Grand Titan Vengeance
+      As a political purge progressed in Regulan space, rumors         Technology Base: Mixed Inner Sphere (Experimental)
+                                                                       Tonnage: 100
+emerged of the T-IT-N14R, a "bizarre" Grand Titan rebuild that
+began operating among the Regulan military forces. According to        Equipment                      Mass                10
+our sources, basic design work for this variant was performed at a     Internal Structure:                                22
+secret Regulan facility known as "Tiger Valley," though the location   Engine:                    300 Armored
+and precise nature of this facility remains unknown.                                                     3                0
+                                                                             Walking MP:                 4               5.5
+      Common to most stories are the 'Mech's durability: over                Running MP:                 2                4
+a third of its mass appears to be dedicated to armor, a narrow-              Jumping MP:                                34.5
+profile gyroscope, supplementary cockpit protection, and armored       Heat Sinks:                   10 [20]   Armor
+components. A handful of credible images confirm the armor is          Gyro (Compact, Armored):                Value
+almost certainly hardened, with bulky, thick plates and elaborate      Cockpit (Armored):              276        9
+protection of actuators that likely impair this Titan's agility. The   Armor Factor (Hardened):      Internal    47
+cockpit sports a Cyclops-like cowl, but this may actually be a unique                               Structure    10
+feature of its additional cockpit protections or the hardened armor.         Head                                31
+Extrapolations of the N14R's payload and performance suggest                 Center Torso                3       10
+that only the engine is actually armored, contrary to reports that           Center Torso (rear)        31       32
+almost every actuator, weapon, and sub-system have received                  R/L Torso                           32
+additional armoring.                                                         R/L Torso (rear)           21
+                                                                             R/L Arm
+      The reports of extensive internal structure armor were re-             R/L Leg                    17
+interpreted after other reports emerged about the N14R's mission                                        21
+profile and Prince Kirc Cameron-Jones' intense personal interest
+in the variant (which he called "Vengeance"). Instead of armored       Weapons and Ammo           Location  Critical       Tonnage
+components, these "internal barriers" were likely, in fact, a robust   ER Medium Laser (C)            RA       1                1
+magazine design including several physical locks and even booby        Thumper Artillery                                       15
+traps--an unusually complicated series of safeties for the Thumper     Ammo (Thumper) 40            RT/CT    12/3               2
+artillery piece.                                                       CASE II                        LT       2                1
+                                                                       ER Medium Laser (C)            LT       1                1
+      Other features were equally illuminating. Its only secondary     Jump Jet                       LA       1                2
+weapons were a pair of ER medium lasers (apparently acquired           Jump Jet                       RL       1                2
+at great expense from Clan sources). The machine's low ground                                         LL       1
+speed was slightly offset by the addition of jump jets, allowing
+this Grand Titan to conquer almost any terrain feature. The cockpit    Notes: Equipped with a Full-Head Ejection System. Features the
+was fitted with a robust life support system that emphasized           following Design Quirks: Cowl, Improved Life Support.
+sealed operation over filtration of external air, suggesting a design
+meant for WMD environments. In addition, the cockpit is known
+to include a sizable control board dedicated only to a specialized
+communication system (which supposedly includes a "black box"
+FTL communication system).
+
+6
+
+
+   Ferret Fermi
+
+
+Field Testing Summation: Custom Ferret Hybrid Refit
+Producer/Site: Rabid Fox Technical Support / Unknown
+Supervising Technician: Unknown
+Project Start Date: 3076?
+Non-Production Equipment Analysis:
+
+      Vehicle Stealth Armor
+      Clan ECM Suite
+
+Overview                                                                       Type: Ferret Fermi                                        Turret:                            0
+      The Ferret "Fermi" was reportedly built in small quantities for the      Technology Base: Mixed Inner Sphere (Experimental)
+                                                                               Movement Type: VTOL                                       Armor Factor (Stealth):  8         .5
+planned liberation of Terra, specifically to hunt the Panopticon SDS           Tonnage: 5
+installations, which were reported to have survived or been rebuilt by the                                                                                        Armor
+Word of Blake. If Star League-era documentaries were to be believed, the
+Panopticon facilities were the most capable sensor telescopes built, far                                                                                          Value
+out-performing the mobile units on SLDF WarShips and space stations.
+With their ability to effortlessly monitor space for many astronomical units                                                             Front                    2
+around Terra, these sensors were a threat to any form of tactical surprise
+the Coalition might hope to achieve. Thus, specialist hunter units were        Equipment                                           Mass  R/L Side                 1/1
+assembled to destroy or negate these early warning sensors.                    Internal Structure:                                   .5
+                                                                               Engine:                                               1   Rear                     2
+      It is not known if these stealthy helicopters were deployed on
+Terra (or how they would even find the elusive Panopticon facilities                 Type:            25                             0   Rotor                    2
+without extensive ComStar input), but they have been sighted in other                Cruise MP:     Fusion                           .5
+AFFS special forces operations. Emphasis should be placed on "sighted"               Flank MP:                                       .5  Weapons and Ammo         Location  Tonnage
+because not only do the Ferret's stealth systems seem to conceal its usual     Heat Sinks:            15                             0   ECM Suite (C)              Body         1
+infrared and radar signatures, but the craft apparently also employs a         Control Equipment:     23                                 Infantry                   Body         1
+sophisticated system of myomers laced through the main rotor to actively       Lift Equipment:        10
+damp vibrations during flight, nearly eliminating the characteristic           Power Amplifier:
+"thump" of a military helicopter. Combined with a new "NOTAR" tail boom                                                                  Notes: Features the following Design Quirks: Improved Sensors, Narrow
+that exploits the Coanda effect and non-combustion engine, the Fermi                                                                     Profile.
+Ferret is dramatically quieter than any known military VTOL. Moreover, its
+narrow profile makes it even harder to hit than the stealth armor alone.
+
+      Intelligence reports on Cal-Boeing have confirmed, with a high
+degree of confidence, that the company is not producing these stealth
+Ferrets, but it has shipped a number of stripped-down frames (including
+the myomer-laced rotors) to unknown destinations. In conjunction with
+reports of a Rabid Fox"aerospace assembly facility,"it appears that the AFFS
+itself may be handling final assembly with its own hardware. This includes
+a fuel cell engine with impressive power-to-weight ratio, a Clan-grade ECM
+suite (likely from captured stockpiles), and upgraded sensors.
+
+      There is a good possibility two models of "Ferret Fermis" exist. The
+stealth armor requires the substantial cooling system of a fusion engine,
+not a fuel cell. A Ferret without stealth armor and a fuel cell engine thus
+might be deployed on Terra, while the Rabid Foxes use fusion-powered
+stealth Ferrets in other roles.
+
+      In any case, the Ferret Fermi, while stealthy and fast, lacks any
+integral weaponry and can only carry a squad of conventional infantry in
+its cramped infantry compartment. The ability of the Fermi to impact the
+battlefield is limited to the capabilities of that squad and the helicopter's
+mobility.
+
+7
+
+
+   Pack Rat Gespenst
+
+
+Field Testing Summation: Custom Pack Rat Refit
+Producer/Site: Gienah Combat Vehicles and Loki Technical Support /
+Unknown
+Supervising Technician: Unknown
+Project Start Date: 3073?
+Non-Production Equipment Analysis:
+
+      Vehicular Stealth Armor
+      XXL Fusion Engine
+      Angel ECM Suite
+      Bloodhound Active Probe
+
+Overview                                                                       Type: Pack Rat Gespenst                             Front                     Armor
+      With the proliferation of vehicular stealth armor, a stealth version of  Technology Base: Inner Sphere (Experimental)        R/L Side                  Value
+                                                                               Movement Type: Wheeled (Limited Amphibious)         Rear
+the near-universal Pack Rat Long Range Patrol Vehicle is not surprising.       Tonnage: 20                                                                     15
+Nor is it surprising that a government with famously deep pockets like the                                                                                    9/9
+Lyran Alliance would combine stealth armor on a small, fusion-powered          Equipment                                     Mass                              15
+scout vehicle. The initial reports of the Pack Rat "Gespenst" (Ghost) were     Internal Structure:                             2
+predictable: stealth and obligatory Guardian ECM suite, Beagle active          Engine:                      160                3   Weapons and Ammo          Location  Tonnage
+probe, likely a Streak missile launcher to replace the conventional Harvester                           XXL Fusion                                                          2
+and perhaps an ER medium laser to ward off pursuers.                                 Type:                                     0   Angel ECM Suite           Body           2
+                                                                                     Cruise MP:               9                1                                            4
+      Problems with that assessment (drawn from what were thought to                 Flank MP:               14                0   Bloodhound Active Probe   Body           2
+be internal Lyran documents) began appearing when a platoon of Loki-           Heat Sinks:                   10                0                                            1
+operated Pack Rat Gespensts were observed behind Word of Blake lines on        Control Equipment:                              0   Battle Armor Compartment  Body
+New Earth in an area that could only be reached by crossing deep waters.       Lift Equipment:               48                3
+Adding to the contradiction, the Ghosts deployed squads of battle armor.       Power Amplifier:                                    Environmental Sealing     --
+                                                                               Turret:
+      The mystery heightened in 3078, when Gespensts were spotted              Armor Factor (Stealth):                             Limited Amphibious Equipment --
+on Saturn's (Terra-VI's) moon Titan, eliminating early warning units some
+days prior to the arrival of Task Force CRONUS. This entailed crossings of                                                         Notes: Features the following Design Quirks: Difficult to Maintain,
+Titan's hydrocarbon swamps and streams while operating in a very hostile                                                           Improved Communications, Rumble Seat.
+environment. Reports of the Gespensts' electronics performance were
+simply beyond what the "acquired" Lyran specifications indicated, and there
+was no room for the weaponry--which had never been seen in operation.
+
+      Subsequent interaction with Loki Gespenst units (the two platoons
+observed, anyway) during the liberation of Terra allowed a better estimate
+of the Gespenst's specifications (aided partly by bad bilingual jokes about
+how much "got spent" on the Pack Rat). This unlimited-budget special
+forces vehicle is not only fusion-powered, but uses the trickle of hand built
+Lyran XXL engines for an impressive ground speed. (Modifications to the
+suspension are suspected, since it appears to handle like a sports car even
+when off road.) The electronics are cutting-edge Bloodhound and Angel
+units, while the communications suite may even include a "fax" machine.
+(This last is still unconfirmed.) With the obvious environmental sealing,
+amphibious systems, and compartment capable of fitting four battlesuits,
+the Pack Rat Gespenst simply has no mass for integral weaponry.
+
+      The battle armor compartment is interesting. With room for only one
+squad of four (and a modest amount of supply space), the compartment
+is ill-suited for conventional infantry; despite the available mass, even a
+squad is quite cramped.
+
+8
+
+
+   SM1 Telos
+
+Field Testing Summation: Custom SM1 Rebuild
+Producer/Site: LAW-Barcella / Irece
+Supervising Technician: Senior Engineer Andrew Hackard
+Project Start Date: 3077
+Non-Production Equipment Analysis:
+
+      Inner Sphere Design Specs
+      Extended LRM
+      Vehicular Stealth Armor
+
+Overview                                                                        Type: SM1 Telos                                     Turret:                            0
+      The SM1 Telos (named for the supplier of its ELRMs) is a not simply a     Technology Base: Inner Sphere (Experimental)
+                                                                                Movement Type: Hover                                Armor Factor (Stealth):  120       7.5
+refit of the existing SM1 Tank Destroyer, but a complete ground-up rebuild      Tonnage: 50
+using Spheroid technologies. The Nova Cats apparently intended to                                                                                            Armor
+produce a star of SM1 Teloses to examine both the Inner Sphere-developed
+ELRM system and how well they would perform on a fast vehicle like the                                                                                       Value
+SM1. The possibilities of such extremely long-ranged weapons on a high-
+mobility platform looked extremely intriguing in simulations, enough to                                                             Front                    43
+change a brute-force, close-ranged platform like the SM1 into a long-
+ranged                                                                          Equipment                                     Mass  R/L Side                 29/29
+                                                                                Internal Structure:                             5
+      The requirements for Inner Sphere-produced systems--likely to             Engine:                                        10   Rear                     19
+ensure greater access to parts the Cats have difficulty producing en
+masse--caught the attention of the DCMS, which became intrigued.                      Type:           165                       0   Weapons and Ammo         Location  Tonnage
+Imposing themselves on the project in exchange for parts access, the DCMS             Cruise MP:     Fusion                    2.5  Extended LRM 15            Front       12
+officials did not share the Nova Cats' mores about zellbrigen and insisted            Flank MP:                                 5   Ammo (ELRM) 30             Body         5
+on "bastardizing" the design with new stealth armor. The Cats ultimately        Heat Sinks:             8                       0   Machine Gun                Front       .5
+abandoned the project to Luthien Armor Works, grudgingly producing              Control Equipment:     12                           Ammo (MG) 100              Body        .5
+some chasses for the DCMS to finish outfitting. Since then, the DCMS has        Lift Equipment:        10                           Guardian ECM Suite         Body       1.5
+been eagerly testing lances of the SM1 Teloses in the advance to Terra.         Power Amplifier:                                    CASE                       Body        .5
+
+      Though rebuilt to Inner Sphere specs rather than Clan, the SM1                                                                Notes: Features the following Design Quirks: Poor Sealing, Rumble Seat
+Telos is a straightforward modification: the giant Clan ultra autocannon is
+replaced by a 15-tube extended-range LRM, and repurposes the bountiful
+six-ton magazine to that weapon, allowing the Telos to deliver up to five
+minutes of uninterrupted fire. There were some compromises: the infantry-
+disintegrating quadruple light machine gun turret was replaced with a
+single, conventional bow-mounted machine gun, while armor protection
+fell noticeably. On the other hand, the DCMS was able to ensure all
+components were built domestically within the Draconis Combine.
+
+      In hover-friendly terrain, the SM1 Telos has been terrifying. It is
+moderately challenged against targets at ranges where few weapons can
+even reach, and its stealth armor compounds the difficulty of return fire.
+In battles on North America's western plains, the Telos lived up to every
+expectation. They out-ranged and outmaneuvered even the vaunted Manei
+Domini "super `Mechs," but there was one fatal flaw in field trials due to its
+hurried deployment. The improvised, Combine-built civilian-grade climate
+control units kept crews comfortable under normal operating conditions,
+but they were completely inadequate in stopping the horrific fallout from
+the Word's "salted" weapons from killing the crews.
+
+      While it has been well-received by field test crews, critics in the
+Combine officer corps note that the SM1 Telos could carry a light artillery
+piece for even greater range.
+
+9
+
+
+    Hi Scout Cunnington
+
+
+Field Testing Summation: New Hi Scout Prototype                                 Type: Hi Scout Cunnington                           Weapons and Ammo           Location  Tonnage
+Producer/Site: ScolTek Associates / Inarcs                                      Technology Base: Inner Sphere (Experimental)                                                 .5
+Supervising Technician: Adler Cunnington                                        Movement Type: Tracked (Limited Amphibious)         Remote Sensor Dispenser    Front          4
+Project Start Date: 3077                                                        Tonnage: 60                                                                                   3
+Non-Production Equipment Analysis:                                                                                                  C3 Remote Sensor Launcher  Rear           2
+                                                                                                                                                                              6
+      Boosted C3 Master                                                                                                             Ammo (C3 Sensors) 12       Body           5
+      C3 Remote Sensor Dispenser
+      Angel ECM Suite                                                                                                               Angel ECM Suite            Body         13.5
+                                                                                                                                                                            2.5
+Overview                                                                        Equipment                                     Mass  Boosted C3 Master Computer Body
+      This updated Hi Scout prototype from ScolTek Associates was a             Internal Structure:                             6
+                                                                                Engine:                                         9   Drone Carrier Control System Body
+project unusually lobbied and driven by a shop floor technician (albeit
+a head technician): Adler Cunnington. ScolTek referred to the project as              Type:             240                     0   Cargo (Drones)             Body
+the XC3D, but most industry watchers (civilian and otherwise) have since              Cruise MP:     XL Fusion                  3
+referred to the final design as the "Hi Scout Cunnington."                            Flank MP:                                 0   Limited Amphibious Equipment --
+                                                                                Heat Sinks:               4                     0
+      Poor product performance and negative customer feedback during            Control Equipment:        6                     0   Notes: Features the following Design Quirks: Rumble Seat, Trailer Hitch
+the Jihad began to seriously impact ScolTek's sales in the mid-3070s as         Lift Equipment:          10                    5.5
+users regarded the aging drone technologies obsolete and vulnerable             Power Amplifier:
+to the heavy ECM of the modern battlefield. While more than a few               Turret:                  88
+ScolTek engineers had suggested something along the lines of the XC3D,          Armor Factor:          Armor
+Cunnington's detailed outline had the luck to reach the correct ears, push                             Value
+the right financial buttons, and exploit ScolTek's internal improvement               Front
+channels.                                                                             R/L Side           22
+                                                                                      Rear             22/22
+      What Technician Cunnington proposed was an XL-powered Hi Scout
+to gain endurance and liberate tonnage for new systems. Also to be deleted                               22
+was the little-used SRM launcher. With the freed tonnage, among the first
+improvements were a "duplex drive" that allowed the Hi Scout to wallow
+across water obstacles.
+
+      The Hi Scout's famous drone systems were both enhanced and
+reduced. The XC3D raised its drone control capacity to six drones but
+reduced the internal cargo bay capacity for drones by one ton. Adler also
+pushed for an Angel ECM suite to protect the carrier in a defensive ECCM
+bubble (and hide it from scouts).
+
+      To supplement its mobile drones (which were also subject to
+enhancement programs beyond the scope of this document), the XC3D
+gained a sensor dispenser. These small pods were useful in identifying
+movement of enemy forces, identifying select areas for the deployment of
+much more capable (and heavier) C3 pods.
+
+      And, the final capability, the capability that evolved the Hi Scout
+beyond a simple scout into a powerful C3 unit, was just that: C3 systems.
+The XC3D carried a "boosted C3" master unit, with both powerful software
+and transmitters to overcome common ECM threats. Combined, the "Hi
+Scout Cunnington" is a flexible, capable scouting, spotting, and command
+unit.
+
+      Feedback from the deliberately unidentified test units (all four of
+them, if rumors are to be believed) did point to a potential variant: a mobile
+HQ. This would trade its drone capacity and remote sensor dispenser for two
+more boosted XC3D units and seven tons of communications equipment.
+
+10
+
+
+    XF-78 Deathstalker
+
+
+Field Testing Summation: Custom Deathstalker Refit                               Type: XF-78 Deathstalker
+Producer/Site: Andurien Aerotech / Andurien                                      Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Various                                                  Tonnage: 80
+Project Start Date: 3068?
+Non-Production Equipment Analysis:                                               Equipment                240 XL               Mass
+                                                                                 Engine:                     5                   6
+      Stealth Armor                                                                                          8
+      Improved Heavy Gauss Rifle                                                       Safe Thrust:          8                   8
+      X-Pulse Lasers, Large                                                            Maximum Thrust:                           8
+      CASE II                                                                    Structural Integrity:    18 [36]                3
+                                                                                 Heat Sinks:               640                 15.5
+Overview                                                                         Fuel:
+      Chandrasekhar Kurita's 3075 overview of the military state-of-the-art      Cockpit:                  248
+                                                                                 Armor Factor (Stealth):  Armor
+included an assessment of the F-77 Deathstalker. This capable fighter had                                 Value
+been developed during the First Star League but failed to win a contract.              Nose
+Andurien Aerotech resumed production of the F-77 in 3071. It was a good                Wings                74
+fighter for the Duchy of Andurien: By the late thirty-first century, even given        Aft                61/61
+the domestic industrial limitations of the Duchy of Andurien, the F-77 (Star
+League or Andurien version) was not challenging to construct. However, it                                   52
+was only deployed in inexplicably small quantities.
+                                                                                 Weapons and Ammo Location Tonnage Heat SRV                           MRV  LRV  ERV
+      Several intelligence reports have clarified the reasons behind the                                                                               22
+minimal production, though only after being helpfully redirected by public       Improved Heavy Gauss Rifle Nose   20          2                  22       22   --
+announcements from the Duchy. It appears Andurien Aerotech had never                                                                                    9
+intended to build the ancient F-77, but instead use the capable airframe         Ammo (iHGR) 12           --       3                                    9
+with domestically produced copies of Clan weaponry. By the project's
+start in 3068, the Inner Sphere had been attempting to reproduce Clan            Guardian ECM Suite       Nose     1.5
+technology for almost twenty years and astronomically expensive samples
+were emerging from Inner Sphere vendors. The Duchy solicited bids for            Large X-Pulse Laser      RW       7           14                 9        --   --
+new heavy fighters with Clan-tech weaponry; Andurien Aerotech won
+because it could revive the Deathstalker inexpensively compared to a truly       Large X-Pulse Laser      LW       7           14                 9        --   --
+new fighter.
+                                                                                 CASE II                  --       1
+      However, industrial production of the Clan weapons proved nearly
+impossible and it was not possible to buy sufficient weapons from the            Notes: Features the following Design Quirks: Atmospheric Flyer.
+Diamond Sharks. F-77 production was a stopgap measure meant to keep
+Andurien Aerotech's Andurien line operating and maintain the ranks of the
+Duchy's aerospace forces until Aerotech could resolve endless technical
+delays with the F-78 Deathstalker. By about 3075, the F-78 program had
+been overhauled in both design and management several times and was
+greatly over budget. The Duchy only appeared to continue funding it
+because of the Jihad and politicians with deeply entrenched interests in
+the contract and company.
+
+      The XF-78 prototypes announced to the media, though, might be
+worth the wait. If they are real, as confirmed sightings of XF-78s are rarer
+than F-77 squadrons. The XF-78 reportedly uses a locally built 240 XL fusion
+engine to save mass for larger fuel tanks. It also has much heavier armor
+with stealthy lines and an array of heavier, if less numerous, weapons. The
+main gun is reported as a "high velocity heavy Gauss rifle" with "enhanced
+CASE"protection. The quadruple large lasers of the F-77 have been replaced
+by twin X-pulse large lasers. Overall, the XF-78 seems oriented for raiding
+and DropShip hunting, perhaps intercepting any Regulan "Scouring
+Squadrons" that approach Andurien worlds.
+
+11
+
+
+               NL-43 Battle Taxi
+
+
+Field Testing Summation: New NL-43 Prototype                             Type: NL-43 Battle Taxi
+
+Producer/Site: Andurien Aerospace / Lopez                                Technology Base: Inner Sphere (Experimental)
+
+Supervising Technician: Unknown                                          Tonnage: 100
+
+Project Start Date: 3074
+
+Non-Production Equipment Analysis:                                       Equipment                                     Mass
+
+Stealth Armor                                                            Engine:                  400 XL               26.5
+
+X-Pulse Lasers, Medium                                                     Safe Thrust:                6
+
+                                                                           Maximum Thrust:             9
+
+Overview                                                                 Structural Integrity:         10
+
+The NL-43 is only"spiritually"a successor of the NL-42 and more Heat Sinks:                       18 [36]              8
+
+than a few questions exist about design decisions behind the NL-43. Fuel:                              880             11
+
+It appears that the NL-43 was a product of industrial limitations (easier Cockpit:                                     3
+
+to build an aerospace fighter than a small craft and its heat expansion Armor Factor (Stealth):        320             20
+
+engine), new tactical requirements (readily deliver troops to the                                     Armor
+
+ground, which benefited from an aerodyne format), and shortcomings                                     Value
+
+of new technology (the stealth armor that would considerably aid a         Nose                        105
+
+"battle taxi," but could not be mounted on a small craft.)                 Wings                       55/55
+
+The Duchy of Andurien rolled out the first NL-43 in tandem                 Aft                         105
+
+with glowing promises and computer-generated graphics of the
+
+XF-78, suggesting some greater strategic plan for the two craft.
+
+The plan remains obscure, unless it involves political gestures
+
+by the Andurien politicians and Andurien Aerotech executives
+
+tangled in the bungled XF-78 project. More charitable intelligence
+
+assessments suggest that the two stealthy vehicles are meant to
+
+operate in combination in some tactical situations, particularly
+
+those where (unsurprisingly) boarding can be useful. The NL-43
+
+seems to be the rarer of the two, due ironically to production
+
+problems plaguing its "proven" but massive XL engines.
+
+This completely new approach to a "battle taxi" has advantages
+
+and disadvantages. The new, stealthy lines allow it to approach targets
+
+more closely before being detected. With the stub lifting wings
+
+and substantial brute thrust, it is capable of extended atmospheric
+
+performance and thus capable of planetary infantry deployments.
+
+The 4.5G peak acceleration should be sufficient to overtake most
+
+large craft in short interceptions. While much more nimble in the
+
+atmosphere, the NL-43 has lost a VTOL profile though it can now
+
+deliver a respectable bomb load. Weaponry is modest, suited for
+
+carving openings in a target's hull or strafing landing zones.
+
+The roomy infantry compartment is sized to carry up to
+
+sixteen battle armored troopers or nearly six full foot infantry
+
+platoons--albeit with only limited life support. A further two tons
+
+of mass is set aside for cargo, primarily munitions and food to Weapons and Ammo Location Tonnage Heat SRV                      MRV  LRV  ERV
+                                                                                                                                 --
+support the infantry after deployment.                                   2 Medium X-Pulse Lasers RW           4        6     6   --  --   --
+                                                                                                                                 --
+The drawbacks of the NL-43 are glaring. Despite the impressive 2 Medium X-Pulse Lasers LW                     4        6     6       --   --
+
+mass dedicated to armor, protection is only a fraction of the NL-42's 2 Medium X-Pulse Lasers Aft             4        6     6       --   --
+
+with the hope being that the stealth features compensate. Worse, Guardian ECM Suite               Aft         1.5
+
+as it is built to aerospace fighter specs, its fuel tanks--despite Infantry Compartment           --          16
+
+boasting more than double a typical fighter's combat capacity (by Cargo Bay                       --          2
+
+mass)--still only grant a percentage of the endurance possible for
+
+a corresponding heat-expansion engine, limiting the NL-43's ability Notes: Features the following Design Quirks:
+
+to pursue large craft for very long.                                     Non-Standard Parts
+
+12
+
+
+Vampire II
+
+Field Testing Summation: Custom Vampire Refit                           Type: Military Aerodyne
+Producer/Site: Jalastar Aerospace / Unknown                             Use: Troop Carrier
+Supervising Technician: Unknown                                         Tech: Inner Sphere
+Project Start Date: 3070                                                Introduced: 3074
+Non-Production Equipment Analysis:                                      Mass: 600 tons
+
+      Laser Anti-Missile System                                         Dimensions
+      X-Pulse Lasers, Large                                                   Length: 42 meters
+                                                                              Width: 28 meters
+Overview                                                                      Height: 9.5 meters
+      The Vampire II is rumor of a ghost ship that may, or may not,
+                                                                        Fuel: 38 tons (2,660 points)
+be used by the Rabid Foxes. It is primarily substantiated by Word       Tons/Burn-day: 1.84
+of Blake leaks of classified AFFS documents, and observations at        Safe Thrust: 4
+a couple of suspected Rabid Fox raid sites where Vampire landing        Maximum Thrust: 6
+gear marks were noted as being excessively deep.                        Heat Sinks: 94 (188)
+                                                                        Structural Integrity: 7
+      As described, the Vampire II is an unusual refit of an existing
+vessel: it is half again more massive than its original design without  Armor
+up-rating the engine or frame. Indeed, Word of Blake commentary               Nose: 151
+on the leaked documents claims that Jalastar was forced to trim               Wings: 151
+almost a ton of "superfluous" structural components (such as                  Aft: 113
+chemically milling pressure hull material to a thinner gauge)
+to make way for the weaponry that the technical managers                Cargo
+demanded.
+                                                                        Bay 1: 4 Battle Armor Squads (32 tons) 4 Doors
+      Unsurprisingly, the Vampire II's acceleration is markedly lower,
+with a peak of 3Gs from an unchanged Donavan XVIII engine.              Bay 2: Cargo (7 tons)         1 Door
+This reduction in acceleration is good, because the over-taxed
+spaceframe is only rated for 3.5 gravities. The higher mass, with no    Life Boats: 0                                                         Weapons:Capital Attack Values (Standard)
+change to the dimensions also impacts aerodynamic performance,          Escape Pods: 0
+demanding somewhat higher takeoff and landing speeds but, on            Crew: 3 officers, 11 enlisted/non-rated, 3 gunners, 24 bay personnel
+the other hand, does smooth flights at low altitudes.
+                                                                                                                                              Arc (Heat) Type Heat Short Medium         Long    Extreme Class
+      The infantry bays of the Vampire II have been upgraded
+to carry four squads of battle armor, and the bay fittings grant        Notes: Equipped with 30 tons of ferro-aluminum armor and 8            Nose (60 Heat)                            6 (60)
+significantly better endurance than compartments (though not to               tons of communications equipment. All crew quarters are
+the same quality as proper quarters.) Cargo to support the battle             calculated as steerage quarters. Features the following         4 Heavy PPC      60 6 (60) 6 (60)           --    --  PPC
+armor has been slightly increased over the standard Vampire,                  Design Quirks: Difficult to Maintain, Poor Performance, Weak                                                --
+allowing extended field operations.                                           Undercarriage, Improved Communications.                         RW/LW (42 Heat)
+                                                                                                                                                                                        2 (16)
+      One of the reasons for the mass increase was weaponry: the                                                                              2 Large X-Pulse Lasers28 2 (18) 2 (18)      --    -- Pulse Laser
+Vampire II is much more heavily armed than the original Vampire.                                                                                                                                -- Point Defense
+While assault DropShips are not in danger of being displaced by                                                                               2 Laser AMS      14  --  --
+the Vampire II, this DropShip comes equipped with a respectable
+array of energy weapons suited for strafing landing zones and                                                                                 Aft (38 Heat)
+operating without resupply for extended periods. Its greatly
+increased heat dissipation and laser-based anti-missile systems                                                                               2 ER Large Lasers 24 2 (16) 2 (16)                --  Laser
+also give it good protection against missile threats or allow it to
+provide supplementary defensive firepower to other vessels.                                                                                   2 Laser AMS      14  --  --                       -- Point Defense
+
+      Finally, the Vampire II features a large command facility
+shoehorned behind and below the cockpit. The advanced
+communications equipment and battle computers allow officers
+an outstanding view of the battlefield. While undeniably useful
+for the Rabid Foxes, it may indicate that the Vampire II is also
+intended to support conventional AFFS forces as a nimble mobile
+headquarters unit for staff officers.
+
+    13
+
+
+Tornado PA(L) G17
+
+Field Testing Summation: Custom Tornado Hybrid Refit                    the few instances where it was reportedly spotted were still
+Producer/Site: Unknown / Terra                                          headaches, as they wreaked havoc on the Coalition's command
+Supervising Technician: Doctor Roger Fennault                           and communications network.
+Project Start Date: 3074?
+Non-Production Equipment Analysis:                                      Type: Tornado G17
+                                                                        Equipment Rating: F/X-X-F/F
+      Clan Stealth (Improved) Armor                                     Tech Base: Mixed Inner Sphere (Experimental)
+      Clan VTOL movement systems                                        Chassis Type: Humanoid
+                                                                        Weight Class: PA(L)
+Overview                                                                Maximum Weight: 400 kg
+      The Word of Blake Protectorate is a complicated organization,     Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+                                                                        Notes: G17s lack integral weapons but may use standard infantry
+more so than the average interstellar state, because (despite           weapons. Features the following Design Quirks: Bad Reputation,
+the name) the organization known as the "Word of Blake"                 Difficult to Maintain.
+operates largely as a corporation that takes a largely "hands off"
+approach to governance within the Protectorate. Much of the             Equipment                                     Slots  Mass
+Protectorate's administration was handled by Terrans who lacked         Chassis:                                             80 kg
+a direct affiliation with the Word of Blake. As with ComStar's long     Motive System:                     1
+administration of Terra itself, the Word's leadership largely provided                                     7                  0 kg
+general directives to the Protectorate's government, and saw to its           Ground MP:                                     210 kg
+military defense on an interstellar scale.                                    VTOL MP:            Armored Glove
+                                                                        Manipulators:             Armored Glove               0 kg
+      This arrangement made for a complicated local defense                   Right Arm:       Improved Stealth (C) 5         0 kg
+system. The Word of Blake had its own Militia (composed of                    Left Arm:            2+1 (Trooper)             70 kg
+regular and "Shadow" units), while the Protectorate planets             Armor:
+had the separate Protectorate Militias and their own secondary,         Armor Value:
+paramilitary militias. The Protectorate Militia, and some planetary
+militias (such as TerraSec), even possessed their own special forces,                          Slots
+who received access to some of the Word's more advanced combat
+gear. Based on some earlier models of Tornado, TerraSec was able        Weapons and Equipment  Location (Capacity)           Mass
+to launch a project that may have reached fruition before the           Extended Life Support                                25 kg
+Coalition reached Terra: the Tornado G17.                                                      Body   1
+
+      The G17 was developed under the guidance of Doctor
+Cortland's prot�g�, Doctor Roger Fennault. Fennault reportedly
+stalled the project for over a year out of petulance when informed
+the G17 could not have the dramatic stylings Doctor Cortland
+had blessed on so many of his projects. But, once the project
+moved, it did so rapidly. Terran contractors reportedly mastered
+the advanced, Clan-grade stealthy armor composites and compact
+VTOL movement systems and were ready to mass-produce them
+shortly before the Coalition's final assaults there. Only prototypes
+of the G17 appeared on the battlefield, executing a number of raids
+on Coalition headquarters and logistics units. (The Republic of the
+Sphere has been reticent to clearly admit possession of factories
+producing the Clan-spec materials and equipment.)
+
+      This Tornado variant combines excellent stealth with
+exceptional mobility. Few battle armors can match its speed, let
+alone its three-dimensional agility. Though limited to conventional
+infantry weapons, G17 users benefit from all the enhancements
+of battle armor: greatly increased durability against small arms,
+no increased vulnerability in open terrain, and integral life
+support (which is extended beyond the norm in the G17). Were
+the G17 produced in the planned elite platoons and companies,
+it would have been a migraine for Coalition troops. As it was,
+
+    14
+
+
+    Purifier Terra
+
+Field Testing Summation: Custom Purifier Hybrid Refit                   Type: Purifier Terra
+Producer/Site: Unknown / Terra?                                         Equipment Rating: F/X-X-F/F
+Supervising Technician: District (Royal) Governor Rama XLIII            Tech Base: Mixed Inner Sphere (Experimental)
+Project Start Date: 3075                                                Chassis Type: Humanoid
+Non-Production Equipment Analysis:                                      Weight Class: Medium
+                                                                        Maximum Weight: 1,000 kg
+      Clan Armor                                                        Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/No
+      Clan Battle Armor Weapons                                         Notes: Features the following Design Quirks: Bad Reputation,
+                                                                        Difficult to Maintain.
+Overview
+      While the Word of Blake introduced a set of six new battlesuits   Equipment                                            Slots  Mass
+                                                                        Chassis:                                                    175 kg
+for its frontline combatants (particularly the Manei Domini), those     Motive System:                           1
+suits were not generally available to TerraSec or other Protectorate                                             3                   0 kg
+planetary militias. The District Governor of Thailand, a Terran               Ground MP:                                            150 kg
+province, thus commissioned the development of a common                       Jump MP:                     Battle Claw
+battle armor suit specifically for use by local "paramilitary" forces.  Manipulators:                          None                 15 kg
+The "Purifier Police" design presented to Word of Blake overseers             Right Arm:                                             0 kg
+was heavily fitted for police operations against restive Terrans, and         Left Arm:                   Standard (C) 0            250 kg
+replaced the mimetic armor with standard armor, but its modular         Armor:                           10+1 (Trooper)
+weapon mount allowed it to carry a wide range of weapons.               Armor Value:
+
+      The Purifier Police was produced in quantity and, ultimately      Weapons and Equipment              Slots   (Capacity)       Mass
+saw widespread use controlling North American refugees produced         Modular Weapon Mount             Location      1 (2)        10 kg
+by the Word's final scorched Earth nuclear attacks. Though                                                              2           350 kg
+enormously bloody and draconian, these actions prevented the               ER Small Laser (C) (20)           LA         1           400 kg
+displaced hordes from collapsing North America's infrastructure            Small Pulse Laser (C) (14)        --         2           250 kg
+and allowed the unmolested regions to get back on their feet.              Medium Recoilless Rifle (20)      --         2           200 kg
+                                                                           AP Gauss Rifle (C) (20)           --
+      An interesting variant of the "Purifier Police" was found in                                           --
+elite TerraSec units--forces apparently unaffiliated with the Word
+of Blake. Only a couple of battle-ravaged copies were found and
+quickly disappeared into the hands of the Coalition forces that
+recovered them. These"Purifier Terra"armors reportedly were fitted
+with locally made Clan-quality armor, which inspired unending
+searches for such high-grade Terran industrial facilities before such
+investigations were blocked by Devlin Stone himself. Given how
+thorough the allied forces searched their respective target sites, the
+lack of success in finding the suspected manufacturers suggests
+this phantom suit may have been made possible via some deal
+with a Clan, or through captured stockpiles, rather than a truly local
+production. On the other hand, documents from the Tornado G17
+program strongly suggest that the Word was producing Clan-grade
+materials and equipment somewhere on Terra.
+
+      The Purifier Terra exhibits little in the way of radical
+capabilities other than its advanced materials and weaponry, but
+the result is a close duplicate of Clan's reliable Elemental armor.
+It appears to be primarily armed with a modular weapon mount
+(left arm) that has a 400-kilogram capacity. The dense Clan armor
+would leave considerable space for weapon mounts on the torso
+and right arm, though apparently no such variants were produced
+before Terra was liberated.
+
+15
+
+
+                                                                                                                                                (9)
+
+                                                                                                                           (11)                      (11)
+
+Wight WGT-4NC Dezgra
+
+8                                                   35
+
+12                                Era:              Mixed Tech (I.S.)
+                                                (Experimental)
+7
+                                                    Jihad
+
+1 Large Pulse Laser (Clan) RT 10  10 [P]        -- 6 14 20                                                       (11)                                             (11)
+1 Medium Pulse Laser (Clan) LT 4  7 [P]         -- 4 8 12                                                   (16)                                                   (16)
+1 Watchdog CEWS (Clan) LT --        [E]         ------4
+
+                                                                                                                                 (15)
+                                                                                                                                   (5)
+
+                                                                                                                (5)                                               (5)
+
+Shoulder                                        Life Support           Shoulder                                            (8)                             (8)
+Upper Arm Actuator                              Sensors                Upper Arm Actuator                                                 (11)               (6)
+Lower Arm Actuator                              Cockpit                Lower Arm Actuator
+Hand Actuator                                   Roll Again             Hand Actuator
+Ferro-Fibrous                                   Sensors                Ferro-Fibrous
+Ferro-Fibrous                                   Life Support           Ferro-Fibrous
+
+Ferro-Fibrous                                   XL Fusion Engine       Ferro-Fibrous
+Null Signature System                           XL Fusion Engine       Null Signature System
+                                                XL Fusion Engine       Chameleon Light Polarization Shield (6)
+Chameleon Light Polarization Shield             Gyro                   Roll Again
+                                                Gyro                   Roll Again
+Roll Again                                      Gyro                   Roll Again
+Roll Again
+Roll Again                                      Gyro                                                                  (8)                                  (8)
+                                                XL Fusion Engine       XL Fusion Engine
+XL Fusion Engine                                XL Fusion Engine       XL Fusion Engine                                    Composite
+XL Fusion Engine                                XL Fusion Engine       XL Fusion Engine
+XL Fusion Engine                                Jump Jet               Jump Jet                                                                   10 (20)
+Jump Jet                                        Null Signature System  Jump Jet                                                                   Double
+Jump Jet                                                               Jump Jet
+Jump Jet
+                                                                       Large Pulse Laser (Clan)
+Medium Pulse Laser (Clan)                                              Large Pulse Laser (Clan)
+Watchdog CEWS (Clan)                                                   Ferro-Fibrous
+Watchdog CEWS (Clan)                                                   Null Signature System
+Null Signature System
+                                                                       Chameleon Light Polarization Shield
+Chameleon Light Polarization Shield
+                                                                       Roll Again
+Roll Again
+
+         Hip                                                           Hip
+         Upper Leg Actuator                                            Upper Leg Actuator
+         Lower Leg Actuator                                            Lower Leg Actuator
+         Foot Actuator                                                 Foot Actuator
+         Null Signature System                                         Null Signature System
+
+           Chameleon Light Polarization Shield                         Chameleon Light Polarization Shield
+
+2012
+
+
+                                                                                                                                            (9)
+
+                                                                                                                       (16)                      (16)
+
+Chameleon CLN-7VQ Q-'Mech
+
+                                               50
+
+                 6                             Mixed Tech (I.S.)
+
+                 9                             (Experimental)
+
+                 6                     Era:    Jihad
+
+1 Angel ECM Suite CT --                [E]     ------6
+
+1 Imp. Heavy Medium Laser (Clan) LT 7  10      --369
+                                       [DE,X]
+                                                                                                       (16)                                                      (16)
+1 Targeting Computer (Clan) LT --      [E]     --------                                           (16)                       (24)                                 (16)
+                                                                                                                               (5)
+1 Heavy PPC         RA 15 15 [DE] 3 6 12 18
+
+1 Imp. Heavy Medium Laser (Clan) RA 7  10      --369
+                                       [DE,X]
+
+1 PPC Capacitor     RA --              [E]     --------
+
+1 Imp. Heavy Medium Laser (Clan) LA 7  10      --369
+                                       [DE,X]
+
+                                                                                                       (5)                                                       (5)
+
+Shoulder                                       Life Support       Shoulder                                             (12)                              (12)
+Upper Arm Actuator                             Sensors            Upper Arm Actuator                                                  (16)
+Lower Arm Actuator                             Cockpit            Lower Arm Actuator                                                                        (8)
+Hand Actuator                                  Roll Again
+Imp. Heavy Medium Laser (Clan)                 Sensors            Hand Actuator                                                                       (12)
+Imp. Heavy Medium Laser (Clan)                 Life Support       Heavy PPC
+                                                                                                                                                 11 (22)
+Endo Steel                                     XL Fusion Engine   Heavy PPC                                                                      Double
+Endo Steel                                     XL Fusion Engine
+Endo Steel                                     XL Fusion Engine   Heavy PPC
+Endo Steel                                     Gyro
+Endo Steel                                     Gyro               Heavy PPC
+Roll Again                                     Gyro
+                                                                  PPC Capacitor                   (8)
+XL Fusion Engine                               Gyro
+XL Fusion Engine                               XL Fusion Engine   Imp. Heavy Medium Laser (Clan)
+XL Fusion Engine                               XL Fusion Engine
+Jump Jet                                       XL Fusion Engine   Imp. Heavy Medium Laser (Clan)
+Imp. Heavy Medium Laser (Clan)                 Angel ECM Suite
+Imp. Heavy Medium Laser (Clan)                 Angel ECM Suite    Roll Again
+
+Targeting Computer (Clan)                                                                                        (12)
+Targeting Computer (Clan)                                         XL Fusion Engine
+Targeting Computer (Clan)                                         XL Fusion Engine
+Endo Steel                                                        XL Fusion Engine
+Endo Steel                                                        Jump Jet
+Roll Again                                                        Endo Steel
+                                                                  Endo Steel
+
+                                                                  Endo Steel
+                                                                  Endo Steel
+                                                                  Endo Steel
+                                                                  Endo Steel
+                                                                  Endo Steel
+                                                                  Roll Again
+
+         Hip                                                      Hip
+         Upper Leg Actuator                                       Upper Leg Actuator
+         Lower Leg Actuator                                       Lower Leg Actuator
+         Foot Actuator                                            Foot Actuator
+         Jump Jet                                                 Jump Jet
+         Jump Jet                                                 Jump Jet
+
+2012
+
+
+                                                                                                    (9)
+
+                                                                                              (25)         (25)
+
+Warlord BLR-2XC
+
+                                        75
+
+          4                             Inner Sphere
+
+          6                             (Experimental)
+
+                                  Era:  Jihad
+
+2 ER Medium Laser CT 5 5 [DE] -- 4 8 12
+
+2 ER Medium Laser RT 5 5 [DE] -- 4 8 12
+
+1 TAG        RT 0 0 [S] -- 5 9 15                                                       (23)                                            (23)
+                                                                                   (30)                                                  (30)
+1 Bloodhound Active Probe LT --   [E]   ------6                                                     (38)
+                                                                                                      (7)
+2 ER Medium Laser LT 5 5 [DE] -- 4 8 12
+
+1 Angel ECM Suite RA --           [E]   ------6
+
+1 ER PPC     RA 15 10 [DE] -- 7 14 23
+
+1 ER PPC     LA 15 10 [DE] -- 7 14 23
+
+1 Remote Sensor Dispenser RL --   [E]   --------
+1 Improved C3 CPU LL --
+                                  [E]   --------
+
+                                                                                   (7)                                                  (7)
+
+         Shoulder                       Life Support      Shoulder                            (16)               (16)
+         Upper Arm Actuator             Sensors           Upper Arm Actuator
+         Lower Arm Actuator             Command Console   Lower Arm Actuator       (12)                                           (12)
+         Hand Actuator                  Command Console   Hand Actuator                 (16)        (23)
+         Double Heat Sink               Sensors           Double Heat Sink
+         Double Heat Sink               Life Support      Double Heat Sink                                                   (16)
+         Double Heat Sink
+         ER PPC                         XL Fusion Engine  Double Heat Sink                                          17 (34)
+         ER PPC                         XL Fusion Engine  ER PPC                                                    Double
+         ER PPC                         XL Fusion Engine  ER PPC
+         Roll Again                     Gyro              ER PPC
+         Roll Again                     Gyro              Angel ECM Suite
+                                        Gyro              Angel ECM Suite
+         XL Fusion Engine
+         XL Fusion Engine               Gyro              XL Fusion Engine
+         XL Fusion Engine               XL Fusion Engine  XL Fusion Engine
+         Double Heat Sink               XL Fusion Engine  XL Fusion Engine
+         Double Heat Sink               XL Fusion Engine  Double Heat Sink
+         Double Heat Sink               ER Medium Laser   Double Heat Sink
+         ER Medium Laser                ER Medium Laser   Double Heat Sink
+         ER Medium Laser
+         Bloodhound Active Probe                          Double Heat Sink
+         Bloodhound Active Probe                          Double Heat Sink
+         Bloodhound Active Probe                          Double Heat Sink
+         Roll Again                                       ER Medium Laser
+                                                          ER Medium Laser
+         Hip                                              TAG
+         Upper Leg Actuator
+         Lower Leg Actuator                               Hip
+         Foot Actuator                                    Upper Leg Actuator
+         Improved C3 CPU                                  Lower Leg Actuator
+         Improved C3 CPU                                  Foot Actuator
+                                                          Remote Sensor Dispenser
+2012                                                      Roll Again
+
+
+                                                                                                                             (9)
+
+                                                                                                                   (31)                    (31)
+
+Grand Titan T-IT-N14R Vengeance
+
+                                           100
+
+           3                               Mixed Tech (I.S.)
+
+           4                               (Experimental)
+
+           2                     Era:      Jihad
+
+1 Thumper     CT/RT 5            15        --1     2 21
+                                 [AE,S,F]
+                                                   10 15
+1 ER Medium Laser (Clan) RA 5    7 [DE] -- 5       10 15                               (32)                                                                 (32)
+1 ER Medium Laser (Clan) LA 5                                                     (32)                                                                       (32)
+                                 7 [DE] -- 5                                                                                      (47)
+
+                                                                                                                             Hardened
+
+                                                                                                                                     (10)
+
+Note: If playing under Advanced Rules, treat head
+       as having a Full-Head Ejection System.
+
+                                                                                  (10)                                                                      (10)
+
+         Shoulder                          Life Support                                                                (21)                        (21)
+         Upper Arm Actuator                Sensors            Shoulder
+         Lower Arm Actuator                O Cockpit          Upper Arm Actuator                                                                      (17)
+         Hand Actuator                     Roll Again         Lower Arm Actuator
+         ER Medium Laser (Clan)            Sensors                                                                                              (21)
+         Roll Again                        Life Support       Hand Actuator
+         Roll Again                                           ER Medium Laser (Clan)                                                       10 (20)
+         Roll Again                        O Fusion Engine    Roll Again                                                                   Double
+         Roll Again                        O Fusion Engine
+         Roll Again                        O Fusion Engine    Roll Again          (17)
+         Roll Again                        O Compact Gyro     Roll Again                                         (31)
+         Roll Again                        O Compact Gyro     Roll Again
+                                           O Fusion Engine    Roll Again
+         Ammo (Thumper) 20                                    Roll Again
+         Ammo (Thumper) 20                 O Fusion Engine    Roll Again
+         CASE II                           O Fusion Engine
+         Roll Again                        Thumper                                                           (21)
+         Roll Again                        Thumper            Thumper
+         Roll Again                        Thumper            Thumper
+         Roll Again                        Roll Again         Thumper
+         Roll Again                                           Thumper
+         Roll Again                                           Thumper
+         Roll Again                                           Thumper
+         Roll Again
+         Roll Again                                           Thumper
+                                                              Thumper
+         Hip                                                  Thumper
+         Upper Leg Actuator                                   Thumper
+         Lower Leg Actuator                                   Thumper
+         Foot Actuator                                        Thumper
+         Jump Jet
+         Roll Again                                           Hip
+                                                              Upper Leg Actuator
+2012                                                          Lower Leg Actuator
+                                                              Foot Actuator
+                                                              Jump Jet
+                                                              Roll Again
+
+
+                                                           Stealth
+
+                                                             (2)
+                                                           OO
+
+                                                        O           O
+
+Ferret Fermi
+
+                             5                                         (2)
+
+      15                     Mixed Tech (I.S.)
+
+      23                     (Experimental)     O                           O
+
+      Fusion Engine Era:     Jihad
+
+                                                   (1)
+
+1 ECM Suite (Clan)           BD [E] -- -- -- 6
+Infantry Compartment(1 ton)
+
+                                                           O           (1)
+                                                           O
+
+                                                           (2)
+
+2012
+
+2012
+
+
+                                                                             Stealth
+
+                                                                              (16)
+
+Pack Rat Gespenst                              20                     O      OO O         O             O
+                                                                                  O                 O
+           10                                  Inner Sphere           O             O                   O
+           15                              (Experimental)             O                O    O           O
+                                                                                               O
+              Wheeled Era:                     Jihad                   O       OO                O      O
+           XXL Fusion Engine                                       O                O                     O
+                                                                   O                      O                O
+                                                                   O           O            O              O
+                                                                                               OO        O
+                                                                     O                               O   O
+                                                                     O
+                                                             (16)     O                                 O
+
+1 Angel ECM Suite          BD [E]          ----  --6
+1 Bloodhound Active Probe  BD [E]          ----  --6
+
+Infantry Compartment (4 tons)                                                                                     (16)
+Chassis Modifications: Limited Amphibious
+                                                                     O                                      O
+                                                                   O                                           O
+
+                                                                          O                             O
+                                                                         O                                O
+
+                                                                   OOOOOO
+                                                                        OOOOO
+
+                                                                     OOOOO
+
+                                                                             (16)
+
+2012
+
+2012
+
+
+                                                                              Stealth
+
+                                                                               (43)
+
+                                                                     O O OOO OOO OOO OOOO O
+                                                                        O OO OOO OOO OOO O
+                                                                     O OOOOO
+SM1 Telos                                                                  O OOOO O         O
+
+                                              50                     OO       OOO OO O O O O
+                                                                        O
+      8                                       Inner Sphere        OO          OOO O O
+      12
+                            (Experimental)                           O     O           O    O
+         Hover
+                      Era:                    Jihad                  OO                   OO
+
+                                                            (29)     O                    O  O
+
+      Fusion Engine                                               O     O                       O
+
+                                                                        O                 O     O
+
+                                                                  O                             O
+                                                                  O
+                                                                  O                            O
+1 CASE                BD [E] -- --                   ----
+1 Guardian ECM Suite  BD [E] -- --                   --6          O                              O  (29)
+1 ExtendedLRM 15      FR 1/Msl 10 12                 22 38          O                          O
+                                                                       O                    O
+1 Machine Gun                [M,C,S]                 23                O                    O
+                                                                                          OO
+                      FR 2 -- 1                                   OO                           O
+                             [DB,AI]                                O                          O
+                                                                     O                         O
+                                                                     O
+
+                                                                     OO O OO O O
+                                                                       O O OO O O
+
+                                                                     O O OO O O
+
+Ammo (CASE): (Machine Gun) 100, (ELRM 15) 30                                  (19)
+                 2012
+
+2012
+
+
+                                                                                          (22)
+
+                                                                             OO           OO O O OO O
+                                                                                      O   O     O
+
+Hi-Scout Cunnington                                                             OO        OO O O O O
+                                                                                  O          O     O
+           4
+           6                                             60                  O         O  OO O O O O
+                                                                             O
+              Tracked Era:                               Inner Sphere              O      O     OO
+           XL Fusion Engine                          (Experimental)
+                                                                             O         O              O  O     O
+                                                         Jihad
+                                                                                   O
+                                                                             O                                 O
+                                                                       (22)                                    O
+                                                                             O
+
+                                                                                O                           O  O
+
+                                                                             O                              O
+                                                                                O
+
+1 Angel ECM Suite            BD                [E]   ----  --6               O                              O
+1 C3 Boosted Master                           0 [S]  --5   9 15
+                             BD                      ----  ----
+                                               [E]   ----  ----
+1 Drone Carrier Control System (6 drones) BD   [E]   --3   69                  O                              O    (22)
+                                              [M,E]                                 O                    O
+1 Remote Sensor Dispenser    FR
+1 C 3Remote Sensor Launcher                                                  O                                  O
+                             RR                                                     O                    O
+
+Cargo Space - 13.50 tons                                                     O                                  O
+Chassis Modifications: Limited Amphibious
+
+                                                                                O                           O
+
+                                                                                OOOO OOO O
+                                                                                  OO OOO OO
+
+                                                                                O OOO OOO
+
+Ammo: (C3 Remote Sensor) 12, (Remote Sensors) 30                                          (22)
+                 2012
+
+2012
+
+
+     Deathstalker XF-78                         80                         Stealth
+
+                       5                        Inner Sphere  8 (74)
+                       8                    (Experimental)        OOOOOOOOOOOOO
+                                                                     OOOOOOOOOOOO
+                                      Era:      Jihad             OOOOOOOOOOOOO
+                                                                     OOOOOOOOOOOO
+1 CASE II [E]           N0     ----         ----                  OOOOOOOOOOOOO
+                               ----         6--                          OOOOOOOOOOO
+                               22 22        22 --
+1 Guardian ECM Suite           99           ----
+                               99           ----
+[E]                     N0
+
+1 Improved Heavy Gauss Rifle
+
+[DB,X]                  N2
+
+1 Large X-Pulse Laser
+
+[P]                     LW 14
+
+1 Large X-Pulse Laser
+
+[P]                     RW 14
+
+                                                                                             8
+
+Ammo: (Heavy Gauss) 12                                                7 (61)                 OOO                            7 (61)
+Fuel: 640 Points                                                                         OO    OOO         OO
+                                                                                                           OO
+                                                                                       OO    OOO
+                                                                                       OO      OOO           OO
+                                                                                     OOO                     OOO
+                                                                               OOOO          OOO             OOO
+                                                                             OOOO              OOO           OOOOO
+                                                                OOOOOOO
+                                                                 OOOOOOO                     OOO               OOOOOOO
+                                                               OOOOOOO                         OOO            OOOOOOO
+                                                                OOOOOOO
+                                                              OOOOOOO                        OOO                OOOOOOO
+                                                               OOOOOOO                         OOO              OOOOOOO
+                                                                 OO
+                                                                                             OOO                 OOOOOOO
+                                                                                               OOO                OOOOOO
+                                                                                                                OOO
+                                                                                             OOO
+                                                                                               OOO
+
+                                                                                             OOO
+                                                                                               OOO
+
+                                                                                             OOO
+                                                                                                        O
+
+                                                                                             6 (52)
+
+                                                                                                           18 (36)
+                                                                                                           Double
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           OO
+                                                                                                           O
+                                                                                                           O
+
+        2012
+
+
+     Battle Taxi NL-43                                                 Stealth
+
+                                         100             11 (105)
+                                                               OOOOOOOOOOOOOOOOOOOOOOOOO
+                      6                  Inner Sphere          OOOOOOOOOOOOOOOOOOOOOOOOO
+                                                               OOOOOOOOOOOOOOOOOOOOOOOOO
+                      9                  (Experimental)        OOOOOOOOOOOOOOOOOOOOOOOOO
+                                                               OOOOO
+                                   Era:  Jihad
+
+2 Medium X-Pulse Laser
+
+[P]                      LW 6      6--        ----
+                                   6--        ----
+2 Medium X-Pulse Laser             ----       6--
+                                   6--        ----
+[P]                      RW 6
+
+1 Guardian ECM Suite
+
+[E]                      A      0
+
+2 Medium X-Pulse Laser
+
+[P]                      A      6
+
+Cargo:                                                                                  10
+Infantry Compartment (16 tons)
+Cargo Space - 2 tons
+
+Fuel: 880 Points                                                 6 (55)                 OOOOOO                       6 (55)
+                                                                                    OO  OOOOOO      OO
+                                                                                        OOOOOO      OO
+                                                                                  OO    OOOOOO
+                                                                                  OO    OOOOOO        OO
+                                                                                OOO     OOOOOO        OOO
+                                                                          OOOO          OOOOOO        OOO
+                                                                        OOOO            OOOOOO        OOOOO
+                                                           OOOOOOO                      OOOOOO
+                                                            OOOOOOO                     OOOOOO          OOOOOOO
+                                                          OOOOOOO                       OOOOOO         OOOOOOO
+                                                           OOOOOOO                      OOOOOO
+                                                         OOOOOOO                        OOOOOO           OOOOOOO
+                                                                           OOO          OOOOOO           OOOOOOO
+                                                                                        OOOOOO
+                                                                                        OOOOOO            OOOOOOO
+                                                                                        OOOOOO                          OOO
+
+                                                                                               OOO
+
+                                                                                        11 (105)
+
+                                                                                                    18 (36)
+                                                                                                    Double
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    OO
+                                                                                                    O
+                                                                                                    O
+
+     2012
+
+
+                                                                          16 (151)
+
+Vampire II                      600
+
+                  4             Inner Sphere
+                  6
+                                (Experimental)
+
+                          Era:  Jihad
+
+Standard Scale            (1-6) (7-12) (13-20) (21-25)
+
+Bay                  Loc Ht SRV MRV LRV ERV                       OOOOOOOOOOOOOOOOOOOOOOOOOOO
+                                                                    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+4 Heavy PPC          N 60 6 (60)6 (60) -- --                        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+                                                                      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+2 Large X-Pulse LaserFL/FR 28 2 (18)2 (18) -- --                      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+2 Laser AMS          FL/FR 14 1 (6)Point Defense                  O                                7         O
+                                                                  O                                          O
+2 ER Large Laser A 38 2 (22)2 (16) 2 (16) --                      O       OOOOOOOOOOOOOOOOOOOOOOO            O
+                                                                  O       OOOOOOOOOOOOOOOOOOOOOOO            O
+2 Laser AMS          A          Point Defense                     O       OOOOOOOOOOOOOOOOOOOOOOO            O
+                                                                  O       OOOOOOOOOOOOOOOOOOOOOOO            O
+Cargo:                                                            O       OOOOOOOOOOOOOOOOOOOOO              O
+Bay 1: Battle Armor Bay - 32 Squads (4 doors)                     O                                          O
+Bay 2: Cargo Space - 7 tons (1 door)                              O                                          O
+                                                                  O                                          O
+                                                        16 (151)  O                                          O      16 (151)
+                                                                  O                                          O
+                                                                  O                                          O
+                                                                  O                                          O
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                  OOOO                                OOOO
+                                                                                                      OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO                               OOO
+                                                                    OOO
+
+             Fuel: 2,660
+
+                                                                          12 (113)
+
+                                                        17             0
+
+                                                        0
+
+                                                        24             0
+
+                                                                  0/0
+
+                                                                          94 (188)                              60  38
+
+                                                                          Double
+
+                                                                                                                42  42
+
+                                                                                                                0   0
+
+     2012
+
+
+                                        (EXPERIMENTAL)
+
+       Tornado G17         Era: Jihad
+                1          VTOL: 7
+                       [E] -- -- -- --
+Extended Life Support
+
+Armor: Improved Stealth (+1/+2/+3)
+
+       Tornado G17         Era: Jihad
+                1          VTOL: 7
+                       [E] -- -- -- --
+Extended Life Support
+
+Armor: Improved Stealth (+1/+2/+3)
+
+       Tornado G17         Era: Jihad
+                1          VTOL: 7
+                       [E] -- -- -- --
+Extended Life Support
+
+Armor: Improved Stealth (+1/+2/+3)
+
+       Tornado G17         Era: Jihad
+                1          VTOL: 7
+                       [E] -- -- -- --
+Extended Life Support
+
+Armor: Improved Stealth (+1/+2/+3)
+
+       Tornado G17         Era: Jihad
+                1          VTOL: 7
+                       [E] -- -- -- --
+Extended Life Support
+
+Armor: Improved Stealth (+1/+2/+3)
+
+2012
+
+
+                                         (EXPERIMENTAL)
+
+Purifier Terra [AP Gauss] Era: Jihad
+
+                1            Jump: 3
+
+AP Gauss Rifle (Clan)  3 [S] -- 3 6 9
+Battle Claw             [E] -- -- -- --
+
+Purifier Terra [AP Gauss] Era: Jihad
+
+                1            Jump: 3
+
+AP Gauss Rifle (Clan)  3 [S] -- 3 6 9
+Battle Claw             [E] -- -- -- --
+
+Purifier Terra [AP Gauss] Era: Jihad
+
+                1            Jump: 3
+
+AP Gauss Rifle (Clan)  3 [S] -- 3 6 9
+Battle Claw             [E] -- -- -- --
+
+Purifier Terra [AP Gauss] Era: Jihad
+
+                1            Jump: 3
+
+AP Gauss Rifle (Clan)  3 [S] -- 3 6 9
+Battle Claw             [E] -- -- -- --
+
+Purifier Terra [AP Gauss] Era: Jihad
+
+                1            Jump: 3
+
+AP Gauss Rifle (Clan)  3 [S] -- 3 6 9
+Battle Claw             [E] -- -- -- --
+
+2012
+
+
+                                           (EXPERIMENTAL)
+
+Purifier Terra [ERSL] Era: Jihad
+
+                1             Jump: 3
+
+Battle Claw               [E] -- -- -- --
+ER Small Laser (Clan)  5 [DE] -- 2 4 6
+
+Purifier Terra [ERSL] Era: Jihad
+
+                1             Jump: 3
+
+Battle Claw               [E] -- -- -- --
+ER Small Laser (Clan)  5 [DE] -- 2 4 6
+
+Purifier Terra [ERSL] Era: Jihad
+
+                1             Jump: 3
+
+Battle Claw               [E] -- -- -- --
+ER Small Laser (Clan)  5 [DE] -- 2 4 6
+
+Purifier Terra [ERSL] Era: Jihad
+
+                1             Jump: 3
+
+Battle Claw               [E] -- -- -- --
+ER Small Laser (Clan)  5 [DE] -- 2 4 6
+
+Purifier Terra [ERSL] Era: Jihad
+
+                1             Jump: 3
+
+Battle Claw               [E] -- -- -- --
+ER Small Laser (Clan)  5 [DE] -- 2 4 6
+
+2012
+
+
+                                           (EXPERIMENTAL)
+
+Purifier Terra [MRR] Era: Jihad
+
+             1  Jump: 3
+
+Battle Claw     [E] -- -- -- --
+
+Medium Recoilless Rifle 3 [DB,S] -- 2 4 6
+
+Purifier Terra [MRR] Era: Jihad
+
+             1  Jump: 3
+
+Battle Claw     [E] -- -- -- --
+
+Medium Recoilless Rifle 3 [DB,S] -- 2 4 6
+
+Purifier Terra [MRR] Era: Jihad
+
+             1  Jump: 3
+
+Battle Claw     [E] -- -- -- --
+
+Medium Recoilless Rifle 3 [DB,S] -- 2 4 6
+
+Purifier Terra [MRR] Era: Jihad
+
+             1  Jump: 3
+
+Battle Claw     [E] -- -- -- --
+
+Medium Recoilless Rifle 3 [DB,S] -- 2 4 6
+
+Purifier Terra [MRR] Era: Jihad
+
+             1  Jump: 3
+
+Battle Claw     [E] -- -- -- --
+
+Medium Recoilless Rifle 3 [DB,S] -- 2 4 6
+
+2012
+
+
+                                            (EXPERIMENTAL)
+
+Purifier Terra [SPL]  Era: Jihad
+
+             1        Jump: 3
+
+Battle Claw           [E] -- -- -- --
+
+Small Pulse Laser (Clan) 3 [P,AI] -- 2 4 6
+
+Purifier Terra [SPL]  Era: Jihad
+
+             1        Jump: 3
+
+Battle Claw           [E] -- -- -- --
+
+Small Pulse Laser (Clan) 3 [P,AI] -- 2 4 6
+
+Purifier Terra [SPL]  Era: Jihad
+
+             1        Jump: 3
+
+Battle Claw           [E] -- -- -- --
+
+Small Pulse Laser (Clan) 3 [P,AI] -- 2 4 6
+
+Purifier Terra [SPL]  Era: Jihad
+
+             1        Jump: 3
+
+Battle Claw           [E] -- -- -- --
+
+Small Pulse Laser (Clan) 3 [P,AI] -- 2 4 6
+
+Purifier Terra [SPL]  Era: Jihad
+
+             1        Jump: 3
+
+Battle Claw           [E] -- -- -- --
+
+Small Pulse Laser (Clan) 3 [P,AI] -- 2 4 6
+
+2012

@@ -1,0 +1,808 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN216%20Battletech%20-%20Touring%20The%20Stars%20-%20Iron%20Land%20%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn216_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN216 Battletech - Touring The Stars - Iron Land [2016].pdf
+
+TOURING THE STARS
+
+ IRON LAND
+
+                                                                                       A BATTLETECH SOURCEBOOKS COMPANION
+
+
+ BATTLETECHTM
+
+  TOURING THE STARS
+
+IRON LANDTM
+
+Under License From                                                                                                                                                  E-CAT35SN216
+
+                                                                             �
+
+                                        �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Iron Land, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger ongoing campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather,
+and flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your
+game experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                            STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian              SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Matt Alexander
+Editing: Herbert A. Beas II
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Aaron Cahall, Stephan
+Frabartolo, David Kerber, Joshua C. Perian, Eric
+Salzman,Geoff Swift, Chris Wheeler, Patrick Wynne
+
+Special Thanks: To those who gave me the oppor-
+tunity to live and work where I am, which was the
+inspiration for this writing.
+
+                                                   3
+
+
+                                            Atlas
+
+IRON LAND
+
+Star Type (Recharge Time): G2V (183 hours)
+Position in System: 3 (of 7)
+Time to Jump Point: 9.12
+Number of Satellites: None
+Surface Gravity: 1.1
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 45oC (Very Hot)
+Surface Water: 83 percent
+Recharging Station: None
+HPG Class: None
+Highest Native Life: Insects
+Population: 20,000 (3150)
+Socio-Industrial Levels: F-F-A-D-B
+Landmasses (Capital City): Nepean, Norfolk
+
+  (Kingston), Phillip
+
+   Most abandoned worlds in the Inner Sphere were left as poisoned ruins           Although well forested, and with floating "islands" of kelp dotting the
+with hostile environments, but Iron Land differs from most in that it was          seas, Iron Land has not developed much fauna beyond insect life, either
+left intact. Abandoned when its populations of prisoners and their related         terrestrially or aquatically.
+communities of freed settlers moved on, the lost world of Iron Land is just
+that: a lost world. Only a small remnant population remains on the so-called          Founded by the Rim Worlds Republic in 2350, Iron Land was set up as
+"Leprechaun World" today today, made up of scavenger locals who appear to          a prison world managed by the government on Apollo. The system was
+take a perverse delight in making life hell for any off-world visitors.            never officially acknowledged as a Republic member world, positioned as
+                                                                                   it was well beyond reach of the typical traveler, and thus intentionally far
+   Though quite hot by Terran standards, Iron Land seemed a relatively             removed from civilization. As a minor and unofficial part of the Rim, the
+benign world, suitable for colonization when first discovered. Later,              planet appeared on few official stellar maps. During what is now called
+more detailed studies of the world put paid to the initial high hopes for          the planet's First Settlement, the Apollo government used Iron Land as
+a colony, but it was not entirely without prospects. Located comfortably           a place of exile for those who could not or would not reform. The First
+within its star's habitable zone, Iron Land is relatively small and dense,         Settlement numbered less than 10,000 souls, with the balance of those
+with high concentrations of oxidized iron and siderophilic elements in all         sent to Iron Land living in small, penal settlements such as Sydney, Cascade,
+layers of its crust, a geological oddity that puzzles planetologists to this       Queensbrough and Phillipsburg, all located on Norfolk.
+day. Large concentrations of germanium are also present, though only as
+deep ore loads which are difficult to extract. The high metal content of              For over four centuries, the Republic continued to use Iron Land as
+the local soils created a degree of toxicity that stood as the greatest factor     a place of exile. But the fate of those sent to this world was less than the
+limiting colonization.                                                             legends would tell. Following an initial service period of hard labor, those
+                                                                                   who survived the harsh environments of the metal-tainted labor camps
+   Iron Land possesses three small continents. Norfolk in the south is             would progress to agricultural gangs, then semi-free status in the service
+the largest of these, comprising some sixty percent of the world's total           communities, before finally earning their ticket to freedom. Though never
+land area. Nepean lies 1,000 kilometers northwest of Norfolk, while                allowed to depart Iron Land, those who gained these tickets were free to
+the rugged Phillip continent is situated 6,000 kilometers further to the           lead a relatively easy--if rather dull--life in the planet's civilian communities,
+northeast. Covering the wetter regions of all three continents are dense           shortened as those lives were by chronic heavy metal poisoning.
+forests dominated by the Kingston pine and its various sub-species, while
+the interiors and lower rainfall regions tend toward deserts and barren               The successes of this Transportation Model (as it was known to the
+uplands. The pine sub-species have developed an amazing ecological                 locals) led to Iron Land's downfall during the early Star League-era. The
+flexibility and successfully diversified into many niches, but the Kingston        very notoriety and ongoing results of this penal system led to increasingly
+itself is notable for its strength, due to the high iron content in its wood.      wilder stories of life on this remote planet. Though few to none of these
+Though difficult to fell and work, structures made of Kingston pine last           urban legends were true, the lack of government acknowledgement
+for extraordinary time spans with only minimal maintenance, although               or engagement in discussion on this "official secret" only helped fan the
+oxidation often gives this wood a deep red hue even when treated.                  flames of speculation. Moral reformation and progress in the Republic
+                                                                                   during the twenty-seventh century saw the permanent exile of citizens
+
+                                                                                4
+
+
+                                                                                                                              Atlas
+
+to such penal colonies as abhorrent. The ever-darkening stories of Iron                                                                                                 The Second Settlement period also saw far greater use of Iron Land
+Land only added to the strength of these arguments, even in the complete                                                                                             than ever before. Hundreds of thousands of convicts and political outcasts
+absence of evidence. The so-called Anti-Transportation League, which                                                                                                 were sent to this world on an annual basis. The old city of Sydney was
+developed a large following, successfully lobbied for the closure of the Iron                                                                                        renamed Kingston and hugely expanded, as was Cascade, with both
+Land penal settlement in 2615. The remaining exiles were either shipped                                                                                              settlements boasting landing fields for penal transports. New camps
+off to other prisons on "civilized worlds," or given their full pardon and                                                                                           were constructed to house the growing influx of detainees, with the
+settled elsewhere.                                                                                                                                                   huge establishment at Longridge: the largest non-mechanized, human-
+                                                                                                                                                                     powered, penal agricultural settlement ever established within the Inner
+   Increasing concern over Lyran outposts on the Republic's border,                                                                                                  Sphere. Germanium mining on Iron World was always a secondary concern;
+combined with other strategic necessities amid the tensions of the                                                                                                   House Amaris had more economical sources for the material, leaving
+later Star League, ultimately prompted President Cynthia Amaris to re-                                                                                               extraction activities to independent operations, such as the Lyran-based
+establish settlements on Iron Land. Ironically, under what would become                                                                                              Commonwealth Mining Company.
+known as Iron Land's Second Settlement period, the world managed
+to equal in reality what had once been only legend. In addition to the                                                                                                  Commonwealth Mining, always eager to profit from the Star League's
+planet's heightened strategic importance, the Second Settlement of Iron                                                                                              management of the Territorial States, saw the limited germanium mining
+land brought back the prison camps that, combined with the changes                                                                                                   operations conducted by the small Rim Worlds firms as ripe for the taking.
+in Rim policies under Cynthia's reign, eventually meant a harsher life for                                                                                           In 2737, twelve years into Iron Land's Second Settlement period, CMC
+those sent there.                                                                                                                                                    convinced the Star League government to grant them access to this world for
+                                                                                                                                                                     their own gain. Commonwealth Mining"co-opted"many of the independent
+   From 2725 until its fall to the SLDF in 2768, Iron Land was the non plus                                                                                          operators on Iron Land, often utilizing methods little better than those of the
+ultra of prison planets. Under the successively brutal Second Settlement,                                                                                            penal settlements' Commandants. This led to sabotage, riots, and eventually
+the Commandants--governors of the world, from Colonel Morisset, Major                                                                                                armed resistance, which peaked in 2747 when covert ISF involvement to
+Anderson, and Mr. Price--became notorious for the meticulous manner in                                                                                               destabilize the Lyran operations was discovered. Commonwealth Mining
+which they used ancient techniques of hard labor, brutality, degradation,                                                                                            eventually suffered more issues than the penal settlements, and came to
+and isolation to exact a terrible toll on their charges. Though overlooked as                                                                                        send many recalcitrant miners to Kingston for "reeducation." Nonetheless,
+minor participants in the annals of House Amaris's late Star League horrors,                                                                                         some of the free miners managed to survive the brutality of the Amaris-
+the Iron Land Commandants would, at any other time, have been seen as                                                                                                backed Commandants, Commonwealth Mining, and the military agents
+brutal and petty martinets of the first order. House Amaris was also more                                                                                            from Houses Steiner and Kurita alike. These survivors eked out their own
+than willing to release those who survived their sentence back into society,                                                                                         living on the fringes, to become part of the remnant population.
+in order to spread tales of Iron Land's dread across the Rim.
+
+                                   Camp                                                                                                                      D U SWA ST TA ES ST E      RUSTWASH
+                                 Cockatoo                                                                                                                    Fremantle Work Camp         SWAMP
+
+                        NEPEAN                                                          GAMMA                                                                                       PHILLIP
+                                                                                          SEA
+                                    THERMITE
+                                      FOREST                                                                                 MCCOY REGION
+
+DELTA                                                                                                                                                                               FA  RRIDGE MOUNTAINS  Colony 8                 ST  DELTA
+ SEA                                                                                                                                                                                                                                    SEA
+            VAN DIEMEN                                                                                                                                                                                            FER  RITIN FORE
+               ISLAND
+                                                                                                                                                                                        B A L D S P O T Colony 7
+       Janszoon                                                                                                                                                                          WASTES
+       REPENTER'S
+                                                   SCARBRO                                                                                          WHISKEY           Schurk's
+            GAOL                                     COVE                                                                                            ISLAND          Graveyard
+
+                        Queensbrough               CHRIST               SYDNEY                                                             Cascade
+                                                          IAN            COVE
+                                                               REG              BOTANY  YOUNG REGION                                                         NOBB'S
+                                                                   ION           COVE                                                                        HOLM
+
+                                                                                                       Longridge
+
+                                                                                        LO
+                                                                                                                S
+                                                       REGION           NORFOLK                   GR  IDGE MOUNTAIN
+                                                 QUINTAL                                N              Commonwealth
+
+                                                                                                       Mining Company HQ
+
+                        CUMBERLAND                                                      Burnt Pine                    FOREST                        PENRYN
+                             COVE                                                        ADAMS REGION   EXAFERRUM                                    COVE
+                                                                                                       H
+                                     Phillipsburg                                         Kingston                                                                   BETA
+                                                                                                                                                                      SEA
+
+                                                                                Leprechaun Tours
+                                                                                    Compound
+
+                                                                                                                                                             5
+
+
+Atlas
+
+   When elements of the SLDF finally liberated Iron Land in 2768, they were         the form of the dream "fish," a large native arthropod whose flesh has a
+appalled at the state to which the inmates and miners had been reduced,             hallucinogenic effect. The distillation of the dream fish's flesh produces a
+and were ruthless in hunting down and eliminating those responsible.                substance that creates deeply disturbing visions for those who ingest it.
+During the SLDF's brief occupation, however, little more could be done
+for the planet's unwilling residents beyond providing meager material                  The Iron Landers' society evolved to be highly patriarchal, with men
+assistance. The SLDF's departure soon after left more than 300,000 ex-              awarded nicknames based on their life stories, while women receive no
+inmates and miners stranded. The Lyran Commonwealth eventually                      such accolades. The Council of Elders is strictly a male gathering; it is a
+sent a detachment to the world in 2789, but Iron Land's now-permanent               rare visitor who is welcomed to Iron Land, and a rarer one still who sees
+inhabitants were less than happy to see Steiner forces. After sixty years           an Iron Lander woman. Since the planet's ravaging by Combine forces,
+of brutality at the hands of House Amaris and the Commonwealth                      technology on Iron Land has regressed to that of nineteenth century Terra,
+Mining Company, followed by the SLDF's minimal efforts and subsequent               though the local's ability to work the Kingston pine for construction and
+abandonment, the Iron Landers had developed a streak of hard-earned                 ornamentation has created both a unique architecture and a distinctive
+independence and lack of respect for outsiders.                                     style that defies such low-tech simplicity. The local population, by some
+                                                                                    estimates, now numbers around 20,000, all of whom trace their descent
+   The Commonwealth's occupation of Iron Land lasted only two years                 from twenty families. Of the twenty families, some are more notable than
+before a DCMS task force arrived. The small Commonwealth garrison,                  others, with names like Adams, Quintal, McCoy, Young, and Christian the
+mercilessly harassed by the locals in an ever-escalating campaign                   most prominent. Others, like Buffett, Evans, and Nobbs, always strive to
+of sabotage and petty assault, was no match for the DCMS invaders.                  gain standing above the larger families. "Members of the original twenty
+However, it took the warriors of House Kurita little time to realize that           families all carried genetic advantages that that enabled them to survive
+the reticent locals held no more love for the Draconis Combine than                 the planet's metals-heavy environment long enough to reach childbearing
+they had the Lyrans. Following three
+months of escalating civil unrest, and a                                                                                  age. Still, the average life span of a typical
+small number of fruitless reprisals by the                                                                                Iron Lander is less than fifty years.
+DCMS, the Combine pulled back from
+Iron Land, but did so in a way that would                                                                                     The Clan invasion could have spelled the
+make the world next to useless for the                                                                                    end of the Iron Landers' way of life, as Clan
+Commonwealth. Over the course of six                                                                                      Wolf and (much later) Clan Hell's Horses made
+months, the DCMS and DCA overloaded                                                                                       several visits to this world when surveying
+transports with civilians rounded up at                                                                                   ex-Rim Worlds holdings in their Occupation
+gunpoint and shipped them to worlds                                                                                       Zones. The Iron Landers adapted, as they
+in the Rasalhague Military District, while                                                                                always did, disappearing into the hinterland
+rendering the mining operations useless                                                                                   after the sheer power and ruthlessness of
+through nuclear strikes. Many Iron Landers                                                                                the Clans became apparent. The populace
+died en route to Combine space, or were                                                                                   became adept enough to vanish from
+killed resisting their forced migration. By                                                                               Kingston and Burnt Pine within a day and
+early 2792, the Combine had removed or                                                                                    leave ghost towns to any visitor.
+killed roughly ninety percent of the local
+population, leaving ruins in their wake.                                                                                      When Clan Hell's Horses eventually
+                                                                                                                          abandoned its Coreward holdings, word
+   Over the course of the next 250 years, the remaining Iron Landers,                                                     reached Iron Land that the immediate
+instead of dying out, forged a new way of life. In what became known                                                      threat of the Clans had passed. Though
+locally as the Third Settlement period, they rebuilt what they could of             the Iron Landers remained cautious, they have slowly become less fearful
+their world in their own way. Central to their life, the remains of the city        of visitors and regained some of their former willingness to inflict the
+of Kingston were restored with loving care, but left largely empty as a             riank (raid-prank) on those passing through. Recent thrill tourists have
+living museum, despite hosting the Iron Landers' small government. A new            begun visiting Iron Land from the Lyran Commonwealth, though not
+township, Burnt Pine, was raised in the uplands roughly 300 kilometers              in great numbers, as word of the "Leprechaun World" spread to those
+north of Kingston, and it was there that the majority of the survivors              seeking adventure on the fringes of human settlement. Bored nobles and
+settled. Other Iron Lander communities spread out across the continent of           daredevils now journey to Iron Land expressly to experience a riank, or to
+Norfolk, most in small family ranches, where they raised what crops they            see if they can one-up the locals. Although this has led to some fatalities,
+could to sustain themselves.                                                        misunderstandings, and no small number of broken limbs, several regular
+                                                                                    tour operators have begun building a successful relationship with the
+   Outsider visitation to Iron Land never truly stopped; the occasional trader,     locals, which involves fleecing the visiting tourists of any and all items of
+or raider, came to the world either to collect Kingston pine wood for sale          value, while the tour operators charge exorbitant rates for the experience.
+in the Inner Sphere, or to try and secure germanium stockpiles. Few of              Where this growing contact with outsiders will lead the people of Iron Land
+these endeavors were truly successful, however, as the locals harassed any          is not known, nor thought about much by the locals themselves. Still, some
+off-worlders who stopped by, much as they had with the Combine and                  optimists muse that learning to trust some outsiders--in their own odd
+Commonwealth forces. Over time, raids against these unwelcome visitors--            way, anyway--may one day see the reclusive inhabitants of this lost world
+once undertaken out of spite--turned into raids for the fun of it, and even         begin to reach out after three centuries of isolation and insular living.
+became part of some local coming-of-age rituals. Lethality was replaced with           Recently, Interstellar Expeditions has sent three separate expeditions to
+chicanery and the cleverness of Iron Land traps--along with the humiliation         Iron Land. Clashes with the operators, misunderstandings with the native
+they can inflict on the unwitting--became a minor legend in the Coreward            populace, and--in the locals' eyes--unauthorized excavations at the
+areas. One of the Iron Landers' favorite tools in their bag of tricks came in       Longridge Ruins have made assignment to an IE expedition to Iron Land
+                                                                                    a hazard posting.
+
+                                                                                 6
+
+
+A Time of War Adventure Seeds
+
+THE WOODS HAVE EYES! "DON'T EAT THE FISH!"                                               GHOSTLY SCUM! "WE'RE SOLAMHA, NOTHING MORE."
+
+Recommended Group Size: 4-8 player characters                                            Recommended Group Size: 2 to 4 player-characters
+
+Recommended Group Type: Military, Mercenary, Civilian Adventurer                         Recommended Group Type: Military, Clan Solahma, Pirate
+
+Recommended Skill Levels: Green-Elite (Key Skill levels of 1-8)                          Recommended Skill Levels: Veteran (Key Skill levels of 4-6)
+
+   You thought the trip to the Leprechaun World would be a bit of fun, and it               You have been sent to scout Iron Land to determine
+has been for some. The old town of Kingston was like stepping back in time and           its potential as a long-term storage depot away from the
+the forests are breathtaking. However, things got nastier than you expected and          main lines of travel and communication. This is in no way a
+the tour guide seems to know more than he is letting on. Johnny's off his head           glamorous assignment, but the future will require stockpiles of
+screaming about giant teddy bears chasing him, Sarah's got two broken arms,              materials, so duty demands you do the job properly.
+half the kit is missing, someone glued Joey's dog to the cabin roof and now the
+cruiser won't start and it's getting dark. To top it all off, you could swear the trees  Complications: A few obstacles for players to tackle.
+have eyes.
+                                                                                         An empty city will do nicely: It was weird finding an empty
+Complications: A few obstacles for players to tackle.                                       city in pristine condition and you don't trust the situation
+                                                                                            one jot. However, it's a perfect place for a depot, or so you
+It all seemed like such fun!: The tour guide seemed to be leading you to something          thought. Kit is going missing faster than you would expect
+   he knew was coming, but things got a little too rough even for him. People are           in a combat zone and all manner of equipment keeps
+   hurt, and one of the idiots from Donegal that joined the cruise late just pulled a       breaking. The hard word has come down to put a stop to it.
+   gun and started firing into the woods. Everything has gone very quiet.
+                                                                                         Show of force: The efforts to stop the pilfering in Kingston by
+You spoke to the girl?: The tour guide is freaking out now: the lads from Arcturus          the yet-unseen pests led to a few bruised troopers and hints
+   just got back and say they chased down a local girl they ran into, so they could         that our foe is human and knows the town. It's time to show
+   talk to her. The guide is really worried and is trying to get us all back in the         the yokels what real power is and get them to back off.
+   vehicles, but the Arcturans are having none of it. There is a noise like drums out
+   in the woods and it all seems a little ominous.                                       The garrison has lost it mind: After capturing a few of the
+                                                                                            local troublemakers, your own trouble began. Nearly the
+High time we left: You somehow made it back to Kingston, though what                        entire garrison is running around screaming at its own
+   happened to the Arcturans was not made clear until you found what was                    shadows, the prisoners have been sprung and the ammo
+   left of them in the central square. The yahoos from Donegal are still with               dump just blew up. As the only ones functional enough to
+   you, but they are all piss and no fight now. The ship is on the other side of            deal with the situation, you and your crew might just have
+   the ghost city, you just have to make it there, get off this awful place and             to save the day.
+   get your refund.
+                                                                                            Tips: This adventure will force a PC group that has relied on
+   Tips: Adventures on Iron Land are for sadistic Gamemasters who like keeping           firepower in the past to learn new methods of dealing with a
+players on their toes. Heavy weapons and large-scale military equipment will get         situation. Wading in gung ho will only escalate the issues PCs
+PCs nowhere, as the locals will fade away in the face of such power. However, for        face. If the PCs and their garrison can learn the game, learn to
+players who want an interesting campaign, where they need to give as good as             talk and accept the loss of a few supplies as the cost of doing
+they get in a game of prankmanship with the locals, a clever GM can have a lot of        business, they may get a look inside the Iron Landers' world. If
+fun. However, PCs must be careful--if they go too far, or break one of the many          they persist with force first, they will live to see the ugly side of
+unknown social taboos, things can turn nasty very quickly.                               the world of Iron Land.
+
+7
+
+
+Rules Annex
+
+   The following section is designed to assist both players and               impact on games that focus entirely on ground combat.
+gamemasters in using this series to create games and/or campaigns                Star Type identifies the color, size, and stability of the world's primary
+based on the world described herein. The following rules primarily rely
+on the players' understanding of the core game rules found in Total           star, as well as how long an arriving JumpShip requires to charge its K-F
+Warfare (TW), Tactical Operations (TO), and A Time of War (AToW) but          drive while in system (using only its jump sail). Particularly large and/
+additional references may be made to Strategic Operations (SO) and            or unstable stars can be prone to odd lighting effects that can affect
+other rulebooks.                                                              combat, such as glares and solar flares. Rules for Glare and Solar Flare
+                                                                              effects may be found in Tactical Operations (see p. 58, TO).
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and            Position in System indicates how many orbital positions away from
+scenarios using the material in this annex are encouraged to accept,          the star the world orbits; an "orbital position" may be held by other
+modify, or even completely ignore these guidelines if they prove too          planets or asteroid belts.
+cumbersome.
+                                                                                 The Time to Jump Point indicates how many days' worth of travel
+USING PLANETARY DATA                                                          DropShips accelerating (at 1 G, the same acceleration produced by
+                                                                              gravity on Terra) would take to travel from the system's standard zenith
+   The world featured in this product was presented with a block of           or nadir jump points to the world. This transit time includes a mid-point
+basic planetary data. This data provides key details that players can use     turnover and 1-G deceleration rate as well, which are standard transit
+to further tailor their game play, reflecting the unique features of the      rates to and from most worlds. Longer distances between the world
+world. The following rules identify the core rules that apply, based on       and its local jump point mean longer transit times for incoming vessels
+the indicated world data.                                                     and thus more time for local defenders to arrange defenses once they
+                                                                              realize there are inbound attackers.
+   Across the Ages: It should also be noted that many of the worlds
+presented in this series will have data that actually changes greatly         NUMBER OF SATELLITES
+over time--as in the case of Lone Star, which radically changes                  This line indicates how many natural satellites (moons) the world
+between 2822, 2825, and beyond. Players and gamemasters should
+thus account for the time period their games are set in when using            has (and their names, if applicable). Many orbital facilities may be
+worlds that have such variable data values.                                   found in the LaGrange Points (regions where the gravitational forces
+                                                                              between the planet and its moon or moons cancel each other out),
+STAR TYPE, POSITION IN SYSTEM,                                                and some of these same points (specifically, places near the L-1 points)
+TIME TO JUMP POINT                                                            are occasionally used as "pirate points" by daring raiders who wish to
+                                                                              radically cut down transit times and local defense preparations.
+   These lines are most pertinent to the advanced aerospace aspects
+of gameplay defined in Strategic Operations, and will generally have no          In night combat situations, worlds with one or more moons or rings
+                                                                              may produce lighting effects caused by solar reflections off the lunar
+
+                                                                                                                              surfaces (depending, of course,
+                                                                                                                              on lunar phases), while worlds
+                                                                                                                              without any moons at all may
+                                                                                                                              present equally distracting
+                                                                                                                              effects. To reflect these possible
+                                                                                                                              effects as applicable, see the
+                                                                                                                              Full Moon Night, Moonless
+                                                                                                                              Night, or Pitch Black rules, on p.
+                                                                                                                              58 of Tactical Operations.
+
+                                                                                                                         SURFACE GRAVITY
+                                                                                                                                 Surface Gravity has a distinct
+
+                                                                                                                              effect on the performance of
+                                                                                                                              virtually all combat units in
+                                                                                                                              game play. Values higher than
+                                                                                                                              1.00 reflect worlds where units
+                                                                                                                              are significantly heavier than
+                                                                                                                              they are under normal Terran
+                                                                                                                              gravity, while values lower
+                                                                                                                              than 1.00 reflect worlds where
+                                                                                                                              units are significantly lighter.
+                                                                                                                              The full effects of gravity on
+                                                                                                                              combat may be found on p. 55
+                                                                                                                              of Tactical Operations.
+
+                                                                           8
+
+
+Rules Annex
+
+ATMOSPHERIC PRESSURE                                                            stations reflect major interstellar communications hubs, while Class B
+   This detail describes the relative density and breathability of the          stations usually send transmissions in massive bundles less frequently.
+                                                                                Although any HPG can send an emergency signal to a nearby system
+local atmosphere, and can have a profound impact on game play if the            within hours of an attacking force's discovery, many raiders target worlds
+atmosphere is anything but "Standard (Breathable)". Thinner or Thicker          with Class B stations (or no stations at all), in the hopes that their arrival
+atmospheres can affect the use of several unit types in gameplay                will raise the alarm among nearby systems more slowly. Assault forces,
+and may even have an impact on weather conditions. Likewise,                    meanwhile, may target Class A worlds in an effect to secure a realm's
+atmospheres classified as Tainted or Toxic can affect how various               communications hub and disrupt responses to a border-wide campaign.
+combat units' function and suffer damage in game play. For rules
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations                Native Life describes (in very basic terms) the highest level of native-
+for pressure variations, and p. 56 of Tactical Operations for Tainted and       born life forms the world has. More life-barren worlds in the Inner
+Toxic Atmosphere effects.                                                       Sphere may be host only to microbes or plants, while more evolved
+                                                                                planets often host their own species of animal life up to and including
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                        mammals. Though this rarely impacts a planetary campaign, it cannot
+   A world's Equatorial Temperature helps define whether the world can          be ignored that many local creatures can pose a threat--or a boon--
+                                                                                to raiders and invaders in some circumstances, ranging from being a
+be broadly classified as hot, warm, or cold by indicating the temperate         source for local food in the event of supply shortage, or a hazard to
+(in degrees Celsius) it averages at the equator--typically the warmest          establishing secure perimeters while operating outside of vehicular
+region on the planet's surface. Temperatures at the north and south             protection. This detail, however, does not cover introduced species the
+pole of most worlds may average as much as 30 degrees colder than               human population may have imported to the world, so while a target
+at the world's equator, but it is always important to know that local           world may be host only to native-born trees, horses originally raised on
+conditions such as weather and terrain can vary these averages                  Terra may yet make an appearance.
+somewhat. Nevertheless, the equatorial temperature helps players
+gauge whether much of the world will likely be arctic, tropical, desert,           Population defines the number of humans estimated to be living on
+and so forth. If gameplay falls in regions where temperatures are               world. Worlds with particularly high populations--those numbering
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature            in the billions--are often highly developed, with many major cities.
+rules (see p. 62, TO), will apply.                                              Sparsely populated worlds--with populations in the millions or
+                                                                                less--are less likely to have major cities than they are small towns
+   Surface Water reflects the percentage of the world's surface that is         or even tiny outposts and domed arcologies. As a more densely
+covered in water, and essentially defines whether the world might be            populated world often raises the threat of local armed resistance or
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky         merely more eyes to spot incoming invaders and more voices to raise
+islands. Worlds with low Surface Water values (50 percent or less)              an alarm, raiders tend to target less populace worlds, while invaders
+will rarely see much rainfall or snowfall weather effects, and water or         often attempt to secure the greater manpower and infrastructure
+woods features on terrain maps may instead be considered sinkholes,             reflected in high population worlds.
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,                SOCIO-INDUSTRIAL LEVELS
+meanwhile, will much more likely have active, precipitation-heavy                  The world's Socio-Industrial Level is a five-letter code used to
+weather patterns, and support more water and woods terrain features.
+                                                                                broadly define the world's level of wealth and development using a
+RECHARGING STATION, HPG CLASS,                                                  series of classic A-F letter grades. The more "A"s and "B"s that appear
+NATIVE LIFE, AND POPULATIONS                                                    in this code versus "D"s and "F"s will generally denote a world that is
+                                                                                more self-sufficient, technological sophisticated, and resource wealthy
+   These details describe other noteworthy features of a target system          than the average. As many of these factors can be used to enhance
+that could affect campaigns to greater or lesser degree.                        role-playing aspects of game play, an in-depth explanation of this code
+                                                                                structure may be found on pp. 366-373 of A Time of War.
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which       LANDMASSES AND CAPITAL CITIES
+of the two standard Jump Points they are located). Recharging stations             The major landmasses (continents, regions, and/or island chains)
+are often small and fairly unarmed, but also act as spaceborne hubs of
+trade and communication to the local world. Raiders often avoid these           identified on each world are then listed, with the planetary capital city
+stations by taking non-standard jump points, so their arrival cannot            listed (in parentheses) beside the name of the landmass where it is
+be blown to the locals, but more significant invasions often begin by           located. Traveling between landmasses often requires the use of high-
+seizing the local recharge stations instead, to secure effective strategic      speed rails (overland), aerospace transit (via DropShips, airships, and
+control over the jump point.                                                    other aerospace craft), or seagoing vessels.
+
+   HPG Class defines the presence of a local hyperpulse generator on               The following additional special rules are intended to provide
+the planet, indicating its ability to transmit signals to other systems         further flavor to games set on the world featured in this product. For
+nearby. Such stations are always located on the planetary surface,              the most part, these rules may be considered advanced and optional,
+and are largely considered inviolate by all but the most serious attack         as they primarily reflect conditions and/or features unique to this one
+forces. (Attacking an HPG is still considered a crime against humanity          planet or planetary system.
+by most civilized realms, even in the post-Clan Invasion eras.) Class A
+
+                                                                             9
+
+
+                                        Optional Rules
+
+IRON LAND FLORA AND FAUNA                                                        on the Norfolk continent and (when prepared properly) is considered
+                                                                                 a cultural delicacy in Iron Land society. Those who are not familiar with
+   Though not a true mono-culture, the plant life of Iron Land is                the proper preparation methods, or who are dosed with the extract
+dominated by the Kingston Pine and its numerous sub-species. The                 that is distilled from proper preparation, face effects ranging from
+great forests cover the wetter regions of every continent, with some             severely disturbing dreams from eating the flesh, to days-long waking
+dwarf types having adapted to arid lands. Deserts of Iron Land possess           nightmares from the distillation.
+a limited ecology, with the occasional oasis acting as the rare haven for
+life. These deserts are home to some arid-tolerant and exceptionally slow           Other than their hallucinogenic effect, the dream fish pose no threat
+growing sub-species of the Kingston Pine and other species that have             to humans.
+adapted themselves to co-exist with them. But by and large these are
+spare wastelands, contrasting against the vast pine forests of the rest          Mass: 2-2.5 kg
+of the world. Native animal life has not evolved beyond insects either
+aquatically or terrestrially, with most forms benign to humans. All large            STR BOD DEX RFL INT WIL EDG
+fauna is modified Terran stock, but like their human counterparts, is
+limited in genetic diversity due to the iron-heavy natural environment.                                 1  1           1  5  1  1                      0
+
+                                                                                 Size Class (Modifier): Extremely Small (-3)
+
+                                                                                 BAR (M/B/E/X): 0/0/0/0 (None)
+
+                                                                                 Damage (AP/BD): 0M/0
+
+IRON FLY                                                                         Move (W/R/S): 7/24 (swimming)
+   The iron fly breeds and swarms once a year at perihelion and is the
+                                                                                 Traits: Skittish, Susceptible
+single largest threat to human health on Iron Land after the environment
+itself. At dawn on perihelion, billions of iron flies, none bigger than a        Skills: AniMelee (+0), Perception (+1), Swimming (+5)
+human finger, swarm from their burrows and mate. By midday, the
+mating ritual is complete and the female iron flies seek a place to lay          Notes: Consuming an improperly prepared dream fish (or a single
+their eggs. They can burrow into anything softer than metal, stone or            dose of distilled dream fish extract) produces hallucinogenic effects
+Kingston pine; while they typically prefer the soil, flesh works equally         (see Sample Drugs and Poisons Table footnotes, p. 319, AToW). The
+well. People and animals caught outdoors during the iron fly mating              drug stats below use the rules for drugs and poisons in A Time of War
+swarms risk serious injury or death within minutes as the swarms                 (see pp. 317-321, AToW).
+return to earth. It is in this fashion that the iron fly nearly ended the first
+settlement at Sydney in its first year and has devastated several visiting       DREAM FISH DRUG STATS
+missions over the years. Were it not for the critical role iron fly larvae have     [Dream Fish (flesh) - Vector: Ingested; Drug Strength: 4;
+tno local soil aeration, destroying the species or global containment
+measures would not be out of the question.                                       Duration: 3 hours; Effect: Hallucinogenic]
+                                                                                    [Dream Fish (distilled extract) - Vector: Ingested; Drug Strength: 5;
+
+                                                                                 Duration: 6 hours; Effect: Hallucinogenic]
+
+Mass: 0.5-0.7 g (individual)
+
+STR BOD DEX RFL INT WIL EDG
+
+1            0         2          3  1  1  0                                     IRON LAND TERRAIN
+
+Size Class (Modifier): Tiny (-4)                                                    Iron Land possesses terrain as diverse as any found on Terra. The
+                                                                                 general mapsheet table (p. 263, TW) is a reasonable representation of
+BAR (M/B/E/X): 0/0/0/0 (None)                                                    most of the world's terrain.
+
+Damage (AP/BD): 0M/1 (sting)
+
+Move (W/R/S): 15/45 (flight)
+
+Traits: Blood Rage, Exceptional Attack (Burrow [AP/BD: 4M/1]*), Flight,                                                MAPSHEETS TABLES
+
+Susceptible                                                                                                2d6 Result                           Map*
+                                                                                                            2          River Valley (MS2, MSC1)
+Skills: AniMelee (+2)                                                                                       3          Rolling Hills #1 (MS3, MSC1)
+                                                                                                            4          Scattered Woods (MS2, MSC1)
+Notes: *Swarm rules apply during mating season (see p. 119, AToWC);                  IRON LAND TERRAIN      5          City Ruins (MS2, MSC1)
+Treat a 5-meter (diameter) iron fly swarm as having a damage capacity                                       6          Scattered Woods (MS2, MSC1)
+of 40; Multiply Burrow attack BD by current swarm damage capacity,                                          7          Large Lakes #2 (MS4, MSC1)
+divided by 10 (round normally). In tactical-scale play, iron fly swarms                                     8          Scattered Woods (MS2, MSC1)
+are resolved as a Bug Storm (see pp. 40-41, TO).                                                            9          Woodland (MS6, MSC2)
+                                                                                                            10         Desert Sinkhole #2 (MS3, MSC1)
+DREAM FISH                                                                                                  11         Woodland (MS6, MSC2)
+   The dream fish can grow as large as sixty centimeters in length,                                         12         Desert Sinkhole #2 (MS3, MSC1)
+
+though most only reach about half that size. The "fish," a large mobile
+and free-swimming arthropod, inhabits many of the fresh water rivers
+
+                                                                                 10
+
+
+                                                                                                                              IRON LAND                                                                                                                               11
+
+                                   Camp                                                                                                                      D U SWA ST TA ES ST E      RUSTWASH                                       DELTA
+                                 Cockatoo                                                                                                                                                SWAMP                                          SEA
+                                                                                                                                                             Fremantle Work Camp
+                        NEPEAN
+                                                                                        GAMMA                                                                                       PHILLIP
+                                    THERMITE                                              SEA
+                                      FOREST
+                                                                                                                             MCCOY REGION
+DELTA                                                                                                                                                                               FA  RRIDGE MOUNTAINS  Colony 8                 ST
+ SEA
+            VAN DIEMEN                                                                                                                                                                                            FER  RITIN FORE
+               ISLAND
+                                                                                                                                                                                        B A L D S P O T Colony 7
+       Janszoon                                                                                                                                                                          WASTES
+       REPENTER'S
+                                                   SCARBRO                                                                                          WHISKEY           Schurk's
+            GAOL                                     COVE                                                                                            ISLAND          Graveyard
+
+                        Queensbrough               CHRIST               SYDNEY                                                             Cascade
+                                                          IAN            COVE
+                                                               REG              BOTANY  YOUNG REGION                                                         NOBB'S
+                                                                   ION           COVE                                                                        HOLM
+
+                                                                                                       Longridge
+
+                                                                                        LO
+                                                                                                                S
+                                                       REGION           NORFOLK                   GR  IDGE MOUNTAIN
+                                                 QUINTAL                                N              Commonwealth
+
+                                                                                                       Mining Company HQ
+
+                        CUMBERLAND                                                      Burnt Pine                    FOREST                        PENRYN
+                             COVE                                                        ADAMS REGION   EXAFERRUM                                    COVE
+                                                                                                       H
+                                     Phillipsburg                                         Kingston                                                                   BETA
+                                                                                                                                                                      SEA
+
+                                                                                Leprechaun Tours
+                                                                                    Compound
+
+
+                                                           A01
+
+              1                                       B01  B06                                          3
+
+                                                 C01            C03  C06                                                                                                 C06
+
+                                            D01       D03                 D04  D06                                                 D06 F07 H07 J07 Q U I N TA L L08 L07
+
+                          E01                    E02            E04                 E05  E06                             E06                                             E07
+
+                     F01                    F02       F03                 F04                 F05                         CampF06
+                                                                                                                        Cockatoo
+                          G01                    G02            G03                 G04            G05                   G06                                             G07
+                                                                                                               NEPEAN
+
+                                                                                                                           THERMITE
+                                                                                                                             FOREST
+
+                                            H02       H03  DELTA          H04                 H05  VAN DIEMEN  H06
+                                                            SEA                                       ISLAND
+
+                                                 I02            I03                 I04       JanszoonI05                                                                SCARBR
+                                                                                              REPENTER'S                                                                   COVE
+                                                                                                                         I06                                             I07
+                                                                                                   GAOL
+
+                                                                                                                    Queensbrough                                       CHRIST
+                                                                                                                                                                              IAN
+                                                      J03                 J04                 J05              J06
+
+              N                                                 K03                 K04            K05                   K06                                             K07
+
+                                                                                                                    CUMBERLAND                                         REGION
+                                                                                                                         COVE
+                                                                          L03                 L05              L06
+                                                           2 Phillipsburg
+KEY KEY
+                          WATER                                                     M03            M05                   M06  M08
+          PLAINS          DESERT
+                          ARCTIC                                                              N03              N06  N08
+      Plains
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                    O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                              P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+    A01                                                                                           A01
+
+    B06  B11                                        5                                             B11  B16                                     7
+
+              C08  C11                                                                      C11             C13  C16
+
+    D08                 D09  D11                                                  D11             D13                 D14  D16
+
+              E08                 E09  E11                              E11                 E12             E13                 E14  E16
+
+    F08                 F09                 F10               F11                 F12             F13                 F14       D U SWA ST TA ES ST EF15 F16
+
+              G08                 G09            G10GAMMA               G11                 G12             G13                 G14Fremantle Work CampG15
+                                                      SEA
+                                                                                                                                             PH
+
+                                                                                                                                                          FARRID
+
+    H08                 H09                 H10               H11                 H12             H13                 H14                 H15            H16
+                                                                                                                                                                 BA
+RO                                                                                                                                                                W
+
+                                                                                                                 WHISKEY                   Schurk's
+                                                                                                                                          Graveyard
+              I08                 I09            I10                    I11                 I12             I13       ISLAND    I14            I15
+                                                                                       MCCOY REGION                                          BETA
+                                                                                                                                              SEA
+              SYDNEY                                                                                   Cascade
+               COVE
+                                  BOTANY                   YOUNG REGION                                                         NOBB'S
+REGIONJ08               J09        COVE     J10               J11                 J12             J13                 J14       HOLM      J15            J16
+
+                                                                                       Longridge
+
+                                                      LO
+                                                                              S
+              NORFOLK                                         GR   IDGE MOUNTAIN
+              K08                                                       K11  Commonwealth
+                                  K09            K10       N                                K12             K13                 K14            K15
+                                                                             Mining Company HQ
+
+                                                 Burnt Pine                                                    PENRYN
+                                                                                                                 COVE
+    4 ADAMS REGION      L08                 L10               L11                      FORESTL12L13                   L13                 L15            L16
+                                                                         EXAFERRUM                6
+                                                                        H
+
+                                                 Kingston
+
+                                  M08            M10                    M11  M13                                                M13            M15
+                                            Leprechaun Tours
+                                                Compound
+
+                                            N08               N11  N13                                                                    N13            N16  N18
+
+                                                 O08  O13                                                                                      O13  O18
+
+                                                    P01                                                                                        P01
+
+
+                          E01
+
+0110                      E24                     G24                                                             I24       K24       M23
+
+                     D01                               DELTA
+                                                          SEA
+                     D24               F24                                    H24                                      J24       L23
+
+                C01
+
+                C23       E23                     G23                                                             I23       K23
+
+      A01  B01                                                                                                                   10
+
+           B21       D23               F23                                    H23                                      J23
+
+                C21       E22                     G22                                                             I22       K22
+
+                                                                                                                                 L23
+
+                     D21       F22                                            H22                                      J22       L22
+
+                                                                                                                                      M23
+
+                          E21                     G21                                                             I21       K21       M21
+
+                                                                                                                                           N23
+
+                               F21                                            H21                                      J21       L21       N21
+
+           9                                                                                                                                    O23  P01
+
+                                                  G20                                                             I20       K20       M20       O18
+
+                               F20                                            H20                                      J20       L20       N18
+
+                          E21
+
+                          E19                     G19                                                             I19       K19       M18
+
+                     D21
+
+                     D19       F19                                  EST                 H19                            J19       L18
+
+                C21                                                         FERRITIN FOR
+
+                C18       E18               G18                                                                   I18       K18
+
+      A01  B21                    SWAMP                                                                                          8
+                               RUSTWASH
+           B16       D18               F18                          Colony 8            H18                            J18
+
+                C16       E17               HILLIPG17                                     A L D S P O T Colony 7  I17       K17
+                                                                                             WASTES
+                                                     DGE MOUNTAINS                                                               L18
+
+                     D16       F17                                            H17                                      J17       L17
+
+                                                                                                                                      M18
+
+                          E16                     G16                                                             I16       K16       M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                         O03
+                                               P                                P                                                                                          O23
+
++0                                                                                                                                                                   P01 +0
+                                                                                                                                                                    N
+                                                                           H02                              J03     K03                     M03
+                                         F01                               H01                              J02     K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                           L03                     N03
+                                                        G25                                                                            L02                     N01
+                                                                                                            J01
+                                                                           H25                                      K01                     M25
+                                                                                         I25
+                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                    K25
+
+                                                                                                                                       L25

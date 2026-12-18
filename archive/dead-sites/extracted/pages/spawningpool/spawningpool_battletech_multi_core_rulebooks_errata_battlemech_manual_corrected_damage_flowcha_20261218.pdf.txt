@@ -1,0 +1,84 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Core%20Rulebooks/errata/BattleMech-Manual-Corrected-Damage-Flowchart-p.-42.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_core_rulebooks_errata_battlemech_manual_corrected_damage_flowcha_20261218.pdf
+TITLE: BattleMech-Manual-Corrected-Damage-Flowchart-p.-42.pdf
+
+DAMAGE
+
+                                                                               � DAMAGE RESOLUTION FLOW CHART �
+
+                                                                                                     The remaining damage transfers to the next location inward
+                                                                                                         (if any; see the Damage Transfer Diagram on p. 43). If
+
+                                                                                                     transferring to a torso location, the damage is applied to the
+                                                                                                            front armor unless the attack came from the rear.
+
+                                        START                                      Check off one internal structure circle on the Internal Structure Diagram in the location. For any critical hits
+                                                                                 caused as a result, roll 2D6 again for each one: ignore that critical hit on a result of 8+. Apply the effects of any
+
+                                                                                                                               remaining critical hits to the location.
+                                                                                   If the location is a limb, destroy all remaining armor in the location, or half the location's total original armor
+                                                                                 (round up), whichever is less. In the case of an ammunition explosion in a head with CASE II, half of the starting
+                                                                                  head armor (round up) is destroyed. Otherwise, the remaining damage is applied to the location's rear armor.
+
+                                                                                                                      Any damage remaining after this does not transfer.
+
+                 HERE                         Step 1.
+                                        Does the facing /
+                 YES
+                                          location have
+                                              armor?                                YES                                                                                                                 NO
+
+                                                                                                                                                                     Attack is finished.
+
+                                               NO                                       Step 9.      NO                 Step 8.                                      YES                              Step 7.
+                                                       NO                           Is the location                 Is the location                                                             Did the damage
+                                                                                    protected by                    protected by                                                          result from an ammunition
+                                                                                                                                                                                                (or other internal
+                                                                                       CASE II?                         CASE?
+                                                                                                                                                                                                   component)
+                                                                                                                                                                                                    explosion?
+
+ Check off one armor circle on the         Check off one internal structure               Step 3.                    YES                                             Attack is finished.
+ Armor Diagram in the location (or          circle on the Internal Structure        Does the location
+facing, if a torso location) for every    Diagram in that location for every        have any internal               The remaining
+point of damage the hit deals, until    point of damage remaining, until all                                        damage is lost.
+all damage is applied or all armor in      damage is applied or all internal             structure
+  the location/facing is destroyed.     structure in the location is destroyed.             left?
+
+                                                                                         YES NO
+
+     Step 2.                            YES                                                                                Step 5.                NO                      The location
+Is there damage                                                                                                     Are there explosive                                   is destroyed.
+                                                 Immediately roll once on                                           components in the
+   remaining?                                     the Determining Critical
+                                                 Hits Table, page 46. Apply                                               location?
+   NO                                             any resulting critical hits
+                                                  to that location. Critical   YES               Step 4.                 YES
+                                                                                          At the start of this
+                                                     hits that cannot be            phase, did the location have
+                                                   applied are discarded.               any components that
+
+                                                                                              could take a
+                                                                                              critical hit?
+
+                                                                                          NO                        The location is destroyed.
+                                                                                                                    Immediately roll once on
+                                                                                     Immediately roll once on        the Determining Critical
+                                                                                     the Determining Critical       Hits Table, page 46. Apply
+                                                                                    Hits Table, page 46. Apply       any resulting critical hits
+                                                                                    any resulting critical hits to  to the destroyed location.
+                                                                                    the next location inward (if
+                                                                                                                       Only critical hits that
+                                                                                       any; see the Damage                strike explosive
+                                                                                    Transfer Diagram on p. 43).
+                                                                                                                    components are resolved;
+                                                                                                                     all others are discarded.
+
+                                                                                         Step 6.                    YES
+                                                                                    Is there damage
+                   Attack is finished.
+                                                                                       remaining?
+42
+                                                                                       NO
+                             DAMAGE RESOLUTION

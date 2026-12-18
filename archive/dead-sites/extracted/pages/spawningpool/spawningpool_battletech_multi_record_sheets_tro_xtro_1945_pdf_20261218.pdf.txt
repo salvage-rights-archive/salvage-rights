@@ -1,0 +1,1880 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%201945.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_1945_pdf_20261218.pdf
+TITLE: XTRO 1945.pdf
+
+INTRODUCTION
+
+                                                                 Dear Readers,
+
+                                                                 Welcome to another special edition of Modern Warrior. This season, we bring you an educational look into the ancient history
+                                                           of armored warfare. No, this is not a look back at the halcyon days of the first Star League, or even the bloody chaos of the Age of
+                                                           War, but to a far more critical time in the history of warfare, when mankind had but one planet upon which to live, space travel was
+                                                           a fantasy, and it seemed the fate of the world rested in the hands of its greatest generations.
+
+                                                                 Let us go back in time to the 1940s, to the Second World War.
+                                                                 Historians to this very day still look to the twentieth century as perhaps the most critical time in our collective past. Technology
+                                                           was progressing at an ever-accelerating rate, armored warfare and air combat matured into their own, and great empires and
+                                                           ideologies vied for supremacy. Nowhere was this more apparent than in World War II, when virtually every industrialized nation
+                                                           was drawn into the conflict between the forces of fascism and the various states that opposed their tyranny. It was an age of great
+                                                           atrocities, long before the BattleMech. The first jet-powered aircraft and rockets arrived too late to tip the balance, but it would end
+                                                           with the first detonations of atomic weaponry ever devised.
+                                                                 The technologies you will see described in this edition pale in comparison to the modern designs seen today, but they were
+                                                           the cutting edge tools of war at the time, when many refinements were being learned only through desperate trial and error.
+                                                           Today, even the denizens of a modestly industrialized world can manufacture upgunned commercial vehicles that would not only
+                                                           outperform these tanks and fighters, but could last far longer with proper care.
+                                                                 But make no mistake: these were weapons of war, and the warriors who commanded them could use them to kill one another
+                                                           every bit as effectively as today's MechWarriors and aero-jocks. Millions of our ancestors perished at the hands of these war
+                                                           machines, in a time long before the thermographic-electromagnetic sensors, battle computers, and ambient electronic noise that
+                                                           characterizes today's battlefronts.
+                                                                 Read, enjoy, and reflect on what once was,
+
+                                                                       --Senior Editor Sean Tarkinton, Modern Warrior Magazine, Galatean Press, 11 February 3095
+
+                                                     How to Use this Book
+                                                                 The vehicles and aircraft described in Technical Readout: 1945 provide players with a sampling of the most common or
+
+                                                           noteworthy designs employed in Terra's Second World War by the various Allied and Axis powers. The designs featured in this book
+                                                           reflect production-grade units, produced during the pre-spaceflight age, using the technology of the mid-twentieth century.
+
+                                                                 The rules for using vehicles and aircraft in BattleTech gameplay can be found in Total Warfare, while the basic rules used for
+                                                           constructing these units can be found in the Support Vehicles chapter of TechManual. However, the extremely primitive time
+                                                           covered by this volume has prompted the author to make use of certain special supplemental rules that are explained in a rules
+                                                           chapter at the back of this book, along with a listing of the common weapons of this era, and how they equate to the technologies
+                                                           presented in the "present" BattleTech timeline.
+
+1
+
+
+   INTRODUCTION
+
+   Credits                                                                               (en.wik  ipedia.org)                                  Photos provided under Creative Commons license by:
+                                                                                                                                         "�quinoktium" (Tiger I), "cclark395" (Spitfire), "cliff1066tm" (Macchi 202),
+         Project Development                                                                                                             Larry Darling (Mosquito), Erwan David (Yak), "deckarudo" (Semovente
+                Herbert A. Beas II                                                                                                       75/18), Wasile Grabar (T-70), Tom Hardin (Zero), Mark Holloway (M-3,
+                Development Assistance                                                                                                   M-4), Alex Jilitsky (R-35), Ryan Keene (Panzer IV), Andrey Korchagin (Ha-
+                       Randall N. Bills                                                                                                  Go, Chi-Ha, Shturmovik), D. Miller (Val), Miroslav Petrasko (T-34), Brian
+                                                                                                                                         Proctor (Mustang), Simon Q. (Crusader III), John Tewell (Lightning),
+         BattleTech Line Developer                                                                                                       James Vaughan (Bf 109), Vadzim Vinakur (Matilda II), Jeff Web (MS 406),
+                Herbert A. Beas II                                                                                                       and Tom Wigley (Fw 190).
+                Assistant Line Developer
+                        Ben H. Rome                                                                                                            Record Sheets: Sebastian Brocks and Johannes Heidler
+                                                                                                                                               Factchecking/Playtesting: The Allied and Axis Powers of World War II.
+         Primary Writing                                                                                                                       Special Thanks: To Paul Sjardijn, Johannes Heidler, Keith Hann,
+                Wikipedia, the Free Encyclopedia                                                                                         �ystein Tvedten, Amy Michalenka, Loren Coleman, and a host of on-
+                                                                                                                                         line personalities from the BattleTech forums and Facebook for--
+         Production Staff                                                                                                                knowingly or unknowingly--contributing to the ideas in these pages.
+                Cover Design and Layout                                                                                                  And also to the vast network of contributors who make up Wikipedia,
+                       Ray Arrastia                                                                                                      which made my core research so much easier. And--most of all--
+                                                                                                                                         to the veterans and servicemen who served and are serving their
+                                                                                                                                         homelands in times of war.
+
+                                                                                         �2013 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    1945, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks of
+                                                                                         The Topps Company, Inc., in the United States
+                                                                                         and/or other countries. Catalyst Game Labs and  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         the Catalyst Game Labs logo are trademarks of
+                                                                                         InMediaRes Productions, LLC.
+
+                                                                                                CAT35APR21
+
+2
+
+
+   Type 95 Ha-Go
+
+
+Classification: Light Tank                                                     Type: Type 95 Ha-G                       Weapons and Ammo    Location     Slots  Tonnage
+Primary Manufacturer: Mitsubishi Heavy Ind. (Japan)                            Movement Type: Tracked (Medium)          37 mm Gun             Turret       1       0.55
+Production Run: 1936-1943                                                      Equipment Rating: B/X-X-X/D              7.7mm Machine Gun                  1       0.02
+Number Produced: 2,300 (approx.)                                               Mass: 7.5 tons                           7.7mm Machine Gun   Turret (R)*    1       0.02
+Weapon Analysis:                                                                                                        Ammo (37mm) 80         Front       1       0.08
+                                                                               Equipment                         Mass   Ammo (7.7mm) 1,000     Body        0       0.04
+      1x Type 98 37mm Cannon                                                   Chassis:                             2                          Body
+      2x Type 97 7.7mm Machine Gun                                             Engine/Controls:                     2
+                                                                                                       120 hp           Crew: 3
+Overview                                                                             Type                ICE        0   Cargo: 740 kg
+      The Type 95 Ha-G was a light tank used by the Imperial Japanese                Cruise MP:           2       0.05
+                                                                                     Flank MP:            3       0.5   Notes: *The 7.7mm Machine Gun in the Ha-G's turret always fires in the
+Army in the Second Sino-Japanese War, Terra's Second World War, and            Heat Sinks:                0       1.5         opposite direction of the turret's facing; Features Armored Chassis
+in other combat actions against the Soviet Union. While suitable for use       Fuel:                             Armor        Modification; Features the following Design Quirks: Poor Performance,
+against hostile infantry, the Ha-G was largely outclassed by other tanks       Turret:                250 km     Value        Obsolete/1950
+of the day. Nevertheless, Mitsubishi Heavy Industries and other Japanese       Armor Factor (BAR 5):
+companies produced roughly 2,300 of these units, which made the Type 95                                  19         4
+the most common armored fighting vehicle used by the Japanese military               Front:           Internal    4/4
+at the time.                                                                         R/L Side:        Structure     3
+                                                                                     Rear:                          4
+Notable Commanders                                                                   Turret:              1
+      Toyosaku Shimada and Shiegeo Gotanda: During the 1942                                              1/1
+                                                                                                          1
+Malayan campaign, Ha-Gs from multiple Japanese regiments played a                                         1
+significant role in many of the key engagements. During the Battle of Slim
+River, for instance, a force of seventeen Chi-Has and three Ha-Gs under the
+command of Major Toyosaku Shimada staged a daring night-time frontal
+assault that overwhelmed the Allied defenders.
+
+      Later in the same campaign, during the siege of Bakri in the Battle
+of Muar, Captain Shiegeo Gotanda--inspired by the tanks' success at Slim
+River--led an unsupported charge against an Allied position. Nine Type
+95s spearheaded this attack. In this case, Gotanda's hubris got the better
+of him; all nine tanks were destroyed by a pair of Australian anti-tank guns.
+
+3
+
+
+   Type 97 Chi-Ha
+
+Classification: Medium Tank                                                     Type: Type 97 Chi-Ha                     Weapons and Ammo    Location    Slots  Tonnage
+Primary Manufacturer: Mitsubishi Heavy Ind. (Japan)                             Movement Type: Tracked (Medium)          57mm Cannon           Turret      1       1.50
+Production Run: 1938-1943                                                       Equipment Rating: B/X-X-X/D              7.7mm Machine Gun                 1       0.02
+Number Produced: 2,100 (approx.)                                                Mass: 15 tons                            7.7mm Machine Gun   Turret (R)    1       0.02
+Weapon Analysis:                                                                                                         Ammo (57mm) 40        Front       1       0.08
+                                                                                Equipment                         Mass   Ammo (7.7mm) 1,000    Body        0       0.04
+      1x Type 97 57mm Cannon                                                    Chassis:                           5.5                         Body
+      2x Type 97 7.7mm Machine Gun                                              Engine/Controls:                   3.5
+                                                                                                        170 hp           Crew: 4
+Overview                                                                              Type                ICE        0   Cargo: 780 kg
+      Not to be confused with the vehicle that shared its name during the             Cruise MP:           2       0.08
+                                                                                      Flank MP:            3             Notes: Features Armored and Tractor Chassis Modifications; Features the
+Age of War, the Type 97 Chi-Ha was a medium tank used by the Imperial           Heat Sinks:                0         1         following Design Quirks: Low Profile, Poor Performance, Obsolete/1950
+Japanese Army in the Second Sino-Japanese War, Terra's Second World War,        Fuel:                              2.5
+and in other combat actions against the Soviet Union. Designed to replace       Turret:                210 km     Armor
+the Type 89 Chi-Ro, the Chi-Ha was effectively an upscaled version of the       Armor Factor (BAR 5):             Value
+Ha-G light tank, with a larger frame, greater armor, and a larger engine (to                              34         7
+maintain performance). Mitsubishi Heavy Industries and Hitachi Industries             Front:           Internal    7/7
+produced roughly 2,100 of these units before they were upgraded to the                R/L Side:        Structure     5
+Kai variant (which swapped the main cannon with a 47mm gun). This                     Rear:                          8
+made the Type 97 the most common armored fighting vehicle used by the                 Turret:              2
+Japanese military in this period.                                                                         2/2
+                                                                                                           2
+Notable Commanders                                                                                         2
+      Liao Yaoxiang: Liao was a general for the Republic of China during
+
+World War II, and played a role in several key battles in that conflict as
+commander of the New 22nd Division and the New 6th Army. In April of
+1945, Liao earned the Order of the Blue Sky and White Sun after his New
+6th Army defeated the Japanese at the Battle of West Hunan. After the war,
+Liao continued to serve the Republic until late 1948, when he was captured
+during the Liaoshen Campaign by forces from the People's Liberation Army
+during the Chinese Civil War. Chi-Has played a key part of that battle, which
+resulted in the fall of Manchuria, a vital step toward the ultimate victory of
+the communist movement.
+
+4
+
+
+   T-70
+
+Classification: Light Tank                                                    Type: T-70 Light Tank                    Weapons and Ammo    Location  Slots  Tonnage
+Primary Manufacturer: Factory 37 (Soviet Union)                               Movement Type: Tracked (Medium)          45mm Cannon           Turret    1       0.75
+Production Run: 1942-1943                                                     Equipment Rating: B/X-X-X/D              7.62mm Machine Gun    Turret    1       0.02
+Number Produced: 8,200 (approx.)                                              Mass: 9.6 tons                           Ammo (45mm) 94        Body      1       0.15
+Weapon Analysis:                                                                                                       Ammo (7.62mm) 750     Body      0       0.03
+
+      1x Model 38 45mm Cannon                                                 Equipment              2 x 70 hp  Mass   Crew: 2
+      1x DT 7.62mm Machine Gun                                                Chassis:                  ICE        3   Cargo: None
+                                                                              Engine/Controls:           3       3.5
+Overview                                                                                                 5             Notes: Features Armored Chassis Modification; Features the following
+      The T-70 was a light tank used by the Red Army of the Soviet Union            Type                 0         0         Design Quirks: Poor Performance, Obsolete/1948
+                                                                                    Cruise MP:                   0.15
+during Terra's Second World War. It was built to replace the T-60 scout tank        Flank MP:         360 km     0.5
+as a reconnaissance vehicle and the T-50 for infantry support. Multiple       Heat Sinks:                        1.5
+Soviet factories produced roughly over 8,000 of these units across two        Fuel:                      23     Armor
+years, making the T-70 one of the U.S.S.R.'s most common light combat         Turret:                Internal   Value
+vehicles. Though the dual-engine design proved troublesome, these             Armor Factor (BAR 5):  Structure
+vehicles remained in service for a few years after the war.                                                        5
+                                                                                    Front:               1       5/5
+                                                                                    R/L Side:           1/1        4
+                                                                                    Rear:                1         4
+                                                                                    Turret:              1
+
+5
+
+
+   T-34
+
+Classification: Medium Tank                                                     Type: Type 34 Medium Tank                Weapons and Ammo     Location  Slots  Tonnage
+Primary Manufacturer: KhPZ Factory (Soviet Union)                               Movement Type: Tracked (Medium)          76.2mm Cannon          Turret    1       2.00
+Production Run: 1940-1958                                                       Equipment Rating: B/X-X-X/D              7.62mm Machine Gun     Turret    1       0.02
+Number Produced: 84,000 (approx.)                                               Mass: 26 tons                            7.62mm Machine Gun     Front     1       0.02
+Weapon Analysis:                                                                                                         Ammo (76.2mm) 20       Body      1       0.50
+                                                                                Equipment                         Mass   Ammo (7.62mm) 1,000    Body      0       0.04
+      1x F-34 76.2mm Cannon                                                     Chassis:                           9.5
+      2x DT 7.62mm Machine Gun                                                  Engine/Controls:        500 hp       9   Crew: 4
+                                                                                                          ICE            Cargo: 560 kg
+Overview                                                                              Type                 3         0
+      The Soviet Union's T-34 medium tank, produced from 1940 to 1958,                Cruise MP:           5       0.36  Notes: Features Armored and Tractor Chassis Modifications; Features the
+                                                                                      Flank MP:            0       0.5         following Design Quirks: Poor Workmanship, Obsolete/2015
+has often been described as the most effective, efficient and influential       Heat Sinks:                        3.5
+design of the Second World War. Even though its armor and armament              Fuel:                  400 km     Armor
+were surpassed by later tanks of the era, Soviet manufacturers continued        Turret:                           Value
+to refine this vehicle throughout the war, thus maintaining its battlefield     Armor Factor (BAR 5):     55        11
+relevance. Developed from the BT series of fast tanks, the T-34 was designed                           Internal   10/10
+to replace the BT-5, BT-7, and T-26 tanks already in service, and--at the time        Front:           Structure    11
+of its debut--featured the best balance of firepower, mobility, protection,           R/L Side:                     13
+and durability.                                                                       Rear:                3
+                                                                                      Turret:             3/3
+      First produced at the KhPZ factory in Ukraine, the T-34 became a                                     3
+mainstay of Soviet armored forces throughout World War II, and was widely                                  3
+exported afterwards. It was the most-produced tank of the conflict, and
+was the most-produced tank of all time until its successor, the T-54/55
+series, was introduced in 1946. The sheer volume built all but ensured its
+continued survival long after newer technologies came to the fore; even
+in the closing years of the twentieth century, nearly thirty countries still
+employed T-34s in their armies.
+
+Notable Commanders
+      Dmitry Fyodorovich Lavrinenko: Ukrainian-born Lavrinenko was a
+
+Soviet tank commander and the highest scoring tank ace of the Second
+World War, despite the fact that he was killed in 1941, when the war had
+scarcely started. Prior to his death, he took part in Soviet campaigns in
+Poland (1939) and Bessarabia (1940), but it was his destruction of some fifty-
+eight enemy tanks and self-propelled guns during Operation BARBAROSSA
+in 1941 that earned him his reputation and--posthumously--the Hero of
+the Soviet Union award.
+
+6
+
+
+   A15 Crusader Mk III
+
+Classification: Cruiser Tank                                                 Type: A15 Crusader Mk III                Weapons and Ammo    Location  Slots  Tonnage
+Primary Manufacturer: Nuffield Mechanization & Aero Ltd. (United Kingdom)    Movement Type: Tracked (Medium)          57mm Cannon           Turret    1       1.50
+Production Run: 1940-1943                                                    Equipment Rating: B/X-X-X/D              7.9mm Machine Gun     Turret    1       0.02
+Number Produced: 5,300 (approx.)                                             Mass: 20 tons                            Ammo (57mm) 65        Body      1       0.13
+Weapon Analysis:                                                                                                      Ammo (7.9mm) 5,000    Body      0       0.20
+
+      1x ROQF "Six-Pounder" 57mm Cannon                                      Equipment               340 hp    Mass   Crew: 3
+      1x Besa 7.9mm Machine Gun                                              Chassis:                  ICE      7.5   Cargo: 2,500 kg
+                                                                             Engine/Controls:           2       4.5
+Overview                                                                                                3             Notes: Features Armored and Tractor Chassis Modifications; Features the
+      The A15 Crusader was one of Great Britain's primary medium tanks             Type                 0         0         following Design Quirks: Obsolete/1945
+                                                                                   Cruise MP:                   0.15
+during the early years of World War II, and was perhaps the most important         Flank MP:        325 km      0.5
+British tank during their campaign in North Africa. The Crusader's mobility  Heat Sinks:
+made it a favorite among British tank crews, and its powerful"six-pounder"   Fuel:                     44         3
+main gun made it more than a match for the early Panzer III and IV model     Turret:                Internal   Armor
+tanks that opposed it.                                                       Armor Factor (BAR 5):  Structure  Value
+
+      Despite these advantages, the Crusader was swiftly growing                   Front:               2        10
+obsolete even as the war raged on. Earmarked for retirement, the only              R/L Side:           2/2      8/8
+reason the Crusader remained on the front lines by late 1942 was because           Rear:                2         8
+its designated replacements--including the A24 Cavalier and the A27                Turret:              2        10
+Cromwell--were delayed in production. By this time, many Crusaders were
+exhibiting overheating problems caused by the high desert temperatures.
+This, combined with the lack of armament upgrades and the rising
+presence of newer Tiger I tanks among the Germans' Afrika Korps, led to
+the A15 being phased out in favor of US-supplied Sherman medium tanks.
+
+7
+
+
+   A12 Matilda Mk II
+
+Classification: Infantry Tank                                                   Type: A12 Matilda Mk II                  Weapons and Ammo    Location  Slots  Tonnage
+Primary Manufacturer: Vulcan Foundry (United Kingdom)                           Movement Type: Tracked (Medium)          40mm Cannon           Turret    1       0.69
+Production Run: 1937-1943                                                       Equipment Rating: B/X-X-X/D              7.9mm Machine Gun     Turret    1       0.02
+Number Produced: 3,000 (approx.)                                                Mass: 25 tons                            Ammo (40mm) 93        Body      1       0.14
+Weapon Analysis:                                                                                                         Ammo (7.9mm) 2,600    Body      0       0.11
+
+      1x Ordnance QF-2 "Two-Pounder" 40mm Cannon                                Equipment              2 x 95 hp  Mass   Crew: 4
+      1x Besa 7.9mm Machine Gun                                                 Chassis:                  ICE        9   Cargo: 5,390 kg
+                                                                                Engine/Controls:           2       5.5
+Overview                                                                                                   3             Notes: Features Armored and Tractor Chassis Modifications; Features the
+      The Matilda II was a British infantry tank used produced prior to and           Type                 0         0         following Design Quirks: Difficult to Maintain, Obsolete/1945
+                                                                                      Cruise MP:                   0.15
+into the early years of the Second World War. Though this vehicle served              Flank MP:         260 km     0.5
+from the start of the war to its end, it became particularly associated with    Heat Sinks:                        3.5
+the North Africa Campaign against German forces. Heavy armor for its size       Fuel:                      54     Armor
+made the Matilda II an excellent infantry support unit, but as a result, its    Turret:                Internal   Value
+speed and armament were somewhat limited. This was not initially seen as        Armor Factor (BAR 5):  Structure    12
+a drawback due to early concepts of infantry-support tactics, but became                                          10/10
+clear in the desert terrain, where many such vehicles tended to bog down              Front:               3        10
+to speeds of only ten kph or less.                                                    R/L Side:           3/3       12
+                                                                                      Rear:                3
+      The Matilda II first saw combat in France, when the British army's              Turret:              3
+Seventh Royal Tank Regiment opposed German forces there in 1940. Twenty-
+seven of the Seventh's tanks were Matilda IIs, while the rest of the British
+infantry tanks in the region were older A11 models. The Matilda IIs' two-
+pounder guns roughly matched the capabilities of other tank guns in the
+thirty-seven to forty-five millimeter range, and--due to the Matilda's thick
+armor--these vehicles proved largely immune to the German tank and anti-
+tank guns in play at the time. But any advantage this gave the Matilda IIs
+vanished when the Germans turned their eighty-eight millimeter anti-aircraft
+guns against these vehicles. During the counterattack at Arras, the British
+Matildas (I and II alike) managed to briefly disrupt German progress, but with
+minimal support, they were forced to fall back, with many crews abandoning
+their slow-moving Matildas around the city of Dunkirk.
+
+8
+
+
+   M3 Stuart
+
+
+Classification: Light Tank                                                    Type: M3 Stuart                          Weapons and Ammo      Location  Slots  Tonnage
+Primary Manufacturer: American Car and Foundry Co. (United States)            Movement Type: Tracked (Medium)          37mm Cannon             Turret    1       0.35
+Production Run: 1941-1945                                                     Equipment Rating: B/X-X-X/D              Dual .30-06 MG Mount    Turret    1       0.04
+Number Produced: 22,700 (approx.)                                             Mass: 15 tons                            .30-06 Machine Gun      Front     1       0.02
+Weapon Analysis:                                                                                                       Ammo (37mm) 174         Body      1       0.70
+                                                                              Equipment                         Mass   Ammo (.30-06) 7,500     Body      0       0.30
+      1x M6 37mm Cannon                                                       Chassis:                           5.5
+      3x Browning M1919A4 .30-06 Machine Gun                                  Engine/Controls:        240 hp     5.5   Crew: 4
+                                                                                                        ICE            Cargo: 20 kg
+Overview                                                                            Type                 3         0
+      The M3 Stuart, was an American-made light tank introduced in World            Cruise MP:           5       0.07  Notes: Features Armored and Tractor Chassis Modification; Features the
+                                                                                    Flank MP:            0       0.5         following Design Quirks: Obsolete/1960
+War II and supplied to British and other Allied forces under the "Lend-Lease  Heat Sinks:
+Program" (an American effort to supply arms to nations opposing the Axis      Fuel:                  120 km        2
+states, prior to the United States' formal entry into the war). The vehicle   Turret:                           Armor
+continued to see use throughout the war after the United States became        Armor Factor (BAR 5):     31      Value
+involved, and the Stuart became the first American-crewed tank to engage                             Internal
+an Axis tank in direct combat.                                                      Front:           Structure     7
+                                                                                    R/L Side:                    6/6
+      The M3 was named after General J.E.B. Stuart, a Confederacy                   Rear:                2         6
+commander from the American Civil War in the mid 1800s. This name--                 Turret:             2/2        6
+like many given to U.S.-made tanks at the time--was not bestowed by                                      2
+the vehicle's American manufacturers, but by the British who took it into                                2
+battle first. Among the Americans, the Stuart was more commonly known
+simply as the M3 light tank or the M5 light tank. Reliable and well-liked by
+its crews, M3s remained in service long after the Second World War, and
+many nations continued to employ them well into the 1970s.
+
+9
+
+
+    M4 Sherman
+
+
+Classification: Medium Tank                                                     Type: M4 Sherman                         Weapons and Ammo     Location  Slots  Tonnage
+Primary Manufacturer: Lima Locomotive Works (United States)                     Movement Type: Tracked (Medium)          75mm Cannon            Turret    1       3.00
+Production Run: 1941-ca. 1945                                                   Equipment Rating: C/X-X-X/D              .50 Cal Machine Gun    Turret    1       0.05
+Number Produced: 58,000 (approx.)                                               Mass: 30 tons                            .30-06 Machine Gun     Turret    1       0.02
+Weapon Analysis:                                                                                                         .30-06 Machine Gun     Front     1       0.02
+                                                                                Equipment               400 hp    Mass   Ammo (75mm) 90         Body      1       2.25
+      1x M3 L/40 75mm Cannon                                                    Chassis:                  ICE       11   Ammo (.50 cal) 300     Body      0       0.02
+      1x Browning M2HB .50 Cal Machine Gun                                      Engine/Controls:           2       6.5   Ammo (.30-06) 4,750    Body      0       0.19
+      2x Browning M1919A4 .30-06 Machine Gun                                                               3
+                                                                                      Type                 0         0   Crew: 5
+Overview                                                                              Cruise MP:                   0.13  Cargo: 2,320
+      The M4 Sherman was the primary tank employed by the United                      Flank MP:        200 km      0.5
+                                                                                Heat Sinks:                              Notes: Features Armored and Tractor Chassis Modification; Features the
+States armed forces during World War II, and was widely distributed to the      Fuel:                     64         4         following Design Quirks: Improved Accuracy/75mm Cannon, Poor
+Allied powers via the Americans' "Lend-Lease Program", with the British         Turret:                Internal   Armor        Sealing, Obsolete/1978
+and Soviets receiving a lion's share of them. This combat vehicle was           Armor Factor (BAR 5):  Structure  Value
+named after General William Tecumseh Sherman, a Union commander
+in the American Civil War, following the British practice of naming their             Front:               3        14
+American-built tanks after American Civil War generals. The British name              R/L Side:           3/3     12/12
+subsequently found its way into common use in the U.S., though the official           Rear:                3
+American reporting name remained M4 medium tank throughout the war.                   Turret:              3        12
+                                                                                                                    14
+      The Sherman evolved from the older Grant and Lee medium tanks
+(both classed as M3 mediums, as opposed to the M3 light tank that became
+known as the Stuart), but where those older tanks possessed an unusual
+side-sponson main gun, the Sherman received the first American main
+75 mm cannon to be mounted on a fully traversing turret, a weapon that
+even featured a crude gyrostabilizer that allowed the crew to fire while
+on the move with reasonable accuracy. Stressing mechanical reliability,
+ease of production and maintenance, durability, and a standardization of
+parts and ammunition with a limited number of variants, the Sherman's
+designers produced a tank superior in some regards to the earlier German-
+made equivalents.
+
+      More than 50,000 M4s were manufactured throughout the 1940s,
+with many refinements and derivative models introduced along the way.
+This wartime output was exceeded only by the Soviet T-34. Even after the
+United States phased them out in 1955, Shermans continued to serve in
+armies around the world until the late 1970s.
+
+Notable Commanders
+      Lafayette G. Pool: Pool was an American tank platoon commander
+
+in the Second World War, and was widely recognized as the United States'
+tank "ace of aces". Across twenty-one separate engagements during the
+war--all at the command of M4 Shermans--he scored twelve confirmed
+tank kills, plus an additional 258 total armored vehicle and self-propelled
+gun kills. During one mission, Pool lost his leg to a German artillery attack,
+but he returned to the Army in 1948 with a prosthetic, and went on to serve
+in the Korean War. He received many medals for his service, including the
+Distinguished Service Cross, the Legion of Merit, the Silver Star, the Purple
+Heart, the Fourrag�re, and the L�gion d'honneur.
+
+10
+
+
+    Renault R35
+
+Classification: Light Tank                                                      Type: Renault R35                        Weapons and Ammo    Location  Slots  Tonnage
+Primary Manufacturer: Renault (France)                                          Movement Type: Tracked (Medium)          37mm Cannon           Turret    1       0.35
+Production Run: 1936-1940                                                       Equipment Rating: B/X-X-X/D              7.5mm Machine Gun     Turret    1       0.02
+Number Produced: 1,500 (approx.)                                                Mass: 10 tons                            Ammo (37mm) 100       Body      1       0.40
+Weapon Analysis:                                                                                                         Ammo (7.5mm) 4,200    Body      0       0.17
+
+      1x L/21 SA18 37mm Cannon                                                  Equipment               85 hp     Mass   Crew: 2
+      1x MAC31 Reibel 7.5mm Machine Gun                                         Chassis:                  ICE        4   Cargo: 20 kg
+                                                                                Engine/Controls:           1       2.5
+Overview                                                                                                   2             Notes: Features Armored and Tractor Chassis Modification; Features the
+      Designed from 1933 and produced from 1936, the French-made                      Type                 0         0         following Design Quirks: Obsolete/1951
+                                                                                      Cruise MP:                   0.04
+Renault R35 was intended as a light infantry support tank, allocated                  Flank MP:        130 km      0.5
+to individual infantry divisions to assist them in executing offensive          Heat Sinks:
+operations. To this end, it was relatively well-armored for its size, but slow  Fuel:                     25         2
+and noticeably lacking in solid anti-tank capability. At the outbreak of the    Turret:                Internal   Armor
+war, the need for greater anti-armor weapons, in a desperate effort to stem     Armor Factor (BAR 5):  Structure  Value
+the German advance, led to the development and eventual production
+of the R40, an enhanced R35 variant that would sport a longer, and more               Front:               1         6
+powerful gun. The French hoped to shift their manufacturing over to other,            R/L Side:           1/1      5/5
+faster, tank models, but the nation's defeat in June of 1940 ended those              Rear:                1         4
+ambitions, and the R35/40 remained the most numerous French tank of the               Turret:              1         5
+war, with nearly 1,700 vehicles between the two types produced.
+
+      Many of these tanks found their way into the armies of Poland,
+Romania, Turkey, and Yugoslavia, while Germany and its Axis allies would
+field captured models--many of which were later rebuilt as tank destroyers.
+
+11
+
+
+    Panzer IV
+
+Classification: Medium Tank                                                    Type: Panzer IV                          Weapons and Ammo     Location  Slots  Tonnage
+Primary Manufacturer: Krupp (Germany)                                          Movement Type: Tracked (Medium)          75mm Cannon            Turret    1       3.00
+Production Run: 1936-1945                                                      Equipment Rating: B/X-X-X/D              7.92mm Machine Gun     Turret    1       0.02
+Number Produced: 8,800 (approx.)                                               Mass: 25 tons                            7.92mm Machine Gun     Front     1       0.02
+Weapon Analysis:                                                                                                        Ammo (75mm) 100        Body      1       2.50
+                                                                               Equipment                         Mass   Ammo (7.92mm) 5,000    Body      0       0.20
+      1x KwK 40 L/48 7.5cm Cannon                                              Chassis:                             9
+      2x Maschinengewehr 34 7.92mm Machine Gun                                 Engine/Controls:        296 hp     5.5   Crew: 5
+                                                                                                         ICE            Cargo: 650 kg
+Overview                                                                             Type                 2         0
+      The Panzerkampfwagen IV--commonly known simply as the Panzer                   Cruise MP:           3       0.11  Notes: Features Armored and Tractor Chassis Modification; Features the
+                                                                                     Flank MP:            0       0.5         following Design Quirks: Obsolete/1967
+IV--was a prominent medium tank developed by Nazi Germany in the late          Heat Sinks:                        3.5
+1930s and used extensively throughout World War II. Designed for infantry      Fuel:                  200 km     Armor
+support, the Panzer IV was not originally intended to engage enemy armor       Turret:                           Value
+(a function that was left to the lighter Panzer IIIs), but flaws in this pre-  Armor Factor (BAR 5):     54        12
+war doctrine become swiftly apparent soon after the start of hostilities. In                          Internal   10/10
+the face of Soviet T-34s, Panzer IVs soon assumed the tank-fighting role of          Front:           Structure    10
+the increasingly obsolete IIIs, and became the most widely manufactured              R/L Side:                     12
+and deployed German tank of the Second World War. Thus, these vehicles               Rear:                3
+were used as the basis for many other German fighting vehicles developed             Turret:             3/3
+later, including the Sturmgesch�tz IV assault gun, the Jagdpanzer IV tank                                 3
+destroyer, and the Wirbelwind self-propelled AA weapon.                                                   3
+
+      Robust and reliable, the Panzer IV saw service in all of Germany's
+combat theaters, and had the distinction of being the only German tank
+to remain in continuous production throughout the war. Over 8,800 were
+produced between 1936 and 1945, with several upgrades and design
+modifications made in response to the appearance of newer Allied tanks.
+Many of these improvements involved increasing the Panzer IV's armor
+protection or upgrading its weapons--although the closing months of
+the war, and Germany's pressing need for more rapid replacements forced
+retrograde measures instead, to simplify and speed manufacture (in much
+the same way many Inner Sphere realms fell back on RetroTech during the
+Word of Blake Jihad).
+
+      The Panzer IV was the most widely exported tank in German service,
+with around 300 sold to partners such as Finland, Romania, Spain, and
+Bulgaria. Postwar, the French and Spanish governments sold dozens of
+Panzer IVs to Syria, where they saw combat in the 1967 Six-Day War.
+
+Notable Commanders
+      Felix Martin Julius Steiner: Commander of the SS Division Wiking,
+
+the III (Germanic) SS Panzer Corps and eventually the 11th SS Panzer-Army,
+Steiner served Germany in both World War I and World War II. During the
+Battle for Berlin in 1945, Steiner found his command outnumbered ten to
+one by advancing Russian troops when he received orders from the Fuhrer
+to advance and envelop the First Belorussian Front. It is said that, when
+Steiner reported that he was unable to do this due to his lack of forces,
+Hitler flew into a tearful rage and declared the war lost. Steiner himself
+lived to face the Nuremberg Trials for war crimes, but the charges against
+him were eventually dropped.
+
+12
+
+
+    Tiger I
+
+Classification: Heavy Tank                                                      Type: Tiger I                            Weapons and Ammo     Location  Slots  Tonnage
+Primary Manufacturer: Henschel (Germany)                                        Movement Type: Tracked (Medium)          8.8cm Cannon           Turret    1       4.00
+Production Run: 1942-1944                                                       Equipment Rating: B/X-X-X/D              7.92mm Machine Gun     Turret    1       0.02
+Number Produced: 1,350 (approx.)                                                Mass: 57 tons                            7.92mm Machine Gun     Front     1       0.02
+Weapon Analysis:                                                                                                         Ammo (8.8cm) 120       Body      1       3.00
+                                                                                Equipment                         Mass   Ammo (7.92mm) 4,800    Body      0       0.19
+      1x KwK 36 L/56 8.8cm Cannon                                               Chassis:                           29.5
+      2x Maschinengewehr 34 7.92mm Machine Gun                                  Engine/Controls:        690 hp      12   Crew: 5
+                                                                                                          ICE            Cargo: 20 kg
+Overview                                                                              Type                 2         0
+      Another of the tanks that became almost ubiquitous in Germany                   Cruise MP:           3       0.25  Notes: Features Amphibious and Armored Chassis Modifications;
+                                                                                      Flank MP:            0       0.5         Features the following Design Quirks: Difficult to Maintain, Gas Hog,
+military formations, the Tiger I heavy tank was developed in 1942 and saw       Heat Sinks:                        7.5         Obsolete/1951
+action for the remainder of the Second World War. Built as an answer to the     Fuel:                  195 km     Armor
+unexpectedly formidable T-34 and KV-1 tanks encountered in the initial          Turret:                           Value
+months of Germany's invasion of the Soviet Union, the Tiger I design gave       Armor Factor (BAR 5):     118       25
+the German armed forces their first tank-mounted 88-milimeter cannons                                  Internal   24/24
+dedicated to work against enemy armor. The powerful eighty-eights,                    Front:           Structure    18
+previously employed to deliver anti-aircraft flak, had demonstrated their             R/L Side:                     27
+effectiveness against tank armor in numerous occasions. Thus, it was hoped            Rear:                6
+that by bringing it into play as a main tank gun, the Tiger I would prove its         Turret:             6/6
+worth against both air and ground targets. During the course of the war,                                   6
+Tigers saw combat on all German battlefronts, where they were commonly                                     6
+deployed in formidable independent tank battalions.
+
+      While the Tiger I was feared by many of its opponents, it was over-
+engineered. Expensive, labor-intensive materials and production methods
+made it exceptionally pricey and time-consuming to produce. Only 1,347
+were built between August 1942 and August 1944 because of this. Worse,
+the Tiger was prone to certain types of track failures and immobilizations,
+and limited in range by its huge fuel consumption. Though generally
+mechanically reliable, it proved expensive to maintain, and complicated
+to transport. Winter weather conditions also affected these vehicles worse
+than others, as mud, ice and snow tended to freeze between the tank's
+overlapping, interleaved road wheels, often jamming them solid. In 1944,
+production was phased out in favor of the improved Tiger II.
+
+Notable Commanders
+      Michael"the Black Baron"Wittmann: As a German tank commander
+
+during World War II, Wittmann rose to the rank of captain and was awarded
+the Knight's Cross of the Iron Cross for his actions during the Battle of
+Villers-Bocage. It was in that battle that Wittmann's tank was among the
+German forces that ambushed Allied positions and Wittmann was himself
+was credited with more than a dozen kills of enemy armor in less than
+fifteen minutes. At the time of his death, the "Black Baron's" score included
+138 tanks, 132 anti-tank guns, and an unknown number of other armored
+vehicles, making him one of Germany's top scoring panzer aces.
+
+      Yet as impressive as his kill list was, Wittmann was a reckless tactical
+commander, who preferred to lead from the front. This led to his eventual
+demise against Anglo-Canadian forces near the town of Saint Aignan de
+Cramesnil in 1944. There, the Black Baron and his force of seven Tigers were
+caught in an armor ambush, but numerous conflicting stories emerged
+over exactly who scored the killing shot.
+
+13
+
+
+    Semovente 78/18
+
+Classification: Self-Propelled Gun                                              Type: Semovente 78/18                    Weapons and Ammo  Location  Slots  Tonnage
+Primary Manufacturer: Fiat Ansaldo (Italy)                                      Movement Type: Tracked (Medium)          75mm Cannon         Front     1       3.00
+Production Run: 1942-1943                                                       Equipment Rating: B/X-X-X/D              8mm Machine Gun     Front     1       0.02
+Number Produced: 760 (approx.)                                                  Mass: 14.4 tons                          Ammo (75mm) 44      Body      1       1.10
+Weapon Analysis:                                                                                                         Ammo (8mm) 1,110    Body      0       0.05
+
+      1x Obice da 75/18 modello 34 75mm Cannon                                  Equipment               145 hp    Mass   Crew: 3
+      1x Breda Model 38 8mm Machine Gun                                         Chassis:                  ICE      5.5   Cargo: 100kg
+                                                                                Engine/Controls:           2         3
+Overview                                                                                                   3             Notes: Features Armored and Tractor Chassis Modification; Features the
+      The Semovente 75/18 was a self-propelled gun (SPG) unit built for               Type                 0         0         following Design Quirks: Poor Performance, Poor Targeting/Long
+                                                                                      Cruise MP:                   0.13        Range, Obsolete/1945
+use by the Italian armored forces in World War II. Its design was particularly        Flank MP:        230 km
+inspired by the German-made Sturmgesch�tz III, and its chassis was derived      Heat Sinks:                          0
+from the Italian-made M13/40 and M14/41 medium tanks. While intended            Fuel:                     23       1.5
+to be an interim vehicle, pending the debut of the heavier Carro Armato         Turret:                Internal   Armor
+P40 tank, but Italy's fall to the Allied powers came before the later vehicle   Armor Factor (BAR 5):  Structure  Value
+could fully supplant the Semovente model.                                                                            6
+                                                                                      Front:               1       6/6
+      Semovente 75/18s were widely deployed in the North African                      R/L Side:           1/1        5
+campaign, and used in defense against the Allied invasion of Sicily, often            Rear:                1
+backed up by M13/40 tanks for additional firepower. In North Africa, they
+proved quite effective against the American-made M3 Grant and M4
+Sherman tanks, and their fully enclosed design (versus open-hull artillery
+platforms) made them deployable as front-line units.
+
+      Nevertheless, the Semovente had its flaws. In addition to the lack of
+a turret (a common feature among SPGs in that era, its main gun had a
+lower-than-average muzzle velocity, which impaired its effectiveness at
+long range. In addition, its forty-four round magazine was considered quite
+limited in extended actions, often forcing the Italians to deploy armored
+munitions transports just to keep vehicles like the Semovente adequately
+supplied.
+
+14
+
+
+    Mitsubishi A6M Zero
+
+
+Classification: Light Fighter                                                 Type: Mitsubishi A6M Zero                   Weapons and Ammo      Location  Slots  Mass
+Primary Manufacturer: Mitsubishi Heavy Industries (Japan)                     Movement Type: Fixed Wing (Small)           2 7.7mm Machine Guns    Nose      2    40kg
+Production Run: 1940-1945                                                     Equipment Rating: B/X-X-X/D                 20mm Cannon            R. Wing    1    130kg
+Number Produced: 11,000 (approx.)                                             Mass: 2.5 tons                              20mm Cannon            L. Wing    1    130kg
+Weapon Analysis:                                                                                                          Bomb Hardpoint          Body      1    200kg
+                                                                              Equipment                           Mass    Ammo (20mm) 120         Body      0    120kg
+      2x Type 99 20mm Cannon                                                  Chassis:                            156kg   Ammo (7.7mm) 1,000      Body      0    40kg
+      2x Type 97 7.7mm Machine Gun                                            Engine/Controls:                    325kg
+                                                                                                      950 hp              Crew: 1
+Overview                                                                            Type                ICE      1,193kg  Cargo: 14 kg
+      The Mitsubishi A6M Zero was arguably the most famous fighter                  Safe Thrust          3        152kg
+                                                                                    Max Thrust           5        Armor   Notes: Features Ultra-light and Prop Chassis Modifications; Features the
+aircraft employed by the Imperial Japanese Navy Air Service during World      Structural Integrity:      3        Value         following Design Quirks: Atmospheric Flyer, Obsolete/1948
+War II. Produced from 1940 to 1945, the A6M--known by a few designations      Fuel:                     53
+among the Imperial Japanese--gained the "Zero" moniker from the year          Armor Factor (BAR 3):      4           1
+in which the aircraft entered service, though the official Allied reporting                                        1/1
+name was actually "Zeke".                                                           Nose:            Internal        1
+                                                                                    R/L Wing:        Structure
+      At the time it was introduced, the Zero was considered the                    Aft:
+most capable carrier-based fighter in the world, combining excellent                                     1
+maneuverability and long range operation thanks mainly to an ultra-light                                1/1
+airframe. In early combat operations, it gained a legendary reputation as a                              1
+dogfighter, with an outstanding kill ratio as high as twelve to one. By mid-
+1942, however, a combination of new tactics and improved equipment
+enabled Allied pilots to engage the Zero on more equal terms. By 1943,
+further progress in Allied technology left the Zero increasingly outclassed
+by aircraft that boasted greater firepower, armor, and speed.
+
+      Although the Mitsubishi A6M was ultimately outdated by 1944, it
+was never totally supplanted by the newer Japanese aircraft types, and
+more Zeros were built than any other Japanese aircraft. Nevertheless, the
+final years of the Pacific War saw these fighters increasingly employed as a
+kamikazes--using their speed, range, and maneuverability together simply
+to deliver one last suicidal strike against Allied ships.
+
+Notable Pilots
+      Hiroyoshi Nishizawa: Nishizawa was possibly the most successful
+
+Japanese fighter ace of World War II. He personally claimed to have had
+eighty-seven aerial victories at the time of his death, but uncertainty of
+this number exists due to the Japanese habit of recording victories for
+pilots' units, rather than the individual, after 1941, as well as the often-
+exaggerated claims of aerial kills that were frequently accepted. Some
+sources credit Nishizawa with over 100 victories.
+
+      During the Battle of Layte Gulf in 1944 (the same battle where Takeo
+Kurita commanded a sizable portion of the Imperial Japanese fleet),
+Nishizawa's squadron was tasked with escorting kamikaze fighters to attack
+American forces. Having had a premonition of his own death, Nishizawa
+allegedly volunteered to join the kamikazes, but was refused. Ironically,
+he would die soon after when American fighters shot down the transport
+plane carrying him and several other squadron-mates over Mindoro Island.
+
+15
+
+
+    Aichi D3A " Val"
+
+Classification: Carrier Bomber                                                 Type: Aichi D3A "Val"                       Weapons and Ammo     Location  Slots  Mass
+Primary Manufacturer: Aichi Kokuki KK (Japan)                                  Movement Type: Fixed Wing (Small)           Dual-7.7mm MG Mount    Nose      1    40kg
+Production Run: 1940-1943                                                      Equipment Rating: B/X-X-X/D                 Bomb Hardpoint        R. Wing    1    200kg
+Number Produced: 1,500 (approx.)                                               Mass: 3.5 tons                              Bomb Hardpoint        L. Wing    1    200kg
+Weapon Analysis:                                                                                                           7.7mm Machine Gun       Aft      1    20kg
+                                                                               Equipment                           Mass    Ammo (7.7mm) 1,500     Body      0    60kg
+      3x Type 97 7.7mm Machine Gun                                             Chassis:                            437kg
+                                                                               Engine/Controls:       1,070 hp     280kg   Crew: 2
+Overview                                                                                                 ICE               Cargo: 3 kg
+      The Aichi D3A (dubbed "Val" by the Allies) was the Imperial Japanese           Type                 2       1,890kg
+                                                                                     Safe Thrust:         3        350kg   Notes: Features Prop Chassis Modification; Features the following Design
+Navy's principal dive bomber in the early years of World War II. The D3A             Max Thrust:          2        Armor         Quirks: Poor Performance, Obsolete/1944
+was the first Japanese aircraft to bomb American targets in World War II,      Structural Integrity:     84        Value
+starting with the Pacific Fleet moored at Pearl Harbor and against U.S. bases  Fuel:                      7
+in the Philippines. Though newer and better fighters and bombers would         Armor Factor (BAR 4):                  2
+eventually come to the fore during the course of the Second World War,                                Internal      2/2
+Vals sank more Allied warships than any other Axis aircraft.                         Nose:            Structure       1
+                                                                                     R/L Wing:
+      During the course of the war, Val dive bombers had to frequently               Aft:                 1
+combine their attacks upon enemy warships in conjunction with the IJN                                    1/1
+Kate torpedo bomber. As a result, many enemy vessels were often sunk by                                   1
+a combination strike of bombs and torpedoes. Much like the Zero, however,
+advancing technology soon rendered the Val obsolete, and by the end of
+the war, the aircraft had been rotated out of front line service, and many
+ended their careers as training planes and kamikazes.
+
+16
+
+
+    Yakolev Yak-1
+
+Classification: Fighter                                                         Type: Yakovlev Yak-1                        Weapons and Ammo    Location  Slots  Mass
+Primary Manufacturer: Yakolev OKB (Soviet Union)                                Movement Type: Fixed Wing (Small)           20mm Cannon           Nose      1    130kg
+Production Run: 1940-1944                                                       Equipment Rating: B/X-X-X/D                 12.7mm Machine Gun    Nose      1    30kg
+Number Produced: 8,700 (approx.)                                                Mass: 3.0 tons                              Ammo (20mm) 200       Body      0    400kg
+Weapon Analysis:                                                                                                            Ammo (12.7mm) 150     Body      0    75kg
+
+      1x ShVAK 20mm Cannon                                                      Equipment              1,180 hp     Mass    Crew: 1
+      1x Berezin UBS 12.7mm Machine Gun                                         Chassis:                  ICE       375kg   Cargo: 27 kg
+                                                                                Engine/Controls:           4        600kg
+Overview                                                                                                   6                Notes: Features Prop Chassis Modification; Features the following Design
+      The Yakovlev Yak-1 was a lightweight fighter produced from early                Type                 4       1,013kg        Quirks: Easy to Maintain, Easy to Pilot, Obsolete/1950
+                                                                                      Safe Thrust:        45        350kg
+1940 for the Soviet Union. With a composite structure and wooden wings,               Max Thrust:          7        Armor
+this single-seat monoplane was extremely maneuverable, fast and well            Structural Integrity:               Value
+armed for its size. Just as importantly, it was easy to maintain and reliable,  Fuel:                  Internal
+which led the Yakolev bureau to use its design as the basis for subsequent      Armor Factor (BAR 4):  Structure       2
+developments in fighter technology. For this reason, though only 8,700                                               2/2
+Yak-1s were built during the war, the Yak "family" of aircraft would number           Nose:                1           1
+37,000 before new technologies rendered them obsolete. Indeed, so                     R/L Wing:           1/1
+impressed was the Soviet leadership in the Yak-1's performance, they                  Aft:                 1
+awarded its designer, Aleksandr Yakolev, with the Order of Lenin--the
+highest decoration bestowed by the state.
+
+Notable Pilots
+      Lydia Vladimirovna Litvyak and Yekaterina Vasylievna Budanova:
+
+Litvyak and Budanova were both Yak-1 pilots who served in the Soviet Air
+Force during World War II. In addition to being close friends, the two were
+also the world's first female fighter aces. Across sixty-six combat missions,
+Litvyak scored an estimated twelve solo victories and two (or four) shared
+kills before she was shot down by German fighters in August of 1943.
+
+      Budnova herself scored eleven air victories in her career, which
+included numerous missions flown together with Litvyak. Like Litvyak, she
+also perished--albeit a month earlier--in combat against Luftwaffe fighters.
+In that final battle, she engaged three Messerschmitt Bf 109s, downing
+one and crippling another before suffering mortal wounds. Though she
+managed a forced landing outside the village of Novokrasnovka, the locals
+who came to her aid arrived too late to save the flyer's life.
+
+17
+
+
+    Ilyushin II-2 Shturmovik
+
+Classification: Ground Attack Fighter                                           Type: Ilyushin Il-2 Shturmovik             Weapons and Ammo     Location  Slots  Mass
+Primary Manufacturer: Ilyushin (Soviet Union)                                   Movement Type: Fixed Wing (Medium)         Dual 23mm Gun Mount    Nose      1    0.28
+Production Run: 1941-1945                                                       Equipment Rating: B/X-X-X/D                7.62mm Machine Gun    R. Wing    1    0.02
+Number Produced: 36,000 (approx.)                                               Mass: 6.2 tons                             7.62mm Machine Gun    L. Wing    1    0.02
+Weapon Analysis:                                                                                                           12.7mm Machine Gun      Aft      1    0.03
+                                                                                Equipment              1,720 hp     Mass   Dual-Bomb Hardpoint    Body      1    0.40
+      2x Vya-23 23mm Cannon                                                     Chassis:                  ICE        1.5   Ammo (23mm) 300        Body      0    0.30
+      2x ShKAS 7.62mm Machine Gun                                               Engine/Controls:           3           2   Ammo (7.62mm) 1,500    Body      0    0.06
+      1x Berezin UBT 12.7mm Machine Gun                                                                    5               Ammo (12.7mm) 150      Body      0    0.08
+                                                                                      Type                 3         1.01
+Overview                                                                              Safe Thrust:        35         0.50  Crew: 2
+      The Ilyushin Il-2 Shturmovik was a powerful ground-attack fighter               Max Thrust:         10        Armor  Cargo: None
+                                                                                Structural Integrity:               Value
+manufactured in large numbers for the Soviet Air Force in World War II.         Fuel:                  Internal            Notes: Features Armored and Prop Chassis Modifications; Features the
+In combination with its successor, the Ilyushin Il-10, over 43,000 of these     Armor Factor (BAR 4):  Structure       4         following Design Quirks: Inaccurate Weapon/Bomb Hardpoint,
+aircraft were built. This made it the single most produced military aircraft                                         2/2         Obsolete/1955
+design in the history of twentieth century aviation.                                  Nose:                1           2
+                                                                                      R/L Wing:           1/1
+      The Shturmovik also widely regarded as the best ground attack                   Aft:                 1
+aircraft of World War II, and was a prominent aircraft for tank killing with
+a combination of dive-bombing capability and a quartet of guns that
+proved lethal against the relatively thin armor that topped most of the
+era's armored vehicles.
+
+Notable Pilots
+      Nelson Stepanyan: Lt. Col. Stepanyan flew an Il-2 and (according
+
+to Soviet sources) participated in no less than 239 combat sorties, during
+which he was credited with destroying twenty-seven enemy aircraft, eighty
+tanks, 600 armored vehicles, and fifty-three ships. He was shot down once
+but managed to return to the Soviet lines. On his final sortie, off the coast
+of Latvia in December of 1944, his plane was hit by anti-aircraft fire. Though
+critically wounded, Stepanyan was still able to steer his plane and rammed
+it into a German warship.
+
+18
+
+
+    Supermarine Spitfire Mk. XIV
+
+Classification: Fighter                                                          Type: Supermarine Spitfire Mk XIV           Weapons and Ammo     Location  Slots  Mass
+Primary Manufacturer: Supermarine Aviation Works (United Kingdom)                Movement Type: Fixed Wing (Small)           20mm Cannon           R. Wing    1    130kg
+Production Run: 1938-1948                                                        Equipment Rating: B/X-X-X/D                 Dual-7.7mm MG Mount   R. Wing    1    40kg
+Number Produced: 20,350 (approx.)                                                Mass: 3.9 tons                              20mm Cannon           L. Wing    1    130kg
+Weapon Analysis:                                                                                                             Dual-7.7mm MG Mount   L. Wing    1    40kg
+                                                                                 Equipment              2,050 hp     Mass    Dual-Bomb Hardpoint    Body      1    400kg
+      2x Hispano Mk II 20mm Cannon                                               Chassis:                  ICE       487kg   Ammo (20mm) 240        Body      0    240kg
+      4x Browning 7.7mm Machine Gun                                              Engine/Controls:           4        780kg   Ammo (7.7mm) 1,400     Body      0    56kg
+                                                                                                            6
+Overview                                                                               Type                 4       1,238kg  Crew: 1
+      Supermarine Aviation's Spitfire was arguably the most successful and             Safe Thrust:        55        350kg   Cargo: 9 kg
+                                                                                       Max Thrust:          7        Armor
+famous fighter to serve in Great Britain's Royal Air Force (and the armored      Structural Integrity:               Value   Notes: Features Prop Chassis Modification; Features the following Design
+forces of many other Allied nations) throughout the Second World War. The        Fuel:                  Internal                   Quirks: Obsolete/1961
+only British aircraft produced for the entire length of the war, the Spitfire    Armor Factor (BAR 4):  Structure       2
+continued to see use as both a front-line fighter and in secondary roles                                              2/2
+into the 1950s.                                                                        Nose:                1           1
+                                                                                       R/L Wing:           1/1
+      Designed as a short-range, high-performance interceptor, the Spitfire            Aft:                 1
+was built for speed and maneuverability to take on bombers. Its thin cross-
+section and elliptical wing gave it an edge over several contemporary
+fighters, including the Hawker Hurricane, and even though Hurricanes
+played a greater role against the German Luftwaffe during the Battle of
+Britain, Spitfire units had a lower attrition rate and a higher victory-to-loss
+ratio, making them the darlings of the RAF throughout the war.
+
+Notable Pilots
+      James Edgar "Johnnie" Johnson: J. E. "Johnie" Johnson was perhaps
+
+the highest scoring ace in Great Britain's Royal Air Force during World
+War II. Over the course of 700 operational sorties over Europe, Johnson
+was credited with thirty-four individual victories over enemy aircraft,
+seven shared victories, and three shared probable victories, plus one
+fighter destroyed on the ground. Included in his kill list were fourteen
+Messerschmitt Bf 109s and twenty Focke-Wulf Fw 190s--making him the
+most successful RAF ace against the Fw 190.
+
+      This record is especially impressive as Johnson was initially denied
+when he tried to enlist in the British air force due to medical issues, and
+these same issues precluded his flying in some of the greater air battles
+that took place earlier in the war. Postwar, Johnson remained in the RAF
+and even served in the Korean War, before eventually retiring in 1966 at
+the rank of Air Vice Marshal.
+
+19
+
+
+    DH.98 Mosquito B Mk. XVI
+
+Classification: Bomber                                                        Type: DH.98 Mosquito B Mk XVI               Weapons and Ammo  Location  Slots  Mass
+Primary Manufacturer: De Havilland Aircraft Company (United Kingdom)          Movement Type: Fixed Wing (Medium)          None                  --     --     --
+Production Run: 1940-1950                                                     Equipment Rating: B/X-X-X/D
+Number Produced: 7,800 (approx.)                                              Mass: 8.3 tons                              Crew: 2
+Weapon Analysis:                                                                                                          Cargo: 1,800kg
+
+      None (Internal bomb bay)                                                Equipment              2 x 1,710 hp  Mass   Notes: Features Prop Chassis Modification; Features the following Design
+                                                                              Chassis:                    ICE       1.5         Quirks: Internal Bomb Bay, Obsolete/1961
+Overview                                                                      Engine/Controls:             4        3.5
+      De Havilland Aircraft's DH.98 Mosquito was a two-man, multi-role                                     6
+                                                                                    Type                   4          1
+combat aircraft built for the British air force during and after the Second         Safe Thrust:           35       .50
+World War. The Mosquito was one of the few operational, front-line                  Max Thrust:            12      Armor
+aircraft to be constructed almost entirely of wood and as such, was often     Structural Integrity:                Value
+nicknamed "The Wooden Wonder".                                                Fuel:                    Internal       3
+                                                                              Armor Factor (BAR 3):    Structure    3/3
+      Though originally conceived as an unarmed fast bomber, the                                                      3
+Mosquito was also adapted to many other roles during the war. As one of             Nose:                  1
+the fastest planes in production in 1941, it first operated as a high-speed,        R/L Wing:             1/1
+high-altitude photo-reconnaissance aircraft, and continued to serve                 Aft:                   1
+in this role throughout the war. From mid-1942 to mid-1943 Mosquito
+bombers--such as the type represented here--were used in high-speed,
+medium- or low-altitude missions, attacking factories, railways and other
+pinpoint targets within Germany and German-occupied Europe. From
+late 1943, Mosquito bomber units were formed into the Light Night Strike
+Force and used as pathfinders for heavy-bomber raids. They were also
+used as "nuisance" bombers, often dropping 1,800-kilogram "Cookies" in
+high-altitude, high-speed raids that German night fighters were almost
+powerless to intercept.
+
+Notable Pilots
+      John Randall Daniel "Bob" Braham: Braham was a British pilot
+
+and one of the most highly decorated airmen in the RAF during World
+War II. Over 318 operational flights he claimed twenty-nine enemy aircraft
+destroyed, another probable, and six damaged fighters--a third of them
+while flying a Mosquito Mk. VI fighter-bomber variant. This record made
+him the top scoring RAF ace flying a twin-engine fighter, and was fifth-
+highest scoring among RAF fighter pilots in all theatres of war.
+
+20
+
+
+    North American P-51D Mustang
+
+
+Classification: Fighter                                                        Type: North American P-51D Mustang           Weapons and Ammo         Location  Slots  Mass
+Primary Manufacturer: North American Aviation (United States)                  Movement Type: Fixed Wing (Small)            Triple-.50 cal MG Mount   R. Wing    1    150kg
+Production Run: 1942-1946                                                      Equipment Rating: B/X-X-X/D                  Bomb Hardpoint            R. Wing    1    200kg
+Number Produced: 15,000 (approx.)                                              Mass: 4.2 tons                               Triple-.50 cal MG Mount   L. Wing    1    150kg
+Weapon Analysis:                                                                                                            Bomb Hardpoint            L. Wing    1    200kg
+                                                                               Equipment                            Mass    Ammo (.50 cal) 1,800       Body      0    108kg
+      6x 0.50 cal Browning M2 Machine Gun                                      Chassis:                             525kg
+                                                                               Engine/Controls:       1,490 hp      840kg   Crew: 1
+Overview                                                                                                 ICE                Cargo: 7 kg
+      North American Aviation's P-51 Mustang was an American long-                   Type                 4        1,620kg
+                                                                                     Safe Thrust:         6         400kg   Notes: Features Prop Chassis Modification; Features the following Design
+range, single-seat fighter/fighter-bomber that debuted during World War              Max Thrust:          4         Armor         Quirks: Obsolete/1985
+II, but proved so reliable and effective that it remained in service through   Structural Integrity:     72         Value
+the Korean War and other conflicts. Initially ordered by the British, the      Fuel:                      8
+P-51 served the American air forces as a bomber escort and air superiority     Armor Factor (BAR 4):                   3
+fighter, while the British employed them as fighter-bombers.                                          Internal       2/2
+                                                                                     Nose:            Structure        1
+      Mustangs saw widespread service with Allied commands in the North              R/L Wing:
+African, Mediterranean, and Italian theaters, and even saw action against            Aft:                 1
+the Japanese in the Pacific theater. In total, roughly five thousand enemy                               1/1
+aircraft were reportedly shot down by Mustang pilots throughout the war.                                  1
+Even after the advent of jet fighters towards the end of the global conflict,
+the United Nations continued to employ P-51s as their main fighter at the
+start of the Korean War, phasing them out only after jets like the F-86 Sabre
+came into play. Even then, Mustangs remained in action as specialized
+fighter-bombers, and many air forces around the world continued to use
+them until 1980s. Postwar Mustangs also became a favorite of civilian
+aficionados, many of whom lovingly maintained these planes into the early
+decades of the twenty-first century.
+
+Notable Pilots
+      Ivan Hasek: Hasek was an American pilot who flew P-51s and P-47s
+
+over Europe during WWII. While flying as part of the Ninth Air Force's
+"Pioneer" Mustang group, he was credited with scoring four Me 109 kills
+(plus one assist) during an air battle near Linburg, Germany, in which four
+P-51s engaged an estimated thirty-plus German Messerschmits. In that
+battle, the Americans downed a total of nine German planes at a loss of
+just one P-51.
+
+21
+
+
+    Lockheed P-38 Lightning
+
+
+Classification: Heavy Fighter                                                    Type: Lockheed P-38 Lightning               Weapons and Ammo      Location  Slots  Mass
+Primary Manufacturer: Lockheed (United States)                                   Movement Type: Fixed Wing (Medium)          20mm Cannon             Nose      1    0.13
+Production Run: 1941-1945                                                        Equipment Rating: B/X-X-X/D                 Dual-12.7mm MG Mount    Nose      1    0.06
+Number Produced: 10,000 (approx.)                                                Mass: 9.8 tons                              Dual-Bomb Hardpoint    R. Wing    1    0.40
+Weapon Analysis:                                                                                                             Dual-Bomb Hardpoint    L. Wing    1    0.40
+                                                                                 Equipment                            Mass   Ammo (20mm) 150         Body      0    0.15
+      1x Hispano M2 (C) 20mm Cannon                                              Chassis:                                2   Ammo (12.7mm) 1,000     Body      0    0.50
+      2x Browning MG53-2 12.7mm Machine Gun                                      Engine/Controls:                        4
+                                                                                                        2 x 1,725 hp         Crew: 1
+Overview                                                                               Type                  ICE       1.16  Cargo: None
+      Lockheed's P-38 Lightning was a fighter plane built for the United               Safe Thrust:           4          1
+                                                                                       Max Thrust:            6              Notes: Features Prop Chassis Modification; Features the following Design
+States Army Air Corps, and the only such aircraft produced for the entire        Structural Integrity:        4       Armor        Quirks: Obsolete/1965
+duration of America's involvement in World War II. With a distinctive twin-      Fuel:                        40      Value
+boom design and a single, central pod for the cockpit and armament, it           Armor Factor (BAR 5):        13
+became known among the Luftwaffe as der Gabelschwanz-Teufel ("fork-                                                      4
+tailed devil"), while the Japanese dubbed it Ni hikki, ippairotto ("two planes,        Nose:              Internal     3/3
+one pilot"). Though built mainly as a fighter, the P-38 was employed in                R/L Wing:          Structure      3
+multiple roles, including bombing, ground-attack missions, night fighting,             Aft:
+photo-reconnaissance, and bomber escort.                                                                      1
+                                                                                                             1/1
+      The P-38 was extremely forgiving to its pilots, making it easy to handle,                               1
+and the way its superchargers muffled the fighter's exhaust noise made
+it unusually quiet. This helped make the Lightning one of the Americans'
+most successful fighters in the Pacific and Asian theaters of the war, and it
+was flown by several of their top aces.
+
+22
+
+
+    Morane-Saulnier M.S. 406
+
+Classification: Fighter                                                           Type: Morane-Saulnier M.S.406               Weapons and Ammo    Location  Slots  Mass
+Primary Manufacturer: Morane-Saulnier (France)                                    Movement Type: Fixed Wing (Small)           20mm Cannon           Nose      1    130kg
+Production Run: 1938-194?                                                         Equipment Rating: B/X-X-X/D                 7.5mm Machine Gun    R. Wing    1    20kg
+Number Produced: 1,200 (approx.)                                                  Mass: 2.5 tons                              7.5mm Machine Gun    L. Wing    1    20kg
+Weapon Analysis:                                                                                                              Ammo (20mm) 240       Body      0    240kg
+                                                                                  Equipment                           Mass    Ammo (7.5mm) 1,400    Body      0    56kg
+      1x Hispano-Suiza HS.404 20mm Cannon                                         Chassis:                            312kg
+      2x MAC 1934 7.5mm Machine Gun                                               Engine/Controls:        860 hp      325kg   Crew: 1
+                                                                                                            ICE               Cargo: 17 kg
+Overview                                                                                Type                 3       1,080kg
+      Introduced in 1938 for use by the Arm�e de l'Air, the Morane-Saulnier             Safe Thrust:         5        300kg   Notes: Features Prop Chassis Modification; Features the following Design
+                                                                                        Max Thrust:          3        Armor         Quirks: Obsolete/1941
+M.S. 406 was--numerically, at least--the most important fighter plane             Structural Integrity:     48        Value
+employed by the French nation during the opening years of World War II.           Fuel:                      6
+                                                                                  Armor Factor (BAR 4):                  2
+      While it was sturdy and highly maneuverable, holding its own in                                    Internal      1/1
+the early stages of the conflict, the M.S. 406 proved under-powered and                 Nose:            Structure       2
+weakly armed when compared to contemporary German fighters like the                     R/L Wing:
+Messerschmitt Bf 109. This became painfully apparent when the war started               Aft:                 1
+in earnest in 1940, when enemy aircraft and ground fire destroyed roughly                                   1/1
+250 of these fighters both in the air and on the ground. An additional 150                                   1
+were deliberately destroyed by French military personnel as their country
+fell, in an effort to prevent the fighters from falling into enemy hands intact.
+Even so, these fighters achieved nearly 200 confirmed victories of their
+own in the same period, with another eighty possible victories credited
+to French-flown 406s.
+
+      Curiously, after the fall of France, the Germans resumed limited
+production of the fighter--albeit under scrutiny--making them available
+to nominally allied nations such as Finland. Other nations, including
+Switzerland, developed their own indigenous models as well.
+
+Notable Pilots
+      Urho Sakari Lehtovaara: Lehtovaara was one of the few ace pilots
+
+to emerge in the Finnish Air Force during the Second World War, earning
+the Mannerheim Cross in 1944 for his impressive combat record. He flew
+over 400 missions--mostly against Soviet forces--and scored fifteen of his
+estimated forty-four career kills while flying an M.S. 406.
+
+23
+
+
+    Focke-Wulf Fw 190 W�rger
+
+
+Classification: Fighter                                                           Type: Focke Wulf Fw 190 W�rger              Weapons and Ammo     Location  Slots  Mass
+Primary Manufacturer: Kurt Tank (Germany)                                         Movement Type: Fixed Wing (Small)           Dual-13mm MG Mount     Nose      1    30kg
+Production Run: 1941-1945                                                         Equipment Rating: B/X-X-X/D                 Dual-20mm Gun Mount   R. Wing    1    260kg
+Number Produced: 20,000+                                                          Mass: 4.9 tons                              Dual-20mm Gun Mount   L. Wing    1    260kg
+Weapon Analysis:                                                                                                              Ammo (13mm) 950        Body      0    108kg
+                                                                                  Equipment                           Mass    Ammo (20mm) 780        Body      0    780kg
+      2x MG 131 13mm Machine Guns                                                 Chassis:                            612kg
+      4x MG 151/20 E 20mm Cannons                                                 Engine/Controls:       1,750 hp     980kg   Crew: 1
+                                                                                                            ICE               Cargo: 7 kg
+Overview                                                                                Type                 4       1,463kg
+      Kurt Tank of Germany designed the Focke-Wulf Fw 190 W�rger                        Safe Thrust:         6        400kg   Notes: Features Prop Chassis Modification; Features the following Design
+                                                                                        Max Thrust:          4        Armor         Quirks: Obsolete/1949
+(Shrike) in the late 1930s, but the single-seat multi-role fighter did not enter  Structural Integrity:     65        Value
+service with the Luftwaffe until 1941, two years after the start of World War     Fuel:                      8
+II. When introduced over France in August 1941, the Fw 190 quickly proved         Armor Factor (BAR 4):                  2
+itself to be superior in all but turn radius to the British Spitfire Mk. V, and                          Internal      2/2
+with this fighter the Germans were able to wrest air superiority away from              Nose:            Structure       2
+the Allies in Europe until the introduction of the vastly improved Spitfire             R/L Wing:
+Mk. IX in 1942. On the Eastern Front, Fw 190s made a significant impact                 Aft:                 1
+against the Russian air forces, even though Soviet pilots continued to see                                  1/1
+the Messerschmitt Bf 109 as the greater threat.                                                              1
+
+      The Fw 190's effectiveness made it the backbone of the German
+fighter forces alongside the older Bf 109, and the W�rgers proved versatile
+enough to use both as dogfighters and as ground attack craft against
+Soviet ground forces. As an interceptor, the Fw 190 underwent several
+improvements throughout the war, mainly to make it more effective at
+high altitudes against the more elusive Allied planes.
+
+      The Fw 190 was well liked by its pilots throughout its service history,
+and some of the Luftwaffe's most successful fighter aces made many of
+their kills piloting these warplanes.
+
+24
+
+
+    Messerschmitt Bf 109
+
+Classification: Fighter                                                        Type: Messerschmitt Bf 109 G-6              Weapons and Ammo    Location  Slots  Mass
+Primary Manufacturer: Bayerische Flugzeugwerke Messerschmitt (Germany)         Movement Type: Fixed Wing (Small)           30mm Cannon           Nose      1    250kg
+Production Run: 1937-1945                                                      Equipment Rating: B/X-X-X/D                 Dual-13mm MG Mount    Nose      1    60kg
+Number Produced: 34,900 (approx.)                                              Mass: 3.5 tons                              20mm Cannon          R. Wing    1    130kg
+Weapon Analysis:                                                                                                           20mm Cannon          L. Wing    1    130kg
+                                                                               Equipment              1,455 hp     Mass    Ammo (30mm) 65        Body      0    85kg
+      1x MK 108 30mm Cannon                                                    Chassis:                  ICE       437kg   Ammo (20mm) 270       Body      0    270kg
+      2x MG 131 13mm Machine Gun                                               Engine/Controls:           3        455kg   Ammo (13mm) 600       Body      0    300kg
+      2x MG 151/20 20mm Cannon                                                                            5
+                                                                                     Type                 3       1,013kg  Crew: 1
+Overview                                                                             Safe Thrust:        45        350kg   Cargo: 20 kg
+      The Messerschmitt Bf 109 (also identified as the Me 109) was one of            Max Thrust:          7        Armor
+                                                                               Structural Integrity:               Value   Notes: Features Prop Chassis Modification; Features the following Design
+the primary German aircraft flown in the Second World War, and--by all         Fuel:                  Internal                   Quirks: Obsolete/1965
+accounts--one of the finest examples of aerospace engineering of its day.      Armor Factor (BAR 4):  Structure       2
+Despite being designed in the mid-1930s, the 109 was seen by many as "one                                           2/2
+of the first truly modern fighters of the era", incorporating such features          Nose:                1           1
+as all-metal monocoque construction, a closed canopy, and retractable                R/L Wing:           1/1
+landing gear. This use of cutting-edge technology and techniques kept                Aft:                 1
+the fighter relevant in an age where many nations struggled to keep up
+with one another.
+
+      The first Bf 109s saw action during the Spanish Civil War, and many
+remained in service at the dawn of the jet age near the end of World War
+II. For much of that time, they served as the backbone of the Luftwaffe's
+fighter forces, often supplemented by the Focke-Wulf Fw 190. Other Axis
+states also made extensive use of the Bf 109, and many retained them for
+years after the war. By the close of the twentieth century, the Bf 109 was
+considered the most produced fighter aircraft in history--a record that
+would stand for nearly a century.
+
+Notable Pilots
+      Erich Alfred "Bubi" Hartmann: Though known as "Bubi" ("young
+
+boy") to his comrades, Hartman was better known to his Soviet adversaries
+as "The Black Devil". As a German fighter pilot in World War II, he claimed
+352 kills across 1,404 combat missions, earning himself the distinction of
+being the highest-scoring fighter ace in the history of twentieth century
+aerial warfare.
+
+      During the course of his career, Hartmann was forced to crash-land
+his damaged fighter fourteen times, but never due to enemy fire. Indeed,
+his forced landings came invariably due to mechanical failure or damage
+sustained from parts of enemy aircraft he had just shot down or mechanical
+failure. Hartmann was never shot down or forced to land due to fire from
+enemy aircraft. Hartmann went on to serve in the West German air force
+after the war, and--after retiring early from that service--became a civilian
+flight instructor.
+
+25
+
+
+    Macchi C.202 Fulgore
+
+Classification: Fighter                                                        Type: Macchi C.202 Fulgore                Weapons and Ammo      Location  Slots  Mass
+Primary Manufacturer: Aeronautica Macchi (Italy)                               Movement Type: Fixed Wing (Small)         Dual-12.7mm MG Mount    Nose      1    60kg
+Production Run: 1941-194?                                                      Equipment Rating: B/X-X-X/D               7.7mm Machine Gun      R. Wing    1    20kg
+Number Produced: 1,200 (approx.)                                               Mass: 3.0 tons                            Bomb Hardpoint         R. Wing    1    200kg
+Weapon Analysis:                                                                                                         7.7mm Machine Gun      L. Wing    1    20kg
+                                                                               Equipment              864 kW      Mass   Bomb Hardpoint         L. Wing    1    200kg
+      2x Breda-SAFAT 12.7mm Machine Gun                                        Chassis:                  ICE      375kg  Ammo (12.7mm) 800       Body      0    400kg
+      2x Breda-SAFAT 7.7mm Machine Gun                                         Engine/Controls:           4       600kg  Ammo (7.7mm) 1,000      Body      0    40kg
+                                                                                                          6
+Overview                                                                             Type                 4       857kg  Crew: 1
+      The Macchi C.202 Folgore ("Thunderbolt") was a World War II fighter            Safe Thrust:        38       228kg  Cargo: None
+                                                                                     Max Thrust:          6       Armor
+aircraft built for the Regia Aeronautica. An upgrade of the earlier C.200      Structural Integrity:              Value  Notes: Features Prop Chassis Modification; Features the following Design
+Saetta, the Fulgore featured a heavier airframe, a more powerful engine,       Fuel:                  Internal                 Quirks: Bad Reputation, Obsolete/1951
+and additional weaponry. Despite several defects that became apparent in       Armor Factor (BAR 3):  Structure      3
+its service history--including machine guns that easily jammed, unreliable                                         1/1
+communications equipment, and an occasional tendency to go into a                    Nose:                1          1
+dangerous spin--the C.202 nevertheless earned a reputation as one of                 R/L Wing:           1/1
+the best wartime fighters to serve in the Italian air forces.                        Aft:                 1
+
+      The Folgore operated on all fronts in which Italy was involved, and
+proved to be an effective and deadly dogfighter. Australian ace fighter pilot
+Clive Caldwell, who fought a broad range of Axis aircraft between 1941 and
+1945, called the C.202 "one of the best and most undervalued of fighters".
+Virtually all of the most noteworthy Italian aces of the war flew this model
+aircraft, and the fighter remained in service even after the war, with many
+employed as trainers as late as 1948.
+
+26
+
+
+    Game Rules
+
+                                                                   Design Quirks
+                                                                          Every unit described in this Technical Readout has one or more listed positive and/or negative Design Quirks (see p. 193, SO). These quirks are
+
+                                                                   included to give each design a unique flavor based upon its history and use during the years before, during, and soon after Terra's Second World War.
+                                                                   Use of these quirks is optional and should be agreed upon by all players before play begins.
+                                                                   General Construction Notes: Technical Readout 1945
+
+                                                                          The majority of the units built in this Technical Readout were designed based on their real-world specs concerning the total mass, mobility, and
+                                                                   crew requirements. These rules were reinterpreted to meet the Support Vehicle construction rules presented in TechManual, as follows:
+
+                                                                   Technology Rating and Structural Concerns
+                                                                          To fit as best as possible with the technical sophistication of the era, these units were built using a Tech Rating of B for the chassis, engine, fuel,
+
+                                                                   and armor features.
+                                                                          Fighter Engines: While engine MPs were computed based on real-world capabilities translated directly to BattleTech (where 1 MP = 10.8 kph),
+
+                                                                   fighter engines in World War II delivered far less speed. Rather than resort to fractional Thrust Points, the warplanes in this book received 1 Thrust
+                                                                   Point per every 100 kph they could produce. This translates to roughly one-half of a hex worth of movement at the Low-Altitude level of play where
+                                                                   these units operate. This is discussed further in the General Gameplay Notes.
+
+                                                                          Fire Control: None of the units in this book feature fire control systems. Virtually all weapons of the day tended to be iron-sights only; what
+                                                                   sensor and communications technologies did exist in the era simply had no significant impact that can be measured in game terms.
+                                                                   Hybrid Accounting
+
+                                                                          Although chassis, engine, armor, and turret weights on the tanks and medium-sized fighters were rounded to the nearest half-ton per the
+                                                                   standard Support Vehicle construction rules for medium-sized vehicles, the weight of such components on small-sized Support Vehicles (in this
+                                                                   case represented by most of the warplanes) was rounded up to the nearest kilogram. As ever, he BattleTech setting uses the metric system when
+                                                                   measuring mass, so 1 ton equals 1,000 kilograms (and, conversely, 1 kilogram equals 0.001 tons).
+
+                                                                          For all other components--including fuel, weaponry, and ammunition--fractional accounting was used, but rounding up to the nearest 10
+                                                                   kilograms for medium-sized vehicles. Using this approach, ammunition and fuel for all units was purchased by the shot (or fuel point).
+                                                                   Weapon Items and Restrictions
+
+                                                                          While many weapon weights were adjusted to match those of the real-world equivalents (or, in some cases, used the weight of a BattleTech analog
+                                                                   as a guide where no hard numbers could be determined), the fact remains that these were the result of playing "fast-and-loose" with the construction
+                                                                   rules in the name of forcing these designs closer to historical accuracy. Furthermore, an effort to stick within the equipment slot limits of each Support
+                                                                   Vehicle led to the creation of dual-, triple-, and quad-mount items, which all occupy one "slot" but combine multiple items of the same type.
+
+                                                                          The 1945 Weapon and Equipment Weights and Equivalency Tables provided here define the item and per-shot ammo weights for all of the
+                                                                   items featured on the tanks and warplanes in this volume, as well as their equivalent weapon range and damage effects if used against any BattleTech
+                                                                   unit (including those made using Primitive technology) published for use in scenarios set in the Age of War era or later.
+
+                                                                          Given the weights of the weapons and items used in this period, all Tank Cannon weapons were treated as Heavy Weapons for construction
+                                                                   purposes, while all Fighter Cannons and Machine Guns were treated as Medium and Light Weapons, respectively. In contravention to the standard
+                                                                   Support Vehicle rules, Light and Medium Weapons were mountable on medium-sized units as well as small-sized units, their weights tracked in
+                                                                   accordance with the fractional accounting rules as noted above. As a result, only ammunition for the Tank Cannons counted against a unit's slot
+                                                                   space; ammunition for Fighter Cannons and Machine Guns were counted as intrinsic to the slots allocated to the weapons themselves.
+
+27
+
+
+    Game Rules
+
+                1945 Weapon and Equipment Weights and Equivalency
+
+                Weapon Class            Item Weight Ammo Wt. (per Shot)  BattleTech Equiavelnt Weapon [Source]
+
+                Tank Cannons             550kg      1kg                        Medium Recoilless Rifle [TM]
+                   37mm                  690kg     1.5kg                       Medium Recoilless Rifle [TM]
+                   40mm                  750kg     1.5kg                       Medium Recoilless Rifle [TM]
+                   45mm                 1,000kg    1.5kg                       Medium Recoilless Rifle [TM]
+                   47mm                 1,500kg     2kg                         Heavy Recoilless Rifle [TM]
+                   57mm                 3,000kg    25kg
+                   75mm                 2,000kg    25kg                           Light Rifle (Cannon) [TO]
+                   76.2mm               4,000kg    25kg                           Light Rifle (Cannon) [TO]
+                   8.8cm                                                        Medium Rifle (Cannon) [TO]
+                                         130kg      1kg
+                Fighter Cannons          140kg      1kg                          Light Recoilless Rifle [TM]
+                   20mm                  250kg      1kg                          Light Recoilless Rifle [TM]
+                   23mm                                                        Medium Recoilless Rifle [TM]
+                   30mm                  20kg     0.04kg
+                                         20kg     0.04kg                      Vintage Machine Gun [AToWC]
+                Machine Guns             20kg     0.04kg                      Vintage Machine Gun [AToWC]
+                   7.5mm                 20kg     0.04kg
+                   7.62mm (European)     20kg     0.04kg                         Vintage Minigun [AToWC]
+                   .30-06 (U.S.)         20kg     0.04kg                      Vintage Machine Gun [AToWC]
+                   7.7mm                 20kg     0.04kg                      Vintage Machine Gun [AToWC]
+                   7.9mm                 30kg     0.50kg
+                   7.92mm                50kg     0.06kg                         Vintage Minigun [AToWC]
+                   8mm                   30kg     0.50kg                         Vintage Minigun [AToWC]
+                   12.7mm (European)                                             Vintage Minigun [AToWC]
+                   .50 cal (U.S.)        200kg   1x Bomb                        Support Machine Gun [TM]
+                   13mm                  400kg   2x Bomb                         Vintage Minigun [AToWC]
+
+                Miscellaneous              x2        *                              5-point Cluster Bomb
+                   Bomb Hardpoint          x3        *                           2x 5-point Cluster Bombs
+                   Dual-Bomb Hardpoint     x4        *
+                                                                                                *
+                Weapon Modifiers                                                                *
+                   Dual-Mount                                                                   *
+                   Triple-Mount
+                   Quad-Mount
+
+          *These multi-weapon mounts use the same ammo as the single-mounted weapons, but expend ammo at a rate equal to the number of guns in the mount. The weapons placed in each mount
+    may be fired together and resolved using the appropriate Cluster Hits column to determine number of hits, or fired individually.
+
+28
+
+
+    Game Rules
+
+                                                                   General Gameplay Notes: Technical Readout 1945
+                                                                          Having been largely built to BattleTech specs, the units featured in this Technical Readout can be played largely in accordance with BattleTech
+
+                                                                   gameplay rules, but with the following modifications. These rules changes are designed to reflect the very different reality of the era, and its complete
+                                                                   removal from the tactical realities of the BattleTech setting during and after the Age of War.
+
+                                                                   Ground Movement
+                                                                          All ground units featured in this book function in accordance with their standard BattleTech rules and restrictions for their motive type. Note
+
+                                                                   that some may have special abilities based on chassis modifications or Design Quirks.
+
+                                                                   Aerospace Movement
+                                                                          The warplanes featured in this book reflect aircraft designs typical of the days of propeller-driven flight, and as such cannot operate in space or
+
+                                                                   on the high-altitude map (indeed, the maximum altitude most period aircraft could attain was around 10,000 meters), the middle range of Altitude
+                                                                   10 on the Low-Altitude scale (see pp. 80-81, TW). Thus, none of the rules for High-Altitude or Space movement may be employed by these aircraft.
+
+                                                                          Furthermore, the airspeed of these vehicles was far less than provided by the thrusters of BattleTech-era craft, but rather than assign them Thrust
+                                                                   Points in fractions, the units designed in this book were given 1 Thrust Point for every 100 kph their real-world likenesses produced. (This technically means
+                                                                   that each of these warplanes would move at only half their listed Thrust rate when compared with BattleTech units from the Age of War and beyond.) To
+                                                                   reflect this, simply treat each hex of movement on the Low Altitude Map as 250 meters, rather than 500 meters, and retain the same 10-second turn scale.
+
+                                                                          Facing Changes/Special Maneuvers: Although the rules in Total Warfare place restrictions of Fixed-Wing Support Vehicles when it comes to
+                                                                   making facing changes and executing special maneuvers (see pp. 84-85, TW), any of the warplanes featured in this book that weigh less than 5 tons
+                                                                   and have the Thrust Points to spare may execute these maneuvers as if they were Conventional Fighters.
+
+                                                                          Horizontal Liftoff: None of the warplanes featured in this product are capable of VTOL or VSTOL flight. Nevertheless, for purposes of executing
+                                                                   horizontal liftoff (see p. 88, TW), all of these aircraft may lift off as long as they possess at least 2 Thrust Points to do so--whether or not the Thrust
+                                                                   used is Safe or Maximum.
+
+                                                                          Fuel Consumption: If using the tactical fuel efficiency rules from Strategic Operations, the 1945 warplanes featured in this book consume fuel
+                                                                   at half the rate of a Conventional Fighter. In other words, each point of Thrust spent at or below the fighter's Safe Thrust rating costs 0.25 points of
+                                                                   fuel, while each Thrust Point over the aircraft's Safe Thrust costs 0.5 points of fuel.
+
+                                                                   Iron Sights Gunnery (Air and Ground Combat)
+                                                                          Despite the lack of targeting technologies and advanced sensors, gunners and pilots in the days of World War II remained quite capable of
+
+                                                                   hitting each other in battle. In fact, this kind of iron-sights targeting--for which all pilots and tank crews were trained--combined with the lack of
+                                                                   targeting technologies and ambient electromagnetic interference to generate the ability to deliver attacks at far greater ranges than weapons of
+                                                                   the ages to come.
+
+                                                                          To reflect this, the 1945 Gameplay Weapons Table provides the effective combat ranges for all featured weapons, including Short, Medium,
+                                                                   Long, and Extreme range. (The Aerospace Max Range applies only when such weapons are mounted on airborne units, though it should be noted
+                                                                   that tank cannons may not be mounted on airborne units, and bombs have no aerospace range as they are used only for air-to-ground attacks.)
+
+                                                                          The special LOS Range (see p. 85, TO) can even be used by gunners of particularly fearsome skill. Furthermore, since all military units built for
+                                                                   this era are treated as though they have no intrinsic sensor technology, the usual +2 to-hit modifier for possessing No Fire Control does not apply.
+
+29
+
+
+    Game Rules
+
+                            1945 Gameplay Weapons Table
+
+    Weapon Class             Damage          Range       Max Range Special Notes
+                            (vs. BAR 5)  (Min/S/M/L/E)   (Aerospace)
+    Tank Cannons
+       37mm                 4            5/26/52/78/130  NA
+       40mm
+       45mm                 4            5/26/52/78/130  NA
+       47mm
+       57mm                 4            5/25/50/75/125  NA
+       75mm
+       76.2mm               5            4/24/48/72/120  NA
+       8.8cm
+                            6            2/22/44/68/110  NA
+    Fighter Cannons
+       20mm                 7            0/18/36/54/90   NA     -1 to-hit
+       23mm
+       30mm                 8            1/20/40/60/100  NA
+
+    Machine Guns            9            5/26/52/78/130  NA     +1 to Critical Hit roll
+       7.5mm
+       7.62mm (European)    2            0/20/40/60/100  Short
+       .30-06 (U.S.)
+       7.7mm                2            0/30/60/90/150  Short
+       7.9mm
+       7.92mm               3            0/18/36/54/90   Short
+       8mm
+       12.7mm (European)    1            0/14/28/40/135  Short
+       .50 cal (U.S.)
+       13mm                 1            0/14/28/40/135  Short
+
+    Miscellaneous           1            0/14/28/42/140  Short
+       Bomb Hardpoint
+       Dual-Bomb Hardpoint  1            0/12/24/36/120  Short
+
+    Weapon Modifiers        1            0/13/26/39/130  Short
+       Dual-Mount
+       Triple-Mount         1            0/12/25/37/125  Short
+       Quad-Mount
+                            1            0/12/24/36/120  Short
+
+                            2            0/12/25/37/125  Short
+
+                            2            0/15/29/44/145  Short +1D6 damage vs. Conv. Infantry
+
+                            2            0/12/25/37/125  Short
+
+                            5A           NA              NA
+
+                            5A/Bomb      NA              NA     Bombs may be dropped individually
+
+                            +C2          *               *      *
+
+                            +C3          *               *      *
+
+                            +C4          *               *      *
+
+    *Resolve hits by multi-mounted weapons by first determining the number of hits using the appropriate Cluster Hits Table, then assigning damage for each hit scored individually.
+
+30
+
+
+    Game Rules
+
+                                                                          1945 vs. BattleTech: Remember, that the above benefits only apply as long as these units face one another with none of the "modern"
+                                                                   conveniences of BattleTech technology present. If these units are employed in games set during the Age of War and later, none of these benefits will
+                                                                   apply, and--in addition to suffering the gunnery modifiers for lacking fire control systems--all of the weapons featured in this book will behave in
+                                                                   accordance with their BattleTech Equivalent Weapon as noted in the construction tables.
+                                                                   Weapon Damage
+
+                                                                          The damage values for each weapon given in the 1945 Gameplay Weapons Table reflects the effectiveness of these weapons against other
+                                                                   1945 units with an armor BAR of 5. When used against vehicles with a BAR of less than 5, add 1 point of damage to each hit for every point of BAR
+                                                                   the target has below 5. Thus, an attack that would deliver 3 points of damage to a BAR 5 target would deliver 4 points against a BAR 4 target, and 5
+                                                                   points against a BAR 3 target. Armor stronger than BAR 5 simply did not exist in the World War II era.
+
+                                                                          Against any target with a BAR of 6 or greater, treat the damage effects of these weapons as equivalent to their BattleTech Equivalent Weapon
+                                                                   as noted in the construction tables.
+                                                                   Ammunition and Bomb Critical Hits
+
+                                                                          Any hit to the ammunition or bomb hardpoints that have not yet released all of their bombs on a 1945 era unit must be treated as an internal
+                                                                   explosion in accordance with the standard BattleTech rules for an internal ammunition explosion. Exploding bombs are treated as 10-point
+                                                                   explosives per each bomb in the hardpoint.
+
+31
+
+
+         OO                     O
+                     O
+                          O     O
+                                   O
+                        O
+          O
+
+      O
+
+            O                O
+
+      O                         O
+
+            O
+                O
+
+         O
+         O
+         O
+
+2013
+
+2013
+
+
+         OO                   OO
+
+                   O       O
+
+                                     O
+
+         O                 O                   O
+                                        O
+                O          O
+
+                O                    O
+
+      O                                           O
+
+      O            O              O            O
+             O     O            O       O
+                              O
+                       O
+                     O            O
+
+         O                    O
+                O                    O
+                        O
+
+2013
+
+2013
+
+
+      O OO           O               O
+                          O
+         O                        O
+           O           O        O
+
+         O                      O
+
+               O
+                          O
+
+      O        O                   O
+
+                  O
+
+         O           O       O
+
+            O
+
+2013
+
+2013
+
+
+         OO                       O      OO
+                  O       O             O
+                        O
+              O
+                                     O
+                               O
+                          O
+                        O
+
+            O OO
+
+                     O              O
+               O                         O
+
+      O                                           O
+
+            O                               O
+
+         O                                     O
+
+                        OO
+                        OO
+      O O OO OO O
+      O OO OO
+                                                  O
+
+         O  O     O     O     O  O      O   O
+
+               O           O        O
+
+2013
+
+2013
+
+
+         OO O O O                       O
+                               O
+                               O        O
+                                        O
+                          O
+         O OO                             O
+                                           O
+                                  O
+          O
+
+      O
+
+      O
+
+      O                                 O
+
+                   O  O     O  O
+
+      O            O     O  O            O
+          O                          O
+                   O  O     O
+
+         O   O        O  O        O  O
+
+                O           O
+
+2013
+
+2013
+
+
+         OO                           O      OO
+                                 O
+                  O                      O  O
+                              O               O
+                           O
+               OO                        O  O
+                                                     O
+            O           O        O
+                                       O
+                     O
+               O
+
+      O
+
+            O                                  O
+
+         O                                        O
+
+                        OO
+                        O        O
+      O OOOO O
+                           O             O
+      O           OO                                 O
+
+         O     O        O     O  O          O  O
+
+            O              O        O
+
+2013
+
+2013
+
+
+         OO                    OO
+
+                     O  O
+
+                                  O
+
+            O           O         O
+                                       O
+                            O
+            O
+
+      O                                   O
+
+      O                                   O
+
+                  O
+               O
+                               O
+               O
+      O                        O          O
+
+               O
+
+         O              O
+         O              O
+         O              O
+
+2013
+
+2013
+
+
+         O OO              O         OO
+                              O  O
+           O                     OO
+                 O    O          O
+                    O
+          O         O                    O
+             O      O                  O
+                 O               O
+                      O
+      O                  O                   O
+
+                      O
+
+      O                             O
+
+      O                             O
+
+                       OO
+       O O O O OO O
+       O O O OO O O
+      O OO O
+
+         O  O       O            O
+         O  O       O            O
+         O  O       O            O
+
+2013
+
+2013
+
+
+      OO            O              O
+                           O
+                                O
+                 O            O
+            O
+
+         OO
+
+         O
+
+      O                       O
+
+                     O
+                          O
+
+      O OO O
+                     O
+
+      O             O  O
+
+            O
+
+2013
+
+2013
+
+
+         OO                           O      OO
+                                 O
+                  O                      O  O
+                              O               O
+                           O
+               OO                        O  O
+                                                     O
+            O           O        O
+                                       O
+                     O
+               O
+
+      O
+
+            O                                  O
+
+         O                                        O
+
+                        OO
+                        O        O
+      O OOOO O
+                           O             O
+      O           OO                                 O
+
+         O     O        O     O  O          O  O
+
+            O              O        O
+
+2013
+
+2013
+
+
+         O      OOO          OO
+           O       O  O OO
+           O    O O OO O O O
+                   O OO O O O O
+         O      O OO O O O O
+             O     OO O O          O
+                                O
+          O                  O        O
+             O  O               O
+
+      O                         O     O
+           O
+
+      O
+           O
+
+      O                               O
+                                   O
+      O
+
+      O              OO O O           O
+        O          OOOOO            O
+       O                            O
+          O          OOOO         O
+       O           OO O O O         O
+            O      OOOOO        O
+
+      O              OOOO              O
+        O                           O
+
+         OO O O O O
+         OO O O O O
+         OO O O O O
+
+2013
+
+2013
+
+
+         OO                OO
+                                  O
+
+                      O          O
+                 O                    O
+            O
+
+                              O
+         O
+
+      O                                  O
+
+      O                                  O
+
+      O                                  O
+
+         O                 O
+                O                 O
+                        O
+
+2013
+
+2013
+
+
+            O
+
+         O
+
+      O        O
+
+2013
+
+
+                  O
+
+         O
+
+               O
+
+            O        O
+
+      O                 O
+
+2013
+
+
+                  O
+
+         O
+
+               O
+
+            O        O
+
+      O                 O
+
+2013
+
+
+                  O
+
+                 O
+                                         O
+
+         O
+
+               O              O
+         O           O
+
+      O                                     O
+
+2013
+
+
+                  O
+
+         O
+
+               O
+
+            O        O
+
+      O                 O
+
+2013
+
+
+               O
+
+                        O
+      O
+
+                       O   O
+                O
+                                     O
+                       O                O
+
+           OO
+      O
+
+2013
+
+
+                  O
+
+                           O
+         O
+
+            O
+
+         O                    O
+
+      O                          O
+
+2013
+
+
+                          O
+
+              O
+                                      O
+
+      O
+
+                       O     O
+                O
+                                       O
+                       O                  O
+
+           OO
+      O
+
+2013
+
+
+                  O
+
+      O
+
+               O              O
+         O           O
+
+2013
+
+
+                     O
+
+         O
+
+                  O              O
+            O           O
+
+      O                             O
+
+2013
+
+
+                  O
+
+         O
+
+               O
+
+            O        O
+
+      O                 O
+
+2013
+
+
+               O
+
+                        O
+      O
+
+         O
+
+      O                    O
+
+2013

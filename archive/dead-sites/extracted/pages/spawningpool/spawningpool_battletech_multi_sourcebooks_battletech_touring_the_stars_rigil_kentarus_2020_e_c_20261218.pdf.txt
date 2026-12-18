@@ -1,0 +1,1061 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Touring%20the%20Stars%20-%20Rigil%20Kentarus%20%5B2020%5D%20%7BE-CAT35SN226%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_touring_the_stars_rigil_kentarus_2020_e_c_20261218.pdf
+TITLE: BattleTech - Touring the Stars - Rigil Kentarus [2020] {E-CAT35SN226}.pdf
+
+TOURING THE STARS
+
+RIGIL KENTARUS
+
+                                                                                                   A BATTLETECH SOURCEBOOKS COMPANION
+
+
+    TOURING THE STARS
+
+    RIGIL TM
+KENTARUS
+
+Under License From                                                                                                                                                E-CAT35SN226
+
+                                                                             �
+
+                                            �2020 The Topps Company Inc. All rights Reserved. Touring the Stars: Rigil Kentarus, Classic BattleTech, BattleTech,
+                                       BattleMech and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or
+
+                                           other countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+                                                 Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and
+details for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game, or as
+part of a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                             STAR LEAGUE CLAN INVASION         JIHAD
+
+Project Development: Joshua C. Perian            SUCCESSION WARS CIVIL WAR  DARK AGE         ILCLAN
+
+BattleTech Line Developer: Ray Arrastia
+
+Writing: Michael Miller and Paul Sjardijn
+
+BattleTech Line Editor: Aaron Cahall
+
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber
+
+Fact Checking/Playtesting: Geoff "Doc" Swift,
+Chris Wheeler
+
+Special Thanks: Chris Wheeler, for the pre-fact
+checking and data mining, and Paul Sjardijn for
+picking up the rules section.
+
+                                                 3
+
+
+                                                       Atlas
+
+RIGIL KENTARUS
+
+Star Type (Recharge Time): K1V (167 hours)
+Position in System: 2nd (of 5)
+Time to Jump Point: 5.18 days
+Number of Satellites: One (Riken Minor)
+Surface Gravity: 0.85 (Rigil), 0.5 (Riken Minor)
+Atm. Pressure: Rigil Kentarus: Standard (Breathable);
+
+   Riken Minor: Thin (Breathable)
+Equatorial Temperature: 28�C (Rigil);
+
+   15�C (Riken Minor)
+Surface Water: 66 percent (Rigil);
+
+   85 percent (Riken Minor)
+Recharging Station: Zenith
+HPG Class Type: B
+Highest Native Life: Mammals
+Population: 315,000,000 (27,000,000 Riken Minor)
+Socio-Industrial Levels: B-B-B-C-B (Rigil);
+
+   B-B-C-C-C (Riken Minor)
+Landmasses (Capital City): Rigel Kentarus: Arabia,
+
+   Little America/New Dubai (Minnesota), Worrens;
+   Riken Minor: Lesser Plateau (Destina Station),
+   Naskia (West Romaine)
+
+                                                       RIGIL KENTARUS
+
+   Alpha Centauri was first identified in the nineteenth century as one        and powerful survey instruments. At Dr. Riken's urging, Magellan Three
+of the closest stars to Terra, and its two major components (Alpha             received new instructions in 2048 to begin a fuel-frugal gravitational
+Centauri-A and -B) were soon understood to be quite similar to Terra's         ballet between Alpha Centauri-A, its largest gas giant, and then Alpha
+primary Sol. The twenty-first century discovery of a Terran-sized planet       Centauri-B and its planetary brood. The probe settled into a swooping
+in Alpha Centauri-A's life zone made it a priority target for the Magellan     3 AU elliptical orbit around Alpha Centauri-B in 2066, an orbit that
+Program. After an eleven-year flight, Magellan Three completed its             would repeatedly fly by -B's planets over the next several decades.
+braking burn into the planetary system of the brighter, larger Alpha           Its mapping flybys of Alpha Centauri-B-II greatly aided early manned
+Centauri-A in 2042. It autonomously selected targets for its four              exploration and colonization. (The doughty probe retired to an orbital
+excursion probes, none of which found a habitable world. The world in          museum in 2178, where it would survive until destroyed by Amaris's
+the life zone, Alpha Centauri-A-II, was a superheated greenhouse hell          forces in 2769.)
+world similar to Terra's sibling, Venus.
+                                                                                  Further Terran Alliance exploration of the world, originally named
+   This failure was compounded by tragedy and irony. Tragically, Alpha         "Riken Major," and its habitable moon "Riken Minor" led to its
+Centauri-B did have habitable planets and was only tens of astronomical        prioritization for colonization. It fell to the Deimos Project to open
+units away from the probe. The probe could have diverted at any time           access to the world. Riken Major and Riken Minor received scientific
+up to the last one percent of its braking burn from 68 percent of light        bases in 2112, delivered by Pathfinder's sister-ship Ranger, and
+speed. However, after the burn, Magellan Three's main fuel tanks               the system became one of Terra's first interstellar colonies in 2117
+were empty and discarded. Ironically, Western Alliance aerospace               following the settlement of New Earth. With heavy financial backing
+mega-projects like the Magellan Program had bureaucratically looted            for the colony drawn from wealthy Islamic Terran nations like Indonesia
+astronomy programs, delaying construction of instruments like the              and Iran, Riken Major was rechristened to its old Arabic name, "Rigil
+University of Maryland's TERRestriAl Planet Imaging iNterferometer             Kentarus," which the system retains to this day. ("Alpha Centauri" is
+(TERRAPIN), which could and did spot Alpha Centauri-B's habitable              used by locals to refer to the -A component of the system while Alpha
+planets--but not until 2040 thanks to Magellan's funding, rather than          Centauri-C, 0.1 light-year distant from the other stars, retains its archaic
+2032 as originally planned. Due to the 2040 completion date, speed of          moniker "Proxima Centauri.") "Rigil" and "Rigil Kent" are common local
+light delays meant it was impossible to update Magellan Three's flight         nicknames for the system and planet.
+plan before it "failed" in its original mission at Alpha Centauri-A.
+                                                                                  Rigil Kentarus was a beautiful world and among the most habitable
+   However, TERRAPIN's chief astronomer, Dr. Riken, found a new use            in human space. Its diverse ecosystems were fairly compatible with
+for the failed probe that extended its life by decades. The core vessel        Terra's, allowing humans to survive on Kentaran plants and animals
+had a small reaction control fuel reserve of a few kilometers per second       with careful attention to differing vitamin availabilities. It had a lower
+
+                                                                            4
+
+
+                                                                                                                                                                                                        Atlas
+
+density than Earth but higher radius, which gave it a pleasant 0.85 G                                                                                                                                                                  Minor became a popular target for Terra's wealthy, who established
+gravity and 20 percent more land area. Alpha Centauri-A was not close                                                                                                                                                                  vacation homes there, and later became a major SLDF military facility.
+enough to influence Rigil Kentarus's jump points or climate, though                                                                                                                                                                    Today, Riken Minor hosts a diverse range of biomes stocked almost
+it turned the colony's "night" to a bright "twilight" for over half the                                                                                                                                                                entirely with plants and animals from Terra, while its native life exists
+year. The planet ran warmer than Terra, with an average equatorial                                                                                                                                                                     only in laboratories or near deep sea vents.
+temperature of 28�C to Terra's 25�C, and possessed large deserts in the
+heart of its two super-continents, Arabia and Worrens. However, its rich                                                                                                                                                                  The system's rather convoluted cultural and political history stems
+and varied terrain elsewhere made it an easy "starter colony" to help                                                                                                                                                                  from the colonial founding, which differed from that of New Earth. New
+humanity find its feet among the stars.                                                                                                                                                                                                Earth was settled under direct Terran Alliance authority because this
+                                                                                                                                                                                                                                       was the only viable compromise to dole out "a new paradise" between
+   The most annoying issue for the new colonists was the world's tidal                                                                                                                                                                 nine billion Terrans and their two hundred polluted, cramped nations.
+lock to its close-orbiting, Mars-sized moon. This imposed a grueling                                                                                                                                                                   The Kentarus colony, on the other hand, was under no such pressure.
+56-hour day with extreme afternoon and pre-dawn temperatures. It                                                                                                                                                                       After all, it would be humanity's second interstellar colony, not the first,
+also meant one hemisphere of Rigil never saw Riken Minor.                                                                                                                                                                              and thus scarcely registered in the popular consciousness. It followed
+                                                                                                                                                                                                                                       the pattern of many other early twenty-second century colonies: it
+   Upon its discovery, Riken Minor was deemed "habitable" only in the                                                                                                                                                                  was founded independently of the Alliance, albeit by members of the
+sense that a human would not immediately die if they were exposed                                                                                                                                                                      Alliance and their colonial corporations. The colonies were regarded
+to its surface. Its thin, lightly oxygenated nitrogen atmosphere                                                                                                                                                                       as extensions of the founding nation. Islamic nations of Terra and the
+supported a sparse ecology that shared roots with Rigil Kentarus's life,                                                                                                                                                               Alliance had invested large parts of their sovereign wealth funds (the
+a demonstration of panspermia. Plants, sluggish insects, and aquatic                                                                                                                                                                   fruits of petrochemical resources exhausted in the twenty-first century)
+invertebrates huddled in protected niches of the dry world and its                                                                                                                                                                     into the Deimos Project. For this, they had been promised a first-rank
+15 percent water coverage, seeking refuge from temperatures which                                                                                                                                                                      colony world. The original colony site, New Mecca, was established
+soared above 70�C during the long day and plummeted below -40�C                                                                                                                                                                        on the temperate, forested continent of Arabia. Plans called for Rigil
+during the night due to the moon's thin atmosphere. Riken Minor was                                                                                                                                                                    Kentarus to gradually be settled district by district, continent by
+picturesque in Rigil's sky (at least in the hemisphere that could see the                                                                                                                                                              continent, until it reached a population of about one billion several
+giant moon) and its 0.5 G environment was exotic, but the moon would                                                                                                                                                                   centuries in the future.
+not be a truly viable colony until after a 100-year terraforming program
+finished in 2330. Then, swathed in 85 percent water coverage and                                                                                                                                                                          The original colonial organization encountered trouble within
+possessing a thicker atmosphere (if not up to standard pressure), Riken                                                                                                                                                                a decade. Few citizens of the founding nations were interested
+
+        DUSKY                                                                                ER   UNDOS            HUES                                                                                                                                          SHIMMERWOOD
+          SEA                                                                                    M
+                                                                                                                                                                                                                                                                                  THE B
+                                                                            THE OU                                 BAY                                                                                                                                                      Bad Driburg
+                                                                                 T
+                                                                                                                                                                                                        DUSKY                                                                                                                                                                       DUSKY
+                                                                                                                                                                                                          SEA                                                                                                                                                                         SEA
+                                                                            S R E AT C H I N O O K S A N D S                                                                                                                                                                                               ATHOLITHICS
+                            NDO MOUNTAINS                                                                                         TTES
+                         MU                                                 G
+
+                                      DRY EYE                                        R E N FERA
+                                                                            WOR                                          L BU
+
+                 AMA'S                                                                             STBOG                                                                                                                                                                    STRAIT OF PTOLEMY
+               M JADA                                                                            DU
+                BA                                                                                        BEEGAN'S
+                                                                                                             BAY
+        UNDOS                                                               SMOKEFREE PEAKS                                                       TH A ZH AE R D S                                                                                               Arlington                                               Bromo
+                                                                                                                                                        Mesopita                                                                                                                                                        (Volcano)
+MINI M                   MOONVIEW COAST        Hydra Eel                                                                                                                                                                                                                     TOLIMAN
+                                               Preserve                                                                                                                                                                                                     ICA
+                                                                                                 Beegan's Toadfish                                                                                                                                                           Merapi
+                                                                                                       Preserve                                                                                                                                                             (Volcano)
+
+               Seabug                                                                                                                                                                                   Malibu                                   ER I)
+               Preserve
+                                                                                                                                                                    C A L D G E R R E A E N S
+                                                                                                                                                                                                                   Arickaree           A M B A SWIM
+
+                         FALLOW                                                                                                                                                                                    L E D U BASIN                                 Krakatoa                                                                                                                                      Ctesiphon
+                            SEA                                                                                                                                                                                                                                  (Volcano)
+
+                                                                                                                                                                                                                TT W                   Williamsburg                                                                                                                                             First Circuit  CHILDREN OF
+                                                                                                                                                                                                        LI NE                                                                                                                                                                                      Center      DAMAVAND
+
+                                                                                                          Asem                                                      VERDUGO                                                            Paddington Metals
+                                                                                                                                                                     SOUND                                                                   Boneyard
+                                                                                                  H E B L A D E U D A G R � T H S E S 'S RLO OYO                                                                (                                                                                                                  IREDON
+                                                                                                 T FO ARR                                                             Marietta                                                                   (Volcano)                                                                         ATOLL                                                          ARABIA
+
+                                                                                                                                                                                                        Minnesota          BUNGULA                                                                                                                                                                                                 New Mecca
+
+                                                                                                          Sintang                                                                                                  THE RISE                                                                                                                                                         CROSSP                         JAGGED BIGHT               Kve Forge
+                                                                                                                                                                                                                              Raung                                                                                                                                                    BA ROAC  Crossguard Station
+                         BABY                                                                                                     NTICLINE                                                                                                                                                                              OFFSHORE   Qob�d                                                  YH                                                                  Cadastre
+                         BIGHT                                                                                                                                                                                              (Volcano)                                                                                    WOODS                                                                       (Militia HQ)                                         (Records Vault)
+                                                                                                                                                                                                                                                 ARABIAN
+                                               S U DC A I B R E Q H U 'E S                                               PRIME A                                                               Stroner                                               SEA                                                                                             NARTS
+                              A R A B I A Unayzah                           UPPER
+                                                                            BIGHT                                                                                                                                                                                                                                                                           O V E R W B A R SA S H
+                         Har Berezait
+                                                                                                                                                                                                                                                                                                                                   Kurdal�gon
+
+                                               Mishlah                      Medina                                                                                                                                                                                                                                                                                                              ARABIAN
+                                                                                                                                                                                                                                                                                                                                                                                                    SEA
+                                                                                  LOWER
+                                                                                  BIGHT
+
+                                                                                                                                                                                                                                       REMOTA                                                                                              W�rgon
+                                                                                                                                                                                                                                        Resorta
+                                         ARABIAN
+                                             SEA
+
+                                                                                                                                                                                                                                                                                                                                           SINDUKHT
+
+                                                                                                                                                                                                                   5
+
+
+Atlas
+
+in immigrating, with issues ranging from disinterest in leaving            government and aegis of the Hegemony, Rigil Kentarus became one
+comfortable lives on Terra to religious questions about performing         of the wealthiest, most protected systems in human space. It was never
+the Hajj and orienting with Qibla. (The floodgates of Islamic              attacked during the Age of War and its divisions later served ably in
+interstellar colonization would only open in the twenty-fifth century,     the Reunification War. Its cities grew to heights and beauty surpassed
+directed toward such areas as the Combine's Azami.) By 2130, entire        by only a few worlds of the Hegemony, and its natural beauty put it
+sub-continents were being sold to other colonial development               on the vacation circuit of the Inner Sphere's Star League-era nobility.
+corporations. There were a dozen colonies and as many capitals on the      Its population stabilized at about 1.5 billion--much less than the
+planet until the Terran Hegemony centralized a planetary government        Hegemony planetary average, but Star League-era Kentarans seemed
+in New Mecca in 2322.                                                      uninterested in large families or attracting immigration.
+
+   The world's other supercontinent of Worrens was heavily settled            The system's downfall to its current, diminished state involves two
+by Terra's southern European nations in the 2130s, while a North           devil's pacts separated by several centuries. First, Rigil Kentarus was
+American colony began belatedly in the 2170s on the archipelago-           particularly aggrieved over the "damages wrought by the disastrous
+continent of New Dubai. (This was soon renamed "Little America" by         child on Terra," to quote contemporary Kentaran opinions about
+all Kentarans except the American settlers, who prefer "New Dubai"         Richard Cameron. The world's nobility enthusiastically embraced
+to this day.) The system received an economic boost when hungry            Amaris's plans in exchange for "economically stimulating local
+terraforming corporations lobbied the Alliance Parliament to terraform     government reform," which meant they were able to dismiss much
+Riken Minor, which appeared to be
+a good replacement for the recently                                                                                  of the Hegemony-installed
+completed Lowell Project.                                                                                            government's regulatory structure
+                                                                                                                     and democratic features in favor of
+   In the twenty-third century,                                                                                      more direct rule. The nobles soon
+Terran political strife drove                                                                                        found themselves inadequate to
+intelligentsia to comfortable safe                                                                                   the task of running a planet that
+havens like Rigil Kentarus. This                                                                                     was suffering the effects of orbital
+turned the colony into a center                                                                                      bombardment and the collapse
+of higher education and art that                                                                                     of its interstellar banking industry
+prospered without interference                                                                                       (both due to Amaris's actions), and
+from Terra's government, which                                                                                       the deregulation they embraced
+was more focused on itself than                                                                                      with a religious zeal only resulted
+its colonies. The new, dynamic                                                                                       in further economic turmoil.
+Hegemony that grew from the                                                                                          Their mismanagement created
+ashes of the Alliance had some                                                                                       numerous domestic critics, who
+allure for Rigil Kentarus, but the                                                                                   found the "streamlined and direct"
+Hegemony demanded a surrender                                                                                        government had streamlined away
+of autonomy. It took a great deal of                                                                                 civil rights. Firings and arrests
+peaceful persuasion for Rigil Kentarus to join the Hegemony, which         of critics were insufficient to quiet domestic unrest against the
+occurred only after a narrow vote.                                         reformed Kentaran government and Amaris, leading to the creation
+                                                                           of concentration camps and later death camps. Rigil Kentarus was,
+   This initial disinterest in Hegemony membership was reflected in        in fact, one of the extreme cases of the Amaris Coup, but ComStar
+the lackluster performance of Kentaran troop levies in the Hegemony's      popularized the system's travails as the norm of Amaris's rule. Shoddy
+"campaigns of persuasion." In the most extreme example, a well-            historians continue to promulgate this version of the Coup.
+equipped Kentaran mechanized infantry brigade routed when faced               The SLDF-backed successor government was little better. The
+with a light minefield and irregular infantry resistance on Denebola,      post-Amaris system government led an enthusiastic purge of Amaris
+abandoning the Terran infantry regiment they were attempting to            collaborators, even carrying that purge to other systems like the
+relieve. In a glowing moment of Hegemony Armed Forces history,             notorious Windsor-Small massacre on Mars. However, the regime
+the outnumbered Terrans defeated the Denebola militia in detail. The       mostly focused on killing Rigil Kentarans in what became known as
+less-reported conclusion is that the regiment then carried out James       the"Kentaran Terror."The first post-Amaris government fell to a military
+McKenna's direct order to decimate the Kentaran unit for cowardice.        coup by the system militia when Kerensky's Exodus was announced,
+Many other flagging Hegemony militias found new backbone in Rigil          but its replacement soon found itself executing as many domestic
+Kentarus's shaming.                                                        opponents as its predecessor. The ongoing "Kentaran Terror" meant
+                                                                           that, unlike many Hegemony systems, Rigil Kentarus did not object to
+   By the 2330s, a new generation of Kentarans had grown up during         annexation by an "outlander House." The Lyran conquest (or liberation)
+the flowering of the Hegemony and were considerably more patriotic         of the system during the First Succession War brought stability and an
+than their parents. They made the world shine as a critical center of      end to the cycle of violence.
+learning in the early twenty-fourth century and helped the Alliance-          The now-impoverished system received less attention from other
+ravaged Terran university system get back on its feet. The Hegemony        Houses than some of its ex-Hegemony neighbors, though it traded
+centralized the system's politically separated colonies with a new
+system-wide government housed in New Mecca. Under the new
+
+                                                                        6
+
+
+Atlas
+
+hands between the Draconis Combine and Free Worlds League                      the Jihad caused the world's atmosphere to be listed as "tainted" for
+several times across the Succession Wars. These exchanges led to the           decades by governments and travel agencies around the Inner Sphere,
+destruction of the original capital, New Mecca, in 2827, ironically by         though the worst problems were found primarily near urban centers.
+Lyran forces seeking to liberate the world. The Free Worlds League
+Militia's poor and inexplicable concentration of troops in the city               In the years after the Jihad, Rigil Kentarus showed little sign of being
+made the Lyran decision to employ nuclear weapons a simple one. As             one of humanity's oldest colonies. After the Jihad and Succession
+a bonus, the local politicians who had courted and collaborated with           Wars-era Lyran immigration, Stone's forced migrations nearly erased
+the Free Worlds League were also present in New Mecca at the time of           the old, geographically variated Kentaran cultures. (The world is
+its leveling.                                                                  perhaps one of the few where the Republic's programs achieved
+                                                                               the desired melting pot effect.) The post-Jihad population was more
+   As part of its recovery, the system courted ComStar business and            interested in reconstruction than preserving political identities and
+moved strategically valuable industries far from population centers.           successfully rebuilt a beautiful world, even eliminating the last traces
+The world that emerged from this rebuilding in the fourth millennium           of bioweapons in 3130 and convincing agencies around the Inner
+was unimportant but comfortable, though generations of low birth               Sphere to again list the world as having a breathable atmosphere.
+rates and lingering bioweapon contamination meant its population
+was barely half its modest Star League-era peak.                                  The Kentaran ecosystem has survived a thousand years of humanity's
+                                                                               follies, and the new cities embrace this resilience. The new urban
+   Two centuries of relative peace and close ties with ComStar led Rigil       centers are compact and partly built with materials recycled from the
+Kentarus to a second devil's pact. Many former Hegemony systems                ruins of the old, leaving little trace of past habitation on the world.
+joined the Word of Blake Protectorate either to renew ties with Terra          Many new cities favor the sites of old Star League-era cities, which were
+or at Blakist gunpoint, but the Kentarans joined because they were             more conveniently located near rivers and harbors than the Succession
+believers in Blake's Word. Indeed, the large campuses around ComStar's         Wars-era habitations. The dominant architectural style is "Stone's
+First Circuit center on Rigil Kentarus meant there was a higher number         Exuberance," which consists of seamless glass facades and soaring,
+of fundamentalist Word followers on Rigil Kentarus than on jaded,              multi-spired towers interconnected by strings of linear apartments
+more populous Terra. The Kentarans'tenacious, scorched earth defense           and glass-roofed streets. These amount to semi-planned arcologies,
+against Stone's Coalition saw more than half the planet's surviving cities     which critics denounce as "akin to being trapped in endless malls."The
+damaged by tactical nuclear weapons and bioweapons deployed by                 new infrastructure includes high-speed maglev rail between cities
+the defenders. This understandably enraged the Wolf and Ghost Bear             and a mixture of trams and light rail inside urban areas. The world's
+liberators, but they had few targets against which to vent their fury. The     air transport is under-developed because of its expense compared to
+militia culprits usually died with their weapons as they attempted to          rail. Likewise, the planetary government only maintains surface roads
+lure in Clan troops, while the civilian refugees suffered under misaimed       near cities; old transcontinental highways have gone generations
+bioweapons that barely impacted the Clans. The lingering effects of            without serious maintenance. Like many worlds in the Inner Sphere,
+                                                                               water transport forms a critical but overlooked part of Rigil Kentarus's
+                                                                               infrastructure, and the world is blessed with deep harbors and straits
+                                                                               that allow numerous Avalonmax-class freighters to ply the seas.
+
+                                                                                  An exception to this new, blended world is, ironically, the capital
+                                                                               district of New Dubai (still informally known as "Little America"). This
+                                                                               isolated, temperate chain of volcanic islands stands out on modern
+                                                                               Rigil Kentarus for largely retaining its original colonial population
+                                                                               composition. The islands are poor in mineral resources but densely
+                                                                               populated with some sixty million residents, who have spent the past
+                                                                               half millennium happy that their light industry, forestry, fishing, and
+                                                                               mountain-climbing wheat terraces attracted the attention of few
+                                                                               invaders. After New Mecca's demise, the planetary capital relocated
+                                                                               to Minnesota, a minor island fifty kilometers from the nearest
+                                                                               large city. Minnesota is notable for having the lowest per-capita
+                                                                               population of any planetary capital city in the Inner Sphere, with
+                                                                               only 27,000 permanent residents. Little Americans loudly prefer to
+                                                                               work in their fields, microchip factories, and tourism jobs rather than
+                                                                               seek out the civil service and orbital bombardment opportunities
+                                                                               of Minnesota. (Historically, even the planetary militia and various
+                                                                               invaders concentrated on Mesopita, a spaceport city on Worrens.)
+                                                                               Local architecture leans toward High Terran Alliance, a distinct style
+                                                                               from the rest of the world. To encourage tourism, locals play up
+                                                                               American culture, though with less authenticity than even the Marian
+                                                                               Hegemony's "Roman" culture. Despite the "historical revival" efforts by
+                                                                               locals, tourists are usually more interested in the autumn color change
+
+                                                                            7
+
+
+                                      Atlas
+
+in Little America's deciduous forest-covered mountains than learning
+how ancient Terran national leaders won global wars with their lasso-
+tossing, buffalo-riding skills.
+
+   Riken Minor's diminished population also lives in relatively few
+cities, but these are low-density suburban sprawls that grew from
+Jihad-era refugee camps. The well-off but poorly-planned cities cover
+thousands of square kilometers along the coastlines of Riken Minor's
+warm, sometimes tempestuous seas, which provide diets rich in
+seafood and little else. These cities are either near the meridian of the
+pro- and ante-Rigil hemispheres that put Rigil Kentarus scenically just
+above the horizon, or the cities are on the permanent far side. Unlike
+the well-planned reconstruction of Rigil Kentarus, these sprawls are
+chaotic, basic services are haphazard, and utility access is uneven.
+However, most residents are fairly well off, as the poorly regulated
+private utilities, agriculture, and construction industries are constantly
+seeking new markets and customers, and competition keeps them
+affordable. City streets are frequently patchworks of repairs and
+potholes as three utility companies battle for business in one block,
+and reliability is atrocious, but few people on Riken lack necessities due
+to unavailability.
+
+   Riken's government has been able to establish some mass transit
+along main roads with trolley buses, but most personal transport is
+by electric and fuel cell cars on shoddy roads. Airships thrive in the
+low gravity and predictable weather of the tidal-locked moon, not
+only supplying long-distance transport but also serving as skycranes
+for the booming construction sector in cities. Visitors, however,
+may be unnerved by poorly maintained airships flying skyscraper
+modules overhead.
+
+   The moon's cities deliberately possess the common feature of being
+far from its military bases (and recently discovered Castle Brian ruins)
+that are directly under the larger world. During both the Coup and
+Jihad, the Riken cities of the sub-Rigil point were bombarded from
+orbit and struck with bioweapons. While Riken's human population
+is only now recovering, the mostly uninhabited world has seen its
+imported Terran ecosystem thrive after humans stopped bothering
+most of it. Today, only some stubborn holdouts persist in generations-
+old refugee camps, increasingly embittered that employment
+opportunities flow to the meridional and antipodal cities and that the
+tax-starved government will not invest in their camps. If the refugees
+had any significant weaponry or neighbors, they would probably
+resort to raiding or revolt.
+
+                                                  8
+
+
+                a Time of War Adventure Seeds
+
+GIVE US YOUR FOOD AND AMMO
+
+Recommended Group Size: 1-4 player characters
+Recommended Group Type: Pirates, Military, Mercenary, Security/Police
+Recommended Skill Levels: Green-Regular (Key Skill levels of 1-4)
+
+   The perpetually ignored refugee camps around Riken Minor's military bases have nursed grudges for generations over their treatment by the Republic
+of the Sphere. The Republic's approach to dealing with the Jihad-ravaged world was to give local governments just enough aid to kickstart the recovery
+process, and Riken Minor's government spent its aid money where most of the population was: relocating far from the military bases. Those who didn't
+want to give up their land received minimal amounts of support. When the Kentaran militia sought to rebuild those military bases, they found the
+refugees living near them ill-educated and ill-skilled even for construction work, let alone filling jobs on militia bases, so outsiders were hired instead.
+The ongoing refugee camp protests get enough attention that a trickle of further aid is supplied, but not enough to change the government's preferred
+policy of relocating refugees to new cities elsewhere on Riken. Of course, the refugees don't want to leave.
+
+   The refugees' protest campaign has always included a low level of violence and even terrorism against the government and militia, though never
+enough to rise to the level of a resistance movement or merit a crackdown. But recently, small bands of BattleMechs and tanks, mostly Star League-era
+hardware, began attacking militia supply shipments and commissaries. The refugees are thrilled that so much of the pirates' loot is ending up in their
+hands and seem to think the pirates hail from among them. This, of course, doesn't answer the militia's burning question: how did refugees get their
+hands on SLDF Royal units?
+Complications: A few obstacles for players to tackle.
+Fight the Man: While attempting to question locals near the area of 'Mech banditry, a protest brews around the PCs and turns into a riot. The protestors
+
+   are not friendly to outsiders, which will give PCs problems if they're investigators or hope to get in with the locals.
+12-Meter Tall Protestors: Whether the PCs are caught in the riots or not, several badly piloted SLDF-model light 'Mechs begin interfering with the
+
+   investigation.
+Friendly Fire: Rumors lead the local government and militia to believe the PCs are working with the pirates, and make several attempts to apprehend
+
+   the PCs for "enhanced questioning."
+   Tips: This gives players an opportunity to battle in an unusual environment with low gravity of 0.5 G (see p. 237, A Time of War).
+
+                                                 9
+
+
+                a Time of War Adventure Seeds
+
+IN THE HALLS OF THE MOUNTAIN KING
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Pirates, Military, Mercenary
+Recommended Skill Levels: Regular-Elite (Key Skill levels of 3-8)
+
+   The PC's efforts have led to an interesting fact: the ruins of the Star League fortifications on Riken Minor were not simple military outposts, as explorers
+and archeologists thought for centuries, but a Castle Brian. Refugees looking for salvageable equipment managed to break through into the heart
+of a facility that had eluded detection for centuries. They found ranks of gleaming Star League Defense Force BattleMechs, tanks, and other military
+equipment that would allow the refugees to finally "make it big." Cooler heads suggested that the wiser idea would be to sell the fortune in historical
+hardware to collectors or to the Republic, but most loudly disagreed. After all, the refugees had never been treated fairly by the government, which
+wanted to give them a pittance and force them to move away from their precious land. Now they could take what they were owed.
+
+   Whether the player characters are pirates defending their barely functional Castle Brian or the unfortunate troops that have to seize the fortification,
+it's going to be a messy fight--and a glimpse of why the Liberation of the Hegemony was so difficult for the SLDF.
+Complications: A few obstacles for players to tackle.
+The Walls are Attacking!: The Castle Brian has water traps, crushing walls, and minefields in its internal tunnel network; see p. 14.
+
+   Deferred Maintenance: While the Star League built well, five centuries of deferred maintenance have rendered many of the trap tunnels and internal
+   communication systems useless. Any time a player (or the GM) wants to activate one of the turreted weapons or traps (see p. 14), roll 2d6: on 9 or
+   higher it works.
+Reinforcements: A group of refugee volunteers (Gunnery Skill 6, Piloting Skill 7) with half the Battle Value of the player character's force enters the battle.
+   Their atrocious skills in a BattleMech are partly compensated by their use of Royal BattleMech variants. If the PCs lack BattleMechs, create comparable
+   reinforcements of similar type as the PCs' equipment, i.e. infantry, tanks, etc.
+   Tips: This battle allows players to explore the unusual defensive architecture of the Riken Minor Castle Brian (p. 13), as well as the rules for Castles Brian
+found in Tactical Operations, p. 141 and Jihad Hot Spots: Terra, p. 203.
+
+                                                 10
+
+
+Rules Annex
+
+                            The following section is designed to assist both players and
+                         gamemasters with guidelines and reference tables for using Objectives
+                         to create games and/or campaign based on the target systems,
+                         factories, or cities described herein. The following rules primarily rely
+                         on the players' understanding of the core game rules found in Total
+                         Warfare (TW) and Tactical Operations (TO), but additional references
+                         may be made to Strategic Operations (SO).
+
+                            Players and gamemasters alike should realize that these rules are
+                         substantially less rigid than core rules. Players creating tracks and
+                         scenarios using the material in this annex are encouraged to accept,
+                         modify, or even completely ignore these guidelines if they prove
+                         too cumbersome.
+
+                      USING PLANETARY DATA
+                            The planet in this supplement is presented with a block of basic
+
+                         planetary data. This data provides key details that players can use to
+                         further tailor their game play, reflecting the unique features of the
+                         world. The following information identifies the core rules that apply,
+                         based on the indicated world data.
+
+                      STAR TYPE, POSITION IN SYSTEM,
+                      TIME TO JUMP POINT
+
+                            These lines are most pertinent to the advanced aerospace aspects
+                         of gameplay defined in Strategic Operations, and will generally have no
+                         impact on games that focus entirely on ground combat.
+
+                            Star Type identifies the color, size, and stability of the world's primary
+                         star, as well as how long an arriving JumpShip requires to charge its K-F
+                         drive while in system (using only its jump sail). Particularly large and/
+                         or unstable stars can be prone to odd lighting effects that can affect
+                         combat, such as glares and solar flares. Rules for Glare and Solar Flare
+                         effects may be found in Tactical Operations (see p. 58, TO).
+
+                            Position in System indicates how many orbital positions away from
+                         the star the world orbits; an "orbital position" may be held by other
+                         planets or asteroid belts.
+
+                            The Time to Jump Point indicates how many days' worth of travel
+                         DropShips accelerating (at 1 G, the same acceleration produced by
+                         gravity on Terra) would take to travel from the system's standard zenith
+                         or nadir jump points to the world. This transit time includes a mid-point
+                         turnover and 1-G deceleration rate as well, which are standard transit
+                         rates to and from most worlds. Longer distances between the world
+                         and its local jump point mean longer transit times for incoming vessels
+                         and thus more time for local defenders to arrange defenses once they
+                         realize there are inbound attackers.
+
+                      NUMBER OF SATELLITES
+                            This line indicates how many natural satellites (moons) the world
+
+                         has (and their names, if applicable). Many orbital facilities may be
+                         found in the LaGrange Points (regions where the gravitational forces
+                         between the planet and its moon or moons cancel each other out),
+                         and some of these same points (specifically, places near the L-1 points)
+                         are occasionally used as "pirate points" by daring raiders who wish
+                         to radically cut down transit times and local defense preparations.
+                         In night combat situations, worlds with one or more moons or rings
+                         may produce lighting effects caused by solar reflections off the lunar
+                         surfaces (depending, of course, on lunar phases), while worlds without
+                         any moons at all may present equally distracting effects. To reflect
+                         these possible effects as applicable, see the Full Moon Night, Moonless
+                         Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+           11
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                 HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct affect on the performance of virtually     the planet, indicating its ability to transmit signals to other systems
+                                                                             nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds        and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran      forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are         by most civilized realms.) Class A stations reflect major interstellar
+significantly lighter. The full effects of gravity on combat may be found    communications hubs, while Class B stations usually send transmissions
+on p. 55 of Tactical Operations.                                             in massive bundles less frequently. Although any HPG can send an
+                                                                             emergency signal to a nearby system within hours of an attacking
+ATMOSPHERIC PRESSURE                                                         force's discovery, many raiders target worlds with Class B stations (or
+   This detail describes the relative density and breathability of the       no stations at all), in the hopes that their arrival will raise the alarm
+                                                                             among nearby systems more slowly. Assault forces, meanwhile, may
+local atmosphere, and can have a profound impact on game play if the         target Class A worlds in an effect to secure a realm's communications
+atmosphere is anything but "Standard (Breathable)." Thinner or Thicker       hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                    Native Life describes (in very basic terms) the highest level of native-
+atmospheres classified as Tainted or Toxic can affect how various            born life forms the world has. More life-barren worlds in the Inner
+combat units' function and suffer damage in game play. For rules             Sphere may be host only to microbes or plants, while more evolved
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations          planets often host their own species of animal life up to and including
+for pressure variations, and p. 56 of Tactical Operations for Tainted and    mammals. Though this rarely impacts a planetary campaign, it cannot
+Toxic Atmosphere effects.                                                    be ignored that many local creatures can pose a threat--or a boon--
+                                                                             to raiders and invaders in some circumstances, ranging from being a
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     source for local food in the event of supply shortage, or a hazard to
+   A world's Equatorial Temperature helps define whether the world can       establishing secure perimeters while operating outside of vehicular
+                                                                             protection. This detail, however, does not cover introduced species the
+be broadly classified as hot, warm, or cold by indicating the temperate      human population may have imported to the world, so while a target
+(in degrees Celsius) it averages at the equator--typically the warmest       world may be host only to native-born trees, horses originally raised on
+region on the planet's surface. Temperatures at the north and south          Terra may yet make an appearance.
+pole of most worlds may average as much as 30 degrees colder than
+at the world's equator, but it is always important to know that local           Population defines the number of humans estimated to be
+conditions such as weather and terrain can vary these averages               living on world. Worlds with particularly high populations--those
+somewhat. Nevertheless, the equatorial temperature helps players             numbering in the billions--are often highly developed, with many
+gauge whether much of the world will likely be arctic, tropical, desert,     major cities. Sparsely populated worlds--with populations in the
+and so forth. If gameplay falls in regions where temperatures are            millions or less--are less likely to have major cities than they are
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature         small towns or even tiny outposts and domed arcologies. As a more
+rules (see p. 62, TO), will apply.                                           densely populated world often raises the threat of local armed
+                                                                             resistance or merely more eyes to spot incoming invaders and more
+   Surface Water reflects the percentage of the world's surface that is      voices to raise an alarm, raiders tend to target lower populace worlds,
+covered in water, and essentially defines whether the world might be         while invaders often attempt to secure the greater manpower and
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or      SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,             The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,             broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy            series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.         in this code versus "D"s and "F"s will generally denote a world that is
+                                                                             more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                               than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                 role-playing aspects of game play, an in-depth explanation of this code
+                                                                             structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                     LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which    identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations       listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of       located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these        speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot         other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             12
+
+
+Optional Rules
+
+RIKEN MINOR CASTLE BRIAN                                                         invaders. The Castle's designers also created numerous hallways where
+(CENTAUR CASTLE)                                                                 lengthy sections of the ceiling would crush hostile forces underneath
+                                                                                 hydraulically, as opposed to the more typical command-detonated
+   Though historians and generals alike have long stated that the Terran         (and permanent) collapsing of selected sacrificial tunnels.
+Hegemony's core systems lacked a Castle Brian, recent archeological
+excavations and activities by resistance groups on Riken Minor proved               Riken Minor's extensive water supplies were another feature utilized
+this incorrect. In fact, the "SDS facility" and "scattered garrison facilities"  by the Castle Engineers, as numerous tunnels were rigged to be
+at Riken Minor's sub-Rigil pole were the tip of a particularly secretive         quickly flooded. Wall sections would be opened and closed to cause
+Castle Brian.                                                                    a submerged force to be washed against solid obstructions, while
+                                                                                 dragged in a deliberately confusing direction. Flooded tunnels would
+   Completed in 2419, the Riken Minor facility was one of the original           have also been effective at disrupting tunneling efforts.
+Castles commissioned by Brian Cameron. Intended as a second line
+of defense in case an invasion breached the line of Castles along the               It should also be noted that the overall tunnel network of the Riken
+Hegemony border, the Riken Minor Castle was also on the short list               Minor Castle has a large number of opportunities to align very lengthy
+of facilities from which relief missions to a besieged Terra would be            tunnels, presumably to provoke poorly trained or inexperienced
+based. The Hegemony intended for the Riken Minor Castle to be as                 troops to overstress their equipment by maintaining excessive speeds
+secret as possible, and it was occupied by only a small maintenance              compared to 1 G environments.
+contingent for much of its existence. These maintenance crews all
+hailed from outside the Rigel Kentarus system, and official records                 Other obstacles are more typical of all Castles Brian: pit traps
+suggest that they may have even been uninformed about the exact                  intended to capture 'Mechs and vehicles, minefields, vibrobomb fields
+location of their posting. As these maintenance crews nicknamed the              and hidden weapon emplacements.
+facility "Centaur Castle," it is debatable to what extent these efforts at
+secrecy succeeded.                                                               GAME RULES
+                                                                                    Using a Castle Brian complex in a game can create a battle unlike
+   The Riken Minor Castle was not activated during any of the Hegemony
+or the League's main conflicts. During the Coup, Stefan Amaris was               many others. It will also require more preparation on the part of the
+able to quickly overrun the SLDF garrison in their surface facilities with       GM; in fact, the presence of a GM is strongly encouraged, even if the
+subverted local militias, giving the Castle scant opportunity to prove           Castle is actively defended by a player-run force. There are several
+its worth. A moderate amount of orbital bombardment contributed                  premises under which the Riken Minor complex could be the site of
+to the appearance of complete destruction. The Castle Brian was little           a battle, even if these never happened historically: Hegemony forces
+involved in the liberation that followed, as the battles focused on              defending against a Draconis Combine invasion, SLDF forces defending
+Amaris's garrison and SDS facilities. Finally, many local records were           against Amaris attackers, or SLDF forces attacking Amaris troops inside
+lost in the Kentaran Terror. All these factors have no doubt contributed         the Castle. The Castle might have also come into play during the Word
+to its obscurity. Its rediscovery is a relatively recent event, and treasure     of Blake Jihad, or during the Dark Age. In the thirty-second century,
+hunters have begun probing the extensive facility in growing numbers.            refugees lingering from the Jihad use the Castle Brian as a base of
+                                                                                 operations for insurrection against Riken Minor's government.
+   The construction of the Riken Minor Castle Brian is similar to most
+Castles Brian. It is capable of supporting two Star League Brigades of              For reference, please consult the following rules:
+troops and has numerous hidden exit tunnels covering a few hundred                  � Automated Weapons (p. 133, TO)
+kilometers. The troops themselves have many underground housing                     � Castle Brian Complexes (p. 141, TO)
+facilities at their disposal. Each is capable of supporting about a                 � Castle Brian Game Rules (p. 203, Jihad Hot Spots: Terra)
+regiment of troops, and the complex is believed to have at least twelve,            � High/Low Gravity (p. 55, TO)
+and possibly as many as twenty such regimental complexes, such                      � Minefields (p. 207, TO)
+that the assigned Brigades can easily adjust where they are stationed               For an encounter similar to a more typical BattleTech game, it may
+within the Castle. Of note is the large number of aerospace launch and           be sufficient to use the Reinforced Weapons Bunker rules (p. 204,
+landing points, intended to deploy a significant number of Aerospace             JHS:T) along with some ground forces, and a few Castle Brian Weapon
+Fighters and small craft. While not of a scale and capability to label the       Emplacements (p. 209, JHS:T).
+facility a Port Castle, written records do indicate an intent for the Riken         To run a game inside the complex, players can use the Ishiyama
+Minor Castle to disrupt shipping to Rigel Kentarus itself, and to insert         Arena maps from the Solaris MapPack to simulate natural caves that
+troops there, in the event the world was occupied.                               connect to the complex (subsequent to damage or earthquakes), while
+                                                                                 a single urban map could adequately simulate one of the regimental
+   A large volume of tunnels exists between each of the main garrison            complexes (both living quarters, hangars and storage). The long,
+locations in a crude honeycomb pattern. Taking advantage of the                  honeycombed tunnels are best drawn manually on the back of hex
+low gravity, engineers installed a vast quantity of adjustable walls.            maps, using 10 to 15 hexes (300 to 450 meters) for each "spoke." Block
+During infiltration by hostile forces, these walls could be manually             off portions that are unexplored, use physical objects to indicate
+or automatically opened and closed to split the invaders, or to lead             portions that have been closed off by moving walls.
+them astray. Friendly forces (using the tunnels' communication                      Using a variety of traps may make for more interesting game play.
+systems) were kept informed about the correct path, while confusing              Typical traps would include minefields using conventional, command-
+or deceptive markings and tunnel configurations sought to frustrate              detonated and vibrobomb mines in a variety of layouts intended
+                                                                                 to confuse the enemy. For example: the defender could employ
+
+                                                                                 13
+
+
+Optional Rules
+
+combined minefields, which use command and vibrabomb minefields                                                    MAPSHEETS TABLE
+to let lighter units pass without incident while detonating against
+heavier assets.                                                                          2d6 ResultRIGIL KENTARUS                     Map
+                                                                                                2                      Streams (Map Pack: Grasslands)
+RIKEN MINOR'S FLOODING TUNNELS                                                                  3                  Rolling Hills #1 (Map Pack: Grasslands)
+   The engineers that built the Castle used the moon's abundant water                           4                   City Street Grid/Park #1 (MS4, MSC1)
+                                                                                                5
+sources to beneficial effect. Numerous tunnels can be flooded by                                6                         CityTech Map* (MS2, MSC1)
+destroying a series of baffles via remote detonation. In modern days a                          7                           Desert #1 (Beginner Box)
+number of these baffles have failed due to age and poor maintenance,                            8
+creating tunnels certain to be flooded for centuries. Players, meanwhile,                       9                         Moonscape #1 (MS5, MSC2)
+may want to have tunnels flood while they are occupied.                                        10                  Open Terrain #3 (Map Pack: Grasslands)
+                                                                                               11                   River Delta/Drainage #2 (MS4, MSC1)
+   Before game play begins, the GM must designate which hexes                                  12
+possess the flood valves needed to release water. Flooding a tunnel                                                        DropPort #2* (MS7, MSC2)
+requires the command to be given in any Weapons Phase; the flooding               *Urban map                       Rolling Hills #3 (Map Pack: Grasslands)
+effect will occur in the End Phase of the turn subsequent to the turn
+during which the command was given. For simplicity, the water will                                                     Desert Sinkhole #2 (MS3, MSC1)
+first affect the hex with the valve, immediately filling the entire hex
+from floor to ceiling, and then expand by one hex per turn in all                        2d6 ResultRIKEN MINOR                       Map
+directions unless blocked by a wall. Any BattleMechs that occupy                                2                       Lakes (Map Pack: Grasslands)
+a hex on the turn that it is being flooded suffer a +4 modifier to all                          3                        Moonscape #1 (MS5, MSC2)
+Piloting Skill Rolls and must make an immediate Piloting Skill Roll with                        4                  City Street Grid/Park* #1 (MS4, MSC1)
+that modifier to remain standing. Units in the hex with an open valve                           5
+suffer a +8 modifier instead of the +4 modifier. Other types of units are                       6                         DropPort #1 (MS7, MSC2)
+subject to being submerged.                                                                     7                        CityTech Map* (MS2, MSC1)
+                                                                                                8                         DropPort #2 (MS7, MSC2)
+   Whenever a Piloting Skill Roll fails for any reason in a flooding                            9                       Military Base #1 (MS7, MSC2)
+hex, the unit resolves Falling Damage (if any) and is immediately                              10                       Military Base #2 (MS7, MSC2)
+displaced one hex away from the flood valve (roll 1d6 for a random                             11                        Moonscape #2 (MS5, MSC2)
+direction if in the hex with the flood valve), taking damage as per                            12
+Skidding (p. 62, TW).                                                                                                     Desert #1 (Beginner Box)
+                                                                                  *Urban map                          Desert Sinkhole #2 (MS3, MSC1)
+   Optionally, the flood system may be less lethal and only fill a tunnel
+or chamber to Depth 1.
+
+   Other traps that might exist in a Castle Brian:
+   � A Hidden Gun Emplacement that shoots 10 NARC launchers at one
+
+      or two targets; to be combined with several NARC-LRM-equipped
+      buildings to fire against any units struck by NARC beacons. For
+      campaigns set after 3064, they can employ Explosive NARC Pod
+      ammo ensuring these turrets will be difficult to ignore, even if the
+      interlopers are equipped with ECM.
+   � Other Gun Emplacements with Automated Weapons that mount
+      a large quantity of weapon types, such as SRM launchers, and
+      limited ammunition durability. If the turret can run out of ammo in
+      just a few turns, the invaders may want to weigh the time needed
+      to destroy it versus sitting out the salvoes--especially if faced with
+      hostile defenders at the same time. Armoring the Emplacement
+      will further increase the dilemma and might warrant additional
+      ammo endurance.
+   � Several water-filled Depth 1 or deeper trenches, with numerous
+      submerged buildings that have Automated Torpedo launchers.
+      Command-detonated minefields can also be effective at causing
+      breaches to any that pass.
+
+                                                                              14
+
+
+                                                                                                                                                                                                                                                                                                                                  15
+
+                                                                                                                                                                                                        RIGIL KENTARUS
+
+        DUSKY                                                                                ER   UNDOS            HUES                                                                                                                                          SHIMMERWOOD
+          SEA                                                                                    M
+                                                                                                                                                                                                                                                                                  THE B
+                                                                            THE OU                                 BAY
+                                                                                 T                                                                                                                                                                                          Bad Driburg
+                                                                                                                                                                                                        DUSKY                                                                                                                                                                       DUSKY
+                                                                                                                                                                                                          SEA                                                                                                                                                                         SEA
+                                                                            S R E AT C H I N O O K S A N D S                                                                                                                                                                                               ATHOLITHICS
+                            NDO MOUNTAINS                                                                                         TTES
+                         MU                                                 G
+
+                                      DRY EYE                                        R E N FERA
+                                                                            WOR                                          L BU
+
+                 AMA'S                                                                             STBOG                                                                                                                                                                    STRAIT OF PTOLEMY
+               M JADA                                                                            DU
+                BA                                                                                        BEEGAN'S
+                                                                                                             BAY
+        UNDOS                                                               SMOKEFREE PEAKS                                                       TH A ZH AE R D S                                                                                               Arlington                                               Bromo
+                                                                                                                                                        Mesopita                                                                                                                                                        (Volcano)
+MINI M                   MOONVIEW COAST        Hydra Eel                                                                                                                                                                                                                     TOLIMAN
+                                               Preserve                                                                                                                                                                                                     ICA
+                                                                                                 Beegan's Toadfish                                                                                                                                                           Merapi
+                                                                                                       Preserve                                                                                                                                                             (Volcano)
+
+               Seabug                                                                                                                                                                                   Malibu                                   ER I)
+               Preserve
+                                                                                                                                                                    C A L D G E R R E A E N S
+                                                                                                                                                                                                                   Arickaree           A M B A SWIM
+
+                         FALLOW                                                                                                                                                                                    L E D U BASIN                                 Krakatoa                                                                                                                                      Ctesiphon
+                            SEA                                                                                                                                                                                                                                  (Volcano)
+
+                                                                                                                                                                                                                TT W                   Williamsburg                                                                                                                                             First Circuit  CHILDREN OF
+                                                                                                                                                                                                        LI NE                                                                                                                                                                                      Center      DAMAVAND
+
+                                                                                                          Asem                                                      VERDUGO                                                            Paddington Metals
+                                                                                                                                                                     SOUND                                                                   Boneyard
+                                                                                                  H E B L A D E U D A G R � T H S E S 'S RLO OYO                                                                (                                                                                                                  IREDON
+                                                                                                 T FO ARR                                                             Marietta                                                                   (Volcano)                                                                         ATOLL                                                          ARABIA
+
+                                                                                                                                                                                                        Minnesota          BUNGULA                                                                                                                                                                                                 New Mecca
+
+                                                                                                          Sintang                                                                                                  THE RISE                                                                                                                                                         CROSSP                         JAGGED BIGHT               Kve Forge
+                                                                                                                                                                                                                                                                                                                                                                                       BA ROAC  Crossguard Station
+                         BABY                                                                                                     NTICLINE                                                                                    Raung                                                                                     OFFSHORE   Qob�d                                                  YH                                                                  Cadastre
+                         BIGHT                                                                                                                                                                                              (Volcano)                                                                                    WOODS                                                                       (Militia HQ)                                         (Records Vault)
+                                                                                                                                                                                                                                                 ARABIAN
+                                               S U DC A I B R E Q H U 'E S                                               PRIME A                                                               Stroner                                               SEA                                                                                             NARTS
+                              A R A B I A Unayzah                           UPPER
+                                                                            BIGHT                                                                                                                                                                                                                                                                           O V E R W B A R SA S H
+                         Har Berezait
+                                                                                                                                                                                                                                                                                                                                   Kurdal�gon
+
+                                               Mishlah                      Medina                                                                                                                                                                                                                                                                                                              ARABIAN
+                                                                                                                                                                                                                                                                                                                                                                                                    SEA
+                                                                                  LOWER
+                                                                                  BIGHT
+
+                                                                                                                                                                                                                                       REMOTA                                                                                              W�rgon
+                                                                                                                                                                                                                                        Resorta
+                                         ARABIAN
+                                             SEA
+
+                                                                                                                                                                                                                                                                                                                                           SINDUKHT
+
+
+                                                                A01
+
+              1                                            B01  B06                                          3
+
+                                                    C01              C03  C06                                                                                    MUND       C06
+                                                                                                                                                              ER
+                                            D01     DUSKY  D03                 D04  D06                                                                 THE OU    D06
+                                                      SEA                                                                                           GREAT CHINOOK ST
+
+                          E01                       E02              E04     NDO MOUNTAINSE05 E06                                             E06  WOR                      E07
+                                                                          MU
+                                                             AMA'S                                                                                                DUSTBO
+                                                           M JADA                      DRY EYE
+                                                            BA
+                     F01                    F02            F03                 F04                 F05                              F06                           F07
+                                                    UNDOS
+                                            MINI M                                                                                               SMOKEFREE PEAKS
+                                                                     MOONVIEW COAST                     Hydra Eel
+                                                                                                        Preserve
+
+                          G01                       G02    Seabug    G03                 G04            G05                                   G06                           G07
+                                                           Preserve
+
+                                            H02            H03       FALLOW    H04                 H05                              H06                           H07
+                                                                        SEA
+
+                                                    I02              I03                 I04            I05                                   I06                           I07
+
+                                                                                                                                                                                 TH
+
+                                                           J03                 J04                 J05                              J06                           J07
+
+                                                                                         BABY
+                                                                                         BIGHT
+
+              N                                                                       UnayzahK03K04    S U DC A I B R E Q H U 'E SK05         K06       UPPER               K07
+                                                                       Har Berezait                                                                     BIGHT
+                                                                                                      RAB                                IA
+                                                                              A
+                                                                               L03                 L05      Mishlah                 L06  Medina                   L07  L08
+                                                                2
+KEY KEY                                                                                                                                        LOWER
+                          WATER                                                                                                                BIGHT
+          PLAINS          DESERT                                                         M03            M05                                   M06  M08
+                          ARCTIC
+      Plains                                                                                       N03ARABIAN                       N06  N08
+                                                                                                       SEA
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                         O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                   P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 25,000,000
+
+
+A01                                                                                                                 A01
+
+B06  B11                                                        5                                                   B11  B16                                             7
+
+DOS       C08  C11                                                                                             C11            C13  C16
+
+                   HUES
+                    BAY
+
+D08                 D09  D11                                                                         D11       DUSKYD13                 D14  D16
+                                                                                                                 SEA
+SANDS N SFER
+RE        E08            AL                F10                                             E11                 E12            E13                 E14  E16
+                              BU
+                                E11 E09 T T E S
+F08OG               F09                                                   F11                        F12            F13                 F14                 F15                  F16
+
+       BEEGAN'S                               TH A ZH AE R D S
+           BAY                                      Mesopita
+
+Beegan's Toadfish               G09                                                        G11                                                    G14                 G15       RIC
+      Preserve
+          G08                                                   G10                                            G12            G13
+                                                                                                                    Malibu
+
+                                                                C A L D G E R R E A E N S                                                         Arickaree M E A SI
+                                                                                                                                                  E A U B WI
+H08                 H09                       H10                         H11                        H12            H13                 H14                 H15                  H16
+                                                                                                                                                            D
+                                                                                                                                   TL
+                                                                                                                         IT EW                                       Williamsburg
+
+Asem      I08                                                   I10                        I11                      L (N      I13                 I14            Paddington Metals
+                                I09                                  VERDUGO                                   I12                                                    I15
+                                                                      SOUND                                                                                           Boneyard
+E B L A D E U D A G R � T H S E S 'S RLO OYO                                                                                                                          (Volcano)
+
+                        FO ARR                                                                                      Minnesota                   BUNGULA
+
+J08                 J09                       J10                         J11                        J12            J13                 J14THE RISE         J15                  J16
+Sintang
+                                                                                                                                                   Raung
+                                  NTICLINE                                Marietta                                                               (Volcano)               ARAB
+                                                                                                                                                                             SE
+          K08            PRIME A           L10                  K10                        K11  Stroner        K12            K13                 K14                 K15
+                                K09
+4                   L08                                                   L11                        L12  L13       6                   L13                 L15                  L16
+
+                                         N08                    M10                        M11  M13                                               M13       REMOTA    M15
+                              M08
+                                                                                                                                                             Resorta
+
+                                                                          N11  N13                                                                          N13                  N16  N18
+
+                                                                O08  O13                                                                                              O13  O18
+
+                                                                P01                                                                                                      P01
+
+
+                                                                                                                                   First Circuit                             JAGG                                          A
+                                                                                                                                      Center
+                                                              E01                                                                                      ARA                         Crossguard Station
+                                                                                                                                                                                      (Militia HQ)
+0110                                                          E24                                   G24                                           I24                                                K24                      M23
+
+                     D01
+
+                     D24                                           F24                                               H24                                         J24                                                  L23
+
+                C01     DUSKY
+                           SEA
+                C23                                           E23                                   G23                                           I23                                K23
+
+      A01  B01                                                                                                                                                              BAY ACH                                   10
+                                                                                                                                                                         PRO
+           B21       D23                                           F23                                               H23                                         J23
+                                                                                                                                                                      CROSS
+
+                C21                                           E22                                   G22                                           I22                                K22
+
+                                                                                                                                                                                                                      L23
+
+                     D21                                           F22                                               H22                                         J22                                         O BARS   L22
+                                                                                                                                                                                                           VERW
+                                                                                                                                                                                                          ASH                 M23
+
+                                                              E21                                   G21                                           I21                                                K21                      M21
+
+                                                                                                                                                                                     NARTS                                    W�rgon  N23
+
+                                                                   F21                                               H21                                         J21                                                  L21             N21
+
+           9                                                                                                                                                                                              Kurdal�gon                       O23SINDUKHT
+
+                                                                                                    G20                                           I20                 Qob�d          K20                                      M20                                  P01O18
+
+                                                                   F20                                               H20                               IREDON    J20                                                  L20             N18
+                                                                                                                                                          ATOLL
+                                                                                                                                                                      OFFSHORE
+                                                              E21                     Bromo                                                                              WOODS
+                                                                                         (Volcano)
+                                                              E19  STRAIT OF PTOLEMY                G19                                           I19                                                K19                      M18
+
+                     D21
+
+                     D19 C S F19                                                                                     H19                                         J19                                    L18
+                                                                                                                                                                                     K18
+                C21 AT H O L I T H I                                                             TOLIMAN
+                C18E R W O O D S H I M M                      E18                                   G18                                           I18
+                                                                                                       Merapi
+                                 THE B                                                                    (Volcano)
+
+      A01  B21                                   Bad Driburg                          Arlington                                                                              IAN
+                                                                                                                                                                                A
+           B16       D18                                           F18                                               H18                                         J18
+                                                                                                                                                                                       8
+                C16                                           E17                                   G17              Krakatoa                     I17                                                K17
+                                                                                                                        (Volcano)
+
+                                                                                                                                                                                                                      L18
+
+                     D16                                           F17                                               H17                                         J17                                                  L17
+
+                                                                                                    CA                                                                                                                        M18
+                                                                                                        )
+                                                              E16                                   G16                                           I16                                K16                                      M16
+                                                                                                                          IMBASIN
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701                  0801  P              +6 +6 +60901                   1001                        1101        1201                  1301    1401                         1501
+  0102  0202  0302  0402     0502        0602           0702                  0802                         0902                   1002                        1102        1202                  1302    1402                         1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703                  0803                         0903                  P1003+6 +6                   1103        1203                  1303    1403                         1503
+  0104  0204  0304  0404     0504        0604           0704                  0804                         0904                   1004                        1104        1204                  1304    1404                         1504
+  0105  0205  0305  0405   +60505        0605  P        0705                  0805  P                      0905                   1005                      +61105        1205                  1305    1405                         1505
+  0106  0206  0306  0406  P  0506        0606           0706                  0806                         0906                                            P                                    1306    1406                         1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                                         1507
+  0108  0208  0308  0408     0508  P                                                                                             P
+  0109  0209  0309                                                                                                                                                                                                                   O03
+                                               P                                    P                                                                                                                                                O23
+
++0                                                                                                                                                                                                                             P01 +0
+                                                                                                                                                                                                                              N
+                                                                           H02                                                J03     Kve Forge                         K03                     RABIANM03
+                                                                           H01                                                J02                     Cadastre          K02                        SEAM01
+                                                                                                           I02
+                                                        G01                                                I01                                           (Records Vault)                   L03                           N03
+                                                        G25                                                                                                                                L02                           N01
+                                         F01                                  Ctesiphon                                       J01BIA
+                                         F25                               H25                                                               New Mecca                  K01                           M25
+                                                                                       t DAMAVAND          I25
+                                                                                    CHILDREN OF                                                  ED BIGHT                                  L01                           N23
+                                                                                                                              J25
+                                                                                                                                                                        K25
+
+                                                                                                                                                                                           L25

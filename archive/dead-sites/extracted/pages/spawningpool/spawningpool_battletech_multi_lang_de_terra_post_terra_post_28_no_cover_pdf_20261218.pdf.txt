@@ -1,0 +1,1182 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2028%20%28no%20cover%29.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_28_no_cover_pdf_20261218.pdf
+TITLE: Terra Post 28 (no cover).pdf
+
+Vorwort
+
+Hallo MechForce Mitglieder,
+Hier nun die erste TerraPost des Jahres 2007, noch vor dem RatCon 2007 und der BattleTech
+Convention in Anr�chte.
+Dieses Mal gab es leider etwas weniger Beitr�ge �ber neue Regelb�cher oder Szenarien von
+Spielern, weswegen der Umfang der TP etwas d�nner ausf�llt als zur letzten Ausgabe. Ich
+hoffe das f�r die zweite Ausgabe des Jahres berichtigen zu k�nnen.
+Inzwischen sind einige wichtige Ereignisse f�r BattleTech als ganzes am Horizont. F�r das
+deutsche BattleTech kann man zuerst einmal die anstehende BattleTech Convention in
+Anr�chte als wichtig einstufen, welche als die erste geplante Gro�veranstaltung seit Jahren
+gelten kann. Ihr Erfolg ( oder Mi�erfolg ) wird sicherlich als Zeichen f�r andere m�gliche
+Veranstalter gesehen werden, wie sehr eine Unterst�tzung des Spiels sich hierzulande noch
+lohnt.
+Zweitens sind die Vertriebsrechte f�r BattleTech momentan dabei von FanPro auf einen bis
+jetzt noch nicht ermittelten neuen Vertreiber �berzugehen. Wie dieser sich in Bezug auf neue
+Produkte verhalten wird, ist jetzt noch nicht abzusehen. Leider sind hier noch keine Details
+bekannt, weswegen wir uns bei der TP erst in der n�chsten Ausgabe damit besch�ftigen
+werden.
+F�r den Moment w�nsche ich Euch viel Spa� mit der Ausgabe 28 der TerraPost und vielleicht
+sieht man sich ja in Anr�chte!
+
+Magnus Knoblauch
+
+                              www.mechforce.de
+
+                              News - Forum - Downloads - Links - und mehr...
+
+                                                           Terra Post 28
+                                                                  - 1 -
+
+
+                                  Inhaltsverzeichnis
+
+Interna
+
+1       Vorwort
+
+2       Inhaltsverzeichnis
+
+2       Impressum                               News
+                                                15-16
+3       Vereinsadressen                         17     Neue BattleTech Produkte
+                                                18     Fantasy En'Counter Werbung
+Infos                                           19     BattleTech Convention Anr�chte
+                                                20     Deutsche Meisterschaft 2007
+                                                21-22  MechForce Haus T-Shirts
+                                                       MechForce Konstruktionswettbewerb
+
+4       Chapterranking                          Meinungen, Stories und Fun
+5 - 7   Protokoll der 2007er
+        Jahreshauptversammlung                  23-26 Timeline Haus Kurita
+8 - 12  Chapterliste                            27 Reallife Bottelzech N� 2
+13      BattleTech Spielecenter
+14      Aufruf des Vorstands zur
+        Einzugserm�chtigung
+
+                                        Impressum
+
+Verleger: MechForce Germany e.V.                gedeckt. Nichtmitglieder k�nnen die Ausgaben
+                                                der Vereinszeitschrift k�uflich erwerben.
+Adresse der Redaktion (Chefredakteur):
+Magnus Knoblauch                                Der St�ckpreis dieser Ausgabe betr�gt 2,50.
+Othmarscher Kirchenweg 103a, Z. 122
+22763 Hamburg
+
+Layout:                                         Alle Artikel au�er den hier aufgef�hrten
+Magnus Knoblauch                                wurden von Magnus Knoblauch verfasst.
+Versand:
+Magnus Knoblauch, Marcel Evers                  Ein gro�es Dankesch�n an alle weiteren
+                                                Mitarbeiter. Im einzelnen sind dies:
+Die Zeitschrift Terra Post dient der MechForce  Marcel Evers, Gerd R�ling, Volker Simon,
+Germany e.V. als Informationsorgan. Sie wird    Jens Mohrmann, Kolja B�hring und Holger
+ordentlichen Mitgliedern des Vereins            Willert.
+ausgegeben und �ber den Vereinsbeitrag
+                                                � MechForce Germany 2007
+
+                                        Terra Post 28
+                                              - 2 -
+
+
+                                          Gerd R�ling
+                                        Maschwiesen 5
+                                         31275 Lehrte
+                                    Tel.: 0174 / 981 40 55
+                                 email: info@mechforce.de
+                               homepage: www.mechforce.de
+
+                               Vereinsadressen
+
+Vorsitzender:                  �ffentlichkeitsarbeit:
+
+Jens Mohrmann                  Marcel Evers
+Tannenweg 3                    Koldingstra�e 1b
+27232 Sulingen                 22769 Hamburg
+Tel: 04271 / 952623            Tel: 040 / 41451221
+Email: jmohrmann@mechforce.de  Email: mordian@gmx.de
+
+Gesch�ftsf�hrer:               Projektleiter:
+
+Volker Simon                   Magnus Knoblauch
+Friedrich-Ebert-Str. 37        Othmarscher Kirchenweg 103a, Z. 122
+22459 Hamburg                  22763 Hamburg
+Tel: 040 / 584075              Tel: 040 / 64224130
+Email: vsimon@mechforce.de     Email: magnusk_98@yahoo.com
+
+Mitgliederbetreuer:
+
+Gerd R�ling
+Maschwiesen 5
+31275 Lehrte
+Tel.: 0174 / 981 40 55
+email: groeling@mechforce.de
+
+                               Terra Post 28
+                                     - 4 -
+
+
+                    Chapterranking
+
+                                                                           Stand: 19.06.2007
+
+Rank                 Chapterrangliste Innere Sph�re 3031           Spiele  Punkte
+  1.                                                                  3        6
+  2.  Chaptername                                                     2        5
+  4.  Concordats Commandos                                            1        2
+  4.  Pride of the cancellor, 2. Deathcommandos                       1        2
+  5.  Die Namenlose 13                                                1        1
+      Hell's Lancers, Reg. Com. Lance
+      G�nzburg Igels - Mechworld -
+
+      Chapterrangliste Innere Sph�re Aktuell
+
+Rank  Chaptername                                       Spiele        Punkte
+  1.                                                                      3
+  2.  Startroopers                                              1         3
+  3.                                                                      1
+  4.  6th Ghost                                                 1         1
+
+      2nd Conf. Reserve Cavalry                                 1  Punkte
+
+      Davion Assault Guards                                     1
+
+                    Chapterrangliste Clan
+
+Rank  Chaptername                                       Spiele
+
+Das aktuelle Chapterfight-Ranking ist leider immer noch recht d�rftig, da die Mechforce-Mitglieder
+zu Zeit keine Chapter-Fights veranstalten. Selbst in meinem eigenen Chapter ist das Interesse an
+Chapterfight im Moment nicht vorhanden. Ich kann mir diese Situation kaum erkl�ren und hoffe nur,
+dass die Con-Season wieder etwas Schwung in den Laden bringt. Wir sind schlie�lich ein Battletech-
+Verein und kein Kaffeekr�nzchen-Club! Leute, rafft euch auf und fordert euren n�chsten Gegner
+heraus! Vielleicht wartet der nur auf eine Herausforderung, um endlich wieder in das Geschehen
+eingreifen zu k�nnen.
+
+Gerne nehme ich wieder Chapterfight-Berichte entgegen!                     Gerd R�ling
+
+                                 Terra Post 28
+                                       - 4 -
+
+
+Protokoll der Mitgliederversammlung der MechForce Germany e.V. am
+24.02.2007 im Vereinshaus des WTB 1861 (Wandsbeker Turner Bund),
+Kneesestra�e 7, 22041 Hamburg
+
+Beginn: 11:20 Uhr
+
+Top1 : Begr��ung
+
+11:20: Der Vereinsvorsitzende Jens Mohrmann er�ffnet die Versammlung und stellt die
+Ordnungsm��igkeit der Berufung fest. S�mtliche Fristen wurden eingehalten.
+11:22: Die Beschlussf�higkeit der Versammlung wird festgestellt. Es sind 10
+stimmberechtigte Mitglieder (STM) anwesend, f�r 2 weitere stimmberechtigte Mitglieder
+liegen Vollmachten vor. Die Mitgliederversammlung ist somit Beschlussf�hig.
+Der Vorsitzende Jens Mohrmann begr��t alle Mitglieder und G�ste. Jens Mohrmann
+�bernimmt die Leitung der Versammlung und bestimmt Kolja B�hring zum Protokollf�hrer.
+
+Top2: Preisverleihung an die Siegerchapter der letzten Saison
+
+11:26: Jens Mohrmann �bernimmt die Siegerehrung der Gewinner der letzten
+Chapterfightsaison. Da kein Mitglied der 12th Mechanized Cavalry anwesend ist, wird der
+Preis stellvertretend von Jens Mohrmann angenommen.
+11:28: Ein weiteres STM trifft ein.
+11:30: Zwei weitere STM betreten den Raum, damit sind nun 13 STM anwesend, f�r 5
+weitere STM liegen Vollmachten vor.
+
+Top3: T�tigkeitsbericht des Vorstandes:
+
+11:36: Jens Mohrmann erl�utert kurz seine T�tigkeit als Vereinsvorsitzender w�hrend des
+letzten Jahres. Er hat die MechForce Germany e.V. auf mehreren Conventions vertreten und
+die Kontakte zu anderen BattleTech Fan-Organisationen gepflegt. Unter anderem wird
+geplant den diesj�hrigen MechForce Con als gemeinsame Veranstaltung mit der Ph�nix-
+Garde und den G�nzburg Igels auszurichten.
+11:40: Marcel Evers (Vorstandsmitglied f�r �ffentlichkeitsarbeit und Arbeitkreisleiter Cons
+und Turniere) berichtet von den MechForce-Aktivit�ten auf den Conventions des letzten
+Jahres und hofft die Pr�senz der Mech Force auf den Conventions dieses Jahres weiter
+ausbauen zu k�nnen. F�r die NorCon 2007 ist eine ausgedehnte Kooperation mit den FanPro
+Commandos geplant.
+11:45: Der zeitweilig amtierende Mitgliederbetreuer Carsten Fegel berichtet kurz �ber die
+Mitgliederentwicklung des Vereins. F�r seine Bereitschaft, kurzfristig den Posten des
+Mitgliederbetreuers zu �bernehmen und die von ihm geleistete Arbeit, spricht Jens Mohrmann
+Carsten Fegel seinen Dank aus, was von den anwesenden Personen unterst�tzt wird.
+
+Top4: Finanzbericht des Gesch�ftsf�hrers
+
+11:48: Volker Simon berichtet �ber die Finanzentwicklung der Mechforce Germany e.V.
+Nach den Ausgaben des letzten Jahres bl�uft sich das Gesamtverm�gen des Vereins derzeit
+auf ca. 4000 Euro. Die Ausgaben wurden u.a. f�r Pokale und Sachpreise f�r Cons und
+Turniere, T-Shirts, Pins, Flyer und einen neuen Laserdrucker f�r den Chefredakteur der
+Vereinszeitschrift get�tigt. Volker Simon weist darauf hin, dass der Verein nicht
+kostendeckend arbeitet.
+
+                                                           Terra Post 28
+                                                                  - 5 -
+
+
+11:52: STM verl�sst den Raum.
+11:54: STM betritt den Raum.
+
+Top5: Bericht des Kassenpr�fers und Entlastung des Vorstandes
+
+11:55:Michael Brockhaus gibt seine Zustimmung zu den Einnahmen und Ausgaben und
+schl�gt die Entlastung des Vorstandes vor. Die offene Abstimmung endet wie folgt:
+Ja: 11 Stimmen; Nein: 0 Stimmen; Enthaltung: 7 Stimmen
+Damit ist der Vorstand entlastet.
+11:57: Volker Simon erkundigt sich, ob einem der Anwesenden die aktuelle Anschrift des
+zweiten Kassenpr�fers Marco Nikolay bekannt ist, da dieser seit einiger Zeit nicht mehr
+erreichbar ist. Keiner der Anwesenden kann hierzu Auskunft geben.
+
+Top6: Neuwahl eines Kassenpr�fers
+
+11:58: Sven Bossmann erkl�rt sich bereit, anstelle von Marco Nikolay die Aufgabe des
+Kassenpr�fers zu �bernehmen. Die folgende offene Abstimmung bringt folgendes Ergebnis:
+Ja: 16 Stimmen; Nein: 1 Stimme; Enthaltung: 1 Stimme
+Damit ist Sven Bossman zum Kassenpr�fer auf 2 Jahre gew�hlt.
+
+Top7: Wahl eines neuen Mitgliederbetreuers
+
+12:02: Carsten Fegel tritt als zeitwiliger Mitgliederbetreuer zur�ck und schl�gt Gerd R�ling
+als neuen Mitgliederbetruer vor. Das Ergebnis der offenen Abstimmung ist wie folgt:
+Ja: 15 Stimmen; Nein: 1 Stimme; Enthaltung: 2 Stimmen
+Gerd R�ling akzeptiert die Wahl und wird somit der neue Mitgliederbetreuer.
+
+Top8: Ernennung neuer Arbeitskreismitglieder sowie Gr�ndung/Aufl�sung von
+Arbeitskreisen (AK)
+
+12:10: Jens Mohrmann fragt, ob jemand weiss, warum Marco Nikolay (ehem. Kassenpr�fer
+und AK-Leiter Akademie) weder telefonisch, postalisch oder per E-Mail zu erreichen ist.
+Stefan Murillo schl�gt eine Nachforschung �ber das Ortsamt vor, diese Vorschlag wird aber
+verworfen. Da niemand etwas genaues �ber den Verbleib von Marco Nikolay angeben kann,
+wird beschlossen, ihn als AK-Leiter Akademie abzul�sen. Auf Anfrage aus dem Raum wird
+die T�tigkeit des AK-Leiter Akademie vom Vorstand kurz erl�utert.
+12:20: Volker Simon schl�gt Carsten Fegel als neuen AK-Leiter Akademie vor, welcher sich
+bereit erkl�rt, den Posten zu �bernehmen. Somit wird Carsten Fegel von Jens Mohrmann zum
+AK-Leiter Akademie ernannt.
+12:23: Markus Kerlin (AK-Leiter Homepage) gibt ein kurzen �berblick �ber die
+Entwicklungen und Ver�nderungen der Homepage im Lauf des letzten Jahres. U.a. wurde das
+Design der Homepage komplett �berarbeitet und durch den Story-Wettbewerb des letzten
+Jahres hat sich die Anzahl der eingestellten Artikel deutlich und nachhaltig erh�ht. Die
+Anzahl der eingestellten Artikel hat sich in etwa verdoppelt. Auf Bitten Markus Kerlins
+stimmt der Vorstand einem Tarifwechsel des Homepage-Providers zu(von  5,- auf 8 ,-).
+12:38: Der Arbeitskreis Terra Post hat letztes Jahr zwei Ausgaben der Vereinszeitschrift
+ver�ffentlicht. Die n�chste Ausgabe gibt es kurz vor dem NordCon. Die zweite Ausgabe wird
+nicht durch den Arbeitskreis Terra Post erstellt, sondern von Markus Kerlin und wird als
+Schwerpunktthema "10 Jahre MechForce Germany" haben.
+Es gibt keine sonstigen Ver�nderungen an den Arbeitskreisen.
+
+                                                           Terra Post 28
+                                                                  - 6 -
+
+
+12:40: STM verl�sst den Raum.
+12:41: STM betritt den Raum, ein anderes STM verl�sst den Raum.
+
+Top9:Vereinsprogramm
+
+12:45: Jens Mohrmann erl�utert noch einmal detailliert die Bestrebungen, den diesj�hringen
+MechForcoCon als eine gemeinsame Veranstaltung mit der Ph�nixgarde und evtl. den
+G�nzburg Igels in Braunschweig auszurichten. Die MechForce wird hierbei im Rahmen der
+Aufgabenverteilung wahrscheinlich die Einlasskontrolle und die Vorbereitung einiger
+Szenarien �bernehmen.
+12:50: STM betritt den Raum, ein anderes STM verl�sst den Raum.
+12:53: STM betritt den Raum.
+12:54:Jens Mohrmann schl�gt als Zusatzveranstaltung ein Szenario-Wochenende in Hamburg
+vor, je nach Verf�gbarkeit der R�umlichkeiten des WTB in der 2. Augusth�lfte.
+Markus Kerlin schl�gt als Vereinswettbewerb 2007 einen Designwettbewerb f�r einen
+offiziellen MechForce Mech zum 10-j�hrigen Jubil�um der MechForce Germany vor.
+13:12: STM verl�sst den Raum.
+13:15: STM betritt den Raum.
+
+Top10: Sonstiges
+
+13:16: Marcel Evers weist noch einmal ausdr�cklich auf die M�glichkeit hin, bedruckte T-
+Shirts mit Chapternamen und/oder Hauswappen, etc. zu bestellen.
+13:18: STM verl�sst die Versammlung.
+Stefan Murillo unterbreitet den Vorschlag, Kugelschreiber mit Vereinslogo und -Anschrift
+herstellen zu lassen und diese zu Werbezwecken auf Veranstaltungen zu Verteilen. Marcel
+Evers erkl�rt sich bereit hierzu Nachforschungen anzustellen. Gleiches gilt f�r die Anfrage
+nach Aufn�hern, deren Herstellung bis jetzt an der Komplexit�t des Logos scheiterten.
+Markus Kerlin erkl�rt sich bereit, sich um eine Aufarbeitung des Logos zu bem�hen.
+13:30: STM verl�sst den Raum.
+13:33: STM betritt den Raum.
+13:34: Carsten Fegel spricht dem Vereinsvorstand im Namen aller versammelten Mitglieder
+einen Dank f�r die 2006 geleistete Arbeit aus.
+13:35: Jens Mohrmann schlie�t die Versammlung.
+
+Versammlungsleiter und 1. Vorsitzender                 Protokollf�hrer
+Jens Mohrmann                                          Kolja B�hring
+
+                                        Terra Post 28
+                                              - 7 -
+
+
+        Chapter IS-alt
+Mechforce Germany e.V.
+
+               Stand: Juni 2007
+
+      "Doompatrons"                                  "Die
+Leichte Eridani Reiterei                    Namenlose 13"
+
+   151th Light Horses                           Sven Bo�mann
+                                                   Osterfeld 7
+              Oliver Senkel
+         Tel.: 0431/3187437                       31749 Auetal
+                                              Tel.: 05753/4653
+shooter.senkel@web.de                        Svenbossi@web.de
+
+1. Norddeutsche Mechbrigarde             5th Brigade F�silliers of Oriente; 2nd
+                                                                 Bataillon
+                     Martin Sachse
+        Johann-Hinrich-Fehrs-Stra�e 70           "Kerensky's Gatecrushers"
+
+                      25746 Heide                                      Ralf Belling
+                 Tel.: 0170/7260286                                  Lindenstra�e 4
+                                                                  26871 Aschendorf
+                                                                   Tel.: 049626553
+                                                          email: Ralf.Belling@gmx.net
+
+32te Lyranische Garde                       Concordat Commandos
+   "Killing Shadows"
+                                                            Gerd R�ling
+             Bj�rn Drewes                                Maschwiesen 5
+         Schwalbenplatz 19                                31257 Lehrte
+                                                     Tel.: 05132/ 857258
+           22307 Hamburg                           groeling@mechforce.de
+        Tel.: 040/69794036
+   email: drewes@bigfoot.de
+
+Hell's Lancers,Reg.Com.Lance                          Advanced
+       21st Century Lancers                    Davins & Dragons
+
+                     Volker Simon                      Tim Schramke
+              Friedrich-Ebert-Str. 37                   52064 Aachen
+                                                    Tel: 0241/5686460
+                   22459 Hamburg            email: AdvDavNDrag@web.de
+                  Tel.: 040/584075
+         email: vsimon@mechforce.de
+
+2. Deathcommandos; 1Reg.; 2.Batt                  "Der Erste Kreis"
+        "Pride of the Chancellor"           Chapter des Vorstandes
+
+                           Marcel Evers                  Jens Mohrmann
+                          Koldingstr.1B                    Tannenweg 3
+                        22769 Hamburg
+                     Tel.: 040/41451221                  27232 Sulingen
+                  email: mordian@gmx.de               Tel.: 04271/952623
+                                            email: jmohrmann@mechforce.de
+
+                             Terra Post 28
+                                   - 8 -
+
+
+    Chapter IS-aktuell
+Mechforce Germany e.V.
+
+               Stand: Juni 2007
+
+      "Der Erste Kreis"                                 Startroopers
+Chapter des Vorstandes
+                                                             Volker Simon
+             Jens Mohrmann                            Friedrich-Ebert-Str. 37
+               Tannenweg 3
+                                                           22459 Hamburg
+             27232 Sulingen                               Tel.: 040/584075
+          Tel.: 04271/952623                     email: vsimon@mechforce.de
+email: jmohrmann@mechforce.de
+
+"Desperados", 4th Company                                   M.O.D.
+     17th Recognition RKG
+                                                       Wolfgang Schmidt
+   "Camacho�s Caballeros"                                    M�hlweg 2
+
+                   Oliver Senkel                        06255 Sch�fst�dt
+              Tel.: 0431/3187437                      Tel.: 034636/61383
+                                                 Email: HCS_Wolle@web.de
+     shooter.senkel@web.de
+
+6th Ghost: Life through service            2nd Confederation Reserve Cavalry;
+              3rd Battallion                                 1.Reg.; 3.Batt.
+                                                            "Second Sight"
+                    Jens Mohrmann
+                      Tannenweg 3                                      Marcel Evers
+                                                                      Koldingstr.1B
+                    27232 Sulingen                                  22769 Hamburg
+                 Tel.: 04271/952623                              Tel.: 040/41451221
+       email: jmohrmann@mechforce.de                          email: mordian@gmx.de
+
+  1st Taurian Lancers                                       "Killing Shadows"
+"Battlefield Brethren"                           Able Battalion; Alpha Regiment
+
+             Marco Nikolay                                             Bj�rn Drewes
+              Dorfstr. 34b                                         Schwalbenplatz 19
+          24259 Westensee
+        Tel.: 0178/1703858                                           22307 Hamburg
+email: mnikolay@mechforce.de                                      Tel.: 040/69794036
+                                                              email: drewes@bigfoot.de
+
+9th Division III-Gamma; III-Delta                           Shark Bait IV-phi
+   "Enforcers of the True Vision"          2nd Army V-Mu, 301st Division, Focht
+
+                           Ralf Belling                           Gladiators
+                         Lindenstra�e 4                        Michael Brockhaus
+                      26871 Aschendorf                      Schaumburgstrasse 26C
+                       Tel.: 049626553
+              email: Ralf.Belling@gmx.net                        30419 Hannover
+                                                               Tel.: 0511/2034665
+
+                                                Email: sc_michael@battletech-hannover.de
+
+                                  Terra Post 28
+                                        - 9 -
+
+
+         Chapter Clan
+Mechforce Germany e.V.
+
+               Stand: Juni 2007
+
+     Beta Galaxy,                            Delta Galaxy; 34th Striker Cluster
+79th Blood Hussars                                         "Rabid Coyotes"
+
+         Falk Kalamorz                                                Christian Blau
+        Am Kummel 21                                                 Kirchstra�e 69
+   37431 Bad Lauterberg                                            26871 Papenburg
+       Tel.: 05524/2886                                             Tel.: 049612202
+
+Dorsai's Peacemaker                           "The Black Bears"
+                                             50th Striker Cluster
+            Volker Simon
+     Friedrich-Ebert-Str. 37                      Alpha Galaxy
+
+          22459 Hamburg                                Bj�rn Drewes
+         Tel.: 040/584075                          Schwalbenplatz 19
+email: vsimon@mechforce.de
+                                                     22307 Hamburg
+                                                  Tel.: 040/69794036
+                                              email: drewes@bigfoot.de
+
+Gamma Galaxy "Striking Serpent Galaxy"                     "Black Claws"
+57th Striker Cluster "The Fangs of Death"
+                                                               Michael Brockhaus
+                        Martin Sachse                         Schaumburgstr. 26c
+             Johann-Hinrich-Fehrs-Str. 70
+                                                                 30419 Hannover
+                         25746 Heide                          Tel.: 0511/2034665
+                     Tel.:01627885561        email: blackclaws@battletech-hannover.de
+
+          Bloodclaw                              Beta Galaxy "The Wolf Marauders"
+    5th BattleCluster                           13th Wolf Guards Cluster "The Wolf
+
+             Oliver Senkel                                             Spiders"
+
+        Tel.: 0431/3187437                                      Magnus Knoblauch
+                                             Othmarscher Kirchenweg 103A Zimmer 122
+shooter.senkel@web.de
+                                                                  22763 Hamburg
+                                                             Tel.: 040/ 642 24 130
+                                                     Email: magnusk_98@yahoo.com
+
+                              Terra Post 28
+                                   - 10 -
+
+
+           Akademien
+Mechforce Germany e.V.
+
+               Stand: Juni 2007
+
+     Wolfs Dragoner                                Haus Kurita
+
+          Christian Waidner                            Marco Nikolay
+        Wiesbadener Str. 51                             Dorfstr. 34b
+        55252 Mainz-Kastel                          24259 Westensee
+        Tel.: 06134/188703                        Tel.: 0178/1703858
+email: cwaidner@mechforce.de              email: mnikolay@mechforce.de
+
+  Clan Ghost Bear                           S�ldnerakademie
+
+         Bj�rn Drewes                                Andre F�ssel
+     Schwalbenplatz 19                     Hermann-L�ns-Stra�e 25
+
+       22307 Hamburg                             22926 Ahrensburg
+    Tel.: 040/69794036                          Tel: 0173/9783313
+email: drewes@bigfoot.de                  e-mail: hiveone@freenet.de
+
+    Clan Fire Mandrill                                   Peripherie
+
+             Carsten Fegel                                   Bj�rn Drewes
+            Harmsweg 11e                                  Schwalbenplatz 19
+           22179 Hamburg
+    email: cfegel@freenet.de                               22307 Hamburg
+                                                        Tel.: 040/69794036
+   Taurian Concordat                                email: drewes@bigfoot.de
+
+             Marco Nikolay                         Clan Snow Raven
+              Dorfstr. 34b
+          24259 Westensee                                 Andreas Dommen
+        Tel.: 0178/1703858                              Auf dem Goldberge 7
+email: mnikolay@mechforce.de                             27777 Ganderkesee
+
+                                                            04222/400821
+                                          email: webmaster@clan-snow-raven.de
+
+              Haus Steiner                Magistracy of Canopus
+
+                     Michael Rieck                     Carsten Fegel
+                        Rottes 63                     Harmsweg 11e
+                                                     22179 Hamburg
+                     41564 Kaarst             email: cfegel@freenet.de
+                          email:
+
+Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+Es k�nnten vorhandene Chapter oder Akademien
+aufgrund von Unklarheiten zu Redaktionsschluss
+
+                                fehlen.
+Die betr. Vereinsmitglieder m�gen sich bitte bei
+
+                            Gerd R�ling
+                         Maschwiesen 5
+                           31275 Lehrte
+                   Tel.: 0174 / 981 40 55
+              email: groeling@mechforce.de
+
+                 Terra Post 28
+                      - 11 -
+
+
+                  Haus Liao                                           Steel Viper
+
+                       Marcel Evers                                       Marco Nikolay
+                       Koldingstr.1b                                        Dorfstr. 34b
+                     22769 Hamburg                                      24259 Westensee
+                  Tel.: 040/41451221                                  Tel.: 0178/1703858
+              email: mordian@gmx.de                          email: mnikolay@mechforce.de
+
+                   Magnus Knoblauch                                       Martin Sachse
+Othmarscher Kirchenweg 103A Zimmer 122                       Johann-Hinrich-Fehrs-Stra�e 70
+
+                     22763 Hamburg                                         25746 Heide
+                  Tel.: 040/64224130                                  Tel.:0162/7885561
+        Email: magnusk_98@yahoo.com
+                                                             Clan Goliath Scorpion
+            Clan Wolf-In-Exil
+                                                                           Michael Rieck
+                   Magnus Knoblauch                                           Rottes 63
+Othmarscher Kirchenweg 103A Zimmer 122
+                                                                           41564 Kaarst
+                     22763 Hamburg                                              email:
+                Tel.: 040/ 642 24 130
+        Email: magnusk_98@yahoo.com                   Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+         Clan Smoke Jaguar                                      Fehlen eigene Akademien?
+
+                     Michael Rieck                    Bitte an AK Akademien & Spielcenter wenden.
+                        Rottes 63
+                                                      Eine Pr�fung bei einer Ersatzakademie oder der
+                     41564 Kaarst                     eigenen Akademie ist unter Umst�nden m�glich, da
+                          email:                      die Mechforce f�r einige nicht vergebene Akademien
+                                                      noch �ber Unterlagen verf�gt.
+Michael.Gerhard.Ulrich.Rieck@t-online.de
+
+                                                                        Akademiepr�fung
+
+                                                      Ist f�r jedes Mitglied der Mechforce
+                                                      grunds�tzlich bei Ihrer Akademie in den
+                                                      entsprechenden Timelines m�glich.
+                                                      Um weite Strecken zu vermeiden kann
+                                                      jeder Akademieleiter der Mechforce auch
+                                                      Akademiepr�fungen einer anderen
+                                                      Akademie abnehmen. Hierf�r muss dieser
+                                                      entweder mit dem eigentlichen
+                                                      Akademieleiter Kontakt aufnehmen oder
+                                                      mit dem AK Akademien & Spielcenter
+
+                                                      AK Akademien & Spielcenter
+
+                 Fehlerhafte Daten                    Die MechForce arbeitet aktiv an der
+                                                      bundesweiten Einrichtung von Spiel-
+    Inaktive Akademien; falsche Telefonnummern;       gelegenheiten f�r BattleTech - Begeisterte.
+ fehlerhafte Adressen; falsche Akademieleiter; oder   Diese Spieletreffs m�ssen organisiert und mit
+sonstige Fehler bitte entweder der Redaktion der TP;  "f�higem Personal" versorgt werden. Weiterhin
+                                                      kann man in der MFG Akademien durchlaufen,
+      dem Mitgliederbetreuer der MF oder dem AK       um h�here R�nge zu erwerben und damit die
+              Akademien & Spielcenter melden.         Chance auf einen besseren Mech im Chapter zu
+                                                      bekommen.
+
+                                                           Kontaktperson um Akademien &
+                                                                  Spielcenter anzumelden
+
+                                                                                      Gerd R�ling
+                                                                                   Maschwiesen 5
+                                                                                     31275 Lehrte
+                                                                                Tel.: 0174/9814055
+                                                                        email: groeling@mechforce.de
+
+Terra Post 28
+     - 12 -
+
+
+       BT-Spielecenter
+Mechforce Germany e.V.
+
+                    Das Drachenei                                                 Atlantis
+
+                        L�becker Strasse 127                                        Litzowstra�e 17
+                             22087 Hamburg                                          22041 Hamburg
+                                                                   Homepage: www.atlantis-hamburg.de
+                         Tel: 040 - 227 86 28,
+                  Homepage: www.drachenei.de                     Fantasyladen mit vielen Spielfl�chen und
+                                                        Spielm�glichkeiten zu MW:DA und Classic Battletech.
+                     Fantasy-Reich
+                                                             Einfach Mitarbeiter ansprechen bzw. Aushang
+                  Europaplatz (Ostseehalle) Kiel                                         beachten.
+
+ Termin: Wir treffen uns jeden 2. Samstag im Monat                              Kontakt: Ingolf Tews
+                               ab 12:00 Uhr
+                                                                    email: info@atlantis-hamburg.de
+                      Kontakt: Michael Meeves
+                      email: garde@TerHeg.de                                    Auenland
+                  Kommt auch ohne Einladung!
+                                                                     Gutenbergstr. 38, 44139 Dortmund
+       Battletech Treff Braunschweig                              Tel.: 0231-529855, FAX: 0231-529859
+
+                        Jugendzentrum M�hle                                  email: mail@auenland.de
+                      an der Neustadtm�hle 3
+                                                                            WTB von 1861
+                          im Gruppenraum 2
+                                                         Kneesestr.7, 22041 Hamburg, Tel.: 040 - 68 54 82
+  Programm: 1x die Woche wird Battletech gespielt.                               Mo 19:00 bis 21:00
+             abwechselnd Mo. & Di. ab 18.30 Uhr
+                                                           Programm: Regelm��ig wird hier BattleTech und
+Kontakt: Jan F. Rehse, email: jan_f_rehse@yahoo.de                   andere Strategiespiele veranstaltet.
+
+     Ladenlokal neben dem Games-In                        Gespielt wird fast jeden Montag ab 19:15 bis open
+                                                        end (vorher anrufen ob jemand da ist, Volker Simon
+                   (wird immer ausgeschildert)
+       Karlsstrasse 43 (Innenhof), 80333 M�nchen                               oder Jens Koopmann).
+                                                          Anmerkung: Der WTB ist ein Verein und erfordert
+    Programm: Wir sind eine Spielerkreis von ca. 30        eine Mitgliedschaft bei regelm��iger Nutzung der
+              Personen (darunter auch Frauen!).         R�umlichkeiten. Aber man muss nicht sofort Mitglied
+                                                           werden, erstmal ist jeder neuer Spieler Gast und
+ Unser Treffen findet jeden 2. Samstag eines Monats
+       statt (Beginn 10.00 Uhr, bis ca. 19.00 Uhr).           kann durch pers�nlichen Kontakt sp�ter sich
+        Es gibt ein Liga-System (2 Ligen) und eine      entscheiden, ob er die Leistungen des Vereins weiter
+
+Kampagne. Figuren und Datenbl�tter werden gestellt,                       in Anspruch nehmen m�chte.
+           falls jemand keine eigenen Figuren hat.            Kontakt: Volker Simon oder Jens Koopmann
+                    Kontakt: Holger Rogozinski            Telefon: siehe oben, email: battletech@vsimon.de
+                    email: H-Rogo@t-online.de
+                                                                        BT-Treff-Hannover
+          BattleTechTreff in Bremen
+                                                                          Kontakt: Michael Brockhaus,
+                        B�rgerhaus Mahndorf                            Quantelholz 33, 30419 Hannover
+                                                               email: sc_michael@battletech-hannover.de
+          Wann: alle 14 Tage Sonntags ab 15.00.
+Rhythmus bitte unten in der Kontaktadresse erfragen,        Homepage: www.battletech-hannover.de
+u.U. kann man auch bei jemandem von uns mitfahren
+                                                                        Cafe Untouchables
+    Programm: Auch wir geben Einf�hrungsrunden,
+spielen Mechwarrior und quasi jede Zeitschiene ist bei                     Schulgasse 7, A-1180 Wien
+                                                                           Zu erreichen mit U6 Station
+                              uns vertreten.                               W�hringerstrasse/Volksoper
+                    Kontakt: Markus Hohmann
+                   email: Info@erste-Hofgarde                            Jeden Sonntag von 17:00 bis ?
+                                                               Hier findet ihr Spielm�glichkeiten zu Classic
+Spielertreff f�r Battletech N�rnberg
+                      TheBeanBar                                                        BattleTech.
+                                                                   Johann Haderer (FANPRO Commando)
+                  Zerzabelshofstr. 23
+                    90478 N�rnberg                                       email: jhaderer@hotmail.com
+
+                  Tel: 0911/2127299                                    Spieleland Hamburg
+                   Ansprechpartner:
+   yasokuuhl@gamemaster-nuernberg.de                                   Dammtorstr.12, 20354 Hamburg
+
+Wir treffen uns 1-2 mal die Woche, wobei Dienstag       Jeden dritten Do.im Monat findet ein CBT Treffen von
+sogar Mechkrieger das Rollenspiel gespielt wird.                             16:00 - 22:00 Uhr statt.
+
+                                                                               Kontakt: Marcel Evers
+                                                                              email: Mordian@gmx.de
+
+Terra Post 28
+     - 13 -
+
+
+                   Aufruf des Vorstands
+zur Erm�chtigung des automatischen Bankeinzuges
+
+                   der Mitgliedsbeitr�ge
+
+Leider sind eine gro�e Menge der j�hrlichen Mitgliedsbeitr�gen von 12 Euro nicht gezahlt
+worden. Da wir hoffen, da� nicht pl�tzlich die H�lfte der Mitglieder aus dem Verein austreten
+will, vermuten wir das der Gro�teil einfach vergessen hat den Beitrag zu �berweisen.
+
+Um solche Probleme in der Zukunft zu vermeiden, bieten wir den Mitgliedern zuk�nftig an,
+da� Sie uns eine Einzugserm�chtigung zukommen lassen.
+
+Hier zu diesem Zweck ein Vordruck, welcher dann bitte an die Adresse des
+Mitgliedsbetreuers, Gerd R�ling, gesendet wird:
+
+Gerd R�ling
+Maschwiesen 5
+31275 Lehrte
+Tel.: 0174 / 981 40 55
+email: groeling@mechforce.de
+
+---------------------------------------------------------------------------------------------------------------------------
+
+   Bankeinzugserm�chtigung:
+
+Kontonummer:_________________    Bankleitzahl: ________________
+Kontoinhaber: _________________  Bank: ______________________
+
+Hiermit erm�chtige ich die Mechforce Germany e.V. gem�� den internationalen Zahlungsverkehrsregeln bis
+auf schriftlichen Widerruf den Jahresvereinsbetrag vom oben genannten Konto abzubuchen.
+
+Unterschrift: __________________________________________________
+
+         (f�r Mitgliedschaft und Bankeinzug, bei Minderj�hrigen Unterschrift der Erziehungsberechtigten)
+
+Der Jahresmitgliedsbeitrag betr�gt 12,- zzgl. einer einmaligen Aufnahmegeb�hr in H�he von 6,- (entf�llt bei
+Cons und sonst. Veranstaltungen). Erfolgt der Beitritt w�hrend des laufenden Gesch�ftsjahres (1.1. bis 31.12.) so
+wird der Mitgliedsbeitrag nach Restmonaten berechnet. (Bsp.: Beitritt am 1.8.  5,- Beitrag f�rs laufende
+Jahr).
+
+Die Mitgliedschaft verl�ngert sich 3 Monate vor Ablauf eines Jahres automatisch um ein weiteres Jahr, wenn
+keine schriftliche K�ndigung bei uns eintrifft. Die Mitgliedschaft wird erst wirksam, wenn der vollst�ndige
+Mitgliedsbeitrag bei uns eingegangen ist.
+
+Zahlungen an das Konto der Mechforce Germany e.V.,
+Deutsche Bank 24 Neuss (BLZ: 300 700 24), Kontonr.: 90 36 286
+
+-----------------------------------------------------------------------------------------------------------------
+
+                                                           Terra Post 28
+                                                                 - 14 -
+
+
+         Neue BattleTech Produkte
+
+Classic BattleTech Introductory Box Set
+Die neue BattleTech Starterbox. Enth�lt 24
+nicht angemalte Plastikfiguren, ein 80 Seiten
+Regelbuch, ein 12 Seiten Schnellstartbuch, ein
+Hintergrundbuch zur Inneren Sph�re, 32
+vorgefertigte Record Sheets, zwei zweiseitig
+bedruckte Karten und vieles mehr. Insgesamt
+ein angenehmer Umfang.
+Erscheinungstermin: August 2007
+
+Classic BattleTech Technical Readout:
+        3050 Upgrade
+
+Das Upgrade f�r das 3050er Handbuch. Neue
+Zeichnungen f�r die Mechs und ber�hmte
+Mechkrieger scheinen das Upgrade in dem
+Buch zu sein.
+Erscheinungstermin: Juli 2007
+
+Jihad Hot Spots: 3072
+Hintergrund f�r den Jihad des Word of Blake.
+Sechs neue BattleMechs von Word of Blake
+werden vorgestellt, neue Charaktere in die
+Story eingef�hrt. Warum noch einmal gibt es
+keine neuen Romane mehr f�r diese
+Zeitschiene?
+Erscheinungstermin: Unbekannt
+
+                                                           Terra Post 28
+                                                                 - 15 -
+
+
+Starterbook: Sword and Dragon
+Ein Szenarioband f�r Sorenson Sabres und
+The Fox Teeth. Enthalten sind auch Record
+Sheets f�r die einzigartigen Mechvarianten
+die einzelne Mitglieder benutzen.
+Erscheinungsdatum: August 2007
+
+TechManual
+Das Buch welches endlich die ganze neue
+Ausr�stung aus Total Warfare genau auff�hrt.
+War ja auch Zeit.
+Hat au�er Konstruktionsdaten auch
+Hintergrund f�r das Universum zu diesen
+Technologien.
+Erscheinungsdatum: August 2007
+
+Total Warfare
+Eine neue Version des neuen BattleTech
+Regelwerks mit den neuesten Errata. Neu!
+Erscheinungsdatum: August 2007
+
+                                                           Terra Post 28
+                                                                 - 16 -
+
+
+            Fantasy En'Counter
+
+                                                                                   -
+
+   Rollenspiele, Brettspiele, Miniaturen,
+                Cosims und mehr!
+
+              Die Adresse f�r BattleTech-Miniaturen und Regelwerke.
+                                    Jederzeit online zu bestellen!
+
+                     Und speziell f�r Mechforce-Mitglieder: 10% Rabatt!!
+                     Wenn Ihr Euch mit eurer Mitgliedsnummer anmeldet!
+
+                       Der Fantasy En�Counter wird einen Stand auf dem
+                     Anr�chte Con 2007 haben und auch dort bekommt Ihr
+
+                                             Euren Rabatt!
+                    (Ausgenommen sind nur alle deutsche, preisgebundene
+
+                                    B�cher und Sonderangebote)
+
+     Der Online-Shop mit dynamischen Warenkorb (der vergisst eure
+Zusammenstellung nicht) und einem Newsletter zu den neusten Produkten
+
+                       rund um Tabletop und Rollenspiel!
+
+Besucht unseren Shop oder nach Studium der Webpage unseren Laden in
+                              Essen - Wir freuen uns!
+
+Fantasy En'Counter - die Quelle f�r Rollenspiele, Brettspiele und mehr...
+                                   www.fanen.com
+
+                             Email: fanen@fanen.com
+                          oder per Telefon 0201/786877
+
+                                                          Terra Post 28
+                                                                - 17 -
+
+
+                                     Hallo zusammen!
+
+  Wie viele ja bereits mitbekommen haben, wird dieses Jahr vom 24. bis 26. August mit der
+    Battletech-Convention in Anr�chte ein echtes Urgestein deutscher Battletechgeschichte
+      wieder ins Leben gerufen. Die anf�nglich kleine Diskussionsrunde auf der Galatea-
+            Convention hat sich in einen vereins�bergreifenden Zusammenschluss aus
+     Spielergemeinschaften, (Freien) Chaptern und battletechbegeisterten Einzelpersonen
+      verwandelt und die finanziellen und organisatorischen Fundamente aus dem Boden
+                                                  gestampft!
+
+   Mittlerweile sind �ber die Projekt-Homepage http://battletech-convention.de die Planung
+verschiedenster Events auf dem Con, sowie die Koordination der vorausgehenden T�tigkeiten
+
+                                      in Angriff genommen worden.
+
+                                      In Planung sind:
+
+                                          Verschiedene Szenarios
+                                                    Turniere
+
+                                         Eine (Battletech) Tombola
+                                                  Infost�nde
+
+                                               Verkaufsst�nde
+                                            Painterstand/tutorials
+                                          3D Gel�ndepr�sentation
+                                       Kost�m-/Uniformwettbewerb
+                                            Exklusive Con-Shirts
+
+                                               Grillen & Zelten
+
+            Klar, dass auch ganz im Zeichen unserer geliebten Konfliktsimulation mit
+  "Fraktionsbr�tchen", Gerstenkaltschale und dem Kaffee nach einer langen durchk�mpften
+
+                             Nacht f�r Euer leibliches Wohl gesorgt wird!
+
+             Wer noch weitere Ideen oder Fragen hat kann sich am besten im Forum
+                    http://www.battletech-convention.de/phpmyforum/index.php
+
+  und der Projekt-Homepage auf dem Laufenden halten und mithelfen! Ansonsten werde ich
+ diesen Thread mit den neuesten Informationen versorgen und stehe auch hier f�r Fragen und
+ Vorschl�ge zur Verf�gung. Au�erdem kann Ela per EMail (black-scarab@web.de) erreicht
+
+                                                    werden.
+
+Ich freue mich auf Eure rege Beteiligung, damit dieses ehrgeizige Projekt quer durch die
+ Bank der deutschen Battletechszene ein Erfolg wird, auf den wir gemeinsam stolz sein
+                                                   k�nnen!
+
+                                                           Terra Post 28
+                                                                 - 18 -
+
+
+                                Die diesj�hrige
+
+   Deutsche BattleTech Meisterschaft
+
+                    findet statt in Dortmund auf dem
+                             17.08. - 19.08.2007
+
+                                  Fritz-Hen�ler-Haus,
+                           Geschwister-Scholl-Str. 33-37,
+
+                                     Dortmund-Mitte
+
+                           Beginn: Freitag ab 18.00 Uhr / Ende: Sonntag um 18.00 Uhr
+                                             Eintritt: 10,- Euro (f�r alle 3 Tage)
+
+Oder habt Ihr etwa Angst vorm Deutschen Meister 2007 ?
+
+     Der sieht doch total harmlos aus, oder?
+
+                                 www.ratcon.de
+
+                                                          Terra Post 28
+                                                                - 19 -
+
+
+              MechForce Haus T-Shirts
+
+Die T-Shirts sind in den Gr��en S - XXXXL zu haben.
+Die T-Shirt Farbe und das Brustlogo sind frei w�hlbar (z.B. Clan Diamond Shark auf Beige,
+Clan Ghost Bear auf Schwarz, oder Haus Liao auf Gr�n etc...).
+Die R�ckseite ziert unser MechForce Logo.
+Die T-Shirts sind aus robustem, farbechtem Stoff und bis 30�C in der Maschine waschbar
+(mein Probeexemplar h�lt bei w�chentlichem Gebrauch schon seit fast 2 Jahren)
+Der Preis pro T-Shirt liegt bei 20.- , inklusive Versand (Gr��e S - XL); bzw 25.-  f�r
+�bergr��en (XXL - XXXXL).
+Wenn Ihr ein oder mehrere T-Shirts bestellen wollt, schreibt eine E-Mail an :
+Mordian@gmx.de, in welcher Ihr Farbe, Logo, Gr��e und St�ckzahl angebt. Die
+Bestellungen werden viertelj�hrlich abgeschickt, also kann es zu Wartezeiten beim Versand
+kommen. Nach der Best�tigung Eurer Bestellung �berweist bitte den f�lligen Betrag auf das
+Konto der MechForce Germany und gebt als Verwendungszweck ,,Haus T-Shirt" an.
+
+                                                           Terra Post 28
+                                                                 - 20 -
+
+
+2. Mechforce-Battlemech-Wettbewerb
+
+Anl�sslich des zehnj�hrigen Bestehens der
+Mechforce Germany e.V. gibt es wieder einen
+Konstrukteurs-Wettbewerb!
+
+Alle Mitglieder und Freunde der Mechforce Germany
+e.V. sind aufgerufen, ihre Konstruktionen
+einzuschicken. Eine Jury sucht die
+zehn Besten Mechs heraus und diese
+werden dann auf der Homepage der
+Mechforce vorgestellt. Alle Mitglieder
+Haben dann die M�glichkeit aus
+diesen 10 Chassis ihren Favoriten
+auszuw�hlen. Pr�miert wird der
+Gewinner dann auf dem Mechforce-
+Con.
+
+Folgende Regeln gelten f�r die Einsendung:
+     1. Die Vorgaben m�ssen erf�llt werden.
+     2. Der Einsendetermin muss eingehalten
+     werden: 30. September 2007
+     3. Die Rechte f�r die Entwicklung gehen auf die
+     Mechforce Germany e.V. �ber.
+
+Viel Spa� beim Konstruieren w�nscht Gerd R�ling,
+(Mitgliedsverwalter Mechforce Germany e.V.).
+
+                                                           Terra Post 28
+                                                                 - 21 -
+
+
+Nun zu den Vorgaben:
+
+Der Sternenbund wird erweitert! Im Jahre 3064 treten ComStar, Blacks
+Wort und das Taurus Konkordat zu Probe in die Allianz ein. W�hrend die
+milit�rische Ausstattung der Truppen von ComStar und von Blakes Wort
+auf dem neusten Stand sind, befinden sich die Verteidigungstruppen des
+Konkordats etwa 20 Jahre in R�ckstand.
+Zwar besitzen die Taurier viele Battlemechs und solide Panzer, dennoch
+fehlen moderne schlagkr�ftige Chassis, um der Gefahr durch die Clans
+wirklich entgegen zu treten. Die Taurier gelten auch als Wackelkandidat
+im Bezug auf ihre Mitgliedschaft, so dass sie ihre lange Feindschaft
+gegen die Vereinigten Sonnen erst �berwinden m�ssen. Daher soll das
+taurische Heer ein neues schlagkr�ftiges Chassis bekommen, das kein
+Regiment in der Inneren Sph�re bisher besitzt und das auch in einer
+Assault-Lanze gut mithalten kann. Das schwere Chassis soll gute
+Dienste in der Verteidigung der Heimatbasen leisten und auch gegen die
+anr�ckenden Clanmaschinen eine gute Figur machen k�nnen. So soll
+das Konkordat f�r immer im Sternenbund verbleiben.
+
+Konstruktionsvorgaben:
+1. Schweres Chassis (55 bis 80 Tonnen
+Gesamtgewicht)
+2. Tech Level 2
+3. gute Verteidigungsm�glichkeiten
+4. m�glichst mit Bild, Zeichnung oder
+detaillierter Beschreibung
+
+                                     Einzusenden per Email an:
+                                     GRoeling@mechforce.de
+                                     oder per Post an:
+                                     Gerd R�ling
+                                     Maschwiesen 5
+                                     31275 Lehrte
+
+                                                           Terra Post 28
+                                                                 - 22 -
+
+
+                        Haus Kurita Timeline
+
+2020: Erster voll funktionsf�higer Fusionsreaktor fertiggestellt
+2038: Takayoshi Fuchida stirbt
+2047: Thomas Kearny stirbt
+2102: Kearny-Fuchida Antrieb als funktionst�chtig erwiesen
+2103: Deimos Projekt durchgef�hrt
+2108: TAS Pathfinder macht den ersten Hyperraumsprung
+2168: Erster gro�er Zensus der Allianz
+2236: Au�enbezirkerebellion beginnt
+2238: Au�enbezirkerebellion endet
+2270: Shiro Kurita geboren
+2271: Liga Freier Welten gegr�ndet
+2296: Shiro Kurita zum ersten B�rger von Galedon ernannt
+2302: Galedonallianz gegr�ndet
+2303: Erste vollst�ndige interstellare milit�rische Operation
+2305: Tenno Kurita geboren
+2311: "Konzil des Einen" Treffen
+2315: Terranische Hegemonie gegr�ndet
+2317: Vereinigte Sonnen gegr�ndet
+2319: Drakonis Kombinat gegr�ndet
+2336: Urizen Kurita stirbt, Nihongi Kurita geboren
+2341: Lyranisches Commonwealth gegr�ndet
+2342: Adam Kurita zum Kriegsherr von Raselhaag ernannt
+2348: Shiro Kurita stirbt, Tenno Kurita zum Koordinator ernannt
+2366: Konf�deration Capella gegrpndet
+2376: Tenno Kurita begeht Seppuku, Nihongi Kurita zum Koordinator ernannt
+2378: Jason Kurita zum Kriegsherr von Raselhaag ernannt
+2380: Parker Kurita geboren
+2396: Nihongi Kurita stirbt, Robert Kurita zum Koordinator ernannt
+
+                                                           Terra Post 28
+                                                                 - 23 -
+
+
+2398: Zeitalter der Kriege beginnt
+2407: Invasion des Tamarpakts
+2412: Areskonventionen unterzeichnet, Robert Kurita ermordet, Parker Kurita zum
+Koordinator ernannt
+2421: Parker Kurita get�tet, Nihongi Von Rohrs zum Koordinator ernannt, Jason Kurita
+get�tet, Daniel Sorenson wird Herrscher von Raselhaag, die Nachfolgelinie wird unklar
+2439: BattleMech erfunden
+2461: Drakonis Kombinat erh�lt BattleMechtechnologie
+2475: Erste vollst�ndiger BattleMech gegen BattleMech-Schlacht
+2487: Daniel Sorenson stirbt
+2494: Martin McAllister heiratet Illyana Sorenson
+2496: Siriwan McAllister-Kurita geboren
+2499: Illyana Sorenson stirbt
+2510: Von Rohrs Familie w�hrend der McAllister Rebellion vernichtet, Martin McAllister
+zum Koordinator ernannt, Raselhaag und das Drakonis Kombinat vereinigen sich
+2515: Martin McAllister ermordet, Siriwan McAllister-Kurita zum vor�bergehenden
+Koordinator ernannt, Siriwan McAllister-Kurita und Warren Kurita heiraten, Warren Kurita
+zum Koordinator ernannt
+2516: Hehiro Kurita geboren
+2517: Warren Kurita geboren, Siriwan McAllister-Kurita zum Regenten ernannt
+2556: Hehiro Kurita zum Koordinator ernannt
+2569: Vertrag von Vega unterzeichnet
+2571: Sternenbund gegr�ndet
+2577: Vereinigungskrieg beginnt
+2591: Hehiro Kurita stirbt, Leonard Kurita zum Koordinator ernannt
+2597: Vereinigungskrieg endet
+2605: Leonard Kurita stirbt, Blaine Kurita zum Koordinator ernannt, Blaine Kurita stirbt,
+Siriwan McAllister-Kurita zum Koordinator ernannt
+2607: Siriwan McAllister-Kurita tritt zur�ck, Sanethia Kurita named zum Koordinator
+ernannt
+2617: Drakonis-Hauptstadt nach Luthien verlegt
+2620: Sanethia Kurita tritt zur�ck, Urizen Kurita zum Koordinator ernannt
+
+                                                           Terra Post 28
+                                                                 - 24 -
+
+
+2623: Sternenbundw�hrung �bernommen
+2632: Siriwan McAllister-Kurita stirbt
+2652: Drakonis Kombinat Industrieentwicklungsprogramm gestartet
+2680: Budget der Internen Sicherheitsabteilung vervierfacht
+2688: Erster Land-Luft Mech entwickelt
+2691: Urizen Kurita tritt zur�ck, Takiro Kurita zum Koordinator ernannt
+2710: Urizen Kurita stirbt
+2751: Simon Cameron get�tet
+2766: Amaris Coup, Takiro Kurita stirbt, Minoru Kurita zum Koordinator ernannt
+2781: Sternenbund aufgel�st
+2784: Operation Exodus findet statt
+2786: Erster Nachfolgekrieg beginnt, Minoru Kurita ernennt sich selbst zum Erstern Lord des
+Sternenbundes
+2796: Minoru Kurita ermordet, Jinjiro Kurita zum Koordinator ernannt, Kentares IV
+Massaker
+2798: Erste Vereinigte Sonnen Offensive
+2808: Zweite Vereinigte Sonnen Offensive
+2811: DritteVereinigte Sonnen Offensive
+2821: Erster Nachfolgekrieg endet
+2822: Neuer S�ldnerbezahlungsplan eingef�hrt
+2825: Minnesota Stamm �berf�llt Svelvik, Trondheim, Jarrett und Richmond
+2830: Zweiter Nachfolgekrieg beginnt
+2837: Jinjiro Kurita tritt zur�ck, Zabu Kurita zum Koordinator ernannt
+2838: Zabu Kurita begeht Seppuku, Yoguchi Kurita zum Koordinator ernannt, ISA an das
+Drakonis Kombinatsmilit�r angegliedert
+2840: Erste gro�e Kombinats Offensive gestartet
+2841: Jinjiro Kurita begeht Selbstmord, gro�e Vereinigte Sonnen Offensive gestartet,
+Roweena Kurita zum Koordinator des Wiederaufbauprogramms des Volkes ernannt
+2850: Yoguchi Kurita von Schneefeuer ermordet, Miyogi Kurita zum Koordinator ernannt
+2854: Zweite gro�e Kombinats Offensive gestartet
+2864: Zweiter Nachfolgekrieg endet, Schattenkrieg beginnt
+
+                                                           Terra Post 28
+                                                                 - 25 -
+
+
+2866: Schattenkrieg endet, Dritter Nachfolgekrieg beginnt
+2892: Miyogi Kurita ermordet, Jon Kurita get�tet, Taragi Kurita zum Koordinator ernannt
+2907: Taragi Kurita stirbt, Shinjiro Kurita zum Koordinator ernannt
+2911: Graue Drachen gegr�ndet
+2913: Erste gro�e Lyranische Commonwealth Offensive gestartet
+2921: Davarapala - Einigungen unterzeichnet
+2925: Shinjiro Kurita stirbt, Hugai Kurita zum Koordinator ernannt
+2930: Necess Kurita tritt ComStar bei, Necess Kurita von Hugai Kurita entf�hrt, Luthien von
+ComStar-S�ldnern bedroht, Necess Kurita freigelassen
+2963: Hugai Kurita stirbt, Hohiro Kurita zum Koordinator ernannt
+2989: Streik von 2989
+3000: Takashi Kurita zum Kommandeur der Otomo ernannt
+3004: Hohiro Kurita ermordet, Takashi Kurita zum Koordinator ernannt
+3019: Theodore Kurita und Tomoe Sakadeh heiraten
+3022: Vertr�ge von Kapteyn unterzeichnet
+3025: Dritter Nachfolgekrieg endet
+3028: Vierter Nachfolgekrieg beginnt, Wolfs Dragoner verlassen das Kombinat
+3029: Schlacht von Crossing, St. Ives Pakt gegr�ndet
+3030: Vierter Nachfolgekrieg endet, Theodore Kurita zum Gunji no Kanrei ernannt, Drakonis
+Kombinat erh�lt Sternenbundmechs von ComStar
+3034: Drakonis Kombinat erkennt die Freie Republik Raselhaag an, Roninkriege finden statt
+3039: Krieg von 3039 beginnt
+3040: Krieg von 3039 endet
+3050: Klaninvasion des Drakonis Kombinats beginnt, Schlacht von Wolcott
+3052: Schlacht von Luthien, Schlacht von Tukayyid
+3054: Takashi Kurita begeht Seppuku, Theodore Kurita zum Koordinator ernannt
+3056: Vereinigtes Commonwealth offiziell gegr�ndet
+3057: Lyranische Allianz gegr�ndet
+3058: Drakonis Kombinats Streitkr�fte in den Chaosmarschen als Friedensbewahrertruppen
+eingesetzt, Invasion von Coventry, Schwarze Drachen und andere versuchen Theodor Kurita
+zu ermorden
+
+                                                           Terra Post 28
+                                                                 - 26 -
+
+
+                            Reallife Bottelzech N�
+
+2
+
+                                                           Terra Post 28
+                                                                 - 27 -

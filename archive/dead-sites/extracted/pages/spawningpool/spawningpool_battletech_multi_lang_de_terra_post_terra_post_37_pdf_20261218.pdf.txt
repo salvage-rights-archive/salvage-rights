@@ -1,0 +1,2304 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2037.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_37_pdf_20261218.pdf
+TITLE: Terra Post 37.pdf
+
+TERRA POST
+
+                                    Ausgabe 37 / Mai 2014
+
+1 / 50  Terra Post 37  1 / 50
+
+
+                     Inhalt
+
+Vorwort..........................................................................................................................3
+AeroTech: Raumschlachten in der Welt von BattleTech.............................................4
+Berichte der Arbeitskreisleiter:
+
+   MechWarrior Konzeptcharaktere............................................................................8
+   Cons und Turniere....................................................................................................9
+   Vereins�bergreifende Zusammenarbeit.................................................................11
+BattleTech Niederrhein: Der Bang Bang Club............................................................12
+BTNR reist zur JHV 2014: Sehr Geil - Super Geil!.....................................................18
+Der Clan Fire Mandrill................................................................................................21
+Der ewige Positionierer: Trials Of Position mit ,,The Eidmeister"............................34
+Take A Marlboro-Mech And Come To Marlboro-Country.........................................37
+Mein LieblingsMech: Der Meistzensierte..................................................................39
+Jenseits des Sternenbundes: Star Wars X-Wing Miniaturenspiel............................42
+Aktuelle Chapterliste...................................................................................................47
+Termine.......................................................................................................................50
+
+2 / 50  Terra Post 37  2 / 50
+
+
+        Vorwort
+
+Andreas hat sich entschieden, ver�                            Nat�rlich wird der ein oder andere
+st�rkt auch andere Projekte zu verfol�                        jetzt behaupten, an ihm sei kein
+gen und die Terra Post abzugeben.                             Schreiberling verloren gegangen. Das
+Die neu gewonnene Freizeit sei ihm                            macht aber gar nichts.
+mehr als geg�nnt.
+                                                              Ich bin jederzeit bereit, Artikel gegen
+Nun habe ich das Ruder �bernom�                               zu lesen (das mache ich eh) und gege�
+men, damit Ihr Mitglieder weiterhin                           benenfalls zu korrigieren oder ge�
+ein Forum habt, in dem Ihr Eure Ver�                          meinsam auszubessern.
+einskollegen mit lesenswerten Beitr�
+gen begl�cken k�nnt.                                          Und wenn es dann noch immer ir�
+                                                              gendwen geben sollte, der das Schrei�
+Damit die Terra Post weiterhin als In�                        ben f�r sich nicht entdeckt hat, kann
+formationsorgan funktioniert, ben��                           auch der etwas beitragen: Fotos und
+tigt sie Eure Mithilfe, Eure Kreativit�t                      Zeichnungen beispielsweise.
+und Euer Engagement.
+                                                              Wie Ihr seht, f�r kreative Neigungen
+Und fragt gar nicht erst, was Ihr f�r                         ist genug Platz. Also immer her mit
+die Terra Post schreiben k�nntet,                             Euren Werken!
+haut in die Tasten und schreibt nie�
+der, was Euch an BattleTech interes�
+siert.
+
+Schickt mir einfach alles! Berichte zu                               Deadline
+besuchten Cons, zu geschlagenen
+Schlachten. Fluff zu Euren Chaptern,                                           f�r die
+Konzeptcharakteren, kleine Anekdo�
+ten aus dem Alltag an der Platte.                                Terra Post 38
+
+Anleitungen zum Selberbau, zur Be�                                              ist der
+malung, taktische Ratgeber, Spiele
+abseits des BattleTech-Universums,                            15.08.2014!
+die Euch gefallen.
+
+Verleger: MechForce Germany e.V.                              � 2014 MechForce Germany e.V.
+
+Kontakt: terrapost@mechforce.de                               � 2013 The Topps Company, Inc. All Rights Reserved. Alpha
+                                                              Strike, Quick Strike, BattleTech, BattleMech, 'Mech and
+Redaktion und Layout: DeLilly                                 MechWarrior are registered trademarks and/or trademarks of
+                                                              The Topps Company, Inc.
+Titelbild: MFG/BTHH-Weihnachtsfeier 2013
+
+Die Zeitschrift Terra Post dient der MechForce Germany e.V.
+als Informationsorgan. Sie wird ordentlichen Mitgliedern des
+Vereins verf�gbar gemacht.
+
+3 / 50  Terra Post 37                                         3 / 50
+
+
+             Aerotech
+
+Raumschlachten in der Welt von BattleTech
+
+                                                  Autor: Mimo
+
+        Per aspera ad astra
+
+Jeder Schlammstampfer hat schon von ihnen geh�rt, den m�chtigen
+Raumschiffen unter ihren Kapit�nen der Leere, doch nur wenige ha�
+ben je eines in ihrem System gesehen oder waren gar Teil einer Ein�
+satzgruppe welche sie einsetzte. Warum ist das so?
+
+Zum ersten ist zu sagen, dass Kriegs�
+schiffe sehr teuer sind, in ihrer Pro�
+duktion kosten sie das Bruttosozial�
+produkt ganzer Welten und das einzi�
+ge wof�r sie taugen, ist der Kampf ge�
+gen ein anderes Kriegsschiff, da sie
+nicht auf einem Planeten landen k�n�
+nen.
+
+Zum anderen ist ihre Herstellung auf�      Spielmodi von Aerotech
+wendig und kann nur auf ganz weni�
+gen verbliebenen Werften in der In�      Man kann Aerotech grob in 3 Ebenen
+neren Sph�re durchgef�hrt werden.        unterteilen wobei der Schwierigkeits�
+                                         grad zunimmt je tiefer man geht.
+  Warum also trotzdem welche
+               produzieren?                                 Ebene 1
+
+Zum einen kann ein einziges kleines      Auf der ersten Ebene wird nur mit
+Kriegsschiff eine ganze Flotte unbe�     Kriegsschiffen und Sprungschiffen ge�
+waffneter Sprungschiffe aufhalten; so    spielt, wobei Sprungschiffe auf dieser
+geschehen bei dem ersten fehlgeschla�    Ebene recht irrelevant sind.
+genen Versuch der Leichten Eridani
+Reiterei Milos einzunehmen, also soll�   Sie k�nnen in 10 Runden nur 1 Thrust
+te man immer eines dabei haben um        Point aufbauen und ihre Panzerung
+sich bei unfreundlichen Nachbarn den     und Bewaffnung ist nur als l�cherlich
+Weg freischie�en zu k�nnen.              zu bezeichnen.
+
+Anderseits k�nnen sie, wenn wirklich
+alles schief geht, orbitales Unterst�t�
+zungsfeuer liefern und in Minuten
+ganze Regimenter ausl�schen; wie die
+Nebelparder auf Diana schmerzlich
+erfahren mussten.
+
+4 / 50  Terra Post 37                                          4 / 50
+
+
+                   Ebene 2               Anmerkung: Panzerungs- und Waf�
+                                         fenwerte von J�gerstaffeln werden
+Auf der 2ten Ebene kommen zus�tz�        in Capitalscale umgerechnet angege�
+lich noch Landungsschiffe dazu, diese    ben.
+dienen meistens als Tr�ger f�r J�ger
+und Bodentruppen, eher selten wer�         Unterschiede zwischen
+den ,,Pocket warships" oder ,,Q-Ships"    Aerotech und Battletech
+eingesetzt, welche dann mit Schiffs�
+klassewaffen ausger�stet sind und da�    Initiative wird wie in Battletech ge�
+mit auch gro�en Schiffen gef�hrlich      w�rfelt und auch die Zugreihenfolge
+werden k�nnen.                           bleibt wie man es gewohnt ist, das
+                                         war es dann aber auch schon.
+Anmerkung: Die Panzerung von
+Landungsschiffen ist Standartscale                        Bewegung
+und entspricht damit der Mechpan�
+zerung, Panzerung von Kriegsschif�       Geschwindigkeit wird �ber Thrust
+fen ist Capitalscale und damit um        Points auf- und abgebaut, jedes Schiff
+den Faktor 10 st�rker, derselbe Um�      hat Safe und Max Thrust, analog zu
+rechnungsfaktor gilt auch zwischen       gehen/rennen bei Battletech.
+Schiffsklassewaffen und Standart�
+waffen.                                  Der Unterschied liegt darin das Ge�
+                                         schwindigkeit am Ende der Runde be�
+                   Ebene 3               halten wird, Massetr�gheit l�sst gr��
+                                         �en, in AT bremst keiner von
+Auf der letzten Ebene kommen als         200km/h auf 0 innerhalb von 10 Se�
+letztes Luft-/Raumj�ger ins Spiel.       kunden.
+Diese werden immer in Staffeln zu
+maximal 6 J�gern eingesetzt und wer�     Geschwindigkeit = Anzahl der Hexfel�
+den vom Prinzip her wie Elemen�          der die sich bewegt werden MUSS!
+tar-Strahlen behandelt, d.h. die ganze
+Staffel fliegt und feuert gemeinsam.     F�r einen Richtungswechsel um 1
+Bei den Clans, welche statt Staffeln zu  Hexfeld m�ssen auch Thrust Points
+6 J�gern Sterne zu 10 J�gern verwen�     ausgegeben werden, die Summe die�
+den werden diese in 1x6 und 1x4 J�      ser richtet sich nach der momentanen
+gern pro Staffel aufgeteilt.             Geschwindigkeit des Schiffes.
+
+                                         In jedem Hex darf sich nur um 1 Hex�
+                                         seite gedreht werden, dann muss sich
+                                         1 Feld bewegt werden bevor im neuen
+                                         Feld gedreht werden kann.
+
+                                         Richtungswechsel bauen keine Ge�
+                                         schwindigkeit ab sondern kosten nur
+                                         Thrust Points
+
+5 / 50  Terra Post 37                    5 / 50
+
+
+In der Bewegungsphase kann f�r Kos�                                      Feuerwinkel
+ten von 2 Thrust Points auch auf den                    Je nachdem wo die Waffe montiert ist
+R�cken gerollt werden, um dem Geg�                      hat sie den entsprechenden Feuerwin�
+ner frische Panzerung zuzuwenden.                       kel.
+                                                        Ob ein Gegner sich im Winkel befin�
+Es bewegen sich zuerst alle Kriegs�                     det, kann aus folgender Zeichnung
+schiffe, dann alle Landungsschiffe                      abgeleitet werden.
+und zum Schluss alle J�ger
+                                                                                         Feuerwinkel
+                Feuerphase
+                                                                             Feuer
+                  Reichweite                            Es werden immer ganze Schiffsseiten
+                                                        geschossen, also Nase, Vordere Sei�
+Die Waffenreichweiten in AT unter�                      ten, Breitseiten, Hintere Seiten und
+teilen sich in nah, mittel, weit und ex�                Heck.
+trem.                                                   Ansage ist also: Auf die Vincent MK42
+                                                        schie�t der Nightlord, vorne links und
+Jede Waffenbucht hat dieselben                          linke Breitseite. Auf die Lola 3 schie�t
+Reichweiten, jedoch unterscheidet                       er hintere Seite und Heck.
+sich der Schaden auf die Entfernun�                     Modifikatoren f�r sekund�res, terti�
+gen.                                                    �res usw. Ziel sind analog zu BT. Es
+                                                        kommen jedoch noch Modifikatoren
+    Reichweiten und Schaden von Waffen im Segment Nase  f�r die Richtung aus der man den
+                                                        Gegner trifft hinzu.
+Beispielsweise verursacht eine NAC40
+nur bis zur mittleren Reichweite
+Schaden, eine NAC30 und NAC20 je�
+doch auch auf weite Reichweite.
+
+Reichweitenmodifikatoren sind wie in
+BT, nur extrem hat +6
+
+6 / 50  Terra Post 37                                   6 / 50
+
+
+          Schaden                       Jumpship / Warship / Space Station Hit Location Table
+
+Wird analog nebenste�       2D6 Roll           Nose                  Aft                        Side
+hender Tabelle ausge�           2       Nose/Life Support          Aft/Fuel               Nose/Avionics
+w�rfelt, kritische Treffer      3                               Aft/Avionics            Front Side/Sensors
+sind sofort auszuw�r�           4          Nose/Control      Aft-Right/Weapon     Front Side/Front Side Weapon
+feln, da man sonst den          5       Fore-Right/Weapon    Aft-Right/Thrusters    Front Side/Docking Collar
+�berblick verliert.             6       Fore-Right/Thruster      Aft/Engine            Front Side/K-F-Drive
+                                7                               Aft/Weapon         Aft Side/Broadside Weapon
+                                8            Nose/CIC            Aft/Engine             Aft Side/Grav Deck
+                                9         Nose/Weapon        Aft-Left/Thrusters            Aft Side/Door
+                               10          Nose/Sensors       Aft-Left/Weapon       Aft Side/Aft Side Weapon
+                               11       Fore-Left/Thrusters      Aft/Control
+                               12       Fore-Left/Weapon        Aft/K-F-Drive                Aft/Cargo
+                                                                                             Aft/Engine
+                                            Nose/Crew
+                                          Nose/K-F-Drive
+
+Wenn ein Waffeneinschlag mehr Schaden verursacht
+als der Threshold der getroffenen Seite ist (Threshold
+sind immer 10% vom Panzerungswert aufgerundet), so
+ist auf 8+zu w�rfeln ob ein kritischer Treffer erzielt
+worden ist, im Gegensatz zu BT kann jedoch nur 1 Kriti�
+scher Treffer erzielt werden und dieser trifft immer das
+Bauteil welches hinter der Trefferzone steht. (siehe obe�
+re Tabelle)
+
+                     Hitze                    Aerotech in Kampagnen
+
+Kriegsschiffe verursachen wie jedes     Aerotech l�sst sich nat�rlich sehr gut
+Fahrzeug in Battletech auch Hitze, je�  mit Kampagnen verbinden, wenn die�
+doch sind die Auswirkungen anders       se �ber mehrere Systeme gehen sol�
+als man es vom klassischen Battletech   len, oder die Invasion eines Planeten
+her gewohnt ist.                        simuliert werden soll. Die Regeln f�r
+                                        eine Invasion, mit allem was dazu ge�
+Die meisten Kriegsschiffe sind so kon�  h�rt (Nachschub, Truppen, Unterst�t�
+struiert, dass man keine Hitze aufbau�  zungsfeuer), finden sich im Strategic
+en kann, selbst wenn man wollte.        Operations.
+Sollte man dennoch Hitze aufbauen
+gilt, dass jedes Mal ein Kontrollwurf            N�chste Termine f�r
+zu machen ist.                                         Demorunden
+
+Kontrollwurf = Pilotenwert + Nicht      22-23.05.2014
+ableitf�hige Hitze/100                            Fiete's Con, Achim bei Bremen
+
+Kontrollwurf = 3 + 250/100 = 3+2,5      19-20.07.2014
+= 6                                              FeenCon, Bonn-Bad Godesberg
+
+                                        02-03.08.2014
+                                                                        RatCon, Unna
+
+7 / 50                      Terra Post 37                                                      7 / 50
+
+
+        Berichte der AK-Leiter
+
+        MechWarrior Konzept
+
+                        Autor: Nika
+
+Hallo liebe Mit-MFGler
+
+Wie einige von euch bereits wissen, habe ich auf der letzten JHV den
+Arbeitskreis Konzeptcharaktere von Volker �bernommen. Ich danke
+ihm f�r die gute Arbeit der letzten Jahre und hoffe, dass ich ihn w�rdig
+vertreten kann.
+
+F�r die unter euch, die bislang noch    Dabei ist aber auff�llig, dass viele die�
+keinen Kontakt zu dem System der        ser Charaktere bereits seit Jahren
+Konzeptcharaktere gekn�pft haben,       nicht mehr gespielt wurden. W�hrend
+einige Worte zu diesem Angebot der      einige Gruppen beinahe monatlich ein
+MechForce:                              Szenario spielen, liegen andere Cha�
+                                        raktere brach.
+Die Konzeptcharaktere wurden vor ei�
+nige Jahren von Markus Kerlin ins       Dabei kann letztlich jedes MechForce-
+Leben gerufen. Anders als beim Chap�    Mitglied ein Szenario leiten. Es m�s�
+tersystem liegt das Augenmerk hier      sen lediglich zwei Dinge bedacht wer�
+nicht auf einer ganzen Einheit Battle�  den:
+Mechs, sondern auf einem einzelnen
+MechWarrior.                            1. Das Szenario muss ausgewogen und
+                                        fair f�r beide Seiten sein.
+Angelehnt an ein normales Rollen�
+spielsystem wird ein Charakter mit      2. Die Ergebnisse m�ssen in einem
+Namen und Werten entworfen, der         �nderungsprotokoll, dass in der Mit�
+durch Erfahrungspunkte verbessert       gliedsmappe und auf der MechForce
+werden kann.                            Germany Homepage unter Materiali�
+                                        en zu findet ist, festgehalten und an
+So k�nnen im Laufe der Zeit eine Rei�   den AK-Leiter der Konzeptcharaktere
+he von Zusatzf�higkeiten erworben       geschickt werden.
+und seine Pilot-/Sch�tzenwert erh�ht
+werden. Gespielt werden diese Cha�      Nicht viel Arbeit f�r eine Menge
+raktere in Konzeptszenarios, K�mpfe     Spielspa� und einen sich stetig entwi�
+mit einer Hintergrundgeschichte, die    ckelnden Charakter.
+von einem Szenarioleiter gef�hrt wer�
+den.                                    Weitere Informationen zu den Kon�
+                                        zeptszenarien und ihren Charakteren
+Zur Zeit existieren 149 Charaktere in   findet ihr im Regelwerk, das der Mit�
+den drei Zeitschienen IS Classic, IS    gliedsmappe enthalten ist.
+Advanced und Clan.
+
+8 / 50                  Terra Post 37   8 / 50
+
+
+Nach all dieser mehr oder minder        Viele Unklarheiten k�nnen durch eine
+heimlichen Werbeversuche noch ein       saubere Schrift vermieden werden.
+paar abschlie�ende Worte.               Ebenso ist es schwer Charaktere mit
+                                        gleichem Namen in gleichen Zeit�
+Bitte bedenkt, wenn ihr einen Wer�      schienen auseinanderzuhalten.
+tungsbogen oder ein �nderungsproto�
+koll ausf�llt, dass diese auch gelesen  Bitte seid bei der Namenswahl etwas
+werden m�ssen.                          kreativer. Bedenkt, dass dieser Cha�
+                                        rakter euer Alter Ego in der spannen�
+                                        den Welt von BattleTech sein kann.
+
+        AK Cons & Turniere
+
+        Autor: Lacken Exile
+
+In 2014 schauen wir auf eine gro�e Anzahl interessanter
+Veranstaltungen in der Battletech Community. Im Mitgliederbereich
+des Forums befindet sich ein �berblick �ber alle Veranstaltungen, die
+bisher f�r eine Beteiligung der Mechforce ins Auge gefasst worden
+sind.
+
+Hier werden immer wieder aktive         Ein kurzer Ausblick auf die Aktivit�
+Mitglieder gesucht, die Spa� und Lust   ten bis August. Einen aktuellen Stand
+haben, ein Battletech-Angebot im        findet ihr im Mitgliederbereich des
+Sinne des Vereins anzubieten und        Vereinsforums.
+damit nicht nur Pr�senz zeigen
+m�chten, sondern auch die M�glich�
+keit bieten wollen, neuen Mitgliedern
+den Verein n�her zu bringen.
+
+Leider kann ich nicht auf allen Cons
+pers�nlich anwesend sein, daher
+w�nsche ich mir von Euch ent�
+sprechende Unterst�tzung!
+
+                                                                                   Mai
+
+                                                     10.05. - 11.05.2014
+                                        RPC in K�ln (noch unbesetzt)
+
+Allerdings m�sst ihr nicht unvor�                   23.05. - 25.05.2014
+bereitet losziehen. F�r alle, die die   Fiete Con in Achim bei Bremen (kein
+Mechforce auf einer Con vertreten       MFG-Spielangebot von Vereinsseite)
+m�chten und ein Spielangebot
+machen m�chten, k�nnen bei mir ein                  30.05. - 31.05.2014
+Szenario ,ausleihen'. Dazu weiter       Hamburger Spieletage (noch unbe�
+unten mehr!                             setzt)
+
+9 / 50  Terra Post 37                                                                   9 / 50
+
+
+                      Juni          Dazu planen wir zus�tzliche
+                                    Mechforce-Aktivit�ten. Ihr habt die
+            06.06. - 09.06.2014     Idee, wir unterst�tzen Euch dabei!
+Schwarw�lder Kirsch Con (bei Frei�
+burg) (noch unbesetzt)              Ihr wollt in einem Spieleladen oder
+                                    auf einer Con ein Turnier oder ein
+            13.06. - 15.06.2014     Szenario spielen?
+Nordcon in Hamburg (noch unbe�
+setzt)                              Gerne nehmen wir in Eurem Namen
+                                    Kontakt mit einem Spieleladen Eurer
+                      Juli          Wahl auf, schicken Euch ein Szenario
+                                    Eurer Wahl zu (aus dem eigenen
+             12.07. - 13.07.2014    Bestand) und machen entsprechend
+UniCon in Kiel                      Werbung.
+
+            19.07. - 20.07.2014     Wenn ihr noch Preise f�r die
+FeenCon in Bad Godesberg (noch un�  Teilnehmer/Sieger haben m�chtet,
+besetzt)                            k�nnen wir gerne dr�ber sprechen!
+
+                    August          Es liegt an Euch! Wenn ihr was
+                                    machen wollt, lassen wir Euch nicht
+            01.08. - 03.08.2014     alleine und unterst�tzen Euch gerne!
+RatCon mit DBTM in Unna (noch
+unbesetzt)                          Kontakt: anickel@mechforce.de
+
+                                    Beste Gr��e
+                                    Lacken
+
+10 / 50  Terra Post 37              10 / 50
+
+
+AK Vereins�bergreifende Zusammenarbeit
+
+         Autor: Lacken Exile
+
+Der Arbeitskreis ist noch recht jung und hat derzeit nur wenig zu
+berichten. Aktuell gibt es hervorragende Kontakte zu allen gr��eren
+Vereinigungen und dem TeamTrueborn eV.
+
+Insgesamt bem�ht sich die ganze        denn bisher war es lediglich eine
+Szene um eine engere Zusammen�         Ank�ndigung und Voranfrage der
+arbeit miteinander, daher wurde auch   Phoenix Guards. Details sollen bald
+dieser AK gegr�ndet.                   folgen.
+
+Zum gro�en Bedauern aller, konnte
+die diesj�hrige Hauptversammlung
+des TeamTrueborn eV nicht f�r die
+Mechforce genutzt werden, auch auf
+offizieller Ebene eine weitere An�
+n�herung zu erreichen.
+
+Auf dem kurzen Dienstweg gibt es
+aber regelm��ige Kontakte und ge�
+meinsame Ideen.
+
+Aktuell haben die Phoenix Guards aus   Mit der Zusage des ,Mechhangar 5'
+Braunschweig zum ,Battle of the        zur NordCon 2014 in Hamburg
+Scene' zur diesj�hrigen Phoenix Con    konnte auch hier wieder ein ver�
+in Braunschweig eingeladen und         eins�bergreifendes Projekt gestartet
+m�chten dort ein Gro�gefecht mit Be�   werden.
+teiligung ALLER aktiven und gr��er�
+en Vereinigungen durchf�hren.          Bereits im letzten Jahr waren Wallace
+                                       und Ralf mit ihrem ,Battletech Caf�'
+F�r die Mechforce haben wir            auf der NordCon und RatCon
+selbstverst�ndlich bereits im Vorfeld  erfolgreich am Start und haben somit
+die Beteiligung zugesagt.              ein entspanntes und angenehmes
+                                       Ambiente zum Gespr�ch, Spiel und
+Ebenso kamen positive R�ckmeld�        Verweilen geschaffen.
+ungen von TeamTrueborn, der
+BattletechLiga Deutschland und den     Wir freuen uns sehr dar�ber, dass
+5th Syrtis Fusiliers. Es werden auch   auch in diesem Jahr dieses Konzept
+noch weitere Zusagen erwartet.         wieder f�r alle Spieler offensteht und
+                                       unser Mechforce-Angebot auf der
+Sobald die Modalit�ten f�r die         NordCon bereichert!
+Mechforce zur Teilname am ,Battle of
+the Scene' feststehen, werden wir      Beste Gr��e
+aktuell im Forum dar�ber berichten,    Lacken
+
+11 / 50  Terra Post 37                 11 / 50
+
+
+         BattleTech Niederrhein
+
+                     Der Bang Bang Club
+
+         Autor: Link 2.0
+
+Seit nun mehr 17 Jahren spiele ich Battletech. Mit der ein und anderen
+Pause und mal intensiver mal weniger. 2011, nach einer 3 j�hrigen
+Durststrecke an der Platte, kam ich doch mal auf die Idee zu schauen,
+was sich so im Internet in puncto Battletech tut.
+
+An einigen Stellen fand ich Foren, die      Die erste gemeinsame Con sollte die
+voll mit Infos waren und mir die M�g�       Battlecon in Pulheim werden. Leider
+lichkeit boten, ein Kontaktgesuch zu        war Kabu an dem Tag verhindert uns
+starten.                                    so schlug ich dort mit einem Freund
+                                            auf.
+Also tat ich dies unter anderem in bt�
+info Forum und siehe da, lange muss�        Eine erste Orientierung nach so lan�
+te ich nicht warten, schon war eine         ger Pause tat doch recht gut. Hatte ich
+Meldung da. Nach ein wenig ausge�           dich komplett die Entwicklung des Ji�
+tausche im Forum und per Mail stand         had verpennt.
+fest: Wir m�ssen mal zusammen zo�
+cken.
+
+So begab es sich, dass ich mich an ei�
+nem Freitag Abend Richtung Peri�
+pherie aufmachte.
+
+Die H�user wurden immer weniger,            Als n�chstes stand die Feencon in
+die Laternenmasten immer sp�rlicher         Pulheim auf den Plan. Dort angekom�
+und nach vierzig Minuten stand ich          men waren wir schon fast entt�uscht
+vor besagter Adresse. Ich klingelte,        �ber das Angebot an Battletech.
+die T�r ging auf ........... und ich dach�
+te ich bin bei versteckter Kamera.
+
+Irgendwie war der Kerl mir doch �hn�        Doch dann sahen wir ein P�rchen,
+lich. Freundlich wurde ich auch von         was irgendwie Battletech zu spielen
+seiner dann ebenfalls erstaunten Frau       schien. Es stellte sich raus, das es sich
+begr��t.                                    hier um Astrotech handelte.
+
+Der Abend war gef�llt mit einem net�        Wir zwei, Feuer und Flamme so etwas
+ten kleinen Match und vor allem einer       mal gezeigt zu bekommen, lie�en wir
+Menge Gespr�che. Eines wurde sehr           uns auf ein Gefecht zum aufw�rmen
+schnell klar.                               ein und so lernten wir Mimo und sei�
+                                            ne Frau Franzi kennen. Die ersten
+Wir hatten eine Menge vor.                  Kontakte waren gekn�pft.
+
+12 / 50  Terra Post 37                      12 / 50
+
+
+Ebenfalls �ber das Internat fand Kabu   Daf�r fuhren wir im November 2011
+dann die Truppe aus Gladbeck. Nicht     nach Holland. Den dort fand das erste
+gerade um die Ecke, aber zu zweit ins   Grenzman�ver statt. Die letzten drei
+Auto und los.                           aktiven Battetechspieler der Nieder�
+                                        lande fanden sich dort ein.
+Eine tolle Gruppe, die sich schon seit
+Ewigkeiten kennt und deren Schnitt�     Als Verst�rkung auf der Deutschen
+chen (belegte Brote ;) ) uns sehr im    Seite, gesellten sich die Jungs aus
+Ged�chtnis geblieben waren.             Gladbeck dazu.
+
+Die Ratcon durfte in diesem Jahr        Der Hintergrund des Grenzman�vers,
+nicht fehlen. Diesmal war ich verhin�   war der, einfach L�nder�bergreifend
+dert und Kabu fuhr alleine dort hin.    zu spielen und dies auch Publik zu
+                                        machen. Zu Zeigen, schaut her Leute
+Gespielt wurde ein 120 Tonnen Tur�      Battletech ist nicht tot und es wird
+nier und auch dort konnten Kontakte     immer noch reichlich gespielt.
+gekn�pft werden. Immerhin lernte
+man dort auch die Deutsche Meisterin    Immer stand f�r uns auch die Pr�senz
+kennen, Nika.                           im Internet im Vordergrund. Es wur�
+                                        de und wird immer flei�ig berichtet.
+Als n�chstes stand f�r uns die Phoe�    Einfach um zu zeigen, dass eben eine
+nix Con auf dem Kalender. Immerhin      Menge los ist im Battletech.
+hat diese Con Prominenz zu bieten.
+                                        Auch von unseren ,,privaten Spielen"
+Herrn Reehse, dem Designer des mei�     immer am letzten Freitag im Monat
+ner Ansicht nach besten BT Karten�      wurde und wird flei�ig berichtet.
+sets, mussten wir doch mal kennen
+lernen.                                 Ein ,,Event" aus 2011 sei noch er�
+                                        w�hnt. Kabukixx und ich entschlossen
+So nahmen wir die knapp 400 Kilo�       uns ein wenig Promoarbeit am Ulisse�
+meter auf uns und fuhren Freitag        stand auf der Spiel 2011 zu leisten.
+Abends los. Mitten in der Nacht ange�
+kommen, schlugen wir unser Lager        Dort lernten wir Michael Mingers und
+auf und freuten uns schon auf den       Clemens Schnitzler kennen. Und �ber
+n�chsten Tag.                           die Jahre entstand ein angenehmes
+                                        und enges Verh�ltnis.
+Dieser kam auch und wir lernte eine
+Menge Leute kennen und hatten den       Immer wieder arbeite ich f�r die
+ein und anderen Fight an der Platte.    Jungs im Promobereich und auch bei
+                                        deutschen Battletech Produkten, als
+Auf der R�ckfahrt wurde schon das       zB Korrekturleser oder bei diversen
+n�chste Unternehmen besprochen,         Record Sheets und Technical Readout
+was schon l�nger in der Mache war       B�nden.
+und bald zu seinem Deb�t kommen
+sollte.
+
+13 / 50  Terra Post 37                  13 / 50
+
+
+Das Jahr 2012 fing damit an, das Ka�     wollten eigentlich gegen 18 Uhr ein
+bukixx unbedingt ein eigenes 3D Ge�      Ende und einen Sieger haben, doch
+l�nde haben wollte. Und seit dem         hielten einige tapfer bis mitten in der
+w�chst und gedeiht dieses und hat        Nacht durch.
+uns schon auf vielen Events begleitet.
+                                         Die Feencon im Sommer durfte nicht
+Als erstes im Jahr 2012 stand offiziell  fehlen. Diesmal mit eigenem Platz
+f�r uns ein sehr interessanter Besuch    zum pr�sentieren und nat�rlich zu�
+auf dem Plan. Es sollte nach Hamburg     sammen mit Mimo und seiner Frau,
+gehen zu einer Qcon.                     die wieder Aerotech pr�sentierten.
+
+Wir wussten nicht was auf uns zu         Und immer mehr Zuschauer kamen
+kam, doch wussten wir es wird inter�     �ber den Tag verteilt und wir h�rten
+essant werden. Dort angekommen           immer mehr von den guten alten Ta�
+trafen wir eine tolle Truppe um Alex     gen und das mal Battletech ja auch
+herum, die uns schon durch diverse       mal gespielt hatte.
+Aktionen im Internet kannte und die
+auf unserer Wellenl�nge schwebte.        Den ein oder anderen konnten wir zu
+                                         einer kleinen Runde animieren und
+Wie die Waschweiber wurde ge�            der Tag wahr vollgestopft mit netten
+tratscht und �ber die ein oder andere    Gespr�chen und tollen kleinen Fights
+Idee gesprochen. Unter anderem auch      gegen zum Bsp die Fightin Urukhai.
+�ber einen vereins�bergreifenden
+Fight zwischen der Mechforce und         Auch trafen wir hier Willi, der uns im
+Team Trueborn.                           weiteren Verlauf immer wieder �ber
+                                         den Weg lief und der f�r uns im Aus�
+Am Ende des leider viel zu kurzen        tausch im Internet immer wieder
+Wochenendes stand fest, es wird f�r      wichtig war.
+uns nicht die erste und letzte Qcon ge�
+wesen sein. Viele mehr sollten noch      Als n�chste gr��ere Con stand wie im
+folgen und eine besser als die andere.   letzten Jahr neben der Battle und der
+                                         Feencon auch wieder die Ratcon auf
+So auch auf den Battlecon in Pulheim.    dem Plan.
+Hier wurde von uns der Fight Mech�
+force vs Team Trueborn organisiert       Dort sollte jetzt in Unna, wieder die
+und dann auch durchgef�hrt. Ein          Deutsche Meisterschaft stattfinden.
+Event an dem die Platte voll war.        F�r uns Grund genug hin zu fahren.
+                                         Selbst wollten wir ein sch�nes gro�es
+Ich wei� leider nicht mehr die Zahl,     Gefecht mit diversen Freunden spie�
+doch es standen verdammt viele Spie�     len, an dem jederzeit Leute hinzu
+ler, beider Vereine an der Platte und    kommen konnten.
+hatten einen Riesenspa�. Aus ganz
+Deutschland kamen Spieler und wir        Der Andrang war wirklich gro� und
+                                         auch hier wieder zur gen�ge eine
+                                         Menge toller Gespr�che.
+
+14 / 50  Terra Post 37                   14 / 50
+
+
+Auch 2012 durfte ein Grenzman�ver       So beschlossen wir die Gruppe Battle�
+nicht fehlen. Die Abstinenz im Inter�   tech Deutschland zu Gr�nden.
+net pr�senter Spieler im umgebenden
+Ausland zu finden macht es f�r uns      Die Gruppe hatte innerhalb k�rzester
+nicht einfach.                          Zeit einen solchen Zulauf an Interes�
+                                        sierten, dass wir damit selbst nicht ge�
+Aber in �sterreich wurden wir f�ndig.   rechnet h�tten.
+Um einen geeigneten Ort zu haben
+der f�r beide Parteien erreichbar war,  Mittlerweile ist dies die Gr��te Battle�
+w�hlten wir N�rnberg als Ort.           tech Gruppe auf Facebook und wir
+                                        sind sehr froh dar�ber, dass wir die�
+Dort richteten wir uns auf einer Con    sen Schritt gegangen sind und das es
+ein und spielten am Samstag gegen       so viele Interessierte gibt, die sich
+die angereisten �sterreicher. Auch      dorthin ,,verirrt" haben.
+Spieler aus Deutschland nahmen
+einen weiten Weg auf sich um zu uns     Den Abschluss fand das Jahr 2012 auf
+zu sto�en.                              der Weihnachtsfeier des Pogo Ju�
+                                        gendheimes, wo auch immer die Batt�
+Das Spiel war hart und lustig zu        lecon stattfindet.
+gleich. Leider verlor Deutschland
+ganz knapp gegen die angereisten �s�    Dort trafen wir uns mit guten Freun�
+terreicher. Doch eines war klar, die    den aus der ganzen Gegend zum ge�
+�sterreicher wollten noch einmal da�    m�tlichen Weihnachtswichteln und
+bei sein.                               Szenariospielen. Ein toller ruhiger
+                                        Abend !
+Im Herbst/Winter 2012 besuchten
+wir wieder die Qcon und es wurde im�    2013 fing f�r uns wieder mit eine
+mer deutlicher, die Rheinl�nder ha�     Qcon an und wurde dicht gefolgt von
+ben hier ein neues, zweites zu Hause    der Battlecon. Dort sollte das 3D Ge�
+gefunden.                               l�nde, was mittlerweile zum Aush�n�
+                                        ge Schild des BTNR geworden war
+Ebenfalls im Jahr 2012 war es f�r uns   zum Zuge kommen.
+ein Schritt, unsere Arbeiten via Face�
+book zu koordinieren. Also Gr�ndeten    Als Idee kam uns ein Szenario wel�
+wir die Gruppe Battletech Nieder�       ches ein klein wenig Experimentell
+rhein.                                  war. Die Landung in der Normandie.
+                                        Es fand einen gro�e Anklang und
+Diese sollte uns zur Planung diverser   wurde von alle Beteiligte gut ange�
+Aktivit�ten dienen und es fand und      nommen. Dank der Schachuhr schaff�
+findet dort ein reger Austausch an      ten wir auch einen guten Durchlauf
+Ideen statt. Leider wurde die Gruppe    an Runden.
+innerhalb k�rzester Zeit zu gro� und
+wir konnten sie noch kaum zu ihrem      Nach der Battlecon folge ein Ereignis
+eigentlichen Zweck nutzten.             aus der Schmiede der Hamburger
+                                        Jungs in Zusammenarbeit mit Ulis�
+                                        ses.
+
+15 / 50  Terra Post 37                  15 / 50
+
+
+Das erste Szenarion welches Deutsch�      Wie auf der Ratcon mit Direx abge�
+landweit gleichzeitig stattfinden sollte  sprochen sollte das Grenzman�ver
+und via Internet mit einander verbun�     2013 gegen die Schweiz stattfinden.
+den war: Die Operation G�tterd�m�
+merung, kurz die OGD.                     Als Ort und Zeitpunkt war die Toble�
+                                          rone angesetzt. Leider war ich verhin�
+Der BTNR war nat�rlich als Spielort       dert so das Kabukixx alleine dort hin
+bzw. Leiter sofort mit von der Partie.    fuhr. Ein Spannendes Spiel und eine
+Als Location waren wir in D�sseldorf      tolle Atmosph�re.
+im Mage Store untergebracht und vie�
+le bekannte Gesichter tauchten auf        Als letztes Ereignis im Jahr 2013 war
+uns nahmen an diesem ersten Spiel         f�r BTNR bzw dem Bang Bang Club
+seiner Art teil.                          die Klingon Con. Dort pr�sentierten
+                                          wir das Szenario ,,Iwo Jima" mit der
+Alle Teilnehmer hatten Ihren Spa�         3D Platte. Ein toller Ort, eine ange�
+und es fand sehr regen anklang.           nehme Con und eine Menge Spa� bei
+                                          den Beteiligten.
+Auf der Feencon wollten wir wieder
+pr�sent sein und diesmal auch mit         2014 fing f�r uns mit der Mini Mech�
+dem tollen 3D Gel�nde. Das Lob, das       force Con an. Drei Tage mit der Mech�
+Interesse und die vielen tollen Ge�       force, die sich im Aufwind befindet.
+spr�che und kleineren Spiele best�tig�    Drei Tage mit euch, es war klasse. Au�
+ten dies. Wieder ein gelungener Tag       �er das es ein wenig zu hei� war...
+mit Battletech.                           aber das ist eine andere Geschichte ...
+
+Und wieder war die Ratcon mit der         Dicht gefolgt fand wieder die OGD
+Deutschen Meisterschaft ein Pflicht�      statt. Diesmal in Krefeld in der Spiel�
+punkt f�r den Bang Bang Club.             zeit. Ich war wieder Spielleiter und es
+                                          kamen eine Menge Leute und be�
+Eine Con, die in meinen Augen einen       kannte Gesichter. Wie letztes Jahr
+tollen Erfolg zu verbuchen hatte. Dort    auch ein Riesenspa� und ein tolles Er�
+trafen sich diverse Leute aus verschie�   lebnis.
+denen Spielgruppen und Vereinen
+und zum ersten mal war dort auch der      Danach waren wir auf der Battlecon.
+Mechhangar 5 als Meetingpoint ver�        Dieses Jahr ,,nur" als Besucher. Wir
+treten.                                   brauchen nach den turbulenten Jah�
+                                          ren mal ein wenig ruhe und wollen
+Hier wurde viel an der Zukunft des        auch mal ,,nur" konsumieren.
+Battletech in Deutschland getan. Die
+Vereine trollten sich zusammen und        Trotzdem freuen wir uns auf jede Be�
+waren eigentlich alle der Meinung, es     gegnung neben und an der Platte. Die
+muss mehr an einem Strang gezogen         Feencon steht wieder auf dem Pro�
+werden. Zukunft f�r die Szene wurde       gramm, genau so wie die Ratcon und
+hier geschrieben.                         diverse Qcons.
+
+16 / 50  Terra Post 37                    16 / 50
+
+
+Wir freuen uns auf eine gewachsene        Durch die Kontakte in den hohen
+Szene, eine neue und im Wandel der        Norden zu Alex und seiner Qcon er�
+Zeit involvierte Mechforce. Auf viele     gab es sich, dass wir uns den freien
+Begegnungen mit alten wie mit neuen       Vereinigungen Rund um BTHH an�
+Gesichtern.                               schlie�en wollten und uns BTNR
+                                          (Battletech Niederrhein) nannten.
+Sicher haben wir eine Menge mehr er�
+lebt als dieser kleine Bericht aufzeigen  Schluss endlich wurde dann noch den
+kann. Ich habe sicher das ein oder an�    Bang Bang Club geboren. Und nein
+dere Event vergessen und den ein          wir fahren mit keinem Bus durch die
+oder anderen Spieler, Menschen und        Gegend oder mit einem Boot.
+Freund nicht erw�hnt.
+                                          Der Name stammt stammt aus den
+Aber seit euch sicher ohne euch w�r�      1990ern von einer Gruppe Fotogra�
+den wir nicht da stehen wo wir im         fen, die in S�dafrika als Pressefoto�
+Moment sind.                              grafen unterwegs waren.
+
+Eines der n�chsten gro�en Projekte        In Anlehnung an den legend�ren
+des Bang Bang Clubs wird eine Battle�     Bang Bang Club der vier Kriegsbe�
+tech WG werden in deren Mittelpunkt       richterstatter Kevin Carter, Greg Ma�
+Battletech stehen soll.                   rinovich, Ken Oosterbroek und der
+                                          Portugiese Jo�o Silva entschieden wir
+Noch abschlie�end zu unserem Na�          uns f�r diesen Namen.
+men. Anfangs wussten wir gar nicht
+das es eine Bedeutung haben kann          Seit dem gibt es jetzt einmal im Mo�
+welchen Namen man sich als Spiel�         nat "Bang Bang" im Namen von
+gruppe gibt.                              BTNR.
+
+17 / 50  Terra Post 37                    17 / 50
+
+
+            JHV 2014
+
+         Sehr Geil - Super Geil!
+
+         Autor: Link 2.0
+
+Vom 07.03.bis zum 09.03.2014 Stand f�r uns ein Termin ganz gro� im
+Kalender - die JHV 2014, der Mechforce Germany eV. Der Freitag
+wurde frei genommen und um 14 Uhr wurde unsere Umladeaktion von
+zwei auf einen PKW beendet. Die Kiste war von oben bis unten voll.
+Kein Platz mehr f�r sonst noch was. Schlie�lich sollte ja auch unser 3D
+Gel�nde mit auf Tour.
+
+Uns graute schon an einem Freitag      Ich denke wir waren an dem Abend
+Mittag einmal Quer durch den Pott zu   die Attraktion in der kleinen verschla�
+fahren und so kam es dann auch, dass   fenen Gemeinde.
+wir so ziemlich jeden Feierabendver�
+kehr mitnahmen, der es wagte unsere    Wieder am Pfadfinderheim angekom�
+Strecke zu kreuzten                    men, wurden erst einmal die Nachtla�
+                                       ger pr�pariert, die Spieltische aufge�
+Aus den geplanten drei Stunden wur�    stellt und dann bei leckeren Kaltge�
+den dann leider locker flockige 5      tr�nken fingen wir an wie die Wasch�
+Stunden. Aber unserer Laune tat dies   weiber zu sabbeln.
+keinen Abbruch so wurde doch der
+Terminkalender f�r 2014 besprochen     Irgendwann, ich wei� nicht mehr wel�
+und die kommenden, bei der JHV an�     che Zeit die Uhr schlug, haute es mich
+stehenden und zur Wahl gestellten      dahin. Tolle Gespr�che und lustige
+Punkte.                                Runden machten den Abend zu einem
+                                       Erlebnis, kennt oder schreibt man in
+Gegen 19:30 waren wir dann in Gie�     der Regel fast ausschlie�lich �ber das
+boldehausen am Pfadfinderheim an�      Forum oder Facebook.
+gekommen. Nach kurzem klingeln
+und Telefonjoker stellten wir fest,    Nette, lustige und auch kreative Ge�
+dass die ganze Bagage schon im         spr�che f�llten den Abend und wie
+,,Stadtkern" war.                      schon erw�hnt haute es mich irgend�
+                                       wann, zu unbekannter Zeit, die Nacht
+Dort sollten wir uns in der Heimi�     um.
+schen Schnitzelbude treffen. Dies ge�
+schah dann auch und nach einem         Tja und dann irgendwann sp�ter in
+vollmundigen und leckeren Schnitzel    der Nacht wachte ich wieder auf und
+ging es zur�ck zum Pfadfinderheim.     musste feststellen, dass man es ge�
+                                       schafft hatten den Schlafsaal auf ge�
+Das die Stimmung ausgelassen und       f�hlte 80-90 Grad hoch zu hei�en, bei
+fr�hlich war muss nicht erw�hnt wer�   geschlossenen Fenstern...
+den.
+
+18 / 50  Terra Post 37                 18 / 50
+
+
+Also hin, ein Fenster auf und versucht  Im Anschluss an die Ehrungen wurde
+weiter zu schlafen. Die �berlegung in   es langsam Zeit die Mechs aus den
+den Flur um zu ziehen kam mir das       Koffern zu packen und dem fr�hli�
+ein oder andere mal, aber wurde letz�   chen Geschubse zu fr�nen.
+ten Endes verworfen.
+                                        Im Laufe der Findungsphase f�r
+Am n�chsten Morgen wurde gem�t�         einen gro�en Chapterfight, auf der
+lich bei Br�tchen und der lokalen       Zeitschiene IS Aktuell, fanden sich
+Wurstattraktion gefr�hst�ckt.           dann 7 Leute mit 7 verschiedenen
+                                        Chaptern zusammen.
+Auch am Esstisch kann der geneigte
+Battletechspieler es ja nicht lassen    Also keine kleine Kiste. In der Regel
+�ber sein Hobby zu reden uns so ge�     startete jeder mit zwei Maschinen.
+schah es auch dieses mal.               Wir spielten in einem Stadtszenario
+                                        auf 3D Karte.
+Interessante Thesen und Informatio�
+nen wurden nur so rausgehauen. Ach      Ein spannendes Spiel, da gerade die
+k�nnte doch jedes Fr�hst�ck so sein.    Zusammenstellung der einzelnen Mit�
+                                        spieler zum Gro�teil unbekannt war
+Im Verlauf des Vormittags/Mittags       (also man hatte noch nie zusammen
+trafen alle angemeldeten Mitglieder     gespielt) und zum anderen inter�
+ein. So wurde kurzerhand per Vor�       essante Maschinen auf das Feld ge�
+standsbeschluss entschlossen, die       f�hrt wurden.
+JHV auf 14 Uhr vorzuverlegen.
+                                        Gegen 22 Uhr haben wir uns dann auf
+Diese begann auch p�nktlich und ging    den Sieg f�r eine Seite geeinigt (we�
+bis ca 17:30 Uhr. Vieles wurde be�      gen des Abschusses eines Mechs bis
+schlossen und besprochen. Einzelhei�    zu diesem Zeitpunkt) und stellten un�
+ten gibt es hierzu im Protokoll.        seren Megacrosschapterfight zuguns�
+                                        ten des Gro�en Gestampfes am Nach�
+Im Anschluss an die JHV wurde erst      bartisch ein.
+einmal lecker zu Abend, im gro�en
+und gemeinsamen Rahmen, gegessen.       Dieses fand danach auch statt, zu dem
+                                        ich aber leider nicht viel sagen kann,
+Hier auch noch mal meinen Dank an       da ich daran nicht teilnahm und ich
+die K�chenfeen. Es ist immer wieder     auch recht fr�h einschlief.
+fantastisch was ihr zaubert.
+                                        Zum Gl�ck konnte ich die Kesselhei�
+Nach dem Essen wurden noch die Sie�     zerbrigade diese Nacht erfolgreich da�
+ger der einzelnen Chapterfight Wer�     von abhalten ein weiteres Mal eine
+tungen geehrt.                          finnische Sauna zu erzeugen.
+
+Die Preise alleine schon verdienen ein  So schlief ich die Nacht auch gut. Was
+ganz dickes Lob. Klasse gestaltete Ur�  man so als gut nennen kann, wenn
+kunden und tolle Pokale. Das macht      man auf einem Feldbett n�chtigt.
+echt was her !!!
+
+19 / 50  Terra Post 37                  19 / 50
+
+
+Eine Vollversammlung am A... der Heide. Was tut man nicht alles, um sich nicht vom BattleTech ablenken zu lassen?
+
+Erw�hnt sein noch das beklemmende      Mein Fazit der JHV 2014. Es war ein
+Gef�hl, die S�gewerkstimmung. Ein      tolles Wochenende, mit einer seit lan�
+fantastische Konzert, was am fr�hen    gem MFG eigenen Con.
+Morgen noch von einem �rtlichen
+Specht begleitet wurde, der im Takt    Der Verlauf von allem, also der JHV
+und jedes mal in der ,,Schnarchpause"  selber und auch dem Wochenende
+hacken bzw klopfen musste.             war klasse. Viele nette Menschen auf
+                                       engstem Raum, ein gemeinsames
+Ein einmaliges Erlebnis von Battle�    Hobby und bez�glich des Vereines ge�
+techspielern in Interaktion mit der    meinsame Ziele und Beschl�sse.
+Natur.
+                                       Ich f�r meinen Teil freue mich schon
+Der Sonntag verlief wie erwartet,      auf die n�chste JHV bzw Mechforce
+Fr�hst�ck, zusammenpacken, alles       Germany Con.
+s�ubern, allgemeines Aufbrechen und
+eine doch sehr angenehme und ent�      Ich sag dazu nur:
+spannte Fahrt nach Hause.
+                                       Du warst eine sehr geile Con, eine Su�
+Und wie man im Forum bzw. auf Fa�      pergeile Con. Ich wei� nicht wie du
+cebook lesen konnte, kamen auch alle   das immer machst, aber du warst sehr
+anderen Wohlbehalten und gut nach      sehr geil, toll !
+Hause.
+
+20 / 50  Terra Post 37                 20 / 50
+
+
+                Clan Fire Mandrill
+
+                            Stand 3062
+
+                                 Autor: 303
+
+Khan:                    Amanda Carrol
+
+saKhan:                  Garret Sainze
+
+Lehrmeister:             Dre Tanaga
+
+Oberster Wissenschaftler: Arkady (Crick)
+
+Oberhaupt H�ndlerkaste:  Bianca
+
+Leiter Technikerkaste:   Lom
+
+Leiter Arbeiterkaste:    Tod
+
+Exklusive Blutnamen:
+
+Allgemein               MechKrieger          Elementare  Luft-/Raumpiloten
+                                                                  Lynn
+       Sainze            Tanaga               Mick               Kreese
+                                                                   Beyl
+       Mattila           Payne                Lopez
+
+       Faraday           Kline                Goulet
+
+       Carrol            Jannik
+
+                                Gesellschaft
+
+Bei den Feuermandrills sind die Kin�     hende Stagnation der Weiterentwick�
+draa und die Blutnamensh�user das        lung der Blutlinien verursacht.
+Zentrum ihrer Existenz.
+                                         Es wird gemunkelt, dass einige sogar
+Jede Kindraa enth�lt Elemente jeder      die DNS von Freigeborenen in ihre
+Kaste (aber nicht immer die volle        Blutlinien eingeschleust haben, um so
+Bandbreite an Unterkasten) und ist       frisches Material in die Kindraa ein�
+gr��tenteils autark.                     zuschleusen.
+
+Die F�hrer einer Kindraa haben �ber      Die Einstellung der Feuermandrills zu
+ihre Leute in etwa soviel Macht wie      Leibeigenen ist gemischt. Sie sind
+ein Khan. Allerdings glaubt jede Kin�    misstrauisch gegen�ber Fremden und
+draa an ihre eigene �berlegenheit        behandeln die, die sie gefangen neh�
+und nimmt nur selten genetische Pro�     men mit Argwohn.
+ben von anderen.
+                                         Da sie allerdings keine Ressourcen
+Obwohl genetische Ver�nderungen          verschwenden wollen und obwohl nur
+die gew�hnlichen Gefahren von Kreu�      wenig Krieger hoffen k�nnen, in die
+zungen innerhalb solch geringer Po�      Kriegerkaste adoptiert zu werden, ist
+pulationen verhindern, hat die man�      der Einsatz von Leibeigenen in den zi�
+gelnde genetische Vielfalt eine weitge-  vilen Kasten genauso g�ngig wie in
+                                         anderen Clans.
+
+21 / 50                  Terra Post 37                   21 / 50
+
+
+Die Feuermandrills selbst geben                              Allerdings besteht kein Zweifel, dass
+durch ihre insulare und aufs�ssige                           wie �blich die Krieger die Mandrills
+Natur nur schlechte Leibeigene ab,                           beherrschen. In den meisten F�llen
+wie unter anderem die Jadefalken vor                         wird die Ehre der Kindraa �ber die ei�
+kurzem feststellen mussten, da die                           nes Individuums gestellt, was zu
+von anderen Clans aufgenommenen                              �berraschend guten Beziehungen zwi�
+Mandrills sich meist - egal aus wel�                         schen den Kasten f�hrt.
+cher Kaste sie auch stammen - sich
+als Unruhestifter erweisen.                                  Die meisten Krieger sind gewillt, mit
+                                                             jeder nur n�tigen Arbeit auszuhelfen,
+Mitglieder der Kindraa Sainze bege�                          was die Bindungen zwischen Krieger
+hen �blicherweise Bondsref. Die zivi�                        und Zivilisten nat�rlich st�rkt.
+len Kasten des Clans sind gut abge�
+rundet, aber trotzdem sie ihre Kin�                          Die bemerkenswerte Ausnahme ist
+draa gut unterst�tzen k�nnen, fehlt                          die Kindraa Sainze, die individuelle
+dem Clan insgesamt Zusammenhalt,                             Ehre mehr sch�tzt, weswegen die Be�
+was ihn in seinen M�glichkeiten stark                        ziehungen zwischen Kriegern und Zi�
+einschr�nkt.                                                 vilisten auch nicht so gut sind wie bei
+                                                             den anderen Kindraa.
+Beispielsweise fehlt es der Wissen�
+schaftlerkaste an Vereinigung ihrer                          Obwohl die Mandrills ein Kreuzritter-
+Ressourcen, was anderen Clans oft                            Clan sind, halten viele der Kindraa zu
+technologische Spr�nge erm�glicht,                           Prinzipien der Bewahrer. Die aktuel�
+und zwinge die Mandrills daher, neue                         len Khane sind von der Kreuzrit�
+Technologien meist von au�erhalb zu                          ter-Kindraa Matilla-Carrol und Sainze
+beschaffen.                                                  und haben nat�rlich f�r die Sache der
+                                                             Kreuzritter gearbeitet.
+Allerdings hat die H�ndlerkaste, wel�
+che innerhalb des Clans am gerings�                          Historisch gesehen war der Clans
+ten zerteilt ist, es in der letzten Zeit zu                  meist weit weniger politisch, da sie
+einer gewissen Prominenz gebracht,                           von der pro-Bewahrer Kindraa Payne
+da sie unter anderen regelm��ig mit                          und der pro-Kreuzritter Kindraa Sain�
+Clan Diamanthai zusammenarbeiten.                            ze dominiert wurden.
+
+Die H�ndler der Haie arbeiten als                            Durch die Niederlage des Clans auf
+Mittelsm�nner und Schlichter, was                            Strana Mechty ist es wahrscheinlich,
+nat�rlich den Kontakt der Feuerman�                          dass der Clan sich schon bald wieder
+drills zu anderen Clans einschr�nkt.                         in der Mitte der beiden Lager einpen�
+                                                             deln wird.
+                                      Kindraa Mattila-Carol
+
+22 / 50                                    Kindraa Faraday-Tanaga  22 / 50
+
+         Terra Post 37
+
+
+         Milit�r
+
+Als ganzes gesehen ist der Touman       Fahrzeuge und konventionelle Infan�
+der Feuermandrills ausgeglichen aus�    terie gibt es in dem Clan, allerdings
+ger�stet, obwohl die Zusammenstel�      setzen nur Kindraa Payne und Kline
+lung der Einheiten in den einzelnen     sie ein.
+Kindraa variiert.
+                                        Jede Kindraa hat ungef�hr eine Gala�
+Beispielsweise ist die Kindraa Payne    xie an Milit�reinheiten, die aus drei
+haupts�chlich auf Mechkrieger ausge�    bis f�nf Sternenhaufen und entspre�
+richtet, w�hrend die Kindraa Beyl-      chenden Unterst�tzungstruppen be�
+Grant und Kindraa Mick-Kreese eine      steht.
+Vorliebe f�r Luft/Raumeinheiten be�
+sitzen.
+
+         Verb�ndete und Feinde
+
+Die Natur der Mandrills bedeutet na�    nis angesehen, mit dem man sich die
+t�rlich, dass sie nur schwierig Au�en�  Welt Marshall teilte, stetig ver�
+stehenden als Verb�ndete akzeptieren    schlechtert.
+k�nnen.
+                                        Seit ihrer Aktivierung haben die Vi�
+So hatten in all den Jahren nur zwei    pern die Leistungen der Feuerman�
+Clans, die Blutgeister und die Dia�     drills in den K�mpfen um das Recht
+manthaie, so etwas wie gute Bezie�      auf Teilnahem verleumdet, was nat�r�
+hungen zu den Mandrills.                lich zu einer Vielzahl von Wider�
+                                        spruchstesten gef�hrt hat.
+Die anderen Clans wurden als Au�en�
+seiter behandelt und daher mit Miss�    Insgesamt hat sich darauf �ber die
+achtung bestraft. Die konstanten        Jahre eine generelle Fehde zwischen
+�berf�lle der Felsgr�ber und der Ne�    diesen beiden Clans entwickelt.
+belparder habe ihnen allerdings den
+Status eines traditionellen Feindes     Die Feuermandrills haben lange Zeit
+eingehandelt.                           auf die Coyoten mit Verachtung her�
+                                        untergeblickt.
+Die Sternnattern haben diese Traditi�
+on durch die Absorption der Feldgr�    In ihren Augen hatte n�mlich nur
+ber quasi geerbt.                       Clan H�llenr�sser das Recht, die Kin�
+                                        draa Smythe-Jewell anzugreifen, w�h�
+Seit der Invasion der Inneren Sph�re    rend die Coyoten nur Opportunisten
+haben sich die Beziehungen zu den       waren.
+Stahlvipern, die lange nur als �rger-
+
+23 / 50                                                Kindraa Sainze  23 / 50
+
+         Terra Post 37
+
+
+         Besitzt�mer
+
+Besitzt�mer                             ren hatten, au�erdem wurden die Ge�
+Die Gebiete von Clan Feuermandrill      biete auf Atreus gefestigt.
+sind �berraschend kompakt, alle bis
+auf Dagda sind nur zwei Spr�nge von     Nach ihrer Niederlage auf Strana
+Strana Mechty entfernt.                 Mechty haben es die Mandrills nicht
+                                        geschafft, an den aktuellen K�mpfen
+Die Unf�higkeit der Mandrills, sich     um Land erfolgreich zu beteiligen.
+jenseits dieser �ltesten Kolonien aus�
+zudehnen, ist symptomatisch f�r die     Seit dem R�ckzug der SBVS hat die
+innere Zerw�rfnis des Clans, aber das   Kindraa Matilla-Carrol die Stadt Pahn
+sie diese Territorien halten ist auch   auf Huntress erobert, ist jedoch auch
+wiederum Beweis f�r die St�rke des      weiterhin durch Zusammenst��e mit
+Clans.                                  Clan Sternnatter gebunden.
+
+In den letzten Jahren haben sie viele   Atreus 65% Dagda 26 % Foster 30%
+der Gebiete auf Dagda zur�ckerobert,    Huntress 13% Marshall 15% Shadow
+das sie zuvor an die Felsgr�ber verlo-  100%
+
+Die Geschichte des Clan Fire Mandrill beginnt am 9.Juni 2815
+
+Die Geschichte der Clans beginnt mit    chen.Er setzte sich mit einem knap�
+dem Ende des alten Sternenbundes        pen Viertel der Bev�lkerung auf eine
+und mit dem folgenden Exodus, bei       nahe gelegene Welt ab, die er Strana
+dem General Alexandr Kerensky           Mechty nannte.
+einen Gro�teil der verbliebenen Trup�
+pen der regul�ren Sternenbundarmee      Diese Bev�lkerung stellte den Grund�
+in die Tiefen der Peripherie f�hrte.    stock f�r die 20 urspr�nglichen Clans
+                                        dar. Von den vielen Soldaten die Ni�
+Bei Aufst�nden verstarb General         cholas bei seinem Exodus begleitet
+Alexandr Kerensky am 11. Juni 2801      hatten w�hlte er letztendlich 800 bei
+auf den Pentagon-Welten.                strengen Wettk�mpfen aus, die den
+                                        Grundstein des Milit�rs in den 20
+Der Sohn und designierte Nachfolger     neuen Clans darstellen sollten.
+von Alexandr, Nicholas Kerensky,
+wurde von den aufst�ndischen Partei�    Am 9. Juni 2815 ernannte sich Nicho�
+en nicht als F�hrer anerkannt.          las Kerensky selbst zum ilKhan und
+                                        �berwachte die Durchf�hrung dieser
+Er sah den drohenden B�rgerkrieg als    Wettk�mpfe. Das Eugenik-Programm
+erste Gefahr f�r ihre Zukunft und ent�  selbst startete 2819, und brachte so
+schloss sich, diesen nicht mitzuma-     die ersten Wahrgeborenen zur Welt.
+
+24 / 50  Terra Post 37                  24 / 50
+
+
+         R�ckkehr zum Pentagon
+
+In der Mitte des Jahre 2821 war es       Die Ereignisse dieser beinahe ein Jahr
+dann soweit - die Clans kehrten zu       andauernden Kampagne formten vie�
+den Pentagonwelten zur�ck, um sie        le Clans zu dem, was sie heute sind.
+gewaltsam zu befreien.
+
+                      2821               Das sollte jedoch den Untergang von
+                                         Smythe-Jewell bedeuten, da die H�l�
+Die Aufteilung in Fraktionen ( Kin�      lenr�sser, zusammen mit Clan Coyote
+draa's ) begann w�hrend Operation        und mit Hilfe der Kindraa Payne, die
+Klondike, als jeder Krieger versuchte    Smythe-Jewell Vereinigung zerschlu�
+seine F�higkeiten und die St�rke sei�    gen.
+ner Blutlinie unter Beweis zu stellen.
+                                         Dies erbrachte den eindeutigen Be�
+                     2830                weis, da� man die Kindraa zwar mit
+                                         Miniatur Clans vergleichen konnte,
+Die politischen Spannungen erreich�      aber den einzelnen Kindraas die Res�
+ten den Siedepunkt als Kindraa Sain�     sourcen fehlten, um alleine einem
+ze Teile der Witwenmacher Enklave        ganzen Clan gegen�berzutreten.
+auf Dagda f�r sich beanspruchte.
+                                         Deshalb gaben die Fire Mandrill s ih�
+Die Vorteile erkennend, die f�r die      rem Khan und saKhan wieder mehr
+Sainze daraus entst�nden, versuchten     Autorit�t. Diese werden nicht durch
+der Rest des Clans Fire Mandrill der     Wahl, sondern durch Besitztests be�
+einen oder der anderen Fraktion bei�     stimmt, wodurch sie �hnlich viel
+zutreten, was zu einem buchst�bli�       Macht erhielten, wie die Khans der
+chen Kollaps der Organisation des        anderen Clans.
+Clans f�hrte.
+                                                               2947
+                     2868
+                                         Da sie jahrelang untereinander ge�
+Fehde zwischen den Coyoten und den       k�mpft hatten, waren die Krieger der
+Fire Mandrill Beginnt. Die Feuerman�     Fire Mandrill s bestens trainiert, und
+drills hatten, mit Hilfe von etwas, was  h�tten eigentlich einen Platz bei Ope�
+die Coyoten als dubiose Praktiken be�    ration Revival erringen sollen.
+zeichneten, Omni Mechs von Clan Co�
+yote erhalten.                           Jedoch f�hrte die Politik der einzel�
+                                         nen Fraktionen dazu, da� eine Serie
+Die Kindraa Smythe-Jewell verdiente      an internen Tests abgehalten wurde,
+immens, als sie das System, im Aus�      wer Clan Fire Mandrill bei den Tests
+tausch f�r Gebiete auf Foster, an die    um einen Platz bei den Invasionss�
+Blutgeister weitergaben. Smythe-Je�      treitkr�ften repr�sentieren sollte.Die�
+well versuchten ihre Macht weiter zu     se K�mpfe zerschlugen den Touman
+vergr��ern, indem sie Kindraa Payne      der Fire Mandrill s, weshalb sie eine
+als Bauernopfer bei einem Raubzug        schlechte Position, was zu ihrem Aus�
+gegen die H�llenr�sser benutzten.        schlu� aus der Invasion f�hrte.
+
+25 / 50  Terra Post 37                   25 / 50
+
+
+                     3050                                       3.5.
+
+Weitere Verluste an die Gletscherteu�    Bildung der Kindraa Mick-Kreese-Kli�
+fel w�hrend der ,,Fury"-Kampagne         ne.
+und an Clan Felsengr�ber auf Dagda
+�berzeugten den Clan, da� es an der                            15.12
+Zeit war, neu aufzubauen.
+                                         schlagen die Blood Spirits Garrett
+Obwohl Kindraa Rivalit�ten weiterhin     Sainze, Kahn der Fire Mandrills als
+das Leben der Mandrills dominieren,      IlKhan vor. Dieser ist von der Nomi�
+hat der Clan die Notwendigkeit einer     nierung v�llig �berrascht und total
+geeinten Front erkannt. Beginn der       unvorbereitet, und kann daher das
+Zusammenzuarbeit der Kindraa ,s          Gro�e Konklave auch nicht wirklich
+und Beilegung ihrer Rivalit�ten.         beeindrucken.
+
+                     3060                Das Thema Great Refusal wird da�
+                                         nach erstmal zur Seite gelegt, da es
+Die Beilegung der Rivalit�ten Unter      nun zwingend direkt mit einer IlKhan
+den Kindraa s erm�glichte es ihnen,      Wahl verbunden ist. Die wiederauf�
+viele Gebiete ihrer Enklave auf Dagda    nahme der Invasion der IS wird beim
+zur�ckzuerobern, sowie gro�e Teile       gro�en Konklave abgelehnt . Die Fire
+der fr�heren Nebelparderenklave auf      Mandrill's enthalten sich.
+Atreus zu erobern.
+                                                       3068 Dezember
+                      23.4.
+                                         Die Fire Mandrills bedrohen Hell's
+Die Gro�e Verweigerung wird auf          Horses Enklaven da sie die Horses f�r
+Strana Mechty ausgetragen. Ihre in�      geschw�cht halten.
+ternen Streitigkeiten traten jedoch in�
+nerhalb der Truppe, die den Clan bei     Zusammen mit den zwei ,,geernteten"
+der Gro�en Verweigerung auf Strana       ex-Ice Hellion Clustern starten die
+Mechty vertrat wieder zu Tage.           Horses einen Gegenangriff auf die in�
+                                         vasierenden Fire Mandrills auf Niles
+Das f�hrte letztendlich auch zu ihrer    und dr�ngen diese zur�ck.
+Niederlage gegen die Capellanischen
+Red Lancers f�hrte.                      Innerhalb Clan Fire Mandrill sind die
+                                         Gr�ben zwischen den einzelnen Gala�
+                  3066 3.6.              xien, die jede f�r sich wie ein eigener
+                                         Clan arbeitet, immer noch tief.
+Bildung der Kindraa Payne-Beyl-
+Grant                                    Khan Garrett Sainze kann zwar seine
+                                         Popularit�t, nachdem bekannt wird,
+                  3067 2.2.              das er als n�chster IlKhan gehandelt
+                                         wird, nutzen, um eine gr��ere Einheit
+Blutgeister und Feuermandrills grei�     in seinem Clan zu schaffen, die R�ck�
+fen Sternnattern auf Thatis an.          schl�ge auf Niles und Kirin gegen die
+
+26 / 50  Terra Post 37                   26 / 50
+
+
+Hell's Horses konterkarieren aber lei�   Sie werden jedoch von der Gr��e der
+der seine Bem�hungen. Erst die Wei�      verteidigenden Streitmacht, die vier
+tergabe der neu entwickelten ,,electric  Cluster Bodentruppen einschlie�lich
+armor" f�r ProtoMechs und Elemen�        ihrer sechs Landungsschiffe umfasst,
+tal Battle Armor an die anderen Kin�     schwer �berrascht und nach einem
+draa s gl�ttet die Wogen wieder - zu�    Monat brutaler K�mpfe, bei dem �ber
+mindest oberfl�chlich.                   20 Fire Mandrill Blutnamen frei wer�
+                                         den, gibt sich Fire Mandrill Kahn
+                3069 Januar              Sainze knurrend geschlagen.
+
+Es kommt auf Tamaron in den Hei�                             August
+matwelten zu mehreren Besitzrechts�
+tests zwischen Fire Mandrill Kindraa     Da die Fire Mandrill ihre ehemalige
+Mattila-Carrol und Clan Coyote mit       Enklave auf Shadow nicht per Test
+dem Ergebnis, das das Kindraa nun        von Clan Coyote zur�ckerobern konn�
+eineinhalb mal so viele Truppen hat      ten, werden viele Ressourcen der Fire
+wie vorher.                              Mandrill Wache nach Shadow verlegt,
+                                         um die Coyoten dort zu beobachten.
+Clan Coyote ist stattdessen nun im
+Besitz einer Wissenschaftler-Enklave     Dies f�hrt dazu, dass die Enklave bald
+auf Shadow, sowie eines Prototypen       eher wie ein bewaffnete Basis aus�
+der neuen electric armor f�r Elemen�     sieht, statt wie eine Wissenschaftsein�
+tare und Proto Mechs, und auch �ber      richtung.
+das Nutzungsrecht �ber die Carrol
+Blutlinie f�r die n�chsten f�nf Gene�                      November
+rationen verf�gt.
+                                         Gegen Ende 3069 versucht Kindraa
+Clan Coyote verst�rkt die eroberte       Payne-Beyl-Grant mehrere Angriffe
+Enklave sofort mit vier Clustern Bo�     auf Coyote Besitzt�mer um diese zu�
+dentruppen, da Khan Garrett Sainze       r�ckzuerobern, unter anderem die Sa�
+von den Fire Mandrills wohl recht        vage Coyote Fabrik auf Foster und die
+sauer reagieren wird, wenn er von        neue Wissenschaftseinrichtung auf
+diesen Vorg�ngen hinter seinem           Shadow.
+R�cken erf�hrt.
+                                         Obwohl die Fire Mandrills zwei zu
+                      Juni               eins in der �bermacht sind, k�nnen
+                                         sie die Coyoten allerdings nicht ver�
+Das Fire Mandrill Konklave r�gt Kin�     treiben, und werden sogar dezgra, als
+draa Mattila-Carrol schwer f�r die       das Fire Mandrill Kriegsschiff Reaver
+Deals mit Clan Coyote, und eine ge�      im Orbit �ber Shadow auf ein nicht
+meinsame Streitmacht aus Kindraa         f�r die Verteidigung gebotenes Coyo�
+Sainze, Kindraa Mick-Kreese-Kline        ten Kriegsschiff feuert.
+und Kindraa Faraday-Tanaga taucht
+�ber Shadow auf, um die Coyoten
+dort herauszufordern.
+
+27 / 50  Terra Post 37                   27 / 50
+
+
+Die Coyoten erkl�ren daraufhin die                           August
+Mandrills f�r dezgra, setzen alle ihre
+verbliebenen Bodentruppen ein und        Die Fire Mandrills verteidigen ihre
+fegen die zwei Cluster des Kindraa       Enklave Barcella (ehemalig Diamond
+vom Planeten. Dabei wird auch ein        Shark) gegen einen heftigen Angriff
+neuartiges, verbessertes ATM-System      der Ice Hellions erfolgreich.
+eingesetzt.
+                                                         3071 Januar
+                3070 Januar
+                                         Die im August 3070 begonnen K�mp�
+Aufgrund der unehrenhaften Vorg�n�       fe auf Circe zwischen Blood Spirits
+ge gegen Clan Coyote weigern sich die    und Star Adders sind immer noch im
+anderen Kindraa s von Clan Fire          Gange, als Kindraa Mick-Kline-Kreese
+Mandrill Kindraa Payne-Beyl-Grant        �ber dem Planeten auftaucht.
+beim Wiederaufbau zu helfen, wes�
+halb Kindraa Sainze den IlKindraa-       Die Fire Mandrills fordern die Star
+Status innerhalb Clan Fire Mandrill      Adders zu einem Besitzrechtstest um
+an sich rei�en kann.                     die frisch eroberten zwei Raven En�
+                                         klaven, was diese Ablehnen, da ihr
+                      April              Test um ,,alle" Raven Enklaven geht,
+                                         und noch nicht abgeschlossen ist.
+Die K�mpfe um die Raven Enklaven
+sind gr��tenteils erfolgreich es mi�     SaKhan Samatha Kline sieht das an�
+schen sich an einzelnen Stellen Coyo�    ders und landet ihr Kindraa bei den
+ten, Blood Spirits und Fire Mandrills    beiden Enklaven. Dies sieht Galaxy
+ein, um alliierten Ravens beizustehen    Commander Daniels von den Star Ad�
+oder selbst etwas von dem Kuchen ab�     dern als Bruch des laufenden Testes
+zubekommen.                              mit den Blood Spirits an und entbin�
+                                         det ihre Truppen von den Beschr�n�
+Die Fire Mandrill Kindraa Sainze         kungen des zellbrigen.
+greift die Star Adder Enklaven auf Al�
+bion und Arcadia an, um diese von        Sie greifen mit allem an was sie haben
+den Snow Ravens abzulenken.              und erwischen die beiden anderen
+                                         Clans unvorbereitet, und richten ver�
+Ihr Erfolg dabei ist allerdings nur von  heerende Sch�den an. Spirit und Fire
+kurzer Dauer, als die Cloud Cobras       Mandrill werden f�r dezgra erkl�rt.
+die frisch eroberten Enklaven auf den
+beiden Planeten gleich wieder angrei�    Nur die Ankunft einer Fire Mandrill
+fen und in Besitz nehmen.                Task Force verhindert deren vollst�n�
+                                         dige Ausl�schung. Khanin Karianna
+Trotzdem verschafft die Offensive den    Schmitt r�gt die Fire Mandrill saKha�
+Snow Ravens genug Zeit um sich neu       nin heftig, und beruft �ber das unge�
+zu gruppieren.                           rechtfertigte Star Adder Vorgehen
+                                         schlie�lich ein Gro�es Konklave ein.
+
+28 / 50  Terra Post 37                   28 / 50
+
+
+                   Februar                                   M�rz
+
+Die StarAdders fordern wieder die       Nach dem desastr�sen Ergebnis des
+Wahl eines IlKahns um eine gemein�      IlKhan-Widerspruchstest auf Shadow
+same Antwort der Clans anzuf�hren,      ist das Fire Mandrill Kindraa Sainze
+dem das Konklave im Gro�en und          zerschmettert.
+Ganzen zustimmt.
+                                        Die neu gew�hlte Khanin der Fire
+Die Adders und Vipers schlagen Fire     Mandrills Amanda Carrol ordnet die
+Mandrill Kahn Garrett Sainze vor,       Absorption des Kindraa mit Kindraa
+wohl wissend, dass jeder Gegenkandi�    Mick-Kline-Kreese an, die auch fast
+dat im Vergleich zu ihm eine hervor�    unblutig umgesetzt wird.
+ragende Wahl w�re.
+                                        Danach beruft sie ein Clan Konklave
+Die Cloud Cobras nominieren darauf�     ein, und verlangt von den einzelnen
+hin Star Adder Kahn Stanislov N'�       Kindraas mehr Zusammenarbeit, da
+Buta. Die letzte abzugebende - und      es nach der Niederlage im IlKhan-Wi�
+entscheidende - Stimme ist die von      derspruchstest sicher weitere Angriffe
+Diamond Shark Khanin Sennet.            anderer Clans geben w�rde.
+
+Und um die Macht-Ausbreitung der        Sie sollte recht behalten, kurz vor dem
+Snake Alliance zu st�ren, stimmt sie    Blutrecht um den freigewordenen
+f�r den Fire Mandrill.                  Sainze Blutnamen tauchen die Cloud
+                                        Cobras auf und fordern einen Trial Of
+Khanin Ariel Suvorov von Clan Go�       Reaving (im Prinzip ein S�uberungs�
+liath Scorpion erkl�rt daraufhin einen  test) gegen Sainzes Blutnamen, da die
+Widerspruchstest gegen IlKahn Gar�      Unf�higkeit als IlKahn und die Nie�
+ret Sainze, da er sich offensichtlich   derlage im Widerspruchstest klar dar�
+hier im Konklave nicht f�r eine Inva�   legt, das dieser Blutname unrein und
+sion der IS durchsetzen kann, und so�   schwach ist.
+mit f�r den Posten eines IlKahns in�
+kompetent ist.                          Kindraa Mick-Kline-Kreese-Sainze
+                                        nimmt die Herausforderung an und
+Am Ende einer dreit�gigen Kampagne      kann die 149th Cobra Guards knapp
+sind drei Mandrill Cluster und zwei     schlagen.
+Scorpion Cluster vernichtet, und Il�
+Kahn Garret Sainze von den Fire
+Mandrills tot.
+
+Die Scorpions gewinnen, und eine
+Woche sp�ter wird StarColonel Kelton
+Myers neuer saKhan der Goliath Scor�
+pions.
+
+29 / 50                                             Kindraa Payne  29 / 50
+
+         Terra Post 37
+
+
+                 7 Dezember               Die Vipern erkl�ren daraufhin schnell
+                                          die S�uberung des Mick-Kreese-Kli�
+Ghost Bear Loremaster Tseng muss in       ne-Sainze Kindraa, da sich der Makel
+einem S�uberungstest antreten. Die        offensichtlich ausgebreitet hat.
+Krieger der Fire Mandrills k�nnen
+keinen Sieg erringen.                     �ber Arcadia taucht das Fire Mandrill
+                                          Kriegsschiff Anathema auf und erkl�rt
+                11 Dezember               einen Trial of Reaving gegen die Snu�
+                                          ka und Vong Blutlinie.
+Da der IlKahn Brett Andrews verf�gt
+hat, das ALLE Blutnamen, die Kon�         Die Reste des Kindraa Payne-Beyl-
+takt mit der IS hatten, ges�ubert wer�    Grant Touman werden gelandet -
+den m�ssen, ist kein gro�er bedarf        und von den B�ren zerquetscht, da
+mehr an einzelnen, formellen Test-        Lehrmeister Laurie Tseng die S�ube�
+Herausforderungen f�r jede einzelne       rungstests als den Clan Gesetzen zu�
+Blutlinie.                                widerlaufend einstuft, und sich die
+                                          Geisterb�ren nicht mehr an zellbrigen
+Die Fire Mandrills attackieren die        gebunden f�hlen.
+entsprechenden Blutlinien direkt und
+nutzen Geschwindigkeit und �berra�                        16 Dezember
+schung als Waffe.
+                                          Etwa 20 Stunden, nachdem das Man�
+                15 Dezember               drill Kriegsschiff Jungle Heat Katyus�
+                                          ha noch weiter angez�ndet hat, errei�
+Der H�hepunkt der Vernichtungsor�         chen die Feuer den HPG-Komplex.
+gie wird erreicht, als die Fire Mandrill  Aufgrund der anhaltenden Gefechte
+Truppen es am Boden nicht schaffen,       k�nnen kaum L�schversuche unter�
+die McKenna und Clearwater Blutka�        nommen werden, und das Geb�ude
+pellen einzunehmen, und das Man�          brennt nieder.
+drill Kriegsschiff Jungle Heat schlie߭
+lich das Feuer aus dem Orbit auf die                      20 Dezember
+zwei Kapellen er�ffnet.
+                                          Die ehemaligen Wolf Enklaven auf
+Die Treffer ebnen allerdings nicht nur    Hoard, Paxon und Glory,die von den
+die beiden Ziele ein, sondern auch die    Coyoten �bernommen wurden, wer�
+Ben-Shimon Blutkapelle und einen          den zum Ziel gemeinsamer Angriffe
+Bin�rstern Star Adder Truppen, und        von Star Adders, Goliath Scorpions,
+l�sen noch weitere Feuer in Katyusha      Fire Mandrills und Blood Spirits.
+aus.
+                                          Auf Glory k�nnen sich die Coyoten
+Die Mandrill Aktion macht Star Ad�        ebenfalls nicht lange gegen eine ge�
+ders und Goliath Scorpions gleicher�      meinsame Streitmacht von Clan Go�
+ma�en w�tend, aber es ist schlie�lich     liath Scorpion und Kindraa Mattila-
+das Steel Viper Kriegsschiff Sanra        Carrol halten. Die Besitzt�mer wer�
+Mercer und das Coyote Kriegsschiff        den unter den Siegern aufgeteilt.
+Solar Blaze, das die Jungle Heat ih�
+rerseits ,,s�ubert".
+
+30 / 50  Terra Post 37                    30 / 50
+
+
+               3072 1 Januar                               Oktober
+
+�ber Shadow kommt eine kleine Steel     Die Dunkle Kasten Banditen st�rmen
+Viper und Goliath Scorpion Flotte an    durch die restlichen Huntress Clan
+(mit je einem Cluster), um das vom      Enklaven und erobern alle kaum ver�
+Gro�en Konklave festgelegte Reaving     teidigten Fire Mandrill Besitzt�mer in
+des Fire Mandrill Kindraa Mick-Kli�     kurzer Folge.
+ne-Kreese-Sainze durchzuf�hren.
+                                        Auf Barcella werden die Anlagen der
+                   2 Januar             Mattila-Carrol Kindraa an die Steel
+                                        Vipers verloren. Die verbliebenen Fire
+Die Streaking Mist kommt �ber           Mandrills ziehen sich zu ihrem zwei�
+Atreus an. Der Jaguar startet zwei      ten Cluster in ihre zweite Enklave zu�
+Landungsschiffe, die in der n�he von    r�ck.
+Firebase Gamma landen und den ver�
+teidigenden Fire Mandrill Cluster zer�  Sie greifen nun ihrerseits eine der neu
+schlagen.                               eroberten Blood Spirit Enklaven an.
+                                        Nachdem in der N�he des umk�mpf�
+Sie pl�ndern die Fabrik, nehmen Fire    ten Ice Ferret Komplexes mehrere
+Mandrill als Sklaven und setzten        Tanks explodieren, erkl�ren sich bei�
+einen weiteren genetischen Virus aus,   de Seiten gegenseitig f�r dezgra und
+der sich schnell �ber den ganzen Pla�   es entsteht ein Kampf bis aufs Messer,
+neten verbreitet.                       den die Spirits knapp f�r sich ent�
+                                        scheiden k�nnen.
+                   3 Januar
+                                                         1 Dezember
+Der Angriff auf die gr��te Mick-Kline-
+Kreese-Sainze Enklave auf Shadow        Die Fire Mandrills lernen auf Mars�
+beginnt, bei der Clan Coyote �berra�    hall schnell, dass die Hellion Enkla�
+schenderweise bisher unbekannte         ven deutlich schwerer verteidigt sind,
+Technologien einsetzt, wie Assault      als urspr�nglich gedacht.
+ProtoMechs und einen neuen, leich�
+ten OmniMech namens Cephalus.           Von ihren eigenen verhungernden
+                                        St�dten startend, greifen sie zwei der
+                   4 Januar             von der Society �bernommenen En�
+                                        klaven der Hellions an, um die bis un�
+Das 3 zu 1 unterlegene FireMandrill     ter den Rand gef�llten Lebensmittel
+Kindraa Mick-Kline-Kreese-Sainze ist    Lager zu �bernehmen. Bei Immesha,
+Innerhalb von 36 Stunden nach Be�       der ersten Enklave, werden die an�
+ginn des Angriffs t besiegt.            greifenden Fire Mandrills schnell
+                                        �berw�ltigt.
+Als Fire Mandrill saKhan Dakar Mick
+im Kline Amphitheater traditionell      Da sich die gefangenen Krieger aller�
+die Reste seiner Einheit �bergeben      dings strikt weigern, sich der Dunklen
+will, er�ffnen die Coyote Elementare    Kaste anzuschlie�en, werden sie von
+der Ehrengarde das Feuer auf die Fire   den k�mpfenden Banditen an die So�
+Mandrills und schlachten sie alle ab.   ciety zu Test-Zwecken �bergeben.
+
+31 / 50  Terra Post 37                  31 / 50
+
+
+                  3073 Juli                               30 September
+
+Auf Niles bietet Khan Boques von den      Das schwer mitgenommene Fire Man�
+Blood Spirits den Fire Mandrils an        drill Kindraa Mattila-Carrol greift auf
+eine Allianz mit den Blood Spirits ein�   Glory den Steel Viper Cluster in der
+zugehen.                                  N�he von SLB-32 an.
+
+Die Fire Mandrill nehmen an, allein       Dieser r�ckt aus, um das angeschlage�
+schon um die Versorgung mit Lebens�       ne Kindraa endg�ltig zu vernichten,
+mitteln ihrer verbliebenen Enklaven       als erst ein Luftschlag und dann ein
+sicherzustellen. Khan Boques f�gt bei�    Sturmlauf der Goliath Scorpions die
+de absorbierten Einheiten der Zeta        R�ckzugsposition der Steel Vipers
+Galaxy hinzu, was diese nun wirklich      �berrollt, und dann in deren R�cken
+zu einer ,,gemischten" Einheit macht,     f�llt.
+da dort ebenfalls die eroberten Snow
+Raven Cluster bereits angegliedert        Die siegreichen Fire Mandrills und
+sind.                                     Goliath Scorpions m�ssen allerdings
+                                          feststellen, dass der Brian Cache be�
+Danach erh�lt Zeta Galaxy den Auf�        reits durch die Steel Vipers leer ge�
+trag zu pr�fen, was die Coyoten auf       r�umt wurde.
+Vinton noch �brig gelassen haben.
+Dezimiert durch den Seuchenaus�           Khanin Carrol von den Fire Mandrills
+bruch klammern sich die Fire Man�         befiehlt daraufhin, ohne entsprechen�
+drill und Steel Viper Enklaven auf        de Reparaturen und Wiederaufmuni�
+Atreus ans Leben.                         tionierung den Weitermarsch zur
+                                          Steel Viper Enklave Ettiau. Goliath
+                25 September              Scorpion saKhan Myers widerspricht,
+                                          da seiner Meinung nach ein Halten
+Auf Glory finden die ankommenden          der Stellung und Einbringen von
+Goliath Scorpion Truppen die zerfled�     Nachschub und Munition aus Portage
+derten �berreste von Kindraa Mat�         wichtiger ist.
+tila-Carrol in der Enklave Portage un�
+ter Belagerung von Truppen der um�        Ein Luftangriff beendet den Kampf
+liegenden Steel Viper Enklaven.           der Gleichen zwischen Scorpion
+                                          saKhan Myers und Khanin Carrol vor�
+Goliath Scorpion saKhan Myers ent�        zeitig, t�tet Khanin Carrol und ver�
+schlie�t sich, seinen Alliierten zu hel�  wundet saKhan Myers, bevor die Bo�
+fen. Am Boden entsetzt die Beta Gala�     dentruppen der Steel Vipers ihren An�
+xy der Goliath Scorpions die Reste des    griff beginnen.
+Kindraa und ein gemeinsamer An�
+griffsplan wird entwickelt.               Die f�hrungslosen Fire Mandrills l��
+                                          sen sich daraufhin auf und werden
+                                          besiegt. die Scorpions absorbieren die
+                                          Zivilisten des Kindraas in Portage und
+                                          bereiten sich auf den Gegenangriff der
+                                          Steel Vipers vor.
+
+32 / 50  Terra Post 37                    32 / 50
+
+
+                30 November              Kindraa Faraday-Tanaga Touman
+                                         vorhanden, noch nicht einmal zwei
+Goliath Scorpion Khanin Ariel Suvor�     Cluster stark.
+ov fliegt nach Shadow, um dort mit
+Clan Fire Mandrill zu verhandeln,        Blood Spirit saKhan Cluff deklariert
+treffen dort allerdings keine mehr an.   ein Absorbtionstest um das Kindraa,
+                                         den die Fire Mandrills willig anneh�
+                  Dezember               men.
+
+Goliath Scorpion Khanin Ariel Suvor�     Bis Oktober sind die Enklaven allen
+ov findet auf Dagda nur noch ein ab�     n�tzlichen Materials enthoben und
+rutschendes planetares �kosystem         Kindraa Faraday-Tanaga gibt es nicht
+vor, das offensichtlich durch anhal�     mehr.
+tende planetare Bombardements um�
+gekrempelt wurde.                        Alle mit Tanaga, Hoskins oder Ques�
+                                         nell Genen sind allerdings bereits
+Durch die Zerst�rung diverser unter�     dem 3072 ausgesetzten Virus zum
+seeischer Kuppeln und den Ausbruch       Opfer gefallen.
+des Vulcans Mount Hades sind kaum
+noch Clan Enklaven funktionsf�hig.                    3075 17 Februar
+
+Die Scorpions k�nnen nur Kontakt zu      Das Gro�es Konklave unter Leitung
+Fire Mandrill Star Colonel Hampton       des IlKahn Brett Andrews statt. An�
+Schroeder in der N�he von Folke her�     wesend sind die Khane der Clans
+stellen, der schlie�lich eine Einladung  Blood Spirit, Cloud Cobra, Coyote,
+zur Absorption annimmt.                  Goliath Scorpion, Star Adder und
+                                         Steel Viper.
+Ein paar der wenigen Fire Mandrill
+�berlebenden Krieger, Techniker und      Zeta Galaxy Commander Magnus Del�
+Wissenschaftler werden in jeden ver�     Villar ist als Repr�sentant der letzten
+f�gbaren Raum an Bord der Hephaes�       verbliebenen Hells Horses Enklave
+tus untergebracht.                       ebenfalls anwesend.
+
+In einem Absorptionstest zwischen        Die erste Aktion war die Feststellung
+Khanin Suvorov und StarColonel           des wohl nun dauerhaften Fehlens der
+Schroeder geht dieser nach ein paar      Clans Fire Mandrill und Ice Hellion.
+Runden in einem Boxmatch K.O. zu
+Boden.                                                         3085
+
+                  3074 Juli              Die durch den Clan Goliath Scorpion
+                                         absorbierten Fire Mandrill Kindraa
+Als Clan Blood Spirits Zeta Galaxy       Mattila-Carrol und Kindraa Mick-Kli�
+�ber der Clan Heimatwelt Atreus an�      ne-Kreese-Sainze ( Reste von Dagda )
+kommt, sind nur noch �berreste des       existieren weiter im neu gegr�ndeten
+                                         Escorpi�n Imperio Fernab der Home�
+                                         world Clans und der IS.
+
+33 / 50  Terra Post 37                   33 / 50
+
+
+         Der ewige Positionierer
+
+         ,,Trial Of Position" mit ,,The Eidmeister"
+
+                          Autor: Pawel Florczyk
+                   �berarbeitet von: The Eidmeister
+
+1993, Erste Szene
+
+Voller Begeisterung schritt ich mit einem Kollegen auf den Ostfl�gel
+des ETEC (Essener Technologie- und Entwicklungszentrum) zu. Es war
+relativ schwierig gewesen, den Sitz der MechForce Germany zu finden.
+
+Als wir dann �ber den Parkplatz        Nach einem kurzen Gespr�ch mit der
+schlenderten, versuchte ein kleineres  ,,Schwarzen Acht" (damaliges MFG
+,,Objekt" die d�nne Sohle meiner       Mitglied) und der Beratung von Tim�
+Sportschuhe zu durchdringen.           Baer entschloss ich mich den ,,Smoke
+                                       Jaguars" beizutreten.
+Da es relativ dunkel war, konnte man
+nicht sofort erkennen, um was es sich  Um dort angenommen zu werden,
+da handelte. Bei genauerer Betrach�    musste ich erst einen ,,Trial of Positi�
+tung zeichneten sich die Konturen      on" hinter mich bringen.
+eines W�rfels ab, eines ,,Totenkopf�
+w�rfels"(!)*.                          Da ich schon seit �ber zwei Jahren
+                                       mit Battletech vertraut war, dachte
+Und es war nicht nur einer! Der ganze  ich, es sei nicht so schwierig, einen
+Parkplatz war �bers�t mit W�rfeln in   Mech �ber den Haufen zu schie�en.
+allen g�ngigen Farben. Da war irgend
+jemand wahrscheinlich der W�rfel�      Ich entschloss mich f�r einen Thor
+sack geplatzt...                       (Primary Configuration). Es wurden
+                                       zwei Battletech Gel�nde Karten aus�
+Kurz nach 20:00 Uhr betraten wir       gelegt. Als Gegner standen mir zur
+dann das erste Mal die Gesch�ftsr�u�   Auswahl: eine Dragonfly, eine Mad
+me der MechForce Germany.              Cat und ein Daishi...
+
+Es war wie im Paradies. An den W�n�    Da die Dragonfly leichter war als die
+den hingen Blaupausen verschiedener    �brigen Mechs, entschloss ich mich,
+Mechtypen, auf den Schreibtischen      diese platt zu machen. Pilot der Dra�
+standen geordnet ,,Battlem�nnchen"     gonfly war TimBaer, ,,The Eid�
+und eine Spielfl�che war auch zu se�   meister".
+hen.
+                                       Wir stellten die Battlemechs auf. Da
+Vorsichtig gingen wir mit dem Anmel�   TimBaer die Initiative verloren hatte,
+deformular an den erst besten          bewegte er seinen Mech zuerst. Er
+Schreibtisch. Hinter dem Schreibtisch  bezog die ,,Hamburger Hill" Position
+sa� TimBaer, ,,The Eidmeister".        und wartete dort auf mich
+
+34 / 50            Terra Post 37                     34 / 50
+
+
+Und da kam ich auch schon               Tja, f�r diesen Fall gilt die folgende
+angelaufen, maximales Movement          Gleichung: ,,The Eidmeister" + Dra�
+nach vorn... Es kam zur Waffenphase.    genfly B = 3 Monate Sperre (damals
+                                        konnten Positionstests alle Monate
+Ich gab der Dragonfly alles, was ich    wiederholt werden).
+konnte, aber keine der Waffen erzielte
+einen Treffer. TimBaer erwiderte das    Entt�uscht verzogen wir uns am die�
+Feuer, eine ER PPC. Und sie traf....    sen Abend aus dem MechForce B�ro.
+Pop, pop, pop und die ,,Mikrowelle      Das n�chste Mal w�rde alles anders
+machte ping...", der ,,Fernseher ging   enden. Ich bin kein Smoke Jaguar...
+einfach aus...", und mein Thor stand
+ohne Cockpit da.
+
+         1994, Szene zwei
+
+Die Freundschaft zwischen der F�h�      Cockpit. TimBaer hat dasselbe ge�
+rungsebene der MechForce Germany        macht wie beim letzten Mal...
+und mir ist weiter angewachsen. Die
+n�chste Chance kam. Diesmal lautete     Erste Runde, ein Schuss, ein Treffer.
+die Gleichung anders: ,,The Eidmeis�    Status eigener Mech: Kein Schaden an
+ter + Loki Prime = Mad Cat A ohne       TimBaer`s Loki verursacht. Ich bin
+                                        kein Jade Falke...
+
+         1994, Szene drei
+
+Beim meinem dritten ,,Trial of Positi�  Also muss eine Masakari C her. Nach
+on" dachte ich mir folgendes: Schwe�    dem ersten Treffer von TimBaer`s
+rer Mech, mehr Panzerung, mehr          Vulture Prime fiel mir das Gyroskop
+Waffen.                                 hinten raus. Ich bin auch kein Ghost
+                                        Bear....
+Geschwindigkeit ist nicht all zu wich�
+tig...!                                 Nun warf auch ich meine W�rfel auf
+                                        den Parkplatz...
+
+         1994, Szene vier
+
+Meine Mechs wurden immer schwe�         So endete es, das mein Daishi A mit
+rer und TimBaer immer gemeiner.         einem abgesprengten Bein im Minen�
+Langsam aber sicher reichte TimBae�     feld liegen blieb und mich eine Vul�
+r`s Geschick nicht mehr aus, um mich    ture B auf 23 Felder Entfernung zu�
+zu stoppen!                             sammen geschossen hat.
+
+Also mu�te etwas ,,Neues" her. Als et�  Ich habe auch beim Mumpel Clan ver�
+was ,,Neues" empfahl sich Thunder-      sagt... (= Clan Nova Cat. Die Katze
+Munition.                               von ,,The Eidmeister" hiess damals
+                                        Mumpel...)
+
+35 / 50  Terra Post 37                  35 / 50
+
+
+Am selben Tag blieb ich dann endlich     Warum das ,,Alles"? Der Spieler wird
+bei den Steel Vipers h�ngen und er�      gefordert und bekommt Erfahrung!
+zielte 2 Absch�sse... (Auf Mitglieder�
+wunsch waren die Sperrzeiten f�r alle    Ergebniss: Drei Jahre Teilnahme an
+Trials drastisch gek�rzt worden...)      den ,,Bloodname" Turnieren der
+                                         Mechforce UK (United Kingdom) auf
+Bei diesem Kampf hatte ich etwas         dem Euro-GenCon. Alle drei Blutna�
+mehr Gl�ck. Dank des Targeting           men sind von der deutschen Abord�
+Computer in der Masakari C gelang es     nung geholt worden...!
+mir, TimBaers und Dirk Scharfen�
+steins Mechs auszuman�vrieren und        * ,,Totenkopfw�rfel". Waren damals die be�
+abzuschiessen.                           liebtesten W�rfel bei den MFG Spielern.
+                                         Werden immer noch von ,,Flying Buffallo"
+Nat�rlich z�hlte auch hier das, was      produziert und vertrieben. Siehe:
+ich bei diesen bei den Elite Spielern    http://flyingbuffalo.com/dice.htm
+bislang alles �ber ,,Mech Taktik" und
+,,Mech F�hrung" gelernt hatte.           ** Anmerkung von ,,The Eidmeister": Der
+                                         ,,Trial of Position" hatte f�r die damaligen
+Willkommen auf der ,,Dunklen Seite       MFG Mitglieder einen hohen Stellenwert in�
+der Macht"... Ab diesem Tag wurde        nerhalb der ,,Clan Spieler Szene".
+mir (offiziell) erlaubt, andere Spieler
+im Namen der MFG in einem ,,Trial of     Dem entsprechend war es den Spielern (und
+Position" zu testen. ,,Positionieren"    den MFG Verantwortlichen!) wichtig, das
+macht Spa�!                              alle ,,Trials of Position" immer absolut fair
+                                         und kompetent sowie unter den gleichen Be�
+Es kommt nat�rlich darauf an, an         dingungen durchgef�hrt wurden.
+welcher ,,Seite der Platte" man sitzt.
+So ist es auch passiert, das man mich    Auch Transparenz war ein wesentlicher
+auf dem Megatech Con darauf ange�        Faktor, so wurden zum Beispiel die Mechs
+sprochen hat, warum wir beim ,,Trail     f�r die Spieler wie f�r die ,,Tester" vor Publi�
+of Position" immer so ,,unfreundlich"    kum ausgew�rfelt. Und es wurde von den
+sind.                                    ,,Testern" auch eine gewisse ,,Professionali�
+                                         t�t" seitens der sich dem Trial (sowie ,,Be�
+Nein, wir sind nicht ,,unfreundlich"!    st�tigungstest") stellenden Spielern erwar�
+Nat�rlich versuchen wir immer eine       tet.
+andere ,,Atmosph�re" zu schaffen,
+auch um den Gegner zu verunsichern.      Wer ohne W�rfel, ohne Schreibger�t, ohne
+                                         rudiment�re Mech- oder Regelkenntnisse
+Und das klappt halt immer wieder, ob     usw. zu einem ,,Trial of Position" erschien,
+der Gegner auf 300 Yard steht oder       dem konnte es passieren, das er Seitens der
+nicht. Also, nicht vergessen, dem�       ,,Tester" mit dem einen oder anderen ,,moti�
+n�chst gibt es wieder ,,Frisches Pop�    vierenden Spruch" bedacht wurde, es doch
+corn" aus der Mikrowelle und frisch      beim n�chsten Mal ,,besser zu machen"...
+,,gepressten Karrottensaft" bei jedem
+,,Trial of Position", also Maiskolben    Wer glaubt, es w�re keine ,,Arbeit" w�hrend
+und ein B�ndel Karotten nicht verges�    eines Cons gewesen, um die 15, 20 und
+sen...**                                 mehr ,,Trials of Position" zu spielen und da�
+                                         bei jedes Mal(!) ohne Ausnahme(!) dem neu�
+                                         en ,,Pr�fkandidaten" gerecht(!) zu werden,
+                                         der sollte es vielleicht mal selbst ausprobie�
+                                         ren... Seyla!
+
+36 / 50  Terra Post 37                   36 / 50
+
+
+Take A Marlboro-Mech And
+Come To Marlboro-Country
+
+         Autor: Fetladral
+
+Auszug aus Lexikon der MFG-Akademie, Galatea, Ausgabe I, 3025:
+
+Marlboro-Mech, der > Hiermit wird im Mechpiloten-Jargon ein Mech
+betitelt, der von seinem Piloten kein taktisches Geschick verlangt und
+somit zur Steuerung nur rudiment�re Formen von Intelligenz ben��
+tigt.
+
+Erl�uterung: ,,Reinsetzen und Rich�      Beliebte Vertreter dieser Gattung sind
+tung Gegner zockeln... Passieren kann    z. Bsp. in der Inneren Sph�re 3025:
+ja nicht allzu viel, ist man doch (fast
+immer) maximal gepanzert.                Der Warhammer D
+                                         Der Hunchback M (8 M-Laser!)
+In Reichweite dann pausenlos auf die     Der Wolverine K
+Waffenschalter hauen. Pro Runde          und nat�rlich fast 99% aller Eigen�
+feuert dieser Mechtyp mindestens(!)      bauten...
+acht (Energie-) Waffensysteme ab.
+Das es dabei zu keinerlei Hitzeproble�   Die >Technical Readouts< geben ja
+men kommen darf, versteht sich von       auch einfach nicht genug Varianten
+selbst...!                               dieses Mechtyps her.
+
+Und auch Munition darf dieser Mech�      Und der Hersteller des Battletech-
+typ nur in marginalen Mengen an          Spiels hat ja sowieso keine Ahnung
+Bord haben, wenn �berhaupt...! Aber      von dem, was der zahlende Konsu�
+besser, man >dropt< diese ggf. schon     ment so auf der Gel�ndekarte
+vor Spielbeginn, nicht das doch noch     braucht!
+ein Ungl�ck passiert...!
+                                         Also, freie Zulassung aller Eigenbau�
+Irgendwann ist der Gegner dann ein�      ten, jawoll...!
+fach ,,sch�n platt" gew�rfelt. Schlie߭
+lich kann man in der Waffenphase ja      Und der feuchte Traum eines jeden
+mindestens acht Mal den W�rfelbe�        Marlboro-Piloten ist es, wenn ein >of�
+cher kreisen lassen!                     fizielles Organ< der Szene seine
+                                         ,,geistige Diarrhoe" noch durch Publi�
+Das schnackelt doch so richtig, denn     kation adeln w�rde!
+fr�her oder sp�ter wird schon das
+passende >W�rfel-Ereignis< dabei         Schliesslich ist man ja nicht nur der
+sein... Selbstverst�ndlich ist der Geg�  >beste Battletech-Spielr<, sondern
+ner nun durch >�berragendes K�n�         auch der beste Mech-Konstrukteur
+nen< besiegt worden!                     der Inneren Sph�re...
+
+37 / 50  Terra Post 37                   37 / 50
+
+
+Oder lieber doch nicht?! K�nnte viel�     Aber weder ein Awesome mit Raketen
+leicht doch nicht so viel Spass ma�       hat Stil noch das Benutzen von Yeng
+chen, wenn die Gegenseite auch Marl�      Lo Wang oder Natascha Kerensky`s
+boro ,,raucht"...?!                       Daishi haben was mit Etikette zu
+                                          tun...!
+Oder hat man vielleicht den wirkli�
+chen Reiz des Battletech-Spiel noch       Sondern das Verhalten von mir als
+gar nicht erkannt...? Soll ja vorkom�     fairer BT Spieler ist hier gefragt...
+men...
+                                          So, wohl bekommt`s! Und nun einen
+Stil und Etikette... Ja, auch die Sachen  sch�nen Ritt ins Marlboro-Land!
+soll`s echt noch geben!                   Aber >solo< bitte...
+
+         Take a Marlboro - Mech AND Come to Marlboro - Country
+
+38 / 50  Terra Post 37                                          38 / 50
+
+
+         Mein LieblingsMech
+
+                  Der Meistzensierte
+
+         Autor: Lacken Exile
+
+         Der Stalker
+
+Vermutlich aus dem Englischen abgeleitet von ,steroided walker'. Wer
+auch immer dieses Design entwickelt hat, er hat die Fan-Szene des
+Spielsystems ,Battletech' tief gespalten. Dem einen ein Graus, f�r an�
+dere eine Offenbarung.
+
+Der Stalker ist ein vielseitiger Mech,  auch von beiden Large Lasern unter�
+der auf den ersten Blick alles kann,    st�tzt werden.
+aber irgendwie nichts richtig.
+                                        Im Nahbereich zeigt der Stalker dann
+                                        seine h��liche Seite, indem er vier
+                                        Medium Laser und zwei SRM6 zum
+                                        Einsatz bringen kann.
+
+                                        Einzig wird der Stalker durch seine 20
+                                        W�rmetauscher begrenzt. Wer sich
+                                        einmal intensiv mit den M�glichkei�
+                                        ten des Battlemechs auseinanderge�
+                                        setzt hat, findet schnell die M�glich�
+                                        keiten heraus, die sich hier im Waf�
+                                        feneinsatz bieten.
+
+Als Ursprungsversion des Stalker 3F     Kleinere Einheiten werden sich kaum
+bieten sich im Cockpit viele bunte      einzeln an den Stalker herantrauen,
+Kn�pfe, die bei gleichzeitigem Einsatz  da er mit seinen ,Flipping Arms' ein
+eine wohltuende Hitze durch den         weites Schu�feld hat und so auf Nah�
+Mechpiloten schickt.                    distanz verzweifelte oder �berhebli�
+                                        che Gegner in ihre Grenzen verweisen
+Sinnvoll betrachtet, findet sich aber   kann.
+schnell eine klare Varianz zwischen
+,Nachkampfprogramm' und ,Fern�          Mit 216 Panzerungspunkten liegt der
+kampfprogramm' wieder.                  Stalker hinter den maximalen M�g�
+                                        lichkeiten der Panzerung zur�ck. Ins�
+Die beiden LRM10s sind f�r l�ngere      besondere seine verstreuten Muniti�
+Auseinandersetzungen gemacht und        onsdepots f�r SRM und LRM machen
+k�nnen auf mittlere Distanz hervorra�   ihn zu einem verwundbaren Kampf�
+gend von einem oder gelegentlich        gef�hrten, der bei Verlust der Panze�
+                                        rung auf einer Zone dann doch dahin
+
+39 / 50  Terra Post 37                  39 / 50
+
+
+tendiert, sich von der Munition zu        Mein Stalker 7D ist immer wieder
+trennen und mit den Lasern weiterzu�      Lieblingsziel meiner Chapterfightgeg�
+arbeiten.                                 ner.
+
+Besonders interessant wird es, wenn       Der 7D hat ein ver�ndertes Konzept
+der Stalker im ,Rudel' gestellt werden    gegen�ber dem 3F und verzichtet
+kann.                                     komplett auf LRMs und die SRM6
+                                          werden durch munitionssparende SR�
+Dies erfolgt in meinem Gray Death         M4-Streak ersetzt.
+Legion Chapter (A720) durchaus ger�
+ne, da dort auch der Stalker 3H           Daf�r werden die Large Laser durch
+(tauscht die Large Laser und die LR�      den Ersatz mit ER PPCs (IS) schlag�
+M10s gegen zwei LRM20) vorr�tig ist.      kr�ftig ersetzt und auch herannahen�
+                                          de Gegner sollten sich vor den vier
+Im Rudel k�nnen sich die Stalker her�     Medium Pulse Lasern in acht neh�
+vorragend gegenseitige Deckung ge�        men.
+ben und machen es auch schwereren
+Einheiten sehr schwer, in eine solche     Die Energiebewaffnung wird zur
+Formation einzufallen.                    Freude des Piloten noch mit einem IS
+                                          Zielcomputer ausger�stet und die
+Ein besonderes aber seltenes High�        W�rmetauscher in moderne Doppelte
+light als Stalker-Fan ist der Stalker     W�rmetauscher umger�stet.
+4N, der auf eine LRM10 verzichtet
+und sieben W�rmetauscher hinzuf�gt.       Es ist eine wahre Freude, als Spieler
+                                          diesen Mech aufs Feld zu f�hren.
+Diese eher seltene Variante b��t ein      Selbstverst�ndlich bleibt die �u�ere
+wenig Feuerkraft ein, kann aber mit       H�lle mit 216 Panzerungspunkten er�
+den zus�tzlichen W�rmetauschern           halten, aber nun tr�gt der Mech nur
+viel mehr Schaden verteilen...            noch eine Tonne Munition mit sich
+                                          herum und die Gefahr der MunEx ist
+Ist die Munition erst aufgebraucht, so    deutlich gesenkt.
+ist es ein furioser Anblick, ein Rudel
+Stalker Seite an Seite auf den Gegner
+einr�cken zu sehen.
+
+Mit nur 54km/h H�chstgeschwindig�
+keit bildet sich sicherlich keine Staub�
+wolke am Horizont, aber die Kampf�
+kraft ist sehr beeindruckend.
+
+Seitdem ich in meinem 3067er Chap�
+ter ebenfalls einen Stalker besitze,
+einen Stalker 7D, hat sich mein Hang
+zum Stalker noch verst�rkt.
+
+40 / 50  Terra Post 37                    40 / 50
+
+
+Immerhin bleiben noch die beiden         Da bleibt kein Zweifel offen, dass das
+SRM4-Streak eine kleine Gefahr, da       armlose Design eindeutig in diese
+auch sie bei einem direkten Treffer      Richtung interpretiert werden k�nnte.
+explodieren k�nnen.
+                                         Bereits vor �ber 20 Jahren wurde in
+Mit diesen Schwachpunkten ist der        unserem Chapter diskutiert, ob dieser
+Stalker, wie auch in der TechLevel 1     Mech auch wirklich ohne Arme wie�
+Version, kein echter Einzelg�nger und    der aufstehen kann.
+schlie�t sich gerne, zB einer Banshee
+S als Geleitmech an.                     Es wurden interessante Vorf�hrungen
+                                         veranstaltet, um den Aufstehvorgang
+Als versteckter Scharfsch�tze ist der    eines armlosen Designs, wie dem des
+Stalker 7D ebenfalls nicht zu verach�    Stalkers, zu simulieren. Aber Battle�
+ten und hat mit 23 Feldern Reichwei�     tech ist nunmal kein Logi-Tech.
+te vieles im Schu�feld.
+                                         Abschlie�end kann ich sagen, dass
+Wer auch immer das Gesamtdesign          mich der Stalker in fast allen Varian�
+entwickelt hat, hat einen sehr vielsei�  ten durch Preis, Leistung und psycho�
+tigen und furchteinfl��enden Mech        logischen Effekt auf den Gegner �ber�
+entwickelt. Sicherlich eher von den      zeugt hat.
+M�glichkeiten her, denn schon seit
+Jahrzehnten steht der Mech auf einer     Die �u�ere Erscheinung, nunja, die ist
+imagin�ren Liste der h��lichsten Mi�     wirklich eher Geschmacksache und
+nis ganz weit vorn.                      zumindest meiner Meinung nach
+                                         nicht ausschlaggebend f�r meine
+                                         Wahl des ,Lieblingsmechs'.
+
+                                         Firepower gibt's aber trotzdem hier
+                                         zum fairen Preis-Leistungs-Verh�ltnis
+                                         und als Mech in einer Aufstellung,
+                                         nicht als Einzelmech, eine furchtbare
+                                         Erg�nzung und Schrecken f�r jeden
+                                         Fightgegner.
+
+                                         Ich werde auch k�nftig weiterhin ver�
+                                         suchen, meine ,Stalker-Sammlung' zu
+                                         erweitern, denn wenn man damit
+                                         erstmal angefangen hat, dann will
+                                         man einfach mehr
+
+Schm�hbezeichnungen, wie etwa
+,Pimmelnase' kommen nicht von un�
+gef�hr.
+
+41 / 50  Terra Post 37                   41 / 50
+
+
+Jenseits des Sternenbundes
+
+       Star Wars X-Wing Miniaturenspiel
+
+         Autor: Wolftech
+
+Eigentlich war ja geplant, mein Sohn (damals 8 Jahre) in das BT-Gen�
+re einzuf�hren und ihn mit dem BatleTech-Virus anzustecken. Aber
+erstens kommt es anders, und zweitens als man denkt...
+
+Und nun wurde ich gebeten Euch hier       Na egal, mein Sohn hast sich jeden�
+das im Titel genannte Spiel vorzustel�    falls zu einem begeisterten Clone
+len - in einer Mischung aus Rezensi�      (Star) Wars-Anh�nger entwickelt und
+on, Review und eigener Erfahrung.         dadurch in mir das alte Star Wars-
+Objektive Rezensionen etc. findet Ihr     Feuer wieder geweckt.
+in der Linkliste am Ende dieses Arti�
+kels.                                     Was waren das noch f�r Zeiten, als
+                                          ich mit meinem Kenner Milleni�
+                                          um-Falcon-Modell gespielt habe...
+                                          lang, lang ist's her.
+
+                                          Und wie es der Zufall so will, brachte
+                                          FFG - bzw. der Heidelberger Spiele�
+                                          verlag als dt. Lizenznehmer - zu Be�
+                                          ginn des zweiten Quartals 2013 gera�
+                                          de die 2. Welle der Miniaturen des
+                                          Star Wars X-Wing Miniaturenspiels (1)
+                                          heraus.
+
+Der ein oder andere wird vielleicht       Das Spielprinzip selbst hat zwar
+schon mal etwas von Star Wars The         schon ein paar J�hrchen auf dem Bu�
+Clone Wars geh�rt haben?!                 ckel - in Form des Wings Of Glory...
+                                          Luftschlachten im 1. und sp�ter auch
+Ja ich wei�, diese verspielte Comicse�    2. Weltkriegs - aber mit der Star
+rie, die noch vor den einzig wahren       Wars-Lizenz erreicht es mittlerweile
+Star Wars-Teilen spielt. Ich muss aber    eine ungeahnte Fangemeinde.
+gestehen, dass diese Serie mit jeder
+Staffel erwachsener wird und ihren        Das geht soweit, dass jede neue Er�
+Reiz hat.                                 weiterung, die erscheint, bereits nach
+                                          wenigen Tagen ausverkauft ist. Das�
+Und ehrlich gesagt, gef�llt sie mir viel  selbe gilt auch f�r Reprints.
+besser als die Episoden 1-3 (vor allen
+Dingen bei Episode 1 sch�ttelt es         Und das obwohl die Auflage immer
+mich...).                                 weiter steigt. Aber zumindest steht
+                                          fest: Wenn Ihr Geduld habt werdet
+                                          Ihr noch jedes Schiff bekommen!
+
+42 / 50  Terra Post 37                    42 / 50
+
+
+Um was handelt es sich nun bei die�               2. Aktivierungsphase:
+sem Spiel:
+                                        Der Pilot mit dem niedrigsten Pilo�
+Das X-Wing Miniaturenspiel bezeich�     tenwert beginnt und f�hrt sein Man��
+net sich selbst als ein taktisches      ver aus und f�hrt eine Aktion aus.
+Raumschiff-Kampfspiel.
+                                        Dann kommt der Pilot mit dem
+Das Grundset enth�lt bereits 1 X-       n�chst h�heren Skill usw. bis sich der
+Wing-Miniatur und 2 TIE-Fighter,        Pilot mit dem h�chsten Pilotenwert
+Man�verschablonen, Man�verr�der,        als Letztes bewegt.
+Piloten- und Aufwertungskarten, An�
+griffs- und Verteidigungsw�rfel, sowie                3. Kampfphase:
+diverse weitere Marker - und ist f�r 2
+Spieler gedacht, wobei jeder Spieler    In dieser Phase f�ngt dann der Pilot
+eine Seite - die Rebellen oder das Im�  mit dem h�chsten Wert an und
+perium �bernimmt.                       greift ein Ziel in Reichweite an.
+
+Dabei ist keine besondere               Wie bei BT auch, muss sich das Ziel
+Spielfl�che/Unterlage erforderlich.     dabei im Zielerfassungswinkels befin�
+Nur sollte man etwa 90 x 90 cm Platz    den.
+haben (Original: 36" x 36").
+                                        Dann wird gew�rfelt und je nachdem
+Die Regeln sind im Einsteigerspiel      wie viele Ergebnisse gew�rfelt und
+auch sehr einfach: (empfehlenswertes    vom Verteidiger nicht abgewehrt wer�
+Video-Tutorial von FFG (2))             den k�nnen, erleidet das Ziel entspre�
+                                        chend Schaden.
+             1. Planungsphase:
+                                        Auch hier wird zwischen Schaden und
+Beide Spieler entscheiden sich f�r ein  kritischem Treffer unterschieden. Im
+Man�ver f�r die einzelnen Miniatu�      Gegensatz zu BattleTech kann aller�
+ren, stellen die Man�verr�der ver�      dings ein Ziel nicht mehr zur�ck�
+deckt neben das dazugeh�rige Model.     schie�en, wenn es zerst�rt wurde.
+
+                                        Es gibt nur eine Ausnahme: Wenn das
+                                        zerst�rte Ziel denselben Pilotenwert
+                                        wie der Angreifer hat, dann darf es
+                                        noch einen Angriff ausf�hren und
+                                        wird direkt danach aus dem Spiel ent�
+                                        fernt.
+
+                                                     4. Die Endphase:
+
+                                        Hier werden Man�verr�der und unge�
+                                        nutze Marker entfernt und dann die
+                                        n�chste Runder wieder mit der 1.
+                                        Phase gestartet.
+
+43 / 50  Terra Post 37                  43 / 50
+
+
+Das waren also die Grundregeln (3).      Mittlerweile ist �brigens bereits die 3.
+Und damit kann man bereits viel          Welle an Erweiterungen (umfasst im�
+Spa� haben.                              mer je 2 Modelle je Seite) erschienen.
+
+F�r Fortgeschrittene gibt es aber na�    D.h. es gibt bereits 6 verschiedene
+t�rlich noch viele weitere Herausfor�    Modelle je Seite. Zudem stehen die
+derungen.                                ersten Gro�modelle an - der Blocka�
+                                         de-Runner (aus dem Beginn der Epi�
+So kann sich jede Seite eine Fraktion    sode 4 bekannt... das Schiff der Sena�
+,,zusammenkaufen". �hnlich zum BV-       torin Leia Organa) und der Rebellen-
+System bei BT stellt man sich die Flie�  Transporter (Episode 5 - Flucht von
+ger/Piloten der eigenen Seite als Ge�    Hoth) - die Mitte des Jahres erschei�
+schwader zusammen und kann diese         nen sollen und mit ,,Kampagne" und
+mit sogenannten Aufwertungskarten        ,,Episches Spiel" zwei neue Spielfor�
+verbessern.                              mate anbieten werden.
+
+Diese Karten bieten dann solche Gim�     Und im letzten Quartal wird die 4.
+micks, wie Sekund�re Waffen (Rake�       Welle erscheinen - wobei durch die
+ten, Torpedos, Bomben und div. Ka�       begrenzte Anzahl an Modellen aus
+nonen/Gesch�tze), Eliteskills (beson�    den Filmen mittlerweile auch Schiffe
+dere Talente der Piloten), Astromech-    aus dem Expanded Universe (EU) (4)
+Droiden uvm.                             erscheinen werden.
+
+Sp�tere Erweiterungen stellen dann       Wobei gesagt werden muss, dass FFG
+auch noch Slots f�r Crewmitglieder       die Lizenz f�r die urspr�ngliche Trilo�
+etc. zur Verf�gung. Au�erdem kann        gie und das EU erworben hat, aber
+man neben 1 gegen 1 Duellen auch         nicht f�r die Episoden 1-3.
+Missionen nachfliegen, eigene Missio�
+nen erstellen.                           Wer darauf aber nicht verzichten will,
+                                         findet auch daf�r bereits passende
+Auch Hindernisse wie Asteroiden etc.     Modelle, die von Fans erstellt wurden
+k�nnen eingebaut werden.                 (5).
+
+Ich m�chte nat�rlich auch nicht uner�    Und damit man dem begeisterten Fan
+w�hnt lassen, dass es eine Turniersze�   auch noch das letzte Geld aus der Ta�
+ne gibt. Aber mich pers�nlich reizt      sche ziehen kann, gibt es zudem noch
+diese �berhaupt nicht, da ich nicht      Packs, die diverse Fliegerasse auf Sei�
+auf optimierten Aufstellungen aus        ten des Imperiums (bereits erschie�
+bin, sondern einfach nur Spa� am         nen) und der Rebellen (Ende des Jah�
+Spiel haben m�chte.                      res) enthalten.
+
+Zumal die speziellen Turnierregeln       Dabei handelt es sich um bekannte
+mir daf�r einfach zu viele Reglemen�     Modelle in neuer Bemalung und mit
+tierungen vorgeben. Aber das ist halt    zus�tzlichen Aufwertungskarten.
+einfach Geschmackssache.
+
+44 / 50  Terra Post 37                   44 / 50
+
+
+Ach ja, fast h�tte ich es vergessen: die  Aber das sind wir ja auch von Battle�
+Modelle sind �brigens aus Plastik,        Tech gewohnt... ;-)
+fertig bemalt und das in einer guten
+Qualit�t und hohem Detailgrad!            Als Vorgeschmack sollte dies nun rei�
+                                          chen; ich k�nnte sonst noch viele wei�
+Nun stellt sich nat�rlich die Frage,      tere Seiten mit interessanten Infos
+womit soll man anfangen? Welche           f�llen... aber das w�rde dann zu sehr
+Modelle werden ben�tigt und wie vie�      ins Detail gehen.
+le davon? Darauf gibt es keine allge�
+meing�ltige Antwort!                      Und nun los:
+                                          Schnappt Euch Euren X-Wing, steckt
+Viel mehr kommt es darauf an, wie         Luke und R2-D2 hinein oder nehmt
+viel man investieren m�chte. Wie vie�     Euch Darth Vader in seinem TIE Ad�
+le Aufstellungsm�glichkeiten man ha�      vanced samt seiner Schwadron und
+ben m�chte.                               verhindert die Vernichtung des To�
+                                          dessterns...
+Welche Szenarien einen interessieren.
+Hat man Mitspieler, so dass man sich                     Preisstruktur:
+die Modelle aufteilen kann.
+                                          Grundspielca. 23,50 
+Interessiert man sich selbst nur f�r
+das Imperium oder nur f�r die Rebel�      Erweiterungen (,,J�ger") ca. 10,00 
+len.                                      je Pack / Miniatur
+
+M�chte man an Turnieren teilnehmen        Erweiterungen (,,gr��ere Schiffe") ca.
+oder nicht.                               24,00  je Pack / Miniatur (Milleni�
+                                          um Falcon, Slave 1...)
+Am besten ist es, Ihr schaut Euch um,
+ob es in Eurer N�he X-Wing-Spieler        Fliegerasse ca. 20,00  je Pack / 2 Mi�
+gibt, die Euch das Spielprinzip ein�      niaturen
+fach mal testen lassen, so dass Ihr
+schauen k�nnte, ob X-Wing etwas f�r       Rebellentransporter ca. 47,00  je
+Euch ist oder nicht.                      Pack / Miniatur
+
+Alternativ k�nnt Ihr Euch auch die        Tantive IV Blockade Runner ca. 64,00
+Regeln - Link im Anhang - durchle�         je Pack / Miniatur
+sen oder aber einfach das Grundset
+kaufen.
+
+Und wenn Ihr Fragen habt, wird euch
+im Forum der Heidelb�ren und/oder
+auf Facebook geholfen (6).
+
+Aber eines sollte Euch gesagt sein:
+Hat Euch der Virus erst einmal er�
+fasst, werdet Ihr viel Geld loswerden.
+
+45 / 50  Terra Post 37                    45 / 50
+
+
+                               Linksammlung f�r den ,,Einsteiger":
+
+(1) X-Wing-Seite der Heidelb�ren:
+http://www.heidelbaer.de/dyn/products/main?f_kategorieID=32
+
+(2) Video-Tutorial von Fantasy Flight Games:
+http://www.fantasyflightgames.com/ffg_content/media/XWingFlash/xwing_tutor
+ial.html
+
+(3) Deutsches Regelheft zum Herunterladen:
+http://www.heidelbaer.de/documents/SWX01_XwingCoreRulebook_German_RE
+PRINT2013_low.pdf
+
+(4) Was ist das Expanded Universe"?
+http://de.wikipedia.org/wiki/Star_Wars#Expanded_Universe
+
+(5) Weitere inoffizielle Modelle (nur als Beispiel; es gibt div. Anbieter):
+http://www.shapeways.com/shops/mel_miniatures
+
+(6) Heidelberger-Forum / Inoffizielle Facebook-Seite:
+http://forum.hds-fantasy.de/viewforum.php?f=193
+https://www.facebook.com/groups/xwinggermany/
+
+(7) Diverse Rezensionen auf bekannten Spieleseiten:
+http://www.ludoversum.de/cgi-bin/lv.pl?action=show&destroy=15700
+http://www.freizeitstrategen.de/rezension-star-wars-x-wing-grundspiel/
+http://www.teilzeithelden.de/2012/11/15/rezension-star-wars-x-wing-das-
+miniaturenspiel/
+http://www.brettspiele-report.de/star-wars-x-wing-miniaturen-spiel-grundspiel/
+http://www.brueckenkopf-online.com/?p=70302
+
+46 / 50  Terra Post 37  46 / 50
+
+
+         Aktuelle Chapterliste
+
+                              PLZ 1....
+
+PLZ Zeitschiene     Fraktion         Email-Adresse
+12247 Classic       Steiner          drussaxt@gmail.com
+12247 Advanced      Steiner          drussaxt@gmail.com
+12247 Jihad         Steiner          drussaxt@gmail.com
+
+                              PLZ 2....
+
+PLZ    Zeitschiene  Fraktion         Email-Adresse
+20259  Advanced     Kurita           pkl1@gmx.de
+20259  Classic      Liao             Andreas.Warnatsch@gmx.de
+20259  Jihad        Word Of Blake    Andreas.Warnatsch@gmx.de
+21037  Classic      Kurita           Olaf.hummel@gmx.de
+21037  Advanced     Comstar          Olaf.hummel@gmx.de
+21037  Clan         Star Adder       Olaf.Hummel@gmx.de
+21073  Classic      Steiner          inbmann@gmx.de
+21073  Classic      S�ldner          savage.empedea@gmx.de
+21073  Advanced     Rasalhague       savage.empedea@gmx.de
+21149  Classic      Liao             griffin1n@web.de
+21149  Advanced     S�ldner          griffin1n@web.de
+21149  Clan         Hell's Horses    griffin1n@web.de
+22159  Classic      S�ldner          otto.c@gmx.net
+22159  Advanced     S�ldner          otto.c@gmx.net
+22159  Clan         Hell's Horses    otto.c@gmx.net
+22159  Jihad        Hell's Horses    otto.c@gmx.net
+22177  Classic      Marik            getor@web.de
+22179  Advanced     Wolf's Dragoons  Carsten.Fegel@t-online.de
+22179  Clan         Ghost Bear       Carsten.Fegel@t-online.de
+22179  Jihad        Ghostbear Dom.   Carsten.Fegel@t-online.de
+22297  Classic      Comstar          Manfred.Buenning@yahoo.de
+22297  Advanced     Kurita           Manfred.Buenning@yahoo.de
+22297  Clan         Ghost Bear       Manfred.Buenning@yahoo.de
+22297  Jihad        Davion           Manfred.Buenning@yahoo.de
+22453  Classic      S�ldner          exile@battletech-deutschland.de
+22453  Advanced     Davion           exile@battletech-deutschland.de
+22453  Clan         Wolf             exile@battletech-deutschland.de
+22453  Jihad        Steiner          exile@battletech-deutschland.de
+22459  Classic      Canopus          v.simon@gmx.de
+22459  Advanced     Canopus          v.simon@gmx.de
+22459  Clan         Fire Mandrill    v.simon@gmx.de
+22459  Jihad        Marik-Stewart    v.simon@gmx.de
+
+47 / 50                       Terra Post 37              47 / 50
+
+
+                                 Zu PLZ 2....
+
+PLZ    Zeitschiene  Fraktion          Email-Adresse
+22459  Classic      S�ldner           th.elfers@mechforce.de
+22459  Clan         Jade Falcon       th.elfers@mechforce.de
+22767  Classic      Liao              Norbert_Siggelkow@gmx.de
+22767  Advanced     Liao              Norbert_Siggelkow@gmx.de
+24103  Clan         Nova Cat          Michael-Meeves@schleswig-holstein.de
+24103  Jihad        Rep. o.t. Sphere  Michael-Meeves@schleswig-holstein.de
+24116  Advanced     S�ldner           AnnikaN.Hiller@web.de
+26871  Classic      S�ldner           brazossurfat93@gmail.com
+26871  Advanced     S�ldner           brazossurfat93@gmail.com
+26871  Jihad        Comstar           brazossurfat93@gmail.com
+
+                                 PLZ 3....
+
+PLZ Zeitschiene     Fraktion          Email-Adresse
+30900 Classic       Taurian Concord.  m-vancleve@hotmail.com
+37120 Classic       Wolf's Dragoons   mad.cat@gmx.de
+37120 Advanced      S�ldner           mad.cat@gmx.de
+
+                                 PLZ 4....
+
+PLZ    Zeitschiene  Fraktion          Email-Adresse
+41239  Classic      Steiner           tron933@web.de
+41239  Advanced     Steiner           tron933@web.de
+41239  Clan         Steiner           tron933@web.de
+45131  Classic      Rasalhague        desekrator@gmx.net
+45131  Advanced     Steiner           desekrator@gmx.net
+45131  Clan         Ice Hellion       desekrator@gmx.net
+45131  Jihad        Ice Hellion       desekrator@gmx.net
+45144  Classic      Steiner           lost20280@yahoo.de
+45144  Advanced     Steiner           lost20280@yahoo.de
+45144  Clan         Jade Falcon       lost20280@yahoo.de
+45357  Classic      Kurita            Holger-Blumensaat@gmx.de
+45357  Advanced     Kurita            Holger-Blumensaat@gmx.de
+45357  Clan         Ghost Bear        Holger-Blumensaat@gmx.de
+45357  Classic      S�ldner           stefanr2205@arcor.de
+45357  Clan         Coyote            stefanr2205@arcor.de
+45479  Classic      Liao              traveller10@me.de
+45479  Clan         Wolf              traveller10@me.de
+47445  Classic      Liao              guerillastudio@web.de
+47445  Clan         Star Adder        guerillastudio@web.de
+47929  Classic      Liao              kabukixx@hotmail.com
+47929  Advanced     Liao              kabukixx@hotmail.com
+47929  Clan         Nova Cat          kabukixx@hotmail.com
+47929  Jihad        Liao              kabukixx@hotmail.com
+
+48 / 50             Terra Post 37                               48 / 50
+
+
+                                   PLZ 5....
+
+PLZ    Zeitschiene  Fraktion          Email-Adresse
+53129  Classic      Steiner           Willy-Wiski@web.de
+53129  Jihad        Word Of Blake     Willy-Wiski@web.de
+53925  Classic      Comstar           arioch-of-chaos@web.de
+53925  Advanced     Comstar           arioch-of-chaos@web.de
+53925  Clan         Wolf-in-exile     arioch-of-chaos@web.de
+53925  Jihad        Comstar           arioch-of-chaos@web.de
+
+                                   PLZ 6....
+
+PLZ    Zeitschiene  Fraktion          Email-Adresse
+65929  Classic      Steiner           Eike.Wessels@gmail.com
+65929  Advanced     Steiner           Eike.Wessels@gmail.com
+65929  Jihad        Steiner           Eike.Wessels@gmail.com
+67551  Classic      Davion            wolftech@web.de
+67551  Advanced     Davion            wolftech@web.de
+67551  Clan         Ghost Bear        wolftech@web.de
+67551  Jihad        Davion            wolftech@web.de
+
+                                   PLZ 7....
+
+PLZ Zeitschiene     Fraktion          Email-Adresse
+76726 Classic       S�ldner           andreasm�ller77@web.de
+76726 Advanced      Kurita            andreasm�ller77@web.de
+76726 Clan          Snow Raven        andreasm�ller77@web.de
+
+                                   PLZ 8....
+
+PLZ Zeitschiene     Fraktion          Email-Adresse
+85072 Advanced      Wolf's Dragoons   Monika.Kadlubek@web.de
+
+                                   PLZ 9....
+
+PLZ Zeitschiene     Fraktion          Email-Adresse
+93055 Classic       Davion            Stefansmischek@web.de
+93055 Advanced      Davion            Stefansmischek@web.de
+93055 Clan          Goliath Scorpion  Stefansmischek@web.de
+
+49 / 50             Terra Post 37                             49 / 50
+
+
+                        Termine
+
+Datum           Con            Ort                 Info
+                RPC
+10.05. -   Burg Con 23                MAI
+11.05.14
+ 17.05. -               79341 Kenzingen- Hecklingen www.rpc-germany.de
+18.05.14
+22.05. -                12161 Berlin        www.burg-con.de/Home
+25.05.14
+30.05. -   Fiete's Con 28832 Achim http://hpgstation.de/fietes-con/
+31.05.14
+           Hamburger Spieletage 20259 Hamburg www.hamburger-spieletage.de/
+06.06. -
+09.06.14                              JUNI
+13.06. -
+15.06.14   Schwarzw�lder 79341 Kenzingen- https://www.facebook.com/events/39
+
+04.07. -   Kirsch Con Hecklingen            7157713720843/?fref=ts
+06.07.14
+12.07. -   Nordcon 22111 Hamburg www.nordcon.de
+13.07.14
+19.07. -                              JULI
+20.07.14
+25.07. -   Heidelcon 69115 Heidelberg http://heidelcon.blogsport.de/
+27.07.14
+            UniCon      24118 Kiel          https://www.facebook.com/events/42
+01.08. -                                    1629387940031/?fref=ts
+03.08.14   Feen-Con
+           Sommer-      53177 Bonn - Bad Godesberg http://feencon.de/
+06.09. -   F.R.O.S.T.
+14.09.14                72250               www.ringgeister.de
+                        Freudenstadt
+02.10. -
+05.10.14                            AUGUST
+04.10. -
+05.10.14   RatCon 59425 Unna                http://www.rat-con.de/
+ 31.10. -
+02.11.14                       SEPTEMBER
+
+ 20.11. -  Operation    97702               http://www.operation-galahad.de/
+23.11.14    Galahad     M�nnerstadt
+
+                               OKTOBER
+
+           Toblerone Con CH-3270 Aarberg
+
+               Brain    69124 Heidelberg http://brain-and-dice.de.tl/
+             And Dice
+                        38100               http://www.phoenixguard.skrupel-
+           Phoenix Con
+                        Braunschweig sorcerer.de/
+
+                               NOVEMBER
+
+           Kittery X 37127 Dransfeld http://5th-syrtis-fusiliers.de/
+
+50 / 50                 Terra Post 37                                   50 / 50

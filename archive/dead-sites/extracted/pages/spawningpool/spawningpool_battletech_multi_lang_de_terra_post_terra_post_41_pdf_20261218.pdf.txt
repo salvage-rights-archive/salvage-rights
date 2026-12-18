@@ -1,0 +1,1565 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2041.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_41_pdf_20261218.pdf
+TITLE: Terra Post 41.pdf
+
+What`s
+              up?
+
+
+2
+
+
+                   Inhalt
+
+Vorwort........................................................................................................................ 3
+Mechtaktik im Lanzengefecht by Major................................................................... 4
+Die aktuelle Starterbox von ULISSES........................................................................ 5
+Der Tabletop Simulator..................................................................................... 6
+Nur so, f�r`s Auge - Diverse........................................................................................ 7
+Im Schatten des Krieges Teil IV (Letzter Teil) by Cunny................................................. 8
+Procyon-Campaign (Ank�ndigung).................................................................................. 17
+Resculping: Mad Cat by Andy................................................................................... 18
+Kitbashing: Ramrod by Cunny..................................................................................... 20
+NordCon 2017 in Bildern by Elfe................................................................................ 21
+Unseen Minis............................................................................................................... 27
+Was alles mit Styrodur und Styropor so geht.............................................................. 28
+Facebook-Wettbewerb Juni 2017................................................................................ 29
+Nachlese Operation Galahad (2016) .......................................................................... 30
+Zu Gast beim BangBangClub (BBC) / Uedem - Sommer 2017................................... 31
+Rapid Fire............................................................................................................. 34
+Facebook-Rekord........................................................................................................ 34
+10 Jahre BTHH............................................................................................................ 35
+Battletechszenario und Bericht by Michael C.............................................................. 36
+MFG-W�rfelbecher...................................................................................................... 39
+MFG-MechWarriorkonzept (MWK).............................................................................. 39
+MFG-WE 2018 Vorank�ndigung.................................................................................. 39
+Battletech-Events (SWKCon 2017, EBTC 2017).............................................................. 40
+Veranstaltungskalender................................................................................................ 41
+DOL 2017-Danksagung................................................................................................ 42
+
+                                                             Impressum
+
+Die Terra Post dient dem MechForce Germany e.V. als Informationsorgan. Ordentlichen
+Vereinsmitgliedern wird die Terra Post grunds�tzlich als PDF-Datei zur Verf�gung gestellt.
+
+                                                           Herausgeber:
+                                                    MechForce Germany e.V.
+
+                                                        c/o Thorsten Elfers
+                                          Steendammswisch 44 22459 Hamburg
+
+                                                eMail: vorstand@mechforce.de
+
+                                                         Vereinsregister:
+                                              AG Duisburg Registernr. VR 3709
+                                              Kontakt: terrapost@mechforce.de
+
+                                              � 2017 MechForce Germany e.V.
+
+� 2013 The Topps Company, Inc. - all rights reserved. Alpha Strike, Quick Strike, BattleTech, BattleMech,
+'Mech and Mech-Warrior are registered trademarks and / or trademarks of The Topps Company, Inc.
+
+                                        Vorwort
+
+                                         F�llt schon wieder aus wegen ist nicht 
+
+                                    Zur Titelseite:
+
+                 Habe bisher �berwiegend positive Reaktionen mitbekommen,
+                 aber das BETA TESTING sollten besser andere �bernehmen 
+
+                   PCGamer - Interview with Jordan Weisman and Mitch Gitelman
+                 https://www.youtube.com/watch?v=JY1KqMrK97Y
+                   1 Battletech Beta Review - A Heavy Day in the Forest
+                 https://www.youtube.com/watch?v=M9oh-5wQnd0
+                   2 Battletech Beta Review - Massive Missile Knockdown
+                 https://www.youtube.com/watch?v=b83vG8LV_pg
+                   3 Battletech Beta Review - The Power of Multi-Target explained
+                 https://www.youtube.com/watch?v=-2JY0Lu5HGE
+
+                                                       3
+
+
+                Der Major spricht:
+
+,,Mechtaktik im Lanzengefecht"
+
+1.Lesung, Gastdozent:                                       Also, wie zwinge ich dem Gegner ein Ziel auf, bzw.
+Major E. Peico, M.A.C.                                      beeinflusse, welche Waffen er zum Einsatz bringen
+MechForce Academy, Audimax,                                 kann?
+Galatea, 12. Juni 3027,
+11:00 a. m., ct                                             Gehen wir mal von der Situation Lanze gegen Lanze
+                                                            aus. Und nehmen wir weiter an, ihre vier Einheiten
+,,Mechpilotinnen, Mechpiloten,                              bewegen sich alle mit einer Geschwindigkeit von
+nach Auswertung ihrer letzten Gefechte in den               5/8/0. Was sie nun tun m�ssen, erfordert strikte
+Simulatoren sowie im Man�ver und den                        Disziplin in ihrer Einheit! Jede Form von
+Aufzeichnungen ihrer Gesch�tzkameras ist mir                Individualismus passt jetzt ganz schlecht! Die
+aufgefallen, dass alle von ihnen dazu neigen,               Einbringung von ,,Geistesblitzen" und ,,tollen Ideen"
+grunds�tzlich auf den am leichtesten zu treffenden          durch Mitglieder des Kampfverbandes f�hrt
+gegnerischen Mech zu feuern. Nun, das macht erst            zwangsl�ufig zum Scheitern der Taktik. Und damit zu
+mal Sinn.                                                   materiellen oder gar menschlichen Verlusten! Auch
+Aber ihre Entscheidung, exklusiv diese Ziele zu             der ,,Held des Tages" muss sich dem Ziel des
+bek�mpfen, leider nicht! Bitte erw�gen sie einmal           Gesamtsieges unterordnen!
+Folgendes: In der ersten Runde eines Kampfes                In jeder Kampfrunde bewegen sich also immer 3
+schie�en sie auf den am leichtesten zu treffenden           Mechs mit 8er Geschwindigkeit (Modifikator +3 ist
+Mech. In der darauffolgenden Kampfrunde werden              jeweils zu erreichen!) und 1 Mech mit 5er
+sie diesen besch�digten Mech aber grunds�tzlich             Geschwindigkeit (Modifikator +2 ist zu erreichen!).
+nicht mehr so leicht treffen k�nnen! Denn der               Wobei alle vier Mechs einem Rotationsverfahren
+getroffene Mech wird ihnen sicherlich Modifikatoren         unterliegen, d. h., jeweils ein anderer Mech ,,spielt"
+andienen, sei es durch Bewegung, Deckung oder               das ,,langsame" Ziel. Auf diese Weise lassen sich
+was auch immer. Schlie�lich will er das Gefecht             �brigens auch besch�digte Einheiten ,,sch�tzen"...
+zumindest �berleben. Es sei denn, es handelt sich           Ich behaupte nicht, dass dieses Verfahren der
+um einen Kuritisten, der rituellen Selbstmord               Weisheit letzter Schluss ist! Aber dieses taktische
+begehen m�chte ...                                          Konzept ist einen Versuch wert, seine Gegner mal zu
+Ich erlaube mir jetzt, davon auszugehen, dass sie in        ,,testen" und zu schauen, wie sie reagieren. Schie�en
+der folgenden, dritten Kampfrunde ihr Feuer wieder          sie weiter auf das leichteste Ziel oder versuchen sie
+auf das am leichtesten zu treffende Ziel richten            auf Biegen und Brechen, einen in ihren Augen
+werden und nicht auf das bisher am schwersten               ,,gef�hrlichen" Mech auszuschalten? Egal, wie hoch
+besch�digte Ziel.                                           dessen Modifikatoren sind und wieviel ihres Feuers
+Bitte vergegenw�rtigen sie sich jetzt, in diesem            so in der Botanik landet...
+Augenblick, die Auswirkungen und Konsequenzen               Das Erkennen des gegnerischen Spielstils erlaubt
+von dem, was ich gerade gesagt habe! Ein rational           ihnen f�r das n�chste Gefecht eine gezieltere
+denkender Mensch wird ihnen in ihrer Entscheidung           Auswahl ihrer Mechs.
+Recht geben, durch ihre Zielwahl die m�gliche               So k�nnen sie auf Grund des gegnerischen
+Trefferquote weiter hoch zu halten. Und gleichzeitig        Feuerverhaltens eigene Bewegungsstrategien
+werden sie durch eigene Modifikatoren versuchen,            vorplanen, was ihnen einen kleinen Vorteil auf dem
+dem feindlichen Gegenfeuer zu entgehen.                     Weg zum Sieg einr�umen k�nnte. Sofern Fortuna
+Der springende Punkt ist aber: In fast allen                nat�rlich mitspielt...
+Gefechtslagen ist es besser, den Gegner vollst�ndig
+auszuschalten! Egal, wieviel Schaden diese Einheit          Wir sehen uns in der kommenden Woche dann zu
+genommen hat, sie leistet immer noch einen Beitrag          dem Thema ,,Leichte Mech Taktik". Und lesen sie
+zum Gefechtsgeschehen, und wenn es ,,nur" bei der           bitte das n�chste Kapitel in ihrem ,,Sun Tzu", ich
+Initiative ist! Trotz allem kann ich aber immer noch an     werde dazu Fragen an sie richten.
+ihren Gesichtern die Sympathie f�r die Bek�mpfung
+des leichtesten Ziels ablesen ...                           Ich danke f�r ihre Aufmerksamkeit!"
+
+                                                         4
+
+
+                                                   ,,Alle Jahre wieder" 
+Angek�ndigt zum August 2017, erschienen Juni 2017  ... N�heres dazu u.a. in unserem Forum:
+
+                                  http://f.mechforce.de/viewtopic.php?f=1&t=4064
+                               Fotos zum Inhalt der aktuellen Starterbox  S. 24
+
+   QUELLE: https://www.f-shop.de/tabletop/classic-battletech/grundspiele/66934/battletech-einsteigerbox
+                                                                  5
+
+
+Eine Alternative zu MegaMek ... und wenn in der N�he mal keiner
+
+                  wohnt oder Zeit hat ...
+
+TABLETOP SIMULATOR
+
+siehe:       http://store.steampowered.com/app/286160/Tabletop_Simulator/
+Screenshot:
+
+Mit diesem Programm l�sst sich eine                Wie man gleich sieht, kann man hinein- und
+Battletechpartie wirklich gut simulieren.          hinauszoomen ... und man kann ,,originale"
+                                                   Battletechmaps bespielen.
+Und dabei wird alles simuliert, selbst die
+Record Sheets muss man selbst ausf�llen.
+
+Insbesondere das Feeling des W�rfelns bleibt
+erhalten. Mittels des Mauszeigers und das
+Halten einer Maustaste nimmt man die W�rfel
+auf und wirft sie.
+Anders als bei MegaMek erh�lt man also nicht
+nach Abschluss aller Aktionen per Mausklick
+auf einen Schlag eine komplette ,,Abrechnung",
+sondern man w�rfelt tats�chlich - wie an der
+Platte - alles aus.
+
+Eine Partie ist somit zeitaufwendiger als bei
+MegaMek aber irgendwie ,,realistischer".
+Zusammen mit Teamspeak oder Skype
+durchaus ein netter, ad�quater Zeitvertreib.
+Allerdings muss man mindestens zu zweit sein,
+gegen eine KI kann man nicht spielen.
+
+Hier noch ein paar veranschaulichende Bilder
+von einem ChapterFight am 07.09.16 zwischen
+Thjafjaz und Chris:
+
+                                                6
+
+
+Fr�her oder sp�ter wird man vielleicht auch
+seine eigenen, selbst bemalten und
+eingescannten Mechs einsetzen k�nnen ;)
+
+                                                                          ,,Learning by doing" d�rfte die beste Methode
+                                                                          sein, mit dem Tabletop Simulator Battletech zu
+                                                                          spielen. Ein paar Spieler gibt`s bei uns schon,
+                                                                          die da, so sie Zeit haben, gern unterst�tzen
+                                                                          Kontakt �ber info@mechforce.de
+
+ Rubrik: Nur so , f�r`s Auge oder vielleicht als Anregung?
+
+                                   Facebook - "Alex Clarke"
+
+Facebook - "Bernhard Kleber"
+
+Facebook - ,,Claas Ue"                                         Facebook - "unbek."
+                              7
+
+
+Im Schatten                                           Und er brauchte wirklich nicht mehr lange zu
+des Krieges                                           warten. Minuten sp�ter tauchten die feindlichen
+                                                      Blibs auch auf seinen Sensoren auf.
+     Teil IV
+                                                      "Deltakompanie: Zum Angriff!"
+
+Lucas Cunningham                                      Die zehn Battlemechs, aus denen die
+                                                      Deltakompanie zurzeit bestand verlie�en ihre
+El-Madre Gebirge                                      Warteposition und stellten ihre Feinde.
+
+San Martin, Chaos Mark                                Um die Kurve des Canyons schossen zwei
+                                                      Pegasus Scoutpanzer. Diese f�nfunddrei�ig
+Leftenant Reiner Jung knirschte mit den               Tonnen schweren Schwebepanzer waren
+                                                      extrem schnell und wendig.
+Z�hnen. Seit einigen Stunden sa� er wartend in
+                                                      Jung war froh, dass er zwei seiner
+seinem 80-Tonnen-Victor. Er hatte das                 Munitionsbunker mit Leuchtspurmunition
+                                                      geladen hatte.
+Kommando �ber die Kompanie jetzt seit vier            Fast aus der H�fte er�ffnete er das Feuer. Die
+                                                      panzerbrechenden Granaten rissen den ersten
+Tagen inne. Seit Captain Marisha Steele von           Panzer seitlich auf, so dass dieser ins
+                                                      Schleudern kam.
+der gegnerischen S�ldnertruppe Chevaliers de
+
+Vernier gefangen genommen wurde.
+
+Schon jetzt hatte er von dem Posten die Nase
+
+voll. Vor allem �rgerte ihn die Gleichg�ltigkeit,
+
+                        die Felix Steuben
+
+                        gegen�ber   dem
+
+                        Schicksal Captain
+
+                        Steeles zu haben
+
+                        schien. Er achtete
+
+                        Major Steuben zwar
+
+                        als Bataillonschef
+
+                        und Feldoffizier.
+
+                        Aber gegen�ber                Der zweite Pegasus schoss sein gesamtes
+                                                      Arsenal auf Jungs Victor ab. Die
+                        dem         Menschen          Kurzstreckenraketen sprengten �ber dessen
+                                                      gesamte Vorderfront einzelne Panzerbrocken
+                        Steuben war nur               ab. Der Impulslaser schmolz die Panzerung
+                                                      �ber dem rechten Knie an.
+                        noch Abneigung
+                                                      Dem konzentrierten Beschuss der kompletten
+                        geblieben.                    Kompanie hatten die beiden Schweber jedoch
+                                                      nichts entgegenzusetzen.
+                        Aber nun endlich              Der Pegasus, den Jung schon angeschlagen
+                                                      hatte, ging in Flammen auf. Der zweite zog sich,
+                        hatte der Major die           so schnell er konnte, zu seiner Truppe zur�ck.
+
+                        Jagd auf die
+
+                        Guerillas er�ffnet.
+
+"Black Hat eins-drei-sechs f�r eins-eins-sechs:
+N�herkommende Ziele. Z�hle sechs, nein acht
+Feindeinheiten."
+
+"Verstanden." Endlich jemand, an dem er               "Los, vorr�cken! Holt Euch die Schweine!"
+seinen Frust abreagieren konnte.
+
+Ein kurzer Blick �ber die Instrumente zeigte          Die begeisterten Best�tigungen  seiner
+ihm, was er ohnehin schon wusste. Alle                Kompanie antworteten ihm.
+Systeme klar. Die Waffen durchgeladen und
+feuerbereit.
+
+"Black Hat eins-eins-sechs f�r Black Hat sechs,       Die Freikorpsler st�rmten den Canyon entlang.
+treiben Sie die acht Banditen in unsere
+Richtung?"                                            Ihnen standen sechs Mechs und der
+                                                      �berlebende Pegasus gegen�ber.
+"Nat�rlich eins-eins-sechs." antwortete               Zwei Mechs geh�rten zu den Rangern, der Rest
+Steuben. "Rangers und eine Lanze Ihrer                geh�rte den Chevaliers de Vernier an.
+bestimmten Freunde."                                  Die beiden Rangers, ein Centurion und ein
+                                                      Hunchback, gingen sofort zum Sturmangriff
+Die Chevaliers! Er hatte gewusst, dass die            �ber. Beide Maschinen konzentrierten ihr
+Abrechnung schon jetzt kommen w�rde. Jung             wildes Feuer auf Hank Willows Apollo.
+fletschte die Z�hne.
+
+                                                   8
+
+
+Die Chevaliers, drei schwere Mechs, angef�hrt        Sein Gegner ging jetzt vollst�ndig zu Boden.
+von einem neunzig Tonnen �berschweren                W�hrend der Chevalier versuchte sich wieder
+Highlander. formten hingegen diszipliniert eine      hochzustemmen richtete Jung seine
+solide Kampflinie und folgten den Rangern.           Autokanone aus und feuerte auf dem am Boden
+Langstreckenraketen und eine Gau�kugel               liegenden Feind.
+schlugen in den Highlander ein. Gefolgt von
+einer Doppelsalve der PPKs eines                     Der Pilot des Highlanders kapitulierte durch das
+Warhammers.                                          Herunterfahren seines Fusionsreaktors.
+Jung versuchte seinen Victor trotz des enormen       Der Leftenant richtete seine AK auf das Cockpit
+Beschusses im Gleichgewicht zu halten, kippte        des Highlanders. Einige Sekunden �berlegte er,
+aber schlie�lich nach hinten �ber.                   den Feuerknopf zu dr�cken. Dann hielt er inne.
+Seine Kompanie feuerte konzentriert auf den          Er hatte eine Kompanie zu befehligen. Er
+Hunchback. Aber wie durch ein Wunder blieb           musste ein Vorbild sein.
+der f�nfzig Tonnen schwere Rangermech
+stehen und feuerte erneut seine �berschwere          Er blickte sich auf dem Schlachtfeld um. Neben
+Autokanone.                                          Willows Apollo lag noch Justin Ellingtons
+Die Salve rasierte dem Apollo den Kopf weg.          Javelin und Sandra Rae's Centurion am Boden.
+Hank Willow hatte keine Chance mehr                  Von den Gegnern waren der Centurion der
+auszusteigen.                                        Rangers und der Ostroc der Chevaliers
+                                                     entkommen.
+Erst eine weitere Salve des Freikorps f�llte den
+gegnerischen Hunchback endlich.                      Alle anderen Feindmaschinen waren nur noch
+                                                     brennende Wracks.
+Sekunden sp�ter waren die beiden Parteien im
+Nahkampf. Besonders wild war der                     Die Deltakompanie war siegreich, aber die
+verbleibende Ranger in seinem Centurion.             meisten ihrer Mechs auch schwer besch�digt.
+Jung wuchtete seinen Victor wieder hoch, als
+der gegnerische Highlander sich auf seinen           Auf Jungs Sensoren erschienen die Blips von
+Sprungd�sen �ber die Kompanie des Freikorps          Steubens Treiberteam.
+hinwegsetzte.
+Der Chevalier streckte den rechten Arm aus           "Sie kommen zu sp�t, Major. Die Show ist
+und feuerte.                                         gelaufen."
+Nancy Holdens Archer wurde in den R�cken
+getroffen und sackte leicht vor ab. Nancy            "Ich seh` schon. Haben wir Verluste?" Wollte
+spreizte die Beine ihrer Kampfmaschine.              Steuben wissen. Der Major klang abwesend.
+Leftenant Jung wusste, was Nancy`s Archer            Als ob er schon die n�chsten Schritte der
+passiert war: Gyrotreffer.                           Operation plane.
+Jung feuerte eine Breitseite auf den Highlander
+ab. Als der Chevalier sich ihm daraufhin             "Das muss ich noch sichten. Willow haben wir
+zuwendete, n�herten sich ihm der Javelin und         sicherlich verloren. Zwei weitere Verluste sind
+die Wasp der Scoutlanze des Freikorps.               m�glich. Lanzenf�hrer Meldung!"
+Im Kreuzfeuer dreier Mechs setzte der
+Highlanderpilot erneut seine Sprungd�sen ein.        "Hier Black Hat eins-drei-sechs, Ellington
+Jung folgte ihm. Durch seine �berlegene              konnte aussteigen. Au�er einem gebrochenem
+Reichweite schloss er auf und landete direkt         Fl�gel nur ein paar leichte Schnittwunden."
+neben dem Chevalier. Ein Strom von AK-
+Granaten riss das linke Bein Highlanders auf.        "Black Hat eins-eins-sechs, hier Black Hat eins-
+Dann trat der Leftenant zu.                          zwo-sechs: Noch keine Meldung von Rae.
+Das Bein seines Gegners knickte ein und der          Holden meldet gro�e Schwierigkeiten mit ihrem
+Highlander ging in die Knie. Jung schlug mit der     Gyroskop. Ich denke, wir sollten auch f�r sie
+linken und einzigen Faust des Victors zu.            einen Bergungsschlepper anfordern."
+
+                                                     "In Ordnung. Und geben Sie den Befehl aus,
+                                                     Gefangene zusammenzutreiben."
+
+                                                     Steuben h�rte noch mit, welche Befehle Jung
+                                                     an die Deltakompanie ausgab. Dann schaltete
+                                                     er auf den Kanal seiner Echokompanie um:
+                                                     "Black Hat eins-sechs f�r Black Hat zwo-eins-
+                                                     sechs: Schicken Sie Ihre Scoutlanze den
+                                                     fl�chtenden Banditen hinterher. Ich m�chte
+
+                                                  9
+
+
+wissen, wohin sie sich absetzen. K�mpfe sind          Garibaldi schwieg kurz: "Haben Sie etwa schon
+zu vermeiden."                                        ihren Aufenthaltsort ausfindig gemacht, Black
+                                                      Hat eins-sechs?"
+"Roger eins-sechs." Best�tigte Captain Pedro
+Gomesch.                                              "Negativ Duke, aber wir arbeiten ein
+                                                      Suchmuster aus. Und vielleicht greifen wir jetzt
+Der Major br�tete im Cockpit seines Zeus.             ein paar Gefangene auf, die Genaueres wissen.
+Tats�chlich machte er sich hinsichtlich Captain       Ich w�re dann gerne bereit zum Zuschlagen."
+Steele ernste Sorgen. Und zwar aus zwei
+Gr�nden. Der eine, weniger wichtig, die M�nner        "Verstanden Black Hat eins-sechs. Ich werde
+und Frauen der Deltakompanie wurden immer             Ihnen einen Trupp der SOG �berstellen. Duke
+aufm�pfiger. Vor allen die Offiziere. An erster       eins-sechs out."
+Stelle Jung - Steeles Stellvertreter. Viel
+wichtiger war jedoch, dass Marisha Steele �ber        "Alles klar. Black Hat eins-sechs out."
+die Pl�ne seines Bataillons bestens informiert
+war. Sie hatte mitgeholfen diese auszuarbeiten.       Der Major saugte an seiner Unterlippe. Diese
+                                                      verdammte Clan-Schlampe. Er konnte sie auf
+                                                      den Tod nicht leiden und doch machte er sich
+                                                      jetzt um sie Gedanken. Wie um jeden seiner
+                                                      Soldaten.
+
+"Black Hat eins-sechs f�r Castle eins-f�neff,         El-Madre Gebirge
+kommen."
+                                                      San Martin, Chaos Mark
+"Hier Castle eins-f�neff: Sprechen Sie Black hat
+eins-sechs." Meldete sich der Komtech in der          Starke Kopfschmerzen waren die erste
+Kommandozentrale des Freikorps.                       Empfindung, die Marisha Steele wahrnahm, als
+                                                      sie wieder zu Bewusstsein kam. Der
+"Ich m�sste mit Duke eins-sechs sprechen."            Oberk�rper stach beim Atmen. Eine Halskrause
+                                                      verhinderte, dass sie ihren Kopf bewegen
+"Verstanden Black Hat eins-sechs. Wir melden          konnte.
+uns wieder."                                          Der linke Arm schmerzte beim Bewegen. Sie
+                                                      fuhr mit der rechten Hand �ber den Arm. Am
+Steuben best�tigte. Dann gab er Befehl, ans           Handgelenk stutzte sie. Ein Armband. Eine
+Hauptquartier seines Bataillons Bergungs-             dreifach geflochtene Kordel. Eine
+equipment zu schicken. Gomesch befahl er,             Leibeigenenkordel!
+seine Kampflanze als Geleitschutz f�r das             In Wei�, Silber und Rot, den Farben der
+technische Personal einzusetzen.                      Chevaliers de Vernier.
+                                                      Leibeigenschaft bedeutete f�r einen
+"Duke eins-sechs f�r Black Hat eins-sechs             unterlegenen Krieger der Clans, dass er vom
+kommen." Meldete sich Colonel Garibaldi.              Sieger adoptiert worden war, weil er gro�es
+"Sprechen Sie, wir befinden uns auf einem             Potential und K�nnen gezeigt hatte. Und man
+sicheren Kanal."                                      erhielt die Chance, sich im neuen Clan wieder
+                                                      zum Krieger hochzudienen.
+"Hier Black Hat eins-sechs. Ich wollte um             Jeder der drei Knoten der Kordel stand f�r eine
+�berstellung der SOG bitten Sir."                     Pr�fung, die man ablegen musste. Hatte man
+                                                      eine bestanden, wurde ein Knoten
+"Es geht um Captain Steele nehme ich an."             durchschnitten. Wurde der letzte
+                                                      durchschnitten, hatte man wieder den Status
+"Das ist korrekt, Duke eins-sechs." Antwortete        eines Kriegers erlangt und man war Teil des
+Steuben.                                              neuen Clans.
+                                                      Was bedeutete das nun f�r sie. Hatte sie jetzt
+                                                      aufgeh�rt Soldatin des Freikorps zu sein und
+                                                      war nun Mitglied der Chevaliers?
+                                                      Sollte sie nun Widerstand leisten, wie es sich
+                                                      einer Kriegsgefangenen der Inneren Sph�re
+                                                      geb�hrte oder war sie immer noch Clanerin?
+
+                                                  10
+
+
+Die Antwort die jeder Freikorpsler auf diese           erz�hlen Sie mir, woher kommt diese Loyalit�t
+Frage geben w�rde war ihr klar. Sie war dem            dieser S�ldnereinheit gegen�ber?"
+Regiment zur Treue verpflichtet. Wenn sie
+davon abr�ckte und das Freikorps ihrer habhaft         Steele schloss die Augen um nachzudenken:
+w�rde, war die einzig m�gliche Konsequenz              "Ich bin mir nicht sicher." Felix Steuben erschien
+das Erschie�ungskommando. Und Felix                    in Ihren Gedanken. "Trotz aller Widrigkeiten und
+Steubens h�misches Grinsen.                            Umstellungen f�hle ich mich diesem Regiment
+Andererseits war sie kein Sph�rling. Sie               sehr verbunden. Sie befehligen selbst eine
+entstammte dem Clan der Steeleviper.                   S�ldnertruppe. Verbindet Sie etwas mit ihren
+Nichtsdestotrotz hatten die Chevaliers sie als         Soldaten?"
+w�rdig anerkannt, ihr die Chance zu geben, in
+die Reihen ihrer Krieger aufzusteigen.                 Vernier nickte: "Nat�rlich. Mit vielen habe ich
+                                                       zusammen auf Tukkayyid gegen die Clans
+"Ah, Sie sind wach." Ein Mann mittleren Alters         gek�mpft. Die anderen habe ich auf
+beugte sich �ber sie. Ohne Zweifel ein                 verschiedenen Welten ins Gefecht gef�hrt. Das
+Medtech.                                               verbindet."
+
+"Pos. Wie schwer bin ich verletzt Medtech ..."         Die gefangene Freikorpslerin wagte nicht zu
+                                                       nicken.
+
+"Doktor." Die intelligenten Augen musterten sie.       "Vielleicht sollten Sie aber Ihre Position noch
+                                                       mal �berdenken." schlug Vernier vor. "Captain
+"Doktor Thomas Zaber. Sie haben zwei                   Harbin, der Kommandeur von Harbins Ranger,
+                                                       verlangt nach Freikorpsblut. Um genau zu sein,
+gebrochene    Rippen.     Eine           starke        nach Ihrem Blut. Und dieser Harbin k�nnte auf
+                                                       die Idee kommen, die Informationen, die er
+Gehirnersch�tterung und eine ansehnliche               haben will, aus Ihnen herauszufoltern."
+
+Anzahl an Prellungen. Aber das bekommen wir            "Und Sie? Werden Sie ihm dabei helfen?"
+
+wieder hin."                                           Verniers Blick wurde hart: "Nein, aber ich wei�
+                                                       auch nicht, wie ich ihn davon abhalten k�nnte.
+Sie schloss die Augen.                                 Dank Ihrer Truppe befinde ich mich in einer
+                                                       wirklich beschissenen Lage."
+"Ich werde Captain Vernier holen. Der m�chte
+sicher mit Ihnen Reden."                               "Ihre Lage ist wirklich beschissen." Meinte
+                                                       Steele. "Mein CO kann mich zwar nicht leiden
+"Pos."                                                 aber er ist wie ein bissiger Hund, der nicht mehr
+                                                       von seiner Beute losl�sst. Und durch meine
+Zwanzig Minuten sp�ter stand ein schlanker             Gefangennahme haben Sie ihn auf sich
+Mann, blaue Augen, schwarze Haare und                  aufmerksam gemacht."
+sauber gestutztem Bart vor ihr: "Sind Sie
+ausreichend versorgt worden?"                          "Na, da bin ich mal gespannt." Der
+                                                       Kommandant der Chevaliers erhob sich und
+"Das ist korrekt, Captain ... Vernier?"                ging.
+
+Der Captain nickte: "Ja der bin ich. Und Sie sind
+Marisha vom Clan Steeleviper?"
+
+"Marisha Steele, Captain der S�ldnereinheit
+
+Freikorps     Garibaldi,  Dienstnummer
+
+3038MS218."
+
+Vernier stutzte: "Nach den Sitten der Clans sind       Villa Hermoza
+Sie meine Leibeigene."
+                                                       San Martin, Chaos Mark
+"Marisha Steele, Captain, Freikorps Garibaldi,
+Dienstnummer 3038MS218."                               Sergeant Gerrit Schweizer betrat den Saloon, in
+                                                       dem Steuben sein Hauptquartier aufgeschlagen
+"Sie haben also mit Ihren alten Clantraditionen        hatte. Er und elf weitere Angeh�rige der SOG
+abgeschlossen." Vernier setzte sich auf die            waren f�r Sonderaufgaben an das zweite
+Bettkante. "Das verkompliziert die Lage nun            Bataillon abgestellt worden.
+etwas."
+                                                       Er blieb vor dem Kartentisch stehen und
+"Das tut mir leid, Captain."                           salutierte vor den darum stehenden Offizieren:
+                                                       "Schick haben Sie sich hier eingerichtet."
+Der S�ldnerkommandant schmunzelte:
+"Wirklich gut l�gen k�nnen Sie nicht. Aber bitte
+
+                                                   11
+
+
+Marcus Snyder, der Infanteriecaptain reichte           "Ich bin damit auch nicht ganz gl�cklich. Sie alle
+Schweizer die Hand: "Gut das Sie da sind."             wissen, ich bin kein Freund von Alles-oder-
+                                                       Nichts-Szenarien. Aber was soll's. Dar�ber
+Der Sergeant wandte sich an Steuben: "Wir              hinaus, m�ssen wir unsere Schlagkraft, was die
+haben unseren Hubschrauber auf Ihrem                   Mechs angeht, verbessern."
+Feldflugplatz untergebracht und werden in der
+N�he auch Quartier beziehen. Also in                   "Und wie tun wir das?" Fragte Captain
+Rufbereitschaft. Ich w�re Ihnen dankbar, wenn          Gomesch.
+Sie uns nicht in Ihre normalen Operationen
+einbeziehen w�rden. Wir sind f�r                       "Unsere Techs schieben schon �berstunden,
+Personenrettung abgestellt worden. Dement-             um s�mtliche geborgenen Maschinen wieder fit
+sprechend sind wir auch ausger�stet und                zu kriegen. Zumindest alle, die noch ein
+vorbereitet. Sicherheitshalber haben wir               bisschen reparaturf�hig sind."
+Sprengstoff mitgebracht, falls Sie das
+gegnerische Basislager ausfindig machen.               Das sollte uns in
+Wenn Sie dann unsere Unterst�tzung m�chten,            zwei bis drei
+stehen wir Ihnen nat�rlich daf�r zur Verf�gung         Tagen einen
+Sir."                                                  Penetrator,
+                                                       Steeles Ma-
+"In Ordnung Sergeant." Der Major deutete auf           schine, einen
+die Karte. "Unsere Luft-/Raumj�ger fliegen             Highlander und
+unerm�dlich Aufkl�rung. Au�erdem haben wir             einen Warham-
+in den letzten Tagen alles getan, um einen             mer bringen."
+Gegenschlag zu provozieren. Diese
+Anstrengungen zwingen uns dazu, unseren                Leftenant Jung
+Maschinen die entsprechende Wartung                    meldete sich zu Wort: "Und wen setzen wir da
+zukommen zu lassen. Wir rechnen damit, dass            rein?"
+unser Feind sich sp�testens morgen regt und
+zumindest seine Truppen verlegt. Wobei ich auf
+einen Angriff hoffe.
+
+Wie dem auch sei, wir sollten bald ihr Basislager      "Rae braucht eine neue Maschine" antwortete
+ausmachen. Bis dahin, Sergeant Schweizer,              Steuben. "Und wenn einer unserer Scouts
+m�chte ich, dass Sie Ihr infiltrationsgeschultes       fr�her mal auf was Schwererem gesessen hat,
+Auge �ber unsere Verteidigungsstellungen               denke ich, das w�re auch `ne gute L�sung."
+schweifen lassen. Konzentration auf m�gliches
+Eindringen durch Infanterie."
+
+"Nat�rlich Sir, das werden wir tun."                   McKenzie schmunzelte: "Das klingt so etwas
+"Gut, Sie k�nnen abtreten, Sergeant."                  nach Lyranischer L�sung, setzen wir unsere
+                                                       Scouts in schwere und �berschwere Mechs."
+
+Der Major wandte sich an seine                         "Haben Sie eine bessere L�sung George?"
+Kompanief�hrer: "Uns fehlen mittlerweile sechs
+Maschinen, ohne einen wirklich nennenswerten           "Nein, Sir, leider nicht."
+Erfolg. Wobei der letzte Einsatz sehr gut
+verlaufen ist.                                         "Na, dann bringen Sie mir Piloten f�r die
+Auch mangelt es uns nicht an Mechs, sondern            schweren Maschinen. Abtreten."
+eher an Mechkriegern. Wenn wir in den
+n�chsten Tagen die Rangers und Chevaliers in           W�hrend in Villa Hermosa, in einer Werkstadt
+gr��erer Zahl stellen, werden wir mehr                 f�r Agrarmechs die Techniker des Freikorps
+Feuerkraft brauchen. Das hei�t, wir werden             Garibaldi die Nacht durch und bis in die sp�ten
+jetzt auch die Panzer f�r die Offensive                Morgenstunden daran arbeiteten, das schwere
+einsetzen m�ssen."                                     und �berschwere Kriegsger�t f�r den baldigen
+                                                       Einsatz wieder herzustellen, bereitete sich in
+Der Chef der Panzerkompanie grinste                    New Montenegro das Hauptkontingent der
+angriffslustig.                                        SOG auf ihren Einsatz vor.
+
+"Das gef�llt mir gar nicht, Skipper." D�mpfte
+George McKenzie, Steubens Stellvertreter, das
+Grinsen des Panzerkompaniechefs. "Damit
+geben wir unser Polster f�r einen R�ckzug in
+eine befestigte Stellung auf."
+
+                                                   12
+
+
+New Montenegro                                        "Mi...mi...mister Porter, der w...w...wohnt in
+San Martin, Chaos Mark                                Zi...zimmer dreiundzwanzig. Zw...zwe..weiter
+                                                      Stock."
+
+Captain Simon Hedoshi trommelte auf das               Schnell gab der Captain seinen Leuten per
+Lenkrad. Er sa� in einem dunklen, unauff�lligen       Handzeichen Anweisungen.
+Van. Hinten sa�en sechs weitere Mitglieder
+seines Teams. Eine gespenstige Ruhe ging von          "Blue Moon von Yellow Moon, Scharfsch�tzen
+der Gruppe aus.                                       in Position. Wir haben zwei der drei m�glichen
+Warten. Die meiste Zeit des Soldatenlebens            Kanonen im Visier."
+verbrachte man mit Warten. Eine Zeit voller
+Anspannung und inneren Aufruhrs.                      Zur Best�tigung klickte der Kommandeur
+Das Funkger�t knackte: "Blue Moon, hier Red           zweimal mit dem Kehlkopfmikro. Zwei Mann
+Moon: Ich habe ihn entdeckt. Er trifft in f�nf        sicherten die Aufzugskabinen. Ein weiterer
+Minuten im Mirage Hotel ein."                         blieb bei dem Nachtportier. Der Rest des
+                                                      Teams r�ckte die Treppe hinauf vor. Oben
+"Verstanden Red Moon, wir sind in Position."          angekommen, gingen sie an einer Biegung in
+Hedoshi wechselte den Kanal. "Blue Moon f�r           Stellung und �berpr�ften den Gang mit einem
+Yellow Moon: Ziel n�hert sich dem Mirage. ETA         Spiegel. Ein Mann im dunklen Anzug, der auf
+f�nf Minuten. Positionsmeldung."                      und ab ging. Die S�ldner koordinierten sich
+                                                      mittels Augenkontakt und st�rmten um die
+"Yellow Moon hier, wir sind auf der R�ckseite in      Ecke.
+Position. Wir haben ein paar verd�chtige
+Personen ausgemacht. Wahrscheinlich hat er            "H�nde hoch keine Bewegung!"
+ein paar Kanonen angeheuert."
+
+"Verstanden."                                         "Weg mit der Waffe!"
+
+Tats�chlich mussten die S�ldner nicht mehr            "Keine Bewegung oder wir schie�en!"
+lange warten. Ihr Ziel traf keine zehn Minuten
+sp�ter ein.                                           Der Wachposten ergab sich sofort. Er wurde zu
+Leonard de Boerl war leitender Vertreter der          Boden geworfen, entwaffnet und gefesselt.
+Skye Mining Corp., einer der gro�en Firmen,
+die San Martin noch bis vor kurzem                    Zwei Sch�sse krachten.
+beherrschten. Der letzte, der noch auf freiem
+Fu� war.                                              "Blue Moon: Beide Ziele ausgeschaltet!"
+De Boer, ein hagerer Mann, blickte sich vor dem       Meldete der Anf�hrer von Yellow Moon �ber
+Hotel gehetzt um.                                     Funk.
+Fast w�hren Hedoshi die beiden Verfolger von
+de Boer entgangen.                                    Artemis Costas, das gr��te und schwerste
+                                                      Mitglied des Angriffsteams, warf sich gegen die
+"Polizeimarken?" Wollte sein Stellvertreter           T�r von Zimmer dreiundzwanzig.
+wissen, Sergeant Raymond Travis.                      Der gro�e Infanterist lie� sich mitsamt der
+                                                      nachgebenden T�r zu Boden fallen, w�hrend
+"D�rfte besser sein."                                 zwei weitere Soldaten des Teams zeitgleich
+                                                      �ber ihn hinwegsetzten.
+Die Teammitglieder h�ngten sich                       Ein bleicher Leonard de Boer richtete zitternd
+Polizeiabzeichen um und luden ihre Waffen             einen Revolver auf die Eindringlinge und ging
+durch.                                                r�ckw�rts. Bis zur Wand.
+"Yellow Moon, hier Blue Moon, r�cken Sie              Wortlos lie� er sich entwaffnen und aus dem
+langsam vor. Wir folgen in f�nf Minuten."             Hotel f�hren.
+Der Captain lie� die Zeit runterlaufen, dann
+r�ckte das Team ab.                                   El-Madre Gebirge
+Sie st�rmten die Lobby des Hotels in
+eingespielter Reihenfolge. Travis mit einer           San Martin, Chaos Mark
+Sturmschrotflinte zuerst.
+Nur ein Nachtportier stand hinter dem Empfang.        Marisha Steele schnappte nach Luft, kaum das
+Es sah aus, als bek�me er gleich eine                 der kr�ftige Unteroffizier der Rangers ihren Kopf
+Herzattacke, als die schwer bewaffneten               aus dem Wassereimer herausgeholt hatte.
+S�ldner hereinst�rmten.
+
+"Polizei!" zischte Hedoshi. "Welches Zimmer
+hat der Kerl, der zuletzt reingekommen ist?"
+
+                                                  13
+
+
+Vor ihr stand Captain Alex Harbin. Aus seinen           und Harbin samt seinem Sergeant Homer
+Augen spr�hte Hass und nun auch Vergn�gen:              Wilson zu erschie�en.
+"Ich will die Funkcodes Ihres Bataillons. Ich will
+die IFF-Kennungen und ich will detaillierte             Hinter den beiden M�nnern r�usperte sich
+Informationen �ber die Personalstruktur."               jemand.
+
+"Marisha Steele, Captain, Freikorps Garibaldi,          Es war Emely Tailor, Verniers
+Dienstnummer ...." Weiter kam sie nicht, der            Kommunikationsexpertin: "Captain, wir haben
+Unteroffizier dr�ckte ihren Kopf wieder unter           eine Nachricht von Mr. de Boer erhalten. �ber
+Wasser. Sie versuchte sich zu wehren, doch              die Befehlsfrequenz, die uns Skye Mining
+dieser Sph�rling war sehr gro�, muskul�s und            zugeteilt hat."
+ein exzellenter Nahk�mpfer. Au�erdem schien
+ihm diese Aufgabe auch sehr vertraut zu sein.           "Mit dem habe ich kaum noch gerechnet, was
+                                                        m�chte de Boer?"
+Endlich wieder Atemluft.
+                                                        Emely warf dem Gardeleutnant einen
+"H�ren sie, Marisha Steele, Captain, mich               bedeutungsschweren Blick zu.
+interessiert weder ihr Rang, noch ihre
+Dienstnummer. Ich will die Funkfrequenzen               "Los, raus mit der Sprache."
+ihrer Einheit. Ich will die Aufmarschpl�ne und
+alles, was sonst noch so relevant ist. Also             "Mr. De Boer ist vom Freikorps Garibaldi
+bekomme ich jetzt eine Antwort?"                        gefangen genommen worden. Er wurde zum
+                                                        Regierungspalast gebracht und dort unter
+"Marisha Steele, Captain ..." Und wieder befand         Arrest gestellt. Er und die anderen
+sie sich unter Wasser. Lange, sehr lange, Panik         Firmenvertreter haben mit dem neuen Marquise
+stieg in ihr auf. Dann die erl�sende Luft.              einen Deal ausgehandelt. Wir und die anderen
+                                                        S�ldnertruppen sollen die Kampfhandlungen
+"Captain Vernier hat ihnen doch so einen                einstellen."
+einfachen Ausweg angeboten. Einer, der ihrer
+Ethik sogar entgegen kommen m�sste. Warum               Vernier warf dem Leutnant einen Blick zu. Zu
+also darf ich mich hier noch mit ihnen                  seiner �berraschung sah der junge Mann sehr
+abplacken?"                                             erleichtert aus.
+
+"Weil Steuben unrecht hat!" Brachte sie                 "Dann ist der Krieg vorbei?" fragte er.
+zwischen zwei Atemz�gen hervor.
+                                                        Bei diesen Worten lief es Vernier eiskalt �ber
+"Wer ist Steuben?" Fragte Harbin interessiert.          den R�cken und er blickte zur�ck zu Harbin und
+                                                        seinem Folterknecht.
+"Marisha Steele, Captain, Frei ..." Wasser.
+Keine Luft. Druck auf Lunge und Ohren. Angst.           "Behalten sie beide das f�r sich. Wenn Harbin
+Panik. Endlich Erl�sung.                                das rauskriegt, geht er als erstes auf uns los.
+                                                        Mit seiner Baker Kompanie hat er achtzehn
+Harbin lie� ihr Zeit, bis sie wieder zu Atem            Maschinen zur Verf�gung. Das k�nnte sehr
+gekommen war: "Habe ich nicht mit                       b�se f�r uns ausgehen."
+Engelszungen auf sie eingeredet? Wollen sie
+mir nicht doch verraten, was ich wissen                 "Aber was machen wir dann?" Emely blickte ihn
+m�chte?"                                                fragend an.
+
+"Marisha Steele ...."                                   "Schick mir den XO her und der Doc soll so
+                                                        schnell wie m�glich bei der Folter einschreiten."
+Vom Eingang seines Stabszeltes aus                      "Aye, aye, Sir."
+beobachtete Captain Roger Vernier das
+Schauspiel. �u�erlich wirkte er gelassen. F�r           Am n�chsten Morgen
+den jungen Gardeleutnant, der neben ihm
+stand, musste er geradezu kalt wirken.
+
+Der Leutnant hingegen war kreidebleich.
+
+Gute Freunde und Wegbegleiter von Vernier               "Sie haben sie entkommen lassen?" Alex
+konnten die Zeichen, die der                            Harbin war rot angelaufen und stand keine
+S�ldnerkommandant ausstrahlte nur zu gut                zehn Zentimeter von dem ungl�cklichen
+deuten. Vernier war kurz davor zu explodieren.          Leutnant der sanmartiner Garde entfernt.
+Er war kurz davor �ber den Lagerplatz zu gehen
+
+                                                    14
+
+
+"Sie hat die Wache niedergeschlagen."                     Jung vor sie trat, wurde er von Fragen
+verteidigte sich dieser.                                  bombardiert. Der Leftenant hob die Arme, um
+                                                          die Fragenflut zu stoppen.
+"Und Sie Vollidiot haben nur eine Wache
+abgestellt? Eine einzige Wache?" Br�llte                  "Es geht Captain Steele den Umst�nden
+Harbin, der aussah, als wolle er jeden Moment             entsprechend gut. Major Steuben hat sich kurz
+handgreiflich werden.                                     mit ihr beratschlagt und hat dann ihre
+                                                          baldm�glichste Verlegung nach New
+"Wer h�tte gedacht, dass der Captain zu so was            Montenegro in unser Hauptlazarett angeordnet.
+noch in der Lage w�re, nachdem Sie sie den                Der Captain bat mich, euch auszurichten, dass
+ganzen Nachmittag in der Mangel hatten."                  sie die Kunde unseres letzten Sieges mit Stolz
+                                                          vernommen hat."
+"Werden Sie ja nicht frech, Leutnant."
+                                                          Die Freikorpsler jubelten.
+"K�nnten wir uns vielleicht mal wieder
+beruhigen" mischte sich Vernier zum ersten Mal            Im Saloon stand Steuben �ber die Karte
+ins Gespr�ch ein. "Ich glaube, wir sind jetzt             gebeugt. Die Nachrichten, die Steele
+unter Zugzwang."                                          mitgebracht hatte, waren kaum fassbar.
+"Wie meinen Sie das?" wollte der Leutnant
+wissen.                                                   Vor wenigen Minuten kam die Meldung der
+Statt Vernier antwortete Harbin: "Sie kennt               Luftaufkl�rung. Ein starker Feindverband war in
+unseren Standort und hat einen verdammt                   ihre Richtung unterwegs.
+guten �berblick �ber unsere Truppen. Was
+schlagen Sie vor, Vernier?"                               F�r den Fall eines gegnerischen Angriffs
+                                                          besagte die Doktrin des Freikorps, dass man
+"Angriff. Wir sollten jetzt massiert gegen ihr            dem Feind zuvorkommen musste.
+Bataillon vorgehen. Unsere beiden Truppen
+sollten dem Freikorpstruppen hier ebenb�rtig,             Steuben wandte sich an seinen Stellvertreter:
+wenn nicht �berlegen sein. Die d�rften auch               "George, in einer Stunde Offiziersappell. Das
+noch schwere Sch�den an einigen ihrer Mechs               Bataillon r�ckt bei Morgengrauen aus."
+haben. Und wahrscheinlich haben die es nicht
+wirklich eilig. Sitzen fett auf ihrem letzten Sieg."      "Das komplette Bataillon? Inklusive Infanterie,
+                                                          Sir?"
+Kurz sah es so aus, als ob Harbin skeptisch
+w�re, dann obsiegte doch sein Blutdurst: "Wenn            "Nein, nur Mechs und Panzer, wir m�ssen die
+wir einen Gewaltmarsch machen, sind wir                   Beweglichkeit behalten. Die Infanterie wird dem
+morgen Mittag in Angriffsposition und die                 Unterst�tzungspersonal helfen, sollten wir uns
+werden sich wahrscheinlich noch darauf                    aus Villa Hermosa zur�ckziehen m�ssen."
+vorbereiten, uns zu suchen. Noch nicht auf
+einen Kampf vorbereitet." Harbin nickte: "Ja,             Die Offiziere des Freikorps planten bis in die
+Vernier, sie haben recht, ich lasse meine                 sp�ten Abendstunden den Einsatz. Das
+Truppe aufsitzen. Wann sind Sie                           technische Personal sorgte daf�r, das alles
+abmarschbereit?"                                          marschbereit war und legte am fr�hen Morgen
+Der S�ldnercaptain �berlegte kurz: "Geben Sie             letzte Hand an.
+mir zwei Stunden. Dann k�nnen wir abr�cken."
+                                                          Um sechs Uhr zweiundvierzig r�ckte das
+"In Ordnung, dann los." Harbin st�rmte aus dem            Bataillon mit exakt vierundzwanzig Battlemechs
+Zelt. Captain Alice Hanson blickte Vernier noch           und zw�lf Panzern ab.
+einen Augenblick nachdenklich an, bevor er
+seinem Kommandeur folgte.
+
+Keine zweieinhalb Stunden sp�ter r�ckten die              El-Madre Gebirge
+beiden S�ldnertruppen, unterst�tzt von einer              San Martin, Chaos Mark
+Kompanie Gardeinfanterie, ab.
+
+Villa Hermosa                                             Am s�dlichen Ausl�ufer der Dutzende von
+                                                          Canyons lie� Alex Harbin seine Truppe in
+San Martin, Chaos Mark                                    Gefechtsformation gehen.
+
+                                                          Die Chevaliers �bernahmen beide Flanken.
+
+Die Mechkrieger und Techniker der
+
+Deltakompanie  erwarteten  ihren
+
+Interimskommandeur gespannt. Als Reiner
+
+                                                      15
+
+
+In weit gef�cherter Keilformation w�ren sie          PPK ab. Die schwere Waffe riss einen tiefen
+beinahe an Steubens Bataillon vorbei-                Krater in die Panzerung von Harbins Mech.
+marschiert.
+                                                                                     Die Hitzetauscher des
+Der Major des Freikorps hatte einen Schwenk                                          Black Knight k�mpften
+nach Nordosten gemacht, ehe er frontal nach                                          darum, die gewaltige
+Westen eingedreht hatte.                                                             Hitzeentwicklung der
+Nun stand sein Bataillon bei der Begegnung                                           Clanwaffe abzuleiten.
+g�nstig an der linken Flanke der beiden
+gegnerischen S�ldnertruppen.                                                         Vernier feuerte erneut
+                                                                                     die PPK ab und lie�
+Captain Vernier pfiff anerkennend, als er die                                        gleich darauf beide
+Aufstellung sah. Dies sicherte Steuben einen                                         schweren Laser folgen.
+gro�en Vorteil. Wenn es tats�chlich zum Kampf                                        Schwei� rann in
+k�me.                                                                                Sturzb�chen seinem
+                                                                                     K�rper hinab. Der
+Viele andere Offiziere h�tten die Rangers und                                        Black Knight wurde
+die Chevaliers bei den sich bietenden                                                schwerf�lliger.
+M�glichkeiten wohl frontal gestellt.
+                                                                                     Harbin konnte seinen
+Er schaltete auf einen offenen Kanal: "Major         Warhammer nicht halten und wurde von der
+Steuben, Major Steuben, hier spricht Roger           Wucht der Einschl�ge aller drei Waffen
+Vernier, Captain und CO der Chevaliers de            umgeworfen.
+Vernier. Gem�� meiner Order, die Ihnen
+bekannt sein m�sste, m�chte ich Ihnen hiermit        Vernier bewegte sich auf seinen Kontrahenten
+das Ende der Feindseligkeiten zwischen dem           zu. Auf dem Feld, das eigentlich ein
+Freikorps und meinen Chevaliers offerieren."         Schlachtfeld werden sollte, herrschte Stille.
+                                                     Freikorps, Rangers und Chevaliers folgten
+Eine kurze Pause.                                    gebannt dem Zweikampf.
+                                                     Mit einem unartikulierten Br�llen voller
+"Ich hoffe Captain Steele ist wohlbehalten           unb�ndigen Hass wuchtete Harbin seinen
+wieder bei Ihnen eingetroffen. Ich entschuldige      Warhammer wieder hoch.
+mich zutiefst daf�r, dass ich die
+Verh�rmethoden Captain Harbins nicht                 Eine PPK und eine Phalanx aus Lasern und
+unterbunden habe."                                   Raketen schlug dem Black Knight entgegen.
+
+"Captain Vernier, hier spricht Major Felix           Mit gro�er M�he hielt Vernier seinen Mech
+Steuben, als Stellvertreter der planetaren           aufrecht. Seine Antwort bestand aus allen
+Autorit�ten nehme ich Ihr Angebot an und bitte       Nahbereich-Lasern und seiner Clan-PPK.
+Sie, sich vierhundert Meter zur�ckfallen zu
+lassen. Ihre mir am n�chsten stehende Einheit        Der Torso des Warhammers wurde aufgerissen
+m�chte bitte zu der entfernteren aufschlie�en."      und mit ihm das dort befindliche
+                                                     Raketenmagazin.
+"Verstanden Major, wir ziehen uns zur�ck."
+                                                     Ein Laser zerschmolz mehrere Raketen und
+"Sie dreckiger Verr�ter!" Harbin spuckte Gift        brachte den Sprengstoff zur Detonation.
+und Galle und l�ste eine PPK seines                  Harbin blieb kein Zeit zum Aussteigen. Die
+Warhammer, die er auf Verniers Black Knight          Wucht der Explosion des Warhammers warf
+gerichtet hatte, aus.                                den Black Knight zwei Schritte zur�ck.
+Sie zischte knapp
+an Verniers Mech                                     Vernier atmete tief durch, schaltete dann auf
+vorbei.                                              den Befehlskanal der Rangers:
+
+Vernier    wich                                      "Captain Hanson, schlie�en Sie sich den
+                                                     Chevaliers an. Oder m�chten Sie sich lieber
+geschickt  zwei                                      Harbin anschlie�en?"
+
+weiteren   PPK-                                      "Nein Captain" kam die gefasste Antwort, "auch
+                                                     wir beugen uns den Anweisungen des
+Sch�ssen   von                                       Firmenkonzils. Die Kampfhandlungen sind
+                                                     beendet."
+Harbin aus. "Wir
+
+haben wohl noch
+
+etwas zu regeln,
+
+Harbin!" Vernier hob
+
+den rechten Arm
+
+seines Mechs und feuerte die dortige Clan ER-
+
+                                                 16
+
+
+New Montenegro                                                   "Die Worties sind aber in ansehnlicher
+                                                                 St�ckzahl angereist."
+San Martin, Word of Blake Protektorat
+                                                                 Der Colonel nickte: "Ein ganzes Bataillon
+Der Golfball ging knapp am Loch vorbei.                          Truppen, um die HPG zu sichern. Und ein
+Steuben grinste seinen Vorgesetzten                              Haufen Prospektoren. Die suchen etwas. Und
+vielsagend an.                                                   unser Freund von New Queens ist ebenfalls mit
+                                                                 von der Partie."
+"Verkneifen Sie es sich, Felix, verkneifen Sie es
+sich einfach."                                                   "So richtig mit Robe und so?"
+
+Der Major zuckte die Achseln und puttete                         "So richtig mit Robe und so. Felix, die ganze
+gekonnt ein.                                                     Sache stinkt bis zum Himmel."
+
+"Wie steht es um Ihr Bataillon?" wollte Garibaldi                "Und wie weit werden wir da drin stecken?"
+wissen.
+                                                                 "Gar nicht." meinte Garibaldi. "Ich habe das
+"Steele hat gestern wieder ihren Dienst                          Jobangebot der Worties rundheraus abgelehnt.
+angetreten. Sie wirkte fast so zufrieden wie                     In vier Monaten packen wir unsere Sachen und
+vorgestern, als wir Homer Wilson exekutiert                      dann suchen wir uns ein anderes Pl�tzchen."
+haben. S�mtliche Mechs sind wieder
+einsatzf�hig. Mir fehlen jedoch noch zwei Mann                   Steuben hob eine Augenbraue: "Wieso das?
+f�r die Deltakompanie."                                          Wenn`s hier kracht, ist damit sicher gutes Geld
+                                                                 zu verdienen."
+"Tja, leider sind die Ranger komplett den
+Chevaliers beigetreten." Garibaldi puttete jetzt                 "Ja, wahrscheinlich." stimmte Garibaldi ihm zu.
+ebenfalls ein.                                                   "Aber die Schatten, die dieser Krieg wirft sind
+                                                                 mir nicht geheuer. Es macht mir Angst, wenn
+"Corporal Ellington wird ebenfalls noch fast zwei                Krieg und Religion in einen Topf geworfen
+Wochen ausfallen." Die beiden gingen zum                         werden."
+n�chsten Abschlag.
+                                                                 The End!
+�brigens bietet Cunny
+jeden Monat ein Szenario
+in der Battletechzentrale
+Hamburg im ATLANTIS
+an!
+
+Die
+
+PROCYON-CAMPAIGN
+
+                                               siehe rechts
+
+Da braucht man sich nur an die
+Platte setzen und mitspielen
+wollen ;) ... den Rest hat Cunny
+immer vorbereitet!
+
+Jeder ist gern gesehen ... sei es
+Neu- oder Wiedereinsteiger!
+
+                                                             17
+
+
+Quelle:
+http://hpgstation.de/2016/10/umbau-einer-mad-cat-prime-timber-wolf-resculpt-zu-einer-mad-cattimber-wolf-e/
+
+ by Andi -
+
+                s.a. HPG-Station
+
+                                                                   18
+
+
+19
+
+
+               RIFLEMAN ,,RAMROD" RFL-3X - Kitbash by Cunny
+
+Um die Entstehungsgeschichte des "Ramrod" ranken sich Ger�chte. Eigentlich war es nur
+das Ergebnis einer banalen, nichtsdestotrotz schlicht sinnvollen Schlussfolgerung.
+Colonel Cunningham, CO der 5th Syrtis Fusiliers, hatte sich nach einer erfolgreichen
+Pl�nkelei seiner Fusiliere von der Truppe entfernt, um sich etwas mehr als nur zu
+erleichtern. Dabei hatte er einen guten Ausblick auf den Ort der Auseinandersetzung. Er
+blickte sinnierend und ein wenig bedauernd auf die �berreste, die vorwiegend von den gegnerischen
+Mechs stammten. Was er so sah, erinnerte ihn pl�tzlich an den sogenannten ,,Wolfman" (Kleines Bild
+oben re) ... und dieser Gedankenblitz f�hrte zum ,,Ramrod".
+
+Torso: Rifleman / Beine: Wolverine / KSR6: Warhammer / Rechter Arm: Grasshopper / Linker Arm: Trebuchet
+                                                                   20
+
+
+NordCon
+       2017
+
+                       in Bildern
+
+                                                                 Das ,,Vorfeld"
+
+,,Das Geb�ude" - fast jeder Raum wurde von Spielrunden genutzt!
+
+                                     Freitag
+
+                                                                 Endlich konnte Max seine
+                                                                 Urkunde f�r seine heraus-
+                                                                 ragenden Aktivit�ten 2016
+                                                                 �berreicht werden
+
+                                                                 ... und so
+                                                                 sah der
+                                                                 Schmuddel-
+                                                                 raum dann
+
+                                                                 aus 
+
+,,Aufbauarbeiten" Alex und Steffen
+
+Andi und Steffan, der Berliner Teil
+des MFG-Vorstands reiste - wie
+immer - auch an
+
+                                     21
+
+
+Chargie bei der Spielleitung
+des Double-Blind-Szenarios
+
+                                                                                                                                  Django & Max
+                                                                                                                                          (o.li)
+
+                                                                                                                vs
+
+                                                                                                                                  Eckhard&Steffen
+                                                                                                                                          (o.re)
+
+                                                                 Wallace-Land ist bereit
+                                                                 f�r den traditionellen
+                                                                 ,,Free For All"-Einsatz
+
+                                                                                  Samstag
+
+                                                                                                  Voller Betrieb
+                                                                                                  beim ,,Free4All"
+                                                                                                  der Fusies 
+
+                                                         22
+
+
+                                                                                                       Ebenfalls stets
+                                                                                                       voller Betrieb beim
+                                                                                                       ,,Erkl�r-Szenario"
+                                                                                                       des BTHH -
+                                                                                                       Lacken, Oetkar
+                                                                                                       und Tim in Action
+
+                                                                 Auch das Wolfsrudel war vertreten -
+                                                                         Akira213 vertrat es sogar ziemlich gut
+
+                                                                 ... jedenfalls war den ganzen
+                                                                                      Samstag was los!
+                                                                                          Langeweile war Luxus 
+
+                                                                   Oben: Wurde zwar w�hrend des Cons fertig,
+                                                                             kam aber leider nicht zum Einsatz, da
+                                                                             die Maps nicht ,,kompatibel" waren 
+
+                                                                                                 (... aufgeschoben ist nicht aufgehoben  )
+
+Max immer unterwegs und am Erkl�ren
+                                                           23
+
+
+Die aktuelle Starterbox ... unten das wohl Beste daran: Die beiden neuen Maps von Tallassia
+Die enthaltenen Mechs kennt man ja ... 
+
+                                                          Die Map-R�ckseiten
+                                                          ... nur zur Info
+Die aktuelle
+BT-Starterbox                          Mehr Infos siehe
+und ihr Innenleben                              Seite 4 
+
+                     24
+
+
+Siegerehrung ,,Free4All" durch Cunny
+
+Platz 1: Akira213 Platz 2: Steffen Platz 3: Django
+
+(re)  (2.von re)                      (li)
+
+... ein ChapterFight (ChF)
+    ging ,,zwischendurch"
+      Carsten & Elfe
+               vs
+     Chargie & Django
+
+         Das Hauptprogramm ist bew�ltigt ... gemeinsames Abendessen zu elft beim Jugo um die Ecke
+
+                                                                   25
+
+
+SONNTAG
+
+... wie gew�hnlich
+rechnete jeder mit einem
+sanften Ausklang und
+gem�tlichem Aufr�umen
+... weit ,,gefailt"
+War noch gut was los!
+Shoot-Out-Runde -
+wiederum von Chargie
+betreut
+
+                                                                             Elfe & Thori spielten das aktuelle 1.Szenario
+                                                                             der Team Trueborn-Kampagne ,,4ter Nach-
+                                                                             folgekrieg" ... ein Remis 
+
+Das war mal wieder ein sch�ner NordCon ...
+War f�r den einen oder anderen etwas stressig beim
+Aufbau ... da m�ssen wir uns endlich mal etwas ...
+hmmm ...noch souver�ner organisieren ... unterm Strich
+lief es aber Dank der �blichen Verd�chtigen wieder
+mal hervorragend ... das war gro�es Battletech 
+
+Big Thx @ Andi, Chargie, Cunny, Django, Oetkar, Max, Lacken,
+              Steffan & Steffen
+
+Thx @ Carsten, Ines, Jacob, Summse, Thomas & Tim
+
+                                                                   26
+
+
+ << Unseen Minis >>
+
+Quelle: ... unser altes Forum 
+                    27
+
+
+Was alles mit Styrodur und Styropor so geht :) ...
+
+Quelle:
+https://www.facebook.com/der-M�ller-tabletop-wargaming-terrain-scratchbuilts-170500416342058/?hc_ref=NEWSFEED&fref=nf
+
+                                                                   28
+
+
+Facebook-Wettbewerb Juni 2017
+
+(d�rfte bei Erscheinen der TP beendet sein  ... au�erdem m�ssten da sicherlich noch mehr Griffins zu sehen sein!)
+
+                Link: https://www.facebook.com/groups/119426988215937/permalink/805559156269380/
+
+Ach ja, das schlimme Facebook  Aber es hat eben auch seine gute Seiten - hier mal eine davon:
+�ber ein Jahr lang hat Tim Charzinski diesen monatlichen Wettbewerb organisiert. Zeitbedingt suchte
+er einen Nachfolger und fand ihn mit Torsten Wittlings ... hier dessen Statement:
+
+,,Da Tim Charzinski nicht mehr so viel Zeit hat, �bernehme ich ab jetzt erstmal den Wettbewerb - Als
+Gewinner des letzten Wettbewerbs hat Norman das neue Motto bestimmt.
+
+Das Motto f�r den Juni 2017 lautet: "Zeigt Eure Greifen!"
+
+Postet euer Bild als Kommentar. Bitte jeder nur ein Bild und Diskussionen oder Kommentare zu den
+                                                                                                    Werken anderer aus-
+                                                                                                    schlie�lich als Antworten.
+                                                                                                    Alles andere kann kommen-
+                                                                                                    tarlos gel�scht werden.
+
+                                                                                                    Wer am Freitag, den
+                                                                                                    30.06.2017 die meisten
+                                                                                                    Likes hat, gewinnt! Neben
+                                                                                                    ewigem Ruhm, wird euer
+                                                                                                    Bild das Titelbild des
+                                                                                                    n�chsten Monats UND ihr
+                                                                                                    d�rft das n�chste Motto
+                                                                                                    bestimmen!
+
+                                                                                                         Teilnahmebedingungen:
+                                                                                                    Nur Bilder eurer (bemalten,
+                                                                                                    gestalteten) Greifen. Es
+                                                                                                    d�rfen auch Bilder aus
+                                                                                                    vorherigen Wettbewerben
+                                                                                                    genommen werden. Gewin-
+                                                                                                    nerbilder sind von der
+                                                                                                    Teilnahme ausgeschlossen.
+                                                                                                    Keine offiziellen Artworks
+                                                                                                    oder Bemalungen von
+                                                                                                    anderen K�nstlern. Und
+                                                                                                    nat�rlich stimmt ihr zu, dass
+                                                                                                    euer Bild - so es gewinnt -
+                                                                                                    im n�chsten Monat das
+                                                                                                    Titelbild der Gruppe ziert.
+                                                                                                    Auf gutes Gelingen und viel
+                                                                                                    Spa� allen Beteiligten."
+
+                                                                                                    Ich finde, dass das ein
+                                                                                                    gelungener Wettbewerb ist,
+                                                                                                    der zudem ziemlich inspirie-
+                                                                                                    rend sein kann.
+
+                                                                                                    Vorgestellt wurde er hier,
+                                                                                                    weil ich hoffe, dass noch
+                                                                                                    mehr da mitmachen.
+
+                                                                                                    Wenn es auf Interesse
+                                                                                                    st��t, w�rde ich in der
+n�chsten Ausgabe der Terra Post eine Zusammenfassung der bisherigen mehr als zehn Wettbewerbe
+verfassen. Es gab da wirklich klasse Themen und entsprechend tolle Bilder. Beispielsweise: Bester
+OmniMech-Kitbash, sch�nster VTOL, beste Base-gestaltung und vieles mehr.
+
+                   (Bin gespannt, ob es nennenswertes Feedback gibt - ist auch`n kleiner Test, wer die Terra Post wirklich liest  )
+
+                                                                   29
+
+
+                                                      laufendes Gefecht feuerten. (Zur Erkl�rung:
+
+                                                      Das bedeutet insgesamt 16 Schuss Artillerie
+
+                                                      pro Spielrunde an der Platte, die zuf�llig auf den
+
+                                                      vier Karten verteilt werden). Daraufhin einigten
+
+Nachlese des Szenarioleiters zur Operation            sich die beiden am Gefecht beteiligten
+Galahad 3047 - Man�ver Steiner vs. Davion
+                                                      Einheiten auf ein Unentschieden und verlie�en
+Bei der diesj�hrigen Operation Galahad trat auf
+dem S�ldner-Planeten Outreach die 19.                 fluchtartig das betroffene Gro�hex.
+Lyranische Garde von Haus Steiner gegen die
+2nd Tau Ceti Hussars an, um in einem                  Um schlie�lich noch eine wichtige Stadt
+gro�angelegten Man�ver und unter
+Trainingsbedingungen zu beweisen, dass sie            zur�ckzuerobern, startete Steiner eine
+beide die Bezeichnung ,,Regimentskampf-
+gruppe" verdient hatten.                              Operation, die in der Geschichte der Schlachten
+Dazu war es die Aufgabe der beiden
+Kommandeure, vorgegebene Felder auf der               der inneren Sph�re wohl ihresgleichen sucht.
+strategischen Karte zu erobern und m�glichst
+lange zu halten (Capture The Flag). Gleichzeitig      Durch  aufmerksames  Lesen           der
+sorgten die Szenarioregeln daf�r, dass beide
+Seiten einen starken Anreiz hatten, jeweils           Szenarioregeln fiel dem stellvertretenden
+Verbundwaffenverb�nde aus Mechs, Panzern
+und Infanterie ins Gefecht zu werfen.                 Kommandeur der 19. Lyranischen Garde eine
+Das Szenario begann mit einem ,,Bolt Move"
+der 19. Lyranischen Garde, die per                    L�cke im Regelwerk auf, die gnadenlos
+Gefechtsabwurf die Festung ,,Castrum Mare" im
+Zentrum der Karte ohne Gegenwehr eroberte.            ausgenutzt wurde. Und so sahen die
+Der hier eingesetzte Kampfverband 26 hielt
+denn auch bis zum Ende des Man�vers                   entgeisterten Krieger an der Platte, wie eine
+unangefochten die Stellung, welche in jeder
+Runde weiter ausgebaut und befestigt wurde.           Lanze Long Tom Artilleriegesch�tze aus dem
+Ger�chte besagen, dass die W�lle am Ende mit
+Marmorkacheln verziert waren und selbst das           Landungsschiff heraus direkt �ber einer
+Mannschaftsheim mit goldenen Wasserh�hnen
+ausgestattet war.                                     feindlich besetzten Festung abgeworfen wurde!
+Nach einigem Vorgepl�nkel mit wechselsei-
+tiger Aufkl�rung (von einigen wegen der               Durch mehr W�rfelgl�ck als Verstand nahmen
+eingesetzten VTOLs auch ,,Karnov Gestriche"
+genannt) starteten die Davion Husaren dann            die Gesch�tze beim Aufprall zwar Schaden,
+am Dienstag den Gegenangriff mit zwei kurz
+aufeinanderfolgenden Gefechtsabw�rfen auf             explodierten aber nicht. Trotz dieses massiven
+die Siegpunkthexe ,,Castrum Mons" und ,,Via
+Aqua" tief hinter den Linien der Lyranischen          Einsatzes von gro�kalibrigen Waffen hatte
+Garde. Leider schlugen diese Angriffe nicht
+durch, und so wurden zwei komplette Davion            Steiner in diesem Gefecht allerdings kein Gl�ck,
+Kampfverb�nde ,,unter die Grasnarbe
+geschoben", allerdings nicht ohne Verluste bei        und so endete auch dieses Gefecht
+der Lyranischen Garde zu verursachen.
+Nachdem nun beide Seiten langsam warm                 unentschieden.
+geworden waren versuchte man am
+Donnerstag im Zentrum des Schlachtfeldes              Alles in allem war es wieder eine gelungene
+wechselseitig die gegnerischen Einheiten              Galahad, bei dem die Regel ,,Wir sind im
+mittels Sperrfeuer an der Flucht zu hindern, was      Man�ver, also sind Nahkampfangriffe verboten"
+auch teilweise gelang.                                zu einigen interessanten Situationen und neuen
+Dieser starke Einsatz der Artillerie f�hrte dann      M�glichkeiten des Einsatzes von Panzern und
+allerdings beim Steiner Kommandeur am                 Infanterie auf dem Gefechtsfeld f�hrte.
+Freitag zu einer kurzzeitigen Desorientierung,
+als einer seiner Hauptleute an der Platte             Fotos des Man�vers sind auf den diversen
+,,Broken Arrow" ausl�ste und dadurch bewirkte,        Seiten verteilt zu bewundern und werden in den
+das jeweils eine Batterie Long Tom und                Kommentaren verlinkt werden.
+Thumper Gesch�tze Sperrfeuer in ein                   Bis zum n�chsten Jahr, wenn es darum gehen
+                                                      wird auszuspielen, welcher Clan an der
+                                                      Invasion der Inneren Sph�re teilnehmen darf!
+
+                                                      Quelle:
+                                                      https://www.facebook.com/groups/119426988215937/per
+                                                      malink/660717950753502/
+
+Infos zur Galahad 3048 und ein Link zur Anmeldung u.a. hier: http://f.mechforce.de/viewtopic.php?f=71&t=3936
+
+                                                  30
+
+
+                                                                                                  Custom-Monitor
+
+Ein privates Battletech-WE de luxe beim BBC!
+
+                                                                              Blister-Alarm! Sch�ne Nummer!
+
+                     Painted by GCS (Mike)
+
+                                                                                  Dieses Mal kein Kabu-Szenario,
+                                                                                  sondern ein ,,fetter" JIHAD-ChF
+                                                                                  zwischen Mike und Ulf:
+                                                                                  Ca.40.000 BV2.0 pro Seite!
+                                                                                  18 WoB-Mechs und Fahrzeuge vs 28
+                                                                                  Marik-Einheiten
+                                                               31
+
+
+                           Das Spielfeld
+
+Die Spieler
+Eine tolle Runde!
+
+                                                                   Andi 
+                                                    Gespielt wurde von 16:00
+
+                                                                           bis ca. 00:00 Uhr
+
+                              32
+
+
+                                                                Es war spannend
+
+                                                                        ,,Nebenbei" wurde leckerst gegrillt
+                                                                         thx @ Alex(andra) & Muffinman
+
+                                                                ... und es war herrlich unterhaltend
+                                                                Das Ende vom Lied: Marik streckt
+                                                                ehrenvoll die Waffen (5.Runde)
+
+und allerbesten Dank an Kabu und Familie f�r dieses sch�ne Wochenende!
+
+                                                 33
+
+
+Eine interessante Option?
+
+ERG�NZENDES:
+
+Konventionelle Infantrie darf kein Rapid Fire nutzen, BA's hingegen schon. F�r jeden BA wird einzeln
+gew�rfelt. Da laut Tech Manual jeder BA 50 Salven zur Verf�gung haben soll, k�nnte man auch Munition
+abstreichen. Eine Frage der Spielvereinbarung.
+
+Unsere
+     MFG bei
+        Facebook
+
+Eine Info am Rande:
+Man achte mal auf
+die Zahl der erreichten
+Personen 
+... nicht schlecht,
+
+                   oder?
+
+                                                                   34
+
+
+CONGRATULATIONS
+
+                                                           35
+
+
+SiRoWe2017 (09.06.2017)
+
+                       Ein Szenario von Michael C.
+                                 (MFG-Mitglied #838 / Bonn)
+
+Am Rand des Marik-Raums treffen die Truppen
+des Hauses Steiner auf S�ldner des Hauses
+Liao.
+Abgesehen vom grunds�tzlichen milit�rischen
+Triumph haben sie sehr unterschiedliche
+Vorstellungen davon, was die Zukunft des
+dortigen Waffenlabors betrifft.
+
+Karten:
+Galahad Mapset #1 Town #1 Residential
+Galahad Mapset #1 Open Lowland #2 Lake
+(um 180� gedreht angelegt)
+
+Regeln:
+Anf�ngertauglich, nur "Grundregeln" ... keine
+Minen, keine Infantrie, keine Artillerie, keine
+Basements in Geb�uden etc.
+
+Aufstellung:
+Liao startet nebeneinander im Stadt-Bereich.
+Die leichten Mechs stehen dabei mit freier
+Sichtlinie zu den Steinern, da der Gegner
+erkannt wurde, auf einem Geb�ude.
+
+Steiner hat seine Mechs abseits der Stadt                        "Hex-Kl�tzchen", um alle Geb�ude zu
+gelandet und startet im offenen Gel�nde mit                      platzieren.
+eng stehenden Lanzenpulks.                                       Wir fanden schnell eine improvsierte L�sung:
+                                                                 Geb�ude aus Mamba-Bonbons ... die Map war
+Prim�rziel:                                                      pl�tzlich sehr viel mehr 3D und es wurde viel
+Last Man Standing                                                gelacht - wer ein Geb�ude kaputt macht, darf es
+                                                                 essen
+Sekund�rziel:
+Das Geb�ude im Hex 1206 (HVY H3) gilt es                         Mitspieler:
+a) zu zerst�ren (Steiner)                                        Als ich "Classic Battletech" an die Tafel f�r die
+b) einzunehmen und zu sch�tzen (Liao)                            Anmeldungen der Spielrunden schrieb, ging ein
+Da es das einzige Hex mit H�henlevel 3 auf der                   Raunen durch die Anwesenden:
+gesamten Karte darstellt, kann es von allen                      "Aaaah, das ist doch das mit den ..." und dann
+gesehen und von Anfang an von Steiner                            folgten die ganzen Geschichten dar�ber, wie
+beschossen werden.                                               sie in den 90er Jahren das TableTop gespielt
+                                                                 haben, wie sehr sie doch die klassischen Mechs
+Schon bei der Vorbesprechung (Regeln                             m�gen, ob ich denn auch den und den kennen
+erkl�ren etc.) wurde sehr schnell klar, dass die                 w�rde - worauf ich gl�cklicherweise sagen
+Einsch�tzung der H�henlevel auf der Karte mit                    konnte "Ja, der ist heute mit im Spiel".
+den vielen, vereinzelt stehenden Geb�uden
+verwirrend war. Ich hatte jedoch nicht genug
+
+                                                             36
+
+
+Zu Beginn des Spiels hatte ich also gut ein           Ein Bild m�chte ich nicht vorenthalten: Atlas
+halbes Dutzend Leute um den Tisch stehen,
+einige, die mitspielen, und andere, die einfach                      und Locust
+schauen wollten und begeistert waren von
+angemalten Figuren: "Die sind doch eigentlich                        stehen sich
+alle so bl�d silber" ... stimmt.
+                                                                     frontal im
+Leider sind die Spieler zu sp�terer Stunde in
+andere Spielgruppen abgewandert, um dort die                         Nahkampf
+Abenteuergeschichten ihrer Charaktere aus
+den letzten SiRoWe-Treffen fortzusetzen                              gegen�ber.
+(volles Verst�ndnis meinerseits).
+Ein Spieler verblieb aber bis zum Schluss am                         Der Locust
+Spielfeld (er m�chte anonym bleiben und ist
+daher nicht auf Fotos zu sehen).                                     hat aufgrund
+Er hat tapfer bis in den fr�hen Morgen seine 8
+Steiner-Mechs gegen mich ins Feld gezogen                                  seiner
+(Ich habe die Liao-Seite der abgewanderten
+Spieler �bernommen). Dennoch sind wir nur bis                        Bewegung
+Runde 4 gekommen.
+                                                                     eine  ,,4"
+Seine Truppen haben einige harte Schl�ge
+eingesteckt. Wie sollte es auch anders sein: der                     anliegen, der
+Marodeur traf den Kopf des Griffins mit der PPK
+(der dann noch genau 1 Punkt interne Struktur                        Atlas eine ,,1".
+�brig hatte) und zerschlug ihm dabei per Crit 1x
+die Sensoren.                                                        Der Atlas hat
+
+                                                                     den Locust
+
+                                                                     beim Treten
+
+                                                      nicht getroffen ... leider, muss man schon fast
+
+                                                      sagen.
+
+                                                      Was mein Gegen�ber gut gemacht hat: Das
+
+                                                      Catapult hat er st�ndig hinten gehalten und mit
+
+                                                      dessen Raketen das Schlachtfeld unter
+
+                                                      Beschuss genommen. Hierbei hat er deutlich
+
+                                                      den KF des Sekund�rziels reduziert - Top, so
+
+                                                      soll es sein.
+
+                                                      Fazit:
+
+                                                      Es war ein sch�nes Spiel mit hohem Spa�faktor
+                                                      und viel Schw�rmerei.
+
+                                                      Zum Abschluss �berreichte ich dem neuen
+                                                      Mitspieler MechForce-W�rfel als Dankesch�n -
+                                                      er hat sie sich zu Recht verdient.
+                                                      Dar�ber hat sich "einen Ast abgefreut", denn er
+                                                      besa� �berhaupt noch keine Battletech-W�rfel!
+                                                      Kann es etwas Sch�neres geben als die
+                                                      Gelegenheit, einen Neuling in die Welt des
+                                                      Rollenspiels und Tabletop einzuf�hrenund ihn
+                                                      in der Spielergemeinschaft zu begr��en?
+
+                                                  37
+
+
+38
+
+
+                         MFG-MERCHANDISING
+
+W�rfelbecher:
+
+Rotes Rindsleder mit roter Filzeinlage und schwarzer Gravur
+Dunkelbraun oder gr�nes Leder ohne Filzeinlage und schwarzer Gravur
+(mit Filzanlage wird nicht angeboten)
+
+          12,90  einseitige Gravur
+          17,80  zweiseitige Gravur
+
+Helles Rindsleder ohne Filzeinlage (mit Filzanlage wird nicht angeboten)
+          11,90  einseitige Gravur
+          16,80  zweiseitige Gravur
+
+Weitere Infos und Bestellung �ber Andi unter vorstand@mechforce.de
+Individuelle Gravuren sind m�glich! Einfach die entsprechende Grafik
+senden.
+
+         MFG-Mechwarriorkonzept (MWK)
+
+                                               Man wird`s vielleicht schon mitbekommen haben. In Hamburg und
+                                               Umgebung ,,leveln" wir wieder unsere MechWarriors und haben
+                                               Battlech-ChF und Szenarien somit einen weiteren sehr
+                                               unterhaltsamen Aspekt hinzugef�gt.
+
+                                               Das MWK wurde dazu �berarbeitet und erg�nzt.
+
+                                               Sollte eine MFG-Spielergemeinschaft Interesse haben, dieses
+                                               kleine RPG-Element ebenfalls zu nutzen, besteht in unserem
+                                               Forum die M�glichkeit zur Kontaktaufnahme  LINK
+
+                                               Wie schon bei den SF-Chaptern wird angestrebt, dass ,,regionale
+                                               Aktivposten" die Verwaltung f�r ihre ,,Spielrunde" �bernehmen.
+                                               Dies hat den Vorteil kurzer Wege und entlastet den Vorstand.
+
+                                               Dar�ber hinaus ist geplant, die entsprechende Hall of Fame f�r
+                                               MechWarrior-Konzeptcharaktere zu reanimieren.
+
+                                               MWK-Regelwerk-Download hier:
+                                               http://f.mechforce.de/viewtopic.php?f=10&t=4112
+
+MFG-WE 2018
+
+             (wie immer inkl. JHV)
+
+... schon mal vormerken!
+
+                      ...und man erinnert sich?
+�bernachtung for free*
+Fr�hst�ck am Samstag/Sonntag for free*
+Abendessen am Samstag for free*
+*) nur f�r MFG-Mitglieder 
+Voranmeldung unter info@mechforce.de
+erforderlich!!! Wer ohne Voranmeldung
+erscheint, darf 10,- zahlen 
+Die ,,-Beteiligung" f�r andere BT'ler steht
+noch nicht fest, das Programm schon:
+Battletech spielen - Szenarien - ChF -
+MFG-Meisterschaft - Spa� haben ...
+
+                                                                   39
+
+
+                           BT-Events in ,,naher" Zukunft
+
+                     Mehr Infos u.a. hier: http://f.mechforce.de/viewtopic.php?f=71&t=4092
+
+Infos �ber die Turnierbedingungen (Spielzeiten, Mechauswahl, Spielsystem, pp.), dem Rahmen-
+programm (u.a. wieder ein gr��eres Szenario, SL: Mike) und dem EBTC-Patch 2017 findet man u.a. in
+unserem Forum: http://f.mechforce.de/viewtopic.php?f=71&t=4077
+
+                                                    WICHTIGER HINWEIS:
+        Es wird um Voranmeldung gebeten, wenn man am Turnier der EBTC teilnehmen m�chte!
+
+                                                                   40
+
+
+Battletech-Veranstaltungskalender
+                                            2017
+
+In Sachen Terra Post ... vielen Dank an diejenigen, die Beitr�ge geleistet haben  ...
+wir hoffen zuk�nftig auf (noch) mehr Beteiligung - konstruktive Kritik ist jederzeit
+erw�nscht - Kontakt �ber terrapost@mechforce.de - nat�rlich muss man nicht MFG-
+Mitglied sein, um Beitr�ge zu leisten, sollte man aber, finde ich 
+
+                                                                   41
+
+
+... und zum Schluss (nochmals):
+
+                                 DOL 2017
+
+                                 DANKSAGUNG:
+
+Grundidee: Lacken Exile (siehe auch Operation G�tterd�mmerung (OGD))
+Idee & Ausf�hrung: Lacken Exile, Oetkar, Cunny, Elfe
+Miniaturen von: Lacken Exile, Cunny, Elfe
+Szenarien, dazugeh�riges Material und Einteilung der Spielorte pp.: Oetkar
+DOL 2017-Patch (Idee & Ausf�hrung): Oetkar
+
+Painter der Einheiten:
+
+Andi (BT Berlin - 5th Syrtis Fusiliers)
+Dadriel (BT Berlin)
+Django (Hamburg - WTB HH)
+Edgar (M�lln - WTB HH)
+Elfe (Hamburg - WTB HH - 5th Syrtis Fusiliers)
+Genyosha (Wiesbaden - MFG)
+Haris (Blues-Mechbay)
+Lacken Exile (Hamburg - BTHH)
+MAMA (Bottrop - Ruhrpott Invaders)
+Mike (Westerwald - GCS)
+Nay Sayer (BT Solingen)
+Olaf L.(BT Bremen)
+Thjafjaz (Essen - Ruhrpott Invaders)
+Thori (Norderstedt - TT - 36th Dieron Regulars DCMS)
+
+Headquarter Battletechzentrale Hamburg (BTZ HH) ,,ATLANTIS": Lacken Exile, Oetkar
+
+Szenarien - SL:                              (GermanCamoSpecs)
+Berlin - Andi (BT Berlin)
+Braunschweig - Gerd (Ph�nix Guard)
+Essen - Thjafjaz (Ruhrpott Invaders)
+Euskirchen - Tysker (Wolfsrudel)
+Freiburg - Marc-Michael (BTL Deutschland)
+Hamburg - Oetkar (BTHH)
+Kiel - S�ldner (BT Kiel)
+K�ln - Bounty Hunter (BT K�ln/Bonn)
+Magdeburg - Konterfei (SK Magdeburg)
+Uedem - Kabu (BangBangClub)
+Wiesbaden - Outlaw (MFG - The Irons) & Mike
+
+... und Danke an alle Mitspieler, die dieses Ereignis erst zu dem machen, was es ist!
+
+                                  ... und ja, die Sache mit den DOL-Patches l�uft - siehe hier:
+                                                                     http://f.mechforce.de/viewtopic.php?f=88&t=4088&p=30670#p30670
+
+... die Terra Post #42 ist "um bei `rum" Dezember 2017 zu erwarten ...
+
+                                                                                                    BG 11e
+                                       42

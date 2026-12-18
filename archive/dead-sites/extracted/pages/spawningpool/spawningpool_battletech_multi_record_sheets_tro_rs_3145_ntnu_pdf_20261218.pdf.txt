@@ -1,0 +1,3779 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/RS%203145%20NTNU.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_rs_3145_ntnu_pdf_20261218.pdf
+TITLE: RS 3145 NTNU.pdf
+
+TECHNICAL READOUT: 3145 SUPPLEMENTAL
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section00:Table of Contents
+
+                               NOTES                                                i
+                               Table of Contents                                                                i
+
+Previous record sheet volumes grouped all unit types together and then organized per tonnage. However, this
+
+often ignored the organization of the corresponding Technical Readout, creating disconnect for players moving from
+
+a Technical Readout to a record sheet volume to find the unit they're looking for.
+
+To better ease this transition, this record sheet volume is organized like its corresponding Technical Readout.
+
+Hyperlinks off of each unit name in the TOC will enable players to instantly move to a given section, or to the start of
+
+a given unit's record sheets.
+
+BATTLE ARMOR                   BATTLEMECHS                 Marshal                        Onager
+      Kobold IIC                     Dasher                Men Shen                       Sunder
+      Gray Death Strike              Locust                Sun Cobra                      Banshee
+      Infiltrator                    Wasp                  Thunder Fox                    Cygnus
+      Raiden II                      Commando              Black Hawk-KU                  Gladiator
+      Phalanx-D                      Crimson Hawk          Grand Dragon                   Hauptmann
+      Rogue Bear                     Ebony                 Kuma                           Peacekeeper
+      Sloth                          Tarantula             Quickdraw                      Sagittaire
+      Thunderbird                    Hankyu                Shadow Cat II                  Trebaruna
+      Grenadier                      Hellion               Ti Ts'ang                      Atlas
+      Ironhold                       Javelin               Vulture                        Berserker
+      Kopis                          Nyx                   Balius                         Daishi
+      Ravager                        Pack Hunter II        Karhu                          Grand Titan
+      Warg                           Spider                Koschei                        Jupiter
+                                     Uller                 Linebacker                     Marauder II
+VEHICLES                             Valkyrie              Loki                           Titan
+      Fox                            Blade                 Shen Yi                        Xanthos
+      Balac                          Cougar                Thunderbolt                    Diomede
+      Harasser                       Morrigan              Archer                   AEROSPACE FIGHTERS
+      MIT 24 MASH                    Ocelot                Avatar                         Sparrowhawk
+      Demon                          Owens                 Flamberge                      Sagittarii
+      VV1 Ranger                     Panther               Gallant                        Sulla
+      Chalchiuhtotolin               Cuirass               Mangonel                       Wusun
+      Condor                         Dasher II             Nova Cat                       Stingray
+      Eldingar                       Raptor II             Thor                           Troika
+      Maxim Mk II                    Strider               Warhammer                      Morgenstern
+      Vedette                        Targe                 Maelstrom                      Tatsu
+      Prowler                        Blackjack             Marauder                       Ostrogoth
+      Bolla                          Shadow Cat            Prefect                        Jengiz
+      Bulldog                        Shadow Hawk IIC       Sphinx                         Scytha
+      Mortar Carrier                 Black Hawk            Tundra Wolf              DROPSHIPS
+      Po II                          Blackjack (OmniMech)  Man O' War                     Dragau II
+      Kinnol                         Ghost                 Salamander                     Achilles
+      Manteuffel                     Legionnaire           Warhammer IIC                  Interdictor
+      Winston                        Nobori-nin            Deimos                         Tiamat II
+      Fury                           Shockwave             Longbow                  RULES
+      Glory                          Trebuchet             Omen                           New Tech, New Upgrades
+      Heimdall                       Fennec                Templar                        Technological
+      JES II                         Griffin               Emperor                        Advancements: 3145
+      Marksman                       Mad Cat III           Mad Cat Mk II                  New Design Quirks
+      Zugvogel
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/01: Credits  002 / 003
+
+                           Credits                                 i
+
+Record Sheets              Johannes' Special Thanks
+Sebastian Brocks                 Even in a team of equal, there are special thanks to be said on a
+
+Project Development        gigantic project like RS 3145. Sebastian, for being endlessly patient
+      Johannes Heidler     and helpful, even in the middle of the night, and making all these
+                           sheets possible. Luke and Mike for being my faithful wingmen and
+Data Entry                 keeping me honest on all things aero, battle armor, and more. Paul
+      Johannes Heidler     for your confidence and your warped mind that ramped up the
+                           crazy in all the right places. Ray for enabling a coordination between
+Additional Data Entry      art, units and layout in a way I've never seen before. Chrinless
+      Matthew Wilsbacher   and William, though not deeply invovled in the RS, for going over
+                           and above on special aspects of every single TRO entry. Jan for
+BattleTech Line Developer  informing me on the era's units and on a game long gone; I thank
+      Herbert A. Beas II   your "gut" many times for all the checks I asked of it. Lance, for your
+                           kindness when I asked you to rip into my work, without any hope of
+Production Staff           recompense. And Matt, a very dear thank you for your endless hours
+      Cover Art            of performing any and all tasks requested of you; you truly were the
+                           first and last factchecker on this whole project.
+Anthony Scroggins
+      Cover Design         �2013 The Topps Company, Inc. All Rights Reserved. BattleTech
+            Ray Arrastia   Record Sheets Unabridged: 3145 Unabridged, Classic BattleTech,
+      Layout               BattleTech, 'Mech, BattleMech, MechWarrior and The Topps
+            Ray Arrastia   Company, Inc. logo are registered trademarks and/or trademarks of
+                           The Topps Company, Inc in the United States and/or other countries.
+                           No part of this work may be reproduced, stored in a retrieval system,
+                           or transmitted in any form or by any means, without the prior
+                           permission in writing of the Copyright Owner, nor be otherwise
+                           circulated in any form other than that in which it is published.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section02: NTNU
+
+New Tech, New Upgrades                                                     i
+
+      The evolution of new technologies, as ever, was not only ex-         replaced by the AI Mk II in 3190. Responding to the Xiphos' suc-
+pressed in the new machines presented in this volume. In addi-             cessful use of reactive armor, StarCorps gave the AI Mk IIr the same
+tion to a host of new OmniMech configurations developed as new             treatment.. Capitalizing on the armor's resilience against indirect
+weapons and equipment became available, refit variants of older            fire, a model with heavy mortars was also introduced.
+machines also hit the field in limited numbers. The following are the
+most prominent of these upgraded models seen across the Sphere.                  Ravager (LRM): Revamped with advanced armor and a small-
+                                                                           er recoilless rifle, this Ravager replaces its rockets with an LRM 3
+BATTLE ARMOR                                                               launcher and ample ammunition.
+      Kobold IIC: Virtually redundant next to the superior Elemental,
+                                                                                 Warg (Reactive): When reactive armor became available to
+the Kobold needed a new focus to remain viable in the Rasalhague           Clan Wolf, the Warg was upgraded with the material at the expense
+Dominion, so it learned to fly. VTOL capability, improved stealth,         of the light machine gun. The missiles were replaced with smaller
+and HarJel make this Kobold a formidable scout.                            but more effective launchers.
+
+      Gray Death Strike (HarJel): Originally a test bed for HarJel         VEHICLES
+technology, the ability to retain full performance without a detach-             Fox (Interdictor): To make room for an ECM suite, the complex
+able missile system spurred full-scale production of this variant. The
+final model upgrades to advanced armor, freeing mass for addi-             turret system was removed and the pulse lasers were replaced with
+tional improvements.                                                       long-expected machine guns.
+
+      Infiltrator (Marine): Modified for space operations, the In-               Balac (Hybrid): A hybrid Balac offers the low cost of the
+filtrator (Marine) features magnetic clamps and a cutting torch,           "budget" version coupled with the ATM weaponry of the main
+and replaces its Magshot with a micro pulse laser better suited for        model. Due to the increased missile firepower, the laser was
+boarding actions.                                                          deemed redundant. In its place resides a heavy machine gun to
+                                                                           combat infantry.
+      Raiden II: The Kishi's success heralded wide acceptance of
+reflective armor amongst the DCMS. An upgrade of the stalwart                    Harasser (MML)/(Thunderbolt): Harassers featuring fuel cell
+Raiden, which also added an AP weapon mount, was not long in               engines and ferro-fibrous armor have appeared in recent decades.
+the waiting.                                                               Speed and protection are increased, while various missile launchers
+                                                                           make them dangerous at all ranges.
+      Phalanx-D: The Phalanx-D drops its SRMs and Gauss rifle for a de-
+tachable medium VSP laser. This support variant is immensely popular             MIT 24 MASH: A larger companion to the MIT 23, this MASH
+in Republic forces, and is even surfacing in Oriente infantry formations.  increases ground speed and houses more operating theaters. An
+                                                                           added flamer seldom sees use, as crews are keen to maintain their
+      Rogue Bear (Upgrade): To strengthen the defenses of the              non-combatant status.
+formidable Rogue Bear, the Rasalhague Dominion added reactive
+armor at the expense of a single missile tube and the use of stan-               Demon (Armor): In an attempt to create a flanking variant for
+dard heavy battle claws.                                                   use in open engagements, Brigadier replaced the pulse lasers with
+                                                                           ER models and extra armor.
+      Sloth "Huntsman": Some remaining Sloths have been fitted
+with improved stealth armor, a mechanical jump booster, and two                  VV1 Ranger (Interdictor): This Interdictor model removes
+King David Gauss rifles, turning the spider-like suits into effective      most of the MG variant's ammunition to add a Guardian ECM Suite
+battle armor hunters.                                                      and extra armor.
+
+      Thunderbird (Upgrade): The Thunderbird was rushed into                     Chalchiuhtotolin (XL): The Chalchiuhtotolin was used as a
+production without various in-development innovations. As early            proof-of-concept that led to the newer Gurzil. Using similar design
+as 3089, an upgrade featuring reflective armor at the expense of the       elements, its XL engine enabled an upgrade to ferro-lamellor armor,
+vibro claw was deployed with spectacular success, paving the way           with weaponry focused on pulse lasers and streak LRMs, albeit with
+for that technology. Weapon load outs remained the same, but the           limited ammunition.
+AP Gauss rifle was generally replaced with a new LB-X AC.
+                                                                                 Condor (Laser Upgrade): On Panpour, the traditional Condor
+      Ironhold (Anti-Tank): After receiving the specs to battle armor      is being upgraded with ferro-fibrous armor and a suite of re-engi-
+LB-X autocannons, Falcon techs modified the Fire Ironhold. Two au-         neered medium lasers.
+tocannons and a shoulder-mounted inferno SRM inspired by the
+Salamander make this Ironhold deadly to vehicles.                                Eldingar (HMMHV) "HumHov": After the Second Combine-
+                                                                           Dominion War, the Eldingar was sold openly. Rebranded the "high
+      Kopis (AI Mk II)/(AI Mk IIr)/(Mortar): The Kopis has seen three      mobility multi-purpose hover vehicle" for broader appeal, its mis-
+new variants since its debut. The original Anti-Infantry model was         siles were replaced by a light flak cannon and pulse lasers hard-
+                                                                           wired to a targeting computer.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/02: NTNU                        004 / 005
+
+New Tech, New Upgrades                                                                i
+
+      Maxim Mk II (ECM): A common variant of the Maxim Mk II               BATTLEMECHS
+downgrades the weaponry to a mere Streak SRM-2. A Guardian ECM                   Locust LCT-5M2/-5M3: After the Jihad, Corean modified the
+suite takes up the freed mass.
+                                                                           LCT-5M, forgoing the fragile XL gyro of the -6M. Both upgrades re-
+      Vedette V9: While swapping its bombast laser for a Gauss rifle       duce the engine and increase the payload of their lasers.
+increased range and effectiveness, the replacement of its heavy fer-
+ro-fibrous armor with reflective compounds proved to be a mistake                Wasp WSP-3K/-3P: Lexatech Industries of Hun Ho started
+in the face of increased artillery usage by Clan Hell's Horses.            production of the WSP-3K in 3111, providing the DCMS with a new
+                                                                           garrison 'Mech to deter light raiding. Instead of SRMs, it is equipped
+      Prowler (Security)/(3140 Upgrade): The impressive abilities          with a small MRM rack. A Periphery variant features WSP-3L weap-
+of the TSEMP in defensive and pacification duties were quickly re-         onry and increased speed.
+alized. For quick proliferation among the Triarii, the RAF requested
+a non-amphibious Prowler mounting the weapon at the expense                      Commando COM-8S: In the early 32nd century, Boosted C3
+of the medium pulse lasers. An upgrade with increased armor and            technology proliferated to the Lyran Commonwealth. The COM-8S
+MMLs debuted recently.                                                     is based on various -7 models and features improved speed to func-
+                                                                           tion as a spotter.
+      Bulldog Tank (Cell): Bulldog Enterprises developed an updat-
+ed version of their signature vehicle to retain their contracts with             Crimson Hawk 4: Clan Sea Fox's Crimson Hawk 4 variant uti-
+the RAF. The switch to MMLs and a snub-nose PPC proved popular             lizes an endo steel chassis. A targeting computer is linked to one
+both with Republic forces and the export market.                           large and two medium ER lasers. A heavy flamer was installed to
+                                                                           deal with infantry.
+      Mortar Carrier: As 'Mech mortars increased in popularity as an
+alternative to long-range missiles, Quikscell Company rolled out a               Ebony MEB-12/-13: An early, simple TSEMP refit was per-
+mortar-equipped configuration of their basic carrier, quickly copied       formed on the Ebony. More recently, Ebonys featuring a captured re-
+by manufacturers throughout the Inner Sphere.                              engineered large laser and heat-dissipating armor were deployed.
+
+      Po II (Gauss)/(Stealth): In order to fulfill the broader role of an        Tarantula ZPH-5A: The Tarantula ZPH-5A was based on the
+MBT, newer Po IIs exchange their autocannon for a Gauss rifle, with        -4A, and simply replaces the ER PPC with an ER large laser and the
+short-range missiles now serving a purely defensive function. De-          conventional C3 slave with a boosted model.
+ployed as a stop-gap before the Pixiu's introduction, another variant
+drops the Streaks for ECM and stealth armor.                                     Javelin JVN-11P: Filtvelt Javelins feature the ferro-fibrous ar-
+                                                                           mor of modern variants, but rely on quad Streak SRM-2s in order
+      Kinnol (RAC): Aldis Industries upgraded the Kinnol's Star/Slab1      not to overtax the basic single heat sinks which are still the norm
+ferro-fibrous to similar levels of reactive armor. The turret mounted      in the realm.
+armament is replaced by a rotary autocannon.
+                                                                                 Nyx NX-100/-110: In order to bolster the Nyx's long-range fire-
+      Winston (Support)/(XXL)/(TSEMP): The Winston was contin-             power at the turn of the century, the torso equipment was replaced
+ually upgraded to increase its offensive capacity, first by utilizing      with three small MML launchers on the NX-100. More recently, the
+Clan LRMs, then newer and heavier weapon systems as XXL engines            Nyx was used as a test bed for ABA armor and captured medium
+became more widespread.                                                    re-engineered lasers.
+
+      Fury (Fury III)/(Fury IIIm): The use of an extra-light engine and          Pack Hunter II 4: The replacement of lasers and B-pods with
+heavy ferro-fibrous armor allowed JKAW to add a rotary autocan-            quad actuator enhancement systems makes this Pack Hunter one
+non, a medium laser, CASE and a Boosted C3 slave. A master version         of the most agile 'Mechs ever. Wild reports have it performing veri-
+drops the second medium laser and some armor.                              table handstands in combat.
+
+      Glory (3090 Upgrade): The structural improvements made                     Spider SDR-8Xr/-10K: A popular refit of the -8X that has
+to the Arrow IV Glory in the 3080s were adapted to the standard            been adopted for factory production, the SDR-8Xr swaps its me-
+model, creating a tougher vehicle.                                         dium pulse lasers for five small ER lasers and a sword. The SDR-10K
+                                                                           is an elaborate variant deploying a large re-engineered laser and
+      JES II (Support): After the initial success of the Strategic Mis-    ballistic-reinforced armor.
+sile Carrier, JES was encouraged to revisit their original LRM carrier
+concept, significantly increasing the missile payload at the expense             Valkyrie VLK-QD8: Corean modified the -QD2 chassis to
+of all electronics and most armor.                                         mount Extended LRMs and a light PPC. The resulting 'Mech is frag-
+                                                                           ile, but excels at extreme-range combat.
+      M1J Marksman: Jake's Discount Equipment Warehouse is a
+successful independent wholesaler. JDEW's best known original                    Blade BLD-7R: The Blade's popularity rapidly outgrew New
+"product" is a refit of the M1 Marksman that features an engine            Hessen's output. Graham-Davis Enterprises of Tamarind licensed the
+swap which allows the installation of larger MRM launchers.                design, but budget-saving measures cut the advanced gyro and
+                                                                           CASE, marring the `Mech's reputation.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section02: NTNU
+
+New Tech, New Upgrades                                                  i
+
+      Cougar X-series: Though the successful Cougar-XR influenced       ing a more powerful XXL engine and boosted with a supercharger,
+the Falcon's totem 'Mechs, the expensive failure of the X-series,       the TBT-3R carries a mixture of three LRM launchers and two x-
+which explored composite structure and improved jump jets, re-          pulse lasers.
+sulted in production of the original OmniMech being reinstated.
+                                                                              Fennec FEC-5CM: Sparing no expense, Corean used a Clan-
+      Morrigan 4/5: Morrigans were refitted with TSEMP weaponry         grade 275 XXL engine to free mass on the Fennec, allowing for an
+as soon as it became available. With standardized laser banks, the      upgrade of the PPC to large re-engineered lasers. The C3 master is
+4 is still considered one of the most effective TSEMP carriers of all   now a boosted system.
+time. The Morrigan 5 is geared towards long-distance engagements.
+                                                                              Griffin GRF-6S2: Replacing its LRMs with Clan-grade equiv-
+      Ocelot 4: A minor variant deployed just before the Second         alents allow this Griffin to retain performance while mounting a
+Combine-Dominion War features all-pulse weaponry.                       Boosted C3 slave.
+
+      Panther PNT-12KC: A dedicated raider, this Panther drops its            Mad Cat III 3/4/5: Clan Sea Fox's Mad Cat III proved a great
+MRM-10 and one heat sink for Boosted C3 and a lone medium laser,        seller after its troubled start. Numerous variants over the decades
+and is wrapped in the Combine's new ballistic-reinforced armor.         stayed true to the 'Mech's classic layout, with energy weapons
+                                                                        housed in arms and chin, and missile launchers riding on the shoul-
+      Cuirass CDR-2X/-2BC3: To counter both Kurita's ballistic-         ders.
+reinforced and glazed armor designs, a new model of the Cuirass
+was developed, equipped with double heat sinks, a heavy PPC and               Marshal MHL-3MC: With an MML-9 and TSEMP instead of the
+a small re-engineered laser. A further spotter variant mounts a         -2L's LRM-15 and large laser, the Marshal MHL-3MC is befitting of a
+boosted C3 slave and cluster of Magshots. Both feature vibroblades.     Colonial Marshal of the thirty-second century.
+
+      Dasher II 3/4: Following the commercial success of the Jade             Sun Cobra 2: Clan Sea Fox significantly modified the Sun Cobra
+Hawk, Clan Sea Fox produced flashier versions of their Dasher II for    with a larger engine and PPC weaponry. The biggest customer of
+mercenary and Solaris markets. One adds an ER PPC and crab-like         the design is House Davion.
+claws; the other uses hardened armor, improved jump jets and a
+chain whip to spectacular effect.                                             Thunder Fox TFT-F11: This Lyran Thunder Fox mounts a Clan
+                                                                        ER PPC in a head turret. A stunning amount of hardened armor
+      Targe TRG-3M: Nearly three decades after first designing the      makes the TFT-F11 a tougher target than many assault 'Mechs.
+Targe, Corsara redesigned the 'Mech around an XL engine. With
+simple but effective weaponry and cleaned up internals, the Targe             Grand Dragon DRG-10K: A derivative of the DRG-7K, the -10K
+is finally a reasonable fast support unit.                              debuted with ABA armor, allowing the signature 'Mech to remain
+                                                                        competitive in the thirty-second century.
+      Raptor II RPT-2X2: Since the turn of the century, some modi-
+fied -2X Raptor IIs have been used to deploy TSEMP.                           Kuma 4: This new Kuma mounts its ER large and two ER me-
+                                                                        dium lasers in head and legs. This enables it to effectively use some
+      Blackjack BJ-2r: Upon the introduction of the Re-engineered       leftover Kuma 3 weapon pods. HarJel II purchased from the Sea
+Laser many old Blackjacks were refit, resulting in a surprisingly com-  Foxes and spread over torsos and arms ensure the 'Mech's resilience.
+petitive defensive weapons platform.
+                                                                              Quickdraw QKD-9M: This factory-built derivative of the QKD-
+      Shadow Hawk IIC 9: Popular among Spirit Cat warriors, this        5Mr mounts heavier lasers, TAG and a larger LRM rack with deep
+refit of the older configuration 4 replaces the medium pulse lasers     ammunition bins.
+with a single ER model, freeing weight to mount an ER large laser
+in the left arm.                                                              Shadow Cat II 3/4: The lack of concentrated punch on early
+                                                                        Shadow Cats led to numerous variants. One attempt focused on
+      Ghost GST-50/-90: When Earthwerks investigated up-gun-            streak missiles, but the gold standard model simply swapped the
+ning the Ghost in the mid-3080s, the whole 'Mech was rebuilt with       HAG with a conventional Gauss rifle, dropping the laser.
+cheaper components. A popular variant after Gray Monday added
+a chainsaw when it was discovered that its sensor signature mim-              Ti Ts'ang TSG-10L: When rumors of Capellan heat-dissipating
+icked that of a Crosscut LoggerMech.                                    armor began filtering through intelligence circles, analysts antici-
+                                                                        pated its application in a new Ti Ts'ang. Removal of the jump jets to
+      Legionnaire LGN-2K: In 3128, Prefect Tormark ordered this         compensate for such significantly heavier armor is somewhat offset
+ammo-independent raider configuration from Achernar BattleM-            by a supercharger and chaff pod.
+echs of Cahokia. Replacing the rotary autocannon with an ER PPC
+allowed for upgrades to mobility, armor and targeting equipment.              Koschei KSC-6L: The Tikonov Guards take pride in the stay-
+                                                                        ing power of their Koscheis. Originally imported from Dunianshire,
+      Shockwave SKW-6H/-8X: At the turn of the century, the             Koscheis armed with Sniper cannons and batteries of medium lasers
+Shockwave received a new configuration sporting a heavy ultra           are now marching out of Earthwerks' line on Tikonov.
+autocannon and CASE, made possible via an XL gyro. The experi-
+mental -8X model appeared in the mid-3130s, mounting a Thumper                Shen Yi SHY-5B: Testing in the 3090s proved the Shen Yi even
+cannon but lacking integral CASE.                                       better at fire support than ambushing. Trading MRMs and pulse
+                                                                        lasers for LRMs, the -5B has since become the new standard model.
+      Trebuchet TBT-9R: Tvastar Enterprises has been producing
+the Regulan's beloved Trebuchet since the late-Jihad, originally              Thunderbolt TDR-10S: Developed by Lyran technicians from
+producing the TBT-3C and more recently this latest version. Sport-      captured Blakist TDR-9Ms, the -10S replaces the Light Gauss Rifle
+                                                                        with the bulbous muzzle of an ER large laser and an ER PPC.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/02: NTNU                       006 / 007
+
+New Tech, New Upgrades                                                               i
+
+      Archer ARC-9KC: A simple swapping out of the C3 slave for a               Emperor EMP-8L: A recent upgrade of the -7L makes use of cap-
+boosted model helps this Archer resist enemy ECM. Its centerline          tured re-engineered laser technology. Production continued uninter-
+light PPC is downgraded to an ER medium laser.                            rupted despite replacing the ER laser with a plasma cannon, because
+                                                                          all fittings were reused and no structural changes were required.
+      Gallant GLT-10-0: An evolutionary development, the -10-0
+is built around a resilient light engine. More focused than its pro-            Mad Cat Mk II 4/5/6: Development of the Mad Cat Mk II did
+genitor despite devoting less mass to weaponry, it utilizes large re-     not stop at the -Enhanced model. One popular variant was billed as
+engineered lasers, an enhanced MML launcher and remote sensors            a "Super Mad Cat", another dropped the missiles to add improved
+for urban combat.                                                         jump jets. At first proprietary like the Tiburon, these new `Mechs
+                                                                          were soon sold on the open market. The Mad Cat Mk II 6 exclusive
+      Warhammer WHM-8D2: This variant throws boosted C3 back              to Sea Fox officers has universal HarJel III protection.
+in Kurita's face. A Thunderbolt-5 replaces the Streak SRMs.
+                                                                                Onager 2: Three decades ago, the Shrike superseded the Ona-
+      Mangonel MNL-4S: Challenged to improve the MNL-3L while             ger as Clan Jade Falcon's premier ultra-mobile assault 'Mech. Most
+remaining cheaper than the MNL-3W, Arc-Royal MechWorks built              surviving Onagers were refitted by drastically cutting back their
+the -4S with heavier armor and Clan weapons, including a HAG/40.          jump capacity for bigger pulse lasers and HarJel II acquired from
+                                                                          the Foxes.
+      Maelstrom MTR-7K: When Telfar BattleMechs developed a
+new endo steel variant of the Maelstrom, the DCMS supplied Clan-                Banshee BNC-9S2: The Banshee BNC-9S received a sub-vari-
+tech ER PPCs and heavy lasers. Boosted C3 replaces the TAG, and a         ant that carries a Boosted C3 slave at the expense of SRMs and lasers.
+supercharger provides bursts of speed at critical moments.                A second light PPC bolsters its effectiveness at range.
+
+      Marauder MAD-9D: GM's restored Kathil plant builds few Bat-               Cygnus 4: Appearing not long after the Jihad, this simplified
+tleMechs, but such was the demand for their iconic Marauder that          Cygnus drops its targeting computer for improved autocannon and
+the factory once again produces it in significant numbers. The latest     laser weaponry, and maximized armor protection.
+version makes use of various advanced lasers tied to a radical heat
+sink system.                                                                    Peacekeeper PKP-2K: This Peacekeeper replaces the large la-
+                                                                          ser with a medium x-pulse weapon and sports ABA armor. Its C3
+      Prefect PRF-3R: The immense success of the Lament influ-            Emergency Master would have become the new standard had the
+enced a very recent overhaul of the Prefect, replacing the light en-      DCMS not started slowly moving away from conventional C3 in favor
+gine with an equivalent XL reactor to add another snub-nose PPC,          of boosted systems.
+TSEMP and a radical heat sink system.
+                                                                                Sagittaire SGT-14D: Based off the SGT-10X, the -14D uses
+      Sphinx 3/4: In the 3090s, the streamlined Sphinx 3 combined         endo-composite structure and downgrades the jump jets to mount
+the strengths of prior models, resulting in the incredibly powerful       large re-engineered lasers, a Boosted C3 slave and a radical heat
+machine becoming standard heavy 'Mech of Clan Nova Cat. Gar-              sink system.
+rison Clusters were issued a different model with pulse and heavy
+lasers. Clan Sea Fox still sells both.                                          Trebaruna TR-XH: More than twenty-five tons of hardened
+                                                                          armor encases the TB-XH, enabling it to shrug off withering volumes
+      Tundra Wolf 5: Clan Wolf produced a "pocket assault" variant        of enemy fire. The weaponry consists of an improved heavy Gauss
+of the Tundra Wolf when Tomahawk reintroduction stalled after the         rifle and a turret-mounted ER PPC, but comes at the cost of fragile
+Jihad. . Slowed to barely acceptable levels, it mounts heavy ballis-      internal components.
+tic weapons, and laser clusters on each arm. The later production
+model carries Gauss rifles.                                                     Atlas AS7-K4: A fearsome close-range fighter, this variant
+                                                                          pairs ER PPCs with a rotary autocannon. In the battle of Hesperus
+      Salamander PPR-7T: Geared to provide Lyran Boosted C3 net-          II, its above-average speed and thick armor often allowed it to close
+works with fire support, the PPR-7T sports a total of 40 ELRM tubes.      with and overwhelm Clan foes.
+It is always deployed with a dedicated bodyguard, as it is defense-
+less at ranges under 300 meters.                                                Berserker BRZ-D4: Defiance successfully included various in-
+                                                                          novations in their newest Berserker. It is sheathed in impact-resis-
+      Warhammer IIC 10/11/12: The Warhammer IIC remains one               tant armor for close-combat engagements. The bombast laser can
+of the most popular 'Mechs produced by Clan Sea Fox. The 10 was           be used to adjust the heat levels to the triple-strength myomers'
+inspired by an ancient Smoke Jaguar variant and features quad ER          ideal operating temperature. Jump jets further increase mobility.
+large lasers. The 11 is a "budget" hybrid model of traditional best
+sellers 4 and 8. The 12 is an offshoot of the 9, using traditional weap-        Grand Titan T-IT-N13M: Originally a field refit for Major Al Ha-
+onry protected by heat-dissipating armor.                                 wad of Stone's Coalition, its heavily armored systems proved their
+                                                                          worth in the fight for Terra. A popular commander's upgrade, it is
+      Longbow LGB-14C3: Boosted C3 replaces the head-mounted              seen today in Republic, League and mercenary forces.
+laser. Pilots have complained about the new cramped cockpit, but
+not the machine's increased accuracy.                                           Jupiter 4: Experimentation with captured Scyllas impressed
+                                                                          Jade Falcon techs so much that they sought to increase the speed
+      Omen 2: This upgrade of the Omen lacks the torso lasers and         of the Jupiter, which entailed exchanging the autocannons for small
+uses a reduced ATM launcher to add HarJel III to the body. The arm        Streak launchers.
+weaponry remains unchanged.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section02: NTNU
+
+New Tech, New Upgrades                                                 i
+
+      Marauder II MAD-4L: House Liao acquired a number of Ma-          ed PPC was replaced with a large re-engineered laser, an upgrade
+rauder IIs through unknown means. McCarron's Trading Company           so popular Boeing adopted it for production.
+refit the monstrous 'Mech based on Jihad-era modifications focus-
+ing on Gauss weaponry and stealth armor.                                     Stingray F-96R: The Stingray deploys a staggering three large
+                                                                       re-engineered lasers which can threaten the largest targets with
+      Titan TI-1Aj/r: NAIS performed limited experiments on the        advanced armor.
+original Titan in 3023. When Kressly restarted proper arms produc-
+tion for the RAF, those Davion specs were applied to the line. Simple        Troika CMT-7T: The Troika removes ER PPCs and lasers and
+double heat sink and CASE refits allow for the addition of a either    four double heat sinks to make room for an active probe, two large
+third PPC or jump jets.                                                re-engineered lasers and an aft-mounted medium model.
+
+      Xanthos XNT-6O/-7O: Featuring a mix of PPC, LRM and laser        DROPSHIPS
+weapons, the -6O was a very common Xanthos, though the speedier              Dragau II (3097): Modified to support the experimental Cas-
+-7O sporting Clan weaponry is more effective.
+                                                                       trum Pocket WarShip at the turn of the century, the Dragau II contin-
+      Diomede D-M3D-M: No less than a poor man's assault Bat-          ues to function as "spotter" for Republic naval C3 networks.
+tleMech, the D-M3D-M was built to circumvent a moratorium on
+BattleMech construction imposed by the Republic. Machine guns                Achilles (3088): The DCA completed its triumvirate of naval C3
+and lasers replace rivet guns and sprayers, while the left arm sports  DropShips with an upgrade of the Achilles in the late 3080s. Using
+an Imperator Gauss rifle.                                              new PPC and autocannon weaponry while retaining its powerful
+                                                                       thrust, it ranges ahead of Taihous and Nekohono'os to drive a wedge
+AEROSPACE FIGHTERS                                                     into enemy formations.
+      Sparrowhawk SPR-7Dr: Glazed armor is very effective on
+                                                                             Interdictor (3115): The Interdictor continues to serve as the
+aerospace fighters, but the debut of the re-engineered laser result-   mainstay of Republic combat DropShips. This naval C3 version is
+ed in several refits to defeat this armor. House Davion modified its   as effective as the SCC model, dropping only the nose-mounted
+SPR-7D variant by reducing the size of the ER lasers and replacing     VSP lasers.
+the pulse lasers with re-engineered models.
+                                                                             Tiamat II (3112): Removing the single Kraken-T launcher of
+      Sagittarii SGT-4R: Increased usage of modern armor was also      the Tiamat II freed enough mass to acco modate naval C3. Its weap-
+reason for the RAF to improve their staple fighter. The nose-mount-    onry remains impressive by any standards.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/03: RULES                    008 / 009
+
+Technological Advancements: 3145                                                   i
+
+      In the decades since the Jihad, military technology across the    shows how and when various new technologies and construction
+Inner Sphere continued to advance, despite the relative peace of        options offered in the Tactical Operations advanced rulebook (and
+those years. Though manufacturing slowed as the various realms          Field Manual: 3145) moved from its previous rules classifications and
+and Clans focused on rebuilding their infrastructure, few truly be-     into general, mainstream production. Where applicable, the years
+lieved that they had seen the end of war, and planned to be ready       each item was first considered prototyped under its current rules
+for the next Sphere-spanning conflict. Refinement of Jihad-era          class are shown (under the Prototyped column), followed by a year
+equipment thus became the order of the day, while innovators            of introduction when the item moved to its new classification (un-
+continued to tinker.                                                    der Introduced).
+
+      In terms of BattleTech game play, the rules classifications of    ESTIMATED INTRODUCTIONS
+various equipment--Tournament Legal, Advanced, and Experimen-                 Any year preceded with a tilde (~) reflects an estimated year
+tal--not only reflects the complexity of their rules, but also their
+availability to the manufacturers of the various in-universe factions.  of introduction, usually due to the fact that some factions gained
+Tournament Legal weapons, for example, are readily available to all     access to the technology or technique within a year or two before
+factions capable of a given technology base (Clan or Inner Sphere).     others. Exact dates of introduction by faction are beyond the scope
+Advanced weapons, meanwhile, are broadly available, but are ei-         of this product, but campaign game masters may approach such
+ther hardly to come by, or employ special rules that are not readily    estimated introduction years as an opportunity to slip in an item
+extrapolated from the core game rules of Total Warfare. Experimen-      of new technology up to 2 years before (or up to 3 years after) the
+tal weapons, meanwhile, reflect either extinct/disused technolo-        listed year. If randomness is desired, simply add (1D6 - 3) to the
+gies, or equipment still in the prototype phases--and thus are not      estimated year of introduction.
+available to mainstream manufacturing.
+                                                                        UNLISTED ADVANCED
+THE DARK AGE                                                            AND EXPERIMENTAL ITEMS
+TECHNOLOGY
+ADVANCEMENT TABLE                                                             Any Advanced- or Experimental-level equipment and items
+                                                                        not listed in this table are unaffected by the technology progres-
+      The technological advances of the BattleTech universe since       sion since the Jihad and remain unchanged as of 3145. Where listed,
+the Jihad brought many items and design options previously              the item's "Previous Class" represents its level as of 3090, in the wake
+classified as Experimental into the mainstream, while additional        of the Jihad era.
+items even managed to pass through their experimental and pre-
+production phases to see limited development. To reflect this, the            If an "NA" appears in the Previous Class column, the item did
+Dark Age Technology Advancement Table shown on pp. 215-218              not have a previous class. If an item listed as "NA" for a previous
+                                                                        rules class has a prototype date before 3090, it would be considered
+                                                                        Experimental-level equipment in all eras before and up to 3090.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section03: RULES
+
+Dark Age Technology Advancement Table                                                                           i
+
+Weapon/Item                          Previous Class    Prototyped     New Class  Introduced  Tech Base
+
+Active Probes                              Adv              3058           TL        3082         IS
+   Bloodhound AP                            Exp             3070          Adv        3109     IS/Clan
+                                           Adv       3057IS / 3058C        TL       ~3080     IS/Clan
+Actuator Enhancement Systems
+Angel ECM                                   NA             ~3100          Adv        3114         IS
+Armor                                       NA             ~3120          Adv        3131         IS
+                                           Adv              3070         Adv         3109       Clan
+   Anti-Penetrative Ablation                NA             ~3115         Adv     3123/3126C   IS/Clan
+   Ballistic Reinforced                     NA             ~3090         Adv         3103         IS
+   Ferro-Lamellor                          Exp       3072IS / 3074C      Adv        ~3096     IS/Clan
+   Heat-Dissipating                        Adv              3067           TL        3084         IS
+   Impact-Resistant                        Adv              3061           TL        3085       Clan
+   Modular                                 Exp              3065         Adv        ~3095         IS
+   Vehicular Stealth
+Artemis V Fire Control System              Adv             ~3070           TL        3073       Clan
+Artillery Cruise Missiles                  Exp              3073           TL        3104       Clan
+Autocannons
+   ProtoMech Autocannons                   Adv       ~3050IS / 3090C       TL        3110     IS/Clan*
+   Rotary AC/2/5 (Clan)                    Exp              3067         Adv         3079         IS
+BattleMech Melee Weapons                   Exp              3072         Adv         3087
+   Claws                                   Exp              3065         Adv         3091       Clan
+   Shield                                                                                         IS
+   Talons                                  Adv              3060           TL        3083
+   Vibroblade                              Adv       3066IS / 3061C        TL       ~3084         IS
+BattleMech/ProtoMech Motive Systems                                                           IS/Clan
+   Mechanical Jump Boosters                Exp              3073         Adv         3100
+   UMUs                                    Exp              3071         Adv         3099         IS
+C3 Systems                                 Exp              3072         Adv         3093         IS
+   C3 Boosted Master/Slave                 Adv       3064IS / 3062C        TL       ~3082         IS
+   C3 Emergency Master                                                                        IS/Clan
+   C3 Remote Sensor Launcher               Adv       3053IS / 3055C        TL       ~3080
+CASE II                                    Adv       3049IS / 3056C        TL       ~3079     IS/Clan
+Cockpit Systems                                                                               IS/Clan
+   Torso-Mounted Cockpit                   Adv              2630           TL       ~3120
+Coolant Pod                                Exp              2630         Adv        ~3130     IS/Clan
+Engines                                    Exp       3055IS / 3030C      Adv        ~3125     IS/Clan
+   Large (ICE)                                                                                IS/Clan
+   Large (XXL Fusion)                      Adv             ~3020           TL    3023/3052C
+   XXL Fusion                                                                                 IS/Clan
+Ejection Systems                           Exp       3067IS / 3059C      Adv        ~3115
+   Full-Head Ejection System                NA             ~3120          Exp        3136     IS/Clan
+HarJel Systems                              NA             ~3137          Exp        3139       Clan
+   BattleMech/Vehicle HarJel                                                                    Clan
+   HarJel II Self-Repair System            Adv              3059          TL         3083
+   HarJel III Self-Repair System           Adv              3057          TL         3082       Clan
+Lasers                                     Adv              3069          TL         3085       Clan
+   Chemical Lasers                          NA             ~3120         Adv         3130       Clan
+   ER Pulse Lasers                         Adv              3057          TL         3078
+   Improved Heavy Lasers                   Adv       3059IS / 3048C       TL        ~3079         IS
+   Re-engineered Lasers                                                                           IS
+   X-Pulse Lasers                                                                             IS/Clan
+Laser Anti-Missile System
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/03: RULES                               0010 / 0011
+
+Dark Age Technology Advancement Table                                                                                            i
+
+Weapon/Item                           Previous Class     Prototyped     New Class  Introduced       Tech Base
+Missile Launchers
+                                            Adv               3054           TL        3080              IS
+   Extended LRMs                            Adv               3057           TL       ~3079            Clan
+   Streak LRMs                              Adv              ~3060           TL        3064
+M-Pod                                       Adv               3060           TL    3081/3101C            IS
+PPC Capacitor                                NA              ~3195          Adv        3122          IS/Clan*
+Radical Heat Sink System
+Structure                                   Adv               3061           TL        3082              IS
+   Composite                                Adv        3067IS / 3073C        TL       ~3085
+   Endo-Composite                           Adv        3057IS / 3065C        TL       ~3084              IS
+   Reinforced                                                                                        IS/Clan
+Sub-Capital Weapons                         Adv       ~3068IS / ~3090C       TL    3073/3091         IS/Clan
+   Sub-Capital Cannons                      Adv       ~3068IS / ~3090C       TL    3073/3091
+   Sub-Capital Lasers                       Adv       ~3060IS / ~3070C       TL                      IS/Clan
+   Sub-Capital Missiles                     Adv                              TL       ~3072          IS/Clan
+Supercharger                                 NA                ES          Adv        ~3078          IS/Clan
+TSEMP Cannon                                 NA              ~3085         Adv         3109          IS/Clan
+TSEMP On-Shot                               Adv              ~3100           TL        3095
+VTOL Jet Booster                                                                      ~3078              IS
+Battle Armor Tech                           Exp                ES            TL                          IS
+   BA Angel ECM                             Exp                            Adv        ~3089          IS/Clan
+   BA C3 System                             Exp        3063IS / 3059C      Adv        ~3095
+   BA C3i System                            Adv               3073           TL       ~3095          IS/Clan
+   BA Mechanical Jump Boosters              Adv               3063           TL       ~3084              IS
+   BA Myomer Booster                        Adv               3070           TL        3085              IS
+   ER Pulse Lasers                          Adv               3072           TL        3082
+   Heavy Flamer                             Exp               3057         Adv         3073          IS/Clan
+   Laser Reflective Armor                   Exp              ~3070         Adv        ~3110            Clan
+   Reactive Armor                                             3074                    ~3110            Clan
+Heavy Weapons Ammunition                    Adv               3075           TL
+   Caseless AC Ammo                          NA                              TL    3079/3109C        IS/Clan
+   Armor-Piercing (ProtoMech AC)             NA               3056           TL        3105          IS/Clan
+   Flechette (ProtoMech AC)                 Exp              ~3095         Adv         3105          IS/Clan
+   Artemis V Missiles                                        ~3095                     3085
+Construction Options                        Adv               3061           TL                      IS/Clan*
+   Mixed Technologies                        NA                            Adv        ~3082            Clan
+   QuadVees                                 Exp                --          Adv         3135            Clan
+   Superheavy BattleMechs                   Exp              ~3130         Adv         3078            Clan
+   Superheavy IndustrialMechs               Exp               3077         Adv         2940
+   Tripod 'Mechs                             NA              ~2930         Adv         2602          IS/Clan
+   Tripod Superheavy BattleMechs            Exp              ~2585         Adv         2940           Clan**
+   Tripod Superheavy IndustrialMechs                         ~2930                     2940
+                                                             ~2930                                     IS**
+                                                                                                    IS/Clan**
+                                                                                                    IS/Clan**
+                                                                                                    IS/Clan**
+                                                                                                    IS/Clan**
+
+*Newly devised Clan tech version is identical to Inner Sphere version in every way.
+***Includes all requisite structural components (cockpits, structure, actuators, musculature, conversion equipment, and so on).
+
+KEY OF TERMS
+Rule Classes
+
+      Exp = Experimental Rules (Requires TO or FM:3145, but not in general production)
+      Adv = Advanced Rules (Requires TO or FM:3145, currently in general production)
+      TL = Tournament Legal (Compatible with TW and TM game play, currently in general production)
+Prototype Years and Tech Base
+      PS = Pre-Spaceflight
+      ES = Early Spaceflight
+      IS = Inner Sphere technology base (includes non-Clan Periphery realms)
+      C = Clan technology base (includes Homeworld Clans and Clan-controlled Inner Sphere regions)
+
+
+                   RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section03: RULES
+
+                                         New Design Quirks                      i
+
+      As with our most recent Technical Readouts, special notes are     Positive Quirk: Battlefists (2 points)
+now being provided for applicable units whose fluff or images sug-      Available to: 'Mechs
+gest additional features. These Design Quirks use the optional rules
+found in Strategic Operations (see pp. 193-199, SO), as well as few           The Battlefists Design Quirk applies only to BattleMechs and
+additional Quirks presented in this volume, Technical Readout: 3085,    IndustrialMechs that are equipped with hand actuators. This Quirk
+and select Experimental Technical Readouts (available online).          reflects 'Mechs that feature hands which are better designed for
+                                                                        melee combat as a consequence of their unique configuration
+      Design Quirks are an advanced game rule, with limited game        (such like the Awesome's mace-like fist, or the Pillager's sharpened
+balance, and so they are not appropriate for tournament play, nor       "knuckles"). This Quirk may be taken only once, even if the 'Mech
+are they reflected in a unit's Battle Value. Instead, these unique ef-  has two fists.
+fects would be far better suited to role-playing or campaign-based
+games, where greater in-universe depth is desired.                            A unit with Battlefists receives a -1 to-hit roll modifier when
+                                                                        making Punch attacks only.
+      Unless noted otherwise in the Quirk's rules, each Design Quirk
+may be taken only once per unit.                                        Positive Quirk: Compact 'Mech (1 point)
+                                                                        Available to: 'Mechs
+PROTOMECH DESIGN QUIRKS
+      Under the normal Design Quirks rules, ProtoMechs may not                The Compact 'Mech Design Quirk applies only to BattleMechs
+                                                                        and IndustrialMechs that also possess the Narrow/Low Profile De-
+select Design Quirks. If the players wish, however, several Design      sign Quirk, and is further limited to 'Mechs of medium weight (55
+Quirks suitable for BattleMechs and IndustrialMechs may also be         tons) or less. This Quirk describes a unit that is particularly slim in
+taken by ProtoMechs. These ProtoMech Design Quirks may be               stature, such as the Jackalope, and enables the 'Mech to share a
+found in the ProtoMech Design Quirks Table. The point costs for         BattleMech cubicle with another Compact 'Mech (so long as the
+ProtoMechs are the same as for 'Mechs.                                  combined tonnage of the two 'Mechs does not exceed 100 tons).
+                                                                        This can effectively enable a DropShip with limited 'Mech bays to
+PROTOMECH DESIGN QUIRKS TABLE                                           transport up to twice its usual capacity--that is, as long as all of the
+                                                                        transported 'Mechs feature this Design Quirk.
+Positive Quirks
+                                                                              The Compact 'Mech Quirk only provides this bonus for trans-
+Accurate Weapon          Improved Communications                        portation purposes; Compact 'Mechs cannot share the same cu-
+                                                                        bicle at the same time when undergoing maintenance or repairs.
+Distracting              Improved Sensors
+                                                                        Positive Quirk: Distracting (1 point)
+Easy to Maintain         Improved Targeting                             Available to: Battle Armor, 'Mechs, ProtoMechs, Vehicles, Fighters/
+                                                                        Small Craft
+Extended Torso Twist     Variable-Range Targeting
+                                                                              A unit with the Distracting Quirk is physically designed to in-
+Negative Quirks                                                         timidate (or confuse) its opponent with its appearance. Examples
+                                                                        include the fearsome visage of the Atlas BattleMech or the deliber-
+Ammunition Feed Problem  Obsolete                                       ately monstrous forms of the first-generation ProtoMechs, but can
+                                                                        also include units cosmetically designed to appear more heavily
+Bad Reputation           Poor Performance                               armed or deadly than they truly are, such as the Arbiter.
+
+Difficult to Maintain    Poor Sealing                                         A unit with the Distracting Quirk applies a +1 Special Source
+                                                                        modifier to any Morale Checks its opponents must make when using
+Exposed Weapon Linkage   Poor Targeting                                 the Tactical Morale rules (see pp. 211-213, TO). If using the Demoral-
+                                                                        izer Special Piloting Ability from A Time of War (see p. 225, AToW), the
+Hard to Pilot            Poor Workmanship                               Distracting Quirk adds a +1 modifier to the demoralizer's WIL score.
+
+Inaccurate Weapon        Prototype
+
+No Torso Twist           Sensor Ghosts
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/03: RULES                   0012 / 0013
+
+New Design Quirks                                                                   i
+
+Positive Quirk: Jettison-Capable Weapon (1 point)                            When a unit that uses its Overhead Arms in this fashion, it in-
+Available to: 'Mechs, Vehicles                                         stantly exposes itself to return fire. Attacks against a unit using its
+                                                                       Overhead Arms receive a +2 to-hit modifier if they pass through
+      Some units are equipped with mounted weapons that can be         the covering terrain--in addition to the normal +1 to-hit modifier
+jettisoned in combat and--if recovered--remounted on the same          for partial cover, but any hits that fail to strike the target's arm hit
+unit with ease. While this feature included early Star League-era      locations strike the covering terrain instead.
+attempts to develop handheld weapon mounts (as seen on the
+original BattleMaster, Wolverine, Griffin, and Phoenix Hawk designs),  Positive Quirk: Power Reverse (3 points)
+vehicles can also adapt this technology.                               Available to: Combat Vehicles (Tracked and Wheeled only)
+
+      A 'Mech or Vehicle can carry a maximum of two Jettison-Ca-             A Combat Vehicle with a Power Reverse Design Quirk has an
+pable Weapons, and must take the Jettison-Capable Quirk for each       improved transmission and gearbox specifically designed to enable
+weapon so equipped. Handheld Weapons may not receive this De-          as much power and acceleration when thrown into reverse as it
+sign Quirk, nor may any item mounted using pod technology (fixed       does in normal forward motion. This feature, only seen occasionally
+weapons on an Omni-unit may be Jettison-Capable, however).             in tracked or wheeled military-grade vehicles, enables the vehicle
+                                                                       to use Flank MP when moving backwards.
+      A Jettison-Capable Weapon may be dropped in combat using
+the basic rules for Dumping Ammunition (see p. 104, TW), except              Aside from being able to employ Flank MP in reverse, all other
+there is no risk of explosion from the jettisoning weapon, and thus    movement and turning costs for backwards movement remain in
+there are no special effects when a unit jettisoning its weapons is    effect for a unit with Power Reverse, as so elevation change prohibi-
+struck from the rear. Jettisoning an ammunition-dependent weap-        tions remain in effect. If, for any reason, a unit with Power Reverse
+on does not also jettison its ammunition. Treat any untouched criti-   must make a Piloting Skill roll when moving in reverse, apply a +1
+cal locations for a Jettison-Capable Weapon as a Roll Again result if  modifier to the target number, reflecting the awkward visibility and
+they are struck after the weapon is jettisoned.                        control of this movement.
+
+      A jettisoned weapon's location should be racked in campaign      Positive Quirk: Rumble Seat (0 points)
+play, as it can be recovered and re-mounted on the unit later using    Available to: 'Mechs, Vehicles, Fighters/Small Craft
+the same rules and time spent as an ammunition reload (though any
+critical hits the weapon may have sustained before being jettisoned          'Mechs, Vehicles, fighters, and other small aerospace craft are
+will still need to be repaired). As with dumped ammunition--and        generally built with only enough seating for their operators, but
+unlike truly independent Handheld Weapons--jettisoned weapons          some may contain a spare seat in their control areas in which a
+may not be picked up and used by other units.                          passenger (or observer/instructor) may ride along. This Design
+                                                                       Quirk may not be taken by any unit that employs a Small Cockpit,
+Positive Quirk: Overhead Arms (2 points)                               Torso-Mounted Cockpit, has the Cramped Cockpit Design Quirk, or
+Available to: 'Mechs                                                   is classified in the Light or Ultra-Light weight class.
+
+      'Mechs equipped with overhead arms--such as the Clan                   A unit with a Rumble Seat has a single extra seat available in
+Fire Moth--can deliver ranged, direct-fire attacks while hiding al-    its command area (cockpit or crew cabin) suitable to carry one pas-
+most completely from view behind a large enough obstruction.           senger in relative comfort. This seat is typically devoid of controls,
+This Design Quirk cannot be combined with the Low-Mounted              and so this passenger may not control the unit (but may have access
+Arms Quirk, nor can it be taken by any 'Mech that either does          to the unit's sensors, and may even possess the ability to shut down
+not have arms, or lacks any form of direct-fire ranged weaponry        the unit in the event of an emergency--a feature commonly used in
+in said arms.                                                          training units). The passenger is susceptible to the same damage for
+                                                                       any hits taken to the pilot/commander, but the seat is not ejection-
+      A unit with Overhead Arms can fire its direct-fire weapons over  capable (though it may be part of a cockpit that features a Full Head
+any terrain feature that stands equal in height to the 'Mech itself    Ejection system or a vehicle with a Combat Vehicle Escape Pod).
+(such as a hill or building 2 levels high). Because this still blocks
+LOS as far as the 'Mech's sensors are concerned, any such attacks            A unit without a rumble seat must pay for passenger space in
+by these weapons will receive a +2 to-hit modifier. Friendly spotters  tonnage, as appropriate to the unit's construction rules.
+cannot assist with this type of attack.
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/section03: RULES
+
+New Design Quirks                                                            i
+
+Negative Quirk: Illegal Design (0 points)                                          A unit with Low-Mounted Arms fires its arm-mounted weap-
+      Available to: All                                                      ons as if they are actually mounted in the 'Mech's legs, even though
+      Units designed with this Quirk do not follow the existing con-         these arms still rotate with the torso position. As a result, these
+                                                                             weapons may be blocked from firing by partial cover such as low
+struction rules for some reason, achieving effects that are not nor-         hills and buildings. By the same token, attacks against units with
+mally allowed in game-play, and which can fail spectacularly at any          Low-Mounted Arms that pass over partial cover cannot strike the
+moment. These units should not be employed unless all players                'Mech's arms either, and instead will strike the covering terrain.
+agree. (Note: Even in an Illegal Design, the total weight and criti-
+cal space of all components used in the design must fit within the                 'Mechs with the Low-Mounted Arms Quirk that are partially
+design's stated tonnage and critical space; the Law of Conservation          submerged in water features may fire their arm-mounted weap-
+of Mass is absolute, even in this context.)                                  ons at other submerged (or partially-submerged) units below the
+                                                                             waterline.
+      If employed, the opposing player may roll 2D6 to determine if
+the unit with this Quirk suffers a catastrophic failure once every 6         Negative Quirk: Nonfunctional Item (5 points)
+turns of combat. On a result of 6 or higher, such catastrophic failure       Available to: All
+occurs in 1D6 of the unit's hit locations (using the Front/Back Hit Loca-
+tions Table). A Critical Hits check is then made for each failure location         A unit possessing this quirk has one or more components or
+determined, applying a +4 modifier to the roll result. On any modified       pieces of equipment that simply does not work. No amount of re-
+roll result of 13+, the location suffers complete collapse if it is an arm,  pairs or replacement will correct this issue; the unit must be rede-
+leg, head, wing, main gun, or turret. This will destroy all items within     signed from the ground up to solve the problem.
+(and any explosive components checks should be made as appropri-
+ate for location destruction). If the affected location is none of the             A unit can have multiple Nonfunctional quirks, but each must be
+above, it suffers 4 critical hits, determined as normal.                     assigned to the specifically non-operational components they possess.
+
+      Illegal units suffer an additional +4 target number modifier to re-    Negative Quirk: Obsolete (4 points)
+pair or replace any damaged or destroyed components, and double              Available to: All Units
+all repair and maintenance times for work performed on them. If an
+Illegal unit repair fails, the item gains the Nonfunctional Quirk as well.         A unit with the Obsolete Quirk is completely out of production,
+                                                                             and parts for the same are extremely scarce. Examples of this in-
+      Finally, because they are technically failures at the time of pro-     clude Land-Air 'Mechs after 3050, the ICR-1X Icarus BattleMech, and
+duction, Illegal units should also receive the Obsolete Design Quirk         most Inner Sphere WarShips after the Jihad. Though still service-
+(see pp. 222), with the year of their obsolescence determined to be          able--and maybe even effective--an obsolete unit is extremely dif-
+the same as their year of introduction.                                      ficult to maintain after its parts sources go silent, forcing technicians
+                                                                             to resort to jury-rigging and hand-machining even the most basic
+Negative Quirk: Low-Mounted Arms (2 points)                                  structural parts and electronics to keep it battle worthy.
+Available to: 'Mechs
+                                                                                   A unit with the Obsolete Quirk cannot have any variants in
+      'Mechs equipped with extremely low-mounted arms--such as               active production, and must note the year in which its production
+the Clan Dark Crow--have mounted their arms far too low to take              ceased as part of the Quirk. After that, the unit will become increas-
+advantage of the 'Mech's height advantage. This Design Quirk can-            ingly hard to maintain, and its resale price will drop (for anyone
+not be combined with the Iverhead Arms Quirk, nor can it be taken            except antique collections, that is). To reflect this, for every 15 years
+by any 'Mech that either does not have arms, or lacks any form of            after production of an obsolete unit ceased, any rolls to repair or
+weaponry in said arms.                                                       replace equipment on the unit--or to even locate said parts--will
+
+
+RECORD SHEETS: 3145 NEW TECH, NEW UPGRADES/03: RULES                       0014 / 0015
+
+New Design Quirks                                                                       i
+
+suffer a +1 target number increase (to a maximum of +5). In addi-          Negative Quirk: Poor Sealing (2 points)
+tion, for every 20 years after production of an obsolete unit ceased,      Available to: 'Mechs, ProtoMechs, Vehicles, Battle Armor
+the resale cost (but not the purchase cost) will decrease by 10 per-
+cent (to a minimum of 50 percent.                                                A unit with the Poor Sealing Design Quirk suffers from imper-
+                                                                           fections in its structural and armor design that make it more sus-
+      A unit that somehow comes back into production after be-             ceptible to leaks and other failures in hostile environments. In any
+coming obsolete automatically negates this Quirk 10 years after            situation where a unit much check for hull breaches and/or flooding
+returning to production.                                                   (such as suffering damage while operating in vacuum, toxic envi-
+                                                                           ronments and underwater), this Quirk adds a modifier of +2 to the
+      Note that an obsolete unit may still receive additional modi-        roll when making a Hull Breach check. If the unit would otherwise
+fiers for other Design Quirks such as Difficult to Maintain, Easy to       not be susceptible to hull breaches, consider it to have a base Hull
+Maintain, and Non-Standard Parts.                                          Breach TN of 12 before applying this modifier.
+
+Negative Quirk: Oversized (3 point)                                              In addition to the above, a unit with Poor Sealing must also
+Available to: 'Mechs, Combat Vehicles, Support Vehicles                    make a Hull Breach check when first entering a hostile environment
+                                                                           (such as exiting a DropShip into vacuum or toxic atmospheres,
+      The Oversized Design Quirk applies only to BattleMechs, In-          when entering water, or when becoming completely submerged
+dustrialMechs, Combat Vehicles, and medium-sized Support Ve-               in water). Failure will result in a flood to a random location that
+hicles. It cannot be combined with the Narrow/Low Profile Design           is exposed to the hostile environment (use the appropriate Front
+Quirk, and is further limited to 'Mechs of heavy weight (60 tons)          Locations Table to determine the affected area).
+and larger. This Quirk describes a unit that has been built physically
+larger than the norm, such as the Scylla.                                  Negative Quirk: Static Ammo Feed (2 points)
+                                                                           Available to: All Units
+      Ranged attacks against an Oversized unit receive an additional
+-1 to-hit modifier, and any Piloting Skills required of an Oversized             A unit with the Static Ammo Feed system uses a very crude
+unit to avoid damage when passing through buildings or boarding            or minimized form of ammunition feed for its ballistic weapons
+a DropShip suffer a +1 target number modifier as well.                     that renders the weapon incapable of switching between multiple
+                                                                           ammunition bins. It is most commonly seen in 'Mechs that feature
+      Furthermore, Oversized 'Mechs and vehicles find it harder to use     exposed ammunition feeds, such as the Blade or the Cygnus, and
+covering terrain effectively. When positioned behind any obstruc-          thus often occurs in conjunction with the Exposed Weapon Link-
+tion of equal height (such as a level 1 hill or building for Oversized     age Quirk. This Quick cannot be applied to energy weapon types.
+vehicles, or a level 2 hill or building for a standing Oversized 'Mech)
+the Oversized unit may be attacked as though they are standing be-               The Static Ammo Feed Quirk must be taken for each affected
+hind partial cover instead. (The Oversized unit may not, however, fire     weapon type the unit carries, though it can cover multiple weapons
+over this obstruction itself, unless it has some other special ability     of that type at the same time. Thus, a unit with two Autocannon/10s
+to do so, such as the Overhead Arms Design Quirk.) In addition, an         and two Autocannon/5s would need two Static Ammo Quirks to
+Oversized unit using partial cover may still be struck in a concealed      account for all four weapons having this issue, if desired--one for
+hit location, despite the normal partial cover rules. To determine if the  the AC/10s and the other for the AC/5s.
+covering terrain fails to protect the Oversized 'Mech, roll 1D6 when
+the hit location result returns a concealed hit location (such as the            Weapons covered by this Quirk will be unable to switch be-
+legs of an Oversized 'Mech standing behind a 1-level hill, or any body     tween different ammunition types, even if they possess the Switch-
+location of an oversized 'Mech lying prone behind a 1-level hill). If the  able (S) feature. Thus, all ammunition carried for a weapon with a
+roll result is 6, the Oversized unit is struck in the concealed location.  Static Ammo Feed must be of the same type throughout play.
+
+
+BATTLETECH ERAS                                                                CIVIL WAR (3062, 3067)
+                                                                                  The Clan threat is eventually lessened with the
+   The BattleTech universe is a living, vibrant entity that grows each year
+as more sourcebooks and fiction are published. A dynamic universe, its         complete destruction of a Clan. With that massive
+setting and characters evolve over time within a highly detailed continu-      external threat apparently neutralized, internal con-
+ity framework, bringing everything to life in a way a static game universe     flicts explode around the Inner Sphere. House Liao
+cannot match.                                                                  conquers its former Commonality, the St. Ives Com-
+                                                                               pact; a rebellion of military units belonging to House
+   However, the same dynamic energy that makes BattleTech so compel-           Kurita sparks a war with their powerful border enemy, Clan
+ling can also make it confusing, with so many sourcebooks published            Ghost Bear; the fabulously powerful Federated Commonwealth of House
+over the years. As people encounter BattleTech, get hooked and start to        Steiner and House Davion collapses into five long years of bitter civil war.
+obtain sourcebooks, they need to know where a particular sourcebook is
+best used along the BattleTech timeline.                                       JIHAD
+                                                                                  Following the Federated Commonwealth Civil
+   To help quickly and easily convey the timeline of the BattleTech uni-
+verse--and to allow a player to easily "plug in" a given sourcebook--          War, the leaders of the Great Houses meet and dis-
+we've divided BattleTech into five major eras. (For those that own the Bat-    band the new Star League, declaring it a sham. The
+tleTech Introductory Box Set, the year dates in parentheses following each     pseudo-religious Word of Blake--a splinter group of
+era's title correspond to the maps found in the Inner Sphere at a Glance       ComStar, the protectors and controllers of interstellar
+sourcebook.)                                                                   communication-- launch the Jihad: an interstellar war
+                                                                               that will ultimately pit every faction against each other
+STAR LEAGUE (2570)                                                             and even against themselves, as weapons of mass destruction
+   Ian Cameron, ruler of the Terran Hegemony,                                  are used for the first time in centuries while new and frightening tech-
+                                                                               nologies are likewise unleashed.
+concludes decades of tireless effort with the
+creation of the Star League, a political and                                   DARK AGE (3081+)
+military alliance between all Great Houses and                                    Under the guidance of Devlin Stone, the Republic
+the Hegemony. Star League armed forces im-
+mediately launch the Reunification War, forcing                                of the Sphere is born at the heart of the Inner Sphere
+the Periphery realms to join. For the next two centu-                          following the Jihad. One of the more extensive
+ries, humanity experiences a golden age across the thou-                       periods of peace begins to break out as the 32nd
+sand light-years of human-occupied space known as the Inner Sphere.            century dawns. The factions, to one degree or an-
+It also sees the creation of the most powerful military in human history.      other, embrace disarmament and the massive armies
+                                                                               of the Succession Wars begin to fade. However, in 3132
+SUCCESSION WARS                                                    eventually  eighty percent of interstellar communications collapses,
+(3025, 3030, 3040)                                                             throwing the universe into chaos. Wars almost immediately erupt and
+                                                                               the factions begin rebuilding their armies.
+   Every last member of First Lord Richard
+Cameron's family is killed during a coup                                       SOURCEBOOKS
+launched by Stefan Amaris. Following the
+thirteen-year war to unseat him, the rulers                                       As Catalyst Game Labs continues to publish new BattleTech products
+of each of the five Great Houses disband the                                   (and reprint previously published products), easy reference logos--cor-
+Star League. General Aleksandr Kerensky departs                                responding to those above--will be printed directly on their back covers.
+with eighty percent of the Star League Defense Force                           This will allow retailers and players alike to know at a glance what eras are
+beyond known space and the Inner Sphere collapses into                         covered by a given product. For additional ease of reference, era logos
+centuries of warfare known as the Succession Wars that will                    will also appear on product's sell sheet, online products page and so on.
+result in a massive loss of technology across most worlds.
+                                                                                  Note that if a Catalyst Game Labs' BattleTech product does not con-
+CLAN INVASION                                                                  tain an era logo, then it is considered a core rulebook or supplement to
+(3052, 3057)                                                                   be used across all eras, such as the Introductory Box Set, Total Warfare
+                                                                               and so on.
+   A mysterious invading force strikes the core-
+ward region of the Inner Sphere. The invaders,
+called the Clans, are descendants of Kerensky's
+SLDF troops, forged into a society dedicated to
+becoming the greatest fighting force in history.
+With vastly superior technology and warriors, the
+Clans conquer world after world. Eventually this out-
+side threat will forge a new Star League, something hun-
+dreds of years of warfare failed to accomplish. In addition,
+the Clans will act as a catalyst for a technological renaissance.
+
+
+BATTLE ARMOR
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VEHICLES
+
+
+   O OO O O O                         O
+      O      O O OO
+         OOOO
+      O OOO
+             OOO                   O
+
+      O O O OO
+      O      OO                 O
+             OO
+      O      OO                    O
+                                   O
+      O                      O
+         O
+O        O                   O           O
+                                O
+      O
+
+   O                                  O
+
+O                                        O
+                                      O
+O
+
+   O                                  O
+
+O                 O       O            O
+     O         O       O          O
+             O       O
+  O                                  O
+  O                                  O
+                                  O
+      O                           O
+     OO                        O
+                             O
+          O
+       O
+
+
+    OOOOO
+   OOOOOOO
+
+            OOO
+
+   O           O
+   OO        OO
+   OOO     OOO
+   OOO     OOO
+   OOO     OOO
+
+O                 O
+
+        O
+        O
+        O
+        O
+        O
+        O
+        O
+
+
+   OO                      OO
+
+                   O  O
+
+                              O
+
+   O                  O                 O
+                                 O
+      O               O
+
+      O                       O
+
+O                                          O
+
+O               O                       O
+                                 O
+         O      O          O
+
+      O OO
+                O
+
+   O               O               O
+             O          O     O
+
+        O
+
+
+   OO                      OO
+
+                   O  O
+
+                              O
+
+   O                  O                 O
+                                 O
+      O               O
+
+      O                       O
+
+O                                          O
+
+O               O                       O
+                                 O
+         O      O          O
+
+      O OO
+                O
+
+   O               O               O
+             O          O     O
+
+        O
+
+
+   O      OO OO O O
+                O
+   O         O        O
+   O         O        OO
+    O        O
+ O              O
+                   O           O
+  O                            O
+O               O        O
+          O
+    O                             O
+                      O
+          O
+
+                               O
+
+                                  O
+
+                               O
+
+O                                  O
+       O                    O
+       O                    O
+
+   O                             O
+
+OO           OO             O
+OO              O     OO
+       O     OO          O
+
+
+O O OOO OO OO OOO O
+             O OO O
+             O OO
+   O  OO O O O O            O
+
+             O OO
+             OO
+O         O O OO O             O
+                                  O
+O     O OO               O
+
+O         O           O  O        O
+
+O     O                        O
+
+O                              O
+
+   O                        O  O
+
+O                           O
+   O
+
+O                              O
+
+  O            OOO            O
+       O         OOO     O
+
+O            OOO                O
+       O         OOO     O
+
+O            OOO                O
+                 OO
+      O                    O
+
+   OO        OO          O
+   OO        O        OO
+      O      OO       O
+
+
+   O OOO O OO O O O
+      O OO O OO O O
+   O O O O O O OO O
+   O O OO O O O O
+      O O OO O OO O
+      O  OO O O      O
+      O O O OO O O O
+      O  O OO        O
+O O O O OO O O O O
+   OO                OO
+                     OO
+   OO                OO
+OO
+O                          O
+                        O
+   O                    O
+   O
+O                          O
+                           O
+O                        O
+O
+O                        O
+                        O
+   O
+
+OO         OO O O    OO
+     O   O O OO O    O
+         OOOOO       OO
+OO                   O
+     O     OO O O O  OO
+         O OO O O
+OO                        O
+ O         OOOO
+
+   OOOO OOO O
+     OO OOO OO
+
+   O OOO OOO
+
+
+   OO O O O O O O
+               O O O O OO
+      O OO O O O              O
+            OO OOO
+      O O OOO O
+      O        OOO            O
+               OOO O
+         O     OOO            O
+      O
+O           O OO        O        O
+                        O        O
+O           O              O
+         O
+O                                   O
+                              O
+      O                             O
+O
+   O                             O
+                                 O
+   O                          O
+   O
+
+   O                             O
+
+O                OOOO              O
+     O           OO OO        O
+     O           OOOO         O
+               O OOO
+  O              OO OO          O
+     O         OOOO           O
+
+O                                  O
+   O                            O
+
+   OOO            OO
+   OOO            OO
+   OOO            OO
+
+
+   OO O O O O O OO
+            O O O OO
+          O  O  O  OO       O
+      O      O OOO
+
+   O O OO OOOOOO O O
+   O            OO             O
+    O O OO O O O
+   OO OO OO
+O         O              O        O
+                    OO
+      OO                    O
+    O
+O                                 O
+                            O
+    O                             O
+O
+    O                       O
+                            O
+    O
+
+   O                           O
+
+O              OO O O              O
+  O          O O OO O            O
+             OOOOO          OO
+OO                          O
+       O       OO O O O          O
+             O OO O O            O
+  O                              O
+   O           OOOO
+   O
+
+   OOOOO OOO
+   OO OOOO OO
+
+     OOO OOOO
+
+
+   OO O O O O O O
+          O O O O O OO
+      O OOO OO O
+              OO OO
+   O OO OOO O
+        O     OOO         O
+   O          OO O             O
+   O O OO
+                       OO
+   O O OOO O O
+O          O           O          O
+                    OO
+      OO                  O
+   O
+O                                 O
+                          O
+   O                              O
+O
+   O                      O
+                          O
+   O
+
+   O                      O
+
+O               OOO              O
+  O           OOO O            O
+                          OO
+OO              OO OO     O
+       O      O OO O           O
+              OO OO            O
+  O                            O
+   O            O OO
+   O
+
+   OO O O O O
+   OO O O O O
+   OO O O O O
+
+
+   O OO O O O               O
+      O        OOO    O
+            OO O O
+               OOO       O
+      O     OO O O
+                       O
+      OO OO OO O         O
+      O        OO        O
+               OO           O
+   O                        O
+   O        O      O
+                       O
+   O     O                   O
+                                O
+O
+
+      O               O
+                      O
+      O
+
+O                        O
+
+  O           OO O     O
+  O         O O OO      O
+  O                     O
+              O OO    O
+    O         OO OO
+O             OO O         O
+              OO O    O
+     O
+
+   OO O OO O O
+     O O OO O O
+
+   O O OO O O
+
+
+   O OOO O O OO                O
+              O     O
+   O OO O O O                  O
+                 O     O     O
+      O             O
+           O              O       O
+O O O O O O                  O
+      O                      O
+      O
+   O                            O
+O                                  O
+
+   O                         O
+
+O                                    O
+
+O                            O
+
+   O            OO O              O
+        O     O O OO         O
+
+   O            O OO              O
+   O            OO OO             O
+                OO O           O
+      O         OO O
+
+   OO OO OO O
+   O OO O OO O
+
+     O OO OO O
+
+
+   OO O O O O O O
+               O O O O OO
+   O OO O O O          O
+           OO OOO
+           O OO OOO O O O
+   O
+        O
+   O O OOO O O
+   O       OOO         O
+           OO
+OO                     OO
+                OO
+   OO                  OO
+OO
+OO                     OO
+                           O
+O                      O
+   O
+O                          O
+                       O
+   O                   O
+   O
+
+ O           OO O OO         O
+   O         O O OO O      O
+           O O OO O    OO
+OO           OO O OO        O
+  O          O OO O O       O
+  O        O OO O O    OO
+                         O
+OO
+      O                       O
+
+ O
+
+   OOOOOOOOO
+     OOOOOOOO
+
+   OOOOOOOO
+
+
+   O      OOO       OO
+     O       O   O OO
+     O    O O OO O O O
+          O OO O O O O
+   O      O OO O O O O
+    O        OO     O
+
+       O  O      O  O   O
+    O
+     O                 O     O
+O
+     O                    O  O
+O
+  O                    O
+     O
+
+O                          O
+
+O           OOOO           O
+O             OOOO         O
+                    O
+       O  OOOO             O
+O             OOOO  O
+                           O
+       O  OOOO           O
+O             OOO
+
+   O
+
+   OO O O O O
+   OO O O O O
+   OO O O O O
+
+
+   O OO    O O O OO
+   OO      O O O OO
+   O OO    O OO           O
+   O       OO OO O
+           O O OO
+        O  OO O           O
+    OO     O OO O
+    OO     OO OO
+           OO O O O
+       OO             OO
+OO                    OO
+OO                    OO
+O                            O
+                          O
+  O                       O
+  O                       O
+  O                       O
+  O                       O
+    O                     O
+   O
+
+O            OOOO OO         O
+  O        O OOO OOO       O
+           OOO OOO O  OO
+OO         O OOO OOO       O
+  O        OOO OOOO   OO
+                        O
+OO           OOO OOO
+      O                      O
+
+ O
+
+OO O OO O OO O O
+OO O OO O OO O O
+OO O OO O OO O O
+
+
+   O OOOOO                O
+      O OO O O O OOO
+   O       OOOO           O
+           OOOOO O
+   O  O O O O O OO
+
+   O       OOO             O
+        O  OOO        O
+   O O OOO O O
+   O O OO O O O
+      OO              OO
+                      OO
+OO                    OO
+OO
+O                             O
+                          O
+   O                      O
+   O
+   O                      O
+                          O
+O                         O
+   O
+   O                      O
+
+O            OO OO O         O
+  O          OO O OO       O
+           O OO O OO  OO
+OO           OO OO O       O
+  O        O OO O OO  OO
+           O O OO O     O
+OO
+      O                      O
+
+ O
+
+   OO OO OO O OO OO
+   O OO OO O OO OO O
+
+     OO OO O OO OO O
+
+
+O OO O O O O OO O
+             O     OO
+   OO OO O O O OO
+             O     O
+             O     O
+O               O           O
+                      O        O
+O         O     OO       O
+      O
+O         O           O        O
+                         O
+      O                        O
+O
+O                              O
+
+   O                        O  O
+
+O                           O
+   O
+
+O                           O
+
+  O                           O
+       O                 O
+
+O                               O
+       O                 O
+
+O                               O
+
+   O                        O
+
+   OOOO OOO O
+     OO OOO OO
+
+   O OOO OOO
+
+
+   O OOOOO                O
+      O OO O O O OOO
+   O       OOOO           O
+           OOOOO O
+   O  O O O O O OO
+
+   O       OOO             O
+        O  OOO        O
+   O O OOO O O
+   O O OO O O O
+      OO              OO
+                      OO
+OO                    OO
+OO
+O                             O
+                          O
+   O                      O
+   O
+   O                      O
+                          O
+O                         O
+   O
+   O                      O
+
+O            OOOOO O         O
+  O        OOO OOOO        O
+           OOOO OOOO  OO
+OO         O OOOO OO       O
+  O        O OOOO OO  OO
+           OOO OOOO     O
+OO
+      O                      O
+
+ O
+
+   OO O OO O OO O O
+   OO O OO O OO O O
+   OO O OO O OO O O
+
+
+   O OOOOO                O
+      O OO O O O OOO
+   O       OOOO           O
+           OOOOO O
+   O  O O O O O OO
+
+   O       OOO             O
+        O  OOO        O
+   O O OOO O O
+   O O OO O O O
+      OO              OO
+                      OO
+OO                    OO
+OO
+O                             O
+                          O
+   O                      O
+   O
+   O                      O
+                          O
+O                         O
+   O
+   O                      O
+
+O            OOOOO O         O
+  O        OOO OOOO        O
+           OOOO OOOO  OO
+OO         O OOOO OO       O
+  O        O OOOO OO  OO
+           OOO OOOO     O
+OO
+      O                      O
+
+ O
+
+   OO O OO O OO O O
+   OO O OO O OO O O
+   OO O OO O OO O O
+
+
+   O O OOO OO OOO OOO O
+         OO OO OO OOOO
+   O O OOO OO OOO O
+      O O OOO OOO O
+   O OO OOOO OO O
+   O O OO OOO O O O
+      O O OOO OO O O
+OO       OOO O      OO
+   O O OO OOO O O
+   OOO              OOO
+                    OO O
+O OO                OO
+   OO
+O                             O
+                           O
+   O                    OO
+OO
+      O                 O
+                           O
+O                          O
+O
+O                          O
+                           O
+   O                       O
+O
+         OOOO OO
+O O O OOO OOO O O
+O        OOO OOO O         O
+         O OOO OOO
+OO       OOO OOOO       OO
+           OOO OOO  OO
+OO                         O
+   O
+OO                      OO
+
+   OO O OO O OO O O
+   OO O OO O OO O O
+   OO O OO O OO O O
+
+
+   O O OO OO OO OOO O
+         OOO OO OO O O
+   O     O OO OO OO O
+      O OO OO OO O O
+   O     O OO OO O O
+         OO OO O O O
+   OO      OO OO O O
+     OO  O OO O     OO
+OO
+   O O O OO O O O
+   OOO            OOO
+                  OO O
+O OO                OO
+   OO
+O                             O
+                           O
+   O                    OO
+OO
+      O                 O
+                           O
+O                          O
+O
+O                          O
+                           O
+   O                       O
+O
+         OOOOOOO
+         OOOOOO O O O
+OO       OO OOOOOO         O
+O
+OO       OOOO OOOO      OO
+         OOOOO OOO
+OO       O OOOOOO   OO
+                           O
+   O                    OO
+OO
+
+   OOOOOOOOO
+     OOOOOOOO
+
+   OOOOOOOO
+
+
+   O O OOO OO OOO OOO O
+   O OO O O OO OOOO O
+    O O OO OOO OO O
+    O OOO OOO OO O
+   OO OOOO OOO OO
+    OO OOO OOO OO
+   OO O OO OOO O OO
+O OO O OOO              OO O
+O OO O OO OOO O OO O
+OO O O               O O OO
+                     OO OO
+   OO OO                OO
+OO
+OO                      OO
+                        OO
+OO                      OO
+OO
+OO                      OO
+                        OO
+OO                          O
+O
+O                           O
+                        OO
+OO                      O
+O
+          OOO OO OO
+
+O OO        OO OO OO O  OO O
+          OO OO OO OO   OO
+OO        OO OO OOO
+          OO OO OO OO
+O OO        OO OOO OO   OO O
+                        OO
+OO        OO OO OO OO   OO
+OO          OO
+
+ OO                     OO  O
+
+O
+
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOO
+
+
+   O O OOO OO OOO OOO O
+   O OO O O OO OOOO O
+    O O OO OOO OO O
+    O OOO OOO OO O
+   OO OOOO OOO OO
+    OO OOO OOO OO
+   OO O OO OOO O OO
+O OO O OOO              OO O
+O OO O OO OOO O OO O
+OO O O               O O OO
+                     OO OO
+   OO OO                OO
+OO
+OO                      OO
+                        OO
+OO                      OO
+OO
+OO                      OO
+                        OO
+OO                          O
+O
+O                           O
+                        OO
+OO                      O
+O
+          OOO OO OO
+
+O OO        OO OO OO O  OO O
+          OO OO OO OO   OO
+OO        OO OO OOO
+          OO OO OO OO
+O OO        OO OOO OO   OO O
+                        OO
+OO        OO OO OO OO   OO
+OO          OO
+
+ OO                     OO  O
+
+O
+
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOO
+
+
+   O O OOO OO OOO OOO O
+   O OO O O OO OOOO O
+    O O OO OOO OO O
+    O OOO OOO OO O
+   OO OOOO OOO OO
+    OO OOO OOO OO
+   OO O OO OOO O OO
+O OO O OOO              OO O
+O OO O OO OOO O OO O
+OO O O               O O OO
+                     OO OO
+   OO OO                OO
+OO
+OO                      OO
+                        OO
+OO                      OO
+OO
+OO                      OO
+                        OO
+OO                          O
+O
+O                           O
+                        OO
+OO                      O
+O
+          OOO OO OO
+
+O OO        OO OO OO O  OO O
+          OO OO OO OO   OO
+OO        OO OO OOO
+          OO OO OO OO
+O OO        OO OOO OO   OO O
+                        OO
+OO        OO OO OO OO   OO
+OO          OO
+
+ OO                     OO  O
+
+O
+
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOOO
+   OOOOOOOOOOOOOOOO
+
+
+   O O OO OO O OOO O
+       OOO OO O OO O
+   O     O O O O O OO O
+      O OO OO O O O
+   O O O OO O OO O O
+      O    OO O OO O
+   O O O OO O O O
+O O O O O OO O O O
+      O O OO O O O
+      OOO          OOO
+                    OOO
+OOO                 OO
+OO
+      O             O
+                    OO
+OO                     O
+   O
+OO                  OO
+                       O
+   O                     O
+O
+O                        O
+                          O
+O                         O
+O
+           OOOOOO
+O O OOOOOO OO O O
+OO       OOOOO OOO  OO
+   O O O OOOOO O O O
+OO       OOOO OOOO  OO
+         OO OOOOO      O
+   O
+OO                  OO
+
+      OOO OO OO OO OO O
+      OO OO OO OO OO OO
+      O OO OO OO OO OO
+
+
+O OOO O OO O O O
+      O O OO O OO O
+O OO O OO O O O
+  O OO O OO O O
+O O O OO O OO O O
+   O O O OO O O
+   O O O OO O O
+   O O OO O O O O
+O O O OO O O O O O
+OOO               OOO
+                  OO
+   OO                OO
+OO
+   O                 O
+                     OO
+OO                      O
+O
+OO                   OO
+                     O
+   O                  O
+O
+O                     O
+                        O
+O                       O
+O
+       OOOOO O
+       OOO OOOO
+   O                 O
+O O OOOO OOOO O O
+OO     O OOOO OO     OO
+       O OOOO OO
+OO     OOO OOOO      OO
+                        O
+O                    OO
+OO
+
+   OO OO OO OO OO OO
+     O OO OO OO OO OO
+     O OO OO OO OO O
+
+
+   O OOOOOO OOO OOOOO O
+   O O OOOO OOO O O O
+       OO OOOO OOO O
+      O OOO OOO OOOOO O
+   O O OOO OOOO O O
+      O OOOO OOO OO O
+      OO OOOO OOO OO
+   OO    OOO OOO O O
+         OOO O
+   OO O OOOO O O O O
+O O OO OOO OO O O O O
+OOO                    OOO
+                       O OO
+   OO O                OO
+OO
+   OO                  OO
+                       OO
+OO                       O
+   O
+OO                       OO
+                       OO
+OO                       O
+   O
+   O                     O
+                             O
+O                            O
+O
+         OOOO OOO
+
+OO       OOO OOO OOO   OO
+         O OOOO OOO    OO O
+O OO     OO OOO OOO
+         OOO OOO OOO
+   OO    O OOO OOO O   OO
+                       OO
+OO         OOO OOO OO  OO
+OO       OOO
+
+   O                     O   O
+
+O
+
+   OOO OOO OO OOO OO
+   O OO OOO OOO OO O
+   OO OOO OO OOO OO
+
+
+   O OOOOOOOOOOOOO OO O
+   O O OOOOOOOOOOO O O
+       OOOOOOOOOOO OO
+   OO O OOOOOOOOOOO O O
+   O OOOOOOOOO OO O
+   OO OO OOOOOOOOO O O
+   OOO OOOOOOOO OO O
+   O OO  O OOOOOO OO O
+           O OOOO
+O OO O OOOOOO O O OO
+O OO O O OOOO OOO O
+O OOOO              OOOO O
+                    OOO OO
+OO OOO                 OO O
+O OO
+   OO                  OO
+                       OOO
+OOO                    OO
+OO
+OO                     OO
+                       OOO
+OOO                    O
+   O
+OO                     OO
+                           O
+O                      OO
+OO
+         OOO OOO O
+
+O OO     OO OOO OOO    OO O
+         OOO OOO OOO   OO O
+O OO     OOO OOO OO
+         O OOO OOO O
+OO O     OO OOO OOO    O OO
+                       OOO
+O OO     OOO OOO OOO   OOO
+OOO        OO
+
+OO                     OO
+                            O
+O
+
+    OOOOOOOOOOOO OOOO
+    OOOOOOOO OOOOOOOO
+    OOOO OOOOOOOOOOO
+
+
+   OO O              O           OO
+            O           O
+         O        O           O
+
+               O           O
+         O O O OO O
+                  O
+         OO O O OO
+O                                      O
+
+   O                                   O
+
+      O                             O
+
+      O                             O
+
+   O                                   O
+
+O                                         O
+
+O                                         O
+
+      O  O        O  O        O  O
+
+            O              O
+
+
+   O O OOO OO OOO OOO O
+   O OO O O OO OOOO O
+      O O OO OOO OO O
+   O OOO OOO OO O
+      O OOOO OOO O
+      OO OOO OOO OO
+   O O OO OOO O O
+   OO O O OOO O OO
+O O OO OO OOO OO O O
+OOO                  OOO
+                     O OO
+   OO O              OO
+OO
+   OO                OO
+                     OO
+OO                     O
+   O
+OO                     OO
+                     OO
+OO                     O
+   O
+   O                   O
+                           O
+O                          O
+O
+         OOOO OO
+         OO OOOO O
+OO                   OO
+O OO O OOOO OO OO O
+   O O OOO OOOO      OO
+           OOOO OOO  OO
+OO       OOOO OOO    OO
+OO
+   O                   O
+                           O
+O
+
+   OOO OO OO OO OO O
+   OO OO OO OO OO OO
+   O OO OO OO OO OO
+
+
+                      O    O        O
+                      O    O        OO
+                    OO
+                    OO        O       OO
+                    OO        O       OO
+                    OO     OO         O
+                    O      OO
+                  O        OO
+                O          OO
+                O
+          OO
+        OOO
+        OOO
+     OOO
+OO
+  OO
+  OO
+
+                        O  OO O O   O
+                     OO      O OO   OO
+                     OO
+                  OO       OOO        OO
+             OO OO         OO O O     OO
+             OO OO                  OO OO
+          OO OOO             O OO     OO OO
+        OO OO O            OOO        OO OOO
+  O OO OO O                OO O O     OO OO O
+O OO OOO O                          O OO OO O
+O OO OO OO                   O OO   O OO OOO O
+  OO OO OO                 OOO      O OO OO OO
+                           OO O O     OO OO OO
+
+                             O OO
+                           OOO
+
+                             OO O
+                                OO
+                                OO
+
+                             OO
+                             OO
+
+
+BATTLEMECHS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    O                            O
+    O
+            O     OOOO O                 O
+       O    O        OOO                 O
+       O  O          O                 O
+          O                         O  O
+   O
+      O      O    O OO                  O
+     O            O                        O
+               O              O             O
+  O            O  O                       O
+    O       O              O                 O
+   O           O     O           O           O
+               O           O               O
+O           O        O                      O
+O              O           O
+                                 O
+
+                                   O
+                                 O
+
+                                 O
+
+                                   O
+                                 O
+
+                                   O
+
+               O  OO O
+               O
+          O             O  OO
+          O
+                                      O
+                                      O
+                  O
+                        O
+
+OO           O           OO
+   O       OO               O
+      O                        O
+      O   OO                   O
+          O
+O                        O
+                   O
+  OO      O             OO
+OO                        OO
+                   O
+          O
+
+                   O
+
+OO                        OO
+ OO                     OO
+
+  OO                    OO
+OO                        OO
+
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+                                 O
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      OOO                          OOO
+                                     OO
+      OO
+                                   OOO
+      OOO             OOOO           OO
+        OO             OOO
+                         OO        OOO
+      OOO                            OO
+
+        OO            OOO          OOO
+      OOO               OOO          OO
+
+      OO              OOO          O
+
+         O            OOO
+
+                      OOO
+                      OOO
+   OO O O O O                    O
+   O      O OOO                  O        OO
+                      OOO                 O
+   O  O O OOO                    O        O
+                                O
+   OO O            O  O                      O
+                                  O       OO
+   O      OO                    OO         O
+   O                            O          O
+      OO                        O
+   OO O                                       O
+O                  O              O        OO
+   O OO                         OO          O
+   O      O                     O
+                                              O
+OO                 O              O            O
+                   O              O         OO
+O         OO                    OO           O
+   O                            O              O
+   O      O                       O             O
+                                  O          OO
+OO                 O            OO           O
+                   O            OO              O
+O         OO                    OO
+   O                                            O
+   O      OO                                  O
+          OO
+O
+
+              O       O         O
+           O          O           O
+         O                             O
+                        O
+                O          O    O
+           O                 O       O
+
+      OO O            O   OO O
+      OO O          OO    OO O
+
+         OO        OO O      OO
+      O OO            OO  O OO
+      OO                  OO
+                   OO
+              O    O OO   O
+      OO                    OO
+                      OO
+                      OO
+                   OO O
+                       O
+
+      OO  O                OO
+      O                   O     O
+      O                         O
+      OO                  OO
+               O          O
+      OO                    OO
+   OO                      OO
+   O      O               O        O
+      O                         O
+      OO                  OO
+                O         O
+      OO                    OO
+   OO                      OO
+   O                               O
+
+                                OO
+                                O
+                                O
+                                O
+                                O
+                                O
+                                O
+                                O
+                                O
+                                O
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      OOO                               OOO
+
+         OO                                 OO
+
+      OOO             OOOO              OOO
+        OO             OOO                OO
+        OO               OO               OO
+
+      OOO           OOO                 OOO
+        OO            OOO                 OO
+
+      OOO O O O OOO
+                      OOO
+                    OOO
+                    OO O
+   OO O O O O O OO
+   O           O OOO O O
+   O                  OOO
+               O OOO O                         O
+   OO                                          OO
+      OO                             OO
+      O OO                           OO
+                 O                      O         O
+   OO                                   O OO
+   O             O
+                                     OO O
+      O OO                                        O
+   OO                                O
+                 O                      O         O
+OO                                              OO
+O                O                      O
+                                                O
+O            OO                      OO
+             O                       O          O
+OO                                                OO
+   O         O                       O
+             OO                      OO            O
+O                                                 O
+                 O                      O
+O            O                       O            O
+OO
+   O         O                       O            OO
+                                                     O
+   O OO O                         OO O               O
+             OO                      OO
+O                                                 O
+
+                 O    O           O  O
+              O       O                   O
+                               O            O
+                   O     O                  O
+            O               O
+                            O          O
+                 O       O                O
+              O                O
+                                       O
+                 O
+
+                      O
+
+      OOO           O          OOO
+         OOO      OO              OOO
+
+      OOOO       OOO           OOOO
+      OOO        O OO          OOO
+                 O OO
+         OO                       OO
+                    OO
+         OO  O   OO O       O  OO
+                 OO O
+
+                    OO
+                     OO
+
+      O  O   O              O        OO
+
+              O             O
+      OO                      OO
+      OO                       OO
+      O      O              O           O
+     OO                        OO
+   O                                     O
+            O                  O
+   O         O              O           O
+     OO                        OO
+   O                                     O
+            O                  O
+   O         O              O           O
+      OO                    OO
+      OO                       OO
+   O                                    O
+
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+                                     O
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OO O                        OO O
+
+   OO O                        OO O
+
+OOO               OOOO      OOO
+OOO                OOO      OOO
+                     OO
+  OO O                        OO O
+
+     OO   O       OOO      OO    O
+       O  O       O OO       O   O
+       O  OO                 O   OO
+                    OOO
+    OO      O       OO     O      OO
+   O              OOO             O
+             O    OO O    O
+      O      O      OO    O          O
+   O                OOO            O
+             O    OO O    O
+      O        O  OOO      O         O
+     O      O            O            O
+   O           O           O       O
+     O         O           O          O
+  O                                 O
+    O     O  O           O  O          O
+  OO                                OO
+ O        O  O           O  O       O
+    O                                  O
+ O        OO             OO          O
+   O      O              O
+O            O              O          O
+O         O              O           O
+   O                                 O
+O              O              O
+  O         O              O            O
+O           O              O          O
+          OO             OO
+            OO             OO            O
+                                      O
+
+           OO           O OO
+         OO O           OO
+    O OO O
+      O OO O                  OO
+                        O OO
+                  O     OO O
+
+   OOOO          O   OOOO
+   OOOO        OO    OOOO
+   OOOO              OOOO
+   OOOO      OOOO    OOOO
+   OOOO      OOOO    OOOO
+             OOOO
+   OO     O  OOOO    OOO
+             OOOO
+             OOOO
+             OOOO
+
+                 OO
+
+ O OO     O          OOO O
+
+ O        O          O   O
+   OO                 OO
+O         O          O    O
+   OO                 OO
+O         O          O    O
+   OO                 OO
+O         O          O    O
+   OO                 OO
+O         O          O    O
+   OO                 OO
+O         O          O      O
+   OO                 OO
+O         O          O      O
+ OO                   OO
+O         O          O      O
+ OO                   OO
+O                           O
+
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    OOOO                 OOOO
+
+    O OOO                O OOO
+
+    OO OO        OOOO    OO OO
+    OOO O         OOO    OOO O
+                    OO
+      OOOO                 OOOO
+
+      OOO     OOO OO OOO O OOO
+    OOO O        OOO O
+
+    OO OO OOO OO OO OO
+       O         OOO O O
+
+              OOO OO
+              O OOO
+OO O OO OOO O OO
+OO O O OOO O OO
+OO O OO OOO O OO
+OO         O O OOO O             OO
+OO OO            O       OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO        OO             OO OO
+
+OO        OO             OO OO
+          OO             OO OO
+OO        OO             OO OO
+OO
+OO        OO             OO OO
+
+OO        OO             OO OO
+          OO             OO OO
+OO        OO             OO OO
+OO
+OO OOOO                 OOOO
+           OOOO         OOOO OO
+OO                               OO
+
+            O    OO      O
+            O      OO      O
+         O         OO      O
+       OO
+       OO        OO      OO
+         O            O  OO
+         O
+                   OO         O
+              O  OO           O
+                 OO      O
+
+                      O
+
+    OOOO         O  OOOO
+    OOOO       OO   OOOO
+    OOOO            OOOO
+    OOOO     OOOO   OOOO
+    OOOO     OOOO   OOOO
+             OOOO
+       OO O  OOOO   OOO
+             OOOO
+             OOOO
+             OOOO
+
+              OOO
+
+    O  OO O         OOO  O
+
+    O     O         O    O
+     OO              OO
+    O     O         O    O
+     OO              OO
+    O     O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O     O
+    OO               OO
+O         O         O     O
+    O                    O
+
+                         OO
+                         OO
+                         OO
+                         OO
+                         OO
+                         O
+                         O
+                         O
+                         O
+                         O
+
+
+    OOOO                 OOOO
+
+    O OOO                O OOO
+
+    OO OO        OOOO    OO OO
+    OOO O         OOO    OOO O
+                    OO
+      OOOO                 OOOO
+
+      OOO     OOO OO OOO O OOO
+    OOO O        OOO O
+
+    OO OO OOO OO OO OO
+       O         OOO O O
+
+              OOO OO
+              O OOO
+OO O OO OOO O OO
+OO O O OOO O OO
+OO O OO OOO O OO
+OO         O O OOO O             OO
+OO OO            O       OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO OO                    OO OO
+OO        OO             OO OO
+
+OO        OO             OO OO
+          OO             OO OO
+OO        OO             OO OO
+OO
+OO        OO             OO OO
+
+OO        OO             OO OO
+          OO             OO OO
+OO        OO             OO OO
+OO
+OO OOOO                 OOOO
+           OOOO         OOOO OO
+OO                               OO
+
+            O    OO      O
+            O      OO      O
+         O         OO      O
+       OO
+       OO        OO      OO
+         O            O  OO
+         O
+                   OO         O
+              O  OO           O
+                 OO      O
+
+                      O
+
+    OOOO         O  OOOO
+    OOOO       OO   OOOO
+    OOOO            OOOO
+    OOOO     OOOO   OOOO
+    OOOO     OOOO   OOOO
+             OOOO
+       OO O  OOOO   OOO
+             OOOO
+             OOOO
+             OOOO
+
+              OOO
+
+    O  OO O         OOO  O
+
+    O     O         O    O
+     OO              OO
+    O     O         O    O
+     OO              OO
+    O     O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O    O
+    OO               OO
+O         O         O     O
+    OO               OO
+O         O         O     O
+    O                    O
+
+                         OO
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+                         O
+
+
+
+
+AEROSPACE FIGHTERS
+
+
+            OOOOOOO
+              OOOOOO
+                OOOOOO
+                   OOOOOO
+
+            OOOOOOO
+              OOOOOO
+                OOOOOO
+                   OOOOOO
+
+                        O     OO            O
+                        O         OO         O
+                         O                        O
+                     O        OO               O
+                  O               OO              O
+               O           O                      O        O
+   O        O        O        OO                  O        O        O
+   O        O        O            OO           O        O        O
+      O        O        O                            O        O
+      O        O              OO                     O        O        O
+O        O        O               OO              O        O        O
+   O        O        O                          O        O        O
+      O        O              OO                        O        O
+                     O            OO                          O
+
+                              OO
+                                  OO
+
+                              OO
+                                  OO
+
+                              OO
+                                  OO
+
+                              OO
+                                  OO
+
+                              OO
+                                         O
+
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+                                                                 O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+                                        OOOO
+
+                           OO  OOO    OO
+                         OO      OOO  OO
+                         OO
+                       OOO     OOO      OO
+                 OOOO            OOO    OOO
+               OOOO                     OOO
+  OOOOOOO                      OOO      OOOOO
+   OOOOOOO                       OOO
+ OOOOOOO                                  OOOOOOO
+  OOOOOOO                      OOO       OOOOOOO
+OOOOOOO                          OOO
+                  OOO                      OOOOOOO
+                               OOO         OOOOOOO
+                                 OOO
+                                            OOOOOOO
+                               OOO                        OOO
+                                 OOO
+
+                               OOO
+                                 OOO
+
+                               OOO
+                                 OOO
+
+                               OOO
+
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+                                              O
+
+
+OOOOOOO
+  OOOOOO
+    OOOOOO
+       OOOOOO
+
+OOOOOOO
+  OOOOOO
+    OOOOOO
+                                            OO
+
+                           O  OO            O
+                         OO       OO        OO
+
+                           O  OO                O
+                         OO       OO            OO
+                 OOO                          OO
+             OOO              OO
+      OOOO                        OO              OOO
+   OOOOO                                      OOOOO
+   OOOOO                      OO
+    OOOO                          OO           OOOOO
+OOOOO                                              OOOO
+     OOOO                     OO                   OOOOO
+ OO                               OO              OOOOO
+                                                   OOOO
+                              OO                   OO
+                                  OO
+
+                              OO
+                                  OO
+
+                              OO
+                                  OO
+
+                              OO
+                                         O
+
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                O
+                                                O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+       OOOOOOOOOOO
+
+                           OO  OO      OO
+                         OO        OO  OO
+                         OO
+                       OOO     OO        OO
+                 OOOO              OO    OOO
+               OOOO                      OOO
+  OOOOOOO                      OO        OOOOO
+   OOOOOOO                         OO
+ OOOOOOO                                   OOOOOOO
+  OOOOOOO                      OO         OOOOOOO
+OOOOOOO                            OO
+                  OOO                       OOOOOOO
+                               OO           OOOOOOO
+                                   OO
+                                             OOOOOOO
+                               OO                          OOO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               O
+
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+
+
+OOOOOOOOO
+  OOOOOOOO
+  OOOOOOOO
+
+OOOOOOOOO
+    OOOOOOOO
+    OOOOOOOO
+
+OOOOOOOOO
+         OOOOOOO
+
+                           OO  OO      OO
+                         OO        OO  OO
+                         OO
+                       OOO     OO        OO
+                 OOOO              OO    OOO
+               OOOO                      OOO
+  OOOOOOO                      OO        OOOOO
+   OOOOOOO                         OO
+ OOOOOOO                                   OOOOOOO
+  OOOOOOO                      OO         OOOOOOO
+OOOOOO                             OO
+                                            OOOOOOO
+                               OO           OOOOOOO
+                                   OO
+                                             OOOOOO
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+
+                                       OO
+                                       OO
+                                       OO
+                                       OO
+                                       OO
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+       OOOOOOOOOOO
+
+                           OO  OOO           OO
+                         OO      OOO         OO
+                         OO
+                       OOO     OOO             OO
+                 OOOO            OOO           OOO
+               OOOO                            OOO
+  OOOOOOO                      OOO             OOOOO
+   OOOOOOO                       OOO
+ OOOOOOO                                         OOOOOOO
+  OOOOOOO                      OOO              OOOOOOO
+OOOOOOO                          OOO
+                                                  OOOOOOO
+                               OOO                OOOOOOO
+                                 OOO
+                                                   OOOOOOO
+                               OOO
+                                 OOO
+
+                               OOO
+                                 OOO
+
+                               OOO
+                                          O
+
+                                             OO
+                                             OO
+                                             OO
+                                             O
+                                             O
+                                             O
+                                             O
+                                             O
+                                             O
+                                             O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+                                   OOOOO
+
+                           OO  OOO    OO
+                         OO      OOO  OO
+                         OO
+                       OOO     OOO      OO
+                 OOOO            OOO    OOO
+               OOOO                     OOO
+  OOOOOOO                      OOO      OOOOO
+   OOOOOOO                       OOO
+ OOOOOOO                                  OOOOOOO
+  OOOOOOO                      OOO       OOOOOOO
+OOOOOOO                          OOO
+ OOOOOOO                                   OOOOOOO
+   OOOOOO                      OOO         OOOOOOO
+    OOOOOO                       OOO
+                                            OOOOOOO
+                               OOO           OOOOOO
+                                 OOO       OOOOOO
+                                            OOOOOO
+                               OOO            O
+                                 OOO
+
+                               OOO
+                                 OOO
+
+                               OOO
+
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+                                          O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOO
+
+                           OO  OO      OO
+                         OO        OO  OO
+                         OO
+                       OOO     OO        OO
+                 OOOO              OO    OOO
+               OOOO                      OOO
+  OOOOOOO                      OO        OOOOO
+   OOOOOOO                         OO
+ OOOOOOO                                   OOOOOOO
+  OOOOOOO                      OO         OOOOOOO
+OOOOOOO                            OO
+ OOOOOOO                                    OOOOOOO
+   OOOOOO                      OO           OOOOOOO
+            OOOO                   OO
+                                             OOOOOOO
+                               OO             OOOOOO
+                                   OO       OOOOOO
+
+                               OO                 OOOOO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                                       OO
+                                       OO
+                                       OO
+                                       OO
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OO
+
+                           OO  OO      OO
+                         OO        OO  OO
+                         OO
+                       OOO     OO        OO
+                 OOOO              OO    OOO
+               OOOO                      OOO
+  OOOOOOO                      OO        OOOOO
+   OOOOOOO                         OO
+ OOOOOOO                                   OOOOOOO
+  OOOOOOO                      OO         OOOOOOO
+OOOOOOO                            OO
+ OOOOOOO                                    OOOOOOO
+   OO                          OO           OOOOOOO
+                                   OO
+                                             OOOOOOO
+                               OO             OOOOOO
+                                   OO       OOO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               OO
+                                   OO
+
+                               O
+
+                                       OO
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOO
+
+                           OO  OOO    OO
+                         OO      OOO  OO
+                         OO
+                       OOO     OOO      OO
+                 OOOO            OOO    OOO
+               OOOO                     OOO
+  OOOOOOO                      OOO      OOOOO
+   OOOOOOO                       OOO
+ OOOOOOO                                  OOOOOOO
+  OOOOOOO                      OOO       OOOOOOO
+OOOOOOO                          OOO
+ OOOOOOO                                   OOOOOOO
+   OOOO                        OOO         OOOOOOO
+                                 OOO
+                                            OOOOOOO
+                               OOO           OOOOOO
+                                 OOO       OOOOO
+
+                               OOO
+                                 OOO
+
+                               OOO
+                                 OOO
+
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+                                      OO
+
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+  OOOOOOOOOOOO
+
+OOOOOOOOOOOOO
+                                                      O
+
+                           OO  OOO        OO
+                         OO      OOO      OO
+                         OO
+                       OOO     OOO          OO
+                 OOOO            OOO        OOO
+               OOOO                         OOO
+  OOOOOOO                      OOO          OOOOO
+   OOOOOOO                       OOO
+ OOOOOOO                                      OOOOOOO
+  OOOOOOO                      OOO           OOOOOOO
+OOOOOOO                          OOO
+ OOOOOOO                                       OOOOOOO
+   OOOOOO                      OOO             OOOOOOO
+                         O       OOO
+                                                OOOOOOO
+                               OOO               OOOOOO
+                                 OOO           OOOOOO
+
+                               OOO                               OO
+                                 OOO
+
+                               OOO
+                                      OO
+
+                                                         OOO
+                                                         OOO
+                                                         OOO
+                                                         OOO
+                                                         OOO
+                                                         OOO
+                                                         OOO
+                                                         OO
+                                                         OO
+                                                         OO
+
+
+DROPSHIPS
+
+
+OOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOO
+OOOO      OOOOOOOOO                       OOOO
+OOOO                                      OOOO
+OOOO                                      OOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+OOOOOOO                            OOOOOOO
+                                   OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO                           OOOOOO
+  OOOOOO
+
+
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOO
+OOOOO      OOOOOOOOOOOOOO                  OOOOO
+OOOOO                                      OOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+OOOOOOOO                            OOOOOOOO
+                                    OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO                           OOOOOOO
+  OOOOOOO
+
+
+OOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+    OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+         OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+           OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOO      OOOOOOOOOOOOOOOOOOOOOOO         OOOOOOO
+OOOOOOOOOO   OOOOOOOOOOOOOOOOOOOO     OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+OOOOOOOOOO                            OOOOOOOOOO
+                                      OOOOOOOOO
+  OOOOOOOOO                           OOOOOOOOO
+  OOOOOOOOO                           OOOOOOOOO
+  OOOOOOOOO                           OOOOOOOOO
+  OOOOOOOOO                           OOOOOOOOO
+  OOOOOOOOO
+
+
+              OOOOO  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOO
+         OOOOOOO     OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+         OOOOOOO     OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+         OOOOOOO     OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+         OOOOOOO     OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+         OOOOOOO     OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOO
+    OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOO
+    OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOO
+    OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOO
+    OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOO
+    OOOOOOOOO        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO  OOOOOOOOOOO
+OOOOOOOOOOO          OOOOOOOOOOOOOOO                 OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+OOOOOOOOOOO                                          OOOOOOOOOOO
+  OOOOOOOOOO                                         OOOOOOOOOO
+  OOOOOOOOOO                                         OOOOOOOOOO
+  OOOOOOOOOO                                         OOOOOOOOOO
+    OOOOOOOOO                                        OOOOOOOOO
+    OOOOOOOOO                                        OOOOOOOOO
+    OOOOOOOOO                                        OOOOOOOOO
+    OOOOOOOOO                                        OOOOOOOOO
+    OOOOOOOOO                                        OOOOOOOOO
+         OOOOOOO                                     OOOOOOO
+         OOOOOOO                                     OOOOOOO
+         OOOOOOO                                     OOOOOOO
+         OOOOOOO                                     OOOOOOO
+         OOOOOOO                                     OOOOOOO
+                                                     OOOOO
+              OOOOO

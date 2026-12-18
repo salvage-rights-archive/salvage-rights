@@ -1,0 +1,321 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Turning%20Points/Dark%20Age%20Turning%20Points%20-%20Vega%20-%20BC%20Exclusive%20Track.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_turning_points_dark_age_turning_points_vega_bc_exclu_20261218.pdf
+TITLE: Dark Age Turning Points - Vega - BC Exclusive Track.pdf
+
+Freaks Come                                                                 "Littlegate Road, clear."
+                                                                           "Nothing on Bulsara."
+Out at Night                                                               "All right, Epsilon Squad proceed east to Normandie. Link up
+                                                                        with Theta at Grantham."
+SITUATION                                                                  "Roger that, Alpha One. Proceeding to Normandie."
+Nasew, North Nanturo                                                       "Alpha One, this is Beta Four. I've got movement at ten o'clock
+Vega, The Republic of the Sphere                                        high. Requesting backup at Hollingford and K--"
+18 August 3136                                                             "Beta Four? Say again, Four."
+                                                                           "..."
+   Vega was free from the scourge of the Warlords, but not every-          "Beta One, what's your status? Do you have eyes on Four?"
+one was happy that the Ghost Bears were sticking around, even if           "..."
+they were trying to rebuild the shattered planet. Many of the op-          "Beta One, respond."
+position chose to work within the system, forming political parties        "--ounded! Four's down, Two's dead. Maybe eight, nine hos-
+and helping create an interim government in the hopes that the          tiles at multiple attack vectors. Send us some stravag backup,
+sooner Vega got back on its feet the sooner the Bears would go          now! Looks like our--"
+back from whence they came. Others, however, chose a more direct           "One! Freebirth! Epsilon, get your asses to Hollingford and
+and violent approach. Just weeks after the last of the Warlords and     Kane right now. Theta, circle around the Eldred Ave side, see if
+their collaborators had been executed, the first of what would soon     you can't flush out our hostiles."
+become many attacks on Ghost Bear forces occurred. By mid 3136,            "Roger, Alpha One."
+these attacks were coming about once a month.                              "Roger that."
+                                                                           "Alpha One, this is Beta Three. One's dead, AP round to the
+   On 18 August, scattered reports of anti-Clan vandalism and violence  forehead. Listen, we really need those Constables, sooner rather
+in the remains of what was once the Financial District of Nasew drew a  than later. I've got two combat-mod Dig Lords converging on
+contingent from the Ghost Bear Paramilitary Police, who decided they    my pos and it would really help to have that extra firepower."
+could handle whatever the local troublemakers could throw at them          "Constables are on the way, Three. Sit tight."
+without calling in forces from Omega Galaxy. When they arrived, they
+found the area deserted but soon realized they were not alone.
+
+GAME SETUP                                                              Defender
+   Recommended Terrain: Light Urban or Heavy Urban (see p. 263, TW)        Recommended Forces: Anti-Clan insurgents
+   Set up two mapsheets with their long edges adjoining.                   The Defender's forces consist of Motorized Heavy Infantry
+   To represent the damage done to the city during the preceed-
+                                                                        (see p. 209, Technical Readout: 3085). For every one point of
+ing years of chaos, replace all building hexes as follows: Light and    infantry deployed by the Attacker, the Defender may field
+Medium buildings become Rubble hexes, Heavy buildings become            one infantry platoon. For every point of Constable pacifica-
+Ultra Rubble hexes (see p. 39, TO), and Hardened buildings become       tion suits the Attacker deploys, the Defender may field two
+Light buildings.                                                        infantry platoons.
+
+   The Defender selects one edge of the map to be his or her home          Half of the Defender's forces may be set up using Hidden
+map edge; the Attacker's home edge is the opposite end of the map.      Units rules.
+The Attacker sets up his forces before the start of play while the De-
+fender's forces enter the map from their home edge on Turn 1.              The Defender's troops are of Regular skill level.
+
+   Squad Deployment rules can be used for this track (see p. 27, TO).   WARCHEST
+                                                                        Track Cost: 200 WP
+Attacker                                                                Optional Bonuses:
+   Recommended Forces: Ghost Bear Paramilitary Police
+   The paramilitary police force from East Central District consists       [+50] In the dark of night: The battle takes place in Moonless
+                                                                        Night conditions (see p. 58, TO).
+of points of Clan Mechanized Infantry troopers (see p. 209, Techni-
+cal Readout: 3085). For every two points of Mechanized Infantry            [+100] Rebuilding takes time: Due to the damage done to
+fielded, the paramilitary police may deploy a point of troops in        Vega during the years of chaos, much of Nasew is in bad shape.
+Constable pacification suits.                                           Each player may select one hex per unit fielded and apply either
+                                                                        Fire, Smoke or Hazardous Liquid Pools terrain modifications (see
+   The Attacker's troops are of Veteran skill level.                    pp. 43-49, TO).
+
+22
+
+
+OBJECTIVES                                                                Being forced to call in reinforcements has a negative effect on
+   1.) Exterminate the vermin. Destroy at least 75% of the oppos-      the morale of the Attacker's troops, however, and once backup has
+                                                                       been requested, the Attacker suffers a -2 Initiative penalty for the
+ing force. (Reward: 300)                                               rest of the track.
+   2.) Take `em to the box! (Attacker only) For each insurgent in-
+                                                                       Forced Withdrawal
+fantry trooper captured for interrogation back at the stationhouse.       Neither side is subject to Forced Withdrawal rules (see p. 258, TW)
+Capture is achieved when there is only one trooper remaining alive
+in a squad and an Attacker infantry squad (either Clan Mechanized      unless they have lost 75% or more of their forces.
+Infantry or Constable armor) ends a turn in the same hex as the           In addition, the Defender must make a morale check when
+surviving trooper. (Reward: 50)
+                                                                       Forced Withdrawal rules come into effect. Roll 2D6 against a target
+   3.) Trial by fire. (Defender only) The Dig Lord pilot must survive  number of 5, modified as follows: +1 for every two infantry squads
+the track and achieve at least two unit kills. (Reward: 50)            destroyed, +2 if the Dig Lord MiningMech has been crippled or de-
+                                                                       stroyed, +3 if the Attacker's backup is on the field. A successful roll
+SPECIAL RULES                                                          means the Defender's forces will remain on the field to fight--and
+   The following rules are in effect for this track:                   probably die--for their cause.
+
+Aid the Resistance                                                     AFTERMATH
+   If they can hold out long enough, the Defender will receive help       The attack on the Financial District was but one of many such
+
+from other insurgents in Nasew. During the Movement Phase of           violent acts that kept the Ghost Bear forces active. By the end
+Turn 4, a combat-modified Dig Lord MiningMech may enter the            of 3136, those who saw themselves as freedom fighters against
+map board from the Defender's home edge. The Dig Lord pilot is         Clan oppression had escalated to laying ambushes for actual
+of Green skill level.                                                  Ghost Bear military forces and the native Vegan troops who were
+                                                                       being trained by them. Though she could never prove it, Galaxy
+Send Some Backup                                                       Commander Bekker suspected that certain individuals within the
+   Beginning with the End Phase of Turn 5, the Attacker has the        interim government, notably Speaker of Labor Chance Elba, main-
+                                                                       tained ties to these terrorist cells and supplied them with money
+option of calling in some heavier firepower for backup. This backup    and information to keep up the pressure on the Bears.
+can consist of either two PM6 Peacemaker PoliceMechs (see Jihad
+Turning Points: Atreus) or two CPK-65 Copper SecurityMechs (see p.
+222, Technical Readout: Vehicle Annex) or one of each. These rein-
+forcements will arrive from the Attacker's home map edge one full
+turn after they are called in.
+
+23
+
+
+Constable [LMG] Era: Dark Age                         OOOOO
+                                                      OOOOO
+      3                   Jump: 3                     OOOOO
+                                                      OOOOO
+Battle Claw (2)               [E]   12 3              OOOOO
+Cutting Torch                 [E]   12 3
+Cutting Torch                 [E]   24 6              OOOOO
+Heavy Grenade Launcher    1 [DB,S]                    OOOOO
+Heavy Grenade Launcher    1 [DB,S]                 9  OOOOO
+Light Machine Gun (Body)  1 [DB,S]                    OOOOO
+Searchlight                   [E]                     OOOOO
+
+Constable [LMG] Era: Dark Age                         OOOOO  171/24
+                                                      OOOOO  171/24
+      3                   Jump: 3                     OOOOO  171/24
+                                                      OOOOO  171/24
+Battle Claw (2)               [E]   12 3              OOOOO  171/24
+Cutting Torch                 [E]   12 3
+Cutting Torch                 [E]   24 6              OOOOO
+Heavy Grenade Launcher    1 [DB,S]                    OOOOO
+Heavy Grenade Launcher    1 [DB,S]                 9  OOOOO
+Light Machine Gun (Body)  1 [DB,S]                    OOOOO
+Searchlight                   [E]                     OOOOO
+
+Constable [LMG] Era: Dark Age                         OOOOO
+                                                      OOOOO
+                   3      Jump: 3                     OOOOO
+                                                      OOOOO
+Battle Claw (2)               [E]   12 3              OOOOO
+Cutting Torch                 [E]   12 3
+Cutting Torch                 [E]   24 6
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]                 9
+Light Machine Gun (Body)  1 [DB,S]
+Searchlight                   [E]
+
+Constable [LMG] Era: Dark Age
+
+      3                   Jump: 3
+
+Battle Claw (2)               [E]   12 3
+Cutting Torch                 [E]   12 3
+Cutting Torch                 [E]   24 6
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]                 9
+Light Machine Gun (Body)  1 [DB,S]
+Searchlight                   [E]
+
+Constable [LMG] Era: Dark Age
+
+      3                   Jump: 3
+
+Battle Claw (2)               [E]   12 3
+Cutting Torch                 [E]   12 3
+Cutting Torch                 [E]   24 6
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]                 9
+Light Machine Gun (Body)  1 [DB,S]
+Searchlight                   [E]
+
+2011
+
+
+Constable [SRM] Era: Dark Age                 OOOOO
+                                              OOOOO
+      3                 Jump: 3               OOOOO
+                                              OOOOO
+Battle Claw (2)                [E]     12  3  OOOOO
+Cutting Torch                  [E]
+Cutting Torch                  [E]     12  3  OOOOO
+Heavy Grenade Launcher    1 [DB,S]            OOOOO
+Heavy Grenade Launcher    1 [DB,S]         9  OOOOO
+Searchlight                    [E]            OOOOO
+SRM 1 (Body)                           36  9  OOOOO
+                        2/Msl [M,C,S]
+  Ammo O O O O                                OOOOO
+                                              OOOOO
+Constable [SRM] Era: Dark Age                 OOOOO  226/32
+                                              OOOOO  226/32
+      3                 Jump: 3               OOOOO  226/32
+                                                     226/32
+Battle Claw (2)                [E]     12  3  OOOOO  226/32
+Cutting Torch                  [E]            OOOOO
+Cutting Torch                  [E]     12  3  OOOOO
+Heavy Grenade Launcher    1 [DB,S]            OOOOO
+Heavy Grenade Launcher    1 [DB,S]         9  OOOOO
+Searchlight                    [E]
+SRM 1 (Body)                           36  9  OOOOO
+                        2/Msl [M,C,S]         OOOOO
+  Ammo O O O O                                OOOOO
+                                              OOOOO
+Constable [SRM] Era: Dark Age                 OOOOO
+
+                   3    Jump: 3
+
+Battle Claw (2)                [E]     12  3
+Cutting Torch                  [E]
+Cutting Torch                  [E]     12  3
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]         9
+Searchlight                    [E]
+SRM 1 (Body)                           36  9
+                        2/Msl [M,C,S]
+  Ammo O O O O
+
+Constable [SRM] Era: Dark Age
+
+      3                 Jump: 3
+
+Battle Claw (2)                [E]     12  3
+Cutting Torch                  [E]
+Cutting Torch                  [E]     12  3
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]         9
+Searchlight                    [E]
+SRM 1 (Body)                           36  9
+                        2/Msl [M,C,S]
+  Ammo O O O O
+
+Constable [SRM] Era: Dark Age
+
+      3                 Jump: 3
+
+Battle Claw (2)                [E]     12  3
+Cutting Torch                  [E]
+Cutting Torch                  [E]     12  3
+Heavy Grenade Launcher    1 [DB,S]
+Heavy Grenade Launcher    1 [DB,S]         9
+Searchlight                    [E]
+SRM 1 (Body)                           36  9
+                        2/Msl [M,C,S]
+  Ammo O O O O
+
+2011
+
+
+                                                                                                                       (6)
+
+                                                                                                  (8)                          (8)
+
+                               (Industrial)                                           O              OO           OOO          OO         O
+                                                                                      O              OO           OOO          OO         O
+                                                                                     O               OO          OOOOO         OO          O
+                                                                                    O                OO                        OO          O
+Copper CPK-65 SecurityMech                                                          O
+                                                                                   O                                                        O
+                                        25                                         O                                                         O
+                                                                                                                                             O
+               4                        Inner Sphere
+
+               6         Era:           Civil War
+
+               0
+
+                                                                                                        O O OOOOO O O
+
+1 Searchlight     RT     [E]                          170
+1 Searchlight                                         170
+2 Machine Gun     LT     [E]            1 23                                                         OO                        OO
+
+1 SRM 2           RA 0 2                3 69                                       (7)                                                     (7)
+                               [DB,AI]
+                                                                                                                 (10)
+                  LA 2 2/Msl
+                              [M,C,S]                                                             OO                           OO
+
+                                                                                                  OO                                  OO
+                                                                                   (10)                               (6) (10)
+
+                                                                                             OO                  OOO                   OO
+
+                                                                                                              O             O
+
+                                                                                                     OO O                   O OO
+
+                         325
+
+                                                                                        (4)                      OOO                       (4)
+
+     Shoulder                           Life Support       Shoulder                            O  (6)           O     O              (6)
+     Upper Arm Actuator                 Sensors            Upper Arm Actuator                 O    O           OO          O   O
+     Lower Arm Actuator                 Cockpit            Lower Arm Actuator                O                                 O
+     SRM 2                              Roll Again         Machine Gun             (4) O                O     OOO       O       O
+     Ammo (SRM 2) 50                    Sensors            Machine Gun                               O                  O
+     Roll Again                         Life Support       Ammo (Machine Gun) 200       (6)          O                           O (4)
+     Roll Again
+     Roll Again                         Fuel Cell Engine   Roll Again                                      OOOO                   (6)
+     Roll Again                         Fuel Cell Engine   Roll Again
+     Roll Again                         Fuel Cell Engine   Roll Again                                      O       O
+     Roll Again                         Gyro               Roll Again
+     Roll Again                         Gyro               Roll Again                                         OOO
+                                        Gyro               Roll Again
+     Searchlight                                                                                        O             O
+     Roll Again                         Gyro               Searchlight
+     Roll Again                         Fuel Cell Engine   Roll Again                                   O             O
+     Roll Again                         Fuel Cell Engine   Roll Again
+     Roll Again                         Fuel Cell Engine   Roll Again                                 O (8)              O
+     Roll Again                         Roll Again         Roll Again
+     Roll Again                         Roll Again         Roll Again                                O                   O
+     Roll Again
+     Roll Again                                            Roll Again                             O                         O
+     Roll Again                                            Roll Again
+     Roll Again                                            Roll Again                             O                         O
+     Roll Again                                            Roll Again
+                                                           Roll Again                                                          3 (3)
+     Hip                                                   Roll Again                                                          Single
+     Upper Leg Actuator                                                                                                        O
+     Lower Leg Actuator                                                                                                        O
+     Foot Actuator                                                                                                             O
+     Roll Again
+     Roll Again                                            Hip
+                                                           Upper Leg Actuator
+2011                                                       Lower Leg Actuator
+
+                                                           Foot Actuator
+                                                           Roll Again
+
+                                                           Roll Again

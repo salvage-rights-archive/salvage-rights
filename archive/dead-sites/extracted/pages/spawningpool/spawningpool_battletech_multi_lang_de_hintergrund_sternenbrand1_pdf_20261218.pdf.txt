@@ -1,0 +1,1034 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Hintergrund/Sternenbrand1.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_hintergrund_sternenbrand1_pdf_20261218.pdf
+TITLE: Sternenbrand1.pdf
+
+Bitte lesen Sie sich den folgenden Text sorgf�ltig durch, bevor Sie dieses
+Dokument verwenden:
+
+Indem Sie dieses Dokument installieren, kopieren oder anderweitig verwenden,
+erkl�ren Sie sich einverstanden, die hier genannten Bedingungen zu akzeptieren.
+Falls Sie den Bestimmungen nicht zustimmen, sind Sie nicht berechtigt,
+das Dokument zu installieren, zu kopieren oder zu verwenden.
+Der Inhalt dieser Datei ist urheberrechtlich gesch�tzt.
+Copyright � 1999 by FASA Corporation.
+Copyright der deutschen �bersetzung � 2000 by Fantasy Productions Gmbh, Erkrath.
+Alle Rechte vorbehalten.
+Nachdruck, auch auszugsweise, oder Verarbeitung und Verbreitung in jedweder Form,
+insbesondere zu Zwecken der Vervielf�ltigung auf photomechanischem oder
+�hnlichemWege nur mit schriftlicher Genehmigung von Fantasy Productions Gmbh, Erkrath.
+Diese Datei darf im Internet zum Download angeboten werden, jedoch
+ausschlie�lich unter den folgenden beiden Adressen:
+http://www.fanpro.com/download/sternenbrand1.pdf
+http://www.f-shop.de/download/sternenbrand1.pdf
+F�r den privaten Einsatz (und nur f�r diesen) darf die Datei von einer der beiden Adressen
+geladen und auf der lokalen Festplatte gespeichert werden. Dort kann sie dann auf privater
+Basis genutzt werden.
+Die Datei darf jedoch nicht �ber ein Netzwerk (z.B. LAN, Intranet, Internet [au�er �ber die
+o.g. Adressen] etc.) verf�gbar gemacht werden.
+Es darf grunds�tzlich NICHT DIREKT auf die Datei verwiesen werden (z.B. via Link),
+sondern nur auf folgende Seite:
+
+http://www.fanpro.com/download/download.htm
+
+                                                            1
+
+
+STERNENBRAND (TEIL 1)
+
+BATTLETECH, BATTLEMECH, und MECH sind eingetragene Warenzeichen der FASA Corporation.
+SHATTERED SPHERE ist ein Warenzeichen der FASA Corporation
+Copyright � 1999 by FASA Corporation.
+Copyright der deutschen �bersetzung � 2000 by Fantasy Productions GmbH.
+
+INHALT
+
+EINLEITUNG                             3
+
+EINE GESCHICHTE DER INNEREN SPH�RE     4
+
+Aufstieg der Hegemonie                 4
+
+Das Zeitalter des Sternenbundes        5
+
+Jahrhunderte des Krieges               6
+
+Feinde aus dem Nichts                  7
+
+Sieg und Wandel                        11
+
+Verkehrte Welt                         12
+
+Die Wiedergeburt des Sternenbundes     13
+
+CREDITS
+
+Autorin
+      Diane Pieron-Gelman
+
+Zus�tzliche Materialien
+      Michael A. Stackpole (A Brief History of the Inner Sphere), Dan "Flake" Grendell (Twilight of the Clans)
+
+Entwicklung
+      Randall N. Bills, Bryan Nystul
+
+Lektorat
+      Sharon Turner Mulvihill
+
+BattleTech-Entwicklungsleiter
+      Bryan Nystul
+
+Redaktion USA
+      Donna Ippolito, Sharon Turner Mulvihill, Robert Boyle
+
+Produktion USA
+     Art Director
+         Jim Nelson
+     Coverillustration
+         Chris Moeller
+     Covergestaltung
+         Fred Hooper
+     Illustrationen
+         Clint Langley, Scott James, Jim Nelson, Matthew Plog, Steve Prescott, Loston Wallace
+     Karten
+         John Bridegroom
+     Layout
+         Jim Nelson
+
+Danksagung:
+Die Autorin m�chte auf die folgenden Schreiber hinweisen, auf deren Arbeiten ein Gro�teil dieses Buches beruht:
+Michael A. Stackpole, Loren L. Coleman, Chris Hartford, Thomas S. Gressman, Blaine Lee Pardoe, Chris Hussey, Rand-
+all N. Bills, Dan "Flake" Grendell, Rodney Knox, Christoffer Trossen, Bryan Nystul, Herbert Beas III, und Patrick Kirkland.
+Au�erdem bedanke ich mich bei Bryan Nystul, weil er mir die allererste Gelegenheit verschafft hat, mich an einem
+ganzen Buch zu versuchen (!); bei Randall N. Bills f�r seine unsch�tzbare Anleitung, rechtzeitigen Vorschl�ge und
+seinen endlosen Vorrat an Geduld; bei Sharon Turner Mulvihill f�r zahlreiche Ermutigungen; und bei Stephen Gelman,
+dem hervorragenden Ehemann und Vater, der an jedem Abend die Kinder �bernommen hat, damit ich dieses Opus
+schreiben konnte.
+
+      Au�erdem m�chte sich die Produktionsleitung auf diesem Wege bei den Graphikern und Illustratoren f�r den beson-
+deren Einsatz bedanken, den sie bei diesem und auch schon den letzten paar Produkten gezeigt haben - Jungs, danke
+daf�r, da� ihr immer noch einen draufgesetzt habt.
+
+                                    2
+
+
+�bersetzung aus dem Amerikanischen
+      Hartwig Nieder-Gassel
+
+Redaktion Deutschland
+      Frank Werschke, Hartwig Nieder-Gassel
+
+Lektorat
+      Doris Heinzmann
+
+Regelfragen werden nur auf unserer BattleTech-Homepage beantwortet. Senden Sie Ihre Fragen per Internet an den
+Verlag. �ber Reaktionen und Zuschriften freuen wir uns immer, auch wenn es uns aus personellen Gr�nden nicht m�g-
+lich ist, alle Zuschriften zu beantwor ten. Aus dem gleichen Grund sind wir leider nicht in der Lage, telefonische Regel-
+fragen entgegenzunehmen. Wir bitten um Ihr Verst�ndnis.
+Unsere Internet-Adresse lautet: HTTP://WWW.FANPRO.COM
+Hier k�nnen Sie �brigens nicht nur Ihre Regelfragen stellen, sondern auch Szenarien, Regelerg�nzungen und jede
+Menge weitreichenden Support zum Thema BatteTech bekommen.
+
+GEHEIMDOSSIER DES NACHRICHTENDIENSTES/F�HRUNGSSTELLE
+ZUGRIFFSBERECHTIGUNG ALPHA
+
+VON: Lieutenant General Jerrard Cranston, F�hrungsstelle des SBVS-Nachrichtendienstes
+AN: Victor Steiner-Davion, Pr�zentor Mar tialum, ComStar/Kommandierender General, Sternenbund-Verteidigungs-
+streitkr�fte
+DATUM: 1. Januar 3062
+
+Victor-
+      Hier ist es nun in seiner ganzen h��lichen Pracht - das nachrichtendienstliche Dossier �ber die gegenw�rtigen
+
+Zust�nde in der Inneren Sph�re und den Peripherie-Reichen, das Du angefordert hattest. Die angeh�ngten Dateien
+enthalten die neuesten Erkenntnisse �ber alle potentiellen Unruheherde, mit denen wir es wahrscheinlich in den n�ch-
+sten paar Monaten zu tun bekommen werden, und Informationen �ber den allgemeinen Zustand unseres neugegr�ndeten
+Sternenbundes. Ich f�rchte, das meiste davon liest sich nicht sonderlich erfreulich - andererseits bin ich mir ziemlich
+sicher, da� Du auch nichts anderes erwartet hast. Einiges von dem, was in diesen Dateien enthalten ist, mag Dich
+vielleicht beunruhigen, doch ich bezweifle, da� irgend etwas davon wirklich �berraschend f�r Dich kommt.
+
+      Meine Agenten haben die nachfolgenden Dokumente aus den verschiedensten Quellen in der gesamten Inneren
+Sph�re und Peripherie beschafft. Einige dieser Dokumente stammen von unseren eigenen Informanten, andere wurden
+auf dem Weg zu ihrem Bestimmungsort abgefangen. Weil die Zeit dr�ngt, befinden sich die Informationen dieser Dateien
+noch im Rohzustand - Einsatzberichte, Ausz�ge aus Nachrichtensendungen, entschl�sselte Funk�ber tragungen so-
+wohl ziviler als auch milit�rischer Natur, politische Pamphlete, pers�nliche Tagebucheintr�ge und so weiter -, anstatt
+bereits St�ck f�r St�ck analysiert und zusammengefa�t worden zu sein, wie es sonst typisch f�r einen Bericht des
+Nachrichtendienstes ist. Ich habe die Daten lediglich grob nach Regionen geordnet und, wo n�tzlich oder notwendig,
+meine eigenen Kommentare eingestreut, doch ansonsten siehst Du die Dinge hier in ziemlich genau dem Zustand, in
+dem sie �ber meinen Schreibtisch gingen.
+
+      Um die letzten Entwicklungen in den richtigen Kontext zu bringen - und auch, weil ich ganz einfach wei�, da� Du es
+als Erforscher (sozusagen) sowohl der Clans als auch der Geschichte zu sch�tzen wissen wirst -, habe ich au�erdem
+eine kurze Zusammenfassung der Geschichte der Inneren Sph�re beigef�gt, die bis zur Gegenwart reicht. Danach
+folgen Dateien �ber jeden einzelnen der Sternenbund-Mitgliedsstaaten, die Clan-Besatzungszonen - darunter auch
+Informationen �ber die "Heimatclans" -, ComStar und Blakes Wor t sowie �ber die Peripherie-Nationen. Jeder einzelne
+dieser Files wird von einem Bericht �ber k�rzliche Vorkommnisse eingeleitet, die meiner Meinung nach den gegenw�r-
+tigen Zustand dieser Region herbeigef�hrt oder doch zumindest beeinflu�t haben, und mit einer Einsch�tzung dar�ber,
+welchen Fortgang sie in unmittelbarer Zukunft nehmen werden. Die restlichen Informationen der Dateien sollten Dir
+dann ein akkurates Bild von dem aktuellen Geschehen vermitteln, wie es dazu kam, wo es am wahrscheinlichsten zu
+neuem �rger kommen wird und wen man in den kommenden Monaten und Jahren im Auge behalten sollte.
+
+      Die Dateien �ber das Vereinigte Commonwealth und die Lyranische Allinz enthalten zudem Stationierungspl�ne f�r
+ihre Truppen, zu denen auch eine Einsch�tzung geh�rt, auf welche Einheiten Du vertrauen kannst und auf welche nicht,
+falls ein milit�risches Vorgehen gegen Katherine Steiner-Davion unerl��lich werden sollte. Ich wei�, da� Du keinen
+Krieg willst, doch meiner Meinung nach wird Katherine Dir in dieser Beziehung keine gro�e Wahl lassen. Fr�her oder
+sp�ter wird es zum Krieg kommen - entweder wirst Du Dich dazu gezwungen sehen, milit�risch einzugreifen, um Katherine
+ihrer gerechten Strafe zuzuf�hren, oder aber sie wird �ber kurz oder lang ihrer Paranoia zum Opfer fallen und einen
+Pr�ventivschlag gegen dich f�hren. Ich wei�, das ist nicht gerade das, was Du h�ren willst - aber Du hast stets Wert auf
+meine ehrliche Meinung gelegt, und nichts anderes schulde ich Dir auch.
+
+      Eigentlich w�rde ich Dir jetzt noch eine gen��liche Lekt�re w�nschen, aber ich bezweifle, da� sie das ist. Wir
+verf�gen �ber einen funktionst�chtigen Sternenbund und wenigstens im Augenblick �ber so etwas wie stabile Verh�lt-
+nisse, au�erdem haben wir entgegen aller Wahrscheinlichkeit die Bedrohung durch eine gro�angelegte Invasion der
+Clans abwenden k�nnen - all dies Dinge, f�r die man dankbar sein mu�. Wie gew�hnlich zeigen sich jedoch auch genug
+dunkle Wolken am Horizont, die sich zu einem �blen Sturm entwickeln k�nnten, sobald irgendwo etwas schiefgeht. Ich
+hoffe, die Informationen dieses Dossiers werden uns dabei helfen, ihn durchzustehen.
+
+                                                            3
+
+
+EINE GESCHICHTE DER INNEREN SPH�RE
+
+[Dein Cousin Phelan hat mir das Folgende mit der Anmerkung zukommen lassen, da� es sowohl Dir als auch mir als
+wertvoller Gradmesser daf�r dienen kann, wie hervorragend sich Clan Wolf in der Geschichte der Inneren Sph�re aus-
+kennt, insbesondere, was die Hintergr�nde, den Ablauf und die Folgen der Ereignisse betrifft, die nach dem Exodus
+stattfanden. Dieses Dokument wurde urspr�nglich von Gus Michaels, einem Archivar unter Natasha Kerensky, im De-
+zember 3057 erstellt und danach von Phelan auf den neuesten Stand gebracht. Ber�cksichtigt man die anhaltende
+Bedrohung, die nach wie vor vom Wolfsclan ausgeht, so mu� man das Ausma� seines Wissens als beunruhigend
+empfinden; es mag durchaus sein, da� er die Planungen und Vorgehensweisen von Anf�hreren aus der Inneren Sph�re
+sehr viel besser vorauszusagen vermag, als dies irgend jemandem in dieser Ecke des Weltraums recht sein kann. - JC]
+
+     Die Geschichte der zwischen den Sternen lebenden Menschheit, das Entstehen der gro�en Sternenreiche und die
+Herausbildung der menschlichen Gesellschaft, die man als die Clans bezeichnet, nahm vor langer Zeit mit den ersten
+Schritten des Menschen in den Weltraum ihren Anfang. Die Aufl�sung traditioneller Allianzen und Feindschaften im
+sp�ten 20. und beginnenden 21. Jahrhundert leitete eine �ra bislang unbekanner Friedfertigkeit und Zusammenarbeit
+unter den alten Nationen Terras ein, wobei sich alle gesellschaftlichen Anstrengungen auf die Weiterentwicklung der
+menschlichen Rasse konzentrierten. Im Jahr 2020 f�hrten die bahnbrechenden Forschungen zweier Wissenschaftler -
+Thomas Kearny und Takayoshi Fuchida - zur Entwicklung eines Fusionsreaktors, der in der Lage war, Raumschiffe
+anzutreiben. 2027 f�hrte das Allianz-Raumschiff Columbia, angetrieben von dem ersten Kearny-Fuchida-Fusionsreaktor,
+seine historische Reise zum Mars durch. Mit dieser kurzen Fahrt nahm die Ausbreitung der Menschheit von Terra aus
+ihren Anfang.
+
+      Im Jahr 2102 wandte die Wissenschaftsgemeinde ihre Aufmerksamkeit erneut der pandimensionalen Gravitations-
+mathematik zu, einer bahnbrechenden Entdeckung, die achtzig Jahre zuvor ebenfalls von Kearny und Fuchida gemacht
+worden war. W�hrend die Wissenschaftler des 21. Jahrhunderts diese Theorie noch als blanken Unsinn abgetan hatten,
+benutzten die Physiker des 22. Jahrhunderts die Arbeiten Kearnys und Fuchidas, um im Rahmen eines intensiv betrie-
+benen Forschungsprojektes namens "Deimos" das erste �berlichtschnelle Raumschiff zu entwickeln. Deimos brachte
+den ersten Kearny-Fuchida-Antrieb hervor, der um das Raumfahrzeug herum eine Raumverzerrung erschuf, durch die
+das Schiff von seinem Startpunkt aus Entfernungen von bis zu 30 Lichtjahren zu "�berspringen" vermochte. Am 5.
+Dezember 2108 entsandte Terra die TAS Pathfinder zu ihrer ber�hmten Reise von der Erde aus in das Tau Ceti-System.
+
+     Die F�higkeit, in Augenblicksschnelle von einem Sonnensystem zum anderen reisen zu k�nnen, f�hrte in einem
+ungeahnten Ausma� zu der Ausbreitung von menschlichen Kolonien auf andere Welten. Die erste Kolonie namens New
+Earth, die 2116 auf Tau Ceti IV errichtet wurde, bereitete den Weg f�r Hunderte von weiteren. Unter der Flagge der
+Terranischen Allianz verbreitete sich die Menschheit genauso rasch �ber die Galaxis, wie ihre Vorfahren dies einst auf
+Terra getan hatten. Im Jahr 2235 zeigte eine von der Allianz durchgef�hrte Z�hlung, da� es mehr als 600 menschliche
+Kolonien gab, die sich �ber eine 80 Lichtjahre durchmessende Sph�re verteilten. In einer seltsam anmutenden Parallele
+zur fr�heren menschlichen Geschichte barg diese koloniale Expansion jedoch bereits den Keim ihres Unterganges in
+sich. Autarke Kolonien, die weit entfernt von ihrer Heimatwelt entstanden waren, begannen, das Selbstbestimmungs-
+recht f�r sich zu fordern, und im Jahr 2236 erkl�rte gleich eine ganze Gruppe von Welten am Rande des vom Menschen
+erforschten Raumes ihre Unabh�ngigkeit von Terra. Die Kolonialgarde, die daraufhin von Terra aus entsandt wurde, um
+diesen Aufstand niederzuschlagen, versagte kl�glich. Im Laufe der n�chsten sechs Jahre gew�hrte die Allianzregierung
+allen Kolonien, die sich weiter als 30 Lichtjahre von Terra entfernt befanden, die Unabh�ngigkeit.
+
+AUFSTIEG DER HEGEMONIE
+
+In den n�chsten Jahrzehnten nagte eine Kombination aus innenpolitischer Zerrissenheit und zunehmender �konomi-
+scher �berbelastung, bedingt durch die Unterst�tzung der terranischen Kolonien, an der Substanz der Terranischen
+Allianz. Geschichten von verhungernden Kolonisten l�sten Aufst�nde sympathisierender Terraner aus, w�hrend gleich-
+zeitig die R�nge der Armen, Besitzlosen und Zornigen anschwollen. Im Jahr 2314 gipfelten die zivilen Unruhen und die
+Polarisation in der Politik schlie�lich in einem B�rgerkrieg, der die gesamte Allianz erfassen sollte. Die Globale Miliz, die
+sich in den langen Jahren der Unruhen um Neutralit�t bem�ht hatte, schritt nun unter der F�hrung von James McKenna,
+einem Admiral der Globalen Allianz-Raumflotte, ein, um den Gewaltt�tigkeiten ein Ende zu setzen. Indem er seine auf
+diesem Wege erlangte Autorit�t als Milit�r, der die Allianz gerettet hatte, ausnutzte, setzte McKenna die korrupte Allianz-
+regierung kurzerhand ab, um sie durch die Terranische Hegemonie zu ersetzen. 2316 w�hlte ihn die dankbare Bev�lke-
+rung zum ersten Generaldirektor der Hegemonie.
+
+     W�hrend seiner 23 Jahre w�hrenden Amtszeit f�hrte McKenna drei milit�rische Feldz�ge durch, die unabh�ngige
+Koloniewelten zur�ck unter die Kontrolle der Hegemonie bringen sollten. Die erste beiden Feldz�ge zeichneten sich
+durch erbitterte K�mpfe aus, verliefen jedoch letztendlich erfolgreich, w�hrend der dritte, der im Jahr 2335 eingeleitet
+wurde, ein Mi�erfolg wurde. Der alternde McKenna hatte den Befehl �ber diesen letzten Feldzug seinem Sohn Konrad
+anvertraut, dessen best�ndige Weigerung, Standardprozeduren zu folgen, schlie�lich in einem Desaster f�r die Hege-
+monie-Flotte endete. 2338 f�hrte Konrad seine Flottenkonvois blindlings in das schwer verminte Syrma-System, wo er
+prompt all seine 29 Truppentransporter bis auf zwei Schiffe verlor. Sein Versagen best�rkte au�erdem die Welten, die
+der Hegemonie ablehnend gegen�berstanden und sich miteinander zu verb�nden begonnen hatten, um sich gegensei-
+tig vor dem Wirken der expandierenden Hegemonie zu sch�tzen. Konrads Versagen lie� die Hegemonie ohne einen
+Erben zur�ck, der McKennas Platz h�tte einnehmen k�nnen; nach James McKennas Tod im Jahre 2339 legte der
+Hegemonie-Rat die Staatsf�hrung in die H�nde von Michael Cameron, einem Cousin dritten Grades von McKenna. Der
+neue Generaldirektor begann augenblicklich, die guten Beziehungen zu all den verb�ndeten Kolonien zu festigen, die
+sich zu diesem Zeitpunkt bereits in unabh�ngige Nationen verwandelt hatten.
+
+                                                            4
+
+
+      Im Jahr 2351 ergriff Michael Cameron eine Ma�nahme, deren kultureller Nachhall noch Jahrhunderte sp�ter ver-
+nehmbar sein sollte. Er f�hrte eine Ernennungsliste ein, die das �quivalent eines Adelsstandes schuf, dessen Mitglieder
+ihren hervorgehobenen Rang allerdings allein ihren pers�nlichen Leistungen zu verdanken hatten. Unter den ersten,
+denen ein Titel zugesprochen wurde, befand sich Dr. Gregory Atlas, der wegen seiner Arbeiten zur Verbesserung von
+Myomerb�ndeln geehrt wurde. Diese unglaublich kraftvollen synthetischen Muskeln waren ein zentraler Bestandteil der
+ersten ArbeitsMechs; wenn sie durch einen Fusionsreaktor mit Energie versorgt werden, verleihen Myomerb�ndel ei-
+nem BattleMech seine Kraft und Beweglichkeit. Obwohl Dr. Atlas den ersten BattleMech, der am 5. Februar 2439 zum
+Einsatz gelangte, nicht mehr erleben konnte, waren es seine Arbeiten, die das Antlitz des Krieges entscheidend ver�n-
+dern sollten.
+
+                                                                                                                                     Unvermeidlich f�hrte
+                                                                                                                               Camerons Ernennungs-
+                                                                                                                               liste in den verschiedenen
+                                                                                                                               unabh�ngigen Staaten,
+                                                                                                                               von denen die Hegemonie
+                                                                                                                               umgeben war, zur Entste-
+                                                                                                                               hung feudaler Herrscher-
+                                                                                                                               familien. In der zweiten
+                                                                                                                               H�lfte des 24. und im fr�-
+                                                                                                                               hen 25. Jahrhundert eska-
+                                                                                                                               lierten die Spannungen
+                                                                                                                               zwischen diesen Reichen
+                                                                                                                               schlie�lich zum offenen
+                                                                                                                               Krieg. Die interstellaren
+                                                                                                                               Nationen der Menschheit
+                                                                                                                               fochten eine Schlacht
+                                                                                                                               nach der anderen gegen-
+                                                                                                                               einander aus, von denen
+                                                                                                                               eine brutaler war als die
+                                                                                                                               andere, bis es schlie�lich
+                                                                                                                               zu einem unbeschreibli-
+                                                                                                                               chen Massaker unter der
+                                                                                                                               Zivilbev�lkerung der Welt
+                                                                                                                               Tintavel in der Konf�dera-
+                                                                                                                               tion Capella kam. Die da-
+                                                                                                                               malige F�hrung der Kon-
+                                                                                                                               f�deration, Kanzlerin
+                                                                                                                               Aleisha Liao, reagierte auf
+                                                                                                                               diese Trag�die mit dem
+                                                                                                                               Entwurf der Ares-Konven-
+                                                                                                                               tion - einer Reihe von Re-
+                                                                                                                               geln f�r den Krieg, die ver-
+                                                                                                                               hindern sollten, da� sich
+                                                                                                                               eine solche Greueltat wie-
+                                                                                                                               derholte. Am 13. Juni 2412
+                                                                                                                               unterzeichneten die Hege-
+monie und alle anderen Nationen die Ares-Konvention, in der sie miteinander vereinbarten, Nuklearwaffen nur noch
+begrenzt einzusetzen und keine zivilen Ziele mehr anzugreifen. Obwohl sie als ein Zeichen des Friedens begr��t wurde,
+legalisierte die Ares-Konvention in Wirklichkeit den Krieg. Viele der Unterzeichnerstaaten z�gerten denn auch nicht, ihr
+nun verbrieftes Recht auf Kriegf�hrung zu nutzen.
+
+DAS ZEITALTER DES STERNENBUNDES
+
+Auch die Hegemonie f�hrte im Laufe der n�chsten hundert Jahre einige Kriege, doch genauso oft diente sie auch als
+neutraler Vermittler zwischen verfeindeten Parteien. Obwohl die Hegemonie selbst auf eine Geschichte der milit�risch
+herbeigef�hr ten Expansion zur�ckblickte, verlieh ihr die Tatsache, da� Terra ihren Mittelpunkt bildete, in den Augen der
+Nachbarn eine gewisse Glaubw�rdigkeit als Friedensvermittler. Ian Cameron, der 2549 Generaldirektor wurde, baute
+diese Rolle der Hegemonie als Friedensstifterin weiter aus und bahnte das Ende einer ganzen Reihe von Konflikten an.
+Im Jahr 2556 bewegte Ian die F�hrungen der Liga Freier Welten und der Konf�deration Capella zur Unterzeichnung des
+Genfer Ver trages; dieses ber�hmte Dokument legte den Grundstein f�r die Entstehung des Sternenbundes, dieser
+glorreichen interstellaren Allianz, die f�r allzu kurze Zeit den Kriegen ein Ende setzte und das Wohlergehen der gesam-
+ten Menschheit f�rder te. Das Lyranische Commonwealth unterzeichnete den Vertrag 2558, die Vereinigten Sonnen
+2567. Mit der Einbindung des Draconis-Kombinats im Jahr 2569 verwirklichte Ian Cameron schlie�lich seinen Traum von
+einer unter einem einzigen Herrscher vereinten Menschheit.
+
+      Unter der F�hrung der illustren Cameron-Dynastie schenkte der Sternenbund seinen B�rgern 200 Jahre lang Frie-
+den und Wohlstand. Obwohl selbst der Sternenbund nicht in der Lage war, der Versessenheit des Menschen auf Konflik-
+te ein Ende zu setzen, behielt er doch eine feste Kontrolle �ber die Auseinandersetzungen zwischen einzelnen Mit-
+gliedsstaaten. Nach dem tragischen Tod Lord Simon Camerons im Jahr 2751 dienten die Herrscher der Mitgliedsstaaten
+Simons jungem Sohn, Richard Cameron, gemeinsam als stellvertretende Regenten, doch unseligerweise benutzten sie
+
+                                                            5
+
+
+ihre Stellung dazu, eigene Machtgel�ste zu befriedigen. Der einsame Richard wandte sich mit seinem Bed�rfnis nach
+Freundschaft und Rat an Stefan Amaris, den Herrscher �ber die Republik der Randwelten in der fernen Peripherie.
+Amaris ha�te die Camerons und benutzte seine nur vorget�uschte Freundschaft zu Richard, um den Sternenbund von
+innen heraus zu zerst�ren. Am 27. Dezember 2766 wurde Richard von Stefan Amaris ermordet, der sodann die Macht
+�ber den Sternenbund an sich ri�.
+
+      In den Wochen nach dem Staatsstreich bem�hte sich Amaris vergebens um die Unterst�tzung durch General
+Aleksandr Kerensky, den Oberbefehlshaber der Sternenbund-Verteidigungsstreitkr�fte. Der ehrsame Kerensky verach-
+tete den Usurpator Amaris und begann, einen bitteren, dreizehn Jahre w�hrenden Krieg gegen ihn zu f�hren, um die
+Terranische Hegemonie aus seinem Griff zu befreien. Am 29. September 2779 f�hrte Kerensky den Angriff gegen Amaris'
+letzten St�tzpunkt auf Terra. Angesichts der �berw�ltigenden �bermacht seiner Gegner kapitulier te Amaris. Auf Befehl
+General Kerenskys wurden Amaris, seine Familie und seine engsten Vertrauten wegen Verbrechen gegen die Mensch-
+heit von SBVS-Truppen hingerichtet. Mit diesem Akt der Vergeltung wurde das Kapitel "Sternenbund" abgeschlossen.
+
+      Ende des Jahres 2780 entkleideten die Lordr�te General Kerensky seines Titels als Reichsprotektor und befahlen
+ihm, s�mtliche SBVS-
+Truppen an ihre Heimat-
+standorte zur�ckzuschik-
+ken.
+
+      Ohne eine zentrale
+F�hrung verfielen die Mit-
+gliedsstaaten des Ster-
+nenbundes in ein allge-
+meines Machtgerangel.
+Nachdem sie sich nicht in
+der Lage sahen, einen der
+Ihrigen zum neuen Ersten
+Lord des Sternenbundes
+zu w�hlen, l�sten die Herr-
+scher im August 2781 den
+Hohen Rat offiziell auf. Die
+Lords verlie�en daraufhin
+Terra und kehrten in ihre
+jeweilige Heimat zur�ck,
+um von dort aus ihre eige-
+nen Machtpositionen aus-
+zubauen. Als die verschie-
+denen Herrscher dann al-
+lerdings damit begannen,
+SBVS-Einheiten zur
+Durchsetzung ihrer Macht-
+anspr�che anzuwerben,
+griff General Kerensky zu
+einer dramatischen Ge-
+genma�nahme. Am 14.
+Februar 2784 unterbreite-
+te Kerensky seinen Trup-
+pen den Vorschlag, da�
+die SBVS die Innere Sph�-
+re verlassen sollten, um
+jenseits des erforschten
+Raumes eine neue Gesellschaft auf der Grundlage der verehrten Ideale des Sternenbundes zu gr�nden. Ende Novem-
+ber des Jahres 2784 wurde Kerenskys Operation Exodus dann zur Realit�t; mehr als 80 Prozent der SBVS gingen mit
+Kerensky. Die erstaunten Menschen in der Inneren Sph�re, die den Verlust ihres Helden beklagten, konnten sich nur
+noch mit der Hoffnung tr�sten, da� Kerensky mit seinen Leuten zur�ckkehren w�rde, wenn die Menschheit sie brauchen
+w�rde.
+
+JAHRHUNDERTE DES KRIEGES
+
+In dem jetzt entstandenen Machtvakuum fochten die nun als Nachfolgerstaaten bezeichneten Reiche endlose brutale
+Kriege miteinander aus, bei denen jeder versuchte, den Sternenbund unter seiner eigenen Herrschaft neu zu errichten.
+Mit dieser dreihundert Jahre w�hrenden Auseinandersetzung erreichten die Nachfolgerlords jedoch nicht viel mehr, als
+da� sie die Menschheit im wahrsten Sinne des Wortes in die Steinzeit zur�ckbombten. Nach dem Ende des dritten der
+sogenannten Nachfolgekriege hatte die Menschheit fast s�mtliche Errungenschaften, die ihr der Sternenbund beschert
+hatte, wieder verloren; nur eine strikte Zur�ckhaltung bei der Zerst�rung von SprungSchiffen, LandungsSchiffen, Battle-
+Mechs und anderen unersetzlichen Milit�rtechnologien erlaubte �berhaupt noch eine Fortsetzung der interstellaren
+K�mpfe. W�hrend die Nachfolgerstaaten einander die K�pfe einschlugen, degenerierten die K�mpfe schlie�lich zu
+endlosen Grenzscharm�tzeln, bei denen keiner der Beteiligten mehr die Oberhand gewinnen konnte.
+
+     Genau wie die Innere Sph�re wurden auch die Nachk�mmlinge der SBVS ein Opfer des Krieges. Zwei Jahrzehnte
+nach der Ankunft an ihrem Bestimmungsort hatten die M�nner und Frauen, die Kerensky gefolgt waren, um die Ideale
+
+                                                            6
+
+
+des Sternenbundes zu bewahren, ebendiese Prinzipien verraten und waren einem erbittert gef�hrten Bruderkrieg verfal-
+len. Fest entschlossen, doch noch etwas von den Tr�umen seines Vaters zu retten, f�hrte Kerenskys Sohn Nicholas
+achthundert treue Gefolgsleute an einen sicheren Zufluchtsort, wo sie gemeinsam die Gesellschaft aufbauten, die von
+der Geschichte als die Clans bezeichnet wird. Obwohl die Clans insgesamt erst 3049 in der Inneren Sph�re auftauchen
+sollten, entsandten sie schon vorher im Jahre 3005 ein Vorauskommando - Wolfs Dragoner. Diese ber�hmte S�ldner-
+einheit k�mpfte nacheinander f�r jeden der Nachfolgerstaaten, um die St�rke ihres Milit�rs auszukundschaften. Am
+Ende sollten die den Clans entstammenden Dragoner jedoch zu einer der kampfst�rksten Einheiten werden, die auf
+seiten der Inneren Sph�re gegen die Clans k�mpften.
+
+SCHRITTE IN RICHTUNG FRIEDEN
+
+Bei Anbruch des 31. Jahrhunderts hatte sich unter den Milit�rs der Nachfolgerstaaten schlie�lich die Erkenntnis durch-
+gesetzt, da� eine Eroberung der Inneren Sph�re mit den Mitteln der konventionellen Kriegsf�hrung nicht m�glich sei.
+Wer einen zweiten Sternenbund erschaffen wollte, mu�te einen anderen Weg finden. Im Jahr 3020 �bersandte Archontin
+Katrina Steiner vom Lyranischen Commonwealth den anderen Nachfolgeherrschern ein Friedensangebot, an dem je-
+doch nur Prinz Hanse Davion von den Vereinigten Sonnen Interesse zeigte. 3022 schlossen die Archontin und der Prinz
+ein geheimes B�ndnis, bei dem die Vereinigung ihrer beiden Reiche durch die Heirat zwischen Hanse Davion und
+Katrinas Tochter und Nachfolgerin, Melissa Steiner, besiegelt werden sollte. Diese Vereinbarung verband zwei Familien
+und zwei Nationen zu einem einzigen, m�chtigen Reich, das den Wohlstand des Lyranischen Commonwealth mit der
+milit�rischen Macht der
+Vereinigten Sonnen kom-
+binierte. Das B�ndnis zwi-
+schen diesen beiden Staa-
+ten brachte das Draconis-
+Kombinat in eine unange-
+nehme Position zwischen
+zweien seiner gr��ten Wi-
+dersacher und lie� die
+kleinere Konf�deration
+Capella und die Liga Frei-
+er Welten eine Eroberung
+durch das in der Entste-
+hung befindliche Vereinig-
+te Commonwealth be-
+f�rchten.
+
+     Nach monatelangen
+Geheimverhandlungen
+zwischen der Konf�dera-
+tion Capella, dem Dra-
+conis-Kombinat und der
+Liga Freier Welten unter-
+zeichneten diese drei
+Staaten 3024 das Konkor-
+dat von Kapteyn. Als Ge-
+gengewicht zum Lyrani-
+sches Commonwealth/
+Vereinigte Sonnen-B�nd-
+nis gedacht, sollte diese
+Dreierallianz eine gegen-
+seitige Unterst�tzung und
+Verteidigung sicherstellen.
+Gleichzeitig bot sie die
+Garantie daf�r, da� ein
+erneuter Krieg die gesam-
+te Innere Sph�re erfassen
+w�rde.
+
+DER 4. NACHFOLGEKRIEG
+
+Am 20. August 3028 feierten Hanse Davion und Melissa Steiner im Beisein der anderen Nachfolgerlords auf Terra ihre
+Hochzeit. Nach der Trauung pr�sentierte Hanse Davion seiner Braut im Rahmen eines Empfanges sein Hochzeitsge-
+schenk. W�hrend er Melissa von einem St�ck der Hochzeitstorte kosten lie�, verk�ndete Prinz Hanse: "Zu unserer
+Hochzeit m�chte ich dir, zus�tzlich zu dieser K�stlichkeit, ein ansehnliches Geschenk machen. Meine Liebe, ich schen-
+ke dir die Konf�deration Capella!" Mit diesen Worten er�ffnete Hanse Davion den 4. Nachfolgekrieg.
+
+      Durch eine Reihe von Man�vern, die zwischen 3026 und 3028 abgehalten worden waren, hatte Hanse Davion
+herausgefunden, da� er durchaus in der Lage war, gro�e Truppenkontingente rasch an weit entfernte Kriegsschaupl�t-
+ze zu bringen. Au�erdem hatte er seine Streitkr�fte reorganisiert, so da� Bataillone und Regimenter nun in Regiments-
+kampfgruppen zusammengefa�t waren, die jeweils aus ein oder zwei BattleMech-Regimentern mit Panzer- und Artillerie-
+unterst�tzung bestanden. Diese Organisationsstruktur verlieh den Davion-Truppen eine gewaltige zahlenm��ige �ber-
+
+                                                            7
+
+
+legenheit. Die RKGs �berschwemmten die Konf�deration Capella in sieben aufeinanderfolgenden Wellen und schnitten
+sie f�rmlich entzwei.
+
+      Eine Mobilisierung solchen Ausma�es hatte nat�rlich Folgen f�r das Vereinigte Commonwealth. Der massive Ein-
+satz von Sprung- und LandungsSchiffen f�r den Truppentransport durch den Weltraum verursachte einen R�ckgang des
+Handels zwischen den Welten auf ein Minimum und f�hrte auf vielen Planeten zu Einbr�chen der Wir tschaft. Au�erdem
+war der Heilige Orden von ComStar, dessen Mitglieder seit dem Fall des Sternenbundes die Technologie der interstella-
+ren Kommunikation h�teten, gegen diesen Krieg und belegte das Vereinigte Commonwealth mit einem Interdikt. Die
+Hyperpulsgeneratoren ComStars konnten somit keine Nachrichten mehr zu, von oder zwischen den Welten des Verei-
+nigten Commonwealth bef�rdern. Durch dieses Interdikt beeintr�chtigt, aber auch zufrieden mit seinen Eroberungen,
+suchte Hanse Davion 3029 den Frieden. Die arg mitgenommene Konf�deration Capella ging willig auf die Bedingungen
+des Commonwealth ein, um auf diese Weise ihre mageren milit�rischen Ressourcen zu befreien und gegen andere
+Feinde einsetzen zu k�nnen. Die Liga Freier Welten hatte den geschw�chten Zustand der Konf�deration n�mlich ausge-
+nutzt, um ihr mehr als nur ein paar Welten abzunehmen; die Kanzlerin der Konf�deration konnte sich ein Andauern des
+Krieges gegen Haus Davion einfach nicht l�nger leisten, wenn sie ihre Nation retten wollte.
+
+SCHARM�TZEL UND VERSCHW�RUNGEN
+
+Zwischen 3029 und 3039 k�mpften die Nachfolgerstaaten eher anhand verdeckter Operationen und kleiner Scharm�tzel
+
+als anhand eines ausgewachsenen Krieges um die Macht. Das Vereinigte Commonwealth f�hrte die Integration seiner
+
+Streitkr�fte, Regierungsapparate, �konomien und eroberten Planeten weiter fort und formte so das gr��te und m�chtig-
+
+ste Reich der Inneren Sph�re. Zur gleichen Zeit nahm sich das Draconis-Kombinat eine Lektion des 4. Nachfolgekrieges
+
+zu Herzen und reformierte in Reaktion auf Hanse Davions "Blitzkrieg" sein Milit�r. In seiner Rolle als Gunji no Kanrei -
+
+Direktor f�r Milit�rangelegenheiten - des Kombinats unternahm Theodore Kurita mehrere Schritte, um den Schutz sei-
+
+ner Nation sicherzustellen. Er brachte die Vereinigten Soldaten des Draconis-Kombinats (VSDK) auf Vordermann, in-
+
+dem er ihre Ausbildung verbesserte und Kommandostrukturen so weit lockerte, da� sie pers�nliche Initiative belohnten.
+
+In einer vielfach um-
+
+strittenen Aktion unter-
+
+zeichnete Theodore ein
+
+Abkommen mit ComStar,
+
+in dem er mehreren Wel-
+
+ten des Kombinats die Un-
+
+abh�ngigkeit im Aus-
+
+tausch gegen Sternen-
+
+bund-Mechs aus dem Be-
+
+sitz ComStars gew�hrte.
+
+In der Folge erkl�rte die
+
+Freie Republik Rasalhaag
+
+am 13. M�rz 3034 ihre Un-
+
+abh�ngigkeit        vom
+
+Draconis-Kombinat.
+
+Diese Unabh�ngig-
+
+keitserkl�rung l�ste inner-
+
+halb des Kombinats eine
+
+kleine Rebellion aus, als
+
+reaktion�re Kommandeu-
+
+re sich weigerten, ihre
+
+Streitkr�fte aus der neuen
+
+Republik abzuziehen.
+
+Theodore erkl�rte diese
+
+Reaktion�re zu Ronin,
+
+Herrenlosen, und sandte
+
+eigene Truppen aus, um
+
+diese Einheiten aus dem
+
+Freien Rasalhaag zu ver-
+
+treiben. Theodores Trup-
+
+pen ud einige S�ldner-
+
+einheiten verb�ndeten
+
+sich dabei mit der republi-
+
+kanischen Kungsarm� im
+
+Kampf gegen die Ronin,
+
+doch schlechte, in aller
+
+Hast mit den S�ldnern ausgehandelte Vertr�ge gew�hrten allzuoft zuviel Geld f�r zuwenig Kampfeinsatz. Das Freie
+
+Rasalhaag gewann am Ende die Freiheit, die es f�r sich beansprucht hatte, doch seine B�rger hatten die S�ldner-
+
+MechKrieger zu verachten gelernt.
+
+Im April 3039 setzte Hanse Davion die zweite gro�e Welle seines Krieges um die Vereinigung der Inneren Sph�re in
+
+Bewegung. Mit dem Draconis-Kombinat als Ziel f�hrte er einen Zweifrontenangriff auf den Dieron-Distrikt durch. Die
+
+erste Angriffswelle war ein voller Erfolg, so da� die Davion-Milit�rberater schon zu der �berzeugung gelangten, sie
+
+h�tten das Kombinat vollkommen �berrumpelt. Doch noch bevor das Vereinigte Commonwealth seine zweite Angriffs-
+
+                                   8
+
+
+welle starten konnte, ging das Kombinat zum Gegenangriff �ber und zwang das Commonwealth in die Defensive. Mit
+Hilfe der Sternenbund-Mechs, die er ComStar abgehandelt hatte, setzte Theodore Kurita das Schicksal seiner Nation
+aufs Spiel und gewann. Indem er sich dem Angriff Davions mit allem , was er hatte, entgegenstemmte, machte Theodore
+Hanse Davion glauben, da� die VSDK st�rker seien, als sie es tats�chlich waren. Hanse Davion sah dann auch keinen
+Sinn darin, seine Truppen an einen Gegner zu verschwenden, der mit �berlegener Sternenbund-Technologie ausgestat-
+tet war. Im Oktober 3039 beschlo� Davion, die ganze Geschichte zu beenden und Frieden zu schlie�en.
+
+     Der Krieg von 3039 hat f�r alle, die daran beteiligt waren, wenig erbracht au�er dem Umstand, da� die Nachfolger-
+staaten an den hohen Preis erinnert wurden, den man f�r einen Krieg entrichten mu�. Ein paar wenige Welten wechsel-
+ten den Besitzer, das Gleichgewicht der Macht blieb jedoch unver�ndert. Abgesehen von einer Angriffsaktion im Jahr
+3041, bei der die 10. Lyranische Garde dem Kombinat die Welt Skondia entri�, schienen die Staaten der Inneren Sph�re
+durchaus zufrieden damit, in aller Ruhe ihre Reiche wiederaufbauen zu k�nnen. Die Zurschaustellung milit�rischer
+St�rke und �berzogene Rhetorik waren zwar noch immer an der Tagesordnung, doch insgesamt gesehen zeigten sich
+die Nachfolgerstaaten - zumindest im Augenblick - kriegsm�de. Die Innere Sph�re erneuerte sich w�hrend dieses zehn
+Jahre andauernden Friedens, der am 13. August 3049 ein abruptes Ende fand.
+
+FEINDE AUS DEM NICHTS
+
+In jenem Jahr befand sich eine Abteilung der ber�hmten Kell Hounds-S�ldnertruppe nahe der Freien Republik Rasalhaag
+in der Peripherie auf der Jagd nach Piraten, wobei sie auf einem gottverlassenen Planeten namens The Rock auf eine
+geheimnisvolle Streitmacht traf und ihr unterlag. Zu den Opfern geh�rte Phelan Kell, der einzige Sohn des Hounds-
+Gr�nders Morgan Kell und Cousin von Victor Steiner-Davion, dem �ltesten Sohn von Hanse und Melissa. Phelan galt
+offiziell als vermi�t, vermutlich sogar get�tet, von seinem wahren Schicksal sollte die Innere Sph�re jedoch erst einige
+Monate sp�ter erfahren. Die Niederlage der Kell Hounds markierte lediglich die erste von vielen Schlachten, die noch
+gegen die Clans verloren werden sollten, die m�chtigen Krieger-Nachfahren der vor langer Zeit verschwundenen Sternen-
+bundarmee. Die Clans f�hrten eine Invasion der Inneren Sph�re durch, um sie zu erobern und danach ihre eigene
+Version des Sternenbundes neu erstehen zu lassen.
+
+     Im M�rz 3050 schlugen die Clans dann mit voller Kraft zu, wobei sie das Draconis-Kombinat, die Freie Republik
+Rasalhaag und die lyranische Seite des Vereinigten Commonwealth demolierten. Blitzschnell und mit erbarmungsloser
+
+                                                                                                                               H�rte ausgef�hrt, folgte
+                                                                                                                               dann eineWelle von Clan-
+                                                                                                                               Angriffen nach der ande-
+                                                                                                                               ren.
+
+                                                                                                                                    Mit Hilfe ihrer techno-
+                                                                                                                               logisch �berlegenen Om-
+                                                                                                                               niMechs und �u�erst z�-
+                                                                                                                               hen gepanzerten Infante-
+                                                                                                                               rie, die man Elementare
+                                                                                                                               nennt, m�hten die Clan-
+                                                                                                                               krieger ihre Gegner aus
+                                                                                                                               der Inneren Sph�re f�rm-
+                                                                                                                               lich wie mit einer Sense
+                                                                                                                               nieder. Bei dieser ersten
+                                                                                                                               Angriffsoperation waren
+                                                                                                                               es vier Clans, von denen
+                                                                                                                               die Innere Sph�re �berrollt
+                                                                                                                               wurde: Nebelparder, Gei-
+                                                                                                                               sterb�r, Jadefalke und
+                                                                                                                               Wolf. Sie alle nahmen sich
+                                                                                                                               ihren Anteil an Planeten,
+                                                                                                                               doch Clan Wolf eroberte
+                                                                                                                               mehr Welten als alle ande-
+                                                                                                                               ren seiner Mitstreiter. Kr�f-
+                                                                                                                               te aus der Inneren Sph�-
+                                                                                                                               re konnten zwar ein paar
+                                                                                                                               erfolgreiche Gegenangrif-
+                                                                                                                               fe durchf�hren, doch die-
+                                                                                                                               se Operationen erwiesen
+                                                                                                                               sich als zu schwach und
+                                                                                                                               zu sp�t. Die Kriegs-
+                                                                                                                               maschinerie der Clans
+                                                                                                                               walzte einfach alles nieder
+                                                                                                                               und hielt erste inne, als es
+                                                                                                                               zur Katastrophe kam.
+
+                                                                                                                                    Am 31. Oktober 3050
+steuer te eine Rasalhaager Pilotin namens Tyra Miraborg ihren Shilone-Raumj�ger in das Clan-Flaggschiff Dire Wolf,
+wodurch der Kriegsherr der Clans get�tet wurde. Der Tod des ilKhans f�hrte dann herbei, was sechs Monate verzweifel-
+ter K�mpfe nicht zu erreichen vermocht hatten: die Clans brachen ihre Angriffe ab, sicherten die Welten, die sie bislang
+erober t hatten, und zogen gro�e Teile ihrer Streitmacht aus der Inneren Sph�re ab. �ber mehrere Monate hinweg, die
+
+                                                            9
+
+
+sp�ter als Jahr des Friedens bezeichnet werden sollten, debattierten die Clanf�hrer dann dar�ber, wer von ihnen der
+n�chste ilKhan werden sollte. Mitte des Jahres 3051 w�hlten sie Khan Ulric Kerensky vom Clan Wolf als Anf�hrer des
+neuerlichen Angriffs gegen die Innere Sph�re.
+
+     W�hrend dieses Jahres des Friedens rief Colonel Jaimee Wolf von Wolfs Dragonern die Herrscher der Nachfolger-
+staaten auf dem Planeten Outreach zusammen. Dort er�ffnete er ihnen, da� er und seine Mitstreiter der Dragoner in
+Wirklichkeit Clankrieger seien, und da� sie bereit w�ren, gegen ihre eigenen Leute zu k�mpfen und so die Innere
+Sph�re zu unterst�tzen. Die Herrscher der Inneren Sph�re verbrachten nun einen guten Teil des Jahres damit, eine
+Antwort auf die �berw�ltigende Bedrohung durch die Clans zu formulieren. Indem sie Jahrhunderte des gegenseitigen
+Mi�trauens zwischen ihren beiden Nationen beiseite schoben, vereinbarten Hanse Da vion und Theodore Kurita schlie�-
+lich einen Nichtangriffspakt. Abgesehen davon konnte Davion der Liga Freier Welten materielle Unterst�tzung abringen,
+indem er deren F�hrer Thomas Marik versprach, s�mtliche Mittel des New Avalon-Instituts der Wissenschaften zur
+Verf�gung zu stellen, um Thomas' Sohn Joshua von seiner Leuk�mie zu heilen.
+
+     Im November 3051 setzten die Clans ihre Invasion der Inneren Sph�re fort. Im Januar 3052 griffen die Clans
+Nebelparder und Novakatze Luthien an, die Zentralwelt des Kombinats. In einem Akt unverhofften politischen Wage-
+muts, der die lose Allianz zwischen dem Vereinigten Commonwealth und dem Draconis-Kombinat endg�ltig besiegelte,
+entsandte Hanse Davion daraufhin die Kell Hounds und Wolfs Dragoner, um bei der Verteidigung der Heimatwelt seines
+althergebrachten Feindes zu helfen. Das Ver trauen, das aufgrund dieses Schrittes zwischen den beiden Nationen er-
+wuchs, erlaubte es beiden, ihre gesamten Anstrengungen in Zukunft dem Kampf gegen die Clans zu widmen.
+
+     Trotz der engen Zusammenarbeit zwischen Vereinigtem Commonwealth und Draconis-Kombinat blieb die Einigkeit
+der Inneren Sph�re weitestgehend eine Illusion. ComStar war schon kurz nach dem Beginn der Invasion mit den Clans
+in Verhandlungen getreten und bot ihnen nach ihrer R�ckkehr in die Innere Sph�re die Verwaltung der von ihnen erober-
+
+                                                                                                                               ten Welten an. ComStars
+                                                                                                                               Anf�hrerin, Prima Myndo
+                                                                                                                               Waterly, plante die Clan-
+                                                                                                                               Eroberung zu benutzen,
+                                                                                                                               um den Zusammenbruch
+                                                                                                                               der gesamten Zivilisation
+                                                                                                                               herbeizuf�hren; danach
+                                                                                                                               sollte ComStar als Retter
+                                                                                                                               der Menschheit auftreten
+                                                                                                                               und somit die Macht �ber
+                                                                                                                               den gesamten von der
+                                                                                                                               Menschheit besiedelten
+                                                                                                                               Raum erringen. Als
+                                                                                                                               Waterly dann jedoch ent-
+                                                                                                                               decken mu�te, da� die
+                                                                                                                               Clans die Einnahme von
+                                                                                                                               Terra, ComStars Heimat-
+                                                                                                                               welt und Wiege der
+                                                                                                                               Menschheit, planten, f�hr-
+                                                                                                                               te sie eine abrupte �nde-
+                                                                                                                               rung ihrer Taktik durch. Auf
+                                                                                                                               Dr�ngen ihres Pr�zentors
+                                                                                                                               Martialum Anastasius
+                                                                                                                               Focht schlo� Waterly eine
+                                                                                                                               Vereinbar ung mit den
+                                                                                                                               Invasoren ab und schick-
+                                                                                                                               te die ComGuards auf
+                                                                                                                               dem Hinterw�ldler-Plane-
+                                                                                                                               ten Tukayyid gegen die
+                                                                                                                               Clans in den Kampf. Falls
+                                                                                                                               die Clans gew�nnen, w�r-
+                                                                                                                               de ComStar ihnen Terra
+                                                                                                                               aush�ndigen. Falls sie
+                                                                                                                               verl�ren, w�rden die
+                                                                                                                               Clans ihrenVormarsch auf
+                                                                                                                               Terra f�r einen Zeitraum
+von 15 Jahren unterbrechen. Hinter dem R�cken des Pr�zentors Martialum hatte Waterly zudem geheime Pl�ne in die
+Tat umzusetzen begonnen, mit denen sie sowohl die Clans als auch die Innere Sph�re treffen wollte.
+     Im Mai 3052 gelang es den ComGuards, die Clans im Rahmen eines furchtbaren Blutbades auf Tukayyid zu besie-
+gen, bei dem die Streitkr�fte ComStars einen hohen Preis entrichten mu�ten. Doch noch w�hrend die ComGuards auf
+Tukayyid k�mpften und starben, um die Innere Sph�re zu retten, gab Prima Waterly ihren Agenten den Einsatzbefehl.
+Die starteten daraufhin Operation Skorpion und f�hrten eine Serie von verdeckten Angriffen auf Welten in den von den
+Clans besetzten Zonen und Anschl�ge auf Kommunikationseinrichtungen in der gesamten Inneren Sph�re aus. Mit
+diesem gewagten Schachzug hoffte Waterly Innere Sph�re und Clans gleichzeitig au�er Gefecht setzen zu k�nnen, so da�
+am Ende ihre ComStar-Loyalisten die Macht �bernehmen konnten. Die Anschl�ge vefehlten ihr Ziel; nachdem Focht nach
+Terra zur�ckgekehrt war, setzte er Prima Waterly ab, um sodann eine grundlegende Reform ComStars in die Wege zu leiten.
+
+                                                           10
+
+
+SIEG UND WANDEL
+
+Dem vorl�ufigen Ende der Clan-Invasion folgten weitere Ver�nderungen. Gegen Ende des Krieges starb Hanse Davion
+an einem schweren Herzanfall. Kanzlerin Romano Liao aus der Konf�deration Capella fiel einem Attent�ter zum Opfer,
+so da� nun ihr Sohn Sun-Tzu Liao auf dem Himmlischen Thron sa�. Sun-Tzu begann augenblicklich damit, sich eine
+Machtbasis zu schaffen, indem er mit Haus Marik eine Allianz einging, was ihm durch ein Heiratsversprechen gegen�ber
+Thomas Mariks unehelicher Tochter Isis erm�glicht wurde. In diesen Jahren trat au�erdem Theodore Kurita die Nachfol-
+ge seines Vaters als Koordinator des Draconis-Kombinats an. Ryan Steiner, den Herrscher n des Vereinigten
+Commonwealth ein st�ndiger Dorn im Auge, begann Stimmung f�r eine Unabh�ngigkeit der Isle of Skye zu machen.
+Derweil spaltete sich ComStar im Streit �ber Pr�zentor Fochts Reformen in zwei Fraktionen auf. Die reaktion�re Gruppe,
+die sich Blakes Wort nannte, emigrier te in die Liga Freier Welten, wo sie sich mit dem Segen Thomas Mariks auf dem
+Planeten Gibson niederlie�.
+
+     Am 19. Juni 3055 t�tete die Explosion einer Bombe w�hrend einer Wohlt�tigkeitsveranstaltung auf Tharkad die �ber
+alles geliebte Archontin des Vereinigten Commonwealth, Melissa Steiner. Den offiziellen Stellen gelang es nicht, einen
+Verd�chtigen dingfest zu machen. Ryan Steiner, der von einer Welle der Anti-Davion-Stimmung getragen wurde, die er
+selbst im Laufe der Jahre hervorgerufen hatte, beschuldigte daraufhin Archon-Prinz Victor Steiner-Davion des Mord-
+komplotts gegen Melissa, mit dem Tatmotiv, die Thronfolge antreten zu k�nnen. In Ryans Heimat, der Isle of Skye, die
+bereits vom Fieber der Abspaltung gesch�ttelte wurde, kam es daraufhin zur offenen Rebellion.Victors Schwester Katherine
+versuchte zwar zwischen ihrem Bruder und den Rebellen zu vermitteln, doch mit wenig Erfolg.
+
+     Im April 3056 fiel Galen Cox, BeraterVictors und Geliebter von Katherine, in einem Hotel auf Solaris einem Bomben-
+anschlag zum Opfer, der beinahe auch Katehrine getroffen h�tte. Vier Tage sp�ter wurde Ryan Steiner von einem
+unbekannten Attent�ter erschossen. Der Verdacht fiel auf Sven Newmark, einen ausgewanderten Rasalhaager, der
+Ryan als Helfer gedient hatte. Viele Menschen glaubten allerdings, da� Victor den Tod Ryans befohlen hatte, um dessen
+Beschuldigungen bez�glich des Todes von Archontin Melissa zum Verstummen zu bringen. In dem Bestreben, den
+Feindseligkeiten in der lyranischen H�lfte des Vereinigten Commonwealth die Spitze zu nehmen, erkl�rte Victor die
+lyranische Welt Tharkad und die Davion-Welt New Avalon zu gleichrangingen Hauptwelten seines Reiches. Dann ver-
+legte er seine Regierungsgesch�fte nach New Avalon und lie� Tharkad in den H�nden Katherines zur�ck, wobei er die
+Schwester zu seiner offiziellen Stellvertreterin dort erkl�rte. Diese Ma�nahme f�hr te zusammen mit Ryans Tod zum
+Ende der Rebellion - der kurze Frieden sollte jedoch nicht lange anhalten.
+
+     Victor erreichte New Avalon, wo die beunruhigende Meldung auf ihn wartete, da� Joshua Marik trotz aller Bem�hun-
+gen des NAIW an Leuk�mie zu sterben drohte. In dem Bewu�tsein, da� sein Reich noch immer dringend auf die R�stungs-
+g�ter angewiesen war, die ihm nur von der Liga Freier Welten zur Verf�gung gestellt werden konnten, konnte es sich
+Victor kaum erlauben, das einzige Druckmittel zur verlieren, das ihm einen Einflu� auf Generalhauptmann Thomas
+Marik erlaubte. Nachdem
+er sich mit seinen wichtig-
+sten Beratern besprochen
+hatte, ersetzte Victor das
+sterbende Kind durch ein
+anderes. Marik hatte je-
+doch bereits Verdacht ge-
+sch�pft und ergriff Ma�-
+nahmen, um diesem nach-
+zugehen.
+
+     Im September 3057
+versuchten als capellani-
+sche Kommandos verklei-
+dete Eindringlinge Josh-
+uas Double zu t�ten; zwei
+Tage sp�ter behauptete
+Thomas Marik, er halte
+den Beweis daf�r in den
+H�nden, da� es sich bei
+dem Joshua Marik auf
+New Avalon nicht um sei-
+nen Sohn handele, son-
+dern um einen Doppelg�n-
+ger. Als Vergeltung f�r den
+Tod seines Sohnes ent-
+sandte Marik Truppen in
+die Mark Sarna des
+Commonwealth.
+
+     Eine entsetzte Kathe-
+rine verurteilte Victor in al-
+ler �ffentlichkeit f�r sein
+T�uschungsman�ver, um
+danach alle lyranischen
+Truppen in ihre H�lfte des
+Vereinigten Common-
+
+                                                           11
+
+
+wealth zur�ckzurufen, s�mtliche Beziehungen zu ihrem Bruder zu kappen und schlie�lich die Gr�ndung der Lyranischen
+Allianz bekanntzugeben. Katherine ging sogar soweit, ihren Namen zu Ehren der ber�hmten Steiner-Gro�mutter in
+Katrina abzu�ndern, um ein Symbol f�r die vollst�ndige Trennung von der Davion-H�lfte ihres Reiches zu setzen. Als
+n�chstes erkl�rte sie ihre Nation f�r neutral und erkannte zugleich die Grenzen zur Liga Freier Welten an, so da� dieser
+Staat bei seinem Kampf gegen das Vereinigte Commonwealth den R�cken frei hatte. Im Zusammenspiel mit Mariks
+Invasion schickte auch Sun-Tzu Liao capellanische Truppen in die Mark Sarna, um Welten zur�ckzuerobern, die sein
+Gro�vater im 4. Nachfolgekrieg verloren hatte. Mit Hilfe von Katrinas Neutralit�t und vereinigt in ihrem Ha� auf Haus
+Davion konnten Marik und Liao ihren Krieg gegen das Vereinigte Commonwealth mit erstaunlicher Geschwindigkeit
+erfolgreich vorantreiben.
+
+     W�hrend eine Ausweitung des Krieges zwischen den Nationen der Inneren Sph�re drohte, nahmen zugleich auch
+die innenpolitischen Auseinandersetzungen zwischen den Clans an Intensit�t zu. Schon seit langem waren die Clans in
+zwei Lager gespalten: zum einen die Kreuzritter, die das Wiedererstehen des Sternenbundes in der Inneren Sph�re mit
+einen Eroberungsfeldzug erzwingen wollten, und zum anderen die Bewahrer, die ihre Verantwortung eher darin sahen,
+die Innere Sph�re abzusichern, bis die gro�en H�user sich wieder zu einem eigenen Sternenbund zusammengeschlos-
+sen hatten. Viele der Clans, insbesondere Clan Jadefalke, litten unter dem von ilKhan Kerensky unterzeichneten Waf-
+fenstillstand und nahmen jede Gelegenheit wahr, um ihn zu brechen. Der Widerstand gegen den Waffenstillstand von
+Tukayyid entflammte schlie�lich zu einem B�rgerkrieg nach Ar t der Clans zwischen den Jadefalken und W�lfen, der als
+Widerspruchskrieg bekannt wurde. Unter der F�hrung von Phelan Ward, der innerhalb des Clans, der ihn gefangenge-
+nommen hatte, zu Khan Phelan Ward vom Clan Wolf aufgestiegen war, floh ein betr�chtlicher Teil der Krieger des Clans
+Wolf in die Sicherheit der Kell Hounds-Heimatwelt Arc-Royal. Der Rest des Clans Wolf f�hrte einen aussichtslosen
+Kampf gegen die Jadefalken.
+
+     Beide Konflikte fanden nach einer �berraschenden Reihe von Wendungen genauso schnell wie unerwartet ihr Ende.
+Nachdem er Victor Davion all die Welten wieder abgenommen hatte, die einst zur Liga Freier Welten geh�rt hatten,
+schlo� Thomas Marik einen Friedensver trag mit dem Archon-Prinz ab. Auch Sun-Tzu Liao, der wenig Willen zeigte,
+seinen eigenen Feldzug ohne Mariks R�ckendeckung fortzusetzen, stimmte am Ende mit deutlichem Z�gern einer Be-
+endigung der Feindseligkeiten zu. Die Kell Hounds, die zuletzt eine Forderung Katrina Steiners abgelehnt hatten, der
+Lyranischen Allianz bei der Verteidigung gegen die capellanische Aggression zu helfen, errichteten eine gegen die Clans
+gerichtete Ver teidigungszone um Arc-Royal. Mit dieser Aktion hatte sich die S�ldnereinheit im Endeffekt ein eigenes
+Lehen aus Katrinas Reich herausgeschnitten. In dem merkw�rdigsten Wandel der Ereignisse jedoch gewannen diejeni-
+gen W�lfe, die gegen die Jadefalken gek�mpft hatten und mit diesen verschmolzen worden waren, erneut die Freiheit
+von ihren Jadefalken-Bezwingern zur�ck. Dieser neue Clan, der von dem hochintelligenten Khan Vladimir Ward ange-
+f�hrt wird, nannte sich selbst f�r kurze Zeit Clan Jadewolf, bis der Tod des Jadefalken-Khans Elias Crichell von den
+H�nden Vlad Wards diesem genug politisches Gewicht verlieh, um seinen Clan als "neuen" Clan Wolf wiederaufer-
+stehen zu lassen. Nachrichtendienstliche Erkenntnisse weisen darauf hin, da� Khan Vlad vor nichts haltmachen wird,
+um Khan Phelan, den Anf�hrer der W�lfe-im-Exil, zu vernichten.
+
+VERKEHRTE WELT
+
+So tumulthaft es in dieser Zeit auch zugegangen sein mag - die ersten f�nf Jahre nach Tukayyid erscheinen beinahe
+ruhig im Gegensatz zu den explosiven Ereignissen zwischen 3058 und 3061. In diesen Jahren erlebten viele Gewi�heiten,
+auf die sich sowohl die Clans auch auch die Innere Sph�re verlassen hatten, eine gewaltige Umkehr, um am Ende einer
+neuen Ordnung Platz zu machen, die voller M�glichkeiten und Gefahren steckt.
+
+     Nach der Invasion der Mark Sarna ergriff Blakes Wort die Gelegenheit beim Schopf, Terra einzunehmen, die Wiege
+der Menschheit und Festung ComStars. Die Truppenbewegungen, die von der Liga Freier Welten in der sogenannten
+Chaosmark durchgef�hrt wurden, verschafften der Blakes Wort-Miliz die Gelegenheit, einige ihrer Divisionen in Angriffs-
+reichweite der Heimat des Menschen zu bringen, und die starke Nachfrage nach S�ldnertruppen aus demselben Raum-
+gebiet erledigte den Rest. Brions Legion, eine S�ldnereinheit, die seit dem 4. Nachfolgekrieg beinahe die H�lfte der
+Terranischen Verteidigungsstreitkr�fte ComStars gestellt hatte, l�ste abrupt ihren ComStar-Vertrag auf, um eine besser
+bezahlte Aufgabe in der Chaosmark zu �bernehmen. Nachdem er keine Truppen der ComGuards von der Grenze zu den
+Clans abziehen wollte, entschied sich ComStars Pr�zentor Martialum, Brions Legion durch eine andere S�ldnereinheit
+zu ersetzen - die 21. Centauri-Lanciers. Die Lanciers sollten Terra jedoch niemals erreichen. Statt dessen schickte
+Blakes Wort eigene Truppen, denen es gelang, sich lange genug als Lanciers auszugeben, bis auch der Rest seiner
+Streitkr�fte in Position gebracht worden war.
+
+     Ende Februar 3058 schlug Blakes Wort dann von innen und von au�en gleicherma�en zu. Die auf Terra stationier-
+ten ComGuards, die �berrascht worden waren und von Sabotageakten der Blakisten daran gehindert wurden, die exzel-
+lenten Verteidigungsanlagen des Planeten einzusetzen, fochten einen blutigen, doch letztendlich vergeblichen Kampf
+�ber alle terranischen Kontinente hinweg. Anfang M�rz des Jahres 3058 hielt Blakes Wort Terra fest in seinem Griff, aus
+dem es erst noch wieder befreit werden mu�. ComStars Pr�zentor Martialum Anastasius Focht versagte sich jedenfalls
+jeden Befreiungsversuch, solange die Clans noch immer eine Bedrohung f�r die Innere Sph�re darstellen.
+
+     In ebendiesen Monaten drang Clan Jadefalke tief in die Lyranische Allianz vor, wo er mehrere Planeten einnahm, bis
+Kr�fte aus der Inneren Sph�re dem Vormarsch der Jadefalken auf dem Planeten Coventry Einhalt gebieten konnten.
+Urspr�nglich als eine Demonstration der St�rke nach dem Widerspruchskrieg geplant, sollte der Coventry-Feldzug weit-
+aus schicksalhaftere Konsequenzen f�r die Clans nach sich ziehen, als der Kommandeur der Falken hatte ahnen k�n-
+nen. Zwei Umst�nde waren es, die die Falken auf Coventry den Sieg kosteten: Vorbereitungen des Clans Wolf f�r einen
+�berfall auf Welten in der Jadefalken-Besatzungszone und die Ankunft einer Koalitionsstreitmacht der gesamten Inne-
+ren Sph�re, angef�hrt von Prinz Victor Steiner-Davion aus dem Vereinigten Commonwealth. Das Kr�fteverh�ltnis zwi-
+schen den Armeen der Inneren Sph�re und der Jadefalken entpuppte sich als ausgeglichen; keine Seite konnte Coventry
+
+                                                           12
+
+
+ohne einen ausgedehnten und blutigen Kampf f�r sich gewinnen, und beide Befehlshaber wu�ten dies auch. Prinz
+Davion hatte den Clanritus des Safcon f�r sich in Anspruch genommen, um seine Truppen sicher auf dem Planeten
+landen zu k�nnen, und nun bot er dem Falken-Khan Marthe Pryde den einzig ehrenvollen Ausweg an - Hegira, das
+althergebrachte Recht eines besiegten Feindes, ein Schlachtfeld mit intakter Truppe und Ehre verlassen zu d�rfen.
+Unter anderen Umst�nden h�tte Pryde dies m�glicherweise abgelehnt, doch nachdem der Wolf-Khan keinen Zweifel
+daran gelassen hatte, da� er die Besitzt�mer ihres Clans angreifen wollte, konnte sie es sich nicht leisten, diese Welten,
+die lediglich von Garnisonstruppen verteidigt wurden, im Stich zu lassen. Sie akzeptierte Hegira, und die Jadefalken
+verlie�en Coventry, ohne da� noch ein weiterer Schu� gefallen w�re.
+
+     Der Erfolg, den die Koalitionsstreitmacht auf Coventry erzielt hatte, belehrte die Innere Sph�re dar�ber, da� alte
+Feinde angesichts eines gemeinsamen Gegners durchaus in der Lage sind, ihre Differenzen zu vergessen und Seite an
+Seite zu k�mpfen. Noch bevor das Jahr zu Ende ging, sollten Prinz Victor und andere Herrscher aus der Inneren Sph�re
+gem�� dieser Lehre handeln, indem sie einen Feldzug starteten, der die Vernichtung eines einstmals m�chtigen Clans
+und das Ende der Invasion der Inneren Sph�re herbeif�hrte.
+
+DIE WIEDERGEBURT DES STERNENBUNDES
+
+Im Oktober des Jahres 3058 versammelten sich die F�hrer s�mtlicher M�chte der Inneren Sph�re auf der lyranischen
+Hauptwelt Tharkad, um auf friedlichem Wege das zu erreichen, was sie durch Jahrhunderte des Krieges nicht hatten
+bewerkstelligen k�nnen - die Wiedergebur t des Sternenbundes. Trotz der tiefen Kl�fte, die sie noch immer voneinander
+trennten, einigten sich die Herrscher der Inneren Sph�re angesichts unz�hliger toter Soldaten und Zivilisten auf allen
+Seiten darauf, sich zu einem einzigen Zweck zusammenzuschlie�en: der endg�ltigen Beseitigung der Clan-Bedrohung.
+Um den Beweis daf�r zu liefern, da� man seine Macht nicht untersch�tzen durfte, beschlo� der Sternenbund die kom-
+plette Vernichtung eines einzelnen Clans: der Nebelparder. Zuerst plante man, die Parder lediglich aus ihrer Besat-
+zungszone zu vertreiben, doch dann bot sich dem Sternenbund durch die Informationen eines Clan-Verr�ters sogar die
+Gelegenheit, auch noch die Heimatwelt des Clans Nebelparder treffen zu k�nnen.
+
+     In den Jahren 3059 und 3060 starb Clan Nebelparder durch die Hand der vereinigten Armeen der Inneren Sph�re.
+Nachdem ihre Besatzungszone �berrannt, ihre Heimatwelt in Schutt und Asche gelegt und ihre Kriegerkaste ausge-
+l�scht worden war, h�rten die Jaguare auf zu existieren. Die Streitkr�fte der Inneren Sph�re wandten daraufhin ihre
+Aufmerksamkeit den verbliebenen Clans zu. Prinz Victor Steiner-Davion wu�te, da� er nicht die M�glichkeit hatte, das
+gesamte Milit�r der Clans zu besiegen, und so f�hrte er seine Truppen nach Strana Metschty, dem Herzen des Clan-
+raumes und der gesamten Clan-Kultur. Dort besiegte er die Kreuzritter-Clans in einem hart umk�mpften Widerspruchs-
+test. Daraufhin beendeten die Kreuzritter-Clans ihren Feldzug auf eine Weise, die wohl keiner der daran Beteiligten hatte
+absehen k�nnen. Weit davon entfernt, Terra einzunehmen und einen Sternenbund nach den Vorstellungen der Clans
+
+                                                                                                                               wiedererstehen zu lassen,
+                                                                                                                               fanden sich die Kreuzrit-
+                                                                                                                               ter-Clans nun auf ihre Be-
+                                                                                                                               satzungszonen be-
+                                                                                                                               schr�nkt oder gar g�nzlich
+                                                                                                                               aus der Inneren Sph�re
+                                                                                                                               vertrieben.
+
+                                                                                                                                    Clan Novakatze, der
+                                                                                                                               sich, mystischen Visionen
+                                                                                                                               seiner Anf�hrer folgend,
+                                                                                                                               auf die Seite der Inneren
+                                                                                                                               Sph�re geschlagen hatte,
+                                                                                                                               wurde ein eigenes Lehen
+                                                                                                                               im Draconis-Kombinat zu-
+                                                                                                                               gestanden. F�r diesen
+                                                                                                                               Verrat wurden die Nova-
+                                                                                                                               katzen von den anderen
+                                                                                                                               Clans ausgesto�en und
+                                                                                                                               ihre Besitzt�mer im Clan-
+                                                                                                                               Raum enteignet. Clan
+                                                                                                                               Geisterb�r, der sich nicht
+                                                                                                                               an dem Test beteiligt hat-
+                                                                                                                               te, um nicht f�r etwas
+                                                                                                                               k�mpfen zu m�ssen, an
+                                                                                                                               das er ohnehin nicht mehr
+                                                                                                                               glaubte, ist ebenfalls zu
+                                                                                                                               einem dauerhaften Be-
+                                                                                                                               wohner der Inneren Sph�-
+                                                                                                                               re geworden. Die Geister-
+                                                                                                                               b�ren belegen nun Teile
+                                                                                                                               von dem, was einstmals
+                                                                                                                               zur Freien Republik Rasal-
+                                                                                                                               haag geh�r te. Von dor t
+                                                                                                                               aus wachen sie �ber die
+                                                                                                                               Innere Sph�re, um Einmi-
+
+                                                           13
+
+
+schungen anderer Clans zu vereiteln, die sich nicht mit dem Ende der Invasion abfinden k�nnen. Welche anderen Pl�ne
+sie mit ihrer milit�rischen Macht verfolgen m�gen, bleibt Spekulationen �berlassen.
+
+     Clan Stahlviper erlitt nach den zerschmetterten Nebelpardern das erniedrigendste Schicksal aller Invasionsclans.
+Indem sie einen Vor teil aus der Schw�chung der Jadefalken durch den Widerspruchskrieg ziehen wollten, machten die
+Vipern den Falken ihre Vorherrschaft �ber die von den beiden Clans besetzte Zone streitig. Sie scheiterten jedoch und
+mu�ten die Innere Sph�re verlassen, um nicht von ihren Falken-Gegnern zerst�rt zu werden.
+
+     Als der Mann, der die furchtbarste Gefahr beseitigt hatte, die der Inneren Sph�re jemals gedroht hatte, h�tte Victor
+Steiner-Davion eigentlich als der Held schlechthin dastehen m�ssen. In den Augen vieler tat er das auch - sein eigenes
+Volk z�hlte jedoch nicht dazu. Der Prinz hatte seine j�ngste Schwester, Yvonne Steiner-Davion, f�r die Zeit seiner
+Abwesenheit als Regentin auf New Avalon zur�ckgelassen. Als er in die Innere Sph�re zur�ckkehrte, fand er Yvonne
+abgesetzt und das Vereinigte Commonwealth in den H�nden Katrina Steiner-Davions vor. Anscheinend war eine solche
+�bernahme schon seit Jahren insgeheim von Katrina vorbereitet worden, die als n�chstes den Titel des Ersten Lords
+des Sternenbundes anstrebte. Doch selbst ohne ein Reich bleibt Prinz Victor ein politischer Machtfaktor, mit dem man
+rechnen mu�. Auf der 2. Whitting-Konferenz gab ComStars Pr�zentor Martialum Anastasius Focht seinen R�cktritt be-
+kannt und ernannte Victor zu seinem Nachfolger. Der neue Pr�zentor Martialum benutzte seine neue Stellung dann, um
+Koordinator Theodore Kurita zum n�chsten Ersten Lord zu w�hlen.
+
+     Der wiedergeborene Sternenbund bietet nach au�en hin ein Bild der Ruhe und Stabilit�t, doch unter der Oberfl�che
+brodelt es vor Spannungen aller Art. Der ehemalige Prinz des Vereinigten Commonwealth hat bislang noch keine Anstal-
+ten gemacht, seinen verlorenen Thron zur�ckzugewinnen, weil er sein Volk nicht in einen B�rgerkrieg hineinziehen
+m�chte. Tatsache bleibt jedoch auch, da� Pr�zentor Martialum Steiner-Davion eine Milit�rstreitmacht erster G�te zur
+Verf�gung steht, und eine steigende Anzahl von Menschen aus dem Vereinigten Commonwealth betrachtet ihn wegen
+seines Siegs �ber die Clans als Held. Angesichts dieser beiden Bedrohungspotentiale sitzt die Archon-Prinzessin nicht
+sonderlich komfortabel auf dem Thron von New Avalon und k�nnte sich so zu manch unbedachter Handlung hinrei�en
+lassen. In der Zwischenzeit bem�hen sich die Clans Jadefalke und Wolf um eine Fortsetzung der Invasion. Clan Wolf hat
+sich in aller Form geweigert, das Ergebnis des Strana Metschty-Tests anzuerkennen, und Clan Jadefalke wird sich wohl
+ebenfalls kaum bereit finden, einen Abschlu� zu akzeptieren, der seinen Stolz derma�en beleidigt. Noch verf�gt keiner
+dieser beiden Clans �ber gen�gend St�rke, um eine ernsthafte Gegenreaktion in die Wege zu leiten, doch beide kom-
+men rasch wieder zu Kr�ften. Die Konf�deration Capella hat Milit�roperationen gegen den St. Ives-Pakt in die Wege
+geleitet, offenbar in der Absicht, diesen zur�ckzuerobern. Und im Draconis-Kombinat haben die Anwesenheit der Nova-
+katzen und die Belastungen, die mit der Wiedereingliederung der ehemals von den Pardern gehaltenen Welten verbun-
+den sind, den bereits totgesagten reaktion�ren Bewegungen neues Leben eingehaucht, die dem Koordinator und seiner
+Liberalisierung der Kombinatsgesellschaft ablehnend gegen�berstehen. Im Moment ist seine Position noch stark, doch
+wie lange das noch so bleibt, vermag niemand zu sagen.
+
+     Wieder einmal befindet sich die Innere Sph�re in einem schwebenden Zustand zwischen Krieg und Frieden. Jeder-
+zeit kann sich das Gleichgewicht der Kr�fte erneut verschieben, so da� BattleMechs wieder marschieren und Welten in
+Flammen aufgehen.
+
+                                                           14

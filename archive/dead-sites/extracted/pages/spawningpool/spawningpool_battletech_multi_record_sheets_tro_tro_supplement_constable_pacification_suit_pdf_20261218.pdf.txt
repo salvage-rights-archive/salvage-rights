@@ -1,0 +1,105 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/TRO%20Supplement%20-%20Constable%20Pacification%20Suit.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_tro_supplement_constable_pacification_suit_pdf_20261218.pdf
+TITLE: TRO Supplement - Constable Pacification Suit.pdf
+
+CONSTABLE PACIFICATION SUIT
+
+     The use of military hardware in police operations     prove key to the Constable's success when switched to            Feedback from the police led to a number of chang-
+has always held an attraction to armchair strategists and  non-weapon equipment. As its default offensive systems      es to the Constable design. Most were to improve its
+battle armor is no exception. The Smoothdavid and its      the Constable was equipped with arm-mounted heavy           ability to move seamlessly in an urban environment, like
+imitators found success in police forces while the Krise   grenade launchers. These offered an advantage over          modifying the battle claws to allow them to open doors
+was adopted by emergency services. But, much like se-      machine guns through the wide range of ammunition           or hold a human without eviscerating them. The most
+curity 'Mechs, these are high-powered solutions to prob-   available. From anti-vehicle, to non-lethal, to electronic  striking was the redesign of the visor to allow the public
+lems that are usually more sensibly managed by existing    payloads, these alternate munitions meant that commit-      to see the operator's face. This humanizes the operator
+systems. This fact didn't stop the Clans from exploring    ting a Constable to an operation would not inevitably       and makes operations in a civilian environment easier.
+the concept.                                               end in a bloodbath. Rounding off the Constable's fea-
+                                                           tures was a pair of battle claws and cutting torches for         The Constable has since become a highly successful
+     When Motst�nd resorted to violence in the af-         gaining entrance to hardened buildings.                     design serving in Watch units and police forces across
+termath of Word of Blake's Jihad, the Ghost Bear                                                                       the Clan OZs. A few even occur in respectable numbers
+Dominion's Watch had thirty years of experience in              The Constable's first deployment at the Hitomi         in real military forces where they serve in a similar man-
+containing and controlling insurrections. Nonetheless      Compound Siege in 3092 was a disaster when a single         ner to the Raven BattleMech, providing specialist elec-
+lessons were learnt, one of which was a continued need     Point of the new armor was sent against over one hun-       tronic or chemical support for combat suits. As a widely
+for heavy weapons support for the Watch's response         dred heavily armed cultists. While the situation was not    deployed suit the Constable has had its share of noto-
+teams. 'Mechs, tanks and military grade battle armor       beyond the capabilities of the suit, the Point used tac-    riety (the Taunton Spring) and glory (the Great Norge
+were used, but the consensus was that these systems        tics more suitable to heavily armored Elementals and        Subsidence) and remains the battle armor a civilian is
+created too much collateral damage while lacking the       suffered casualties as a result, ultimately having to be    most likely to see in the OZs putting forth the friendly
+scalability to be used outside of military confronta-      extracted by conventional infantry. While this reduced      (or otherwise) face of the Clans.
+tions. When the violence tapered off in the early 3080s    enthusiasm for the Constable in the eyes of the Watch,
+the Watch turned to BA Facility Gamma for a more ap-       BA Facility Gamma had already arranged contracts with
+propriate long term solution.                              several planetary police forces within the Dominion. For
+                                                           these "civilian" services the Constable was immediately
+     The response was the Constable. Initial tests with    useful. With greater strength and more carrying capac-
+the Resgate showed the PA(L) exoskeleton to lack the       ity than a Resgate, a Constable could clear a crash or
+capacity for the capabilities the Watch wanted, so BA      disaster site faster than the PA(L). When fitted with an
+Facility Gamma approached the problem from a differ-       electronics pack during hostile search-and-enter op-
+ent angle, stripping back their existing Rogue Bear frame  erations a Constable could not only scan a building for
+to make it lighter and cheaper. Freed of bulky armor and   weapons, but breach any door and non-lethally subdue
+weapons, the suit matches the mobility of the fastest      the inhabitants singlehandedly. In addition, local forces
+PA(L)s. Recognising that they could never equip the suit   began producing their own non-standard systems for
+for all of the contingencies required by the Watch, the    the Modular Weapon Mount, including water cannon
+designers installed a Modular Weapon Mount on the          and rescue harnesses. They have even been used to
+rear of the Constable. While initially loaded with light   tether parade balloons.
+weapon systems the Modular Weapon Mount would
+
+8
+
+
+CONSTABLE PACIFICATION SUIT
+
+Type: Constable
+Manufacturer: BA Facility Gamma
+
+      Primary Factory: Mannendorf
+Equipment Rating: F/X-X-E/E
+
+Tech Base: Clan
+Chassis Type: Humanoid
+Weight Class: Light
+Maximum Weight: 750 kg
+Battle Value:
+
+      25 (ECM)
+      28 (LMG)
+      35 (SRM)
+      25 (Sensor)
+      24 (TAG)
+Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/No
+Notes: Features the following Design Quirk: Easy to Maintain.
+
+Equipment                               Slots       Mass
+                                                    150 kg
+Chassis:
+                                                     60 kg
+Motive System:                                      75 kg
+
+Ground MP:                    3                     15 kg
+                                                    15 kg
+Jump MP:                      3                     125 kg
+
+Manipulators:
+
+Right Arm:      Battle Claw
+
+Left Arm:       Battle Claw
+
+Armor:                       Standard
+
+Armor Value: 5 + 1 (Trooper)
+
+Weapons and Equipment         Location     Slots    Mass
+Heavy Grenade Launcher (40)       RA    (Capacity)  105 kg
+Cutting Torch                     RA
+Heavy Grenade Launcher (40)       LA         1       5 kg
+Cutting Torch                     LA         1      105 kg
+Modular Weapon Mount            Body         1
+                                   -         1       5 kg
+   ECM Suite                       -        1 (2)   10 kg
+   Light Machine Gun (50)          -         1      75 kg
+   SRM 1 (4 shots)                 -         1      75 kg
+   Improved Sensors                -         2      75 kg
+   Light TAG (60)               Body         1      45 kg
+Searchlight                                  1      35 kg
+                                             1       5 kg
+
+                                                               9

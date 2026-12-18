@@ -1,0 +1,905 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN201%20Battletech%20-%20Touring%20The%20Stars%20-%20Lone%20Star%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn201_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN201 Battletech - Touring The Stars - Lone Star [OEF][2016].pdf
+
+TOURING THE STARS
+
+LONE STAR
+
+                                                                                      A BATTLETECH SOURCEBOOKS COMPANION
+
+
+  BATTLETECHTM
+
+     TOURING THE STARS
+
+LONE STARTM
+
+Under License From                                                                                                                                                  E-CAT35SN201
+
+                                                                             �
+
+                                        �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Lone Star, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                             STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Special Thanks: A special thanks to Roberta Elder
+for the help with the System Generation draft.
+
+                                                    SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+
+                                                    3
+
+
+                                                    Atlas
+
+LONE STAR
+
+Star Type (Recharge Time): M1V (202 hours)
+Position in System: 5 (of 12)
+Time to Jump Point: 2.96 days
+Number of Satellites: 1 (Vespa) (2450-2825);
+
+  None (after 2825)
+Surface Gravity: 0.8
+Atm. Pressure: Standard (Breathable)
+Equatorial Temperature: 22�C (Arid, before 2800);
+
+  -5�C (Arid, after 2822);
+Surface Water: 40%
+Recharging Station: Zenith, Nadir (before 2780);
+
+  None (after 2780)
+HPG Class: A (before 2780); None (after 2780)
+Highest Native Life: None
+Population: 573,000,000 (2780); 25,000,000 (2822);
+
+  None (3150)
+Socio-Industrial Levels: A-A-A-A-A (2780);
+
+  C-D-C-D-D (2822); N/A (3150)
+Landmasses (Capital City): The Belt (Volgadon)
+
+                                                    LONE STAR
+
+   Owing to its 120-year terraforming process, Lone Star was one of            that came to serve as its settlers' principal source of fresh water. The
+the last worlds settled within the Terran Hegemony. As a terraforming          large continental interiors, meanwhile, were hyper-arid, with terrain
+subject, Lone Star was especially challenging. Located well beyond             varieties spanning the gamut of deserts found all across the Inner
+its primary's conventional life zone, the planet was desperately cold,         Sphere: hot ergs, chilled rocky plains, saline wastes, dry mountains,
+much like Mars in the Terran home system. Its atmosphere was thin              and more. Today, of course, these continents and oceans are mostly
+and nitrogenous, with its modest water reserves entirely locked up             covered in ice.
+in sheets of polar ice. Yet, despite the difficulties in establishing and
+maintaining a habitable climate, Lone Star was finally declared open              Before its fall, Lone Star had some regions with very pleasant
+for settlement in 2533. Part of the planetary terraforming effort even         climates and its populations largely concentrated in those areas.
+required moving a local asteroid (Vespa) into orbit to host a skyhook          In 2765, the planet's 573 million residents lived in nine major
+and mines.                                                                     metropolitan regions. Eight of these dense metropolises (collectively
+                                                                               called"The Pond Cities") were located along the northern and southern
+   The success of Lone Star's transformation was a matter of national          temperate-zone coasts of the Ponds, with four cities per ocean. Those
+pride. It also resolved some political issues in creating a new provincial     regions boasted temperatures moderated by the oceans and fed by
+capital world without the "baggage" of the much-older colony systems           abundant freshwater, either collected from ocean-driven precipitation
+around it. By 2600, its population was in the hundreds of millions; its        or supplied by the polar meltwater rivers.
+local industry was burgeoning, thanks to tax breaks and cheaper land
+than most of the Hegemony; and its agricultural sector was exporting              The preplanned Pond Cities were compact for their populations,
+a wide range of luxury foods.                                                  an arrangement driven by land-price analyses by Lone Star's
+                                                                               development corporations: dense urban areas saw faster price growth
+   Lone Star's land is concentrated in an unusual belt of continents           than typical colonial sprawls across low-cost rural lands. To maximize
+that follow the prime meridian around the poles. These five linked             their economic and political power, the first planetary government
+landmasses all had formal names in the system's early settlement               used its zoning powers to bottle up its settlers and their descendants
+days, but the residents obstinately came to refer to the unbroken              in the Pond Cities. By 2765, each of these cities claimed over fifty
+expanses as simply "The Belt." In its terraformed heydays, most of             million residents in its soaring skyscrapers and arcologies. Yet, despite
+the world's free water came to be concentrated in two roughly                  some off-world depictions, individual accommodations were spacious.
+circular, highly saline oceans (known to the locals as "Big Pond"              Multi-tiered transit systems of buses, trains (both underground and
+and "Other Pond"), respectively situated almost antipodal to each              elevated), and VTOLs provided reasonably swift movement for the
+other in the eastern and western hemispheres. The abundance of                 huge populations. There were no suburban sprawls around the cities;
+polar land, and Lone Star's low axial tilt, produced large ice caps            they transitioned immediately to nature preserves and farm fields.
+
+                                                                            4
+
+
+                                                                                                                                              Atlas
+
+           All eight Pond Cities were also unusual in layout thanks to the                                                                                                     give "Loners" (as the planet's inhabitants referred to themselves) a
+        enormous tides generated by Lone Star's sun. These swells could                                                                                                        meat- and dairy-rich diet unknown on less fortunate worlds. With no
+        often rise more than twenty times as high as those of Terra's lunar                                                                                                    native ecosystem to protect and rich soil produced as a byproduct of
+        tides; although the pull of the system's fourth planet had prevented                                                                                                   terraforming, Lone Star's agricultural sector cultivated a complicated
+        tidal locking, Lone Star had a rotational cycle fifty-six hours long, and                                                                                              mix of plants and animals originally imported from many worlds across
+        thus possessed slow tides. For coastal cities, this prompted several                                                                                                   the Hegemony.
+        adaptations. Four of the Pond Cities sat on natural and manmade
+        highlands along the coasts. Among them, the city Cliffside on Big                                                                                                         Lone Star's ninth metropolis was its capital city, Volgadon, situated
+        Pond frequently won architectural awards for the dramatic arcologies                                                                                                   at a narrow point in The Belt within the planet's northeastern quadrant.
+        it built along its granite cliffs. By comparison, three other cities favored                                                                                           Volgadon straddled a low continental divide between the two major
+        columns and pilings that enabled them to rise above their estuaries                                                                                                    polar rivers (Grande and Autre) that drained to Big Pond and Other
+        and tidal flats. The cunningly named Stiltsville on Other Pond made a                                                                                                  Pond, respectively. The city was built around a large, elaborate canal-
+        point of incorporating its massive pilings into its architecture, rather                                                                                               and-lock system that linked Grande and Autre, effectively tethering the
+        than trying to hide them as simple foundations--a feat that inspired                                                                                                   two oceans together. Despite having much less water coverage than
+        the brutalist "Big Iron" architectural style that became popular in                                                                                                    Terra, Lone Star was highly dependent on inexpensive water transport
+        the mid-twenty-seventh century. Finally, the Pond City of Mudflat                                                                                                      because of its cities' concentration around the Ponds. Volgadon's
+        took a more confrontational approach, pitting the Hegemony's                                                                                                           canals thus provided a final, critical link to global trade. Predictably,
+        engineering against nature by expanding into the tidal zones with                                                                                                      the savage fighting between Stefan Amaris and SLDF forces destroyed
+        sealed buildings, dykes, and "amphibious infrastructure" designed to                                                                                                   these canals, which would not be repaired until 2783.
+        either survive or prevent daily submersion. It was normal for dykes
+        to be made of ferroglass, so residents could stroll beside transparent                                                                                                    Volgadon was an oasis on The Belt, but grew little food for itself.
+        walls of high tide water, while the sealed lower floors of buildings                                                                                                   About once every eight weeks, Lone Star's sixty-day year and axial tilt
+        would continue normal business as fish swam outside their windows.                                                                                                     warmed the north pole, which caused cold, humid winds to roll off the
+        Lone Star's dramatic tides even served its electrical needs, providing                                                                                                 northern icecap and across the deserts, delivering fierce, days-long
+        a lower-cost alternative to fusion power.                                                                                                                              dust storms to the region. Lone Star's slow rotation did little to deflect
+                                                                                                                                                                               the southern march of these storms. This plant-suffocating, ultra-fine
+           Inland from the surging seas, the Pond Cities grew crops in                                                                                                         halide dust made it impossible for local farmers to compete effectively
+        abundance, supporting herds of free-ranging farm animals that                                                                                                          with their Pond City counterparts, who did not need greenhouses and
+                                                                                                                                                                               dust canopies. Thus, the capital's economy was dominated by its public
+
+                                                                         Crossout                                                           Sepranta                                                 Ice Station
+                                                                           Locks                                                                                                                     Antelope
+
+                                                                                                                                                                                            Redding
+
+        Hunlare                                                                                                                     KUMARI                                                                                     Swartzhof
+                GYGES                                                                                                               KANDAM                                                                                            AUTRE RIVER
+                 FIELDS                                                                                                                                                                                                                            Volgadon
+                                                               SWINGWAY            Cliffside                                                          BEGLEY
+                 Mudflat                                        ISLANDS                                                                               BASIN
+
+  ANDE                                                                                        T E RG A D ER I R A U C E S                                                      Antediluvia
+GR VER                                                                                                  S
+      GARN
+  RI      SEA ER
+              DOGG
+                  ERLAN                                                                                                             THE VAST                     Vespa                                                                     SELEK
+                       D                                                                                                            DUST SEA                  Impact Site                                                                        SAND
+                                                                                                                                                                                                                                                                                                                                                                                                                                                 NERANS
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      GE MOUNTidesink
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           TA
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            INSBIGTHE BELTOTHER
+                                                  POND                                                                                                                                                              POND
+
+                                      T R E AT Y                                                                                                                                                                  Ice Station
+                                      ISLANDS                                                                                                                                                                        Zebra
+
+                          DRY ISLAND
+
+           E                                                                                                                                                                      PHIALE                                                    THE                 BELT
+        TH                                                                                                                                                                           BAY
+                                                                                                                                                                                                                                           LYDIA
+                                                                                                                                                              O Stiltsville                                                                FIELDS
+
+                             LT                                                                            G A R D E N S O F O U S                                   OUNTAINS                                                  Treadwater
+                          BE                                                                                  ALCIN                                           NERANGE M
+
+                                                                                              Washlind
+
+                                      Soakfoot T H ELOA M M U
+
+                                                                                                                                                                                                                                                             O
+
+                                                                                                                                                              5
+
+
+Atlas
+
+sector, electricity production (cascades of dams on the two watersheds         had suffered at least one WMD attacks. With most of its agricultural
+produced abundant power), and tourism on the manmade, tide-free                zones suffering damage from biological weaponry, and roughly three-
+lakes behind the dams.                                                         quarters of its herd animals killed off, Lone Star's agricultural output
+                                                                               was as devastated as its cities' once-vast manufacturing districts.
+   While Lone Star's population lived primarily in the urban zones, there      Worse yet, the quick battle to seize Vespa wrecked the station-keeping
+were other cities and towns scattered elsewhere. These much-smaller            drives it used to maintain the asteroid-moon's orbit against the tidal
+cities included the likes of mining cities, such as Swartzhof (which was       influences of the sun and Lone Star IV.
+destroyed during the SLDF's liberation effort).
+                                                                                  In the thirteen years since its liberation and the onset of the First
+   One of the advantages that made Lone Star an agricultural exporter          Succession War, Lone Star made little progress toward recovery.
+and regional capital for the Hegemony was its short transit time.              Not only had it suffered severe damage to its industry and cities, its
+DropShips could reach the planet, exchange cargos, and return to
+the jump point all within                                                                                                           planetary government
+the span of a conventional                                                                                                          was a wreck, and tens
+JumpShip's recharge period.                                                                                                         of millions of wartime
+Because the local sun was                                                                                                           refugees struggled to
+relatively dim, clusters of                                                                                                         survive without even
+recharge stations were                                                                                                              the most basic support.
+constructed just inside                                                                                                             Like many Hegemony
+the proximity limits of the                                                                                                         worlds, Lone Star's people
+zenith and nadir points                                                                                                             violently threw from office
+and--prior to the Amaris                                                                                                            anyone who had served
+Coup--were home to Star                                                                                                             in government during
+League Navy's Second Star                                                                                                           Amaris' rule, and the SLDF
+Squadron. These facilities,                                                                                                         proved unable to spare any
+further protected by the                                                                                                            personnel to manage the
+system's SDS network,                                                                                                               world's day-to-day affairs.
+became primary targets for the SLDF during its liberation campaign.            Private businesses and House troops were able to re-establish some
+Lone Star was never able to afford to replace the stations before its          basic services and security in the absence of government interference,
+final environmental collapse.                                                  but with the lack of regulation, even these efforts were hindered by
+                                                                               corruption and price-gouging.
+   The short transit distance and least-inflated land prices of the               The post-Amaris government of the Terran Hegemony only
+Hegemony also made Lone Star a favored site for export-oriented                made matters worse for Lone Star. In attempting to coordinate
+manufacturing. By the Star League Civil War, Loners were making                the recovery of its war-torn worlds, the crumbling interstellar
+a wide range of "background" components (from computer parts                   bureaucracy often managed only to completely deprive vital
+to myomers) used in many other industries across the Star League.              resources to some planets in vain, misdirected efforts to meet the
+The planet's business community was particularly adept at securing             needs of others. Like many, the people of Lone Star were aghast
+contracts for the Territorial States of the Periphery. Lobbying the small,     when General Kerensky launched his Exodus. However, it followed
+oft-overlooked Star League offices that managed Periphery affairs              the lead of nearby Inglesmond in eschewing Hegemony-wide needs
+could get new restrictions placed on the Canopian, Concordat, or               over those of its regional community. The Lone Star Province would
+Outworlds production of certain high-tech goods deemed "disruptive             rebuild itself--hopefully deterring the adventurous Houses at the
+or insightful of secessionism." With an inside track on such upcoming          same time--and then aid its fellow Hegemony remnants. This plan
+restrictions, Lone Star's manufacturers would position themselves to           might have worked had the First Succession War been longer in
+become the primary suppliers for those goods. A wide range of vital            coming, and far less devastating in scope.
+technologies from fusion reactors and JumpShip drive controllers to               After several initial defeats at the hands of Hegemony militias in the
+computers, medical scanners, and so forth, were built on Lone Star for         Lone Star Province, the Houses took different approaches in their efforts
+Periphery export. While this practice was not limited to Lone Star, this       to annex the area. For the Lyran Commonwealth, this meant stepping
+world did excel at it; the Periphery realms did not appreciate being           up its diplomacy with worlds suffering from Combine raiders. For the
+so "economically enslaved" to slipshod factories six months and more           Draconis Combine, it meant "taking off the kid gloves" by destroying
+away from their borders, but had little option.                                the shipyards at nearby Inglesmond. Lone Star itself did not escape the
+                                                                               Dragon, either. Kuritan agents released bioweapons on the planet's
+   While Lone Star's civilian population started with a weak majority          polar ice caps, which specifically targeted the specially engineered flora
+in favor of Stefan Amaris' reign, the new, Director-General of the             and algae that made it possible for terrestrial life to survive and thrive
+Hegemony enjoyed only the most fragile grip on this opinion. The use           on the planet. These toxins in turn spread toward the interior reaches
+of terrorist bombings and chemical attacks to eliminate SLDF forces            via the bimonthly dust storms. Without directly killing a single Loner
+and loyalist militia regiments left Loners wary of the new regime, and         in battle, the so-called "Dragon Plague" thus undermined the world's
+some even formed resistance cells. When Kerensky finally liberated the
+planet in a campaign that ran from 2772 to 2774, each of the Pond Cities
+
+                                                                            6
+
+
+Atlas
+
+artificial ecosystem. The plague took a couple of terrestrial years to          millions who had yet to evacuate began starving to death. By 2822,
+run its course, during which time Lone Star's populace concentrated             Lone Star's population was less than four percent of its pre-Amaris
+all possible efforts on preserving the plants that helped maintain              levels. ComStar, which had never managed to re-establish HPG services
+Lone Star's environment. So engaged by this effort, the planetary               on the destitute world, wrote the world off its maps in 2824.
+government could only surrender when DCMS forces finally threatened
+a full invasion in 2789. As a "reward" for this bloodless capitulation, the        As if death by starvation were not enough, one last tragedy remained
+Combine provided several atmospheric processors to the Loners, most             to befall Lone Star: Vespa was going to hit the planet. Without the
+of which were destined for the surviving Pond Cities.                           giant station-keeping drives that kept the tiny moon in a stable orbit,
+                                                                                its orbit became increasingly eccentric. In 2825, the fifteen-kilometer
+   House Kurita found little of value in Lone Star beyond the glory of          asteroid struck the surface with an impact greater than the "dino-
+conquering another Hegemony world. Having been ravaged so badly                 killing" Chicxulub impact on ancient Terra. Although none of the
+in the Civil War, the local industries could produce little of strategic        planet's major population centers was directly hit by Vespa's fall, the
+value for the Combine's war machine and so the planet received little           aftermath effectively destroyed what little of the global environment
+protection from the military that only recently threatened to force itself      that could have been salvaged.
+upon it. Because of this, Lone Star suffered a devastating blow when
+Lyran raiders destroyed the still-incomplete atmospheric processors                Today, unlike some other cases of failed terraforming, Lone Star
+in 2803. The terraformed environment began an irrevocable slide                 retains a breathable atmosphere. Minerals in the crust are only
+back into its frigid, pre-human state as the artificially-maintained            slowly binding atmospheric oxygen at a rate of about one percent
+greenhouse effect collapsed, and the population dwindled as a                   per millennium. However, it is a desperately cold world where the
+two-decade exodus followed. Within a few years, virtually all local             only surviving life are microbes at seafloor volcanic vents. Combine
+agriculture (using plague-resistant crops) ground to a halt, and the            salvagers looted anything of value in the Second Succession War. Since
+                                                                                then, only climatologists visit, and then infrequently.
+
+                                                                             7
+
+
+                a Time of War Adventure Seeds
+
+WHAT A PLEASANT BREEZE
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military
+Recommended Skill Levels: Green-Elite (Key Skill levels of 2-8)
+
+   North of the capital city, on the banks of the Autre River, is Swartzhof, a city of 75,000 that has grown up in a district with a complicated geological
+history. In the district, ancient plumes of mantle-type rocks have intrusions of later, completely different volcanic deposits. The volcanism is a billion years
+dead, but it left behind a mineral cornucopia. Mining operations based in Swartzhof yield chromium, nickel, manganese, copper, gold, platinum, and
+related metals. Because free oxygen is new to the world, the deposits are not heavily weathered and easy to process into metals. (Some of the original
+settlers wanted to name the city "New South Africa," but the majority preferred to name it after an internationally famous pornography and action holovid
+star, Amelia Swartzhof, who was born in the district.)
+
+   Excellent transportation systems supported Swartzhof's enormous mining operations, including a large seaport on the river. With navigational
+improvements, Autre was an aquatic highway that could deliver 100,000-ton freighters to the capital of Volgadon and its lock system, which led to either
+ocean. There was also a large spaceport at Swartzhof, through which the city imported titanic mining machines and exported its mineral wealth. As a
+bonus, the local weather was often pleasant: cool, sunny, very dry, and often with a northerly breeze.
+
+   Despite the city's status as a mining and industrial hub, Swartzhof was strategically unimportant to planetary defense. Combined with the virtual
+absence of other population centers for two hundred kilometers in every direction, an invader could conceivably seize the area for nearly a year before
+the factories of the Pond Cities began to notice any shortfall of metals.
+
+   In 2772, the SLDF thought all of these conditions made Swartzhof a perfect beachhead for the world's liberation. But for the Amaris Empire's garrison
+troops, Swartzhof's isolation meant they could attack the assault force without restraint.
+Complications: A few obstacles for players to tackle.
+Look What I Can Do: In all the excitement at Swartzhof, the planet thought it would be a good idea to show its new visitors one of its famous dust storms.
+
+   Only this one proved to be a once-in-a-century storm that would last for days. BattleMechs, aerospace fighters, and characters on the streets alike will
+   have trouble seeing more than thirty meters. Historically, this drove Amaris' forces to blanket the city with bombs in hopes of catching some of the
+   invisible SLDF invaders, but it is an opportunity for both sides to exploit.
+Unexpected Guests: For most of the three days the 2772 dust storm raged at Swartzhof, both sides were prone to blundering into each other. Civilian
+   sympathizers on both sides took to using the local communication network to report troop movements for their favored side, while opposing scouts
+   often called in BattleMech, aerospace, or orbital fire support.
+   Tips: For A Time of War scenarios, this is an excellent opportunity to use respirators and look into the rules on illnesses and poisons (see pp. 245-249,
+AToW) to represent the "brown lung" effect of breathing in Lone Star's halide dust. Total Warfare and Alpha Strike combat scenarios should refer to the
+rules for Lone Star's dust storms on p. 12.
+
+                                                 8
+
+
+                a Time of War Adventure Seeds
+
+WHO WANTS TO TELL THE COORDINATOR?
+
+Recommended Group Size: 2-8 player characters
+Recommended Group Type: Military, Scientists
+Recommended Skill Levels: Regular-Veteran (Key Skill levels of 2-6)
+
+   After diplomacy failed, the Houses began resorting to strong-arm tactics to annex worlds from the incapacitated Hegemony. This, among many other
+actions, eventually avalanched into the First Succession War. While common historical treatises on the First War focus on the titanic battles between the
+five House armies that ravaged the worlds of the former Hegemony, the truth was that there was a sixth combatant in the First Succession War: the Terran
+Hegemony itself.
+
+   The Hegemony never truly recovered from the Star League Civil War, in part because of widespread policies that banned anyone who served in
+government under Amaris' reign from serving in government post-Amaris. This prevented almost everyone with useful bureaucratic experience--from
+local governors to meter maids--from effectively doing their jobs. Their replacements were war-scarred, ideological novices who faced the nigh-
+impossible job of rebuilding a shattered realm while surrounded by enemies on all sides. These leaders did such a poor job that, in many cases, Hegemony
+worlds eventually came to welcome an allegiance with a neighboring House, or joined such realms after brief negotiations. Some planets, though, could
+not countenance a partnership with the avaricious Successor States, and so continued to try rebuilding themselves and their fallen Hegemony until they
+were forced to surrender at gunpoint.
+
+   Lone Star was one of the Hegemony loyalists. It attempted to form a coherent interstellar alliance with other Lone Star district worlds, though its
+poverty, shattered industry, and bumbling planetary government meant it could contribute little to the regional community. Nevertheless, when the
+Combine did arrive, its militia fought, and even managed to repulse the first raid.
+
+   If there was a little more time to expand the militia, or a little more success getting the world back on its feet, or planetary security had caught the
+Combine saboteurs dispersing bioagents on the ice caps, then history might have played out very differently.
+Complications: A few obstacles for players to tackle.
+Did They Loot a Mackie Museum?: As one of the poorer Hegemony worlds after the Civil War, Lone Star had to make do with older, second-hand salvage
+
+   and export-grade equipment. On the other hand, a couple of companies of militia MCK-9H Mackies can ruin the day of DCMS troops sitting in their
+   landing zones. Historically, one of the DCMS officers in the understrength invasion drew the unfortunate "honor" of informing Minoru Kurita of their
+   failure against museum hardware (and was never seen alive again).
+Ice Station Zebra: The PCs are DCMS, Hegemony, or planetary personnel who have annoyed someone enough to be sent to Lone Star's ice caps. DCMS
+   forces will need to deploy dozens of multi-ton bioagent dispersal modules to catch the polar winds without the locals getting wise and stopping them.
+   Hegemony and/or local forces would want to stop any activities being performed by invaders to their world. Local scientists studying the life cycle of
+   polar bacteria, meanwhile, might just wonder what DCMS personnel are doing on their planet.
+   Tips: These scenarios can give a gamemaster a chance to exercise the A Time of War hostile environment rules (see p. 237, AToW), or pit Hegemony
+upgrades of elderly Age of War designs against Star League-era DCMS equipment.
+
+                                                 9
+
+
+               a Time of War Adventure Seeds
+
+SATAN'S MALLET
+
+Recommended Group Size: 2-8 player characters
+Recommended Group Type: Military, Technicians
+Recommended Skill Levels: Regular-Veteran (Key Skill levels of 2-6)
+
+   Lone Star was a moonless world when humanity reached it, but the terraforming process--borrowing directly from Terra IV's Project Lowell--required
+a skyhook to gently deliver vast amounts of volatiles. Faster cometary deliveries of light elements would, ironically, slow the terraforming because their
+impacts would ravage the transforming environment for decades. Unlike the Phobos Skyhook, the resulting Vespa Skyhook was not in a truly stable orbit
+because of the influences of nearby planets and Lone Star's sun. And unlike the expansive Terran system, Lone Star's was very compact: no less than six
+planets orbited within 0.5AU of the sun, and there were twelve planets overall. These influences had prevented Lone Star's tidal lock to the nearby star,
+but also made moons (at least at Vespa's altitude) untenable. The Hegemony had addressed this with WarShip-scale fusion engines that supplied the
+micro-gravity thrust required for Vespa's orbital stability but the SLDF's liberation of the system from Amaris forces wrecked that stationkeeping drive.
+Within fifty years, Vespa's orbit had been pumped into a highly eccentric orbit that was grazing Lone Star's atmosphere.
+
+   2825 was the last chance to loot the frozen, dying planet, and both the Lyran Commonwealth and Draconis Combine knew it. Lone Star had been
+looted by many salvage operations during the First Succession War, all of which focused on industry, militia and SLDF stockpiles, and technically savvy
+survivors. What was left by 2825 interested only opportunists, mercenaries, and looters: the artistic and financial wealth of a Hegemony world, which had
+been uninteresting to the government salvagers before them.
+Complications: A few obstacles for players to tackle.
+It's A Small World After All: The well-known, well-mapped Hegemony planet meant that several groups of looters who showed up at the last minute
+
+   might target the same Hegemony District Bank and Platinum Reserves, or the same Lone Star Museums of Expensive Antiquities and Overvalued Art.
+   Hopefully, the characters brought enough guns to stake their claims.
+Spare Some Rations?: ComStar said the world was dead and abandoned, so the characters felt no compunctions about visiting with cargo freighters
+   meant to depart burdened with nothing but gold, gems, and artwork. Finding that survivor community near their salvage site could present a
+   moral quandary.
+Don't Forget Your Mittens: Even before Vespa's "asteroid winter," the collapsing greenhouse effect on Lone Star meant the planet was chilling fast.
+   By 2825, temperatures in interesting salvage sites might be easily cold enough to strain characters' gear (or give their BattleMechs a much needed
+   assist in cooling) at -40oC and below.
+Say Chicxulub Three Times Fast: Pinning down the final impact of Vespa is difficult for many reasons, including the difficulty of modeling asteroid
+   aerodynamics in the upper atmospheres of planets. Another issue is that after crossing Lone Star's Roche limit, Vespa has shed its regolith hide
+   into an ever-evolving ring arc that is producing an erratic rain of debris and making it hard to track its several large metallic core fragments. Players
+   should consider Tactical Operations' meteor shower rules (p. 56), earthquakes (p. 55), assorted wind conditions (p. 61) or, if a core fragment lands
+   within 100 kilometers of their forces, the afterlife.
+   Tips: These scenarios can give a gamemaster a chance to exercise the A Time of War hostile environment rules (see p. 237, AToW) or Tactical Operations'
+terrain and weather conditions. And more than just rules, it's a chance to run characters through a desolate, frozen wasteland of once-wealthy cities
+under the clock of a continent-shaking doom.
+
+                                                10
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                                            MAPSHEETS TABLES
+gamemasters with guidelines and reference tables for using Objectives
+to create games and/or campaigns based on the target systems,                      VOLGADON*   D6 Result   Map
+factories, or cities described herein. The following rules primarily rely
+on the players' understanding of the core game rules found in Total                            1           Lake Area (BT, MS2, MSC1)
+Warfare (TW) and Tactical Operations (TO), but additional references
+may be made to Strategic Operations (SO).                                                      2           River Valley (MS2, MSC1, HPLR)
+
+   Players and gamemasters alike should realize that these rules are                           3           City (Suburbs) (MS6, MSC2)**
+substantially less rigid than core rules. Players creating tracks and
+scenarios using the material in this annex are encouraged to accept,                           4           Scattered Woods (MS2, MSC1)
+modify, or even completely ignore these guidelines if they prove
+too cumbersome.                                                                                5           Wide River (BT, MS6, MSC2)
+
+USING PLANETARY DATA                                                                           6           BattleForce (MS6)
+   The planet in this supplement is presented with a block of basic
+                                                                                   *Volgadon is vulnerable to the Lone Star dust storms described on p. 12.
+planetary data. This data provides key details that players can use to             **Place Light and Medium buildings of varying heights in each clear non-paved hex.
+further tailor their game play, reflecting the unique features of the
+world. The following information identifies the core rules that apply,             SWARTZHOF*  D6 Result   Map
+based on the indicated world data.
+                                                                                               1           Wide River (BT, MS6, MSC2)
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT                                                                             2           City Street Grid/Park #1 (MS4)**
+
+   These lines are most pertinent to the advanced aerospace aspects                            3           Large Lakes #2 (MS4, MSC1)
+of gameplay defined in Strategic Operations, and will generally have no
+impact on games that focus entirely on ground combat.                                          4           Desert Mountain #1 (MS3, MSC1)
+
+   Star Type identifies the color, size, and stability of the world's primary                  5           Open Terrain #1 (MS5, MSC1)
+star, as well as how long an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail). Particularly large and/                      6           Wide River (BT, MS6, MSC2)
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for Glare and Solar Flare           *Swartzhof is vulnerable to the Lone Star dust storms described on p. 12.
+effects may be found in Tactical Operations (see p. 58, TO).                       **Place Light and Medium buildings of varying heights in each clear non-paved hex.
+
+   Position in System indicates how many orbital positions away from                           2D6 Result  Map
+the star the world orbits; an "orbital position" may be held by other
+planets or asteroid belts.                                                                     2           CityTech Map (MS2, MSC1, HPCR)
+
+   The Time to Jump Point indicates how many days' worth of travel                             3           City (Skyscraper) (MS6, MSC2)
+DropShips accelerating (at 1 G, the same acceleration produced by
+gravity on Terra) would take to travel from the system's standard zenith           POND CITY*  4           Coast #1 (MS7)**
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1-G deceleration rate as well, which are standard transit                         5           Coast #2 (MS7)**
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels                        6           CityTech Map (MS2, MSC1)**
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.                                                           7           Large Mountain #2 (MS5, MSC1)***
+
+NUMBER OF SATELLITES                                                                           8           River Delta/Drainage Basin #1 (MS4, MSC1)**
+   This line indicates how many natural satellites (moons) the world
+                                                                                               9           River Delta/Drainage Basin #1 (MS4, MSC1)**
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces                           10          City (Skyscraper) (MS6, MSC2, HPCR)
+between the planet and its moon or moons cancel each other out),
+and some of these same points (specifically, places near the L-1 points)                       11          City (Downtown) (MS6, MSC2)
+are occasionally used as "pirate points" by daring raiders who wish
+to radically cut down transit times and local defense preparations.                            12          City Street Grid/Park #2 (MS4, MSC1)
+In night combat situations, worlds with one or more moons or rings
+may produce lighting effects caused by solar reflections off the lunar             *Place Light, Medium, and Heavy buildings of varying heights in appropriate paved hexes.
+surfaces (depending, of course, on lunar phases), while worlds without             **Treat all depth 0 water as Mud (see p. 50, TO) and all clear terrain as Swamp (see p. 51, TO)
+any moons at all may present equally distracting effects. To reflect               ***Treat all elevation changes as sheer cliffs (see p. 39, TO) unless the hex has pavement.
+these possible effects as applicable, see the Full Moon Night, Moonless
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+                                                                               11
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                 HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct affect on the performance of virtually     the planet, indicating its ability to transmit signals to other systems
+                                                                             nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds        and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran      forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are         by most civilized realms.) Class A stations reflect major interstellar
+significantly lighter. The full effects of gravity on combat may be found    communications hubs, while Class B stations usually send transmissions
+on p. 55 of Tactical Operations.                                             in massive bundles less frequently. Although any HPG can send an
+                                                                             emergency signal to a nearby system within hours of an attacking
+ATMOSPHERIC PRESSURE                                                         force's discovery, many raiders target worlds with Class B stations (or
+   This detail describes the relative density and breathability of the       no stations at all), in the hopes that their arrival will raise the alarm
+                                                                             among nearby systems more slowly. Assault forces, meanwhile, may
+local atmosphere, and can have a profound impact on game play if the         target Class A worlds in an effect to secure a realm's communications
+atmosphere is anything but "Standard (Breathable)." Thinner or Thicker       hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                    Native Life describes (in very basic terms) the highest level of native-
+atmospheres classified as Tainted or Toxic can affect how various            born life forms the world has. More life-barren worlds in the Inner
+combat units' function and suffer damage in game play. For rules             Sphere may be host only to microbes or plants, while more evolved
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations          planets often host their own species of animal life up to and including
+for pressure variations, and p. 56 of Tactical Operations for Tainted and    mammals. Though this rarely impacts a planetary campaign, it cannot
+Toxic Atmosphere effects.                                                    be ignored that many local creatures can pose a threat--or a boon--
+                                                                             to raiders and invaders in some circumstances, ranging from being a
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     source for local food in the event of supply shortage, or a hazard to
+   A world's Equatorial Temperature helps define whether the world can       establishing secure perimeters while operating outside of vehicular
+                                                                             protection. This detail, however, does not cover introduced species the
+be broadly classified as hot, warm, or cold by indicating the temperate      human population may have imported to the world, so while a target
+(in degrees Celsius) it averages at the equator--typically the warmest       world may be host only to native-born trees, horses originally raised on
+region on the planet's surface. Temperatures at the north and south          Terra may yet make an appearance.
+pole of most worlds may average as much as 30 degrees colder than
+at the world's equator, but it is always important to know that local           Population defines the number of humans estimated to be
+conditions such as weather and terrain can vary these averages               living on world. Worlds with particularly high populations--those
+somewhat. Nevertheless, the equatorial temperature helps players             numbering in the billions--are often highly developed, with many
+gauge whether much of the world will likely be arctic, tropical, desert,     major cities. Sparsely populated worlds--with populations in the
+and so forth. If gameplay falls in regions where temperatures are            millions or less--are less likely to have major cities than they are
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature         small towns or even tiny outposts and domed arcologies. As a more
+rules (see p. 62, TO), will apply.                                           densely populated world often raises the threat of local armed
+                                                                             resistance or merely more eyes to spot incoming invaders and more
+   Surface Water reflects the percentage of the world's surface that is      voices to raise an alarm, raiders tend to target lower populace worlds,
+covered in water, and essentially defines whether the world might be         while invaders often attempt to secure the greater manpower and
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or      SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,             The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,             broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy            series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.         in this code versus "D"s and "F"s will generally denote a world that is
+                                                                             more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                               than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                 role-playing aspects of game play, an in-depth explanation of this code
+                                                                             structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                     LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which    identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations       listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of       located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these        speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot         other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             12
+
+
+                              Optional Rules
+
+   The following additional special rules are intended to provide further
+flavor to games set on the world featured in this supplement. For the
+most part, these rules may be considered advanced and optional, as
+they primarily reflect conditions and/or features unique to this one
+planet or planetary system.
+
+LONE STAR DUST STORMS
+   A likely target for any invaders of Lone Star is the capital city
+
+Volgadon. However, about every two months (i.e., once per local year,
+during the summer), winds blowing down from the northern pole
+generate continent-blanketing storms of fine saline-rich dust. (This
+also happens a month later from the south pole, but only a few hermits
+and mining facilities lie in the path of Lone Star's southern dust storms.)
+
+   Long-Term Effects: In the long term, these dust storms can clog
+engines, cause respiratory ailments, and short out inadequately
+sealed electronics. Gamemasters may resolve these long-term effects
+by requiring any personnel and equipment exposed to dust (without
+suitable safeguards such as filter masks and environmental shielding)
+to make a 2D6 roll once for every full hour of exposure. On a result
+of 2, unprotected personnel will experience severe respiratory
+irritation the locals call "brown lung", while exposed electronics and
+engine components will become clogged or caked to the point of
+malfunction by dust particles. Equipment so effective will become
+non-functional until repaired by a successful Technician Skill check,
+with a -1 modifier to the dice roll. Personnel affected by "brown
+lung" will suffer a -1 Attribute modifier to BOD and STR scores, and
+a -1 dice roll modifier to all Skill checks for each time they suffer a
+"brown lung" roll effect. These "brown lung" modifiers stack, to a
+maximum of -3 per Attribute and Skill roll modifier, until treated
+with a successful MedTech Skill roll (with a dice roll modifier equal to
+the level of "brown lung" the character currently suffers) and a day or
+more of bed rest. If a character suffering from the maximum level of
+"brown lung" receives an additional "brown lung" effect result before
+being properly treated, the character goes into severe respiratory
+distress and becomes incapacitated. MedTech Skill checks needed to
+treat and stabilize a character in this condition will suffer a -4 dice
+roll modifier; if this roll fails, the afflicted character will go into acute
+respiratory failure and die within seconds.
+
+   Short-Term Effects: In the short term, a Lone Star dust storm will
+turn a battlefield into a short-ranged brawl, if opponents can find each
+other at all. If wind speeds are low (moderate gale or less), the effects of
+a Lone Star dust storm mimic those of Light Smoke (see p. 47, TO) that
+will blanket all outdoor and/or exposed areas, and will be found up to
+100 levels above the underlying terrain. In heavy gale or stronger wind
+conditions, heavier sand particles will compound these effects, adding
+the Blowing Sand condition (see p. 62, TO) as well.
+
+                                                 13
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 14
+
+                                                                                                                                            LONE STAR
+
+                                                                         Crossout                                                           Sepranta                                                 Ice Station
+                                                                           Locks                                                                                                                     Antelope
+
+                                                                                                                                                                                            Redding
+
+        Hunlare                                                                                                                     KUMARI                                                                                     Swartzhof
+                GYGES                                                                                                               KANDAM                                                                                            AUTRE RIVER
+                 FIELDS                                                                                                                                                                                                                            Volgadon
+                                                               SWINGWAY            Cliffside                                                          BEGLEY
+                 Mudflat                                        ISLANDS                                                                               BASIN
+
+  ANDE                                                                                        T E RG A D ER I R A U C E S                                                      Antediluvia
+GR VER                                                                                                  S
+      GARN
+  RI      SEA ER
+              DOGG
+                  ERLAN                                                                                                             THE VAST                     Vespa                                                                     SELEK
+                       D                                                                                                            DUST SEA                  Impact Site                                                                        SAND
+                                                                                                                                                                                                                                                                                                                                                                                                                                                 NERANS
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      GE MOUNTidesink
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           TA
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            INSBIGTHE BELTOTHER
+                                                  POND                                                                                                                                                              POND
+
+                                      T R E AT Y                                                                                                                                                                  Ice Station
+                                      ISLANDS                                                                                                                                                                        Zebra
+
+                          DRY ISLAND
+
+           E                                                                                                                                                                      PHIALE                                                    THE                 BELT
+        TH                                                                                                                                                                           BAY
+                                                                                                                                                                                                                                           LYDIA
+                                                                                                                                                              O Stiltsville                                                                FIELDS
+
+                             LT                                                                            G A R D E N S O F O U S                                   OUNTAINS                                                  Treadwater
+                          BE                                                                                  ALCIN                                           NERANGE M
+
+                                                                                              Washlind
+
+                                      Soakfoot T H ELOA M M U
+
+                                                                                                                                                                                                                                                             O
+
+
+                                                           A01
+
+              1                                       B01  B06                                             3
+
+                                                 C01               C03  C06                                                                         C06
+
+                                            D01       D03                    D04  D06                                                     D06
+
+                             E01                 HunlareE02        E04                 E05  E06                                 E06                 E07
+
+                     F01                    F02          GYGESF03            F04                 F05              F06                     F07       SWING
+                                                          FIELDS                                                                                     ISLAN
+
+                       ANDE                               Mudflat
+                     GR VER
+                           GARN
+                       RI      SEA ER
+                                   DOGG
+                                       ERLANG01  G02               G03                 G04            G05                       G06                 G07
+                                            D
+
+                                            H02       H03                    H04                 H05              H06                     H07
+                                                                                                                             BIG
+                                                 I02                                   I04            I05                   POND                    I07
+                                                                   I03                                                          I06
+
+                                                                                                      T R E AT Y
+                                                                                                      ISLANDS
+
+                                                      T H E B E L T J03      J04       DRY ISLANDJ05              J06                     J07
+
+              N                                                    K03                 K04            K05                       K06                 K07
+
+                                                                             L03                 L05              L06                     L07  L08
+                                                           2
+KEY KEY                   WATER                                                        M03            M05                       M06  M08
+                          DESERT                                                                         Soakfoot T H ELOA M M U
+          PLAINS          ARCTIC                                                                 N03              N06  N08
+                                                                                                                    P01
+      Plains
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                       O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                                                                 BAY                                     N18
+                                                                                                              PHIALE
+                                             F16                                          H16            J16                                   L16       N16
+                                                                                                                                       Stilts
+     7                                                                                                                                                        O18  P01
+
+                                                                     G15                       I15            K15                                   M15       O13
+
+                                             F15                                          H15            J15                                   L15       N13
+
+                                  E16                                G14  Vespa                I14            O U K14 N TAMI1N3S
+                                  E14                                        Impact Site                                     ANGE M
+                             D16                                                          H14  THE BELT  J14
+                             D14                     F14                                                                  NE RL13
+
+          C16                     E13                                                                         K13
+          C13                                   BASIN                G13                       I13                 O
+                                             BEGLE Y
+                                                                                                                      6
+A01  B16  Sepranta
+
+     B11            D13                      F13                                          H13            J13
+
+          C11                     E12                                G12  THE VAST             I12            K12
+                                                                             DUST SEA
+                                     KANDAM
+                                  KUMARI                                                                                                       L13
+
+                    D11                      F12                                          H12            J12                                   L12
+
+                                                                                                                                                    M13
+
+                                  E11                                G11                       I11            K11                                   M11
+
+                                                                                                                    A L C I N O 4                        N13
+                                                                                                                      GARD US
+                                             F11                                          H11            J11       ENS OF                      L11       N11
+                                                                                                                                       Washlind
+     5                                                       ACES                                                                                             O13  P01
+                                                          TERR IRUS
+                                                        GADE         G10                       I10            K10                                   M10       O08
+
+                                             F10                                          H10            J10                                   L10       N08
+
+                                  E11        Cliffside
+
+                                  E09                                G09                       I09            K09                                   M08
+
+                    D11
+
+                    D09                      F09                                          H09            J09                                   L08
+
+          C11
+          Crossout
+          C08Locks                E08                                G08                       I08            K08
+
+A01  B11
+
+     B06            D08                      F08GWAY                                      H08            J08
+                                                NDS
+
+
+      A01                                                                                                                                                      L
+                                                                           Swartzhof                                                                              F
+                                                                                     A R I V E R U T R E
+                                                                                                      VE01
+
+0110                                                                                                                                       TidesinkE24G24I24   K24                   M23
+
+                D01                                                                                                                                                  Treadwater
+
+                D24       F24                                                                                             H24                             J24                  L23
+
+           C01
+
+           C23       E23                                                                                             G23                             I23       K23
+
+      B01                                                                                                                                                                        10
+
+      B21       D23       F23                                                                                             H23                             J23
+
+           C21       E22                                                                                             G22                             I22       K22
+
+                                                                                                                                                                               L23
+
+                D21       F22                                                                                             H22                             J22        L22
+
+                                                                                                                                                                                     M23
+
+                     E21                                                                                             G21                             I21       K21                   M21
+
+      9                                                                                                                                                                                   N23
+
+                                                           OTHERF21                                                       H21                             J21                  L21        N21
+                                                              POND
+                                                                                                                                                                                               O23
+                                                                                                                                                                                               Ice Station
+                                                                                                                     G20                             I20       K20                   M20          ZebraO18
+                                                                                                                                                                                                                     P01
+                          F20                                                                                             H20                             J20                  L20        N18
+
+                     E21
+
+                     E19                                                                                             G19                             I19       K19                   M18
+
+                D21
+
+                D19       F19                                                                                             H19                             J19        L18
+
+           C21
+
+           C18       E18                                                                                             G18                             I18       K18
+      A01
+      B21             Ice Station                                                                                                                                    sville
+                         Antelope
+      B16                                          ReddingD18F18                                                          H18                             J18          8
+                                                                                                        Antediluvia
+           C16       E17                                                                                             G17                             I17       K17
+
+                                                                                                                                                                               L18
+
+                D16       F17                                                                                             H17                             J17                  L17
+
+                                                                                                                                                                                     M18
+
+                     E16                                                                                             G16                             I16       K16                   M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801                 P+6 +6 +60901   1001                   1101              1201                  1301  1401                      1501
+  0102  0202  0302  0402     0502        0602           0702  0802                          0902   1002                   1102              1202                  1302  1402                      1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                          0903  P1003+6 +6              1103              1203                  1303  1403                      1503
+  0104  0204  0304  0404     0504        0604           0704  0804                          0904   1004                   1104              1204                  1304  1404                      1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805                 P        0905   1005              +6   1105              1205                  1305  1405                      1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                          0906                    P                                             1306  1406                      1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                      1507
+  0108  0208  0308  0408     0508  P                                                              P
+  0109  0209  0309                                                                                                                                                                                O03
+                                               P                                   P                                                                                                              O23
+
++0                                                                                                                                                                                        O
+
+                                                                                                               J03  BELT                  K03                                     NERANM03  P01 +0
+                                                                                                               J02                        K02                                GE MM01         N
+                                                                           H02              I02
+                                                                           H01              I01                                                              L03  OUNTAINS           N03
+                                                                                                                                                             L02                     N01
+                                                        G01                                                    J01
+                                                        G25                                                                               K01                     M25
+                                                                                            I25
+                                                                           H25                                                                               L01                     N23
+                                         F01  Volgadon                                                         J25  THE
+                                         F25                                                                                              K25
+                                                                            SANDS                                                   FIELDS
+                                                                       ELEK                                                     YDIA                         L25
+                                                                      S

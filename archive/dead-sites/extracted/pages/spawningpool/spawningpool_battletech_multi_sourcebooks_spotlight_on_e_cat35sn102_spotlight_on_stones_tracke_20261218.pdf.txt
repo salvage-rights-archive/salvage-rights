@@ -1,0 +1,745 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN102_Spotlight%20On%20-%20Stones%20Trackers.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn102_spotlight_on_stones_tracke_20261218.pdf
+TITLE: E-CAT35SN102_Spotlight On - Stones Trackers.pdf
+
+Spotlight On:
+
+STONE'S TRACKERS
+
+
+   Stone's Trackers
+
+Introduction                                                                                                                  Credits
+
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                                 Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of enough.                     Joshua C. Perian � Ray Arrastia
+Sure, the glory hounds who make the evening tri-vid news are movers and shakers, and can change
+national borders whenever they want, but they're not the only ones. For every Eridani Light Horse,                                   Writing
+there is a house, mercenary or Clan crew with a storied battlefield history just as spectacular. These are                        Aaron Cahall
+the unit commands that have gone largely unnoticed in the long, bloody history of the Inner Sphere,
+their stories untold or nearly forgotten. Take a closer look at the battles and events that have shaped                               Editing
+the human sphere, and you'll find even two-bit troops like Wilson's Hussars have made a difference.                                Philip A. Lee
+
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                      BattleTech Line Developer
+                                                                                                                                   Randall Bills
+How to Use This Book
+                                                                                                                         Assistant Line Developer,
+  Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity                                Graphic Design & Layout
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,
+and beyond.                                                                                                                        Ray Arrastia
+
+  The background information contained in the Unit History and Description section gives players                               AS/SBF/ACS Data
+the unit's history, notable events, tactics, traditions, organization, unique goals, and traits to                                  Chris Marti
+create an unlimited number of BattleTech games, while the Personalities section details some
+of the unit's more famous, interesting, or notorious members. Each character entry includes                              Factchecking/Playtesting
+additional gameplay and scenario-building material, as well as special abilities that set these                        David Kerber, Joshua C. Perian,
+warriors apart from the rank and file. The Personnel Roster offers a complete vehicle listing for
+the outfit at particular points in BattleTech history. The Personnel Roster can be used to create                         Geoff Swift, Chris Wheeler,
+stand-alone games, to weave into an existing game, or as part of a larger ongoing campaign.                                      Patrick Wynne.
+
+  The Mission Tracks section presents key battles that occurred in the unit's history, though they                              Special Thanks
+are not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign                             To Paul and the Glen Burnie
+campaigns should use the Warchest Points (WP) listed in brackets. Each track contains gameplay                         crowd, who brought me back in.
+information, such as terrain suggestions, weather, and special conditions rules. Each track also
+contains a list of optional features that can be used to enhance your game experience. For the
+best results, all players should agree whether to use these bonus features before play.
+
+  Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO),
+Alpha Strike Companion (ASC), Campaign Operations (CO), and A Time of War (AToW).
+
+  Lastly, Special Command Abilities (p. 83, CO or p. 44, ASC) and Formation Abilities (p. 60, CO or p.
+147, ASC) for the unit is listed, along with corresponding Alpha Strike cards and unique record sheets
+(if applicable). Special Command Abilities, Special Pilot Abilities, and Formations can be used both
+in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                     JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                                    E-CAT35SN102
+
+�  �2016 The Topps Company Inc. All rights Reserved. Spotlight On: Stone's Trackers,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+Stone's Trackers
+
+Unit History                                                                  Lossey envisioned it would blend the regimented-role warfare of
+and Description                                                               the Clans with the unconventional tactics of the DEST commandos.
+                                                                              Lossey planned to build the Headhunters into a Supernova comprising
+"Ultra Honorem" - Stone's Trackers unofficial unit motto.                     'Mechs, Elementals, and a large number of conventional, jump-capable
+                                                                              infantry, which the Inner Sphere had long used to great effect. The
+  The feared elite jump infantry battalion known as Stone's Trackers          newborn unit fared better on the materiel front; with West's support,
+traces its roots back more than a decade before the Republic's birth,         Lossey pushed the WGT-4NC Wight Dezgra into limited production,
+to a secret Clan Nova Cat unit which carried out "dirty" missions in          giving the 212th the flexible headhunting 'Mech it needed.
+the darkest corners of the Jihad. Eventually comprising members
+from nearly every allied state in Stone's Coalition, the Trackers               When the Nova Cats finally left their cantonments in October 3071
+overcame their personal differences through a shared belief in doing          to pledge themselves to Devlin Stone, the still-understrength 212th
+anything necessary to complete their mission.                                 joined them, eager to match themselves against the Blakist threat.
+                                                                              Though Stone was initially skeptical of the Cats' willingness to carry
+  Following Clan Nova Cat's war with Clan Ghost Bear in the                   out the type of missions he needed to assign them, Lossey's troopers
+early 3060s, MechWarrior Elijah earned both ristar status and a               played key roles in the establishment of the Kittery Prefecture.
+reputation for brute, pragmatic efficiency. In the final round of a Trial     The 212th helped destabilize the Word of Blake regime on Spica,
+of Bloodright for a Lossey Bloodname, Elijah faced unaugmented                fearlessly targeting augmented Blakist operatives with the mix of
+combat against a much larger Elemental opponent amid the halls                elite sniper work and headhunting ambushes that would become
+of a DropShip. The smaller warrior arranged a simple trap for his             their trademark. Stone saw to it that they were among the Nova Cats
+foe, using pieces of the ship's atmospheric-pressure systems and a            who remained at his side after Hohiro Kurita demanded that half of
+tripwire to drive a length of pipe through the man's upper leg and            the Clan return to the Combine in 3073.
+killing him by severing his femoral artery. The tactic worked, but
+drew harsh criticism from the Clan's other warriors.                            The 212th remained at Stone's side through the start of
+                                                                              Operation SCOUR, regularly taking on missions that verged on--
+  Elijah Lossey never shook the stigma from that Bloodname contest.           or occasionally fully crossed into--suicide assignments. The moral
+Instead, he chose to embrace his newfound reputation. Believing               flexibility possessed by each trooper was tested time and again, as
+that his Clan lacked the effective special forces elements it would           successful hunting often required in-the-field determinations of an
+need to survive in the Inner Sphere, Lossey petitioned to cross-train         acceptable number of civilian casualties. In one notable instance,
+with DEST commandos as part of the Clan's ongoing exchange                    a platoon deployed in support of the invasion of Galatea opted
+program with the Combine. Further shunned for his perceived                   to assassinate an elusive Blakist commander in a civilian setting,
+abandonment of the distinguished role of the MechWarrior in                   despite knowing that the woman bore a "dead man's" bomb wired
+Clan culture, his fellow warriors' disdain pushed Elijah harder. He           to her heart rate. The ensuing blast claimed nearly two dozen lives.
+drew acclaim from his DEST instructors for mastering special-forces
+operations both in and out of a 'Mech.                                          Often, the 212th served as a cleanup crew after the successful
+                                                                              retaking of a world. While 'Mech forces mopped up any remaining
+  When the Nova Cats withdrew to Irece Prefecture following                   Protectorate Militia, the Headhunters' infantry and Elementals
+the fall of the Second Star League and the outbreak of the Jihad,             hunted down Word of Blake leaders who attempted to melt into
+Lossey realized the type of conflict he long feared his Clan would            the general populace or flee off-world. The latter task involved
+face had finally arrived. Though Elijah was only a Star Commander             drawing out Blakist hardliners however possible. A favored tactic by
+dumped into the Nova Cat Watch for lack of any other place to                 the 212th was to identify a lesser Blakist operative and disseminate
+put him, he appealed directly to Khan Santin West to create a                 information that the individual had in fact assisted Coalition
+black-ops unit which could carry out tasks the Clan's traditional             forces. When Blakist leaders exposed themselves to address the
+forces could not or would not. Given the Blakists' profligate use             subordinate's perceived disloyalty, the Headhunters would move
+of weapons of mass destruction and terror tactics, Lossey argued              in and eliminate the high-value target. The individual who was set
+that the Nova Cats needed a group of warriors willing to take on              up rarely survived the operation.
+tasks deemed dezgra by mainstream Clan honor. West hesitantly
+agreed, but impressed on the headstrong new Star Captain that                   Turnover in the unit ran high, and each death took a toll on Lossey,
+he would face Abjuration if the unit's actions should ever come to            who viewed the small cadre of warriors as kindred spirits. The Jihad
+light. Knowing that his new command would never appear on any                 claimed most of the original Nova Cat core of the unorthodox unit,
+official TO&E, Lossey ribbed his khan by blatantly dubbing them               and new recruits volunteered or were assigned by Coalition leaders.
+the 212th Nova Cat Headhunter Binary.                                         These replacements required less convincing of the value of the
+                                                                              212th's tactics, having already been exposed to the worst of the
+  Gaining recruits for the new unit proved more difficult. Elijah was         Jihad. However, they often clashed with Lossey and the Headhunters'
+already an outlier among the Nova Cats, and finding pragmatic                 remaining Clan warriors, and many struggled with assignment to
+warriors able to put the defeat of their enemies and the Clan's honor         what was still nominally a Clan unit. Thanks to these replacements,
+before their own personal glory was not easy. Further, the 212th as           the 212th more than fully filled out as a Supernova, though it often
+                                                                              saw its 'Mech elements detached on separate missions, against
+                                                                              Lossey's express wishes.
+
+                                                                           2
+
+
+Stone's Trackers
+
+  Still struggling to find common ground between its Clan and                  unofficial name: Stone's Trackers. Stone's Brigade was not consulted
+Inner Sphere members, the 212th landed on Sabik in late May 3077               on this addition to their ranks, but after the Trackers'steadfast service
+to finish liberation efforts begun a year earlier. The world was initially     during the Jihad, no senior officers objected.
+pacified with a carefully planned headhunter strike. Clan Ghost
+Bear forces herded the Blakist militia's leadership into Mofestos,               As the Republic military took shape, the 212th's BattleMech
+the planet's major city, where the 212th ambushed and killed the               assets were finally divorced from the unit, which was reformed
+militia commander. Large portions of the surviving Word of Blake               as the 212th Special Operations Battalion under the command
+forces disappeared into the civilian populace and struck back in               of now-Major Elijah Lossey.Though Lossey loathed the removal
+the following months by inciting riots and engaging in insurgent               of dedicated 'Mech elements, his new superiors assured him that
+operations. The Coalition garrison, led by Draconis Combine forces,            the elite troopers would have all the combined-arms support
+attempted without success to root out the Blakists until Lossey and            they needed. With this new change the major lept into full-time
+the 212th embarked on a covert war against the Word.                           infantry command, conceding his own 'Mech but continuing to
+                                                                               log significant simulator time "just in case." The last vestiges of
+  For the troopers who survived, the 212th's actions on Sabik                  the 212th as a Clan unit were also erased with the assignment of
+would serve as a stark reminder of the price of failure. Brutal                battle-tested veterans from a variety of other commands, keeping
+fighting spread throughout Mofestos, causing widespread damage                 with Stone's plans to create a diverse, but united RAF.
+to the fragile environmental systems protecting the city
+from Sabik's hurricane-force dust storms, and destroying                           Stone's Trackers served in the vanguard of Operation
+the planetary HPG. Out of their element, the Combine                                VINDOLANDA and were among the first to drop on Tikonov
+garrison allowed the 212th wide latitude, and the elite
+troopers conducted frequent nighttime raids, scouring                                  with broad orders to disrupt Capellan Warrior House
+the city for Blakist guerillas. The fanatics struck back,                                                     operations however possible. Though
+routinely targeting 212th personnel with bombings,                                                               accepting targets of opportunity
+abductions, and gruesome displays inflicted on                                                                     as they presented themselves, the
+regular citizens.                                                                                                  Trackers focused largely on Warrior
+                                                                                                                   House Dai Da Chi. Lossey viewed
+  The professionalism and grim resolve of Lossey's                                                               Dai Da Chi as a particularly dark
+operatives won out, and by the beginning of                                                                   reflection of his Trackers. The Capellans
+3078, it appeared that the last of the planet's                                                               were a more brutal band of warriors
+Blakist forces had been eliminated. Days after                                                                that routinely caused excessive damage
+the 212th boarded its DropShips and departed                                                                  to civilian targets beyond that required
+Sabik, a virulent neurological pandemic broke                                                                 for victory--a hammer to Lossey's
+out on the planet. Eventually identified as                                                                  scalpel. The Trackers frustrated Dai Da
+the long-eradicated Downing-Poltur's
+Disease, the outbreak claimed more                                                                         Chi throughout the successful campaign.
+than 30,000 lives. Due to the damage                                                                         Sniper platoons claimed several Warrior
+to the planet's HPG, the 212th only                                                                            House janshi demolitions experts on
+learned of the outbreak two months                                                                             two different occasions rigged bridges to
+later. In a vigil aboard their DropShip                                                                        blow while Capellan 'Mechs crossed, and
+Resolve, Lossey led the unit in renewing                                                                     in one extraordinary act, a Tracker private
+its vow to support Stone and succeed in
+retaking Terra, no matter the cost.                                                                       managed to elude Warrior House pickets at a
+                                                                                                    bivouac and rig a Men Shen to suffer catastrophic
+  Among the swaths of Clan Nova Cat that                                                            fusion engine failure when it was powered up the
+joined the Republic after its formation, the                                                      next morning.
+newborn RAF High Command particularly
+prized the acquisition of the 212th. The                                                              The golden years of the early Republic were not a
+commandos' gifting, however, served the                                                            boon for the Trackers. Though the unit still ranked
+needs of several parties: it allowed the Nova                                                      among the best the RAF SpecOps Command had
+Cats to deny they had ever created such a                                                          to offer, Lossey worried that his beloved command
+unit; it gave the Republic a battle-tested,                                                        would lose its elite capabilities without active
+formidable black-ops outfit; and it cemented a                                                     conflict. The ragged but functional uniforms of
+newfound purpose in the troopers: continuing to                                                    the Jihad-era troopers gave way to clean Republic
+get the results that Stone and the Republic's leaders were now too                                 blues, and some new recruits even boasted publicly
+visible to seek themselves. Wholeheartedly dedicated to protecting                                 of their assignment to the secretive Trackers. As
+the nascent nation by hunting its enemies, one of the 212th's junior                              happened across the RAF, many Jihad veterans
+troopers suggested a new moniker which eventually became the                                     departed to their much-deserved retirements in
+                                                                                             the Republic's early years. Realizing that he himself
+                                                                               was losing his fighting trim, Lossey joined them in 3096. Before
+                                                                               he boarded a DropShip for Irece, he charged the unit's remaining
+
+                                                                            3
+
+
+Stone's Trackers
+
+officers--including his replacement and adopted daughter, Major           by repeatedly targeting the unit's leadership, supply trains, and
+Aiko Ueda--with carrying on his vision of warriors willing to do          rear echelons. In one memorable incident, a Trackers scout
+whatever it took to achieve victory. For their part, Ueda and her         sniper platoon succeeded in assassinating a Janissaries sao-shao
+subordinates sought out the most dangerous missions available,            holding an impromptu meeting with other officers. Strict training
+dividing their efforts between hunting down Capellan sympathizers         momentarily overrode the janshi's flight instincts, and they turned
+on conquered systems in Prefectures V and VI and stalking Blakist         toward the next ranking officer--who was promptly shot dead a
+holdouts whenever reports of their activities surfaced. Still, Ueda       moment later.
+believed the Trackers' edge was growing dull due to overuse on
+missions unworthy of their skills, and the assignment of young              When the RAF forces massed for a final push on the Tengo
+troopers possessing too much enthusiasm for the limited oversight         Aerospace facility, the last shreds of Warrior House Lu Sann,
+the unit enjoyed.                                                         and Daoshen Liao, Major Ueda received the right to join Stone's
+                                                                          Liberators in their flanking assault. The Trackers fought as never
+  The Capellan Crusades provided the experience the unit so               before, with Ueda and her officers orchestrating mobile ambushes
+desperately needed. Despite private concerns about her troopers'          and traps that gutted the Lu Sann defenders. Stone's Trackers
+readiness for full-scale war, Ueda successfully petitioned for the        were present when Stone's Liberators Colonel Jerome Edwards
+Trackers' inclusion with Stone's Brigade in Operation MAGNUS. The         broadcast his demand for Daoshen's surrender, and they bore the
+unit saw only light action in the opening weeks of the offensive          brunt of Warrior House Imarra's daring combat drop. The Trackers
+before they dropped on Sarna alongside the RAF's best in October          sustained significant losses, including the death of Aiko Ueda, before
+3112. There they faced the opportunity of a lifetime: the chance to       retreating behind the RAF lines as Warrior House Imarra escorted
+headhunt the heir to the Capellan Confederation, Daoshen Liao,            the Capellan heir off-world.
+who was unable to evacuate the planet before RAF forces landed.
+                                                                            The Trackers were officially disbanded as a combat command
+  On Sarna, the Trackers recaptured their former glory, becoming          following the Capellan Crusades, listed as too severely damaged to
+the bane of the First St. Ives Janissaries. While the Stone's Brigade     rebuild. Many in the RAF SpecOps Command believe the surviving
+regiments kept up the pressure on the Janissaries and the                 members were carefully seeded in other units, in an effort to transfer
+Prefectorate Guard, the Trackers engaged in a brutal series of            some of the headhunting troopers' edge across the RAF's elite ahead
+headhunting operations against the Janissaries, sowing confusion          of a coming darkness.
+
+                                                                       4
+
+
+Stone's Trackers
+
+Personalities                                                             JAIDEV "JAI" PATIL
+                                                                          Title/Rank: Lieutenant
+ELIJAH LOSSEY                                                             Born: 3050
+Title/Rank: CO, 212th Nova Cat Headhunter Binary (Stone's
+Trackers), Star Captain (3071), Major (3081)                                A second-generation infantryman, Patil trained hard from
+Born: 3042                                                                childhood to one day follow in his mother's footsteps as a Com Guard
+                                                                          trooper and honor her death on Tukayyid. Serving with ground forces
+  Forced into less desirable assignments as a result of his               aboard the Invisible Truth, Patil was one of the lucky survivors of Case
+Bloodname trial, Elijah chose to embrace his reputation, accepting        WHITE and spent much of the Jihad fighting Blakist atrocities with a
+assignment to the Nova Cat Watch and joining an exchange                  brand of extreme prejudice that brought him to the attention of his
+program to cross-train with Combine commandos. As a member                superiors. Learning of the Nova Cats'black ops unit, Precentor Martial
+of the Clan Council, Lossey befriended many similarly maligned            Victor Steiner-Davion assigned Jai and a handful of others to the
+warriors, and saw in them the makings of a black ops unit. The            212th as advisors. Patil struggled to fit in with the Clan unit, sparking
+Jihad's outbreak convinced Khan Santin West to approve Lossey's           numerous fights even as his battlefield performance earned praise
+proposal, and the 212th Headhunter Binary quickly earned a                from Major Lossey and a promotion to platoon command. Though
+reputation for getting results no matter the cost. As attrition           incorporated into the first Stone's Trackers TO&E, Patil made no secret
+whittled away the unit's first recruits, Lossey took each loss            of his plans to seek another post within the RAF. He would not get
+personally and drew inward; as a result, he was viewed as aloof           the chance: his platoon disappeared while investigating rumors of a
+and cold by some of the non-Clan replacement troops assigned              Manei Domini sighting in the Periphery in 3084.
+to 212th later in the war. Elijah vocally argued against each
+expansion of the unit, especially against the reassignment of their       MIRA
+'Mech forces and conversion and expansion into an infantry-only           Title/Rank: Sergeant (3085), Lieutenant (3110)
+battalion during the creation of the Republic. Embittered by more         Born: 3058
+than two decades of war and what he perceived as a watering
+down of the unit he built, Lossey retired to Irece in 3096.                 A trueborn Elemental, Mira dreamed of winning a Bloodname
+                                                                          despite her relatively small size. Achieving the rank of Point
+  Special Abilities: Raised as an Elite Clan Mechwarrior, Elijah          Commander, she was among the forces who liberated Tigress in
+possesses the Demoralizer special ability (see p. 225, AToW), but may     3077. Mira's Point had nearly reached the safety of their DropShip
+only use it when piloting a BattleMech. Due to his increasing focus       when a series of dirty bombs devastated the Coalition forces.
+on leading the 212th's jump infantry, he is a Veteran MechWarrior         Mira's fellow Elementals were caught in the blast or exposed to the
+after 3072 and a Regular MechWarrior after 3077. An expert in             biological agent through damage to their armor, but she survived.
+ambush and headhunting tactics, he bestows the Blood Stalker              Enraged, Mira hunted down and tore through the Capellan guerillas
+special ability (see pp. 219-220, AToW) on any unit he commands.          eventually revealed as the perpetrators. Lossey, impressed by the
+                                                                          young warrior's resolve, had her transferred to his command. The
+AIKO UEDA                                                                 tradition-minded Elemental considered most of her new comrades
+Title/Rank: Lieutenant (3085), Major (3110)                               dezgra and initially struggled to work alongside them. Her hopes
+Born: 3056                                                                for glory and honor found new life in the Republic, and she went
+                                                                          on to distinguished service in several other units. Nearing the end
+  Just sixteen when the Blakist raid on Irece wiped out her family        of her career in 3110, she returned to the Trackers in a noncombat
+in 3072, Ueda came to Lossey's attention when the Nova Cats               capacity, serving in their HQ squad as a personal bodyguard for her
+helped their neighbors recover. Sensing in the girl a pragmatic           close friend, Major Ueda.
+survivor's mentality, Elijah took the angry youth on as his prot�g�e.
+Technically inducted into the Clan as a bondswoman, Ueda quickly          FARAH AL AAWAR
+earned adoption into the warrior caste. Tempering her brashness           Title/Rank: Sergeant
+alongside Lossey, Ueda led a platoon during Operation SCOUR               Born: 3062
+and earned reputations for ruthlessness among the Headhunters'
+Inner Sphere recruits and for personal integrity among the Clan             Born on Dabih just a few minutes before his twin brother Sa'id in
+warriors. Rising quickly through the RAF, she was the only real           3062, Farah hoped to join the famed Arkab Legions in fulfillment of his
+choice to succeed her adoptive father after his retirement. Like          Azami heritage--a dream further fueled by the declaration of Azami
+him, she maintained command of the Trackers for an exceptionally          independence from Combine rule when Farah was ten. Training hard
+.long time. She oversaw the final fusion of its Clan and Inner            with his brother to master the art of camouflage and ambush, Farah
+Sphere members into a cohesive fighting force while constantly            grew into an expert in surprise attacks and assaults from unexpected
+combating their overuse on low-value targets. Major Ueda died             directions. Farah's hopes of enlisting in the Arkab Legion were dashed
+with many of her troops in the final moments of fighting on Sarna         when Dabih joined the Republic of the Sphere, but he remained loyal
+during Operation MAGNUS in 3112.                                          to his homeworld and convinced Sa'id to join the RAF. Tragedy struck
+
+                                                                       5
+
+
+Stone's Trackers
+
+during the brothers' first mission with the Trackers on Gan Singh            ESTEBAN DE LA ROSA
+in 3085, when Capellan partisans attacked their platoon. Greatly             Title/Rank: Captain
+outnumbered, Farah flanked the incoming forces and staged a final,           Born: 3078
+one-man surprise attack, allowing his brother and their squad to
+disengage and escape at the cost of his own life.                              A relatively recent transfer from the Tenth Hastati's infantry
+                                                                             brigade before the Capellan Crusades, de la Rosa's tenure with
+SA'ID AL AAWAR                                                               the Trackers proved divisive. Though the New Earth native was a
+Title/Rank: Corporal (3085), Captain (3110)                                  seasoned special-forces operator, he made no secret of his desire
+Born: 3062                                                                   to use his new posting as a stepping stone to higher command
+                                                                             in RAF SpecOps. He and Major Ueda clashed repeatedly over
+  Though only minutes younger than his identical twin Farah,                 the unit's assignments in the run-up to the Crusades. While de
+Sa'id swiftly fell into the role of the little brother and worshiped the     la Rosa favored practical missions with clearly defined objectives
+more driven Farah. While his brother saw their childhood games as            for success or failure, Ueda believed such routine actions would
+training for a glorious career in the Arkab Legions, Sa'id saw them          inevitably make the Trackers a unit of routine skill and cost them
+as what they were: games. Constantly harangued by Farah for his              the elite talents needed to hunt the most difficult targets. The
+apparent fecklessness, Sa'id nonetheless joined the RAF alongside            two never settled the debate: Ueda was killed on Sarna, and de la
+him. Among his fellow troopers, Sa'id developed a reputation as              Rosa, the Trackers' remaining senior officer, was promoted to an
+the approachable, fun-loving twin. That joie de vivre died alongside         instructor position at Sanglamore Academy.
+his brother on Gan Singh, and the hardened Sa'id vowed to honor
+his brother's sacrifice by pushing himself harder than anyone else.          G�ELLE CHARBONNEAU
+Consistently refusing transfer or promotion out of the unit his              Title/Rank: Lieutenant
+brother died for, Sa'id played a major role in helping the Trackers          Born: 3086
+keep their edge during the first two decades of the Republic's
+existence. He was forced to accept command of Scythe Company in                Charbonneau made a name for herself during a combined special-
+3106, but showed little patience for the "paperwork" of his position,        forces wargame on Terra, during which she separated from her
+preferring to lead grueling, days-long wilderness training sessions          unit and successfully approached within meters of Stone's Trackers
+in some of Prefecture X's harshest climates.                                 HQ. She eluded detection and was able to count coup on Captain
+                                                                             Esteban de la Rosa before being "killed" by the remainder of his
+  Special Abilities: If the twins are present together, they bestow          squad. Though de la Rosa was unamused, he saw in Charbonneau
+a +1 to-hit modifier on any opponents attacking their unit; this             the makings of a master infiltrator. Major Ueda took the young
+modifier is lost if the twins' unit falls below half strength, as one of     Quebecois trooper under her wing and groomed her as a potential
+the brothers is considered to have been killed. Sa'id possesses the          heir, much as she was tempered by Elijah Lossey. Shortly after
+Gregarious Trait (see p. 118 AToW) until 3085, when it is replaced by        promotion to platoon command, Charbonneau struck up a romantic
+-1 TP Compulsion (Training) (see p. 111, AToW).                              liaison with de la Rosa. The young lieutenant feared the relationship
+                                                                             was merely a way for her paramour to gain information about her
+DORIAN KOSAR                                                                 mentor, but she was never able to find out the truth before the
+Title/Rank: Specialist                                                       Trackers' demise.
+Born: 3091
+                                                                             EDAN
+  Born on Terra during the Republic's golden age, Kosar's well-to-           Title/Rank: Private First Class
+do family fervently believed in Stone's dream, a quality they passed         Born: 3093
+on to their only son. With his parents' approval, Dorian lied about
+his age to enlist in the RAF--a fact that was revealed early in his            A throwback to the Trackers' roots as a Clan formation, Edan was a
+career but didn't damage his incredible performance through basic            descendant of the Sradac Bloodline, who joined the Republic from
+training and recon school. Repeatedly noted for his aggressiveness,          Clan Wolf. Approached by Clan hardliners in Prefecture IV shortly
+Kosar earned a reputation as a crusader and zealot, eager to oppose          after his Trial of Position, Edan rejected their overtures and instead
+anyone not fully embracing the Republic, or even fellow service              joined the RAF. An unquestionably talented Elemental, Edan was
+members questioning current politics. He was tapped by Sa'id al              recruited to Stone's Trackers by Lieutenant Mira. The elder Elemental
+Aawar as a demolition and sabotage expert for the Trackers--al               hoped to make him an exemplar for the unit's other new recruits and
+Aawar believed Kosar would help the unit recapture some of its               instill in them the Clan single-mindedness and focus on victory that
+lost focus, should he rise through their ranks.                              the Republic-born youth lacked after decades of peace. Edan was
+                                                                             one of the few Trackers to survive the Warrior House Imarra assault
+  Special Abilities: Kosar's background bestows a +1 TP                      on Sarna, and he became the keeper of their legacy during his long
+Connections trait and a +1 TP Wealth trait (see pp. 111 and 128,             career in the RAF.
+AToW, respectively); however, he also suffers from the Impatient trait
+(see p. 119, AToW).
+
+                                                                          6
+
+
+                                  Stone's Trackers
+
+Personnel Roster                                                        Republic Era
+
+Jihad Era                                                               212TH SPECIAL OPERATIONS BATTALION
+                                                                        ("STONE'S TRACKERS") (3112)
+212TH NOVA CAT HEAD HUNTER BINARY (3078)
+  Stiletto Alpha                                                          Major Aiko Ueda, Elite, Command Platoon (21 Troopers)
+     Star Captain Elijah Lossey, Elite, Wight Dezgra
+     Lieutenant Joel Johnson, Veteran, Javelin JVN-10F                  Stiletto Company
+     MechWarrior Tyson, Veteran, Dasher (Fire Moth) D                        Captain Esteban de la Rosa, Veteran,First Platoon (21 Troopers)
+     MechWarrior Gina Crocetti, Veteran, Phoenix Hawk PXH-6D                 Lieutenant Huang Qiu, Veteran, Second Platoon (21 Troopers)
+     MechWarrior Ulke Potente, Elite, Wight Dezgra                           Lieutenant Ainsley Franks, Veteran, Third Platoon (21 Troopers)
+
+  Stiletto Beta                                                         Scythe Company
+     Star Commander Marya, Elite, Wight Dezgra                               Captain Sa'id al Aawar, Elite, First Platoon (21 Troopers),
+     MechWarrior Rufus Cropper, Elite, Panther PNT-12A                       Lieutenant Ga�lle Charbonneau, Veteran,
+     MechWarrior Rogan, Veteran, Wight Dezgra                                      Second Platoon (21 Troopers)
+     MechWarrior Johnston Gaines, Veteran, Hollander BZK-F7                  Lieutenant Charles Van Sant, Veteran, Third Platoon (21 Troopers),
+     MechWarrior Timur, Elite, Shadow Cat Prime
+                                                                        Sickle Company
+  Scythe Star                                                                Captain Linh Phan, Veteran, First Platoon (21 Troopers)
+     Star Commander Jalo, Elite                                              Lieutenant Izem Z�roual, Veteran, Second Platoon (21 Troopers),
+     Point Commander Mira, Veteran                                           Lieutenant Carlos Rocha-Torres, Elite, Third Platoon (21 Troopers)
+     Point Commander Sorne, Elite
+     Point Commander Kauri, Veteran                                                  SF
+     Point Commander Eoin, Veteran
+                                                                                                  Stone's Trackers
+  Sickle Company
+     Captain Jonathan Winslow, Veteran, First Platoon (21 Troopers)                           HQ
+     Lieutenant Aiko Ueda, Veteran, Second Platoon (21 Troopers)
+     Lieutenant Jaidev Patil, Veteran, Third Platoon (21 Troopers)
+
+         L                                                   Stiletto Company  Scythe Company  Sickle Company
+
+212th Nova Cat Head Hunter Binary
+
+                                             Sickle Company
+
+         L
+
+                       L MVO
+
+vy Aerospace Infantry  Motorized  Airborne/Paratroops                7  Light 'Mech Medium 'Mech Heavy 'Mech Assault 'Mech Land-Air-Mech
+                        Infantry
+
+
+Stone's Trackers
+
+Head of the Snake                                                                                    The end may finally be near. I can
+                                                                                                  feel it now.
+GAME SETUP
+                                                                                                     These long years of Jihad have
+  Recommended Terrain: City (Downtown), City Street Grid/Park                                     cost our Clan, have cost me, so much.
+  The Defender arranges two city maps with the long edges touching, with dense buildings          Everyone with whom I started the
+present on both.                                                                                  212th is gone now, ground to dust
+                                                                                                  by my vision. In their place are new
+Attacker                                                                                          troops--effective, but lacking the
+  Recommended Forces: 212th Nova Cat Headhunter Binary                                            unity of their predecessors. Those
+  The Attacker consists of a Supernova of two Stars of BattleMechs, a Star of Elementals, and     of the Clan fail to understand their
+                                                                                                  Spheroid comrades. Those of the
+a Star of Jump Infantry. At least 30 percent of the 'Mechs must be light units. The Attacker      Sphere fail to understand each other.
+enters the battlefield via a combat drop (see Atmospheric Drops, p. 22, SO).                      On all sides, our Coalition brethren
+                                                                                                  fail to understand our role, calling us
+Defender                                                                                          assassins, even cowards.
+  Recommended Forces: Epsilon Eridani Protectorate Militia
+  The Defender is the HQ element of the Word of Blake Protectorate Militia, consisting of            But Marshal Davion is an exception.
+                                                                                                  Among all the Coalition's leaders, he
+a Level II of BattleMechs, and a Grigori piloted by Precentor Agnes Merrick, the local Blakist    grasps the power of decisive action and
+commander and target of the 212th. The Defender's forces deploy at the center of one of the       of striking off the head to kill the body.
+two maps and within two hexes of a friendly unit.                                                 He has bestowed on us a great honor,
+                                                                                                  to serve in the vanguard and reclaim a
+WARCHEST                                                                                          world--our way.
+
+  Track Cost: 700                                                                                    --From the journal of Star Captain
+                                                                                                  Elijah Lossey
+Optional Bonuses
+  +300 Not Alone (Attacker only): Add one platoon of Purifier Battle Armor to the Defender's      SITUATION
+
+forces.                                                                                           Madison, Parassus
+  +300 Undermanned (Defender only): Remove two BattleMechs from the Attacker's forces.            Epsilon Eridani, Word of Blake
+  -100 Moonless Night: Use Moonless Night rules (see p. 58, TO).                                  Protectorate
+                                                                                                  15 February 3078
+OBJECTIVES
+                                                                                                     Following the death of Field Marshal
+  Headhunt (Attacker Only). Kill Precentor Merrick. [300]                                         Katheryn Sandoval-Ito on Acamar
+  Fall Back (Defender Only). Precentor Merrick's 'Mech survives. [300]                            during Operation SCOUR, Marshal
+                                                                                                  Jon Davion personally led Group II in
+SPECIAL RULES                                                                                     a daring combined-arms suborbital
+                                                                                                  drop intended to decapitate Blakist
+  The 212th has suffered severe casualties during the Jihad, and now comprises a mix of Clan      resistance and prove that Sandoval-Ito's
+and Inner Sphere operatives. The resulting decline in unit cohesion may affect their battlefield  death would not disrupt the aggressive
+performance for some time to come. Before rolling Initiative, roll 2D6; on a roll of 11 or 12,    pace of operations on the Federated
+communication breakdowns have imposed a -2 penalty to the unit's ensuing Initiative roll          Suns front. The 212th, a perfect fit for
+which remains in effect for the remainder of this track.                                          Davion's strategy, dropped in close to
+                                                                                                  Protectorate Militia leadership, catching
+  Precentor Merrick's forces have been caught totally unaware by the 212th's daring combat        them almost totally by surprise.
+drop and are still powering up their 'Mechs. The Defender's forces will be unable to move
+or shoot during Turn 1, and will suffer a -1 Initiative penalty for the subsequent two turns.
+
+  Forced Withdrawal (see p. 258, TW) is not in effect for either side, as retreat from this
+engagement is not possible.
+
+AFTERMATH
+
+  The 212th sustained serious casualties shortly after landing on the outskirts of the city of Madison, but they pushed through the city on a beeline
+for Precentor Merrick's Grigori. As the Headhunters'Wight Dezgra complement drew off part of Merrick's Level II, a platoon of troopers succeeded
+in boarding her 'Mech, tearing a hole in the cockpit, and killing her with a laser. Eliminating the remainder of the Militia's command element
+caused mass chaos among the Blakist ranks and allowed the rest of Marshal Davion's forces to eradicate all formal resistance on Epsilon Eridani.
+
+8
+
+
+Stone's Trackers
+
+Auspicious Incident                                                                                    Opportunity. That is all I have ever
+                                                                                                    asked for.
+GAME SETUP
+                                                                                                       My adoptive father gave me my
+  Recommended Terrain: Heavy Woods, Woodland                                                        first opportunity when he rescued me
+  Set up two mapsheets end to end as described in the Breakthrough scenario (see p. 261, TW).       from the fires of Irece. I was a lost soul,
+                                                                                                    spiteful and brash. He trained me to
+Attacker                                                                                            value control, precision, and power.
+  Recommended Forces: Stone's Trackers, Stone's Liberators                                          Later I had the opportunity to protect
+  The Attackers are Stone's Trackers, a full jump infantry battalion (ten 21-trooper platoons,      his legacy and carry it forth into a
+                                                                                                    bright new future. It took great effort
+including the command platoon). All of the infantry units should deploy as Hidden Units (see        to protect that legacy from the tarnish
+p. 259, TW) anywhere on the map. The Trackers are supported by a lance of heavy 'Mechs from         that threatened it--I wearied, and
+Stone's Liberators, which will enter via a long edge of one mapsheet on Turn 8, or whenever         began to believe it was time to release
+the Trackers have fallen to half strength.                                                          our work to others.
+
+Defender                                                                                               Then this new war fell on us, and
+  Recommended Forces: First St. Ives Janissaries                                                    we were called to defend the future
+  The Defenders are a reinforced lance of the First St. Ives Janissaries, consisting of four light  we helped forge. Rather than sink into
+                                                                                                    twilight, my father's Trackers have the
+vehicles and two medium 'Mechs. Each unit has suffered previous damage; roll 20 points of           most precious opportunity: to reclaim the
+damage in 5-point groups for the 'Mechs and 15 points of damage in 5-point groups for the           awe and fear which we once summoned.
+vehicles; reroll any damage that would cripple or destroy the unit. The Defender begins on
+one of the short map edges and may only exit via the opposite map edge.                                --From the journal of Major
+                                                                                                    Aiko Ueda
+WARCHEST
+                                                                                                    SITUATION
+  Track Cost: 400
+                                                                                                    Great Sarn Forest
+Optional Bonuses                                                                                    Sarna, Capellan Confederation
+  +300 Forest Kings (Attacker only): Replace two vehicles with one heavy 'Mech.                     20 October 3112
+  +300 Delayed (Attacker only): Stone's Liberators will not arrive until Turn 8, regardless of
+                                                                                                       Badly mauled by Stone's Brigade
+how much damage the Trackers sustain.                                                               during their first days on Sarna
+  +500 Out of Nowhere (Defender only): Stone's Liberators will arrive on Turn 6, or whenever        during Operation MAGNUS, the
+                                                                                                    remnants of the First St. Ives
+the Trackers have fallen to two-thirds strength.                                                    Janissaries desperately sought safe
+                                                                                                    passage to their DropShips on the
+OBJECTIVES                                                                                          other side of a wide stretch of the
+                                                                                                    Great Sarn Forest. They would find
+  Hold in Place (Attacker Only). Prevent Janissaries units from exiting the battlefield until       no relief among the dense trees
+the Liberators arrive. [100 per unit]                                                               and undergrowth of the old-growth
+                                                                                                    forest, where Stone's Trackers lay in
+  Hightail It (Defender Only). Exit Janissaries units off the battlefield before the Liberators     wait to finish what their Republic
+arrive. [100 per unit]                                                                              brethren began.
+
+  Ready for More (Attacker Only). Do not allow the Trackers to fall below 25 percent
+strength. [200]
+
+  Reversal of Fortune (Defender only). Reduce the Trackers to below 25 percent strength. [200]
+
+SPECIAL RULES
+
+  Mines: The Trackers have laid five 15-point command-detonated minefields (see p. 209, TO) on the battlefield. Each minefield requires LOS
+for detonation.
+
+AFTERMATH
+
+  Savaged by the combined efforts of the Trackers and the Liberators, the First St. Ives Janissaries collapsed as an effective combat command.
+The Trackers sustained some losses in their forest ambush, but Major Ueda insisted on their inclusion in the push for the Tengo Aerospace
+facility and the assault on Daoshen Liao.
+
+9
+
+
+                                 Stone's Trackers
+
+                             TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                                             Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+
+Formation                                    STRATEGIC BATTLEFORCE FORMATION
+
+212th Nova Cat               Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Head Hunter Binary (3078)
+                             MX  1  5  2  -  2   4  6  3   176 CAR37,MEC,OMNI2
+Units
+                             Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Stiletto Alpha
+Stiletto Beta                BM  1  8  3  -  3 10 5 4 2 3  53 ECM,LPRB,OMNI1,RCN,WAT
+Scythe Star
+Sickle Company               BM  1  8  2  -  3 12 4 4 3 2  66 ECM,OMNI1,PRB,RCN
+
+Formation                    BA  1  3  2  -  2   7520 3    32 AM,CAR25,MEC
+
+212th Special Operations     CI  1  2  1  -  0   4322 2    25 AM,CAR12
+("Stone's Trackers") (3112)
+                             Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Units
+                             CI  1  2  1  -  0   7  6  3   74 AM,CAR40
+Command Platoon
+Stiletto Company             Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Scythe Company
+Sickle Company               CI  1  2  1  -  0   1111 2    8 AM,CAR4
+
+Combat Team                  CI  1  2  1  -  0   4322 3    22 AM,CAR12
+
+212th Nova Cat               CI  1  2  1  -  0   4322 3    22 AM,CAR12
+Head Hunter Binary (3078)
+212th Special Operations     CI  1  2  1  -  0   4322 3    22 AM,CAR12
+("Stone's Trackers") (3112)
+                                        ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+
+                             Type Size Move JUMP T. Move TMM Arm S M L Skill PV Combat Team Specials
+
+                             MX  1  5  2  -  3 11 6 4 2 3  59 CAR37,MEC,OMNI2
+
+                             MX  1  2  1  -  1   4322 3    25 CAR40
+
+                                             10
+
+
+ 212th Nova Cat Head Hunter Binary
+              Stiletto Alpha star
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Striker Star (CO p. 66, ACS p. 151)
+Elijah Lossey (Wight) Special Pilot Abilities: Demoralizer; bestows the Blood Stalker SPA on units in Star
+BV: 7,963 (Not adjusted for Skill Ratings)
+PV: 170 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Nova Cat Head Hunter Binary.
+Formation Bonus Abilities apply to this star only.
+
+
+ 212th Nova Cat Head Hunter Binary
+               Stiletto Beta star
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Striker Star (CO p. 66, ACS p. 151)
+BV: 7,486 (Not adjusted for Skill Ratings)
+PV: 184 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Nova Cat Head Hunter Binary.
+Formation Bonus Abilities apply to this star only.
+
+
+ 212th Nova Cat Head Hunter Binary
+                     Scythe star
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Urban Combat Star (CO p. 67)
+BV: 2,020 (Not adjusted for Skill Ratings)
+PV: 103 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Nova Cat Head Hunter Binary.
+Formation Bonus Abilities apply to this star only.
+
+
+ 212th Nova Cat Head Hunter Binary
+                  Sickle Company
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Urban Combat Company (CO p. 67)
+BV: 681 (Not adjusted for Skill Ratings)
+PV: 66 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Nova Cat Head Hunter Binary.
+Formation Bonus Abilities apply to this company only.
+
+
+  212th Special Operations Battalion
+("Stone's Trackers") Command Platoon
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+BV: 227 (Not adjusted for Skill Ratings)
+PV: 26 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Special Operations Battalion.
+Formation Bonus Abilities apply to this company only.
+
+
+  212th Special Operations Battalion
+("Stone's Trackers") Stiletto Company
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Urban Combat Company (CO p. 67)
+BV: 681 (Not adjusted for Skill Ratings)
+PV: 66 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Special Operations Battalion.
+Formation Bonus Abilities apply to this company only.
+
+
+ 212th Special Operations Battalion
+("Stone's Trackers") Scythe Company
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Urban Combat Company (CO p. 67)
+Sa'id Al Aawar Special Pilot Abilities: +1 to-hit modifier on any opponent attacking this company; modifier is lost if company
+
+     falls to below half number of units.
+BV: 681 (Not adjusted for Skill Ratings)
+PV: 70 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Special Operations Battalion.
+Formation Bonus Abilities apply to this company only.
+
+
+ 212th Special Operations Battalion
+("Stone's Trackers") Sickle Company
+
+Special Command Abilities: Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+Formation: Urban Combat Company (CO p. 67)
+BV: 681 (Not adjusted for Skill Ratings)
+PV: 70 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire 212th Special Operations Battalion.
+Formation Bonus Abilities apply to this company only.
+
+
+                                                                                                                                                (9)
+
+                                                                                                                           (11)                      (11)
+
+Wight WGT-4NC Dezgra
+
+8                                                   35
+
+12                                Era:              Mixed Tech (I.S.)
+                                                (Experimental)
+7
+                                                    Jihad
+
+1 Large Pulse Laser (Clan) RT 10  10 [P]        -- 6 14 20                                                       (11)                                             (11)
+1 Medium Pulse Laser (Clan) LT 4  7 [P]         -- 4 8 12                                                   (16)                                                   (16)
+1 Watchdog CEWS (Clan) LT --        [E]         ------4
+
+                                                                                                                                 (15)
+                                                                                                                                   (5)
+
+                                                                                                                (5)                                               (5)
+
+Shoulder                                        Life Support           Shoulder                                            (8)                             (8)
+Upper Arm Actuator                              Sensors                Upper Arm Actuator                                                 (11)               (6)
+Lower Arm Actuator                              Cockpit                Lower Arm Actuator
+Hand Actuator                                   Roll Again             Hand Actuator
+Ferro-Fibrous                                   Sensors                Ferro-Fibrous
+Ferro-Fibrous                                   Life Support           Ferro-Fibrous
+
+Ferro-Fibrous                                   XL Fusion Engine       Ferro-Fibrous
+Null Signature System                           XL Fusion Engine       Null Signature System
+                                                XL Fusion Engine       Chameleon Light Polarization Shield (6)
+Chameleon Light Polarization Shield             Gyro                   Roll Again
+                                                Gyro                   Roll Again
+Roll Again                                      Gyro                   Roll Again
+Roll Again
+Roll Again                                      Gyro                                                                  (8)                                  (8)
+                                                XL Fusion Engine       XL Fusion Engine
+XL Fusion Engine                                XL Fusion Engine       XL Fusion Engine                                    Composite
+XL Fusion Engine                                XL Fusion Engine       XL Fusion Engine
+XL Fusion Engine                                Jump Jet               Jump Jet                                                                   10 (20)
+Jump Jet                                        Null Signature System  Jump Jet                                                                   Double
+Jump Jet                                                               Jump Jet
+Jump Jet
+                                                                       Large Pulse Laser (Clan)
+Medium Pulse Laser (Clan)                                              Large Pulse Laser (Clan)
+Watchdog CEWS (Clan)                                                   Ferro-Fibrous
+Watchdog CEWS (Clan)                                                   Null Signature System
+Null Signature System
+                                                                       Chameleon Light Polarization Shield
+Chameleon Light Polarization Shield
+                                                                       Roll Again
+Roll Again
+
+         Hip                                                           Hip
+         Upper Leg Actuator                                            Upper Leg Actuator
+         Lower Leg Actuator                                            Lower Leg Actuator
+         Foot Actuator                                                 Foot Actuator
+         Null Signature System                                         Null Signature System
+
+           Chameleon Light Polarization Shield                         Chameleon Light Polarization Shield
+
+2012

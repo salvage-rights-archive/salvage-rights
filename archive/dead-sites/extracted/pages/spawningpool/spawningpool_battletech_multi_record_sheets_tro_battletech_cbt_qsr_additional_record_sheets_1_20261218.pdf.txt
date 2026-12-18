@@ -1,0 +1,111 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/BattleTech%20-%20CBT%20-%20QSR%20-%20Additional%20Record%20Sheets%20-1%20%7BWK35100-rs1%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_battletech_cbt_qsr_additional_record_sheets_1_20261218.pdf
+TITLE: BattleTech - CBT - QSR - Additional Record Sheets -1 {WK35100-rs1}.pdf
+
+Record Sheets Design by David L. McCulloch
+
+
+                                                                       TM
+
+                                                                                                ARMOR DIAGRAM
+
+                                                                       Left Torso  Head (9)  Right Torso
+                                                                             (24)            (24)
+
+                       BATTLEMECH                    RECORD  SHEET
+
+'MECH DATA
+
+Type: Awesome AWS-8Q
+
+Movement Points:            Tonnage: 80
+ Walking: 3                 Base To-Hit: 4
+ Running: 5
+
+Weapons Inventory                   To-Hit Modifier
+                                      +0 +2 +4
+Qty Type               Loc
+                            Dmg Sht Med Lng
+
+1 PPC                  LT   10 6 12 18
+
+1 PPC                  RA   10 6 12 18                                  Left Arm   Center    Right Arm
+                                                                          (24)     Torso        (24)
+1 PPC                  RT   10 6 12 18                                              (30)
+                                                                       Left Leg                Right Leg
+1 Small Laser          H    3      1 2 3                                 (33)                     (33)
+
+'MECH HIT LOCATIONS
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11                               Damage
+                                                             Transfer
+6 Right Torso               12                               Diagram   �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                                              are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                                                      Permission to photocopy for personal use.
+
+Cut along dotted line
+
+                                                                       TM
+
+                                                                                                ARMOR DIAGRAM
+
+                                                                       Left Torso  Head (9)  Right Torso
+                                                                             (30)            (30)
+
+                       BATTLEMECH                    RECORD  SHEET
+
+'MECH DATA
+
+Type: Banshee BNC-3E        Tonnage: 95
+   Movement Points:         Base To-Hit: 4
+    Walking: 4
+    Running: 6
+
+Weapons Inventory                   To-Hit Modifier
+
+Qty Type               Loc            +0 +2 +4
+                            Dmg Sht Med Lng
+
+1 PPC                  RT   10 6 12 18
+
+1 Autocannon 5 LT           5      6 12 18
+
+1 Small Laser          H    3      1 2 3                                Left Arm   Center    Right Arm
+                                                                          (21)     Torso        (21)
+Ammo Type                   Shots                                                   (40)
+Autocannon 5                 20                                        Left Leg                Right Leg
+                                                                         (26)                     (26)
+'MECH HIT LOCATIONS
+
+2D6 Location                2D6    Location
+                                   Left Torso
+2 Center Torso              8       Left Leg
+                                   Left Arm
+3 Right Arm                 9      Left Arm
+
+4 Right Arm                 10        Head
+
+5 Right Leg                 11                               Damage
+                                                             Transfer
+6 Right Torso               12                               Diagram   �2006 WizKids Inc. Classic BattleTech, 'Mech and BattleMech
+                                                                              are trademarks of WizKids, Inc. All Rights Reserved.
+7 Center Torso                                                                      Permission to photocopy for personal use.
+
+
+         Cut Here
+         Fold Here
+
+Banshee  Awesome
+  rear     rear
+
+Banshee  Awesome
+ Front    Front

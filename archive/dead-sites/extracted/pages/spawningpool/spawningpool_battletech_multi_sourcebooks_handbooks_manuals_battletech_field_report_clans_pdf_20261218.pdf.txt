@@ -1,0 +1,2001 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Handbooks%20%26%20Manuals/BattleTech%20-%20Field%20Report%20-%20Clans.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_handbooks_manuals_battletech_field_report_clans_pdf_20261218.pdf
+TITLE: BattleTech - Field Report - Clans.pdf
+
+TM
+
+JIHAD PLOT SUPPLEMENT
+
+
+STRATEGIC ANALYSIS...
+Over ten years ago, as the second Star League die
+Inner Sphere and the Clans. Using ever               d, the Word of Blake unleashed its wrath against the com
+biological, nuclear, and weapo c n he in m t i h c e al ir a a t r t s a e c n ks a , l, th fr e om Wo s r t d ra 's te w g a ic r s m tr i u sd ck ire e c v t e io ry n ined r a e n a d lm th s e of e t x h p e osure of state secrets, toyb
+
+and loyalties were shattered.                                           power where it hurt most. Factories were razed, capitals fell,
+
+But eventually, the leaders of the Inner Sphere's a ncient warring factions recognized the true threat, and
+freedom fighter to bring down the W
+lives, the follow                  ord of Blake's bastion of power: Terra. Though the                        united behind a bold new
+                 ers of Devlin Stone know all too well that victory                    war still rages on, and the Blakists' Master yet
+                                                                     today may only pave the way for the wars of tomorrow.
+    Field Report: Clans describes the state of the various
+    described in Jihad Hot Spots: Terra, in                 Clan factions now based in the Inner Sphere following the even
+    claim many worlds an cluding the d o re v g e i r o a n ll s m ac il r it o a s r s y o a f n th d e lo w g a i r s - t r i a c v a a l g co ed nd In it n io e n r S o p f h the ts Clans that now
+                   battered by Word of Blake actions, and stru              ere. Emerging from their own secret conflicts,
+                   these lost children of Kerensky            ggling to find their way in a hostile Sphere, far from their Ho
+                                                     now face a strange new era in the wake of one of mankind's most savage wars... meworlds,
+
+                                                                                           STAR LEAGUE ERA CLAN INVASION ERA  JIHAD ERA
+
+                                                                                       �
+
+                   �2011 The Topps Company Inc. All Rights Reserved. B                 SUCCESSION WARS ERA CIVIL WAR ERA DARK AGE ERA
+
+                   and 'Mech are registered trademarks and/or trad    attleTech Field Report: Clans, Classic BattleTech, BattleT           BattleMech,
+                                                                                                                                     ech,
+                   Catalyst Game Labs and the Cata                emarks of The Topps Company Inc. in the United Sta
+                                                  lyst Game Labs logo are trademarks of InMediaRes Productions, LLC. tes and/or other countries.
+
+
+TO: Devlin Stone                                                                        It is hard to say whether the Clans are a threat or not at this point.
+FROM: David Lear                                                                  We lack a common border with them and they have plenty of nearby
+Date: 23 November 3079                                                            targets like the Lyran Alliance, Draconis Combine or each other if they
+                                                                                  get the urge to let off steam. But they are exhausted. They were ex-
+      They are still annoyed with you over Terra. And no, it's not because        hausted before they joined our march on Terra. Logically, they can't be
+they weren't allowed to land. "This began as an Inner Sphere war, and             expected to attempt any large-scale operations for some time, but that
+it must end as one." Why did you have to say that? The Clans may not              has been said before too.
+see themselves as Spheroids, but thanks to our diplomacy they do see
+themselves as citizens of the Sphere and they have spilt blood to prove                 In the end, perhaps the biggest problem is not what they will do
+it. It could make things difficult. We invested a lot to invite them in, only     to us, but what they will do to others. For better or worse, we brought
+to tell them we only wanted them for their shiny toys. Unless we can              them into the Coalition and they are seen as our pets and our respon-
+convince them otherwise, they are not going to be receptive to what               sibility. If the Falcons go off and tear a chunk out of the Alliance, the
+we have planned.                                                                  Lyrans will see us as complicit.
+
+      Anyway, the Clans aren't talking to us much. We have had to make                  It may be thirty years since the Clans were the bogeymen of night-
+heavy use of intelligence sources to put together this document and               mares, but they still produce an emotional reaction out of all proportion
+the result lacks the detail I would have liked.                                   with their actual threat. If we can contain them, we will have removed one
+                                                                                  of the great points of contention from the Inner Sphere. But if we can't...
+
+HOW TO USE THIS BOOK
+
+      Field Report: Clans is a BattleTech supplement designed to provide players with information about the state of the various Clan
+militaries (toumans) in the aftermath of the liberation of Terra during the Jihad (and before the eventual formation of the Republic
+of the Sphere).
+
+      This first section of this book--Clans Overview--is divided into two broad sections, a Strategic Update and the Goals of the
+Clans. Strategic Update is a brief overview of the Clan militaries' current conditions and perceived objectives, while Goals of the
+Clans presents the political and suspected military benchmarks the various Clans in the Inner Sphere are likely to use in the future.
+The next chapter, Logistical Status, covers the state of Academies and Command Centers throughout the Clan-held territories,
+while Infrastructural Integrity will present an overview of the state of various Clan support assets in the wake of the Jihad.
+The next chapter, Military Readiness, will present a specific update on the status, officers, and notable events of the various Clan
+toumans, with an eye toward their likely future employment. Included are ratings for the experience and estimated combat
+strengths of each Galaxy within the subject touman.
+
+      Finally, Irregular Forces covers the few cases where we see non-Clan forces serving alongside Clan allies (as in the case of both the
+Ghost Bear Dominion and the Outworlds Alliance). As per their nature, none of the listed Clans make use of mercenaries in any capacity.
+
+CREDITS
+
+Project Development: Herbert A. Beas II
+BattleTech Line Developer: Herbert A. Beas II
+
+      Assistant Line Developer: Ben H. Rome
+Writing: Luke Robertson
+
+      Strategic Assistance: �ystein Tvedten
+Production Staff
+
+      Cover Design: Ray Arrastia
+      Evolved Faction Logos Design: Jason Vargas
+      Map and Layout: �ystein Tvedten
+
+Factchecking/Playtesting: Joel Bancroft-Connors, Roland M. Boshnack, Bill Derer, Joshua Franklin, William Gauthier, Keith
+Hann, Johannes Heidler, Daniel Isberner, Mike Miller, Craig Reed, Andreas Rudolph, Chris Smith, Peter Smith, �ystein Tvedten,
+Chris Wheeler, Patrick Wynne
+
+Special Thanks: This product is dedicated to all BattleTech fans, past, present, and future.
+
+Developer's Note: For more information about the Clan toumans, or the state of warfare before and during the Jihad, check out Field
+Manual: Warden Clans, Field Manual: Crusader Clans, Field Manual: Updates, any of the Jihad Hot Spots books, or Technical Readout: 3085.
+
+                                                                               1
+
+
+2
+
+
+WORD OF BLAKE AND THE CLANS                         CLANS OVERVIEW
+
+      It is now widely believed that Word of Blake        First emerging from the void in 3049, the Clans have been a constant source of
+always intended to attack the Clans. That their     fear ever since. The passing years have removed much of their mystique, but the idea of
+entire Jihad was meant to be unleashed upon         a culture of genetically enhanced warriors, literally bred for war, with a completely alien
+the descendents of Kerensky rather than on the      society continues to unsettle many citizens of the Inner Sphere. Eight of Nicholas Kerensky's
+collapsed Second Star League was one of the         original twenty Clans now call the Inner Sphere home. Some are newly arrived; some have
+great ironies confirmed over the last decade.       been here for decades--but what has become increasingly clear of late is that all of these
+                                                    invading Clans are now unable to return to their home worlds. How both the Clans and the
+      The first time the Word struck directly       powers of the Inner Sphere will adapt to this new state of affairs is uncertain and will require
+against a Clan (rather than a proxy, like the       careful management.
+Wolf's Dragoons) was in 3069, when their
+Dante's Inferno agents successfully attacked        STRATEGIC UPDATE
+Clan Snow Raven's Swift Wing Naval Star. The
+next strike was the Scouring of Tamar, and the            It has become a clich� that the Clans are unpredictable enigmas. Incredibly, despite
+attempt to do the same to Arc-Royal in 3070.        numerous alliances, increased trade access to the Occupation Zones, and the Clans'
+Omniss terrorists supported by Word of Blake        notoriously ineffective intelligence and counterintelligence agencies, we still know very
+all but destroyed Farmindas in 3071, though by      little about what has been happening within the Occupation Zones and in the Homeworlds
+this time the Ravens and the Outworld Alliance      over the last decade.
+were clearly involved in a conflict of their own
+outside the wider Jihad. The Blakists would               We think that we know about a Clan Ice Hellion war with Clans Jade Falcon and Hell's
+successfully penetrate Arc-Royal's defenses in      Horses, but we still do not know what caused it, or even if the Ice Hellions still exist as a Clan
+3072, and Clan Nova Cat would suffer damage         today. Our Jade Falcon contacts have been happy to gloat about their victories but provide
+at Blake's hands on Irece in 3073. Clan Ghost       little more perspective.
+Bear, as it happened, was only directly hit on
+Radstadt in 3074, when their forces stumbled              We are certain that something major has happened in the Clan Homeworlds, but what
+on a Blakist operation there.                       that "something" is, is vague at best. Even had we not lost contact with the Star League
+                                                    embassy on Huntress, intelligence intercepts have shown that Clans Jade Falcon and Wolf
+      Beyond these widely publicized actions,       were forced out at gunpoint. The events that led to Clan Snow Raven's concentration in the
+Clan Jade Falcon experienced a series of            Outworlds Alliance are less clear, but point to a catastrophic confrontation with at least one
+uprisings across its Occupation Zone in             other Clan. While we cannot rule out a Periphery cache, at least ten known Clan WarShips
+3072--uprising that ultimately spilled over         have not been sighted since 3070 suggesting combat as fierce as anything faced in the
+into its other Clan neighbors. Little is known      Inner Sphere.
+about the full extent of these events as
+communications were already disrupted                     Clan Hell's Horses is more interesting. Nearly everything that we have seen suggests
+by Clan Ice Hellion's invasion. We do know,         that they gave up their Homeworld holdings freely in a move mirroring that of Clan Ghost
+however, that heavy fighting took place on          Bear--only executed in greater haste. In hindsight, it is clear that Khan Cobb initiated a
+most of the worlds in the Occupation Zone.          major war against Clan Wolf, first in the Homeworlds and then with a well-planned assault
+With the exception of Radstadt, Word of Blake       on the Wolves'Occupation Zone, at least partly to establish for his Clan a permanent holding
+proved notably incapable of exploiting the          in the Inner Sphere--but then something went wrong. Clan Hell's Horses should have had
+active resistance groups within the Ghost           complete logistical dominance over Clan Wolf with easy access to the Homeworlds, yet
+Bear Dominion. The only likely explanation          even now they are little better off, suggesting their supply lines are also broken.
+for this is the highly independent and
+fragmented nature of the various Tyr cells in             We can only assume Clan Diamond Shark is isolated as well, but if so, they certainly
+the aftermath of the Bears' annexation of the       aren't telling us. With the notable exception of their logistical support in the Jihad, the
+Free Rasalhague Republic. Likely fearing the        Sharks have concentrated on acquiring trading posts across the Inner Sphere. We do
+possibility of once more "saving the Republic       know that half of their touman has not been seen in the Inner Sphere, but whether they
+just for another conqueror's benefit"--as           have been destroyed or are simply stationed in their Periphery holdings, we have no way
+many in the Dominion have come to see the           of knowing.
+Rasalhague independence of the 3030s--
+these rebel cells distrusted all who they did             In contrast, the Ghost Bear Dominion's status is relatively straightforward. They have
+not see as "their own".                             spent the last decade developing their industrial capacity through a lessening of restrictions,
+                                                    absorbing the social changes caused by the final annexation of the Free Rasalhague
+                                                    Republic, and persecuting a very violent war against the Word of Blake. At present, all of
+                                                    these objectives have proceeded more or less successfully, though concerns are now being
+                                                    raised in council chambers about how this is changing the Clan.
+
+                                                    3
+
+
+GOALS OF THE CLANS                                                                                MEMORIES OF TURTLE BAY
+
+      If there were a single word to describe the aims of the Clans now, that word would be             Terra and Titan cost the Clans nineteen
+"survival". Even the monolithic Ghost Bears feel themselves to be sitting on the edge of a        WarShips. The rest of the Jihad cost them
+precipice. The Ghost Bear Dominion is unique in that its Clan overlords at least show some        twenty-eight more vessels (that we know
+pretense of considering the demands of the native population. Nevertheless, five years of         about). Yet all things are relative, and the
+neglect while fighting the Jihad has seen both an increase in freedom and an associated           Clan fleets remain large compared to those
+increase in corruption and abuses at all levels of power, even there. The Clan has to reassert    of the Inner Sphere. At least forty-nine Clan
+its authority without alienating the native Rasalhagians in the process or else the powerful      WarShips we know about have survived,
+ideological forces boiling beneath the surface of the fledgling nation will tear it apart.        including thirty-four of cruiser size or greater.
+
+      At the other extreme, it is very clear why Clans like the Hell's Horses, Jade Falcon and          Additionally, the Clan's naval
+Wolf fear for their viability. Cut off from the Homeworlds, each of these Clans has suffered      infrastructure has come though the Jihad in
+from wars on multiple fronts, whether they are against one another, Clan Ice Hellion, or the      far better condition than any Great House,
+widespread civilian uprising that has destroyed infrastructure and sapped their toumans.          having never been attacked by Word of
+Logically, these Clans need time to rest and rebuild, but the experience of the Refusal           Blake. The historic need to maintain their
+War shows that large-scale "training raids" are a real possibility. With its well-established     long logistical lines back to the Homeworlds
+industry, Clan Jade Falcon will likely be the first to recover. Clan Hell's Horses' preparations  has meant that most have access to facilities
+for its invasion stood the Clan in good stead, but the fact remains that even the Horses will     like Butler or Lupus Majoris--outposts
+need time to establish their dominance over the civilian population they have inherited (as       capable of at least maintaining fleet
+well as their right to exist among rival neighbors). Clan Wolf faces the greatest challenge.      assets--not to mention several Periphery
+Never fully recovered from the Refusal War, even decades later, the Crusader Wolves have          fleet bases we believe are still operational.
+only struck against their neighbors when their targets' backs are turned. Clan Wolf has the       All of this has the Lyrans in particular--but
+furthest to rebuild, but this is unlikely to change its behavior.                                 also the Draconis Combine and Federated
+                                                                                                  Suns--in paroxysms. This is understandable
+      Clans Nova Cat and Wolf (in-Exile) are a different story. They both suffered heavy troop    given the state of their fleets and inability
+losses during the Jihad and now have to justify their continued independence to their             to rebuild. We have already received one
+host nations. For the Exiled Wolves, they can point to their continued stellar record against     petition to seize all of the Clans' naval assets
+Clan Jade Falcon, but for Clan Nova Cat, the situation is more difficult. The Black Dragons       "for the good of the Sphere".
+tapped into popular feelings regarding the "Clan enemy", while the Cats did not help their
+own cause by their early retreat during the Jihad, nor by their enthusiastic support for our            A calmer approach suggests the
+Coalition. Given the diplomatic cover our Republic's recognition provides both Clans, their       situation is less dire. Internal rivalries will tie
+continued support of our cause is less than surprising.                                           up most of the Clan navies. Also, it seems
+                                                                                                  that only Clan Ghost Bear has the ability
+      Clan Snow Raven sits somewhere between Clan Ghost Bear and the other Inner                  to actually build new WarShips, but--like
+Sphere Clans. Much like the latter, they clearly left the Homeworlds under duress, but the        the Inner Sphere--is instead currently
+Ravens have since been able to lean on the Outworlds Alliance's established infrastructure.       concentrating on JumpShips to improve its
+Unfortunately, Word of Blake attacks on the Alliance shut most of that infrastructure             logistical network. Indeed, they have even
+down. Reconstruction has progressed to a point where Clan Snow Raven can focus more               offered to build ships for us.
+on its own needs, but the fact remains that it will be years before the Clan can consider
+offensive operations.                                                                                   Finally, there is a question about how
+                                                                                                  threatening the Clan fleets actually are.
+      Clan Diamond Shark remains the enigma. They, too, must have been ejected from the           The Jihad has shown that WarShip survival
+Homeworlds, and while they had been establishing networks in the Inner Sphere for years,          is highly dependent upon defense in
+the loss of their Homeworld holdings must have hurt. Yet for all of that, they continue to        depth and no Clan retains the number of
+push their mercantile products deeper and deeper into the Inner Sphere.                           ships needed to attempt this. Likewise,
+                                                                                                  after the last decade it is hard to imagine
+                                                                                                  a Great House not using nuclear weapons
+                                                                                                  against an invading WarShip. Also, the
+                                                                                                  Jihad has seen an increase in the number
+                                                                                                  and capability of assault DropShips and
+                                                                                                  aerospace fighters. As Terra proved, these
+                                                                                                  units are more than capable of resisting a
+                                                                                                  WarShip force.
+
+4
+
+
+WORDS FROM THE INSIDE                                LOGISTICAL STATUS
+
+      It was bad in the sixties, but now they have         The Clans of the Inner Sphere are diverse, so it is difficult to summarize them simply.
+gone schizophrenic. On one hand, they were           Perhaps the biggest distinction is between the new arrivals and those who have been among us
+treating us nice and encouraging us to work in       since the 3050s. Clans Diamond Shark, Ghost Bear, Jade Falcon, Nova Cat and the Exiled Wolves
+their factories. On the other hand, they have        have long since established themselves in the Inner Sphere. This has made them vulnerable
+been cracking down harder than ever. If you          to the Word of Blake, but--for the most part--they have emerged intact. In contrast, Clans
+breathed wrong, the Watch would beat down            Hell's Horses, Snow Raven and Wolf have only sought to improve their infrastructure in the last
+your door at night and you would never be seen       decade. While largely successful, these Clans remain fragile and vulnerable.
+again. After what they did to those protestors
+on Pandora, I could not take it anymore. I got in    ACADEMIES AND COMMAND CENTERS
+touch with the Molehunters and they managed
+to smuggle me out. The rest, you know...                   There are few real surprises in the Clans' command centers. Capital centers, like Irece
+                                                     or Sudeten, remain the hearts of their respective control networks. Nine years after being
+      --[Redacted], refugee from the Clan Jade       attacked, Tamar has recovered much its original capacity as a logistic and command hub
+Falcon Occupation Zone.                              for the Wolves, even if its industrial capacity still lags. Alshain has been divesting power to
+                                                     regional capitals, Skandia and Rasalhague, in order to increase responsiveness to military
+      I can't believe she did it. My own mother!     and civilian threats. Clan Diamond Shark is an odd variation. Made up of a series of trading
+I grew up with stories about how her father          enclaves, each is arguably a single regional capital. But where is the central hub of Clan
+sheltered Tyr fighters in the basement, while        Diamond Shark itself? Certainly, none of the enclaves can claim this distinction and some
+the ISF searched the house above. But when           analysts suggest the Clan is now ruled from its flagship, the Potemkin-class Poseidon. Finally,
+I needed the same, she wouldn't hide her own         Clan Snow Raven operates a strange dual system. While the Clan itself operates out of
+son. She couldn't give a damn about the Bears!       Dante, it equally uses the Outworlds Alliance's logistical network, centered on the civilian
+"Radstadt."That's what she said to me,"Radstadt."    capital of Alpheratz.
+I don't know how those fools behind the Omni-
+Paradise bombing were connected to Radstadt,               The last decade has been one of supreme disruption for many Clan training programs.
+but they ruined it for the rest of us.               Clans Diamond Shark, Jade Falcon, Hell's Horses, Snow Raven and Wolf--all faced with
+                                                     the loss of contact with the Homeworlds--have had to relocate what they could of their
+      --Lars Heyerdahl, Intercepted Motst�nd         eugenics program and training facilities to Inner Sphere holdings. We still don't know the
+debriefing on Arc Royal.                             state of the Diamond Shark's training program, but suspect it to be solid enough for the
+                                                     Clan's needs. Clan Wolf appears to have suffered worst, with the least amount of time taken
+      "Snow Ravens, eh? Well, I guess maybe          to prepare before losing its Homeworlds holdings. The mothballed War College of Tamar
+there's a few more lights in the sky at night. They  has proved a useful asset after being reopened in 3071, but class sizes remain small and
+stay up there an' we stay down here. We don't        dominated by freeborns. This is likely to continue for most of the next decade until the next
+bother each other, and everybody's happy."           generation of trueborn sibkos comes of age.
+
+      "But what about Desiree?"                            With captured facilities on Blackjack, Pandora, and Somerset, Clan Jade Falcon has a
+      "Oh, shush now, Moira. You see now,            wealth of training centers available, but which they largely ignored. The sole exception is
+Desiree is our house cow."                           the Blackjack School of Conflict. Rebuilt after the Falcons retook Blackjack from the Lyran
+      "And her milk's been all curdled since they    Alliance, the facilities--now known as the Jade Falcon School of Conflict on Blackjack, has
+probed her."                                         just had its first graduating sibko of trueborn warriors. This is particularly remarkable, as
+      "Moira, we've been over this. It was the       many of the Falcons' genetic repositories--established throughout the Clan's OZ thanks to
+Finstair boys after they won the playoffs. They      Khan Pryde's foresight--were damaged or attacked during the recent uprisings.
+caused a ruckus round the whole county.
+The headmaster was round the next day to                   Clan Ghost Bear captured the Radstadt Academy and, after 3060, began using the
+apologize, good man."                                facility as a training center for native freeborns looking to enter the touman. The academy
+      "Eligh! I saw `em, with their big swollen      was closed down after Word of Blake's attack in 3074. Meanwhile, a trueborn facility on
+heads and skinny bodies and pale complexions         Alshain, and an infantry school on Mannendorf have remained in operation since they were
+all dressed in green. Snow Ravens! A lady can't      established in the 3050s. These centers took freeborns for the first time in the aftermath
+sleep at night knowing they're zooming around        of Radstadt. The acquisition of the Tyra Miraborg Memorial Academy and Frihet Training
+probing things."                                     Facility allowed the Bears' further expansion though there remain some philosophical
+      --Eligh and Moira Donnett, of Jessop           differences. After the Scourging of Tamar, the Alshain genetic repository has been
+County, Quatre Belle.                                duplicated on Skandia and Rasalhague.
+
+                                                     5
+
+
+      For all their contact with the Inner Sphere, Clan Wolf (in Exile)       of the Clans--save for Clan Ghost Bear--have suffered from production
+and Clan Nova Cat are training fewer freeborn troops than ever                imbalances at the start of the decade. Most lack a full spread of
+before. Grandiose plans to expand their toumans saw enlarged                  aerospace, battle armor or conventional vehicle facilities, and efforts to
+sibkos forcing out the few freeborn competitors. Heavy casualties             address the gaps are meeting with varying degrees of success.
+during the Jihad crippled any attempt to expand, leaving no
+trained replacements. Besides, any freeborn interested in combat                    The Jade Falcons remain weak in aerospace, while their
+could get better benefits in the mercenary halls of Arc-Royal,                BattleMech production has continued to grow despite severe
+especially after 3068.                                                        damage in recent wars. They have even managed to overcome their
+                                                                              prejudices to establish a small but competent vehicle industry.
+      Clan Snow Raven has based their eugenics program on Dante.
+There seems to be few gaps in their ranks, suggesting they had                      Clans Nova Cat and Wolf (in Exile) have gained little since the
+some time to manage this relocation. Nevertheless, their associated           last Whitting Conference. With limited resources, each has done
+training grounds are far from complete. In fact, we have received             the best it can, but both Clans rely on trade with their allies to add
+confirmation that their senior sibkos are currently being shipped to          balance to their toumans.
+Alpheratz to complete their training at the Colombia Academy.
+                                                                                    Clan Diamond Shark remains hard to judge. They lack any
+INFRASTRUCTURAL INTEGRITY                                                     known aerospace facilities within the Inner Sphere, but the good
+                                                                              condition of their fleets suggests some Periphery support base. They
+      Compared to the Inner Sphere, the last decade of Jihad has              do have well-established BattleMech, battle armor and conventional
+been oddly positive for the Clans' industrial sectors. This is not to say     armor factories on their major enclaves, the output of which they
+that fate has been kind to the Clans, but rather that they lucked out         are willing to share with their fellow Inner Sphere Clans--for a price.
+with some good timing. When Word of Blake was at its most active
+outside the Protectorate, there were few viable industrial targets in               The eiglotherium in the room is Clan Ghost Bear. While they lack
+the Clan Occupation Zones. It has only been since the early 3070s             the BattleMech production of Clan Jade Falcon, they have invested
+that the industrial capacity of the Clans has finally blossomed in            across a wide range of industries from aerospace to housing.
+the Inner Sphere--by which time the Word was in decline. For all of           Combined with the annexation of the Free Rasalhague Republic, the
+that, the industry of most Clans remains small and immature, barely           result is an industrial complex that may be matched in specific areas
+able to cover their needs (with a few notable exceptions like Alshain,        but is far stronger than any other Inner Sphere Clan.
+Sudeten and Twycross).
+
+      The last decade has seen Clan Hell's Horses, Clan Snow Raven
+and Clan Wolf all build industrial complexes from virtual scratch.
+While all three Clans have also exploited existing facilities, they have
+mainly relied on mobile factories transported from the Homeworlds
+for Clan-spec equipment. Initially, all of these facilities suffered
+production limits because of their mobile nature, but over time,
+most have become fixed in new locations, with a corresponding
+increase in output. Starting from the lowest base, Clan Wolf remains
+the weakest of these, possessing only the most basic of aerospace
+facilities and BattleMech manufacturing only now reaching
+subsistence levels. Clan Hell's Horses was clearly prepared for
+relocation to the Inner Sphere when it invaded in 3069, bringing as
+many mobile factories as they could cram into their support ships.
+As a result, the Horses have been able to establish production sites
+quickly, though full-scale production is not expected for another
+five years. Clan Snow Raven has suffered from mixed fortunes. On
+one hand, it has been able to use the factories of the Outworlds
+Alliance to get a head start. On the other, they have been forced to
+use their own mobile facilities to repair the Blakist damage to the
+Alliance rather than rebuilding their own touman.
+
+      The remaining Inner Sphere Clans all have mature industrial
+sectors, built or upgraded during the 3060s. Of these, only Clan Nova
+Cat's Irece factories suffered serious damage at the hands of Word of
+Blake, and this was already a decade ago. Despite these advantages, all
+
+                                                                           6
+
+
+7
+
+
+                                            CLAN DIAMOND SHARK
+
+                                                  The following is a breakdown of Clan Diamond Shark's touman, which consists of four active
+
+                                            Galaxies, plus fleet assets.
+
+                                            ALPHA GALAXY
+
+                                                  Alpha Galaxy is not new to the Inner Sphere, but it has been unseen since the fires of Tukayyid.
+                                            Though the Galaxy was first detected again on Itabaiana and Tukayyid in the early 3070s, the missing
+                                            Thirty-ninth Strike Cluster has still not been seen, and could still be stationed in the Periphery.
+
+                                        BETA GALAXY
+
+                                                            Beta Galaxy has been based in the Inner Sphere for a decade now. Their most notable action
+                                                      was when the Pearl Skate and Forty-second Combined Strike Clusters secured a holding on Tukayyid
+                                                      after defeating a weak militia force on the plains of Przno. This action nearly expanded into a war
+after the unhappy militia launched a strike on the Nagasawa, but the situation was defused before it went further. Currently, the Pearl Skate and
+the Twenty-first Combined Assault maintain the Sharks' holding on Tukayyid.
+
+GAMMA GALAXY
+
+      The bulk of Gamma Galaxy has been stationed on Twycross since 3065. Interestingly, the Eighth Assault Cluster has recently shown up
+without its accompanying WarShip. Additionally, the Emerald Skate is still unaccounted for. It is likely that the Cluster was disbanded or destroyed
+but with the rest of the Galaxy intact it is unclear how this could have happened.
+
+OMEGA GALAXY
+
+      Typically well equipped, Omega Galaxy continues to perform its garrison role on Trondheim and Itabaiana with little fuss and few threats.
+Omega Galaxy did come to the attention of the wider world when it responded to the Draconis Combine's massacre of Clan Diamond Shark
+citizens on Nykvarn in 3075. In a chilling display of force, the Coral Skate and the Fifty-seventh Combined Assault entered the Draconis Combine
+and nearly destroyed the offending Twelfth and Twenty-second Dieron Regulars.
+
+FLEET ASSETS
+
+      Clan Diamond Shark's fleet is notable for what is missing rather than what is present. The losses of Blood Lust (Aegis-class) and Red Tide
+(Potemkin-class) were well publicized and Clan Diamond Shark is still seeking damages from the Federated Suns for the latter. Sharon (Essex-
+class) was lost at New Home in 3078. So far only Devourer (Carrack-class), Tracy and Architeuthis (Essex-class), Terror of the Deep (Nightlord-class),
+Kraken, Poseidon, Tsunami (Potemkin-class), Nagasawa (Sovetskii Soyuz-class), and Space Hunter (Lola III-class) have been seen. But given the
+Clan's Deep Periphery holdings the final total isn't certain.
+
+DEPLOYMENT             STATUS               Strength  Omnis     Gamma Galaxy              Exp/Loy  Homeworld  Strength  Omnis
+                                             105 %    100 %     Formation                   E/R     Twycross    85 %    85 %
+Alpha Galaxy             Exp/Loy Homeworld    90 %    100 %     8th Assault Cluster          E/F    Twycross    95 %    90 %
+Formation                   E/F Itabaiana     85 %    100 %     21st Striker Cluster        V/F     Twycross    90 %    88 %
+The Diamond Skate           E/F Tukayyid                        28th Cruiser Cluster
+21st Combined Assault       E/F Tukayyid
+27th Cruiser Cluster
+
+Beta Galaxy            E/F Tukayyid 55 %              100 %     Omega Galaxy              E/R Trondheim 85 %            10 %
+The Pearl Skate        E/F Itabaiana 85 %             100 %     The Coral Skate           R/R Trondheim 95 %            0 %
+7th Cruiser Cluster    E/F Trondheim 70 %             95 %      101st Strike Cluster      R/R Itabaiana 90 %            0 %
+6th Strike Cluster     V/R CDS Nagasawa 90 %          90 %      35th Cruiser Cluster      E/F Itabaiana 96 %            0 %
+42nd Combined Strike                                            57th Combined Assault     V/F CDS Devourer 96 %         0 %
+                                                                17th Air Assault Cluster
+
+                                                             8
+
+
+                           CLAN GHOST BEAR
+
+                                                            The following is a breakdown of Clan Ghost Bear's touman, which consists of fourteen active
+                                                      Galaxies, plus fleet assets. It should be noted that these assets are supported now by the remnants
+                                                      of the Rasalhague KungsArm�, which is listed later in this report, under Irregular Forces.
+
+                                        ALPHA GALAXY
+
+                                                            As the spear point of Alpha Wave, Alpha Galaxy saw some of the fiercest fighting of the Ghost
+                                                      Bear's campaign against the Word. Assaults on Luthien, Kaus Borealis, Dyev and Dieron pushed the
+                                                      Galaxy to its limit and only continual infusions of fresh troops from lesser Galaxies have kept Alpha
+                                                      viable. This was not enough to save the Fiftieth Strike Cluster, which was battered by the sudden
+                                                      arrival of Word of Blake's Twenty-eighth Division on Dyev. It has since been disbanded and the
+                                                      survivors spread through Alpha Galaxy.
+
+BETA GALAXY
+
+      After clearing Pesht of the Blakist taint, Beta Galaxy would find itself at the heart of Beta Wave and hit secondary targets like Kaus Media,
+and Ascella in the push towards Terra. At Ascella, the Fourteenth Battle Cluster took heavy losses and had to retreat to regroup for a further
+attack. Having won the right to participate in the assault on Dieron, the 304th Assault fell in the cauldron of Chiloe Pass while the Twelfth Bear
+Chevaliers were gutted in the tunnels of Fortress Dieron and disbanded.
+
+DELTA GALAXY
+
+      Delta Galaxy supported Beta on Pesht before becoming the lead force in Delta Wave. Delta would secure the Bears' flanks during their push
+for Terra, seizing Eltanin and Alva. Pausing briefly to wait for Beta Wave, Delta Galaxy pushed on to take Kervil, Sabik and Skondia. Delta even
+showed up on Thorin and destroyed a Blakist force under the noses of the besieging Lyrans with an intense orbital bombardment. A fast moving
+"light" force, Delta never had to face a Dyev or Dieron, but continual combat saw the lightweight Sixty-eighth and 115th Striker Clusters ground
+down across six worlds.
+
+RHO GALAXY
+
+      After supporting Alpha Galaxy on Luthien, Rho Galaxy was assigned to Beta Wave and targeted Kaus Australis and Ascella. On Ascella,
+the 297th Battle Cluster was nearly destroyed and the Galaxy was put in reserve while Beta Galaxy and Stone's Lament cleared the world. After
+seizing Lambrecht, Rho Galaxy moved on to Dieron. Combat losses saw Rho tasked to take outlying areas and act as a reserve. Continual raiding
+by Blakist elements ultimately killed off the 297th Battle Cluster and left the rest of the Galaxy dangerously low in manpower.
+
+OMEGA GALAXY
+
+      As a Galaxy designed to face Inner Sphere opponents Omega Galaxy was uniquely suited to facing the Word of Blake threat. This saw the
+Galaxy committed to Luthien, as well as supporting Alpha Wave. After the blood baths of Dyev and Dieron the surviving Clusters were folded
+into Beta Galaxy.
+
+      When Beta Galaxy returned to the Dominion, the Fifth Bear Guards and 357th Assault Cluster were separated out and used to reform
+Omega Galaxy. After forming a command Trinary, both Clusters are severely under strength and have had to resort to accepting barely trained
+Rasalhagian warriors.
+
+THETA GALAXY
+
+      Assigned to Beta Wave as a garrison force, Theta Galaxy found itself thrust into an offensive role after the Ascella debacle. Not used to
+attacking, Theta performed poorly on Moore and Pike IV, taking unnecessarily high losses. Of particular concern was the loss of the Seventh
+Phalanx when elements of the Thirtieth PGC refused to come to its aid on Pike IV. Theta Galaxy is currently acting as a garrison force within the
+Terran Protectorate.
+
+KAPPA GALAXY
+
+      Technically assigned to Alpha Wave, Kappa Galaxy was tasked with protecting the Dominion's supply lines and found itself widely spread
+across a network of supply dumps and spaceports--popular targets for Blakist-supported pirates. All three clusters, but especially the Fourteenth
+PGC, proved more than happy to chase off any threats. The most notable example of this was the clearing of a Blakist nest on Yorii that had
+previously ambushed a Dominion convoy. This hidden war left Kappa understrength and it is currently garrisoning former Protectorate worlds.
+
+                                     9
+
+
+XI GALAXY
+
+      After the loss of the Fifth Bear Regulars on Radstadt, Xi needed the First and Second Bear Regulars reassigned to it before the Galaxy could
+be considered an offensive command. As part of Delta Wave, Xi was tasked with attacking Vega and supporting Omicron on Cebalrai. The First
+Bear Regulars were lucky to survive the latter, and the Tenth PGC later secured the world. With Omicron recovering, Xi went on to hit Ko, then
+Lyons with few losses. This all changed when Xi joined with Omicron to hit New Earth. Lucky to escape the world, Xi ceased offensive operations
+and is currently garrisoning former Protectorate worlds.
+
+OMICRON GALAXY
+
+      Omicron Galaxy proved to be the most unfortunate Galaxy in the Dominion's drive for Terra. An aerospace-heavy command, Omicron
+was assigned the Seventh Bear Regulars to give it some much-needed offensive capability. Unfortunately these forces were lost along with the
+Sixty-ninth PGC when Cebalrai's defenders resorted to neutron bombs. After successfully probing Zollikofen, Omicron finally got a chance to
+strike back at New Earth, only to encounter a deadly trap there. Only the skill of the Fifty-fifth PGC made it possible for Omicron and Xi to retreat
+off-world through the cordon of DropShips, ending Omicron's war. The survivors now garrison Ascella and Ko.
+
+PI GALAXY
+
+      Nominally a garrison force, Pi Galaxy was a surprise addition to Alpha Wave. Missing out on Kaus Borealis, Pi went in on the second wave at
+Dyev. Usually acting in support to Alpha and Omega Galaxies, Pi proved its worth, particularly its Fifth Phalanx, which was in its element against
+the world's fortifications. Eventually, the Fifth was targeted and decimated by a Manei Domini raid. Pi also won the honor of taking the minor
+world of Asta from the Word. This they did with a textbook combination of mixed-force tactics and superb reconnaissance that made up for their
+lack of modern 'Mechs.
+
+                                                                  SIGMA GALAXY
+
+                                                                                                With the loss of the Seventh Bear Regulars to Omicron Galaxy,
+                                                                                         Sigma was assigned to garrison duty within the Dominion. While not
+                                                                                         unexpected, this proved crushing to the Galaxy's morale, but that
+                                                                                         quickly changed when the Second Freemen and First Kavalleri mutinied.
+                                                                                         Positioned to contain the rebel Clusters, Sigma was held back until the
+                                                                                         Rasalhague Galaxy returned from the front to prevent a public relations
+                                                                                         disaster. Having gained the Sixth Bear Regulars in compensation for the
+                                                                                         Seventh, the new Cluster is having trouble adjusting to being part of a
+                                                                                         "vehicle Galaxy".
+
+                                                                  TAU GALAXY
+
+                                                                                                Reduced to three PGCs, Tau Galaxy was the primary Clan
+                                                                                         BattleMech force in the Dominion until the return of Rasalhague Galaxy.
+                                                                                         Forced to take a leading role in quelling the Second Freemen and First
+                                                                                         Kavalleri's mutiny, Tau's presence defused the situation. With the return
+                                                                                         of the First and Second Bear Regulars, Tau has found itself one of the
+                                                                                         largest Galaxies in the Dominion.
+
+                                                                  RASALHAGUE GALAXY
+
+                                                                                                The Rasalhague Galaxy occupies a strange middle ground
+                                                                                         between the Ghost Bear touman and the old KungsArm�. Scheduled
+                                                                                         to join Alpha Wave on Dyev, Rasalhague Galaxy instead found itself
+                                                                                         returning to the Dominion to put down the mutiny of the Second
+                                                                                         Freemen and First Kavalleri. Unfortunately, this situation could not be
+                                                                                         resolved peacefully. As a result, the small hybrid Galaxy spent its next
+                                                                                         five years touring the Dominion to keep the peace.
+
+                                    10
+
+
+VALKYRIE GALAXY
+
+      Six Valkyrie Clusters were formed to provide aerospace support for the Leviathan-class battleships. Of these, only two survived to the end
+of the Terra campaign. Currently, the survivors of Titan and Terra have been assigned to the Second and Sixth Valkyrie Clusters, which have both
+been assigned to the Rasalhague. However, as the great ship is now undergoing repairs for the foreseeable future, these fighter groups may be
+reassigned soon.
+
+FLEET ASSETS
+
+      Key to the Ghost Bear Dominion's success in the Jihad has been its fleet. The formidable Leviathan-class battleships saw service at Luthien,
+Pesht, Odessa, Dyev, Dieron, Titan and Terra. Additionally, they supported nearly every major Dominion assault. The Bears' iconic WarShips
+suffered heavy losses, with only Rasalhague surviving. Ursa Major (Nightlord-class) was the busiest ship in the navy, seeing action at Luthien,
+Dyev, Dieron and Titan and it is currently stationed at Alshain. Ursine Boatman (Volga-class) found itself escorting battleships for most of the
+Jihad. The only time she didn't, at New Earth, she found herself overwhelmed, despite the presence of supporting Jade Falcon and Wolf ships.
+Finally, the Bears' two Carracks have been central to the Clan's support network, and have both survived despite several pirate attacks.
+
+DEPLOYMENT STATUS
+
+Alpha Galaxy            Exp/Loy  Homeworld  Strength  Omnis      Xi Galaxy                Exp/Loy  Homeworld    Strength  Omnis
+Formation                  E/F     Alshain    30 %    100 %      Formation                  G/Q     Zollikofen    25 %    22 %
+Command Supernova          E/F     Alshain    25 %    100 %      10th PGC                   R/Q                   40 %    31 %
+Trinary Galaxy Command     E/F     Alshain    30 %    75 %       42nd PGC                   G/F        Asta       45 %    17 %
+1st Bear Guards           E/R      Alshain    25 %    64 %       56th PGC                              Dyev
+3rd Bear Guards
+                                                                 Omicron Galaxy
+Beta Galaxy                                                      33rd PGC                 R/Q      Ascella      55 %      24 %
+                                                                 55rd PGC
+Trinary Galaxy Command V/F       Gunzburg   55 %      100 %                               V/F      Ko           40 % 15 %
+                                  Satalice  40 %      90 %       Pi Galaxy
+332nd Assault Cluster   R/R      Stanzach   30 %      83 %       23rd PGC
+                                                                 29th PGC
+14th Battle Cluster     E/Q                                      54th PGC
+                                                                 13th Phalanx
+                                                                                          V/F      Thule        35 %      19 %
+                                                                 Sigma Galaxy                                             27 %
+Delta Galaxy                                                     10th Phalanx             R/F Constance 45 %              23 %
+                                                                 6th Bear Regulars                                        9 %
+Trinary Galaxy Command E/F Rasalhague 35 %            80 %       12th PGC                 G/R      Jarett       40 %
+                                                      82 %       21st Phalanx
+8th Bear Cuirassiers    V/R Hermagor 40 %             77 %                                R/R Polcenigo 45 %
+                                                      49 %       Tau Galaxy
+73rd Battle Cluster     V/F      Balsta     45 %                 1st Bear Regulars
+                                                                 2nd Bear Regulars
+140th Striker Cluster   V/R      Dawn       35 %                 9th PGC
+                                                                 18th PGC
+                                                                 37th PGC                 E/F      Casere       60 %      8 %
+                                                                                                                          28 %
+Rho Galaxy                                                                                V/R Courchevel 75 %             33 %
+                                                                                                                          25 %
+Trinary Galaxy Command E/F Eguilles 35 %              80 %                                R/R Soverzene 85 %
+                                                      61 %
+18th Battle Cluster     V/F Sternwerde 25 %           62 %                                V/R Thessalonika 85 %
+                                                      59 %
+243rd Battle Cluster    E/R Mannedorf 20 %            56 %
+
+283rd Battle Cluster    V/F Rubigen 35 %
+
+300th Battle Cluster    R/F Marawi 40 %                                                   E/F Santander V 55 %            31 %
+                                                                                          V/R Porthos 60 %                22 %
+Omega Galaxy            V/F Gunzburg 25 %             75 %                                V/R Damian 75 %                 27 %
+5th Bear Guards         R/F Endagin 30 %              90 %                                R/Q Holmsbu 75 %                34 %
+357th Assault Cluster                                                                     G/R Pinnacle 85 %               31 %
+
+Theta Galaxy                                                     Rasalhague Galaxy
+3rd Bear Regulars
+17th PGC                V/R      Yorii      45 % 36 %            1st Rasalhague Bears     E/F Orestes 85 % 63 %
+30th PGC
+                        V/F      Yorii      30 % 21 %            1st Tyr Assault Cluster  V/F Grumium 75 % 71 %
+
+                        R/Q      Thorin     35 %      11 %       Gunzburg Eagles          R/R Tukayyid 90 % 41 %
+
+Kappa Galaxy            V/F New Earth 45 %            28 %       Valkyrie Galaxy          E/F CGB Rasalhague 85 %         62 %
+4th Bear Regulars                                     19 %       2nd Valkyrie             V/F CGB Rasalhague 95 %         53 %
+11th PGC                V/R      Dieron     35 %      28 %       6th Valkyrie
+14th PGC
+                        R/R      Dieron     55 %
+
+                                                             11
+
+
+                           CLAN HELL'S HORSES
+
+                                                            The following is a breakdown of Clan Hell's Horses' touman, which consists of seven active
+                                                      Galaxies, plus Keshik and fleet assets.
+
+                                        KESHIKS
+
+                                                            Alpha and Omega Keshiks began the decade leading the assault on Clan Wolf. As such they
+                                                      took heavy losses, but generally received rapid replacements from the other Galaxies. Currently they
+                                                      serve as garrisons on Csesztreg.
+
+                                        ALPHA GALAXY
+
+                                                            Alpha Galaxy opened its account by defeating elements of Clan Wolf's Omega Galaxy on
+Oberon IV in late 3070. From there, it moved to attack Steelton in 3071 before occupying Icar and Chateau in preparation for the assault on
+Kirchbach. This attack would go ahead in April. The strained elements of Clan Wolf's Kappa Galaxy were no match for the battle-hardened
+Alpha Galaxy when the Horses came for Mozirje and Feltre. On Basiliano, Clan Wolf's Gamma Galaxy finally turned the Horses back, then pushed
+forward to reclaim Mozirje and Feltre, an action that ultimately helped settle the Horses-Wolf conflict, at least for the time being. Alpha's Eleventh
+Mechanized Cavalry later joined Alys Rousset-Marik's push to Terra, where they took part in the assaults on Hsien and Mars.
+
+BETA GALAXY
+
+      The Seventy-seventh Mechanized Cavalry led Beta Galaxy onto Nyserta in 3070. On New Caledonia, Beta's Command Trinary faced and
+mauled the Thirty-third Wolf Champions Cluster. The Thirtieth Mechanized Strike secured Steelton in January of 3071, despite heavy losses to the
+Thirteenth Wolf Regulars Cluster. The 333rd Mechanized Cluster chased the First Wolf Garrison Cluster off Star's End with heavy losses. Delaying
+action by Clan Wolf's Kappa Galaxy on Verthandi left Beta Galaxy bruised but victorious. Facing the exhausted Kappa Galaxy on Planting in June,
+Beta would take the world and hold it until January 3072. After clearing Harvest of Wolf troops, Beta would push on to Ridderkerk, only to be
+denied by Clan Wolf's Gamma Galaxy.
+
+DELTA GALAXY
+
+      Delta Galaxy was tasked with securing Paulus Prime in 3070, which
+was accomplished only by breaking its bid against Clan Wolf's Omega
+Galaxy. After recovering, Delta would next appear on The Edge in early
+March. From there, they struck out to New Oslo, defeating the Second
+Wolf Lancers Cluster in the process. Delta Galaxy next struck at Liezen
+where it defeated the 101st Battle Cluster. After occupying Unzmarkt,
+Delta Galaxy established a foothold on Hohenems before being forced
+by Clan Wolf's Gamma Galaxy to retreat to New Oslo in 3072.
+
+EPSILON GALAXY
+
+      First arriving in 3072, Epsilon Galaxy was previously stationed in
+the Clan Homeworlds. Reduced to three half-strength Clusters, it is
+clear that the Galaxy has taken much abuse but the Clan is not saying
+what caused it.
+
+THETA GALAXY
+
+      Initially moved forward from Clan Hell's Horses Periphery
+holdings, Theta Galaxy was used to secure the undefended worlds
+behind the main advance. As a relatively intact Galaxy, Theta was
+sent to attack Von Strang's World, Bensinger, Apollo and Toland in
+November 3071. In December they would push on to Botany Bay,
+Last Chance, Gotterdammerung, Lackove, and Here before capturing
+the Dark Nebula orbital facility in conjunction with Clan Jade Falcon's
+Delta Galaxy in March.
+
+                                    12
+
+
+KAPPA GALAXY
+
+      Brought forward as a reserve unit, Kappa Galaxy was given its chance to shine on Outpost against the First Wolf Hussars Cluster. Here, the
+outnumbered Wolves were able to exploit Kappa's inexperience, but their refusal to retreat sealed their fate. After destroying the Hussars, Kappa
+would spend the rest of March 3071 occupying Skallevoll in preparation for the next wave.
+
+OMEGA GALAXY
+
+      Clan Wolf's Khan Ward created Omega Galaxy as a repository for his Clan's Wardens and other malcontents then set it to the menial task of
+patrolling for pirates along the coreward edge of the Wolf Occupation Zone. Here, it was found by the invading Clan Hell's Horses and--after
+hard fights on Oberon IV, Nyserta and Paulus Prime--most of Omega found itself captured and absorbed by the Horses. The much-reduced
+Galaxy was allowed the honor of facing its former comrades on Rodigo in 3071 and has since gained two clusters of ex-Clan Ice Hellion troops.
+But since then in the ultimate irony, these forces have been left patrolling the Periphery border of Clan Hell's Horses holdings.
+
+FLEET ASSETS
+
+      The last decade has been disastrous for Clan Hell's Horses' fleet. Only Buchephalus (Congress-class), Armageddon (Potemkin-class), Steel
+Shield (Potemkin-class), and Black Knight (Lola III-class) have been seen in the Inner Sphere. Even with the addition of Pack Leader (York-class), now
+named Stampede, that means in addition to Mount Olympus (Volga-class) at Vantaa in 3072, five ships have been lost. Totally outgunned by the
+powerful fleets on its borders, Clan Hell's Horses' navy may prove vulnerable to targeted raiding.
+
+DEPLOYMENT STATUS
+
+Keshiks                                                          Epsilon Galaxy
+Formation
+Alpha Keshik             Exp/Loy Homeworld  Strength  Omnis      Formation                Exp/Loy Homeworld Strength  Omnis
+Omega Keshik                E/F Csesztreg     45 %    70 %                                                            20 %
+                           E/R Csesztreg      65 %    80 %       Epsilon Galaxy Command E/F    Ferris    55 %         20 %
+                                                                                                                      20 %
+                                                                 62nd Mechanized Assault V/R Manaringaine 35 %
+
+                                                                 91st Mechanized Assault V/F Nyserta 40 %
+
+Alpha Galaxy                  Csesztreg     55 %      60 %       Theta Galaxy             V/R  Apollo    60 %         25 %
+Alpha Galaxy Command E/F         Mars       45 %      70 %       42nd BattleMech Cluster                              20 %
+11th Mechanized Cavalry E/R                 55 %      50 %       49th BattleMech Cluster  R/R Dark Nebula 75 %        20 %
+12th Mechanized Cavalry E/R   Chateau       60 %      50 %       53rd BattleMech Cluster                              15 %
+21st Mechanized Assault E/R    Seiduts      50 %      45 %       57th BattleMech Cluster  R/R Steelton 55 %
+22nd Mechanized Assault V/F   Csesztreg     55 %      60 %
+30th Mechanized Strike E/R     Harvest                                                    G/R Star's End 40 %
+
+Beta Galaxy                                                      Kappa Galaxy                   Alleghe  45 %         50 %
+                                                                 307th Mechanized Cavalry R/F  The Edge  35 %         50 %
+Beta Galaxy Command      E/Q   New Oslo     75 %      70 %       412th Mechanized Strike G/R   St. John  40 %         55 %
+                                 Bruben     30 %      60 %       85th BattleMech Cluster R/R
+666th Mechanized Assault V/R  New Bergen    50 %      70 %
+                                Outpost     55 %      65 %
+77th Mechanized Cavalry V/R    Skallevoll   50 %      75 %
+                               New Oslo     45 %      70 %
+333rd Mechanized Strike E/F                                      Omega Galaxy
+                                                                 91st BattleMech Cluster
+888th Mechanized Assault R/R                                     93rd BattleMech Cluster  E/R Placida 30 %            100 %
+                                                                 94th BattleMech Cluster  V/R The Rock 25 %            0 %
+99th Mechanized Cavalry E/F                                      99th BattleMech Cluster  R/Q Butte Hold 30 %         35 %
+                                                                                          R/Q Drask's Den 25 %        30 %
+Delta Galaxy
+71st Mechanized Cavalry  E/F Kirchbach 75 %           40 %
+82nd Mechanized Cavalry                               60 %
+44th Mechanized Assault  V/F  Liezen        60 %      60 %
+99th Mechanized Strike                                55 %
+                         V/R New Caledonia 65 %
+
+                         E/F Lovinac 55 %
+
+                                                             13
+
+
+                           CLAN JADE FALCON
+
+                                                            The following is a breakdown of Clan Jade Falcon's touman, which consists of eight active
+                                                      Galaxies, plus Keshik and fleet assets.
+
+                                        TURKINA KESHIK
+
+                                                            A Nova from the Turkina Keshik under Star Captain Tara Helmer assisted in the taking of Tharkad in
+                                                      January of 3072, in one of the Falcons' first acts of cooperation with Inner Sphere forces during the Jihad.
+
+                                        GAMMA GALAXY (JADE FALCON GALAXY)
+
+                                                            Gamma Galaxy spent the first part of the decade in near-continual combat. After initially being
+                                                      tasked with raiding the Lyran border, Gamma went on to great success against the invading Clan
+                                                      Ice Hellion. When the First Falcon Hussars and Third Falcon Talon Cluster under Khan Pryde provided
+support for the liberation of Coventry, they were very understrength leading some observers to conclude that only a single Cluster had been
+sent. While they performed well, the Galaxy remains weak--despite the best efforts of Galaxy Commander Kerensky.
+
+EPSILON GALAXY
+
+      Caught off-balance by the initial Ice Hellion and Horses attacks, Epsilon lost Steelton to the Horses, but took Seiduts in June 3071. After the
+Ice Hellions' Delta Galaxy attacked Steelton the following September, Epsilon pushed back, finally driving the Hellions away in October.
+
+DELTA GALAXY (GYRFALCON GALAXY)
+
+      Delta Galaxy led the Falcons' assault into the Lyran Alliance in 3070. After a number of successes, the loss of Galaxy Commander Buhallin
+on Morges left Lee Newclay in command. The abrupt change in leadership contributed to the grinding, yearlong stalemate on Great X that
+ultimately cost the Galaxy four of its Clusters.
+
+      The surviving First Falcon Striker Cluster met up with several reinforcement Clusters sent from the Homeworlds on Seiduts, where Clan
+Ice Hellion's Zeta Galaxy attacked them in December 3071 and forced the Falcons to retreat. The Galaxy supported Alpha Galaxy's recapture of
+Romulus in January 3072, and at Evciler in February. In March, Delta Galaxy clashed with Clan Hell's Horse's Theta Galaxy for control over the
+orbital facilities in the Dark nebula. Unfortunately for the Falcons, it was Theta Galaxy who prevailed in that battle.
+
+KAPPA GALAXY
+
+      Kappa is one of the strongest Galaxies in Clan Jade Falcon's touman, largely due to a lack of combat. Stationed anti-spinward of the Ice
+Hellion attack, Kappa was well positioned to sweep across the tail of the invasion. Instead, Kappa remained out of the Ice Hellion conflict, to
+screen against possible attacks on the Lyran front.
+
+RHO GALAXY
+
+      During Clan Jade Falcon's preparations to strike the Lyran Alliance in the early Jihad, Rho Galaxy found itself assigned to defending Sudeten.
+Though a position of great honor, this left the battle-hardened Galaxy out of the fighting when Clan Ice Hellion came calling. Since then, Rho has
+been rotated into garrison positions on the worlds Clan Ice Hellion first attacked. Ostensibly, this is to protect against future attacks, but it also
+provides an ideal position for the relatively intact Rho to threaten Clan Hell's Horses' occupation zone.
+
+IOTA GALAXY
+
+      The 305th Assault Cluster suffered heavy damage at Zanderij, while raiding the Lyran Alliance early in the Jihad. Despite this, the Galaxy
+was reasonably intact in 3070, but was not reported as taking part in the fighting against Clan Ice Hellion. However, when the Jade Falcon
+Occupation Zone emerged from its HPG lockdown, it became clear that Iota Galaxy had suffered heavy casualties in battle. We are still trying to
+ascertain the cause.
+
+LAMBDA GALAXY
+
+      Lambda Galaxy had the misfortune to be stationed on the spinward edge of Clan Jade Falcon's Occupation Zone when Clan Wolf's Kappa
+Galaxy tore through them in 3069. Used to combat in the Homeworlds, Lambda found itself reacting too slowly to the experienced Wolves.
+Reassigned to the near Periphery worlds of Erewhon, Anywhere, Somerset and Bone-Norman, the Clusters of Lambda have since taken severe
+damage as these worlds formed the core of the uprising that wracked the Occupation Zones.
+
+                                    14
+
+
+ALPHA GALAXY
+
+      Cobbled together from elements of Mu and Omega Galaxies, Alpha has become the Clan's go-to force for operations outside the
+Occupation Zone. That a second-line Cluster assumes this role now speaks volumes of the increasingly insular posture the Falcons are taking of
+late. Dispatched to serve as part of the Lyran Thrust under Loremaster Brian Pryde, Alpha Galaxy showed promise on Shiloh before losing four
+Clusters in the fighting on New Earth. Nevertheless, Alpha still managed to scrape together two Clusters to help occupy Rigil Kentarus, plus two
+Trinaries of battle armor for the assault on Luna. Currently, what little remains of this command is guarding Sirius and Rigil Kentarus.
+
+FLEET ASSETS
+
+      Clan Jade Falcon's fleet had a good war against Clan Ice Hellion. Though it lost Janice Hazen (Aegis-Class) and Lightning Strike (Vincent Mk.
+42-class), it captured Chaos Sailor (Aegis-class) and Swift Bait (Fredasa-class) effectively trading a Vincent Mk42-class for a more modern Fredasa.
+Despite this, when it came time to support the Coalition's push toward Terra, the Falcon response was less than enthusiastic. Other than the Red
+Talon (Aegis-class) at Coventry, six more Falcon ships would serve alongside us, with the Frost Falcon (Aegis-class) lost at New Earth and Green
+Lantern (Congress-class) and Hawker (Sovetskii Soyuz-class) destroyed at Titan. The current observed fleet consists of Emerald Talon (Nightlord-
+class), Blue Talon (Aegis-class), Jade Talon (Aegis-class), Chaos Sailor, Jade Aerie (Black Lion-class), White Aerie (Black Lion-class), Turkina's Pride
+(Cameron-class) and Swift Bait. The remaining eight ships are simply missing. Whether they have been lost is unknown.
+
+DEPLOYMENT STATUS
+
+Turkina Keshik        Exp/Loy Homeworld  Strength  Omnis      Rho Galaxy                 Exp/Loy  Homeworld    Strength  Omnis
+Formation                                  85 %    95 %       Formation                    R/Q        Derf       30 %    40 %
+                                                              12th Falcon Regulars         E/R       Wotan       70 %    35 %
+Turkina Keshik        E/F Sudeten                             124th Striker Cluster        R/R                   75 %    20 %
+                                                              7th Falcon Regulars          G/F      Winfield     55 %    35 %
+Gamma Galaxy                                                  Jade Falcon Eyrie Cluster           Persistence
+
+1st Falcon Hussars    E/F Sudeten 45 %             100 %
+                                                   90 %
+3rd Talon Cluster     E/F      Cusset    55 %      85 %
+                                                   75 %
+9th Talon Cluster     V/F Colmar 65 %              75 %       Iota Galaxy
+                                                   25 %       2nd Falcon Jaegers
+1st Falcon Swoop Cluster G/R   Koniz     35 %                 5th Talon                  R/F      Butler       55 %      20 %
+                                                              51st Garrison Cluster                                      40 %
+3rd Falcon Swoop Cluster R/R Sudeten 45 %                     Gyrfalcon Eyrie Cluster    R/R      Trell I      45 %      25 %
+                                                                                                                         30 %
+Jade Solahma Cluster  R/F Blair Atholl 25 %                                              R/R Maxie's Planet 60 %
+
+                                                                                         G/F Twycross 70 %
+
+Epsilon Galaxy        E/F      Koniz     80 %      100 %      Lambda Galaxy
+1st Falcon Jaegers                                 80 %       22nd PGC
+5th Battle Cluster    V/R Ballynure 60 %           80 %       24th PGC                   R/R Erewhon 55 %                20 %
+8th Falcon Regulars                                60 %       2nd Falcon Swoop           V/R Anywhere 45 %               10 %
+18th Falcon Regulars  V/R Benfled 35 %             60 %       Lambda Solahma             R/R Somerset 55 %               15 %
+10th Talon Cluster                                 20 %                                  G/R Bone-Norman 40 %            10 %
+6th PGC               V/R Pandora 45 %
+
+                      R/Q Bessarabia 40 %
+
+                      G/R      Biota     30 %
+
+Delta Galaxy                                                  Alpha Galaxy               V/R      Sirius       25 %      10 %
+                                                              3rd Falcon Eyrie                                           20 %
+1st Falcon Striker    E/F      Morges    60 %      80 %       7th Falcon Eyrie           R/R Rigil Kentarus 20 %
+                               Great X   45 %      80 %
+2nd Falcon Dragoons   V/R       Pasig    55 %      75 %
+                                         20 %      25 %
+53rd Battle Cluster   E/R       Deia
+
+Dogbreath Solahma Cluster G/R
+
+Kappa Galaxy          V/R Chahar 85 %              40 %
+4th Falcon Striker                                 20 %
+8th PGC               R/R Blue Hole 70 %           25 %
+10th PGC                                           10 %
+75th Striker Cluster  G/R      Kikuyu    75 %
+
+                      R/Q Barcelona 55 %
+
+                                                          15
+
+
+                            CLAN NOVA CAT
+
+                                                            Although nominally part of the Draconis Combine's defenses, the relatively autonomous nature
+                                                         and culture of the Nova Cats places them in this report. The following is a breakdown of Clan Nova
+                                                         Cat's touman, which consists of five active Galaxies, plus fleet assets.
+
+                                          ALPHA GALAXY
+
+                                                            After protecting the Irece Prefecture from Blakist aggression, the end of combat on Luthien
+                                                         finally allowed Alpha Galaxy to join its comrades alongside Devlin Stone in 3077. As part of the
+                                                         Free Worlds League Thrust, this force joined the war by saving Group II on Wasat. Between March
+                                                         and July, Alpha saw action on Acubens, Stewart, and Kalidasa. After a six-month break, it cleared
+                                                         Dubhe and Graham IV, before providing support for the assault on Mars.
+
+DELTA GALAXY
+
+      Among the first of our supporters, Delta Galaxy found itself assigned to Group III of the Federated Suns Thrust. Delta had a very busy year,
+taking part in assaults on Tybalt, Tigress, Basalt, Ruchbah, Nanking, Woodstock and Sheratan before bogging down in December. The New
+Year saw Delta taking part in the liberation of Epsilon Eridani, and the Shiva Keshik received a boost after the survivors of the Lachesis Keshik
+(disbanded on New Home) were transferred in.
+
+TAU GALAXY
+
+      With Delta Galaxy away to aid the Coalition, it was Tau Galaxy that relieved Benjamin in December 3072. Later, assigned to Group III of the
+Combine Thrust, Tau found itself in a war of attrition. After liberating Quentin in May of 3077, relentless attacks by the Forty-seventh Shadow
+Division pinned the Group down till July. Group III again stalled after attacking Fomalhaut in December--in this case, because of three separate
+Blakist counterattacks that extended combat operations out to April. Tau Galaxy currently garrisons former Protectorate worlds.
+
+XI GALAXY
+
+      Losing three Clusters on Luthien in 3072, Xi Galaxy gratefully accepted the transfer of two Clusters from Sigma Galaxy after Devlin Stone
+ordered their return to the Draconis Combine. Despite this a lack of numbers, Xi currently garrisons several key worlds in the Irece Prefecture.
+
+LAMBDA GALAXY
+
+      One of the earliest forces sent to join Devlin Stone, Lambda Galaxy found itself forced to return to the Irece Prefecture after Coordinator
+Hohiro Kurita demanded their return to defend his realm's border. Bitter but still loyal, Lambda Galaxy is the primary defense for Irece.
+
+OMICRON GALAXY
+
+      Outside of the Thundercats Keshik--which was destroyed during the Blakist nuclear attack on Irece--the rest of Omicron Galaxy was
+tasked with defending the Clan's factory worlds throughout the Irece Prefecture, and has stoically performed this task with relatively little
+damage for the last decade. Like Lambda Galaxy, Omicron is understrength as many of its best troops have been siphoned off to serve in
+frontline commands.
+
+FLEET ASSETS
+
+      As an early addition to our Coalition, Clan Nova Cat's fleet had a surprisingly good war. Early casualties were the Vision Quest
+(Aegis-class) and Growler (Lola III-class), lost at Luthien and Irece, respectively, as well as the destruction of the Void (Carrack-class) over
+Avon by Black Dragons.
+
+      The Nova Cat navy helped turn several pivotal battles, but paid an increasingly high cost the closer we came to Terra. They lost the True
+Path (Carrack-class) at Bharat, and the Perilous Vision (Carrack-class) at Chara. Bryant claimed the Severen Leroux (Black Lion-class) and Spirit
+Vision (Vincent Mk. 42-class). During the Word of Blake ambush at New Home, the Principle (Aegis-class) was lost. Still, the Nova Cat fleet was
+instrumental in carrying the day at Terra, making up a large part of the Coalition armada. But they also paid a heavy price, with the loss of nine
+capital vessels. Their rolls of honor would include Path of Honor, Chronicle, Remembrance, Promise (Aegis-class), True Vision (Congress-class), Future
+Triumph (Fredasa-class), Rover (Lola III-class), Far Vision (Vincent Mk. 42-class) and the Anna Rosse (York-class). The only survivors--and the whole
+of the current Nova Cat fleet--are the Blade (Aegis-class) and Hunter (Lola III-class).
+
+                                    16
+
+
+DEPLOYMENT STATUS
+
+Alpha Galaxy
+
+Formation                Exp/Loy  Homeworld  Strength  Omnis
+                                     Oliver    60 %    100 %
+Nova Star Keshik Supernova E/F                 40 %    94 %
+                                  Graham IV    45 %    84 %
+1st Nova Cat Guards      E/F        Liberty    50 %    75 %
+                                    Marcus     55 %    100 %
+489th Assault Cluster    E/R         Oliver
+
+Nova Cat Grenadiers Cluster V/F
+
+Dragonsfang Cluster      V/R
+
+Delta Galaxy
+
+Shiva Keshik Supernova E/F        Wasat      65 %      98 %
+                                                       85 %
+4th Nova Cat Guards      E/F      Wasat      40 %      79 %
+                                                       78 %
+44th Nova Cat Cavaliers E/R Outreach 35 %              73 %
+
+46th Nova Cat Cavaliers E/F Outreach 45 %
+
+246th Battle Cluster     E/R      Talitha    50 %
+
+Tau Galaxy               E/F Epsilon Indi 60 %         70 %
+Vision Keshik Supernova                                85 %
+9th Nova Cat Regulars    E/F Epsilon Indi 65 %         75 %
+12th Nova Cat Regulars                                 80 %
+100th Striker Cluster    E/R Small World 70 %          70 %
+274th Battle Cluster
+                         V/F      Caph       75 %
+
+                         E/F      Bryant     60 %
+
+Xi Galaxy
+
+Rossei Keshik Supernova E/F Itabaiana 55 %             58 %
+                                                       35%
+Nova Cat Renegades       R/R Itabaiana 45 %            75 %
+                                                       69 %
+Dragonscales Cluster     R/R Caripare 60 %             100%
+
+189th Striker Cluster    E/F Outer Volta 80 %
+
+Dragonsclaw Cluster      V/R      Labrea     95 %
+
+Lambda Galaxy
+
+Formation                Exp/Loy  Homeworld  Strength  Omnis
+                                      Irece    70 %    45 %
+Nekoryu Keshik Supernova V/F          Irece    65 %    30 %
+                                      Irece    55 %    30 %
+Nova Cat Hussars         V/F
+
+Nova Cat Fusiliers       V/F
+
+Omicron Galaxy           V/F Mualang 70 %              52 %
+Nova Cat Jaegers                                       54 %
+Nova Cat Legers          V/F Yamarovka 70 %            44 %
+Nova Cat Rangers                                       55 %
+Nova Cat Dragoons        E/F      Asgard     80 %
+
+                         R/R      Avon       65 %
+
+                                                              17
+
+
+                CLAN SNOW RAVEN
+
+                                    The following is a breakdown of Clan Snow Raven's touman, which consists of four active Galaxies, plus fleet assets. It
+                                 should be noted that these assets are supported now by the defense forces of the Outworlds Alliance, which the Ravens
+                                 have effectively suborned during the Jihad. These additional assets are defined later in this report, under Irregular Forces.
+
+                        ALPHA GALAXY
+
+                                    Arriving with the Swift Wing Naval Assault Star in early 3067, Alpha Galaxy was caught up in the campaign of
+                                 revenge that followed the loss of White Cloud. Once the Fourth Raven Wing Cluster finished pacifying Antallos, the
+                                 First Raven Phalanx--with support from the Outworlds Alliance--undertook on a six-month raiding campaign that
+                                 attacked Enif, Galedon, and Tabayama. After the loss of the Swift Wing Naval Assault Star in 3068, Alpha Galaxy took
+                                 up a garrison role at Ramora until the results of the investigation resulted in a joint Snow Raven-Outworlds Alliance
+                                 assault on Dante to purge the Blakist-aligned terrorists based there.
+
+                                    With Beta Galaxy committed deep within the Draconis Combine, Alpha Galaxy was the only troops available to secure
+                                 the Alliance. Assigned to defend Ramora, Quatre Belle, Antallos and Dante, 3071 would be a bad year for Alpha. March
+                                 saw the Fifth Raven Wing Cluster gutted over Dante. The Ninth Raven Striker would successfully repel an attack by the
+Screaming Eagles in October, but would lose the Sixth Raven Battle Cluster when they backtracked the mercenaries to Kilbourne and faced off with
+the defending Federated Suns troops there. Since then, Alpha Galaxy has garrisoned the Clan's core worlds, slowly recovering its strength.
+
+BETA GALAXY
+
+      April 3069 saw Beta Galaxy arrive with the Storm Crow Naval Pursuit Star. Tasked with striking at the Draconis Combine, the Ninth Raven
+Wing Cluster hit Budingen and Schirmeck, while the Ninety-seventh Striker Cluster hit Weisau and Valentina. In June the Fifth Raven Stoop
+Cluster hit Goubellat. Fortunately for Beta, these Clusters remained on the worlds taken while the rest of Storm Crow Naval Pursuit pushed on
+to Galedon V. Beta Galaxy still holds these worlds. Questions remain about the location of two missing Clusters (the 14th Battle and the Beta
+Solahma), which have not been sighted in the Inner Sphere to date.
+
+GAMMA GALAXY
+
+      Gamma Galaxy arrived in the Outworlds Alliance in early 3071, and was stationed as a defensive force on both the Draconis and Federated
+Suns borders. These assignments were largely uneventful--except for an unsanctioned FedSuns raid on Tellman IV in June 3072. Believing that
+a Blakist cell was active in the Alliance, the Third Crucis Lancers caused serious casualties to the Twelfth Raven Garrison Cluster and Third Alliance
+Air Wing, before naval support from Alpheratz arrived to trap and defeat the intruding Lancers.
+
+DELTA GALAXY
+
+      Delta Galaxy is one of the most interesting formations in the Outworlds Alliance; not for anything it has done, but for how it is made up.
+Extremely understrength, two of its three Clusters are actually reassignments from the Ravens' Kappa Galaxy. How the Galaxy came into this
+state is a complete mystery. Stationed on the Raven-controlled worlds of Dante, Ramora and Quatre Bell, we are unlikely to get any more
+intelligence about them in the near future.
+
+FLEET ASSETS
+
+      The Clan Snow Raven fleet that we know of is currently divided into three Stars. The Ice Storm Star (Ice Storm (Cameron-class), Ark Royal
+(Conqueror-class), Magpie (Congress-class), Drake (Whirlwind-class) and Muninn (Vincent Mk42-class)), The Conqueror Naval Star (Conqueror
+(Conqueror-class), Kerensky's Hope (Cameron-class), Storm Crow (Sovetskii Soyuz-class), Raven's Nest (Thera-class), Lord Death (Aegis-class) and
+William Adams (Whirlwind-class)), and the Eden Rose Naval Transport Star (Bonaventure, Eden Rose, Epimetheus, Treachery and Wild Swan
+(Potemkin-class), and Scavenger (Volga-class)).
+
+      The loss of the Swift Wing Naval Assault Star at Ramora in 3069 is well-known, as was the loss of Mountbatten and Nestling to the Galedon
+Plague. The Omniss Seed's final report misidentified two Snow Raven ships for propaganda purposes, but this did not save the battleship Snow
+Raven, which suffered a broken back when a Blakist vessel executed a suicide jump right on top of her over Dante, and was subsequently
+destroyed. Clan Snow Raven would commit the future Ice Storm Naval Star to our Coalition, in support of the Ghost Bear Dominion, adding the
+William Adams, Scabbard, Blue Quest, Corvidae, and Huninn to our assets. The latter four vessels were all lost in actions at Dyev, New Earth and
+Titan. Beyond these losses, we have been unable to account for an additional thirteen Raven WarShips, leading to speculation that they have
+either been destroyed or remain in the Clan Homeworlds.
+
+                                    18
+
+
+      Curiously, the Eden Rose Naval Transport Star has its elements stationed over various Alliance worlds. These ships have not moved since
+3073, and we speculate that they are presently serving as industrial sites. Clan Snow Raven also still operates a large number of conventional
+JumpShips, which have used to greatly increase the trade and communications lanes throughout the Outworlds Alliance.
+
+DEPLOYMENT            STATUS
+
+Alpha Galaxy                                                  Gamma Galaxy
+Formation
+Corvus Keshik         Exp/Loy Homeworld  Strength  Omnis      100th Raven Battle Cluster V/F    Alshain     90 %  100 %
+1st Raven Phalanx                          80 %    100 %                                       Kinkaid II/  80 %  45 %
+9th Raven Striker     E/F Ramora           90 %    100 %      3rd Raven Auxiliaries  V/R      Crestoblus          25 %
+4th Raven Wing                             85 %    100 %                                      Mishkadrill/  75 %
+5th Raven Wing        E/F Quatre Belle     80 %    90 %                                       Tellman IV          80 %
+                                           50 %    85 %                                                           85 %
+                      E/R Ramora                              12th Raven Garrison    R/R                          90 %
+
+                      E/F Antallos
+
+                      E/F     Dante
+
+Beta Galaxy                                                   Delta Galaxy           V/R      Dante         15 %
+5th Raven Stoop                                               5th Raven Auxiliaries
+9th Raven Wing        V/F Goubellat 85 %           100 %      6th Raven Regulars     V/F Ramora 20 %
+                      E/R Budingen/ 85%            90 %       7th Raven Regulars
+97th Striker Cluster                                                                 V/R Quatre Belle 25 %
+                               Schirmeck           100 %
+                      V/R Weisau/ 90 %
+
+                                Valentina
+
+                                                          19
+
+
+                               CLAN WOLF
+
+                                                                        The following is a breakdown of Clan Wolf's touman, which consists of eight active
+                                                              Galaxies, plus fleet assets. As ever, the assets of the Exiled Wolves, still operating independently
+                                                              within Lyran space, will be listed separately.
+
+                                               ALPHA GALAXY
+
+                                                                        Both the Golden Keshik and First Wolf Assault Cluster were on Tamar during the
+                                                              Blakist "scouring" attack there. It is only thanks to its ability to draw on the Clan's best warriors
+                                                              that the Golden Keshik exists at all. Now stationed on and around Weingarten, Alpha Galaxy
+guards the core of the Wolves' Occupation Zone. Interestingly, the Fourth Striker Cluster appeared on Dell early in 3074, which has raised the
+question: who, then, is now defending Clan Wolf's Strana Mechty enclave?
+
+BETA GALAXY
+
+      It is a tribute to Beta Galaxy that they have retained their loyalty to the Clan. Stationed on the Dominion border, they stoically defended
+against potential aggression from Clan Ghost Bear while the inferior Kappa Galaxy got to attack the hated Falcons and a war for the survival of
+the Clan waged on the coreward front. In the aftermath, Beta has been assigned to worlds taken from the Falcons and the Lyran Alliance, while
+Kappa has replaced its spinward posts.
+
+GAMMA GALAXY
+
+      Gamma Galaxy was Clan Wolf's primary weapon in pushing back Clan Hell's Horses. Establishing a "Line of Death" and resisting an assault
+on Ridderkerk, the Seventh Battle Cluster and 271st Assault Cluster pushed on to retake Unzmarkt and Mozirje. Facing bridgeheads on Basiliano
+and Hohenems, the 103rd Striker Cluster and Bronze Keshik eventually achieved victory, and the 103rd followed the exhausted Horses to Feltre.
+Gamma now guards the Wolf's coreward border, preventing any further Horses adventurism.
+
+DELTA GALAXY
+
+      Delta Galaxy formed one-half of Clan Wolf's contribution to our Coalition against the Word. After the First Wolf Lancers assisted with the
+defense of Skye, Delta took part in the liberation of Hesperus II. Assigned to the Lyran Thrust, they were Khan Ward's favorite tool to irritate
+Stone, attacking Imbros III, Zollikofen and Muphrid without approval. It was the rescue of the attack on Shiloh alongside Clan Jade Falcon's Alpha
+Galaxy that made Delta's reputation when they first occupied the Sixth FWL Legionaries' base of operation, then defended it until help arrived.
+After a misadventure on Rigil Kentarus involving the Falcons, the Bears, and a store of captured materiel, Delta finished the Jihad by committing
+battle armor to operations on Luna. Currently, Delta is guarding worlds in the former Protectorate.
+
+THETA GALAXY
+
+      After years of resisting Clan Jade Falcon on Steelton, the Thirteenth Wolf Regulars had to accept hegira when the Thirtieth Mechanized
+Strike Cluster broke its bid to secure victory in February 3071. Badly mauled, this Cluster retreated to Weingarten, where it operates closely with
+Alpha Galaxy. The rest of Theta Galaxy, however, has not been heard of since it defeated Clan Hell's Horses' Alpha Galaxy on Tranquil in 3068.
+
+IOTA GALAXY
+
+      Stationed against the Wolves' anti-spinward border, Iota Galaxy saw little action against Clan Hell's Horses. Relatively intact, Iota formed the
+other half of Clan Wolf's commitment to our Coalition. Assigned to the Combine Thrust, Iota took part in the liberation of Quentin. In that battle,
+two Stars were wiped out by hidden elements of the Word of Blake's Forty-seventh Shadow Division. Beyond this action, Iota's war was relatively
+uneventful and it now garrisons the worlds that Clan Wolf took from the Falcons in 3070.
+
+KAPPA GALAXY
+
+      Kappa Galaxy has had an eventful decade. Specifically chosen to cut off Clan Jade Falcon's push towards Terra, Kappa seized both Falcon and
+Lyran worlds in a short and brutal campaign. With the operation completed, Kappa was beginning to return to its coreward garrisons when they
+came under attack from Clan Hell's Horses. Forced into retreat, the Werewolves finally held the line at Hohenems, but two years of fighting left the
+Galaxy shattered. Reinforced by the addition of the Second Wolf Guards Grenadiers, Kappa is now stationed on the Ghost Bear Dominion border.
+
+TAU GALAXY
+
+      Tau Galaxy is something of a mystery. The Sixth Wolf Garrison Cluster was first seen on Wheel, but is now stationed on Planting. This Cluster
+has never been seen at full strength, and the rest of its parent Galaxy has yet to be seen anywhere in Clan Wolf's Occupation Zone.
+
+                                    20
+
+
+FLEET ASSETS
+
+      The Clan Wolf navy has taken heavy losses over the last decade. Nature's Wrath (Lola III-class) and Trailblazer (Vincent Mk. 42-class) were lost
+to actions with Clan Hell's Horses. In the fighting against the Word of Blake, the Stealthy Kill (Black Lion-class) and Nicholas Kerensky (Texas-class,
+previously mislabeled as the Touman) were also lost. This has left only the Dire Wolf (Sovetskii Soyuz-class), Bloody Fang (Cameron-class), Rogue
+(Congress-class), Jerome Winson (Liberator-class) and Victoria Ward (Liberator-class) among the Wolf Clan WarShips seen in the Inner Sphere to
+date, raising questions as to where the other four known ships are.
+
+DEPLOYMENT STATUS
+
+Alpha Galaxy              Exp/Loy Homeworld Strength  Omnis      Theta Galaxy          Exp/Loy Homeworld Strength Omnis
+Formation                                             100 %      Formation
+Golden Keshik             E/F Weingarten 25 %         100 %      13th Wolf Regulars    V/R Weingarten 40 %          8 %
+4th Striker Cluster                                   100 %
+5th Wolf Battle Cluster   E/F   Dell       60 %       100 %
+3rd Wolf Guard Battle
+                          R/F Maestu 75 %                        Iota Galaxy
+                                                                 Blue Keshik
+                          R/F Memmingen 70 %                     6th Wolf Regulars     E/F      Wheel   70 %        0 %
+                                                                 17th Wolf Regulars
+                                                                 20th Wolf Regulars    R/Q La Grave 70 %            0 %
+                                                                 21st Wolf Regulars
+Beta Galaxy                                                      6th Wolf Cavalry      G/Q Orkney 55 %              0 %
+Silver Keshik
+9th Wolf Guard Striker    E/F Tomans 95 %             100 %                            V/Q Hyperion 45 %            0 %
+13th Battle Cluster       E/F Borghese 90 %           100 %
+2nd Wolf Assault Cluster  E/F Kelenfold 85 %          100 %                            V/R      Shaula  40 %        0 %
+                          V/R Fort Loudon 80 %        100 %
+                                                                                       V/R Rastaban 30 %            0 %
+
+                                                                 Kappa Galaxy
+
+Gamma Galaxy                                                     Gray Keshik           E/R      Carse   75 %        0 %
+
+Bronze Keshik             E/F   Hohenems   75 %       100 %      33rd Wolf Champions   R/R      Diosd   40 %        0 %
+                                Unzmarkt   65 %       95 %
+7th Battle Cluster        E/R              50 %       96 %       101st Battle Cluster  R/F Ramsau 60 %              0 %
+                                   Feltre  70 %       100 %
+103rd Striker Cluster     V/R     Mozirje                        1st Wolf Garrison Cluster R/Q  Lothan  25 %        0 %
+
+271st Wolf Assault Cluster E/F                                   2nd Wolf Guards Grenadiers V/F Heiligendreuz 35 %  0 %
+
+Delta Galaxy                                                     Tau Galaxy
+Wolfkin Keshik
+1st Wolf Lancers          E/R   Helen      35 % 100 %            6th Wolf Garrison Cluster R/R Planting 45 %        0 %
+2nd Wolf Lancers
+3rd Wolf Lancers          E/R Quentin 30 % 100 %
+
+                          V/R   Al Na'ir   25 %       40 %
+
+                          R/Q Nashira 20 % 25 %
+
+                                                             21
+
+
+                                            CLAN WOLF (IN-EXILE)
+
+                                                     Although nominally part of the Lyran Alliance's defenses, the relatively autonomous
+                                            nature and culture of the Exiled Wolves places them in this report. The following is a
+                                            breakdown of Clan Wolf (in-Exile)'s touman, which consists of three active Galaxies, plus fleet
+                                            assets.
+
+                                               ALPHA GALAXY
+
+                                                                        Despite some early raids against Word of Blake, Alpha Galaxy spent most of its time
+                                                              defending the Lyran Alliance from the predations of Clan Jade Falcon. This would change in
+                                                              January 3072, when the Fourth Wolf Guards participated in the liberation of Tharkad, while
+the First Wolf Legion Cluster helped free Donegal in February. The need to recover after Word of Blake's attack on Arc-Royal meant that Alpha
+Galaxy would not see action again until 3077, when it was assigned to Group IV of the Federated Suns Thrust toward Terra. In that campaign,
+Alpha first saw action saving the BattleCorps mercenary command on Yangtze. After a siege on Archernar against the local Protectorate Militia
+the following June, Alpha would take Azha in September with little resistance. The final month of 3077 saw Group IV liberate Small World before
+joining the fight on Sheratan and securing that world for the final push to Terra.
+
+BETA GALAXY
+
+      Much like Alpha Galaxy, Beta Galaxy did little more than fend off Falcon raids after 3067. Unfortunately for the Thirteenth Wolf Guards, this
+put them directly in the path of Word of Blake's attack on Arc-Royal in March 3072. Beta Galaxy came under fire again when the Second Wolf
+Strike Grenadiers were attacked on Bountiful Harvest in December of 3073. The Thirteenth would get its chance for revenge in June 3074, when
+it helped defend Skye.
+
+      In 3077, Beta Galaxy was assigned to Group IV of the Free World League Thrust toward Terra. After establishing a base on Talitha, Group IV
+hit Marcus in July--only to be forced off world in August. In September, Beta was tasked with taking Chara, but came up against an operational
+SDS network there. Heavy fighting in space and on the ground saw the loss of the Sixteenth Wolf Guards and Second Wolf Strike Grenadiers,
+forcing the Galaxy to retreat. In late October, Beta would again go into action, this time to support the rest of Group IV already engaged on New
+Canton. November would see Group IV attacking Tall Trees and Saiph before finally landing on Asuncion in January of 3078.
+
+OMEGA GALAXY
+
+      As a primarily defensive force, Omega Galaxy has seen little action over the last few years. The First and Second Wolf Guards Clusters were on Arc-
+Royal when Word of Blake struck in 3072, and suffered heavy losses. The Fourth Wolf Guards happened to be on Bountiful Harvest with the Second Wolf
+Striker Grenadiers, where their unexpected presence made it possible to ambush and maul the Word of Blake's Fiftieth Shadow Division.
+
+FLEET ASSETS
+
+      Clan Wolf (in Exile)'s fleet had a busy war. The Werewolf (McKenna-class) famously rescued the Wolf's Dragoons survivors on Outreach in
+3068, and the fleet as a whole successfully defended Arc-Royal from an attack in December 3070. In February 3072, the Star Wolves Naval Star
+took part in the liberation of Donegal and--a month later--the Wolf Pack Naval Reserve once again defended Arc-Royal from a raid by the
+Aeinas, Troy (Agamemnon-class) and the Olympic (Aegis-class) with DropShip support. This action cost the Exiled Wolves two capital ships: the
+Valiant (Vincent Mk.42-class) and the Jade Wolf (Aegis-class). The Odessa/Gabriel campaign would cost a further three vessels while the defense
+of Skye saw the loss of the Ulric Kerensky (Cameron-class). Finally the Werewolf would fall against the Caspar II drones over Chara, leaving only the
+Full Moon (Potemkin-class) operational today.
+
+DEPLOYMENT STATUS
+
+Alpha Galaxy                                                     Omega Galaxy
+                                                                 Formation
+Formation                Exp/Loy Homeworld  Strength  Omnis      Bronze Keshik            Exp/Loy Homeworld Strength    Omnis
+                                              60 %    100 %      1st Wolf Guards Cluster     E/F Grunwald 40 %          100 %
+Golden Keshik            E/F Arc-Royal        45 %    100 %      2nd Wolf Guards Cluster     E/F Grunwald 70 %          90 %
+                                              65 %    100 %      3rd Wolf Guards Cluster    E/R New Exford 55 %         85 %
+4th Wolf Guards Cluster E/F Esteros           70 %    100 %      4th Wolf Guards Cluster    E/R Bountiful Harvest 85 %  80 %
+                                              55 %    100 %                                 R/F Crimond 75 %            75 %
+1st Wolf Legion Cluster  E/F  Graus
+                                                      100 %
+1st Wolf Strike Grenadiers E/F Yeguas                 100 %
+                                                      100 %
+6th Wolf Guards Cluster E/R Dustball
+
+Beta Galaxy
+
+Wolf Spider Keshik       E/F Arc-Royal 15 %
+
+13th Wolf Guards Cluster E/F Arc-Royal 30 %
+
+2nd Wolf Legion Cluster E/F Arc-Royal 20 %
+
+                                                             22
+
+
+IRREGULAR FORCES
+
+STATE OF NON-CLAN FORCES
+
+      Faced with decimated toumans, virtually all of the Clans in the Inner Sphere have been forced to allow more freeborn warriors into their
+military ranks. For two Clans in particular, however, this has gone even further with the sanctioned use of native Spheroid troops to fill up their
+defensive rolls. These "homegrown troops" range from genuine military organizations like the KungsArm� and Alliance Military Corps, to minor
+paramilitary militias, armed with whatever weapons are available at the time. For now, the Clans consider their existence a necessary evil, but given
+the warrior-centric nature of Clan politics, the mere existence of these irregulars could lead to future military and social issues we can only imagine.
+
+                                  KUNGSARM�
+
+                                                The following is a breakdown of the former Rasalhague KungsArm�, which is presently undergoing a
+                                             reorganization to mesh with the Ghost Bear Dominion's military standards. This force consists of three
+                                             Galaxies of troops, plus militia assets.
+
+                                  TUNDRA GALAXY
+
+                                                The Tundra Galaxy spent the last few years refitting after it was activated in 3076. The most important
+                                             action Thundra has experienced to date came when its Third Drak�n Cluster helped finish off an Ice Hellion
+                                             force on Pinnacle. The Galaxy showed remarkable restraint during the mutiny of the Second Freemen
+                                             and First Kavalleri, and its loyalty was rewarded, even though the Dominion's Clan-dominant council still
+                                             questions Tundra's reliability.
+
+TAIGA GALAXY
+
+      The mutiny of the Second Freemen tainted Taiga's fledgling reputation, and the fact that the Second Freemen performed so well on Pinnacle
+against Clan Ice Hellion only worsens the problem. The shock of the resulting combat--seen by Taiga's ethnic Rasalhagians as the equivalent of
+a civil war against their own countrymen--has seen all of Taiga Galaxy make efforts to regain the trust of its compatriots.
+
+POLAR GALAXY
+
+      The Polar Galaxy is a mix of contrasts. While the First Kavalleri mutinied and still cannot be fully trusted, the Second Kavalleri proved its
+worth after helping to defeat the Hellions on Pinnacle. The result is an imbalance in the Galaxy as the loyal Clusters are rewarded with new
+equipment while the First suffers from a spiral of worsening conditions that is only further dragging down its morale.
+
+DOMINION MILITIA
+
+      Though officially off the books, several battalions of tanks, aerospace fighters and infantry still remain attached to the KungsArm�.
+Preoccupied with the Jihad, the Dominion touman's Clan commanders have not been able to determine what to do with these "surplus assets".
+As a result, these militias have become targets for "poachers". The Bears' Sigma Galaxy has been approaching many of the tankers, while the
+Valkyrie Clusters have been scouting the aerospace pilots. The Dominion Watch, reportedly, even combs the infantry for potential recruits, but
+most worrying of these are the rumors that Motst�nd stalks them all, looking for anyone it can recruit to the cause.
+
+                                       ALLIANCE MILITARY CORPS
+
+                                                            The following is a breakdown of the Outworlds Alliance's Military Corps, which are presently
+                                                     still active. At this time, it remains unclear how long the Ravens will permit these forces to remain in
+                                                     operation and autonomous from their own command structure, but we suspect it will not be very
+                                                     long, once the Ravens can establish a solid logistical infrastructure to support their own touman.
+
+                                                            The Alliance Military Corps occupies an interesting position within today's Outworlds Alliance.
+                                                     While the Snow Ravens have ostensibly taken command of the Alliance's defense, the Military Corps
+                                                     still maintains the majority of the garrison operations outside of the Alliance's core worlds.
+
+                                                            In 3068, the First Alliance Air Wing and Second Long Road Legion joined Alpha Galaxy on its
+                                                     raids in the Draconis Combine, probably for logistical reasons as the two regiments were the best
+                                                     equipped in the Alliance. That the Second Long Road Legion would later be stationed on Baliggora--
+                                                     as far from the Draconis Combine as possible--suggests either poor performance, or truth to the
+
+                                    23
+
+
+rumors its warriors mishandled Combine civilians. The latter is particularly chilling, as the Second Long Road Legion had to turn its guns on
+their own on Baliggora (as did the Fifth Alliance Air Wing on Raldamax) when rebellions erupted on those worlds in response to the siege of
+Dante. The Alliance Borderers were heavily damaged by the Screaming Eagles mercenary command, when the FedSuns mercenaries raided
+Ramora in 3071, and the Third Alliance Air Wing's third regiment suffered losses when the Third Crucis Lancers followed this strike with their own
+unsanctioned attack on Tellman IV.
+
+      Perhaps the most remarkable thing about the Alliance Military Corps is its low level of advanced technology despite the very public
+upgrading of the Alliance's industries. Most non-aerospace military production in the Alliance today consists of light BattleMechs and tanks. We
+suspect that Clan Snow Raven is not yet willing to share its limited production of heavier units with its Periphery allies just yet.
+
+KUNGSARM�                                                         ALLIANCE MILITARY COMMAND
+
+Tundra Galaxy                                                     Formation              Exp/Loy Homeworld Strength  Omnis
+Formation                                                                                                            20 %
+1st Drak�n Cluster     Exp/Loy  Homeworld    Strength  Omnis      1st Alliance Air Wing  E/F Alpheratz 85 %           0 %
+3rd Drak�n Cluster       V/R      Al Hillah    75 %    20 %
+1st Hussars Cluster      V/Q      Karbala      70 %    15 %       2nd Alliance Air Wing  E/F Mitchella/ 75 %          0 %
+3rd Hussars Cluster      R/R        Ueda       70 %    15 %
+                         G/Q     Dehgolan      30 %    10 %                              Banori/Sevon                 0 %
+Taiga Galaxy
+1st Freemen Cluster                                               3rd Alliance Air Wing  E/F Valasha/ 90 %            0 %
+2nd Freemen Cluster
+3rd Freemen Cluster                                                                      Tellman IV/Ferris            0 %
+                                                                                                                      0 %
+Polar Galaxy                                                      4th Alliance Air Wing  E/F Jordan Weis/ 75 %        0 %
+1st Kavalleri Cluster                                                                                                 0 %
+2nd Kavalleri Cluster                                                                    Coraines/Cerberus            0 %
+3rd Kavalleri Cluster
+4th Kavalleri Cluster  E/F      Spittal      65 %      10 %       5th Alliance Air Wing  E/F Baliggora/ 55 %
+                                                       5 %
+                       R/R      Goito        30 %      15 %                              Rudolpho/Raldamax
+
+                       V/Q Kempten 70 %                           Avellar Guard          R/R Alpheratz 90 %
+
+                                                                  Alliance Borderers     R/R Mitchella/Banori 65 %
+
+                                                                  Alliance Grenadiers    R/R Valasha 85 %
+
+                       R/Q      Radlje       55 %      10 %       1st Long Road Legion   R/R Jordan Weis 80 %
+                                                       15 %
+                       R/R Pomme de Terre 75 %         15 %       2nd Long Road Legion   R/R Baliggora 85 %
+                                                       20 %
+                       V/R Trondheim 75 %
+
+                       V/R Rasalhague 80 %
+
+                                                              24
+
+
+                                Manaringaine                                                                                                                                              Ghost Bear Dominion & Kungsarm�
+         Ferris                                                                                                                                                                                          Clan Nova Cat
+
+                                                Nyserta                                                                                                                                     Deployment Map - August 3079
+
+Paulus Prime                                                                                                                                                                                                                                                                        Coreward
+                         Elissa                                                                                                                                                                                                   Anti-spinward
+                                                                                                                                                                                         Nation Capital Province Capital                                                                      Spinward
+     Gustrell
+                                                                                                                                                                                      0   10       20         30 40 lightyears
+
+                                                                                                                                      Santander V                                                                                                Rimward
+
+                                                                                                                                             Porthos
+
+                                                                                                                  GBD: Tau Galaxy
+
+                                                                                                                                Damian              Thule
+
+                                                                                                                                                                                Richmond
+
+                                                                                        Skallevoll           Holmsbu
+
+                                                                                                         Susquehanna       Pinnacle        Constance                      Idlewind
+                                                                                                                                                Jarett      GBD: Pi Galaxy
+                                                                             Outpost                                                                                                                                      Schwartz
+                                                                          Svelvik                                   CDS: Coral Skate
+
+                                                                                             Balsta      CDS: 101st Strike Cluster                                                            Rockland
+
+                                                   Alleghe                                               CDS: 6th Strike Cluster
+
+            New Caledonia The Edge                                  New Bergen                                                                                                                    Turtle Bay
+                                                                                                                                                                                                      Almunge
+                                                      St. John                                      Leoben                      Trondheim                                                             40
+                                                                                        GBD: Delta Galaxy
+                                                                                                                                                                                              Brocchi's Cluster                    Virentofta
+             Verthandi                        Rodigo         Bruben Hermagor                               FRR: Polar Galaxy                                                                                              Coudoux
+                                     Lovinac                        New Oslo                 Rasalhague                                                                                                 Hanover
+Csesztreg                                                                                                                           Last Frontier                           Nykvarn            Albiero
+   Harvest               Kirchbach                                                                                Radlje                         Polcenigo                  Garstedt
+                                          Liezen                                        Dawn
+                                                                                                                                          Jezersko                       Schuyler
+                                                                                                                     Vipaava
+             Planting       Mozirje          Feltre             Unzmarkt
+                                                                                                         Pomme De Terre
+
+                                                                             Ferleiten                   Predlitz Spittal                                                             Savinsville
+
+                    Ridderkerk                     Hohenems                                                                                                              Luzerne                                          Bangor
+
+                                                                                                                       Casere                       Courchevel
+
+         Svarstaad          Basiliano                Kufstein                                                                                                                                                             Jeronimo
+
+                                                                                    Engadin                                                                                     Byesville Wolcott
+                                                                                                  Goito
+         Dell                                                                                                                       GBD: Sigma Galaxy                                                                                            Hyner
+                           Skokie                                                                                                                                                                      Marshdale
+                                                                GBD: Omega Galaxy
+                                                                                                                                                                              Labrea
+                                                                              Stanzach                           FRR: Taiga Galaxy
+                                                            Kandis
+     Vulcan                      Moritz                                                                                                                                                             Outer Volta
+                       Sevren                                                                                                              Soverzene
+Dompaire                                     Tamar                                                                                                                 Itabaiana
+     Colmar                                                                                                                                                                               CNC: Xi Galaxy
+                                                      Memmingen                     Vorarlberg
+                                                                                                                                                                                                                          Teniente Pesht
+                                                                                                         Kempten                Thessalonika CDS: Diamond Skate
+                                                                                                                                                CDS: 7th Cruiser Cluster
+                       Laurent                     Weingarten                                            Kaesong                                                                                        Juazeiro                                 Meinacos
+                              Volders
+                                                                                                                                                                                                                          Irece
+                                                                                    GBD: Beta Galaxy                                         CDS: 35th Cruiser Cluster
+                                                   Thannhausen
+             Cusset              Maestu      Kobe                         Gunzburg                                     Sheliak             CDS: 57th Combined Assault                     Caripare                  CNC: Lambda Galaxy
+
+                            Bessarabia                Heiligendreuz                                                                                     Yamarovka
+
+                                                                                        GBD: Alpha Galaxy
+
+             Biota Hyperion Karston                                                                               Alshain Tinaca                                   CNC: Omicron Galaxy             Cyrenaica
+                                  Shaula
+Montmarault
+                                      Wheel        Hainfeld
+                         Rastaban                                                                                      Marawi                Mualang               Asgard
+                                                                          Satalice
+                                                                                                                                                                                                                    Kilmarnock Kagoshima
+Benfled                                      Thun                               Skandia Halesowen                                                                  Port Arthur
+
+                                     Suk II                                                         Ardoz              Sternwerde
+                                                                                    Maule
+                                Domain Galuzzo                                                                                                                            Tarazed             Avon Luthien                Chatham
+
+             La Grave                                Carse Nox GBD: Rho Galaxy Utrecht Kanowit Setubal Kiamba
+
+                    Orkney         Quarell                  Diosd Eguilles Krenice Tanh Linh Baruun Urt Braunton                                                                                     Yumesta Leiston
+                                                                                                                                                                                          Bicester
+Crimond                                                     Ramsau Altenmarkt                                    Mannedorf Dumaring
+                                                                                                                                                                                           Omagh
+                                             Lothan                                 Rubigen              Toffen                            Babuyan              Xinyang                                                                          Corsica Nueva
+
+             Tomans                  Jabuka CDS: 21st Combined Assault                                              Meilen Odabasi
+
+             Rasalgethi                                             CDS: Pearl Skate                Najha Kiesen                                      Paracale            Dyfed
+
+                    Fort Loudon              Ueda               Tukayyid                                     Chandler                 Ogano                                                             Yardley                                  Philadelphia
+
+                                        Karbala                     Dehgolan                    Pilkhua                Darius                               Sakai
+
+             Kelenfold                                                                                       Numki              Arkab                                           Dover
+
+                                  FRR: Tundra Galaxy                                         Caldrea                                                                                                                      Silkeborg
+                       Meacham                                                  Shirotori
+
+         Blue Diamond                            Grumium                                                                          Baldur
+                                                                                                                              Otho
+                                                             GBD: Rasalhague Galaxy                      Sulafat           Aix-la-Chapelle          Tok Do         Shibukawa          Peacock                             Havdhem
+                                                                                                                                                    Awano                                          Osmus Saar
+                         Fatima Al Hillah
+                                                                                                                                                                                      Mersa Matruh
+            Morningside                      Orestes                Camlann                   Trolloc Prime                                                                                                                                      Koumi
+         Apostica Ganshoren                                                         Buckminster                                                                                                            Tamsalu                               Tatsuno
+                                                                                                                                                                                                                          Minowa
+
+                                             Dalkeith Port Moseby
+
+
+                   Clan Jade Falcon                                                                                                                   Von Strang's World                                                                                     Ferris                       Manar
+                   Clan Wolf in Exile                                                                                                                                                                                                 The Rock                                   Elissa
+         Deployment Map - August 3079
+
+                                                                                              Coreward
+                                                   Anti-spinward
+         Nation Capital Province Capital                                                                Spinward                                                                                       Placida
+
+0            10   20      30 40 lightyears                                                                                                                                                       Blackstone                              Drask's Den
+                                                                                                                                                                                                         Oberon VI                                 Paulus Prime
+                                                                  Rimward
+                                                                                                                                                                                                                                      Crellacor
+                                                                                                                                                      Botany Bay                                                     Sigurd
+
+                                                                                                                                                                    Last Chance
+
+                                                                                                                                                      Gotterdammerung                                                                                       Gustrell
+
+                                                                                                                                                                                                                          Butte Hold
+
+                                                                                                                                                            Lackhove
+
+                                                                                                                                                 Erewhon                  Here                   Bensinger
+
+                                                                                                                                     CJF: Lambda Galaxy Anywhere                      Apollo                Toland                    Star's End
+                                                                                                                                                 Bone-Norman Somerset                                                Steelton
+                                                                                                                                                                                    Dark Nebula
+
+                                                                                                                                     Barcelona                                                                                          Icar                New Caledonia
+
+                                                                                                                                                                          Wotan Winfield Persistence                                                                                  The Edge
+
+                                                                                                                                                                    Golandrinas                                                    Chateau
+                                                                                                                                                                                                    CJF: Rho Galaxy
+                                                                                                                  Newtown Square                 Black Earth                                 Derf Maxie's Planet                                                    Verthandi
+                                                                                                                                                                                                                                                            Csesztreg
+                                                                                                                                                                                                                                                                                      Lovinac
+
+                                                                                                                                                                    Beta VII                           Trell I
+                                                                                                                                                                              Malibu
+                                                                                                                  Mogyorod           CJF: Kappa Galaxy                                                                 Romulus                    Harvest                      Kirchbach Liezen
+                                                                                                                                                            Hot Springs                          Butler CJF: Iota Galaxy
+                                                        Kolovraty                                                                                                                                                                                                              Mozirje
+         Kowloon          Hood IV                  Pangkalan                                                                         Kikuyu      Roadside            Blackjack                         Twycross                   Seiduts                             Planting
+                                                                                                                                                                                                                          Evciler
+
+                                                                  Annunziata Clermont                                                                                                        Waldorff
+
+  Winter                          Jesenice                                                                                                 Blue Hole                     Goat Path                   Denizli              CDS: 8th Assault Cluster                     Ridderkerk
+                                                                                                                                     Chahar                 Kookens                        Apolakkia                      CDS: 21st Striker Cluster
+m                                                                                                                 Melissia                                  Pleasure Pit              Alyina
+     Inarcs                                                       Chapultepec                                         Machida                                                                                             CDS: 28th Cruiser Cluster         Svarstaad             Basiliano
+                                                                                                                                                              Pasig                                   Devin                Leskovik
+
+                  Arluna                    Kwangchowwang                                                                                                                                                                                                   Dell
+
+                                                        Medellin                                                                  Zhongshan                                               Parakoila                  Baker 3            Zoetermeer                                Skokie
+                                                   Adelaide                                                                                                               CJF: Delta Galaxy                                                        Vulcan                              Moritz
+                                                                                                                                                            Mkuranga
+                 Anembo
+
+Mandaoaaru                                                                                                                                                                                                                                                                    Sevren
+
+                                                                         Mahone                                                                     Deia                            Babaeski                                           Dompaire                                      Weingarten
+                                                                  Gatineau Mississauga                                                                                                         Antares               Graus                                                    Laurent
+                                                                                                                                                 Great X
+              Miquelon                                                                                                               Blumenort              Yeguas                                                                                          Colmar                      Volders
+                                                                                                                                                           Esteros
+                                          Timehri
+                                                                                                                                                 Zanderij
+stralia                                                                                                                                                                                                                               Sudeten                         Cusset           Maestu
+a                                                                                                                                                                                                                                                                                               K
+                              Brooloo                             Ludwigshafen                                                                                                        Morges                         CJF: Command
+                                                                                                                                                                                               A Place                                      CJF: Gamma Galaxy                     Bessarabia
+                        Windsor
+              Recife                                                                                                       Sargasso                                       CWiE: Alpha Galaxy                              Blair Atholl            Benfled            Biota               Shaula
+                                                                                                                                                                                     Bountiful Harvest                                                     Montmarault                   Wheel
+                                     Goetville                                                                                                                                                                  Dustball
+                                                                                                                                                                          New Exford                                                                                          Rastaban  Suk II
+Ellengurg                                          New Capetown                                                                      Santana                                                                                   Koniz                       CJF: Epsilon Galaxy
+                                                                                                                                                                                                                                    Ballynure
+
+                                                                                                                  Biuque             Timkovichi           Atocongo                                               Graceland Pandora                          La Grave                  Domain
+
+              Guatavita                                                                                                    Wrociaw                                                                 CWiE: Omega Galaxy
+                                                                                                                                                                                                 Kandersteg
+                                                                                                                                                                                                                                                                      Orkney            Quarell
+
+                                                                                                                                                              Arc-Royal                                                                 Crimond
+
+                                                                                                                  Krievci            CWiE: Beta Galaxy
+
+                                          Coventry                                                                                                                          Hamilton                                                              Borghese                Tomans        Jabuka
+                                                     Tsinan                                                                                                               Cumbres                                                                                   Rasalgethi
+                                                                                                                                     Incukalns Dukambia
+                                                                                                                                                                                                            Summit                                                               Fort Loudon
+ Gulf Breeze                                                                                                                                                                                                      Grunwald                                            Kelenfold          Karbala
+rs
+
+Jatznik                                                                               Upano                                                                                                      Lyndon                        Surcin                                            Meacham
+    Tapihue                                                       Pobeda                                                                                                                              Odessa                                                        Blue Diamond
+                         Saravan                                                                                                                 Alma Alta
+                                                                                                                                                                                                                                                                                    Al Hillah
+
+                          Richvale                                         Vorzel                                                                                                                                    Garrison                                                 Fatima
+                                                                               Horneburg                                                                                                                               Lucianca                                       Morningside
+         Reese Station                                                                                                                                                              Pherkad                Ginestra                   Arcturus
+                                                                                                                                  Westerstede                                                                                           Leganes                                    Orestes
+                                                                                                                                                           Cameron                               Crevedia
+
+
+                                                                                                                                                                                                           Clan Wolf
+                                                                                                                                                                                                     Clan Hell's Horses
+                                                                                                                                                                                            Deployment Map - August 3079
+
+                                                                                                                                                                                                                                                                                 Coreward
+
+                                                                                                                                                    Manaringaine                            Nation Capital Province Capital            Anti-spinward                                       Spinward
+                                                                                                                                       CHH: Epsilon Galaxy
+            Von Strang's World                                                                                         Ferris                                                          0         10     20        30 40 lightyears
+                                                                                                The Rock                                                        Nyserta
+                                                                                                                                                                                                                                                      Rimward
+                                                                                                                                          Elissa
+                                                              Placida                           Drask's Den
+
+                                                                     CHH: Omega Galaxy                     Paulus Prime
+
+            Botany Bay                                    Blackstone          Sigurd
+                                                                  Oberon VI
+                         Last Chance                                                            Crellacor
+
+            Gotterdammerung                                                                                        Gustrell
+
+                                                                                 Butte Hold                                                                                                                                                                                                Dam
+
+                       Lackhove
+
+            Erewhon                 Here                  Bensinger                                                                                                                                   Skallevoll
+
+                                                              CHH: Theta Galaxy                                                                                                                                              Holmsbu
+
+                          Anywhere             Apollo                Toland                  Star's End                                                                                Outpost                     Susquehanna                        Pinnacle
+            Bone-Norman Somerset                                              Steelton                                                                                                  Svelvik           Balsta
+                                             Dark Nebula
+
+                                                                                                                                                CHH: Kappa Galaxy
+
+celona                                                        Persistence                       Icar               New Caledonia                                    Alleghe
+
+                                       Wotan                      Winfield                      CHH: Command                               The Edge            St. John                          New Bergen       Leoben                                       Trondh
+                         Golandrinas                                                            Chateau                          CHH: Delta Galaxy
+                                                                                                                                                                             CHH: Beta Galaxy
+
+            Black Earth                             Derf                                                                 Verthandi                       Rodigo                                  Hermagor
+                                                                                                                                                                Bruben
+                                                                                                                   Csesztreg                    Lovinac                                                        Rasalhague
+                                                                              CHH: Alpha Galaxy Maxie's Planet New Oslo L
+                                                                     Trell I     Romulus Kirchbach Liezen Radlje
+                                    Beta VII
+
+                                            Malibu        Butler                                                Harvest                                                                                Dawn
+                         Hot Springs                          Twycross
+uyu Roadside                                                                            Seiduts                                      Mozirje                Feltre                                                                      Vipaava
+                                  Blackjack                                                                                                                                                                                  Pomme De Terre
+t                                                                                                                           Planting                                         Unzmarkt
+        Blue Hole                   Goat Path                                                            CW: Tau Galaxy
+                       Kookens                      Waldorff
+ Chahar                Pleasure Pit                                                    Evciler                                                           CW: Gamma Galaxy              Ferleiten
+                                                                     Denizli                                                                                    Hohenems                                           Predlitz Spittal
+
+                                                                                                                                 Ridderkerk
+
+                                                         Apolakkia                                                Svarstaad                                                                                                                           Casere
+                                                    Alyina
+                                                                                   Leskovik                                             Basiliano              Kufstein
+
+                            Pasig                                    Devin                                               Dell                                                               Engadin
+                                                                                                                                                                                                          Goito
+shan                                                                                                  Zoetermeer
+                                Mkuranga                                                                                                Skokie
+
+                                                     Parakoila                Baker 3                                                                                Kandis                 Stanzach
+
+                                             Babaeski                                                           Vulcan                          Moritz
+                                                       Antares
+                                                                                                                                                         Tamar Memmingen
+                                                 Morges                                                                           Sevren CW: Alpha Galaxy
+                                                           A Place                                                                                                                          Vorarlberg
+
+                                                 Bountiful Harvest                                    Dompaire                                                           CW: Theta Galaxy                          Kempten
+                                                    New Exford                                                                                                                                                                            Thess
+                 Deia                                                                                                             Laurent                      Weingarten
+            Great X                                                                                                                                                                                                Kaesong
+menort                                                                        Graus                             Colmar                          Volders
+
+                                                                                             Sudeten                           Cusset           Maestu         Thannhausen       Gunzburg                                            Sheliak
+                                                                                                                                                                                                                             Alshain Tinaca
+                                                                                                                                                         Kobe                Heiligendreuz
+                                                                                                                                                                                                                                      Marawi
+                           Yeguas                                                                                                       Bessarabia                                                                                    Sternwerde
+                     Zanderij Esteros
+                                                                                        Blair Atholl                          CW: Iota Galaxy       Hyperion Karston                                                                      Kiamba
+                        Atocongo                                                                                            Biota               Shaula
+                                                                                                                  Montmarault                   Wheel Hainfeld
+
+                                                                       Dustball                                                         Rastaban                                 Satalice
+                                                                                                                                             Suk II
+Santana                                                                                 Koniz              Benfled                                       Thun                               Skandia     Halesowen
+Timkovichi                                                                                   Ballynure                 La Grave           Domain                                                                 Ardoz
+                                                                                                                                                            Galuzzo  CW: Kappa Galaxy
+                                                                                                                                                                                                            Setubal
+                                                                        Graceland                                                                                                                Maule
+
+                                                                                             Pandora                                                           Carse                        Utrecht
+
+                                                                                                                                                                                 Nox
+
+                         Arc-Royal                                                                                             Orkney           Quarell                                              Eguilles                          Krenice
+
+                                                              Kandersteg                              Crimond                                                        Diosd Altenmarkt                                        Mannedorf Duma
+                                                                 Summit
+                                                                                                                               Tomans                  Lothan            Ramsau                  Rubigen           Toffen
+                                                                                                                         Rasalgethi             Jabuka
+                                    Hamilton                                                                                                                                                                                       Meilen Odaba
+                                                                                                                                                                                                                  Najha Kiesen
+                                                                                                         Borghese
+
+ncukalns    Dukambia                                                             Grunwald                       CW: Beta Galaxy Fort Loudon Ueda                         Tukayyid
+                                                                                                                                                                            Dehgolan
+                                                                                                                                                                                                                             Chandler
+
+                                                                                                                             Kelenfold             Karbala                                                Pilkhua                                     Darius
+
+                                    Cumbres                                                                                                                                                                                  Numki                                                         Ark
+
+                                                          Lyndon                        Surcin                                         Meacham                                                            Caldrea
+
+                                                                                                                   Blue Diamond                             Grumium                         Shirotori                                                                                                B
+
+            Alma Alta                                         Odessa
+
+
+                                                 Kokpekty                                                                                                            Clan Snow Raven & Outworlds Alliance
+                                                                 Enif                                                                                                     Deployment Map - August 3079
+
+                                                                                                                                                                                                                                                                    Coreward
+                                                                                                                                                                                                      Anti-spinward
+Thimphu                 Huaide                                                                 CSR: Alpha Galaxy                                                     Nation Capital Province Capital                                                                          Spinward
+                     Soul
+                                                                                      Antallos (Port Krin)                                                        0  10       20  30 40 lightyears
+
+                                                                                                                                                                                                                     Rimward
+
+Monywa
+
+           New Samarkand
+
+                                      Pondicherry                                                Dneiper
+                             Chirala
+                                                      Suianheer
+
+                                                                           Kazanka               Prinis Prime
+
+Mizunami          Koulen                         Tabayama                          CSR: Gamma Galaxy           Risin
+                                                            Zlatousi
+                             Ramgarh                                                Milligan's World
+
+         Ban Na San
+
+                             Zalaf                                                                    Rushaven
+
+                                                                                      Quantraine
+
+                                                           Bad News                                               Coraines
+
+Tiflis                      Sinope                                         Brasha
+
+                                                                                                  Cerberus OWA: 4th Alliance Air Wing
+
+                                         CSR: Delta Galaxy                 Morthac                                            OWA: 1st Long Road Legion
+
+                                                         Dante                                   Quiberas             Jordan Wais
+                             Budingen
+Goubellat                                                                          CSR: Alpha Galaxy                             OWA: Avellar Guard
+                                                                                                                                 OWA: 1st Alliance Air Wing
+                                                                                           Calish II      Quatre Belle                                                        OWA: 2nd Long Road Legion
+
+       Schirmeck                                                        Dindatari     Calish III                                                                                                      Baliggora
+Senorbi                                                                                                                                                                                                  Raldamax
+                             CSR: Beta Galaxy                                     CSR: Delta Galaxy                                         Rudolpho       OWA: 5th Alliance Air Wing
+
+                                    Valentina                 Alegro       Lushann                             Mitchella Alpheratz                                             Trimaldix
+
+                                                                                      Sevon                        OWA: Alliance Borderers
+
+                    Weisau                                              Kinkaid II OWA: 2nd Alliance Air Wing Banori                                  Praxton
+Waldheim
+                                                                                                                                           Loparri                                Ferris
+               Delacruz Niles
+
+                                    Groveld III               CSR: Gamma Galaxy                                         CSR: Delta Galaxy
+
+                                                                                                                       CSR: Alpha Galaxy                   OWA: 3rd Alliance Air Wing
+
+                  Kesai IV                                              Crestoblus                                    Ramora
+
+                                                                                      Dormandaine
+
+                   Conroe                    Bryceland        Tancredi IV             Kennard                               CSR: Gamma Galaxy Tellman IV                                  Valasha
+          Cimeron                                Anguilla      Lyceum                                                            Mishkadrill
+                                                                                                                                                                              OWA: Alliance Grenadiers
+
+                                    Latexo                                          Haynesville       Pajarito
+
+                                                                                                                  Pitkin                                                          Inner End
+
+           Colia                                      Sturgis Brookeland                      Diboll                                                  Hazelhurst
+Damevang                                                                              Broaddus
+                                                                            De Berry                                                                                 Bastrop                                         Delos IV
+                             Bremond                          Pascagoula                                                                                                                                             Millray
+                                                                                                                                                                                                                     Cohay
+                                                                                                                          Kirbyville   Sterlington                                Pattison
+                                                                                                                        Woodbine
+                  Fallon II                 Brundage                                                                                                                 Kilbourne Beaumont
+                                                                                                                           Alta Vista
+           Melcher                           Ottumwa                       Greeley               Milligan                               Stratford                                 Arnaudville
+
+Fairfax                             Morrill                                                                                            Kountze                    Farnsworth
+                                                                                                                                                 Winfield
+                                                    Princton               Adrian
+                                                                                    Chanute
+                                                                                                                                                                                          Boondock
+                                                                 Urich
+                                            Mayetta        Sylvan                                     Mirage
+
+Verde
+
+                  Pattonsbrug Junior                                       Protection Nagel                                                 Delacambre Inman                      Bassfield
+
+Necedah                                                       Hickok Linneus                                                                               Altoona            Thibodaux
+                                                                                                                                                            Neosho                        Tangipahoa
+                                                               Mokane                            Benedict
+                                                                           Palmyra                                                                                               Rosepine
+                                                    Ulysses                                                           Savonburg
+                                                    Sullivan   St. Robert
+                                                                                                                                            Vibrunum
+
+                     Keytesville                                                                      Davisville
+
+Quincy                                      Monroe                                                                                    Mermentau            Humansville            Chenier             Abbeville
+        Parma                                                                                                             Hoyleton                                Offerman
+                                                              Mauckport Tsamma                        Rosiclare
+
+
+                                Veckholm                 Kirkcaldy                          Yed Prior                                                                                                                                                                                       Terran Corridor
+                                                                                                                                                                                                                                                                             Clans Deployment Map - August 3079
+                                                                                                                   Corridan IV                     Cebalrai
+                                                                                                                                                                                                                                                                                                                        Monistrol
+                 Mesa Verde                     Edasich                     Alexandria                                                                              Alnasi Tsukude                                                                          Sutama
+                     Svinngarn             Whittington                                                                                                                                                                                                                                                                                                                     Coreward
+                                                                    Eaton                           Yed Posterior                                                                                                                                                                                                          Anti-spinward
+                           Halmyre Deans                                        Freedom                       Baxter                    New Wessex                                                                           Minakuchi                                       Nation Capital ProvinceHCaagpiiwtaal wa                               Spinward
+
+Enkoping                                                                                                                                                     Vega                               Altais          Rukbat                                                 0             10          20      30 40 lightyears
+                                                                                                                                                              Eltanin                 Alya
+                                                                                                                                                                                                                                                                                                     Umijiri                              Rimward
+
+                                                                                                        Marfik              Kimball II
+
+Jaumegarde                                               Nekkar                             Izar                                 Konstance                        Kaus Borealis                         Shitara                                                  Waddesdon               Kitalpha
+Bjornlunda                                                                                                    Ryde Komephoros Kessel                              Kaus Australis                                    Dabih                                             Shimonita
+                                  Laurieston                     Zebeneschamali                                                                                                                                                      Algedi
+          Furillo                                                                                                                                                         Kaus Media                                                 Albalii                    Chichibu
+          Trent                                      Chaffee                                Carnwath               La Blon         Alrakis                                 Ascella                                                                                                                               Junction
+                                                   Gladius                                        Unukalhai                       Dromini VI                      Moore                                                                     Piedmont
+                                                                         Glengarry                                                                                                                                                                                                                                                        Ludwig
+                                                                                                                                                                                        Kuzuu                                                                                                                                              Matar
+                        Canonbie                                                            Alphecca                                                                                                                                      Ashio
+                                                                                                                                                                         Lambrecht                                                   Yance I
+                                                                    Seginus Kochab                Skye                                  Atria Sabik                                                                                                                              Kurhah
+                                                                                                                                                                                                                                                                                                  Tannil
+                                   Laiaka                                                                                                                                                                                                               Shinonoi
+
+                                                                                                          Alkalurops Skondia                       CGB: Omicron Galaxy                                  Kervil                                                                           Lapida II                      Homam
+
+                        Hesperus II Alkaid                                 Zebebelgenubi                                                                                                                                                          Halstead Station
+
+                                                                                    Syrma                       Nusakan                       Ko                                      Pike IV                   Telos IV             Biham Sadachbia                                                                  Sadalbari
+
+                                                   Carsphairn                                                                                         Imbros III       Dyev
+
+                        Caledonia                                                           Galatea Summer                              Athenry Lyons Nashira Al Na'ir Ancha                                                                                                                                  Fellanin II Proserpina
+
+arpsborg         Lamon                                                                                                                                CGB: Xi Galaxy                           Deneb Algedi                                                                      Cylene
+
+                                                                          Alcor             Mizar                      Menkent                        Yorii         Asta Styx                                                                             Skat
+
+                                           Vindemiatrix
+          Fianna Algorab Cor Caroli Zollikofen Muphrid CGB: Kappa Galaxy CW: Delta Galaxy Nirasaki Markab Murchison David
+                                                                                                  Dieron Alioth CGB: Theta Galaxy Altair Saffel Helen
+                                                   Gacrux                                                       Lipton                                                                                  Quentin                                                 Galatia III                          Mara
+
+Rahne                 New Kyoto                                          Alchiba                                                        Thorin               Rigil Kentarus           Fomalhaut                                                                                                                                           Raman
+
+                                           Zaniah                                           Milton              Zavijava        Chara                               Terra Caph                   Northwind Errai                        Towne               Ozawa            Mallory's World
+
+                                                                 Phecda                                                                 New Earth
+
+                      Solaris                      Shiloh                                               Denebola                Alula Australis                                                                 Small World             Addicks
+                                                                  Wing                                                                            CJF: Alpha Galaxy
+                                                                                    Wyatt Zosma                                                                                                                                                                 Ronel
+                                                                                                                   Oliver                           Sirius          Keid           CNC: Tau Galaxy                                               Ankaa                                                   Elbar          Cartago
+                                                                                                                                                                                                                          Deneb Kaitos
+                                 Rochelle                                         Callison                    Devil's Rock              Graham IV                                              Epsilon Indi
+                                                                                                  Marcus                                              Procyon New Bryant                                                                                                     New Rhodes III
+                                                         Alhena                                                                                                                                                   Ingress                        Hean
+          Uhuru                                                                                                                                                                                                                                                                                                            Kentares IV
+                                        Kalidasa                    Chertan Dubhe                             Castor Pollux                                                                      Sheratan
+                                                                                                                                                                    Home                                                     Ruchbah
+                                                                                                                                                                                                                                                    Tybalt
+                                                                                                                                                      Liberty                Epsilon Eridani            Fletcher                     Basalt                                  Mirach Schedar                                               Johnsondale
+                                                                                                                                                                                                             Kawich
+                        Alkes                                 Dieudonne                                                 CNC: Alpha Galaxy                                      Terra Firma                                                       Tigress
+
+Concord                                                                                                                                                                                                                                           Achernar Rio                                                   Edwards
+                Amity
+                                                                           Bordon Connaught                                 Talitha                               Outreach                       Woodstock                   Nopah                                                   Caselton
+
+                                 New Hope                        Remulac                                                                                                                                                                                        Angol                                                 Logandale
+
+                                                                                                                                  CNC: Delta Galaxy                          Capolla          Acamar            Bharat                                                       Tikonov
+
+Danais                                                   Savannah                 Nathan                               Van Diemen IV                                                                              Azha Hamal                      Yangtze                                        Sonnia
+
+                        Stewart            Adhafera                                                       Acubens                               Hall                Elgin                                                                                                                                     Goderich                    Marlette
+
+                                                                          Alphard                                                                                                                                            Slocum                         Alrescha         Mira
+
+          Helm                          Tania Borealis                                                          Irian                   Wasat                Hsien                    Nanking Genoa Arboris                                                                  Mesartim
+
+                                                                                  Miaplacidus                                                                                      Zurich                                               Kansu New Hessen                                                      Tawas                       Sanilac
+
+Tania Australis Merak                                                                                                                   Berenson             Tall Trees               Aldebaran                 Ningpo Algol Buchlau                                         Almach
+                                                                                                                                                                        Saiph
+                                                                                                                                                                                                                                                                                                     Ulan Batar
+                                                                                                        Augustine                                                                                Liao                                                                                                                                     Listowel
+                                                                                                                                                      Menkalinan                                               Pleione                                    Demeter
+                                                                                                                                                                    New Canton                                                                                                   Chesterton
+                                                                                                                                                                                                                             Poznan
+                        Bedeque                                     Marik                                                                                                                                                             Halloran V
+
+                                                                                                                        Hamilton                                                                 Gan Singh                                                                                                              Farwell
+
+          Bainsville                               Angell II                                Avellaneda                                                                       Zion                                         New Aragon              Algot
+
+                               Lancaster                                                                                                              Kyrkbacken                                                                                  Menkar                                 Valexa
+
+Rasalas                                                                                                                  Bernardo                                                                                       Shensi Hunan                                   Jonathan
+
+                                                                           Abadan                                                                                                                       Styk                                                Foochow                                           Goshen                      Muskegon
+
+                                 Ariel                                                                                                  Ibstock                                                                           St. Andre                                                 Ashkum
+                                                                                                                                                                                                                                                                                 Bell
+                                                                                                        Holt              Park Place                              Asuncion                              Tsitsang                                            Foot Fall                                                   Tecumseh
+
+                      Keystone                           Oceana                                                                                                                                                                         Shipka

@@ -1,0 +1,1110 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Adventures/BattleTech%20-%20Dig%20Defend%20or%20Die%20%7BE-CAT35WWE18%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_adventures_battletech_dig_defend_or_die_e_cat35wwe18_pdf_20261218.pdf
+TITLE: BattleTech - Dig Defend or Die {E-CAT35WWE18}.pdf
+
+BATTLETECHTM
+
+            Worldwide Event 2018
+
+ Dig, Defend, or Die
+
+Battletech and Alpha Strike Scenarios
+
+                                                                                 Project Development: Alex Kaempen
+                                                                                 Writing: Alex Kaempen
+                                                                                 Catalyst Integration: Mary Kaempen
+                                                                                 Maps: Brent Evans, Florian Mellies
+                                                                                 Layout: David Kerber
+
+                                                                                 Playtesting: Patrick Finnegan, Amy Wojtysiak
+
+                                                                                 Special Thanks: As with last year, I would like to extend my deepest thanks to everyone
+                                                                                 who has contributed to this. Everyone who has contributed time, effort, ideas, support,
+                                                                                 and enthusiasm has been invaluable to seeing this project through to completion. Thank
+                                                                                 you to Brent for working with us to take this up to the next level. Thank you to Ray and
+                                                                                 Joshua for the previews and extra depth you've given Stotzing. Thank you to Iron Wind for
+                                                                                 making it more accessible to the Demo Team. Thank you to all the volunteers who have
+                                                                                 and/or will put your time and effort into making this a spectacular event.
+
+                                                                                 2017 was a great event and I thought it would be hard to surpass it. That being said, I
+                                                                                 think this year will surpass it. I hope all the Agents and players enjoy what we have for you.
+
+Under License From                                                                                                                                                                                E-CAT35WWE18
+
+                                                                              �
+
+                                                                                 �2018 The Topps Company Inc. All rights Reserved. BattleTech, BattleTech Alpha Strike, BattleMech and 'Mech are
+                                                                                 registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                                                        Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+DIG, DEFEND, OR DIE                                             WORLDWIDE EVENT 2018
+
+To the players, Agents, and fans of BattleTech,
+
+  As summer has come to an end so too has the 2018 Worldwide Event (WWE), "Dig, Defend, or Die" come
+to an end. I want to thank all the Agents who put their time and effort into running the event this year.
+Without you there's no event.
+
+  Last year went well. We succeeded at bringing WWEs back. That was great and I enjoyed all the enthusiasm
+from it. But bringing something back is only exciting the first time. We needed something very interesting
+this year. I hope the new maps were that interesting and exciting thing for all of you. They certainly were
+for me. When they were shown to me my jaw about hit the floor.
+
+  The document you're all going to get is the 2nd Edition. As the event went on some things became
+apparent that did not reveal themselves in the playtest phase. You all are going to see an updated document
+to fix some of those issues. The point is to have playable, fun, scenarios and that is what you, hopefully, had
+a chance to play in and now see the background of.
+
+  As for next year there's already discussions afoot. I'm excited for what we are discussing and the potential
+ideas we have. Again, I want to thank everybody from the players to the Agents to all the people at Catalyst
+who helped make this year's event something truly extraordinary.
+
+  See you all in 2019!
+  Alexander "GreyWolfActual" Kaempen
+  Catalyst Game Labs Agent #314
+
+                     2018 WORLDWIDE EVENT RESULTS
+
+                       STATISTIC                                REPORTED TOTAL
+                     Reported Events                                   43
+                                                                       254
+                      Total Players
+
+                     Nightcrawlers (Total Warfare) Events                 32
+                           Green Ghost Victories                          19
+                                                                          13
+                        Free Worlds League Victories                     8.31
+                         Average Green Ghost Points                      3.88
+                     Average Free Worlds League Points          Velena Andropolous (14)
+                       Most Used Notable Personality
+
+                     Get to the Dropper! (Alpha Strike) Events          11
+                             Green Ghost Victories                       8
+                                                                         3
+                          Free Worlds League Victories                443.32
+                          Average Green Ghost Points                  121.00
+                       Average Free Worlds League Points        Susan Cherlander (6)
+                         Most Used Notable Personality
+
+                                                           3
+
+
+ DIG, DEFEND, OR DIE                                                                                                                                                                                                WORLDWIDE EVENT 2018
+
+NIGHTCRAWLERS
+
+SITUATION
+Ruins of Alt-Eisenstadt
+Stotzing, former-Free Worlds League
+8 April 3087
+
+   Stotzing was not an easy planet to settle. This was not a well established fact until after the first colony, Eisenstadt, was founded in 2598.
+It failed after less than a decade under the combined weight of repeated crop failures caused and exacerbated by a voracious bacterial
+ecosystem. Records from the failed settlement were sparse and while subsequent colonists were able to avoid the fate of the first, the location
+of Alt-Eisenstadt (a new one was subsequently settled) was lost to historians for almost five centuries until 3085. The final throes of The Jihad
+caused the announcement of the discovery to be relegated to the small number of archeologists and historians interested in lost colonies.
+But there was one other group that caught wind of this discovery.
+
+   The Green Ghosts landed just over a year after the discovery was announced. A full scale archeological expedition had begun a mere two
+months earlier and was only recently up to full speed. The possibility of this very thing happening had been considered and so the 1st Marik
+Protectors utilized the opportunity for a training exercise. As the Green Ghosts moved towards the archeological site the Marik Protectors
+and Stotzing Militia mobilized to protect it.
+
+                                                                          0101        0301        0501        0701                                                              0901        1101        1301        1501  0101        0301        0501                                                             0701        0901        1101        1301        1501
+                                                                          0102                                                                                                                                      1502  0102                                                                                                                         1302        1502
+                                                                          0103  0201        0401        0601                                                              0801        1001        1201        1401  1503  0103  0201        0401        0601                                                             0801        1001        1201  1303  1401  1503
+                                                                          0104  0202                                                                                                                          1402  1504  0104  0202                                                                                                                   1304  1402  1504
+GAME SETUP                                                                0105  0203  Battletech 03020502     0702                                                              0902        1102        1302  1403  1505  0105  0203  0302        L L 2 arge 06020502                                              0702        0902        1102        1305  1403  1505
+   Maps can be found at store.catalystgamelabs.com. Lay out the           0106  0204                                                                                                                          1404  1506  0106  0204                                                                                           ake1002 s               1306  1404  1506
+                                                                          0107  0205        0402        0602                                                              0802        1002        1202        1405  1507  0107  0205        0402                                                                         0802                    1202  1307  1405  1507
+maps as shown to the side.                                                0108  0206                                                                                                                          1406  1508  0108  0206                                                                                                                   1308  1406  1508
+                                                                          0109  0207  0303        0503        0703                                                              0903        1103        1303  1407  1509  0109  0207  0303        0503                                                             0703        0903        1103        1309  1407  1509
+   NW: WWE2018-Map1-BattleTech                                            0110  0208                                                                                                                          1408  1510  0110  0208                                                                                                                   1310  1408  1510
+   NE: WWE2018-Map2-LargeLakes2                                           0111  0209        0403        0603                                                              0803        1003        1203        1409  1511  0111  0209        0403        0603                                                             0803        1003        1203  1311  1409  1511
+   SW: WWE2018-Map3-ScatteredWoods                                        0112  0210                                                                                                                          1410  1512  0112  0210                                                                                                                   1312  1410  1512
+   SE: WWE2018-Map4-DigSite                                               0113  0211  0304        0504        0704                                                              0904        1104        1304  1411  1513  0113  0211  0304        0504                                                             0704        0904        1104        1313  1411  1513
+                                                                          0114  0212                                                                                                                          1412  1514  0114  0212                                                                                                                   1314  1412  1514
+Deployment                                                                0115  0213        0404        0604                                                              0804        1004        1204        1413  1515  0115  0213        0404        0604                                                             0804        1004        1204  1315  1413  1515
+   The Green Ghost forces will deploy first onto the map edges of the     0116  0214                                                                                                                          1414  1516  0116  0214                                                                                                                   1316  1414  1516
+                                                                          0117  0215  0305        0505        0705                                                              0905        1105        1305  1415  1517  0117  0215  0305        0505                                                             0705        0905        1105        1317  1415  1517
+northwest map (BattleTech) prior to the start of Turn 1.                  0101  0216                                                                                                                          1416  1501  0101  0216                                                                                                                   1301  1416  1501
+   After the Green Ghosts have deployed the FWL will deploy on the        0102  0217        0405        0605                                                              0805        1005        1205        1417  1502  0102  0217        0405        0605                                                             0805        1005        1205  1302  1417  1502
+                                                                          0103  0201                                                                                                                          1401  1503  0103  0201                                                                                                                   1303  1401  1503
+map edges of the southeast map (DigSite) also prior to the start of       0104  0202  0306        0506        0706                                                              0906        1106        1306  1402  1504  0104  0202  0306        0506                                                             0706        0906        1106        1304  1402  1504
+Turn 1.                                                                   0105  0203                                                                                                                          1403  1505  0105  0203                                                                                                                   1305  1403  1505
+                                                                          0106  0204        0406        0606                                                              0806        1006        1206        1404  1506  0106  0204        0406        0606                                                             0806        1006        1206  1306  1404  1506
+FORCE CREATION                                                            0107  0205                                                                                                                          1405  1507  0107  0205                                                                                                                   1307  1405  1507
+   The exact size of the game is left up to the individual GM's           0108  0206  0307        0507        0707                                                              0907        1107        1307  1406  1508  0108  0206  0307        0507                                                             0707        0907        1107        1308  1406  1508
+                                                                          0109  0207                                                                                                                          1407  1509  0109  0207                                                                                                                   1309  1407  1509
+discretion. The guidelines below should guide force creation.             0110  0208        0407        0607                                                              0807        1007        1207        1408  1510  0110  0208        0407        0607                                                             0807        1007        1207  1310  1408  1510
+Any units used in this game cannot be reused for the Alpha Strike         0111  0209                                                                                                                          1409  1511  0111  0209                                                                                                                   1311  1409  1511
+scenario. That being said, there are a few general concepts which         0112  0210  0308        0508        0708                                                              0908        1108        1308  1410  1512  0112  0210  0308        0508                                                             0708        0908        1108        1312  1410  1512
+help:                                                                     0113  0211                                                                                                                          1411  1513  0113  0211                                                                                                                   1313  1411  1513
+                                                                          0114  0212        0408        0608                                                              0808        1008        1208        1412  1514  0114  0212        0408        0608                                                             0808        1008        1208  1314  1412  1514
+   � No player should run more than a single lance/star/Level II.         0115  0213                                                                                                                          1413  1515  0115  0213                                                                                                                   1315  1413  1515
+   � Every player should have at least one unit.                          0116  0214  0309        0509        0709                                                              0909        1109        1309  1414  1516  0116  0214  0309        0509                                                             0709        0909        1109        1316  1414  1516
+   � When a group reaches four people per side it is encouraged that      0117  0215                                                                                                                          1415  1517  0117  0215                                                                                                                   1317  1415  1517
+                                                                                0216        0409        0609                                                              0809        1009        1209        1416              0216        0409        0609                                                             0809        1009        1209        1416
+      lances/stars/Level IIs should be broken up amongst multiple               0217                                                                                                                          1417              0217                                                                                                                         1417
+      players.                                                                        0310        0510        0710                                                              0910        1110        1310                          0310        0510                                                             0710        0910        1110
+
+                                                                                            0410        0610                                                              0810        1010        1210                                      0410        0610                                                             0810        1010        1210
+
+                                                                                      0311        0511        0711                                                              0911        1111        1311                          0311        0511                                                             0711        0911        1111
+
+                                                                                            0411        0611                                                              0811        1011        1211                                      0411        0611                                                             0811        1011        1211
+
+                                                                                      0312        0512        0712                                                              0912        1112        1312                          0312        0512                                                             0712        0912        1112
+
+                                                                                            0412        0612                                                              0812        1012        1212                                      0412        0612                                                             0812        1012        1212
+
+                                                                                      0313        0513        0713                                                              0913        1113        1313                          0313        0513                                                             0713        0913        1113
+
+                                                                                            0413        0613                                                              0813        1013        1213                                      0413        0613                                                             0813        1013        1213
+
+                                                                                      0314        0514        0714                                                              0914        1114        1314                          0314        0514                                                             0714        0914        1114
+
+                                                                                            0414        0614                                                              0814        1014        1214                                      0414        0614                                                             0814        1014        1214
+
+                                                                                      0315        0515        0715                                                              0915        1115        1315                          0315        0515                                                             0715        0915        1115
+
+                                                                                            0415        0615                                                              0815        1015        1215                                      0415        0615                                                             0815        1015        1215
+
+                                                                                      0316        0516        0716                                                              0916        1116        1316                          0316        0516                                                             0716        0916        1116
+
+                                                                                            0416        0616                                                              0816        1016        1216                                      0416        0616                                                             0816        1016        1216
+
+                                                                                      0317        0517        0717                                                              0917        1117        1317                          0317        0517                                                             0717        0917        1117
+                                                                                                                                                                                0901        1101        1301                                                                                                                   0901        1101
+                                                                                            � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: BattleTech                                                                        � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: LargeLakes2
+
+                                                                                            0417        0617                                                              0817        1017        1217                                      0417        0617                                                             0817        1017        1217
+
+                                                                                      0301        0501        0701                                                                                                                    0301        0501                                                             0701
+
+                                                                                            0401        0601                                                              0801        1001        1201                                      0401        0601                                                             0801        1001        1201
+
+                                                                                      ScatteredWodds 03020402050206020702                                                 0802  0902  1002  1102  1202  1302                          DigSite 0302040205020602                                                     0702  0802  0902  1002  1102  1202
+                                                                                                  0503        0703                                                              0903        1103        1303                                      0503                                                             0703        0903        1103
+                                                                                      0303                                                                                                                                            0303
+
+                                                                                            0403        0603                                                              0803        1003        1203                                      0403        0603                                                             0803        1003        1203
+
+                                                                                      0304        0504        0704                                                              0904        1104        1304                          0304        0504                                                             0704        0904        1104
+
+                                                                                            0404        0604                                                              0804        1004        1204                                      0404        0604                                                             0804        1004        1204
+
+                                                                                      0305        0505        0705                                                              0905        1105        1305                          0305        0505                                                             0705        0905        1105
+
+                                                                                            0405        0605                                                              0805        1005        1205                                      0405        0605                                                             0805        1005        1205
+
+                                                                                      0306        0506        0706                                                              0906        1106        1306                          0306        0506                                                             0706        0906        1106
+
+                                                                                            0406        0606                                                              0806        1006        1206                                      0406        0606                                                             0806        1006        1206
+
+                                                                                      0307        0507        0707                                                              0907        1107        1307                          0307        0507                                                             0707        0907        1107
+
+                                                                                            0407        0607                                                              0807        1007        1207                                      0407        0607                                                             0807        1007        1207
+
+                                                                                      0308        0508        0708                                                              0908        1108        1308                          0308        0508                                                             0708        0908        1108
+
+                                                                                            0408        0608                                                              0808        1008        1208                                      0408        0608                                                             0808        1008        1208
+
+                                                                                      0309        0509        0709                                                              0909        1109        1309                          0309        0509                                                             0709        0909        1109
+
+                                                                                            0409        0609                                                              0809        1009        1209                                      0409        0609                                                             0809        1009        1209
+
+                                                                                      0310        0510        0710                                                              0910        1110        1310                          0310        0510                                                             0710        0910        1110
+
+                                                                                            0410        0610                                                              0810        1010        1210                                      0410        0610                                                             0810        1010        1210
+
+                                                                                      0311        0511        0711                                                              0911        1111        1311                          0311        0511                                                             0711        0911        1111
+
+                                                                                            0411        0611                                                              0811        1011        1211                                      0411        0611                                                             0811        1011        1211
+
+                                                                                      0312        0512        0712                                                              0912        1112        1312                          0312        0512                                                             0712        0912        1112
+
+                                                                                            0412        0612                                                              0812        1012        1212                                      0412        0612                                                             0812        1012        1212
+
+                                                                                      0313        0513        0713                                                              0913        1113        1313                          0313        0513                                                             0713        0913        1113
+
+                                                                                            0413        0613                                                              0813        1013        1213                                      0413        0613                                                             0813        1013        1213
+
+                                                                                      0314        0514        0714                                                              0914        1114        1314                          0314        0514                                                             0714        0914        1114
+
+                                                                                            0414        0614                                                              0814        1014        1214                                      0414        0614                                                             0814        1014        1214
+
+                                                                                      0315        0515        0715                                                              0915        1115        1315                          0315        0515                                                             0715        0915        1115
+
+                                                                                            0415        0615                                                              0815        1015        1215                                      0415        0615                                                             0815        1015        1215
+
+                                                                                      0316        0516        0716                                                              0916        1116        1316                          0316        0516                                                             0716        0916        1116
+
+                                                                                            0416        0616                                                              0816        1016        1216                                      0416        0616                                                             0816        1016        1216
+
+                                                                                      0317        0517        0717                                                              0917        1117        1317                          0317        0517                                                             0717        0917        1117
+
+                                                                                            � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: ScatteredWoods                                                                    � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: DigSite
+
+                                                                                            0417        0617                                                              0817        1017        1217                                      0417        0617                                                             0817        1017        1217
+
+Attacker                                                                  Defender
+   The Attacker consists of the Green Ghosts. The Green Ghosts are           The Defender consists of a mixed force of the 1st Marik Protectors
+
+noted for their composite forces and so must include at least one         and the Stotzing Militia. The guidelines below should guide force
+unit of non-'Mechs. The Green Ghost force should be drawn from the        selection for the FWL forces. Like the Green Ghosts, those forces
+attached TO&E (see pp. 8-10). Individual units should not be mixed,       should be drawn in complete lances from the attached TO&E (see pp.
+instead whole lances/stars/Level IIs should be chosen to form the         11-13). The 1st Marik Protectors paint scheme is charcoal with steel
+force. The Green Ghosts' paint scheme is green, commonly olive drab.      highlights. The Stotzing Militia has no paint scheme. The Defender's
+The Attacker's forces should obey the following guidelines:               forces should obey the following guidelines:
+
+� No fewer than two and no more than four lances/stars/Level IIs.         � Should be within 5% of the Green Ghosts force BV.
+� There must be at least one lance for each star/Level II.                � At least one lance of vehicles must be used.
+� Only one clan star may be used.                                         � At least one lance of the Stotzing Militia must be used.
+� Only one WoB Level II may be used.
+
+                                                                       2
+
+
+DIG, DEFEND, OR DIE                                                        WORLDWIDE EVENT 2018
+
+NOTABLE PERSONALITIES                                                         Elsie Eubank (FWL): As a young mechwarrior Elsie suffered from
+   Note: If a notable personality is used for one side, it is              the same wave of depression that hit most Marik mechwarriors.
+                                                                           When Colonel Kawamura announced the creation of the Marik
+recommended that the other side receive one as well. These                 Protectors, however, Elsie quickly became one of its most fervent
+personalities may be applied to any unit matching their personality        supporters. She applied to, and was quickly accepted by, the
+(i.e. a Word of Blake personality must go to a Word of Blake unit) but     Protectors. Soon she earned a reputation for effective leadership.
+do not change the assigned skills of that unit.                            With that reputation, Elsie and her company were the first Marik
+                                                                           Protectors deployed to Stotzing.
+   Neil Sagan (Green Ghosts): Austerlitz was a desolate, forsaken,
+planet. Where once it had been a member of the Rim Worlds Republic,           In-game bonus: At the end of movement Elsie can "bank" any
+by the mid-30th century it was a planet of a mere 65,000 people.           unused walking movement points from all friendly units within three
+Every person became a jack-of-all-hands. For Neil, that meant that         hexes of her. She can then reallocate those movement points at the
+in his town of Oudinot becoming not only the local mechanic but            start of the next movement phase to whatever units she chooses.
+also one of its hunters. When the opportunity came to join the Green       Those units using the gained movement are considered to be
+Ghosts Neil was all too happy to sign up. Using the skills he grew         walking for the purposes of Attacker Movement Modifier.
+up with Neil became one of the most proficient trackers in all of the
+Green Ghosts.                                                                 Owen Kamrada (FWL): Owen is a native to the otherwise un-
+                                                                           impressive world of Stotzing. Despite being given the colorful
+   In-game bonus: Neil's expertise at hunting makes him an excellent       nickname of "Joe Bob" for unknown reasons, Owen never stood out
+night-combat pilot. Neil ignores all night penalties. In addition, any     to his classmates or comrades. This attitude of blending in gave
+unit using its searchlight receives a -2 for Neil to shoot at.             Owen the opportunity to learn from and observe people very close-
+                                                                           ly. Since joining the Militia Owen has used those skills to become a
+   Velena Andropolous (Green Ghosts): Velena was born on the               valued, and definitely not bland, member of the Militia.
+Terran island of Santorini to an archeologist and vulcanologist
+parents. Her youth was dominated by near perpetual talk of the                In-game bonus: At the start of a turn Owen selects a hex by
+famous Minoan Eruption. All that talk of death and destruction left        secretly telling the GM. Owen then receives a -2 (like pulse lasers) to
+her receptive to the Toyama recruiters who came to Santorini. By the       any target number against any unit ending its movement in that hex.
+middle of the Jihad Velena had become a skilled mech pilot with
+ROM. Her family background made her the perfect choice to lead the         SPECIAL RULES
+ROM team assigned to the Green Ghosts. After the fall of the Word of          The Green Ghosts launched their attack at night. Consequently,
+Blake Velena transferred her loyalty to the Green Ghosts and became
+one of their key archeological resources.                                  the scenario calls for playing this scenario under the Full Moon Night
+                                                                           rules. The Searchlight rules are optional, but strongly encouraged.
+   In-game bonus: Velena can expand the search radius for                  At the same time, it is suggested that no more than half the units be
+archeological sites to a three hex-radius bubble around herself.           equipped with searchlights. Which units are left to the discretion of
+                                                                           the GM.
+
+                                                                           Full Moon Night (Tactical Operations, p. 58)
+                                                                              All Units: Apply a +2 to-hit modifier to all weapon attacks.
+                                                                              Heat: For every 20 points of heat on a target unit that tracks
+
+                                                                           heat, apply a -1 to-hit modifier to any weapon attacks; conventional
+                                                                           infantry ignore this modifier.
+
+                                                                              Searchlights: Units equipped with an active searchlight eliminate
+                                                                           the +2 to-hit modifier within the arc and range of their searchlight;
+                                                                           attacks against units equipped with an active searchlight eliminate
+                                                                           this modifier as well.
+
+                                                                           Searchlights (Tactical Operations, p. 57)
+                                                                              Units equipped with searchlights may turn their searchlights on
+
+                                                                           (or off ) during the Movement Phase. A searchlight illuminates all
+                                                                           units in a target hex in its LOS--in the arc where the searchlight
+                                                                           is mounted--during any Weapon or Physical attack phase. A
+                                                                           searchlight also illuminates all intervening hexes (and hence all
+                                                                           units in those hexes) between the target hex illuminated and the
+                                                                           searchlight-equipped attacker. Searchlights reach 30 hexes. The
+                                                                           attacking unit also illuminates itself.
+
+                                                                              Each time such a designated, searchlight-equipped 'Mech takes
+                                                                           a hit in any torso location (Front or Rear), or when a searchlight-
+                                                                           equipped Combat Vehicle takes a hit to the Front or Side, the player
+                                                                           must roll 2D6 to determine if the searchlight is destroyed. A result
+                                                                           of 7+ means the searchlight is destroyed, in addition to the normal
+                                                                           effects of the attack.
+
+                                                                              Finally, the controlling player can also turn the searchlight off or
+                                                                           on during any End Phase of a turn; if it is on, he can turn it off, if off,
+                                                                           he can turn it on.
+
+                                                                        3
+
+
+DIG, DEFEND, OR DIE                                                          WORLDWIDE EVENT 2018
+
+Forced Withdrawal (Total Warfare, p. 258)                                    Attacker
+   Forced Withdrawal is in effect for both sides.                               During the end phase of each turn, check to see if the Green
+   Crippled units must retreat from the battlefield when damage
+                                                                             Ghosts are adjacent to any of the buildings. If they are, check to see if
+has rendered them useless or they are in imminent danger of being            the building is the archeological site. The goal of the Green Ghosts is
+destroyed (see Crippling Damage, below). A unit making a forced              to destroy the archeological site but no other buildings. Additionally,
+withdrawal must move toward its home map edge as designated by               the Green Ghosts do not leave pilots to be identified. Any destroyed
+this scenario. However, a unit need not spend Running MP; it can also        Green Ghost units must have their cockpit/crew destroyed as well.
+move backward if the controlling player wishes. Also, a unit equipped        The Green Ghosts earn points in the following way:
+with MASC need not engage that system when forced to withdraw.
+                                                                                � +15 for destroying the campsite (only if identified)
+   Withdrawing units may still attack an enemy unit that closes                 � +2 for each destroyed Marik Protectors unit
+within range of a weapon or physical attack.                                    � +1 for each destroyed Stotzing Militia unit
+                                                                                � -3 for each destroyed non-campsite
+   Crippling damage is defined as follows:                                      � -3 for each destroyed unit whose cockpit/crew is not
+
+   � A 'Mech is considered crippled when a side torso location is                  destroyed
+      destroyed; the 'Mech takes two engine critical hits; one gyro and
+      one engine critical hit; or loses the use of its sensors. Internal     Defender
+      structure damage in either three or more limbs or two or more             The Marik Protectors and Stotzing Militia are concerned with
+      torso locations (the torso internal structure damage does not
+      count towards crippling damage if that location still has front        stopping the Green Ghosts and minimizing casualties. They earn
+      armor), or four or more pilot hits, also render a 'Mech crippled,      points in the following manner:
+      as does the loss of all the 'Mech's weapons to damage or
+      ammunition depletion. If all of a 'Mech's weapons are destroyed           � +3 for each Green Ghost Clan/WoB mech destroyed
+      and it can no longer move, the 'Mech is considered destroyed.             � +2 for each Green Ghost Rim Worlds/FedCom 'Mech or non-
+
+   � With the exception of infantry, all of a unit's weapons are                   'Mech unit destroyed
+      considered destroyed if it loses all weapons with a range greater         � +1 for each Green Ghost unit destroyed whose cockpit/crew is
+      than five hexes and if it can no longer cause more than 5 points
+      of combined weapons damage.                                                  destroyed by the FWL
+                                                                                � -2 for each Stotzing Militia unit destroyed
+   � A battle armor unit (Point or squad) is considered crippled if it          � -1 for each Marik Protectors unit destroyed
+      loses half or more (round up) of its members.
+                                                                                The winner is the team with the most points.
+   � 'Mechs that are immobilized--usually through motive, leg or
+      gyro damage--are shut down and typically abandoned (though
+      abandonment places the crew at the mercy of the battlefield).
+
+VICTORY CONDITIONS
+   Before the game starts, identify one of the buildings to be the
+
+archeological site. Announce it to the defender but not the attacker.
+The game has no official set length but GMs are encouraged to fix
+a length of time appropriate to the size of their game prior to the
+start of it.
+
+                                                                          4
+
+
+DIG, DEFEND, OR DIE                                                          WORLDWIDE EVENT 2018
+
+GET TO THE DROPPER
+
+SITUATION
+Ruins of Alt-Eisenstadt
+Stotzing, former-Free Worlds League
+8 April 3087
+
+   Stotzing was not an easy planet to settle. This was not a well established fact until after the first colony, Eisenstadt, was founded in 2598.
+It failed after less than a decade under the combined weight of repeated crop failures caused and exacerbated by a voracious bacterial
+ecosystem. Records from the failed settlement were sparse and while subsequent colonists were able to avoid the fate of the first, the
+location of Alt-Eisenstadt (a new one was subsequently settled) was lost to historians for almost five centuries until 3085. The final throes of
+The Jihad caused the announcement of the discovery to be relegated to the small number of archeologists and historians interested in lost
+colonies. But there was one other group that caught wind of this discovery.
+
+   The Green Ghosts landed just over a year after the discovery was announced. After raiding the archeological site the Green Ghosts began
+their retreat to their DropShip. The Marik forces were bound and determined to not allow them to successfully escape. Near the Green Ghost
+landing zone the forces came together for their final clash.
+
+GAME SET-UP                                                                  commonly olive drab. The Attacker's forces should obey the
+   As per standard Alpha Strike rules, the game should be played on          following guidelines:
+
+a hexless terrain board. A minimum size would be 48" x 72" which, in            � No fewer than six lances/stars/Level IIs.
+Alpha Strike rules is equivalent to a 24" x 36" hex map. A more suitable        � There must be at least one lance for each star/Level II.
+size, if practical, would be 72" x 84" or a 36" x 42" hex map.                  � There must be at least one WoB Level II.
+                                                                                � There must be one Clan star. A second may be used only if there
+   The GM should consult the provided map (see p. 7) to create
+terrain approximating what is shown. The hill line should be at least              are at least seven lances/stars/Level IIs in play.
+three levels of elevation across the entire board.
+                                                                                Additionally, the Green Ghosts do have a grounded Colossus-class
+   The GM should feel free to include other terrain features to              DropShip that is fully armed. It is not counted toward the Green
+obstruct line-of-sight. However, any additional terrain should not           Ghost PV.
+prevent any Green Ghost unit from moving across the board.
+                                                                             Defender
+Deployment                                                                      The Defender consists of a mixed force of the 1st Marik Protectors
+   The Green Ghosts will deploy half their forces on the "east" edge
+                                                                             and the Stotzing Militia. The guidelines below should guide force
+of the board on Turn 1. Each turn thereafter the Green Ghosts will           selection for the FWL forces. Like the Green Ghosts, those forces
+deploy an additional Lance/Star/Level II until all their forces are          should be drawn in complete lances from the attached TO&E (see
+deployed.
+                                                                                      pp. 11-13). The 1st Marik Protectors paint scheme is charcoal
+   The Marik forces will deploy half of their forces on the "north"                     with steel highlights. The Stotzing Militia has no paint
+and "south" edges respectively of the board on Turn 1 as                                   scheme. The Defender's forces should obey the following
+designated on the map.                                                                        guidelines:
+
+FORCE CREATION                                                                                             � Should be approximately 70% of the
+   The exact size of the game is left up to the                                                               Green Ghosts force PV.
+
+individual GM's discretion. The guidelines below                                                           � There must be at least one lance of
+should guide force creation. Any units used in                                                                vehicles for every three lances of mechs.
+the Battletech game cannot be reused for this
+scenario.                                                                                                  � Any lances of Stotzing Militia not used in
+                                                                                                              the Battletech scenario must appear in
+   Unit cards for all the units can be found at                                                               this scenario.
+www.masterunitlist.info.
+                                                                                                               NOTABLE PERSONALITIES
+Attacker                                                                                                                        Note: If a notable person-
+   The Attacker consists of the Green
+                                                                                                                             ality is used for one side, it is
+Ghosts. The Green Ghosts are noted                                                                                           recommended that the other
+for their composite forces and so must                                                                                       side receive one as well.
+include at least one unit of non-mechs.
+The Green Ghost force should be drawn                                                                                         Susan Cherlander (Green
+from the attached TO&E. (see pp. 8-10)                                                                                  Ghosts): Susan is an old hand at
+Individual units should not be mixed,                                                                                   raids with the Green Ghosts. She
+instead whole lances/stars/Level IIs                                                                                    participated in her first one at
+should be chosen to form the force. The
+Green Ghosts' paint scheme is green,
+
+                                                                          5
+
+
+DIG, DEFEND, OR DIE                                                        WORLDWIDE EVENT 2018
+
+the start of the Jihad and now, nineteen years later, is the principle     Forced Withdrawal (Alpha Strike, p. 27)
+organizer of the Green Ghosts. Her skill at packing units and plunder         Forced Withdrawal is in effect for the FWL. The Green Ghosts will
+onto any DropShip have become something of a legend and her
+presence on a mission has become a sign that the mission is going          get to their DropShip or die trying.
+after something valuable.                                                     Under the Forced Withdrawal rule, crippled units must retreat
+
+   In-game bonus: If Susan is adjacent to the DropShip then any            from the battlefield once they have sustained enough damage to
+units attempting to load the DropShip that turn may do so for free         render them useless or in imminent danger of being destroyed (see
+(i.e. they do not have expend any extra MP to board the DropShip).         Crippling Damage, below). A unit making a forced withdrawal must
+                                                                           move toward its home map edge at its best possible speed. Once
+   Trapezius "Ted" Konow (Green Ghosts): Ted hated his life                it reaches the home map edge, the unit retreats from battle and
+on Blantleff. He remembers with absolute clarity, the day that the         is removed from the game. If the withdrawing unit is immobilized
+Green Ghosts landed to raid the planet. For Ted the DropShip that          before it can reach the map edge, its crew will abandon the unit, and
+landed was the most beautiful thing he had ever seen. He quickly           it is considered destroyed for game purposes. Withdrawing units
+volunteered with the Green Ghosts and has now come to be one of            may still attack an enemy unit that is within range of a weapon or
+their most reliable members.                                               physical attack.
+
+   In-game bonus: Whichever unit Ted is assigned to has a zeal for         Crippling Damage:
+defending their DropShip. Should the FWL begin to shoot at the                For the purposes of the Forced Withdrawal rule, a unit that meets
+DropShip, Ted's entire unit will receive an extra 4" movement towards
+and a -2 bonus to any TN against any unit shooting at the DropShip.        any of the following conditions is considered crippled and will be
+                                                                           forced to withdraw:
+   Abdul Woodcreek (FWL): Abdul grew up on a small farming
+community on an obscure planet. From there he carried a chip on               � The unit has no Armor remaining and been reduced to half
+his shoulder. The Jihad interrupted his plans to return home so he               its original Structure (round up). If the unit only possessed 1
+channeled his frustration into training. Within a few months Abdul               Structure to start with, it is crippled as soon as it loses all its
+had quickly mastered the quirks of his 'Mech and had come to                     armor.
+understand each weapon's unique heat profile. The first time Abdul
+saw combat he shocked both friends and foes with his ability to               � The unit has been reduced to 0 for all medium and Long range
+maximize his weapon output. Now Abdul tries to teach the others in               damage values. This condition does not apply to unit whose
+his unit how to run the heat curve as masterfully as he does.                    initial damage values at medium and Long started at 0.
+
+   In-game bonus: Abdul ignores the first overheat penalty. Any               � The unit has been immobilized through Critical Hit effects.
+subsequent overheat penalties start at the first overheat marker.
+                                                                           VICTORY CONDITIONS
+   Ramsee Jimenez (FWL): Ramsee is a fan of twentieth-century                 The Green Ghost DropShip will not be engaged voluntarily by
+"Kung-Fu" movies. Although the 'Mechs he trained on were hardly
+designed for anything close to their fluidity of movement, Ramsee          the FWL. It may only be shot at if the Green Ghosts decide to use it
+spent years mastering whatever skills he could to improve his piloting     offensively. If it does choose to engage the FWL it is considered to
+abilities. With those years of practice, and years of boredom on           have a gunner of 1.
+Stotzing, Ramsee became something of a guru in how to maximize a
+'Mech's mobility, even in the heat of battle.                              Attacker
+                                                                              The Green Ghosts want nothing more than to leave the planet.
+   In-game bonus: His versatility allows Ramsee to both shoot and
+make a physical attack in any turn.                                        They are close to their DropShip and will stop at nothing to escape.
+                                                                           Additionally, the Green Ghosts do not leave pilots to be identified.
+SPECIAL RULES                                                              Any destroyed Green Ghost units must have their cockpit/ crew
+                                                                           destroyed as well. This is accomplished by having a Green Ghost unit
+                                                                           put 2 points of damage into a destroyed unit, unless that unit was
+                                                                           specifically destroyed by a crew killed or ammo hit critical. The Green
+                                                                           Ghosts earn points in the following way:
+
+Transporting Non-Infantry Units (Alpha Strike, p. 63)                         � + PV of each unit that makes it onto the DropShip.
+   Ground Unit Transport: Embarking and disembarking must be                  � +1/2 PV of each FWL unit destroyed or crippled.
+                                                                              � - Twice the PV of any attacking unit that is destroyed but whose
+performed during the Ground movement Phase.
+   Embarking: Units may only embark from base-to-base contact                    pilot can be identified.
+
+with a transport unit. It costs the embarking unit 2" to enter the         Defender
+transport unit.                                                               On the other hand, the Free Worlds League forces want vengeance
+
+Electromagnetic Interference (Alpha Strike, p. 93)                         for the raid on their planet. The brutal attack has raised their anger.
+   The Green Ghosts landed their DropShip in a remote area of
+                                                                              � + Twice the PV of any units they kill.
+Stotzing known for its strong mineral deposits. As a result of these          � - 1/2 PV of any defending units destroyed.
+mineral deposits, all weapon attacks made in or through 6" of
+the hill line suffer a +2 to-hit modifier, all probe special abilities        The winner is the team with the most points.
+(including BH, LPRB, and PRB) are deactivated, and all ECM special
+abilities (including AECM, ECM, and LECM) double their effective
+range in inches.
+
+                                                                        6
+
+
+DIG, DEFEND, OR DIE                      WORLDWIDE EVENT 2018
+
+                     GET TO THE DROPPER
+                     BATTLEFIELD LAYOUT
+
+                                   50% FWL
+                                   Deployment
+
+                        Hill Line
+
+Green Ghosts                                        Green Ghosts
+ DropShip                                            Deployment
+
+                        Hill Line
+                                   50% FWL
+                                   Deployment
+
+                     7
+
+
+                                               GREEN GHOSTS FORCES TABLE
+
+Unit #  Unit                      Base BV  Base PV G P Modifier Final BV Armor Structure Tons  Sub-Unit Name    IWM #
+                                   546                                                         Rim Worlds 1-1   20-361
+        Thorn THE-N                716     16  45  1     546   69         43   25              Rim Worlds 1-1   20-292
+                                   717                                                         Rim Worlds 1-1   20-788
+            Hermes HER-1S          1307    18  45  1     716   89         51   30              Rim Worlds 1-1   20-495
+1                                 3,286
+                                   1431    21  45  1     717   88         67   40              Rim Worlds 1-2   20-304
+            Sentinel STN-3L        1551                                                        Rim Worlds 1-2   20-774
+                                   1605                                                        Rim Worlds 1-2   20-847
+        Galahad GLH-1D             1488    29  3 4 1.38 1804   160        83   50              Rim Worlds 1-2  AR20-276
+                                  6,075
+                                   1420                  3,783 406        244 145              Rim Worlds 1-3   20-264
+                                   1519                                                        Rim Worlds 1-3   20-210
+        Warhammer WHM-6rb          1923    38  45  1     1431  179        107  70              Rim Worlds 1-3   20-778
+         Black Knight BL-6-KNT     2227                                                        Rim Worlds 1-3  20-5128
+2                                 7,089    39  4 4 1.15  1784  208        114  75
+                                                                                               Rim Worlds 2-1   20-372
+          Awesome AWS-8Q          16,450   39  3 4 1.38  2215  240        122  80              Rim Worlds 2-1   20-372
+             Striker STC-2C        488                                                         Rim Worlds 2-1  20-5141
+                                   488     36  45  1     1488  216        122  80              Rim Worlds 2-1  20-5141
+                                   1064
+                                   1064                  6,918 843        465 305              Rim Worlds 2-2  AR20-767
+                                  3,104                                                        Rim Worlds 2-2   20-879
+          Marauder MAD-1R          1075    37  45  1     1420  197        114  75              Rim Worlds 2-2   20-788
+         Battlemaster BLR-1G       770                                                         Rim Worlds 2-2   20-804
+3                                  717     40  45  1     1519  232        130  85
+         Crockett CRK-5003-1       1308                                                        Rim Worlds 2-3   20-334
+         Highlander HGN-732       3,870    48  3 4 1.38  2654  263        130  85              Rim Worlds 2-3   20-334
+                                   1233                                                        Rim Worlds 2-3   20-774
+                                   1233    50  4 4 1.15  2561  277        138  90              Rim Worlds 2-3   20-210
+                                   1551
+                                   1519                  8,154 969        512 335              Rim Worlds 3-1  AR20-782
+                                  5,536                                                        Rim Worlds 3-1   20-783
+                                                         18,854 2,218 1,221 785                Rim Worlds 3-1
+                                  12,510                                                       Rim Worlds 3-1     n/a
+           Hornet HNT-151          344     14  45  1     488   64         33   20                                 n/a
+           Hornet HNT-151          544                                                         Rim Worlds 3-2
+4                                  342     14  45  1     488   64         33   20              Rim Worlds 3-2  AR20-945
+        Shadow Hawk SHD-2H         459                                                         Rim Worlds 3-2  20-5007
+        Shadow Hawk SHD-2H        1,689    30  3 4 1.38 1468   152        91   55              Rim Worlds 3-2  AR20-295
+                                   668                                                                         AR20-380
+             Talon TLN-5V          640     30  45  1     1064  152        91   55              Rim Worlds 3-3
+            Clint CLNT-2-3T        1094                                                        Rim Worlds 3-3   BT-364
+5                                  1463                  3,508 432        248 150              Rim Worlds 3-3   BT-131
+            Sentinel STN-3L       3,865                                                        Rim Worlds 3-3  AR20-817
+             Crab CRB-27b          198     23  45  1     1075  119        58   35                              AR20-817
+                                   335
+          Champion CHP-1N          653     19  45  1     770   72         67   40
+          Champion CHP-1N2         653
+6                                 1,839    21  45  1     717   88         67   40
+         Black Knight BL-6-KNT    7,393
+         Battlemaster BLR-1G               30  3 4 1.38 1805   161        83   50
+                                  36,353
+                                                         4,367 440        275 165
+
+                                           31  3 4 1.38 1702   143        99   60
+
+                                           32  45  1     1233  143        99   60
+
+                                           39  45  1     1551  208        114  75
+
+                                           40  4 4 1.15  1747  232        130  85
+
+                                                         6,232 726        442 280
+
+                                                         14,108 1,598 965 595
+
+         Packrat LPRV PKR-T5               10  3 4 1.38  475   64         8    20
+          J. Edgar Hovertank
+7                                          16  45  1     544   104        15   25
+         Nightshade ECM VTOL
+            Cyrano Gunship                 14  45  1     342   32         15   25
+
+            Chevalier Tank                 15  45  1     459   17         15   30
+              Turhan UCV
+8                                                        1,820 217        53   100
+             Demon Tank
+        Rhino Fire Support Tank            17  45  1     668   104        58   35
+
+        Gabriel Recon Hovercraft           18  45  1     640   120        25   50
+           Beagle Hovertank
+                                           28  45  1     1094  160        30   60
+9
+           Condor Hovertank                39  3 4 1.38 2019   272        40   80
+           Condor Hovertank
+                                                         4,421 656        153 225
+
+                                           10  4 4 1.15  228   17         5    5
+
+                                           15  45  1     335   53         10   15
+
+                                           20  45  1     653   96         25   50
+
+                                           20  3 4 1.38  901   96         25   50
+
+                                                         2,117 262        65   120
+
+                                                         8,358 1,135 271 445
+
+                                                         41319 4,951 2,457 1,825
+
+
+                                           GREEN GHOSTS FORCES TABLE (CONTINUED)
+
+Unit #  Unit                       Base BV Base PV G P Modifier Final BV Armor Structure Tons  Sub-Unit Name   IWM #
+                                                                                                FedCom 1-1    AR20-244
+        Garm GRM-01B               934     22  3 4 1.38  1289  80   58            35            FedCom 1-1    AR20-271
+                                                                                                FedCom 1-1     20-690
+          Night Hawk NTK-2Q        997     24  45  1     997   112  58            35            FedCom 1-1    AR20-890
+10
+                                   964     27  45  1     964   112  58            35            FedCom 1-2     20-219
+             Owens OW-1C                                                                        FedCom 1-2    AR20-790
+                                                                                                FedCom 1-2    AR20-620
+        Stealth STH-1D             1231    33  4 4 1.15 1416   144  75            45            FedCom 1-2    20-5128
+
+                                   4,126                 4,666 448  249 150                     FedCom 1-3     20-865
+                                                                                                FedCom 1-3    AR20-257
+           Penetrator PTR-4D       1687    41  45  1     1687  208  114           75            FedCom 1-3     20-905
+          Salamander PPR-5S                                                                     FedCom 1-3    AR20-946
+11                                 1769    46  3 4 1.38  2441  247  122           80
+         Gunslinger GUN-1ERD
+          Highlander HGN-732       2286    50  45  1     2286  248  130           85
+
+                                   2227    50  45  1     2227  277  138           90
+
+                                   7,969                 8,641 980  504 330
+
+          Commando COM-5S          557     15  45  1     557   53   43            25
+           Firestarter FS9-OB
+12                                 1070    30  45  1     1070  136  75            45
+            Blackjack BJ2-OD
+            Blitzkrieg BTZ-3F      1375    31  45  1     1375  152  83            50
+
+                                   1273    25  3 4 1.38 1757   116  83            50
+
+                                   4275                  4,759 457  284 170
+
+                                   16,370                18,066 1,885 1,037 650
+
+             Cestus CTS-6X         1424    31  45  1     1424  211  104           65           FedCom 2-1     AR200-977
+             Caesar CES-3R                                                                     FedCom 2-1      20-772
+13                                 1578    34  3 4 1.38  2178  168  107           70           FedCom 2-1     AR20-763
+           Maelstrom MTR-5K                                                                    FedCom 2-1      20-814
+              Zeus ZEU-9T          1694    40  45  1     1694  231  114           75
+                                                                                               FedCom 2-2     AR20-257
+            Firestarter FS9-O      1832    42  45  1     1832  240  122           80           FedCom 2-2     AR20-257
+           Firestarter FS9-OB                                                                  FedCom 2-2      20-674
+14                                 6,528                 7,128 850  447 290                    FedCom 2-2      20-674
+            Falconer FLC-8R
+            Falconer FLC-8R        1144    29  45  1     1144  136  75            45           FedCom 2-3      20-905
+                                                                                               FedCom 2-3      20-867
+            Blackjack BJ2-OF       1070    30  45  1     1070  136  75            45           FedCom 2-3     AR20-766
+           Enforcer III ENF-6M                                                                 FedCom 2-3     AR20-949
+15                                 2231    38  45  1     2231  184  114           75
+
+              Lynx LNX-9Q          2231    38  3 4 1.38  3079  184  114           75
+             Helios HEL-3D
+                                   6,676                 7,524 640  378 240
+
+                                   1405    30  4 4 1.15 1616   152  83            50
+
+                                   1460    30  45  1     1460  160  83            50
+
+                                   1725    35  45  1     1725  185  91            55
+
+                                   1618    35  3 4 1.38 2233   144  99            60
+
+                                   6,208                 7,034 641  356 215
+
+                                   19,412                21,685 2,131 1,181 745
+
+        Cavalry Attack Helicopter  503     16  45  1     503   56   15            25           FedCom 3-1     AR20-725
+        Cavalry Attack Helicopter                                                              FedCom 3-1     AR20-725
+16                                 503     16  45  1     503   56   15            25           FedCom 3-1     AR20-725
+        Cavalry Attack Helicopter                                                              FedCom 3-1     AR20-726
+         Yellow Jacket Gunship     503     16  45  1     503   56   15            25
+                                                                                               FedCom 3-2      20-806
+       Hunter Light Support Tank   782     16  3 4 1.38  1079  56   15            30           FedCom 3-2     AR20-807
+            Striker Light Tank                                                                 FedCom 3-2      20-784
+                                   2,291                 2,588 224  60            105          FedCom 3-2     AR20-817
+17
+        Myrmidon Medium Tank       648     18  45  1     648   96   16            35           FedCom 3-3      20-750
+       Condor Hovertank (Davion)                                                               FedCom 3-3      20-235
+                                   564     18  3 4 1.38  778   104  20            35           FedCom 3-3      20-753
+              Patton Tank                                                                      FedCom 3-3      20-272
+        Partisan Air Defense Tank  815     21  45  1     815   144  20            40
+18
+                                   577     17  45  1     577   128  25            50
+           Schrek PPC Carrier
+         SturmFeur Heavy Tank      2,604                 2,818 472  81            160
+
+                                   961     28  45  1     961   232  35            65
+
+                                   923     25  3 4 1.38 1274   143  40            80
+
+                                   935     25  45  1     935   112  40            80
+
+                                   1400    36  45  1     1400  312  45            85
+
+                                   4,219                 4,570 799  160 310
+
+                                   9,114                 9,976 1,495 301 575
+
+                                   44,896                49727 5,511 2,519 1,970
+
+
+                                        GREEN GHOSTS FORCES TABLE (CONTINUED)
+
+Unit #  Unit                   Base BV Base PV G P Modifier Final BV Armor Structure Tons   Sub-Unit Name       IWM #
+                                                                                           Goliath Scorpion 1   20-811
+        Mercury MCY-99         586      16  3 4 1.38  809   53   33            20          Goliath Scorpion 1   20-802
+                                                                                           Goliath Scorpion 1  AR20-378
+        Mongoose MON-66b       934      23  3 4 1.38  1289  89   43            25          Goliath Scorpion 1  AR20-348
+                                                                                           Goliath Scorpion 1  AR20-365
+19 Peregrine (Horned Owl) 1434          25  45  1     1434  96   58            35
+                                                                                           Goliath Scorpion 2  AR20-365
+        Jenner IIC             1047     21  45  1     1047  67   58            35          Goliath Scorpion 2  AR20-368
+                                                                                           Goliath Scorpion 2   20-332
+        Goshawk (Vapor Eagle) 2368      39  4 4 1.15 2723   172  91            55          Goliath Scorpion 2   20-660
+                                                                                           Goliath Scorpion 2   20-899
+                               6,369                  7,302 477  283 170
+                                                                                           Goliath Scorpion 3   20-654
+        Goshawk (Vapor Eagle) 2368      39  3 4 1.38 3268   172  91            55          Goliath Scorpion 3  AR20-912
+                                                                                           Goliath Scorpion 3  20-605RE
+        Viper (Black Python)   2813     43  45  1     2813  211  114           75          Goliath Scorpion 3  20-607RE
+                                                                                           Goliath Scorpion 3  20-607RE
+20      Stone Rhino 2          3107     54  45  1     3107  304  152           100
+                                                                                            Word of Blake 1     BT-131
+        Kodiak                 2927     53  3 4 1.38  4039  280  152           100          Word of Blake 1     20-811
+                                                                                            Word of Blake 1     20-780
+        King Crab KGC-000b     2039     54  4 4 1.15 2345   286  152           100          Word of Blake 1     20-987
+                                                                                            Word of Blake 1     20-997
+                               13,254                 15,572 1,253 661 430                  Word of Blake 1    AR20-817
+
+        Hunchback IIC          1679     27  45  1     1679  96   83            50           Word of Blake 2    AR20-426
+                                                                                            Word of Blake 2    AR20-295
+        Kingfisher A           2261     49  45  1     2261  278  138           90           Word of Blake 2     20-812
+                                                                                            Word of Blake 2     BT-171
+21      Masakari (Warhawk) B   2320     52  3 4 1.38  3202  259  130           85           Word of Blake 2     20-774
+                                                                                            Word of Blake 2     20-739
+        Dire Wolf A            2855     59  3 4 1.38  3940  304  152           100
+                                                                                              BA Support        BT-031
+        Dire Wolf S            2985     60  4 4 1.15  3433  304  152           100            BA Support        BT-389
+                                                                                              BA Support        BT-389
+                               12,100                 14,514 1,241 655 425                    BA Support        BT-381
+
+                               31,723                 37,388 2,971 1,599 1,025
+
+        Beagle Hovertank       335      15  45  1     335   53   10            15
+
+        Mercury MCY-102        510      17  45  1     510   53   33            20
+
+22      Hussar HSR-950-D       1131     20  3 4 1.38  1561  105  51            30
+
+        Locust LCT-5M          719      17  45  1     719   69   33            20
+
+        Gurkha GUR-2G          1101     29  45  1     1101  119  58            35
+
+        Condor Hovertank       653      20  4 4 1.15  751   96   25            50
+
+                               4,449                  4,977 495  210 170
+
+        Galleon Light Tank     345      11  45  1     345   72   15            30
+
+        Demon Tank             1094     28  4 4 1.15 1258   160  30            60
+
+23      Lancelot LNC25-04      1640     33  45  1     1640  179  99            60
+
+        Bandersnatch BNDR-01B 1630      40  45  1     1630  208  114           75
+
+        Black Knight BL-9-KNT  1678     37  3 4 1.38  2316  216  114           75
+
+        Ontos Heavy Tank       1242     32  45  1     1242  170  50            95
+
+                               7,629                  8,431 1,005 422 395
+
+                               12,078                 13,407 1,500 632 565
+
+        Infiltrator Mk. II     253      14  45  1     253   24   4             4
+
+                Purifier       466      15  45  1     466   36   6             6
+24
+                               466      15  45  1     466   36   6             6
+                Purifier
+
+        IS Standard BA         231      8   45 1      231   36   4             4
+
+                               1,416                  1,416 132  20            20
+
+                               45,217                 52,211 4,603 2,251 1,610
+
+                               126,466                143,257 15,065 7,227 5,405
+
+
+                                                     FREE WORLDS LEAGUE
+
+Unit #  Unit                       Base BV  Base PV  G P Modifier Final BV Armor Structure Tons    Sub-Unit Name     IWM #
+                                    1561      35                                                 1st Company Alpha  AR20-692
+        Hercules HRC-LS-9000        1766      43     2 3 1.82 2841   197   107  70               1st Company Alpha   20-210
+                                    1766      43                                                 1st Company Alpha   20-210
+            Battlemaster BLR-5M     2154      52     45  1     1766  232   130  85               1st Company Alpha  AR20-647
+25                                 7,247
+                                    800       20     3 4 1.38 2437   232   130  85               1st Company Beta   AR20-246
+            Battlemaster BLR-5M     1414      36                                                 1st Company Beta    20-397
+                                    2029      51                                                 1st Company Beta    20-383
+        Sirocco SRC-3C              1817      48     3 4 1.38 2973   309   153  95               1st Company Beta   AR20-616
+                                   6,060
+                                    1430      33               10,017 970  520 335               1st Company Delta   20-301
+                                    1447      33                                                 1st Company Delta   20-301
+                Eagle EGL-2M        1287      30     45  1     800   80    43   25               1st Company Delta   20-621
+                Orion ON1-M         1287      30                                                 1st Company Delta   20-621
+26                                 5,451             2 3 1.82 2573   224   114  75
+               Stalker STK-6M      18,758     21                                                 2nd Company Alpha   20-292
+            Grand Titan T-IT-N10M   1012      28     3 4 1.38 2800   263   130  85               2nd Company Alpha   20-885
+                                    1242      22                                                 2nd Company Alpha   20-886
+                                    811       53     3 4 1.38 2507   288   152  100              2nd Company Alpha  AR20-647
+                                    2202
+                                   5,267      28               8,681 855   439 285               2nd Company Beta    20-854
+                                    1130      46                                                 2nd Company Beta    20-847
+           Shadow Hawk SHD-5M       1961      50     2 3 1.82 2603   168   91   55               2nd Company Beta    20-220
+           Shadow Hawk SHD-7M       1816      52                                                 2nd Company Beta    20-220
+27                                  1686             45  1     1447  168   91   55
+                                   6,593      32                                                 2nd Company Delta   20-200
+                 Wraith TR1         1521      33     3 4 1.38 1776   152   91   55               2nd Company Delta   20-301
+                 Wraith TR1         1430      35                                                 2nd Company Delta  AR20-692
+                                    1561      53     3 4 1.38 1776   152   91   55               2nd Company Delta   20-264
+                                    2546
+                                   7,058      16               7,602 640   364 220               3rd Company Alpha   20-987
+                                   18,918     22                                                 3rd Company Alpha   20-886
+                                    522       21               26,299 2,465 1,323 840            3rd Company Alpha   20-292
+                                    811       31                                                 3rd Company Alpha  20-5109
+               Hermes HER-4S        1012             45  1     1012  98    51   30
+              Hermes II HER-5Sr     1453      35                                                 3rd Company Beta   AR20-692
+28                                 3,798      36     3 4 1.38 1714   120   67   40               3rd Company Beta    20-397
+                                    1561      37                                                 3rd Company Beta    20-202
+                Vulcan VT-5M        1414      48     3 4 1.38 1119   80    67   40               3rd Company Beta   AR20-616
+               Sirocco SRC-6C       1537
+                                    1817      30     2 3 1.82 4008   309   153  95               3rd Company Delta  AR20-214
+             Hunchback HBK-6N      6,329      35                                                 3rd Company Delta   20-498
+            Awesome AWS-10KM        1248      41               7,853 607   338 205               3rd Company Delta   20-264
+29                                  1739      36                                                 3rd Company Delta   20-397
+                                    1868             3 4 1.38 1559   160   83   50
+              Longbow LGB-7V        1414
+             Longbow LGB-12C       6,269             45  1     1961  247   122  80
+                                   16,396
+               Griffin GRF-3M      54,072            2 3 1.82 3305   256   130  85
+           Shadow Hawk SHD-5M
+30                                                   3 4 1.38 2327   200   130  85
+            Hercules HRC-LS-9000
+             Marauder II MAD-6S                                9,152 863   465 300
+
+                                                     3 4 1.38 2099   160   91   55
+
+                                                     45  1     1430  168   91   55
+
+                                                     2 3 1.82 2841   197   107  70
+
+                                                     3 4 1.38 3513   304   152  100
+
+                                                               9,883 829   441 280
+
+                                                               26,888 2,299 1,244 785
+
+               Locust LCT-3M                         3 4 1.38  720   53    33   20
+                Vulcan VT-5M
+31                                                   45  1     811   80    67   40
+               Hermes HER-4S
+             Shockwave SKW-2F                        3 4 1.38 1397   98    51   30
+
+            Hercules HRC-LS-9000                     2 3 1.82 2644   160   83   50
+                Orion ON1-M
+                                                               5,572 391   234 140
+32
+               Goliath GOL-3M                        3 4 1.38 2154   197   107  70
+
+            Grand Titan T-IT-N10M                    2 3 1.82 2573   224   114  75
+
+            Bloodhound B1-HND                        45  1     1537  240   130  80
+               Patriot PKM-2D
+                                                     3 4 1.38 2507   288   152  100
+33
+            Marauder MAD-9W2                                   8,772 949   503 325
+                Orion ON1-M
+                                                     3 4 1.38 1722   152   75   45
+
+                                                     3 4 1.38 2400   208   104  65
+
+                                                     45  1     1868  200   114  75
+
+                                                     2 3 1.82 2573   224   114  75
+
+                                                               8,564 784   407 260
+
+                                                               22,908 2,124 1,144 725
+
+                                                               76096 6,888 3,711 2,350
+
+
+                                                    FREE WORLDS LEAGUE (CONTINUED)
+
+Unit #  Unit                           Base BV  Base PV G P Modifier Final BV Armor Structure  Tons            Sub-Unit Name            IWM #
+                                        413                                                     25    Armor Brigade 1st Company Alpha   20-285
+        Harasser (Standard)             492     14  3 4 1.38  570   24   15                     25    Armor Brigade 1st Company Alpha  AR20-286
+                                        678                                                     35    Armor Brigade 1st Company Alpha   20-460
+       Hawk Moth Gunship (Standard)     760     11  3 4 1.38  679   26   15                     35    Armor Brigade 1st Company Alpha   20-223
+34                                     2,343                                                    120
+                                        309     20  45  1     678   104  20                     30    Armor Brigade 1st Company Beta   AR20-426
+           Pegasus Scout (Missile)      309                                                     30    Armor Brigade 1st Company Beta   AR20-426
+                                        464                                                     30    Armor Brigade 1st Company Beta   AR20-427
+        Saladin Hover Tank (LB-X)       778     13  2 3 1.82  1383  35   16                     60    Armor Brigade 1st Company Beta   AR20-356
+                                       1,860                                                    150
+                                        885                   3,310 189  66                     25    Armor Brigade 1st Company Delta   20-783
+                                        1210                                                    75    Armor Brigade 1st Company Delta   20-747
+         Galleon Light Tank GAL-100     1431    12  3 4 1.38  426   56   15                     80    Armor Brigade 1st Company Delta   20-822
+         Galleon Light Tank GAL-100     1025                                                    80    Armor Brigade 1st Company Delta   20-235
+35                                     4,551    12  45  1     309   56   15                     260
+           Main Gauche (Standard)      8,754                                                    530   Armor Brigade 2nd Company Alpha  AR20-426
+                                        309     13  2 3 1.82  844   80   12                     30    Armor Brigade 2nd Company Alpha  AR20-426
+            Po Heavy Tank (LB-X)        309                                                     30    Armor Brigade 2nd Company Alpha  AR20-427
+                                        464     21  3 4 1.38 1074   168  30                     30    Armor Brigade 2nd Company Alpha  AR20-427
+                                        464                                                     30
+                                       1,546                  2,654 360  72                     120   Armor Brigade 2nd Company Beta    20-784
+                                        815                                                     40    Armor Brigade 2nd Company Beta    BT-276
+          J. Edgar Hovertank (Kurita)   869     23  3 3 1.56 1381   107  15                     50    Armor Brigade 2nd Company Beta   AR20-816
+                Zhukov (Liao)           478                                                     50    Armor Brigade 2nd Company Beta   AR20-817
+                                        965     29  45  1     1210  176  40                     50
+36                                     3,127                                                    190   Armor Brigade 2nd Company Delta   BT-172
+        Demolisher Heavy Tank (MRM)     703     38  3 5 1.2   1717  188  40                     55    Armor Brigade 2nd Company Delta  AR20-826
+         Partisan (Lance Command)       536                                                     60    Armor Brigade 2nd Company Delta   20-382
+                                        948     30  3 4 1.38 1415   206  40                     80    Armor Brigade 2nd Company Delta  AR20-380
+                                        1463                                                    80
+                                       3,650                  5,722 677  135                    275   Armor Brigade 3rd Company Alpha  AR20-426
+                                       8,323                                                    585   Armor Brigade 3rd Company Alpha  AR20-427
+                                        309                   11,686 1,226 273                  30    Armor Brigade 3rd Company Alpha  AR20-427
+                                        464                                                     30    Armor Brigade 3rd Company Alpha  AR20-818
+         Galleon Light Tank GAL-100     585     12  3 4 1.38  426   56   15                     30
+         Galleon Light Tank GAL-100     899                                                     50    Armor Brigade 3rd Company Beta   AR20-817
+37                                     2,257    12  45  1     309   56   15                     140   Armor Brigade 3rd Company Beta   AR20-242
+           Main Gauche (Standard)       965                                                     50    Armor Brigade 3rd Company Beta   AR20-242
+           Main Gauche (Standard)       1167    13  3 4 1.38  640   80   12                     50    Armor Brigade 3rd Company Beta   AR20-242
+                                        1167                                                    50
+           Myrmidon Medium Tank         1248    13  2 3 1.82  844   80   12                     50    Armor Brigade 3rd Company Delta  20-5027
+       Maxim Transport (Fire Support)  4,547                                                    200   Armor Brigade 3rd Company Delta   20-753
+38                                      1038                  2,220 272  54                     75    Armor Brigade 3rd Company Delta   20-753
+                                        935                                                     80    Armor Brigade 3rd Company Delta   20-753
+          Vedette Tank (Light Gauss)    935     21  3 4 1.38 1125   144  20                     80
+         Condor Hovertank (Upgrade)     1005                                                    80
+                                       3,913    25  45  1     869   107  25                     315
+        Prowler MTV (Succession Wars)                                                           655
+             AC/2 Carrier (LB-X)       10,717   13  3 4 1.38  660   53   25                    1,770
+                                       27,794
+39                                              24  2 3 1.82 1756   107  25
+             Heavy LRM Carrier
+                                                              4,410 411  95
+           Rhino Fire Support Tank
+                                                20  45  1     703   112  30
+
+                                                15  3 4 1.38  740   88   24
+
+                                                31  2 3 1.82  1725  64   40
+
+                                                39  3 4 1.38 2019   272  40
+
+                                                              5,187 536  134
+
+                                                              11,817 1,219 283
+
+         Galleon Light Tank GAL-100             12  3 4 1.38  426   56   15
+           Main Gauche (Standard)
+40                                              13  3 4 1.38  640   80   12
+
+              Main Gauche (XL)                  15  2 3 1.82  1065  88   12
+         Drillson Hovertank (Streak)
+                                                24  45  1     899   112  25
+         Condor Hovertank (Upgrade)
+          Fulcrum Heavy Hovertank                             3,030 336  64
+41
+          Fulcrum Heavy Hovertank               24  3 4 1.38 1332   107  25
+         Fulcrum Heavy Hovertank II
+                                                29  45  1     1167  160  25
+               Merkava Mk. IX
+              Schrek PPC Carrier                29  2 3 1.82 2124   160  25
+42
+              Schrek PPC Carrier                32  3 4 1.38 1722   160  25
+               Schrek (Armor)
+                                                              6,345 587  100
+
+                                                28  3 4 1.38 1432   160  40
+
+                                                25  3 4 1.38 1290   112  40
+
+                                                25  2 3 1.82 1702   112  40
+
+                                                28  45  1     1005  138  40
+
+                                                              5,429 522  160
+
+                                                              14,805 1,445 324
+
+                                                              38,308 3,890 880
+
+
+                                                  FREE WORLDS LEAGUE (CONTINUED)
+
+Unit #  Unit                         Base BV  Base PV G P Modifier Final BV Armor Structure Tons      Sub-Unit Name           IWM #
+                                      1237                                                        Stotzing Militia Command   AR20-872
+        Quickdraw QKD-5M              1605    31  45  1     1237  143  99         60              Stotzing Militia Command    20-847
+                                      1786                                                        Stotzing Militia Command   AR20-617
+             Awesome AWS-8Q           2029    39  45  1     1605  240  122        80              Stotzing Militia Command    20-383
+43                                   6,657
+                                      744     41  3 4 1.38  2465  200  104        65               Stotzing Militia Recon    AR20-789
+              Tempest TMP-3M          787                                                          Stotzing Militia Recon     20-798
+                                      621                                                          Stotzing Militia Recon     20-873
+        Stalker STK-6M                1242    51  3 4 1.38  2800  263  130        85               Stotzing Militia Recon     20-885
+                                     3,394
+                                      648                   8,107 846  455 290                     Stotzing Militia Support   20-806
+                                      833                                                          Stotzing Militia Support   20-627
+              Tarantula ZPH-2A        833     16  3 4 1.38  1027  72   47         25               Stotzing Militia Support   20-627
+              Hammer HMR-3M           816                                                          Stotzing Militia Support   20-623
+44                                   3,130    24  45  1     787   96   51         30
+               Spider SDR-8M         13,181
+              Hermes II HER-5Sr      95,047   19  3 4 1.38  857   53   51         30
+
+                                              28  45  1     1242  120  67         40
+
+                                                            3,913 341  216 125
+
+          Hunter Light Support Tank           18  45  1     648   96   16         35
+           LRM Carrier (Standard)
+                                              22  45  1     833   48   24         60
+45
+           LRM Carrier (Standard)             22  3 4 1.38  1150  48   24         60
+                 SRM Carrier
+                                              26  3 4 1.38  1126  48   24         60
+
+                                                            3,757 240  88         215
+
+                                                            15,776 1,427 759 630
+
+        Regiment                                            130,179 12,205 5,350 4,750

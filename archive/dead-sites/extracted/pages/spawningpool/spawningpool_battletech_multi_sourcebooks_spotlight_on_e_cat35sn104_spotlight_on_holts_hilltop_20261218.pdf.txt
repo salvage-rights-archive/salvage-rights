@@ -1,0 +1,1170 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN104_Spotlight_On_Holts_Hilltoppers.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn104_spotlight_on_holts_hilltop_20261218.pdf
+TITLE: E-CAT35SN104_Spotlight_On_Holts_Hilltoppers.pdf
+
+Spotlight On:
+
+Holt's Hilltoppers
+
+
+   Holt's Hilltoppers
+
+Introduction                                                                                                                 Credits
+
+   For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                               Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of                            Joshua C. Perian � Ray Arrastia
+enough. Sure, the glory hounds who make the evening tri-vid news are movers and shakers, and
+can change national borders whenever they want, but they're not the only ones. For every Eridani                                    Writing
+Light Horse, there is a house, mercenary or Clan crew with a storied battlefield history just as                               Geoff "Doc" Swift
+spectacular. These are the unit commands that have gone largely unnoticed in the long, bloody
+history of the Inner Sphere, their stories untold or nearly forgotten. Take a closer look at the battles                             Editing
+and events that have shaped the human sphere, and you'll find even two-bit troops like Wilson's                                   Philip A. Lee
+Hussars have made a difference.
+                                                                                                                        BattleTech Line Developer
+   --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                              Brent Evans
+
+How to Use This Book                                                                                                     Assistant Line Developer,
+                                                                                                                         Graphic Design & Layout
+   Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,                                   Ray Arrastia
+and beyond.
+                                                                                                                              AS/SBF/ACS Data
+   The background information contained in the Unit History and Description section gives players                                  Chris Marti
+the unit's history, notable events, tactics, traditions, organization, unique goals, and traits to create
+an unlimited number of BattleTech games, while the Personalities section details some of the unit's                     Factchecking/Playtesting
+more famous, interesting, or notorious members. Each character entry includes additional gameplay                     David Kerber, Joshua C. Perian,
+and scenario-building material, as well as special abilities that set these warriors apart from the
+rank and file. The Personnel Roster offers a complete vehicle listing for the outfit at particular points                Geoff Swift, Chris Wheeler,
+in BattleTech history. The Personnel Roster can be used to create stand-alone games, to weave into                              Patrick Wynne.
+an existing game, or as part of a larger ongoing campaign.
+                                                                                                                                Special Thanks
+   The Mission Tracks section presents key battles that occurred in the unit's history, though they are                  The author would like to thank
+not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign campaigns                    Neal Oldham, Ted Corcovilos,
+should use the Warchest Points (WP) listed in brackets. Each track contains gameplay information,                     Tim Best, and John Gordon. Our
+such as terrain suggestions, weather, and special conditions rules. Each track also contains a list                   gaming group saw the birth of
+of optional features that can be used to enhance your game experience. For the best results, all                      the Hilltoppers. I've been happy to
+players should agree whether to use these bonus features before play.                                                 shepherd them from our multi-year
+                                                                                                                      campaign to canonical mercenary
+   Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO),                             command. I'm proud now to share
+Alpha Strike Companion (ASC), Campaign Operations (CO), and A Time of War (AToW).                                     them with the BT universe as a whole.
+
+   Lastly, Special Command Abilities (p. 83, CO or p. 44, ASC) and Formation Abilities (p. 60, CO or
+p. 147, ASC) for the unit is listed, along with corresponding Alpha Strike cards and unique record
+sheets (if applicable). Special Command Abilities, Special Pilot Abilities, and Formations can be
+used both in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                    JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                                   E-CAT35SN104
+
+�  �2018 The Topps Company Inc. All rights Reserved. Spotlight On: Holt's Hilltoppers,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+Holt's Hilltoppers
+
+Unit History                                                            great opportunity to strike back against their ancestral enemies,
+and Description                                                         but A liaison officer was integrated into their command due to
+                                                                        their youthful status as mercenaries . When the Harloc Raiders
+  Operation GUERRERO was a grand success for the Free Worlds            sent a battalion to eliminate the mercenaries, the Hilltoppers
+League; however, not all citizens of the League were pleased            prepared concealed positions in St. Ives-controlled city they
+with the overt support for their ancestral enemy, the Capellan          were defending. The liaison, however, relayed orders that the
+Confederation. The rebellion on Holt seemed a minor thing at            Hilltoppers were to meet the Raiders in the plains outside the
+the time, not even garnering the notice of the interstellar press       city. Holt initially refused the order but relented when his warriors
+amid the conflagration engulfing the worlds being wrested from          faced arrest from police waiting outside the conference room.
+the Federated Commonwealth.
+                                                                          The battle began with luck seeming to favor the Hilltoppers
+  A battalion of Holt's planetary militia launched a coordinated        once more. Their fighters caught the Raiders unawares and killed
+attack on the Sixth Marik Militia's base of operations. This attack     both the commanding and executive officers with precision
+was not intended to destroy the Sixth or even to drive them off-        bombing runs, at the cost of half the Hilltoppers squadron. This
+planet. Instead, it was to secure enough DropShips to leave Holt,       early loss of command might have turned the tide for a larger
+in protest of the Captain-General's alliance with the Capellans.        force, but the Raiders regrouped and took advantage of their
+The Sixth mauled the poorly equipped militia, however. A                superior numbers. Several Hilltoppers, including the liaison, fell
+handful of 'Mechs and aerofighters were all that survived of            to the enemy. Holt stunned the Raiders when he positioned
+the rebellious battalion. Their attack only managed to secure a         his Nightstar between a fallen comrade and an entire company
+battered Leopard-class DropShip, forcing them to leave some of          of light and medium Raider 'Mechs. He entered a battle frenzy
+their materiel behind.                                                  and downed several Raiders, but the combined firepower of an
+                                                                        entire company was overwhelming. Keeping his feet apparently
+  Months passed before these ragged survivors arrived on                through willpower alone, Holt powered down and requested
+Outreach, using aliases and piloting 'Mechs and fighters with their     terms of surrender, hoping that his comrades would be spared.
+colors and insignia obliterated. So was born Holt's Hilltoppers.        His courageous defense impressed the Raiders enough that they
+                                                                        accepted his surrender, though they charged a heavy ransom.
+  Their small numbers, nonexistent MRBC rating, and lack of             The shattered Hilltoppers limped back to Outreach in defeat.
+advanced equipment left them unemployable in the Inner
+Sphere, so the Hilltoppers were forced to take contracts in the           A surprise awaited the Hilltoppers when they arrived. A small group
+Periphery instead. Several years in service to the New Colony           of Canopian renegades had hijacked not just a DropShip, but also a
+Region garnered the nascent command a reputation for                    JumpShip, in fleeing their homeworld. These warriors remembered
+unconventional defensive tactics, honed in numerous raids by            the Hilltoppers and sought to join the honorable command, caring
+the pirate bands that plagued the region. Both the Magistracy           not a whit that they had just suffered abject defeat.
+of Canopus and the colonists, including the Colonial Marshals
+with whom the Hilltoppers cooperated on many occasions,                   Holt made the best of the situation. The Hilltoppers counted
+looked on the Hilltoppers with great favor for their respectful         almost a 'Mech company and two pairs of aerofighters. More
+behavior and stalwart refusal to give ground to raiders, even           importantly, with transport assets of their own, they possessed
+when outnumbered. During this time, the Hilltoppers techs               true independence. Never again would the Hilltoppers accept
+became adept at modifying their BattleMechs on the fly, as              integrated command from an employer. It was around this time
+proper replacement parts in the Periphery were hard to come by.         that Holt became known as "Chief" rather than any military
+                                                                        rank. His regard for his comrades extended beyond loyalty. The
+  After several years, commanding officer George Holt,                  Hilltoppers were now a tribe. Those seeking to join in the future
+an Amerindian who had taken their homeworld's name in                   would be vetted for selflessness and dedication to the command
+replacement of his own, brought the Hilltoppers back to                 as a whole; glory-seekers were not welcome.
+Outreach. He recruited some new MechWarriors and pilots,
+and the company was hired as an auxiliary force for Operation             A short contract defending Kiamba from the Ghost Bears
+STILETTO. The Hilltoppers performed admirably in their limited          netted Elemental captives who elected to join the Hilltoppers
+engagements on Acamar, improving their reputation among                 rather than be turned over to the Combine. Soon after, the
+potential employers. Fortune seemed to be smiling on the                Hilltoppers became embroiled in the Draconis March's invasion
+Hilltoppers. But in the mercenary world, fortune often switches         of the Draconis Combine during the FedCom Civil War. The
+favor without warning.                                                  Hilltoppers were hired to "protect the assets of Duke James
+                                                                        Sandoval" during the invasion of Ashio. This limited them to
+  The Hilltoppers fought on Warlock against Capellan forces             defending the Robinson Rangers' DropShips, MASH operations,
+during the St. Ives War. The Hilltoppers' founders felt it was a        headquarters, and supplies.
+
+                                                                     2
+
+
+Holt's Hilltoppers
+
+  The Hilltoppers soon had bounties on their heads after they          two of the Hilltoppers' three companies were deployed across
+leveled a number of city blocks to eliminate guerrilla activity.       Portland for various training exercises. Only one company, plus the
+This only motivated the Combine defenders to greater fury when         tanks tasked with base defense, were defending the Hilltoppers
+the Hilltoppers met them in battle. In particular, the Forty-sixth     headquarters. Calderon's Commando dropped a company of
+Dieron Regulars, a formation barely a year old, targeted the           'Mechs and one of fast hovercraft to destroy the base. A secondary
+Hilltoppers for elimination. Matters came to a head when the           goal was to capture any personnel and salvage any usable
+Hilltoppers ambushed and exterminated the scout lances of              materiel in the process, but the pirates discounted the tenacity
+the Forty-sixth's second battalion. Second Battalion's infuriated      of mercenaries. Unlike most units who resorted to work in the
+commander, Chu-sa Harold Nakayama, took his command                    Periphery, the Hilltoppers refused to break and run when the
+company to annihilate the Hilltoppers and destroy the Rangers'         pirates surprised them. Instead, the Hilltoppers sold themselves
+DropShips in the bargain.                                              dearly, refusing to fall before taking at least one pirate with them.
+                                                                       Rather than the Hilltoppers suffering shattered morale, it was the
+  The Hilltoppers waited in ambush positions as the Forty-             pirates who lost their nerve and turned tail to flee. The Hilltoppers
+sixth approached. The canny Combine commander ordered an               controlled the field, and their civilians and base were safe, but half
+artillery bombardment, striking one of the Hilltoppers Elemental       of the defenders had fallen to the pirate onslaught.
+Points. The surviving Elementals broke cover and attacked the
+nearest Combine 'Mech, ruining the ambush. The Hilltoppers
+erupted from concealment and hurled themselves at the enemy.
+A brutal melee broke out. Holt personally challenged the nearest
+Combine MechWarrior to a duel, who happened to be the enemy
+commander. While they blasted one another, the Hilltoppers
+were pounding the Forty-sixth to scrap. When the Hilltoppers
+aerofighters arrived and cut off enemy reinforcements, the
+Combine commander abandoned the duel and ordered a retreat.
+The combined-arms assault ensured only five Regulars, including
+their commander, escaped the carnage.
+
+  Subsequent battles on Ashio cemented the Hilltoppers'
+reputation as excellent defenders. It also showed their utter
+savagery. Executive officer Captain Indrakosit was killed when
+Chu-sa Nakayama shot through his 'Mech's cockpit. The members
+of Indrakosit's lance went berserk and killed every Regular on
+the field that day, save Nakayama himself, who taunted the
+Hilltoppers as he slipped their grasp. It didn't seem to matter
+to him that he had lost three of his own MechWarriors. Killing a
+Hilltopper had apparently been his goal.
+
+  The Rangers' withdrawal from Ashio to Mallory's World ended
+the feud with Nakayama. The Hilltoppers carried away enough
+salvage to triple their strength. Instead of hiring MechWarriors
+immediately, however, Holt took his time and deliberately hired
+only those whose character matched his fellow Hilltoppers. It
+took months, during which time the command took a short-term
+contract on Arboris, followed by a cadre contract with ComStar
+on Filtvelt, since the Com Guards could not spare forces for such
+a distant planet. By late 3067, the Hilltoppers had grown to a
+reinforced battalion of three four-lance companies, and Holt
+accepted a several-year garrison-cadre contract in the Fronc
+Reaches, primarily to ensure that the new members would be
+able to integrate with the Hilltoppers.
+
+  Six months after the Hilltoppers' arrival on Portland, the
+Calderon's Commando pirate band attacked. The goal was not
+to acquire loot but to destroy the potential threat posed by the
+mercenaries. The pirates made use of publicized reports that
+
+                                                                    3
+
+
+Holt's Hilltoppers
+
+Unit Description                                                            alphabetically per the company commander's discretion. The
+                                                                            fourth lance of each company is a lighter, faster lance than the
+  Holt's Hilltoppers are an exceptional defensive command.                  others, serving as either a cavalry or scout lance.
+Whenever the Hilltoppers are the Defender in any battle, they
+may hide up to one-third (round up) of their units even in terrain            Most 'Mechs are uncommon variants, having been modified
+forbidden by the Hidden Units rules (see p. 259, TW) and when the           by the Hilltoppers' excellent techs. Many modifications actually
+scenario does not normally allow Hidden Units. The Hilltoppers              downgrade the units to achieve heat neutrality, weapons
+employ a very deep command hierarchy, with each member of                   standardization, and/or lower repair cost.
+the unit prepared to handle the combat loss of their immediate
+commander. When a lance, company, or battalion commander                      The Hilltoppers insignia, an Amerindian War Lance stabbed
+is killed in battle (not unit destruction in which the commander            into a hill backlit by a rising sun, is placed on the upper right
+survives), the remaining members of that unit (lance, company,              torso of 'Mechs and battlesuits, on the right wing and left tail of
+battalion) go into a frenzy. Every unit will concentrate fire on the        fighters, and on the front right side of vehicles. The Hilltoppers
+enemy unit that killed their commander, to the exclusion of all             paint their units in a quartered scheme. Black is always on the
+other targets unless LOS or range prevents them, until that enemy           upper right and lower left (front right and rear left for vehicles/
+is destroyed. This effect lasts a maximum of 3 turns for lance              fighters). The other quarters are color-coded per the subunit,
+commanders, 4 turns for company commanders, and 5 turns for                 with red for Chief Company, yellow for Champion Company,
+battalion commanders. If Holt is killed, this effect will last for the      blue for Carnivore Company, and green for support units. Fighter
+remainder of the battle, with every enemy unit being so targeted            flights use the colors of the battalion to which they are attached.
+after the first enemy is downed. No surrender is accepted from any          The Hilltoppers eschew kill markers, warning markings, or any
+enemy in a battle if the senior Hilltoppers commander is killed.            other embellishments. This ensures their units have a clean
+Further, because of the command hierarchy, no Hilltoppers unit              appearance, and it also saves considerable time and money. The
+suffers any penalty from losing a commander in a battle.                    Hilltoppers employ neither standard uniforms nor rank insignia.
+                                                                            They also forego most typical military regulations, like requiring
+  The Hilltoppers have a unique rank structure. MechWarriors                salutes, PT, or shined boots.
+begin with no rank, first earning the rank of corporal and
+entering the command structure of the overall command after                   Carnivore Company contains more new members than the
+acquiring five kills. Corporals may command a lance, but sergeant           other two companies combined. Individual lances suffer no
+is normally the minimum rank for this. Each company has one                 penalty, but when the entire company is fighting together, a -1
+sergeant in charge of discipline for that company. The sergeants            Initiative penalty applies.
+answer directly to the lone Hilltoppers sergeant-major, who
+issues punishments for infractions to all non-officers. Lieutenants           The Hilltoppers use medium and heavy aerospace fighters,
+usually command lances, with the most senior Hilltoppers                    arranged into squadrons of two three-fighter flights. Two
+lieutenant named First Lieutenant. The same structure applies to            additional fighters fly in conjunction with the command's
+aerofighter pilots, with "flight" as part of the rank, save that flight     Leopard CV DropShip, making for devastating ground attacks
+lieutenant is the lowest rank. Everyone ranked corporal higher              when so employed.
+is in the command hierarchy. When George Holt is not part of
+the deployment, the commanding officer temporarily takes the                  Support units include battlesuit infantry, combat vehicles,
+surname Holt, and is referred to as "the Holt" rather than by rank.         and the command's transport assets. The battlesuits are the only
+                                                                            support units assigned to forward action, with the rest guarding
+  Each company has a separate command lance bearing                         the Hilltoppers base. The command has excess DropShip
+the company name. Each lance of the company is named                        capacity and a second Invader-class JumpShip, which ensures
+                                                                            all personnel can be transported simultaneously. One Invader
+                                                                            has been retrofitted with lithium-fusion batteries.
+
+                                                                         4
+
+
+Holt's Hilltoppers
+
+Personalities                                                                 Sun Chang
+                                                                              Title/Rank: Corporal
+George Holt                                                                   Born: 3042
+Title/Rank: Chief, Commander of Holt's Hilltoppers
+Born: 3037                                                                      Sun Chang is a Veteran MechWarrior who pilots a Catapult. She
+                                                                              was a member of Laurel's Legion before joining the Hilltoppers.
+  George Holt is an ethnic Amerindian from one of the world Holt's            She brought her entire lance into the mercenary fold as part of a
+tribal groups, which make up about 40 percent of the population.              negotiated surrender on Arboris in December 3064. The Hilltoppers
+He formed the Hilltoppers rather than tacitly support the Capellan            had wiped out the other two lances of her company, leaving her
+Confederation by participating in Operation GUERRERO. To date,                Third Lance all that remained. She and her lancemates hated the
+he has refused all contract offers from the Confederation. Holt               restrictions, suspicion, and surveillance since joining the Capellan
+maintains a grudge toward the Harloc Raiders and has vowed                    Confederation Armed Forces. Rather than die beside those who
+to recover his ancestral Atlas from them one day. Holt's tactical             preferred oppression to the freedom the Legion once enjoyed,
+excellence usually places him at the rear of the Hilltoppers' force,          she and her lance joined the Hilltoppers. The lance was split up
+overseeing the battle. This has the added benefit of making him a             to prevent any sort of infiltration effort, though Chang was given
+long-range terror with his Gauss rifles.                                      command of Apache Lance in Chief Company. As a concession to
+                                                                              their origin, Holt allows them to place their former insignia on the
+  Special Abilities: Chief Holt is a Legendary MechWarrior. He                lower left leg of their 'Mechs.
+possesses the Lucky (3), Range Master (Long), Sharpshooter, and
+Tactical Genius special pilot abilities (see pp. 54-57, ASC). If Holt is        Experience Level: Veteran (3/4)
+present in battle for the Hilltoppers, the command automatically                BattleMech: Catapult
+wins Initiative the first turn. Holt is also able to challenge an enemy
+(the opposing commander, if known) to an honor duel in the                    Ruben Catabas
+following manner: each player rolls 2D6 and subtracts the sum of              Title/Rank: Lieutenant
+their skills (e.g., Gunnery + Piloting). The player with the smaller          Born: 3035
+difference wins the roll; if Holt's player wins, then the duel begins,
+otherwise there is no effect. Once the duel begins, the two units               Ruben Catabas is a founding member of the Hilltoppers. His
+may only fire at each another until one is disabled, killed, or retreats.     Highlander has been beaten down and rebuilt so many times
+This unusual ability also prevents nondueling units from attacking            it's almost brand new. He commands Blackfoot Lance of Chief
+the two duelers while a battle occurs around them. Holt may only              Company. His lance is the company's fire-support lance, sporting
+attempt to begin a duel once per battle.                                      two Awesomes and a Vanquisher in addition to his Highlander.
+                                                                              Catabas claims descent from a Northwind Highlander who grew
+Pongamon Zithisakthanakul                                                     tired of life in the Confederation and retired with his 'Mech to Holt
+Title/Rank: Sergeant-Major                                                    in the Free Worlds League. Catabas inherited the 'Mech and served
+Born: ca. 3043                                                                in the planetary militia. He similarly refused to support actions that
+                                                                              aided the Confederation and joined Holt in going renegade. He's
+  Pongamon "Z-Man" Zithisakthanakul is an Elite MechWarrior.                  been a stalwart, if unambitious, MechWarrior for the command. His
+Horrible burn scars are evidence of a cockpit fire that nearly                position in the hierarchy is due to seniority rather than outright skill,
+claimed his life. He joined the Hilltoppers in 3063, after appearing          though he is no slouch.
+on Outreach in a Turkina. No one knows how he acquired the
+OmniMech. He simply smirks when someone asks. He keeps it in                    Experience Level: Veteran (3/3)
+the B configuration, though the maintenance costs and replacement               BattleMech: Highlander
+parts are more than any other Hilltoppers unit. Holt had to locate
+and hire skilled technicians to maintain the Turkina. Z-man is part of
+Chief Lance and has appointed himself Holt's personal bodyguard.
+He refuses promotion to any officer rank. He oversees training and
+discipline for all non-officers in the Hilltoppers.
+
+                                                                           5
+
+
+Holt's Hilltoppers
+
+Donald "Saint" Valentine                                                       Osaka Silver
+Title/Rank: Major                                                              Title/Rank: None
+Born: 3039                                                                     Born: 3049
+
+  Former Solaris fighter Donald Valentine is an elite MechWarrior.               Osaka Silver is a regular MechWarrior and the youngest member
+Joining the Hilltoppers forced him to learn to fight as part of a              of the Hilltoppers. The daughter of a Draconis March MechWarrior
+unit rather than on his own. Even after several years, though, he              and a Combine merchant, she was unwelcome in both parents'
+sometimes lapses into solo combat mode. This has not affected his              native realms. Despite being naturally skilled as a MechWarrior,
+command as yet, but Holt has expressed concern. Valentine earned               the Draconis March refused academy admission. Instead, she
+his nickname not for any romantic sensibilities, but for a massacre            was instructed in the basics by her father. When he was killed on
+he perpetrated on 14 Feb 3064. The Hilltoppers were with the First             Ashio, she sought out the Hilltoppers to recover his Thunderbolt.
+Robinson Rangers in the Heshial Cont on Ashio when the Combine                 They stunned her by offering her a position in the command.
+sent chain-gang infantry into the fight. These unarmored troops                She accepted and immediately had a family that ignored the
+were dying more from the corrosive rain than from Hilltoppers                  circumstances of her heritage. The nineteen-year-old is learning
+weapons. Valentine, in a moment of mercy, charged into the middle              quickly from Major Valentine as part of his command lance. She
+of an entire battalion of infantry and killed them all with his Axman's        has adapted well to the Fronc Reaches, especially Portland where
+autocannon. Valentine's total kills (of all unit types) is more than any       the Hilltoppers are all respected despite being mercenaries.
+other Hilltopper, even Chief Holt.
+                                                                               Irina Tripolskaya
+  Special Rules: Major Valentine possesses the Fist Fire and Melee             Title/Rank: Flight Captain, Commander of Hilltopper Aerospace
+Specialist special pilot abilities (see pp. 53 and 54, ASC, respectively).     Assets
+He excels at fighting infantry. He may target infantry directly when           Born: 3036
+they are inside buildings. He ignores To-hit modifiers for infantry
+dispersal (like the +1 for a battlesuit squad) and triples autocannon            Irina Tripolskaya is an elite fighter pilot who was born and
+and pulse laser damage against unarmored infantry in open terrain.             raised in the Magistracy of Canopus. She was a prized aerospace
+When leading a company or lance, the Hilltoppers player must                   pilot, but a dispute with her commanding officer escalated into
+roll 2D6 before rolling Initiative each turn. On a result of 2 or 12,          violence. Rather than stay and face court-martial and disgrace,
+Valentine operates independently and must roll a separate Initiative           she led her supporters, including her MechWarrior brother, out of
+from the rest of his company, which then receives a -1 Initiative              the Magistracy. They took with them their command's JumpShip
+penalty. During these turns, Valentine must move closer to and                 and its new DropShip. These were renamed Pride of Hardcore and
+attack the enemy nearest him at the start of the turn. He will attack          Vixen-Bound. With just a handful of warriors, Irina sought to join
+this enemy to the exclusion of all others until it is destroyed or until       the Hilltoppers, having fought alongside them in the New Colony
+the pre-Initiative roll is not a 2 or 12.                                      Region several years earlier. Holt placed her in command of all
+                                                                               aerospace assets for the Hilltoppers. She is third in command of
+Thomas "Scarface" Boyd                                                         the entire unit, though she usually defers ground command to
+Title/Rank: First Lieutenant                                                   the ranking officer there. Her Lightning is always seen leading the
+Born: 3038                                                                     Hilltoppers formation in combat.
+
+  Thomas Boyd is one of the founders of the Hilltoppers. His                   Sergei Tripolskaya
+Flashman has been downed more times than anyone can count,                     Title/Rank: Captain
+but the Hilltoppers' techs always get it back into service. The deep           Born: 3040
+gouges and other damage absorbed during the 'Mech's many falls
+earned Boyd his nickname "Scarface." His efforts to place the blame              Sergei Tripolskaya is a Veteran MechWarrior and Flight Captain
+on a faulty gyro fall short, since the techs replaced it outright after        Irina Tripolskaya's brother. He soon became a lance commander
+Ashio. Boyd commands Brawl Lance of Champion Company. His                      during the fighting on Ashio. There was initially friction to an
+lancemates maintain a pool before every battle, betting on how                 "outsider" commanding veteran Hilltoppers. Sergei put those fears
+many times Boyd will fall in the coming fight. Boyd is the senior              to rest with his singular dedication to the MechWarriors under his
+lieutenant in the Hilltoppers.                                                 command. When the command expanded after Ashio, his lance
+                                                                               command became a company command. His Hunchback is one of
+  Experience Level: Elite (2/2)                                                the lighter 'Mechs in Carnivore Company. Unlike Holt and Valentine,
+  BattleMech: Flashman                                                         Sergei prefers mobility and is drilling Carnivore Company on
+                                                                               coordinated maneuvers rather than ambush tactics. He sometimes
+                                                                               grows overly concerned that the command's Fronc Reaches
+                                                                               deployment puts him and his sister too close to their former home,
+                                                                               where they are considered criminals.
+
+                                                                            6
+
+
+Holt's Hilltoppers
+
+L. L. Gresco                                                              John "Hammer" Hamrahan
+Title/Rank: Sergeant                                                      Title/Rank: First Flight Lieutenant
+Born: 3042                                                                Born: 3039
+
+  Veteran MechWarrior L. L. Gresco commands Cheetah Lance in                Veteran fighter pilot John Hamrahan is one of the founding
+Carnivore Company. His Argus is the slowest in his lance but is still     members of the Hilltoppers. When Flight Captain Tripolskaya
+faster than the other 'Mechs in the company. He guards the faster         replaced him as aerospace commander, he took it in stride. This
+light 'Mechs as they recon enemy positions or hunt enemy scouts. He       lack of ego sets Hamrahan apart from most aerojocks. His focus is
+joined the Hilltoppers before Ashio and distinguished himself when        never on personal glory or rivalries. He does all he can to ensure
+Captain Indrakosit, Holt's XO, was killed. Gresco assumed command         his comrades make it home alive. When he refused to abort an
+of the lance and systematically killed three enemy MechWarriors in        attack run on Ashio, he was shot down by enemy fighters, but
+retribution. He still regrets the enemy commander's escape from           he completed his run before ejecting from his crippled Lucifer.
+that battle. Gresco is a hard drinker between contracts, but he stays     He was hospitalized for over a month thanks to the rough, low-
+clean and sober while the Hilltoppers are on a mission. He likes          altitude landing, but his fellow Hilltoppers will never forget his
+the command's new homeworld Portland enough that he bought                selfless dedication. He is called "Hammer" for his pinpoint bombing
+a patch of forest where he plans to build a cabin. Garrison life is       accuracy, even though wingman Stan "Anvil" Kettle was killed on
+wearing on him though, which led to him regularly volunteering            Warlock. He is Flight Captain Tripolskaya's deputy. He commands
+his lance for training across Portland's continents.                      Clothyard Flight which operates with Dart Flight as the nominal
+                                                                          second squadron of Hilltoppers fighters. He likes his new Eagle, but
+                                                                          laments losing his grandfather's Lucifer on Ashio.
+
+                                                                            Special Rules: First Flight Lieutenant Hamrahan possesses the
+                                                                          Ground-Hugger and Maneuvering Ace special pilot abilities (see
+                                                                          pp. 53 and 54, ASC, respectively). He is a ground-attack specialist,
+                                                                          gaining a -1 To-hit modifier on all strike and dive-bombing
+                                                                          attacks, and a -2 on all strafe and altitude bombing attacks. He
+                                                                          also ignores the first damage-induced control roll resulting from
+                                                                          enemy fire taken while making a ground attack. Enemy fighters
+                                                                          attacking him from the rear while he is making a ground attack
+                                                                          suffer a +1 To-hit modifier.
+
+                                                                          Jonathan
+                                                                          Title/Rank: Lieutenant, Commander of Hilltoppers Battlesuit Assets
+                                                                          Born: 3043
+
+                                                                            Jonathan is a veteran Elemental who led two Points to join the
+                                                                          Hilltoppers after then-Captain Holt challenged their commander
+                                                                          to single combat and killed him on Kiamba after the Hilltoppers
+                                                                          destroyed the other three Points in Jonathan's Star. He commands
+                                                                          Asp Point and is still seeking to make amends for springing the
+                                                                          ambush against the Forty-sixth Dieron Regulars too soon on
+                                                                          Ashio. Jonathan's Point usually mounts onto Sergeant-Major
+                                                                          Zithisakthanakul's Turkina and thus operates with Chief Holt's
+                                                                          command lance. Jonathan has requested to take the surname Holt,
+                                                                          in the manner that Clan bondsmen sometimes receive the surname
+                                                                          of their new Clan. His fellow former Ghost Bears and the former
+                                                                          Diamond Sharks in the Hilltoppers' other Elemental Point have not
+                                                                          echoed this desire.
+
+                                                                       7
+
+
+Holt's Hilltoppers
+
+Personnel Roster                                                  Battlesuit Forces
+                                                                       Asp, Veteran, Elemental Point
+Civil War Era                                                          Boa, Veteran, Elemental Point
+
+Holt's Hilltoppers                                                Aerospace Assets
+                                                                    Arrow Flight
+'Mech Company                                                          Flight Captain Irina Tripolskaya, Elite, Lightning
+  Chief Lance                                                          Lloyd Wulf, Regular, Lightning
+     Chief George Holt, Heroic, Nightstar                              Ben Tripp, Regular, Lightning
+     Sergeant-Major Pongamon Zithisakthanakul, Elite, Turkina
+     Corporal Ruben Catabas, Veteran, Highlander                    Bolt Flight
+     Benn Koai, Veteran, Awesome                                       First Flight Lieutenant John"Hammer"Hamrahan, Veteran, Eagle
+                                                                       Rob Newhouse, Elite, Thunderbird
+  Crusher Lance                                                        Stan Kettle, Veteran, Lucifer
+     First Lieutenant Anunt Indrakosit, Veteran, BattleMaster
+     Lieutenant Sergei Tripolskaya, Veteran, Hunchback              Spacecraft
+     Corporal Ernst Klinkert, Elite, Gallowgas                         Vixen-Bound, Regular, Overlord-class DropShip
+     Sergeant Timothy O'Callaghan, Veteran, Starslayer                 Hilltop, Regular, Union-class DropShip
+                                                                       Lucky Roll, Regular, Leopard CV DropShip
+  Champion Lance                                                       Pride of Hardcore, Regular, Invader-class JumpShip
+     Lieutenant Donald Valentine, Elite, Axman
+     Sergeant Alva Kinkade, Elite, Axman
+     Thomas Boyd, Veteran, Flashman
+
+                                                               HQ
+
+     MVO H H
+
+                   A
+              HM
+
+MVO  MVO                                                           MH
+
+                                                               8
+
+
+Holt's Hilltoppers
+
+Jihad Era                                                         Carnivore Company
+                                                                    Carnivore Lance
+'Mech Assets                                                           Captain Sergei Tripolskaya, Veteran, Hunchback
+Chief Company                                                          Newton Clark, Regular, Rifleman
+                                                                       Maria Arkady , Regular, Vindicator
+  Chief Lance                                                          Ganesh Subramanian, Elite, Guillotine
+     Chief George Holt, Legendary, Nightstar
+     Sergeant-Major Pongamon Zithisakthanakul, Elite, Turkina       Akita Lance
+     Isaac Baxter, Veteran, Masakari                                   Corporal Lily Peace, Veteran, Gallowglas
+     William Nichols, Regular, BattleMaster                            Sally Deem, Regular, Tempest
+                                                                       Bruce Howell , Regular, War Dog
+  Apache Lance                                                         Nan Li, Veteran, Caesar
+     Corporal Sun Chang, Veteran, Catapult
+     Raymond Zemel, Regular, Black Knight                           Badger Lance
+     William Bender, Elite, Catapult                                   Corporal Roberto Gamble, Veteran, Swayback
+     Owen Marion, Regular, Penetrator                                  Lin Ma, Veteran, Hunchback
+                                                                       John Horton, Elite, Blackjack
+  Blackfoot Lance                                                      Oscar Hoffa, Regular, Enforcer
+     Lieutenant Ruben Catabas, Veteran, Highlander
+     Sergeant Benn Koai, Veteran, Awesome                           Cheetah Lance
+     Scott Azusa, Regular, Awesome                                     Sergeant L. L. Gresco, Veteran, Argus
+     Nancy Pendleton, Regular, Vanquisher                              Madison Price, Veteran, Phoenix Hawk
+                                                                       Carl Pizzuti, Regular, Javelin
+  Crow Lance                                                           Randy Horn, Elite, Firestarter
+     Corporal Dale Morrison, Veteran, Argus
+     Wolfgang Haney, Regular, Grand Dragon                        Battlesuit Forces
+     Levon Gazarian, Regular, Grand Dragon                             Asp, Veteran, Elemental Point
+     Marina Gillespie, Veteran, Grand Dragon                           Boa, Veteran, Elemental Point
+                                                                       Copperhead, Regular, Elemental Point
+Champion Company
+  Champion Lance                                                  Aerospace Assets
+     Major Donald "Saint"Valentine, Elite, Axman                    Arrow Flight
+     Gayle Thibedeaux, Veteran, Axman                                  Flight Captain Irina Tripolskaya, Elite, Lightning
+     Osaka Silver, Regular, Thunderbolt                                Lloyd Wulf, Veteran, Lightning
+     Albert Turley, Veteran, Black Knight                              Ben Tripp, Veteran, Lightning
+
+  Assault Lance                                                     Bolt Flight
+     Sergeant Ernst Klinkert, Elite, Atlas                             Flight Lieutenant Joseph Kiniry, Veteran, Lucifer
+     Kimiko Nishikawa, Regular, Hatamoto-Chi                           Juan Martinez, Regular, Lucifer
+     Shirley Knight, Veteran, Hatamoto-Chi                             Carolyn Blake, Elite, Thunderbird
+     Haresh Gilnani, Regular, Phoenix Hawk
+                                                                    Clothyard Flight
+  Brawl Lance                                                          First Flight Lieutenant John "Hammer" Hamrahan, Elite, Eagle
+     First Lieutenant Thomas "Scarface" Boyd, Elite, Flashman          Rob Newhouse, Elite, Thunderbird
+     MaryAmy McGwire, Veteran, Perseus                                 Christopher Zeigler, Veteran, Lucifer
+     Fox Greycloud, Regular, Cyclops
+     Lori Wynstock, Elite, Warhammer                                Dart Flight
+                                                                       Flight Lieutenant Julia Valenzula, Veteran, Stingray
+  Crush Lance                                                          Srinivas Malliahgari, Regular, Stingray
+     Sergeant Timothy O'Callaghan, Veteran, Starslayer                 Web Roman, Veteran, Thunderbird
+     Phillip Ligon, Regular, Wolverine
+     Mei Sang, Veteran, Enforcer                                    Enfilade Flight
+     Drucilla Fuson, Veteran, Enforcer                                 Flight Lieutenant Pete Mattingly, Veteran, Stuka
+                                                                       Horst Steiner-Richtofen, Regular, Stuka
+
+                                                               9
+
+
+Holt's Hilltoppers
+
+  Spacecraft                                                                Command
+     Vixen-Bound, Regular, Overlord-class DropShip                    Hierarchy, 3068
+     Indrakosit, Regular, Union-class DropShip
+     Lucky Roll, Regular, Leopard CV-class DropShip                   1. Chief George Holt
+     Bounty, Regular, Buccaneer-class DropShip                        2. Major Donald "Saint"Valentine
+     Kettle, Regular, Condor-class DropShip                           3. Flight Captain Irina Tripolskaya
+     Home Guard, Regular, Triumph-class DropShip                      4. Captain Sergei Tripolskaya
+     Pride of Hardcore, Regular, Invader-class JumpShip               5. First Lieutenant Thomas
+     Arboris' Glory, Regular, Invader-class JumpShip
+                                                                            "Scarface" Boyd
+Base Defense                                                          6. First Flight Lieutenant John
+  Aegis Lance
+     Steve Collins, Veteran, Demolisher                                     "Hammer" Hamrahan
+     Jorge Bretto, Regular, Demolisher                                7. Lieutenant Ruben Catabas
+     Rojas Sampson, Regular, Demolisher                               8. Flight Lieutenant Julia Valenzula
+     Lucius "the Bald" Dameron, Regular, Demolisher                   9. Flight Lieutenant Joseph Kiniry
+                                                                      10. Lieutenant Jonathan
+  Bulwark Lance                                                       11. Sergeant-Major Pongamon
+     Bronson Jardon, Regular, Demolisher
+     Celia Roberts, Regular, Demolisher                                     Zithisakthanakul
+     Ruby "Silverlocks" Butler, Regular, SRM Carrier                  12. Sergeant Benn Koai
+     Barlow Brubaker, Regular, SRM Carrier                            13. Sergeant Ernst Klinkert
+                                                                      14. Sergeant L.L. Gresco
+  Citadel Lance                                                       15. Sergeant Timothy O'Callaghan
+     Halberd Repton, Veteran, LRM Carrier
+     Frankie "Fastlane" Booker, Regular, LRM Carrier                      M
+     Nate Witczak, Regular, LRM Carrier
+     Bob Sekrett, Regular, LRM Carrier
+
+                                                          HQ
+
+Paramedics
+     Diamondback, Regular, IS Standard squad
+     Sidewinder, Veteran, Cavalry VTOL
+
+                                                        H
+
+H       A                                                     H       HM H
+                                                                          MM
+
+            AH
+        AH
+
+AH                                                                HM
+    MH                                                        MH
+
+        10
+
+
+Holt's Hilltoppers
+
+RUINOUS AMBUSH                                                                                       The Hilltoppers were hired to defend
+                                                                                                  the First Robinson Rangers' landing
+GAME SETUP                                                                                        zone and DropShips during the invasion
+                                                                                                  of the Draconis Combine. The Combine
+  Recommended Terrain: Urban Ruins                                                                defenders of Ashio were fanatical.
+  Arrange at least two maps with their long edges touching. Defender chooses one edge as          Elements of the Forty-sixth Dieron
+their home edge, with opposite edge being the Attacker's home edge. Defender places 2D6           Regulars sought to end the invasion by
++ 10 buildings (half are Heavy, the rest Medium) on the map; all have been reduced to rubble.     threatening the invaders' DropShips.
+                                                                                                  Only the Hilltoppers stood between
+Attacker                                                                                          the DropShips and the enemy. The
+  Recommended Forces: Forty-sixth Dieron Regulars                                                 defenders concealed themselves in the
+  Attacker consists of Second Battalion's BattleMech command company, comprised of one            rubble of a residential district that had
+                                                                                                  been leveled to quell incessant guerrilla
+Assault lance, one Heavy Lance, and one Medium Lance (see Spotlight On: Nakayama's Blood          attacks. The Regulars closed in while the
+for specifics of this command). Attacker enters via their home edge on Turn 1. Attacker has one   hidden warriors waited for Chief Holt's
+O-Bakemono (see pp. 150-151, Technical Readout: 3058) in its force. Player must designate one     order to spring their ambush.
+unit as battalion commander Chu-sa Harold Nakayama but may keep secret from Defender
+which unit this is. Attacker must have all units at least 10 hexes from their home edge before    SITUATION
+launching any artillery attacks.
+                                                                                                  Outskirts of Iscariot
+Defender                                                                                          Rhodesia
+  Recommended Forces: Holt's Hilltoppers                                                          Ashio, Draconis Combine
+  Defender consists of 11 'Mechs and two Points of Clan Elementals. Defender's entire force       22 November 3063
+
+begins the battle as Hidden Units (see p. 259, TW) placed within 15 hexes of their home edge.        The Forty-sixth Dieron Regulars
+All BattleMechs reduce armor by one-fifth in each location (except head, which is undamaged),     are advancing through a ruined
+and reduce all ammunition by one-fourth, to reflect prior combat. Defender must designate         residential area. The Hilltoppers are
+one unit as Chief George Holt. See the Unit Description and Personnel sections for special rules  concealed in the rubble, waiting for
+for Holt and the Hilltoppers.                                                                     the right moment to strike.
+
+WARCHEST
+
+  Track Cost: 500
+
+Optional Bonuses
+  +200 Air Power. The enemy has a squadron of bomb-laden aerospace fighters. (This bonus may apply multiple times, multiplied by the
+
+number of squadrons used.)
+  +200 Bombardment. The enemy has 4 Long Toms (Gunnery Skill 3) one map away; each has 2 rounds of high-explosive ammo; enemy
+
+gets five pre-sighted hexes, which must be secretly determined before play begins (see p. 180, TO).
+
+OBJECTIVES
+
+  1. Time is Critical (Attacker Only)! Attacker must exit units off Defender's home edge before Turn 13. [100 per unit]
+  2. Slow Them Down (Defender Only)! Defender must prevent Attacker's units from exiting via Defender's home edge before Turn 13.
+[100 per unit not exited]
+  3. Reap the Rewards (Defender Only). Defender must cripple (not destroy) Attacker's 'Mechs for later salvage. [100 per 'Mech]
+  4. Drive Them Away (Attacker Only). Attacker must destroy/cripple or force withdrawal of Defender's units. [100 per unit]
+
+11
+
+
+                   Holt's Hilltoppers
+
+SPECIAL RULES
+
+  The following rules are in effect for this track:
+Forced Withdrawal
+
+  Both sides are operating under Forced Withdrawal rules (see p.
+258, TW).
+Mines
+
+  Defender places 1D6 command-detonated minefields (see p. 209,
+TO) anywhere on the map. These may be detonated at any time as
+long as any defending unit has LOS to the minefield hex.
+Honor Duel
+
+  Chief Holt may challenge one enemy to an honor duel in this
+battle. See Special Rules for Holt, p. 5.
+Frenzy
+
+  If any Hilltoppers commander (Holt, or either lance commander)
+is killed, that commander's subordinates go into a frenzy. (See Unit
+Description, p. 4.)
+
+AFTERMATH
+
+  The Hilltoppers lay in wait as the Regulars advanced. A lucky
+artillery strike on Hilltoppers Elementals sprang the ambush too
+soon. Units fell on both sides before Chief Holt challenged Chu-sa
+Nakayama to a duel. The two engaged in single combat while the
+battle raged around them. Holt was close to defeat when Hilltoppers
+fighters arrived and prevented Combine reinforcements from joining
+their comrades. This swung the momentum against Nakayama, who
+lost honor by retreating his forces before the duel could conclude.
+The battle became pointless when the Hilltoppers accompanied the
+First Robinson Rangers out of Iscariot, though Nakayama swore a
+blood oath to avenge his dishonor.
+
+                                            12
+
+
+                           Holt's Hilltoppers
+
+NO PLACE LIKE HOME
+
+GAME SETUP                                                                                        he continent of Riverland. Holt Village
+                                                                                               sprang up around the new arrivals,
+  Recommended Terrain: Scattered Woods, Scattered Lakes                                        with locals offering services to the
+  Arrange two maps with their short edges touching. Defender chooses one edge as their         mercenaries while benefiting directly
+home edge, with the opposite edge being the Attacker's. Before Turn 1, all Defender units are  from their protection. The Hilltoppers
+placed on the map within 8 hexes of their home edge. Attacker enters via their home edge       had barely settled into their new home
+on Turn 1. Defender places 15 single-hex, level 1 Medium (CF 40) buildings on the map to       when the Calderon's Commando pirate
+represent Holt Village; each building must be within 2 hexes of another building.              band paid them a visit.
+
+Attacker                                                                                       SITUATION
+  Recommended Forces: Calderon's Commando
+  Attacker consists of one company of Calderon's Commando medium and heavy 'Mechs and          Holt Village
+                                                                                               Riverland, Portland
+one company of hovertanks. The lowest allowable Walking/Cruising MP of these units is 5.       Fronc Reaches
+                                                                                               13 March 3068
+
+Defender                                                                                          Two of the Hilltoppers 'Mech
+  Recommended Forces: Holt's Hilltoppers                                                       companies are on maneuvers on the
+  Defender consists of one reinforced company (16 'Mechs) of Holt's Hilltoppers (player may    continents of Medina and Timberland,
+
+choose any of the three companies to use for this track) and two lances of tanks. The tanks    leaving just one company and the
+
+must remain within 10 hexes of their home edge.                                                command's support units to defend
+                                                                                               their new home against a Calderon's
+
+WARCHEST                                                                                       Commando pirate raid. The pirates
+                                                                                               intend to show the mercenaries who
+
+Track Cost: 500                                                                                holds the real power in the Reaches.
+
+Optional Bonuses
+
++250 Uneven Odds. Double the size of enemy's vehicle force.
+
++500 Overwhelmed. Increase size of enemy's 'Mech force by 50 percent.
+
++200 Suited up for Battle. Enemy force includes 1D6/2 battlesuit units (Elemental Points for Hilltoppers, Inner Sphere Standard squads
+
+for Calderon's Commando).
+
+OBJECTIVES
+
+  1. Base Assault (Attacker Only)! Attacker must exit units off Defender's home edge, thus attacking the base directly. [100 per unit]
+  2. Base Defense (Defender Only)! Defender must prevent Attacker's force from exiting via Defender's home edge. [100 per unit killed/
+crippled/withdrawn]
+  3. Punish the Locals (Attacker Only). Destroy the buildings in Holt Village. [100 per destroyed building]
+  4. Protect the Village (Defender Only). Defender must prevent destruction of the buildings in Holt Village. [100 per building not
+destroyed]
+
+                                                             13
+
+
+Holt's Hilltoppers
+
+SPECIAL RULES                                                                  Frenzy
+                                                                                 If any Hilltoppers commander (Holt, or company or lance
+  The following rules are in effect for this track:
+                                                                               commander) is killed, that commander's subordinates go into a
+Forced Withdrawal                                                              frenzy. (See Unit Description, p. 4.)
+  The Attacker is operating under Forced Withdrawal rules (see p.
+                                                                               AFTERMATH
+258, TW). The Defender will not retreat.
+                                                                                 The pirate attack surprised the Hilltoppers. Even a reinforced
+Retreat                                                                        company would be hard pressed to withstand such a sudden, fast
+  The Attacker will retreat if half the starting force (in total numbers)      attack by experienced pirates. It was the Hilltopper support units
+                                                                               that saved the day. While the 'Mechs scrambled to meet the raiders,
+is crippled, destroyed, or forced to withdraw and the Defender                 the tanks took up defensive positions and waited for the pirates to
+outnumbers the remaining Attacker units in the End Phase of any                get in range. Devastating firepower from Hilltoppers Demolishers
+turn. Retreat requires only moving toward the Attacker's home edge             crippled or destroyed the first units to close the distance. The
+each turn and exiting via their home edge that turn, if possible.              crews fought on despite withering pirate firepower. Half the 'Mech
+Retreating units may still engage any targets they wish. If during this        company was destroyed, each MechWarrior refusing to abandon
+time the Defender loses enough units that the Attacker is no longer            their base, taking a similar toll on the raiders. Losing so many units
+outnumbered, the retreat may be called off in the End Phase. Retreat           so suddenly threw the pirates into a panic. As the pirates retreated,
+will resume if the necessary condition recurs in any End Phase. Units          though, they vented their anger on Holt Village, leveling most of the
+that retreat off the map may not reenter even if a retreat is called off.      buildings before returning to their DropShips.
+
+                                                                           14
+
+
+                                    Holt's Hilltoppers
+
+                                Total Warfare / Alpha Strike Special Command Abilities
+
+                                                Camouflage, Esprit de Corps, Off-Map Movement, Tactical Experts (Hidden Units)
+
+Formation                                       Strategic Battleforce Formation
+
+Holt's Hilltoppers (Civil War)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                           BM  3  4   1   4   1   5  6  3   151 OMNI1,CAR10
+
+Chief Lance                     Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Crusher Lance
+Champion Lance                  BM  4  3   1   NA  1 21 7 7 5 2  64 OMNI1
+Battlesuits
+                                BM  3  4   1   NA  1 16 5 5 2 3  40 FLK1/0
+Formation
+                                BM  3  4   1   NA  1 11 5 4 0 2  34 FLK1/0
+Holt's Aerospace (Civil War)
+                                BA  1  3   2   3   2   3210 3    13 CAR10,MEC
+Units
+                                Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Arrow Flight
+Bolt Flight                     AS  2  5a  NA  NA  2   4  6  3   58 BOMB5,FUEL20
+
+Formation                       Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Chief Company (Jihad)           AS  2  6a  NA  NA  2 10 4 4 0 3  26 BOMB2,FUEL20
+
+Units                           AS  3  5a  NA  NA  2 14 5 4 2 3  32 BOMB3,FUEL20,PNT1
+
+Chief Lance                     Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Apache Lance
+Blacvkfoot Lance                BM  4  4   1   NA  1   5  6  3   222 OMNI2
+Crow Lance
+                                Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Formation
+                                BM  4  4   0   NA  1 21 8 8 6 2  67 OMNI2
+Champion Company (Jihad)
+                                BM  3  4   2   NA  1 15 5 6 4 3  47 IF1
+Units
+                                BM  4  3   0   NA  1 22 5 5 5 4  61 ECM
+Champion Lance
+Assault Lance                   BM  3  6   0   NA  2 12 3 4 2 4  47 IF1,PRB
+Brawl Lance
+Crush Lance                     Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Formation                       BM  3  4   2   NA  1   5  6  3   201 OMNI1
+
+Carnivore Company (Jihad)       Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Units                           BM  3  4   1   NA  1 15 6 6 2 3  47 FLK1,PRB
+
+Carnivore Lance                 BM  3  4   2   NA  1 17 6 6 4 3  59 MHQ1,TAG
+Akita Lance
+Badger Lance                    BM  3  4   0   NA  1 18 7 6 4 3  53 IF1,OMNI1
+Cheetah Lance
+                                BM  2  5   3   NA  2 12 4 4 2 3  42 FLK1/1
+Formation
+                                Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Base Defense (Jihad)
+                                BM  3  5   1   NA  2   4  6  3   170
+Units
+                                Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Aegis Lance
+Bulwark Lance                   BM  3  4   1   NA  1 13 5 4 1 3  41 FLK1
+Citadel Lance
+Battle Armor Force              BM  3  4   1   NA  1 14 6 6 3 4  49 ECM
+
+                                BM  2  4   1   NA  1 14 6 5 1 3  39
+
+                                BM  2  6   2   NA  2 10 4 4 2 3  41 IF1,PRB,RCN
+
+                                Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+                                CV  3  3   0   NA  1   7  7  4   119
+
+                                Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+                                CV  4  3   0   NA  1 13 5 5 0 4  36 FLK5
+
+                                CV  4  3   0   NA  1 10 7 7 0 4  35 FLK3
+
+                                CV  3  3   0   NA  1   7344 4    29 IF4
+
+                                BA  1  3   2   NA  2   4310 3    19 CAR15,MEC
+
+                                                   15
+
+
+                                    Holt's Hilltoppers
+
+Formation                                       Strategic Battleforce Formation
+
+Arrow Squadron (Jihad)          Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                           AS  2  5a  NA  NA  2   4  6  3   60 BOMB4,FUEL20
+
+Arrow Flight                    Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Bolt Flight
+                                AS  2  6a  NA  NA  2 10 4 4 0 3  26 BOMB2,FUEL20
+Formation
+                                AS  2  5a  NA  NA  2 15 4 3 2 3  34 BOMB2,FUEL20,PNT1
+Clothyard Squadron (Jihad)
+                                Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Units
+                                AS  3  5a  NA  NA  2   4  6  3   60 BOMB4,FUEL20
+Clothyard Flight
+Dart Flight                     Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Combat Team                     AS  3  5a  NA  NA  2 14 4 4 2 2  32 BOMB3,FUEL20,PNT1
+
+Holt's Hilltoppers (Civil War)  AS  2  5a  NA  NA  2 11 4 4 3 3  28 BOMB2,FUEL20
+Holt's Aerospace (Civil War)
+Chief Company (Jihad)                      Abstract Combat System Combat Teams
+Champion Company (Jihad)
+Carnivore Company (Jihad)       Type Size Move JUMP T. Move TMM Arm S M L Skill PV Combat Team Specials
+Base Defense (Jihad)
+Arrow Squadron (Jihad)          BM  3  4   1   4   1 17 6 6 2 3  50 CAR10,FLK,OMNI1
+Clothyard Squadron (Jihad)
+                                AS  2  5a  NA  NA  2   8331 3    19 BOMB2,FUEL20
+
+                                BM  4  4   1   NA  1 23 7 8 6 3  74 OMNI2
+
+                                BM  3  4   2   NA  1 21 8 7 4 3  67 FLK
+
+                                BM  3  5   1   NA  2 17 7 6 2 3  57
+
+                                CV  3  3   0   NA  1 11 6 6 2 4  40 FLK
+
+                                AS  2  5   NA  NA  2   8321 3    20 BOMB2,FUEL20
+
+                                AS  3  5   NA  NA  2   8332 3    20 BOMB2,FUEL20
+
+                                                   16
+
+
+        Holt's Hilltoppers (CW ERA)
+                     Chief Lance
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run; Chief Lance adds Tactical Adjustmentsif included in a Force
+Formation: Assault Lance (CO p. 61, ACS p. 151)
+George Holt (Nightstar) Special Pilot Abilities: Prior to the beginning of play, assign six points of SPAs to Holt from among the
+
+     following: Lucky (3), Range Master (Long), Sharpshooter, and Tactical Genius
+BV: 10,259 (Not adjusted for Skill Ratings)
+PV: 278 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+        Holt's Hilltoppers (CW ERA)
+                   Crusher Lance
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run
+Formation: (Battle) Heavy Lance (CO p. 63, ACS p. 151)
+BV: 6,010 (Not adjusted for Skill Ratings)
+PV: 175 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+        Holt's Hilltoppers (CW ERA)
+                  Champion Lance
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run
+Formation: Heavy Striker Lance, understrength (CO p. 66, ACS p. 151)
+BV: 4,228 (Not adjusted for Skill Ratings)
+PV: 137 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+        Holt's Hilltoppers (CW ERA)
+                BattleSuit Forces
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run
+Formation: None
+BV: 664 (Not adjusted for Skill Ratings)
+PV: 38 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+        Holt's Hilltoppers (CW ERA)
+              Aerospace Squadron
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run
+Formation: Strike Squadron (CO p. 68, ACS p. 155)
+BV: 8,106 (Not adjusted for Skill Ratings)
+PV: 212 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this squadron only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+       Chief Lance - CHief COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units); Chief Lance adds Tactical
+     Adjustments if included in a Force
+
+Formation: Command Lance (CO p. 63, ACS p. 153)
+George Holt (Nightstar) Special Pilot Abilities: Prior to the beginning of play, assign six points of SPAs to Holt from among the
+
+     following: Lucky (3), Range Master (Long), Sharpshooter, and Tactical Genius
+BV: 11,370 (Not adjusted for Skill Ratings)
+PV: 294 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+     Apache Lance - CHief COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Battle Lance (CO p. 62, ACS p. 150)
+BV: 6,163 (Not adjusted for Skill Ratings)
+PV: 152 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+   Blackfoot Lance - CHief COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Assault Lance (CO p. 61, ACS p. 151)
+BV: 7,515 (Not adjusted for Skill Ratings)
+PV: 200 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+       Crow Lance - CHief COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Cavalry Lance (CO p. 66, ACS p. 151)
+BV: 5,712 (Not adjusted for Skill Ratings)
+PV: 156 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+ Champion Lance - Champion COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Command Lance (CO p. 63, ACS p. 153)
+BV: 5,793 (Not adjusted for Skill Ratings)
+PV: 164 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+  Assault Lance - Champion COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Assault Lance (CO p. 61, ACS p. 151)
+BV: 7,473 (Not adjusted for Skill Ratings)
+PV: 209 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+   Brawl Lance - Champion COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: (Battle) Heavy Lance (CO p. 63, ACS p. 151)
+BV: 6,651 (Not adjusted for Skill Ratings)
+PV: 196 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+   Crush Lance - Champion COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Pursuit Lance (CO p. 65, ACS p. 152)
+BV: 5,540 (Not adjusted for Skill Ratings)
+PV: 143 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+Carnivore Lance - Carnivore COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Command Lance (CO p. 63, ACS p. 153)
+BV: 4,791 (Not adjusted for Skill Ratings)
+PV: 141 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+   Akita Lance - Carnivore COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Direct Fire Lance (CO p. 64, ACS p. 152)
+BV: 7,035 (Not adjusted for Skill Ratings)
+PV: 155 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+ Badger Lance - Carnivore COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Support Lance (CO p. 66, ACS p. 153)
+BV: 4,579 (Not adjusted for Skill Ratings)
+PV: 141 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+ Cheetah Lance - Carnivore COmpany
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Recon Lance (CO p. 65, ACS p. 152)
+BV: 4,783 (Not adjusted for Skill Ratings)
+PV: 147 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (Jihad ERA)
+                BattleSuit Forces
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Anti-'Mech Star (CO p. 61)
+BV: 996 (Not adjusted for Skill Ratings)
+PV: 54 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this star only.
+
+
+      Holt's Hilltoppers (Jihad ERA)
+                Aerospace Forces
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: May form two (overstrength) or three (understrength) Strike Squadrons (CO p. 68, ACS p. 155)
+BV: 21,158 (Not adjusted for Skill Ratings)
+PV: 526 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this squadron only.
+
+
+      Holt's Hilltoppers (Jihad ERA)
+      Aerospace Forces (Continued)
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: May form two (overstrength) or three (understrength) Strike Squadrons (CO p. 68, ACS p. 155)
+BV: 21,158 (Not adjusted for Skill Ratings)
+PV: 526 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this squadron only.
+
+
+      Holt's Hilltoppers (Jihad ERA)
+      Aerospace Forces (Continued)
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: May form two (overstrength) or three (understrength) Strike Squadrons (CO p. 68, ACS p. 155)
+BV: 21,158 (Not adjusted for Skill Ratings)
+PV: 526 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this squadron only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+        Aegis Lance - Base Defense
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Assault Lance (CO p. 61, ACS p. 151)
+BV: 3,924 (Not adjusted for Skill Ratings)
+PV: 113 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+     Bulwark Lance - Base Defense
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: (Battle) Heavy Lance (CO p. 63, ACS p. 151)
+BV: 3,594 (Not adjusted for Skill Ratings)
+PV: 106 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.
+
+
+      Holt's Hilltoppers (JIHAD ERA)
+      Citadel Lance - Base Defense
+
+Special Command Abilities: Ground Attack Specialization, Hit and Run, Tactical Experts (Hidden Units)
+Formation: Fire Lance (CO p. 64, ACS p. 152)
+BV: 3,332 (Not adjusted for Skill Ratings)
+PV: 92 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Holt's Hilltoppers Force.
+Formation Bonus Abilities apply to this lance only.

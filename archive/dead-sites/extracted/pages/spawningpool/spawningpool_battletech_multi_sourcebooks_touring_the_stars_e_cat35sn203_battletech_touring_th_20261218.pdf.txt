@@ -1,0 +1,861 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN203%20Battletech%20-%20Touring%20The%20Stars%20-%20Bone-Norman%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn203_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN203 Battletech - Touring The Stars - Bone-Norman [OEF][2016].pdf
+
+TOURING THE STARS
+
+BONE-NORMAN
+
+                                                                                                 A BATTLETECH SOURCEBOOKS COMPANION
+
+
+       BATTLETECHTM
+
+             TOURING THE STARS
+
+BONE-NORMANTM
+
+Under License From                                                                                                                                              E-CAT35SN203
+
+                                                                             �
+
+                                            �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Bone-Norman, Classic BattleTech, BattleTech,
+                                       BattleMech and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or
+
+                                           other countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                                STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian                  SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Aaron Cahall
+Editing: Herbert A. Beas II
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Geoff Swift, Chris
+Wheeler
+
+Special Thanks: To Anna, in whose delivery room
+this was written. It's a big universe, kiddo. Explore
+every corner.
+
+                                                       3
+
+
+                                                Atlas
+
+BONE-NORMAN
+
+Star Type (Recharge Time): G6V (187 hours)
+Position in System: 2 (of 9)
+Time to Jump Point: 7.01 days
+Number of Satellites: 1 (Devil's Pinch)
+Surface Gravity: 0.92
+Atm. Pressure: Standard (Breathable)
+Equatorial Temperature: 24�C (Temperate)
+Surface Water: 65%
+Recharging Station: None
+HPG Class: B
+Highest Native Life: Birds
+Population: 6,500,000
+Socio-Industrial Levels: C-D-D-B-C
+Landmasses (Capital City): Hapsburg (Red Stone
+
+  Palace), Renick
+
+                                                BONE-NORMAN
+
+   A stark world on the fringes of the Inner Sphere proper, Bone-            most residents of Bone-Norman's interior accept it as a reality and give
+Norman's desolate, haunting geography can spook even the most                those from the R�ckens a wide berth.
+experienced warrior, convincing them that enemies lurk just out of
+sight and that the planet itself does not want them there.                      Hapsburg's hilly badlands eventually give way to rolling plains filled
+                                                                             with blue grass, and thick stands of forests populated by an odd native
+   Selected as a potential breadbasket world for the Rim Worlds              tree the locals call werewillows. The R�cken winds lose little of their
+Republic, early settlers to Bone-Norman encountered a major obstacle         velocity crossing the plains, and the werewillows evolved to work
+to their colonization effort. The elliptical passage of Bone-Norman's        with their windswept environment. While the trees grow to just eight
+single, unusually dense moon creates powerful tidal forces that, over        or nine meters in height, their long limbs stretch nearly thirty meters
+eons, have radically impacted the planet's two main landmasses:              downwind, supported both by small amounts of lift from the howling
+Hapsburg and Renick.                                                         winds and by heavy metals drawn up by the trees' roots deep in the
+                                                                             soil and spread through every branch and leaf. This rare phenomenon
+   On the large Hapsburg continent, the tides collided with the land's       wreaks havoc with most modern sensor equipment, obscuring many
+normal drift to force up sharp mountain peaks along the landmass'            types of scans and causing magres imagers to display only large,
+long, western "leading" edge. These mountains, the R�cken range,             blotchy masses wherever werewillows grow.
+stretch three-quarters of the distance from pole to pole. The result is
+a dramatically rocky littoral zone where the difference between high            Meanwhile, on the tiny island continent of Renick, severe tides rise
+tide and low tide can be hundreds of meters, overlooked by steep             high enough that every five years the world's oceans sweep across the
+mountains. Ocean winds slam into the R�ckens, leaving the windward           entirety of the landmass. When the moon, named Devil's Pinch by the
+side of the mountains damp and creating a fierce, frequent Foehn wind        first Rim Worlds explorers, passes near to the world at a certain point
+phenomenon on the backside of the range. Over time, this warm, dry,          during apogee, the moon's influence wanes, and water rushes in to
+fast-moving air scraped all vegetation from the leeward side of the          turn much of Renick's rich, arable land into a bayou-like landscape.
+mountains as it rocketed past, and created badlands stretching far to        Despite the periodic flooding the hardy werewillows on Renick still
+the continent's interior. The winds carved a network of rock formations      persevere, sinking their roots deep into the bedrock and providing
+and caverns across these badlands, and their unnerving, eerie howl           a gloomy canopy over significant portions of the island, but their
+through these formations is audible even inside the sealed confines of       branches do not grow nearly as long as their Hapsburg cousins.
+a BattleMech cockpit. Bone-Norman's people maintain that those on
+the lee side of the mountains are subject to the ancient F�hnkrankheit,         The first settlers on Bone-Norman eked out a meager existence,
+or "wind-sickness," with symptoms ranging from migraines to outright         lacking the resources to weather Renick's violent tidal shifts and
+psychosis. No serious medical study has ever proven any ill effects, but     enduring the screeching winds of the mainland as best they could.
+                                                                             Among other Rim Worlders, Bone-Normanites earned a reputation for
+
+                                                                          4
+
+
+                                                                                                                           Atlas
+
+surliness, attributed by off-worlders to the unending irritation of living                                                                                     world's remaining residents nonetheless mounted a brief but fierce
+in a wind tunnel. As part of the Reunification Treaties, the nascent Star                                                                                      resistance. Their efforts were highlighted by a strike shortly after the
+League agreed to provide its know-how and financial backing to help                                                                                            invading forces made landfall, during which a small band of local
+invigorate dozens of worlds, including Bone-Norman. On Renick, the                                                                                             partisans caught a Lyran company unknowingly bivouacking in an ill-
+construction of enormous seawalls and waterworks helped calm some                                                                                              advised portion of the turbulent western flood plain on the windward
+of the more volatile tidal areas, and sturdy-stilted habitats delved deep                                                                                      side of the R�ckens during a season of rising tides. Hemming in the
+into the planet's bedrock to ensure colonists' safety and comfort. Star                                                                                        invaders long enough for the tide to come in, the partisans exulted as
+League botanists also brought special quick-growing crops, a common                                                                                            the encampment drowned under a rush of water.
+approach for those worlds with short farming seasons. Star League
+engineers could do little to calm the howling gusts of Hapsburg, but                                                                                              That lone victory only drew harsh retribution from the surviving
+economic support jumpstarted a mining industry into the ore-rich                                                                                               Commonwealth forces, which cracked down on civilian access and
+R�cken range.                                                                                                                                                  rights as special forces operators quickly identified and hunted
+                                                                                                                                                               down those responsible. The resulting public executions at the foot
+   The League's efforts won much of the locals' gratitude on Bone-                                                                                             of Red Stone Palace, the planetary defense hub, doused any further
+Norman, and it was likely for that reason that this world's residents                                                                                          resistance. But those harsh acts cemented widespread hatred across
+largely welcomed Kerensky's SLDF task force when it invaded                                                                                                    Bone-Norman not only against the Commonwealth occupiers, but
+the Republic during the Amaris Civil War. The planet opened its                                                                                                against General Kerensky for abandoning the former Rim Worlds
+storehouses to offer the SLDF assistance, but by then those cupboards                                                                                          holding he once promised to protect. When Kerensky's children
+were largely bare, having been picked clean during the reign of Regent                                                                                         returned centuries later, the latter animosity easily transferred to the
+Mohammed Selim. Unfortunately, this loyalty earned little reward for                                                                                           Clans and helped fuel the world's resolve against them.
+Bone-Norman's residents as the SLDF completed its Republic conquest
+and turned quickly toward Terra. The new government born of the                                                                                                   Under Commonwealth rule, Bone-Norman became a reliable--if
+Rim Republican Army held Bone-Norman in little better regard than                                                                                              somewhat ill-tempered--exporter of luxury foods and ores over
+Amaris, seeing it only as a typical, semi-productive backwater that best                                                                                       the ensuing centuries, valuable for its relatively protected location
+served the nation with continued production.                                                                                                                   from both enemy and pirate raids. But the distribution of the Helm
+                                                                                                                                                               Memory Core brought a new industry to this world: biomedical
+   Archon Robert Steiner II targeted Bone-Norman among the last                                                                                                research. Buried within the core were notes by a late Star League-era
+worlds for invasion during Operation ALMARIC. Depleted in both                                                                                                 botanist on possible biomedical discoveries and applications around
+resources and spirit after a half-decade of uncertainty and conflict, the                                                                                      Bone-Norman's vast intertidal zones. An astonishing variety of life
+
+                                                                                                                           Mount Jane
+
+                                                                                                                                                                                                                      Gamper's Pride
+
+                                                                                                                                          Mount Berenice                                                                        SHELTER
+                                                                                                                                                                                                                                   BAY
+                                                                                                                                       THE THREE SISTERS
+                                                                                                                           Backstop                                                                                             THORN
+                                                                                                                                                                                                                                  BAY
+BROAD                                                                                                                                                              Cave                          TUNGSTE              Federton
+ SEA                                                                                                                                                           of the Gales                        LAKE N                Dealg
+
+                    RENICK                                                                                                                       Sarai's Peak                                                                            CRESTOMERE
+                                                                                                                                                                                                                                           ISLANDS
+                                                          Greenbrier
+                                                                                                                           R
+                                                                                                                                           AINS
+                                                                                       Arvgero                                                                                  Marching Stones  ALMOHAR                                             BROAD
+                                                                      N A R R O W E A                 Paseo Ortega          C K E N M O U Refuge N T                                                LAKE                                               SEA
+                                                                           S                                Siltslide Run  �                                                                          New Hope
+                                                                                                                                                                                                             GULF OF
+                                                                                                                               HAPSBURG                                                                     HARMONY
+
+                                                                                                                                                       BONE WASTE
+
+                                                                                                                                              Deep Trouble
+
+                                                                                       Mount Rehoboth  Breakdown
+                                                                                                        Sinkhole
+
+                                                                                                                                                 Low Point
+
+                                                                                                                                                                                                 Tipton
+
+                                                                                       Red Stone
+                                                                                         Palace
+
+                                                                                       South Bay
+
+                                                                                                                                                 5
+
+
+Atlas
+
+called these zones home, traveling with the flow of the sea between            and leading the way back into the Inner Sphere. Eager to display the
+the dramatic tidal shifts. Arc Royal-based BioHarvest, Inc. was the first      obvious superiority of his Clan against the first Spheroid barbarians
+to recover these notes, and rushed to establish a presence on the              they faced, Malthus pushed his bid low. His aggressiveness earned
+planet in 3031.                                                                both respect and concern in equal measure from Crichell, but the
+                                                                               senior Khan allowed his subordinate to carry out his attack. Ignoring
+   By fortunate coincidence, the Grave Walkers, a vaunted                      archived records of Bone-Norman's unusual geography, the confident
+mercenary regiment long in House Steiner's employ, had set up                  Malthus planned a headhunting stroke by dropping virtually on top
+operations on nearby Apollo, after they were held out of Operation             of Red Stone Palace with his Keshik command Star and two Trinaries.
+G�TTERD�MMERUNG during the Fourth Succession War. The
+mercenaries regularly rotated units through Bone-Norman for                       Alerted to the Clan's arrival and what seemed to be suicidally
+mountain terrain and amphibious assault training. Through well-                few forces burning toward the planet, Merwin committed an
+conducted political maneuvering and favor-trading, BioHarvest                  uncharacteristic act of hubris. Rather than simply encapsulate the
+executives successfully secured an ongoing, long-term sub-contract             invaders and demand their surrender, the veteran battle commander
+which would place one of the two Grave Walkers regiments on Bone-              opted for a crushing show of force by ambushing them as they landed
+Norman to watch over their interests. The company hoped to leap years          at Red Stone Palace. Obliterating the interlopers would serve two
+ahead of its competitors with research on the world, but blundered             purposes: the Commonwealth would see that their early-warning
+by accidentally transmitting internal correspondence revealing the             system worked; and BioHarvest board members, increasingly uneasy
+existence of their facilities. A handful of other biomedical research          with the funds spent to retain a top-tier mercenary unit on a world that
+firms began negotiations to carve out their own fiefs on Bone-Norman,          never saw conflict, would see the value of keeping the Grave Walkers
+but their efforts were cut short by the coming of the Clans.                   on their payroll.
+
+   The presence of the Grave Walkers served another purpose, one                  The mercenaries engaged the Falcons shortly after the Clan
+not disclosed to the planet's leaders or its new corporate inhabitants:        forces landed, using a pincer movement to cut them off from their
+the field-testing of an advanced early-warning satellite surveillance          DropShip. Though heavily damaged, the Keshik's superior technology
+system developed by the Federated Commonwealth. For this, Bone-                spared them from total destruction. The Falcons broke through the
+Norman offered several distinct advantages: it was far enough away             Grave Walkers' lines and attempted to regroup in the wind-torn
+from prying eyes to deter
+espionage; the Grave Walkers'                                                                                                  badlands. The mercenaries
+modern communications                                                                                                          reveled in their victory over
+technology could effectively                                                                                                   the mysterious enemy, but
+simulate that of a Federated                                                                                                   Merwin and his senior officers
+Commonwealth line regiment;                                                                                                    held a more somber tone;
+and the mercenary unit was                                                                                                     reviewing battle footage in
+a trusted command with                                                                                                         their command center, they
+several centuries' standing,                                                                                                   could see the obvious power of
+whose silence was ensured.                                                                                                     the invading force, and the skill
+Furthermore, the unusual                                                                                                       of their MechWarriors. Worse,
+terrain on both of Bone-                                                                                                       the early-warning system now
+Norman's continents would                                                                                                      showed a robust contingent
+help demonstrate the                                                                                                           of reinforcements burning
+advantages of early warning                                                                                                    toward the planet.
+and deployment ahead of an
+enemy assault.                                                                                                                    Overwhelmed by the
+                                                                                                                               sudden assault, Malthus had
+   Colonel Dennis Merwin,                                                                                                      no choice but to call in his
+commanding the First Grave                                                                                                     previous bid, consisting of
+Walkers regiment, expected                                                                                                     the Eighth Falcon Regulars.
+a test to commence in the first few weeks after the system went                                                                The haughty warriors of the
+online--but the exact timeline for the drill was not shared with his           Keshik despised the Regulars and their Star Colonel Brikai Buhallin,
+subordinates, so that he could simultaneously test his troops' response        whose fraternization with freeborn warriors and the lower castes was
+time. Rather than a drill, the mercenaries received an all-too-real test       the subject of frequent Trials of Grievance. But Malthus swallowed his
+when the new system functioned perfectly, and gave them significant            pride, believing that the prospect of being thwarted in his effort to
+notice of the in-system arrival of a strike force calling itself Clan Jade     seize a hated Rim Worlds planet--and one of their Clan's first targets--
+Falcon.                                                                        by a band of lucre-warriors was a worse shame.
+                                                                                  With the sober realization that the loss of Bone-Norman was
+   Arriving at Bone-Norman's nadir jump point, Jade Falcon Khan                now just a matter of time, Merwin shifted strategies to attempt to
+Elias Crichell and saKhan Timur Malthus tasked Malthus' own Turkina            equip the planet's militia and citizens as best he could, laying the
+Keshik with the honor of claiming a one-time Rim Worlds holding                groundwork for a guerilla resistance. The Walkers' deep ties to Bone-
+
+                                                                            6
+
+
+                                      Atlas
+
+Norman shone through in the way the mercenaries fought and died
+to buy time for those efforts, and barely two companies survived
+to board their DropShips. Merwin himself perished just before the
+unit departed, torn from his cockpit by Elementals while supporting
+distribution operations at a supply point. Sadly, the surviving Grave
+Walkers found no relief. As the remaining mercenaries attempted to
+regroup on Black Earth, they were shattered when the Jade Falcons
+surged onto that world just two months later. Malthus earned one of
+the Clan's first victories, but the incident on Bone-Norman did him
+no favors when he was ousted as saKhan following the disaster on
+Twycross later that year.
+
+   Ignited by the Grave Walkers' heroic sacrifice, Bone-Norman's
+residents rediscovered their cantankerous streak and staged a bold
+resistance effort during most of the 3050s. But the planet's distance
+behind the new Occupation Zone line began to tell in the lack of
+supplies and support from the Commonwealth. By the early 3060s,
+little in the way of organized opposition remained. The planet's mines
+were quickly reopened after the initial invasion, but Clan scientists
+only haltingly picked up some of the work left behind by BioHarvest,
+refocusing that research on emergency medicines rather than cures
+for diseases.
+
+   A few short years later, a Clan once again shattered the short-
+lived peace on Bone-Norman. Clan Ice Hellion targeted the world in
+its 3071 invasion of the Jade Falcon Occupation Zone, but severely
+underestimated the difficulties they would face. Facing the Hellion's
+elite Lithe Kill Keshik, comprising saKhan Conner Rood's 200th
+Attack Cluster, was the Falcons' Eleventh Provisional Garrison Cluster
+under the command of Star Colonel Idris. Desperately outgunned,
+and knowing defeat was inevitable, Idris nevertheless vowed to tie
+down Rood's forces as long as possible in the hopes of throwing a
+hitch into the invaders' strategic timetable. To accomplish this, Idris
+bid a Trial for the planet and chose the entire Hapsburg continent
+as his Circle of Equals. The choice allowed the Falcon defenders to
+counter the Hellions' preferred fast-strike tactics by choosing their
+own engagements and orchestrating ambushes without breaking
+zellbrigen and forfeiting the Trial.
+
+   Two frustrating weeks later, the Hellions were forced to expose Rood
+himself in a series of patrols, an opportunity that the saKhan knew the
+Falcons could not pass up. Indeed, the Eleventh met the Hellions on
+the Red Stone Plains, and the ensuing battle led to each side springing
+a carefully prepared trap. The pragmatic Rood instructed a subordinate
+to begin a general melee, allowing him to call in an additional Trinary
+that was not part of his initial bid. Star Colonel Idris in turn unleashed
+a formation of Erinyes ProtoMechs, which nearly succeeded in
+penetrating Rood's cockpit and severely burned him just a short time
+before the Hellions claimed victory.
+
+   Weeks later, the Jade Falcons returned in the form of the
+reconstituted Falcon Guards, who had embarked on an independent
+action to disrupt the Hellions' new holdings. The Guards successfully
+bid a Trial for the planet and defeated the Hellions' thin garrison within
+hours of landing, using mobile combined-arms forces to maximum
+effect and reclaiming Bone-Norman for the Falcons.
+
+                                                  7
+
+
+                a Time of War Adventure Seeds
+
+MEDICINE MEN "THIS LITTLE PLANT HAD BETTER BE WORTH IT..."
+
+Recommended Group Size: 4-8 player characters
+Recommended Group Type: Military, Mercenary, Black Ops
+Recommended Skill Levels: Green-Elite (Key Skill levels of 1-8)
+
+   If someone has made a breakthrough, someone else is probably going to try to steal it. The players are that someone, sent to Bone-Norman to scoop
+up a newly discovered plant which may hold the key to curing a disease prevalent across the Inner Sphere--and unlocking handsome profits for the
+benevolent company offering the cure.
+Complications: A few obstacles for players to tackle.
+Over the Counter: The research facility housing the find isn't the local corner drug store--it's deep in a marshy bayou, well off any common transportation
+
+   route. Finding the place deep in the swamp will be hard enough, but accessing the stilt-raised structure will be tricky.
+Bat Country: There's a reason medicine from the plant hadn't been approved for human trials yet--the plant continually lets off spores which cause a
+
+   powerful hallucinogenic reaction. The effects may be mild, for comedic play, or borderline debilitating.
+Feed Me, Seymour: There's a better reason medicine from the plant hasn't hit shelves--the plant is rather large and rather hungry. Will subduing the
+
+   carnivorous flora destroy the cure the players' employers are so eager to market?
+Just Here for the Planet: As the players prepare to abscond with their find, an enemy force--possibly the Jade Falcons, or perhaps the Ice Hellions--
+
+   lands with the intent to seize Bone-Norman. Escaping will require a low profile and some quick decisions.
+   Tips: Traveling to and from the research facility provides a great opportunity to showcase Renick's gloomy high-tide season, when much of the interior
+landscape turns into swampy marshes and gloomy bayous. Play up the uncertainty of what lurks beneath the unusual setting.
+
+                                                                          MANHUNT "DID YOU HEAR SOMETHING?"
+
+                                                                                                        Recommended Group Size: 3-6 player characters
+                                                                                                        Recommended Group Type: Any
+                                                                                                        Recommended Skill Levels: Regular-Veteran (Key Skill levels of 3-6)
+
+                                                                                                           A notorious criminal who sought refuge on the fringe of the
+                                                                                                        Inner Sphere is at large in the badlands of Bone-Norman. Wanted by
+                                                                                                        several interstellar authorities for the kind of unspeakable acts that
+                                                                                                        fuel holovid police procedurals for years, the players must venture
+                                                                                                        into the howling winds and retrieve the monster, dead or alive.
+                                                                                                        Complications: A few obstacles for players to tackle.
+                                                                                                        Watch Your Step: The felon knows the players are coming and
+
+                                                                                                           has left some lethal surprises to discourage their pursuit. The
+                                                                                                           traps may be fully lethal, or may only injure group members,
+                                                                                                           allowing the killer to draw out his fun.
+                                                                                                        Failure to Communicate: The winds tearing off the mountainsides
+                                                                                                           make normal conversation outside very difficult, and dampen
+                                                                                                           most sounds--including human screams.
+                                                                                                        Dead or Alive: The criminal has no intention of submitting
+                                                                                                           peacefully, and as he fled, obtained enough devices and gear
+                                                                                                           to ensure that his last stand will be a bloody affair for anyone
+                                                                                                           pursuing him.
+                                                                                                           Tips: Bone-Norman's landscape is stark and foreboding, both
+                                                                                                        in the murky werewillow forests of the interior, and the winding
+                                                                                                        caverns of the badlands. The players should never know what's
+                                                                                                        around the next corner as they hunt their quarry amid the eerie,
+                                                                                                        shrieking winds.
+
+                                                 8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                             MAPSHEETS TABLES
+gamemasters with guidelines and reference tables for using Objectives
+to create games and/or campaign based on the target systems,                      HAPSBURG  2d6 Result                 Map
+factories, or cities described herein. The following rules primarily rely                        2         Mountain Lake (MS2, MSC1)
+on the players' understanding of the core game rules found in Total                              3      Desert Mountain #1 (MS3, MSC1)
+Warfare (TW) and Tactical Operations (TO), but additional references                             4      Desert Mountain #2 (MS3, MSC1)
+may be made to Strategic Operations (SO).                                                        5      Desert Sinkhole #1 (MS3, MSC1)
+                                                                                                 6         Rolling Hills #1 (MS3, MSC1)
+   Players and gamemasters alike should realize that these rules are                             7       Scattered Woods (MS2, MSC1)
+substantially less rigid than core rules. Players creating tracks and                            8         Rolling Hills #2 (MS3, MSC1)
+scenarios using the material in this annex are encouraged to accept,                             9      Desert Sinkhole #2 (MS4, MSC1)
+modify, or even completely ignore these guidelines if they prove                                10        Desert Hills (CBT, MS2, MSC1)
+too cumbersome.                                                                                  11       Heavy Forest #2 (MS4, MSC1)
+                                                                                                 12
+USING PLANETARY DATA                                                                                         Woodland (MS4, MSC1)
+   The planet in this supplement is presented with a block of basic
+                                                                                  RENICK    2d6 Result                    Map
+planetary data. This data provides key details that players can use to                           2              BattleTech (MS3, MSC1)
+further tailor their game play, reflecting the unique features of the                            3            Rolling Hills #1 (MS3, MSC1)
+world. The following information identifies the core rules that apply,                           4               Archipelago #2 (MS7)
+based on the indicated world data.                                                               5      River Delta/Drainage #2 (MS4, MSC1)
+                                                                                                 6               Lake Area (MS2, MSC1)
+STAR TYPE, POSITION IN SYSTEM,                                                                   7           Large Lakes #2 (MS4, MSC1)
+TIME TO JUMP POINT                                                                               8
+                                                                                                 9                    Coast #1 (MS7)
+   These lines are most pertinent to the advanced aerospace aspects                             10      River Delta/Drainage #1 (MS4, MSC1)
+of gameplay defined in Strategic Operations, and will generally have no                          11
+impact on games that focus entirely on ground combat.                                            12              Archipelago #2 (MS7)
+                                                                                                              Rolling Hills #2 (MS3, MSC1)
+   Star Type identifies the color, size, and stability of the world's primary
+star, as well as how long an arriving JumpShip requires to charge its K-F                                       Woodland (MS6, MSC2)
+drive while in system (using only its jump sail). Particularly large and/
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for Glare and Solar Flare
+effects may be found in Tactical Operations (see p. 58, TO).
+
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other
+planets or asteroid belts.
+
+   The Time to Jump Point indicates how many days' worth of travel
+DropShips accelerating (at 1 G, the same acceleration produced by
+gravity on Terra) would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1-G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.
+
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world
+
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+between the planet and its moon or moons cancel each other out),
+and some of these same points (specifically, places near the L-1 points)
+are occasionally used as "pirate points" by daring raiders who wish
+to radically cut down transit times and local defense preparations.
+In night combat situations, worlds with one or more moons or rings
+may produce lighting effects caused by solar reflections off the lunar
+surfaces (depending, of course, on lunar phases), while worlds without
+any moons at all may present equally distracting effects. To reflect
+these possible effects as applicable, see the Full Moon Night, Moonless
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+                                                                               9
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                 HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct affect on the performance of virtually     the planet, indicating its ability to transmit signals to other systems
+                                                                             nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds        and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran      forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are         by most civilized realms.) Class A stations reflect major interstellar
+significantly lighter. The full effects of gravity on combat may be found    communications hubs, while Class B stations usually send transmissions
+on p. 55 of Tactical Operations.                                             in massive bundles less frequently. Although any HPG can send an
+                                                                             emergency signal to a nearby system within hours of an attacking
+ATMOSPHERIC PRESSURE                                                         force's discovery, many raiders target worlds with Class B stations (or
+   This detail describes the relative density and breathability of the       no stations at all), in the hopes that their arrival will raise the alarm
+                                                                             among nearby systems more slowly. Assault forces, meanwhile, may
+local atmosphere, and can have a profound impact on game play if the         target Class A worlds in an effect to secure a realm's communications
+atmosphere is anything but "Standard (Breathable)." Thinner or Thicker       hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                    Native Life describes (in very basic terms) the highest level of native-
+atmospheres classified as Tainted or Toxic can affect how various            born life forms the world has. More life-barren worlds in the Inner
+combat units' function and suffer damage in game play. For rules             Sphere may be host only to microbes or plants, while more evolved
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations          planets often host their own species of animal life up to and including
+for pressure variations, and p. 56 of Tactical Operations for Tainted and    mammals. Though this rarely impacts a planetary campaign, it cannot
+Toxic Atmosphere effects.                                                    be ignored that many local creatures can pose a threat--or a boon--
+                                                                             to raiders and invaders in some circumstances, ranging from being a
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     source for local food in the event of supply shortage, or a hazard to
+   A world's Equatorial Temperature helps define whether the world can       establishing secure perimeters while operating outside of vehicular
+                                                                             protection. This detail, however, does not cover introduced species the
+be broadly classified as hot, warm, or cold by indicating the temperate      human population may have imported to the world, so while a target
+(in degrees Celsius) it averages at the equator--typically the warmest       world may be host only to native-born trees, horses originally raised on
+region on the planet's surface. Temperatures at the north and south          Terra may yet make an appearance.
+pole of most worlds may average as much as 30 degrees colder than
+at the world's equator, but it is always important to know that local           Population defines the number of humans estimated to be
+conditions such as weather and terrain can vary these averages               living on world. Worlds with particularly high populations--those
+somewhat. Nevertheless, the equatorial temperature helps players             numbering in the billions--are often highly developed, with many
+gauge whether much of the world will likely be arctic, tropical, desert,     major cities. Sparsely populated worlds--with populations in the
+and so forth. If gameplay falls in regions where temperatures are            millions or less--are less likely to have major cities than they are
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature         small towns or even tiny outposts and domed arcologies. As a more
+rules (see p. 62, TO), will apply.                                           densely populated world often raises the threat of local armed
+                                                                             resistance or merely more eyes to spot incoming invaders and more
+   Surface Water reflects the percentage of the world's surface that is      voices to raise an alarm, raiders tend to target lower populace worlds,
+covered in water, and essentially defines whether the world might be         while invaders often attempt to secure the greater manpower and
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky      infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or      SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,             The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,             broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy            series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.         in this code versus "D"s and "F"s will generally denote a world that is
+                                                                             more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                               than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                 role-playing aspects of game play, an in-depth explanation of this code
+                                                                             structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                     LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which    identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations       listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of       located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these        speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot         other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             10
+
+
+                             Optional Rules
+
+   The following additional special rules are intended to provide further       NUDIBS
+flavor to games set on the world featured in this supplement. For the              Related to the sea swallow of Terra, these soft-bodied mollusks live in
+most part, these rules may be considered advanced and optional, as
+they primarily reflect conditions and/or features unique to this one            the vast tidal pools along the continental coastline created by the tides
+planet or planetary system.                                                     of Bone-Norman. Nudibs cling to the surface of the pools by sucking air
+                                                                                into a gas sac, and expel the air to drop down onto their prey. As long
+TERRAIN AND WEATHER                                                             as a man's forearm, the Bone-Norman nudib has developed a potent
+   Bone-Norman's inhabited areas feature harsh terrain and weather              poisonous sting which can prove dangerous to humans--moreso
+                                                                                because nudibs are often found in colonies across large pools. Swept
+that can starkly vary with the phases of the moon. The Mapsheets Tables         into the pools by the rising tide, many of the mollusks are often left
+presented here reflect the nature of Bone-Norman's dominant terrain             behind when the tide retreats and the pools begin drying out.
+based on which continent the scenario is set. For scenarios taking place
+on Hapsburg, the Hapsburg Mapsheets Table reflects the rocky and                Mass: 2-4 kg
+windswept expanses of the supercontinent. Scenarios set on the island
+continent of Renick should use the Renick Mapsheets Table instead.              STR BOD DEX RFL INT WIL EDG
+                                                                                2  1          1  1            2  1  1
+   Werewillows: To reflect the sensor-scattering effect caused by the
+unique high-metal content of Bone-Norman's werewillow trees, treat              Size Class (Modifier): Small (-1)
+all woods hexes on Bone-Norman mapsheets as one level of extra                  BAR (M/B/E/X): Normal 0/0/0/0
+density for line of sight purposes. (E.g. Light Woods hexes affect LoS as       Damage (AP/BD): 1M/1
+Heavy Woods; Heavy Woods hexes affect LoS as Ultra-Heavy Woods.)                Move (W/R/S): 0.5/--/--
+Werewillow trees do not change movement purposes, however. Thus, a              Traits: Poisonous (Sting: [Contact; AP/Strength, 1S/1D, Duration: 1 turn]),
+single light woods hex of werewillows will impose a +2 to-hit modifier for
+attacks that enter or pass through them, but will only cost +1 MP to enter          Skittish
+or pass through. Additionally, each hex of werewillows also produces               Skills: AniMelee (+0), Swimming (+1)
+ECM effects identical to those of a Guardian ECM Suite, applicable only
+to attacks or sensor checks that trace a LoS through the wooded hex.            CAIMONSTOS
+                                                                                   Legends of enormous reptiles lurking deep in swamplands date back
+   Thanks to the bayou-like conditions of Renick, the werewillows there
+grow much closer together than their Hapsburg cousins. Hidden Units             to the bayous of old Terra, but on Bone-Norman, they are very much a
+(see p. 259, TW) in an Renick werewillow hex can remain hidden until            reality. Drawing their name from a crude portmanteau of "monstrous
+an enemy unit moves to an adjacent hex.                                         Caiman," the caimonstos make their home in the flooded interior of
+                                                                                Renick during the wet season. Growing to nearly ten meters in length,
+   Weather: Hapsburg is constantly punished by howling winds,                   the flat-nosed reptiles grow quickly and are notoriously aggressive
+especially near the extensive R�cken mountain range, so scenarios               thanks to a rather short lifespan. As the retreating tide inexorably
+taking place there may make use of Wind effects (see p. 61, TO). To             shrinks their swampy habitat, caimonstos turn on each other in an orgy
+determine the strength of these effects, the gamemaster should                  of violence, until only a few of the largest, meanest specimens remain
+roll 1D6 prior to the start of the scenario, and consult the Hapsburg           in the small bayous which remain wet year-round, burying themselves
+Weather column of the Bone-Norman Weather Table.                                in the mud to await the next high tide, and their next meal.
+
+   For scenarios set on the Renick island continent, where flooding is a        Mass: 1,800-2,200 kg (adult)
+more pertinent issue, the same pre-scenario roll determines the extent
+of flooding that takes place. In cases of Light Flooding, all non-water         STR BOD DEX RFL INT WIL EDG
+map hexes adjacent to water of any depth must be treated as Mud (see            38 35         3  6            3  5  2
+p. 50, TO). Moderate Flooding transforms the underlying terrain of all
+land hexes into Swamp terrain (see p. 51, TO). Under Heavy Flooding,            Size Class (Modifier): Very Large (+3)
+the map is so inundated with water that all Level 0 terrain is treated as       BAR (M/B/E/X): Scaly hide 2/2/1/1
+though it were immersed in Depth 1 water, while all water features and          Damage (AP/BD): 1M/4
+other terrain hexes with a Depth of 1 or more are increased by 1 level          Move (W/R/S): 5/10/15 (land)
+of water Depth. Only terrain features of Level 1 and higher are treated         Traits: Aggressive, Armor (+2), Cold-Blooded, Patient
+as being above the water in Heavy Flooding conditions.                          Skills: AniMelee (+4), Perception (+2), Stealth (+3), Swimming (+2)
+
+   BONE-NORMAN WEATHER EFFECTS
+
+D6 Result  Hapsburg Weather    Renick Flooding
+    1           No Wind          No Flooding
+    2           No Wind          No Flooding
+    3          Light Gale      Light Flooding
+    4                          Light Flooding
+    5       Moderate Gale    Moderate Flooding
+              Strong Gale
+
+6          Storm             Heavy Flooding
+
+                                                                            11
+
+
+                                                                                                                                                                                                                                12
+
+                                                                                                       BONE-NORMAN
+
+                                                                                                                           Mount Jane
+
+                                                                                                                                                                                                                      Gamper's Pride
+
+                                                                                                                                          Mount Berenice                                                                        SHELTER
+                                                                                                                                                                                                                                   BAY
+                                                                                                                                       THE THREE SISTERS
+                                                                                                                           Backstop                                                                                             THORN
+                                                                                                                                                                                                                                  BAY
+BROAD                                                                                                                                                              Cave                          TUNGSTE              Federton
+ SEA                                                                                                                                                           of the Gales                        LAKE N                Dealg
+
+                    RENICK                                                                                                                       Sarai's Peak                                                                            CRESTOMERE
+                                                                                                                                                                                                                                           ISLANDS
+                                                          Greenbrier
+                                                                                                                           R
+                                                                                                                                           AINS
+                                                                                       Arvgero                                                                                  Marching Stones  ALMOHAR                                             BROAD
+                                                                      N A R R O W E A                 Paseo Ortega                                                                                  LAKE                                               SEA
+                                                                           S                                Siltslide Run   C K E N M O U Refuge N T                                                  New Hope
+                                                                                                                           �                                                                                 GULF OF
+                                                                                                                                                                                                            HARMONY
+                                                                                                                               HAPSBURG
+
+                                                                                                                                                       BONE WASTE
+
+                                                                                                                                              Deep Trouble
+
+                                                                                       Mount Rehoboth  Breakdown
+                                                                                                        Sinkhole
+
+                                                                                                                                                 Low Point
+
+                                                                                                                                                                                                 Tipton
+
+                                                                                       Red Stone
+                                                                                         Palace
+
+                                                                                       South Bay
+
+
+                                                           A01
+
+              1                                       B01  B06                                          3
+
+                                                 C01            C03  C06                                                                   C06
+
+                                            D01       D03                 D04  D06                                               D06
+
+                          E01                    E02            E04                 E05  E06                           E06                 E07
+
+                     F01                    F02       F03                 F04                 F05            F06                 F07
+                                                    BROAD
+                                                 G02 SEA                                           G05                 G06                 G07
+                          G01                                   G03                 G04
+
+                                            H02       H03                 H04                 H05            H06                 H07
+
+                                                 I02            I03                 I04            I05                 I06                 I07
+
+                                                      J03                 J04                 J05            J06                 J07
+                                                                                              RENICK
+              N                                                 K03                 K04            K05                 K06                 K07
+                                                                                                    Greenbrier
+KEY KEY 2                                                                 L03                 L05            L06                 L07  L08
+                                                                                                                P01
+PLAINS                    WATER                                                     M03            M05                 M06  M08
+                          DESERT
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                         N03            N06  N08
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                    O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                          TUNG                                              Marching Stones                                               Tipton                   N18
+                                                              LAK
+                                                     F16                                      H16               H A P S B U R G �CKE AL LM  J16                           L16                      N16
+
+     7                                                    Cave                                                   N M O Refuge                                                                                      O18  P01
+                                                             of the Gales                                      UNT
+                                                                                         G15                                            BONE WASTEI15K15                                      M15                  O13
+
+                                F15                                                           H15                                           J15                           L15                      N13
+
+                           E16  Mount Berenice
+
+                           E14      THE THREE SISTERS                      Sarai's Peak  G14                  I14                                   K14                                       M13
+                                                                                                                                                    Deep Trouble
+               D16                           Backstop                                                                                                                 Low Point
+
+               D14Mount Jane                         F14                                      H14                  J14                                      6             L13
+
+          C16
+
+          C13              E13                                                           G13               R  I13                                   K13
+                                                                                              AINS
+A01  B16
+
+     B11       D13                                   F13                                      H13                  J13
+
+          C11              E12                                                           G12                  I12                                   Siltslide RunK12
+                                                                                                                                                             Breakdown
+                                                                                                                                                                Sinkhole  L13
+
+               D11              F12                                                           H12                                           J12                           L12
+                                                                                                            Arvgero
+                                                                                                                                Paseo Ortega                                                  M13
+
+                           E11                                                           G11                  I11                                   K11                                       M11
+
+                                                                                                                                                                                                   N13
+
+                                                     F11                                      H11                                           J11                           L11                      N11  South Bay
+
+     5                                                                                                                                                   Mount Rehoboth                                            O13  P01
+                                                                                                                                                                                   Red Stone
+                                                                                         G10                  I10                                   K10                               Palace  M10                  O08
+
+                                                     F10                                      H10                  J10                                                    L10                      N08
+
+                           E11
+
+                           E09                                                           G09                  I09                                   K09                                       M08
+
+               D11
+
+               D09              F09                                                           H09                    NA SEA                 J09                           L08
+                                                                                                                   RR
+          C11                                                                                                    OW
+
+          C08              E08                                                           G08                  I08                    4              K08
+
+A01  B11
+
+     B06       D08                                   F08                                      H08                  J08
+
+
+                                          E01
+
+                                          E24              G24                        I24                                   K24       M23
+0110                                                                                  BROAD
+                                                                                         SEA
+                     D01
+
+                     D24                       F24                               H24          J24                                L23
+
+                C01
+
+                C23                       E23              G23                        I23                                   K23
+
+      A01  B01                                                                                                                   10
+
+           B21       D23                       F23                               H23          J23
+
+                C21                       E22              G22                        I22                                   K22
+
+                                                                                                                                 L23
+
+                     D21                       F22                               H22          J22                                L22
+
+                                                    CRESTOMERE                                                                        M23
+                                                       ISLANDS
+                                          E21              G21                        I21                                   K21       M21
+
+                                                                                                                                           N23
+
+                                               F21                               H21          J21                                L21       N21
+
+           9                                                                                                                                    O23  P01
+
+                                                           G20                        I20                                   K20       M20       O18
+
+                                               F20                               H20          J20                                L20       N18
+
+                                          E21
+
+                                          E19              G19                        I19                                   K19       M18
+                                               SHELTER
+                     D21  Gamper's Pride          BAY
+
+                     D19                                         THORN
+                                                                    BAY
+                                               F19                               H19          J19                                L18
+
+                C21
+
+                C18                       E18       FedertonG18                       I18                                   K18
+                                                                          Dealg
+      A01  B21                                                                                                                   8
+
+           B16       D18                       F18                               H18          J18
+
+                C16                       E17              G17                        I17                                   K17
+                                                                                      MOHAR
+                                                                                         LAKE                                    L18
+
+                     D16                       F17                               H17                   New HopeJ17               L17
+
+                                                       KE                                                          HARMONY            M18
+                                                    GSTEN                                                       GULF OF
+                                          E16              G16                        I16                                   K16       M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                         O03
+                                               P                                P                                                                                          O23
+
++0                                                                                                                                                                   P01 +0
+                                                                                                                                                                    N
+                                                                           H02                              J03     K03                     M03
+                                         F01                               H01                              J02     K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                           L03                     N03
+                                                        G25                                                                            L02                     N01
+                                                                                                            J01
+                                                                           H25                                      K01                     M25
+                                                                                         I25
+                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                    K25
+
+                                                                                                                                       L25

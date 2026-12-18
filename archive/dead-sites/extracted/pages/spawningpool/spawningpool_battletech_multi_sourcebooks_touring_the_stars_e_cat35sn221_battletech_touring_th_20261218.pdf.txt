@@ -1,0 +1,960 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN221%20BattleTech%20-%20Touring%20The%20Stars%20-%20Hal%20%5B2018%5Dl.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn221_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN221 BattleTech - Touring The Stars - Hal [2018]l.pdf
+
+TOURING THE STARS
+
+     HALL
+
+                                                                                       A BATTLETECH SOURCEBOOKS COMPANION
+
+
+                                                                                                                                                                                                                                                                                            TM
+                                                                                                                                                                                                                                                                                            TM
+                                                                                                                                                                                                                                                                                            TM
+                                                                                                                                                                                                                                                                                            TM
+
+TOURING THE STARS
+
+                                                                                                  TM
+
+   HALL
+
+Under License From                                                                                                                                                                                                                                                                              E-CAT35SN221
+
+                                                                             �
+
+                                         �2018 The Topps Company Inc. All rights Reserved. Touring the Stars: Hall, Classic BattleTech, BattleTech, BattleMech and
+                                       'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other countries.
+
+                                                     Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games, while the A Time of War section offers plot seeds and details for
+the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or become part
+of a larger ongoing campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather,
+and flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide
+ideas on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your
+game experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                             STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian               SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+BattleTech Line Developer: Brent Evans
+
+   Assistant Line Developer: Ray Arrastia
+Writing: Aaron Cahall
+Editing: Philip A. Lee
+Production Staff
+
+   Layout: Ray Arrastia
+   Maps: David Kerber, Patrick Wynne
+
+Factchecking/Playtesting: Geoff Swift, Chris
+Wheeler
+
+Special Thanks: To all BattleTech writers and con-
+tributors past, present and future, among whom I
+am proud to be counted.
+
+                                                    3
+
+
+                                                Atlas
+
+HALL
+
+Star Type (Recharge Time): K1V (192 hours)
+Position in System: 3
+Time to Jump Point: 5.18 days
+Number of Satellites: 1 (Luanda)
+Surface Gravity: 1.06
+Atm. Pressure: Standard (Breathable)
+Equatorial Temp: 35oC (Arid)
+Surface Water: 40 percent
+Recharging Station: Zenith
+HPG Class: B
+Highest Native Life: Reptiles
+Population: 2,542,000,000 (3090)
+Socio-Industrial Levels: B-C-C-B-B
+Landmasses (Capital City): Wass (Harney), Urra
+
+   As with all of humanity's core worlds, Hall, a scenic world offering       a playground for top Amaris officials. Even Operation CHIEFTAIN
+an unusual diversity of sights, knows strife. Nearly every conflict over      largely spared the planet--the SLDF's Fifth Army faced few problems
+the past 800 years has left its own unique scars on the planet and its        overcoming the Amaris garrison forces, freeing up reserves to support
+people. Each moment of peace and prosperity brought hope for the              other offensives. Upon Kerensky's successful assault on Terra and the
+residents of Hall, who could only watch those hopes horribly dashed           Usurper's demise, Hall's populace simultaneously rejoiced alongside
+each time. Finally, however, generations of cloudy pessimism may be           the rest of the Hegemony worlds and held its breath in fear of what
+parting thanks to the light of one brave woman.                               would come next.
+
+   Long recognized as one of the Inner Sphere's most scenic worlds,              They didn't have to wait long. The First Succession War crashed
+Hall possesses a natural beauty that comes from a balance of many             onto Hall as hard as any core world, laying waste to centuries of
+factors, including perfect placement in its star's habitable zone,            tranquility. Annexed by the Capellan Confederation in the first year of
+mild seasons, and two large landmasses that offer predictable, tame           the war, Hall endured an immediate baptism in the senseless brutality
+weather patterns. Even the dry vistas of Hall's equatorial deserts are        that defined the era. Determined to "clear a route ten parsecs wide to
+home to a landscape known throughout the Inner Sphere: strange rock           Sarna" and strike a crippling blow to the Confederation, Free Worlds
+arroyos that run for hundreds of meters. Star League-era geologists           League Captain-General Kenyon Marik launched an invasion in 2787
+flocked to the world to examine the formations, which became known            which bogged down on the worlds of Corey and Wazan. After a
+as "Hallways," and tourists never leave Hall without taking obligatory        Capellan counterstrike on New Delos killed more than 20,000 League
+holovids of the great rock walls and deep canyon passes.                      civilians, a vengeful Kenyon Mark ordered Hall and three other worlds
+                                                                              brutally firebombed, publicly claiming the wanton destruction
+   While Hall's natural world may be in balance, since the fall of the        necessary to disrupt Confederation military staging. The year 2789
+Star League its political fortunes have been anything but. Indeed, the        is still known on Hall as the Burning. Many cities were obliterated
+planet has endured regular, pendulum-like swings between prosperity           and virtually all manmade structures suffered some level of damage.
+and war-torn misery. Hall natives developed a deep-seated pessimism           Residents of those cities lived in bomb shelters for months, while
+as a result, and a belief that anyone who thinks things can't get worse       those in more far-flung areas took to the hills and did their best
+lacks imagination. Nonetheless, Hall's people also possess a desperate        to avoid looking like targets. One town went even further--and
+desire to control their own futures.                                          deeper. Most of the desert mining community of Kaer was already
+                                                                              located underground, an attempt by mine owners Rose Geodetics
+   Safely behind the borders of the Terran Hegemony, Hall saw none of         to ensure a "company town" by making it a convenient living choice
+the fighting so prevalent during the Age of War. The world blossomed          for their workers and their families, and almost no one else. Hoping
+during the Star League's existence, reaping the benefits of its close         to seal themselves off from the horrors at their door, the municipal
+proximity to Terra and its status as a favored scenic retreat for wealthy     leaders of Kaer rapidly dug new tunnels and stockpiled supplies
+nobles and power players. When the League came crashing down,
+Hall still maintained some semblance of its former glory, becoming
+
+                                                                           4
+
+
+                                                                                                                                                                                               Atlas
+
+for a long wait underground. They succeeded in locking down all                                                                                                                                                  As the years dragged on, the world's once bustling tourism industry
+access to the massive warrens but inadvertently trapped a Marik                                                                                                                                               was gutted thanks to the damage inflicted by Marik bombs, a drop
+extremist along with the town's population. Two months into Kaer's                                                                                                                                            in wartime travel, and the sealed Capellan borders. Instead, the
+lockdown, she succeeded in detonating a dirty bomb equipped with                                                                                                                                              Succession Wars ground the world's industrial and economic might
+an experimental pathogen, which killed more than 80 percent of the                                                                                                                                            into dust as Hall became yet another border planet between the
+townspeople. Fearful of letting the pathogen escape to infect the rest                                                                                                                                        Confederation and the Free Worlds League, which made it a target for
+of the planet, the survivors chose to settle in for a generations-long                                                                                                                                        frequent objective raids and endless, low-level battles. On a world so
+wait, their reduced numbers supported by hydroponics bays and                                                                                                                                                 spared from previous conflict, entire generations grew up knowing
+advanced water-filtration technology. By the time the second and                                                                                                                                              nothing but the misery of constant warfare.
+third generations of Kaerites were born, it was clear the pathogen
+had left a horrifying mark on the survivors' DNA. Brutal conflict                                                                                                                                                New hope swept through Hall on the heels of Davion troops during
+played between factions who wished to flee to the outside world                                                                                                                                               the Fourth Succession War in 3028. The Federated Suns shattered
+and those committed to maintaining the town's isolation, while new                                                                                                                                            the Tikonov Commonality on their path through the Capellan
+generations became increasingly deformed and degenerate. As the                                                                                                                                               Confederation, allowing the Free Worlds League to lay claim to Hall. It
+Succession Wars raged above, Kaer slowly fell off planetary maps and                                                                                                                                          would remain a League holding only briefly, until Pavel Ridzik and his
+into legend until its rediscovery centuries later.                                                                                                                                                            newborn Tikonov Free Republic proved an unlikely savior. Eager for a
+                                                                                                                                                                                                              military victory to establish this new nation, Ridzik's Republican Guards
+   Hall's treasured geography was not immune to the devastation of                                                                                                                                            succeeded in catching Marik troops off-guard and inducting Hall into
+the Burning, as Marik pilots carried out specific orders to damage and                                                                                                                                        the Republic. A few short months later, Ridzik was dead, and Hall was
+destroy as many of the planet's natural landmarks as possible. Forests                                                                                                                                        among the Republic worlds added to the Federated Commonwealth's
+on the northern continent of Urra only began to recover in the mid-                                                                                                                                           newborn Sarna March.
+2900s, and dozens of the equatorial desert's beloved rock formations
+collapsed into rubble. The people of Hall emerged in November 2789                                                                                                                                               For most of Hall's residents, life as part of the Commonwealth
+to find their world in flames, with great clouds of ash serving as funeral                                                                                                                                    promised to recapture the glory of the Star League days. The Steiner-
+pyres to the shattered calm they had enjoyed under the Star League.                                                                                                                                           Davion regime pumped funds into rebuilding Hall's long-defunct
+                                                                                                                                                                                                              industrial base, and actively promoted the world's remaining natural
+   Sadly, historians later confirmed that Hall housed virtually no                                                                                                                                            vistas as must-see attractions for anyone traveling through the Terran
+Capellan military presence, as it had been forced into the Confederation                                                                                                                                      corridor. The improvements had only just begun to bear fruit when
+only a short time before its decimation.                                                                                                                                                                      the Federated Commonwealth shattered, crushing the hopes of Hall's
+
+WESYORK                                                                                                                                                                                  HOOK                                                       NORYORK
+    SEA                                                                                                                                                                              COLD                                                               SEA
+
+                                               Rubbledump                                                                                                                            VARRICH                                                               PLAINS  Yeeantis
+                                                                                                                                                                                                                                                    RAZED               TAINS
+                                               ASH-HEAP                   C E NS YE AO R K LEXWORTH                                                          GLAZELEG                                                                                                                                                                Tulador
+                                                   ISLE                                                                                                 BAY                                                                                                         OUN                                                       REPETTO
+                                                                                                                                                                                                                                                                   M                                                           WASTES
+                                                                                                                                                                                               Estinghome                                                                                              Garetta
+
+NOVAE                       SETTRING                                                                                                E S T Y O R K Lexicon Power Corp.                                                                               YENELLA                                          ORTONDA
+TRACKS              Bulmer   FOREST                                                                                                                          Fort Lexington                                                                              N                                             LAKE
+
+                            Leadmoor                                      S E A U R R A HUMBER                                                                                                                                                      THE SHEER                                               WAND       Fallingrocke     G LU N F U RT Langton's Retreat H
+                                                                                                                                                                                                                                                      PASSES                                                BOU ERING        WRINKLED                MO
+          SKELWICK                                                          BAY                The Hall                                                      Ryder's Call                      Mydale                             KIRKHAM                                                                                       PLAINS                                                                   URWAS
+Hanbarra S E A                                                                                                                                                                                                                       ISLE                    WASATRAN MOUNTAINS                                 LDERS                                        NS                                                  STR
+                                      THORPEW                             W A S S S U N O U S E U R R A KaerDERWENTHarney                                                                                                                                                                                                                     KOEKOHE                                                               AITS
+                                        FORE IND                                         BAY       Brampton                                                                                                                     Kymgate                   Urcairn
+                                               ST                                                                                                                                                                                                                                        The Cobblehoodoos                                               BEACHES                                                        STUDDON
+Fortress Spencer Harsall                                                                                                                                                                                                                                                                                                                                                           UNTAITitan's Dancefloor               ISLAND
+                                                                                                                                                                                        LAKE                    STRAITS    B A R R DA N CO I NW GS
+                                                                                      HELMAND                                         Fortress Deal          Holden                  BELLFLASK
+                                                                                       DESERT                                              Kazan                                                           WASUR
+                                                                                                                                                                                                                                                                                                                THE SMOLDERS
+                                                                                           H U R LO M O U N TA I N S Hurlo's Grasp  Camden Hole
+           WAS              S                                    Bastrop                                                                                     HELMAND                                                                                                                                                                                                                                                             WA
+                                               Barratt's Gaze                                                                                                 DESERT                                                                                                                                                                                                                                                                   SS
+        CRAYKE MOUNTAINS       Pit of Despair
+                                                                          Windcarved                                                                                                           Dustpile                                                            T H E TO M O N O LP I TP HL E SD                                                                                                                                       Dalfield
+                                                                              Cliffs
+
+                                                                             LAKE              Rockfall Maze                                                                                                                                                                                                                                                                              Sutsop Grotto  Rookhope
+                                                                          BELLFLASK
+                                                                                                                                                                                                                                                                                                                                                                                                            RUFFSIDE
+                                                                                                                                                             SILTED                                                                                                                                                                                                                                          ISLAND
+                                                                                                                                                             GULF
+
+                                      WASS RUBBLELANDS
+
+                                                                                          URE                                                                D R U MH O L M D O R F                        SEA                                                                                       ESTOUSE
+                                                                                          GULF                                                                                                                                                                                                           SEA
+                                        MARTON WOODLANDS                                                                            GRIMSBAY
+                            Shrewsfield                                               Dunsborough
+
+                                      CHARCOAT ICE                                    CHARCOAT ICE                                                                                                              ICEPICK
+
+                                                                                                                                                                                                           5
+
+
+Atlas
+
+populace anew. Stationed on Hall when the young nation sundered,                    Baranov to make good on his end of the deal and bring Hall into the
+the Commonwealth's Fourth Republican Guard RCT--a unit inherited                    Protectorate. Initially unknown to Blane's agents, theTigers'leadership had
+during the annexation of the Tikonov Republic--found themselves                     been infiltrated by two Sixth of June agents: Manei Domini twins Mason
+cut off from their supply lines and left to their fates. The unit splintered,       Markoja, the brutish commander of First Battalion, and Kirsten Markoja,
+with some MechWarriors and support staff gathering around former                    CO of Second Battalion. The pair were under orders to suborn the Tigers
+Major Dick Cater and entering mercenary service as Cater's Cohorts.                 and lead them to join Cameron St. Jamais's burgeoning army of fanatics.
+The bulk, however, fell under the sway of Colonel William "Bud"                     Word agents undertook several attempts to pit the Dismal Disinherited
+Baranov. Declaring himself emperor of Hall, Baranov moved quickly to                and the Tigers against each other, using troops masquerading as
+secure his power base and established a large facility in the planetary             Nikoli Ridzik and the remnants of his forces, but all failed. However, the
+capital of Harney, which served as a combination government center                  attacks provided Captain Ezra Payne with the proof he and his Raiders
+and fortress and became known simply as the Hall.Baranov was not                    compatriots needed to bring their investigation to Tigers commander
+the only warlord who attempted to forge their dreams of empire by                   Colonel Yuri Rauschenbusch. At the same time, Baranov dealt the Word's
+using Hall as their anvil. Twin brothers Yuri and Nikoli Ridzik traveled            plans a setback of his own when he announced in June 3067 that Hall
+to Hall shortly after the Sarna March's collapse in 3057, in the hopes              would indeed be annexed--by the Free Worlds League. Learning from the
+of resurrecting the two-decades-dead dream of their father, Pavel                   mistakes of the former leaders of Keld and Caph, who turned their worlds
+Ridzik: a new Tikonov Free Republic. Baranov's agents uncovered the                 over to the Protectorate and swiftly suffered unfortunate fatal accidents,
+brothers'presence on the planet in 3058, and the ascendant emperor's                Baranov decided life as a Marik vassal was far preferable to probable death
+Fourth Republican Guard demolished the twins'ragtag military force a                at the hands of the Word.
+year later. Baranov's actions gained him
+further support on Hall, while rumors                                                                                      When Colonel Rauschenbusch
+of Nikoli Ridzik's survival lingered for                                                                                confronted Kirsten Markoja about
+years to come--and eventually played                                                                                    the twins' treachery, she assassinated
+a key role in Hall's future. Baranov's                                                                                  him, making his death look like a
+greatest remaining rival for control of                                                                                 heart attack and delivering command
+Hall was Count Radcliffe McNally. The                                                                                   of the Tigers to her brother, Mason.
+two sparred for years in a game of move                                                                                 Rauschenbusch's death capped
+and countermove, each struggling                                                                                        months of efforts by the Markojas to
+to claim an edge and undo the other.                                                                                    drive a wedge between Payne's Raiders
+Several small mercenary units, among                                                                                    and the balance of the Tigers.
+them the little-known Burton's Brigade
+commanded by Elly Burton, bolstered                                                                                        On the eve of the Word of Blake
+McNally's private army. The mercenary                                                                                   Jihad, the Fourth Oriente Hussars
+outfit eventually grew into McNally's staunchest supporters, and                                                        landed on Hall to ensure its induction
+Burton became the count's lover and gave birth to his son.Eager                                                         into the League and eject the Dismal
+to consolidate his control over the planet, Baranov made a deal                     Disinherited, who had refused Baranov's invitation to leave the world.
+with the Word of Blake in 3063. Precentor William Blane agreed to                   Elly Burton and her remaining troops stood with the Disinherited, but
+back Baranov's campaign against McNally, expecting to add Hall to                   the two mercenary commands faced twice their number between the
+the burgeoning Word of Blake Protectorate. Carefully masking the                    Hussars, the Tigers, and the Fourth Republican, led from the field by
+transfer of funds, the Word provided Baranov with money to hire the                 Baranov. Markoja leaked the emperor's presence on the battlefield to
+Stealthy Tigers, a regiment of professional, respected mercenaries.                 Burton, giving Payne the final piece of evidence he needed to reveal
+The Tigers finally gave Baranov the coup de grace he sought. On 22                  her duplicity to the entirety of the Tigers.
+December 3066, after luring Count McNally and his forces into the                      The AMC-led forces clashed with Baranov's coalition in south
+field, a battalion of Tigers executed a devastating combat drop, killing            Harney as Payne transmitted his evidence to the Tigers. But the
+the count and crushing nearly all of his military assets, leaving only              Markojas' divisive efforts had worked all too well: the regiment
+Burton's Brigade and a few holdouts to escape.                                      fractured, and Tigers loyal to the Markojas opened fire on the
+                                                                                    Raiders within their ranks. At the height of the fighting, Burton lured
+   Baranov's victory brought little stability to Hall, however; instead, it set     Baranov's Zeus away from his bodyguards and into a warehouse
+into motion events that would change the world's fate. Less than a month            rigged with explosives, spending her life to eliminate the man who
+after McNally's death, the entire Third Regiment of the Dismal Disinherited         would be emperor. Meanwhile, Payne engaged and killed Kirsten
+landed on planet with orders from Jaime Wolf's Allied Mercenary                     Markoja but sustained serious injuries and lost his 'Mech in the
+Command to seek out and expose any Blakist influence in recent events.              process. Ultimately, the Dismal Disinherited fled Hall, taking Payne
+Their efforts coincided with a clandestine investigation already underway           and the remaining Tigers loyal to him and leaving the planet in the
+by the Tigers' own elite, known as the Raiders, who believed there was              hands of the League. Hall's tenure as a member of the Free Worlds
+more to their contract than appeared. Hall's destiny also became an                 would prove short; the Word of Blake Protectorate forcibly annexed
+object of interest for two different factions within the Word of Blake itself.      the world during the early days of the Jihad.
+With McNally dead, agents working for Blane's True Believers pressured                 Several years later, as their Jihad raged, the Word of Blake offered
+                                                                                    an object lesson on their view of the role of mercenaries during a
+
+                                                                                 6
+
+
+Atlas
+
+contract dispute with the Martian Cuirassiers on Hall. Early in their                         them down. At the same time, the Cuirassiers breaking
+seven-decade history, the Cuirassiers earned a reputation for a lack of                       their contract with the Blakists would even more certainly
+enthusiasm for active conflict while fulfilling their contracts. However,                     doom the mercenaries and their dependents. Cole knew
+in the wake of Operation GUERRERO and the breakup of the Federated                            the Cuirassiers would one day receive orders they could
+Commonwealth, the Cuirassiers improved their standing by serving                              not countenance, but without dedicated interstellar
+as troubleshooters in the turbulent Chaos March under the able                                transportation assets, they had little hope of escape.
+command of Colonel Zane Cole. As the Word of Blake expanded their
+power in the region, Cole reluctantly formalized the unit's role under                           That day came in late March 3073, when Word
+Blakist contract.                                                                             overseers ordered the Cuirassiers to pacify the small city
+                                                                                              of Bastrop on the continent of Wass, home to a small
+   Those misgivings bloomed into full-blown dread during the early                            but ineffective resistance force capable of little more
+years of the Jihad, as the Word's true, brutal nature became clear. Cole                      than propaganda. Cole refused, and was unsurprised to
+realized the Cuirassiers were living on borrowed time: after Outreach,                        learn a short time later that Word leaders were en route
+the surviving units of the Allied Mercenary Command branded any                               to "discuss the matter." The Blakists' Fifty-Second Shadow
+mercenaries working with the Word as outlaws and vowed to hunt                                Division landed on 3 April 3073 to exterminate both
+                                                                                              the Cuirassiers and Bastrop itself. Cole died in the early
+                                                                                              moments of the battle, attempting to stop a Blakist death
+                                                                                              squad targeting civilian evacuees. Command passed to
+                                                                                              Major Estefan Webb, grandson of the unit's founder, but
+                                                                                              he merely presided over the Cuirassiers' annihilation. The
+                                                                                              brutal action sent shockwaves through the mercenary
+                                                                                              community within the Word of Blake Protectorate; no
+                                                                                              other units openly defied their orders for the remainder
+                                                                                              of the Jihad. The slaughter of an entire city for the acts of
+                                                                                              a few would-be partisans stunned the residents of Hall,
+                                                                                              crushed their spirits, and made them desperate for any
+                                                                                              glint of hope.
+
+                                                                                                 Salvation finally dawned as Devlin Stone's Operation
+                                                                                              SCOUR neared Hall in late 3077. While the prospect of
+                                                                                              a future free of Blakist rule emboldened the populace,
+                                                                                              reports of the horrific fighting required to liberate other
+                                                                                              Protectorate worlds made many certain they would
+                                                                                              not live to see that future. That might have been the
+                                                                                              case, if the planet's governor, Franco Reynolds, had not
+                                                                                              been a Hall native who shared his people's dread over
+                                                                                              the price of their eventual freedom. Bethany Barratt, a
+                                                                                              private in Stone's Lament when the unit landed on Hall,
+                                                                                              astutely recognized the unique opportunity available
+                                                                                              and unilaterally contacted Reynolds to negotiate the
+                                                                                              surrender of the Protectorate Militia.
+                                                                                 Barratt's actions signaled a new day for the people of Hall, who took
+                                                                              the peaceful transition as a long-awaited sign that the cycle of war and
+                                                                              violence lingering over their world for centuries may finally be at an end.
+                                                                              Barratt was an instant hero to the people of Hall; her tragic death, just
+                                                                              days before she was to be inducted as one of the founding members
+                                                                              of the Republic of the Sphere's Council of Paladins, made her a martyr
+                                                                              forever enshrined in the world's memory. The new planetary governor
+                                                                              of Hall, now part of the Republic's Prefecture VI, has campaigned vocally
+                                                                              for the founding of the Bethany Barratt Institute of Conflict Resolution;
+                                                                              strangely, the idea has garnered surprisingly tepid support from those
+                                                                              close to Devlin Stone, who knew her best. Nonetheless, her actions and
+                                                                              the creation of the Republic of the Sphere have reignited the hopes that
+                                                                              lasting peace on Hall may be more than a dream.
+
+                                                                           7
+
+
+                A Time of War Adventure Seeds
+
+CONTRACT DISPUTE "DO WE EVEN GET A PERFORMANCE REVIEW?"
+
+Recommended Group Size: 4-8 player characters
+Recommended Group Type: Mercenary
+Recommended Skill Levels: Veteran-Elite (Key Skill levels of 4-8)
+
+   Working for the Word of Blake was never a popular decision among your fellow mercs, but their warnings about the Word's "unorthodox" assignments
+and choice of targets seemed overwrought. Things were good for a while. Then came new orders: the local rebels needed to be taught a lesson, and your
+unit was tasked with burning a town to the ground. Even mercs have standards, and you refused--only to receive a message that "management" was
+on its way down to address the situation.
+Complications: A few obstacles for players to tackle.
+Little Warning: Already doubting that the mercs were true believers capable of following orders, it turns out the Fifty-Second Shadow Division was
+
+   in-system when they sent that message. They'll be here soon, and the players will have very little time to prepare.
+Time for Heroes? During their escape, the players routinely encounter evidence of atrocities against civilians, and groups of survivors marked for
+
+   reeducation. Will the group be satisfied with saving their own hides? Or will they stop to lend a hand?
+Far Too Easy: Suddenly, the heat of battle subsides, and the path to the group's transportation off-world seems wide open. The Manei Domini don't give
+
+   up; does an ambush lie ahead? Does the Word of Blake want the mercs to leave for some mysterious reason?
+   Tips: The pace of this adventure should be frantic from start to finish, and players should be rewarded for quick thinking and bold action. Apollyon
+and his chosen will be fierce opponents, but the group should feel as if they have a (very difficult) fighting chance.
+
+ARCHAEOLOGICAL ADVENTURE "THE DEEP AND DARK"
+
+Recommended Group Size: 3 to 5 player characters
+Recommended Group Type: Any
+Recommended Skill Levels: Green-Elite (Key Skill levels of 1-8)
+
+   Hall's long history of human habitation holds many secrets, and the players are part of the latest team attempting to uncover one of them. Among the
+planet's soaring desert landscapes and unique rock formations is the nearly forgotten town of Kaer, a potential bonanza of Star League-era technology.
+The players are part of a team hoping to use newly recovered information to locate the lost town.
+Complications: A few obstacles for players to tackle.
+Meet the Competition: The players aren't the only ones on the hunt. A rival group--or groups--is hot on their heels and are unafraid of following them
+
+   into the underground warrens. The opposition could range from pesky to outright lethal, depending on the players' experience level.
+Lost: The expedition's leadership leaves something to be desired--specifically, a map. The arid reaches of Hall are unforgiving, and survival in the
+
+   deserts--let alone the dark, twisting tunnels of Kaer itself--won't be easy.
+Better Left Buried: Not all secrets are meant to be uncovered. The experimental pathogen and generations of breeding through damaged DNA have
+
+   given rise to mobs of subhuman grotesqueries trapped inside Kaer. Perhaps a few "baseline," undamaged descendants remain, or perhaps the dank
+   depths of the town are home only to creatures best described as monsters.
+Green-Eyed Monster: Whether explosives, unredacted information, a technological advancement guaranteed to make its possessor filthy rich, or
+   preserved antiquities and wealth, the secrets Kaer holds are likely to make some members of the expedition consider betraying the rest--and perhaps
+   tempt the players themselves.
+   Tips: This campaign allows for a wide variety of potential adventures and conflict, and uses the dramatic backdrop of Hall's landscape as a venue for
+a classic treasure hunt.
+
+                                                 8
+
+
+Rules Annex
+
+                   The following section is designed to assist both players and gamemasters
+                with guidelines and reference tables for using Objectives to create games
+                and/or campaign based on the target systems, factories, or cities described
+                herein. The following rules primarily rely on the players' understanding of the
+                core game rules found in Total Warfare (TW) and Tactical Operations (TO), but
+                additional references may be made to Strategic Operations (SO).
+
+                   Players and gamemasters alike should realize that these rules are
+                substantially less rigid than core rules. Players creating tracks and scenarios
+                using the material in this annex are encouraged to accept, modify, or even
+                completely ignore these guidelines if they prove too cumbersome.
+
+            USING PLANETARY DATA
+
+                   The planet in this book was presented with a block of basic planetary
+                data. This data provides key details that players can use to further tailor their
+                gameplay, reflecting the unique features of the world. The following rules
+                identify the core rules that apply, based on the indicated world data.
+
+              STAR TYPE, POSITION IN SYSTEM,
+              TIME TO JUMP POINT
+
+                   These lines are most pertinent to the advanced aerospace aspects of
+                gameplay defined in Strategic Operations, and will generally have no impact
+                on games that focus entirely on ground combat.
+
+                   Star Type identifies the color, size, and stability of the world's primary star, as
+                well as how long an arriving JumpShip requires to charge its K-F drive while in
+                system (when using only its jump sail). Particularly large and/or unstable stars
+                can be prone to odd lighting effects that can affect combat, such as glares
+                and solar flares. Rules for Glare and Solar Flare effects may be found in Tactical
+                Operations (see p. 58, TO).
+
+                   Position in System indicates how many orbital positions away from the star
+                the world orbits; an "orbital position" may be held by other planets or asteroid
+                belts.
+
+                   The Time to Jump Point indicates how many days' worth of travel DropShips
+                accelerating (at 1 G, the same acceleration produced by gravity on Terra)
+                would take to travel from the system's standard zenith or nadir jump points to
+                the world. This transit time includes a midpoint turnover and 1-G deceleration
+                rate as well, which are standard transit rates to and from most worlds. Longer
+                distances between the world and its local jump point mean longer transit
+                times for incoming vessels and thus more time for local defenders to arrange
+                defenses once they realize there are inbound attackers.
+
+              NUMBER OF SATELLITES
+                   This line indicates how many natural satellites (moons) the world has
+
+                (and their names, if applicable). Many orbital facilities may be found in the
+                Lagrange Points (regions where the gravitational forces between the planet
+                and its moon or moons cancel each other out), and some of these same
+                points (specifically, places near the L1 points) are occasionally used as "pirate
+                points" by daring raiders who wish to radically cut down transit times and
+                local defense preparations. In night combat situations, worlds with one or
+                more moons or rings may produce lighting effects caused by solar reflections
+                off the lunar surfaces (depending, of course, on lunar phases), while worlds
+                without any moons at all may present equally distracting effects. To reflect
+                these possible effects as applicable, see the Full Moon Night, Moonless Night,
+                or Pitch Black rules on p. 58 of Tactical Operations.
+
+           9
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                 HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct effect on the performance of virtually     the planet, indicating its ability to transmit signals to other systems
+                                                                             nearby. Such stations are always located on the planetary surface
+all combat units in game play. Values higher than 1.00 reflect worlds        and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran      forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are         by most civilized realms.) Class A stations reflect major interstellar
+significantly lighter. The full effects of gravity on combat may be found    communications hubs, while Class B stations usually send transmissions
+on p. 55 of Tactical Operations.                                             in massive bundles less frequently. Although any HPG can send an
+                                                                             emergency signal to a nearby system within hours of an attacking
+ATMOSPHERIC PRESSURE                                                         force's discovery, many raiders target worlds with Class B stations (or
+   This detail describes the relative density and breathability of the       no stations at all), in the hopes that their arrival will raise the alarm
+                                                                             among nearby systems more slowly. Assault forces, meanwhile, may
+local atmosphere, which can have a profound impact on game play if           target Class A worlds in an attempt to secure a realm's communications
+the atmosphere is anything but "Standard (Breathable)." Thin or Thick        hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                    Native Life describes (in very basic terms) the highest level of native-born
+atmospheres classified as Tainted or Toxic can affect how various            life forms the world has. More life-barren worlds in the Inner Sphere may
+combat units function and suffer damage in gameplay. For rules               be host only to microbes or plants, while more evolved planets often host
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations          their own species of animal life up to and including mammals. Though
+for pressure variations, and p. 56 of Tactical Operations for Tainted and    this rarely impacts a planetary campaign, it cannot be ignored that many
+Toxic Atmosphere effects.                                                    local creatures can pose a threat--or a boon--to raiders and invaders
+                                                                             in some circumstances, ranging from being a local source of food in the
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                     event of supply shortage, or a hazard to establishing secure perimeters
+   A world's Equatorial Temperature helps define whether the world can       while operating outside of vehicular protection. This detail, however, does
+                                                                             not cover introduced species the human population may have imported
+be broadly classified as hot, warm, or cold by indicating the temperate      to the world, so while a target world may be host only to native-born trees,
+(in degrees Celsius) it averages at the equator--typically the warmest       horses originally raised on Terra may yet make an appearance.
+region on the planet's surface. Temperatures at the north and south pole
+of most worlds may average as much as 30 degrees colder than at the             Population defines the number of humans estimated to be living on
+world's equator, but it is always important to know that local conditions    world. Worlds with particularly high populations--those numbering
+such as weather and terrain can vary these averages somewhat.                in the billions--are often highly developed, with many major cities.
+Nevertheless, the equatorial temperature helps players gauge whether         Sparsely populated worlds--with populations in the millions or less--
+much of the world will likely be arctic, tropical, desert, and so forth. If  are less likely to have major cities than they are small towns or even
+gameplay falls in regions where temperatures are extreme (below -30�         tiny outposts and domed arcologies. As a more densely populated
+C or above 50�C), Extreme Temperature rules (see p. 62, TO), will apply.     world often raises the threat of local armed resistance or merely has
+                                                                             more eyes to spot incoming invaders and more voices to raise an
+   Surface Water reflects the percentage of the world's surface that is      alarm, raiders tend to target less populous worlds, while invaders often
+covered in water, and essentially defines whether the world might be         attempt to secure the greater manpower and infrastructure reflected
+covered in vast, lifeless wastelands, lush forests or minuscule, rocky       in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or      SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,             The world's Socio-Industrial Level is a five-letter code used to broadly
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,             define the world's level of wealth and development using a series of
+meanwhile, will much more likely have active, precipitation-heavy            A-F letter grades. The more A's and B's that appear in this code versus
+weather patterns and support more water and woods terrain features.          D's and F's will generally denote a world that is more self-sufficient,
+                                                                             technologically sophisticated, and resource wealthy than the average.
+RECHARGING STATION, HPG CLASS, NATIVE LIFE,                                  As many of these factors can be used to enhance role-playing aspects
+AND POPULATIONS                                                              of game play, an in-depth explanation of this code structure may be
+                                                                             found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                     LANDMASSES AND CAPITAL CITIES
+                                                                                The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's K-F drive (and, if so, at         identified on each world are listed, with the planetary capital city listed
+which of the two standard jump points they are located). Recharging          in parentheses beside the name of the landmass where it is located.
+stations are often small and fairly unarmed but also act as spaceborne       Traveling between landmasses often requires the use of high-speed
+hubs of trade and communication to the local world. Raiders often            rails (overland), aerospace transit (via DropShips, airships, and other
+avoid these stations by taking nonstandard jump points, so their arrival     aerospace craft), or seagoing vessels.
+cannot be blown to the locals, but more significant invasions often
+begin by seizing the local recharge stations instead, to secure effective
+strategic control over the jump point.
+
+                                                                             10
+
+
+Optional Rules
+
+   Though sentient alien species have yet to appear on all of the worlds          dormant until it attacks an unborn fetus. Rather than making the child
+humankind, the BattleTech universe is replete with alien flora and fauna          unviable, the virus causes varying forms of physical or neurological
+whose presence has proved both boon and bane to human existence                   damage, intended to cause long-term anguish to the "lucky" survivors.
+across the stars. The examples presented here offer a simplified means            In the closed population of Kaer, generations of breeding among the
+of incorporating this broad and exotic aspect of the universe into game           infected population has created increasingly defective individuals.
+or campaign set on this world. Gamemasters and players can use these              Whether the virus remains airborne or can only be passed along by
+creatures as is or treat them as templates for similar encounters with            the survivors' deformed progeny will be unclear until Kaer is exposed
+other fauna, tweaking their values as needed for more variety.                    to the outside world.
+
+HALL BASILISK                                                                        In game terms, the Kaer Pathogen causes severe flu-like symptoms,
+                                                                                  decreasing victims' BOD and STR attributes by three points every
+   The Hall basilisk is a speedy, aggressive reengineering of the Terran          six days (Frequency Roll 5, Severity Roll 5; see p. 247, A Time of War).
+basilisk. During the first waves of Hall's colonization, the basilisk was         Standard rules for recovery apply (see Illness Recovery, p. 248, AToW)
+introduced to the arid desert regions of the planet to combat snake               with the added effect of an 85 percent chance that any child of an
+colonies near populated areas. The lizards quickly succeeded in solving           individual who survives the virus will bear a significant birth defect.
+the snake problem, but runaway population growth created a basilisk
+problem. Growing to a size of 45 to 60 cm, the basilisks are relatively
+harmless on their own, able to do little more to a human than tear away
+a small chunk of flesh. However, the lizards now travel in large flocks
+of dozens or, in rare recorded cases, even hundreds, and can rapidly
+swarm and devour much larger animals. The basilisks are contained
+to a few hot, dry areas, and natural resource constraints, along with
+frequent extermination campaigns over the centuries, have managed
+to keep their numbers from becoming truly explosive.
+
+NOVAE
+
+   Early settlers leaving Terra encountered creatures on many worlds
+that seemed like near-analogues for those they left behind, and
+Hall at first seemed no different. Large creatures reminiscent of
+ostriches or emus, novae appear somewhat birdlike, but are in fact
+biologically closer to warm-blooded reptiles. An uncommon sight
+on Hall's sweeping grasslands, the feathered beasts stand on two
+muscular legs which can propel them at sustained speeds of 75 kph,
+prompting a few brave souls to attempt to race them. Novae are
+extremely territorial, however, and most races quickly end when the
+creatures engage each other in a head-butting contest using their
+thick, leathery crowned heads.
+
+KAER PATHOGEN
+
+   Along with the conventional destruction unleashed in his attempt
+to carve a path toward Sarna, Kenyon Marik also authorized the use
+of biological agents to spread terror behind his forces and prevent
+enraged locals from confronting his garrisoned troops. One such
+pathogen deployed on Hall was a modified version of a virus developed
+during the Age of War. The Marik agent carrying the virus intended to
+break her cover as a worker in the mining town of Kaer, slip into Harney,
+and unleash the pathogen in the planetary capital. Before she could do
+so, however, she was sealed inside Kaer with its populace. Two months
+later, realizing that it could take years for the town to rejoin the surface
+world, she detonated a dirty bomb bearing the virus. The agent and
+more than four-fifths of Kaer's population perished.
+
+   Though carrying a high mortality rate, the pathogen's true legacy
+is on the survivors' reproductive systems. In women who survive the
+initial infection or later bear the child of an infected man, the virus lays
+
+                                                                              11
+
+
+                                                    Optional Rules
+
+POPULATION MOOD                                                                  HALL TERRAIN  2d6 Result  MAPSHEETS TABLE
+                                                                                                2
+   The people of Hall have endured significant hardships through                                3                                       Map
+the course of the Succession Wars, the breakup of the Federated                                 4             Rolling Hills #1 (MS3, MSC1)
+Commonwealth, and the Jihad. As a result, the planet's populace                                 5             BattleTech (MS3, MSC1)
+is generally moody and prone to sudden swings between hopeful                                   6             Scattered Woods (MS2, MSC1)
+optimism and crushing pessimism, even sinking as far as outright                                7             Desert Sinkhole #2 (MS3, MSC1)
+xenophobia and severe animosity toward offworlders they believe will                            8             Deep Canyon #2 (MS5, MSC2)
+only bring them more misery and loss.                                                           9             Desert Hills (MS2, MSC1)
+                                                                                                10            Deep Canyon #1 (MS5, MSC2)
+   Players can use the table below to determine the mood of any group                           11            Desert Mountain #1 (MS3, MSC1)
+of Hall citizens, ranging from a single individual up to an entire province                     12            Open Terrain #2 (MS5, MSC2)
+or city. When applied to larger groups, the result describes only the                                         Rolling Hills #2 (MS3, MSC1)
+prevailing sentiment of the populace or military forces, as there will                                        Woodland (MS6, MSC2)
+inevitably be exceptions and individuals who feel differently. At the
+gamemaster's discretion, the modifiers presented in the table below
+may not apply to these individuals. Furthermore, the players' actions
+(or inaction) may influence the locals' opinions of them; in those cases,
+the gamemaster may roll a new mood or simply select the result that
+most accurately describes the fallout from the players' choices.
+
+     POPULACE MOOD TABLE
+
+1d6                     Mood
+
+     Xenophobia. The locals will react violently toward any outsider
+
+1 if provoked in the slightest, and will resist cooperation with
+    off-world military forces, even if ordered to do so. Interactions
+
+     between offworlders and Hall natives suffer a +4 TN.
+
+     Suspicion. Centuries of existence on the wrong end of
+
+     interstellar conflict have ingrained in these Hall residents a
+
+2 mistrust of anyone not from the planet. Players suffer a -1 to
+
+     any CHA-related rolls. If military forces native to Hall are working
+
+     alongside offworlders, both suffer a -2 to their Initiative rolls.
+
+     Pessimism. "No one who arrives on Hall by military DropShip
+
+     ever has our best interests at heart. Why would you be
+
+3 any different?" All Hall natives receive a -2 TP Compulsion/
+
+     Negativity. Hall forces on the battlefield suffer a -1 to their
+
+     Initiative rolls, but off-world units do not.
+
+     Pragmatism. The locals are willing to see where this goes, but
+
+     their guard is still up: the players will have to work to stay on
+
+4 their good side. On the battlefield, Hall forces may ignore Forced
+
+     Withdrawal if they and their allies outnumber the enemy, but
+
+     suffer a -2 modifier to their Morale checks if they do not.
+
+     Optimism. The players' arrival is seen as a sign that things
+
+5 might get better after all. Treat all Hall natives as possessing the
+
+     Gregarious trait.
+
+     Euphoria. The players' arrival is seen as a sign from on high that
+
+     salvation is here. Any character interacting with Hall natives
+
+     benefits from a -2 TN, and Hall forces gain a +1 modifier to
+
+6 their Initiative rolls against off-world units. However, at the
+
+     gamemaster's discretion, if the players fail to live up to their
+
+     vaunted status, they will suffer a -1 modifier to their next roll
+
+     on this table.
+
+                                                                             12
+
+
+                                                                                                                                                                                                                                                                                                                        13
+
+                                                                                                                                                                                                           HALL
+
+WESYORK                                                                                                                                                                                  HOOK                                                       NORYORK
+    SEA                                                                                                                                                                              COLD                                                               SEA
+
+                                               Rubbledump                                                                                                                            VARRICH                                                               PLAINS  Yeeantis
+                                                                                                                                                                                                                                                    RAZED               TAINS
+                                               ASH-HEAP                   C E NS YE AO R K LEXWORTH                                                          GLAZELEG                                                                                                                                                                Tulador
+                                                   ISLE                                                                                                 BAY                                                                                                         OUN                                                       REPETTO
+                                                                                                                                                                                                                                                                   M                                                           WASTES
+                                                                                                                                                                                               Estinghome                                                                                              Garetta
+
+NOVAE                       SETTRING                                                                                                E S T Y O R K Lexicon Power Corp.                                                                               YENELLA                                          ORTONDA
+TRACKS              Bulmer   FOREST                                                                                                                          Fort Lexington                                                                              N                                             LAKE
+
+                            Leadmoor                                      S E A U R R A HUMBER                                                                                                                                                      THE SHEER                                               WAND       Fallingrocke     G LU N F U RT Langton's Retreat H
+                                                                                                                                                                                                                                                      PASSES                                                BOU ERING        WRINKLED                MO
+          SKELWICK                                                          BAY                The Hall                                                      Ryder's Call                      Mydale                             KIRKHAM                                                                                       PLAINS                                                                   URWAS
+Hanbarra S E A                                                                                                                                                                                                                       ISLE                    WASATRAN MOUNTAINS                                 LDERS                                        NS                                                  STR
+                                      THORPEW                             W A S S S U N O U S E U R R A KaerDERWENTHarney                                                                                                                                                                                                                     KOEKOHE                                                               AITS
+                                        FORE IND                                         BAY       Brampton                                                                                                                     Kymgate                   Urcairn
+                                               ST                                                                                                                                                                                                                                        The Cobblehoodoos                                               BEACHES                                                        STUDDON
+Fortress Spencer Harsall                                                                                                                                                                                                                                                                                                                                                           UNTAITitan's Dancefloor               ISLAND
+                                                                                                                                                                                        LAKE                    STRAITS
+                                                                                      HELMAND                                         Fortress Deal          Holden                  BELLFLASK                             B A R R DA N CO I NW GS
+                                                                                       DESERT                                              Kazan                                                           WASUR
+                                                                                                                                                                                                                                                                                                                THE SMOLDERS
+                                                                                           H U R LO M O U N TA I N S Hurlo's Grasp  Camden Hole
+           WAS              S                                    Bastrop                                                                                     HELMAND                                                                                                                                                                                                                                                             WA
+                                               Barratt's Gaze                                                                                                 DESERT                                                                                                                                                                                                                                                                   SS
+        CRAYKE MOUNTAINS       Pit of Despair
+                                                                          Windcarved                                                                                                           Dustpile                                                            T H E TO M O N O LP I TP HL E SD                                                                                                                                       Dalfield
+                                                                              Cliffs
+
+                                                                             LAKE              Rockfall Maze                                                                                                                                                                                                                                                                              Sutsop Grotto  Rookhope
+                                                                          BELLFLASK
+                                                                                                                                                                                                                                                                                                                                                                                                            RUFFSIDE
+                                                                                                                                                             SILTED                                                                                                                                                                                                                                          ISLAND
+                                                                                                                                                             GULF
+
+                                      WASS RUBBLELANDS
+
+                                                                                          URE                                                                D R U MH O L M D O R F                        SEA                                                                                       ESTOUSE
+                                                                                          GULF                                                                                                                                                                                                           SEA
+                                        MARTON WOODLANDS                                                                            GRIMSBAY
+                                                                                      Dunsborough
+                            Shrewsfield
+
+                                      CHARCOAT ICE                                    CHARCOAT ICE                                                                                                              ICEPICK
+
+
+                                                           A01
+
+              1                                       B01  B06                                             3
+
+                                                 C01            C03  C06                                                                           C06
+
+                                            D01  WESYORKD03               D04     D06                                                    D06
+                                                     SEA
+
+                          E01                    E02            E04                    E05  E06                           E06                      E07
+
+                     F01                    F02       F03                 F04                    F05            F06  Rubbledump          F07
+
+                                                                                                                     ASH-HEAP
+                                                                                                                         ISLE
+
+                          G01                    G02  NOVAE     G03                    G04            G05                 G06                      G07
+                                                      TRACKS                           SETTRING
+                                                                          Bulmer        FOREST
+
+                                            H02       H03                 H04     Leadmoor       H05            H06                      H07
+
+                                                                SKELWICK                              THORPEW
+                                                      Hanbarra S E A                                    FORE IND
+                                                                                                               ST
+                                                 I02            I03                    I04            I05                 I06                      I07
+                                                      Fortress Spencer Harsall
+                                                                                                                                                   HUMB
+                                                      J03                 J04                    J05            J06                      J07         BAY
+                                                                   WAS                                                            Bastrop
+                                                                                            S                   Barratt's Gaze                     Kaer
+                                                                CRAYKE MOUNTAINS
+              N                                                                                Pit of Despair
+
+                                                                K03                    K04            K05                 K06                      K07
+
+                                                           2 WASS RUBBLELANDSL03                 L05            L06                 L07       L08
+
+KEY KEY                   WATER                                                                 MARTON WOODLANDSM03M05    M06  M08
+                          DESERT
+          PLAINS          ARCTIC                                                          Shrewsfield
+
+      Plains                                                                                     N03            N06  N08
+
+          FOREST
+
+    MOUWNTAoINoSds
+
+ITEM OF                                                                                               CHARCOAT ICE
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                       O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                                 P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+A01                                                                                                             A01
+
+B06  B11                                          5                                                             B11  B16                                                                                                         7
+
+          C08  C11                                                                                    C11                 C13  C16
+
+D08                  D09  D11                                                               D11           HOOK  D13                 D14                                                           E16 T R A I TS
+                                                                                                      COLD                                                                                  WA E14 G14 I14 S U R S K14 M13
+
+          E08                  E09  E11                                           E11                 E12                 E13                                                             D16
+
+                     F09                                                                    F12             VARRICH                                                                                                         F15
+F08                                      F10                            F11                                     F13                 F14                                                                                                      F16
+                                                                                                 GLAZELEG
+CENYORK
+    SEA                                                                      LEXWORTH                           Estinghome
+                                                                                 BAY
+          G08                  G09                G10                             G11                 G12                 G13                                                                                                    G15
+                                                                                            Fort Lexington                                                                                ESTYORK
+                                                                                                                                                                                              SEA
+                                                                                  Lexicon Power Corp.
+
+H08                  H09                 H10                            H11                 H12                 H13                 H14                                                                                     H15              H16
+
+                                                  The Hall                                  Ryder's Call                  Mydale                                                 KIRKHAM
+                                                                                                                                                                                    ISLE
+          I08                  I09       DERWENT  I10               Harney        I11                 I12                 I13                                                                                                    I15
+                                            BAY        Brampton                                                                                                                Kymgate
+
+ ER                       HELMAND                                         Fortress Deal          Holden       LAKE                                            Titan's Dancefloor
+Y                          DESERT                                              Kazan                       BELLFLASK
+                                                                                                                                                                   B A R R DA N CO I NW GS
+J08      Windcarved  J09       H U R LO M O U N TA I N S Hurlo's GraspJ10Camden HoleJ11     J12  HELMAND        J13                 J14                                                                                     J15              J16
+             Cliffs                                                                               DESERT                            SUNOUSE
+                                                                                                                                        SEA
+                                                                                                                     Dustpile
+
+                       LAKE                       Rockfall Maze
+                    BELLFLASK
+          K08                  K09                K10                             K11                 K12                 K13                                                                                                    K15
+                                                                                             SILTED
+                     L08
+                               W A S S GULF
+                                         L10                            L11                 L12  L13                                L13                                                                                     L15            L16
+4 6 URE
+                                                                                            MDORF
+                                         GULF                                               DRU OLM
+                                                                                            H
+
+                               M08       Dunsborough G R I M S B AY               M11  M13
+                                                  M10                                                                                                                                                                            M15
+
+                                         CHARCOAT ICEN08                N11  N13                                                                                                                                            N13       ICEPICKN16  N18
+
+                                                  O08  O13                                                                                                                                                                       O13  O18
+
+                                                  P01                                                                                                                                                                            P01
+
+
+                              E01                                    R WA U
+
+0110                          E24                        G24                       I24                                             K24                                M23
+                                                                                                             O H E C H E S B E A
+                     D01                                          RA                                       KOEK
+
+                     D24           F24                                         M O T HH24                                                Sutsop GrottoJ24L23
+                                                                          G L U N F U R Langton's Retreat
+
+                                                                                         NS
+                C01 I3 K23
+                U C23 E23 G23 N TIA2
+
+      A01  B01                                                                                                                                          10
+
+           B21       D23           F23                               H23                                               J23
+
+                C21           E22       Tulador          G22                       I22                                             K22
+                                                          WASTES
+                                                      REPETTO        FallingrockeU R                                                                    L23
+                                                                                              PLAINS
+                     D21           F22                               H22                  WRINKLED                     J22                              L22
+
+                                                                                                                                                                      M23
+
+                              E21                 G21                              I21                     THE SMOLDERS            K21                       ESTOUSE  M21
+
+                                                                                                                                                                           N23
+
+                                   F21                               H21                                               J21                              L21           SEA  N21
+                                                                           DERS
+           9                                                            BOUL RING                                                                                               O23  P01
+                                                                     A N D E W
+                                                         G20                       I20                                             K20                                M20       O18
+
+                                   F20  Garetta                      H20                                   The CobblehoodoosJ20                         L20                N18
+                                                       ORTONDA
+                                                                                                                           T HM O N O L I T
+                                                          LAKE                                                           E TOP HS
+                                                                                                                       PLED
+                              E21                                    THE SHEER
+                                                                         PASSES
+                              E19                        G19                       I19                                             K19                                M18
+                                                                                WASATRAN MOUNTAINS
+                     D21
+
+                     D19           F19                               H19                                   J19                                          L18
+
+                C21  NORYORK       Yeeantis
+                        SEA
+                C18           E18             N T A M O UG18                       I18                                             K18
+                                           INS
+
+      A01  B21                                             YENELLAN                                                                                     8
+
+           B16       D18           F18                               H18                                   J18Urcairn
+                                     PL A RA ZED
+                C16           E17  INS                   G17                       I17                          URRA               K17
+
+                                                                                                                                  G                     L18
+
+                     D16           F17                               H17                                   J17                                          L17
+
+                                                                                                                                                                      M18
+
+                              E16                        G16                       I16                                             K16                                M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901                            1001          1101                           1201                  1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902                            1002          1102                           1202                  1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903                           P1003+6 +6     1103                           1203                  1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904                            1004          1104                           1204                  1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905                            1005        +61105                           1205                  1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                                       P                                                       1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                                                    P
+  0109  0209  0309                                                                                                                                                                                                         O03
+                                               P                                P                                                                                                                                          O23
+
++0                                                                                                                                                                                                                   P01 +0
+                                                                                                                                                                                                                    N
+                                                                                                                     J03            Dalfield S                      K03                     M03
+                                                                                                                     J02          S                                 K02                     M01
+                                                                                                  I02
+                                                                                                  I01                          WA                                                      L03                     N03
+                                                                                                                                                                                       L02                     N01
+                                                                           H02  A S A I TS S T R                     J01STUDDON
+                                                                           H01                                             ISLAND                                   K01                     M25
+                                                                                                  I25
+                                                        G01                                                                                     Rookhope                               L01                     N23
+                                                        G25                                                          J25                                  RUFFSIDE
+                                                                                                                                                              ISLANDK25
+                                                                           H25
+                                         F01                                                                                                                                           L25
+                                         F25

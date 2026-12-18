@@ -1,0 +1,121 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/3rd%20party/BattleTech%20-%20Classic%20-%20Technical%20Readout%20Project%20Omega.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_3rd_party_battletech_classic_technical_readout_project_omega_pdf_20261218.pdf
+TITLE: BattleTech - Classic - Technical Readout Project Omega.pdf
+
+Technical Readout:
+PROJECT OMEGA
+
+
+INTRODUCTION                                                                     1
+
+Security Disclaimer:
+
+You are about to access information recieved from Light of Mankind-Delta.
+This information is highly sensitive and there for classified Top Secret - Your
+Eyes only. Revealing any portion of this information will result in a serious
+breech of security and possibly endangering the lives of those that gathered
+this information.
+
+Release Information:
+
+This is the information we have received and decoded. We have received a
+total of six encoded messages, some still require processing. The informa-
+tion will be released on a regular schedule, once a month, for security pur-
+poses. Your accessing this security briefing is an agreement and acknowl-
+edgement of Word of Blake Security Protocals Alpha-Gamma 99-3067 Sec-
+tion: 04-01-03. Failure to comply with these procedures will result in the
+maximum penalty available.
+
+Domini,We have finally located that which you have sought now since your
+rebirth. They were very receptive to what we had to offer them. We have ex-
+change enough data and technology that we are all but ready to begin the
+rebirth of the Inner Sphere, Blake's will be done.Here in this brief I have is
+only a minuet amount of information concerning Project Omega. Our Light of
+the Mankind operatives have been working over time. This information has
+only just arrived. Our new ships are superb and have ranges beyond imagi-
+nation. We have moved three score legions into position along with our other
+brothers. Now with Minnesota Warriors, we shall be victorious.Already they
+have been taking their time in dishing out their revenge on those home-
+bound clans. It is my understanding that Khan Pryde is dead on Strana
+Mechty along with many other Khans and their Keshik. Your visions have
+proven true and righteous. We live to serve you as your Manei Domini.
+Please enjoy the fruits of your labor, my master. I await your command.Your
+humble Servant,St. Jamais[Jamais...your service has been noted and your
+reward is forth coming. M]
+
+
+Orca                                                                                                                                                          2
+
+Mass: 200 tons                                           the way. Even Battle Armored troops have to respect      Type: Orca            Dreadnought Std       Mass
+Chassis: Wolverine Dreadnaught Type XX                   the Orca, as the Anti-Personnel laser has demon-         Technology Base: Exo  400                   40
+Power Plant: Cris'hilkt 400 Fusion                       strated its lethality against swarming Elementals time   Tonnage: 200          2                     52.5
+Cruising Speed: 22 kph                                   and again. Most unnerving for the Clan warriors who      Battle Value: 4571    3
+Maximum Speed: 33 kph                                    have faced the Orca is the reinforced armor that makes                         0                     9
+Jump Jets: None                                          them so hard to stop. Time and again Clansmen have       Equipment:            19 [38]               4
+                                                         hammered a Gauss Rifle round or a PPC bolt into the      Internal Structure:                         4
+    Jump Capacity: None                                  cockpit of one of these monsters, only to see them       Engine                352            Armor  22
+Armor: BioForge Delta Zulu                               shrug off what would have been a fatal blow to any       Walking MP:           Internal       Value
+Armament:                                                other BattleMech. Not even the vaunted Khan Marthe       Running MP:           Structure      12     Mass
+                                                         Pryde succeeded in halting the Not Named Clan as         Jumping MP:           4              90     20
+    1 Annihilator Sniper Artillery Cannon                they used a massed Orca CenterPlex to obliterate her     Heat Sinks            60             30     3
+    2 Laws-Long Arms Extended Range Particle Can-        Keshik and the newly reformed Falcon Guard. Falling      Gyro:                                60     0.5
+non                                                      back from the rolling barrage, Khan Pryde was inciner-   Cockpit:              42             20     6
+    1 DeathCluster LRM 20 Launcher                       ated when one of her Jump Jets backfired and en-         Armor Factor:                        60     6
+    1 DoomBringer SRM 6 Launcher                         gulfed the cockpit of her Turkina. By using massed at-                         33             80     5
+    1 Headhunter Gauss Rifle                             tacks and physical assaults, the Clans have been able    Head                  42                    3
+    1 Sunshade Extended Range Large Laser                to capture several Orca, kick-starting their own crash   Center Torso                     Critical   1.5
+    1 ManSlaughterer Anti-Personnel Laser                development program to create their own SuperHeavy       Center Torso (Rear)   Location       10/10  2
+Manufacturer: Minnesota MechWorks                        BattleMechs.                                             R/L Torso             RA/RT          3      0.5
+    Primary Factories: New Minnesota                                                                              R/L Torso (Rear)      RT             1      1
+Communications System: GarbelTalker X                    DEPLOYMENT                                               R/L Arm               RT             2      14
+Targeting and Tracking System: BarnStriker B7            The Orca forms the armored spearhead employed by         R/L Leg               RT             2      2
+                                                         the Not Named Clan to smash through all opposition. A                          LT             4      4
+OVERVIEW                                                 single Quad can lay down a rolling barrage of artillery  Weapons & Ammo        LT             3
+The psychological impact of running into the titanic     to clear the way for an entire CenterPlex to advance.    Sniper Cannon         LT             1
+Orca, the largest Dreadnaught class BattleMech yet       This tactic proved devastating to the Blood Spirits ex-  Ammo (Sniper) 30      CT             2
+constructed, was devastating for the Clans. Combining    panded ProtoMech army on York. Whole formations          CASE                  LT             1
+devastating short-range firepower with the long reach    were pounded into scrap before the ProtoMechs ever       ER PPC                LT             1
+of an artillery weapon, there is nowhere that an oppo-   got within range. The Dreadnaught class 'Mech has        ER PPC                CT             6
+nent is safe from these lumbering mountains of metal.    also found favor with the Burrock warriors who de-       LRM 20                LA             2
+Perfected by the Not Named Clan during the long          fected from Clan Star Adder to join the Not Named        Ammo (LRM) 18         LT             1
+years of plotting their revenge, the Super Heavy 'Mech   Clan in visiting revenge upon the other Clans.           SRM 6                 LA
+allows them to overcome the superior Clan technology                                                              Ammo (SRM) 30
+by packing more firepower onto a single unit, as Clans-  VARIANTS                                                 CASE
+men who have tried to fight them in one-on-one combat    A version designed for close range fire support re-      AP Laser
+found to their cost.                                     places the massive artillery weapon with a quartet of    Gauss Rifle
+                                                         Rotary Gauss Guns. This version proved deadly            Ammo (Gauss) 16
+CAPABILITIES                                             against the lightly armored Ice Hellion OmniMehcs that   ER Large Laser
+With a giant Sniper Artillery cannon to provide inte-    first encountered it.A second version adds two more
+grated fire support, the Orca easily out-range most      ER PPC's and additional heat sinks. While not as
+Clan units, softening them up with salvo after salvo as  deadly as the Clan version of the weapon, when used
+they amble towards the enemy. Closer in, the Orca can    en-mass these particle weapons are more than up to
+use a mixed array of weapons to lay down murderous       the job of slaughtering the heated enemy.
+fire on anything that lacks to good sense to get out of
+
+
+Orca  3
+
+
+CONCLUSION                                                                      4
+
+             APRIL
+            FOOLS!
+
+On behalf of David 'MacAttack' McCulloch and myself we want to thank you
+for enjoying our little treat. Yes it was a joke. Oh it was sweet to see a 200
+ton BattleMech but we all know that's not going to happen in the game. The
+Wolverines wiping out the Clans in the homeworlds? Hahaha... oh that was
+sweet. The best one was Khan Marthe barbequing herself with her own
+jump jets! Please give MacAttack the praise he so richly deserves. This was
+his idea for a joke and he spent some time putting this together. Anyway, the
+Orca was our April Fool's joke. For those that were offended in any way we
+do humbly apologize. Now for some interesting news. Project Omega does
+equate to something. That I will reveal in time. David and I are sure you all
+will love it. And NO ITS NOT LAMS! So please have some patience and we
+will reward you with some really cool! As always enjoy!
+
+Warner Doles
+Free Lance Writer
+Site Administrator
+"warner@classicbattletech.com

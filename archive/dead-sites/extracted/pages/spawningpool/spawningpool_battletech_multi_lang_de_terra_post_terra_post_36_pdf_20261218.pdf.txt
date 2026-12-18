@@ -1,0 +1,2799 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2036.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_36_pdf_20261218.pdf
+TITLE: Terra Post 36.pdf
+
+Terra Post 36
+
+Vereinszeitung der
+MechForce Germany e.V
+
+
+Inhaltverzeichnis
+
+Seite:
+
+02: Inhaltsverzeichnis , Impressum
+03: Vorwort
+04: ... lang lebe der K�nig (Kurzgeschichte)
+11: W�rfeldiskussion in der Mechforce
+12: Die BattleTech - Szene - Fans im Wandel der Zeit
+18: Phoenix Con XIII
+19: Kittery Con IX
+20: Erlebnisbericht RatCon 2013
+32: TRO 3145
+36: Dreieich Con
+37: Das Magistrat Canopus
+48: Protokoll der Mitgliederversammlung der Mechforce Germany (31.3.)
+58: Was ist f�r die Zukunft geplant ? Produktworkshop auf dem RatCon
+59: BattleTech 3D Spielfeld selbstgemacht
+61: Chapterlisten 2013 (nicht 2012 )
+68: Chapterranking
+
+Impressum
+
+Verleger: MechForce Germany e.V.
+Adresse der Redaktion (Chefredakteur):
+Andreas Warnatsch
+Fruchtallee 136
+20259 Hamburg
+AWarnatsch@mechforce.de
+
+Layout: Andreas Warnatsch
+Titelbild : Christoph Otto
+
+Die Zeitschrift Terra Post dient der MechForce Germany e.V. als Informationsorgan.
+
+Sie wird ordentlichen Mitgliedern des Vereins ausgegeben und �ber den
+Vereinsbeitrag gedeckt.
+
+Ein gro�es Dankesch�n an alle Mitarbeiter.
+
+� MechForce Germany 2013
+
+� 2001-2013 The Topps Company, Inc.
+
+MechWarrior, BattleMech, `Mech and AeroTech are
+
+registered trademarks of The Topps Company, Inc. All Rights Reserved.
+
+
+                                         Wer die Wahl hat , hat die Qual
+
+Liebe Mitglieder,
+
+wenn ihr diese Zeilen lest steht die au�erordentliche Mitgliederversammlung der Mechforce
+Germany kurz bevor. Was kann ich �ber die letzten Monate seitdem die Terrapost 35
+erschienen ist euch mitteilen ?
+
+Nicht alle Entscheidungen die letztes Jahr getroffen wurden waren gut. Ehrlich gesagt war
+das letzte Jahr ziemlich bescheiden. Jetzt ist es an der Zeit das massive �nderungen
+innerhalb des Vereins passieren. Es wird Zeit das der Verein in der aktuellen Zeit ankommt
+und nicht den vergangenen Zeiten nachtrauert. Viele der alten Mitglieder sind schon lange
+nicht mehr im Verein und die "neuen" Mitglieder w�nschen sich Ver�nderungen . Sei es nun
+personell oder spieltechnisch . Die Worte Kreuzritter und Bewahrer sind h�ufig gefallen.
+
+Es wird Zeit, das wir Mitglieder alle an der Zukunft des Vereins mitarbeiten. Deshalb ist der
+freundliche Umgang miteinander zwingend erforderlich. BattleTech ist ein Spiel und wir
+spielen es in unserer Freizeit um vom stressigen Alltag abgelenkt zu werden. Aber statt
+dessen wurde es in den letzten Monaten immer stressiger seinen Hobby nachzugehen.
+
+Lasst uns einen Neuanfang starten. Und dazu geh�rt es auch, dass einige Mitglieder Platz
+f�r Neues machen. Das BattleTech lebt habe ich grade wieder auf der DBTM auf dem
+RatCon in Unna erlebt. Da war es nicht wichtig welchen Verein / Chapter man angeh�rt.
+
+Die Mechforce Germany soll ein Verein von Fans f�r Fans sein. Und auch seine
+Vereinszeitung ist von Fans f�r Fans . Deshalb ist in dieser Ausgabe mehr �ber
+Veranstaltungen diverser Spieler und Spielergruppen geschrieben als nur �ber die
+Mechforce. Ich hoffe darauf , dass es innerhalb der MFG endlich wieder zu einer
+freundlichen, spielerischen und menschlichen Ausgeglichenheit kommt. Die Zeichen stehen
+daf�r gar nicht so schlecht.
+
+In dieser Ausgabe findet ihr auch einen von mir vergessen Artikel. Dieser sollte eigentlich
+schon in der letzten Ausgabe ver�ffentlicht werden. Aber ich bin auch nur ein Mensch und
+mache Fehler. Deshalb ist der Artikel " Die BattleTech Szene. Fans im Wandel der Zeit "
+nicht auf den aktuellsten Stand der Zeit.
+
+Ich freue mich euch vielleicht wieder im Mechhanger 5 �ber den Weg zu laufen .
+
+Mit freundlichen Gru�
+
+Andreas Warnatsch
+
+
+...lang lebe der K�nig!
+
+von DeLilly
+
+W�re der Anlass ein weniger ernster gewesen, h�tte sich der Abgesandte ein
+abf�lliges L�cheln kaum verkneifen k�nnen. Die emsige Gesch�ftigkeit der H�flinge,
+die Nervosit�t der Bittsteller, all das war ihm - wenn auch in geringerem Ma�e - nur
+zu gut bekannt.
+
+Doch die Lage war mehr als ernst. Die Piraten, erst vor wenigen Wochen gelandet,
+hatten bereits weite Teile der s�dlichen Kurf�rstent�mer �berrannt, gepl�ndert und
+gebrandschatzt, um ihren Vormarsch fort zu setzen.
+
+Schnelles Handeln war gefragt, dar�ber waren sich die bedrohten Kurf�rsten einig.
+Doch noch mangelte es an Unterst�tzung. Der K�nig w�rde ein Machtwort sprechen
+und ein Dekret erlassen m�ssen. Es gab keine andere Wahl, wollte er seinem Amt
+gerecht werden.
+
+Ein paar Kurf�rsten hatten sich bereits vom Reich losgesagt und in eigenen
+B�ndnissen gesammelt, um sich gemeinsam gegen die Piraten zur Wehr zu setzen,
+doch noch immer bestand die Hoffnung, dass dieser �berfall nicht das Ende des
+Reiches bedeuten w�rde.
+
+"Er wird Euch jetzt empfangen, Sire." Selbst der Gardist wirkte nerv�s, als er den
+Abgesandten heran winkte.
+
+Der Abgesandte betrat den Saal, in dem der K�nig Hof zu halten pflegte. Ein
+langgezogener, hoher Raum, die W�nde �ber und �ber mit Troph�en �bers�t, auf
+einer Galerie weitere Gardisten. Eilig schritt der Abgesandte auf den Thron zu, doch
+dann stutzte er. Niemand sa� dort, wo er den K�nig erwartet hatte.
+
+"Seine Majest�t ist in wichtigen Angelegenheiten verhindert. Ihr werdet mit mir
+Vorlieb nehmen m�ssen."
+
+Der Abgesandte hatte nicht bemerkt, wie der Truchsess hinter ihm in den Saal
+gelangt war und verfluchte seine mit dem Alter nachlassenden Kriegerinstinkte.
+Seine Familie war immer stolz darauf gewesen, dass der Kurf�rst die Elite der
+Mechkrieger in die Schlacht gef�hrt hatte.
+
+
+Nicht zum ersten Mal kamen ihm nun Zweifel, ob er dazu noch in der Lage sein
+w�rde. Der Gedanke, seine Krieger m�glicherweise allein in die Schlacht ziehen
+lassen zu m�ssen, qu�lte ihn.
+
+"Wir befinden uns im Krieg mit Piraten und es gibt wichtigeres f�r den K�nig?"
+
+Der Abgesandte war sich bewusst, dass er auf einem schmalen Grat wandelte. Wenn
+es dem Truchsess beliebte, k�nnte er ihn der Majest�tsbeleidigung anklagen und in
+Abwesenheit des K�nigs als oberster Richter fungieren.
+
+Doch der Truchsess schien nicht gewillt, auf einen so harten Konfrontationskurs
+einzuschwenken. Stattdessen wedelte er mit der Hand, als wolle er die Unwichtigkeit
+des Themas abwiegeln.
+
+"Es gibt keinen Krieg. Ein paar S�ldner, die vom Verbannten angeheuert wurden,
+um Unfrieden zu stiften. Damit m�ssen die Kurf�rsten schon selbst fertig werden,
+ohne sich unter dem Rock der Krone zu verkriechen."
+
+W�re der Kurf�rst weniger erfahren gewesen, er h�tte auf eine solche Provokation
+mit Wut reagiert. So jedoch blickte er dem Truchsess lediglich direkt in die Augen
+und legte die ganze Dringlichkeit der Situation in seine Stimme.
+
+"Einige Kurf�rstent�mer sind bereits gefallen und nicht wenige der s�dlichen
+Kurf�rstent�mer haben sich vom Reich losgesagt. Sie bilden bereits eigene Allianzen,
+um sich ihres nackten �berlebens zu versichern."
+
+Der Abgesandte beugte sich leicht vor, um seiner Schilderung mehr Nachdruck zu
+verleihen.
+
+"Es ist an der Zeit, die Kr�fte zu b�ndeln und der Bedrohung aus einer Position der
+St�rke heraus zu begegnen. Widrigenfalls k�nnte es sogar soweit kommen, dass das
+Reich zerf�llt. Wollt Ihr wirklich einen R�ckfall in Zeiten des B�rgerkrieges
+riskieren?"
+
+Der Truchsess l�chelte milde, seine Worte klangen in ihrer Sanftheit eher danach, als
+w�rde er einem dummen kleinen Kind oder einem schwachsinnigen Idioten
+gegen�ber stehen. Dennoch lag etwas bedrohliches in ihnen.
+
+"Ihr �bersch�tzt die Gefahr. Und Ihr untersch�tzt die Macht des K�nigs. Ihr solltet
+den K�nig besser nicht in Frage stellen, wenn Ihr auf Dauer Kurf�rst bleiben wollt.
+Die Audienz ist beendet."
+
+Der Abgesandte sp�rte Zorn und Entr�stung in sich aufsteigen, doch die
+Anwesenheit der Gardisten verhinderte Schlimmeres. Die Ignoranz der Krone w�rde
+sich noch fr�h genug r�chen, doch nun war es besser, zu gehen.
+
+
+---***---
+
+Schwarzer Rauch stieg aus den Ruinen auf und k�ndete vom Sieg der Piraten. Nur
+ein weiterer kleiner Sieg in einer ganzen Reihe kleiner Siege, aber doch mehr, als der
+K�pt'n erwartet hatte. Er hatte mit mehr Gegenwehr gerechnet.
+
+Seine Sp�her berichteten ihm aus den vor ihnen liegenden Kurf�rstent�mern. Auch
+dort sah es nicht viel anders aus, es fehlte die Einigkeit. Dieser Planet war offenbar
+politisch zerstritten, eine leichte Beute f�r die Piraten.
+
+Es gab kleinere Allianzen, einzelne Provinzen, aber noch immer keine Spur einer
+gr��eren Armee. Einen kurzen Moment sah der K�pt'n sich auf dem Thron dieses
+Planeten sitzen, doch dann wischte er den Gedanken beiseite. Pl�ndern und
+Brandschatzen, mehr nicht.
+
+"Der Unterh�ndler ist zur�ck, K�pt'n, und er bringt schlechte Neuigkeiten. Der
+Verbannte ist nicht bereit, das Reich zu verraten und mit uns zusammen zu arbeiten.
+Im Gegenteil, er hat eiligst aufger�stet sogar einige Kurf�rsten hinter sich gebracht."
+
+Es gab einfach Wesensz�ge, die der K�pt'n nicht verstehen konnte. Was trieb
+jemanden, der mit Schimpf und Schande davon gejagt worden war dazu, das Reich
+weiter zu verteidigen, das seiner offenbar �berdr�ssig war?
+
+"Wie ist die Einsch�tzung? Mit welchen Verlusten m�ssen wir bei einem
+Direktschlag rechnen?"
+
+Der Maat zuckte mit den Schultern.
+
+"Wir haben keine genaueren Informationen �ber seine St�rke. Allein heute hat er
+sieben K�pfe unserer Spione zur�ck geschickt. Ich empfehle, seinen Einflussbereich
+besser zu umgehen, vielleicht h�lt er dann die F��e still."
+
+Der K�pt'n seufzte. Das war so ein einfacher Raubzug gewesen. Warum musste sich
+jetzt pl�tzlich Widerstand aus einer Richtung regen, aus der damit eigentlich nicht zu
+rechnen war?
+
+---***---
+
+Der Abgesandte konnte die Furcht f�rmlich sp�ren. Die Kurf�rsten waren �ber das
+Stadium der Sorge l�ngst hinaus, bei vielen hatte sich stattdessen die nackte
+Existenzangst Bahn gebrochen.
+
+Nun blickten sie erwartungsvoll zu ihm her�ber. Was sollte er ihnen sagen? Der
+K�nig und sein Truchsess w�rden keine Hilfe sein. Vermutlich w�rden auch die
+K�rf�rsten, die sich bereits abgewandt hatten, nicht zu Hilfe eilen, sie hatten eigene
+Sorgen.
+
+
+Seine Gedanken kreisten und schwirrten. Er wollte die Piraten zur�ckschlagen und
+das Reich retten. Wie weit w�rde er dazu gehen m�ssen? Welche neuen Feinde
+w�rde er sich schaffen, wenn er das Beste f�r das Reich durchsetzen wollte?
+
+Auf den Sturm der Gedanken folgte die Ruhe der Erkenntnis. Das Reich musste sich
+erheben, soviel stand fest. Er konnte keine R�cksicht mehr auf das Wohl und Wehe
+einzelner legen, er musste handeln. Der Abgesandte straffte die Schultern und ergriff
+das Wort.
+
+"Der K�nig und sein Hofstaat lehnen es ab, sich mit unseren Problemen zu befassen.
+Es wird keine Intervention der Krone geben, die k�niglichen Truppen werden sich
+weiterhin nur um die k�niglichen Besitzungen k�mmern."
+
+Seine Worte verfehlten ihre Wirkung nicht. In einigen Gesichtern sah er das blanke
+Entsetzen, in anderen Resignation. Doch in einigen sah er auch Trotz, einige waren
+offenbar gewillt, seinen Weg mit zu gehen.
+
+"Wir werden der Bedrohung gemeinsam entgegen treten m�ssen. Ab sofort
+�bernehme ich das Kommando �ber alle kurf�rstlichen Kr�fte, um einen
+koordinierten Gegenschlag zu erm�glichen."
+
+Der Abgesandte dr�ckte das Kreuz durch und versicherte sich noch einmal der
+zustimmenden Blicke des kampfesmutigen Teils der Versammlung.
+
+"Wir werden diesen Piraten und allen, die am Reich zweifeln zeigen, da� wir jeder
+Bedrohung mit Einigkeit entgegen stehen. Und wenn die Schlacht geschlagen ist,
+wenn die Piraten besiegt und vertrieben sind, werden wir die Scherben des Reiches
+auflesen und es neu aufbauen!"
+
+Jubel brandete auf. Die Angst wich, die Zuversicht der Mutigen riss die Z�gerlichen
+mit. Der Abgesandte l�chelte in sich hinein, zum ersten Mal seit Tagen war er sich
+sicher, da� sie nicht verloren waren.
+
+---***---
+
+Die Baronie lag friedlich und idyllisch da. Saftig gr�ne H�gel, kleinere Geh�fte, im
+Westen waren einige korngelbe Felder zu erkennen. Eigentlich ein Ort, an dem man
+seinen friedlichen Lebensabend verbringen wollen w�rde.
+
+Aber so etwas wie einen friedlichen Lebensabend gab es f�r ihn nicht, dar�ber war
+sich der K�pt'n im Klaren. Irgendwann w�rde ihm irgendeiner seiner Leute eine
+Kugel in den R�cken jagen und selbst K�pt'n an Stelle des K�pt'n werden.
+
+Auch wenn es eine Schande war, diesen friedlichen Landstrich zu verw�sten, so war
+es doch unumg�nglich. Seine Sp�her hatten ihm von pl�tzlicher Einigkeit unter den
+
+
+Kurf�rsten berichtet, er musste diesen aufflammenden Widerstand brechen, bevor er
+zu stark wurde.
+
+"K�pt'n, wir haben ein Problem. Wir haben den Kontakt zu unseren beiden Hornets
+im Westen verloren."
+
+Die Hornets sollten sie vor b�sen �berraschungen auf der Westflanke warnen.
+Hinter den Feldern gab es reichhaltige Eisenvorkommen, m�glicherweise blockierten
+diese die Kommunikation.
+
+"Einen Scout zur �berpr�fung schicken. Der Rest weiter auf die Stadt zu."
+
+Hinter den H�geln im Norden lag die drittgr��te Stadt des Planeten, ein wahres
+Schlaraffenland an Ausr�stung und Treibstoff. Und ein deutliches Zeichen an die
+Bev�lkerung, den Widerstand aufzugeben.
+
+"Zangenbewegung um den Wald da voraus. Die schweren Einheiten westlich, da ist
+der Boden fester."
+
+Ein Aufblitzen aus dem Augenwinkel erregte die Aufmerksamkeit des K�pt'n.
+Gleichzeitig flammten Signale auf, feindliche Mechs fuhren ihre Reaktoren hoch und
+machten sich offenbar kampfbereit.
+
+"Die kleinen Schweinchen sitzen in den W�ldern. R�uchert sie aus, dann weiter auf
+die Stadt zu."
+
+Der K�pt'n z�hlte sechs Feindmechs. Nur einer davon schien wirklich Masse mit zu
+bringen, der Rest bestand aus eher wendigen, leicht gepanzerten Einheiten.
+
+"Ein Brocken und f�nf �bungsziele. Selbst wenn sie auf uns gewartet haben, die
+fegen wir locker weg."
+
+Schon brandete der erste Beschuss auf, B�ume fingen Feuer, die sommerliche Hitze
+tat ein �briges. Schnell geriet der Brand au�er Kontrolle und trieb die kurf�rstlichen
+Mechs aus den W�ldern.
+
+"Keine gro�e Sache, ich �bernehme den Thunderbolt, der Rest k�mmert sich um das
+Kleingestr�pp."
+
+Das Schema war meist das gleiche. Hier hatte wohl zu lange ein tr�gerischer Friede
+geherrscht, die wenigsten Kurf�rsten waren taktisch ausreichend geschult. Ein
+Nachmittagsspaziergang.
+
+"K�pt'n, sie ziehen sich �ber den H�gel zur�ck. Wir setzen ihnen nach. Sind ja nur
+ein paar... holy shit!"
+
+
+Der K�pt'n hatte es auch bemerkt. Aus �stlicher Richtung wurden weitere
+Feindkontakte gemeldet, diesmal waren es mehr. Viel mehr. Das w�rde vielleicht
+doch noch anstrengend werden.
+
+"Ostflanke �ber den H�gel, wir nutzen den Rauch, um die Verst�rkung platt zu
+machen."
+
+Die Signale waren klar und eindeutig, er z�hlte nochmal ein Dutzend Feinde. Die
+Kurf�rsten hatten sich wohl doch noch einigen k�nnen. H�tten sie gemeinsam
+gewartet, vielleicht w�re es noch eng geworden.
+
+So jedoch mussten sie nur die leichten Einheiten auf dem H�gel ausschalten, bevor
+sie den Rest in die Zange nahmen. Wenn sie sich nicht zu d�mlich anstellten, konnte
+der heutige Tag schon den Sieg �ber den Planeten bedeuten.
+
+"K�pt'n, Scout 3 hier, habe die Horn...den...ab...Schei..."
+
+Der Funkspruch war so abgehackt, dass er nichts verstanden hatte. Scout 3 befand
+sich auf der Westflanke, vermutlich hatte er die beiden Hornets entdeckt und war
+nun selbst ins St�rfeld der Eisenminen geraten.
+
+Der K�pt'n hatte wichtigeres zu tun. Der Thunderbolt erwies sich als deutlich
+widerstandsf�higer, als erwartet. Wenn sie sich gegen den anr�ckenden Verband
+positionieren wollten, mussten sie sich den Trupp vor Ort schneller vom Hals
+schaffen.
+
+"Nehmt sie auseinander, sonst kommen ihnen diese Bastarde aus dem Osten doch
+noch zu Hilfe."
+
+Der K�pt'n schwitzte, w�hrend er seine Konsolen bearbeitete. Abschussmeldungen
+best�rkten seinen Glauben an einen Sieg, auch der Thunderbolt hatte deutlich Federn
+lassen m�ssen. Gerade wollte er seinem Gegner den Rest geben, als der Zeus seines
+Maat in einer gewaltigen Explosion vergl�hte.
+
+"K�pt'n, weitere Feinde im Westen! Das sind zu viele, die machen uns fertig!"
+
+Der K�pt'n grinste schief. Dann w�rde es wohl doch nicht sein Maat sein, der ihm
+die Kugel in den R�cken jagte. Die Raketenwarnung w�rde das letzte sein, was er in
+diesem Leben zu sehen bekam. Hinter ihm in den Feldern war der Verbannte mit
+seinen Mechs aufgetaucht...
+
+---***---
+
+Der Abgesandte atmete tief durch. Die Piraten waren Geschichte, doch ein weiteres
+St�ck des steinigen Weges lag noch vor ihnen. Sie w�rden das Reich wieder
+aufbauen, Strukturen wieder herrichten m�ssen.
+
+
+Auf der H�gelkuppe hinter ihnen flammten Radarsignale auf. Im Bruchteil einer
+Sekunde schoss das Adrenalin durch seinen K�rper. Doch die Anspannung verflog
+sofort wieder, als das Signal entschl�sselt war: Der Whitworth des K�nigs.
+
+Das passte. Die Schlacht war geschlagen, nun kamen die Aasgeier. Der Abgesandte
+wischte diesen respektlosen Gedanken allen k�niglichen Verfehlungen zum Trotz
+beiseite, als die Stimme des K�nigs aus dem Funk dr�hnte.
+
+"Wir, die k�nigliche Majest�t dieses Planeten fordern die sch�ndlichen Eindringlinge
+auf, sofort die Waffen zu strecken und bedingungslos zu kapitulieren."
+
+Der Abgesandte zog die Stirn in Falten. Der K�nig ergriff seinen letzten Strohhalm,
+er versuchte den Ruhm des Sieges f�r sich zu beanspruchen. Die Stimme des K�nigs
+wurde durch die des Truchsess abgel�st.
+
+"Dank der k�niglichen Macht ist es dem Reich gelungen, die Bedrohung durch die
+Aufst�ndischen und die von ihnen gedungenen S�ldner zur�ck zu schlagen. Lang
+lebe das Reich! Lang lebe der K�nig!"
+
+Der Abgesandte war sich nicht sicher, wie er reagieren sollte. Einen Moment war er
+durch die Dreistigkeit geschockt, mit der der Truchsess vorging. Doch er w�rde nicht
+so kurz vor dem Ziel kapitulieren.
+
+"Ja, wir haben einen historischen Sieg errungen, doch nicht durch das Verdienst des
+K�nigs. Die Schlacht ist beendet, doch wir sind noch nicht am Ende. Noch heute
+werden wir einen neuen K�nig w�hlen!"
+
+Einen Moment lang schwieg das Funkger�t. Der Abgesandte begann sich zu fragen,
+ob �berhaupt irgendjemand auf seine Forderung reagieren w�rde. Qu�lend lange
+Augenblicke, erste Zweifel regten sich.
+
+Dann brach die kreischende Stimme des K�nigs durch den Funk. Sie �berschlug sich
+fast vor Emp�rung und Wut.
+
+"Ich werde nicht abdanken. Es wird keine Neuwahl geben. Ich bin der K�nig und ich
+fordere den Respekt, der mir geb�hrt. Nur �ber meine Leiche wird es einen neuen
+K�nig geben!"
+
+H�tte der Abgesandte den Befehl dazu gegeben, die Gesch�tzrohre der
+kurf�rstlichen Mechs h�tten sich kaum synchroner in Richtung des Whitworth
+drehen k�nnen. Sein Blick spiegelte seine kalte Entschlossenheit wieder, murmelnd
+dr�ckte er den Abzug seiner Waffensysteme durch.
+
+"...lang lebe der K�nig
+
+
+W�rfeldiskussion in der MechForce
+
+Marcel Evers, aka Sun Tzu Liao
+
+Nach einigen Gespr�chen, insbesondere mit neuen MechForce-Mitgliedern, sowie den Threads im
+Forum, musste ich feststellen, dass �ber unsere W�rfellisten nicht nur Unmut sondern vor allem
+Unklarheit herrscht. Aus diesem Grund w�nschen sich viele, besonders neue Mitglieder, eine
+Ver�ffentlichung dieser Listen. Ich m�chte hier einmal kurz auf die Zusammensetzung der W�rfellisten
+eingehen.
+
+Als wir uns vor einigen Jahren hingesetzt und die W�rfellisten �berarbeitet haben, haben wir dies
+unter folgenden Gesichtspunkten getan: Haupts�chlich wollten wir eine m�glichst realistische
+Verteilung der tats�chlich in der Inneren Sph�re existierenden BattleMechs auf die Chapter
+�bertragen. Also haben wir die W�rfellisten in drei Bereiche unterteilt. Diese werden f�r jeden
+einzelnen Mech durch einen W100-Wurf ermittelt.
+
+1-75 ist ein Common-Mech. Dieses sind Maschinen die in allen H�usern recht h�ufig vorkommen.
+Beispiele: Stinger, Wasp, Hunchback, Crusader, etc.. Selbstverst�ndlich gibt es auch hier schon
+hausspezifische Unterschiede. Um einmal ein konkretes Beispiel zu nennen, wird man als Spieler des
+Hauses Liao in der Zeitschiene I.S. alt (Classic Battletech) wenig Mechs mit PPK's finden
+(ausgenommen den Verteidiger / Vindicator). Das liegt daran, dass Liao in der Lost Tech Era ein
+gro�es Problem mit der Verf�gbarkeit von PPK's in ihren Streitkr�ften hatte. Auch wird man wenig
+andere �berschwere Mechs au�er Streitr�ssern / Charger und Zyklopen / Cyclops bei Liao finden, da
+auch die Produktionskapazit�ten �berschwerer Mechs stark eingeschr�nkt waren. Andere H�user
+haben andere in ihrer Geschichte begr�ndete Vor- und Nachteile.
+
+76-95 ist ein Uncommon-Mech. Hierbei handelt es sich um hausspezifische Varianten. Beispiele:
+Warhammer-L oder Panther. Diese kommen zwar in dem einzelnen Haus vor, sind allerdings nicht
+ann�hernd so h�ufig wie Standard-Mechs. Au�erdem befinden sich auf dieser Liste Beute-Mechs der
+beiden direkt benachbarten H�user.
+
+96-100 sind �u�erst seltene Mechs, wie zum Beispiel Prototypen oder untypische Maschinen der Era,
+beziehungsweise Beute-Mechs nicht benachbarter H�user, die man nur unter extrem seltenen
+Bedingungen in den Streitkr�ften seines gew�hlten Hauses antreffen wird. Beispiele: Hatchetman mit
+LB10-X in der Zeitschiene I.S. alt (CBT) oder ein Gunslinger auf I.S. 3067 (IS aktuell) im Hause
+Davion. Vom Gunslinger wurden n�mlich nur insgesamt drei Prototypen gebaut und um einen
+Hatchetman mit LBX in der I.S. alt (CBT) Zeitschiene zugeteilt zu bekommen, m�sste ausgerechnet
+das eigene Chapter vom NAIS zur Felderprobung auserkoren worden sein.
+
+Danach wird mit einem W20 der entsprechende Mech auf der jeweiligen Liste erw�rfelt.
+
+Ich hoffe diese Erkl�rung hilft, die Entstehung der W�rfellisten besser zu verstehen und damit auch
+ihre Bedeutung f�r das Spielerlebnis mit einem Chapter der MechForce Germany. Nat�rlich vermissen
+zu Recht einige Spieler eine gro�e Anzahl Hausvarianten in ihrem Chaptern. Aber mal ganz ehrlich:
+Wer m�chte denn schon gegen vier Banshee-S gleichzeitig spielen? Aus diesem Grund bin ich
+pers�nlich weiterhin daf�r, die W�rfellisten nicht zu ver�ffentlichen, damit sich die Spieler die H�user
+nicht nach diesen Listen aussuchen, sondern tats�chlich aufgrund ihrer Loyalit�t ihrem gew�hlten
+Haus gegen�ber.
+
+In diesem Sinne, Euer Vorstand f�r �ffentlichkeitsarbeit
+
+
+Die BattleTech Szene -
+Fans im Wandel der Zeit
+
+Marc - Michael Schroll.
+
+MechForce Germany hat immer eine sehr eigenst�ndige Rolle innerhalb des MechForce-
+Systems gespielt. In beinahe 20 Jahren gab es drei MechForce Germany, selbst wenn die
+Umst�nde nicht daf�r geeignet waren, da immer ein Bed�rfnis nach einer neuen bestand.
+
+Die erste MechForce f�r den europ�ischen deutschsprachigen Raum wurde am 27. Mai
+1993 auf der Gr�ndungs-Convention als Mechforce Germany GbR (MFG GbR) gegr�ndet.
+Sie war eine Gesellschaft b�rgerlichen Rechts, die in Zusammenarbeit mit der Firma Fantasy
+Production GmbH f�r die deutschsprachigen Produkte zust�ndig war.
+
+Offiziell nahm sie schon am 1. April 1993 ihre Funktion auf und wurde in den zwei Jahren bis
+Ende 1995 / Anfang 1996 mit �ber 2.000 Mitgliedern eine gro�e BattleTech-Organisation.
+
+Gescheitert ist die erste MechForce an ihrem eigenen Erfolg. Die hohe Mitgliederzahl f�hrte
+zu einer �berbelastung der Strukturen. Hinzu kam, dass eine rechtliche Konstruktion wie
+eine GbR eine Umstrukturierung in der F�hrungsspitze erheblich erschwert. Die
+Gesch�ftsf�hrung der GbR konnte aufgrund der Rechtslage nicht mehr mit den
+Anforderungen an das Unternehmen "Mechforce" Schritt halten. Mit dem Entzug der Lizenz
+Ende 1995 endete das Wirken der MechForce Germany GbR. Auf Wunsch des
+Lizenzgebers wurde ein Verein als Lizenznehmer favorisiert.
+
+Die zweite MechForce Germany war ein Verein, hatte aber von Anfang an das Problem, in
+Konkurrenz zu den diversen Nachfolgeorganisationen der MFG GbR zu stehen. Diese
+Konflikte wurden zum Teil sehr scharf gef�hrt. Die dritte und aktuelle MechForce Germany
+wurde noch Ende 1997 als Verein gegr�ndet. Diese rein von Fans f�r Fans gegr�ndete
+Organisation entwickelte nie die Bedeutung, wie sie die erste MechForce Germany
+innehatte. Jedoch war ihre zeitweilige Gr��e von 350 bis 400 Mitgliedern schon
+beeindruckend; und die Tatsache, dass sie die �lteste MechForce Germany und zudem die
+letzte MechForce �berhaupt ist, zeugt von ihrer inneren St�rke. Ein Bestandteil dessen ist
+die Bereitschaft ihrer Mitglieder, sich f�r Funktionen im Verein bereitzustellen.
+
+Mechforce Mechs
+
+Seit 2007 sind zwei Mechs durch einen Konstruktionswettbewerb ver�ffentlicht
+
+und als Zinnminiaturen hergestellt worden.
+
+-  Nightwatch St�ckzahl ca. 100
+
+-  Tauros St�ckzahl ca. 35
+
+
+Mit dem einstigen Nice Dice e.V. gab es einen Nachfolger der ersten MechForce. Der
+aufkommende Computerspielboom mit dem einsetzenden Spielkartenhype bedeuteten dann
+auch der Anfang vom Ende. Der Nice Dice e.V. ist seit dem Jahr 2003 nicht mehr aktiv.
+
+Neben der Mechforce Germany gab es bis ins Jahr 2000 noch einen Verein in der Schweiz,
+im August 2001 wurde die Mechforce UK aufgel�st, Ende 2001 folgte die die Aufl�sung der
+Mechforce Nordamerika. [1]
+
+Der Sternenbund e.V. stammt aus dem Jahr 1997 durch die Reorganisation vieler
+ehemaliger Mitglieder der zweiten Mechforce. Der Zerfall dieses Vereins begann bereits in
+2001, als Stefan Pawlicki nach der JHV seinen R�ckzug bekannt gab. [2]
+
+Die BattleTech Spiele Gruppe Essen e.V. entstand aus einem Zusammenschluss vieler
+Mitglieder des Sternenbund e.V. , l�ste sich aber etwa im Jahr 2008 wieder auf. [3]
+
+Die BattleTech Liga S�d wurde am 18.11.2001 von Marc-Michael Schroll, Niels Opsommer
+und Marcus Hock als freies Chapter mit eigenem Liga-Betrieb f�r Chapterfights von Ein-
+Mann-Chaptern gegr�ndet. Die Gr�ndungsmitglieder kannten sich bereits aus den Tagen
+des Sternenbund e.V.
+
+Die Chapterlandschaft in Nord- und S�dbaden war recht d�nn besiedelt, dennoch schwoll
+die Mitspielerzahl in den ersten f�nf Jahren auf 50 an.
+
+Die Motivation des Gr�ndungsteams war und ist, jedem Spieler ein Maximum an Spiel und
+Spa� zu bereiten und dabei auf Vereinsstrukturen zu verzichten.
+
+So erhielt jeder Spieler zu Beginn des Liga-Betriebs jeweils eine Mech-, Fahrzeug- und eine
+Infanteriekompanie bzw. einen Trin�rstern.
+
+Zeitweise hat man auch eine eigene RPG-Schiene gef�hrt, stark angelehnt an die Plattform
+von Team Trueborn. Viele Ideen beider Gr�nder-Teams �hneln einander, ohne dass der
+eine vom anderen etwas bewusst kopiert hat.
+
+Die BattleTech Kameraden aus dem S�dwesten sehen sich nicht als Konkurrent anderer
+Strukturen oder Vereine, sondern als Kooperationspartner und Freunde aller Communities
+und freien Chapter. [4]
+
+Der Verein Team Trueborn ist ein Tr�gerverein, welcher die Internet-Communities und
+Internet-Seiten, programmiert und gewartet durch die Trueborn Develop Group (TDG),
+finanziert und betreibt. Ganz im Zeichen von BattleTech k�mmert sich der Verein seit 2001
+um die Internetpr�senz in Bezug auf die Communities des Vereins und die Zufriedenheit
+seiner Mitspieler. Team Trueborn verwaltet momentan mehr als ein knappes Dutzend
+verschiedener Seiten zum Thema BattleTech und betreibt eines der gr��ten unabh�ngigen
+Foren der Szene (www.battletech.info). Seit dem Jahr 2001 hat der Verein au�erdem
+Conventions wie den vereinseigenen BattleCon organisiert oder unabh�ngige Cons zum
+Thema BattleTech nachhaltig unterst�tzt. Der Team Trueborn BattleCon bei K�ln ist zum
+Beispiel seit 4 Jahren deutlich in der Szene etabliert und sieht jedes Jahr einer gr��eren
+Teilnehmerzahl entgegen.
+
+Die Geschichte des Vereins ist gepr�gt von Motivation, sowohl von Seiten der Betreiber als
+auch von Seiten der Mitspieler, die im Laufe der Vereinsgeschichte die Communities laufend
+erweitert und verbessert haben. Im M�rz 2001 stellte Sascha Scherhak, seines Zeichens
+
+
+Hauptgr�nder und Urheber des Vereins, seinem Freundeskreis das Batchall-System vor. Die
+Hauptidee dieses neuartigen, rein auf Internetverwaltung basierenden Systems war, dass die
+Mitspieler nicht wie gehabt nur einen Mech oder eine kleine Anzahl von Maschinen f�hren
+konnten, sondern dass ganze Sterne bzw Einheiten initialisiert wurden, welche dann gegen
+den jeweiligen Gegner gef�hrt werden konnten. Den �lteren Verwaltungssystemen der
+Mehrspielerchapter, welche bis dato in Deutschland ausnahmslos vorkamen, wurde also
+eine vollkommen neuartige Plattform entgegen gestellt, welche sich schnell in der Szene
+etablierte, vor allem da die Anmeldung und das Spielen auf dem System vollkommen
+kostenfrei war und im Basispaket auch noch bis heute ist. Schon innerhalb der ersten zwei
+Wochen hatte sich aus dem kleinen Freundeskreis, welcher sich an die Ausarbeitung und
+Erstellung des Systems gemachte hatte, eine Spielergruppe von mehr als 120 Spielern
+entwickelt. Aus ganz Deutschland konnte man sich kostenfrei bei Batchall anmelden und
+seine Clan-Einheiten auf dem Spielfeld (der so genannten ,,Platte") gegen seine
+ausgew�hlten Gegner f�hren. Nach weiteren zwei Monaten schwoll die Mitgliederzahl der
+Community auf �ber 300 Spieler an, was die Administration der Community merklich an die
+Grenzen trieb und die damalige Entwicklungstruppe rund um Sascha Scherhak dazu n�tigte,
+weitere und verbesserte Administrationstools zu entwickeln.
+
+Nat�rlich war Batchall von Anfang an begrenzt, da sie rein die Clans des BattleTech-
+Universums behandelten. Im Laufe des Jahres wurden die Ideen hinsichtlich einer
+gleichartigen Innere Sph�re-Community ausgearbeitet und im September 2001 den
+Mitspielern vorgestellt. Die Lordprotector Community beinhaltete die gleichen Features und
+Tools des Batchall-Systems, aber auf der reinen 3030er Zeitschiene. Der Ansturm auf die
+Lordprotector-Community war gleich in den ersten zwei Wochen immens und der
+Mitspielerstamm schwoll schnell auf �ber 300 Beteiligte an.
+
+Zu diesem Zeitpunkt wurde schnell klar, dass die finanzielle Lage des Systems sich
+zusehends zuspitzte. Der Traffic der Seiten verschlang mehr als 100 , die rein von den
+Verantwortlichen getragen wurden. Dieser Zustand wurde im November desselben Jahres
+unhaltbar und so musste man die Systeme f�r mehrere Tage abstellen, um diese finanzielle
+Lage zu er�rtern und zu bereinigen. Auch ein anderes Problem innerhalb der einzelnen
+Communities machte sich recht schnell bemerkbar - Chaos. Dadurch, dass kein Mitspieler in
+einer administrativen Position an eine Art Pflicht gebunden war, wurden regelm��ig Khane
+und Hausleader ersetzt, was schnell zu Unmut unter der Spielerschaft f�hrte.
+
+Im Januar 2002 stellten die Betreiber dann die L�sung der Problematik vor: Der Verein Team
+Trueborn. Der Verein sah vor, dass Verantwortliche in den F�hrungspositionen Mitglieder im
+Verein sein mussten, um eine Kontinuit�t im Spielfluss zu gew�hrleisten und um einen
+Anreiz zu geben, den Communities weiter zu helfen. Auf dem allerersten BattleCon 2002 in
+Marburg wurde den Mitspielern der Verein vorgestellt und begeistert angenommen. Schon in
+seiner Ersterfassung im Februar 2002 z�hlten mehr als 100 Spieler zu den Mitgliedern. Die
+Vorteile der L�sung lagen klar auf der Hand. Der Verein brauchte die finanzielle
+Unterst�tzung f�r Serverkosten und die Ausrichtung der Veranstaltungen, konnte aber auch
+im Gegenzug weitere Tools und Features kostenfrei den Mitspielern zur Verf�gung stellen.
+
+Die folgende Zeit auf die Gr�ndung des Vereins bestand in der Konsolidierung der
+bestehenden Tools, sowie der spieltechnischen Ver�nderung innerhalb der administrativen
+Optionen. Zu dieser Zeit kristallisierte sich auch die Aufnahme von MegaMek in den
+spieltechnischen Betrieb der Communities heraus. Das Shareware-Programm bot jedem
+
+
+unserer Spieler die M�glichkeit ortsunabh�ngig seine Gegner zu suchen und K�mpfe quer
+durch die Bundesrepublik und die angrenzenden Staaten zu gestalten.
+
+Im Sommer 2002 begann dann der Aufbau eines weiteren Projektes, welches die nun
+gegr�ndete Trueborn Develop Group, der TDG Programmiergruppe, vor neue
+Herausforderungen stellte: Lordprotector 3067. Der anf�ngliche Release-Termin der
+neuesten TT-Community wurde ein um das andere Mal verschoben, bis es im Dezember des
+Jahres dann soweit war. Die 3067er Zeitschiene des Vereins, die letzte verbleibende
+Spielschiene, ging mit gro�en Erfolg online. Auf den beiden vorhergegangenen Communities
+basierend und mit den Erfahrungen aus mittlerweile fast zwei Jahren best�ckt, startete
+Lordprotector 3067 derart stark, das die Verantwortlichen gezwungen waren, die
+existierenden Adressen zu trennen und die Communities neu zu benennen. Lordprotector
+3025 wurde zu Lordprotector Classics und die 3067er Zeitschiene bekam den Namen
+Lordprotector Plus. Es etablierte sich hervorragend und beide Benennungen wurden von
+allen Seiten bef�rwortet.
+
+Im Januar 2003 sah dann eine neue Entscheidung des Vereinsvorstandes das Licht des
+Tages und hinter verschlossenen T�ren wurde eine neue Idee besprochen, welche eine
+komplett neue Schiene f�r den Verein bestimmen sollte. Mit dem Einzelchaptersystem war
+Team Trueborn als erster Verein erfolgreich ins Rennen gestartet und hatte Ma�st�be
+gesetzt. Um dieses noch zu steigern, startete im April 2003 die Verwaltungssoftware
+TeamCombat. TeamCombat bietet eine gesammelte Plattform f�r den Mehrspielermodus,
+wie er bis dato in Deutschland bekannt war. Mehrere Spieler schlossen sich zu einem
+Chapter zusammen und f�hrten jeweils einen BattleMech, Panzer, usw. TeamCombat war
+allerdings zu weitaus mehr programmiert worden. Vereins- und struktur�bergreifend sollte
+TeamCombat das Dach f�r die Mehrspielersysteme werden. Zusammen mit der damaligen
+BTSP (BattleTech Spiele-Gruppe) wurde das Konzept erstellt und ausgearbeitet. Da die
+Mehrspielerk�mpfe naturgem�� weniger von statten gehen, sind die Fightzahlen f�r
+TeamCombat niedriger als die der Einzelchaptersysteme, aber auch dort wurden die
+Erwartungen voll erf�llt, so dass TeamCombat als Nebenerscheinung als Erfolg gewertet
+werden kann.
+
+Zum heutigen Zeitpunkt kann Team Trueborn, als Tr�gerverein der beiden Lordprotector-
+Communities und des Clan-Systems Batchall, mehr als 400 st�ndige und aktive sowie
+mehrere hundert kostenfrei spielende Mitglieder vorweisen, was die Verantwortlichen als den
+richtigen Weg des Systems und der bisher betriebenen Vereinspolitik werten. Auch enge
+Kontakte zu FanPro und vor allem den FanPro-Commandos, etablierten sich und tragen
+mittlerweile Fr�chte in Form von gemeinsam organisierten Conventions und der schon zwei-
+fachen Ausrichtung der Deutschen BattleTech Meisterschaft durch den Verein Team
+Trueborn auf dem hauseigenen Rat-Con von FanPro. [5]
+
+Die ,,MechWorld - German BattleTech League" ist aus gro�en Teilen des Nice Dice e.V.
+hervorgegangen und seit Sommer 2005 aktiv mit derzeit rund 500 registrierten Spielern.
+
+Der aktuelle Status ist derzeit unbekannt. [6]
+
+Die MechWarrior Online Liga basiert auf dem PC-Spiel MechWarrior 4 und wird
+ausschlie�lich �ber eine Internetplattform gespielt. [7]
+
+
+MechWarriror Darkage ist ein auf Clix-System basierendes Spiel von Wizkids, eingef�hrt in
+2001. Hier wird die BattleTech Geschichte ab dem Jahr 3130 weitergef�hrt, teilweise auch
+mit bekannten Charakteren wie z.B. Victor Steiner-Davion.
+
+In Deutschland gibt es seit 2004 die Mechwarrior Dark Age Clan Battle Liga, die meist auf
+der Dreieich Con ihr Finalturnier austr�gt. [8]
+
+MechForce heute
+
+Die MechForce Germany, als letzte ihrer Art, hat sich der F�rderung des BattleTech-
+Universums, insbesondere des Brettspieles, verschrieben. Dies wird erreicht (unter
+anderem) durch eine Homepage, eine Vereinszeitschrift, die Ausrichtung von Turnieren und
+Szenarien auf Veranstaltungen, F�hren eines Rankings, Mehr-/und Einzelpersonen
+Chaptersystem, MechWarrior-Konzept und vielen anderen.
+
+Seit Ende 2010 ist eine echte Trendwende f�r den Verein zu verzeichnen. Nach jahrelanger
+"Bewahrung" und Festigung des Vereins sind im Gesch�ftsjahr 2011 und im Fr�hjahr 2012
+die Mitgliederzahlen stark angestiegen. Ein weiteres Indiz f�r die starke Nachfrage ist die
+sprunghaft angestiegene Zahl der Chapterfights, also der Wertungsspiele in der eigenen
+"Liga" und die zahlreiche Neubildung von Chaptern, also wertungsf�hige
+Spielervereinigungen.
+
+Das Akademieprogramm der MechForce Germany ( momentan Stagnierend )
+
+Als Mitglied der MechForce Germany kann man sich dem Akademieprogramm stellen. Eine
+solche Pr�fung legt man f�r ein bestimmtes Haus / einen bestimmten Clan ab. Nach
+Absolvierung des theoretischen und praktischen Teils erh�lt man eine Urkunde, und
+kann sich einen neuen Mech ausw�rfeln lassen. Je nach erreichtem Rang wird einem
+hierbei ein Bonus auf den W�rfelwurf gew�hrt; als Claner bekommt man au�erdem
+zus�tzliche Konfigurationen zu seinem OmniMech.
+
+Zus�tzlich kann eine -und /oder zwei F�higkeiten des eigenen Mechs bei einem Chapterfight
+eingesetzt werden wenn die Spieler sich darauf einigen.
+
+Die Pr�fung besteht aus drei Teilen. Es gibt einen theoretischen Test, der das
+Hintergrundwissen des Kandidaten abfragt. F�r die Clans folgt nun ein Positionstest, die
+Innere Sph�re sieht sich dem ersten Szenario gegen�ber. Der dritte Teil ist nochmals ein
+Szenario.[9]
+
+Kleiner Exkurs: Nach dem Entzug der deutschen Battletech-Lizenz in den Wirren um die
+Insolvenz von FASA (USA) wurde 2011 die deutsche Lizenz f�r Battletech-Produkte an
+Ulisses_Spiele neu vergeben. Zur Freude der aktiven Battletech-Szene wurde die
+Einsteigerbox (Introductory Box) �bersetzt und auf Deutsch verlegt und verkauft. Ebenfalls
+sind nun wieder neue deutsche Romane erh�ltlich. Im Herbst 2012 ist die deutsche Auflage
+des "Total Warfare", dem Grundregelwerk von Battletech, erschienen. Battletech hat damit,
+nach �ber 7 Jahren ohne deutschen Lizenznehmer, wieder eine attraktive Grundlage f�r
+Neu- und Wiedereinsteiger.
+
+
+Wieder zum Vereinsgeschehen: Auf der Jahreshauptversammlung 2012 in Hamburg wurde
+die Satzung der Mechforce Germany grundlegend ver�ndert. Es erfolgte eine Anpassung an
+die heutigen Bed�rfnisse eines Vereins und erm�glicht so dem Vorstand, durch abgebaute
+B�rokratie und weitere Vereinfachungen, ein zielgerichtetes Arbeiten und eine Ausrichtung
+auf die Zukunft. Ebenfalls wurde auf JHV 2012 eine sehr aktive Bewegung in der Mechforce
+Germany aufgezeigt, die nach dem urspr�nglichen Motto "Von Fans - f�r Fans" bereits vor
+der JHV Zeichen gesetzt hat und bis heute zu den aktivsten Bewegungen in der Battletech-
+Szene geh�rt. Am 01. Dezember 2012 beging die sogenannte dritte Mechforce ihr 15-
+j�hriges Jubil�um und mit dem selbstbestimmten "Projekt Zukunft" soll der Verein somit von
+innen heraus noch attraktiver f�r Mitglieder und Interessierte werden. Inzwischen sind
+offizielle Vertreter der Mechforce auf jeder gr��eren Convention im Bundesgebiet zu finden.
+[1]
+
+Quellen:
+
+[1] Wikipedia ,,Mechforce"
+
+[2] www.kerlin.de/bt
+
+[3] www.kerlin.de/bt
+
+[4] Originaltext des Autors
+
+[5] www.team-trueborn.de
+
+[6] www.mechworld.de
+
+[7] www.mechwarrior-online.eu
+
+[8] Google ,,Mechwarrior Darg Age - Clan Battle Liga"
+
+[9] www.Mechforce.de
+
+
+Wir laden euch ein von Freitag bis Sonntag, beim gr��ten deutschen Battletech Con der
+letzten Jahre, eine sch�ne BT Zeit mit uns zu verbringen.
+Dazu bieten wir leckeres Essen und Getr�nke, Schlafpl�tze und Duschen sind vorhanden.
+Eure Phoenix Guard.
+Voranmeldung ist zwar eigentlich nicht erforderlich. Wer aber zum �bernachten gern eine
+Matratze haben m�chte, muss uns dies mitteilen, da wir nur eine begrenzte St�ckzahl
+haben. (Bettlaken muss selbst mitgebracht werden)
+Umschauen und Einf�hrungsrunden sind frei ansonsten wird f�rs Wochenende eine kleine
+Unkostenpauschale erhoben:
+Wochenendkarte 10,- Euro incl. 5,- Euro Verzehrgutschein
+Tageskarte 10,- Euro incl. 7,- Euro Verzehrgutschein
+
+                                        http://www.phoenixguard.de/con/
+
+                                              an der Neustadm�hle 3
+                                                38100 Braunschweig
+
+
+                                       Kittery Con - Anmeldung Offen
+
+ Wie jedes Jahr gibt es nat�rlich auch 2013 wieder eine Kittery. Die F�siliere laden vom 8. -
+10.11.2013 ein, mit ihnen im Haus Hoher Hagen zu spielen, sich zu unterhalten und Spa� zu
+
+                                                         haben.
+           Zus�tzlich gibt es noch den 7.11. als XXL-Tag, den man extra buchen muss.
+     Wie gewohnt ist Programm bis unters Dach und Vollverpflegung inbegriffen. Lediglich
+ Getr�nke und S��igkeiten m�ssen extra bezahlt werden - und Kaffee und Tee ist im Preis
+
+                                inbegriffen. Es sollte also jeder versorgt sein.
+  Und, wie euch alle die schon mal da waren sicher best�tigen werden: Das Essen ist jedes
+
+                                               Jahr wieder gro�artig.
+                                                             .
+
+                                          Kittery Convention IX - 3 Tage
+                              3 Tage: Freitag bis Sonntag, 8. bis 10.11.2013.
+                      http://www.5th-syrtis-fusiliers.com/2013/09/15/kittery-con-ix/
+ Auch im Jahr 2013 werden es sich die 5th Syrtis Fusiliers nicht nehmen lassen, ihre G�ste
+      im Haus Hoher Hagen (in Dransfeld bei G�ttingen) ein Wochenende lang mit einem
+ exquisiten Programm zu unterhalten. Der Aufenthalt beginnt mit der bequemen Anreise per
+ICE bis G�ttingen Hbf., wo unser kostenloser Shuttleservice Euch einsammelt und bis direkt
+vor die T�r bringt (wahlweise Anreise mit dem eigenen PKW - Parkpl�tze wenige Meter vom
+  Haus entfernt sind reichlich vorhanden). Nach dem Begr��ungsgetr�nk und einer kurzen
+      Einweisung in Ablauf und Organisation der Veranstaltung, k�nnt Ihr Euch direkt ins
+       Get�mmel st�rzen, oder erst mal eine Weile am Kamin akklimatisieren. Bequeme
+ Schlafpl�tze, gutes Essen, und nat�rlich Battletech-Events (fast) rund um die Uhr, alles f�r
+
+                                                        nur 49 .
+
+Euch erwartet ein Battletech-Wochenende der Extraklasse
+
+
+Spielbericht-Erlebnisbericht Ratcon 2013
+
+  von BTDemo
+Liebe Freunde des Hobbies,
+nun l�sst ein wenig das Adrenalin nach; das Erlebnis, das gemeinsame Erlebnis ist noch
+nicht ganz verdaut und das Hochgef�hl h�lt hoffentlich noch ein bisschen an.
+Am 30.08.-01.09.2013 haben wir alle gemeinsam die Ratcon zu einem Schlachtfeld des 31.
+und 32. Jahrhunderts gemacht und zur Offiziersmesse der aktuellen Battletech-Szene in
+Deutschland. Echte G�nsehaut, denn einige Zweifler und Ewig-Ablehner werden kaum
+glauben, dass es wirklich so war.
+Wir freuen uns und sind stolz darauf, dass es einen derartig gro�en Zuspruch gab. Nicht nur
+die Nachfrage nach unserem umfangreichen BattleTech-Spielangebot war gro�, sondern es
+kam auch der aktive Kern der Szene. Zum Reden, Diskutieren, Kontakte kn�pfen und
+pflegen, zum Zukunftsgespr�ch. Und vielem mehr.
+Es waren Vertreter vieler freier Chapter und Spielgruppen dabei, insbesondere die 5th Syrtis
+Fusiliers, dazu der Gesamtvorstand von Team Trueborn eV; der Verein war in diesem Jahr
+ausrichtender Partner des Ulisses Battletech DemoTeams zur DBTM, Verantwortliche der
+BT Liga S�d, sowie ein neues Gesicht aus dem Vorstandskreis der Mechforce Germany eV:
+Der neue Mitgliederbetreuer.
+So wurden dem gesamten Wochenende ein unerwartet umfangreicher Rahmen gegeben,
+deren Gespr�che und zukunftsweisenden Dialoge insbesondere durch Wallace und den
+"Mechhangar 5" abgerundet worden sind.
+F�r alle Sucher und Besucher war auch in diesem Jahr un�bersehbar, dass die Freunde aus
+Hamburg ebenfalls auf der Ratcon waren!
+
+Gedr�nge und lange Schlangen vor der Ratcon am Freitagabend zur Er�ffnung.
+
+
+Im Hintergrund "Mechhangar 5" und der Team Trueborn eV Infostand. Vorne diskutieren Berlin,
+Karlsruhe, Braunschweig, Schweiz und Niederrhein
+Freitag, Qualifikationsturnier zur DBTM
+Am Freitag war urspr�nglich nicht zu viel Battletech Angebot geplant, sodass wir es haben langsam
+angehen lassen. Das f�r 20h angesetzte Qualifikationsturnier "Commandoebene" oder auch intern als
+"Jeder schie�t auf mein Commando" bezeichnet, hatte eine tolle Resonanz.
+Hier konnten sich noch weitere Spieler f�r das DBTM Turnier am Samstag qualifizieren.
+Bis heute gilt diese experimentelle Abwandlung der QuickStart Rules als gelungener, spassiger
+Seitensprung, der es jedem Spieler erm�glichte,
+seinen waffenstarrenden 3085er Commando-Umbau gnadenlos ins Feld zu f�hren. Ein kurzweiliger
+Spa�, in den im Laufe des Abends noch der eine oder andere Interessierte mit einstieg. Dramatische
+Szenen, Spielspa� und mal wieder eine tolle, neue Karte. Sehr gelungen!
+
+Freitag, Nachtszenario
+Ab 22h stand dann das au�ergew�hnliche "The Rock 3049" Szenario auf dem Programm. Andreas
+und Alex vom DemoTeam hatten in akribischer Kleinarbeit per 3D-Gel�nde die Oberfl�che des
+
+
+Asterioden The Rock nachgebildet, als dann auch schon eine Lanze der S�ldnereinheit "Kell Hounds"
+unter der F�hrung von Phelan Kell auf die Jagd nach dem Banditen Kenny Ryan ging.
+Unglaublicher Weise ging dieses Szenario mal v�llig anders aus, als erwartet. Die Angreifer
+schmissen sich ungewollt zu Boden, zerst�rten sich selber, so dass die Verteidiger keinerlei M�he
+hatten, dieses Szenario entspannt "nach Hause" zu bringen.
+Trotz fehlender Wasserfelder blieb kein Auge trocken! Ein toller Spa� bis in den fr�hen Morgen.
+
+Samstag, Free4All
+Neben den Spielern von Battletech Hamburg (BTHH) boten die 5th Syrtis Fusiliers ein tolles Free4All auf ihrem
+3D-Gel�nde "Wallace-Land", das den gesamten Samstag, bis sp�t in den Abend f�r Spa� und Spannung sorgte
+und den ganzen Tag �ber einen tollen Zuspruch hatte.
+Es machten viele Interessierte einen mehr oder weniger langen Zwischenstopp und der eine oder andere setzte
+sich zu der spielenden Meute. Ebenso nutzten viele Teilnehmer der DBTM, nachdem sie aus dem Turnier
+ausgeschieden waren.
+Das war echt super Jungs! N�chstes Jahr wieder!?
+
+Wallace-Land! Sehr nice!
+Samstag, AT-Runden
+
+
+Ab dem Samstagvormittag sorgte auch Mimo parallel mit AT-Einf�hrungsrunden f�r
+Kurzweile. Mit gewohnt anspruchsvollen Karten und hervorragend bemalten Figuren machte
+das Spielangebot nicht nur optisch was her, sondern mit Mimo und Franzi als Spielleitern
+war das Angebot auch stimmungsvoll und kompetent angeleitet. Die Resonanz war
+durchweg positiv begeistert und hat den einen oder anderen BT-Spieler auf neue Ideen
+gebracht.
+Vielen Dank Ihr beiden!
+
+Hier kann man sehen, dass auch dieses Angebot bis ins letzte Detail ausgearbeitet wurde.
+
+
+Geschaffte, aber gl�ckliche Offiziere der 5th Syrtis Fusiliers
+
+
+Samstag/Sonntag, Mechhangar 5
+Wallace von den F�silieren hat mit der erneuten Umsetzung des "Mechhangar 5" unserem Battletech Angebot
+eine zus�tzliche Heimat gegeben. Nicht nur als zentraler Anlaufpunkt, sondern stets gut besuchter Diskussion-
+und Chill-Out-Zone war selten einmal wenig los.
+Der unerwartete, freudige Besuch vom Mitbegr�nder der 1. Mechforce Germany, Hans Sch�nberg, f�hrte �ber
+lange Zeitr�ume zu intensiven Gespr�chen �ber "gestern und heute", das Hobby und dessen Entwicklung.
+Nachdem sich Hans so viel Zeit genommen hat, wurde diese Gelegenheit von vielen genutzt!
+Und es gelang wieder, dass Spieler und Interessierte von Wallace (und Idaho's) Idee des MH5 begeistert worden
+sind. Es wurden Snacks und Kekse unb�rokratisch vorbeigebracht und immer wieder frisches Wasser f�r die
+Kaffeemaschine organisiert.
+Perfekt! Euch wollen wir im n�chsten Jahr wieder dabeihaben!
+
+Mechhangar 5, eine echte Erfolgidee!
+
+Autor Bernard Craw verteidigt sich gegen Jan Rehse in seinem "Zorn" Szenario.
+Als Zuschauer Marc - Michael Schroll (Battletech Liga S�d und Mechforce Germany Mitglied)
+Samstag, Alpha Strike
+Wie wir als DemoTeam erst durch die Rundenanmeldung erfahren haben, hatten Bj�rn und Robert f�r die Ratcon
+
+
+eigeninitiierte Alpha Strike Runden vorbereitet und diese nicht nur sch�n zur Schau gestellt, sondern auch mit
+toller Beteiligung und offensichtlich interessierten Mitspielern erfolgreich gespielt.
+Ein h�bsches 3D-Gel�nde gab den Runden ein tolles, spielerisches Ambiente.
+Danke ihr beiden, dass wir mit Euch zusammen einen Einstieg ins Alpha Strike finden durften!
+Als Nachtkampagne hat uns auch Stefan W. ein Alpha Strike Szenario anbieten k�nnen.
+
+Tolles Cardboard-3D-Gel�nde!!
+
+Samstag, DBTM 2013
+Nach einer mehrmonatigen Qualifikation, f�r die einige Qualifikanten mehrfach quer durch die Republik gefahren
+
+
+sind, war es am Samstag um 10h nun endlich so weit! Die DBTM nahme ihren Lauf.
+Nach einem erfolgreichen, neuen Format in 2012, einem Doppel-KO-System mit verschiedensten Aufgaben, die
+zu meistern waren, wurde dieses Format auch 2013 wieder gesetzt und mit neuen Inhalten besetzt. Einzig das
+beliebte "M�lleimerrennen" von der DBTM 2012 wurde wieder integriert. Sonst gab es wieder Einzelk�mpfe,
+Gestampfe, Missionsszenarien und auch unerwartete Aufgaben. In den Zeitschienen wurde in diesem Jahr
+weitestgehend X-Tech vermieden, allerdings stellte das Gesamtangebot eine Anlehnung an die aktuellen Projekte
+und Produkte im Bereich Battletech dar.
+Als geplantes Highlight, gab es im Finale erstmals auf einem offiziellen Turnier in Deutschland die Zeitschiene
+3145 zu spielen. Nicht nur emotional eine echte Herausforderung f�r die Teilnehmer, sondern auch inhaltlich.
+Abgerundet wurde das Finale in Optik und Haptik, da es auf dem BTHH-3D-Gel�nde gespielt wurde, mit den
+passenden Mechs f�r 3145!
+
+Samstag, DBTM Verlauf
+
+
+Insgesamt waren wir im Team ein wenig traurig, dass einige Teilnehmer noch in letzter Sekunde
+haben absagen m�ssen. Umso erfreulicher war es, dass sich am Freitag in der Qualifikationsrunde
+noch einige Spieler haben qualifizieren k�nnen. Mit imposierenden Zahlen, n�mlich 45 Qualifikanten,
+sind wir als Orgateam mehr als zufrieden und f�hlen uns in unserem Tun auch best�tigt. Neben
+einigen, inzwischen "alten Bekannten" bei der DBTM, kamen auch alte und neue Gesichter hinzu und
+so konnten wir p�nktlich um 10h starten.
+Mit einem 3025er Hunchback-Melee ging es in die erste Runde und bereits nach 90min waren die ersten
+Teilnehmer bereits in der Trostrunde angekommen. Unerwartet viele Kopftreffer und Munitionsexplosionen haben
+hier zu dem einen oder anderen �berraschenden Ende der Partie gef�hrt.
+Aber: So ist unser Hobby. Nicht nur der gute Stratege hat seine Berechtigung, sondern ebenso ein gl�cklicher
+W�rfler!
+So ging es spa�voll �ber diverse, speziell f�r die DBTM gestalteten Karten durch verschiedene Abenteuer. Quasi
+ein Spa� f�r jung und alt!
+Nicht immer ist es sch�n, aus einem Turnier auszuscheiden und es gab auch f�r uns als Orgateam die eine oder
+andere knifflige Aufgabe zu l�sen und eine (einseitig) gravierende Entscheidung im Sinne des Turniers zu treffen.
+So gab es zB bei einem unentschiedenen Szenario die Situation, dass es zu einer Patt-Situation gekommen war.
+Die Entscheidung, die verbliebenen Panzerplatten zu z�hlen, f�hrte irrwitziger weise wieder zu einem
+unglaublichen Unentschieden. So kamen die Offiziellen von TT und DemoTeam mehr als einmal zwischen die
+Fronten.
+In diesem f�nfstufigen Turnier mit "Trostrunde" (3 zus�tzliche Stufen) wurde herzlich gek�mpft, emotional
+gearbeitet und nach einem Finale mit gnadenloser �berl�ge ein neuer Deutscher Meister gek�rt!
+
+An guter Laune fehlte es diesmal nicht auf dem Ratcon in Unna.
+
+
+Platzierungen DBTM 2013
+
+5. Kurt-Gero Falley
+
+4. Matthias Doll
+
+3. Martin Wolter
+
+2. Thomas Streit
+
+1. Johannes Dick
+
+Unser Dank gilt Clemens und Michael von Ulisses Spiele, Wallace f�r den MH5, den 5th Syrtis Fusiliers
+und BTHH f�r's Rahmenprogramm und f�r's R�deln, Team Trueborn eV f�r die Ausrichtung, Organisation
+und Vorbereitung der DBTM, sowie allen, wirklich allen Teilnehmern und Interessierten, die nicht nur f�r
+uns, sondern f�r alle die Ratcon und DBTM 2013 zu einem sehr pers�nlichen und hervorragenden
+Ereignis in der deutschen Battletech Community gemacht habe!
+Vielen Dank!
+Und immer wieder, weil man es nicht oft genug erw�hnen kann und sollte:
+Danke an alle Vertreter der Community, die sich zum Ziel gesetzt hatten, auf der Ratcon nicht nur zu
+spielen, sondern Gespr�che zu suchen, andere Aktivisten kennenzulernen und wiederzusehen. Auch
+wenn am Ende aus Zeitgr�nden das ganz gro�e Meet-and-Greet nicht mehr stattfinden konnte, so hat es
+viel Raum und M�glichkeiten gegeben, sich auszutauschen und Pl�ne f�r eine Zukunft des gemeinsamen
+Hobbies in Deutschland zu schmieden.
+Die urspr�nglich zersplitterte Szene ein gewaltiges St�ck zusammenger�ckt und das ist Euer Verdienst!
+Hut ab! Und weiter so, denn mit vielen kleinen, gemeinsamen Abenteuern, Vorhaben und
+Unternehmungen k�nnen wir gemeinsam in eine aktive und spa�reiche Zukunft schauen!
+Ein gro�er Dank an Euch alle!
+
+
+Nat�rlich war der Ratcon auch Sonntag noch gut besucht.
+Vorstandsmitglied der Mechforce Germany versuchte einen neuen Punkterekord beim Death Race aufzustellen.
+
+
+Aber leider ist jedes Con Wochenende auch mal vorbei
+
+
+Technical Readout: 3145
+
+Johannes Heidler
+
+Seit April 2013 ver�ffentlicht CGL ein neues Hardware-Handbuch im PDF Format. Um die
+Zeitspanne zwischen 3090 (TRO Prototypes) und 3145 - dem nun aktuellen Universums-
+Jahr das an alle ,,Dark Age" Ver�ffentlichungen ankn�pft - geb�hrend zu w�rdigen,
+erschienen f�r unterschiedliche Fraktionen insgesamt 7 gesonderte PDFs mit je 25
+Einheiten. Jedes PDF ist dabei gegliedert wie ein eigenst�ndiges Hardware-Handbuch mit
+Kampfanz�gen, Fahrzeugen, BattleMechs und (abgesehen von den Clans) fliegende
+Einheiten. Ein Vorteil des PDF-Formats ist, dass im Anhang komplette Datenbl�tter f�r alle
+Einheiten einschlie�lich Varianten enthalten sind.
+
+Technical Readout: 3145 Mercenaries
+(http://www.battlecorps.com/catalog/product_info.php?products_id=3136)
+
+In diesem Band werden Einheiten aufgelistet, die unabh�ngig von den gro�en Fraktionen
+agieren. Dazu geh�ren S�ldner, die Peripherie-Staaten, sowie die Clans Sea Fox und Snow
+Raven. Er enth�lt sehr viele MechWarrior Dark Age Einheiten, darunter solch ber�hmte
+Mechs wie den Vulture Mk IV, Mad Cat Mk IV und Jade Hawk.
+
+Technical Readout: 3145 Capellan Confederation
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3157
+)
+
+Haus Liao steht im 32. Jahrhundert besser da als je zuvor. Zwar kommt es mit weniger
+ClanTech - die nun schon sehr verbreitet ist - aus als die anderen H�user, kann jedoch auf
+insgesamt optimierte Einheiten vertrauen. Im Buch sind einige sehr starke Kampfpanzer und
+schwere Mechs zu finden und wieder einmal mehr Stealth-Panzerung als in der gesamten
+Inneren Sph�re.
+
+Technical Readout: 3145 Draconis Combine
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3161
+)
+
+Haus Kurita hat gerade einen gro�en B�rgerkrieg �berstanden (je nach Betrachtungsweise)
+und ist auf Expansionskurs. Es verf�gt �ber eine Mischung aus zuverl�ssigen
+konventionellen Einheiten und sehr abenteuerlichen Totem-Mechs. Au�erdem werden hier
+die MWDA-Einheiten von Clan Nova Cat vorgestellt, die im B�rgerkrieg eine wichtige aber
+leider ungl�ckliche Rolle spielten.
+
+Technical Readout: 3145 Federated Suns
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3164
+)
+
+Haus Davion wird nach Jahren t�richter Regentschaft aktuell an allen Fronten bedr�ngt.
+Jedoch ist es weiterhin in Sachen Technologie federf�hrend. Mehr als anderen H�usern
+gelang es den Vereinten Sonnen ClanTech in ihre Maschinen zu integrieren. Neuauflagen
+ikonischer Designs wie Atlas und Black Knight stehen in Reihe mit �berschweren Panzern
+und sichern den Stolz dieses Hauses.
+
+
+Technical Readout: 3145 Free Worlds League
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3173
+)
+
+Haus Marik stellt weiterhin keine geschlossene Front dar. Im Wettbewerb untereinander sind
+jedoch sehr viele moderne Kriegsmaschinen entstanden. Auch hier gibt es weniger
+ClanTech, dennoch sind viele Designs sehr stark geworden, da der Querschnitt von
+MechWarrior Dark Age Einheiten niedriger lag als bei anderen Fraktionen. Gerade die
+origin�ren Fahrzeuge und Mechs sind ziemlich optimiert.
+
+Technical Readout: 3145 Lyran Commonwealth
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3212
+)
+
+Auch Haus Steiner wird 3145 von allen Seiten bedr�ngt. Au�erdem gibt es in diesem PDF
+einen sehr hohen Anteil an MWDA Einheiten, die eine gewisse Vorgabe darstellen. Trotzdem
+sind einige Maschinen der Lyraner mittlerweile reine ClanTech-Wannen. Da es die Exilw�lfe
+noch gibt, deren Einheiten auch im PDF sind, ist der Kader �berdies mit echten Clanern
+verst�rkt.
+
+Technical Readout: 3145 Clans
+(http://www.battlecorps.com/catalog/product_info.php?cPath=27_35_213&products_id=3220
+)
+
+Hier sind die verbleibenden, dominanten Clans aufgef�hrt. Stark vertreten sind die
+zahlreichen Totem-Einheiten (bekannt sind die Falken- und Wolfs-�hnlichen Mechs; auch die
+Rasalhague Dominion erh�lt einen neuen Kodiak und die H�llenr�sser einen Pferde-
+Kampfanzug). Durch Neuauflagen einiger 3050-OmniMechs wirkt dieses PDF aber sehr
+klassisch.
+
+Nun fehlen in dieser Auflistung noch die Einheiten der Republik. Diese bilden den Kern des
+Druck-TROs, das schon im Vordruck Ende August auf der GenCon erschien. 25 weitere
+Neugebilde werden verst�rkt durch eine parit�tische Auswahl von 75 Einheiten aus den
+anderen PDFs, jeweils mit neuen ,,Notable Pilots" versehen. Dazu kommt ein Kapitel mit
+neuen Varianten alter Designs, neue Quirks, und eine Technologiezeitschiene, die Auskunft
+dar�ber gibt, wann welche Technologien serienreif wurden.
+
+Kein anderes Hardware-Handbuch hatte je den Umfang - insgesamt 200 Einheiten - und
+bem�hte so viele Konstruktionsm�glichkeiten wie TRO 3145. Es ist das unerl�ssliche Buch
+f�r den Tactical Operations- oder den MechWarrior Dark Age-Enthusiasten und ein
+Katalysator f�r weitere Spiele-Optionen. So werden zum Beispiel QuadVees, Tripods und
+neue Waffen im bald erscheinenden Field Manual: 3145 mit Daten aufgef�hrt, werden aber
+schon in TRO 3145 verwendet. F�r das Spielgef�hl bedeutet dies, dass das neue Hardware-
+Handbuch wohl eher an erfahrenere Spieler gerichtet ist, die eine Vielzahl neuer Optionen
+genie�en wollen. F�r die Zukunft des BattleTech-Settings ist das Buch jedoch unverzichtbar!
+
+Als Beispiel f�r all das hat uns CGL eine Vorschau auf eine gleicherma�en ikonische wie
+bahnbrechende Einheit auf den folgenden Seiten erlaubt. Viel Spa� damit !
+
+
+                PSD-V2 POSEIDON
+
+      COLOSSUS  Mass: 125 tons                                      the notion of building 'Mechs bigger, stronger,     top secret facilities there in 3135. Two test bed
+182 'MECHS      Chassis: Rhodes-P Endo Steel                        and better than before. Having the sponsoring       PSD-X1 models took the rebels completely by
+                Power Plant: PlasmaStar 375 XL                      realm champion the cause of universal peace         surprise, achieving almost as much in their
+                Cruising Speed: 32 kph                              and minimal armies didn't help either.              shocking appearance as they managed with
+                Maximum Speed: 54 kph                                                                                   their weapons. The entire engagement took
+                Jump Jets: None                                           But that's not to say the Republic of the     place under a blackout imposed by the proving
+                                                                    Sphere wasn't ready to leap at the chance. No       grounds' loyalist commanders, and was sub-
+                      Jump Capacity: None                           sooner had war erupted in the wake of the           sequently classi ed under orders from Exarch
+                Armor: Maximillian 320 with CASE II                 Blackout, and the Fortress walls had gone up,       Levin himself, but details of the Poseidons' per-
+                Armament:                                           than the Rhodes Project went into overdrive--       formance quickly led to the re nements that
+                                                                    aimed at giving the Republic nothing short of       appeared on the nal PSD-V2s.
+                      2 Hyperion Lance Extended Range               the ultimate 'Mech.
+                            Medium Lasers                                                                                     At present, all Poseidon- and Ares-class
+                                                                    CAPABILITIES                                        superheavy tripods are being used only by the
+                      3 Hyperion Ray Extended Range                                                                     RAF's most reliable commands, with the major-
+                            Small Lasers                                  The PSD-V2 Poseidon is the spiritual succes-  ity deployed only in defensive roles.
+                                                                    sor to the Republic's rst experimental attempt
+                      2 Hyperion Titan Bolt Extended Range          at a superheavy BattleMech--a lumbering             NOTABLE UNITS
+                            Particle Projection Cannons             biped known as the Orca. Itself derived from en-
+                                                                    gineering specs for the Word of Blake's Omega,      Captain Jacques Wolfcastle: As a test pilot for
+                      2 LongFire Light LRM 5 Launcher               the Orca project was mothballed shortly after it    the Rhodes Project, then-Lieutenant Wolfcastle
+                      1 Skobel Drotnik MRM 20 Launcher              produced its prototype models. Though forgot-       gained the distinction of being one of the
+                      3 Harvester 2K SRM 2 Launcher                 ten by most, lessons from the Orca inspired the     Republic's rst Poseidon pilots to see combat,
+                      1 Brontios Tight-Stream Electromagnetic       Poseidon's development down to its endo steel       at the helm of a prototype X1 in Serbia. Though
+                                                                    bones and reinforced actuators. Reengineered        he operated the machine solo--the three-man
+                            Pulse Cannon                            for greater stability and battle eld exibility,     cockpit systems were not fully established and
+                      6 Titan's Tread A-Pods                        the rst prototypes of these superheavy tripods      integrated yet--and was saddled with a faulty
+                Manufacturer: Rhodes Foundry                        emerged from secret facilities on Terra and went    targeting system, he managed to drive o the
+                      Primary Factory: Devil's Rock                 through their paces against a surprising enemy:     rebel senatorial forces with a combination of
+                Communications System: Titan's Shout Mk. IVA        the Republic Senate.                                intimidation and what he called "spray and
+                Targeting & Tracking System: Titan's Vantage                                                            pray" shooting.
+                      Mk. II with Apollo FCS                        DEPLOYMENT
+                                                                                                                              In recognition of his bravery and loyalty,
+                      Ever since the dawn of the BattleMech, it           The Poseidon is the rst of the tripod su-     Wolfcastle was promoted to captain and given
+                seems, engineers have tried to develop a walk-      perheavies--or, as many have dubbed them,           command of one of the rst completed V2
+                ing war machine capable of breaking the so-         "Colossals"--produced by the Rhodes Project,        Poseidons. Posted now to Stone's Fury on Liberty,
+                called "100-ton barrier," that point where simply   but one wouldn't know that from the hype.           he has since honed his skills with a full crew of
+                too much mass stresses a frame made of too          Unlike the heavier Ares, the Poseidon was not       veteran MechWarriors, and leads a full lance of
+                many moving parts. In the days of the original      built for modular technology. This made it easy     superheavy tripods. His combat style remains fo-
+                Star League, there were many attempts made          for observers to identify many of its features      cused on using shock as his primary weapon, de-
+                to do this--all the way to the realm's bitter end   once they survived the initial encounters.          moralizing the enemy with overkill attacks and
+                with "Amaris' Folly" itself, the Matar. It was not                                                      saturation re all designed to deliver more ash
+                until the waning days of the Jihad that the tech-         Prototypes of this unit rst saw action at     and thunder than surgical precision.
+                nology emerged to make viable super-heavy           the Serbian proving grounds on Terra, when
+                'Mechs, but the sheer devastation that befell       rebel senatorial forces attempted to seize the
+                Terra, and the taint of any machines made from
+                Word of Blake research, led to a moratorium on
+
+
+                                                     PSD-V2 POSEIDON
+
+Type: Poseidon                                          Weapons and Ammo     Location       Critical  Tonnage  Weapons and Ammo  Location  Critical  Tonnage
+Technology Base: Mixed Inner Sphere (Advanced)          ER Medium Laser (C)      LT            1           1   Ammo (LRM) 24         LT       1           1
+Tonnage: 125                                            ER Small Laser (C)       LT            1          .5   CASE II               LT       1           1
+Battle Value: 3,760                                     LRM 5                    LT            1           2   2 ER PPC (C)          LA       2          12
+                                                        SRM 2                    LT            1           1   2 A-Pods              RL       2           1
+                                                                                                               2 A-Pods              CL       2           1
+Equipment                  Endo Steel          Mass                                                            2 A-Pods              LL       2           1
+Internal Structure:          375 XL              14
+Engine:                         3              19.5
+                                5
+      Walking MP:               0                10
+      Running MP:            20 [40]             8
+      Jumping MP:                                5
+Heat Sinks:                    384               24
+Gyro:                       Internal   Armor
+Cockpit:                    Structure  Value
+Armor Factor:                            12
+                                4        55
+      Head                      38       21
+      Center Torso                       40
+      Center Torso (rear)       26       12
+      R/L Torso                          36
+      R/L Torso (rear)          21       40
+      R/L Arm                   26
+      R/C/L Leg
+
+Weapons and Ammo           Location  Critical  Tonnage
+MRM 20                         RA       2           7
+Apollo FCS                     RA       1           1
+TSEMP                          RA       3           6
+ER Medium Laser (C)            RT       1           1
+ER Small Laser (C)             RT       1          .5
+LRM 5                          RT       1           2
+SRM 2                          RT       1           1
+Ammo (SRM) 50                  RT       1           1
+Ammo (MRM) 12                  RT       1           1
+CASE II                        RT        1          1
+ER Small Laser (C)             CT        1         .5
+SRM 2                          CT       1           1
+
+Notes: Features the following Design Quirks: Command BattleMech, Distracting, Searchlight.
+
+                                                                                                                                                              183
+
+
+                       23. Dreieicher Rollenspieltreffen 23. - 24. November 2013
+                                      B�rgerhaus Dreieich-Sprendlingen
+                                          Fichtestr. 50, 63303 Dreieich
+
+                                    (ca. 15 km s�dlich von Frankfurt/Main)
+
+                  Zeit: Samstag, 23.11. - 10:00 Uhr bis Sonntag, 24.11. - 18:00 Uhr
+                                       32 Stunden durchgehend ge�ffnet
+
+                                  Der Eintritt ist gestaffelt nach Anreisetag:
+                                                    Samstag 10 
+                                                     Sonntag 5 
+
+        Die Eintrittskarte gilt ab dem Eintritt f�r die gesamte restliche Veranstaltungszeit.
+                           GFR Mitglieder zahlen eine Con-Pauschale von 5 
+
+Vorangemeldete Spielleiter(innen) haben freien Eintritt (die Anmeldefrist f�r Spielleiter(innen)
+                                              endet am 31.10.2013).
+
+      �brigens k�nnt ihr den Dreieichcon auch bei facebook (Dreieichcon Seite) und wkw
+                                          (Dreieichcon Gruppe) finden.
+
+
+Das Magistrat Canopus
+
+Carsten Fegel
+
+Das Magistrat Canopus wurde im fr�hen 26. Jahrhundert von einer Gruppe Deserteure aus
+der Liga Freier Welten gegr�ndet und erhielt das stolze Erbe aufrecht, seit den sechshundert
+Jahren ihrer Existenz Fl�chtlinge willkommen zu hei�en. Diese freidenkende Ansammlung
+von Welten wurde schnell zu einem der wirtschaftlichen Machtzentren der Peripherie, was
+haupts�chlich auf die bl�hende Unterhaltungsindustrie zur�ckzuf�hren ist, die hinter keiner
+anderen im von Menschen besiedelten Raum zur�cksteht. Obwohl dieses Reich einige
+R�ckschl�ge erhielt, konnte keiner das Magistrat lange am Boden halten. Flexibel, reich an
+Ressourcen und gr��tenteils gl�cklich mit den Anf�hrern wird das Canopische Reich wohl in
+der Zukunft eine gro�e Macht in der Peripherie sein.
+
+Gr�ndungsmutter: Kossandra Centrella
+
+Das Magistrat Canopus schuldet einen gro�en Teil seiner einzigartigen Identit�t Kossanndra
+Centrella, der charismatischen Mechkriegerin, die eine gr��ere Gruppe von Gefolgsleuten
+bei der Suche nach einem neuen Leben in der Peripherie anf�hrte. Sie war Captain in der
+Eliteeinheit Verteidiger Anduriens und wurde desillusioniert mit ihrer Profession und der Liga
+Freier Welten im Allgemeinen, als sie aufgrund inkompetenter Vorgesetzter w�hrend eines
+hastigen Truppenr�ckzugs von der Capellanischen Welt Highspire zur�ckgelassen wurde.
+Sie schaffte es letztendlich mit ihren �berlebenden Lanzenkameraden zur�ck in die Liga, wo
+sie als Helden gefeiert wurden. Captain Centrella hatte allerdings keine Lust, weiterhin in
+einem Reich zu bleiben, in dem ,,milit�rische Inkompetenz allt�glich ist und gute M�nner und
+Frauen auf Schlachtfeldern sterben, die von schmierigen Politikern weit hinter der Front
+bestimmt werden." Sie nutzte ihre neugewonnene Popularit�t um eine Gruppe von Leuten
+mit �hnlichen Gedanken um sich zu scharen bis gen�gend sie gen�gend waren, um eine
+kleine aber entwicklungsf�hige Kolonie zu gr�nden. Captain Centrellas winzige Flotte
+landete nach einer l�ngeren Reise auf Canopus IV nahe der Taurischen Grenze. Im Jahr
+2530 taufte sie ihr junges Reich in das Magistrat Canopus. Centrella wusste, das ihr junges
+Reich so schnell wie m�glich wachsen musste, um �berleben zu k�nnen. Ihr Status als
+gefeierter Rebell gab ihr eine gewisse Bewunderung unter den Dissidentenf�hrern, die in der
+Liga Freier Welten und der Konf�deration Capella verblieben waren. Durch diese Kontakte
+konnte Centrella einige Sicherheits- und Unterst�tzungsabkommen aushandeln und so
+letztendlich einige Grenzwelten in ihr eigenes Reich absorbieren. Nur zwanzig Jahre nach
+der Landung umfasste das Magistrat bereits 36 Systeme. Innerhalb der n�chsten zwei
+Jahrzehnte kamen durch Kossandras Nachfolger weitere Welten zum Magistrat, und aus
+locker verbundene Planeten wurde ein stabiler und wachsender Staat.
+
+Wirtschaft
+
+Der Grundstock des Canopischen Wachstums ist die lukrative Vergn�gungsindustrie, die
+insbesondere von Magestrix Floral Centrella gef�rdert wurde, da sie es als beste Garantie
+f�r den andauernden Wohlstand des Reiches betrachtete. Die Charta schloss die soziale
+und politische Freiheit explizit ein, und die aus diesem ,,alles ist erlaubt" folgende Stimmung
+f�hrte dazu, dass jede erdenkliche Art der Ablenkung florierte. Gro�wildjagd, lokal gezogene
+Erholungsdrogen und legalisierte Prostitution brachte die ersten Milliarden in die Kassen des
+Magistrats. Dieses Kapital wurde produktiv investiert und legte so das Stammkapital f�r viele
+
+
+andere Unternehmen, von riesigen Kasinos, Theatern und Tanzlokale bis hin zu
+Themenparks und Unterhaltungskomplexen von der Gr��e kleiner St�dte. Als Crystalla
+Centrella 2569 Magestrix wurde hatte das Magistrat bereits eine Reputation als ein Ort
+entwickelt, wo man Vergn�gen nachgehen kann, die es in der Inneren Sph�re einfach nicht
+gibt oder eingeschr�nkt sind. Crystalla steckte in den 2570igern viel Geld in
+Gl�cksspielpal�ste, bis Mariktruppen unter dem Banner des Sternenbundes den
+Canopischen Planeten Gouderak im Jahr 2577 eroberten und die Party so zeitweise zum
+erliegen brachten.
+
+Die �ra des Sternenbundes
+
+Wie die anderen gro�en Staaten der Peripherie hatte das Magistrat kein Interesse,
+zusammen mit den Gro�en H�usern, die sie erst verlassen hatten, zu vermischen. Die
+Beziehungen des Magistrats mit dem Sternenbund waren von Anfang an gespannt, da das
+Magistrat seine Freiheit bewahren wollte und dem Sternenbund alle M�chte suspekt waren,
+die nicht unter seiner Kontrolle waren. Das ber�hmte Massaker von Santiago von 2572, in
+dem 27 B�rger der Peripherie durch Waffenfeuer von Battle Mechs des Drakonis Kombinats
+starben, besiegelte den Beschluss des Magistrats, nicht dem Sternenbund beizutreten. Die
+Bitten des Sternenbundes nach neuen Gipfelgespr�chen und bevorzugte Handelsabkommen
+stie�en auf taube Ohren, bis es nur noch einen Ausweg gab: Entweder den
+Peripherienationen ihre Freiheit zu lassen oder sie gewaltsam zu annektieren. �berzeugt
+durch die eigene moralische Autorit�t w�hlte der Sternenbund den Krieg. Schon bevor der
+Erste Lord Ian Cameron die ber�hmte Polluxproklamation 2575 ver�ffentlichte, welche die
+kommenden Kampagnen rechtfertigen sollten, haben einige der Mitgliedsstaaten des
+Sternenbundes ihre Armeen vorbereitet. Innerhalb weniger Monate wurden etliche
+Divisionen des Sternenbundes an die Grenzen verschiedener Peripheriestaaten verlegt. Das
+Siebte Corps, bestehend aus 30 SBVS-Regimentern und 12 Regimenter der Haustruppen
+der Liga Freier Welten, sammelte sich in der N�he des Magistrats. Unter dem Kommando
+von Captain-General Marion Marik bereiteten sich die Truppen auf den Angriff vor, der einen
+schnellen Sieg �ber die wenigen Truppen des Magistrats sichern sollte. Der Sieg sollte
+allerdings den Sternenbundtruppen bis elf Jahren nach dem ersten Angriff auf den
+Canopischen Raum verwehrt bleiben. Da die Canopische Marine und Armee viel mobiler
+waren als das riesige Siebte Corps war, lie�en sie diese die Canopier quer durch das
+gesamte Gebiet des Magistrats jagen. Canopische Angriffe auf Nachschublinien der SBVS
+sicherten f�r eine gewissen Zeit das �berleben, aber mit der Zeit hatte der Sternenbund
+einfach zu viele Truppen im Einsatz. Im Jahr 2588 setzte der Hohe Rat des Sternenbund
+eine Adlige der Liga Freier Welten, Melissa Humphrey von Andurien, als Canopischen
+Milit�rgouverneur ein. Das Magistrat wurde territoriales Protektorat des Sternenbundes.
+Humphreys erwies sich als verkleideter Segen f�r die von Krieg zerr�tteten Welten des
+Magistrats. Auf ihr Dr�ngen flossen Gelder des Sternenbundes in Revitalisierungsprojekte
+f�r die Wirtschaft, was den geschwundenen Wohlstand des Magistrats wieder herstellte und
+das Vertrauen zwischen Besatzer und Besetzten st�rkte. Bis 2604 fiel der �ffentliche
+Widerstand auf ein so niedriges Niveau, das der Sternenbund die meisten Truppen aus dem
+Magistrat abzog. Nachdem sie die Selbstverwaltung wiedererlangten regierten f�r die
+n�chsten einhundert Jahre die folgende Magestrix' �ber eine bl�hende und friedliche Nation.
+Mit der Regierungszeit von Jehan Centrella im fr�hen 28. Jahrhundert begann auch das
+goldene Zeitalter zu schwinden. Im Jahr 2722 verabschiedeten die Lords des Hohen Rates
+des Sternenbundes die ber�hmte Direktive 41, welche anscheinend mehr Autonomie f�r die
+Peripheriestaaten vorsah, allerdings gab es in der Praxis privaten Interessenten der Inneren
+
+
+Sph�re eine noch nie da gewesene Macht in der Ausbeutung der Peripherienationen. Eine
+dieser Ma�nahmen der Direktive 41 war eine verhasste Besteuerung , die erste von vielen,
+auf in der Peripherie hergestellte G�ter. �ber die n�chsten Jahrzehnte lie� die steigende
+Ausbeutung der Peripherienationen all den Groll und Hass wieder aufkommen, der seit dem
+Vereinigungskrieg geschlummert hatte. Diese wachsende Kluft machte eine Krise
+Unausweichlich. Diese kam im Jahr 2765, als sich die Welt New Vandenberg des
+Tauruskonkordats aufgrund der erdr�ckenden Steuerlast vom Sternenbund lossagte. Die
+Rebellion dieser Welt setzte brutale Aufst�nde in der gesamten Peripherie in Gang. General
+Alexandr Kerensky, Befehlshaber der SBVS, verschob hastig Truppen vom Gebiet der
+Terranischen Hegemonie in Richtung der Peripherie. Die daraus resultierenden L�cken
+erwiesen sich als perfekte M�glichkeit f�r den Mann, der sp�ter als Stefan Amaris der
+Usurpator bekannt sein sollte, seinen teuflischen Plan in Gang zu setzen. Er hatte bereits
+viele Jahre damit verbracht, den Geist des jungen Richard Cameron mit seinen Gedanken zu
+verseuchen, und so nahm der Erste Lord das Angebot, die Garnisonen in der Terransiche
+Hegemonie mit Truppen aus der Republik der Randwelten zu besetzen. Diese Entscheidung
+besiegelte sein Schicksal. Am 26. Dezember 2766 ermordete Stefan Amaris Richard
+Cameron und seine Familie, �bernahm die Kontrolle �ber Terra und ernannte sich selbst
+zum ersten Lord. Das Magistrat Canopus hielt sich aus dem folgenden 13j�hrigen Krieg zur
+Absetzung des Usurpator gr��tenteils heraus. Vanura Centrella, eine spektakul�r
+inkompetente Magestrix die von 2738 bis 2760 regierte, hatte es geschafft, die Wirtschaft
+des Magistrats herunterzuwirtschaften und so auch das Milit�r zu schw�chen. Die
+Nachfolgerin, Jenina Centrella, zog die letzten Canopischen Truppen aus den SBVS im Jahr
+2764 ab und f�hrte die steigende Unruhe als Beweis f�r eine erh�hte Notwendigkeit
+verst�rkter Heimatgarnisonen an. Als General Alexandr Kerensky immer mehr SBVS-
+Einheiten in den Kampf um Terra warf erkl�rte sich das Magistrat 2770 f�r unabh�ngig vom
+angeschlagenen Sternenbund. In den folgenden Jahren tat die Magestrix alles, um die
+Wirtschaft und das Milit�r wieder aufzubauen. Nach dem Kollaps des Sternenbundes sollten
+harte Zeiten kommen, und Janina f�hlte sich berufen, dass das Magistrat diese �berlebt.
+
+Die Nachfolgerkriege
+
+Der Erste Nachfolgerkrieg richtete auch bei den Peripheriestaaten enorme Sch�den an,
+obwohl keiner von ihnen unter den Kombattanten war. Der Krieg st�rte Handelslinien, die die
+Peripheriestaaten in Schwung gehalten haben, enorm; der abrupte Verlust der daraus
+resultierenden Einkommen warf die Industrie der Peripherie in einen Abw�rtstrend. Das
+Magistrat mit seiner lukrativen Tourismusindustrie traf es besonders hart. Janina Centrella
+politische Linien zur F�rderung anderer wirtschaftlicher Sektoren, insbesondere
+Schwerindustrie und Medizinische G�ter, haben zwar den Zusammenbruch des
+Sternenbundes �berstanden, konnten aber auch nicht die Bl�te des Magistrats zu
+Sternenbundzeiten wiederherstellen. Das letzte was das Magistrat gebrauchen konnte, war
+ein Krieg der die zerbrechliche Balance der Canopischen Wirtschaft gef�hrdete. Als Truppen
+des Konkordats im Jahr 2813 zwei Canopische Grenzwelten angriffen, f�hlte das Magistrat
+das es Zeit war, zur�ckzuschlagen. Truppen des Magistrats landeten daraufhin auf den
+Taurischen Welten Portan und Spencer. Keines der beiden Reiche konnte eine der
+angegriffenen Welten erobern, und so verlor dieser Konflikt schon ein Jahr, nachdem er
+begonnen hatte, an Fahrt. Zufrieden mit dem Fakt, dass sie sich selbst bewiesen haben,
+Vergeltung �ben zu k�nnen, unterzeichneten die Canopier mit den Tauriern im Jahre 2814
+einen Friedensvertrag. In diesen Jahren erlitt das Magistrat auch einen leichten Schwund an
+anderen Grenzwelten, die sie an die Liga Freier Welten und die Konf�deration Capella
+
+
+verloren, haupts�chlich da sie sich nicht noch mehr Krieg leisten konnten. W�hrend der
+restlichen langen Zeit �berlie�en die Herrscher des Magistrat Canopus die Kriegsf�hrung
+den Nachfolgerstaaten und konzentrierten sich auf die Sicherung des Wohlstandes der
+eigenen Bev�lkerung. Dies �nderte sich allerdings gegen Ende des vierten
+Nachfolgerkrieges.
+
+Allianz mit Andurien
+
+Der vierte Nachfolgerkrieg schw�chte die Nachbarn des Magistrats, die Liga Freier Welten
+und die Konf�deration Capella erheblich. Die ambitionierte Magestrix Kyalla Centrella sah
+den Niedergang der beiden Nachfolgerstaaten als eine goldene M�glichkeit, das
+stagnierende Verm�gen des Magistrats durch milit�rische Eroberung wieder zu beleben. Mit
+Hilfe der alten Verbindungen zum Humphrey-Clan von Andurien machte Kyalla gemeinsame
+Sache mit der sezessionistischen Herzogin von Andurien, Dame Catherine Humphreys. Im
+Jahr 3030 erkl�rte sich Andurien f�r unabh�ngig von der Liga Freier Welten. Nur Tage sp�ter
+griffen Andurisch-Canopische Truppen Ziele tief in der Konf�deration Capella an. Sie waren
+�berzeugt dass die stark angeschlagenen Capellanischen Truppen schnell kollabieren
+w�rden und sie so ihr Reich durch Eroberungen von Welten der geschrumpften
+Konf�deration Capella einfach zu einem einzigen Superstaat ausbauen k�nnten. Die
+Capellanischen B�rger haben immer am heftigsten gek�mpft, wenn das �berleben auf dem
+Spiel stand - und der Andurisch-Canopische Krieg bildete auch keine Ausnahme. Eine Folge
+von anf�nglichen Erfolgen wurde zu einem Misserfolg nach dem anderen, bis letztendlich
+fanatische Capellaner im Jahr 3035 die Invasoren vertrieben. Die Stimmung gegen den Krieg
+wuchs im Magistrat im Angesicht dieses Debakels, und erm�glichte so einen internen
+Machtkampf, der Kyalla letztendlich den Thron kostete.
+
+Emma Centrella: St�rke durch Diplomatie
+
+Die aktuelle Magestrix, Emma Centrella, kam durch das Aufkommen von pazifistischen
+Stimmungen und der Angst vor Vergeltung der Liga Freier Welten wegen der Ermutigung der
+Andurischen Abtr�nnigen an den Thron. Verbittert durch ihre milit�rischen Fehlschl�ge und
+eifers�chtig auf die wachsende Popularit�t von Emma, arrangierte Kyalla Centrella 3039
+einen Mordanschlag auf ihre Tochter. Dieser Akt f�hrte zu einem ernsten Bruch zwischen
+der Magestrix und der K�niglichen Wache. Als Emma nach Hardcore floh und begann ihre
+Anh�nger zu sammeln, befahl Kyalla der K�niglichen Garde Emma festzunehmen. Emmas
+Partisanen in der Einheit schmuggelten sie allerdings vom Planeten fort. Im May 3040
+erschien die eigentlich festgenommene Emma auf Canopus IV, begleitet durch einige
+Wachen. Die Magestrix befahl, Emma zu exekutieren - stattdessen nahem die Wachen
+jedoch sie fest. Emma beanspruchte augenblicklich den Thron und begann, die von ihrer
+Mutter angerichteten Sch�den wieder zu reparieren. Emma's erste Tat zeigte ihre
+betr�chtlichen diplomatischen Fertigkeiten w�hrend sie beachtete, wie das Magistrat k�nftig
+seine Gesch�fte nachgehen wird. Boten �berbrachten der Liga Freier Welten eine formale
+Entschuldigung f�r den Andurischen Krieg, zusammen mit Geldern die das Magistrat f�r den
+Wiederaufbau der Welten, die durch K�mpfe der Sezessionisten gesch�digt wurden,
+er�brigten konnten. Captain-General Thomas Marik, der haupts�chlich sein Haus wieder in
+Ordnung bringen wollte, nahm diese Reparationen dankend an. Dadurch war die direkte
+Gefahr eines Vergeltungskrieges gebannt und Emma konnte sich auf den Wiederaufbau der
+
+
+Wirtschaft des Magistrats k�mmern. Sie verkn�pfte ihr eigenes Verm�gen schnell mit dem
+der Unterhaltungsindustrie und belebte die reisenden Canopischen Vergn�gungszirkusse
+wieder. Diese Bem�hungen, gekoppelt mit relativem Frieden zwischen den
+Nachfolgerstaaten, bewirkten, dass der Tourismus nach Canopus wieder erbl�hte. Die
+Profite aus dem Unterhaltungssektor bereicherte letztendlich auch die anderen Industrien.
+Bis 3050 wurde das Magistrat so zu einem der reichsten und st�rksten Peripherienationen.
+Die wachsende Wirtschaft erm�glichte es auch das eigene Milit�r wieder zu verst�rken und
+zus�tzliche S�ldnereinheiten anzuheuern, w�hrend Emma Centrella's politischen Geschicke
+die Nation in einen bemerkenswerten politischen Faktor machten. Die Kronjuwelen von
+Emmas gekonnten politischen Bem�hungen gab es im Jahr 3056, als das Magistrat
+Canopus und das Taurus Konkordat den Vertrag von Taurus unterzeichneten. Nach nahezu
+vier Jahren mit geheimen Verhandlungen zwischen Emma Centrella und Jeffrey Calderon
+wurden die beiden st�rksten M�chte der Peripherie zu Verb�ndeten. Sie blieben
+unabh�ngige Nationen, allerdings mit gegenseitigen Milit�rb�ndnis sowie wissenschaftlichem
+und kulturellem Austausch, offenem Handel sowie einem ambitionierten
+Kolonisationsprojekt. Obwohl es �berhaupt nicht das Ziel war, legte dieser Vertrag den
+Grundstein f�r die beispiellose Allianz zwischen den beiden Staaten und der Konf�deration
+Capella. Der Vertrag hatte in den letzten sechs Jahren die unterschiedlichsten Ergebnisse.
+Freier Handel bereicherte beide Seiten, eine willkommen Entwicklung f�r �rmere Welten des
+Magistrats. Das Kolonisierungsprojekt war weniger erfolgreich. Anfangs war es
+vielversprechend, allerdings kamen bald Streitigkeiten �ber die Finanzierung und die Kosten
+f�r Sicherheitstruppen. Die politische Streiterei endete mit einer Rebellion von Sherman
+Maltin, dem von Konkordat gew�hlten Pr�sidenten der New Colony Region. Maltin und eine
+kleine Gruppe von Loyalisten nahmen w�hrend der Schicksalskonferenz von 3061 auf New
+Detroit die Magestrix und den Protector als Geisel. Beim darauf folgenden
+Befreiungsversuch wurde Protector Jeffrey Calderon im Kreuzfeuer get�tet. Seit diesem Tag
+hat sich die Geschwindigkeit der Kolonisierung deutlich verlangsamt w�hrend beide Seiten
+an akzeptablen Sicherheitsabkommen und politischen Kontrollen arbeiten. Der andere
+diplomatische Coup des Magistrats ist die k�rzlich geschlossene Allianz mit der
+Konf�deration Capella - ein radikaler Wechsel von peripherieweiter Opposition zu nun
+engen Bindungen mit einem Nachfolgerstaat. Bis jetzt scheint diese Allianz dem Magistrat
+viele Vorteile bei wenig Nachteilen gebracht zu haben. Viele capellanische Gelder sind in
+Bildung und technologische Entwicklung geflossen, au�erdem haben capellanische
+Kriegsmaschinen das Milit�r des Magistrats entscheidend gest�rkt. Da das Gl�ck der
+Konf�deration Capella weiterhin hold zu sein scheint es recht wahrscheinlich, dass das
+Magistrat unter dem Deckmantel der Allianz noch weiter gehen wird.
+
+2530 Kotsandra Centrella gr�ndet das Magistrat Canopus. Im Jahr 2530 taufte sie ihr
+junges Reich in das Magistrat Canopus. Centrella wusste, das ihr junges Reich so schnell
+wie m�glich wachsen musste, um �berleben zu k�nnen. Ihr Status als gefeierter Rebell gab
+ihr eine gewisse Bewunderung unter den Dissidentenf�hrern, die in der Liga Freier Welten
+und der Konf�deration Capella verblieben waren. Durch diese Kontakte konnte Centrella
+einige Sicherheits- und Unterst�tzungsabkommen aushandeln und so letztendlich einige
+Grenzwelten in ihr eigenes Reich absorbieren. Nur zwanzig Jahre nach der Landung
+umfasste das Magistrat bereits 36 Systeme. Innerhalb der n�chsten zwei Jahrzehnte kamen
+durch Kossandra's Nachfolger weitere Welten zum Magistrat, und aus locker verbundene
+Planeten wurde ein stabiler und wachsender Staat.
+
+2531 Magistrat Canopus Constitution of Magistracy Free States erlassen
+
+
+2569 Als Crystalla Centrella 2569 Magestrix wurde hatte das Magistrat bereits eine
+Reputation als ein Ort entwickelt, wo man Vergn�gen nachgehen kann, die es in der Inneren
+Sph�re einfach nicht gibt oder eingeschr�nkt sind.
+
+2570 Coranna Centrella wird Magistrat Canopus Magestrix Crystalla steckte in den
+2570igern viel Geld in Gl�cksspielpal�ste,
+
+2574 Peripheriehandel erh�lt eine Besteuerung
+
+2575 Pollux Proklamation erlassen, Vereinigungskrieg beginnt
+
+2577 Beginn der Canopian Kampaigen: Mariktruppen unter dem Banner des
+
+Sternenbundes  eroberten den Canopischen Planeten Gouderak
+
+2588 FWL gewinnt die Kontrolle �ber das Magistrat Canopus, der Hohe Rat des
+Sternenbund setzt eine Adlige der Liga Freier Welten, Melissa Humphrey von Andurien, als
+Canopischen Milit�rgouverneur ein. Das Magistrat wurde territoriales Protektorat des
+Sternenbundes. Humphreys erwies sich als verkleideter Segen f�r die von Krieg zerr�tteten
+Welten des Magistrats. Auf ihr Dr�ngen flossen Gelder des Sternenbundes in
+Revitalisierungsprojekte f�r die Wirtschaft, was den geschwundenen Wohlstand des
+Magistrats wieder herstellte und das Vertrauen zwischen Besatzer und Besetzten st�rkte
+
+2597 Vereinigungskrieg endet, TC; Magistrat Canopus; RWR und OA werden
+Territorialstaaten der SL.
+
+Bis 2604 fiel der �ffentliche Widerstand auf ein so niedriges Niveau, das der Sternenbund die
+meisten Truppen aus dem Magistrat abzog. Nachdem sie die Selbstverwaltung
+wiedererlangten regierten f�r die n�chsten einhundert Jahre die folgende Magestrix' �ber
+eine bl�hende und friedliche Nation.
+
+2604 Zivilgouverner auf Canopus wieder eingef�hrt, Rinalla Centrella wird Magistrat
+Canopus Magestrix
+
+2612 Rinalla Centrella dankt ab, Carla Centrella wird Magistrat Canopus Magestrix
+
+2654 Carla Centrella dankt ab, Celine Centrella wird Magistrat Canopus Magestrix
+
+2656 Celine Centrella stirbt, Gorraine Centrella wird Magistrat Canopus Magestrix
+
+2680 Gorraine Centrella stirbt, Kim Centrella wird Magistrat Canopus Magestrix
+
+2702 Kim Centrella tritt zur�ck, Jehan Centrela wird Magistrat Canopus Magestrix
+
+2722 Im Jahr 2722 verabschiedeten die Lords des Hohen Rates des Sternenbundes die
+ber�hmte Direktive 41, welche anscheinend mehr Autonomie f�r die Peripheriestaaten
+vorsah, allerdings gab es in der Praxis privaten Interessenten der Inneren Sph�re eine noch
+nie da gewesene Macht in der Ausbeutung der Peripherienationen. Eine dieser Ma�nahmen
+der Direktive 41 war eine verhasste Besteuerung , die erste von vielen, auf in der Peripherie
+hergestellte G�ter.
+
+2738 Jehan Centrella tritt zur�ck, Vanura wird Magistrat Canopus Magestrix Vanura
+Centrella, eine spektakul�r inkompetente Magestrix die von 2738 bis 2760 regierte, hatte es
+
+
+geschafft, die Wirtschaft des Magistrats herunterzuwirtschaften und so auch das Milit�r zu
+schw�chen
+
+2752 Besserung des Council Edicts von 2650 illegal durchgef�hrt, h�here Z�lle f�r die
+Peripherie erlassen
+
+2760 Venura Centrella stirbt, Janina Centrella wird Magistrat Canopus Magestrix
+
+2763 Steueredikt f�r die Peripheriestaaten erlassen
+
+2764 Die Nachfolgerin, Jenina Centrella, zog die letzten Canopischen Truppen aus den
+SBVS im Jahr 2764 ab und f�hrte die steigende Unruhe als Beweis f�r eine erh�hte
+Notwendigkeit verst�rkter Heimatgarnisonen an.
+
+2766 Am 26. Dezember 2766 ermordete Stefan Amaris Richard Cameron und seine
+Familie, �bernahm die Kontrolle �ber Terra und ernannte sich selbst zum ersten Lord. Das
+Magistrat Canopus hielt sich aus dem folgenden 13j�hrigen Krieg zur Absetzung des
+Usurpator gr��tenteils heraus.
+
+2770 Als General Alexandr Kerensky immer mehr SBVS-Einheiten in den Kampf um Terra
+warf erkl�rte sich das Magistrat 2770 f�r unabh�ngig vom angeschlagenen Sternenbund.
+In den folgenden Jahren tat die Magestrix alles, um die Wirtschaft und das Milit�r wieder
+aufzubauen. Nach dem Kollaps des Sternenbundes sollten harte Zeiten kommen, und Janina
+f�hlte sich berufen, dass das Magistrat diese �berlebt.
+
+2786 Erster Nachfolgekrieg beginnt
+
+2813 Taurian-Canopian Krieg beginnt als Truppen des Konkordats im Jahr 2813 zwei
+Canopische Grenzwelten angriffen, f�hlte das Magistrat das es Zeit war,
+zur�ckzuschlagen. Truppen des Magistrats landeten daraufhin auf den Taurischen Welten
+Portan und Spencer. Keines der beiden Reiche konnte eine der angegriffenen Welten
+erobern, und so verlor dieser Konflikt schon ein Jahr, nachdem er begonnen hatte, an Fahrt.
+Zufrieden mit dem Fakt, dass sie sich selbst bewiesen haben, Vergeltung �ben zu k�nnen
+
+2814 Taurian-Canopian Krieg endet. Canopier und Taurier , unterzeichnen einen
+Friedensvertrag. In diesen Jahren erlitt das Magistrat auch einen leichten Schwund an
+anderen Grenzwelten, die sie an die Liga Freier Welten und die Konf�deration Capella
+verloren, haupts�chlich da sie sich nicht noch mehr Krieg leisten konnten
+
+2917 Com Star Peripherie-Kommunikationsverbindung beginnt
+
+2955 Alle Magistrat Canopus Kurf�rsten�mter werden erblich
+
+3000 Com Star beginnt intensives Rekrutieren in der Peripherie
+
+3012 Tamara Centrella stirbt, Kyella Centrella wird Magistrat Canopus Magestrix
+
+3030 Herzogtum Andurien und das Magistrat Canopus greifen die Conf�deration Capella
+an
+
+3031 Conf�deration Capella greift im gegenzug die Andurien/Canopus-Allianz an
+
+3035 Eine Folge von anf�nglichen Erfolgen wurde zu einem Misserfolg nach dem anderen,
+bis letztendlich fanatische Capellaner im Jahr 3035 die Invasoren vertrieben. Die
+
+
+Stimmung gegen den Krieg wuchs im Magistrat im Angesicht dieses Debakels, und
+erm�glichte so einen internen Machtkampf, der Kyalla letztendlich den Thron kostete.
+
+3040 Kyalla Centrella wird beseitigt, Emma Centrella wird Magistrat Canopus Magestrix
+
+3051 Magistrat Canopus macht einen Antrag f�r einen Peripheriestaat mit peripherieweiter
+Allianz
+
+3053 Jeffrey Calderon und Emma Centrella beginnen geheime Verhandlungen
+
+3056 Das Magistrat Canopus und das Taurus Konkordat unterzeichneten den Vertrag von
+Taurus. Nach nahezu vier Jahren mit geheimen Verhandlungen zwischen Emma Centrella
+und Jeffrey Calderon wurden die beiden st�rksten M�chte der Peripherie zu Verb�ndeten.
+Sie blieben unabh�ngige Nationen, allerdings mit gegenseitigen Milit�rb�ndnis sowie
+wissenschaftlichem und kulturellem Austausch, offenem Handel sowie einem ambitionierten
+Kolonisationsprojekt. Obwohl es �berhaupt nicht das Ziel war, legte dieser Vertrag den
+Grundstein f�r die beispiellose Allianz zwischen den beiden Staaten und der Konf�deration
+Capella.
+
+3058 Teilnahme an Operation Bull Dog
+
+3060 23.4. Die Gro�e Verweigerung wird auf Strana Mechty ausgetragen. Die
+Erstgeborene Tochter Der Magestrix Emma Cetrella stirbt durch einen kopftreffer eines
+Jadefalken im Gro�en Wiederspruchstest an der Seite von Victor Steiner Davion.
+
+         24.12. Der Pr�sident der Neue Kolonien Region, Sherman Maltin, nimmt Magestrix
+Emma Cetrella und Protector Jeffrey Calderon auf Detroit als Geisel.
+
+3061 9.2. Naomi Centrella befreit mit Canopischen Einheiten die Geiseln auf Detroit
+
+3062 6.8. Die Trinity Allianz (Konf�deration Capella, Magistrat Canopus, Tauruskonkordat)
+wird unterzeichnet.
+
+3063 13.2. Das Magistrat Canopus stellt Garnison auf Detroit
+
+3067 28.11 Die Vertreter des Magistrats Canopus erscheinen allerdings gar nicht erst auf
+Tharkad zur weiteren Whitting-Konferenz, bei der alle Mitglieder des neuen Sternenbundes
+zusammenkommen
+
+3068 16 Oktober Der Kontakt zu Canopus und dessen Nachbarsystemen in 50 Lichtjahren
+Umkreis bricht ab. Selbst einige Ligawelten an der Grenze zum Magistrat sind noch
+betroffen. WoB gibt keinerlei Kommentar zum diesem Interdikt
+
+         1-7 Dezember Canopische Truppen unter der F�hrung Naomi Centrellas sammeln
+sich auf Sian um sehnlichst erwartete Versorgungsg�ter zu liefern und der Konf�deration
+ebenfalls milit�risch beizustehen.
+
+3069 20 Februar Kanzler Sun-Tzu Liao gibt seine Verlobung mit Naomi Centrella bekannt.
+Weiterhin hat er mit ihr bereits eine Tochter, Ilsa Centrella-Liao, die auch nun offiziell von ihm
+adoptiert wird und somit anrecht auf den Liao-Thron hat. Dies und die weiteren Erfolge
+gegen Hasek's Truppen bringen der Konf�deration einen recht gro�en Moralschub, vor allem
+im St. Ives Raum, indem Naomi Centrella gro�e Verehrung genie�t.
+
+
+3070 15 Februar Protektor Grover Shraplen (Taurus Konkordat) stellt die Trinity Alliance
+zwischen dem Magistrat und der Konf�deration offen in Frage.
+
+         13-15 September Sian wird mit Hilfe eintreffende Verst�rkung in Form von
+Canopischen Kr�ften gehalten und ein Sieg �ber die WoB Truppen errungen.
+
+         13 Oktober Kanzler Sun-Tzu Liao heiratet Naomi Centrella, Erbin des Canopischen
+Throns.
+
+3071 27 Januar Magestrix Naomi Centrella bringt Daoshen Liao (-Centrella) zur Welt. Als
+das erste legitime Kind, das aus der Verbindung zwischen Kanzler Sun-Tzu Liao und
+Magestrix Centrella hervorgegangen ist, wird Daoshen als Thronfolger der Konf�deration
+Capella ernannt, was das andere Kind des Ehepaares, Ilsa Centrella (-Liao), irgendwann auf
+den canopischen Thron bringt.
+
+         24 M�rz Capellanische Truppen sichern Detroit im Auftrag des Magistrat Canopus.
+
+         11 April Nach Besetzung verschiedener Magistratswelten und dem zweij�hrigen
+Interdikt aller anderen entschlie�t sich WoB, direkter gegen das Magistrat vorzugehen. Alle
+milit�rischen Versuche gegen die aufkeimenden canopischen Widerstandsbewegungen
+vorzugehen bleiben bisher erfolglos. Auf mehreren Planeten kommt es inzwischen zu WoB
+Angriffen, bei denen auch biologische und chemische Waffen zum Einsatz kommen. Die
+neueste Waffe ist ein feiner, vermutlich auf Infernowaffen basierender Nebel, der �ber St�dte
+verspr�ht wird, um danach per Luftschlag in Brand gesetzt zu werden. Nachdem Canopus
+nach Ablauf einer 24 Stunden Frist Emma Centrella und Senior General Hadji Doru nicht
+an WoB ausgeliefert hat, wird die planetare Hautstadt Crimson damit bis auf die
+Grundmauern niedergebrannt. Die wenigen fliehenden B�rger der Stadt werden Opfer der
+um die Stadt verteilten 41. Shadow Division, Emma Centrella und General Doru gelingt aber
+anscheinend trotzdem die Flucht.
+
+         30 August Auf Canopus IV wird die S�ldnereinheit Ramilie's Raiders vernichtet, als
+sie MAF Senior General Hadji Doru bei dem Durchbruch durch den WoB Belagerungsring
+um die Ruinen der Hauptstadt Crimson helfen. Magestrix Emma Centrella wird nicht
+evakuiert, es gibt Ger�chte, dass sie den ersten Angriff der Shadow Division nicht �berlebt
+hat.
+
+3073 9 Juni Eine gemeinsame capellanisch-canopische Angriffsgruppe trifft auf dem Liga
+Planeten Aspropirgos ein und verw�stet einen gro�en Aufmarschpunkt f�r WoB Operationen
+gegen das Magistrat. �ber einen Zeitraum von zw�lf Tagen zerst�ren die capellanisch-
+canopischen Kr�fte systematisch den Bereich und den gr��ten Teil des
+Infanteriekontingents der 41. Shadow Division.
+
+         14 Oktober Sun-Tzu Liao entl�sst alle canopischen Truppen aus ihren Diensten zur
+R�ckkehr in ihre Heimat.
+
+         22 Oktober Eine Treibstoffexplosion am Raumhafen der Verbotenen Stadt - die
+sofort WoB Attent�tern zugeschrieben wird - zerst�rt das Landungsschiff von Magestrix
+Naomi Centrella Liao, bevor sie es betreten kann.
+
+3075 11 Februar Magestrix Naomi Centrella-Liao verl�sst Sian in Richtung Canopus.
+
+
+         25 April Naomi Centrella-Liao besucht als Abgesandte der Konf�deration Capella und
+des Magistrat Canopus Andurien. In einer Ansprache erinnert sie sowohl an die historische
+Zusammenarbeit zwischen Andurien und Canopus, warnt aber auch davor, das offensive
+Aktionen gegen die Konf�deration Capella und ihre canopischen Verteidiger zu einer
+f�rchterlichen Trag�die f�r das verantwortliche Reich f�hren w�rde.
+
+         1 Mai Am gleichen Tag verl�sst Magestrix Naomi Centrella-Liao Andurien, unterwegs
+nach Canopus mit einem unterschriebenen Nicht-Angriffs-Pakt, der die canopischen,
+capellanischen und andurischen Staats-Gebiete einschlie�t
+
+         3 August Magestrix Naomi Centrella pers�nlich f�hrt eine canopisch-capellanische
+Streitmacht auf Canopus an, um die letzten Teile der 34. WoB Miliz Division von dem
+Hauptplanet des Magistrats zu vertreiben, und erobert die Hauptwelt nach einem kurzen
+aber erbitterten Kampf zur�ck.
+
+         5 September Magestrix Naomi Centrella-Liao kehrt formell in die �berreste von
+Crimson, der Hauptstadt von Canopus, in einer symbolischen Wiederbeanspruchung ihres
+Geburtsrechts zur�ck.
+
+         15 Dezember Aufgrund der Erfolge ihrer handverlesenen Regierung und dem �u�erst
+         schnellen Erfolg verschiedener Wiederaufbau-Programme �u�ert Magestrix Naomi
+Centrella-Liao ihre Intention wieder in die Konf�deration Capella zur�ckzukehren. Die
+capellanischen Red Lancers, die bei der Befreiung mitgeholfen haben, verbleiben bei ihrem
+Abflug allerdings auf Canopus um die planetare Verteidigung zu verst�rken.
+
+3076 7 Februar Der Raum�berwachung des Herzogtums Andurien f�llt ein Sprungschiff
+auf, dessen capellanischer Ursprung offensichtlich gef�lscht ist. Es wird angenommen, das
+es zu WoB geh�rt, allerdings liegt auf seiner Sprungroute kein wirklich interessantes Ziel. Bis
+die Herzogin von Andurien herausfindet, dass der R�ckweg von Naomi Centrella-Liao durch
+dieses Raumgebiet f�hrt. Die Herzogin sammelt kurzerhand eine Flotte und schickt sie
+Naomi als Unterst�tzung. Die haupts�chlich aus Luftraumj�gern bestehende Angriffsgruppe
+trifft gerade noch rechtzeitig �ber Furud ein, um den Angriff abzuwehren. Anschlie�end
+nimmt die Magestrix das Angebot an, und l�sst sich von der andurischen Flotte bis nach
+Sian eskortieren.
+
+         30 M�rz Am gleichen Tag trifft Magestrix Naomi Centrella-Liao erfolgreich mit Hilfe
+einer andurisch-capellanischen Eskorte auf Sian ein.
+
+         6 April Die First Canopian Light Horse mit Materialunterst�tzung aus der
+Konf�deration Capella landen auf der Peripheriewelt Astrokazy und greifen die drei dortigen
+WoB/S�ldner/Piraten Basen an. Anschlie�end fallen sie in das Sultanat von Srin Obbaka
+Rashier ein und zerschlagen mit lokaler Hilfe das 1. Regiment der Order of the Faithfull
+Piratenbande. Vom 2. Regiment der Piraten fehlt allerdings jede Spur, daher bleibt
+abzuwarten, inwieweit diese ,,Befreiung" bestand hat. Sultan Rashier kommt bei dem Angriff
+ums Leben. Die Canopier fliegen danach wieder ab.
+
+         29 April Magestrix Centrella-Liao lehnt einen Beitritt zu Stone's Alliiertenkoalition ab,
+erkl�rt aber das canopischen Truppen sich nicht bei der R�ckeroberung capellanischer
+Welten einmischen werden.
+
+
+         7 September Die Konf�deration weigert sich immer noch, an der Stone-Koalition
+teilzunehmen, und f�hrt zusammen mit dem Magistrat weiterhin einen Privatkrieg gegen
+WoB
+
+3080 13 Dezember Capellanische Konf�deration, Herzogtum Andurien und Magistrat
+Canopus unterzeichnen einen weitreichenden Handelsvertrag, der die �ber Jahrhunderte
+gespannten Beziehungen weiter normalisieren soll. Darin ist auch die offizielle Anerkennung
+des Herzogtums als eigenst�ndiger Staat enthalten.
+
+         20 Dezember Das Magistrat Canopus boykotiert die Genfer Konferenzen von Devlin
+Stone zur Bildung des neuen Staat Republic of the Sphere als Pufferzone
+
+3081 7-15 M�rz Trotz der Nachwehen von wochenlangen Festivit�ten unterzeichnen
+Repr�sentanten aller gro�en H�user mit Ausnahme der Konf�deration Capella den Republik
+Formierungs-Vertrag, mit dem offiziell die Gr�ndung der Republic of the Sphere anerkannt
+wird. Devlin Stone wird erster Exarch der Republik.
+
+Ende 3085 Magistrat Canopus:
+
+Naomi Centrella-Liao verbringt viel Zeit auf der capellanischen Hauptwelt Sian. W�hrend
+ihrer Abwesenheit f�hrt Naomis j�ngere Schwester Erde die Staatsgesch�fte, nimmt an
+�ffentlichen Veranstaltungen teil, f�llt unwichtigere Entscheidungen selbst, und �bermittelt
+die wichtigeren nach Sian. Beraten wird sie dabei von Senior-General Hadji Doru, sowie der
+Geheimdienst-Ministerin Yasmine Bellanca. Bemerkenswert hierbei ist, dass offenbar keiner
+dieser drei ein Bed�rfnis versp�rt, in Naomis Abwesenheit mehr Macht an sich zu rei�en.
+Lediglich die Hauptwelt und einige wenige Welten in der N�he haben im Magistrat
+tats�chlich nachhaltig unter dem Jihad gelitten, der gr��te Teil des Magistrats litt lediglich
+unter dem Interdikt. Dies wurde erreicht, indem dieselbe Taktik eingesetzt wurde, wie schon
+gegen den Sternenbund Jahrhunderte zuvor: die Welten haben sich den Besatzern sofort
+bedingungslos ergeben, und wurden so von ma�regelnden Angriffen verschont. Daher
+verl�uft der Wiederaufbau im
+
+Magistrat deutlich schneller als in den Regionen der Inneren Sph�re. Lediglich die
+Milit�rakademien wurden in hohem Ma�e vernichtet. Zwar schreitet auch hier der
+Wiederaufbau voran, aber da das Magistrat deutlich weniger Kampfhandlungen w�hrend des
+Jihads hatte als andere Nationen, fehlt es an erfahrenen Ausbildern. Die
+Produktionsm�glichkeiten f�r milit�rische G�ter sind allerdings wie in allen Peripheriestaaten
+stark eingeschr�nkt, da keine Importe wichtiger Teile mehr ankommen. Ger�chten nach
+steht aber die Fertigstellung einer Produktionslinie bevor, die den ersten komplett in eigener
+Regie hergestellten RetroTech BattleMech f�r die MAF bereitstellen soll. Die St�rke der MAF
+bel�uft sich auf etwa 16 Regimenter.
+
+
+Hamburg, den 07.04.2013
+
+Protokoll der Mitgliederversammlung mit
+Vorstandsnachwahl und
+Satzungs�nderung
+
+Protokoll der Mitgliederversammlung des Vereins MechForce German e.V.
+
+Zeitpunkt: 31.03.2013
+
+Ort: Vereinsheim des WTB e.V. in Wandsbek - Kneesestr.7, 22041 HH
+
+Anwesend: 8 sp�ter 9 Stimmberechtigte Mitglieder (siehe Anlage 0)
+
+Versammlungsleiter: Markus Kerlin
+
+Protokollf�hrer: Mirco Schonstein
+
+Der Versammlungsleiter er�ffnet um 11:15 Uhr die Mitgliederversammlung, begr��te die
+Erschienenen und stellte fest, dass die Versammlung satzungsgem�� einberufen und
+beschlussf�hig ist. Hierauf gab er die im Einladungsschreiben mitgeteilte Tagungsordnung
+bekannt (siehe Anlage 6).
+
+Es wird festgehalten, dass keine Antr�ge zur Erweiterung der Tagesordnung vorliegen.
+
+Es folgt ein Diskussion �ber die Zusammenarbeit mit dem aktuellen deutschen Distributor
+von ClassicBattletech ,,Ulisses Spiele" die vom Versammlungsleiter abgebrochen und auf
+den Tagesordnungspunkt ,,Verschiedenes" verlegt.
+
+Der Vorstand beginnt mit dem Jahresbericht und verliest in diesem Rahmen die
+R�cktrittserkl�rung des 1. Vorsitzenden Jens Mohrmann (siehe Anlage 2). Eine kurze
+Erkl�rung zum Ausschluss desehemaligen Mitglieds Alexander Nickel erfolgt. Es folgt ein die
+aktuelle Mitgliederentwicklung mit 12 Vereinsaustritten im Jahr 2012. Die aktuellen
+Vereinsfinanzen werden vom Gesch�ftsf�hrer Stefan F. Murillo Reetz dargelegt, das aktuelle
+Vereinsverm�gen zum Versammlungszeitpunkt betr�gt,,2565,65" (siehe Anlage 3).
+Vorstand Marcel Evers berichtet �ber die Convention Aktivit�ten im Jahr2012 und zur
+Convention Planung f�r das laufende Jahr 2013. In diesem Rahmen erl�utert er die
+Problematik, dass die vom ehemaligen Mitglied geleitete Spielegruppe ,,BT-Hamburg" seine
+Kommunikation mit den Convention Veranstaltern aktiv behindert wurde und noch wird. Der
+Vorstand Michael Arnemann erl�utert die Mitgliederentwicklung; die aktuelle Spielaktivit�t im
+Chapterfight System (siehe Anlage 4) sowie seine Veranstaltungsaktivit�ten im Rahmen der
+Vereinsf�rderung.
+
+Es folgten Fragen an den Vorstand:
+
+a)"Ulisses Spiele" und deren Einwirken auf die Aktivit�ten des Vereins.
+
+--Verlegung auf den Tagesordnungspunkt ,,Verschiedenes"
+
+b)Wie kam es zu dem recht sp�ten Termin der Mitgliederversammlung 2013
+
+
+--Stefan F. Murillo Reetz erl�uterte, dass hier auf die in der letzten Ausgabe der
+Vereinszeitschrift und im Vereinsforum an die Mitglieder gerichtete Anfrage nach alternativen
+Versammlungsorten wenig und sehr sp�t erst R�ckmeldung der Mitglieder erfolgte.
+Weiterhin Reagierte der Vorstand recht sp�t, dies geschah unter anderem durch mangelnde
+Kommunikation innerhalb des Vorstands. Der M�gliche alternative Zeitpunkt wurde vom
+Vorstand nicht wahrgenommen, da hier ggf. h�tten Fristen nicht eingehalten werden k�nnen
+bzw. es h�tte knapp werden k�nnen, der explizierte Grund warum der alternativ Termin nicht
+wahrgenommen wurde bleibt trotzdem ungekl�rt.
+
+,,Neuntes stimmberechtigtes Mitglied tritt der Versammlung bei."
+
+Der Bericht des Kassenf�hrers entf�llt, da keine Kassenpr�fung stattgefunden hat. Es wird
+erkl�rt, das diese nachgeholt wird.
+
+Antr�ge zur Entlastung des Vorstands
+
+Antrag 1: Verschiebung der Entlastung auf die n�chste Mitgliederversammlung
+
+Ja: 0 Nein: 1
+
+-Antrag nicht stattgegeben
+
+Antrag 2: Entlastung des Vorstands f�r das Jahr 2012
+
+Ja: 0 Nein: 2
+
+-Der Vorstand wird f�r das Jahr 2012 nicht entlastet.
+
+Eingereichter Antrag:
+
+Es wird der von dem Mitglied Patrick Kl�tze fristgerecht eingereichte Antrag zur
+Vereinsaufl�sung verlesen. (siehe Anlage 1). Nach 45 min�tiger Diskussion �ber diesen
+Antrag bittet der Versammlungsleiter zur Abstimmung.
+Antrag: Zitat[Patrick Kl�tze]: ,,Lieber Vorstand, liebe Vereinskollegen, hiermit m�chte ich den
+Antrag auf Aufl�sung des Vereins stellen."
+
+Ja: 0 Nein:8
+
+-Antrag abgelehnt!
+
+Neuwahl von Vereinsorganen:
+
+Kassenpr�fer:
+
+Kolja B�hring stellt sich zur Wahl als Kassenpr�fer, Gegenkandidat keiner.
+
+Abstimmung: Ernennung von Kolja B�hring als Kassenpr�fer auf 2 Amtsjahre
+
+Ja: 8 Nein: 0
+
+-Kolja B�hring wird Kassenpr�fer bis 2015
+
+
+Gesch�ftsf�hrer Stefan F. Murillo Reetz bietet an sein Amt vorzeitig zur Wahl zur stellen
+sollte ein Gegenkandidat vorhanden sein. Mangels Gegenkandidat wird das Amt nicht zur
+Wahl gestellt. Der Amtsinhaber verbleibt im Amt.
+
+Vorstandsvorsitzender
+
+Es wird festgestellt, dass f�r den zur�ckgetretenen Jens Mohrmann kein g�ltiger Kandidat
+daf�r zur Verf�gung steht. Es findet keine Wahl eines Vorstandvorsitzenden statt.
+
+Vorstandsmitglied (Mitgliederbetreuer)
+
+Der aktuelle Amtsinhaber Michael Arnemann tritt zur�ck.
+
+Mirco Sch�nstein wird nominiert, von einer Wahl wird abgesehen. (siehe n�chsten Absatz)
+
+Es wird festgestellt, dass Mangels Kandidaten f�r den Vorstandsvorsitzenden kein
+kompletter Vorstand gew�hlt werden kann. Der verbliebene Vorstand (Marcel Evers und
+Stefan F. Murillo Reetz) werden verpflichtet schnellst m�glich und fristgem�� eine
+au�erordentliche Mitgliederversammlung (aMV) einzuberufen auf der dann die fehlenden
+Vorstandsorgane durch Wahl besetzt werden sollen.
+
+Der Versammlungsleiter stellt fest, dass er den aktuellen verbliebenen Vorstand f�r nicht
+mehr handlungsf�hig h�lt und r�t bis nach der Wahl auf der folgenden aMV auf jegliche neue
+Rechtsgesch�fte zu verzichten.
+
+Allgemeine Antr�ge (siehe Anlage 5a):
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Kommunikation und Transparenz in der MechForce"
+
+,,Die Mitglieder des Vorstands werden verpflichtet, einmal viertelj�hrlich eine Besprechung
+abzuhalten, an der alle Vorstandmitglieder teilnehmen. Eine pers�nliche Anwesenheit ist
+nicht erforderlich, diese Besprechung kann auch z.B. via Telefon- oder Mailkonferenz oder
+auf andere geeignete Weise stattfinden. Es soll jedoch der Gesamtvorstand teilnehmen, bei
+der Terminwahl ist das zu ber�cksichtigen. Eine Nicht-Teilnahme, z.B. wegen Krankheit, ist
+zu begr�nden.
+
+Der Termin der Besprechung ist vierzehn (14) Tage im Voraus im geschlossenen
+Vereinsforum bekannt zu geben. Eine vorl�ufige Tagesordnung ist in dem Text anzugeben.
+Es soll ausdr�cklich die M�glichkeit geben, dass Mitglieder diese Tagesordnung durch
+eigene Punkte und Anliegen erg�nzen.
+
+Mitglieder ohne Internetzugang sollen die M�glichkeit haben, diese Ank�ndigung (und sp�ter
+das Protokoll) auf eigene Kosten in schriftlicher Form zu beziehen.
+
+Themen der Besprechung sollen alle laufenden Vorstands- und Vereinsaktivit�ten
+sein.Insbesondere die von den Vereinsmitgliedern eingebrachten Punkte sind zu behandeln.
+
+Es ist ein Ergebnisprotokoll anzufertigen. Dieses muss sp�testens sieben (7) Tage nach dem
+Vorstandstreffen an gleicher Stelle wie die Terminank�ndigung ver�ffentlicht werden, damit
+die Mitglieder die Arbeit des Vorstands und vor allem die Behandlung der eingebrachten
+Anliegen der Mitglieder nachvollziehen k�nnen. Bei sensiblen Themen, die f�r eine
+
+
+Ver�ffentlichung im Internet ungeeignet sind (Personalien, Finanzen etc.) soll zumindest
+erkennbar werden, dass sie behandelt wurden. In diesem Fall ist ein Vorstandmitglied zu
+benennen, das f�r Nachfragen zur Verf�gung steht.
+
+Ja: 0 Nein:5
+
+-Antrag abgelehnt!
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Sprechstunde des Vorstands im Vereinsforum"
+
+Es soll eine ,,Sprechstunde" des Vorstands eingerichtet werden. Einmal pro Monat soll ein
+Mitglied des Vorstands f�r mindestens eine Stunde im Forum pr�sent sein und f�r Fragen,
+Anregungen etc. zur Verf�gung stehen. Die ,,Sprechstunde" soll zwischen 18.00 Uhr und
+22.00 Uhr in einem eigens daf�r er�ffneten Thread stattfinden. Es wird gew�nscht, dass sich
+ein regelm��iger Termin etabliert, wie z.B. jeden ersten Dienstag im Monat. Die
+Sprechstunde soll im Vorfeld angek�ndigt werden.
+
+Welches Vorstandsmitglied diesen Termin wahrnimmt, bleibt dem Vorstand vorbehalten, es
+w�re jedoch w�nschenswert, dass diese Aufgabe reihum wechselt.
+
+Aufgenommene Anliegen, Anregungen, Vorschl�ge etc. sollen zeitnah innerhalb des
+Gesamtvorstands kommuniziert werden.
+
+Ja: 0 Nein:6
+
+-Antrag abgelehnt!
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Vertreter des Mitgliedsbetreuers"
+
+Der Vorstand der Mechforce ernennt einen Vertreter des Mitgliedsbetreuers. Dabei soll der
+Mitgliedsbetreuer das erste Vorschlagsrecht haben.
+
+Der Vertreter des Mitgliedsbetreuers arbeitet mit dem Mitgliedsbetreuer zusammen und
+entlastet diesen gegebenenfalls. Er wird vom Mitgliedsbetreuer eingearbeitet und verf�gt
+�ber den gleichen Informationen sowie Datenbestand wie dieser.
+
+Ziel soll es sein, die Aufgaben des Mitgliedsbetreuers so zu erledigen, dass alle Anfragen,
+Neuanmeldungen, Chapterfightauswertungen etc. innerhalb von sieben (7) Werktagen
+abgewickelt werden k�nnen. Zumindest aber soll das Mitglied mit dem Anliegen innerhalb
+dieser Frist eine Antwort erhalten und ohne weitere eigene Anfragen �ber den Stand der
+Dinge auf dem Laufenden gehalten werden. Der Mitgliedsbetreuer und sein Vertreter
+verteilen die anfallenden Arbeiten unter dieser Ma�gabe nach eigenem Ermessen.
+
+Der Stellvertreter des Mitgliedsbetreuers ist kein Mitglied des Vorstands, sondern nur f�r die
+,,internen Vorg�nge" der Mitgliedsverwaltung zust�ndig.
+
+Ja: 0 Nein:8
+
+-Antrag abgelehnt!
+
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Gesch�ftsordnung der MechForce"
+
+Es wird eine Arbeitsgruppe eingesetzt. Diese Arbeitsgruppe soll die aktuelle
+Gesch�ftsordnung der Mechforce Germany e.V. �berpr�fen. Gegebenenfalls soll die
+Gesch�ftsordnung �berarbeitet, modernisiert und auf den aktuellen Stand gebracht werden.
+
+Der Arbeitsgruppe soll mindestens ein Mitglied des Vorstands und ein Mitglied des Beirats
+angeh�ren. Die �berarbeitung soll bis zur n�chsten Mitgliederversammlung vorliegen. Die
+Gesch�ftsordnung soll in den Downloadbereich der Homepage aufgenommen werden.
+
+Ja: 0 Nein:6
+
+-Antrag abgelehnt!
+
+Antr�ge auf Satzungs�nderungen (siehe Anlage 5a und 5b):
+
+Antragsteller: Stefan F. Murillo Reetz
+
+Antrag: ,,Briefwahl zu Tagesordnungspunkte der JHV" - Zusatz zu �7
+
+Den Mitgliedern wird gestattet per Briefwahl an Beschl�ssen zu Antr�gen der JHV/aMV, die
+auf der Tagesordnung zum Zeitpunkt der schriftlichen Ank�ndigung vorliegen, teilzunehmen.
+
+Die entsprechenden Wahlunterlagen werden mit der Einladung zur JHV/aMV mitgeschickt.
+
+Ja: 8 Nein:0
+
+-Antrag Angenommen! Es wird der genehmigte Passus als Abs. (10) des �7 der
+
+Vereinssatzung hinzugef�gt.
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Abwahl von Vorstandsmitgliedern"
+
+Der �8 der Satzung soll erg�nzt werden wie folgt:
+
+Auf Antrag von 10 % der Mitglieder der MechForce Germany e.V. kann eine
+Mitgliedsversammlung einberufen werden, die �ber die Abwahl eines Vorstandsmitglieds
+entscheidet.
+
+Ja: 0 Nein:8
+
+-Antrag abgelehnt!
+
+Antragsteller: Ralf Belling
+
+Antrag: ,,Termin der Mitgliederversammlung"
+
+Der Satz ,,Sie wird vom Vorstand innerhalb der ersten drei Monate des Gesch�ftsjahres bei
+einer Friststellung von zwei Wochen schriftlich sowie unter Ank�ndigung der Tagesordnung
+einberufen" soll durch ersetzt werden durch ,,Sie wird vom Vorstand einmal pro
+
+
+Gesch�ftsjahr bei einer Friststellung von zwei Wochen schriftlich sowie unter Ank�ndigung
+der Tagesordnung einberufen"
+Ja: 1 Nein:7
+-Antrag abgelehnt!
+Antragsteller: Ralf Belling
+Antrag: ,,Termin der Mitgliederversammlung" #2
+�nderung des �7 Abs. (2) Satz 1: Ersetze ,,der ersten drei Monaten" durch ,,des ersten
+Halbjahr".
+Ja: 8 Nein:0
+-Antrag Angenommen! Es wird der genehmigte Passus im �7 Abs. (2) Satz 1 wird ersetzt.
+Antragsteller: Stefan F. Murillo Reetz
+Antrag: auf Erweiterung zu �3
+(4) Erstattung von Kosten durch den Verein ,,�3 zus�tzlicher Abs"
+1. Der Verein erstatten ausschlie�lich kosten unter folgenden Umst�nden.
+1. Ein Mitgliederbeschluss deckt die Erstattung
+2. Ein Vorstandsbeschluss deckt die Erstattung
+3. Ein Vereinsmitglied hat auf einer Veranstaltung die sich um das Spielen von Brettspielen
+dreht, einen Informations- und Demostand der MechForce Germany e.V. betrieben. Die in
+diesem Rahmen erstatteten Kosten beschr�nken sich auf Anreisekosten. (Treibstoffkosten,
+Fahrkartenkosten in der 2. Klasse DB) genaueres sollte hier noch von einer Arbeitsgruppe
+bis zum 30.6.13 nachdefiniert werden.
+Ja: 0 Nein:6
+-Antrag abgelehnt!
+Antragsteller: Stefan F. Murillo Reetz
+Antrag: auf Erweiterung zu �4
+�nderung/Erweiterung dieses Paragraphen um folgendes:
+� Aufnahmekriterien"�4 zus�tzlicher Abs"
+o Mindest Alter 14 Jahre
+o Wohnstandort Deutschland als Bedingung bei normalen Mitgliedern
+� Mitgliedschaftsart ,,�4 Abs (1)"
+o Mitglied Vollj�hrig
+
+
+o Mitglied Minderj�hrig
+o F�rdermitglied
+F�rdermitgliedschaft mit freien Mitgliedbeitr�gen zwischen 5 Euro und openend - ab 10 Euro
+Teilnahme am Terra Post Programm in Druckausgabe
+ansonsten nur PDF
+o Ehrenmitglied
+Teilnahme am Terra Post Programm in PDF Format
+Ja: 0 Nein:7
+-Antrag abgelehnt!
+Antragsteller: Stefan F. Murillo Reetz
+Antrag: auf Erweiterung zu �4
+� (5) �nderung bei nichtbezahlen
+o des Jahresbeitrages
+o automatische Mitgliedsbeendigung
+o Karenzzeit 3 Monate
+o Chapter wird bis Ende des Folgejahres gespeichert und bei Wiedereintritt reaktiviert
+� (5) Ausschluss eines Mitgliedes
+o Wird gegen ein Mitglied ein Ausschluss Verfahren beantragt
+(a) Wegen einem der folgenden Verst��e
+� Sch�digung des Vereinsverm�gens h�her als die aktuelle
+Bagatellgrenze.
+� Schwer rufsch�digendes Verhalten
+� Mutwillig strafbare Handlung gegen den Verein oder eines seiner
+Mitglieder.
+(b) Begr�ndet durch einen Sachverhalt der ein Ausschluss aus wichtigem
+Grund nach BGB vorsehen kann.
+o Entscheiden �ber einen Vereinsausschluss wird eine Schiedsstelle
+� (6) Einrichtung f�r die TMP Erstellung einer Schiedsstelle im Verein durch den Vorstand;
+Auswahl, Regeln, Rechte, Teilnahmepflicht
+
+
+Vorstand nennt 7 Mitglieder (Vorst�nde ausgeschlossen) der Schiedsstelle,
+jede Partei darf zwei ausschlie�en. Bei mehr als drei verbleibende
+entscheidet das LOS welche drei die Schiedsstelle bilden
+Als Schiedsstellenbeirat bestellt der Vorstand ein Mitglied aus dem Vorstand oder dessen
+Beirat. (Diskussionsrecht aber kein Stimmrecht)
+Fernbleiben nur aus wichtigem Grund (Krankheit, beruflich bedingt, nicht im Land, Umzug,
+oder nachvollziehbarer Interessenskonflikt der einer unparteiische Entscheidung
+entgegensteht)
+Anh�rungszeit koordiniert die Schiedsstelle zwischen 7 und 21 Tagen
+Die Schiedsstelle entscheidet �ber den Konflikt im Rahmen der Vereinssatzung und der
+Gesetzte der BRD .Die Entscheidung der Schiedsstelle ist bindend
+o Im Rahmen eines Ausschlussantrages ist der/die Antragsteller die Gegenpartei
+Ja: 1 Nein:7
+-Antrag abgelehnt!
+Antragsteller: Stefan F. Murillo Reetz
+Antrag: auf Erweiterungen zu �5
+(6) ALG II Empf�nger haben nur den halben Mitgliedsbeitrag f�r die Vereinsmitgliedschaft zu
+entrichten, ebenso entf�llt bei ALG II Empf�ngern die Aufnahmegeb�hr. Ein aktueller ALG II
+Bescheid der mind. drei Monate des Gesch�ftsjahres abdeckt ist diesbez�glich vorzulegen.
+Ja: 0 Nein:8
+-Antrag abgelehnt!
+Antragsteller: Stefan F. Murillo Reetz
+Antrag: auf Erweiterungen zu �7
+(5) Stimmrechte bei Vereinsabstimmungen
+1. VORSTANDSWAHLEN; SATZUNGSAENDERUNGEN &
+VEREINSSTANDSAENDERUNGEN
+1. Mitglied Vollj�hrig == JA
+2. Mitglied Minderj�hrig == NEIN
+3. F�rdermitglied == NEIN
+4. Ehrenmitglied == NEIN
+5. Stimmen�bertragungen m�glich == NEIN
+
+
+2. Alle anderen Abstimmungen
+
+1. Mitglied Vollj�hrig == JA
+2. Mitglied Minderj�hrig == JA
+
+3. F�rdermitglied == NEIN
+4. Ehrenmitglied == JA
+
+5. Stimmen�bertragungen m�glich == JA (ggf. mit max./Person
+
+Beschr�nkung, mein Vorschlag lautet max. +2)
+(7)(e) Wahl der Vorstandsmitglieder
+
+1. Hier wird ausschlie�lich per Briefwahl, und zwar 4 Wochen nach der JHV des Wahljahres,
+gew�hlt.
+2. Auf der JHV wird der Wahlvorstand gew�hlt (aus Mitgliedern die ausdr�cklich nicht als
+Kandidaten antreten und deren Stimmenabgabe separat 7 Tage vor Ausz�hlung erfolgen
+muss)
+3. Alle Kandidaten k�nnen sich bis zum Ende der JHV melden und werden mit einer
+eingereichten DIN A5 Seite in ein Wahlportfolio aufgenommen, welches den Wahlunterlagen
+beigelegt wird.
+1. Kandidat sollte jeder werden k�nnen der folgende Kriterien erf�llt
+
+1. Mindestalter 25 oder Berufsausbildung erfolgreich beendet.
+
+Mindestens schon ein Jahr MechForce Germany Mitglied.
+2. F�r die Posten des Vorstandsvorsitzenden / Gesch�ftsf�hrers sollteversch�rfend gefordert
+werden.
+
+1. Mitgliedschaft im Verein 3 Jahre
+2. Alter Mind. 30
+
+3. Berufst�tig oder erfolgreich abgeschlossene
+
+Berufsausbildung
+2. Alle bisherigen Kriterien werden abgeschafft.
+
+4. Wahldauer 14 Tage
+5. Der Gesch�ftsf�hrer und der Vorstandsvorsitzende werden immer um ein Jahr versetzt
+gew�hlt.
+
+Zus�tzlicher Abs.
+
+1. Schriftlicher Misstrauensantrag gegen den Gesamtvorstand von mind. 25% der gelisteten
+Mitglieder f�hrt zu einer au�erordentlichen Briefwahl �ber die Abwahl des Vorstanden der
+dann mit 75% der Stimmen abgew�hlt werden kann.
+
+
+1. Hierbei wird mit den Wahlaufruf per Brief (ggf. auch die Wahlunterlagen) ein DIN A4
+Statement der beantragenden Mitglieder sowie ebenso eines vom Gesamtvorstand
+mitgeschickt.
+
+2. Wahlvorstand wird aus zwei Antragstellern und zwei Vorstandsmitgliedern gebildet
+
+2. Misstrauensantrag gegen ein Mitglied des Vorstandes l�uft genauso.
+
+3. Der Restvorstand bestimmt einen Interims Vorstandsmitglied anstelle des/der
+
+ausgeschiedenen die bis zur n�chsten JHV das/die (A)�mter ausf�llen. Ist der
+Gesamtvorstand abgew�hlt worden kommt es sofort zu vorgezogenen Neuwahlen.
+
+Die Neugew�hlten l�sen den abgew�hlten Vorstand direkt am Folgetag nach
+
+Bekanntgabe des Wahlergebnis von ihren �mtern ab.
+
+Ja: 0 Nein:6
+
+-Antrag abgelehnt!
+
+Arbeitskreise
+
+Der Versammlungsleiter er�ffnet die Diskussion �ber die Arbeitskreise des Vereins, in
+diesem Rahmen werden wird festgestellt, das nach dem R�ckzug der bisherigen
+Arbeitskreisleitern folgende Arbeitskreise mangels Kandidaten zurzeit ohne personelle
+Besetzung verbleiben: AK Akademien & Spielcenter sowie der AK Homepage. Mirco
+Sch�nstein stellt den Antrag den AK CON�s & Turniere aufzul�sen.
+
+Antrag: Aufl�sung des Arbeitskreis CON�s & Turnier
+
+Ja: 4 Nein:2
+
+-Antrag genehmigt. Der Arbeitskreis wird aufgel�st.
+
+Alle anderen Arbeitskreise verbleiben unver�ndert.
+
+Verschiedenes
+
+Der Versammlungsleiter er�ffnet das Thema Kommunikation mit ,,Ulisses Spiele" und deren
+Einflussnahme auf die T�tigkeiten des Vereins auf Veranstaltungen. Die Diskussion wird
+nach 30 min. Mangels genauen Informationen abgebrochen.
+
+Der Versammlungsleiter schlie�t die Mitgliederversammlung um 15:35 Uhr
+
+___________________________________ ___________________________________
+
+Protokollf�hrer: Mirco Sch�nsein
+
+Versammlungsleiter Markus Kerlin
+
+
+Was ist f�r die Zukunft geplant ? Eine Zusammenfassung eines
+Workshops von BattleTech Redakteur Michael Mingers auf dem
+RatCon 2013
+
+Andreas Warnatsch
+
+Spielmaterial f�r BattleTech
+
+Als n�chstes ist die �bersetzung des Buches Tactical Operations vorgesehen. Dieses soll Ende 2013
+/Anfang 2014 erscheinen. Danach wird wahrscheinlich das neue Regelwerk Alpha Strike �bersetzt
+werden und nicht erst das Strategic Operations .
+
+Alpha Strike ist ein neues Spielsystem im Battletech-Universum. Weg vom Pen & Paper-Rollenspielstil
+hin zu einem reinen Tabletop. Wer Strategic Operations besitzt, der konnte sich den Vorg�nger ,,Quick
+Strike" bereits zu Gem�te f�hren. Alpha Strike basiert auf diesem Regelwerk, erweitert es aber.
+Gleichzeitig bietet das neue Buch, das als Teil der Kernregelwerke gef�hrt wird, auch Armeelisten, f�r
+einen schnellen Einstieg in Battletech.
+
+Aber, bevor sich jetzt Ger�chte breit machen, das klassische Battletech wird mit Alpha Strike nicht
+beseitigt. Um zu funktionieren braucht Alpha Strike noch immer die normalen Regeln, Waffen etc. Wer
+lieber das klassische System spielt, der wird auch weiterhin seine Freude haben. Mit Alpha Strike
+kommt lediglich eine weitere Option hinzu, die gerade in unseren schnelllebigen Tagen f�r viele eine
+M�glichkeit bieten wird auch weiterhin zu spielen, denn die Spiele gehen damit deutlich schneller.
+
+Da Catalyst eine neue Einsteigerbox angek�ndigt hat , plant Ulisses Spiele auch eine Neuauflage .
+Sobald die Miniaturen f�r die Box dem Verlag geliefert werden, wird die Einsteigerbox wieder in
+Produktion gehen. Au�erdem wird eine Erweiterungsbox zur Einsteigerbox ver�ffentlichet. In dieser
+Erweiterungsbox hebt Ulisses das Technologie-Niveau der 3039-Epoche auf 3050, sprich: die Clans
+kommen! In dieser Box gibt es eine doppelseitige Pappkarte, die komplett neu f�r diese Box
+angefertigt wurde (erstellt von Jan Rehse) und in dem beigef�gten Szenarioheft eine wichtige Rolle
+spielen wird. Und um die Szenarien auch direkt sinnvoll spielen zu k�nnen, liegen einige
+Plastikminiaturen bei. Hierbei handelt es sich um Clanmechs die fr�her schon in der more Mechs Box
+verkauft wurden. Bei der Clanbox handelt es sich um ein deutschen Exklusivprodukt.
+
+Auf dem Romansektor wird neben den beiden Mechwarrior Dark Age Roman�bersetzungen auch
+zwei deutsche Romane geben. Die Autoren sind Bernard Craw und Bernd Perplies .
+
+Michael Mingers schlie�t zum jetzigen Zeitpunkt aus das es weitere BattleTech Datenb�gen als PDF
+geben wird (BattleTech Datenb�gen 3039 Komplett hat sich leider sehr schlecht verkauft, so dass der
+Arbeitsaufwand nicht im Verh�ltnis zum Verkauf steht).
+
+Auch sind �bersetzungen von Hintergrundmaterial wie z.B. die Haus Handb�cher nicht geplant.
+Was jedoch nicht mehr ausgeschlossen wird, ist die �bersetzung des BattleTech Rollenspiels A Time
+
+of War. Jedoch sind das erst mal nur Planungen .
+
+
+       "                   #                              $#%             &         '(                           !
+                                                                                                             "
+
+                                                )      & ' ( *' +                                 $ '' ,
+
+                                                   '                   -         '                           #
+
+                                                          & & '.                 "
+
+                                                /                  ' '%                &          '                &
+
+                                                                   0'            1- 2
+
+                                                                                                  (" "
+
+                                                                                 '                   +3               %
+
+                                                   4$              1      (#                  &      "
+
+                +&                      '/ -
+
+   +" '            /                &/                    +
+
+   ! %'               #$ '                         %0
+
+       &#                 "             /                       +
+
+#
+
+/         0             '        " 56 + $ (                  -     "
+                      &!         "
+   61
+
+7'                  8            -
+
+'! $ &              '                9666       + " :'
+                                                &
+&                         96                                    ;6$ <
+                                                                 "
+1      %        $# '
+                                                                 #
+:                      #             '
+
+   '            %         " =6$ <$           '         ,
+
+   >&               #            %   "
+
+?(           &     '                ' $ &'                      #
+
+       # 9666 + &                %"
+
+   ,            #            66     *56$ < @       '
+
+#% "
+
+                                                                              '         (&                $        '
+                                                                                        &         $'            %"
+                                                                       /
+                                                                       % ''         @ ''             &           %
+                                                                       A                      B4
+                                                                                                      !
+
+                                                                       /         '.                     0          '
+
+                                                                                                     +"
+
+                                                                       /&                                    %
+                                                                                           "
+                                                                                                  #'
+                                                                       ''
+                                                                           $ % '' '                  8&
+
+                                                                                                                )$
+
+                                                                                                             ''
+
+                                                                                                             !-
+
+                                                                       .                  +,                    &
+
+                                                                       #         %! "
+
+                                                                       :
+
+                                                                                    (                       &$
+                                                                                                 & " ;$ < """
+                                                                       C         '
+
+                                                        9 3=4
+
+
+                                                   :       %'                                 - " 1 ''
+
+                                                                                     +$
+
+                                                                                         :'            '                     '
+
+                                                   0% &     "                        "
+                                                       '
+                                                        '   :         '              (&             #% >
+                                                                #
+                                                   > "8                  &"                         '/
+                                                           &
+                                                   '          '(      %                    & '/ &
+                                                        #
+                                                                                 $%                    ''
+
+                                                                   & '' # " :                             #
+
+                                                                         8%                         $D
+
+                                                                         A                                $ & #"
+
+                                                                                           "
+
+E                          '               - '&
+
+                       +                     8
+
+              '               "
+
+       '    %&               -       1       &
+   & !"                &F & '
+G               E
+          :               &             (
+      %
+             7                #          &$
+      '   8%
+    #                  "8        8         $'
+          '
+0'                 &          %&     %$         &
+                (
+                                 +"
+
+                       + '$          ''
+                                       #
+                       '
+
+                   %"
+
+                   +                       ' 'E            & &' $                                         &
+
+   3 " "4" 1                         A&               #                          +H
+
+   &          I&           &(                      #                  "/ - ''                                $
+
+   /E '                              $'               & & '/ &                   "
+
+                                                                   ?     ''                               ''
+
+                                                                         ''          $% '                 '
+                                                                   1
+                                                                                                   '             '
+                                                                              (              "            $8 &
+
+                                                                   1 ''                                     %
+                                                                                                               $
+                                                                                              +$ ,             '
+
+                                                                                 >#                 '       &
+                                                                                                                    $
+                                                                   .        ( H.
+                                                                                                          '
+                                                                   '             E & "1
+                                                                                                              24
+                                                                   &J '                    .&$                    '
+
+                                                                   :&                                         &'
+                                                                                                             %
+                                                                   8        "                                 M"
+
+                                                                   /     -
+
+                                                                         $' (                   ,%
+                                                                                                    $
+                                                                            &
+                                                                                              '
+                                                                      % &(                      KLLL
+
+                                                                      &% & @
+
+                                                                   1%
+
+                                                                            $&                   &
+
+                                                                   7        ! $#
+
+                                                                   ?&                   "           A
+
+                                                                                              D
+
+                                                                                                    (A
+
+                                                                   .        &        ''
+
+                                                                                                                         99
+
+                                                      = 3=4
+
+
+                                      !"
+                                 # $%
+
+                                                                        (
+& ' " ) # ( # # " !
+
+                                        ( ! *+
+
+             ,           ./       %0! %
+                  "                   !"
+                            12
+       -                 +       $3
+
+                         (      0+
+
+    4     #                           )
+
+2      5                     7        !"
+
+       -6 )                      $3
+
+                         *
+
+11 4 8 " " &7 ) !
+       9)            "/
+                         :      $
+
+                         ( /"
+
+                                % %-
+
+12        !" "                        !"
+
+                             !        $/
+
+                             8 ;<
+
+                         )"        #         <
+
+1& " 2 ) ) " " ! " " $
+
+                         '!               /
+
+                             )"           #
+
+2 5 7 !" ' ! = / $ 3
+
+
+   0                    8>
+
+2     /-          0?                                                         $3
+
+      )               !"
+
+                  (       )/ @
+
+                  '!      &
+
+21 5 / 5 7 ) #
+                                                                                       ! / @$
+
+                          (
+
+                  "% "                                                                         %-
+
+7     9A          72 2 ; !
+
+                                                                                 $#
+
+                                                                          (
+7 > " < 72 7 '
+
+                                               @
+
+                          ;
+
+7 B- " 7
+                     2                                                       !"
+
+                          ;                                                      $3
+
+                  4 / (C
+
+      > !"     "  4 < @ <7
+
+                  7 > !"
+
+                  8 /= " = " $ 3
+
+                  0/ ;
+
+                  - / 27!
+
+            "                                                                !"
+
+                  0/ $
+
+
+         (B            "        8       CD               "/               "
+                                                   'E  @" #       D
+                             (
+                                        0 %( %           8            (# F
+         5             C                                          4
+
+                 @              "
+
+                                                           F
+
+   ;                "                             > %(
+                                        !
+             #"                                                      A %( D
+
+;                         @ #C                                   8 #C F
+
+         C:         (           !         (B        /         /      %4 C#" ?
+                                        :           ""
+*        /             %        / #C    "                     :9           4 C#"
+                                                  $%
+   !                   @" ! " A            #            +            G
+                                                       !
+      G                      !" H              +              I         "      "
+                                            "      8
+                          ;             /                         5 4 C#
+
+         @" "                   / "# "                        >" 9         4 C#"
+5 /B
+5+                        ";       "                             E/
+
+                    "           *                                 8" )
+
+
+) ! ) !" # $ %
+                                              8-
+
+              ./
+
+                      %0! %
+
+)         8      12        !"
+
+              +       $3
+
+              (      0+
+
+) # ) 7 !"
+   -+ +
+                      $3
+       -
+
+                                                                            >+ ) /
+                                                                                              <&
+
+) & ! 9 8 1 & ; > ) / $ !
+
+              *
+
+)1 4 8 " " &7 ) !
+   9)     "/
+              :      $
+
+                                                                            4 / B @/
+)1 ! + 2 2 !"
+
+                                                            # . 8/ $ 3
+
+                  8 ;<
+
+              )"        #                                                                <
+
+)11 0 5 J'90- 2 ) ) " " ! " " $
+
+              '!                                                                      /
+
+                  )"                                                                  #
+
+)17 " 9 7 !" ' ! = / $ 3
+
+                                        0 8 > 0 ? $ 3
+)1 / - !"
+
+                                                   )
+
+
+                                 5 )E
+
+)2 7 " " 1 1 77 !
+       9 0"                   3 4 5)$ !
+
+                                 (           )/ @
+
+                                 '!             &
+
+)21 5 / 5 7 ) # ! / @$
+
+                                 0/ ;
+
+                                 -/                                               27!
+
+)2                  "                                                          !"
+
+                                 0/ $
+
+                                                                            (
+)7 2 " < 72 7 '
+
+                                       9
+
+                                                ;
+
+                                    "                                              7
+
+)7 " 2 !" ; $
+
+                                                                               3
+
+                                       /
+
+          9 ;# "                 (B
+
+)7           "-                     1
+
+             )                         2$ !
+
+                                 ./
+
+                                             %0! %
+
+       5 ,4                   /     12                                         !"
+
+                                 +           $3
+
+                                 ("                                               !"
+
+           ;#       8            >
+            )           3
+          ; #(                            K
+                      "
+                 ;  #"                 7                                       !"
+
+                                          " /= &$
+
+    &           9             "  *
+
+       9            9                     "
+
+                           3     &7 ) !
+
+                                 :           $
+
+
+                   L                    8>
+
+   12        K        3        0?              $3
+   2
+   2         )(             "        !"
+   21
+   2&                          (         )/ @
+
+  777                          '!        &
+)777
+                )     "           7) #
+
+             A/ L                        ! / @$
+
+                                         ;
+
+                                  "                7
+
+             +           ;           2         !"
+
+                                         ;            $
+
+                               3
+
+       (        "# ;           (
+                                            <
+          9"
+                                72 7 '
+
+                               0/ ;
+
+          1        ""          -/              27!
+
+             )        3                        !"
+
+                               0/ $
+
+          50                   @K " ! @
+                               @K " ! @
+          .              8
+
+          50
+
+          .              8

@@ -1,0 +1,893 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Battletech%20-%20Spotlight%20On%20-%20The%20Crazy%20Eights%20%5B2020%5D%20%7BE-CAT35SN110%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_spotlight_on_the_crazy_eights_2020_e_cat3_20261218.pdf
+TITLE: Battletech - Spotlight On - The Crazy Eights [2020] {E-CAT35SN110}.pdf
+
+Spotlight On:
+
+THE CRAZY EIGHTS
+
+
+                       The Crazy Eights
+
+Introduction                                                                                                                       Credits
+
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                                      Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of                                  Joshua C. Perian � Ray Arrastia
+enough. Sure, the glory hounds who make the evening tri-vid news are movers and shakers,
+and can change national borders whenever they want, but they're not the only ones. For                                                    Writing
+every Eridani Light Horse, there is a mercenary crew with a storied battlefield history just as                                     Edward McEneely
+spectacular. These are the units that have gone largely unnoticed in the long, bloody history of
+the Inner Sphere, their stories untold or nearly forgotten. Take a closer look at the battles and                                BattleTech Line Editor
+events that have shaped the human sphere, and you'll find even two-bit troops like Wilson's                                            Aaron Cahall
+Hussars have made a difference.
+                                                                                                                              BattleTech Line Developer
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                                     Ray Arrastia
+
+How to Use This Book                                                                                                           Graphic Design & Layout
+                                                                                                                           Ray Arrastia � David Allen Kerber
+  Welcome to Spotlight On, a campaign supplement offering players the opportunity to learn
+about unique and battle-tested forces from the Inner Sphere, the Periphery, and beyond.                                             AS/SBF/ACS Data
+                                                                                                                              Chris Marti � Joshua Franklin
+  The background information contained in the Unit History and Description section gives
+players the unit's history, notable events, tactics, traditions, organization, unique goals and                               Factchecking/Playtesting
+traits to create an unlimited number of BattleTech games, while the Characters section details                              David Kerber, Joshua C. Perian,
+some of the unit's more famous, interesting, or notorious members. Each character entry
+includes additional gameplay and scenario-building material, as well as special abilities that                                 Geoff Swift, Chris Wheeler,
+set these warriors apart from the rank and file. The Personnel Roster offers a complete vehicle                                       Patrick Wynne.
+listing for the outfit at particular points in BattleTech history. These snapshots can be used
+to create stand-alone games, be weaved into an existing game, or become part of a larger                                             Special Thanks
+ongoing campaign.
+                                                                                                                              Melanie and The Grub (obviously).
+  The Mission Tracks section presents a few of the key battles that occurred across the unit's                             Joshua McCarthy and Chris Thompson,
+history. Players wishing to incorporate these tracks into their Chaos Campaign sessions should
+use the Warchest Points (WP) listed in brackets. Each Mission Track contains information for use                             and the rest of the adamantine core
+in gameplay such as terrain suggestions, weather, and special rules. Each track also contains                                 of Team Davion, invincible in battle,
+a list of optional features that can be used to enhance your game experience. For the best                                     insufferable in victory, essential at
+results, all players should agree whether or not to use these bonus features before play.                                  weddings: Geoff Swift, Jonathan Andrus,
+
+  Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO), Alpha                                            and "Neko Bijn."
+Strike: Commander's Edition (AS:CE), Campaign Operations (CO), and A Time of War (AToW).
+
+  Lastly, Special Command Abilities (see p. 83, CO or p. 102, AS:CE) and Formation Abilities
+(see p. 60, CO or p. 117, AS:CE) for the unit are listed, along with corresponding Alpha Strike
+cards and any unique record sheets (if applicable).
+
+STAR LEAGUE SUCCESSION WARS CLAN INVASION  CIVIL WAR  JIHAD                                               DARK AGE         ILCLAN
+
+Under License From                                                                                                         E-CAT35SN110
+
+                    �  �2020 The Topps Company Inc. All rights Reserved. Spotlight On: The Crazy Eights,
+
+                       Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+                       of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+                       Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                           1
+
+
+The Crazy Eights
+
+Unit History                                                              the Davion Light Guards) and established the reputation of Eighth
+and Description                                                           Company as"The Crazy Eights"for their willingness to remain hidden
+                                                                          in their BattleMechs deep in unsecured territory for a week or more.
+  The Armed Forces of the Federated Suns prize their ancient
+traditions, and perhaps no unit more than Eighth Company of the              Using tactics developed by Vongh, the Twentieth Avalon Hussars
+Twentieth Avalon Hussars, The Crazy Eights. A stalwart presence           gained a reputation as anti-guerilla specialists, combining "hearts
+in the Capellan and Sarna Marches for nearly six hundred years,           and minds" operations (the genesis of the regiment's engineering
+the Eights eschewed their regiment's growing focus on combat              expertise) with carefully-planned combat operations of short
+engineering in favor of their own longstanding excellence in              duration and high intensity. Capellan infiltration into the March was
+maneuver warfare. Reborn along with the Twentieth, the Crazy              never fully halted during the Star League era, but it was severely
+Eights now stand on the Draconis Combine border, ready to test            curtailed during the remaining years of the League.
+their ingenuity against the Dragon.
+                                                                            Anti-guerilla operations came to an end for the Hussars with the
+  Barely a hundred years younger than their brigade, and by               searing hell of the First Succession War. Their counter-insurgency
+extension the Davion state itself, the Twentieth Avalon Hussars was       expertise would have proven useful in the "broken-backed" phase
+formed in the twenty-fifth century and rapidly transitioned from a        the War entered in 2788, but it boiled away in a nuclear fireball on
+headquarters formation into a BattleMech regiment by the end of           Kumquat in 2786 that left Charlie Battalion reduced to a shattered
+the 2400s. They became a Regimental Combat Team in 2902, and,             paper formation until the Second Succession War. When shakily back
+after being virtually annihilated during Operation Sovereign Justice      on their feet, the Crazy Eights retained their pursuit role but joined
+in 3068, reformed and deployed as a Light Combat Team in 3108.            in the new regimental emphasis on defensive works and combat
+                                                                          engineering, preferring 'Mechs with hand actuators like the Javelin
+  When the reborn Avalon Hussars first appeared, a few observers          or Phoenix Hawk to assist in construction duties.
+noted that the LCT's third 'Mech company was listed on the TO&E
+as "Eighth Company"--granting new life to a unit that played an             In 2864, as the Second War wound down, Sergeant James Pejman
+important but largely unheralded part in the history of the regiment.     became enshrined in Crazy Eights legend by taking on a pristine
+                                                                          Capellan Charger in his ammunition-less Shadow Hawk, shouting:
+  Originally part of the Twentieth Hussars' Charlie Battalion, Eighth     "Hold your fire, boys and girls! I'm going to slap this bastard into the
+Company was a medium pursuit company within the regiment's                next world!" The Charger tore off the left arm of Pejman's 'Mech and
+maneuver element. Davion doctrine of the late 2600s adhered to            was using it as a club when the AFFS pilot landed two punches to
+the "two up, one back" system, under which two battalions would fix       the larger machine's head in quick succession, narrowly missing the
+the enemy in place while the third moved to outflank their position.      cockpit but so rattling the MechWarrior that the janshi attempted
+While effective in a stand-up fight, the concept was less useful when     to eject before the Shadow Hawk's fist had cleared his flightpath.
+the Hussars engaged with guerillas who used tactics and equipment         The captured Charger was pressed into service to replace Pejman's
+uncannily similar to those of the Capellan Confederation Armed            crippled Hawk. Pejman's Folly remained on active service with the
+Forces. When Davion battalions attempted to sweep guerilla-               company through 3040, when it was (over strenuous objections by
+controlled areas, the Capellans would hit and fade, drawing pursuit       the company) retired to the NAIS as a war trophy. Pressed back into
+forces into ambushes. Eighth Company's Captain Lorelei Vongh              service in the Siege of New Avalon during the Jihad, the ancient
+proposed deploying her troops into the area of operations a week          Charger was lost.
+before a sweep, under the cover of routine propaganda leaflet
+drops, allowing the sweepers to then drive the enemy towards her            It has been said that the First Succession War was fought by
+hidden 'Mechs.                                                            House Lords, the Second by generals, and the Third by company
+                                                                          commanders. Though this last era saw a sharp dip in the quality
+  Vongh's plan was put into action on Carmacks late in 2700. Two          of the AFFS's conception of grand tactics, it was a golden age for
+lances of fleeing guerilla 'Mechs, later confirmed to be elements of      captains and leftenants, who enjoyed a level of operational freedom
+the Confederation Reserve Cavalry, were caught between Eighth             few low-ranking officers have known before or since. In an irony
+Company and the remainder of Charlie Battalion. All eight Cavalry         typical of the era, despite their elevation to a Regimental Combat
+machines were destroyed, the largest "bag" of confirmed 'Mech kills       Team, the Twentieth Avalon Hussars did not bring more than a
+in a single action for the Hussars that year. A Capellan prisoner led     battalion into action for over a century.
+AFFS forces to a subterranean logistics complex able to support an
+on-world presence several orders of magnitude larger than the MIIO          During the long era of raids and counter-raids that defined the
+had believed possible. Though no personnel were present, hundreds         Third Succession War, the Crazy Eights saw action on nearly two
+of tons of stores were captured or destroyed. The capture of the          hundred occasions, though fewer than half of these were full-
+incontrovertibly Capellan-born MechWarrior Ivan Abdulrixit-Liao           company deployments, and only ten included the entirety of
+proved an immense propaganda coup, and the Federated Suns                 Charlie Battalion; the RCT as whole saw action only once, in 3008.
+kept his imprisonment a secret until after the Confederation had          The Crazy Eights gained a reputation as tough, effective troops, and
+issued vociferous denials to the Star League Council. This success        more often than not got the better of "our friends to the west," the
+ensured Vongh's meteoric rise (she ended her career commanding            frequently targeted Third Battalion of the Second Ariana Fusiliers.
+
+                                                                            Between 3014 and 3026 (when Operation Galahad necessitated
+                                                                          curtailment), the Crazy Eights made a "Christmas Raid" every
+                                                                          December, leaving behind neatly wrapped books banned within the
+
+                                                                       2
+
+
+The Crazy Eights
+
+Confederation at their LZ. This predictability backfired badly in 3025.          dropped onto "Atomic Annie" Leyland and her Fifth FedCom RCT on
+The Fusiliers, despite being in the throes of much-needed overhauls,             Marlette in 3064, relentlessly pushing the Loyalists back. Charged
+managed to field their full strength (albeit in various states of disrepair)     with maintaining contact with the enemy to prevent the Fifth F-C
+and ambushed the Crazy Eights as they disembarked from their                     from using any more WMDs without risk to itself, the Crazy Eights
+DropShips. Captain Jayanti Zibler was killed in the stinging defeat.             more than lived up to their sobriquet.
+
+  Chastened and demoralized by the loss, the Crazy Eights were                     After the shattered Fifth fled offworld, the Hussars kept up the
+fortunate in the appointment of their next CO, Ehud Green, a                     pressure on other Loyalist formations. The intense fighting on
+brilliant small-unit tactician. During the Fourth Succession War,                Marlette dragged on until 3067 and gained Eighth Company top-
+Green devised a plan that lured the Fourth Confederation Reserve                 scorer Sergeant Mathilde Evans twenty-one of her thirty-two kills,
+Cavalry into an ambush on Styk, with the Crazy Eights serving as                 four of them in as many minutes against the Marlette CrMM during
+the bait and the RCT's heavy armor closing the trap. The Eights                  the confused engagement known as "The Battle in the Blizzard."
+were bitterly disappointed when their battalion was left on Styk                 The Crazy Eights still celebrate "Blizzard Night" annually, concluding
+as part of the garrison while the rest of the RCT pressed on. When               with a furniture-annihilating re-enactment.
+they learned of the annihilation of the Second Ariana Fusiliers on
+Algot, the Crazy Eights held a bacchanalian wake for their old foe                 While the FedCom Civil War was a "Good War" for the Crazy
+that required response from every military policeman on-planet to                Eights, Operation Sovereign Justice was anything but. After a
+break up.                                                                        strong start, an attempt at riot control on Randar turned bloody,
+                                                                                 and the counterattacking Holdfast Guards used the awesome
+  The next quarter-century proved a frustrating time for the                     firepower of the WarShip Ilsa Hyung to annihilate the RCT almost to
+Crazy Eights, as they and the Twentieth Avalon Hussars as a whole                a man. Barely a company survived, including a cadet turned acting-
+were kept out of the War of 3039 and the Clan Invasion to serve                  subaltern attached to the Crazy Eights. The shattered remnants of
+garrison duty in the Sarna March. The Marik-Liao invasion took                   the Twentieth Avalon Hussars were folded into their sister regiment,
+the Hussars by surprise when it fell upon the March in 3057. They                the Twenty-Second Avalon Hussars.
+were even more surprised when the Lyran Alliance seceded from
+the Federated Commonwealth, and it became apparent that their                      The story of the Crazy Eights might have ended there, had Acting-
+position was untenable as the local populace rose up against the                 Subaltern Aayushmaan Lal, Eighth Company's sole survivor, not
+"Davion occupiers" who had been living among them for years.                     risen to Marshaldom and a position in the AFFS High Command. Lal
+The Hussars invoked the Emergency War Powers Act to leave the                    maintained contact with his old comrades in arms from the Hussars,
+system in an orderly fashion on two commercial JumpShips, one of                 and when Harrison Davion resolved to raise more units loyal to
+them a Lyran-flagged Monolith belonging to Lockheed/CBM. In the                  House Davion rather than the March Lords in 3100, Lal pushed for
+ensuing legal action by Lockheed, a different version of the story               a resurrection of the Twentieth Avalon Hussars. Originally intended
+emerged in court: after being informed that the Lyran Alliance did               for deployment against the CCAF once more, the Victoria War's
+not recognize the authority of representatives of House Davion, a                consumption of resources delayed the new LCT's full readiness until
+company of BattleMechs made a zero-gee deployment onto the                       3108. Harrison's deep distrust of the Capellan March in the wake of
+hull of the JumpShip and threatened to introduce them to "a novel                the war caused the reconstituted Hussars to instead be assigned to
+and revolutionary new form of air conditioning." Thanks to some                  the Draconis March.
+atypically deft maneuvering on the part of the AFFC JAG Corps, the
+trial took place on New Syrtis and was eventually decided in favor of              Following the shipwreck of the AFFS's hopes on Palmyra in June
+the Hussars. However, prosecutors made note of an FSNS news story                3143, the Twentieth faced their sternest test in the defense of
+from January 3056 which mentions Eighth Company practicing with                  Robinson. Faced with two of the vaunted Sword of Light regiments,
+their BattleMechs in zero-gravity as part of an NAIS study.                      the Hussars knew it was only a question of how dearly they could
+                                                                                 sell themselves. The Crazy Eights (now the third company of the
+  Staunchly loyal to Victor Steiner-Davion, and embittered by their              LCT's 'Mech battalion) led pursuing Kuritan troops into prepared
+inglorious retreat and the lengthy ensuing court case, the Hussars               killing fields, almost a complete reversal of their role in the Star
+were infuriated by Katherine Steiner-Davion's usurpation of the                  League era. When the Hussars' fortifications finally collapsed, the
+Federated Suns. During this time, the Hussars began passing their                Crazy Eights covered the LCT's headlong flight to the remaining
+wineglasses over their water when toasting to the health of the                  DropShips, taking the Command Lance of the Eighth Sword of Light
+First Prince, showing their loyalty to "the Prince over the water." In           in the flanks and killing both the regimental commander and his
+the corrosive atmosphere of an empire on the brink of civil war,                 executive officer. Only a Falconer bearing three downed Crazy Eights
+casual "anti-Lyran" acts weren't just tolerated, but encouraged. When            'MechWarriors made it back to the evacuation LZ.
+push finally came to shove and the Federated Commonwealth Civil
+War began in 3062, the Hussars joined the Fifth Davion Guards                      Now stationed on DeWitt, the Twentieth Avalon Hussars and the
+and eventually the Third NAIS Cadre in steamrolling the Loyalist                 Crazy Eights have a long road ahead of them. If the AFFS finds a way
+Alcyone CMM. The militia's captured colors upholstered chairs in                 to stem the Kuritan tide, it will rely on the bold ingenuity of units
+the Twentieth Avalon Hussars Officer's Mess.                                     like the Crazy Eights.
+
+  While Alcyone was largely a walkover, the rest of the Civil War
+was anything but for the Hussars and the Crazy Eights. They hot-
+
+                                                                              3
+
+
+The Crazy Eights
+
+Personalities                                                               debacle on Randar. His unflappability and personal magnetism
+                                                                            made him a natural leader, and his excellent performance
+ALECTO ZIBLER                                                               commanding a battalion in Operation Matador ensured his
+Title/Rank: Leftenant, Twentieth Avalon Hussars LCT                         promotion to Leftenant General. After the end of the Jihad, he
+                                                                            served as a military tutor to Harrison Davion, and eventually rose
+               (Detached Duty)                                              to command the entire AFFS before opting to retire in 3113 after
+Born: 11 May 3119 (26 in 3145)                                              differing with the First Prince on defense strategy. Throughout
+                                                                            his career, Lal showed a particular interest in the memory of the
+  Leftenant Alecto Zibler commanded the Crazy Eights' scout                 Twentieth Avalon Hussars, and later the reborn LCT. He would
+lance on Robinson, leading Kuritan forces into ambushes time                happily intervene on behalf of anyone who served with either
+and time again. When it became clear that Robinson would fall,              incarnation of the unit, well into his lengthy retirement.
+she volunteered to remain on-world as part of a stay-behind cell
+to harass the occupiers and tie down as many Kuritan troops as                Special Abilities: In games set after 3068 , units which are part
+possible. The oldest of identical triplets born to Colonel Heather          of a force including Lal receive a +1 bonus to their Morale Check
+Zibler and classicist Jeremiah Rankin, her path to becoming a               rolls (see p.179, TO:AR and p. 169, ASCE) as long as Lal's unit is on
+MechWarrior was an easy one. Her sister Megara, also a MechWarrior,         the battlefield. After surviving Randar, Lal automatically passes all
+was killed in action on Robinson commanding a lance of the Second           Morale Checks.
+Robinson Rangers. Tisiphone, her remaining sister, is a doctoral
+student serving as a civilian advisor to the MIIO. While only an            MATHILDE EVANS
+average shot, Alecto is an excellent pilot, and her firm grasp of           Title/Rank: Sergeant, Twentieth Avalon Hussars
+guerilla tactics in or out of her 'Mech makes her a perfect fit in          Born: 5 March 3034 (34 in 3068)
+the company her distant relative Jayanti Zibler once commanded.
+After Megara's death, Alecto's hatred of the DCMS has reached near-           The all-time high-scorer for the Crazy Eights, Mathilde Evans was
+pathological levels, and one of her last actions while attached to          considered an unremarkable MechWarrior before the start of the
+the Avalon Hussars was to stomp on the cockpit of downed Eighth             FedCom Civil War. During that conflict she became a ruthlessly
+Sword of Light CO Tai-sa Theodore Mori, killing him.                        efficient soldier, quickly dispatching enemies and making the most
+                                                                            of her Falconer's maneuverability to repeatedly position herself to
+  Special Abilities: Alecto has a -2-TP Compulsion/Hatred of                deliver telling blows. Her score of 32 confirmed kills would almost
+Draconis Combine Trait (see p. 111, AToW).                                  certainly have been much higher if not for her habit of herding badly
+                                                                            damaged enemies in front of the guns of her lancemates. Terse and
+FOSTER OYENUSI                                                              uncommunicative outside of combat, she is cheerful and talkative
+Title/Rank: Sergeant (Brevet-Leftenant), Twentieth Avalon Hussars           in action. During Sovereign Justice, she expressed skepticism about
+                                                                            the wisdom of the operation on several instances, but gained her
+               LCT; PhD in Actuarial Science (Lubrene University)           final four kills against McCarron's Armored Cavalry on Ares. Evans
+Born: 4 September 3106 (39 in 3145)                                         died when her Falconer took a direct hit from an NPPC on Randar
+                                                                            during the Capellan counterattacks.
+  Sergeant Oyenusi claimed ten confirmed kills during the
+defense of Robinson, making him the top-scoring Crazy Eight of                Special Abilities: A phenomenal MechWarrior, Evans possesses
+the fighting, as well as the only one to escape in a 'Mech. He was          both the Sharpshooter and Jumping Jack Special Pilot Abilities (see
+pursuing a doctorate at Lubrene University when a routine aptitude          p. 68, CO).
+test revealed an incredible faculty for 'Mech piloting. To offset the
+immense cost of his studies, he agreed to serve a term in the AFFS          EHUD GREEN
+after his education and found that he enjoyed military life. As a           Title/Rank: Captain, Twentieth Avalon Hussars
+student of probabilities, he considers his survival an aberration, and      Born: December 10, 2996 (32 in 3028)
+since Robinson he's tormented by survivor's guilt. His award of the
+Robinson Medal of Valor came with a large cash bequest, and he                Graduating first in the War College of Goshen's Class of 3019,
+uses the rapidly devaluing money to fund mercenaries operating              Ehud Green was seconded to his alma mater as an instructor until
+behind Kuritan lines in search of Davion POWs. He has requested to          3026, when he was assigned to command the Crazy Eights after the
+be assigned to any AFFS raids against the DCMS, but his superiors           death of Captain Jayanti Zibler. The veteran MechWarriors under
+are unwilling to risk the loss of a war hero.                               Green's command were skeptical of a CO who had never fired a shot
+                                                                            in anger, but his performance during the Galahad exercises erased
+AAYUSHMAAN LAL                                                              any doubts. Though he is an unremarkable MechWarrior, Green
+Title/Rank: Warrior's Hall Cadet/Acting-Subaltern (3068),                   possesses an adept tactical sense and has led his MechWarriors
+                                                                            to victory time and time again. After the defeat of Warrior House
+               Marshal of the Armies (3110)                                 Fujita on Styk, Green became withdrawn, and at the conclusion of
+Born: 20 January 3046 (22 in 3068; 64 in 3110)                              the Fourth Succession War, he retired from the AFFS and became a
+                                                                            teacher with a Vagabond School. In 3045, he briefly took command
+  Acting-Subaltern Lal was seconded to the Twentieth Avalon
+Hussars in 3068 from Warrior's Hall to fill out the ranks for Operation
+Sovereign Justice, and he was one of the few survivors of the
+
+                                                                         4
+
+
+The Crazy Eights
+
+of a planetary militia to drive off a pirate band. After several of his     the foundation of the Capellan Confederation ("our beloved foe")
+former subordinates made a pilgrimage to visit him in 3048, he              attended by as many current or former Crazy Eights as could make
+agreed to attend an Avalon Hussars reunion, only to be killed in a          it. The tradition continued long after his death in 2939, and caused
+DropShip accident en route.                                                 many sideways glances when the Crazy Eights reformed in the
+                                                                            Draconis March in the Thirty-Second Century.
+  Special Abilities: As long as Green's unit is on the battlefield, his
+force receives a +2 bonus to their Initiative Rolls.                        JACK WEXLER
+                                                                            Title/Rank: Leftenant, Twentieth Avalon Hussars
+LISEL "PUNCHA-PUNCHA" ESDAILE
+Title/Rank: Leftenant, Twentieth Avalon Hussars                                            /Subcommander (CCAF)
+Born: 19 June 3003 (25 in 3028)                                             Born: 8 February 2740 (25 in 2765)
+
+  Leftenant Lisel Esdaile was an elfin woman only barely above the            Jack Wexler could have had it all. A gifted medium-lance
+minimum height to be a MechWarrior. Despite (or perhaps because             commander with the Crazy Eights, he was engaged to scout
+of ) this, she had a fierce love of physical attacks in her 'Mech,          lance leader Leftenant Henry Ikeda, but defected to the Capellan
+forgoing ranged weapons whenever possible to bring her 'Mech                Confederation late in 2766. He reunited with his old unit at the
+into close combat with the enemy. Assigned to the Crazy Eights              head of a Capellan raiding force, destroying his old lance and badly
+in 3021, she was the last member of the unit to have the honor of           injuring his former lover. An MIIO investigation suggested he was a
+piloting Pejman's Folly in combat, claiming four kills in it between        deep-cover sleeper agent, recruited by the Maskirovka in his early
+3025 and 3030--only one using her 'Mech's lasers. Though she                teens. A post-hypnotic personality overlay enabled him to defeat
+aspired to command the company after Captain Green left, Esdaile            routine security measures. Hasty changes were made to the checks
+was temperamentally unsuited to lead any formation larger than              in the wake of his betrayal, and Wexler's former lover tracked him
+her recon lance. Much to her chagrin, she found herself shunted off         down over the course of three years, killing him in a gunfight. By
+into a variety of unimportant positions with no hope of promotion.          the time of his death in 2770, Wexler was a beaten and harried man,
+She retired in 3041 after her requests to transfer to a frontline unit      abandoned by the Confederation, hunted by the Federated Suns,
+during the War of 3039 were denied. Happily, she was able to secure         and reduced to piracy in the Periphery to survive.
+a lucrative position as a consultant to Johnston Industries on the
+Axman project. Her strident memorandums against the AXM-                    HENRY IKEDA
+2N variant make for entertaining reading.
+                                                                            Title/Rank: Leftenant, Twentieth Avalon
+JAMES PEJMAN
+Title/Rank: Sergeant, Twentieth Avalon                                      Hussars                (2766), Leftenant
+Hussars
+Born: 7 June 2842                                                           Colonel, First Avalon  Hussars
+
+  Though he served with the Hussars for only                                (2789)
+three years, James Pejman had an outsized
+influence on the Crazy Eights."What he lacks in                             Born: 13 July 2740 (25 in 2765)
+judgment," his lance commander remarked,
+"he makes up for in chutzpah." Never one                                    One of the rare MechWarriors produced
+to back down from a fight, even when
+it would be a good idea, Pejman's                                           by the Point Barrow Academy, Henry
+2864 defeat of a Liao Charger is
+part of Eighth Company lore,                                                Ikeda had a taciturn exterior that few were
+and earned him a short-lived
+promotion to leftenant. There                                               privileged to see past. His fellow lance
+are as many stories of Pejman's
+adventures as there have been                                               commander, Jack Wexler, was one, and
+Crazy Eights. He was cashiered in 2865
+for using AFFS material for personal gain--                                 the pair's friendship turned into something
+specifically, trading the power generated by
+the Charger's massive 400 LTV fusion reactor                                more. Ikeda held himself personally
+to a house of ill-repute in exchange for
+unspecified goods and services. Until                                       responsible for failing to spot Wexler's
+the last two years of his life, he held
+a riotous annual party to celebrate                                         betrayal, and he used his life savings to track
+
+                                                                            down and kill his former lover. Upon his return to
+
+                                                                            the AFFS, Ikeda was posted to the Fourteenth Avalon
+
+                                                                            Hussars, allegedly planning black ops in Capellan
+
+                                                                            space. During the First Succession War, he served
+
+                                                                            with the First Hussars until an inner ear injury left him
+
+                                                                            unable to pilot a 'Mech. Otherwise in good health, he
+
+                                                                            helped train militia units on the Periphery border
+
+                                                                            well into his seventies. Upon his death in 2836,
+
+                                                                            one of the few possessions found in his spartan
+
+                                                                            living quarters was a decades-old holo of himself
+
+                                                                            and Wexler.
+
+                                                                         5
+
+
+                         The Crazy Eights
+
+Personnel Roster                                                 Late Succession Wars Era
+
+Late Star League Era                                               EIGHTH COMPANY ("THE CRAZY EIGHTS"), CHARLIE
+                                                                 BATTALION, TWENTIETH AVALON HUSSARS RCT (3028)
+  EIGHTH COMPANY ("THE CRAZY EIGHTS"), CHARLIE
+BATTALION, TWENTIETH AVALON HUSSARS (2765)                         A Lance ("Able Archers") (Medium Lance)
+                                                                      Captain Ehud Green, Regular, SHD-2D Shadow Hawk
+  G Lance (Medium Lance)                                              Subaltern Sarah Carter, Veteran, GRF-1N Griffin
+     Captain Vanessa Kilgore, Elite, TDR-5S Thunderbolt               Sergeant Pedro Rossimoff, Veteran, DV-6M Dervish
+     Subaltern Pearl d'Abbadie, Veteran, SHD-2H Shadow Hawk           Sergeant Ryan Buchanan, Veteran, SCP-1N Scorpion
+     Sergeant Sefton Quint, Veteran, BJ-1 Blackjack
+     Sergeant Clytemnestra Lin, Regular, PXH-1D Phoenix Hawk       B Lance ("Bold Broadswords") (Medium Lance)
+                                                                      Leftenant Wanda Bolan, Veteran, BJ-1DB Blackjack
+  H Lance (Medium Lance)                                              Sergeant Cato Chavez, Veteran, ENF-4R Enforcer
+     Leftenant Jack Wexler, Veteran, ASN-21 Assassin                  Sergeant Olga Kempf, Elite, ENF-4R Enforcer
+     Sergeant Procrustes Nyembe, Veteran, CLNT-2-3T Clint             Sergeant Lupe Hastings, Veteran, VND-1R Vindicator
+     Sergeant Meg Corse, Veteran, PXH-1 Phoenix Hawk
+     Sergeant Jane Beaumont, Veteran, WVR-6R Wolverine             C Lance ("Cunning Chevaliers") (Light Lance)
+                                                                      Leftenant Lisel "Puncha-Puncha" Esdaile, Veteran,
+  I Lance (Light Lance)                                                     CGR-1A1 Charger
+     Leftenant Henry Ikeda, Elite, FS9-H Firestarter                  Sergeant Imhotep Malan, Veteran, PXH-1D Phoenix Hawk
+     Sergeant Petra Deere, Veteran, LCT-1V Locust                     Sergeant Ted Powers, Veteran, WSP-1D Wasp
+     Sergeant Nick Valenzuela, Veteran, STG-3R Stinger                Sergeant Molly Cooper, Veteran, JVN-10N Javelin
+     Sergeant Ignacio Martel, Veteran, OTT-7J Ostscout
+
+      M                        MM                                            MM
+
+The Crazy Eights (2765)  The Crazy EightTsh(2e7C6r5a)zy Eights (3028)  The Crazy EightTsh(3e0C2r8a)zy Eights (3068
+
+   M                        MM                                            MH
+ML                       M LM L                                        M LM L
+
+                                                              6
+
+
+              The Crazy Eights
+
+   FedCom Civil War / Jihad Era                                            dark age Era
+
+     EIGHTH COMPANY ("THE CRAZY EIGHTS"), CHARLIE                            EIGHTH (CHARLIE) COMPANY ("THE CRAZY EIGHTS"),
+   BATTALION, COMBAT COMMAND C, TWENTIETH AVALON                           BATTLEMECH BATTALION, TWENTIETH AVALON
+   HUSSARS RCT (3068)                                                      HUSSARS LCT (3145)
+
+     CCC/Charlie/8Co Strike (Heavy Lance)                                    Charlie Alpha Lead (Heavy Lance)
+        Captain Judith Zibler, Veteran, MTR-6K Maelstrom                        Captain Freddie Watters, Green, Vulture Mk IV
+        Acting-Subaltern Aayushmaan Lal, Regular,                               Sergeant Jan Stangryciuk, Regular, Rifleman IIC 8
+              PPR-5T Salamander                                                 Sergeant Zoe Hake, Veteran, OTL-8D Ostsol
+        Sergeant Mathilde Evans, Elite, FLC-8R Falconer                         Sergeant Hanse Esumi, Regular, ENF-6Ma Enforcer III
+        Sergeant Alberto Diawara, Veteran, ENF-6G Enforcer III
+                                                                             Charlie Beta Strike (Medium Lance)
+     CCC/Charlie/8Co Pursuit (Medium Lance)                                     Leftenant Clementine Hadjuk, Regular, SNT-04 Sentry
+        Leftenant Mike Guimon, Veteran, MDG-2A Rakshasa                         Sergeant Foster Oyenusi, Veteran, FLC-8R Falconer
+        Sergeant Makepeace Chavez-Kempf, Veteran,                               Mechwarrior Mohamed Mian, Green, Black Hawk
+              ENF-6M Enforcer III                                               Mechwarrior Anna Jinders y Ortega, Regular, CDR-1X Cuirass
+        Cadet-Mechwarrior Hugo Y'Blood, Regular, DV-8D Dervish
+        Cadet-Mechwarrior Norman Edwardes, Regular, GRF-6S Griffin           Charlie Gamma Recon (Light Lance)
+                                                                                Leftenant Alecto Zibler, Regular, HSN-10SR Hellspawn
+     CCC/Charlie/8Co Recon (Light Lance)                                        Sergeant Brock Napoli, Regular, LCT-5M Locust
+        Brevet-Leftenant Edger Klemper-Klein, Elite, NGS-6T Nightsky            Sergeant Malik Farage, Regular, GBT-1G Gambit
+        Sergeant Nelson Hani, Veteran, PXH-6D Phoenix Hawk                      Sergeant Madeleine Inayat, Regular, VLK-QD3 Valkyrie
+        Sergeant Lucy Pickering, Veteran, RTX1-O Raptor
+        Cadet-Mechwarrior Christian Hollande, Regular, ALM-8D Fireball
+
+M                   MM                                                           MM
+
+  hts (3028)  The CrazyTEhieghCtrsa(z3y0E6i8g)hts (3068)                   The CrazyTEhieghCtrsa(z3y1E4i5g)hts (3145)
+
+M             HH                                                           HH
+
+   L          M ML L                                                       M ML L
+
+                                                                        7
+
+
+                     The Crazy Eights
+
+Limp Sword `28
+
+GAME SETUP                                                                                             "Ramrod 1, update, they're
+                                                                                                     still chasing us."
+  Recommended Terrain: Coastal, Woodland.
+  Set up four maps in a 2x2 pattern. The Defender's home edge ends in the Burtnik Sea, one of          "That's the plan, Ramrod 3."
+the major bodies of salt water that forms 80 percent of Styk's surface; no retreat off this edge is    "Ramrod 1, those [interfer-
+possible. The Attacker's home edge is opposite.                                                      ence] are scoring hits on me!"
+                                                                                                       "Stay frosty, Ramrod 3, we've
+Attacker                                                                                             got them right where we want
+  Recommended Forces: Third Battalion, Fourth Confederation Reserve Cavalry (Regular)                them."
+  The Attacker's force must consist entirely of 'Mechs, and may not include any light 'Mechs.          "Come back here and say
+                                                                                                     that, Ramrod 1."
+The Attacker enters the map from their edge on Turn 1.
+
+Defender                                                                                             SITUATION
+
+Recommended Forces: Twentieth Avalon Hussars RCT (Veteran)                                           Near the Burtnik Sea
+
+The Defender's force is 150 percent of the Attacker, but may include only an equal amount            Styk, Capellan Confederation
+
+of 'Mechs as the Attacker. The Defender may not field any BattleMechs slower than the fastest        28 August 3028
+
+attacker. The Defender's non-'Mech units begin the game as Hidden Units (see p. 259, TW) more
+
+than 10 hexes from the Attacker's home edge; their 'Mechs must be deployed no more than 21           Eager to come to grips with
+
+hexes and no less than 14 hexes from the Attacker's home edge.                                       the defenders of Styk, the
+
+                                                                                                     Twentieth Avalon Hussars at-
+
+WARCHEST                                                                                             tempted to lure them away
+                                                                                                     from Tao MechWorks and into
+  Track Cost: 400                                                                                    an ambush. The inexperienced
+
+Optional Bonuses                                                                                     Fourth Confederation Reserve
+  -400 Hold Up, Dammit (Attacker Only): The Attacker has slowed the pursuit to allow their           Cavalry took the bait.
+
+support elements to catch up. Reduce the Defender's force to 100 percent of the Attacker's, and
+
+the Attacker's force may include non-'Mech units.
+
++250 The Stories Were True! (Defender Only): The Hussars always claimed that they faced
+
+Warrior House Fujita, not the CRC. What if they did? Half of the Attacker's force possesses an
+
+Elite skill rating.
+
+-100 I Spy (Defender Only): The Defender may place three Spotters with an effective Gunnery Skill of 2 anywhere on the map; these
+
+units are immobile and may spot for indirect LRM or artillery fire. They are destroyed if any Attacker unit enters their hex.
+
+OBJECTIVES
+
+  1. Mow 'Em Down. Destroy more than half of the enemy's units. [350]
+  2. A Tiny Little Huge Mistake (Attacker Only). Destroy more opposing 'Mechs than the Defender. [200]
+  3. Oh No You Don't (Defender Only). Do not allow more than half of the Attacker's units to withdraw off their home edge. [200]
+
+SPECIAL RULES
+
+The following rules are in effect for this track:
+
+Forced Withdrawal
+  The Attacker is operating under Forced Withdrawal (see p. 258, TW).
+
+AFTERMATH
+
+  Despite some initial hiccups, the ambush was a success: the Hussars encircled the inexperienced Reserve Cavalry troops, cut them down
+in droves, and forced their surrender. The Capellans managed to hit hard before taking their tumble, keeping the Crazy Eights sidelined for
+the rest of Operation RAT.
+
+                                                                8
+
+
+The Crazy Eights
+
+The Battle in the Blizzard                                                                               "I, that did never weep, now melt
+                                                                                                      with woe/That winter should cut off
+GAME SETUP                                                                                            our spring-time so."
+
+  Recommended Terrain: Urban or Industrial.                                                              - William Shakespeare,
+  Up to half of the buildings may be replaced with rubble. The Defender selects one map edge             Henry VI, Part 3, Act II, Scene iii
+as their home edge; the Attacker's home edge is opposite.
+                                                                                                      SITUATION
+Attacker
+  Recommended Forces: Twentieth Avalon Hussars (Veteran), Fifth Crucis Lancers (Elite)                Jedda Complex
+  The Attacker's force is 100 percent of the Defender's force. No more than half of the Attacker's    Marlette, Federated Suns
+                                                                                                      20 December 3065
+force may be 'Mechs. The Attacker enters from their home edge on Turn 1.
+                                                                                                         Just as the Allied assault against
+Defender                                                                                              Katherine's Loyalists was gaining
+  Recommended Forces: Marlette CrMM (Regular), Fifth Lyran Guards (Green)                             momentum, a series of winter
+  No more than one-third of the Defender's force may be 'Mechs. The Defender may deploy               storms blasted much of Marlette,
+                                                                                                      grounding aerospace assets
+anywhere within four hexes of their home edge. Up to one-quarter of the Defender's force may          and forcing a temporary halt to
+play as Hidden Units (see p. 259, TW) and may be deployed anywhere within 10 hexes of the             the fighting. In late December,
+Attacker's home edge.                                                                                 the Allies braved the storms to
+                                                                                                      attempt a probing attack against
+WARCHEST                                                                                              Loyalist positions.
+
+  Track Cost: 500
+
+Optional Bonuses
+  -1000 Atomic Annie's Christmas Cracker (Defender Only): Before fleeing off-world, the
+
+Fifth F-C left behind a single Davy Crockett-I or -M (see p. 129-131, Jihad Hot Spots: 3070) for the
+Defender to use if things get hairy.
+
+  +300 Go Big or Go Home (Attacker only): The Attacker's force is 75% of the Defender's.
+  -100 More than a Vulgar Brawl: Both sides can call in artillery strikes from their two
+dedicated artillery tubes (1 Sniper and 1 Long Tom) at a distance of 5 mapsheets from their
+home edge, starting on Turn 1.
+
+OBJECTIVES
+
+  1. Through Snow and Blood (Attacker Only). More than half of the Attacker's unit must exit
+the Defender's home edge. [750]
+
+  2. Hold Them! (Defender Only) Prevent more than half of the Attackers from exiting off the
+Defender's home edge. [750]
+
+  3. Attrition is the Mission. Destroy more enemy units than the player's force loses. [500]
+
+SPECIAL RULES
+
+The following rules are in effect for this track:
+
+Forced Withdrawal
+  Both sides are operating under Forced Withdrawal (see p. 258, TW).
+
+Snow
+  The rules for Deep Snow (see p. 41, TO) and Blizzards (p. 60, TO) are in effect.
+
+AFTERMATH
+
+  In the confused fighting that ensued, neither side gained a clear advantage, marking the
+cessation of offensive operations until the weather improved.
+
+9
+
+
+                                     The Crazy Eights
+
+                                     TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                               Between 2700 and 2786, Eighth Company may use the special rules for their parent formation on p.182 of Historical: Reunification War
+
+Formation                                        STRATEGIC BATTLEFORCE FORMATION
+
+                                 Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Eighth Company ("The Crazy
+
+Eights"), Charlie Battalion,     BM  2                     6j      3     --     2     3  6      3  96 RCN
+
+Twentieth Avalon Hussars (2765)
+
+Units                            Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+G Lance                          BM  2                     5       2     --     2     14 3 3 1  3 39   IF1
+H Lance
+I Lance                          BM  2                     6       3     --     2     10 2 2 1  3 33   RCN
+
+                                 BM  1                     7       3     --     3     7 2 1 0 3 24     RCN
+
+Formation                        Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Eighth Company                   BM  2                     5j      2     --     2     4  6      3  98 --
+("The Crazy Eights"), Charlie
+Battalion, Twentieth Avalon
+Hussars RCT (3028)
+
+Units                            Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+A Lance                          BM  2                     5       2     --     2     12 3 3 2  3 38   IF1
+B Lance
+C Lance                          BM  2                     4       2     --     2     13 4 3 1  3 34   FLK1/-
+
+                                 BM  2                     6       2     --     2     11 3 2 0  3 26   RCN
+
+Formation                        Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Eighth Company ("The Crazy
+
+Eights"), Charlie Battalion,     BM  2                     6j      2     --     2     3  6      3  142 OMNI1
+
+Combat Command C, Twentieth
+
+Avalon Hussars RCT (3068)
+
+Units                            Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+CCC/Charlie/8Co Strike           BM  3                     5       1     --     2     13 5 5 3  3 54   ECM,IF1,PRB,TAG
+CCC/Charlie/8Co Pursuit
+CCC/Charlie/8Co Recon            BM  2                     5       2     --     2     12 5 6 3  3 52   IF1
+
+                                 BM  2                     8       2     --     2     7 4 3 1 3 36     OMNI1,RCN
+
+Formation                        Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Eighth (Charlie) Company
+("The Crazy Eights"), BattleMech BM 2 6j 2 -- 2 4 7 4 136 ECM,OMNI1
+Battalion, Twentieth Avalon
+Hussars LCT (3145)
+
+Units                            Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Charlie Alpha Lead               BM  3                     5       1     --     2 14 6 6 2 4       54  ECM,FLK1/-,OMNI1
+Charlie Beta Strike
+Charlie Gamma Recon              BM  2                     5       3     --     2 11 5 4 2 4       43  --
+
+                                 BM  1                     8       2     --     3     8 3 3 14     39  ECM,PRB,RCN,TAG
+
+Combat Team                             ABSTRACT COMBAT SYSTEM COMBAT TEAMS                                    PV Combat Team Specials
+
+                                                Type Size Move TMM T. Move Arm S M L Skill                     32 RCN
+                                                                                                               33 --
+Eighth Company ("The Crazy Eights"), Charlie Battalion, BM 2 6 2 -- 10 2 2 1 3                                 47 OMNI1
+Twentieth Avalon Hussars (2765)                                                                                45 ECM,OMNI1
+
+Eighth Company
+
+("The Crazy Eights"), Charlie Battalion, Twentieth Avalon      BM     2      5     2     -- 12 3 3 1 3
+
+Hussars RCT (3028)
+
+Eighth Company ("The Crazy Eights"), Charlie Battalion,        BM     2      6     2     -- 11 5 5 3 3
+
+Combat Command C, Twentieth Avalon Hussars RCT (3068)
+
+Eighth (Charlie) Company                                       BM     2      6     2     -- 11 5 4 2 4
+("The Crazy Eights"), BattleMech Battalion, Twentieth
+Avalon Hussars LCT (3145)
+
+                                                                                10
+
+
+                 the crazy eights
+            G Lance (Medium Lance)
+             Late Star League Era
+
+Special Command Abilities: Between 2700 and 2786, Eighth Company may use the special rules for their parent formation on p.182 of
+     Historical: Reunification War
+
+Formation: Command Lance (p. 63, CO; p. 120, ASCE)
+BV: 4,431 (Not adjusted for Skill Ratings)
+PV: 150 (Adjusted for Skill Ratings)
+
+Brawler  Skirmisher
+
+Sniper   Skirmisher
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars (2765).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+            h Lance (Medium Lance)
+             Late Star League Era
+
+Special Command Abilities: Between 2700 and 2786, Eighth Company may use the special rules for their parent formation on p.182 of
+     Historical: Reunification War
+
+Formation: Medium Battle Lance (p. 63, CO; p. 118, ASCE)
+BV: 3,661 (Not adjusted for Skill Ratings)
+PV: 118 (Adjusted for Skill Ratings)
+
+Scout       Striker
+
+Skirmisher  Skirmisher
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars (2765).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+              i Lance (light Lance)
+             Late Star League Era
+
+Special Command Abilities: Between 2700 and 2786, Eighth Company may use the special rules for their parent formation on p.182 of
+     Historical: Reunification War
+
+Formation: Recon Lance (p. 65, CO; p. 119, ASCE)
+BV: 2,081 (Not adjusted for Skill Ratings)
+PV: 95 (Adjusted for Skill Ratings)
+
+Scout  Scout
+
+Scout  Scout
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars (2765).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+            A Lance (Medium Lance)
+          Late Succession Wars Era
+
+Special Command Abilities: None.
+Formation: Command Lance (p. 63, CO; p. 120, ASCE)
+Ehud Green (Shadow Hawk) Special Pilot Abilities: As long as Green's unit is on the battlefield, his force receives a +2 bonus to their
+
+     Initiative Rolls.
+BV: 4,336 (Not adjusted for Skill Ratings)
+PV: 131 (Adjusted for Skill Ratings)
+
+Striker       Sniper
+
+Missile Boat  Skirmisher
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars RCT (3028).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+            B Lance (Medium Lance)
+          Late Succession Wars Era
+
+Special Command Abilities: None.
+Formation: Striker/Cavalry Lance (p. 66, CO; p. 118, ASCE)
+BV: 4,103 (Not adjusted for Skill Ratings)
+PV: 127 (Adjusted for Skill Ratings)
+
+Brawler     Skirmisher
+
+Skirmisher  Brawler
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars RCT (3028).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+              c Lance (light Lance)
+          Late Succession Wars Era
+
+Special Command Abilities: None.
+Formation: Heavy Recon Lance (p. 65, CO; p. 120, ASCE)
+BV: 3,061 (Not adjusted for Skill Ratings)
+PV: 94 (Adjusted for Skill Ratings)
+
+Scout  Skirmisher
+
+Scout  Striker
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Twentieth Avalon Hussars RCT (3028).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+CCC/Charlie/8Co Strike (Heavy Lance)
+
+        FedCom Civil War / Jihad Era
+
+Special Command Abilities: None.
+Formation: Heavy Striker/Cavalry Lance (p. 66, CO; p. 119, ASCE)
+Mathilde Evans (Falconer) Special Pilot Abilities: A phenomenal MechWarrior, Evans possesses both the Sharpshooter (see p. 99,
+
+     ASCE) and Jumping Jack Special Pilot Abilities (see p. 97, ASCE).
+BV: 7,356 (Not adjusted for Skill Ratings)
+PV: 194 (Adjusted for Skill Ratings)
+
+Skirmisher  Missile Boat
+
+Skirmisher  Skirmisher
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Combat Command C, Twentieth Avalon
+Hussars RCT (3068).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+CCC/Charlie/8Co Pursuit (Medium Lance)
+
+        FedCom Civil War / Jihad Era
+
+Special Command Abilities: None.
+Formation: Probe Lance (p. 63, CO; p. 120, ASCE)
+BV: 6,772 (Not adjusted for Skill Ratings)
+PV: 170 (Adjusted for Skill Ratings)
+
+Skirmisher    Sniper
+
+Missile Boat  Sniper
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Combat Command C, Twentieth Avalon
+Hussars RCT (3068).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+ CCC/Charlie/8Co Recon (Light Lance)
+
+        FedCom Civil War / Jihad Era
+
+Special Command Abilities: None.
+Formation: Recon Lance (p. 65, CO; p. 119, ASCE)
+BV: 4,539 (Not adjusted for Skill Ratings)
+PV: 137 (Adjusted for Skill Ratings)
+
+Striker  Striker
+
+Striker  Scout
+
+Special Command Abilities apply to entire Eighth Company ("The Crazy Eights"), Charlie Battalion, Combat Command C, Twentieth Avalon
+Hussars RCT (3068).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+   Charlie Alpha Lead (Heavy Lance)
+
+                    dark age Era
+
+Special Command Abilities: None.
+Formation: Command Lance (p. 63, CO; p. 120, ASCE)
+BV: 7,388 (Not adjusted for Skill Ratings)
+PV: 164 (Adjusted for Skill Ratings)
+
+Brawler     Skirmisher
+
+Skirmisher  Skirmisher
+
+Special Command Abilities apply to entire Eighth (Charlie) Company ("The Crazy Eights"), BattleMech Battalion, Twentieth Avalon Hussars
+LCT (3145).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+  Charlie Beta Strike (Medium Lance)
+
+                    dark age Era
+
+Special Command Abilities: None.
+Formation: Striker/Cavalry Lance (p. 66, CO; p. 118, ASCE)
+BV: 6,784 (Not adjusted for Skill Ratings)
+PV: 132 (Adjusted for Skill Ratings)
+
+Sniper      Skirmisher
+
+Skirmisher  Striker
+
+Special Command Abilities apply to entire Eighth (Charlie) Company ("The Crazy Eights"), BattleMech Battalion, Twentieth Avalon Hussars
+LCT (3145).
+Formation Bonus Abilities apply to this lance only.
+
+
+                 the crazy eights
+  Charlie Gamma Recon (Light Lance)
+
+                    dark age Era
+
+Special Command Abilities: None.
+Formation: Recon Lance (p. 65, CO; p. 119, ASCE)
+BV: 3,789 (Not adjusted for Skill Ratings)
+PV: 116 (Adjusted for Skill Ratings)
+
+Striker  Striker
+
+Striker  Striker
+
+Special Command Abilities apply to entire Eighth (Charlie) Company ("The Crazy Eights"), BattleMech Battalion, Twentieth Avalon Hussars
+LCT (3145).
+Formation Bonus Abilities apply to this lance only.

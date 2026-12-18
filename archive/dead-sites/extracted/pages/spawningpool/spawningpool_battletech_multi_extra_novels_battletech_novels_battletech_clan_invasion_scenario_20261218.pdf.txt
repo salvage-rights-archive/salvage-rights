@@ -1,0 +1,198 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/Novels/Battletech%20Novels/BattleTech_Clan_Invasion_Scenario_Diminishing_Returns.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_novels_battletech_novels_battletech_clan_invasion_scenario_20261218.pdf
+TITLE: BattleTech_Clan_Invasion_Scenario_Diminishing_Returns.pdf
+
+CLAN INVASION SCENARIO
+
+LECTURE: DIMINISHING RETURNS
+
+           Defeating the Clans demands common ground                leadership, troop numbers, troop quality, and logistics his realm
+     and common understanding. That begins with knowing             possessed, and the result was the first major redrawing of Inner
+     how your parents have fought their wars, and seeing            Sphere maps since his own realm faced its end at the hands of
+     the rationale behind the choices they made, both               the Combine.
+     strategically and tactically, over the last two hundred
+     years. With that understanding established, I will show             Some historians point to those two instances as proof that
+     you how the Clans' approach to warfare differs, and            the Succession Wars could have resulted in an actual victor. But
+     conclude with strategies to defeat them with the tools         we Wolf's Dragoons are outsiders and view things differently.
+     you already possess.                                           Our message to you is this: the real tragedy of the Succession
+                                                                    Wars is that they were never winnable by anyone.
+           I realize many of you young royals have received
+     some form of military training, some others have direct        THE BIG PICTURE
+     battlefield experience, and three of you have even
+     found some success against the Clans already. For now,              Operating at a level of technological capability that barely
+     I want you to forget all of that. We will start at the         allowed for interstellar war in any form, the House Lords' strategic
+     beginning and move forward--together.                          options during the later Succession Wars were drastically limited.
+                                                                    Despite their supposed inviolability, the irreplaceable nature of
+           --Mackenzie Wolf, Outreach, 10 February 3051             JumpShips made deep strikes too risky. The Successor States' long
+                                                                    shared borders made the concentration of forces for a sustained
+GROUND TO DUST                                                      campaign both resource-intensive and easily detectable by the
+                                                                    enemy, leaving the would-be aggressor vulnerable. Finally, most
+     The Great Houses embarked on the First Succession War          Houses' critical war-making assets were located far from the
+with a purpose--but only in theory. Coordinator Minoru Kurita's     front lines and were all but out of reach by conventional assault;
+claim to the title of First Lord was an effective pretense quickly  that Hesperus II was the target of more than a dozen battles
+aped by his fellow Council Lords but was never truly a goal of      during the first three Succession Wars speaks as much to its
+the war for any of them. It is doubtful whether this political      basic accessibility as its importance.
+outcome could have been achieved by military means at all, but
+the Houses did not bother to pursue it. Instead, they immediately        Nonetheless, the human feeling of patriotism, memory for
+focused their strategies simply on annihilating their neighbors.    injury, and need for reciprocity all remained strong across the
+Jerome Blake's seizure of Terra in 2788 cemented this focus;        centuries. The Great Houses chose to remain in a de facto state
+unwilling to risk the interstellar-communications lifeblood of      of war for decade after decade, even with little military action
+their realms with a direct assault on Terra, the House Lords had    taking place, rather than risk the domestic fallout of daring
+little else to do with their armies but wage total war on each      to speak the word "peace." Unable to land a haymaker, the
+other. Even then, the realms were too evenly matched for any        House Lords opted for endless light jabs targeting border units,
+one to conquer another. Although the Draconis Combine did           resource depots, and any perceived advantage an enemy might
+maintain a decade-long drive deep into the Federated Suns,          have developed.
+no Successor State was truly at risk of falling during the First
+Succession War.                                                     ON THE GROUND
+
+     The three and a half decades of the Second Succession               This emphasis on attrition and "giving as good as you get"
+War saw a critical shift in the way the Successor States waged      carried through to battlefield commanders of the late Succession
+war, one which set the tone for the ensuing 150 years. As each      Wars. With Pyrrhic victories as likely to result in a court-martial
+House Lord came to the realization that they had nowhere near       as outright defeat, most unit commanders deployed their troops
+the might and resources necessary to destroy even a single          in a highly conservative manner, prudently weighing each
+opponent, let alone four, they instead settled for diminshing       opportunity against the attendant risk to their own materiel.
+their rivals' ability to destroy them while protecting their own    Raids which resulted in the destruction of the objective were
+resources. This fundamental change in strategy, from annexation     viewed as unacceptable. As were raids that cost more in
+to attrition, was the basis on which all campaigns were fought      BattleMechs than they yielded in other resources.
+until just twenty-five years ago. But wars of attrition can only
+be won if one side possesses greater resources or numbers than           Because many MechWarriors took their family's ancestral
+their opponents, and that has rarely been the case in the Inner     'Mech into combat, individual warriors could prove even more
+Sphere.                                                             conservative than their commanders. The destruction of a
+                                                                    treasured and invaluable BattleMech was likely to bring a warrior
+     Hanse Davion's gains against the Capellan Confederation        both personal shame and an end to their military career: in the
+in the Fourth Succession War were the result of one of the          late Succession Wars, a fall into the ranks of the Dispossessed
+few true mismatches at any point during the four Succession         was not a fate the average MechWarrior could ever overcome.
+Wars. The First Prince took full advantage of the differentials in
+
+2
+
+                           Lecture
+
+
+CLAN INVASION SCENARIO
+
+SCENARIO: DIMINISHING RETURNS
+
+SITUATION                                                                    0101        0301        0501        0701                                                                0901        1101        1301        1501  0101        0301        0501        0701                                                               0901        1101        1301        1501
+                                                                             0102                                                                                                    0902        1102        1302        1502  0102                                                                                                   0902        1102        1302        1502
+      Kerwin locked his arms against the sides of his command couch as       0103  0201        0401        0601                                                                0801  0903  1001  1103  1201  1303  1401  1503  0103  0201        0401        0601                                                               0801  0903  1001  1103  1201  1303  1401  1503
+another brace of missiles slammed into his Thunderbolt. The Catapult         0104  0202                                                                                        0802  0904  1002  1104  1202  1304  1402  1504  0104  0202                                                                                       0802  0904  1002  1104  1202  1304  1402  1504
+was still out there, causing trouble.                                        0105  0203  0302        0502        0702                                                          0803  0905  1003  1105  1203  1305  1403  1505  0105  0203  0302        0502        0702                                                         0803  0905  1003  1105  1203  1305  1403  1505
+                                                                             0106  0204                                                                                        0804  0906  1004  1106  1204  1306  1404  1506  0106  0204                                                                                       0804  0906  1004  1106  1204  1306  1404  1506
+      "Leftenant, Gunderson just went down! I don't think she's getting      0107  0205        0402        0602                                                                0805  0907  1005  1107  1205  1307  1405  1507  0107  0205        0402        0602                                                               0805  0907  1005  1107  1205  1307  1405  1507
+up!" The whine lay more in Evans's voice than the patched-together           0108  0206                                                                                        0806  0908  1006  1108  1206  1308  1406  1508  0108  0206                                                                                       0806  0908  1006  1108  1206  1308  1406  1508
+communications gear. The kid was close to breaking.                          0109  0207  0303        0503        0703                                                          0807  0909  1007  1109  1207  1309  1407  1509  0109  0207  0303        0503        0703                                                         0807  0909  1007  1109  1207  1309  1407  1509
+                                                                             0110  0208                                                                                        0808  0910  1008  1110  1208  1310  1408  1510  0110  0208                                                                                       0808  0910  1008  1110  1208  1310  1408  1510
+      The hell with this. More than one way to skin a Drac. "Charlie         0111  0209        0403        0603                                                                0809  0911  1009  1111  1209  1311  1409  1511  0111  0209        0403        0603                                                               0809  0911  1009  1111  1209  1311  1409  1511
+Lance. They are going to win this fight. Time to make them pay for the       0112  0210                                                                                        0810  0912  1010  1112  1210  1312  1410  1512  0112  0210                                                                                       0810  0912  1010  1112  1210  1312  1410  1512
+privilege before we withdraw."                                               0113  0211  0304        0504        0704                                                          0811  0913  1011  1113  1211  1313  1411  1513  0113  0211  0304        0504        0704                                                         0811  0913  1011  1113  1211  1313  1411  1513
+                                                                             0114  0212                                                                                        0812  0914  1012  1114  1212  1314  1412  1514  0114  0212                                                                                       0812  0914  1012  1114  1212  1314  1412  1514
+GAME SETUP                                                                   0115  0213        0404        0604                                                                0813  0915  1013  1115  1213  1315  1413  1515  0115  0213        0404        0604                                                               0813  0915  1013  1115  1213  1315  1413  1515
+                                                                             0116  0214                                                                                        0814  0916  1014  1116  1214  1316  1414  1516  0116  0214                                                                                       0814  0916  1014  1116  1214  1316  1414  1516
+      Place any 2 maps from the BattleTech: A Game of Armored                0117  0215  0305        0505        0705                                                          0815  0917  1015  1117  1215  1317  1415  1517  0117  0215  0305        0505        0705                                                         0815  0917  1015  1117  1215  1317  1415  1517
+Combat box or Map Pack: Grasslands next to each other, connecting                  0216                                                                                        0816        1016        1216        1416              0216                                                                                       0816        1016        1216        1416
+the long sides of the maps. All MechWarriors have Gunnery 4 and                    0217        0405        0605                                                                0817        1017        1217        1417              0217        0405        0605                                                               0817        1017        1217        1417
+Piloting 5.
+                                                                                         0306        0506        0706                                                                                                                      0306        0506        0706
+      Roll Initiative. The Initiative winner selects their home side; their
+opponent's home side is on the opposite end. Retreat is only possible                          0406        0606                                                                                                                                  0406        0606
+through the home side. The Initiative loser walks on to the map (see
+Entering the Playing Area, Chaos Campaign: Succession Wars, p. 7) first.                 0307        0507        0707                                                                                                                      0307        0507        0707
+
+ATTACKER                                                                                       0407        0607                                                                                                                                  0407        0607
+      The Attacker is Charlie Lance, Twelfth Vegan
+                                                                                         0308        0508        0708                                                                                                                      0308        0508        0708
+Rangers, Delta Regiment, consisting of:
+                                                                                               0408        0608                                                                                                                                  0408        0608
+%% Leftenant Joshua Kerwin, TDR-5S
+      Thunderbolt                                                                        0309        0509        0709                                                                                                                      0309        0509        0709
+
+%% MechWarrior K. J. Evans, WVR-6R                                                             0409        0609                                                                                                                                  0409        0609
+      Wolverine*
+                                                                                         0310        0510        0710                                                                                                                      0310        0510        0710
+%% MechWarrior Sarah Gunderson,
+      COM-2D Commando                                                                          0410        0610                                                                                                                                  0410        0610
+
+%% MechWarrior Anton Emanuel, GRF-1N                                                     0311        0511        0711                                                                                                                      0311        0511        0711
+      Griffin
+                                                                                               0411        0611                                                                                                                                  0411        0611
+DEFENDER
+      The Defender is Dou Lance, Thirty-sixth Dieron                                     0312        0512        0712                                                                                                                      0312        0512        0712
+
+Regulars, consisting of:                                                                       0412        0612                                                                                                                                  0412        0612
+
+%% Tai-i Rio Ueda, CPLT-C1 Catapult                                                      0313        0513        0713                                                                                                                      0313        0513        0713
+%% MechWarrior Kenneth Hamil, LCT-1E
+                                                                                               0413        0613                                                                                                                                  0413        0613
+      Locust
+%% MechWarrior Shinju Honda, SHD-2K                                                      0314        0514        0714                                                                                                                      0314        0514        0714
+
+      Shadow Hawk*                                                                             0414        0614                                                                                                                                  0414        0614
+%% MechWarrior Yuriko Laaksonen, WVR-
+                                                                                         0315        0515        0715                                                                                                                      0315        0515        0715
+      6K Wolverine
+                                                                                               0415        0615                                                                                                                                  0415        0615
+OBJECTIVES
+                                                                                         0316        0516        0716                                                                                                                      0316        0516        0716
+      Apply the following points to each side, then compare the
+scores when the Scenario ends.                                                                 0416        0616                                                                                                                                  0416        0616
+
+      Lost 'Mech: -200 if one of your 'Mechs is destroyed by any                         0317        0517        0717                                                                                                                      0317        0517        0717
+means. This cancels any Internal Damage, Critical hit, or Location
+Lost penalties you have incurred.                                                              � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: Rolling Hills #2                                                                    � 2018 The Topps Company, Inc. All Rights Reserved. Map Name: Open Terrain #2
+
+      Internal Damage: -10 per location with at least 1 internal                               0417        0617                                                                                                                                  0417        0617
+structure damage.
+                                                                                         � scenario: attrition � example map layout �
+
+                                                                                   Critical Hit: -10 for every critical hit suffered. Empty
+                                                                             ammunition bins count toward this objective.
+
+                                                                                   Location Lost: -50 for every location that has been destroyed
+                                                                             or that has suffered a Blown Off critical hit. This cancels any Internal
+                                                                             Damage and Critical hit penalties you might have incurred on this
+                                                                             location.
+
+                                                                                   Tactical Kill: +50 for every opposing 'Mech that has withdrawn
+                                                                             from the playing area.
+
+                                                                                   Salvage: +50 for every 'Mech (friendly or hostile) that has been
+                                                                             destroyed by any means, except an Ammo Explosion. You ONLY
+                                                                             score this if you also achieve Hold the Field, below.
+
+                                                                                   Hold the Field: +100 if your 'Mechs are the last ones still on
+                                                                             the map.
+
+                                                                             VICTORY CONDITIONS
+
+                                                                                   The scenario ends when one side has been completely
+                                                                             destroyed, or has withdrawn all 'Mechs they still control.
+
+                                                                                   Whichever side ends the game with more points wins. If both
+                                                                             sides have a negative point total, both sides have lost.
+
+                                                                             SPECIAL RULES
+
+                                                                                   The following special rules are in effect for this scenario:
+
+                                                                             Forced Withdrawal
+                                                                                   Both forces must adhere to the Forced Withdrawal rules (see
+
+                                                                             Chaos Campaign: Succession Wars, p. 11).
+
+                                                                             Logistics is the Ball and Chain of Armored Warfare
+                                                                                   All 'Mechs begin with half their ammunition, round down any
+
+                                                                             fractions.
+
+                                                                             RECORD SHEETS
+
+                                                                                   Record Sheets for this scenario are included in the A Game
+                                                                             of Armored Combat box, except for two marked with an asterisk
+                                                                             (*). Those can be found in Record Sheets: Succession Wars, but are
+                                                                             included with this scenario for your convenience (see p. 4-5).
+
+                                                                                                                                                                                                                                                                              3
+
+                                                                                                                                                                                                                                           Scenario

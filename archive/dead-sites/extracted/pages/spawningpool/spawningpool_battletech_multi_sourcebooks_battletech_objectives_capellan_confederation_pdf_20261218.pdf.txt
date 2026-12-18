@@ -1,0 +1,1917 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Objectives%20-%20Capellan%20Confederation.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_objectives_capellan_confederation_pdf_20261218.pdf
+TITLE: BattleTech - Objectives - Capellan Confederation.pdf
+
+TMTM
+
+ TM
+
+Jihad Plot Supplement
+
+
+        STATE OF THE INDUSTRY...
+
+     Since the coming of the Clans, the military, industrial, and command complexes of the
+Inner Sphere have raced against the invaders--and each other--to out-produce one another in
+battle-worthy manpower and materiel. Factories that were smashed in the Succession Wars
+were reborn and revitalized, churning out ever more cutting-edge equipment, while academies
+expanded their curriculums and sent generations of fresh warriors into battle.
+
+     At the pinnacle of the arms race, new wars erupted, first against the Clans, and then
+between the Great Houses and Periphery states of the Inner Sphere. In the fires of the Word
+of Blake Jihad, destruction reached a level not seen since the early Succession Wars...but
+the stricken realms persevered.
+
+     Objectives: Capellan Confederation describes the state of the major factories, training
+centers, and command centers of House Liao's Capellan Confederation in the wake of the
+events described in Jihad Hot Spots: Terra. Including detailed stats on every key system
+within the realm, this supplement also includes basic rules to help guide players in
+developing BattleTech scenarios focused on defending--or attacking--these critical sites.
+
+    STAR LEAGUE ERA CLAN INVASION ERA  JIHAD ERA
+
+�
+
+                                                                                                                                      SUCCESSION WARS ERA CIVIL WAR ERA DARK AGE ERA
+
+�2011 The Topps Company Inc. All Rights Reserved. BattleTech Objectives: Capellan Confederation, Classic BattleTech, BattleTech,
+BattleMech, and 'Mech are registered trademarks and/or trademarks of The Topps Company Inc. in the United States and/or other
+countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+
+
+TO: Devlin Stone
+FROM: David Lear
+Date: 30 December 3079
+
+    Knowing that the Capellan Confederation is likely to be the biggest outside opponent and obstacle, I have commissioned a series of supple-
+ments starting with House Liao to detail its Commonalities manufacturing and logistical capability. Briefly discussed in my Field Report, there
+is much more to go over than just the size of and skill of its military formations that was detailed in my previous document. An Army lives on its
+"stomach", and if you take away its ability to resupply and replace its losses, you take away its capability to fight.
+
+    Knowing that we will likely be the primary target for the Confederation in the coming years, it seems prudent to assemble the systems that
+would be the most viable targets for retaliatory action. Not limiting this report to simply Industrial targets, I have expanded it to list major acad-
+emies and logistical and command centers so should we be forced to a fight, we can thoroughly plan our objectives to hit whatever we need to
+to achieve our desired effect.
+
+    Though small compared to the other Inner Sphere powers, the Confederation remains in a strong place. It's neighboring rival, the Federated
+Suns is spread thin across multiple borders. The Free Worlds League is one in name only, splintering into over half a dozen provinces, none of
+which can do more than mount some probing raids on it. With is rimward border covered by a loyal Magistracy of Canopus, it leaves only their
+border with us a perceived significant threat to them.
+
+    How to Use this Book
+
+             Objectives: Capellan Confederation is a BattleTech companion to the Field Report PDF-exclusive series that is designed to provide
+        campaign players and gamemasters with information about the state of the Capellan Confederation's Military-Industrial complex
+        immediately following the liberation of Terra during the Jihad (and before the eventual formation of the Republic of the Sphere).
+
+             This first section of this book--the Confederation Overview--is a brief update on the history of the systems within the Confed-
+        eration. Split up into two groups, the first is Industrial Update and the second is Strategic Integrity detailing what happened to them
+        as a whole during the Jihad
+
+             The next chapter, Industrial State, covers the state of all the military industrial companies still functioning and producing war
+        material for its various provinces and what defending units are stationed within the system. Listing the systems by Commonalities,
+        the subsections are broken up into Industrial systems that have war material and components being produced in that system, and
+        Strategic Systems that are Commonality capitals and other systems containing logistical targets such as refit centers, Academies,
+        and non-production dry docks.
+
+             Upcoming Projects covers new facilities and lines currently being built or being converted to in efforts to rebuild from the losses
+        suffered during the Jihad.
+
+             Finally, Rules Annex provides a index for where to find advanced game rules referenced in the planetary statistic boxes, loose
+        guidelines for creating corporate security and local militia, as well as several record sheets for generic fixed emplacements that
+        may be surrounding the target sites.
+
+    Credits
+
+              Project Development: Herbert A. Beas II
+               Development Assistance: Nicholas Marsala
+
+              BattleTech Line Developer: Herbert A. Beas II
+               Assistant Line Developer: Ben H. Rome
+
+              Writing: Nicholas Marsala
+              Production Staff
+
+               Cover Design and Layout: Ray Arrastia
+               Evolved Faction Logos Design: Jason Vargas
+               Map: �ystein Tvedten
+
+              Factchecking/Playtesting: Joel Bancroft-Connors, Roland "ColBosch" Boshnack, Joshua "NCKestrel" Franklin, William "Mad
+              Capellan" Gauthier, Keith "Xotl" Hann, Johannes "jymset" Heidler, Daniel "DarkISI" Isberner, Chris "Alexander Knight" Marti, Luke "Jellico"
+              Robertson, Chris "Chunga" Smith, Peter Smith, Chris Wheeler, Patrick Wynne
+
+              Special Thanks: To Herb and Randall for letting me give this product line a shot.
+
+              Developer's Note: For more information about the Capellan Confederation Industry see Handbook: House Liao Field Manual: Capellan
+              Confederation, Field Manual: Updates, any of the Jihad line of products, or Technical Readout: 3085.
+
+                                     1
+
+
+2
+
+
+Confederation                                                                State of the Industry
+Overview                                                                     at a Glance (Dec 3079)
+
+    The Confederation's infrastructure suffered many blows at the            Capella         System (Company)         Losses*        Current
+onset of the Jihad, starting with Duke George Hasek's Operation                 Commonality  Ares (Bergan)             38%     Operating Capacity
+SOVEREIGN JUSTICE. With many Confederation industries concen-                                Ares (EarthWerks)         25%
+trated on a handful of systems, as each world was hit, so were most                          Ares (Quikscell)          85%             82%
+of their factory complexes. Word of Blake's eventual follow-ups were                         Bithinia (Bithinian)       0%             90%
+no less devastating--indeed, in one case, Necromo, a world--and                              Capella (Ceres)            0%             52%
+its entire productive output--was outright destroyed.                                        Capella (Ras-Owens)        0%            100%
+                                                                                                                                       91%
+Industrial Update                                                            Liao            System (Company)         Losses*          80%
+                                                                                Commonality  Corey (Hollis)             0%
+    Early on, the military industries of the Capellan Confederation                          Nanking (Kallon)          85%           Current
+were hit hard, first by the Federated Suns in an effort to liberate                          Sarna (Asuncion)           0%     Operating Capacity
+the former St. Ives Compact, and later on when the Word of Blake                             Sarna (Tengo)              0%
+descended upon them in several attempts to decapitate the small                              Styk (Tao)                63%            100%
+state. After the second attempt to conquer Sian failed in 3074, at-                                                                    13%
+tacks against the Confederation largely tapered off to scattered raids       Sian            System (Company)         Losses*          95%
+and assassination attempts. Nearly a year passed with only isolated             Commonality  Betelgeuse (Aldis)        18%            100%
+incidents before the Confederation--after furiously rebuilding its                           Betelgeuse (Firmir)       45%             63%
+depleted strength--struck back in force against the Word of Blake                            Betelgeuse (Hellespont)    0%
+and fighting began anew.                                                                     Grand Base (EarthWerks)   38%           Current
+                                                                                             Menke (Ceres)              0%     Operating Capacity
+    Ceres Metals took the most damage during the fighting by far,                            Menke (Menke)              0%
+with its numerous facilities in the St. Ives and Sian Commonalities                          Menke (SCorps)             0%             100%
+struck repeatedly. St. Ives took the worst of the damage, as security                        Sian (Ceres)              47%             78%
+forces attempting to deny the Federated Suns troops access to the                            Sian (Hellespont)         50%             88%
+production facilities executed "scorched earth" tactics during their                         Sian (Hellespont MW)      22%             70%
+retreat. This damage, however, was moderate compared to the fol-                             Sian (Saroyan)            60%             100%
+lowing Word of Blake assaults, where aerial and orbital bombardment                                                                    100%
+resulted in the near destruction of Ceres' half-repaired facilities. The     St. Ives        System (Company)         Losses*          100%
+only site left unharmed was Ceres' factory on Menke, where elements             Commonality  Indicass (Ceres)          22%             90%
+of McCarron's Armored Cavalry were stationed during their counterof-                         St. Ives (Ceres)          86%             82%
+fensive and successfully deterred any potential raiders.                                     St. Ives (HildCo)         67%             89%
+                                                                                             St. Ives (Mujika)         20%             76%
+    The second largest corporation, Earthwerks, was hit equally hard                         St. Ives (SCorps)         72%
+on Grand Base and Ares. However, where Ares was attacked by AFFS                             St. Ives (Tengo)          22%           Current
+troops, the Grand Base complex was instead the victim of industrial                          Texlos (HildCo)           25%     Operating Capacity
+sabotage (possibly by rival Tao Mechworks). The latter attack nearly                         Texlos (Kajuka)           30%
+destroyed Earthwerks' fusion engine plant, and caused significant                            Texlos (Texlos)           22%             100%
+collateral damage to the surrounding buildings. Earthwerks' retalia-                         Warlock (Ceres)           39%             45%
+tion on Styk promised to escalate the affair into a full-fledged corpo-                                                                42%
+rate war until the Jihad spread deeper to Capellan space and forced          Victoria        System (Company)         Losses*          100%
+the rival companies to put aside their differences. (Undoubtedly, the           Commonality  Victoria (EarthWerks)      0%             66%
+Chancellor himself also played a role in settling this dispute as well.)                     Victoria (Shengli)        84%             100%
+                                                                                             Victoria(Trellis)          0%             100%
+    Hellespont Industries lost much of their personnel and operat-                                                                     100%
+ing capital between the two campaigns for Sian, but this was due                                                                       100%
+to their lending of company security forces to surrounding areas                                                                       79%
+during the second assault. With security troops taking up garrison
+work for the state, front-line forces were free to reinforce and pro-                                                                Current
+tect the Forbidden City. The gamble paid off, saving Sian despite                                                              Operating Capacity
+widespread damage to Hellespont's facilities. In gratitude, Chan-
+cellor Sun-Tzu personally assisted in relieving much of the com-                                                                      100%
+
+                                                                                                                                       63%
+
+                                                                                                                                      100%
+
+                                                                             *Capital and personnel losses at location since the start of the Jihad.
+
+                                                                          3
+
+
+pany's reconstruction costs, and authorized development of a new           Strategic Integrity
+Hellespont facility on Betelgeuse.
+                                                                               As with its industries, the concentration of the Confederation's
+    Outside of the early fighting and the loss of all assets on Nec-       major academies and command centers on only a handful of worlds
+romo, many of the Industrial systems still held by the Confederation       proved to be a double-edge sword. As each system was hit, the lo-
+are fully repaired and back up to full production capacity, though         gistical assets allowed the defenders to concentrate their strength
+several key ones are still suffering from the lingering effects of the     around each vital target, bit it also meant that the fighting damaged
+damage. During the Jihad, companies set-up temporary assembly              just about every facility located on-planet.
+lines to produce RetroTech versions of many older designs, but as
+more advanced facilities came back online these were shut down                 The Liao and St. Ives Commonalities were--as expected--hit the
+to shift resources back to more capable products. Most of these are        worst. Their training cadres were thrown into the fight, decimated as
+now shut down, with only Hellespont and Asuncion still operating           they put up a valiant defense against various attackers. The regional
+(at reduced capacity).                                                     training centers (RTCs) and command centers were often struck first,
+                                                                           often to devastating effect.
+    Statewide, the Confederation's military output is completely
+dedicated to rebuilding its front-line and Home Guard forces, as well          Overall, the RTCs of the various duchies are playing a far greater
+as those of its Magistracy allies. It would not be surprising to see       role than anyone else expected. With most only producing tank
+their rejuvenated armies unleashed on our borders in the coming            crews and infantry soldiers, those destroyed in the early part of the
+years in an effort to retake systems that they deem historically "Ca-      decade were able to recover with little loss in materiel. Only the
+pellan", such as Tikonov.                                                  most coreward duchies are still missing their RTCs, but even those
+                                                                           may come back online within the next two years. These centers, hav-
+   Temporary                                                               ing by far the largest classes within the Confederation, are graduat-
+   RetroTech Facilities                                                    ing soldiers for conventional units at an alarming rate, but at a no-
+   (Shut down by end of 3079)                                              ticeable expense of quality. This is not surprising, as the home guard
+                                                                           commands remain just under sixty percent strength at the time of
+System            Company Name           RetroTech Products                this writing.
+Boardwalk  Confederation Defense Corp.  FireBee, Thunderbolt
+Glasgow                                                                        While this may not seem like much of a handicap when com-
+Tsinghai          Wesley Industries             Firebee                    pared to front-line forces of the Inner Sphere, it should be noted that
+                 Hollis Incorporated           Xanthos                     there is traditionally a home guard regiment providing the normal
+Ward                                    Emperor, Helepolis,                defense for every system. This perhaps illustrates why the Confeder-
+              Ceres Metals Industries          Rifleman                    ation is so focused on rebuilding, as its primary mobile defense is in
+                                                                           disarray. Without the support of home guard troops, the Capellans
+                                                                           are currently ill prepared to launch any offensives more damaging
+                                                                           than a raid.
+
+                                                                        4
+
+
+5
+
+
+Industrial State                                                            As a result, the Commonality evolved a mass of fortifications and
+                                                                            staging grounds. Static defenses were prepared, and home guard
+    For the sake of clarity, I am organizing the detail reports of the      and militia regiments entrenched--only to instead be unleashed
+various key worlds, industries, and other potential objective targets       against their would-be attackers during Operation Guerrero.
+by the various sub-states (Commonalities) of the Capellan Confeder-
+ation, with a separate section for similar targets in nonaligned and/           Though these defenders prided themselves on their vigilance,
+or disputed territories. Though I was tempted to include the Capel-         the advances of Xin Sheng and the creation of the Liao Common-
+lans' Canopian allies in this report, I have decided to maintain treat-     ality has done much to demilitarize the region. Many fortifications
+ing these as separate entities, as was done with the Field Reports.         were temporarily abandoned, and home guard forces were moved
+                                                                            off to assist in the defense of the Liao and St. Ives Commonalities
+    For brevity, only basic statistics and bare bones summaries of          instead. Steps were taken, however, to ensure that the shut down
+the various systems are included here. Additional details can be            fortifications can be reactivated in record time (a fact that aided the
+obtained and verified through research that is beyond the scope             Commonality in resisting Blakist raids), so attacks in this Common-
+of this report, and may require active surveillance to confirm to ad-       ality may find more resistance than originally expected should any
+equate degree. Last-known defending forces stationed in each per-           operation last more than a couple days.
+tinent objective's system are given, where possible, as well as why
+the system is considered important, and even dominant terrain and           Industrial Systems
+climate conditions that can be expected around the potential target
+sites. For more information about local military formations, refer to        Ares
+the faction's specific Field Report.
+                                                                               Star Type (Recharge Time): M1IV (202 hours)
+    Not listed are the inherent paramilitary forces that never stray           Position in System: 8
+too far from their respective facilities, the relatively minor--but of-        Time to Jump Point: 2.96 days
+ten hard to quantify--base or corporate security troops. Such forces           Number of Satellites: 1 (Aphrodite)
+can vary wildly in size and experience, with the best-equipped typi-           Surface Gravity: 0.98
+cally fielding products of local manufacture (such as 'Mech factories          Atmospheric Pressure: Standard (Breathable)
+fielding a lance or two of their own designs) or assets typically em-          Equatorial Temperature: 42�C (Temperate)
+ployed for other routine missions (such as transport DropShips and             Surface Water: 36 percent
+support craft at command centers or orbital stations).                         Recharging Station: Zenith
+                                                                               HPG Class Type: B
+    The Importance category for each objective identifies all of these         Highest Native Life: Reptile
+sites by three broad classifications: Industrial, Command, and Logis-          Population: 4,520,000,000
+tical. Industrial objectives produce war goods, either as components           Socio-Industrial Levels: A-A-C-A-D
+or finished units, from personal arms to vehicles or even WarShips.            Defending Forces: The Green Machine, elements of the
+Command objectives note targets that often base high-ranking of-
+ficers, provincial or even realm leadership, and have the permanent                 Third Confederation Reserve Cavalry
+facilities to co-ordinate multi-planet campaigns. Logistical objec-            Landmasses (Capital City): Harmonia (New Olympia), Anteros
+tives are those that play a key role in maintaining materiel for the           Importance: Industrial, Logistical
+realm's defense, be they advanced training centers (beyond the
+basic boot camps all systems can boast), or dry-docks and refit sta-                Important both symbolically and strategically to the Con-
+tions used to repair or refit combat units (but which are unable to            federation, Ares has always maintained prominent front-line de-
+manufacture new products). It is common to see many important                  fenses that proved themselves several times over the centuries.
+systems possess two, or even all three classifications, depending on
+the local facilities.                                                       Bergan Industries
+
+Capella                                                                     Main Products: Locust and Stinger BattleMechs
+Commonality                                                                 Location: Ausapolis (Anteros)
+                                                                            Local Terrain: Light Urban
+    For almost thirty years, the Capella Commonality was the last           Local Climate: Mild
+significant buffer between Sian and a final assault by the Federated
+Commonwealth.The Sarna March, once a large swath of territory that
+belonged to House Liao, was transformed for a generation into the
+front line between the Capellan capital and Steiner-Davion troops.
+
+                                                                         6
+
+
+Earthwerks Limited                                                   Bithinia
+
+Main Products: Danais, Kuan Ti, Overlord, and Union-class Dropships  Star Type (Recharge Time): F7V (178 hours)
+Location: Ausapolis (Anteros)                                        Position in System: 2
+Local Terrain: Light Urban                                           Time to Jump Point: 12.89 days
+Local Climate: Mild                                                  Number of Satellites: Paludina, Valvata, Littorina
+                                                                     Surface Gravity: .9
+Quikscell Company                                                    Atmospheric Pressure: Standard (Breathable)
+                                                                     Equatorial Temperature: 30� C (Warm-Temperate)
+Main Products: AC Carrier, Arrow IV Carrier, Bulldog Medium Tank,    Surface Water: 55 percent
+    Heavy Tracked APC, LRM Carrier, Manticore Tank, SRM Carrier,     Recharging Station: Nadir
+    Scorpion Light Tank, Tracked APC                                 HPG Class Type: B
+                                                                     Highest Native Life: Reptile
+Location: Ausapolis (Anteros)                                        Population: 3,710,700,000
+Local Terrain: Light Urban                                           Socio-Industrial Levels: B-B-B-B-B
+Local Climate: Mild                                                  Defending Forces: Elements of Laurel's Legion
+                                                                     Landmasses (Capital City): Chalcedon, Cius, Nicomdeia
+
+                                                                         (Bithinia)
+                                                                     Importance: Industrial, Logistical
+
+Duchy RTC                                                                  Bithinian Ballistics
+
+Main Programs: Vehicle, Unarmored Infantry                                 Main Products: BattleMech and Vehicle Autocannons, Artillery.
+Location: Anteros                                                          Location: Hera (Cius)
+Local Terrain: Hills                                                       Local Terrain: Heavy Urban (Heavy Industrial Zone)
+Local Climate: Windy                                                       Local Climate: Mild
+
+                                                                                Located right next to a complex refinery, defense of the factory
+                                                                           has been forced to expand around the refinery facilities, which in-
+                                                                           creases the manpower needed for security, and often involves what-
+                                                                           ever front-line garrison is stationed on-planet at the time.
+
+                                                                           Duchy RTC
+
+                                                                           Main Programs: Vehicle, Unarmored Infantry
+                                                                           Location: Cius
+                                                                           Local Terrain: Badlands
+                                                                           Local Climate: Stormy
+
+                                                                     7
+
+
+ Capella                                                                   Rashpur-Owens Inc.
+
+   Star Type (Recharge Time): G8III/F6III (189 hours)                      Main Products: Achilles, Avenger, Excalibur, Lung Wang and Triumph
+   Position in System: 7                                                       DropShips; Invader, Merchant, and Monolith JumpShips
+   Time to Jump Point: 6.19 days
+   Number of Satellites: 1 (Nikos)                                         Location: L1 Point
+   Surface Gravity: 1.02                                                   Local Terrain: Orbital
+   Atmospheric Pressure: Standard (Breathable)                             Local Climate: Not Applicable
+   Equatorial Temperature: 38� C (Very Hot)
+   Surface Water: 60 percent                                                    It is expected that Rashpur-Owens will soon abandon rebuild-
+   Recharging Station: Zenith, Nadir                                       ing the warship interplanetary drive facility that was moved to the
+   HPG Class Type: A                                                       now-destroyed Necromo site, as they now lack the Blakist expertise
+   Highest Native Life: Plant                                              that assisted in the construction--and disassembly--of the initial
+   Population: 6,382,000,000                                               facility.
+   Socio-Industrial Levels: A-A-B-A-D
+   Defending Forces: Holdfast Guard                                        Capella War College
+   Landmasses (Capital City): Llagarres (Memorial City), Pociello
+   Importance: Command, Industrial, Logistical                             Main Programs: MechWarrior,
+                                                                               Aerospace, DropShip, Jump-
+        Capella suffered several raids that did nothing but wear               Ship, Vehicles, Armored and
+   down the Holdfast Guards and inflict significant casualties to              Unarmored Infantry
+   the populace. Luckily for the industry here, none made it to
+   the various production facilities.                                      Location: Herald (Pociello)
+                                                                           Local Terrain: Light Urban
+Ceres Metals Industries                                                    Local Climate: Mild
+
+Main Products: Firestarter OmniMech, Maruader, Ostroc, Snake,              Duchy RTC
+    Thunder, Ti'Tsang, and Vindicator BattleMechs; Defiance and
+    Transit aerospace fighters; Katya Conventional Fighter; Fa Shih,       Main Programs: Vehicle, Unar-
+    Inner Sphere Standard, and Yin Long battle armor                           mored Infantry
+
+Location: Ceres City (Llagarres)/L1 Point                                  Location: Pociello
+Local Terrain: Heavy Urban (Heavy Industrial Zone)/Orbital                 Local Terrain: Woodlands
+Local Climate: Mild/Not Applicable                                         Local Climate: Mild
+
+    The largest BattleMech production facility inside Capellan space,          Stationed only a hundred kilometers away from the Capella
+the main branch of Ceres Metals takes defense of their facility very       War College, the Capella Duchy RTC constantly cross-trains with the
+seriously; only fanatical corporate security teams are used to protect     MechWarriors and aerospace fighters, honing their combined arms
+the massive complex. At its peak, corporate security outnumbered           training that often leads to the creation of many of the augmented
+both front-line and Home Guard Garrison. In addition to its prod-          lances the Confederation has been increasingly using.
+ucts, many high-tech components are produced for shipment to
+other facilities.
+
+                                                                        8
+
+
+Strategic Systems                                                       Gei-Fu
+
+ Exedor                                                                   Star Type (Recharge Time): F5II (176 hours)
+                                                                          Position in System: 3
+   Star Type (Recharge Time): F2V (172 hours)                             Time to Jump Point: 14.94 days
+   Position in System: 4                                                  Number of Satellites: 1 (Y� xng)
+   Time to Jump Point: 18.75 days                                         Surface Gravity: 0.95
+   Number of Satellites: None                                             Atmospheric Pressure: Standard (Breathable)
+   Surface Gravity: 1.15                                                  Equatorial Temperature: 43� C (Tropical)
+   Atmospheric Pressure: Thick (Tainted/Caustic)                          Surface Water: 72 percent
+   Equatorial Temperature: 30� C (Warm-Tropical)                          Recharging Station: None
+   Surface Water: 53 percent                                              HPG Class Type: B
+   Recharging Station: None                                               Highest Native Life: Mammals
+   HPG Class Type: B                                                      Population: 2,068,200,000
+   Highest Native Life: Mammals                                           Socio-Industrial Levels: B-C-C-C-C
+   Population: 224,200                                                    Defending Forces: None
+   Socio-Industrial Levels: B-C-C-C-D                                     Landmasses (Capital City): Z�y�u (Yushui), Tint�ng
+   Defending Forces: None                                                 Importance: Logistical
+   Landmasses (Capital City): Tardess (Sanctuary)
+   Importance: Logistical                                                      Gei-Fu continually boasts the highest percentage of enroll-
+                                                                          ment in Capellan space, something recognized as vital now
+        Exedor's population swelled during the Fourth Succes-             with the lack of manpower for the Confederation military. The
+   sion War and the more recent Jihad, with many refugees hop-            Duchy RTC is currently overflowing with applicants, so a num-
+   ing the lack of real military industry would keep the violence         ber are shipped off to other training centers in smaller Duchies
+   away. With almost all of the local population underground              to keep the flow steady.
+   and little real industry, overcrowding and unrest climbed rap-
+   idly until the government authorized a massive tunnel expan-        Duchy RTC
+   sion program set to run till 3100, putting people to work and
+   creating more space for the increased population.                   Main Programs: BattleMech, Aerospace Fighter, Vehicle, Unar-
+                                                                           mored Infantry
+Duchy RTC
+                                                                       Location: Ydi�nyu�n (Tint�ng)
+Main Programs: Vehicle, Unarmored Infantry                             Local Terrain: Flatlands
+Location: Tardess                                                      Local Climate: Rainy
+Local Terrain: Badlands
+Local Climate: Rainy                                                        Many instructors involved with Gei-Fu's RTC are petitioning the
+                                                                       Strategios to allow the rebuilding of the Third Capellan Defense
+    One of the three facilities with permanent structures above        Force, but no progress is anticipated in being made until the rest of
+ground, the Exedor RTC uses the tainted atmosphere to train sol-       the CCAF has finished rebuilding from the casualties suffered during
+diers in XCT Operations, regularly trading slots with more conven-     the Jihad.
+tional Duchy RTCs for its other systems.
+
+                                                                    9
+
+
+ Ingersoll                                                             Kashilla
+
+   Star Type (Recharge Time): G2V (183 hours)                            Star Type (Recharge Time): M1V (202 hours)
+   Position in System: 5                                                 Position in System: 4
+   Time to Jump Point: 9.12 days                                         Time to Jump Point: 2.96 days
+   Number of Satellites: 2 (Talley and Rand)                             Number of Satellites: 1 (Libby)
+   Surface Gravity: 1.01                                                 Surface Gravity: 1.0
+   Atmospheric Pressure: Standard (Breathable)                           Atmospheric Pressure: Standard (Breathable)
+   Equatorial Temperature: 35�C (Tropical)                               Equatorial Temperature: 36� C (Tropical)
+   Surface Water: 52 percent                                             Surface Water: 20 percent
+   Recharging Station: Nadir                                             Recharging Station: Nadir
+   HPG Class Type: B                                                     HPG Class Type: B
+   Highest Native Life: Amphibian                                        Highest Native Life: Reptile
+   Population: 4,520,000,000                                             Population: 1,813,500,000
+   Socio-Industrial Levels: B-C-A-A-C                                    Socio-Industrial Levels: C-C-C-C-C
+   Defending Forces: None                                                Defending Forces: None
+   Landmasses (Capital City): Aleshia, Danika, Hurtong (Ko-              Landmasses (Capital City): Kashilla (Leah)
+                                                                         Importance: Logistical
+        modo), Su�he, Tang, Zhen
+   Importance: Logistical                                             Duchy RTC
+
+        Ingersoll's major landmasses are actually broken up into      Main Programs: Vehicle, Unarmored Infantry
+   groupings of large paradise islands the size of small conti-       Location: Kashilla
+   nents, and as a result, most travel between the planet's major     Local Terrain: Mountains
+   cities is done via seagoing vessels, commercial aircraft, or sub-  Local Climate: Stormy
+   orbital DropShip flight.
+                                                                       Overton
+Duchy RTC
+                                                                         Star Type (Recharge Time): G4V (185 hours)
+Main Programs: Aerospace Fighter, Vehicle, Unarmored Infantry            Position in System: 3
+Location: Danika                                                         Time to Jump Point: 7.96 days
+Local Terrain: Coastal                                                   Number of Satellites: 1 (Heysham)
+Local Climate: Windy                                                     Surface Gravity: 1.00
+                                                                         Atmospheric Pressure: Standard (Breathable)
+                                                                         Equatorial Temperature: 30�C (Temperate-Tropical)
+                                                                         Surface Water: 78 percent
+                                                                         Recharging Station: Nadir
+                                                                         HPG Class Type: B
+                                                                         Highest Native Life: Amphibian
+                                                                         Population: 1,320,000,000
+                                                                         Socio-Industrial Levels: C-C-C-C-C
+                                                                         Defending Forces: None
+                                                                         Landmasses (Capital City): Yarmouth (Glasson)
+                                                                         Importance: Logistical
+
+                                                                             Duchy RTC
+
+                                                                              Main Programs: Vehicle, Unarmored Infantry
+                                                                              Location: Yarmouth
+                                                                              Local Terrain: Mountains
+                                                                              Local Climate: Snowy
+
+                                                                      10
+
+
+Liao Commonality                                                            Hollis Incorporated
+
+    The recently reconstituted Liao Commonality, lying closest to           Main Products: Catapult, Huron Warrior, Xanthos BattleMechs, Bat-
+Terra, bore the brunt of the Blakist Jihad. These systems, having               tleMech refit and repair facilities
+been scarred already by the fighting of the Fourth Succession War
+and later during Operation Guerrero, were savaged anew with the             Location: Valasha, (Vallhala)
+formation of the Blakist Protectorate that annexed or conquered             Local Terrain: Light Urban (Heavy Industrial Zone)
+approximately a dozen systems early in the war. Vengeful Capellan           Local Climate: Mild
+forces reclaimed many of these systems later on--sometimes after
+battling our own coalition troops when they landed in the same sys-          Nanking
+tems. It is here where much of the Confederation's rebuilding efforts
+are most apparent.                                                             Star Type (Recharge Time): G1V (182 hours)
+                                                                               Position in System: 4
+    Our analysts agree that military operations from this Common-              Time to Jump Point: 9.75 days
+ality will focus on the former Protectorate, with goals to not only            Number of Satellites: 4 (Chang-o, How-Chu, Kun-Lun, Yi)
+protect the recently captured Nanking facilities, but for a lightning          Surface Gravity: 1.06
+strike aimed at retaking Tikonov from us, a far greater prize than any         Atmospheric Pressure: Standard (Breathable)
+of Sun-Tzu's other recent acquisitions.                                        Surface Water: 70 percent
+                                                                               Equatorial Temperature: 36� C (Tropical)
+Industrial Systems                                                             Highest Native Life: Plants
+                                                                               Recharging Station: Zenith and Nadir
+ Corey                                                                         HPG Class Type: A
+                                                                               Population: 5,972,080,000
+   Star Type (Recharge Time): M1V (202 hours)                                  Socio-Industrial Levels: A-A-A-B-A
+   Position in System: 3                                                       Defending Forces: Elements of Second McCarron's Armored
+   Time to Jump Point: 2.96 days
+   Number of Satellites: 1 (Celt)                                                   Cavalry
+   Surface Gravity: 1.0                                                        Landmasses (Capital City): Jianye, Shanlu, Yangtze (Yang-Ku)
+   Atmospheric Pressure: Standard (Breathable)                                 Importance: Industrial
+   Equatorial Temperature: 36� C (Tropical)
+   Surface Water: 86 percent                                                Kallon Industries
+   Recharging Station: Zenith
+   HPG Class Type: B                                                        Main Products: Shadow Hawk and Wolverine BattleMechs; Ontos
+   Highest Native Life: Avian                                                   and Partisan Tanks
+   Population: 2,110,000,000
+   Socio-Industrial Levels: B-B-B-B-C                                       Location: Yang-Ku (Yangtze)
+   Defending Forces: None                                                   Local Terrain: Heavy Urban (Heavy Industrial Zone)
+   Landmasses (Capital City): Vallhala (Valasha)                            Local Climate: Mild
+   Importance: Industrial
+
+                                                                        11
+
+
+ Sarna                                                                      Sarna Martial Academy
+
+   Star Type (Recharge Time): F8IV (179 hours)                              Main Programs: BattleMech, Armor, Unarmored Infantry, Aero-
+   Position in System: 3                                                        space, Officer
+   Time to Jump Point: 12.01 days
+   Number of Satellites: 1 (Grace)                                          Location: Sarna (Jacarlos)
+   Surface Gravity: 1.03                                                    Local Terrain: Flatlands/Light Urban
+   Atmospheric Pressure: Standard (Breathable)                              Local Climate: Mild
+   Equatorial Temperature: 41�C (Very Hot)
+   Surface Water: 70 percent                                                Duchy RTC
+   Recharging Station: Zenith, Nadir
+   HPG Class Type: A                                                        Main Programs: BattleMech, Aero-
+   Highest Native Life: Reptile                                                 space, Armor, Unarmored Infantry
+   Population: 3,034,000,000
+   Socio-Industrial Levels: A-A-D-C-D                                       Location: Svoboda (Jacarlos)
+   Defending Forces: Sarna Marital Academy Cadre                            Local Terrain: Mountains
+   Landmasses (Capital City): Borah, Canoshal, Jacarlos (Sarna),            Local Climate: Windy
+
+        Oahu, Yanti                                                             The Duchy RTC enrollment has leveled off since 3067, with more
+   Importance: Command, Industrial, Logistical                              cadets now willing to stay on and become part of the front line CCAF.
+
+Asuncion Industries                                                          Styk
+
+Main Products: Wolverine primitive BattleMech.                                 Star Type (Recharge Time): K2IV (193 hours)
+Location: Gerriado (Borah)                                                     Position in System: 2
+Local Terrain: Light Urban                                                     Time to Jump Point: 4.88 days
+Local Climate: Rainy                                                           Number of Satellites: 2 (Dianthus, Pantheons)
+                                                                               Surface Gravity: 1.10
+    Set up in 3074 to assist in                                                Atmospheric Pressure: Standard (Breathable)
+the keeping the Confedera-                                                     Equatorial Temperature: 30�C (Tropical)
+tion's military equipped with                                                  Surface Water: 78 percent
+any sort of military hardware,                                                 Recharging Station: Zenith
+now that the Jihad is ending                                                   HPG Class Type: B
+and focus is back on quality                                                   Highest Native Life: Reptile
+equipment, Asuncion is eval-                                                   Population: 934,000,000
+uating the profitability of this                                               Socio-Industrial Levels: B-B-B-B-C
+line in the near future.                                                       Defending Forces: Ambemarle's Highlanders
+                                                                               Landmasses (Capital City): Burtnik (Lorelei), Curulewski,
+Tengo Aerospace
+                                                                                    Deyoung, Gowan, Panozzo North, Panozzo South, Shaw,
+Main Products: Yangtze Air Transport; Cheetah, Lightning and Thrush                 Sucherman, Young
+    Aerospace Fighter; Mammoth, Mule and Seeker DropShips                      Importance: Industrial, Logistical
+
+Location: Backtal (Canoshal)                                                Tao MechWorks
+Local Terrain: Flatlands
+Local Climate: Windy                                                        Main Products: Crusader, Victor Class BattleMech
+                                                                            Location: Lorelei (Burtnik)
+    Untouched during the Jihad, Tengo has been running around               Local Terrain: Light Urban
+the clock producing fighters and DropShips for the CCAF. Unsub-             Local Climate: Rainy
+stantiated rumors have Tengo attempting to produce a Mule Q-ship
+in possible clandestine operations against future targets, most likely          Having just recently come back online, Tao MechWorks is still strug-
+coalition forces.                                                           gling to get back to full capacity after Capellan, Blakist, and even other
+                                                                            corporate forces inflicted damage to the facilities during the Jihad.
+
+                                                                        12
+
+
+Strategic Systems                                                        Liao
+
+ Highspire                                                                 Star Type (Recharge Time): K5V (196 hours)
+                                                                           Position in System: 3
+   Star Type (Recharge Time): F9V (180 hours)                              Time to Jump Point: 4.85 days
+   Position in System: 2                                                   Number of Satellites: 1 (Elias' Promise)
+   Time to Jump Point: 11.19 days                                          Surface Gravity: 1.05
+   Number of Satellites: 1 (Peak)                                          Atmospheric Pressure: Standard (Breathable)
+   Surface Gravity: 0.99                                                   Equatorial Temperature: 30�C (Temperate)
+   Atmospheric Pressure: Standard (Breathable)                             Surface Water: 55 percent
+   Equatorial Temperature: 38�C (Tropical)                                 Recharging Station: Nadir
+   Surface Water: 78 percent                                               HPG Class Type: A
+   Recharging Station: None                                                Highest Native Life: Reptile
+   HPG Class Type: B                                                       Population: 3,800,000,000
+   Highest Native Life: Plant                                              Socio-Industrial Levels: B-C-C-D-A
+   Population: 1,234,000,000                                               Defending Forces: Dynasty Guards, First St. Ives Lancers
+   Socio-Industrial Levels: B-C-C-D-C                                      Landmasses (Capital City): Anderia, Beil� (Chang-an), N�nl�
+   Defending Forces: None                                                  Importance: Command, Logistical
+   Landmasses (Capital City): Chu-Li (Crescent)
+   Importance: Logistical                                               Liao Conservatory
+                                                                        of Military Arts
+Duchy RTC
+                                                                        Main Programs: BattleMech, Aerospace,
+Main Programs: Vehicle, Unarmored Infantry                                  Vehicle, Armored and Unar-
+Location: Chu-Li                                                            mored Infantry
+Local Terrain: Mountains
+Local Climate: Rainy                                                    Location: Chang-an (Beil�)
+                                                                        Local Terrain: Woodlands
+    A large increase in Maskirovka personnel on and around the RTC      Local Climate: Mild
+campus signals that the Confederation is intent on keeping an eye
+on any potential Thuggee resurgence. Although Highspire's duch-         Duchy RTC
+ess, Kali Liao, was exonerated for her "selfless service to the state"
+during the Jihad, it is doubtful that Chancellor Sun-Tzu Liao relishes  Main Programs: Vehicle,
+the idea of a repeat performance.                                           Unarmored Infantry
+
+                                                                        Location: N�nl�
+                                                                        Local Terrain: Woodlands
+                                                                        Local Climate: Rainy
+
+13
+
+
+ Old Kentucky                                                                Remshield
+
+   Star Type (Recharge Time): G3V (184 hours)                                  Star Type (Recharge Time): F9V (180 hours)
+   Position in System: 4                                                       Position in System: 2
+   Time to Jump Point: 8.53 days                                               Time to Jump Point: 11.19 days
+   Number of Satellites: 2 (Foster, Rowan)                                     Number of Satellites: None
+   Surface Gravity: 1.1                                                        Surface Gravity: 0.99
+   Atmospheric Pressure: High (Breathable)                                     Atmospheric Pressure: Standard (Breathable)
+   Equatorial Temperature: 45� C (Very Hot)                                    Equatorial Temperature: 38�C (Temperate)
+   Surface Water: 56 percent                                                   Surface Water: 40 percent
+   Recharging Station: None                                                    Recharging Station: None
+   HPG Class Type: B                                                           HPG Class Type: B
+   Highest Native Life: Mammal                                                 Highest Native Life: Reptile
+   Population: 923,000,000                                                     Population: 833,000,000
+   Socio-Industrial Levels: B-C-C-B-C                                          Socio-Industrial Levels: B-C-B-C-D
+   Defending Forces: None                                                      Defending Forces: Elements of the Fifth Confederation Re-
+   Landmasses (Capital City): Argos, Dargo (Lexington), Nugget
+   Importance: Logistical                                                           serve Cavalry
+                                                                               Landmasses (Capital City): Betty, Julia (Mineral City)), Tonya
+Duchy RTC                                                                      Importance: Logistical
+
+Main Programs: Vehicle, Unarmored Infantry                                  Duchy RTC
+Location: Nugget
+Local Terrain: Woodlands (Jungle)                                           Main Programs: Vehicle, Unarmored Infantry
+Local Climate: Mild                                                         Location: Betty
+                                                                            Local Terrain: Badlands
+    Old Kentucky RTC is the Confederation's premier jungle warfare          Local Climate: Stormy
+training facility. The Duchy will often trade platoon-sized slots with
+other districts to let their own infantry regiments gain a wider vari-
+ety of tactical options while strengthening the defense of the Con-
+federation in other locals.
+
+                                                                        14
+
+
+ Wei                                                          Yunnah
+
+   Star Type (Recharge Time): G3IV (184 hours)                  Star Type (Recharge Time): K3III (194 hours)
+   Position in System: 3                                        Position in System: 6
+   Time to Jump Point: 8.53 days                                Time to Jump Point: 4.62 days
+   Number of Satellites: 2 (Arils and Arlis)                    Number of Satellites: None
+   Surface Gravity: 1.0                                         Surface Gravity: 1.0
+   Atmospheric Pressure: Standard (Breathable)                  Atmospheric Pressure: Standard (Breathable)
+   Equatorial Temperature: 45�C (Very Hot)                      Equatorial Temperature: 43�C (Very Hot)
+   Surface Water: 76 percent                                    Surface Water: 76 percent
+   Recharging Station: Nadir                                    Recharging Station: None
+   HPG Class Type: B                                            HPG Class Type: B
+   Highest Native Life: Reptiles                                Highest Native Life: Mammal
+   Population: 1,630,000,000                                    Population: 1,100,000
+   Socio-Industrial Levels: C-D-C-F-B                           Socio-Industrial Levels: C-D-C-C-C
+   Defending Forces: None                                       Defending Forces: Elements of the Sixth Confederation
+   Landmasses (Capital City): Province (Vandannis City)
+   Importance: Logistical                                            Reserve Cavalry
+                                                                Landmasses (Capital City): Burma (Yunnah Prime)
+Duchy RTC                                                       Importance: Logistical
+
+Main Programs: Vehicle, Unarmored Infantry                   Duchy RTC
+Location: Province
+Local Terrain: Mountains                                     Main Programs: Vehicle, Unarmored Infantry
+Local Climate: Rainy                                         Location: Burma
+                                                             Local Terrain: Flatlands
+                                                             Local Climate: Windy
+
+                                                                 The Duchy has taken full advantage of Yunnah's sparse popula-
+                                                             tion, using the large swath of untouched lands nearby to train in
+                                                             large-scale combat maneuvers.
+
+                                                         15
+
+
+Sian Commonality                                                             Aldis Industries
+
+    The heart of the Capellan Confederation, the Sian Commonal-              Main Products: Behemoth Heavy Tank, Demolisher Heavy Tank,
+ity is also historically the most vulnerable administrative district in          Regulator Hovertank, Schrek PPC carrier, Zhukov Heavy Tank
+the Inner Sphere (up until the Clan Invasion, which put the heart of
+the Draconis Combine just one jump away from two Clans). Because             Location: Kingston (Bulwark
+of its proximity to outside powers, the Sian Commonality is always           Local Terrain: Heavy Urban
+heavily defended, with its home guard forces rarely leaving the re-          Local Climate: Mild
+gion (the most exception being the war to reclaim St. Ives).
+                                                                             Firmir Weaponry
+    Despite constant raids and damage, the industry in this Com-
+monality is among the strongest in the Confederation. Many com-              Main Products: BattleMech and Vehicle Lasers
+panies actively prepare for war, stockpiling supplies and spare parts        Location: Kingston (Bulwark
+to rebuild infrastructure when the dust settles. The biggest casualty        Local Terrain: Heavy Urban (Heavy Industrial Zone)
+the Jihad inflicted to this region was Buenos Aires, which remains           Local Climate: Mild
+quarantined at this time (though, curiously, no plans have been put
+in motion to move its RTC to a different location just yet).                 Hellespont Industrials
+
+Industrial Systems                                                           Main Products: UrbanMech BattleMech, Icarus and Wasp Primitive
+                                                                                 BattleMechs
+ Betelgeuse
+                                                                             Location: Kingston (Bulwark)
+   Star Type (Recharge Time): M2I (203 hours)                                Local Terrain: Heavy Urban
+   Position in System: 2                                                     Local Climate: Mild
+   Time to Jump Point: 2.86 days
+   Number of Satellites: None                                                    With the Blakists more than willing to target the production fa-
+   Surface Gravity: .95                                                      cilities themselves, Hellespont chose to diversify their locations and
+   Atmospheric Pressure: Standard (Breathable)                               reactivate their production center on Betelgeuse. Limited to Urban-
+   Equatorial Temperature: 35� C (Tropical)                                  mechs and retrotech designs, the winding down of the Jihad is hav-
+   Surface Water: 43 percent                                                 ing production of the primitive designs about to be shut down.
+   Recharging Station: Zenith
+   HPG Class Type: B                                                         Duchy RTC
+   Highest Native Life: Amphibian
+   Population: 4,225,000,000                                                 Main Programs: Aerospace Fighter, Vehicle, Unarmored Infantry
+   Socio-Industrial Levels: B-A-B-A-C                                        Location: Ecchi
+   Defending Forces: House Kamata                                            Local Terrain: Hills
+   Landmasses (Capital City): Bulwark (Bidan), Ecchi                         Local Climate: Rainy
+   Importance: Industrial, Logistical
+
+                                                                         16
+
+
+ Grand Base                                                                  Menke
+
+   Star Type (Recharge Time): G5IV (186 hours)                                 Star Type (Recharge Time): K7V (198 hours)
+   Position in System: 4                                                       Position in System: 2
+   Time to Jump Point: 7.47 days                                               Time to Jump Point: 3.70 days
+   Number of Satellites: 2 (Hightower and Capetown)                            Number of Satellites: 1 (Darbonne)
+   Surface Gravity: 1.10                                                       Surface Gravity: 1.13
+   Atmospheric Pressure: Standard (Breathable)                                 Atmospheric Pressure: Standard (Breathable)
+   Equatorial Temperature: 36�C (Tropical)                                     Equatorial Temperature: 42�C (Very Hot)
+   Surface Water: 34 percent                                                   Surface Water: 74 percent
+   Recharging Station: Zenith, Nadir                                           Recharging Station: Zenith
+   HPG Class Type: B                                                           HPG Class Type: A
+   Highest Native Life: Reptile                                                Highest Native Life: Plant
+   Population: 4,620,000,000                                                   Population: 5,613,000,000
+   Socio-Industrial Levels: A-A-C-A-C                                          Socio-Industrial Levels: A-B-C-C-C
+   Defending Forces: None                                                      Defending Forces: Third McCarron's Armored Cavalry
+   Landmasses (Capital City): Behemoth (Hudson)                                Landmasses (Capital City): Menke Prime (Archibald), Menke
+   Importance: Industrial
+                                                                                    Beta, Menke Omega.
+Earthwerks Ltd.                                                                Importance: Command, Industrial, Logistical
+
+Main Products: Archer, Cataphract, Griffin, Shadow Hawk, and                        As the home base of McCarron's Armored Cavalry, Menke
+    Stinger BattleMechs; Sherpa Armored Truck. BattleMech repair               not only boasts tight security, extensive facilities and a milita-
+    and refit facilities                                                       ristic culture, but also has the ability to coordinate Interstellar
+                                                                               campaigns should other nearby command systems fall to en-
+Location: Behemoth                                                             emy aggression.
+Local Terrain: Hills
+Local Climate: Windy                                                        Ceres Metals
+
+    Tucked away from populated areas, the Earthwerks complex of-            Main Products: Po, Heavy Tanks
+ten has double the normal security or military forces present, due to       Location: Archibald
+elements of various forces arriving on-site for rest and refit between      Local Terrain: Heavy Urban
+military operations.                                                        Local Climate: Rainy
+
+                                                                                Though the Ceres Metals facilities still manufactures the original
+                                                                            Po tank, its production has been cutting back in favor of the more
+                                                                            advanced Po II model.
+
+                                                                            Menke Armor and Armaments
+
+                                                                            Main Products: Arrow IV Artillery systems, BattleMech Armor, Mis-
+                                                                                sile, and Targeting systems
+
+                                                                            Location: Archibald
+                                                                            Local Terrain: Woodlands/Light Urban
+                                                                            Local Climate: Rainy
+
+                                                                                Menke A&A dedicates as much of their production to the Mc-
+                                                                            Carron's Armored Cavalry as requested. With the heavy fighting in
+                                                                            recent years, that has reached almost ninety percent.
+
+                                                                        17
+
+
+StarCorps Industries                                                      Ceres Metals
+
+Main Products: Emperor and Warhammer BattlMechs                           Main Products: Thunder BattleMech
+Location: Archibald/L2 point                                              Location: Imarra
+Local Terrain: Light Urban/Orbital                                        Local Terrain: Woodland/Wetlands
+Local Climate: Rainy/Not Applicable                                       Local Climate: Rainy
+
+Duchy RTC                                                                 Hellespont Industries
+
+Main Programs: Vehicle, Armored and Unarmored Infantry                    Main Products: Heavy Wheeled and Tracked APCs, Hover APC,
+Location: Menke Omega                                                         Maxim Hover Transport, Pegasus Scout Hover Tank, Scorpion
+Local Terrain: Woodlands                                                      Light Tank, and Vedette Medium Tank; Fa Shih and standard
+Local Climate: Stormy                                                         battle armor
+
+    Not just producing trained warriors for the home guards and           Location: Sylbari (Imarra)
+outside duchies, Menke's RTC also assists in training armored infan-      Local Terrain: Coastal/Heavy Urban
+try exclusively for the Armored Cavalry units.                            Local Climate: Rainy
+
+ Sian                                                                     Hellespont 'Mech Works
+
+   Star Type (Recharge Time): G0III (181 hours)                           Main Products: Assassin, Men Shen, Pillager, Raven, Sha Yu, Stinger,
+   Position in System: 2                                                      and Wasp BattleMechs.
+   Time to Jump Point: 10.43 days
+   Number of Satellites: 3 (Fu Hsi, N�wa, Shennong)                       Location: Sylbari (Imarra)/L2 point
+   Surface Gravity: 1.00                                                  Local Terrain: Coastal/Heavy Urban/Orbital
+   Atmospheric Pressure: Standard (Breathable)                            Local Climate: Rainy/Not Applicable
+   Equatorial Temperature: 30�C (Temperate-Tropical)
+   Surface Water: 70 percent                                                  During the First attack on Sian in 3070, portions of the Word of
+   Highest Native Life: Plant                                             Blake battled the corporate aerospace defense force, succeeding in
+   Recharging Station: Zenith and Nadir                                   damaging the production facilities for several years.
+   HPG Class Type: A
+   Population (3076): 7,243,000,000
+   Socio-Industrial Levels: A-A-C-A-C
+   Defending Forces: First Capellan Defense Force, Fifth McCar-
+
+        ron's Armored Cavalry
+   Landmasses (Capital City): Imarra, Liaoning, South Home,
+
+        Wuhan (Zi-jin Cheng)
+   Importance: Command, Industrial, Logistical
+
+        Other than a few ruins left deliberately as a memorial to
+   those lost in the Blakist attacks, the rest of the Confederation
+   capital is completely rebuilt. Plans seem to be underway to
+   prevent any new surprise attacks like the bombardment of
+   Forbidden City or the smuggling of troops during the second
+   assault of Sian in 3074. While details are sketchy, we believe
+   this may include placement of advanced remote sensors all
+   over the planet and a rudimentary SDS system based off of
+   sub-capital weapons.
+
+                                                                      18
+
+
+                        Saroyan Special                                  Strategic Systems
+                        Production
+                                                                          Altorra
+                               Main Products: Heavy Strike Fighter,
+                               Transgressor Aerospace Fighter               Star Type (Recharge Time): G3V (184 hours)
+                               Location: Imarra                             Position in System: 4
+                               Local Terrain: Badlands                      Time to Jump Point: 8.53 days
+                               Local Climate: Windy                         Number of Satellites: 1 (Delilah)
+                                                                            Surface Gravity: 0.83
+Sian Center                                                                 Atmospheric Pressure: Thin (Breathable)
+for Martial                                                                 Equatorial Temperature: 39�C (Tropical)
+Disciplines                                                                 Surface Water: 76 percent
+                                                                            Recharging Station: None
+Main Programs: BattleMech,                                                  HPG Class Type: B
+    Aerospace, DropShip,                                                    Highest Native Life: Mammals
+    JumpShip, Vehicles, Armored                                             Population: 1,011,000,000
+    and Unarmored Infantry                                                  Socio-Industrial Levels: C-C-C-D-C
+                                                                            Defending Forces: Renshield's Dragoons
+Location: Wuhan                                                             Landmasses (Capital City): Costello (Tara)
+Local Terrain: Light Urban                                                  Importance: Logistical
+Local Climate: Mild
+                                                                         Duchy RTC
+                       Sian
+                       University                                        Main Programs: Aerospace, Vehicle, Unarmored Infantry
+                                                                         Location: Costello
+                              Main Programs: Officer                     Local Terrain: Woodlands
+                              Location: Liaoning                         Local Climate: Windy
+                              Local Terrain: Coastal/Wetlands
+                              Local Climate: Rainy                        Harloc
+
+Duchy RTC                                                                   Star Type (Recharge Time): F0V (171 hours)
+                                                                            Position in System: 5
+Main Programs: Vehicle, Unarmored Infantry                                  Time to Jump Point: 21.94 days
+Location: Guangxi (Wuhan)                                                   Number of Satellites: None
+Local Terrain: Coastal/Wetlands                                             Surface Gravity: 0.96
+Local Climate: Windy                                                        Atmospheric Pressure: Thin (Breathable)
+                                                                            Equatorial Temperature: 30� C (Tropical)
+                                                                            Surface Water: 65 percent
+                                                                            Recharging Station: None
+                                                                            HPG Class Type: B
+                                                                            Highest Native Life: Mammal
+                                                                            Population: 731,200,000
+                                                                            Socio-Industrial Levels: C-C-C-C-D
+                                                                            Defending Forces: None
+                                                                            Landmasses (Capital City): Dupree (Harloc Prime)
+                                                                            Importance: Logistical
+
+                                                                                 The prevalence of many deadly predators on Harloc's sole
+                                                                            continent has led the inhabitants to develop a very martial so-
+                                                                            ciety, making this a prime location for a RTC.
+
+                                                                     19
+
+
+Duchy RTC                                                             Housekarle
+
+Main Programs: BattleMech, Vehicle, Unarmored Infantry                  Star Type (Recharge Time): G6V (187 hours)
+Location: Dupree                                                        Position in System: 3
+Local Terrain: Badlands                                                 Time to Jump Point: 7.01 days
+Local Climate: Snowy                                                    Number of Satellites: 1 (Royal)
+                                                                        Surface Gravity: 1.00
+    The Harloc RTC is credited with producing the Harloc Raiders        Atmospheric Pressure: Standard (Breathable)
+regiment, and takes much pride in that fact. Top-rated cadets often     Equatorial Temperature: 38�C (Tropical)
+attempt to use their grades and connections to wrangle an assign-       Surface Water: 64 percent
+ment to that once-native command.                                       Recharging Station: Nadir
+                                                                        HPG Class Type: B
+ Holloway                                                               Highest Native Life: Mammal
+                                                                        Population: 1,980,000,000
+   Star Type (Recharge Time): G2V (183 hours)                           Socio-Industrial Levels: B-C-B-C-C
+   Position in System: 5                                                Defending Forces: None
+   Time to Jump Point: 9.12 days                                        Landmasses (Capital City): Hastings (Godwinson), Stanford
+   Number of Satellites: 2 (Jolly and Martin)                           Importance: Logistical
+   Surface Gravity: 1.00
+   Atmospheric Pressure: Standard (Breathable)                       Duchy RTC
+   Equatorial Temperature: 35�C (Tropical)
+   Surface Water: 59 percent                                         Main Programs: Vehicle, Unarmored Infantry
+   Recharging Station: None                                          Location: Standford
+   HPG Class Type: B                                                 Local Terrain: Flatlands
+   Highest Native Life: Amphibian                                    Local Climate: Windy
+   Population: 1,330,600,000
+   Socio-Industrial Levels: C-C-C-C-C
+   Defending Forces: Elements of the Second Capellan Defense
+
+        Force
+   Landmasses (Capital City): Bethesda, Flushing (Belmont),
+
+        Morristown
+   Importance: Logistical
+
+Duchy RTC
+
+Main Programs: Vehicle, Unarmored Infantry
+Location: Morristown
+Local Terrain: Wetlands
+Local Climate: Stormy
+
+                                            20
+
+
+ Krin                                                      Shiba
+
+   Star Type (Recharge Time): K2V (193 hours)                Star Type (Recharge Time): K9V (200 hours)
+   Position in System: 4                                     Position in System: 5
+   Time to Jump Point: 4.85 days                             Time to Jump Point: 3.31 days
+   Number of Satellites: None                                Number of Satellites: 1 (Amity)
+   Surface Gravity: 1.07                                     Surface Gravity: 1.09
+   Atmospheric Pressure: Standard (Breathable)               Atmospheric Pressure: Standard (Breathable)
+   Equatorial Temperature: 28�C (Temperate-Tropical)         Equatorial Temperature: 35�C (Tropical)
+   Surface Water: 52 percent                                 Surface Water: 52 percent
+   Recharging Station: Zenith                                Recharging Station: Zenith
+   HPG Class Type: B                                         HPG Class Type: B
+   Highest Native Life: Amphibian                            Highest Native Life: Reptile
+   Population: 2,272,000,000                                 Population: 2,000,600,000
+   Socio-Industrial Levels: B-B-C-C-C                        Socio-Industrial Levels: C-C-B-C-C
+   Defending Forces: None                                    Defending Forces: Syn's Hussars
+   Landmasses (Capital City): Auburn (Pole), Fairfax         Landmasses (Capital City): Abbey (Montauk), Abbot
+   Importance: Logistical                                    Importance: Logistical
+
+Duchy RTC                                                 Duchy RTC
+
+Main Programs: Vehicle, Unarmored Infantry                Main Programs: Vehicle, Unarmored Infantry
+Location: Fairfax                                         Location: Abbot
+Local Terrain: Mountains                                  Local Terrain: Flatlands
+Local Climate: Snowy                                      Local Climate: Windy
+
+                                                      21
+
+
+St. Ives Commonality                                                      The first to settle Indicass, Ceres Metals have invested a lot into
+                                                                      ensuring its people are comfortable on the otherwise desert planet,
+    The fires of the Jihad came first to St. Ives Commonality in the  going so far as creating a lush forest around the capital, known as
+form of Duke Hasek's SOVEREIGN JUSTICE, and later in the Word of      the "Black Forest"
+Blake's repeated raids and assaults on its key worlds. The twin wars
+damaged the Commonality, with St. Ives itself suffering from several  Duchy RTC
+full-scale assaults.
+                                                                      Main Programs: BattleMech, Vehicle, Unarmored Infantry
+    It is easy to see why the St Ives Commonality would be such a     Location: Indicass
+contested area. Its high concentration of highly developed worlds     Local Terrain: Badlands
+and heavy military industry offers a tremendous boon to any realm     Local Climate: Windy
+that claims them--provided the fighting hasn't destroyed these vi-
+tal assets in the bargain. This Commonality's Duchy Regional Train-       The Indicass RTC maintains a sizable presence in the planet's out-
+ing Centers are also among the most advanced in the Confedera-        lands, where its cadets train for action in inhospitable environments.
+tion, with all four churning out MechWarriors for their home guard
+forces as well as conventional soldiers.                               St. Ives
+
+Industrial Systems                                                       Star Type (Recharge Time): G8V (189 hours)
+                                                                         Position in System: 3
+ Indicass                                                                Time to Jump Point: 6.19 days
+                                                                         Number of Satellites: 1 (Cochrane)
+   Star Type (Recharge Time): A7V (168 hours)                            Surface Gravity: 1.01
+   Position in System: 1                                                 Atmospheric Pressure: Standard (Breathable)
+   Time to Jump Point: 27.98 days                                        Equatorial Temperature: 34�C (Tropical)
+   Number of Moons: None                                                 Surface Water: 67 percent
+   Surface Gravity: 1.0                                                  Highest Native Life: Plant
+   Atmospheric Pressure: High (Breathable)                               Recharging Station: Zenith and Nadir
+   Equatorial Temperature: 56� C (Arid/Very Hot)                         HPG Class Type: A
+   Surface Water: 22 percent                                             Population: 5,258,000,000
+   Recharging Station: None                                              Socio-Industrial Levels: A-A-B-A-C
+   HPG Class Type: B                                                     Defending Forces: Second St. Ives Lancers, St. Ives Academy
+   Highest Native Life: Microbes
+   Population: 28,520,000                                                     of Martial Sciences Training Group.
+   Socio-Industrial Levels: B-B-A-B-D                                    Landmasses (Capital City): Liaoning (Tian-tan), `Zona
+   Defending Forces: None                                                Importance: Command, Industrial, Logistical
+   Landmasses (Capital City): Indicass (Xin Singapore)
+   Importance: Industrial, Logistical                                         With much of its industry built in underground caverns,
+                                                                         only small portions of the command centers and factory com-
+        Only two things keep Indicass populated: its vast reserves       plexes on St. Ives were exposed to the Word of Blake onslaught.
+   of raw materials surrounding the sole body of water that com-         This helped spare much of the production lines, though the
+   panies use to produce war goods, and a military training facil-       determined Blakist invaders still left their mark.
+   ity to protect the system.
+                                                                      Ceres Metals
+Ceres Metals
+                                                                      Main Products: Blackjack, Phoenix Hawk ; Po II Heavy Tank
+Main Products: Galleon Tank, Heavy Hover APC, Hetzer Wheeled          Location: `Zona
+    Assault Gun, Swift Wind Scout Car, Wheeled APC                    Local Terrain: Mountains
+                                                                      Local Climate: Windy
+Location: Xin Singapore (Indicass)
+Local Terrain: Heavy Urban
+Local Climate: Mild
+
+22
+
+
+Hildco Interplanetary                                             Texlos
+
+Main Products: Victor, and Pillager BattleMechs                     Star Type (Recharge Time): K8V (199 hours)
+Location: Tain-tan (Liaoning)                                       Position in System: 6
+Local Terrain: Heavy Urban (Heavy Industrial Zone)                  Time to Jump Point: 3.47 days
+Local Climate: Mild                                                 Number of Satellites: 3 (Maxia, Alicia, and Rose)
+                                                                    Surface Gravity: 0.99
+Mujika Aerospace                                                    Atmospheric Pressure: Standard (Breathable)
+Technologies                                                        Equatorial Temperature: 30�C (Temperate-Tropical)
+                                                                    Surface Water: 45 percent
+Main Products: Thrush Aerospace Fighter; Guardian, `Mechbuster,     Recharging Station: Zenith
+    and Crane Conventional Fighters; Boomerang Spotter Plane,       HPG Class Type: B
+    Bullet Suicide Drone.                                           Highest Native Life: Amphibian
+                                                                    Population: 5,520,000,000
+Location: `Zona                                                     Socio-Industrial Levels: A-B-B-B-B
+Local Terrain: Flatlands                                            Defending Forces: None
+Local Climate: Windy                                                Landmasses (Capital City): Livius (Valencia), Titus
+                                                                    Importance: Industrial
+Tengo Aerospace
+                                                                 Hildco Interplanetary
+Main Products: Cheetah, Lightning
+    Aerospace fighters.                                          Main Products: Lightning Aerospace Fighters
+                                                                 Location: Titus
+Location: Tain-tan (Liaoning)                                    Local Terrain: Flatlands/Woodlands
+Local Terrain: Light Urban                                       Local Climate: Rainy
+Local Climate: Mild
+                                                                 Kajuka Aerospace Division
+StarCorps
+                                                                 Main Products: BattleMech and Aerospace grade lasers
+Main Products: Avatar, Black Hawk-KU,                            Location: Valencia (Livius)
+    and Sunder OmniMechs, Longbow                                Local Terrain: Light Urban/Flatlands
+    and Emperor BattleMechs                                      Local Climate: Rainy
+
+Location: Liaoning
+Local Terrain: Mountains
+Local Climate: Windy
+
+St. Ives Academy
+of Martial Sciences
+
+Main Programs: BattleMech,
+    Aerospace, Armor, Armored and
+    Unarmored Infantry, Officer
+
+Location: Liaoning
+Local Terrain: Woodlands
+Local Climate: Mild
+
+Duchy RTC
+
+Main Programs: BattleMech, Vehicle,
+    Unarmored Infantry
+
+Location: `Zona
+Local Terrain: Hills
+Local Climate: Rainy
+
+                                                                 23
+
+
+Texlos Miltronics                                                 Duchy RTC
+
+Main Products: Communications and targeting and tracking systems  Main Programs: BattleMech, Aerospace, Vehicle, Unarmored In-
+Location: Valencia (Livius)                                           fantry
+Local Terrain: Heavy Urban (Heavy Industrial Zone)
+Local Climate: Rainy                                              Location: Warlock
+                                                                  Local Terrain: Mountains
+ Warlock                                                          Local Climate: Snowy
+
+   Star Type (Recharge Time): F9IV (180 hours)                        Tucked into the snowy mountains far from the capital city, War-
+   Position in System: 3                                          lock's RTC is the Confederation's premier facility for cold-weather,
+   Time to Jump Point: 11.19 days                                 high-altitude training. Graduates of these programs are well versed
+   Number of Satellites: 1 (Blackguard)                           in combat conditions where thin air, snow, ice, and sub-freezing
+   Surface Gravity: 1.03                                          temperatures are the norm.
+   Atmospheric Pressure: Thin (Breathable)
+   Equatorial Temperature: 5�C (Arctic)                           Strategic Systems
+   Surface Water: 12 percent
+   Recharging Station: Zenith and Nadir                            Denbar
+   HPG Class Type: B
+   Highest Native Life: Plant                                        Star Type (Recharge Time): M2IV (203 hours)
+   Population: 5,451,800,000                                         Position in System: 8
+   Socio-Industrial Levels: A-A-C-A-D                                Time to Jump Point: 2.86 days
+   Defending Forces: None                                            Number of Satellites: 1 (Kenilworth)
+   Landmasses (Capital City): Warlock (Solitude)                     Surface Gravity: 0.98
+   Importance: Industrial                                            Atmospheric Pressure: Standard (Breathable)
+                                                                     Equatorial Temperature: 32�C (Temperate-Tropical)
+Ceres Metals                                                         Surface Water: 67 percent
+                                                                     Recharging Station: None
+Main Products: Blackjack OmniMech, Cossack, Helios, Ostroc and       HPG Class Type: B
+    Marauder BattleMechs; Minion Hovertank, Morningstar Com-         Highest Native Life: Plant
+    mand Vehicle                                                     Population: 1,432,000,000
+                                                                     Socio-Industrial Levels: C-D-C-D-C
+Location: Solitude (Warlock)                                         Defending Forces: None
+Local Terrain: Heavy Urban (Heavy Industrial Zone)                   Landmasses (Capital City): Bellhaven, Lothian (Barns)
+Local Climate: Snowy                                                 Importance: Logistical
+
+                                                                  Duchy RTC
+
+                                                                  Main Programs: BattleMech, Vehicle, Unarmored Infantry
+                                                                  Location: Pictish (Bellhaven)
+                                                                  Local Terrain: Light Urban
+                                                                  Local Climate: Mild
+
+                                                                  24
+
+
+Victoria                                                                   Earthwerks Limited
+Commonality
+                                                                           Main Products: Flea BattleMech
+    Only a few systems in the Victoria Commonality felt the Jihad          Location: Victoria
+directly. Indeed, the most devastating impact of the conflict could        Local Terrain: Mountains
+well have been the betrayal of the Olsen's Rangers mercenary com-          Local Climate: Snowy
+mand, whose sudden treachery and departure nearly destroyed the
+Shengli Arms facilities on Victoria itself in 3068. Though this region is  Shengli Arms
+the least developed out of all the Commonalities, the progress made
+in the past decade has been impressive; many industries now capi-          Main Products: Duan Gung, Jinggau, Lao
+talize on the increased trade through this area and the neighboring            Hu and BattleMechs
+Magistracy of Canopus.
+                                                                           Location: Pictish (Victoria)
+    Because it lacks much in the way of industry, the Victoria Com-        Local Terrain: Mountains
+monality's borders are perhaps the least protected in the Confedera-       Local Climate: Snowy
+tion. This does not make them an easy target though; any potential
+campaign against this region is likely to face resistance from nearby      Trellis Electronics
+Magistracy troops rushing in to assist their Capellan allies.
+                                                                           Main Products: Communications and targeting and tracking sys-
+Industrial Systems                                                             tems
+
+ Victoria                                                                  Location: Trellis (Victoria)
+                                                                           Local Terrain: Light Urban
+   Star Type (Recharge Time): K7IV (198 hours)                             Local Climate: Snowy
+   Position in System: 2
+   Time to Jump Point: 3.70 days                                           Victoria Academy of
+   Number of Satellites: 4 (Jocelyn, Jennifer, Astrid, Lissete)            Arms and Technology
+   Surface Gravity: 1.00
+   Atmospheric Pressure: Thin (Breathable)                                 Main Programs: BattleMech,
+   Equatorial Temperature: 2�C (Boreal)                                        Aerospace, Vehicle
+   Surface Water: 9 percent
+   Recharging Station: Zenith                                              Location: Trellis (Victoria)
+   HPG Class Type: B                                                       Local Terrain: Light Urban
+   Highest Native Life: Plants                                             Local Climate: Snowy
+   Population: 2,112,000,000
+   Socio-Industrial Levels: A-A-C-B-D                                          Victoria is probably the
+   Defending Forces: Prefectorate Guard, Lethal Injection                  only major military academy
+   Landmasses (Capital City): Victoria (Barns)                             to have more technicians en-
+   Importance: Command, Industrial, Logistical                             rolled than those in combat
+                                                                           disciplines.
+        Given the planet's cold and often-violent weather patterns,
+   most of Victoria's population lives underground in vast domes           Duchy RTC
+   and caverns.
+                                                                           Main Programs: Vehicle, Unarmored Infantry
+                                                                           Location: Victoria
+                                                                           Local Terrain: Badlands
+                                                                           Local Climate: Stormy
+
+25
+
+
+Strategic Systems                                  Duchy RTC
+
+ Decatur                                           Main Programs: Vehicle, Unarmored Infantry
+                                                   Location: Broad
+   Star Type (Recharge Time): G5V (186 hours)      Local Terrain: Coastal/Wetlands
+   Position in System: 4                           Local Climate: Rainy
+   Time to Jump Point: 7.47 days
+   Number of Satellites: None                          Drozan's RTC boasts excellent training programs for jump and
+   Surface Gravity: 0.95                           motorized infantry; it also turns out cadets who excel in underwater
+   Atmospheric Pressure: Standard (Breathable)     operations thanks to a well-funded combat SCUBA program.
+   Equatorial Temperature: 36� C (Tropical)
+   Surface Water: 80 percent                        Egress
+   Recharging Station: Nadir
+   HPG Class Type: B                                  Star Type (Recharge Time): G3V (184 hours)
+   Highest Native Life: Reptiles                      Position in System: 5
+   Population: 1,420,000,000                          Time to Jump Point: 8.53 days
+   Socio-Industrial Levels: C-C-C-C-B                 Number of Satellites: None
+   Defending Forces: None                             Surface Gravity: 1.0
+   Landmasses (Capital City): Decatur (Macon)         Atmospheric Pressure: High (Breathable)
+   Importance: Logistical                             Equatorial Temperature: 35� C (Temperate-Tropical)
+                                                      Surface Water: 41 percent
+Duchy RTC                                             Recharging Station: None
+                                                      HPG Class Type: B
+Main Programs: Vehicle, Unarmored Infantry            Highest Native Life: Avian
+Location: Dectaur                                     Population: 2,835,000,000
+Local Terrain: Flatlands                              Socio-Industrial Levels: C-C-C-D-D
+Local Climate: Mild                                   Defending Forces: None
+                                                      Landmasses (Capital City): Bowie (Smith), Hilt
+ Drozan                                               Importance: Logistical
+
+   Star Type (Recharge Time): F2V (173 hours)      Duchy RTC
+   Position in System: 5
+   Time to Jump Point: 18.75 days                  Main Programs: Vehicle, Unarmored Infantry
+   Number of Satellites: 0                         Location: Bowie
+   Surface Gravity: 0.96                           Local Terrain: Woodlands
+   Atmospheric Pressure: Standard (Breathable)     Local Climate: Rainy
+   Equatorial Temperature: 29�C (Temperate)
+   Surface Water: 71 percent
+   Recharging Station: Zenith and Nadir
+   HPG Class Type: A
+   Highest Native Life: Mammals
+   Population: 6,240,000,000
+   Socio-Industrial Levels: C- D-C-C-A
+   Defending Forces: None
+   Landmasses (Capital City): Broad, Walton (Rid)
+   Importance: Logistical
+
+                                                   26
+
+
+ Rollis                                                                    Sax
+
+   Star Type (Recharge Time): F3V (174 hours)                                Star Type (Recharge Time): F5V (176 hours)
+   Position in System: 2                                                     Position in System: 2
+   Time to Jump Point: 17.36 days                                            Time to Jump Point: 14.94 days
+   Number of Satellites: 1 (Rory)                                            Number of Satellites: None
+   Surface Gravity: 1.02                                                     Surface Gravity: 0.90
+   Atmospheric Pressure: Thin (Breathable)                                   Atmospheric Pressure: Thin (Breathable)
+   Equatorial Temperature: 32�C (Temperate-Tropical)                         Equatorial Temperature: 32� C (Temperate-Tropical)
+   Surface Water: 56 percent                                                 Surface Water: 85 percent
+   Recharging Station: None                                                  Recharging Station: Zenith and Nadir
+   HPG Class Type: B                                                         HPG Class Type: B
+   Highest Native Life: Plant                                                Highest Native Life: Microbes
+   Population: 92,000,000                                                    Population: 1,691,200,000
+   Socio-Industrial Levels: D-D-D-F-C                                        Socio-Industrial Levels: C-C-D-C-D
+   Defending Forces: Elements of Kingston's Rangers                          Defending Forces: None
+   Landmasses (Capital City): Como (New Harmon), Spruce,                     Landmasses (Capital City): Sax (Alicante)
+                                                                             Importance: Logistical
+        Wright
+   Importance: Logistical                                                 Duchy RTC
+
+Rollis Repair center                                                      Main Programs: Vehicle, Unarmored Infantry
+                                                                          Location: Sax
+Main Function: DropShip repair and refit facilities                       Local Terrain: Badlands
+Location: L1 Point                                                        Local Climate: Snowy
+Local Terrain: Orbital
+Local Climate: Not Applicable                                              Turin
+
+Duchy RTC                                                                    Star Type (Recharge Time): G2V (183 hours)
+                                                                             Position in System: 5
+Main Programs: Vehicle, Unarmored Infantry                                   Time to Jump Point: 9.12 days
+Location: Wright                                                             Number of Satellites: 1 (Shroud)
+Local Terrain: Woodlands                                                     Surface Gravity: 1.02
+Local Climate: Windy                                                         Atmospheric Pressure: Standard (Breathable)
+                                                                             Equatorial Temperature: 32�C (Arid-Temperate)
+    Rollis' sparse population has left its Regional Training Center free     Surface Water: 23 percent
+to use the planet's large swaths of undeveloped land to train in vari-       Recharging Station: Zenith
+ous large-scale combat exercises.                                            HPG Class Type: B
+                                                                             Highest Native Life: Reptile
+                                                                             Population: 3,996,000,000
+                                                                             Socio-Industrial Levels: C-D-C-D-A
+                                                                             Defending Forces: None
+                                                                             Landmasses (Capital City): Turin (Porter)
+                                                                             Importance: Logistical
+
+27
+
+
+Duchy RTC                                                                Hsien
+
+Main Programs: Vehicle, Unarmored Infantry                               Star Type (Recharge Time): G0V (181 hours)
+Location: Turin                                                          Position in System: 1
+Local Terrain: Mountains                                                 Time to Jump Point: 10.43 days
+Local Climate: Windy                                                     Number of Moons: 1 (Lin)
+                                                                         Surface Gravity: 0.74
+    The Turin RTC specializes in jump infantry training, and is consid-  Atmospheric Pressure: Standard (Breathable)
+ered one of the Confederation's best.                                    Equatorial Temperature: 48� C (Very Hot)
+                                                                         Surface Water: 54 percent
+ Zanzibar                                                                Recharging Station: Zenith
+                                                                         HPG Class Type: B
+   Star Type (Recharge Time): G2V (183 hours)                            Highest Native Life: Reptiles
+   Position in System: 3                                                 Population: 3,580,000,000
+   Time to Jump Point: 9.12 days                                         Socio-Industrial Levels: B-B-C-B-C
+   Number of Satellites: 1 (Pemba)                                       Defending Forces: Fourth McCarron's Armored Cavalry,
+   Surface Gravity: 1.00
+   Atmospheric Pressure: Standard (Breathable)                               Fourth Tau Ceti Rangers
+   Equatorial Temperature: 38�C (Arid-Tropical)                          Landmasses (Capital City): Chengu (Zhi-Chiang), Montong,
+   Surface Water: 44 percent
+   Recharging Station: Zenith                                                Dendeez
+   HPG Class Type: B                                                     Importance: Command
+   Highest Native Life: Mammal
+   Population: 2,763,000,000                                                 The most recent fighting on Hsien was a three-way cam-
+   Socio-Industrial Levels: B-B-C-C-C                                    paign between our Coalition, the Word of Blake's militia, and
+   Defending Forces: Elements of Kingston's Rangers                      Capellan troops. Though a tentative cease-fire now exists since
+   Landmasses (Capital City): Khani, Stone (Wete)                        the Word's defeat, we have unconfirmed rumors of low level
+   Importance: Logistical                                                sparring between our forces and the Fourth MAC.
+
+Duchy RTC                                                                Liberty
+
+Main Programs: Vehicle, Unarmored Infantry                               Star Type (Recharge Time): K0V (191 hours)
+Location: Khani                                                          Position in System: 5
+Local Terrain: Coastal                                                   Time to Jump Point: 5.48 days
+Local Climate: Rainy                                                     Number of Satellites: None
+                                                                         Surface Gravity: .84
+Disputed Systems                                                         Atmospheric Pressure: Standard (Breathable)
+                                                                         Equatorial Temperature: 34� C (Warm-Temperate)
+    In their push to reclaim the Confederation's lost systems, CCAF      Surface Water: 87 percent
+forces have come into contact with Coalition troops in a number of       Recharging Station: Zenith
+systems. In every instance, the Confederation warriors assumed a         HPG Class Type: B
+hostile stance, often coming to blows with ours, even in those cases     Highest Native Life: Reptile
+where allied units had come to save the beleaguered CCAF. The Con-       Population: 85,000,000
+federation's willingness to employ WMDs prompted our withdrawal          Socio-Industrial Levels: B-B-C-B-C
+from some worlds, but currently, two remain heavily contested, with      Defending Forces: House Imarra
+our forces and theirs still engaged in a tense standoff.                 Landmasses (Capital City): Chone, Dendez, Klieksa (Dronane)
+                                                                         Importance: Command
+
+                                                                             Positioned deep inside the former Protectorate, this system
+                                                                         bears heavy scars on its numerous small islands. Should full
+                                                                         combat break out between our Coalition and the Confedera-
+                                                                         tion, this system will be a key battle site, as the veteran Warrior
+                                                                         House Imarra can use it as a jump-off point to numerous key
+                                                                         positions we now hold deep within the liberated Protectorate.
+
+28
+
+
+Speculation:                                                              StarCorps
+Upcoming
+Projects                                                                      The massive military-industrial corporation has so far dodged
+                                                                          many of our attempts to delve into their new projects, especially in the
+    Having suffered massive statewide infrastructure dam-                 already hard-to-penetrate Confederation, but observations of what
+age during the Jihad, the Confederation has tried to make                 we theorize is a StarCorps prototype operating on Westerhand illus-
+the best of a bad situation. In additional to replacing dam-              trates that their ability to construct the most cutting-edge technol-
+aged military production lines with more advanced equip-                  ogy has not been impeded. The so-called "Lich" Warhammer variant--
+ment, some companies have also been reevaluating their                    once a custom model intended for the Westerhand 'Mech games--is
+production lines to determine possible substitutions for                  reportedly heading to full-scale production, thanks to some technical
+their lesser-selling designs.                                             refinements and an unexpected spike in popular demand.
+
+    Many companies are also taking advantage of the in-                   Shengli Arms
+creased cooperation and trade between the Confederation
+and the Magistracy of Canopus. Companies that would oth-                      With rebuilding still ongoing, Shengli is currently having its
+erwise be breaking even by selling only to the Confederation              R&D division working overtime, most likely in preparation of a new
+are now finding profit in supplying the Canopians with high               designs, and a new lightweight design as been spotted being field
+technology, reaping the benefits of the nearly non-existent               tested in the past month. Though still in the early stages recent arriv-
+tariffs between realms. Others are importing resources at                 als of procurement officers seem to indicate the new design is being
+reduced fare from the Periphery state, lowering production                fast tracked and could see full production within the next year or two.
+costs for their products. There have even been rumors of a
+trade pact forming with the Duchy of Andurien                             Tengo Aerospace
+
+    The following are projects we believe the Confederation                   Tengo's dominance of the Confederations light aerospace pro-
+is to create new manufacturing capabilities or expand exist-              duction has continued, with the increased need for swift intercep-
+ing ones.                                                                 tors to take on possible Blakist (or Coalition) raiders. In addition to
+                                                                          upgrading their lines to carry the most advanced equipment, plans
+Ceres Metals                                                              for a new state-of-the-art light aerospace fighter are rumored to be
+                                                                          in the works. Nothing has been confirmed, however, and it could be
+    By far the largest producer of military equipment within the Ca-      deliberate hearsay designed to raise investor capital.
+pellan Confederation, Ceres Metals unabashedly intends to remain
+House Liao's dominant contractor. The company has begun testing
+new components, vehicles, aerospace fighters, and BattleMechs at
+various testing sites across the Confederation. However, Ceres' older
+factory sites have already been expanded to their maximum poten-
+tial, so any all-new production may fall to the newer facilities on War-
+lock and Menke.
+
+    With increased emphasis on conventional vehicles and battle
+armor to fill in for horrendous 'Mech losses throughout the Jihd,
+Ceres is also adding greater focus to its already impressive battle ar-
+mor lines. Both Ying Longs and Fa Shih are being tested with proto-
+type equipment, including Clan-level technologies (likely obtained
+through trade with the Diamond Sharks) as a prelude to the next
+generation in armored infantry hardware.
+
+Hellespont Industries
+
+    Hellespont has been testing a wide variety of new BattleM-
+ech prototypes in recent years. Our initial reports suggested most
+were simple variant designs, such as a modified Raven prototype,
+but recent months have spotted several other unidentified chasses
+as well. Electronic surveillance cannot penetrate the outer shell of
+these new units, suggesting the use of more stealth armor technol-
+ogy--if not to confound surveillance, than as an actual design spec.
+
+29
+
+
+Lack of Progress                                     Quikscell
+
+    "While logical and beneficial to us at the           One of the largest conventional vehicle manufacturing companies in the Confederation
+time, the movement of the interplanetary drive       (and the one with the most questionable reputation), it seemed that the Liao branch of
+assembly system to Necromo has proven to be          Quikscell would find itself out of orders despite its increased quality of its products in recent
+the death-knell of our foreseeable WarShip pro-      years. But as the Jihad raged, the company found itself swarmed by desperate buyers, eager
+duction capability."                                 to snatch up any sort of military equipment they could get. Profits soared, and local CEO
+                                                     Dieter Brasche reinvested them to rebuild and upgrade their facilities to finally produce
+    The latest survey of Necromo has given us the    quality (if relatively low-tech) products. Combined with the constant need to rebuild, this
+same analysis as the last several: there is nothing  "contribution to the war effort" prompted the Strategios to reward Quikscell's results with a
+left to salvage within the system. The advanced      near guarantee of future contracts for the foreseeable future.
+interplanetary drive assembly yard, originally
+located within our orbital complex over Capella,         The one catch, however, is that the CCAF wants more than older technology in the con-
+was moved there in 3068 to facilitate faster con-    ventional vehicles they are increasingly coming to rely on. This may force Quikscell to actu-
+struction of the Confederation's WarShip fleet.      ally perform a thorough round of R&D before they sell the Confederation their next batch
+                                                     of vehicles.
+    Those factories are now completely de-
+stroyed.                                             Other Corporations
+
+    Despite having the assembly line on Capel-           The major corporations of the Confederation are not the only ones who have been try-
+la for years, the Word of Blake-enforced secrecy     ing to advance their product lines. With the number of available personnel being an issue
+of the systems' designs kept critical aspects of     in the coming years, House Liao has shifted to a "quality over quantity" approach, upgrad-
+how, exactly, they work from our engineering         ing low-cost but quickly assembled combat units to more advanced (and therefore, more
+teams, and left us with little reliable chance to    expensive) models. A prime example of this is the Ceres Metals Po II Heavy tank, which first
+duplicate the manufacturing equipment and            deployed in 3077. Once an inexpensive, and swiftly produced tank for large formations,
+the exact processes that made these compo-           the new version has transformed to a model more than twice the cost with state-of-the-art
+nents so vital.                                      weapons and internals. With every unit now a precious commodity, no expense is being
+                                                     spared to preserve and optimize the CCAF's fighting ability.
+    We can easily explain this as yet another
+strike against the state by the Blakist turncoats,       Rashpur-Owens' failure to rebuild its lost interplanetary drive construction facility for
+even as their strength quickly fades within our      WarShip construction has instead made the company focus on creating Confederation-
+realm. And we could possible allude to sabo-         centric Pocket WarShip concepts, with a promising Lung Wang prototype being tested
+tage and outside interference to buy time, in        near the liberated Protectorate border. No matter the results of the DropShip's testing,
+the hopes that our engineers can make some           Rashpur-Owens' new line of sub-capital lasers are proving a success, and they seem to
+headway into cracking the processes from what        be producing them for use not only in DropShips, but also as part of the "light SDS net-
+little we have learned. But in the end, all the      work" that began construction on Capella (and which we expect to come online within a
+blame in the world won't mask the truth that         decade or two).
+we cannot build effective WarShips at this time.
+                                                         If the concept of stealth armor during the conquest of the St. Ives conflict was not
+    In the meantime, our yards can continue          proven enough, the Jihad ensured the technology its place within Capellan military
+their constant overhaul and repair work for the      doctrine. With the heavy use of advanced electronics such as Artemis, and prolific de-
+few remaining vessels in the Confederation           ployment of C3, the so-called "shadow lances" have become a critical component to the
+Navy--as well as the many state-registered           Confederation's defense. A vast number of new BattleMech designs and variants have
+JumpShips that exist in dire need of work. There     emerged that use stealth armor, and as we speak, Capellan manufacturers are racing to
+will be no shortage of need for either of those      put an experimental vehicular version into widespread use for conventional vehicle forc-
+critical assets in the years to come.                es and aerospace fighters.
+
+      --Internal Rashpur-Ownens memo, 18 No-
+vember 3079.
+
+                                                     30
+
+
+         Rules                                                             Annex
+
+    The following section is designed to assist both players and             Number of Satellites
+gamemasters with guidelines and reference tables for using Objec-
+tives to create games and/or campaign based on the target systems,                This line indicates how many natural satellites (moons) the tar-
+factories, or cities described herein. The following rules primarily rely    get world has (and their names, if applicable). Many orbital facili-
+on the players' understanding of the core game rules found in Total          ties may be found in the LaGrange Points (regions where the gravi-
+Warfare (TW) and Tactical Operations (TO), but additional references         tational forces between the planet and its moon or moons cancel
+may be made to Strategic Operations (SO).                                    each other out), and some of these same points (specifically, places
+                                                                             near the L-1 points) are occasionally used as "pirate points" by dar-
+    Players and gamemasters alike should realize that these rules are        ing raiders who wish to radically cut down transit times and local
+substantially less rigid than core rules. Players creating tracks and        defense preparations. In night combat situations, worlds with one
+scenarios using the material in this annex are encouraged to accept,         or more moons or rings may produce lighting effects caused by
+modify, or even completely ignore these guidelines if they prove too         solar reflections off the lunar surfaces (depending, of course, on
+cumbersome.                                                                  lunar phases), while worlds without any moons at all may present
+                                                                             equally distracting effects. To reflect these possible effects as ap-
+Using Planetary                                                              plicable, see the Full Moon Night, Moonless Night, or Pitch Black
+Information                                                                  rules, on p. 58 of Tactical Operations.
+
+    Each of the objective systems in this book was presented with            Surface Gravity
+a block of basic planetary data. This data provides key details that
+players can use to further tailor their game play, reflecting the                 Surface Gravity has a distinct affect on the performance of virtu-
+unique features of the target world and the objective(s) located             ally all combat units in game play. Values higher than 1.00 reflect
+there. The following rules identify the core rules that apply, based         worlds where units are significantly heavier than they are under nor-
+on the indicated world data.                                                 mal Terran gravity, while values lower than 1.00 reflect worlds where
+                                                                             units are significantly lighter. The full effects of gravity on combat
+Star Type, Position in System,                                               may be found on p. 55 of Tactical Operations.
+Time to Jump Point
+                                                                             Atmospheric Pressure
+    These lines are most pertinent to the advanced aerospace as-
+pects of gameplay defined in Strategic Operations, and will generally             This detail describes the relative density and breathability of
+have no impact on games that focus entirely on ground combat.                the local atmosphere, and can have a profound impact on game
+                                                                             play if the atmosphere is anything but "Standard (Breathable)".
+    Star Type identifies the color, size, and stability of the world's       Thinner or Thicker atmospheres can affect the use of several unit
+primary star, as well as how long an arriving JumpShip requires to           types in gameplay and may even have an impact on weather con-
+charge its K-F drive while in system (using only its jump sail). Par-        ditions (see Local Weather Rules, later in this section). Likewise,
+ticularly large and/or unstable stars can be prone to odd lighting           atmospheres classified as Tainted or Toxic can affect how various
+effects that can affect combat, such as glares and solar flares. Rules       combat units function and suffer damage in game play. For rules
+for Glare and Solar Flare effects may be found in Tactical Operations        covering Atmospheric Pressure, see pp. 54-55 of Tactical Opera-
+(see p. 58, TO).                                                             tions for pressure variations, and p. 56 of Tactical Operations for
+                                                                             Tainted and Toxic Atmosphere effects.
+    Position in System indicates how many orbital positions away
+from the star the world orbits; an "orbital position" may be held by         Equatorial Temperature
+other planets or asteroid belts.                                             and Surface Water
+
+    The Time to Jump Point indicates how many days' worth of travel               A world's Equatorial Temperature helps define whether the world
+DropShips accelerating (at 1 G, the same acceleration produced by            can be broadly classified as hot, warm, or cold by indicating the
+gravity on Terra) would take to travel from the system's standard ze-        temperate (in degrees Celsius) it averages at the equator--typically
+nith or nadir jump points to the target world. This transit time in-         the warmest region on the planet's surface. Temperatures at the
+cludes a mid-point turnover and 1-G deceleration rate as well, which         north and south pole of most worlds may average as much as 30
+are standard transit rates to and from most worlds. Longer distances         degrees colder than at the world's equator, but it is always important
+between the world and its local jump point mean longer transit               to know that local conditions such as weather and terrain can vary
+times for incoming vessels and thus more time for local defenders            these averages somewhat. Nevertheless, the equatorial tempera-
+to arrange defenses once they realize there are inbound attackers.           ture helps players gauge whether much of the world will likely be
+
+31
+
+
+arctic, tropical, desert, and so forth. If objectives fall in regions where   ating outside of vehicular protection. This detail, however, does not
+temperatures are extreme (below -30 Celsius or above 50 Celsius),             cover introduced species the human population may have imported
+Extreme Temperature rules (see p. 62, TO), will apply.                        to the world, so while a target world may be host only to native-born
+                                                                              trees, horses originally raised on Terra may yet make an appearance.
+    Surface Water reflects the percentage of the world's surface that
+is covered in water, and essentially defines whether the world might              Population defines the number of humans estimated to be liv-
+be covered in vast, lifeless wastelands, lush forests, or miniscule, rocky    ing on the target world. Worlds with particularly high populations--
+islands. Worlds with low Surface Water values (50 percent or less) will       those numbering in the billions--are often highly developed, with
+rarely see much rainfall or snowfall weather effects, and water or woods      many major cities. Sparsely populated worlds--with populations in
+features on terrain maps may instead be considered sinkholes, craters,        the millions or less--are less likely to have major cities than they
+and rough terrain instead to reflect the lack of significant water sources    are small towns or even tiny outposts and domed arcologies. As a
+and vegetation. Worlds with higher Surface Water values, meanwhile,           more densely populated world often raises the threat of local armed
+will much more likely have active, precipitation-heavy weather pat-           resistance or merely more eyes to spot incoming invaders and more
+terns, and support more water and woods terrain features.                     voices to raise an alarm, raiders tend to target less populace worlds,
+                                                                              while invaders often attempt to secure the greater manpower and
+Recharging Station, HPG                                                       infrastructure reflected in high population worlds.
+Class, Native Life, and Popu-
+lations                                                                       Socio-Industrial Levels
+                                                                              and Defending Forces
+    These details describe other noteworthy features of a target sys-
+tem that could affect campaigns to greater or lesser degree.                      These two factors define the development level of the world and
+                                                                              name what military forces (if any) are likely going to be present to
+    Recharging Stations describes whether a system has any space              oppose incoming attack forces.
+station capable of recharging a JumpShip's KF drive (and, if so, at
+which of the two standard Jump Points they are located). Recharg-                 The world's Socio-Industrial Level is a five-letter code used to
+ing stations are often small and fairly unarmed, but also act as space-       broadly define the world's level of wealth and development using a
+borne hubs of trade and communication to the local world. Raiders             series of classic A-F letter grades. The more "A"s and "B"s that appear
+often avoid these stations by taking non-standard jump points, so             in this code versus "D"s and "F"s will generally denote a world that
+their arrival cannot be blown to the locals, but more significant inva-       is more self-sufficient, technological sophisticated, and resource-
+sions often begin by seizing the local recharge stations instead, to          wealthy than the average. As many of these factors can be used to
+secure effective strategic control over the jump point.                       enhance role-playing aspects of game play, an in-depth explanation
+                                                                              of this code structure may be found on pp. 366-373 of A Time of War.
+    HPG Class defines the presence of a local hyperpulse generator
+on the planet, indicating its ability to transmit signals to other sys-           The world's Defending Forces detail identifies (by name) what
+tems nearby. Such stations are always located on the planetary sur-           on-planet regiments (aside from local police and conventional citi-
+face, and are largely considered inviolate by all but the most serious        zens' militia) an attack force might encounter. Raiders tend to target
+attack forces. (Attacking an HPG is still considered a crime against          worlds that do not have major defense forces or worlds where such
+humanity by most civilized realms.) Class A stations reflect major in-        forces are known to be small and/or damaged. Assault forces, mean-
+terstellar communications hubs, while Class B stations usually send           while, tend to come prepared for more strenuous resistance and
+transmissions in massive bundles less frequently. Although any HPG            may even target more heavily defended worlds to tie up or destroy
+can send an emergency signal to a nearby system within hours of an            key parts of an enemy realm's border defenses.
+attacking force's discovery, many raiders target worlds with Class B
+stations (or no stations at all), in the hopes that their arrival will raise  Landmasses, Capital Cities,
+the alarm among nearby systems more slowly. Assault forces, mean-             and Importance
+while, may target Class A worlds in an effect to secure a realm's com-
+munications hub and disrupt responses to a border-wide campaign.                  The major landmasses (continents, regions, and/or island chains)
+                                                                              identified on each world are then listed, with the planetary capital
+    Native Life describes (in very basic terms) the highest level of          city listed (in parentheses) beside the name of the landmass where it
+native-born life forms the world has. More life-barren worlds in the          is located. For brevity of this product, maps are not included, though
+Inner Sphere may be host only to microbes or plants, while more               players may readily presume that any landmasses worth naming ac-
+evolved planets often host their own species of animal life up to and         count for large regions of a planet's surface, and are likely separated
+including mammals. Though this rarely impacts a planetary cam-                from other landmasses either by large expanses of water or other
+paign, it cannot be ignored that many local creatures can pose a              difficult-to-traverse terrains (such as extensive mountain ranges).
+threat--or a boon--to raiders and invaders in some circumstances,             Traveling between landmasses will thus often require the use of
+ranging from being a source for local food in the event of supply             high-speed rails (overland), aerospace transit (via DropShips, air-
+shortage, or a hazard to establishing secure perimeters while oper-           ships, and other aerospace craft), or seagoing vessels.
+
+32
+
+
+    Finally, a world's Importance defines its main role(s) in the infra-   Local Weather Tables
+structure of its parent realm. Worlds with Industrial importance re-
+flect those where factory development is significant and vital to the      Roll Mild         Windy       Rainy  Stormy
+military capabilities of the parent state. Logistical worlds are those
+that play a key role in raising or training military forces and/or sup-    1 No Weather No Weather No Weather   *
+plying basic war materials not covered by heavy industrial output.
+Command worlds are those with significant interstellar government          2 No Weather Table 1 (-1) Table 2 (-1) Table 4 (-1)
+functions, such as regional capitals and military command centers.
+Raiders tend to favor Industrial worlds for their resources and fin-       3 Table 1 (-1) Table 1 (+0) Table 2 (+0) Table 4 (+0)
+ished products, while invasion forces tend to favor targeting Com-
+mand and Logistical centers to cripple the enemy's leadership and          4 Table 2 (-1) Table 1 (+1) Table 2 (+1) Table 4 (+1)
+supply lines pending (if possible) the conquest of Industrial worlds.
+                                                                           5 Table 3 (-1) Table 2 (-1) Table 3 (-2) Table 3 (+2)
+Using
+Target Site Data                                                           6 Table 4 (-2) Table 4 (-2) Table 4 (-2) Table 2 (+2)
+
+    In addition to planetary data, each entry listed in this book          *Roll 1D6 Again; On 1-3 No Weather; On 4, Table 1 (-1); on 5, Ta-
+also includes brief data on the various factories and facilities that      ble 2 (-1); on 6, table 3 (-1)
+make critical objectives for BattleTech campaigns. These objectives
+come in two broad classes: production sites and training sites. Pro-       Weather Table 1:  1D6 Result       Weather Conditions
+duction sites (factories and such) will be identified by listing what         Wind            0 or less            No Weather
+their main products are, while training sites are identified by listing
+what their main programs are. In both cases, an attacker may expect                               1        Light Gale (see p. 61, TO)
+some of the site's "products" scrambled to defend the target sites.                               2      Moderate Gale (see p. 61, TO)
+For example, a factory that produces Pegasus hovertanks will likely                               3
+field a home defense force that includes Pegasus hovertanks, while                                4       Strong Gale (see p. 61, TO)
+a training academy that includes BattleMech programs will have a                                  5           Storm (see p. 61, TO)
+home defense force that includes cadets (and instructors) piloting                               6+
+BattleMechs.                                                                                             Tornado F1-F3 (see p. 61, TO)
+                                                                                                          Tornado F4+ (see p. 62, TO)
+    The locations of these sites (by city/county, and landmass) will
+then be listed. These tie into the planet's local geography, as defined    Weather Table 2:  1D6 Result           Weather Conditions
+under the planet's Landmasses data.                                           Rain            0 or less                No Weather
+
+Local Terrain and Climate                                                                         1             Light Fog (see p. 57, TO)
+                                                                                                  2            Heavy Fog (see p. 57, TO)
+    Finally, the local terrain and climate around the target site is                              3          Light Rainfall (see p. 59, TO)
+identified. These factors help players set up the battlefield by help-                            4        Moderate Rainfall (see p. 59, TO)
+ing to identify what mapsheets and/or terrain dominates the lands                                 5          Heavy Rainfall (see p. 59, TO)
+around the target site. For the local terrain, this most directly defines                        6+      Torrential Downpour (see p. 59, TO)
+the specific Random Mapsheet Table (see p. 263, TW) that applies
+to the region around the target site. If a site indicates Orbital ter-     Weather Table 3:  1D6 Result          Weather Conditions
+rain, it is a space station, and thus all action would take space on          Snow            0 or less               No Weather
+a space mapsheet. If additional advanced terrain features apply--
+most often the Heavy Industrial Zone feature--they will be noted                                  1              Sleet (see p. 60, TO)
+in parentheses beside the local terrain listing, and can be found by                              2           Light Hail (see p. 57, TO)
+referencing the terrain tables on p. 69 of Tactical Operations.                                   3           Heavy Hail (see p. 58, TO)
+                                                                                                  4        Light Snowfall (see p. 60, TO)
+    Local climate then defines the dominant weather "type" that                                   5      Moderate Snowfall (see p. 60, TO)
+forces may encounter in the vicinity of the objective (Mild, Windy,                              6+        Heavy Snowfall (see p. 60, TO)
+Rainy, Snowy, or Stormy). This is a broad classification of weather
+conditions that are common to that site, but the actual nature of any      Weather Table 4:  1D6 Result        Weather Conditions
+weather at the time forces land and do battle in the area can vary            Combined        0 or less             No Weather
+
+                                                                                                  1        Gusting Rain (see p. 59, TO)
+                                                                                                  2       Snow Flurries (see p. 60, TO)
+                                                                                                  3
+                                                                                                  4           Blizzard (see p. 60, TO)
+                                                                                                  5       Blowing Sand (see p. 62, TO)
+                                                                                                 6+
+                                                                                                             Ice Storm (see p. 62, TO)
+                                                                                                         Lightning Storm (see p. 59, TO)
+
+33
+
+
+randomly. To reflect this, before a scenario begins, the game master         the company's officers. This makes corporate forces often among
+should roll 1D6 and consult the appropriate local climate column             the most independent-minded in the Inner Sphere, but in the Con-
+of the Local Weather Table shown below. If the result is No Weather,         federation, the Chancellor and Strategios have begun to demand
+then combat may begin with no atmospheric activities (though                 that newer security contracts contain clauses allowing said forces
+lighting effects, gravity, and temperatures may still be in force).          to be "drafted" into overall system defense, for the good of the state.
+Otherwise, roll 1D6 again, apply the modifier shown in parentheses,          Indeed, during the waning years of the Jihad, it was no longer un-
+and consult the referenced Weather Table to find the actual weather          common to see corporate forces moving out to protect a nearby city
+conditions in the area. (For example, at an objective with a "Windy"         from raiders under orders from the government, effectively leaving
+local climate, if the first 1D6 roll is a 4, the player rolls 1D6 again and  the posts they were originally hired to protect.
+applies a +1 modifier to the result before consulting Weather Table
+1: Wind. If this second roll is a 3, applying +1 makes the result 4, and         To determine the rough size and composition of local corpo-
+the result is a Storm in the area. The player then consults p. 61 of Tac-    rate defenses around a factory, a good rule of thumb is to provide
+tical Operations to find the rules governing Storm conditions.)              a lance worth of every BattleMech, vehicle, or aerospace fighter line
+                                                                             that factory produces, and augment this with a platoon of additional
+    These weather conditions described by these tables are defined           conventional infantry for every lance. Facilities that produce only
+fully in Tactical Operations (with page references as shown in the           components for BattleMechs and vehicles almost always have just
+table). These weather conditions will then take place for the dura-          one lance of their own security, backed up by one to four platoons
+tion of the scenario. If the result is unlikely to occur (such as snow       of conventional infantry. Most corporate security forces tend to be
+on a extremely hot world), than either re-roll, or simply consider the       of Regular quality.
+weather as a normal day.
+                                                                                 In addition, depending on the location and just how much of-
+    Note the above rules presume the availability of mapsheets and the       ten the fighting has occurred in recent history, mercenary forces
+presence of a gamemaster to determine terrain and weather effects. If        may also be hired to provide additional protection. The strength,
+mapsheets are unavailable, players should feel free to create terrain ap-    numbers, and quality of such forces should be based on the game-
+propriate to the objective site, based on the short description given. If    master's discretion. These added defenses should be dealt with on
+no game master is available, players may devise their own methods for        a case-by-case basis. For example, Tengo Aerospace on Sarna pro-
+determining who resolves the weather conditions randomly.                    duces aerospace fighters and DropShips, and so most likely will not
+                                                                             have corporate BattleMechs protecting its facility but instead a com-
+Other Defenses                                                               pany of motorized infantry, supported by a squadron of fighters and
+                                                                             several modified DropShips retained for combat and convoy escort.
+    In addition to a target's listed defense forces, players may en-         Being a system that has been contested several times in the past
+counter other defenses around potential objectives. Examples and             century, they have been known to hire a battalion's worth of various
+guidelines for these additional defenses are discussed here.                 mercenary BattleMechs for additional ground protection around
+                                                                             their facility. The larger Hellespont Industries, meanwhile, only has
+Corporate Security                                                           a company of BattleMechs--all mercenary--to back up their regi-
+                                                                             ment of unarmored Infantry, because while Sian has been raided
+    As a general rule, installations of any military value contain some      and attacked several times, Hellespont was rarely the attackers' tar-
+sort of inherent security or defense capability. Knowing that a garri-       get as they usually concentrated on the Forbidden City instead.
+soning formation may be suddenly shipped off-world during war, or
+distracted by a diversionary raid leaving their coveted products un-         Home Guard and Local Militia
+defended, many companies have developed a standard procedure
+to have their own permanently stationed corporate force on site to               With its history of being mostly on the defensive for centuries,
+add another layer of defense against raids and invasions.                    the Capellan Confederation has developed a relatively high amount
+                                                                             of localized defenders in the form of the home guard and planetary
+    Almost all of a corporation's integral security forces will likely be    militias, two formations that are in theory very similar, but realisti-
+made up of designs and equipment produced by the factory (or by              cally have some big differences.
+sister site shipped from a different system, or by an affiliated company
+if the site itself doesn't produce combat units). It is also common for          While planetary militias never leave their native systems, home
+many companies to hire mercenaries (or other "independent contrac-           guard forces can and often do, typically to reinforce the Confedera-
+tors") to augment their site defenses. Indeed for less affluent companies    tion's borders. Interior duchies may only have a single home guard
+or those that specialize in small components, mercenary security may         regiment within their borders, while outer ones might actually have
+even outnumber the corporate security forces in heavy equipment.             one to two per system. At the start of the Jihad, many home guard
+                                                                             regiments had upgraded their equipment to have a battalion of
+    Unlike front-line, home guard, or planetary militia forces, corpo-       BattleMechs instead of vehicles, with the rest of the regiment com-
+rate security rarely shifts away from the site it is charged with de-        posed of a mix of vehicles, infantry and fighters. With all the casual-
+fending, nor are they typically bound to any command outside of
+
+34
+
+
+ties inflicted and rebuilding necessary all around House Liao, only         ers, plus a single battalion of unarmored infantry, for every one bil-
+a few examples of these still exist, and most have reverted back to         lion planetary inhabitants. If the system is advanced or important
+their original formation of a battalion of vehicles backed by a mix of      enough to have BattleMechs within its militia, however, a good rule
+infantry and conventional fighters.                                         of thumb is to assign approximately one lance per full one billion in-
+                                                                            habitants. The quality of the soldiers can run the gamut from Green
+    Traditionally, most Liao planetary militias contain approximately       to Veteran, as retired veterans or new graduates from the nearest
+1 to 3 companies of vehicles and conventional fighters, and about           Duchy RTC often staff these forces.
+1 to 2 battalions of unarmored infantry (mostly foot). Unlike other
+realms that keep these forces as standby as reserves, Capellan mi-          Academies and Duchy
+litias are always active and on the alert for attacks. These forces are     Regional Training Centers
+thus often spread out to the various vital locations (industrial cen-
+ters, capital cities, and so forth), diluting their strength but maintain-      Unlike factories and command centers, most academies will not
+ing enough presence to at least put up a fight at the most likely tar-      boast a dedicated security team beyond a platoon or two of "campus
+gets. This works well against raiders, but should an actual invasion        security". Instead, as part of the curriculum, the Confederation--like
+force arrive, many of these commands can be ripped apart piece-             almost all other Inner Sphere military academies--tends to employ
+meal or forced to retreat and regroup.                                      its own cadets for security patrols. While inexpensive and efficient
+                                                                            from a financial point of view, the patrols often has to be overseen
+    A good rule of thumb to determine the size and technological            by a higher-up to prevent slacking and irresponsible actions. As ex-
+advancement of a planetary militia is the system's Population and           pected, though cost effective, this generally means that the majority
+Socio-Industrial Index values. Well-populated worlds with top tier          of the troops in a campus security patrol will be of Green experience
+A- or B-rated technological and industrial systems will probably            quality, punctuated by Regular or even Veteran-level instructors.
+have higher numbers and a better equipped militias, with some
+even boasting small numbers of light BattleMechs or armed Indus-                Almost universally, the enrollment program dictates the type of
+trialMechs attached to the capital's police department, along with          patrols the academy or university employs. Major Capellan univer-
+tactical vehicles armed with 'Mech-grade weapons. Meanwhile, C-,            sities have programs for all branches of the military, and so often
+D- and F-tier systems in the Confederation will more likely have only       have a wide variety of soldiers patrolling at any given time, while the
+the oldest conventional vehicles and crudely equipped Infantry              Duchy RTCs almost always rely on vehicle and infantry teams train-
+forces to protect themselves.                                               ing in reconnaissance. While academies and Duchy RTCs have large
+                                                                            class sizes, the available equipment dictates how many can actually
+    As a general rule, it is common for a planetary militia to field only   fight should real combat occur around them. When a system with
+a single company of conventional vehicles and atmospheric fight-
+
+35
+
+
+a major academy is under a full fledged assault, cadets assigned           Spoils of War (Refit
+equipment often fall under the command of the head instructors,            Kits and Supplies)
+who will report to the militia/provincial garrison commander on
+how to assist in the system defense.                                           Not all attacks on systems are aimed at conquest or the destruc-
+                                                                           tion of infrastructure. Some raiders, in fact, may only hit a factory site
+    To reflect this, most academies and academies will have ap-            to load up on parts and advanced equipment to continue their mili-
+proximately 4d6 Lances/Platoons/Squadrons of various weights               tary campaign, essentially using the objective for repair, refit, and
+(BattleMechs, Fighters, and Vehicles) and types (Infantry) of Green-       supplies. The following rules are intended for use with the Repair,
+quality troops available for defense, with the commanders of each          Salvage, and Customization rules found in Strategic Operations (SO).
+Lance/Platoon/Squadron of Regular or Veteran.
+                                                                               For forces that are raiding for refit kits and spare parts, any facil-
+Static Defenses                                                            ity that produces completed units (such as BattleMechs and aero-
+                                                                           space fighters) is generally presumed to be capable of producing
+    Solely dependent on the importance and location, the amount,           custom work and producing Class E or F factory-level refits for any
+type and even the very possibility of static defenses can vary widely      of the chasses the factory in question already produces (see p. 188,
+from system to system. Interior systems without any real targets of        SO). (For example, at a factory that produces the Vindicator, kits may
+interest rarely have permanent static defenses, relying on impromptu       be procured to refit a VND-3L Vindicator to VDN-6L Vindicator.) For
+erected anti-vehicle and infantry traps, or large ditches made to sim-     chasses of the same unit type that the factory produces (such as Bat-
+ply slow down a BattleMech advance. Strictly military objectives iso-      tleMechs at a BattleMech factory), but which are not of the models
+lated from civilian sectors, meanwhile, may have permanent gun em-         the factory makes, factories can perform Class D or lower refits, so
+placements ready to oppose invaders, along with extensive hangars          long as it has access to the components desired.
+for housing troops. Many of these tend to be armed with weapons
+produced inside the Confederation border, so it is not surprising many         Component factories that do not produce any complete unit de-
+of the former Confederation static defenses contain missile turrets,       signs can produce--at most--a Class C (maintenance-level) refit kit,
+surrounded by minefields, and backed up by Artillery--although tar-        but only with components that the factory makes on-site. If a unit is
+get sites ocated within population centers tend to refrain from the use    attempting to garner a refit for a unit whose type is different from
+of automated or area-effect weapons such as minefields and artillery,      those produced at the site (such as a BattleMech attempting to get re-
+to avoid unnecessary collateral damage. Almost all factories produc-       fits done at a vehicle factory and vice versa), drop the maximum possi-
+ing war material divert some of their excess production to build up        ble class of refit kit available by two ratings (to a minimum Class of A).
+static defenses, so factories that produce Plasma rifles will likely have
+those weapons mounted on many of their weapon turrets.                         Due to many factories' business models and production capa-
+                                                                           bilities, only a certain amount of refit kits may be available between
+    Two examples are Firmir Commercial on Betelgeuse, and Ceres            the time its attackers take control of the site and when they must
+Metals on Capella. Firmir operates about ten remote-operated se-           depart. To determine the maximum number of refits possible, one
+curity bunkers with dual-purpose anti-personnel and BattleMech             recommended method is to roll 1d6 for each chassis the factory pro-
+grade lasers for use in delaying or deterring would-be raiders un-         duces and halve each die roll result (rounding down). The final result
+til security teams can move in. Only a couple of additional bunkers        is the amount of refit kits available for capture if the attacking force
+are manually operated by on-site crews near the main entrances, as         intends to leave immediately. If they intend to stay for a length of
+many feel that the larger Aldis facility will be targeted by a sizable     time, roll 1d6 again, modified by -1 if the unit plans to stay more
+raiding party. In contrast, the Ceres complex on Capella has an esti-      than one week but less than 5. After week 5, apply an additional +1
+mated two hundred separate fixed positions, including automated            modifier, and another +1 for every full 3 weeks after the site's cap-
+anti-personnel turrets, anti-BattleMech and anti-fighter emplace-          ture (to a maximum modifier of +6). This is the amount of additional
+ments, and covert underground spotting bunkers all commanded               refit kits per production line produced by the time of the attacking
+by a dozen advanced command and control buildings to coordinate            force's departure. Groups are also suggested to modify this tally by
+the perimeter defense. At least the three massive artillery batteries,     the current production capability of the factory. If the factory hit is
+housed on the outer walls of the main building, can even be called         currently running at 82% capacity, multiply the final result by .82
+into play to hammer enemy forces at extreme ranges.                        (rounding down to the nearest whole number) before determining
+                                                                           the final amount of kits available.
+    When setting a scenario that takes place within a factory com-
+plex, players should note that there is no set template for factory or         As always, these numbers are solely up to the gamemaster and
+command center set-ups; every facility is uniquely made to fit into        the player group to accept or modify as necessary. If specific equip-
+its surrounding terrain, and accommodate whatever its products or          ment for a particular variant is sought, it is suggested to look at the
+programs entail. Most may be defined by outer barriers and interior        appropriate Technical Readout entry of the desired design to see if
+structures for housing, manufacturing, and storage, but how these          that variant is (or can be) produced at that site.
+are arranged should be best suited to the needs of your campaigns.
+
+36
+
+
+Chertan Dubhe                Marcus             Pollux             Liberty             Epsilon Epsilon Indi                  Ingress           Hean       Tybalt           New Rhodes III
+    Dieudonne                        Castor   Devil's Rock
+                                                                                                         Sheratan                     Ruchbah                                            Schedar                                 Johnsondale
+                                                                                       Eridani                                                                             Mirach                                                                                       Layover
+                                                                                                Terra Firma Kawich Fletcher Basalt Tigress
+                                                                                                                                                                      Rio          Caselton            Edwards
+
+           Bordon Connaught                   Talitha               Outreach                               Woodstock         Nopah Achernar                  Angol                                                           Avawatz             Rosamond          Cholame
+                                                                   Hall Elgin                                                                                                                                           Barstow                      Beecher               Corydon
+          Remulac                                                                      Capolla                 Acamar Bharat                                              Tikonov                      Logandale       Marlette
+Savannah Nathan                                                                                                  Arboris Azha Hamal                                                                                                                                     New Valencia
+                                    Van Diemen IV                                                                                                    Yangtze                            Sonnia            Goderich        Wroxeter                                Batavia
+        Alphard              Acubens                                                                                                                        Alrescha                              Tawas                                                         Flushing
+                                                                                                                                                                             Mira
+                                                                             Hsien              Nanking        Genoa                  Slocum                                Mesartim                        Sanilac
+                                                                   Tall Trees Saiph                                                                                                                     Listowel
+           Miaplacidus                 Irian            Wasat                             Zurich Aldebaran                                   Kansu New Hessen              Almach
+                                                                                                                                      Algol Buchlau                               Chesterton
+                                                                                                                                                                                                                                        Bristol
+                                                                                                                       Ningpo
+                             Augustine                  Berenson   Menkalinan           New                      Liao                                      Demeter
+                                                                                       Canton                                                        Algot
+                                                                                                                        Pleione    Halloran V                                           Ulan Batar Farwell           Capellan ConfederatiMoanntIenndo ustrial Map
+Marik                                                                                                                                  Poznan                                                                                                                          Markes
+             Avellaneda                 Hamilton                                                           Gan Singh
+                                                                                                                                                                                                                                     December 3079
+
+                                                                                          Zion                                                                                     Valexa                                        Amiga           McHenry                               Coreward
+
+                                                             Bernardo                                                      Shensi       New Aragon Menkar                                                            Nation Capital Province Capital                    Anti-spinward  Tiskilwa  Spinward
+                                                        Ibstock
+                                                                             Kyrkbacken                                                                            Jonathan                       Goshen
+                                                                                     Asuncion
+           Abadan                                                                                                   Styk Hunan St. Andre Foochow 0 Ashkum                                                              10 20 30 40 50 lightySecaurdsder
+                            Holt                                                                                                                                                                                                 Muskegon
+                                                                                                                                                                                                                                                                                       Rimward
+                                                                                                                                                             Foot Fall
+                                                                                                                                                                                                  Tecumseh
+
+                                              Park Place                               Suzano                         Tsitsang                    Shipka Highspire            Bell              Axton                Beten Kaitos                                         BattleMechs
+                                                                                                         Second Try Palos                                                      Moravian              Acala                         Emerson
+                                                                   Ohrensen                                                        Wei            New Macao                                                                                                               Vehicles
+                                                                                                                                                                                                                                        Smolensk                  Talcott
+Lungdo            Sorunda        Ling                                       Ventabren                    Yunnah                         Zaurak            Mandate
+Nova Roma           McKenna  Gomeisa                                                                                                      Menkib                                                                                                                          Aerospace
+                                                                                          Elnath                                                                                                                                                                           fighters
+                                              Second Chance                                         Corey
+                                                                   Old Kentucky Phact                          Ulan Bator
+                                                                                                                                      Sakhalin Matsu
+
+                             New Delos                  Harsefeld                     Wazan                                                                  Remshield                                                                                                                 Large Crafts
+                                                                                           Chamdo
+Fuentes                                                                                                        Quemoy                   Kaifeng Heligoland                                        Perkasie  Orbisonia                      Kathil
+
+                                                                                                                                                                                   Lee
+
+           Semenyih                            Hassad                     Tsinghai              Raballa          Bora Sarna Truth                            Tsingtao Cammal                    Gallitzin                                                                                Other
+                                       Vanra                       Campertown                                                                                                                                                                                                          Salem
+                                                                                                                                                                                                                  Monongahela
+                                                                                          Lesalles             Capella Sarmaxa
+
+           Matheran Carbonis Bithinia Ingersoll Bandora No Return Minnacora Ares Andro
+                                                                                                                    Randar New Sagan
+
+            Daneshmand                                            Propus Masterson                      Geifer                                          Capricorn III              Monhegan                Bethel                                Novaya Zemlya
+                                                        Eom                                     Cordiagr Aldertaine Gei-Fu                                        Nashuar          Daniels        Alcyone Stein's Folly
+        Salur                    Les Halles                                                                                              Relevow
+        Loeches              Calloway VI                Boardwalk           Kashilla                                                          Brighton
+
+                   Fletcher                   Jasmine Exedor                                                                            Vestallas                                                                                                             Kluane
+      Oriente                                        Calpaca                                                                               Denbar
+                             Anegasaki                                       Kurragin                    Ovan       Overton                                            Armaxa
+       Fujidera                                                                      Preston                                               Indicass       Taga
+Milnerton                                                                                                  Glasgow                                                                                     Redfield
+                                                                                                                                                                   St. Ives
+
+                                                                                                                                                                Scituate                 Shoreham                                                             Fortymile
+
+                             Shuen Wan                                 Krin                                                                               Kittery                                                    Quittacas                                                         Sekulmun
+                             Ipswich                    Pella II                                                                                                   Gurnet Weekapaug
+                                                                                          Sian Hexare Harloc Milos                                                                                     Royalston                          Wappingers
+                                                                Bentley                                                                                                                                                                 Carmacks
+                                                                                                                                                                   Spica Mentasta Haappajarvi                                                                   Ogilvie
+
+                                              Goodna                                                Imalda          New Westin                                                                  Beid
+                                                                                                                                                                                                                        Atlas
+                             Iknogoro         Cronulla  Frondas                                                            Hustaing                       St. Loris                                                                                                       Kigamboni
+                                                                Fronde                                         Decus                                               Maladar                                    Corella                                                         Mordialloc
+                                                                                                                                                                    Tantara
+                                                                                       Castrovia                                                                                                                                        Narellan                        Cumberland
+
+Kwamashu                                                                                                                     Purvo                        Ambergrist               Warlock                  Hadnall                           Beenleigh                   Hobson
+                                                                                                                                                                                                                                              Jaipur
+                                                  Kujari            Altorra            Claxton           Carmen Sendalor                Ziliang   Uravan                   Texlos Tallin
+                                        Wallacia                                       Ito                   Housekarle
+           El Giza                                                 Westerhand                                                                    Immenstadt Weatogue                        Teng
+                                                   Scarborough      Palladaine
+                  Mosiro                                Furud                                                                           Velhas                                                                       Avigait
+                                                                                                                                                                                                                           Bacum
+Hudeiba                                   Shiro III                                             Wright                     Homestead                                  Ikast
+                                                                                       Latice                                                                                   Kafr Silim Safe Port
+
+Deschenes                                                                                                                                             Manapire                                                       Cotocallao            Aucara               Taygeta
+                                                                                                                                        Holloway
+       Ryerson                                                                Betelgeuse                           Grand Base           Xieng Khouang                               Jonzac                        Abruzzi                          Mandaree
+               Xanthe III                                                    Sigma Mare                                                                                 Verlo                                              Ashley
+                                                                 Conquista                                              Nihal               Madras                                            Sirdar                                                                     Pleiades Cluster
+                                                                                                                         Raphael                             Menke            Mitchel         Glentworth    Courcellete
+                                                                                                Kasdach             Primus                                                                                                                                               Electra 100
+                                                                                                                    Prix                                                                          Frazer
+                             Andurien                                                                                                                                                                             Shaunavon             Wrentham              Ridgebrook
+                                   Lopez
+                                                                                                Dicon                                                                                                                                                                                  Maia
+                                                                                                                                                                                                                                                                                            Merope
+                                                        Lurgatan             Shiba                                                                                                                                                                            Flintoft
+
+Ingonish                                                                                                                   Decatur                                                                                               Robsart                  Deifenbaker
+Villanueva Leyda
+                                                                            Niomede       Buenos Aires                                                              Victoria                                      Mendham                                                              Lindsay
+  Fagerholm
+                             Cursa                      Sadurni                                                                         Columbine                             Jacson            Yuris                                                 Carmichael
+
+                                                                        Principia         Barras               Kurvasa Bellatrix                 Vard                                                                Horsham                                                           Brockway
+                                                        Calseraigne                                                                                   Quimberton
+                                                                                                                                                                              Zanzibar                                                                Midale Mithron
+
+                             Claybrooke                 Pilpala              Sax                Turin      Drozan Borden                   Egress                                                      Corodiz                             Jansen's       New Vallis
+                                                                     Andarmax                                    Gunthar                                 Pojos                                                                             Hold                   New Gangemede
+           Thurrock                                                                       Jacomarie                  Renown                                                   Muridox                                      Bromhead
+                                                                   New Roland             Repulse                                     Cavalor                                           Larsha                Rollis                       Ishtar                 Samantha Renfield
+                                                                                                                                                   Hurik
+                                                                                                                                                                                                                    MacLeod's Land                                Jamestown
+                                                                                                                                                                                                                        Laconis
+                                                                                                                                                                                                                                           Pinard Taurus Illiushin
+                                                                                                                                                                                                                          Brisbane
+                                                                                                                                                                                                                                           Landsmark Flannagan's Nebulea
+
+                                                                                                                                                 Ward                                                                                                                                  Camadeirre
+
+                                                                                                                                                                                                                     New Vandenburg
+
+                                                                                                                                                                                                                                                   Flaum

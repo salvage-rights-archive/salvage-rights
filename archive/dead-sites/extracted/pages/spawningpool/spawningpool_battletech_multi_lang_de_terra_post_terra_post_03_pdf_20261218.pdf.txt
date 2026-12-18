@@ -1,0 +1,2493 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2003.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_03_pdf_20261218.pdf
+TITLE: Terra Post 03.pdf
+
+Terra Post
+
+                News from the homeworld
+     Terra Post Ausgabe 3 - Verkaufspreis 5 DM
+
+      Interna 1 - Terra Post Ausgabe 3
+
+
+                                     Vorwort
+
+Hallo MechKrieger!
+
+Wie man sieht, ist die dritte Ausgabe der Terra Post endlich fertig geworden. Das alte Problem
+hat sich wieder eingestellt, die Unp�nklichkeit. Trotz der Versprechungen der letzten
+Ausgaben war es nicht m�glich, die gesetzten Fristen einzuhalten. Doch bevor ich auf die
+genauen Gr�nde eingehe sei zuerst einmal folgendes gesagt: Aufgrund des Ausbleibens der
+Zeitung im letzten Quartal hat der Vorstand beschlossen, allen Mitgliedern die
+Mitgliedschaft um ein Quartal zu verl�ngern. Schlie�lich k�nnen wir euch kein Geld f�r
+nicht erhaltene Leistungen abkn�pfen.
+Die Gr�nde des Ausbleibens sind im Zeitmangel des Chefredakteurs zu suchen. Aufgrund
+weltlicher Verpflichtungen ist die Vereinsarbeit leider deutlich zu kurz gekommen. Als im
+Februar noch immer kein Land in Sicht war, wurde beschlossen, die Arbeit vorerst in
+Vertretung an jemand anderen zu delegieren und das oben erw�hnte Notprogramm in Aktion
+treten zu lassen. Ob Rene Kriest wieder f�r die n�chste Ausgabe zust�ndig ist, oder ich die
+Arbeit weiterf�hre, ist noch nicht endg�ltig entschieden. Die Mitgliederversammlung Ende
+April (Einladung findet sich in dieser Ausgabe) wird sicherlich Aufschlu� hier�ber geben
+k�nnen. Auf jeden Fall m�chte ich auf diesem Wege noch einmal darauf hinweisen, da� eure
+Mitarbeit an dieser Zeitung ebenfalls erlaubt und sogar ausdr�cklich gew�nscht wird. Wir
+wollen wissen, was ihr lesen wollt. Schickt uns eure Vorschl�ge oder am besten schon fertige
+Artikel einfach an die Redaktionsadresse.
+Doch nun zum erfreulicheren: Diese Ausgabe h�lt, so denke ich, doch einige Interessante
+Artikel f�r die BattleTech - begeisterte Bev�lkerung parat. Zwar mit Versp�tung, doch immer
+noch p�nktlich, ist die Rezensionsausgabe des neuen BattleTech - Regelwerkes in der
+Redaktion eingetroffen. FASA hat sich ebenfalls m�chtig ins Zeug gelegt und eine gewaltige
+Liste an Neuerscheinungen f�r 1999 vorgelegt. Au�erdem steht ein definitiver Termin f�r die
+Deutsche Meisterschaft im BattleTech fest. Sie wird auf dem Fantasy - Spiel - Fest in
+Rothenburg ausgespielt. F�r diesen Con wird Amigo die ganze Altstadt in ein gro�es
+Rollenspielgel�nde umgestalten. Man darf gespannt sein. Auch die Computerspieler werden
+nicht zu kurz kommen, da Microprose schon einige Einblicke in das f�r Mai zu erwartende
+MechWarrior 3 gegeben hat.
+Als zus�tzliche Beigabe der TP3 gibt es ein Update des Chaptersystems, neu eingef�hrt ist das
+Konzept des Mechpools f�r ein Chapter. Diese Regeln ersetzen die entsprechenden Seiten in
+eurem Mitgliedsordner.
+Viel Spa� beim Lesen dieser Ausgabe.
+
+                                                                 Christian Waidner, stellv. Chefredakteur
+
+                       Die aktuellsten News gibt es auf:
+
+              www.mechforce.de
+
+                           Interna 2 - Terra Post Ausgabe 3
+
+
+                                Inhaltsverzeichnis
+
+Interna                                          Timewarp
+
+Vorwort                         2                Wolf's Corner                1
+
+Impressum                       3                Streitkr�fte der Peripherie  2
+
+Vorstellungen                   4                Wolf Spirit                  8
+
+MechForce Akademien             5                Milit�r Today - Best of      9
+
+Mitgliedsantrag                 6
+
+Logo-Contest                    7                Techtalk
+
+Mitgliederversammlung           7                Crusader Battle Armor        1
+
+Chapterranking-System           8
+
+                                                 MechBattle
+
+News & Reviews                                   Solaris VII Championat       1
+
+FASA                            1                Elemental Hockey League      2
+
+FanPro                          2                Contermine                   4
+
+Heyne                           2                Deutsche Meisterschaft       6
+
+Microprose                      2
+
+FASA Interactive                2                Internet
+
+Palisades                       3                Mechwarrior 3 Preview        1
+
+Ral Partha                      3                Neue MFG-Homepage            2
+
+Rezension BattleTech Regelwerk  4
+
+                                                 Regeln
+
+HPG                                              BattleTech Master Rules      1
+
+Vereinsadressen                 1
+
+Adressen der Akademien          2                Record Sheets
+
+Chapter Innere Sph�re           2                Enforcer-4X                  1
+
+Chapter Clan                    4                BattleTech R�tsel            2
+
+MFG wants you                   5
+
+Verleger:                       Impressum
+MechForce Germany e.V.
+                                            Nichtmitglieder k�nnen die Ausgaben der
+Chefredakteur:                              Vereinszeitschrift k�uflich erwerben. Der
+Rene Kriest                                 St�ckpreis dieser Ausgabe betr�gt 5 DM.
+
+stellv. Chefredakteur:                      Alle Artikel au�er den hier aufgef�hrten wurden
+Christian Waidner                           von Christian Waidner verfa�t. Im einzelnen sind
+                                            dies:
+Adresse der Redaktion:                      Chapterranking - Michael Rieck
+Christian Waidner                           Wolf Spirit - Johannes Lazar
+Kastanienstr. 10                            Original der EHL - Camille Klein
+65795 Hattersheim                           Record Sheets - Michael Beck
+Tel.: 06190/4452                            Vorstellung Michael Beck - Michael Beck
+email: cwaidner@mechforce.de                Contermine - Michael Beck
+                                            Deutsche Meisterschaft - Michael Beck
+                                            Einladung Mitgliederversammlung - Cuong Loi
+
+Die Zeitschrift Terra Post dient dem MechForce   Redaktionsschlu� dieser Ausgabe: 20.3.99
+Germany e.V. als Informationsorgan. Sie wird an  Redaktionsschlu� der n�chsten Ausgabe: 20.6.99
+die ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag gedeckt.  � MechForce Germany 1999
+
+                        Interna 3 - Terra Post Ausgabe 3
+
+
+                                  Vorstellungen
+
+Michael Beck
+
+Da ich nun schon einige Zeit in der Mechforce t�tig bin, wird es nun h�chste Zeit, mich einmal
+vorzustellen.
+Geboren wurde ich 1972 (wo ist egal, die Gegend kennt eh kein Mensch), seit 1992 wohne ich in
+Aachen, wo ich Maschinenbau mit Spezialisierung auf Kunststofftechnik studiere.
+Ich bin in der MFG f�r die Turniere, Cons und die deutsche Meisterschaft verantwortlich. Diese
+T�tigkeit bin ich schon fr�her auf regionaler Ebene nachgegangen.
+Im Sommer `98 (Stichwort FeenCon) habe ich die ersten Con-Turniere organisiert. Wie sich einige
+erinnern werden, war es etwas chaotisch (da ich den Posten erst 3 Wochen vorher �bernommen habe).
+Dieses Jahr wird es garantiert besser, und es wird auch endlich die Deutsche Meisterschaft stattfinden.
+
+                         Christian Waidner
+
+                               Seid gegr��t Mechkrieger!
+                               Nachdem ich seit kurzem dem Vorstand in Vertretung von Rene Kriest
+                               angeh�re, m�chte ich hier die Gelegenheit wahrnehmen, mich vorzustellen.
+                               Ich bin 22 Jahre alt, wohne im Rhein-Main-Gebiet und studiere im
+                               Augenblick Informatik an der FH Wiesbaden. Seit 1990 spiele ich
+                               Rollenspiele, angefangen hat damals alles mit Shadowrun. Sp�ter kamen
+                               DSA, AD&D, Earthdawn und diverse weitere Systeme hinzu, bis ich
+                               schlie�lich 1993 auf BattleTech gesto�en bin. Schon kurze Zeit sp�ter bin
+                               ich Mitglied in der MechForce geworden; von Anfang an in den Reihen von
+                               Wolfs Dragonern. Nach den diversen gescheiterten Reformationen hatte ich
+                               eigentlich schon alle Hoffnung aufgegeben, als ich von Cuong noch einmal
+�berredet wurde. Mit neuem Konzept und besserer Organisation st�rzte ich mich dann in die Arbeit
+als Arbeitskreisleiter Akademien und Spielcenter. Seit kurzem habe ich von Rene Kriest den Bereich
+Homepage und �bergangsweise auch die Betreuung der Zeitung �bernommen.
+Im gro�en und ganzen bin ich nach einem Jahr MechForce e.V. recht positiv gestimmt. Das
+Akademieprogramm kommt langsam voran und es konnten einige gute Kontakte auf Cons gekn�pft
+werden. W�nschen w�rde ich mir f�r das kommende Jahr etwas mehr Resonanz was
+Chaptergr�ndungen angeht.
+Wenn ihr Anregungen habt oder Fragen auftauchen schreibt mir oder ruft an. Ansonsten bleibt mir nur
+noch, euch viel Spa� beim Spielen zu w�nschen.
+
+                           Interna 4 - Terra Post Ausgabe 3
+
+
+Die MechForce Akademien
+
+Ab dem 1.1.1999 f�hrt die MechForce Germany       Welche R�nge kann ich erwerben? - Im
+offiziell die MechForce Akademien ein.            Augenblick nur Lanzenf�hrer oder
+Zusammen mit den BT - Spielcentern soll           Kompanief�hrer (bzw. das Clan - �quivalent).
+hiermit eine M�glichkeit geschaffen werden, f�r   Lanzenf�hrer kann man sofort werden, einfach
+seine Leistungen im Felde auch die verdiente      anmelden. Um Kompanief�hrer zu werden mu�
+Belohnung zu erhalten.                            man zuallererst einmal Lanzenf�hrer sein.
+Ab sofort findet ihr in der Terra Post sowie auf  Zweitens mu� man mindestens zwei
+der Homepage die Adressen von sogenannten         Lanzenf�hrer und zwei weitere Chapterkollegen
+BattleTech - Spielcentern. An diesen Orten habt   "unter sich haben". Vielleicht ist dies ja ein
+ihr Gelegenheit, euch mit anderen Spielern zu     weiterer Anreiz, um ein neues Chapter zu
+treffen um zu spielen oder einfach nur zu         gr�nden. Bisher sieht es ja ein bi�chen mager
+quatschen. Schlie�lich hat nicht jeder einen      aus.
+ausgebauten Keller / Dachboden zu Hause um
+regelm��ig gr��ere Treffen zu veranstalten.       Zuallerletzt noch ein Aufruf. Wie ihr seht, sind
+Auch wird hier Spielmaterial zur Verf�gung        bisher noch nicht allzuviele Akademien offiziell
+stehen, um gerade Anf�ngern einmal die            er�ffnet. Falls ihr euch berufen f�hlt, f�r euer
+M�glichkeit zu geben, gr��ere Schlachten zu       Haus / euren Clan eine Akademie zu er�ffnen,
+spielen ohne gleich die Verwandten anpumpen       setzt euch einfach mit mir in Verbindung.
+zu m�ssen.
+Eine erweiterte Form der Spielcenter stellen die  Arbeitskreis Akademien / Spielcenter
+Akademien dar. Zus�tzlich zu dem oben             Christian Waidner
+erw�hnten Spielbetrieb, an dem nat�rlich auch     Kastanienstr. 10
+nicht - MFG - Mitglieder teilnehmen k�nnen,       65795 Hattersheim
+k�nnen hier Pr�fungen abgelegt werden. Nach       Tel.: 06190/4452
+erfolgreicher Pr�fung tragt ihr einen ofiziellen  email: cwaidner@mechforce.de
+Rang, der auch eine Kommandobefugnis
+mitbringen wird. Ich erinnere nur an die 4.
+Nachfolgekrieg- oder die Clan - Kampagne.
+Wie bewerbe ich mich? - Da man sich in der
+MFG ja f�r drei Zeitschienen mit eventuell
+verschiedenen Affiliationen anmelden kann,
+mu� man sich zuerst aussuchen, auf welcher
+Zeitschiene man man die Pr�fung ablegen will,
+d.h. f�r welches Haus / welchen Clan man den
+Rang erwerden will. Danach kontaktiert man die
+jeweilige Akademie und macht einen
+Pr�fungstermin aus. Es ist m�glich, f�r jede
+seiner Zeitschienen die jeweiligen R�nge zu
+erwerben, d.h. man kann z.B. auf der 3028er
+Schiene Chu-i f�r Haus Kurita sein, 3058 ein
+Captain bei einer S�ldnereinheit und Star
+Commander f�r Clan Nova Cat.
+Wie laufen die Pr�fungen ab ? - Am Pr�fungstag
+m��t ihr drei Pr�fungen ablegen. Einen
+theoretischen Test, der das Hintergrundwissen
+abfragt, sowie zwei Szenarien, die eure
+F�higkeiten am Spieltisch pr�fen. Erreicht man
+genug Punkte, bekommt man den anvisierten
+Rang zugeteilt.
+
+Interna 5 - Terra Post Ausgabe 3
+
+
+                         Mitgliedsantrag
+
+Ja, ich m�chte offizieller Mechkrieger werden...               F�r deinen Beitrag erh�ltst du
+
+Als offizieller Mechkrieger bekommst du auf drei               7 einen Mitgliedsausweis
+Zeitschienen jeweils einen pers�nlichen Mech per Zufall
+zugeteilt. Mit deinen drei Mechs kannst du Chapterfights,      7 ein Hauszertifikat
+Rankingk�mpfe oder �hnliches austragen. Besch�digte            7 den MechForce Ordner
+Mechs werden repariert und zerst�rte Mechs werden wieder       7 viertelj�hrlich die Vereinszeitschrift
+ersetzt. Neu eingef�hrt ist der Wunschmech, den man je         7 Regelerl�uterungen
+nach Verf�gbarkeit zugeteilt bekommt.                          7 Spielhilfen und News
+                                                               7 die M�glichkeit an Bloodname-
+
+                                                                  Turnieren mitzuspielen
+
+                                                               7 verbilligten Eintritt auf MFG-Cons
+                                                               7 10% Preisnachla� auf nicht
+
+                                                                  preisgebundene BT-Artikel
+
+Ja, ich will Mitglied in der MechForce Germany werden.
+
+Vorname:                 Name:
+
+Stra�e:                  PLZ, Ort:
+
+Telefon:                 email:
+
+Unterschrift:
+
+(Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten):
+
+Zeitschiene 3028         Zeitschiene 3058                      Zeitschiene Clan    MechForce Germany e.V. - Rellinghauser Str. 104 - 45128 Essen
+                                                                                      Deutsche Bank Duisburg - Kto.: 4957676 - BLZ.: 35070030
+m Davion                 m Davion                              m Wolf
+m Kurita                 m Kurita                              m Jade Falcon
+m Steiner                m Steiner                             m Ghost Bear
+m Marik                  m Marik                               m Smoke Jaguar
+m Liao                   m Liao                                m Steel Viper
+m St. Yves Compact       m St. Yves Compact                    m Diamond Shark
+m ComStar                m Rasalhague                          m Nova Cats
+m Wolf's Dragoons        m ComStar                             m Snow Raven
+m Kell Hounds            m Word Of Blake                       m Fire Mandrill
+m Gray Death Legion      m Wolf's Dragoons                     m Goliath Scorpion
+m andere S�ldnereinheit  m Kell Hounds                         m Hell Horses
+m Banditen               m Gray Death Legion                   m Coyote
+m Peripherie             m andere S�ldnereinheit               m Cloud Cobra
+                         m Peripherie                          m Star Adder
+                                                               m Ice Hellion
+                                                               m Blood Spirit
+                                                               m Burrock
+
+ Mein Wunschmech ist:     Hauptzeitschiene:
+_____________________    ________________
+
+         Den Jahresmitgliedsbeitrag in H�he von 48,- DM zzgl. einer
+         einmaligen Aufnahmegeb�hr von 12,- DM bezahle ich
+
+         m bar
+         m per Scheck
+         m per �berweisung
+         m per Einzugserm�chtigung
+
+              BLZ, Bank:
+              Kontonummer:
+
+                             Interna 6 - Terra Post Ausgabe 3
+
+
+                                 Logo - Contest
+
+Die MechForce Germany braucht ein Logo. Und da wir euch nicht einfach eins vorsetzen
+wollen, haben wir halt einen Wettbewerb ausgeschrieben.
+Euer Entwurf sollte den Schriftzug 'MechForce Germany' enthalten und, falls er auf Papier
+entsteht, maximal eine DIN A4 Seite gro� sein. Wenn ihr den Computer benutzt, solltet ihr
+h�chstens 800x600 Pixel verwenden und das Bild in einem verlustfrei komprimierenden
+Pixelformat speichern, d.h. k e i n J, aPmGbesten PNG, GIF oder TIFF. BMP sollte nur in
+Ausnahmef�llen benutzt werden, da die Dateien recht gro� werden.
+Ob ihr nur einen schwarz-wei�-Entwurf abliefert, oder Farbe verwendet, ist unerheblich.
+
+Die Entw�rfe gehen an:
+     Christian Waidner
+     Kastanienstr. 10
+     65795 Hattersheim
+     email: cwaidner@mechforce.de
+
+Verge�t bitte nicht, den Absender zu vermerken (komplette Adresse auch beim emailen
+angeben!). Einsendeschlu� ist der 31.5.99, die besten Designs werden in der n�chsten
+Ausgabe pr�miert, das Siegerlogo wird neues Vereinslogo der MechForce Germany.
+Zus�tzlich wird es auch einen Sachpries f�r den Sieger geben. Teilnehmen k�nnen auch nicht-
+MFG-Mitglieder, der Rechtsweg ist nat�rlich ausgeschlossen. Also ran ans Zeichenbrett oder
+an den Rechner und los gehts!
+
+       Einladung zur ordentlichen Mitgliederversammlung 1999
+
+Liebes Mitglied!
+
+Es ist nun soweit. Am Samstag, dem 24.04.1999 von 9:00 bis 12:00 Uhr, findet die ordentliche
+Mitgliederversammlung der MechForce statt. Veranstaltungsort ist das Jugendzentrum in Essen (im
+Kinosaal), Papestra�e, 45145 Essen.
+Die j�hrlich einzuberufende Mitgliederversammlung ist ein wichtiges Event. Sie dient insbesondere
+zum Informationsaustausch und zur Aussprache �ber die Aktivit�ten der einzelnen Gremien (Vorstand
+und Arbeitskreise). Auch bietet sie den Mitgliedern die M�glichkeit, sich direkt �ber die
+wirtschaftliche Lage des Vereins zu erkundigen. Dar�ber hinaus wird auf der MV �ber wichtige
+Entscheidungen abgestimmt, wie z.B. �ber das Chaptersystem, Mitgliedsbeitr�ge und �hnliches. Alle
+Mitglieder sind herzlich eingeladen. Auch Nichtmitglieder sind willkommen, verf�gen jedoch �ber
+keine Stimmrechte. Bitte denkt daran, Eure Mitgliedsausweise mitzubringen!
+
+Die genaue Tagesordnung enth�lt folgende Punkte:
+
+� Begr��ung, �berblick und �hnliches
+� T�tigkeits- und Finanzbericht von 1998
+� Entlastung des Vorstandes, Ernennung der Kassenpr�fer
+� Vereinsprogramm 1999: Vereinszeitschrift, Homepage, Deutsche Meisterschaft, Conprogramm,
+
+    Akademien, Chapter und Kampagnen
+� Ernennung neuer Arbeitskreismitglieder
+� Sonstiges
+
+                            Interna 7 - Terra Post Ausgabe 3
+
+
+Ihr habt auch die M�glichkeit, eigene Diskussionsthemen einzubringen. Bitte reicht Eure Vorschl�ge
+schriftlich und mindestens eine Woche vor der Mitgliederversammlung ein, sonst k�nnen sie nicht
+ber�cksichtigt werden.
+
+Anreise: Das Jugendzentrum liegt nahe der Autobahn A40, Ausfahrt Essen-Zentrum. Euer Ziel liegt
+in Essen-Holsterhausen, gegen�ber dem ETEC. Eine U-Bahn h�lt etwa 5 Minuten Fu�weg vom
+Jugendzentrum entfernt(Haltestelle Savignystr. oder Planckstr.)
+
+Wir w�rden uns freuen, wenn zahlreiche Mechkrieger erscheinen, ihre Ideen und Meinungen mit
+einbringen. Der Fanclub ist eine Initiative von BT-Fans f�r BT-Fans und lebt insbesondere vom
+Engagement seiner Mitglieder!
+
+        Bloodname-Turnier
+
+Im Anschlu� an der Mitgliederversammlung (ab
+13:00 Uhr) findet eine Vereinsmeisterschaft statt.
+Es wird ein offizielles Bloodname-Turnier
+durchgef�hrt. Der auszuspielende Blutname bleibt
+bis dahin eine �berraschung. Wir erwarten
+jedoch, da� FASA uns einen wirklich guten
+Blutnamen vergibt. Zus�tzlich gibt es noch einen
+gro�en Pokal f�r den Gewinner und auch eine
+ganze Menge an Sachpreisen!
+
+Damit wir die R�umlichkeiten entsprechend
+einrichten und das Bloodname-Turnier besser
+vorbereiten k�nnen, bitten wir jeden von Euch um
+eine R�ckantwort. F�llt bitte das Formular aus
+und schickt es an die Vereinsanschrift. F�r Fragen
+wendet Euch bitte an unseren Mitgliedsbetreuer
+Marco Sommermann, Tel: 0177/5020689, email:
+msommermann@mechforce.de
+
+R�ckantwort
+
+MechForce Germany       Ich nehme an der Mitgliederversammlung am 24.04.1999
+Rellinghauser Str. 104
+45128 Essen             m teil
+                        m nicht teil
+
+MFG-Nr.:       Name, Vorname:
+Unterschrift:
+
+oder schreibt eure Antwort an: msommermann@mechforce.de
+
+                        Interna 8 - Terra Post Ausgabe 3
+
+
+                     Das neue Chapter-Rankingsystem
+
+Ab den 01.07.1999 f�hrt die MechForce eine Chapter-Rangliste ein. Jedes MFG-Chapter sowie
+Gastchapter kann daran teilnehmen. Die Rangliste zeigt an, wie gut die einzelnen Chapter spielen.
+Hierzu werden Chapterfights ausgewertet. Siege werden mit Pluspunkten honoriert und Niederlagen
+mit Minuspunkten "bestraft". Es wird nach den normalen Spielregeln f�r Chapterfights gespielt, wie
+ihr sie bereits kennt und aus dem Ordner entnehmen k�nnt.
+
+Die Punktevergabe
+Der Gewinner eines Chapterfights erh�lt 10 Pluspunkte. Der Verlierer bekommt 5 Minuspunkte. Bei
+einem Unentschieden werden weder Plus- noch Minuspunkte vergeben. In solchen F�llen erh�lt jede
+Partei Null Punkte.
+Es ist auch m�glich, da� mehrere Chapter an einem
+Gefecht teilnehmen: Auf einer Seite oder beiden
+Seiten verb�nden sich mehrere Chapter und k�mpfen
+gemeinsam. Beispielsweise ist es m�glich, da� zwei
+S�ldner-Chapter (S1 und S2) gegen drei Kurita-
+Chapter (K1, K2 und K3) antreten. Auch solche oder
+�hnliche Gefechte werden gewertet. In diesen F�llen
+werden die erzielten Plus- oder Minuspunkte nicht
+aufgeteilt, sondern in voller H�he bei jeden
+Beteiligten angerechnet. Beispiel: Falls die beiden
+S�ldner-Chapter (S1 und S2) den Kampf verlieren
+sollten, dann bek�me jedes S�ldner-Chapter (S1 und
+S2) jeweils 5 Minuspunkte. Die drei Kurita-Chapter
+(K1, K2 und K3) erhalten dementsprechend jeweils
+10 Pluspunkte. Daher wird stets geraten, sich vorher
+gr�ndlich zu �berlegen, mit wem man sich verb�ndet.
+
+Die Rangliste
+Es wird insgesamt zwei verschiedene Sorten von
+Ranglisten geben: die Saisonliste und die Hall of
+Fame. Die Saisonliste erfa�t die Spielergebnisse einer
+Spielsaison. Sie beginnt am 01.07. eines
+Kalenderjahres und geht bis zum 30.06. des
+darauffolgenden Kalenderjahres. Sie dauert also
+genau 1 ganzes Jahr lang. Es werden nur solche Spiele
+gewertet, die w�hrend dieser Saison stattgefunden
+haben. Nach Ende dieser Saison beginnen die Chapter
+wieder mit Null Punkten. Die Hall of Fame hingegen ist nicht zeitlich begrenzt. Sie ist so etwas wie
+eine "Ewigenliste". Sie wird nie auf Null gestellt. Punkte, die ein Chapter w�hrend einer Spielsaison
+erzielt hatte, werden in der n�chsten Saison �bernommen.
+Die Rangliste wird folgende Angaben enthalten: der Chaptername; die Einheit, der das Chapter
+unterstellt ist; das Haus bzw. der Clan, zu dem das Chapter geh�rt; die aktuelle Gesamtpunktzahl, die
+das Chapter besitzt; die Anzahl der Spiele, die das Chapter bis dahin absolviert hat.
+
+Die Zeitschienen
+F�r jede der drei Zeitschienen werden eigene Ranglisten erstellt, damit objektive Vergleiche m�glich
+sind. Das vollst�ndige Rankingsystem umfa�t also insgesamt 6 Ranglisten: 3 Saisonlisten und 3
+Ewigenlisten.
+
+                            Interna 9 - Terra Post Ausgabe 3
+
+
+Die Bedingungen
+Um in die Rangliste aufgenommen zu werden, mu� jedes Chapter pro Spielsaison mindestens 3mal
+spielen. Dabei darf sie gegen das gleiche, gegnerische Chapter nur maximal 2mal antreten, d.h. es darf
+jeweils immer nur ein Spiel und eine Revanche geben. Ein drittes Spiel in der gleichen Saison gegen
+das gleiche Chapter wird nicht mehr gewertet.
+
+Die Spielergebnisse
+Um die Ergebnisse aus den g�ltigen Chapterfights auswerten und tabellarisch darstellen zu k�nnen, ist
+jedes Chapter, das den Kampf gewonnen hat, dazu verpflichtet, die Chapterfight-Protokolle an die
+Vereinsverwaltung zuschicken. Bei Unentschieden verschickt der Gastgeber die Protokolle (Original
+und Kopie).
+
+Das Originalprotokoll geht an die Vereinsanschrift:  Eine Kopie geht an folgende Anschrift:
+MechForce Germany e.V.                               Michael Rieck
+Rellinghauser Str. 104                               Hinterfeld 57
+45128 Essen                                          41564 Kaarst
+                                                     oder Fax: 02131/603106
+
+Die Preise
+Die Gewinner einer Spielsaison (bzw. die Gewinner aus den drei Saisonlisten) sowie die besten
+Chapter der Hall of Fame (bzw. die Sieger aus den drei Ewigenlisten) erhalten Urkunden und
+Sachpreise.
+
+Die MechForce bedankt sich insbesondere bei Michael Rieck und Sebastian Schommer f�r ihre tollen
+Beitr�ge und f�r die Ausfertigung des Chapter-Rankingsystems. Weiter so!
+
+Interna 10 - Terra Post Ausgabe 3
+
+
+                               Neuerscheinungen
+
+FASA
+
+Die Mutterfirma des BattleTech wird sich auch 1999 wieder ordentlich ins Zeug legen, um
+ihre treuen Spieler bei Laune zu halten. Folgende Produkte sind geplant, bzw. teilweise schon
+im Laden erh�ltlich (zumindest in den Staaten):
+
+Falcon Rising - Achter und letzter Teil der Twilight - of - the - Clans - Serie. (Januar 1999)
+Field Manual: Warden Clans - Zweiter Teil der Field Manuals �ber die Clans. (Januar 1999)
+The Shattered Sphere - Bringt die Geschichte der Inneren Sph�re, �hnlich wie das 20 Year
+Update, auf den neuesten Stand. (Februar 1999)
+The Clans: Warriors of Kerensky - Hintergrundinformationen �ber die Gesellschaft der
+Clans, mal Abseits vom Krieger. Eine Karte der Clan - Welten soll auch enthalten sein.
+(M�rz 1999)
+Threads of Ambition - Ein neuer Roman von Loren Coleman. Es dreht sich um Sun-Tzu, der
+seine Machtposition als First Lord gewaltig ausnutzt. (M�rz 1999)
+Operation: Stiletto - Eine Art Selbstbaukasten f�r Szenarien (April 1999)
+Field Manual: ComStar - Infos �ber ComStar sowie Word of Blake (2. Quartal 1999)
+Killing Fields - Roman von Loren Coleman. Kanzler Sun-Tzu
+Liao hat einen lange vorbereiteten Angriff gegen den St. Ives
+Pakt gestartet. Nun mu� er einen letzten Schachzug wagen,
+um den Tag zu retten. (2. Quartal 1999)
+MechWarrior 3rd Edition - Neueste Ausgabe des
+Rollenspiels zu BattleTech. Schl�pft in die Rolle eines Spions,
+Jagdpiloten, Schmuggler oder nat�rlich eines MechKriegers
+und besteht die gewagtesten Abenteuer. (3. Quartal 1999)
+MechWarrior(1): Ghost of Winter - Das erste Buch der
+neuen Romanserie. Diese Romane konzentrieren sich auf eine
+Hauptperson und sind jeweils in sich abgeschlossen.
+Sozusagen Literatur f�r BattleTech - Einsteiger. In Ghost of
+Winter sieht sich der junge MechKrieger Strum Kintaro (hat
+hoffentlich nichts mit diesem Mech zu tun) der Gefahr seines Lebens ausgesetzt, als seine
+Heimatwelt pl�tzlich angegriffen wird. (3. Quartal 1999)
+MechWarrior(2): Roar of Honor - Star Captain Angela Bekker mu� ihren Ruf gegen Clan
+Wolf beweisen. (3. Quartal 1999)
+MechWarrior's Guide to Solaris VII - Der erste Band einer neuen Reihe von MW Guides,
+die als Spielhilfen f�r das neuver�ffentlichte MechWarrior Rollenspiel gedacht sind.
+Allerdings enth�lt dieses Buch als Goodie die kompletten Regeln f�r Arenak�mpfe auf
+Solaris. Die englische Box ist ja `out of stock'. (3. Quartal 1999)
+AeroTech 2 - Die neue Box vereinigt BattleSpace und AeroTech zu einem gemeinsamen
+Spielsystem. Dabei wird auch die Kombination mit BattleTech nicht zu kurz kommen
+(4. Quartal 1999)
+MechWarrior(3): By Blood Betrayed - Auf der Suche nach seinem Bruder verbringt Harley
+Rassor sein Leben als Mechkrieger; mit unerwartetem Ergebnis. Autor: Mel Odom
+(4. Quartal 1999)
+Field Manual: Capellan Confederation - Hintergrund zu Haus Liao (4. Quartal 1999)
+
+                     News & Reviews 1 - Terra Post Ausgabe 3
+
+
+FanPro
+
+Bei FanPro tut sich in letzter Zeit nicht so viel in Sachen BattleTech. Allerdings ist gerade die
+�bersetzung der BattleTech Master Rules als BattleTech Regelwerk in der deutschen �bersetzung
+erschienen. Kostenpunkt: 49, 95 DM.
+
+Heyne
+
+Heyne hingegen ist flei�ig am �bersetzen der neuesten Romane. Die komplette Twilight - of - the -
+Clans - Serie ist inzwischen erh�ltlich und "Gef�hrlicher Ehrgeiz" alias "Threads of ambition" stand
+sogar vor der englischen Ausgabe in den Regalen.
+Exodus - Ein von seinem Clan entt�uschter Krieger wird abtr�nning und pr�sentiert der Inneren
+Sph�re die Exodus - Route. - Roman von Blaine Pardoe
+Heimatwelten - Um den Krieg zu den Clans zu tragen, mu� der Sternenbund wiederauferstehen. -
+Roman von Michael A. Stackpole
+Die J�ger - Task Force Serpent bricht auf, um den Krieg zu den Clans zu tragen - Roman von Thomas
+Gressman
+Freigeburt - Ein Freigeborener Krieger wird geschickt, um die Aktivit�ten der Wissenschaftlerkaste
+auf Diana (soll wohl Huntress sein) zu �berpr�fen. - Roman von Robert Thurston
+Feuer und Schwert - Task Force Serpent ist fast am Ziel und doch scheint sie weit entfernt. Morgan
+Hasek-Davion wurde von einem Attent�ter ermordet und nun liegt es in der Hand von General
+Winston der Leichten Eridani Reiterei, die Mission zu Ende zu bringen. - Roman von Thomas
+Gressman
+Shadows of War - Huntress ist erreicht und der Angriff beginnt. Doch die Parder erweisen sich z�her
+als gedacht. Erst recht mit ihrer neuen Waffe...
+Der Kriegerprinz - Die Task Force war erfolgreich und Clan Smoke Jaguar ist vernichtet. Victor
+Steiner-Davion bricht nun nach Strana Mechty auf, um die Invasion komplett zu beenden. - Roman
+von Michael A. Stackpole
+Falke im Aufwind - Roman von Robert Thurston
+Loyal zu Liao - Liaos Schwester Kali versucht, die Elitetruppen der capellanischen Kriegerh�user auf
+ihre Seite zu ziehen. Doch sie hat nicht mit dem jungen Rekruten Sung gerechnet, dessen Loyalit�t
+das Regiment zusammenschwei�t und die Intrige zerschmettert. - Roman von Loren Coleman
+Gef�hrlicher Ehrgeiz - Roman von Loren Coleman
+
+Microprose
+
+Bei Microprose harrt alles der
+Ver�ffentlichung von MechWarrior 3.
+Genaues k�nnt ihr im Bereich
+Internet nachlesen. Eine Demo des
+Spiels ist schon erh�ltlich.
+
+FASA Interactive
+
+FASA Interactive inklusive Virtual Worlds ist von Microsoft ausgekauft worden. Bevor jetzt alle
+Microsoft - Hasser aufschreien, la�t mich sagen, da� dies eigentlich nur zum Vorteil von FI gereichen
+kann. Schlie�lich steht jetzt die geballte Marketingkraft der Firma aus Redmond hinter den
+kommenden Produkten in Sachen BattleTech auf dem Computer. Und die bisherigen Spiele von
+Microsoft kann man ja nicht gerade als Ladenh�ter bezeichnen (siehe "Age of Empires").
+MechWarrior 3 ist von der �bernahme nicht gef�hrdet, da der Vertrag mit Microprose noch davor
+geschlossen wurde. MW4 und MechCommander 2 werden jedoch unter dem neuen Label erscheinen.
+
+                     News & Reviews 2 - Terra Post Ausgabe 3
+
+
+Palisades
+
+FASA gab am 11. M�rz bekannt, da� eine Kooperation mit Palisades Marketing beschlossen wurde.
+Zweck dieses Vertrages ist die Wiedereinf�hrung einer BattleTech Action-Figuren Kollektion.
+Geplant sind vorerst vier Figuren inklusive ihrer Piloten, weitere werden noch dieses Jahr folgen. Die
+ersten Prototypen sowie Bilder sollen ab April verf�gbar sein, fertige Produkte sind im Sommer zu
+erwarten.
+Palisades h�lt Lizenzen f�r Action-Figuren zu Mortal Kombat, ist der exklusive Lizenztr�ger f�r
+Figuren zu Tekken 3 sowie Final Fantasy VII und VIII und stellt auch Lunchboxen passend zu "Buffy
+the Vampire Slayer" her.
+Der erste Versuch in Sachen Actionfiguren zusammen mit Tyco vor einiger Zeit war weniger
+erfolgreich und das Projekt wurde bald eingestellt. Hoffen wir, da� es diesmal klappt.
+
+Ral Partha
+
+Unter der f�hrenden Hand von FASA legt sich auch der Figurenhersteller wieder ordentlich ins Zeug,
+um uns zum Kaufen zu animieren. Es erwarten uns die folgenden Miniaturen:
+#20-935 - Axeman AXM-2N
+#20-937 - Beowulf
+#20-880 - Blackjack BJ-1
+#20-903 - Blackwatch
+#20-787 - Champion CHP-1N
+#20-902 - Charger
+#20-900 - Cicada
+#20-939 - Cobra
+#20-778 - Crockett
+#20-786 - Flashman
+#20-940 - Great Wyrm
+#20-925 - Harpy Protomech (5)
+#20-936 - Highlander IIC
+#20-814 - Lancelot
+#10-846 - MechCommander Box 1 Clan `Mechs
+#10-847 - MechCommander Box 2 Inner Sphere
+#10-844 - MechWarrior Box 1 Clan `Mechs
+#10-845 - MechWarrior Box 2 Inner Sphere `Mechs
+#20-941 - Menshen
+#20-923 - Minotaur Protomech (5)
+#20-934 - Pack Hunter
+#20-924 - Satyr Protomech (5)
+#20-926 - Siren Protomech (5)
+#20-938 - Ti Ts'ang
+#20-901 - Trebuchet TBT-7M
+Die beiden Boxen sind wohl einfach Zusammenstellungen der aus den beiden Spielen bekannten
+Mechs �hnlich der alten Lanzenboxen. Etwas genaues konnten wir noch nicht in Erfahrung bringen.
+Der Charger sowie einige Figuren, die schon eine Weile zu haben sind, haben ein Redesign erfahren.
+
+                     News & Reviews 3 - Terra Post Ausgabe 3
+
+
+                          Das BattleTech Regelwerk
+
+Endlich, so werden viele sagen, werden auch die deutschen BattleTech-Spieler mal wieder mit einem
+aktuellen Regelwerk bedacht. Nachdem FanPro die "Rules of Warfare" ausgelassen hat, k�nnen nun
+auch diejenigen, die dem englischen eher ablehnend gegen�ber stehen, wieder bei allen
+Regeldiskussionen mitreden. Doch nun zum eigentlichen Werke:
+Die 160 Seiten der deutsche Ausgabe sind sehr nahe am englischen Original. Selbst die Seitenzahlen
+sind gr��tenteils kompatibel, was die Nachschlagerei �ber Sprachgrenzen hinweg sehr vereinfachen
+wird. Eine Ausnahme bilden die FASA-Datenb�gen, die FanPro durch die schon von den Record-
+Sheet-B�nden bekannten deutschen Versionen ersetzt hat. Das Buch beginnt, wie schon aus anderen
+Regelwerken gewohnt, mit einer kurzen �bersicht �ber die Geschichte des BattleTech-Universums.
+Danach folgen die einzelnen Regelsektionen.
+Bei der �berarbeitung der Regeln wurde bei
+dieser Ausgabe sehr viel Wert auf eine bessere
+Verst�ndlichkeit gelegt. Man hat sich der
+Hinweise vieler Spieler angenommen und
+zeigt wesentlich detailliertere Beispiele, die
+durch Illustrationen verst�ndlicher gemacht
+werden. So wird z.B. die Angreifer /
+Verteidiger - Problematik bei der
+Schu�linienbestimmung geregelt oder die
+genaue Schadensabwicklung an einer
+idiotensicheren Schritt - f�r - Schritt -
+Anleitung erkl�rt.
+Neu hinzugekommen sind Regeln f�r alle
+Arten von Gefechtsr�stungen wie Longinus
+oder Infiltrator. Erg�nzt und �berarbeitet
+wurde auch der Teil, der den Miniaturregeln
+gewidmet ist. Von den diversen schon
+erh�ltlichen Field Manuals wurden die Regeln
+f�r die Selbstkreiirung von Szenarien
+�bernommen. So kommen wenigstens auch die
+deutschen Spieler mal an diese Regeln, die
+eigentlich gar nicht so schlecht sind.
+Es schlie�en sich eine Auflistung aller
+Komponenten sowie die Regeln zur
+Konstruktion eigener Mechs und Fahrzeuge
+an. Die Ausr�stungsliste wurde nat�rlich auf
+den neuesten Stand gebracht, die diversen Level-2-Erweiterungen der Field Manuals sind jetzt auch
+hier enthalten, so z.B. das Schwert Haus Kuritas oder die Heavy Laser (alias Laserkanonen) der
+Clans.
+Zum Schlu� gibt es noch auf drei Seiten zusammengefa�t alle wichtigen �nderungen gegen�ber den
+"Rules of Warfare" (auch in der TP unter Regeln zu finden). Jeder Punkt wird knapp erl�utert und es
+wird eine Begr�ndung f�r die jeweilige �nderung gegeben.
+Ein recht guter Index und leere Datenbl�tter f�r Mechs, Fahrzeuge und Infantrie erg�nzen das Werk.
+
+Ich denke, FanPro hat den deutschen Spielern nach "Erstschlag" wieder ein erstklassig �bersetztes
+und gestaltetes Produkt verf�gbar gemacht (sieht man einmal von Titel ab). Endlich kann sich jeder
+Spieler frei entscheiden, ob er lieber das Original oder die deutsche �bersetung benutzt, ohne damit
+auf dem Stand von vor f�nf Jahren zu stehen. Die knapp f�nfzig Mark ist dieses Regelwerk auf jeden
+Fall wert.
+
+                     News & Reviews 4 - Terra Post Ausgabe 3
+
+
+                             Anschrift des Vereins:
+
+                             MechForce Germany e.V.
+                             Rellinghauserstra�e 104
+                             45128 Essen
+                             email: info@mechforce.de
+                             homepage: www.mechforce.de
+
+Adressen der Vereinsf�hrung:
+
+Vorsitzender der MFG:            stellv. Chefredakteur
+
+Trach Cuong Loi                  Christian Waidner
+Dellstr. 12                      Kastanienstr. 10
+47051 Duisburg                   65795 Hattersheim
+Tel.: 0203/362811                Tel.: 06190/4452
+email: tcloi@mechforce.de        email: cwaidner@mechforce.de
+
+Mitgliederbetreuer:              Finanzen:
+
+Marco Sommermann                 Chear Taing
+Preisstr. 18                     Kammerstr. 206
+45355 Esen                       47057 Duisburg
+Handy: 0177/5020689              Tel.: 0203/354126
+email: msommermann@mechforce.de  email: ctaing@mechforce.de
+
+Chefredakteur:                   Projektleiter:
+
+Rene Kriest                      Michael Beck
+Sindlinger Str. 50               Maxstr. 1
+65795 Hattersheim                52070 Aachen
+Handy: 0172/6642098              Tel.: 0241/536459
+email: rkriest@mechforce.de      D2: 0172/2158733
+                                 email: mbeck@mechforce.de
+
+                             HPG 1 - Terra Post Ausgabe 3
+
+
+Adressen der Akademien / Spielcenter
+
+Innere Sph�re                        Clans
+
+Wolfs Dragoner                       Clan Ghost Bear
+
+Akademieleiter:                      Akademieleiter:
+Christian Waidner                    Bj�rn Drewes
+Kastanienstr. 10                     Steilhooper Str. 101
+65795 Hattersheim                    22305 Hamburg
+Tel.: 06190/4452                     Tel.: 040/69794036
+email: cwaidner@gmx.net              email: drewes@bigfoot.de
+
+Haus Steiner                         Clan Wolf
+
+Akademieleiter:                      Akademieleiter
+Michael Rieck                        Franek Kruber
+Hinterfeld 57                        Berlinerstr. 16
+41564 Kaarst                         45966 Gladbeck
+Tel.: 02131/64180                    Tel.: 02043/43971
+Fax.: 02131/603106
+                                     Stellvertreter:
+ComStar                              Johannes Lazar
+                                     Horsterstr. 94
+Akademieleiter:                      45968 Gladbeck
+Marco Fichtner                       Tel.: 02043/30996
+Weissgasse 14
+90562 Kalchreuth
+Handy: 0172/8119756
+email: marco.fichtner@fen.baynet.de
+
+                     Chapter der MechForce Germany
+
+Innere Sph�re 3028                   2nd Sword of Light
+                                     1st Batallion
+Marik                                Marco Sommerman
+                                     Preisstr. 18
+Duncal Guards                        45355 Essen
+Enlightened Valor                    Tel.: 0177/5020689
+Kai Lange                            email: marco.sommermann@uni-essen.de
+He�lerstr. 105
+45329 Essen                          8th Sword of Light, The Jade Dragon
+Tel.: 0201/333989                    1st Batallion, 1st Company
+                                     "Silent Caracals"
+Kurita                               Thomas Neumann
+                                     H�gelstr. 64
+2nd Sword of Light                   45968 Gladbeck
+2nd Batallion                        Tel.: 02043/73770
+Stefan Bortscher                     email: t.neumann@ob.kamp.net
+Deutz-Kalkerstr. 66
+50679 K�ln
+Tel.: 0221/817512
+
+                     HPG 2 - Terra Post Ausgabe 3
+
+
+Liao                            Northwind Highlanders
+                                Sterling Fusiliers
+2nd Ariana Fusiliers            1st Batallion, 1st Company
+Detlef Hove                     Marco Fichtner
+Quellenstr. 65                  Weissgasse 14
+45481 M�lheim                   90562 Kalchreuth
+Tel.: 0208/489776               Tel.: 0172/8119756
+Fax.: 0208/4669761              email: marco.fichtner@fen.baynet.de
+email: detlef.howe@home.ins.de
+                                Innere Sph�re 3058
+Steiner
+                                ComStar
+32te Lyranische Garde
+"Killing Shadows"               "Der Erste Kreis"
+Michael Rieck                   Chapter des Vorstands
+Hinterfeld 57                   Trach Cuong Loi
+41564 Kaarst                    Dellstr. 12
+Tel.: 02131/64180               47051 Duisburg
+                                Tel.: 0203/362811
+15. Lyranische Garde            email: tcloi@uni-duisburg.de
+Frank J�ger
+Karlsruher Str. 77a             Marik
+45478 M�lheim a.d. Ruhr
+Tel.: 0208/592504               Duncal Guards,
+email: frank.jaeger@cityweb.de  "Enlightened Valor"
+                                Kai Lange
+Wolfs Dragoner                  He�lerstr. 105
+                                45329 Essen
+"Black Widows",                 Tel.: 0201/333989
+Black Widow Battalion
+Rene Kriest                     Ritter der Inneren Sph�re
+Sindlinger Str. 50              1st Batallion, 1st Company
+65795 Hattersheim               Marco Fichtner
+Handy: 0172/6642098             Weissgasse 14
+email: rkriest@yahoo.com        90562 Kalchreuth
+                                Tel.: 0172/8119756
+S�ldner                         email: marco.fichtner@fen.baynet.de
+
+"Hamburg Husaren"               Kurita
+Markus Kerlin
+Cesar-Klein-Ring 22             First Genyosha
+22309 Hamburg                   Marco Sommermann
+Tel.: 040/6323350               Preisstr. 18
+                                45355 Essen
+"Infernal Warriors"             Tel.: 0177/5020689
+Eridani Light Horse             email: marco.sommermann@uni-essen.de
+Yvonne Breitfeld
+Teichacker 12
+46562 Voerde
+Handy: 0177/3510434
+email: eridani@gmx.de
+
+HPG 3 - Terra Post Ausgabe 3
+
+
+Wolfs Dragoner                        "The Steel Bears"
+                                      304th Assault Cluster,
+Alpha Regiment,                       Beta Galaxy
+Able Battalion                        Sebastian Schommer
+"Killing Shadows"                     Jupiterstr. 18
+Michael Rieck                         41564 Kaarst
+Hinterfeld 57                         Tel.: 02131/605494
+41564 Kaarst                          Handy: 0172/2520543
+Tel.: 02131/64180                     email: schomms@fh-niederrhein.de
+
+Wolf Spider Battalion                 Gamma Galaxy
+"The Spider's Web"                    Marco Fichtner
+Rene Kriest                           Weissgasse 14
+Sindlinger Str. 50                    90562 Kalchreuth
+65795 Hattersheim                     Tel.: 0172/8119756
+Handy: 0172/6642098                   email: marco.fichtner@fen.baynet.de
+email: rkriest@yahoo.com
+                                      Wolf
+Gray Death Legion
+                                      "Red Death"
+"Death Bringer"                       Delta Galaxy,
+2nd BattleMech Battalion              4th Striker Cluster
+Markus Kerlin                         Norbert Schmetz
+Cesar-Klein-Ring 22                   Bahrenfelder Steindamm 53
+22309 Hamburg                         22761 Hamburg
+Tel.: 040/6323350                     Tel.: 040/8509180
+                                      email: madman@hamburg-online.de
+1st Batallion, 1st Company
+Holger Matschuk                       13. Wolfsgarde
+Bergstr. 179                          Kai Lange
+46119 Oberhausen                      He�lerstr. 105
+Handy: 0172/9565897                   45329 Essen
+                                      Tel.: 0201/333989
+S�ldner
+                                      1. Grauw�lfe
+Legion of doom                        Frank J�ger
+Frank J�ger                           Karlsruher Str. 77a
+Karlsruher Str. 77a                   45478 M�lheim a.d. Ruhr
+45478 M�lheim a.d. Ruhr               Tel.: 0208/592504
+Tel.: 0208/592504                     email: frank.jaeger@cityweb.de
+email: frank.jaeger@cityweb.de
+                                      279th Battle Cluster, Trinary First,
+Clan                                  Alpha First Star, "Hot Iron"
+                                      Franek Kruber
+Ghost Bear                            Berlinerstr. 13
+                                      45968 Gladbeck
+2nd Line Provisional Cluster          Tel.: 02043/47319
+"Natural Born Killers"
+Marco Sommermann                      1st Wolf Assault Cluster
+Preisstr. 18                          "The Inquisitors"
+45355 Essen                           Stephan "Vickers" Bortscher
+Tel.: 0177/5020689                    Deutz-Kalkerstr. 66
+email: marco.sommermann@uni-essen.de  50679 K�ln
+                                      Tel.: 0221/817512
+
+HPG 4 - Terra Post Ausgabe 3
+
+
+                            MechForce wants you!
+
+Auf der letzten Vorstandssitzung wurde mit Bedauern festgestellt, da� es der MechForce Germany
+eindeutig an Chaptern mangelt. Nur ungef�hr 30% der Mitglieder sind in Chaptern organisiert. Daher
+dieser Aufruf:
+
+             Leute, gr�ndet Chapter oder tretet schon bestehenden bei
+
+Nur so kann ein fl�chendeckender und vor allem abwechslungsreicher Spielbetrieb in Deutschland
+aufrechterhalten werden. Ein Problem bisher war die Konzentration auf das Ruhrgebiet, doch hat sich
+dies bis Ende des Jahres 1998 im gro�en und ganzen gel�st und die Mitglieder der MFG verteilen sich
+auf ganz Deutschland, sogar in �sterreich sind wir vertreten.
+Und wenn wir schon beim Thema BattleTech - Spielen sind. Auch die Gro�kampagne Vierter
+Nachfolgekrieg kann noch engagierte Mitspieler gebrauchen. Der Spielbetrieb ist zeitlich unbegrenzt,
+d.h. man kann sich jederzeit anmelden.
+Wie finde ich Spieler in meiner Umgebung? - Nichts leichter als das. Einfach unseren
+Mitgliedsbetreuer Marco Sommermann ansprechen, er gibt euch gerne Auskunft �ber Mitglieder in
+eurer Umgebung und ist erreichbar unter
+Tel.: 0177/5020689 oder email: msommermann@mechforce.de
+
+                             HPG 5 - Terra Post Ausgabe 3
+
+
+             Trennseite
+(lie� sich leider nicht vermeiden)
+
+HPG 6 - Terra Post Ausgabe 3
+
+
+                                  Wolf's Corner
+
+In dieser Ausgabe von Wolf's Corner werde ich euch den Heimatplaneten von Wolf's
+Dragonern, Outreach, etwas n�her vorstellen. Schlie�lich sollte man wenigstens in etwa
+wissen, wo man zu hause ist.
+
+Ein kurzer �berblick:
+Planet: Outreach
+Koordinaten: -3.13, -34.95 (in Lichtjahren, relativ zu Terra 0, 0)
+N�chster Sprungpunkt: erreichbar in drei Tagen
+Aufladestation: Zenith, Nadir
+Aufladedauer: Sieben Tage
+ComStar-Abgesandter: Botschafter Mark Bremmer, Pr�zentor der Station Outreach
+Regent: Commander Jaime Wolf
+
+Die erste Besiedlung Outreachs fand im 22. Jahrhundert durch terranische Kolonisten statt.
+Da der Planet ein mediterranes Klima und gro�e Fl�chen an landwirtschaftlich nutzbarem
+Land bot sowie reich an Bodensch�tzen war, wurde Outreach sehr schnell zu einem gro�en
+Agrarexporteur.
+Als Outreach dann zum Gastgeber der Star-League-Martial-Olympics wurden, bei der die
+besten Kr�fte aus den SLDF gegeneinander antraten, wurde die Landwirtschaft als
+�konomische Haupteinnahmequelle durch den Tourismus abgel�st. Outreach erlebte nun
+seine Bl�tezeit.
+Doch mit dem Ende des Sternenbundes zeichnete sich auch der Niedergang Outreachs ab.
+Diesem wirtschaftlichen Ruin fielen viele Existenzen zum Opfer, und viele Menschen
+zogen es vor, zu anderen Welten zu emigrieren. Im Jahre 2786 fiel der Planet der
+Konf�deration Capella zu, was den wirtschaftlichen Niedergang noch weiter beg�nstigte.
+
+      Der erneute Aufstieg Outreachs folgte, als Hanse Davion den eroberten Planeten im
+Jahre 3030 Jamie Wolfs Dragonern f�r ihre Verdienste im
+Vierten Nachfolgekrieg �berlies. Vorher war der Planet im
+Auftrag des FedCom - Oberkommandos von Snord's Irregulars
+auf Hinterlassenschaften der Sternenbund�ra �berpr�ft
+worden. Zu dieser Zeit war jedoch noch nichts �ber die
+Verbindungen zwischen beiden S�ldnereinheiten bekannt. Als
+Wo l f s D r a g o n e r d a n n s c h l i e � l i c h a u f i h r e m n e u e n
+Heimatplaneten eintrafen, wurden sofort mit Hilfe der ihnen
+zur Verf�gung stehenden Technologie, die alten unterirdischen
+Sternenbundanlagen wieder in Betrieb genommen, �ber die
+Cranston Snord absichtlich kein Wort gegen�ber Hanse Davion
+verloren hatte. Somit konnte Blackwell Industries, sozusagen
+die Hoflieferanten der Dragoner, sofort auf Produktionsst�tten
+und Reparatureinrichtungen aus Sternenbundzeiten zugreifen.
+Zum augenblicklichen Zeitpunkt ist Outreach einer der
+wenigen ruhigen Pole in der sogenannten Chaos March. Den
+Kampf mit den Dragonern scheuend, vermied es Kanzler Sun-
+Tzu Liao Herr der Welt mit kriegerischen Mitteln zu werden
+und proklamierte Outreach als ein "unabh�ngiges
+Herrschaftsgebiet der Konf�deration Capella."
+
+                          Timewarp 1 - Terra Post Ausgabe 3
+
+
+Geographisch gesehen besteht Outreach aus zwei gro�en
+Landmassen, den Kontinenten Romulus und Remus. Ersterer
+beherbergt die Hauptstadt Harlech mit der sechst�rmigen Wolf
+Hall, dem Hauptquartier der Dragoner. Auch die Vertretungen
+gro�er Konzerne sowie Hiring Hall und Outreach University kann
+man hier finden. Der Outreach Interplanetary DropPort, einer der
+gr��ten Raumh�fen der Inneren Sph�re liegt etwas au�erhalb.
+Eine Bergkette, bekannt als The Ridge, trennt die
+Industriegebiete vom landschaftlich genutzten Teil Romulus'.
+Remus, auch bekannt als The Other Side Of The Mountain
+(�brigens von FanPro richtig aber ungl�cklich mit JWD, janz weit drau�en, �bersetzt) ist
+das private Trainings- und Testgel�nde der Dragoner. Hier haben nur Auserw�hlte Zutritt.
+Landungsschiffe, die Kurs auf Remus nehmen, werden freundlich aber bestimmt gebeten,
+ihren Kurs doch zu �ndern.
+
+So, das war's auch vorerst wieder mit Wolf's Corner. Wenn Fragen bestehen, oder ihr
+einfach einen guten Themenvorschlag habt, schreibt uns einfach.
+
+      Milit�reinheiten der Peripheriestaaten
+
+Die Herrschaftsh�user der Inneren Sph�re Regimenter in sogenannte Corps
+
+und ihre Milit�rmaschinerie ist einhellig organisiert. Raumkampfschiffe stehen unter
+
+bekannt. Doch au�erhalb dieses Raumes dem direkten Befehl des Corps
+
+gibt es noch unz�hlige, kleinere Commanders, wobei jede Flotte wiederum
+
+Peripheriestaaten, die ihrerseits st�ndige in zwei Halbschwadrone untergliedert ist.
+
+M a c h t k � m p f e a u s t r a g e n . Vo n d e n D i e C o n c o r d a t C o n s t a b u l a r y, e i n e
+
+Nachfolgef�rsten meist wenig beachtet, paramilit�rische Truppe, die normalerweise
+
+mischen sie aber hin und wieder auch in der f�r die innere Sicherheit verantwortlich ist,
+
+gro�en Politik mit, man denke nur an die kann zus�tzlich zu den regul�ren
+
+Sezession Anduriens mit Hilfe des Streitkr�ften in Kriegszeiten mobilisiert
+
+Magistrats von Canopus oder die l�nger werden.
+
+zur�ckliegenden Wiedervereinigungskriege Protektor Jeffrey Calderon hat seit dem Tod
+
+der Sternenbundzeit. Erh�hte Gefahr f�r s e i n e s Va t e r s d i e A u s g a b e n f � r " d i e
+
+die Nachbarreiche geht auch von der neuen, Vorbereitung auf die Davion - Invasion"
+
+aggressiven Politik der Marian Hegemony stark zur�ckgenommen. Die eingesparten
+
+aus.                                      Gelder wurden haupts�chlich zur
+
+Dieser Text soll einen kurzen Einblick und Ve r s t � r k u n g e i g e n e r B a t t l e M e c h -
+
+eine �bersicht �ber das Milit�r der gr��ten Produktion eingesetzt, ein Schachzug, der
+
+Peripheriestaaten geben.                  der Industrie sehr gelegen kam. Au�er der
+
+                                          erh�hten Produktion setzt Protektor
+
+Das Milit�r des Taurian Concordats        Calderon auch alles daran, an soviel neue
+                                          Technologie wie m�glich zu kommen. Die
+Die Taurian Defense Force geh�rt zu den   Methoden hierf�r reichen von Kaufen �ber
+am besten ausgebildeten und erfahrensten  Handel bis hin zu einigen nicht ganz
+Armeen der Peripherie. Angelehnt an die   legalen Wegen.
+Organisation der Napoleonischen Armee im  Die Verbesserung der Milit�rakademien des
+19. Jahrhundert sind die BattleMech       Taurian Concordats sind ebenfalls als hohe
+
+      Timewarp 2 - Terra Post Ausgabe 3
+
+
+Priorit�t eingestuft worden. Die Taurian      ein schnelles Aufbauprogramm um diesen
+Ecole Militaire ist zu einer der besten       Mangel an qualifizierten Soldaten zu
+Akademien aufgestiegen und hat einen          bek�mpfen. Doch die Einsicht kam zu sp�t.
+st�ndigen Aussto� an f�higen und hoch         Das Aufb�umen gegen die besten Truppen
+motivierten Offizieren. Andere                der Inneren Sph�re brachte nicht mehr als
+Trainingsprogramme, obwohl gleichfalls        eine Verz�gerung. W�hrend der Jahre als
+erfolgreich und respektiert, jedoch nicht     Territorialstaat des Sternenbundes wurde
+ganz so ber�hmt, akzeptieren einen h�heren    das Milit�r auf einen symbolischen Kader
+Prozentsatz an Bewerbern. Alle                von Veteranen reduziert, die ihren Dienst
+Ausbildungsst�tten akzeptieren nun auch       als Palastwache versahen. Nach den
+Bewerbern von au�erhalb des Concordats,       Unabh�ngigkeitserkl�rung wurde das
+eine Strategie, die f�r ein zus�tzlich        Milit�r zwar wieder aufgebaut, doch wurde
+Einkommen sorgt.                              das Programm durch die Verluste mehrerer
+Das gr��te Problem f�r die Truppen des        industrieller Schl�sselwelten stark
+Concordats ist die Gr��enzunahme des          gehemmt.
+Reiches. Die TDF sind noch nicht stark
+genug, um alle Welten der New Colony
+Region zu besch�tzen. Das Problem wird
+derzeitig durch eine erh�hte Anzahl
+S�ldner und eine erh�hte BattleMech -
+Produktion angegangen. Weil Panzer und
+andere konventionelle Fahrzeuge
+wesentlich billiger und schneller zu
+produzieren sind, ist dies auf vielen Welten
+die einzige Pr�senz der TDF.
+
+Uniformen                                     Doch das st�ndige wirtschaftliche
+                                              Wachstum seit dem Ende des 4.
+Die Standarduniform des Concordats-           Nachfolgekrieges hat den Magistracy
+milit�rs besteht aus marineblauem Stoff mit   Armed Forces (MAF) den Sprung auf den
+silbernen Kn�pfen und Besatz. Mitglieder      Platz als zweitst�rkste Armee in der
+der Special Forces und Mechkrieger tragen     Peripherie gebracht. Man verdoppelte die
+ein schwarzes Barett. Offiziere tragen die    Gr��e auf nunmehr fast 13 Regimenter.
+gleiche Uniform, allerdings mit goldenen      Obwohl die schiere Gr��e selbst nach den
+Kn�pfen und Besatz. Ausgehuniformen           Standards der Inneren Sph�re recht
+�hneln den Standarduniformen, haben aber      beeindruckend erscheint, leiden die MAF
+zus�tzlich wei�e Handschuhe und eine          unter der schlechten Ausbildung ihrer
+silberne Sch�rpe f�r die Mannschaftgrade      Soldaten - ein Mangel, der auch durch
+bzw. eine goldene Sch�rpe f�r die Offiziere.  einen hohen Grad an Willen und
+Marshals des Concordats tragen au�erdem       Motivation schwer zu beseitigen ist. In der
+noch goldene Schulterklappen.
+Im Feld werden nat�rlich standardm��ig
+Tarnfarben getragen. Die Rangabzeichen
+werden am Revers befestigt.
+
+Die Magistracy Armed Forces
+
+Das Magistrat hatte traditionell eine der
+kleinsten Truppen der Peripherie. Man
+verlie� sich in der Verteidigung gegen eine
+feindliche �bernahme haupts�chlich auf
+S�ldner und lokale Milizeinheiten. In den
+Jahren vor dem Wiedervereinigungskrieg
+jedoch begann die Canopische Regierung
+
+Timewarp 3 - Terra Post Ausgabe 3
+
+
+letzten Zeit wurde ein massives               Uniformen
+Trainingsprogramm entwickelt und 3057
+konnte die Regierung die Er�ffnung des        Die Standarduniformen der Magistracy
+Canopian Institute of War bekanntgeben.       A r m e d F o r c e s s i n d Va r i a t i o n e n e i n e s
+Diese Universit�t, die nach dem Vorbild der   gemeinsamen Themas. Die Bodentruppen
+Sun Zhang MechWarrior Academy des             tragen kugelsichere schwarze Westen,
+Draconis Kombinats aufgebaut ist, soll den    Helme, Stiefel und Handschuhe �ber einem
+chronischen Mangel an guten Offizieren        enganliegen t�rkisen Kampfanzug. An Bord
+beheben. Dem Institut geh�ren einige          der Sprung- und Landungsschiffe wird ein
+f�hige Kommandeure an, doch die genauen       schwarzer Overall mit t�rkisem Besatz
+Auswirkungen werden sich noch zeigen.         getragen. Diese Standarduniform wird
+Zus�tzlich zu den Trainingsprogrammen hat     sowohl im Feld als auch sonst getragen,
+die Canopische Regierung ihr Milit�r auch     obwohl nat�rlich bei Bedarf auch
+durch einige kampferprobte S�ldner            Tarnanz�ge an die k�mpfenden Truppen
+verst�rkt. Zu diesen erst k�rzlich            verteilt werden. Support Personal wie
+verpflichteten Einheiten geh�ren z.B. die     Techniker und andere tragen die gleiche
+Dragonslayer sowie Ethan Allen's Green        Uniform wie ihr Regiment allerdings mit
+Mountain Boys.                                blauem Besatz. Der Kampfdress der
+Die Vielf�ltigkeit der Canopischen            Mechkrieger �hnelt denen der Inneren
+Wirtschaft und verbesserte Beziehungen zu     Sph�re, jedoch sind die verwendeten
+anderen Reichen haben die Zahl der            Neurohelme l�ngst nicht so weit entwickelt
+BattleMechs, Panzer und Luft/Raum - J�ger     und daher wesentlich klobiger.
+in der Magistracy Armed Forces zwar           Die Ausgehuniformen haben das gleiche
+deutlich erh�ht, jedoch kommt der             t�rkis - schwarze Farbschema wie die
+Hauptanteil an Kriegsmaterialien noch         Standarduniformen, sind jedoch nicht so
+immer von Majesty Metals auf Canopus IV       enganliegend und es wird ein leichterer
+und Duncanshire. Die Waffenindustrie ist      Stoff benutzt. Offiziere tragen zus�tzlich
+der zweite Nutznie�er des                     silbernen Besatz an den Hosenbeinen und
+"Kulturaustauschs", der von der Magestrix     Manschetten.
+initiiert wurde. Die Zahl der qualifizierten
+Techniker und Experten hat eindeutig zu       Die Truppen der Outworlds Alliance
+einer Anhebung der Produktionsstandards
+und des Aussto�es gef�hrt.                    Wie von einem Sternenreich mit
+                                              pazifistischen Urspr�ngen zu erwarten war,
+                                              haben die B�rger der Outworlds Alliance
+                                              traditionell wenig Interesse an einem
+
+Timewarp 4 - Terra Post Ausgabe 3
+
+
+stehenden Heer gezeigt. Sowohl die                 erheblich erh�hen und auch einen besseren
+                                                   Preis im Au�enhandel bringen.
+konventionellen Truppen als auch die
+                                                   Uniformen
+BattleMech - Regimenter leiden unter
+                                                   Da das Milit�r keinen hohen Stellenwert
+fehlendem Training und alter Ausr�stung.           innerhalb der Gesellschaft der Outworlds
+                                                   Alliance hat, sind die Uniformen eher
+Diese zwei Faktoren f�hren zu nahezu               unscheinbar und wenig differenziert.
+                                                   Mechkrieger, Mitglieder der Milizen und
+st�ndigen Niederlagen gegen angreifende            Unterst�tzungseinheiten tragen alle die
+                                                   gleiche Uniform: dunkelgr�ne Tarnanz�ge
+Piraten. Die relative geringe Gr��e                mit goldenem Besatz.
+                                                   Mitglieder der prestigetr�chtigen
+behindert das Milit�r zus�tzlich, da die           Luft/Raum - Truppen hingegen tragen
+                                                   Uniformen von h�herer Qualit�t, wei�e
+Truppen ausschlie�lich auf industriell oder        Hemden mit gr�nem Besatz und
+                                                   dunkelgr�ne Hosen. Bei k�lterem Wetter
+politisch wichtigen Planeten stationiert           gesellt sich noch eine dunkelbraune
+                                                   Fliegerjacke hinzu. W�hrend eines
+sind, mit Befehl, ihren Standort unter             Einsatzes tragen die Piloten olivgr�ne
+                                                   Fliegermonturen sowie gr�n - goldene
+keinen Umst�nden aufzugeben. Obwohl                Helme.
+                                                   Die Navy der Allianz besteht aus wenigen
+eine Zusatzklausel zur Alliance Charter            zivilen Landungsschiffen, die notd�rftig
+                                                   mit Waffen ausgestattet sind um in
+Pr�sident Avellar die M�glichkeit gibt,            Kriegszeiten als Freibeuter zu agieren. Eine
+                                                   Standarduniform gibt es nicht, stattdessen
+S�ldner zur Unterst�tzung anzuheuern,              bestimmt jeder Captain die angemessene
+                                                   Kleidung f�r seine Crew.
+ziehen die geringen Gehaltsaussichten nur          In der Allianz sind die lokalen planetaren
+                                                   Regierungen f�r die Versorgung ihrer
+die    verzweifeltsten           und               Truppen zust�ndig und nur wenige sehen
+                                                   den Nutzen dieser Ausgaben. Infolgedessen
+heruntergekommensten Exemplare an, die
+
+sich oft als wenig besser als die zu
+
+bek�mpfenden Piraten entpuppen.
+
+Der allgemeinen Meinung derjenigen
+
+folgend, die sich mit den tats�chlichen
+
+Bed�rfnissen von jeder Art Milit�r nicht
+
+auskennen, da� Luft/Raumj�ger billiger zu
+
+unterhalten sind als BattleMechs, erkl�rten
+
+sich die B�rger der Allianz bereit, eine
+
+solche Truppe aufzubauen. Diese
+
+Fehleinsch�tzung erlaubte der Regierung
+
+eine der schlagkr�ftigsten Luft/Raum -
+
+Tr u p p e n i m b e k a n n t e n We l t r a u m
+
+aufzubauen. Gut ausger�stet und erstklassig
+
+ausgebildet, genie�t dieser Teil des
+
+Alliance Military Corps weit gr��ere
+
+Freiheiten wenn es um die Erf�llung ihrer
+
+Aufgaben geht. Das Ansehen ist sogar so
+
+hoch, da� sich andere Peripheriestaaten
+
+regelm��ig um Ausbilder aus der
+
+Outworlds Alliance f�r ihre eigenen
+
+Truppen bem�hen.
+
+Obwohl die Fabriken der Allianz genug
+
+J�ger produzieren, um ihre eigenen
+
+Bed�rfnisse zu befriedigen und eine
+
+geringe Zahl in den Export zu schicken,
+
+fehlt  ihnen      doch           die
+
+Sternenbundtechnologie. Die Regierungen
+
+der Canopus - Concordats - Allianz haben
+
+zwar versprochen, mit neuentdeckten
+
+Technologien auszuhelfen, doch konnten
+
+ihre Versprechungen bisher nicht einhalten.
+
+Mitchell Avellar hat die Beschaffung von
+
+Technologie zum Staatsziel erkl�rt, w�rde
+
+diese doch die Schlagkraft seiner Truppen
+
+                  Timewarp 5 - Terra Post Ausgabe 3
+
+
+sind viele Einheiten schlecht ausger�stet   Milit�rs, f�hrte Caesar O'Reilly jedoch
+und die Ausr�stungsgegenst�nde sind ein     eine Reorganisation entlang antiker
+Mix aus Kurita und Davion. Besonders die    r � m i s c h e r Vo r b i l d e r d u r c h . D i e
+Mechkrieger leiden darunter.                Grundeinheit ist das Manipel, das aus f�nf
+                                            Mechs oder Fahrzeugen besteht. Zwei
+Das Milit�r der Marian Hegemony             Manipel bilden eine Centurie und f�nf
+                                            Centurien ergeben eine Kohorte. Legionen
+Obwohl die Marianischen Legionen einige     bestehen aus zwei oder mehr Kohorten mit
+Verluste in den Schlachten um die Lothian   ihren jeweiligen Unterst�tzungseinheiten.
+League haben einstecken m�ssen, sind sie    Au�erdem geh�ren zu jeder Legion die
+schon fast wieder auf Sollst�rke. Aufgrund  zwei- oder dreifache Anzahl
+von Caesar O'Reillys Umorganisation sind    konventioneller Einheiten.
+zwar keine absolut genauen Angaben          Nicht - BattleMech - Einheiten folgen dem
+m�glich, jedoch bel�uft sich die Zahl der   selben Schema mit einigen Unterschieden
+Mech - Regimenter der Marian Legions        im Detail. Infantrie - Manipel bestehen aus
+                                            50 Soldaten, die wiederum in f�nf
+wohl im Augenblick auf drei mit der         Zehnertrupps organisiert sind.
+dreifachen Zahl an konventionellen          Luft/Raumj�ger operieren in Zwei - Mann -
+Truppen. Kompetent und aggressiv, sind die  Teams, f�nf dieser Teams bilden ein
+Legionen eine furchteinfl��ende, m�chtige   LuftManipel und zwei Manipel ergeben
+Waffe. Die meisten der Legion�re sind       einen Fl�gel. F�nf Fl�gel bilden ein
+loyal zu ihrem Caesar, verdanken sie ihm    Schwadron, obwohl diese gro�e Gruppe bei
+doch ihren Einflu� und ihr Prestige.        der mageren Anzahl an J�gern in den
+3059 wurde die Flight Academy of Alphard    Marianischen Truppen selten gesehen wird.
+fertiggestellt, und verf�gt �ber drei       Trotz ihres Namens operieren die Marian
+Ausbilder aus den Reihen der Outworlds      Legions meistens in Einheiten der
+Alliance. Durch diese Ma�nahme will         Kohortengr��e. Jede Einheit wird separat
+Caesar O'Reilly auch mit der letzten        stationiert und funktioniert v�llig
+Schw�che seiner Legionen aufr�umen.         unabh�ngig, �hnlich wie ein
+Urspr�nglich war die First Marian Legion    S�ldnerregiment.
+wie andere Einheiten der Inneren Sph�re     Eine typische Kohorte ist eine h�chst
+organisiert. Nach der Erweiterung seines    flexible Einheit, die aus zwei leichten
+                                            Centurien, aufgebaut aus schnellen Mechs,
+                                            zwei mittleren und einer schweren Centurie
+                                            besteht.
+                                            Die �bliche Angriffstaktik bel��t die
+                                            mittleren Centurien nah beieinander im
+                                            Zentrum des Schlachtfeldes, mit der
+                                            schweren Centurie dicht dahinter. Die
+                                            beiden leichten Einheiten flankieren die
+                                            Hauptstreitmacht als Scouts, greifen den
+                                            Feind jedoch nie direkt an. Haben die
+                                            mittleren Centurien Feindkontakt,
+                                            schlie�en die beiden leichten Centurien auf
+                                            und umschlie�en den Feind. Dies h�lt den
+                                            Feind in Position bis die schweren
+                                            Einheiten eintreffen und den Todessto�
+                                            ausf�hren k�nnen. Die schweren Truppen
+                                            halten danach die Position bis Infantrie
+                                            eintrifft und die Hauptstreitmacht zieht
+                                            weiter.
+
+Timewarp 6 - Terra Post Ausgabe 3
+
+
+Uniformen                                                     immerhin durchgesetzt, da� das Symbol der
+                                                              Circinus Federation irgendwo oberhalb der
+Die �bliche Uniform besteht aus einer                         H�fte an der Uniform angebracht werden
+Tunica und Hosen aus grauem,                                  mu�. Dieser Zusatz wurde eingef�hrt,
+k u g e l s i c h e r e m S t o f f . Ve r s c h i e d e n e  nachdem die Fighting Shamrocks gesehen
+Ausr�stungsg�rtel vervollst�ndigen die                        wurden, als sie gro�e Abzeichen der
+Uniform, sowie ein schweres                                   F�deration an ihrem Allerwertesten
+R�stungsst�ck auf der linken Schulter, auf                    befestigt hatten. Obwohl die gleichen
+welchem das Rangabzeichen aufgemalt ist.                      R�nge f�r alle Kampfeinheiten gelten,
+Die Uniformen der verschiedenen                               variieren die Einheitsabzeichen doch
+Truppenteile ver�ndern nur einige Details                     betr�chtlich.
+an der Grunduniform.
+Ausgehuniformen sehen �hnlich aus, sind
+aber aus leichterem Stoff gefertigt und
+verf�gen �ber eine purpurne Sch�rpe
+anstelle der Ausr�stungsg�rtel.
+
+Das Milit�r der Circinus Federation
+
+Die Black Warriors, eine ehemalige
+S�ldnereinheit, plus einige andere
+Einheiten, dienen der F�deration als
+Milit�r. Die augenblickliche Truppenst�rke
+bel�uft sich auf eine Kerneinheit der Black
+Warriors in Battailonsgr��e sowie einige
+Lanzen des Hauses McIntyre sowie anderer
+S�ldnereinheiten. Niemals eine homogene
+Truppe, wechseln die Loyalit�ten der
+Soldaten hin und her. Die gr��te Fraktion,
+gef�hrt von Major Fritz Donner, besteht aus
+Einheiten loyal zu Pr�sident McIntyre.
+Jedoch bildet sich langsam eine
+Gegenbewegung nahezu gleicher St�rke,
+die Commander Michael Cirion, Erbe des
+Kommandos der Black Warriors,
+unterst�tzt. Wegen der konstanten Rivalit�t
+zwischen beiden Fronten, ergreifen die
+S�ldner der Circinus Federation selten
+Partei f�r die eine oder andere Seite.
+
+Uniformen
+
+Die milit�rische F�hrer der Circinus
+Federation haben niemals einen ernsthaften
+Versuch unternommen, standardisierte
+Uniformen einzuf�hren, und so hat jede
+Einheit ihren eigenen Stil. Dieses System
+wurde von den Black Warriors eingef�hrt,
+als sie begannen, andere Truppen
+anzuwerben, urspr�nglich um die
+Individualit�t und die Moral zu f�rdern.
+Kritiker sehen darin einen weiteren Grund
+f�r die st�ndigen Streitereien in der
+F�deration.
+Wie auch immer, die F�hrer haben
+
+                          Timewarp 7 - Terra Post Ausgabe 3
+
+
+                              Wolf Spirit
+
+       Die Zeit ist gekommen. Clan Wolf ist zum Kampf bereit.
+
+Seit gegr��t Krieger des Wolf Clan.
+Hiermit er�ffnet sich in der Mechforce Germany e.V. die M�glichkeit innerhalb des Wolf Clan seinen
+Rang in einem Positionstest oder Best�tigungstest zu verbessern. Die Wolf Clan Akademie ist seit
+dem 01.01.1999 bereit Mechkrieger zu testen.
+
+       Akademieleiter     stellv. Akademieleiter
+       Galaxycommander    Starcolonel
+       Franek Kruber      Johannes Lazar
+       Berlinerstr. 16    Horsterstr. 94
+       45966 Gladbeck     45968 Gladbeck
+       Tel.: 02043/47319  02043/30996
+
+Kurze Info zu den Personen; wir haben schon in der alten MFG den Wolf Clan geleitet. Bei unserer
+Mitgliedschaft in der neuen MFG, haben wir uns um die Akademie - Leitung beworben. Nach
+Gespr�chen mit den zust�ndigen Stellen und der Vorlage eines Konzeptes haben wir die Leitung
+bekommen.
+
+Wir hoffen, da� sich das Geschehen rund um die Akademie zu einer festen Einrichtung aller Krieger
+des Wolf Clan entwickelt. Denn wir sind das Erbe Kerenskys und der Clan, dessen Siegeswille alle
+anderen erschauern l��t.
+
+Auf dieser Seite in der Terra Post werden in losen Abst�nden, die Belange des Wolf Clan sowie der
+Akademie beschrieben.
+
+Als erstes wird die Rubrik der Krieger er�ffnet, die den Positionstest bestanden haben.
+
+Namentlich sind dies:
+      Franek Kruber
+      Holger Matschuck
+
+Beides nun Starcommander des:
+      279th Battle Cluster, Trinary First, Alpha First Star, "Hot Iron"
+
+Damit keine Unklarheiten entstehen, m�chten wir noch einmal feststellen, da� wir unsere R�nge
+(Galaxycommander u. Starcolonel) nur in der Funktion als Akademieleitung tragen. In unserem Wolf
+Clan Chapter hat jeder den Rang und den Mech, den er bei einem Posi - bzw. Best�tigungstest erwirbt.
+Wir wollen schlie�lich auch unseren Spa� am Spiel haben.
+
+Wenn ein Krieger des Wolf Clan einen Test ablegen m�chte, kann er sich unter den oben genannten
+Telephonnummern melden und einen Termin vereinbaren.
+
+Dies f�r den Anfang, alles weitere sp�ter. Noch etwas in eigener und hoffentlich auch eurer Sache!
+
+       Auf der Platte gegeneinander, hinter der Platte miteinander!
+
+Seyla
+
+PS.: Wie lautet der k�rzeste Jade Falcon Witz aller Zeiten ?
+Ein Jade Falcon greift an !!!
+
+                          Timewarp 8 - Terra Post Ausgabe 3
+
+
+                         Milit�r Today - The Best of
+
+Lt. Commander Jameston:
+"Hey, wer geht denn drau�en die ganze Zeit drauf, he?
+Ihr Mechfuzzies oder wir Schlammkriecher? Habt ihr �berhaupt eine Ahnung wie hoch das
+Durchschnittsalter von �nem echten Soldaten ist? La� mich raten, du hast keine Ahnung!
+La� es mich mal mal so ausdr�cken: Wenn einer meiner Jungs schon direkt nach der Geburt im
+Kampfeinsatz w�re, dann k�nnte die H�lfte von denen froh sein, wenn sie �berhaupt den ersten
+Geburtstag erleben w�rden. Und von dieser H�lfte kann nur jeder Zweite behaupten noch alle
+Gliedma�en zusammen zu haben!"
+
+Mechkrieger Gerard Lenoir:
+"Daf�r brutzelt ihr aber nicht langsam im Cockpit vor euch hin, wenn ihr merkt, da� ein Millionen
+C-Noten teurer Fusionsreaktor unter eurem Arsch langsam den Geist aufgibt! Und da� Gef�hl von
+verbranntem Fleisch ist auch echt super, vor allem wenn du wei�t, da� es dein Fleisch ist, da� da so
+nach H�lle stinkt!"
+
+Lt. Commander Jameston:
+"Na super. Hab ich ja fast vergessen, da� meine Kameraden, die neben mir halb verkohlt liegen, nach
+"Eau de Stein�r" riechen. Mann, in was f�r �ner Welt lebst du eigentlich? Meinst�de etwa, ein Typ der
+von `ner PPK getroffen wurde, ist an der K�lte gestorben oder was? Und mein Partner, der gerade
+vom Flammer entz�ndet wurde. Der w�nscht sich bestimmt auch gerade, da� jemand die Heizung
+aufdreht!"
+
+Mechkrieger Gerard Lenoir:
+"Hey wenn ihr im Feld eingesetzt werdet, erwartet von euch aber auch keiner, da� ihr lange dabei
+seid! Bei uns ist das an...."
+
+Lt. Commander Jameston:
+"Jetzt reicht�s, du eingebildetes Mistschwein!!!"
+
+Moderatorin Sandra Fulton:
+"Sicherheit!!! Schafft die beiden Raufbolde auseinander!
+Ich hab doch gesagt, man kann keinen Mechkrieger und einen von der Infantrie in einer Talkshow
+nebeneinander plazieren! Wer ist hier blo� Programmanager?"
+
+Auszug aus der Talkshow "Milit�r Today"
+13. Oktober 3036, Tharkad Television
+Zeit: 15.36 TNZ
+
+                          Timewarp 9 - Terra Post Ausgabe 3
+
+
+                Trennseite
+  (lie� sich leider nicht vermeiden)
+
+Timewarp 10 - Terra Post Ausgabe 3
+
+
+Crusader Battle Armor
+
+Die ersten Versionen von Clan Battle Armor        st�rksten Waffen widerstehen sollte.
+wurden f�r spezifische Umwelt- oder               Als Basis wurden Prototypen genutzt, die vor
+Kampfsituationen entwickelt. Clan Wolf            dem Durchbruch der Elementarr�stung in der
+perfektionierte sp�ter den Kampfanzug, der jetzt  Entwicklung waren, doch damals aufgrund
+als Elementarr�stung bekannt ist. Diese stellte   technischer Probleme verworfen wurden. Doch
+einen Kompromi� zwischen den bis dahin            mit den Fortschritten in der Metallverarbeitung
+gebr�uchlichen Typen dar und lies sich f�r        sowie in der Elektronik und Myomertechnologie
+verschiedenste Missionstypen verwenden. Keine     konnten diese Probleme gel�st werden.
+der fr�heren Versionen kam hinsichtlich der       Die Designer nannten die R�stung "Gnome"
+Vielseitigkeit an die R�stung der W�lfe heran,    nach einem Elementarwesen, das die Erde
+so da� nach und nach alle anderen Typen           bewohnt. Die neuesten Entwicklungen in Sachen
+verschwanden und durch Elementare ersetzt         ferro-fibrid Panzerung nutzend, kann die neue
+wurden.                                           R�stung locker zwei Treffer eines Clan Medium
+Die Invasion der Inneren Sph�re ver�nderte        Lasers wegstecken. Die Hauptbewaffnung ist ein
+diesen Standpunkt. Am Anfang konnte die           leichter Extremreichweitenlaser im rechten Arm,
+Innere Sph�re nichts gleichwertiges gegen die     unterst�tzt von einer voll artikulierten Klaue im
+Elementare der Clans aufbieten, man hielt sie     linken. Der abwerfbare Raketenwerfer der
+sogar f�r Au�erirdische. Doch als die gro�en      Elementarr�stung wurde zu einem vollwertigen
+H�user ihre eigenen Versionen der                 Streak-2-Werfer aufger�stet, der verbesserte
+Kampfr�stungen entwickelten, begann der           Reichweite und Treffsicherheit bietet. Die
+Vorsprung der Clans zu schwinden. Besonders in    Gnome R�stungen verzichten auf 33% der
+den letzten Jahren, mit der Einf�hrung der        Geschwindigkeit zugunsten von mehr Panzerung
+Kanazuchi des Draconis Kombinats und der          und Feuerkraft verglichen mit Elementaren. Sie
+Achileus der Liga Freier Welten, zeichnete sich   sind aber bei weitem nicht so klobig wie die
+eine Wende auf diesem Gebiet ab. Als Antwort      Kanazuchi von Haus Kurita.
+auf diese Entwicklungen haben einige Clans        Die ersten Modelle traten im Fr�hjahr 3056
+begonnen, wieder missionsspezische R�stungen      ihren Dienst in der Alpha Keshik von Clan
+zu entwickeln. Zwei davon werden hier n�her       Hell's Horses an und schlugen die
+beschrieben: Gnome Armor von Clan Hell's          konventionellen Modelle der Omega Keshik
+Horses und Clan Fire Mandrills                    beim allj�hrlichen Sparring zwischen den beiden
+"brandgef�hrliche" Salamander Battle Amor.
+
+Gnome Battle Armor
+
+Ab 3054 drangen Ger�chte zu den Heimatwelten
+der Clans, da� die Innere Sph�re mit der
+Entwicklung von Assault Battle Armor
+begonnen hat, um den Elementaren der Clans
+endlich contra bieten zu k�nnen. Besonders Clan
+Hell's Horses, der schon immer gr��eren Wert
+auf Infantrie und konventionelle Fahrzeuge
+legte, glaubte, da� ihr Vorsprung in diesem
+Gebiet ernsthaft gef�hrdet sein k�nnte. Nachdem
+die Wissenschaftlerkaste best�tigte, da� Assault
+Battle Armor ein durchaus erfolgversprechendes
+Konzept war, ordnete Khan Malavai Fletcher die
+Entwicklung eines solchen Systems mit Clan
+Technologie an. Fletcher bestand darauf, da� die
+neue R�stung die Beweglichkeit der Elementare
+behalten, ihre Feuerkraft erh�hen und selbst den
+
+Techtalk 1 - Terra Post Ausgabe 3
+
+
+Keshiks vernichtend. Obwohl der Kampf keine       einzelnen Kindraa geplagt, bestand der
+wirkliche Kampfsituation war, zeigte sich Khan    Salamander seine letzten Tests 3058 mit Erfolg,
+Fletcher sehr beeindruckt von den M�glichkeiten   rechtzeitig f�r eine neue Invasion, sollte sie denn
+und ordnete eine erh�hte Produktion an.           kommen.
+
+Salamander Battle Armor                           Regeln f�r BattleTech.
+
+Die Wissenschaftler von Clan Fire Mandrill        Falls nicht gegenteiliges erw�hnt wird, gelten die
+waren ebenfalls fasziniert vom Konzept der        Regeln f�r Elementare.
+schweren Kampfr�stungen, stellten aber fest,      Gnome Einheiten k�nne nur 2 Felder springen,
+da� Clan Hell's Horses ihnen zuvorgekommen        Jede R�stung hat einen Panzerungswert von 14
+war. Anstatt Ressourcen f�r etwas zu              plus 1 zus�tzlichen Punkt. Obwohl sie durch
+verschwenden, da� man auch durch einen Trial      Mechs in den Kampf getragen werden k�nnen,
+of Possesion erringen kann, entschied eine        ist es ihnen nicht m�glich, Bein- oder
+Gruppe von Wissenschaftlern der Kindraa           Schwarmangriffe gegen Mechs durchzuf�hren.
+Faraday-Tanaga ein v�llig anderes Design zu       Die Waffen der Gnomes sind nicht modular. Jede
+entwickeln.                                       R�stung tr�gt einen leichten ER Laser und einen
+Eine der alten Elementar-Versionen war speziell   Streak-2-Werfer mit zwei Salven, der die
+f�r den Stadtkampf und f�r anti-Infantrie         Reichweiten eines Clan Modells verwendet. Bei
+Operationen entwickelt worden. Diese              der �berpr�fung, wie viele Raketen treffen, wird
+Salamander-R�stung, so genannt nach dem           auf der normalen Rakatentreffertabelle f�r
+Elementar des Feuers, wurde als Basis f�r den     Elementare gew�rfelt. Tritt eine ungerade Zahl
+neuen Typ ausgew�hlt. Das Ziel der                an treffenden Raketen auf, wird eine
+Wissenschaftler war die Verbesserung der anti-    hinzugez�hlt. Beispiel: Wenn f�nf Mitglieder des
+Mech F�higkeiten.                                 Stern aktiv sind und eine 3 gew�rfelt w�rde,
+Als psychologische wie als physische Waffe hat    treffen normalerweise 3 Raketen. Doch aufgrund
+der Salamander ein bedrohliches �u�eres und       der verbesserten Werfer, wird das Resultat auf 4
+sein Waffenarsenal bricht den Willen jeder        erh�ht. Es treffen nicht wie bei den Streak-
+Infantrieeinheit, die ihm im Weg steht. Die       Werfern de Mechs alle Raketen automatisch.
+Hauptwaffe ist der Flammer, der eine
+verw�stende Wirkung gegen Infantrie hat und       Salamander sind mit zwei Flammern
+auch dazu benutzt werden kann, das Hitzelevel     ausger�stet. Die Attacke wird normal ausgef�hrt,
+eines gegnerischen Mechs in bedrohliche           die Anzahl der ausgew�rfelten Treffer wird
+Bereiche steigen zu lassen. Jeder Salamander      jedoch verdoppelt, um zu bestimmen, wie viele
+tr�gt unter jedem seiner, in Klauen endenden,     Flammer ihr Ziel finden. Jede R�stung tr�gt
+Arme einen anti-Mech Laser. Um die Schwarm-       einen One Shot SRM2 Inferno Werfer, es ist nur
+Attacken gegen BattleMechs noch zu erleichtern    ein Schu� m�glich.
+sind die F��e ebenfalls modifizierte Klauen,      Die Panzerung betr�gt 7 Punkte, plus 1 Punkt f�r
+ausger�stet mit starken Magneten, um leichteren   den Krieger. Salamander sind immun gegen alle
+Halt an der Panzerung des Gegners zu finden.      Arten von Feuerangriffen (Infernos, Flammer,
+Als Kr�nung schlie�t sich ein Infernowerfer, der  Waldbrand etc.)
+auf den Schultern montiert ist, an.               Durch die speziellen Klauen sind anti-Mech
+Um diese Bewaffnung und Mobilit�t zu              Attacken einfacher durchzuf�hren. Der
+erm�glichen, mu�te auf einen Teil der             Mindestwurf wird mit -1 modifiziert. Der
+urspr�nglichen Panzerung verzichtet werden.       Mindestwurf f�r den Mechkrieger, der versucht,
+Trotzdem ist der R�stungsschutz eindrucksvoll,    Salamander abzusch�tteln (egal ob Schlag oder
+vor allem wenn man bedenkt, da� eine fast         Sprung) ist um 1 erschwert.
+vollst�ndige Immunit�t gegen Feuer erreicht
+werden konnte. Ein enormer Sicherheitsgewinn,
+bedenkt man das Waffensortiment des
+Salamander.
+Obwohl von Anfang an mit Designproblemen
+und den �blichen K�mpfen zwischen den
+
+Techtalk 2 - Terra Post Ausgabe 3
+
+
+1. offizielles Solaris VII Championat der MechForce Germany
+
+wo: 33330 G�tersloh in der "Weberei"
+wann: 15. + 16.5.1999, Beginn Samstag 14 Uhr,
+
+     weiter geht's am Sonntag um 11 Uhr. Ende wird ca. 18 Uhr sein.
+
+1. Platz: Solaris Champion Urkunde + Pokal + Sachpreis + Eintrag in die Ewige Bestenliste Walhallas
+2. - 3. Platz: Teilnahmeurkunde + Sachpreise
+4. - 6. Platz: Teilnahmeurkunde
+
+Technologie: 3025-31. Alle verf�gbaren FASA-Mechs dieser Zeitschiene sind zugelassen, keine
+Eigenbauten. Nur FASA bzw. FanPro-Record Sheets sind zul�ssig.
+Regeln: Alle offiziellen Solaris 7 Regeln bis auf Rammen (wird nach Standard-BT gespielt) und
+"Doppeleins" (wird mit flie�endem Crit gespielt). Bewegung wird mit W10 angelegt, erweiterte
+Initiative + Fuerinitiative. Kein K.O.- sondern Punktesystem.
+Die Arenen werden an Gewichtsklassen gebunden bespielt.
+Eine schriftliche Anmeldung ist bei diesem Turnier um die Ehre des Deutschen Solaris VII
+Champions zwingend erforderlich. Anmeldungen sind bis zum 30.4. m�glich, der Eingang der
+Teilnahmegeb�hr z�hlt. Die Startgeb�hr zuz�glich 30 DM �bernachtungsgeb�hr (Restbetr�ge werden
+zur�ckerstattet) ist auf folgendes Konto zu �berweisen:
+Deutsche Bank G�tersloh
+BLZ: 48070040
+Konto: 330099360
+Verwendungszweck: Sol 7
+Kosten: 7,50 DM f�r Mitglieder der MFG
+
+      10 DM f�r Nichtmitglieder
+      Zuschauer kostenlos
+
+Schriftliche Anmeldung (mit frankiertem                        Fragen bez�glich der �bernachtung an:
+R�ckumschlag) und R�ckfragen an:
+Andre Jansen                                                   Peter Henkenjohann
+Westerwaldstr. 16                                              Buchenweg 23a
+33332 G�tersloh                                                33397 Rietberg
+Tel.: 05241/49261                                              Tel.: 05244/928023
+
+                        Anmeldung bitte in Druckbuchstaben ausf�llen
+
+Name:                   Vorname:                               Telefon:
+
+Ort:                    Stra�e:                                MFG-Nr. (falls vorhanden):
+
+Unterschrift (bei Minderj�hrigen des Erziehungsberechtigten):
+
+Unterbringung           Zelt (Campingplatz) / Gasthof / Pension / Jugendherberge
+(bitte unterstreichen)
+
+                        MechBattle 1 - Terra Post Ausgabe 3
+
+
+                          Elemental Hockey League
+
+Als ich vor einiger Zeit im Internet unterwegs war, bin ich �ber eine Webseite gestolpert, deren Inhalt
+ich einfach genial fand: Die Elemental Hockey League. Entworfen wurde das ganze von Camille
+Klein, als sie nach eigener Aussage frustriert war, da� sie nicht Gretzky's letztes Spiel gegen die
+Carolina Hurricanes sehen konnte. Heraus kam eine Hockey-Umsetzung f�r das BattleTech -
+Universum, in der Mechs die Spieler sind und Elementare als Pucks eingesetzt werden. H�rt sich
+ziemlich krank an? - Ist es auch. Doch lest weiter. Die urspr�nglichen Regeln waren etwas unklar,
+daher habe ich das ganze leicht abge�ndert und einige Erweiterungen eingebaut.
+
+Die Arena
+
+Als Spielfl�che werden zwei R�ckseiten von BattleTech - Karten verwendet, die an ihren langen
+Seiten aneinandergelegt werden. der Aufbau der Eishockey - typischen Gegebenheiten sollte nach der
+Grafik erfolgen. An beiden Enden sieht man die Tore mit dem Bereich f�r den Torh�ter, die beiden
+blauen Linien teilen das Feld ungef�hr in drei Teile.
+Die Arena ist nat�rlich eisbedeckt. Alle Regeln der Master Rules bez�glich Rutschen etc. greifen hier.
+
+Die Spielger�te
+
+Als Pucks werden Elementare benutzt. F�r ein Spiel stehen 15 Elementare zur Verf�gung, sind diese
+verbraucht, endet ein Match. Die Elementare sind unbewaffnet, k�nnen die �blichen 11
+Schadenspunkte einstecken aber keine anti-Mech-Attacken (Swarming etc.) durchf�hren. Ist ein Puck
+zerst�rt, gibt es einen neuen Ansto�.
+
+Die Spieler
+
+Jedes Team hat 12 Mechs mit einer Gesamttonnage von 700 Tonnen zur Verf�gung. Jeder Mech mu�
+zwei H�nde besitzen und darf kein Kampfbeil in der Hand oder eine Handwaffe mitf�hren. (Orientiert
+euch an den Illustrationen, ein Rifleman hat keine H�nde und ein Wolverine mu� halt ohne AK/5
+antreten!). Diese werden ben�tigt, um den Stock zu f�hren.
+Ein Team mu� entweder komplett aus Clan oder Inner Sphere Mechs aufgebaut werden. Die Teams
+sind dadurch in zwei Konferenzen (Clan und IS) aufgeteilt und k�nnen nur innerhalb dieser
+Konferenzen gegeneinander antreten.
+
+                         MechBattle 2 - Terra Post Ausgabe 3
+
+
+Spieldauer und Auswechslungen
+
+Ein Spiel ist in drei Drittel zu je 15 Runden aufgeteilt. In jedem der Drittel d�rfen maximal zwei
+Spieler ausgewechselt werden. Auswechslungen d�rfen nur an der Bande des jeweiligen Teams in der
+neutralen Zone ausgef�hrt werden. Der auszuwechselnde Spieler wird direkt an die Bande gezogen
+und in der Endphase gegen einen anderen Spieler von der Bank ausgetauscht.
+In den Drittelpausen darf der halbe Panzerungsschaden eines Spielers repariert werden. Schaden an
+der internen Struktur und Bauteile k�nnen nicht repariert werden.
+
+Face Off
+
+Ein Spieler aus jedem Team stellt sich am Ansto�kreis auf und es wird um die Initiative gew�rfelt.
+Wer die Initiative gewinnt, hat den Puck und darf ziehen. Im ganzen Spielverlauf wird die Initiative
+umgedreht, d.h. das Team mit der h�heren Ini zieht zuerst.
+
+Bewegung mit Puck
+
+Der Puck wird mit Hilfe der St�cke �bers Eis bewegt. Er befindet sich immer im Feld direkt vor den
+F��en des jeweiligen Spielers. Bewegung wird wie �blich immer abwechselnd abgehandelt (springen
+ist f�r den puckf�hrenden Spieler verboten).
+
+Stehlen des Pucks
+
+Wenn ein Spieler in Reichweite des Puck ist, d.h. im benachbarten Feld ist oder die Schu�bahn eines
+Passes kreuzt, kann er versuchen, den Puck zu stehlen. Der Mindestwurf ist 8, modifiziert durch die
+Differenz zwischen den Pilotenwerten beider Spieler. Bei einer Doppeleins, kann der Puck versuchen
+sich wie unten beschrieben davonzumachen.
+
+Sch�sse
+
+Ein Mech kann den Puck entweder normal spielen, oder einen Schlagschu� versuchen.
+Ein normaler Schu� hat eine Reichweite von (Tonnage des Spielers) / 10 Feldern. Der Puck bekommt
+keinen Schaden. Ein Schlagschu� kommt doppelt so weit, verursacht aber 3 Punkte Schaden beim
+Puck. Wichtig ist auch die Einbeziehung von Banden ins Spiel, Einfallswinkel = Ausfallswinkel und
+so. Triple-Strength-Myomer kann �brigens verwendet werden. Beide Reichweiten verdoppeln sich
+hier.
+
+Passen, Pa�empfang
+
+Ein Pa� wird in der Schu�phase ausgespielt: Der passende Spieler macht einen normalen Trefferwurf
+auf den Spieler, der den Puck erhalten soll. Je nach Entfernung kann dies ein normaler oder
+Schlagschu� sein. Der empfangende Spieler versucht den Puck durch einen Trefferwurf, modifiziert
+durch die Anzahl Felder, die sich der Puck bewegt hat, zu fangen. Schl�gt einer der beiden W�rfe fehl,
+wird ein Fehlschu� ausgew�rfelt. Man nehme 1W6 und w�rfle. 1-3 bedeutet, der Puck geht links am
+Empf�nger vorbei, bei 4-6 l�uft der Puck rechts vorbei.
+
+Torh�ter
+
+Um den Puck vom Tor fernzuhalten, kann der Torh�ter sich entweder gehend in die Schu�bahn
+bewegen (auch au�erhalb der Initiativreihenfolge, falls er sich diese Runde noch nicht bewegt hat)
+und den Puck versuchen zu fangen (s.o. allerdings um 1 erleichtert), oder er kann den Puck in seine
+Einzelteile zerlegen (sprich abschie�en). Erreicht der Puck eines der zwei wei�en Felder im Tor, ist
+ein Punkt erzielt worden und es gibt einen neuen Ansto�.
+
+                         MechBattle 3 - Terra Post Ausgabe 3
+
+
+Icing (Abseits)
+
+Wenn der Puck von einem Spieler �ber die Blaue Linie geschossen wird, ohne da� sich dort ein
+Teampartner befindet, der diesen empfangen kann, handelt es sich um Icing. Es gibt ein neues Face
+Off an der Blauen Linie.
+
+Eigenleben des Pucks
+
+Bei jedem Pa�, Schu� oder einer Doppeleins bei der Puckabnahme, kann der Puck versuchen sich
+davonzumachen. Um dies darzustellen, w�rfelt man beim hierbei jedesmal 2W6. Ist das Ergebnis
+gr��er als 8, haut der Puck ab. Er bewegt sich mit seiner Bewegungsrate von 3 in eine zuf�llige
+Richtung, die mit 1W6 ausgew�rfelt wird. 1 bedeutet urspr�ngliche Schu�richtung, 2 bedeutet eine
+Hexseite nach rechts usw. Ist die Flucht einmal gelungen, wird die Flucht solange in dieser Art
+fortgef�hrt, bis der Puck durch einen Spieler wieder eingefangen wird. Ein Wurf auf Bordsch�tze+2
+bedeutet einen g�ltigen Fang.
+
+Fouls und Sperren
+
+Waffenattacken aller Art sind erlaubt, Nahkampfattacken sind allerdings verboten und werden als
+Fouls gewertet. Der Stock z�hlt hierbei als Kampfbeil. Die Sperren f�r Fouls sehen wie folgt aus:
+Cross-Check (Rammen): 2 Runden
+Stockschlagen (Stock als Kampfbeil verwendet): 2 Runden
+Ellenbogenschlag (Schlag mit der Faust in das Seitenschu�feld): 3 Runden
+Spearing (Zustechen mit dem Stock von hinten, macht 1/2 Schlagschaden): 5 Runden
+Unn�tige H�rte (Schlagen, Treten etc.): 5 Runden
+Der bestrafte Spieler wird je nach Strafzeit in der "K�hlbox" aufbewahrt.
+
+Das ganze ist nat�rlich noch nicht vollst�ndig ausgebaut und bis in alle Einzelheiten in Regeln gefa�t,
+im Notfall mu� halt etwas improvisiert werden. Bisher macht das Spiel jedenfalls Laune.
+
+Contermine
+
+5. - 12. April 99                                Mitglieder frei. Verkaufsstand von Dragon's
+Spiele-Treff in Oberhof                          Cave.
+Spielertreffen im Hotel, mit Spieleautoren und   Info:
+Kleinverlagen.
+Info:                                                  Stephan Babatz,
+                                                       B�hlstr. 3,
+      Hotel Panorama,                                  92727 Waldthurn,
+      Theodor-Neubauer-Str. 29,                        Tel.: 09657/91162 ab 20.30 Uhr,
+      98559 Oberhof (Th�ringen),                       Fax: 09657/91161
+      Tel.: 036842/500,                                eMail: Stephan.Babatz@Oberpfalznetz.de
+      Fax: 036842/5551.
+                                                 10. & 11. April 99
+10. April 99                                     AURYN
+10. Weidener Spieletag - Merkur-Fr�hjahrs-Con    Jugendhaus S�d, Schwertstra�e 11, Sindelfingen.
+Gastst�tte Postkeller,                           Rollenspiele aller Spielarten (von High Fantasy
+Leuchtenbergerstr., 92637 Weiden.                �ber Modern Gothic bis SF und Cyberpunk),
+Gespielt werden Gesellschaftsspiele aller Art,   Tabletop- und Brettspiele, CCGs mit Turnieren,
+unter anderem Trading-Card-Games,                eine Spieletauschb�rse und vieles mehr.
+Rollenspiele und Tabletops. Inferno-Turnier,     F�r Essen und Getr�nke ist gesorgt.
+Siedler von Catan-Turnier, Dragon Dice-Turnier   Info: eMail: auryn99@gmx.de
+Eintritt: DM 3,- Vorangemeldete Spielleiter und
+
+MechBattle 4 - Terra Post Ausgabe 3
+
+
+17. & 18. April 99                               1. & 2. Mai 99                        Cards,
+Strategie- und Tabletopspiele Con                14. MUROCO
+Jugendhaus Schweinfurt,                          Jugendtreff,
+Franz-Schubert-Stra�e.                           Ludwigshafener Str. 3,
+Sa. 12.00 - So. 17.00 Uhr nonstop.               Mutterstadt.
+Siedler - Brettspiel-Turnier am Samstag ab       Sa. 12.00 bis So. 18.00 Uhr.
+16.00 Uhr. Gro�fl�chige Konfliktsimulationen     Rollenspiele, Tabletops, Trading
+(z. B. Warhammer, WH40k, Space Hulk, Battle      Verkaufsstand, Tombola. Kosten: DM 5
+Tech), Taktische und strategische Brettspiele    Info:
+(z.B. Risiko, Britannia, El Grande, Junta),
+historische Schlachten (z.B. Napoleons Battles         Tel.: 06234/83217
+und DBA), Diplomacy-Gro�runden mit riesen
+Spielplan. Zahlreiche Brettspiele stehen zum     8. - 9. Mai 99
+Ausleihen bereit. Getr�nke und Snacks zu         Battletechtunier in Gronau-Epe.
+Jugendhaus-Preisen bietet die                    Alle Interessierten k�nnen sich m�glichst mit
+Veranstaltungsk�che. Preis: DM 5 pro Tag.        Voranmeldung, mu� aber nicht, im STOP ab
+Info:                                            12.00 Uhr einfinden. Tunierbeginn ist 16.00 Uhr
+                                                 mit open end. Im Haus bestehen �bernachtungs-
+      Michael Wagner,                            m�glichkeiten und f�r Getr�nke und Essen ist
+      Ludwigstr.29,                              auch gesorgt. Zudem befinden sich von
+      97421 Schweinfurt,                         FANPRO Info- und Verkaufsst�nde im Haus.
+      Tel..: 09721/201490                        Zur Unterhaltung werden Fantasyfilme in
+      eMail: 1081-420@online.de                  Kinoformat gezeigt. Den Siegern winken
+                                                 Geldpreise und Sachpreise aus dem Battle-
+24. April 99                                     Techprogramm von FANPRO.
+Unicon 23                                        Info:
+Uni Kiel,
+Leibnitzstr. 10 (neben der Mensa II).                  Jugendzentrum STOP,
+Rollen-, Brettspiele, Tabletops, Turniere,             Laurenzstra�e 65,
+Verkaufsstand, keine Trading Cards.                    Tel.: 02562/12-453.
+Kosten: 3 oder 1w6 DM, Gewandete frei.                 eMail: jugendzentrumstop@netside.de
+Info:                                                  oder
+                                                       Tel.: 0177/5247409
+      Marcel
+      Tel.: 0431/8950476                         26. - 27. Juni 99
+                                                 FeenCon Bonn
+24. & 25 April 99                                Leider noch keine genauen Infos verf�gbar.
+LA MAGICIA                                       MFG wird pr�sent sein.
+3. Lampertheimer Rollenspielertreffen
+Jugendcafe Trichter, Lampertheim.                16. - 18. Juli 99
+Gespielt wird alles was ihr m�chtet und          Fantasy Spiel Fest
+mitbringt, unter anderem ist folgendes geplant:  Innenstadtbereich, Rothenburg ob der Tauber.
+AD&D Turnier, Warhammer Turnier, Magic           Rollenspiele, LARPs, Tabletops, Trading Cards,
+Cards Wettbewerb, Man-to-Man Turnier,            Turniere, Workshops, Brett-und Kartenspiele,
+Zinnfigurenwettbewerb, Wirtshausschl�gerei       Ehreng�ste. Deutsche BattleTech-Meisterschaft
+und mehr. Kosten: keine.                         am 17.-18. Juli
+Info:
+                                                 Schon mal vormerken:
+      eMail: la.magicia@gmx.de                   * Rat-Con 21. - 22. August DORTMUND
+      http://www.la.magicia.utech.de
+
+MechBattle 5 - Terra Post Ausgabe 3
+
+
+   Deutsche Battletech-Meisterschaft
+
+Die deutsche Battletech-Meisterschaft 1999 findet dieses Jahr auf dem
+
+                                           Fantasy Spiel Fest in
+                                     Rothenburg ob der Tauber am
+                                Samstag, 17.Juli, und Sonntag, 18.Juli,
+
+statt.
+Die Teilnehmerzahl ist auf 64 begrenzt, bei mehr Anmeldungen entscheidet das Los.
+Die Teilnehmer werden von uns benachrichtigt.
+Sollte jemand trotz Startplatz nicht teilnehmem wollen, mu� er/sie das der MFG bis sp�testens
+zum 21.Juni mitteilen. Sollte er/sie das nicht tun, wird er/sie f�r die n�chsten 2 Jahre von der
+Teilnahme an der deutschen Meisterschaft ausgeschlossen !!
+Anmeldeschlu� ist der 30. April 1999 ( Datum des Poststempels ).
+Teilnehmen kann jeder, eine Mitgliedschaft in der MFG ist nicht notwendig.
+Die Startgeb�hr getr�gt einheitlich 5,- DM.
+Sollten wider Erwarten weniger als 32 Anmeldungen eingehen, kann die Deutsche Meister-
+schaft in diesem Jahr nicht stattfinden.
+F�r Eure Anmeldungen benutzt bitte das Formular auf dieser Seite.
+
+Also, meldet Euch; und m�ge der Beste gewinnen.
+
+HIERMIT MELDE ICH MICH VERBINDLICH F�R DIE DEUTSCHE BATTLETECH-
+MEISTERSCHAFT AN. MIT DEN OBEN GENNANTEN BEDINGUNGEN BIN ICH
+EINVERSTANDEN.
+
+Name:
+Vorname:
+Strasse:
+Ort:
+Telefon:
+e-mail:
+MFG-Nummer (falls vorhanden):
+Unterschrift:
+
+(bei Mindej�hrigen Unterschrift des Erziehungsberechtigten)
+
+                               Anmeldungen und Anfragen gehen an:
+                                              Michael Beck
+                                                Maxstr. 1
+                                             52070 Aachen
+
+                                           Tel.: 0241/536459
+                                         Handy: 0172/2158733
+
+                         MechBattle 6 - Terra Post Ausgabe 3
+
+
+                              Vorabinfos zu MechWarrior 3
+
+Die Kommentare diverser Spielemagazine zu den Vorabversionen von MechWarrior 3 h�rten sich
+
+sehr vielversprechend an, doch bei den �blichen Neuank�ndigungen im PC-Bereich mu� man immer
+
+skeptisch sein. Als ich dann jedoch die Artwork - CD von Microprose zu sehen bekam, mu�te ich
+
+mich dem ganzen Vorablob anschlie�en. Die Mechs, Fahrzeuge und Geb�ude, die auf den Screenshots
+
+zu sehen sind, zeigen alle einen sehr hohen Detailreichtum. Zeitgem��e Lichteffekte, Nebel und
+
+andere Witterungseinfl�sse lassen einen die trostlosen Mondlandschaften der anderen MW - Teile
+
+vergessen, man hat endlich das Gef�hl durch belebte Gegenden zu marschieren. Interessant sehen
+
+auch die Geb�ude aus, die die Landschaft "verzieren". Nicht die �blichen 3D - Klotzbauten, sondern
+
+                                    richtig sch�n designte
+
+                                    Bauwerke.
+
+                                    Ein weiterer Pluspunkt ist laut
+
+                                    Zipper Interactive die
+
+                                    verbesserte K�nstliche
+
+                                    Intelligenz. Gegner reagieren
+
+                                    flexibler auf das Spielgeschehen,
+
+                                    sie k�nnen z.B. den taktischen
+
+                                    R�ckzug beschlie�en oder
+
+                                    einfach Verst�rkung anfordern
+
+                                    wenn sie sich in Unterzahl
+
+                                    befinden.
+
+                                    Auf der Seite des Spielers gibt
+
+                                    es nun mehr M�glichkeiten,
+
+                                    seinen Lanzenkameraden
+
+                                    Befehle zu erteilen.
+
+                                    Formationswechsel und andere
+
+         Die Rohzeichnung und...    taktische M�glichkeiten stehen
+
+                                    einem offen. Man kann das
+
+Gel�nde ausnutzen, um Hinterhalte zu legen oder die vorher durch Artilleriebeschu� erzeugten Krater
+
+als Deckung benutzen. Im allgemeinen kann man seine Umwelt viel besser in das Spiel einbeziehen,
+
+z.B. indem man eine Br�cke zum Einsturz bringt, die dann den Gegner unter sich begr�bt. L�uft man
+
+durch Stromleitungen, rei�en diese unter einem Funkenregen ab, Fischerboote, die im Wasser
+
+d�mpeln k�nnen nach bester Godzilla-Manier zum kentern gebracht werden.
+
+Doch stehende Bilder sind ja
+
+auch wieder so eine Sache. Was
+
+hilft die beste Grafik, wenn es
+
+ruckelt oder die Animation
+
+furchtbar ist. Aber auch hier gibt
+
+es Abhilfe. Seit kurzem ist ein
+
+Preview-Trailer im Internet zu
+
+finden, der Elemente aus dem
+
+Intro sowie dem eigentlichen
+
+Spiel kombiniert. Und die
+
+Mechanimationen sind einfach
+
+erstklassig, leichtes Schaukeln
+
+eines Daishi beim marschieren
+
+bis hin zum handfesten
+
+Schwanken eines Puma im
+
+Sprint.
+
+                                           ...das gerenderte Modell des Kommandostandes
+
+                            Internet 1 - Terra Post Ausgabe 3
+
+
+Die Storyline: Das Game spielt in der Zeit der "Twilight of the Clans" - Serie, in der Victor Steiner -
+
+Davion sich auf Strana Mechty aufh�lt. Der Sternenbund schickt eine kleine Eingreiftruppe los, um
+
+eine letzte Enklave der Smoke Jaguars auf der Clan - Welt Tranquill anzugreifen. Unschwer zu
+
+erraten, ist der Spieler ein Mitglied dieser Truppe.
+
+                                                         Laut Zipper Interactive werden
+
+                                                         diese Mechs und Waffen im
+
+                                                         fertigen Spiel verf�gbar sein:
+
+                                                         Firefly, Bushwacker, Champion,
+
+                                                         Orion, Annihilator, Owens,
+
+                                                         Strider, Black Hawk-KU, Avatar,
+
+                                                         Sunder, Puma, Shadow Cat, Mad
+
+                                                         Cat, Cauldron-Born, Thor,
+
+                                                         Vulture, Daishi, Super Nova.
+
+                                                         Jeden Mech gibt es in allen
+
+                                                         verf�gbaren Konfigurationen.
+
+                                                         Den Screenshots nach zu
+
+                                                         urteilen, sind jedoch auch
+
+                                                         Elementare im Spiel zu finden.
+
+                                                         An Waffen steht folgendes
+
+                                                         Potential zur Verf�gung: LRM5,
+
+Ein Bunker der Nebelparder                               LRM10, LRM15, LRM20,
+                                                         SRM2, SRM4, SRM6, Streak
+
+SRM2, Streak SRM4, Streak SRM6, Small Laser, Medium Laser, Large Laser, Small ER Laser,
+
+Medium ER Laser, Large ER Laser, LBX2, LBX5, LBX10 Auto-Cannons, AC2, AC5, AC10, Ultra
+
+AC2, Ultra AC5, Ultra AC10, Gauss Rifle, PPC and ERPPC.
+
+                    Umgestaltung der MFG-Homepage
+
+Mit Beginn des neuen Jahres wechselte der Leiter des Arbeitskreises Homepage. Damit wurde auch
+gleich die oft gew�nschte Umgestaltung der Homepage der MechForce Germany in Angriff
+genommen. Ihr findet nun die Informationen in einem neuen, graphisch verbesserten Design wieder,
+die bisherigen Kommentare hierzu waren allesamt positiver Art.
+Der Besucher wird durch eine Startseite mit den jeweils aktuellsten Schlagzeilen begr��t.G�ste, die
+zum ersten mal das Wort MechForce h�ren, k�nnen sich �ber die Arbeit des Vereins sowie BattleTech
+im allgemeinen informieren. Bei Interesse kann man sich nat�rlich auch gleich online anmelden. Neu
+eingerichtet sind die Frequently Asked Questions, wo die h�ufigsten Fragen an die MechForce
+beantwortet werden.
+Weiter geht es zu den News im gleichnamigen Teil, wo Neuerscheinungen von FASA, FanPro, Heyne
+etc. aufgelistet werden, Pressever�ffentlichungen der relevanten Firmen erscheinen und andere
+Neuigkeiten zu finden sind.
+Der Bereich `Arbeitskreise' ist mit Abstand am umfangreichsten. Jeder AK wird vorgestellt und die
+Ergebnisse ihrer Arbeit werden pr�sentiert. Beispielsweise findet man hier Contermine, die
+kompletten Chapterlisten, Regeln der Gro�kampagnen und vieles mehr. Ab dem Sommer werden
+nat�rlich auch die aktuellen Ergebnisse der Deutschen Meisterschaft aufgef�hrt.
+Der Bereich Downloads ist nat�rlich auch vorhanden, wartet aber noch auf etwas mehr Material.
+Die Links runden das Angebot schlie�lich ab. Falls ihr auf unseren Seiten nicht das gesuchte findet,
+k�nnt ihr von hier aus weiter in die Tiefen des Webs vorsto�en. Auch diese Sammlungen, vor allem
+die Liste zu den Homepages der Chapter wartet noch auf eure Eintr�ge.
+Ihr findet die Homepage unter: www.mechforce.de
+emails bez�glich der Seite gehen an: webmaster@mechforce.de
+
+                           Internet 2 - Terra Post Ausgabe 3
+
+
+Regel�nderungen in den Master Rules
+
+Die BattleTech Master Rules sind jetzt seit        Rutschen
+geraumer Zeit in englisch erh�ltlich und die
+deutsche Ausgabe steht jetzt auch in den           Ab sofort bewegt sich eine rutschende Einheit in
+Regalen. F�r alle, die erst einmal sehen wollen,   einer geraden Linie, ohne sich vorher noch ein
+was sich denn alles �ndert, ist diese Aufstellung  Feld in die neue Richtung zu bewegen.
+aller �nderungen zum bisherigen 3.                 Au�erdem werden die zu-rutschenden Felder
+Kompendium gedacht (ich wei�, das dritte           halbiert. Will hei�en: Wenn ich meinen Mech
+Kompendium gab's nur in Englisch, aber dessen      z.B. 4 Felder auf Beton geradeaus bewege und
+Regeln sind, denke ich, doch gr��tenteils          ihn dann um eine Hexseite drehe, um ihn
+bekannt). Einige der Regeln sind nur               nochmals 6 Felder zu bewegen, mu� ich wie
+Klarstellungen, manches ist f�r den                bisher auf dem Feld, wo ich die Richtung
+Standardspieler auch unwichtig, aber trotzdem      �ndere, einen Pilotenwurf machen. Scheitert
+hat sich auch wichtiges ge�ndert. Ich denke nur    dieser, rutsche ich 2 Felder in die urspr�ngliche
+an die Waldrodung oder die Regeln zu               Richtung weiter.
+Sekund�rzielen. Die Seitenzahlen gelten f�r        Au�erdem war es bisher recht beliebt, Rutschen
+beide Ausgaben, stehen zwei Zahlen da, ist die     als Rammen zu mi�brauchen. Ab sofort k�nnen
+erste f�rs englische, die zweite f�r die deutsche  alle Einheiten, die sich im Weg der rutschenden
+Ausgabe gedacht.                                   Einheit befinden und noch nicht gezogen haben,
+                                                   versuchen auszuweichen. Hierf�r ist ein
+Reaktionsphase                                     Pilotenwurf f�llig. Scheitert dieser, wird die
+                                                   Einheit gerammt, gelingt der Wurf, zieht diese
+Die Reaktionsphase wurde gestrichen, Torso-        Einheit noch vor der rutschenden Einheit. (S. 21)
+und Turmdrehungen werden nun mit der
+Feuerdeklaration angesagt. (S. 13)                 Mehrere Ziele in einer Runde
+
+Fertigkeitsverbesserungen                          Beschie�t ein Mech mehrere Ziele in einer
+                                                   Runde, m�ssen diese nicht mehr alle im
+Die Regeln zur Fertigkeitsverbesserung werden      Frontfeld liegen. Sekund�rziele im
+wohl eher selten genutzt, sind aber trotzdem       Frontschu�feld werden +1 modifiziert, alle
+ge�ndert worden. Kills werden gestrichen, ab       �brigen mit +2. Beispiel: ein Mech feuert eine
+sofort erh�lt jeder MechKrieger, der ein Szenario  PPK prim�r auf das erste Ziel im
+�berlebt, einen Erfahrungspunkt. F�r 4 Punkte      Frontschu�feld, einen Medium-Laser sekund�r
+kann der Pilotenwert um einen Punkt gesenkt        auf ein weiteres Ziel im Frontschu�feld und zu
+werden, die Senkung des Bordsch�tzenwertes         guter Letzt ein MG auf eine Einheit im
+kostet 8 Punkte. (S. 15/14)                        R�ckenschu�feld. Die PPK erh�lt keinen
+                                                   weiteren Aufschlag, der Medium-Laser schie�t
+                                                   +1, das MG schie�t +2. (S. 30)
+
+Regeln 1 - Terra Post Ausgabe 3
+
+
+Gezielte Sch�sse                                        Schaden an Einheiten in Geb�uden
+
+Gezielte Sch�sse auf den Kopf eines Mechs               Ein Geb�ude absorbiert nun bei jedem einzelnen
+werden wie bisher mit +3 statt -4 f�r stillgelegte      Schu� einen Teil des Schadens. (S. 51-52)
+Maschinen modifiziert. Um zu bestimmen, ob
+der Schu� nun auch wirklich den Kopf trifft,            Einsturz
+wird jetzt jedoch, wie bei anderen gezielten
+Sch�ssen, auf 6, 7, 8 gew�rfelt. (S. 33)                Jedes Multihex-Geb�ude (auch Br�cken) erh�lt
+                                                        f�r jedes Hex CF-Punkte. Falls man also ein
+Kritische Treffer                                       CF80-Geb�ude mit drei Feldern Ausdehnung
+                                                        zerst�ren will, mu� man 320 Schadenspunkte
+Kritische Treffer in eine Zone, die vorher bereits      reinpumpen. (S. 52)
+zers�rt worden ist, werden nun weitergeleitet. (S. 35)
+                                                        Schiffsbewegung
+Auswirkungen kritischer Treffer
+                                                        Klarstellung: Schiffe d�rfen sich nat�rlich im
+Treffer in die Munition zerst�ren nur diese eine        Wasser mit H�chstegeschwindigkeit bewegen.
+Zeile. Die Kettenreaktion durch die ganze               (S. 56)
+Lokation wurde abgeschafft. (S. 36)
+Wird ein Arm oder Bein mit einer 12 abgetrennt,         VTOLs
+sind die Komponenten darin nicht zerst�rt. (S. 36)
+Treffer der Lebenserhaltung wirken sich nun im          Ab sofort genie�en Hubschrauber die gleichen
+Wasser oder Vakuum aus. In jeder Endphase               Bewegungsmodifikatoren f�r den Angriff wie
+erh�lt der Pilot einen Schadenspunkt. (S. 37)           andere Einheiten, anstelle der bisherigen +3 f�r
+                                                        springende Einheiten. (S. 56)
+
+St��e                                                   Infantrie
+
+Es k�nnen nur noch Mechs direkt vor den                 Infantrie-Einheiten haben jetzt auch einen
+eigenen F��en gesto�en werden. (S. 40)
+                                                        "Bordsch�tzenwert". Au�erdem gibt es eine
+Treten
+                                                        neue Reichweitentabelle. (S. 60)
+Ein Kick wird nun genau wie ein Schlag durch
+defekte Aktivatoren beeinflu�t. (S. 40)                 Waffe      Entfernung in Hexfeldern
+
+Rammen                                                             0 123456
+
+Gegen liegende Mechs k�nnen keine                       Gewehr -2 0 +2
+Rammangriffe mehr durchgef�hrt werden. (S. 41)
+                                                        MG         -2 0 +2 +4
+Todessprung
+                                                        Flammer -1 0 +2
+Auch diese Nahkampfattacke wird nun, wie ein
+Rammangriff, durch einen Vergleich der                  Laser      -2 0 +2 +4
+Pilotenwerte modifiziert. (S. 42)
+Au�erdem hat nicht mehr automatisch jede                KSR        -1 0 0 +2 +2 +4 +4
+Einheit auf dem Feld Sichtlinie zum Mech, der
+den Todessprung ausf�hrt. Dieser wird jetzt             Infantrietransporter
+behandelt, als w�rde er 1 Level �ber dem
+angesagten Ziel schweben. (S. 43)                       Das Gewicht eines Elementars ist auf 1 Tonne
+                                                        herausgesetzt worden. (S. 59)
+Hitze
+                                                        Infiltrator Battle Armor
+Hitzepunkte oberhalb der 30 m�ssen weiterhin
+notiert werden. D.h. es macht einen Unterschied,        Infiltrator-Einheiten sind nicht mehr auf vier
+ob der Mech 40 oder 50 Punkte Hitze hat. (S. 46)        Schu� begrenzt. (S. 66)
+
+                                                        Anti-BattleMech Infantrie
+
+                                                        Ein von Infantrie gest�rmter Mech kann sich
+                                                        absichtlich fallen lassen um Infantrie
+                                                        abzusch�tteln. Allerdings erfordert dies einen
+                                                        gelungenen Pilotenwurf. Scheitert dieser, nimmt
+                                                        der Mech Fallschaden. (S. 67/85)
+
+Regeln 2 - Terra Post Ausgabe 3
+
+
+Artillerie                                       Reparaturregeln
+
+Jede Artillerie-Einheit, die mehr als 17 Felder  Es wurden die Regeln des Maximum-Tech
+vom Ziel entfernt ist, wird als off-board        �bernommen. (S. 82/71)
+bezeichnet, auch wenn sie auf der Karte steht
+oder eine Sichtlinie besitzt. (S. 70/68)         Konstruktion
+
+Keller                                           Mechs unter 20 Tonnen k�nnen nicht mehr
+                                                 gebaut werden. (S. 109)
+St�rzt ein Geb�ude mit Keller ein, erzeugt es    Die Innere Sph�re kann Omnis konstrueiren (S. 120)
+einen Krater der Tiefe des Kellers. (S. 53)
+                                                 Fahrzeugkonstruktion
+Waldfelder roden
+                                                 Ab sofort gibt es OmniFahrzeuge. (S. 120)
+Will man ein Waldfeld roden,
+mu� man es wie bisher treffen                    Level-2-Ausr�stung
+doch dann zus�tzlich mit 2W6
+unter dem Schadenswert des                       Wie schon in fr�heren Ausgaben
+Angriffes w�rfeln. Gelingt dies,                 der Terra Post vorgestellt, gibt es
+ist das Feld gerodet. Gerodet                    diverses neues Level-2-Zeugs,
+werden kann nun mit allen                        wie z.B. MRMs oder Heavy
+Waffen. Raketenwaffen z�hlen                     Laser.
+als ein Angriff. Beispiel: ein
+Mech feuert ein KSR 2 und                        Raketen-Abwehr-System
+einen Medium-Laser auf ein
+Waldfeld. Beide Waffen treffen.                  Ein System der IS holt 1W6
+Bei den nun folgenden 2W6-
+W�rfen werden eine 6 und eine 4                  Raketen vom Himmel, Clan-
+gew�rfelt. Die KSR rodet den
+Wald nicht, doch zum Gl�ck trifft der Medium-    Systeme schie�en 2W6 Raketen
+Laser. (S. 72/87)
+                                                 ab. Der W�rfelwurf gibt auch
+Munitionsabwurf
+                                                 gleichzeitig                               den
+Jede Zeile Munition kann einzeln abgeworfen
+werden. (S. 73)                                  Munitionsverbrauch an.
+
+Feuer                                            Au�erdem kann sich der Spieler aussuchen,
+
+Fehlsch�sse gegen Einheiten, die im Wald         welche auf ihn gefeuerte Raketensalve er
+stehen, k�nnen den Wald in Brand setzen, aber
+nicht mehr roden. (S. 74/77)                     attackieren will. (S. 122/129)
+Rauch ist ab sofort 2 Level hoch. (S. 75/78)
+                                                 Anti-Personnel-Pods
+Vierbeinige BattleMechs
+                                                 Gibt's jetzt auch in der IS. (S. 123/133)
+Aufstehen erfordert keinen Pilotenwurf mehr.
+Vierbeiner k�nnen keinen Torso-Twist             Infernos
+durchf�hren. (S. 75/88)
+                                                 Infernoraketen passen in jeden normalen KSR
+                                                 Werfer. Streak (oder Blitz) - Infernos gibt es
+                                                 nicht. (S. 131/130)
+
+                                                 MASC
+
+                                                 Das System wird erst aktiviert, wenn sich die
+                                                 Einheit auch bewegt, nicht zu Beginn der
+                                                 allgemeinen Bewegungsphase. (S. 132/127)
+
+Rutschen auf Eis
+
+Rutschen auf Eis wird genauso behandelt wie
+Rutschen auf Beton. (S. 78/80)
+
+Regeln 3 - Terra Post Ausgabe 3
+
+
+        Ob du dich als Commander...
+
+        ...oder als einfacher Mechkrieger in den Kampf st�rzt...
+   ...bleibt dir �berlassen
+
+Hauptsache, die Mission endet erfolgreich.
+
+S e rio u sly F u n G a m e s
+
+MechCommander                                               MechWarrior 3
+                           Regeln 4 - Terra Post Ausgabe 3
+
+
+Enforcer ENF-4X
+Experimentalmodell aus dem Jahr 3041
+
+Geschichte:
+Um gegen die permanenten �berf�lle kleiner Piratengruppen, die oft gr��tenteils aus Infantrie
+bestanden, besser gewappnet zu sein, wurde der Enforcer ENF-4X entworfen. Ziel war ein
+kosteng�nstiger, sprungf�higer Mech, dessen Hauptziel die Bek�mpfung von Infantry sein sollte.
+So wurde der Enforcer ausschlie�lich mit Maschinengewehren und Flamern ausger�stet.
+Bereits nach kurzer Zeit wurden die Schw�chen des Modells �berdeutlich. So hatte er selbst im
+Kampf gegen deutlich leichtere Mechs nicht den Hauch einer Chance.
+Dies f�hrte dazu, da� die Produktion nach dem Bau von 150 ENF-4X wieder eingestellt wurde. Die
+wenigen noch existierenden Modelle sind nur noch auf Randwelten im Einsatz und wurden zum Teil
+stark modifiziert.
+Varianten:
+Es existieren diverse Umbauten, von denen die bekanteste der ENF-4XP ist. Bei diesem Modell
+wurde eine PPK eingebaut. Daf�r wird auf die Sprungd�sen, die 4 Flamer und eine halbe Tonne
+Panzerung ( 4 PP pro Bein ) verzichtet.
+
+Typ:                   Enforcer
+Technologie:           Innere Sph�re
+Tonnage:               50
+
+Equipment              Gewicht
+                       5
+Interne Struktur:      12.5
+
+Reaktor 250            2
+                       3
+Gehen BP           5   3
+                       10
+Rennen BP          8
+
+Springen BP 5
+
+W�rmetauscher:12
+
+Gyroskop:
+
+Cockpit:
+
+Panzerung: 160
+
+                       IS        Panzerung
+                                 9
+Kopf                   3         24
+                                 7
+Center Torso           16        19
+                                 5
+Center Torso (hinten)            16
+                                 20
+R / L Torso            12
+
+R / L Torso (hinten)
+
+R / L Arm              8
+
+R / L Bein             12
+
+Waffen & Munition      Location  Zeilen     Tonnage
+1 MG                   CT        2          1
+2 MG                   RT        2          1
+2 MG                   LT        2          1
+Munition(MG) 100       LT        1          0.5
+Munition(MG)100        RT        1          0.5
+4 Flamer               RA        4          4
+7 MG                   LA        6          3
+Munition(MG)200        LA        1          1
+Sprungd�sen            LB        2          1
+Sprungd�sen            RB        2          1
+Sprungd�se             CT        1          0.5
+
+                       Record Sheets 1 - Terra Post Ausgabe 3
+
+
+        1         2         Das BattleTech R�tsel
+
+           3                                           4
+                                           5
+1
+
+                         2                            3        6
+
+        4
+
+                                                  5
+
+                            6            7            7
+
+        8         89                          10
+
+                                                         9 11      12
+
+10            13                                               14
+
+                                         15                    11
+
+                                                  16
+
+                     12
+
+13 17                                             14
+
+    15                      18
+
+                                     16
+17
+
+Waagrecht:                                    Senkrecht:
+1) Nachfolger von Anastasius Focht als        1) Erster Mech
+Pr�zentor Martial                             2) Geheimdienst Haus Liaos
+2) Hauptwelt Haus Steiners                    3) Peripherie-Basis des Explorer Corps
+3) Ehrenkodex Haus Kuritas                    4) Ber�hmter "Bierplanet"
+4) Inoffizielle Bezeichnung eines schlechten  5) Symbol des Draconis-Kombinats
+Mechdesigns                                   6) Hauptwelt des Illyrian Palatinates
+5) Abk�rzung f�r Hauptquartier                7) Einer der beiden "normalen" Sprungpunkte
+6) Vier Mechs                                 8) Der Usurpator
+7) Hauptstadt des Sternenbundes               9) Ber�hmtestes Schlachtfeld der Clan-Invasion
+8) Schnellfeuergesch�tz                       10) Der andere "normale" Sprungpunkt
+9) Schneller Scoutmech                        11) Die Spielewelt
+10) Splittersekte ComStars                    12) Vorname des Gr�nders der Clans
+11) ComStars Geheimdienst                     13) Spitzname Hanse Davions
+12) Problem vieler Mechs                      14) Bevorzugter Mech von Jaime Wolf
+13) Vorname des regierenden Mariks (3058)     15) Standort von Defiance Heavy Industries
+14) Leichter Liao OmniMech                    16) Clan-Bezeichnung des Thors
+15) Vorname Blakes                            17) Clansprache: R�ckzug ohne Ehrenverlust
+16) Oft der letzte Weg aus dem Mech           18) F�hrer eines Clans
+17) Einer der urspr�nglichen Invasionsclans
+
+                  Record Sheets 2 - Terra Post Ausgabe 3
+
+
+                              BattleTech Record Sheet - The Drawing Board - v1.1.8                                              ENF-4X Enforcer
+                                                    Blackstone Interactive
+                                                                                                                                Tech Base: Inner Sphere - Level 1
+          Left Torso  Head    Right Torso                                                                                       Mech Type: Biped
+                                                                                                                                Tonnage: 50
+                                           Left Torso Rear                                 Right Torso Rear
+
+                                                                                                                                Movement:
+                                                                                                                                  Walking: 5
+                                                                                                                                  Running: 8
+                                                                                                                                  Jumping: 5
+
+                                                                                                                                Weapons and Equipment
+
+                                                                                    Left Torso Head Right Torso                 # Type                                Loc
+
+                                                                                                                                7 Machine Gun                         LA
+
+                                                                                                                                2 Machine Gun                         LT
+
+                                                      Center Torso Rear                                                         2 Machine Gun                         RT
+
+                      Center                                                                                                    4 Flamer                              RA
+                      Torso
+                                                                                                                                1 Machine Gun                         CT
+Left Arm                                   Right Arm
+
+                                                                                              Center                            Ammo
+                                                                                              Torso
+                                                                                                                                    Machine Gun Ammo (200)
+                                                                                                                                    Machine Gun Ammo (1/2 ton) (200)
+
+                                                                                 Left Arm                      Right Arm
+
+                                                      Damage Transfer Diagram                                                   Max weapon heat: 12
+                                                                                                                                Max heat dissipation: 12
+                                                         Structure: Standard                                                    Heat sink type: Single
+                                                         Armor: Standard
+                                                                                                                                    OOOOOOOOOO
+                                                                                                                                    OO
+
+          Left Leg            Right Leg                                                    Left Leg Right Leg
+
+                                           Weapon Range Data                                                                    Pilot Name:    Piloting:
+                                                                                                                                Gunnery:
+
+Weapon                                                      Heat Dam Min                      Short            Med        Long  Hits Taken:
+Flamer                                                                                        1                2          3     1st 2nd 3rd
+Machine Gun                                                 3                    2         -  1                2          3     (3) (5) (7)    4th 5th 6th
+                                                                                                                                               (10) (11) (Dead)
+                                                            0                    2         -
+
+Left Arm                                                     Critical Hit Table               Right Arm                         Heat Scale
+  1. Shoulder                                                                                   1. Shoulder
+  2. Upper Arm Actuator                    Head                                                 2. Upper Arm Actuator           _ [30]  Shutdown
+  3. Lower Arm Actuator                      1. Life Support                                    3. Lower Arm Actuator           _ [29]
+  4. Hand Actuator                           2. Sensors                                         4. Hand Actuator                _ [28]  Ammo Explosion, avoid on 8+
+  5. Machine Gun                             3. Cockpit                                         5. Flamer                       _ [27]
+  6. Machine Gun                             4. Roll Again                                      6. Flamer                       _ [26]  Shutdown, avoid on 10+
+                                             5. Sensors                                                                         _ [25]  -5 Movement points
+  1. Machine Gun                             6. Life Support                                    1. Flamer                       _ [24]  +4 Modifier to fire
+  2. Machine Gun                                                                                2. Flamer                       _ [23]  Ammo explosion, avoid on 6+
+  3. Machine Gun                           Center Torso                                         3. Roll Again                   _ [22]  Shutdown, avoid on 8+
+  4. Machine Gun                             1. Engine                                          4. Roll Again                   _ [21]
+  5. Machine Gun                             2. Engine                                          5. Roll Again                   _ [20]  -4 Movement points
+  6. @MG (200)                               3. Engine                                          6. Roll Again                   _ [19]  Ammo explosion, avoid on 4+
+                                             4. Gyro                                                                            _ [18]  Shutdown, avoid on 6+
+Left Torso                                   5. Gyro                                          Right Torso                       _ [17]  +3 Modifier to fire
+  1. Machine Gun                             6. Gyro                                            1. Machine Gun                  _ [16]
+  2. Machine Gun                                                                                2. Machine Gun                  _ [15]  -3 Movement points
+  3. @MG (100)                               1. Gyro                                            3. @MG (100)                    _ [14]  Shutdown, avoid on 4+
+  4. Heat Sink                               2. Engine                                          4. Heat Sink                    _ [13]  +2 Modifier to fire
+  5. Roll Again                              3. Engine                                          5. Roll Again                   _ [12]
+  6. Roll Again                              4. Engine                                          6. Roll Again                   _ [11]  -2 Movement points
+                                             5. Machine Gun                                                                     _ [10]
+  1. Roll Again                              6. Jump Jet                                        1. Roll Again                   _ [09]  +1 Modifier to fire
+  2. Roll Again                                                                                 2. Roll Again                   _ [08]
+  3. Roll Again                              Engine hits: OOO                                   3. Roll Again                   _ [07]  -1 Movement points
+  4. Roll Again                              Gyro hits: OO                                      4. Roll Again                   _ [06]
+  5. Roll Again                              Sensor hits: OO                                    5. Roll Again                   _ [05]
+  6. Roll Again                              Life Support hits: O                               6. Roll Again                   _ [04]
+                                                                                                                                _ [03]
+Left Leg                                   Battle Value: 681                                  Right Leg                         _ [02]
+  1. Hip                                   Cost: 4.061.000                                      1. Hip                          _ [01]
+  2. Upper Leg Actuator                                                                         2. Upper Leg Actuator           _ [00]
+  3. Lower Leg Actuator                                                                         3. Lower Leg Actuator
+  4. Foot Actuator                                                                              4. Foot Actuator
+  5. Jump Jet                                                                                   5. Jump Jet
+  6. Jump Jet                                                                                   6. Jump Jet

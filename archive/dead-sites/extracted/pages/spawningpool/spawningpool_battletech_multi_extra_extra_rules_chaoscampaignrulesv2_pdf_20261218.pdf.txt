@@ -1,0 +1,1016 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/EXTRA/Extra%20Rules/ChaosCampaignRulesV2.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_extra_extra_rules_chaoscampaignrulesv2_pdf_20261218.pdf
+TITLE: ChaosCampaignRulesV2.pdf
+
+CHAOS CAMPAIGN RULES V 2.2
+
+Table of Contents                                                                          Forced Withdrawal ....................................................12
+                                                                                           Generating Allied/Opposing Forces ............................13
+
+CHAOS CAMPAIGN RULES V 2.2.............................................1                   Force Point Values .....................................................13
+       Introduction.................................................................1      Force Point Values .....................................................14
+
+Terminology.................................................................1
+
+       Random Assignment Tables (RATs)...............................2                     Introduction
+USING THE TRACK SYSTEM ....................................................2
+
+       Force Points.................................................................2               These rules are intended to provide an
+CAMPAIGN PLAY ...................................................................3         explanation of how to use the various Chaos
+                                                                                           Campaign tracks presented in Total Chaos, Blake
+       Creating a Starting Force ..............................................3           Ascending, etc. The rules presented in this
+       Force Point Values .......................................................3         document correct and supersede those found in
+       Support Points .............................................................4       Total Chaos.
+       Construction Point Values ............................................4
+
+       Availability Rolls...........................................................4      Terminology
+USING SUPPORT POINTS .......................................................5
+
+Repairing, Rearming, and Refitting ...............................5                                 These rules use a variety of special terms
+Repair Costs.................................................................6             and abbreviations:
+Buying and Selling Units ...............................................7
+
+Buying/Selling Costs.....................................................7                 Force: A large combat formation such as a lance,
+Availability Rolls...........................................................7             company, or regiment.
+
+Hiring Crews ................................................................8             Unit: A single combatant such an individual `Mech,
+Healing Crews ..............................................................8              vehicle, or infantry platoon.
+New Crew XP ...............................................................8
+
+Healing Costs ...............................................................8             Warchest Point (WP): The basic measure of supply,
+Experience and Skill Advancement ...............................9                          representing how wealthy and well-supplied a
+Experience Points ........................................................9                force is. Awarded by individual tracks and
+Skill Advancement......................................................10                  converted to Support Points for actual use.
+
+SPECIAL CASE RULES ...........................................................11           Support Point (SP): A multiplier to Warchest Points
+       Active Probes.............................................................11        designed to balance them for different-sized
+       Artillery...................................................................... 11  forces. Used for almost all selling, purchasing, and
+       Catastrophic Pilot Damage .........................................11               repair tasks.
+       ECCM ......................................................................... 12
+
+Floating Criticals.........................................................12
+
+                                                             1
+
+
+Force Point (FP): A measure of an individual unit's   debt for the cost of the track. This is called
+combat power, used in place of Battle Value within    Warchest Debt.
+tracks and for force generation.
+                                                               After completion of a track purchased using
+Random Assignment Tables (RATs)                       Warchest Debt, the player must use any WPs
+                                                      earned to pay off the amount of the debt before
+         The Chaos Campaign Rules use RATs found      using them for any other purpose. If the player still
+in various sourcebooks for a variety of force         cannot afford to pay off the debt, they must sell
+generation purposes. For reference, a brief list of   assets until they can afford to pay their way out of
+appropriate RATs is listed below:                     debt.
+
+Field Manual: Updates (p. 206-231) - All forces,               The player may not go into Warchest Debt
+3067.                                                 twice in a row.
+
+Total Chaos (p. 249-253) - Mercenary, Militia,                 If a force is so far in debt that it cannot pay
+Word of Blake forces, post-3067.                      for a new track, the player may either disband his
+                                                      force, or spend a large amount of time repairing
+Field Manual: 3085 (p. 195-229) - All forces, post    and refitting. To do so, the player picks a new track
+3075.                                                 in the sequence, but does not play that track.
+                                                      Instead, the player chooses another track listed in
+         In addition, players are invited to make     the Next Track section and plays that track without
+frequent use of the BattleTech Master Unit List       purchasing it. Choose the most expensive option in
+(http://www.masterunitlist.info/) for any questions   the Options list and automatically apply it to the
+related to faction and era availability.              track. The player receives no bonus WP for this
+                                                      option, but may select others normally. All
+USING THE TRACK SYSTEM                                Objective rewards are halved for this track.
+
+         Each track listed in Total Chaos or another  Options: Each track has a number of options that
+sourcebook contains several parts:                    may apply to it, which may be chosen by the
+                                                      players if they choose. Each option gives a number
+Game Setup: Describes the maps to be used,            of bonus Warchest Points as listed in exchange for
+deployment areas, etc, as well as the percentage of   altering the track in some way.
+a player's total force (in Force Points, see below)
+that may be used in the track and the size of the     Objectives: Each track has one or more objectives
+opposing force.                                       that the players must complete in exchange for a
+                                                      reward in Warchest Points. In general, multiple
+         Unless otherwise specified, assume one       objectives may be completed during each track.
+mapsheet for each four units deployed to a track.
+Count infantry and battle armor units as half a unit  Special Rules: Lists and describes any special rules
+for this purpose.                                     in effect during the track beyond any options
+                                                      chosen.
+
+                                                      Next Track: Lists the next track(s) in the sequence
+                                                      that may be chosen by the player.
+
+Track Cost: Denotes a cost in Warchest Points that        Force Points
+must be spent to play the track. If the player
+cannot afford to pay this cost, they may go into                    Most tracks list the player's force and the
+                                                           opposition in terms of percentages instead of a
+                                                      2
+
+
+specific roster of units. To balance this, each force               purchase a lance-sized unit with 1 Heavy
+should be described in terms of Force Points (FP),                  `Mech with a 3/4 pilot along with 3 Medium
+which offer a rough approximation of a force                        `Mechs with a 4/5 pilot each.
+without going into the greater detail of the Battle
+Value system.                                                       When purchasing a new unit using CP, that
+                                                           unit automatically receives a Green-rated (5/6)
+         At the beginning of each track, the player        crew/pilot that may be improved.
+should determine the FP value of every unit in his
+total force using the Force Points Table below. He                  New units are determined using the
+should then total up the FP values of all his units to     appropriate RAT for the player's faction and year.
+determine the FP value for his entire force. To            New units are considered D-rated unless otherwise
+calculate the maximum size of the player's                 agreed.
+deployed force for the current track, find the
+percentage of the player's force that may be used                   In addition, players may attempt to
+in the Game Setup section, and multiply it by the          purchase better rated units by rolling 2d6 against a
+FP value of the player's total force. Players may          TN determined by the Construction Availability
+choose to take less than their total force if they         Table (p. 4). If the roll matches or exceeds the TN,
+wish.                                                      the player receives the unit specified. If the roll
+                                                           falls below the TN, the player rolls randomly for a
+         Calculate FP values for any allied or             D-rated unit as before.
+opposing forces in a similar fashion. Each track will
+have rules for determining the quality of other            Force Point Values
+forces.
+                                                           `Mech/Aerospace Fighter FP
+CAMPAIGN PLAY
+                                                           Light               6
+The following section describes how to create a
+force for use in the Chaos Campaign as well as how         Medium              9
+to resupply and add to that force by purchasing
+new equipment and gear.                                    Heavy               12
+
+Creating a Starting Force                                  Assault             16
+
+         When beginning a new Chaos Campaign,              Vehicles            FP
+the players should collectively decide on a faction
+they wish to play, be it a mercenary command, a            Light               4
+House unit, a Clan unit, or something else.
+                                                           Medium              5
+         Each new force receives the following:
+                                                           Heavy               7
+     1,000 WP total. This number remains true
+         no matter how many players are members            Assault             10
+         of a particular force.
+                                                           Infantry            FP
+     73 Construction Points (CP) per player.
+         Using the tables below, this is enough CP to      Battle Armor        2
+
+                                                           Infantry Platoon (Adv. Rules) 1
+
+                                                           Infantry Platoon (Std. Rules) 0.5
+
+                                                                    For example, Erik decides to create a new
+                                                           force, a mercenary command called the Wolfmen.
+                                                           Using his 73 points, Erik decides to purchase a
+                                                           Heavy `Mech and two Medium `Mechs (30 points).
+                                                           He wants his pilots to be exceptional, so he turns
+                                                           his first pilot from 5/6 into a 2/3 (4+6+8+2+4+6=30
+                                                           points) and his other pilots from 5/6 into 4/5
+                                                           (2+4=6*2=12) for a total of 72 points. Using his last
+
+                                                        3
+
+
+point, Erik chooses to give his first pilot a point of
+
+Edge, for a total of 73 points.                            SP = WP * Force Size Modifier * Technology Rating
+
+Deciding that his commander once fought
+
+the Clans, Erik decides to attempt to roll a Second        Construction Point Values
+Line `Mech on the Clan Diamond Shark RAT in Field
+
+Manual: Updates for a TN of 9 (6+3). A difficult roll,     `Mech/Aerospace Fighter               CP
+
+but not impossible. Erik rolls an 11, which is             Light                                 6
+successful. He rolls on the Heavy column of the
+                                                           Medium                                9
+
+Clan Diamond Shark RAT, rolling an 8, which gives          Heavy                                 12
+him a Glass Spider `Mech.
+                                                           Assault                               16
+         Emboldened by his success, Erik tries again
+                                                           Vehicles                              CP
+
+for one of his light `Mechs, but this time rolls a 4,      Light                                 4
+which is not successful. Since the roll failed, Erik
+rolls on the D column of the Mercenary RAT,                Medium                                5
+coming up with a WSP-1S Wasp, a much lesser
+`Mech.                                                     Heavy                                 7
+
+                                                           Assault                               10
+
+                                                           Infantry                              CP
+
+                                                           Battle Armor                          2
+
+                                                           Infantry Platoon (Adv. Rules) 1
+
+Availability Rolls                                         Infantry Platoon (Std. Rules) 0.5
+
+Equipment Rating                 TN                        Skill Advancement                     CP
+
+                                                           6 to 5                                2
+
+Experimental Unit or Tech Item 9                           5 to 4                                4
+
+A Rating or Clan Front Line      7                         4 to 3                                6
+
+B Rating or Clan Second Line     6                         3 to 2                                8
+
+C Rating & I.S. Aerospace        5                         2 to 1                                10
+
+Infantry Equipment               4                         1 to 0                                12
+
+Battle Armor (see MUL)           7                         Special Abilities                     CP
+
+Advanced Rules/Faction Infantry 7                          Blood Stalker                         4
+
+JumpShip/DropShip                8                         Fist Fire                             4
+
+Modifiers                        Mod                       Marksman                              8
+
+Weight Class is Light            -1                        Multi-Tasker                          2
+
+Weight Class is Medium           0                         Oblique Attacker                      2
+
+                                                           Range Master                          6
+
+Weight Class is Heavy            +1                        Sharpshooter                          6
+
+Weight Class is Assault          +2                        Sniper                                6
+
+Roll on another I.S. RAT         +1                        Weapon Specialist                     8
+
+Roll on a Clan RAT (I.S. only)   +3                        Dodge                                 4
+
+Choose a specific unit           +1                        Hot Dog                               4
+
+                                                           Heavy Lifter                          2
+
+                                                           Jumping Jack                          6
+
+                                                           Maneuvering Ace                       6
+
+                                                           Melee Master                          6
+
+Support Points                                             Melee Specialist                      4
+
+                                                           Natural Grace                         6
+
+         Support Points are derived from Warchest          Speed Demon                           4
+Points and allow players to sell and purchase units,
+repair units, and other actions as well.                   Combat Intuition                      8
+
+         To convert WP to SP (and back again), use         Tactical Genius                       6
+
+                                                           Edge Point                            1
+
+the following formula:                                     1. Determine Force Size Modifier: To
+
+                                                        4
+
+
+    determine the Force Size Modifier, decide          `Mechs using advanced technologies, and two Clan
+    whether the player's total force is                `Mechs. The percentages for these units in the
+    composed of lances (4 units, most Inner            force are thus computed as follows:
+    Sphere forces), stars (5 units, Clan forces),
+    or Level IIs (6 units, ComStar/Word of Blake                Inner Sphere Standard Rules units = (6/12) x
+    forces). Divide the number of units in the                  100 = 50%
+    player's total force by this number to get                  Clan-made Standard Rules units = (2/12) x
+    the Force Size Modifier. Round all fractions                100 = 16/67 x 2 = 33.33%
+    up.                                                         Added together, the total percentage of
+                                                       units with advanced technologies is thus 83.33%,
+2. Determine Technology Rating: To calculate           rounded down to 83%. At 83%, this force's
+    Technology Rating, first determine the             Equipment Rating is B, its Technology Rating 1.5.
+    percentage of the force's total number of                   In addition, this force contains three lances
+    combat units (excluding conventional               of units, for a Force Size Modifier of 3.
+    infantry) that use Standard Rules                           Thus, to convert 100 WP to SP, this player
+    equipment or better.                               would multiply 100 by 1.5 by 3, for a total of 450
+                                                       SP.
+
+First, take the number of Standard Rules                        On occasion, players may wish to convert C-
+units in the force and divide by the total             Bills to SP or vice-versa. In that case, assume that
+number of units. Multiply by 100 to get a              10,000 C-Bills are equal to 1 SP.
+percentage value.
+                                                       USING SUPPORT POINTS
+Next, take the number of Clan units in the
+force and divide by the total number of                Repairing, Rearming, and Refitting
+units. Multiply by 100, then multiply by 2 to
+get a percentage value.                                         Players may use Support Points to make
+                                                       repairs. The SP cost to repair units is given on the
+Next, add these two percentage values to               Repair Costs table.
+get the total percentage of Standard Rules
+technology in the force. Compare this to                        There are several levels of repair:
+the table below to get the force's
+Equipment Rating and Technology Rating.                Minor Repair: Unit sustained only armor damage.
+
+Standard Rules  Equipment   Technology                 Heavy Repair: Unit sustained internal structure or
+  Percentage      Rating       Rating                  component damage.
+
+   15 or less         F          0.5                   Crippled: Unit sustained crippling damage (See
+    16 to 45         D           1.0                   Special Case Rules, p. 11). Units that have been
+    46 to 65          C         1.25                   crippled take extra time to repair, and may not be
+    66 to 85     B/Clan 2L       1.5                   sold or used until one track has passed.
+   86 and up     A/Clan FL       2.0
+                                                       Destroyed: Center torso destroyed. Units that
+    3. Determine Support Points: Finally, take the     have been destroyed take extra time to repair, and
+         number of WP to convert to SP, and            may not be sold or used until two tracks have
+         multiply by the Force Size Modifier and       passed.
+         Technology Rating to get SP.
+         For example, a mercenary command has
+
+four Introductory Rules `Mechs, six Inner Sphere
+
+                                                    5
+
+
+         In addition, there are certain modifiers that     349-352, the infantry armor in TO, p. 317-318, any
+can affect repair costs. Clan units cost additional        other sources as relevant.
+SP to repair, reflecting the cost of obtaining Clan
+technology. Similarly, repairing individual pieces of               Infantry being upgraded may not change
+Experimental Rules technology cost extra for each          motive types (foot/mechanized/motorized/jump),
+piece being repaired.                                      nor may the total number of troopers change up or
+                                                           down.
+         Finally, units with the Easy to Maintain (SO,
+p. 193) or Difficult to Maintain (SO, p. 198) quirks                Except for Advanced/Experimental Rules or
+apply a multiplier to the repair cost, rounding up.        faction-specific equipment, infantry equipment
+                                                           used for upgrades is not subject to availability rolls.
+         None of these modifiers apply to rearming         For purposes of refits, treat infantry armor as
+units.                                                     Standard Rules equipment except Faction Armor
+                                                           Kits and any item with an Availability Rating of *-*-
+         In addition, units may be refitted with new       D, *-*-E, or *-*-F.
+equipment, following the rules on p. 188 of SO.
+                                                                    Treat the cost of Standard Rules upgrades
+Class A/B Refits: Replacing weapons with new
+weapons with the same or fewer critical slots,                               Repair Costs                   SP
+changing weapon facing or location. For example,
+replacing an AC/10 with an LB 10-X AC, or replacing                            Repair                   Tonnage
+a Gauss rifle with two large lasers.                                                                  Tonnage*2
+                                                            Repair `Mech/ASF (Minor) or A/B Refit     Tonnage*4
+Class C/D Refits: Replace one type of armor with            Repair `Mech/ASF (Heavy) or C/D Refit     Tonnage*8
+another in all location; replace a weapon with             Repair `Mech/ASF (Crippled) or E/F Refit   Tonnage/2
+another weapon that has more critical slots;                                                            Tonnage
+change armor quantity/location; move                             Repair `Mech/ASF (Destroyed)         Tonnage*2
+components; add ammunition or heat sinks; install             Repair Vehicle (Minor) or A/B Refit     Tonnage*4
+entirely new items; change heat sink types; engine            Repair Vehicle (Heavy) or C/D Refit     Tonnage*5
+ratings (but not type); install ECM, C3, or targeting         Repair Vehicle (Crippled) E/F Refit
+computer; or replace an entire hit location.                                                             Suits*3
+                                                                   Repair Vehicle (Destroyed)         Tonnage*2
+         Class C/D refits are complicated and take                      Repair ProtoMech              Tonnage*4
+extra time. A unit undergoing a Class C/D refit may                    Repair Battle Armor            Tonnage*8
+not be used or sold until one track has passed.                                                       Tonnage*16
+                                                              Repair DropShip/JumpShip (Minor)        Tonnage/4
+Class E/F Refits: Change myomer type;                         Repair DropShip/JumpShip (Heavy)
+install/remove CASE; change internal structure              Repair DropShip/JumpShip (Crippled)          Cost/2
+type; change engine type; change gyro type;                Repair DropShip/JumpShip (Destroyed)           Cost
+change cockpit type. A Class E/F Refit can change
+anything on a unit.                                                  Reconfigure Omni Unit                  SP
+                                                                 Refit Infantry (Std. Rules gear)
+         Class E/F refits are complicated and take a            Refit Infantry (Adv. Rules gear)          *0.75
+great deal of time as well as factory facilities. A                                                       *1.25
+unit undergoing a Class E/F refit may not be used                             Modifier                  Tonnage
+or sold until two tracks have passed.                                                                 Tonnage*2
+                                                              Unit is Easy to Maintain (SO p. 193)    Tonnage*5
+Infantry Refits: Infantry platoons of any type that        Unit is Difficult to Maintain (SO p. 198)      +100
+have already been purchased may be refit with
+custom weapons and equipment using the rules in                  Repairing a Clan unit (Minor)              SP
+TM, p. 144-155, as well as the weapons in TM, p.                 Repairing a Clan unit (Heavy)
+                                                                Repairing a Clan unit (Crippled)            5
+                                                            Repairing a piece of Experimental tech          10
+                                                                                                            30
+                                                                             Rearming                       50
+
+                                                                   Rearm (Intro Rules ammo)
+                                                                Rearm (Standard Rules ammo)
+                                                                Rearm (Advanced Rules ammo)
+                                                              Rearm (Experimental Rules ammo)
+
+                                                        6
+
+
+as if paying half the cost of purchasing troopers of    rolls must be made. If the roll fails, the player may
+the same type. For example, upgrading a foot            make another roll for the same type of unit.
+infantry platoon with Standard Rules equipment
+would cost 1.25 SP per man, rounding up.                         Availability Rolls are based on RATs (see
+Similarly, treat the cost of Advanced Rules             Random Unit Assignment Tables, p. 1), based on
+upgrades as if paying the full cost of purchasing       the player's faction and location after the previous
+troopers of the same type.                              track. For example, a mercenary force that just
+                                                        completed a track in Capellan space may roll on the
+Buying and Selling Units                                Mercenary or Capellan RATs at no penalty.
+
+         Units may be bought and sold in between                 Other RATS may be used, but increase the
+tracks. This is not an automatic process. To            difficulty of the roll.
+purchase new units, the purchasing player must
+pay 75 SP. This allows four Availability Rolls. To               In addition, players may use the Master
+make an Availability Roll, the player chooses a unit
+weight class and Equipment Rating from the              Buying/Selling Costs
+Availability Rolls Table, below and determines a
+Target Number (TN) on 2d6. If the number rolled is                      Purchasing                    SP
+equal to or higher than the TN, that unit is available
+for purchase if the player wishes. If multiple units         Buy `Mech/ASF (Intro Rules)        Tonnage*10
+of the same type are desired, multiple availability           Buy `Mech/ASF (Std. Rules)        Tonnage *20
+                                                             Buy `Mech/ASF (Adv. Rules)         Tonnage*30
+          Availability Rolls                                  Buy `Mech/ASF (Exp Rules)         Tonnage*50
+                                                             Buy ProtoMech Point (Clans)       Tonnage*2.5
+Equipment Rating               TN                                                                Tonnage*5
+                                                               Buy Vehicle (Intro Rules)        Tonnage*10
+Experimental Unit or Tech Item 9                                Buy Vehicle (Std. Rules)        Tonnage*15
+                                                                Buy Vehicle (Adv. Rules)        Tonnage*20
+A Rating or Clan Front Line    7                                Buy Vehicle (Exp. Rules)        Tonnage*10
+                                                                Buy JumpShip/DropShip
+B Rating or Clan Second Line   6                            Buy Experimental equipment             200 ea.
+                                                                                                Double cost
+C Rating & I.S. Aerospace      5                                   Buy Clan unit (any)
+                                                                                                      SP
+D Rating & Infantry Equipment  4                                           Hiring
+                                                                                                      50
+F Rating                       3                             Hire MechWarrior/ASF Pilot               40
+                                                                   Hire Vehicle Crew                 500
+Std./Advanced Rules Vehicle    4                                                                   50/man
+                                                                Aquire ProtoMech Pilot         Tonnage/100
+Intro Rules Vehicle            3                             Buy Battle Armor + Trooper        Tonnage/1000
+                                                                                                  3.5/man
+Battle Armor (see MUL)         7                                  Hire DropShip Crew               7/man
+                                                                  Hire JumpShip Crew                7/man
+Advanced Rules/Faction Infantry 7                           Hire foot infantry (Std. Rules)        14/man
+                                                            Hire foot infantry (Adv. Rules)        20/man
+JumpShip/DropShip              8                              Hire jump infantry (Std. Rules)      40/man
+                                                             Hire jump infantry (Adv. Rules)       14/man
+Modifiers                      Mod                          Hire mech infantry (Std. Rules)        28/man
+                                                           Hire mech infantry (Adv. Rules)
+Weight Class is Light          -1                          Hire motor infantry (Std. Rules)           SP
+                                                           Hire motor infantry (Adv. Rules)
+Weight Class is Medium         0                                                                  Cost*0.8
+                                                                          Selling                 Cost*0.6
+Weight Class is Heavy          +1                                                                 Cost*0.5
+                                                               Sell unit (Minor Damage)           Cost*0.2
+Weight Class is Assault        +2                              Sell unit (Heavy Damage)
+
+Roll on another I.S. RAT       +1                                  Sell unit (Crippled)
+                                                                  Sell unit (Destroyed)
+Roll on a Clan RAT             +3                       7
+
+Choose a specific unit         +1
+
+
+Unit List (http://www.masterunitlist.info/) to             Hiring Crews
+purchase units. Treat MUL units as rolling for a
+specific unit on a RAT of the appropriate type. For                 In addition to purchasing a unit itself, most
+example, a mercenary force rolling for a MUL unit          units also require crews to be hired. In addition
+available to mercenaries would treat it as if rolling      players may hire infantry for their force. Crews and
+on the Mercenary RAT.                                      infantry may be purchased at a cost given in the
+                                                           Hiring section of the Buying/Selling Costs Table.
+         With the exception of battle armor and
+infantry, units do not come with crews, which                       Battle armor and infantry troopers may be
+much be purchased separately.                              purchased as new squad/platoon-sized units, or as
+                                                           replacements for individual casualties from
+         Bob, running the mercenary unit Bob's             previous tracks.
+Bonecrushers in 3067, wants to purchase some
+more `Mechs for his force. After paying the 75 SP                   When hiring replacement troopers, the
+for four Availability Rolls, he decides to try for the     replacement troopers have the same skill as the
+STY-3D Starslayer from the Mercenaries RAT in              other troopers in the unit, unless that unit has
+Field Manual: Updates. As the Starslayer is a              taken greater than 75% casualties, in which case
+specific medium `Mech in the B column of his               roll for new skills as if purchasing a new platoon.
+faction's RAT, the TN is 7+.
+                                                                    When purchasing new crews or units of
+         Bob also decides to go wild and try to            infantry and battle armor, players should roll on
+purchase a Cougar Prime, a light `Mech, from the           the New Crew XP Table to determine the skill level
+Clan Jade Falcon RAT. The TN for the Cougar is             of their new personnel. This roll may be modified
+base 7 (Clan Front Line), -1 for the light weight          by spending additional SP as shown on the table.
+class, +3 for being a Clan `Mech, and +1 for being a
+specific `Mech for a total TN of 10+.                      Healing Crews
+
+         Deciding to go for something simple, Bob                   When crews take damage during a track, it
+decides on a random roll for a D-rated assault             is assumed to be serious trauma that requires
+`Mech on the Mercenaries RAT. The TN is 4 for the          medical intervention to heal, as represented by an
+D rating with no other modifiers.                          SP cost.
+
+         Bob also needs a vehicle, and decides to try               Instead of paying the SP cost, players may
+for a Padilla Heavy Artillery Tank from the Star           elect to have their MechWarriors and ASF pilots
+League RAT. The TN is 5 for an advanced vehicle,           heal over time. For each track a pilot participates
++1 for being a heavy unit, +1 for being another            in where the pilot takes no additional damage, they
+Inner Sphere RAT, for a TN of 7+.                          may heal 1 wound box. For each track a pilot does
+                                                           not participate in at all, they may heal 2 wound
+       New Crew XP                                         boxes.
+
+Roll (2d6) Skill Level (G/P)
+
+2-5    Green (5/6)                                         Healing Costs
+
+6-9    Regular (4/5)                                       Crew Type              SP
+                                                                                  50/box
+10-11  Veteran (3/4)                                       MechWarrior/ASF Pilot  100
+                                                           Vehicle Crew
+12+    Elite (2/3)                                         (Commander hit, Crew   As new
+                                                           Stunned only)
+Roll Modifier SP                                           Heal Battle
+                                                           Armor/Infantry
++1     100
+
++2     300
+
++3     600
+
++4     1000
+
+                                                        8
+
+
+Experience and Skill Advancement                          Infantry: Infantry of Veteran skill (3 Gunnery) or
+                                                          better may purchase a specialization as give in the
+         During tracks, personnel may gain                Skill Advancement table and detailed in TO, p. 340-
+experience points as shown in the Experience              341. For each point of Gunnery below 3, the
+Points Table. Only personnel deployed during a            Infantry unit may purchase an additional
+track gain experience. At the discretion of the           specialization to a maximum of 4 at 0 Gunnery.
+gamemaster, personnel who accomplish major
+scenario objectives (killing enemy commanders,                     If the infantry unit is ever forced to reroll its
+destroying buildings, etc.) may gain additional           skills for taking 75% or greater casualties, the unit
+experience.                                               must relinquish all specializations held by that unit.
+
+         Between tracks, personnel may advance                     For specializations that would change the
+their skills by spending SP and XP as shown on the        number of troopers in a platoon, ignore the Max
+Skill Advancement Table.                                  Squad/Max Platoons columns in the Specialized
+                                                          Infantry Types Table (TO, p. 341), but otherwise
+         Personnel may only advance each skill set        change Secondary Weapons or MP as necessary.
+one rating at a time. For example, a MechWarrior
+may improve his Gunnery or Piloting levels by one                  Specialization costs are given per trooper as
+rating, or improve both his Gunnery and Piloting by       a multiple of base cost. For instance, each Anti-
+one rating, but he may not advance either skill by        Mech foot trooper would cost (3.5 * 0.5 = 1.75
+two or more levels. In addition, Gunnery and              rounded up to 2) points to train.
+Piloting skills may never be more than two points
+removed from each other - a 3/4 pilot would be            Anti-Mech Infantry: The unit gains an Anti-Mech
+legal, or a 2/4 pilot, but not a 1/4 pilot.               Skill 1 greater (Foot infantry) or 2 greater (Jump
+                                                          Infantry) than its current Gunnery rating, which
+Experience Points                                         may subsequently be improved like any other skill.
+                                                          The unit may make Anti-Mech Attacks as detailed
+Situation          XP                                     in TW, p. 220-222.
+
+Deployed to track  1                                               For example, a foot infantry platoon with a
+                                                          Gunnery of 4 would have an Anti-Mech skill of 5.
+`Mech, ASF, vehicle killed �
+                                                                   Battle armor units automatically have this
+Pilot survived but unit 1                                 specialization as well as an Anti-Mech Skill 1
+Crippled/Destroyed                                        greater than its starting Gunnery rating.
+
+Accomplished objective 1                                  Artillerists: The unit gains the ability to use either
+                                                          Field Guns or Field Artillery (TO, p. 311).
+MechWarriors, ASF Pilots, and Vehicle Crews: In
+addition to skill improvement, these crew types                    In addition to a cost of *0.25 per trooper,
+may also purchase special abilities as shown on the       the unit may purchase individual field guns or
+Skill Advancement Table. The descriptions for each        artillery pieces at the standard rate of 1 SP =
+ability may be found on p. 219-225 of A Time of           10,000 C-Bills. The unit may purchase as many
+War.                                                      weapons as it wishes, plus one ton of ammunition
+                                                          per gun. Advanced or Experimental Rules weapons
+         Edge points may be spent to allow either a       are subject to availability rolls as normal.
++2 bonus to a single roll or to force a reroll of any
+roll by or against the personnel spending the Edge                 Between tracks, field guns/artillery may be
+point. Once spent, Edge points are lost and must          rearmed at the normal costs.
+be purchased again.
+                                                                   In addition, the following changes apply to
+                                                          the Field Guns rules in Tactical Operations:
+
+                                                                   - Ultra and Rotary Autocannons may jam
+                                                                       as normal;
+
+                                                       9
+
+
+         - LB-X Autocannons may fire either                                   Skill Advancement
+             cluster or slug rounds, but may only
+             carry one type of round.                                 Skill                     SP   XP
+
+Bridge-Builders: The unit gains the Bridge-Building                   6 to 5                    15   2
+Engineers ability, TO, p. 340. If deployed as a                                                      4
+defending unit during a track, the unit may build                     5 to 4                    25   6
+either 2 Light Bridges or 1 Medium Bridge prior to                                                   8
+the beginning of the track.                                           4 to 3                    50   10
+                                                                                                     12
+Demolition Engineers: The unit gains the                              3 to 2                    150
+Demolition Engineers ability, TO, p. 341. If                                                         XP
+deployed as a defending unit during a track, the                      2 to 1                    200
+unit may set charges on 2 hexes prior to the                                                         4
+beginning of the track.                                               1 to 0                    250  4
+                                                                                                     8
+Firefighters: The unit gains the Firefighting                         Special Ability           SP   2
+Engineers ability, TO, p. 341.                                                                       2
+                                                                      Blood Stalker             150  6
+Minesweepers: The unit gains the Minesweeping                                                        6
+Engineers ability, TO, p. 341. If deployed as a                       Fist Fire                 150  6
+defending unit during a track, the unit may deploy                                                   8
+up to 40 points of minefields (in 5, 10, 15, or 20                    Marksman                  200  4
+point groups) prior to the beginning of the track.                                                   4
+These minefields may be Conventional, Command-                        Multi-Tasker              50   2
+Detonated, Vibrabomb, or Active minefields, per                                                      6
+TO, p. 207-211.                                                       Oblique Attacker          50   6
+                                                                                                     6
+Sensor Engineers: The unit gains the Sensor                           Range Master              100  4
+Engineers ability, TO, p. 341.                                                                       6
+                                                                      Sharpshooter              100  4
+Fieldwork Engineers: The unit gains the                                                              8
+Trench/Fieldworks Engineers ability, TO, p. 341. If                   Sniper                    150  6
+deployed as a defending unit during a track, the                                                     1
+unit may dig up to 3 hexes of fortifications prior to                 Weapon Specialist 200
+the beginning of the track.                                                                          SP
+                                                                      Dodge                     100
+Marines: The unit gains the Marines ability, TO, p.                                                  *0.5
+341.                                                                  Hot Dog                   100
+                                                                                                     Special
+Mountain Troops: The unit gains the Mountain                          Heavy Lifter              50   *0.25
+Troops ability, TO, p. 341.                                                                          *0.3
+                                                                      Jumping Jack              50   *0.25
+Paramedics: The unit gains the Paramedics ability,                                                   *0.25
+TO, p. 341. A unit with this ability may heal itself or               Maneuvering Ace           150  *0.25
+another infantry unit taking place in the track of 1                                                 *0.25
+casualty for each 10 troopers (round fractions up)                    Melee Master              100  *0.5
+                                                                                                     *0.3
+                                                                  10  Melee Specialist          150  *0.25
+                                                                                                     *0.25
+                                                                      Natural Grace             150  *0.4
+                                                                                                     *0.5
+                                                                      Speed Demon               100
+
+                                                                      Combat Intuition          200
+
+                                                                      Tactical Genius           150
+
+                                                                      Edge Point                50
+
+                                                                      Infantry Specializations
+
+                                                                      Anti-Mech Training
+
+                                                                      (Foot/Jump)
+
+                                                                      Artillerists (Motor/Mech)
+
+                                                                      Bridge-Builders (Mech)
+
+                                                                      Demolition Engineers (Any)
+
+                                                                      Firefighters (Any)
+
+                                                                      Minesweepers (Foot/Jump)
+
+                                                                      Sensor Engineers (Any)
+
+                                                                      Fieldwork Engineers (Mech)
+
+                                                                      Marines
+
+                                                                      Mountain Troops
+
+                                                                      Paramedics
+
+                                                                      Paratroops (Foot)
+
+                                                                      SCUBA (Foot/Motor)
+
+                                                                      Xenoplanetary Training
+
+
+remaining in the paramedic unit at the end of the        Determining Hits
+track, at no cost in Support Points.                              During the Indirect Artillery Attack phase,
+
+Paratroops: The unit gains the Paratroops ability,       players announce artillery attacks due to land in
+TO, p. 341.                                              that turn and resolve the effects of their fire.
+                                                         Artillery fire may or may not land in the targeted
+SCUBA: The unit gains the appropriate SCUBA              hex. Except for fire against a pre-designated
+ability, TO, p. 341.                                     artillery target hex, determine whether or not an
+                                                         artillery attack hits its target hex.
+Xenoplanetary Training: The unit gains
+Xenoplanetary Condition Training, TO, p. 351.                     Use the attacking unit's Gunnery skill as a
+                                                         base to-hit number and apply a standard modifier
+SPECIAL CASE RULES                                       of +7.
+
+The Special Rules section of each track dictates                  If a spotter is used (see Artillery Spotters, p.
+which special rules, if any, apply during that track.    181), apply a +1 modifier for each point of the
+The gamemaster may use any of the following rules        spotter's Gunnery skill over 4 or a -1 modifier for
+in addition to those given for a track if he believes    each point of the spotter's Gunnery skill below 4. If
+they will add flavor and depth to the campaign.          the spotter makes an attack at any point during the
+                                                         same turn, apply a +1 modifier to the artillery
+Active Probes                                            attack as well as any attacks made by the spotting
+                                                         unit. If a spotter was used for previous shots
+         Active probes aid units in targeting enemy      against the same hex by the same artillery unit,
+units through vegetation (TO, p. 99). If the target is   apply a -1 modifier for each shot, and if any
+within the probe's range and line of sight exists to     previous shot hit the target hex, subsequent shots
+the target, reduce the total to-hit modifier for firing  automatically hit as long as the artillery unit does
+through and into woods/jungle by 1.                      not expend MP.
+
+         In addition, active probes may potentially               If the shot misses, it misses by a number of
+detect minefields (TO, p. 210). If at any time during    hexes equal to the Margin of Failure. Consult the
+movement the effective radius of an active probe         Scatter Diagram (TO, p. 182 - same as the direction
+covers a hex containing an enemy minefield, the          of falling diagram) to determine which direction
+player controlling the minefield makes a roll - on a     the shot lands.
+7+ any weapon-delivered minefields are revealed,
+and on a result of 10+ any pre-designated                Arrow IV Homing Missiles
+minefields laid at the start of the track are                     Arrow IV homing missiles (TO, p. 354) are
+revealed.
+                                                         targeted at hexes like a standard artillery attack.
+Artillery                                                Instead of striking the hex, however, the homing
+                                                         missile must attack any unit within 8 hexes of the
+                                                         target hex that has been successfully designated by
+                                                         a friendly TAG unit on the turn of the missile's
+                                                         arrival. If there are no such targets, the missile
+                                                         explodes harmlessly.
+
+                                                         Catastrophic Pilot Damage
+
+         The following changes replace the section                      Any time a named mechwarrior or
+Determining Hits on p. 182 of Tactical Operations              aerospace pilot would be instantly killed by
+as well as modify the rules for Artillery Spotters on          damage (for example, by head destruction or a
+p. 181.                                                        cockpit destroyed critical hit), roll 1d6+1 to
+
+                                                         11
+
+
+determine the damage to the pilot, modified by the            Forced Withdrawal
+following factors:
+                                                                       Unless otherwise noted, units operate
+     +2 to roll if head is destroyed by a weapon              under the Forced Withdrawal rule, TW, p. 258. In
+         doing 12+ damage;                                    essence, units that have suffered crippling damage
+                                                              (see below) or are otherwise rendered useless
+     +2 to roll if unit suffers a cockpit destroyed           must withdraw off their home map edge at
+         critical hit;                                        Walking/Cruising speed. They need not move at
+                                                              maximum speed, and may make attacks while
+     +2 to roll if head is destroyed by artillery.            withdrawing.
+
+ECCM                                                          Crippling Damage
+                                                                       Unless otherwise stated in the Special Rules
+         The rules for ECCM on p. 100 of Tactical
+Operations are in effect.                                     section of a track, crippling damage is defined as
+                                                              follows:
+         During the End Phase of any turn, a player
+may switch a unit between ECM and ECCM modes.                      A `Mech is considered crippled when:
+While ECCM is active, the ECM of an enemy unit                             o A side torso location is destroyed;
+within the ECCM's radius will not work, and any                            o The `Mech suffers 2+ engine critical
+hex encompassed by both ECM and ECCM will not                                   hits;
+be affected by the ECM regardless of the location                          o 1 gyro and 1 engine critical hit;
+of the unit with the ECM suite. ECCM does not                              o Loses use of its sensors;
+counter enemy ECCM.                                                        o Internal structure damage in 3+
+                                                                                limbs or 2+ torsos;
+         If multiple units with ECM or ECCM are                            o 4+ pilot hits;
+affecting a hex, count the number of ECM units vs.                         o Loss of all weapons or ammunition
+the number of ECCM units to determine which                                     depletion;
+affects the hex. Angel ECM suites (TO, p. 279)                             o `Mechs that cannot move and all
+count as two ECM or ECCM suites unless the                                      weapons cannot fire, the unit is
+controlling player chooses to run the Angel at 1                                considered destroyed and the pilot
+ECM and 1 ECCM.                                                                 may eject normally.
+
+         Units with 3-6 tons of communication gear                 A ProtoMech is considered crippled if all of
+may generate a half level of ECCM. Units with 7+                       its weapons are lost to damage or
+tons of communications gear may generate 1 ECM                         ammunition depletion, or if the pilot suffers
+suite worth of ECCM. If communications gear is                         four or more hits. A ProtoMech Point will
+used to generate ECCM, all other bonuses are lost.                     not begin to withdraw until three or more
+                                                                       of its component ProtoMechs are
+Floating Criticals                                                     destroyed, at which point the entire Point
+                                                                       must withdraw.
+         The Floating Critical Rule, TO, p. 77 is always
+in effect. Any roll of 2 on the `Mech Hit Location                 A vehicle is considered crippled if it loses all
+Table is rerolled, and any critical hits rolled are                    its armor in a single location or if all its
+applied to that location instead. A second result of                   weapons are destroyed.
+2 indicates a torso hit.
+                                                                   An aerospace unit is considered crippled if it
+                                                                       suffers a critical hit to its engine or fuel
+                                                                       tank; if all its weapons are destroyed; if the
+                                                                       unit loses more than half its original
+
+                                                          12
+
+
+    Structural Integrity; or if its pilot/crew                        After determining the total FP available to
+    suffers four or more hits.                               the allied/opposing force, the GM should purchase
+ An infantry platoon is considered crippled if               units for that force using FP as given on the Force
+    it loses 75% or greater casualties.                      Point Values Table. After purchasing units with FP,
+ A battle armor unit is considered crippled if               the GM should roll for specific units on the
+    it loses half or more of its members.                    appropriate RAT as given in the current track, or
+ Vehicles and BattleMechs that are                           pick units appropriate to the force used.
+    immobilized - usually through motive, leg,
+    or gyro damage - are shut down and                                For each unit, the GM should roll randomly
+    typically abandoned (though abandonment                  for crew/pilot experience on the NPC Crew XP
+    places its crew at the mercy of the                      Table, modified by the quality of the force as given
+    battlefield). Only the most fanatical crews              in the track description.
+    or those in dire circumstances will continue
+    to fight. Likewise, only orders from the                          In addition, each track may offer additional
+    highest possible source will prompt an                   units to each side. These additional units are in
+    immobilized element not to withdraw from                 addition to any units granted via FP - do not assign
+    combat. See TO, p. 196 for ejection rules.               FP for these units.
+
+                                                                    NPC Crew XP
+
+Generating Allied/Opposing Forces                            Roll (2d6) Skill Level (G/P)
+
+         Most tracks list allied and opposing forces in      2-5    Green (5/6)
+terms of percentages of the player's deployed
+force (see Force Points, p. 2-3). To determine the           6-9    Regular (4/5)
+total number of Force Points available to the force
+in question, take the percentage of the total FP             10-11  Veteran (3/4)
+deployed to the track by the player, rounding
+appropriately.                                               12+    Elite (2/3)
+
+                                                             Roll Modifier NPC Force Skill
+
+                                                             -2     Green Force
+
+                                                             +0     Regular Force
+
+                                                             +2     Veteran Force
+
+                                                             +4     Elite Force
+
+Force Point Values
+
+`Mech/Aerospace Fighter FP
+
+Light               6
+
+Medium              9
+
+Heavy               12
+
+Assault             16
+
+Vehicles            FP
+
+Light               4
+
+Medium              5
+
+Heavy               7
+
+Assault             10
+
+Infantry            FP
+
+Battle Armor        2
+
+Infantry Platoon (Adv. Rules) 1
+
+Infantry Platoon (Std. Rules) 0.5
+
+                                                         13
+
+
+                  Repair Costs                             Buying/Selling Costs
+
+                    Repair                       SP                    Purchasing                    SP
+
+ Repair `Mech/ASF (Minor) or A/B Refit       Tonnage         Buy `Mech/ASF (Intro Rules)       Tonnage*10
+ Repair `Mech/ASF (Heavy) or C/D Refit     Tonnage*2         Buy `Mech/ASF (Std. Rules)        Tonnage *20
+Repair `Mech/ASF (Crippled) or E/F Refit   Tonnage*4         Buy `Mech/ASF (Adv. Rules)        Tonnage*30
+                                           Tonnage*8          Buy `Mech/ASF (Exp Rules)        Tonnage*50
+      Repair `Mech/ASF (Destroyed)         Tonnage/2        Buy ProtoMech Point (Clans)       Tonnage*2.5
+   Repair Vehicle (Minor) or A/B Refit       Tonnage                                            Tonnage*5
+   Repair Vehicle (Heavy) or C/D Refit     Tonnage*2           Buy Vehicle (Intro Rules)       Tonnage*10
+   Repair Vehicle (Crippled) E/F Refit     Tonnage*4            Buy Vehicle (Std. Rules)       Tonnage*15
+                                           Tonnage*5           Buy Vehicle (Adv. Rules)        Tonnage*20
+        Repair Vehicle (Destroyed)                             Buy Vehicle (Exp. Rules)        Tonnage*10
+             Repair ProtoMech                 Suits*3          Buy JumpShip/DropShip
+            Repair Battle Armor            Tonnage*2        Buy Experimental equipment            200 ea.
+                                           Tonnage*4                                           Double cost
+   Repair DropShip/JumpShip (Minor)        Tonnage*8               Buy Clan unit (any)
+   Repair DropShip/JumpShip (Heavy)        Tonnage*16                                                SP
+ Repair DropShip/JumpShip (Crippled)       Tonnage/4                      Hiring
+Repair DropShip/JumpShip (Destroyed)                                                                 50
+                                              Cost/2         Hire MechWarrior/ASF Pilot              40
+          Reconfigure Omni Unit                Cost                Hire Vehicle Crew                500
+      Refit Infantry (Std. Rules gear)                                                            50/man
+     Refit Infantry (Adv. Rules gear)            SP             Aquire ProtoMech Pilot        Tonnage/100
+                                                             Buy Battle Armor + Trooper       Tonnage/1000
+                   Modifier                    *0.75                                             3.5/man
+                                               *1.25              Hire DropShip Crew              7/man
+   Unit is Easy to Maintain (SO p. 193)      Tonnage              Hire JumpShip Crew               7/man
+Unit is Difficult to Maintain (SO p. 198)  Tonnage*2        Hire foot infantry (Std. Rules)       14/man
+                                           Tonnage*5        Hire foot infantry (Adv. Rules)       20/man
+      Repairing a Clan unit (Minor)            +100          Hire jump infantry (Std. Rules)      40/man
+      Repairing a Clan unit (Heavy)                          Hire jump infantry (Adv. Rules)      14/man
+     Repairing a Clan unit (Crippled)            SP        Hire mech infantry (Std. Rules)        28/man
+ Repairing a piece of Experimental tech                    Hire mech infantry (Adv. Rules)
+                                                 5         Hire motor infantry (Std. Rules)          SP
+                  Rearming                       10        Hire motor infantry (Adv. Rules)
+                                                 30                                              Cost*0.8
+        Rearm (Intro Rules ammo)                 50                       Selling                Cost*0.6
+     Rearm (Standard Rules ammo)                                                                 Cost*0.5
+     Rearm (Advanced Rules ammo)                               Sell unit (Minor Damage)          Cost*0.2
+   Rearm (Experimental Rules ammo)                             Sell unit (Heavy Damage)
+
+Force Point Values                                                 Sell unit (Crippled)
+                                                                  Sell unit (Destroyed)
+`Mech/Aerospace Fighter FP
+
+Light               6
+
+Medium              9
+
+Heavy               12
+
+Assault             16                                     Healing Costs
+
+Vehicles            FP                                     Crew Type                          SP
+                                                                                              50/box
+Light               4                                      MechWarrior/ASF Pilot              100
+                                                           Vehicle Crew (Commander
+Medium              5                                      hit, Crew Stunned only)            As new
+                                                           Heal Battle Armor/Infantry
+Heavy               7
+
+Assault             10
+
+Infantry            FP
+
+Battle Armor        2
+
+Infantry Platoon (Adv. Rules) 1                        14
+
+Infantry Platoon (Std. Rules) 0.5
+
+
+          Availability Rolls                         Skill Advancement
+
+Equipment Rating                    TN       Skill                     SP   XP
+
+Experimental Unit or Tech Item 9             6 to 5                    15   2
+                                                                            4
+A Rating or Clan Front Line         7        5 to 4                    25   6
+                                                                            8
+B Rating or Clan Second Line        6        4 to 3                    50   10
+                                                                            12
+C Rating & I.S. Aerospace           5        3 to 2                    150
+                                                                            XP
+D Rating & Infantry Equipment       4        2 to 1                    200
+                                                                            4
+F Rating                            3        1 to 0                    250  4
+                                                                            8
+Std./Advanced Rules Vehicle         4        Special Ability           SP   2
+                                                                            2
+Intro Rules Vehicle                 3        Blood Stalker             150  6
+                                                                            6
+Battle Armor (see MUL)              7        Fist Fire                 150  6
+                                                                            8
+Advanced Rules/Faction Infantry 7            Marksman                  200  4
+                                                                            4
+JumpShip/DropShip                   8        Multi-Tasker              50   2
+                                                                            6
+Modifiers                           Mod      Oblique Attacker          50   6
+                                                                            6
+Weight Class is Light               -1       Range Master              100  4
+                                                                            6
+Weight Class is Medium              0        Sharpshooter              100  4
+                                                                            8
+Weight Class is Heavy               +1       Sniper                    150  6
+                                                                            1
+Weight Class is Assault             +2       Weapon Specialist 200
+                                                                            SP
+Roll on another I.S. RAT            +1       Dodge                     100
+                                                                            *0.5
+Roll on a Clan RAT (I.S. only)      +3       Hot Dog                   100
+                                                                            Special
+Choose a specific unit              +1       Heavy Lifter              50   *0.25
+                                                                            *0.3
+                                             Jumping Jack              50   *0.25
+                                                                            *0.25
+                                             Maneuvering Ace           150  *0.25
+                                                                            *0.25
+          New Crew XP                        Melee Master              100  *0.5
+                                                                            *0.3
+                                             Melee Specialist          150  *0.25
+                                                                            *0.25
+Roll (2d6) Skill Level (G/P)                 Natural Grace             150  *0.4
+                                                                            *0.5
+2-5        Green (5/6)                       Speed Demon               100
+
+6-9        Regular (4/5)                     Combat Intuition          200
+
+10-11      Veteran (3/4)                     Tactical Genius           150
+
+12+        Elite (2/3)                       Edge Point                50
+
+Roll Modifier SP                             Infantry Specializations
+
++1         100                               Anti-Mech Training
+
++2         300                               (Foot/Jump)
+
++3         600                               Artillerists (Motor/Mech)
+
++4         1000                              Bridge-Builders (Mech)
+
+                                             Demolition Engineers (Any)
+
+                                             Firefighters (Any)
+
+                                             Minesweepers (Foot/Jump)
+
+       Experience Points                     Sensor Engineers (Any)
+
+Situation                       XP           Fieldwork Engineers (Mech)
+
+                                             Marines
+
+Deployed to track               1            Mountain Troops
+
+`Mech, ASF, vehicle killed �                 Paramedics
+
+Pilot survived but unit 1                    Paratroops (Foot)
+Crippled/Destroyed
+                                             SCUBA (Foot/Motor)
+
+Accomplished objective 1                 15  Xenoplanetary Training

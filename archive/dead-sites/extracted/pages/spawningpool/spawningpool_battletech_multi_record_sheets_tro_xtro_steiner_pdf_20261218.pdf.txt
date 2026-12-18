@@ -1,0 +1,1717 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Steiner.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_steiner_pdf_20261218.pdf
+TITLE: XTRO Steiner.pdf
+
+INTRODUCTION
+
+                                                                 Introduction
+                                                                 Lord Brewer,
+                                                                 As per your request, I have completed a basic survey and comparative analysis on the current state of military research and
+                                                           development across the Alliance and abroad. I have included with this a gamut of similar reports by non-Defiance sources for you to
+                                                           review at your leisure, my duke, though the document immediately attached to this message reflects the highlights of our own in-
+                                                           house survey. As ever, of course, this should not be regarded as a full and complete analysis, if only because there can be hundreds
+                                                           of prototype projects underway across the realm by our own facilities and those of our competitors.
+                                                                 With the above in mind, I submit a total of thirteen unique new military unit designs that are currently being tested by our
+                                                           own engineers, and those of several close competitors. It is interesting, of course, to see how--even as we all recover from the
+                                                           horrific damage of the Jihad--the arms race that has raged since the tech renaissance of the 3030s and 3040s continues to play
+                                                           itself out. The Jihad has only exacerbated this, in fact, since the salvage from various Word of Blake assaults and occupations has
+                                                           actually served to spread otherwise proprietary technologies across the Inner Sphere and Periphery. (Worth noting, by the way,
+                                                           even "boondock worlds" and the Periphery have seen tech surges of late, a trend we simply cannot ignore.)
+                                                                 Although the war still rages on our borders, and the political machines of Devlin Stone and the other state leaders are in
+                                                           overdrive about the post-Blake Protectorate, I know you would agree that Defiance will remain the dominant player in heavy
+                                                           military technology for the Lyran state. There can be no doubt that further exploring the cutting edge of the new and recovered
+                                                           weapons and defensive systems of today can only improve our standing with the Archon and his efforts to rebuild the armed forces.
+                                                                 Ever at your service,
+                                                                 --Asst. Director Edgar McKinnley, Defiance Industries, 18 November 3080
+
+1
+
+
+   INTRODUCTION
+
+   HOW TO USE THIS BOOK
+
+         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Steiner provide players with a sampling of the various
+   custom designs that have arisen in the technical divisions of the military manufacturers of the Lyran Alliance. The designs featured in this book
+   reflect limited-run prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+   can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+   Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+   Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but
+   the capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   CREDITS                                                                               Illustrations                                                             Factchecking/Playtesting: Joel Bancroft-
+                                                                                               Doug Chaffee                                                 Connors, Roland "ColBosch" Boshnack, Joshua
+         Project Development                                                                   Brent Evans                                                  "NCKestrel" Franklin, William "Mad Capellan" Gauthier,
+                Herbert A. Beas II                                                             Duane Loose                                                  Keith "Xotl" Hann, Johannes "jymset" Heidler, Daniel
+                Development Assistance                                                         Justin Nelson                                                "DarkISI" Isberner, Chris "Alexander Knight" Marti, Luke
+                       Randall N. Bills                                                        Matt Plog                                                    "Jellico" Robertson, Chris "Chunga" Smith, Peter Smith,
+                                                                                               Brian Snoddy                                                 Chris Wheeler, Patrick Wynne.
+         BattleTech Line Developer                                                             Franz Vohwinkel
+                Herbert A. Beas II                                                                                                                                 Special Thanks: Herbert Beas would like
+                Assistant Line Developer                                                 Record Sheets                                                      to thank all of the freelancers, fact-checkers, and
+                        Ben H. Rome                                                            Ray Arrastia                                                 playtesters, and the Catalyst Game Labs staff who
+                                                                                               Joel Bancroft-Connors                                        help make these are the rest of the BattleTech game
+         Primary Writing                                                                       "BV Smasha!" Sebastian Brocks                                line possible--as well as the fans, without whom, all
+                Herbert A. Beas II                                                             Christopher "Chunga" Smith                                   of this would be for nothing. And a big thanks, as ever,
+                                                                                               "Techno Wizard" Jason Tighe                                  to the understanding woman who still lets him to this
+         Production Staff                                                                                                                                   job after all these years of chaos and struggle: Beckie
+                Cover Design and Layout                                                  BattleTech Logo Design                                             J Beas. (Oscar, Annie, Meggie, Blaze, and Kurita--as
+                       Ray Arrastia                                                            Shane Hartley, Steve Walker                                  well as the canine, Logan--approve this message.)
+                                                                                               and Matt Heerdt
+
+                                                                                         �2011 The Topps Company, Inc. All Rights      STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Steiner, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks
+                                                                                         of The Topps Company, Inc., in the United
+                                                                                         States and/or other countries. Catalyst Game  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         Labs and the Catalyst Game Labs logo are
+                                                                                         trademarks of InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT007
+
+2
+
+
+   STO-6X Stiletto
+
+Field Testing Summation: Prototype STO Refit                          Type: Stiletto
+Producer/Site: Coventry Metal Works, Coventry                         Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Dr. Johann Schmidt                            Tonnage: 35
+Project Start Date: 3078                                              Battle Value: 1,192
+Non-Production Equipment Analysis:
+                                                                      Equipment                  Endo Steel                  Mass
+      Supercharger                                                    Internal Structure:            245                       2
+      BattleMech Turrets (Shoulder)                                   Engine:                         7                        12
+      Bloodhound Active Probe
+                                                                            Walking MP:            11 [14]                     0
+Overview                                                                    Running MP:               0                        3
+      Coventry Metal Works' experimental redesign of the Stiletto           Jumping MP:                                        3
+                                                                      Heat Sinks:                  10 [20]                    6.5
+light 'Mech is clearly intended to develop a machine with enhanced    Gyro:                                         Armor
+speed, survivability, and adaptability to a fluid battlefield. Based  Cockpit:                       116            Value
+directly on the STO-4A's chassis, the so-called 6X prototype          Armor Factor (Ferro):       Internal             9
+employs a standard 245-rated fusion engine instead of the VOX                                    Structure            16
+280 Light plant of the base machine. Though this sacrifices a little        Head                                       5
+over 10 kilometers of ground speed per hour at a normal cruise,             Center Torso              3               12
+Coventry's engineers added a supercharger that can provide                  Center Torso (rear)       11               4
+sprints up to 151 kilometers per hour.                                      R/L Torso                                 12
+                                                                            R/L Torso (rear)          8               15
+      More noteworthy, however, are the radical structural changes          R/L Arm
+that make the 6X instantly recognizable in combat. Dropping the             R/L Leg                   6
+centerline LRM launcher, and trading in the Streak SRM launchers                                      8
+for ammo-free extended-range lasers mounted in twin barreled
+shoulder turrets, this Stiletto gains the benefits of unlimited       Weapons and Ammo           Location  Critical     Tonnage
+weapon endurance, improved medium-range punch, and a field            2 ER Medium Laser*             RT       2              2
+of fire that enemy targets will find almost impossible to evade.      BattleMech Turret              RT       1             .5
+In addition, this configuration allowed for the adaptation of fully
+actuated arms and hands, which enables this 'Mech to engage in           (Shoulder)                  RT       3              2
+close quarters combat or even to help haul cargo.                     Bloodhound Active Probe        CT       1            1.5
+                                                                      Supercharger                   LT       2              2
+      As a final feature, the 6X Stiletto trades in its Guardian ECM  2 ER Medium Laser*             LT       1             .5
+suite for a state of the art Bloodhound Active Probe. Although this   BattleMech Turret
+removes the defensive benefits of electronic countermeasures, it
+provides this new Stiletto prototype with the ability to penetrate       (Shoulder)
+these same countermeasures and spot hidden enemy units
+before they can spring an ambush. While this makes the Stiletto       Notes: *Mounted in BattleMech Turrets (Shoulder)
+a more powerful scout, some test pilots and tactical advisors
+have suggested that the trade-off robs the machine of its ability
+to "break" hostile C3 networks--a trait found particularly useful
+during the fires of the Jihad.
+
+      Even allowing for the sophisticated electronics of the
+Bloodhound probe, virtually all of the systems employed on the
+Stiletto 6X have proven ready for widespread production, and it
+appears as though Coventry Metal Works is considering a full-scale
+run of the new 6Xs for general sale. At this time, however, the two
+lances already completed have been restricted to Coventry's test
+ranges.
+
+3
+
+
+   STH-5X Stealth
+
+Field Testing Summation: Custom STH Hybrid Refit                                Type: Stealth                                         Weapons and Ammo       Location  Critical  Tonnage
+Producer/Site: Blue Shot Weapons, Loxley                                        Technology Base: Inner Sphere - Mixed (Experimental)  Chameleon LPS               *       6           0
+Supervising Technician: Dr. Heinrich Schultz                                    Tonnage: 45                                           ER Flamer                  RA       1           1
+Project Start Date: 3076                                                        Battle Value: 2,222                                   ER Flamer                  LA       1           1
+Non-Production Equipment Analysis:                                                                                                    Streak SRM-6 (C)           RT       2           3
+                                                                                Equipment                  Composite            Mass  Ammo (Streak) 15           RT       1           1
+      Composite Structure                                                       Internal Structure:          315 XL              2.5  Active Probe (C)           RT       1           1
+      Chameleon Light Polarization System                                       Engine:                          7                11  ECM Suite (C)              RT       1           1
+      Clan Streak SRM-6s                                                                                     11 [14]                  3 ER Medium Laser (C)      LT       3           3
+      Clan ER Medium Lasers                                                           Walking MP:                7                0   MASC                       LT       2           2
+      Clan Active Probe                                                               Running MP:            10 [20]              4   Jump Jets                  RT       3         1.5
+      Clan ECM Suite                                                                  Jumping MP:                                 3   Jump Jets                  RT       3         1.5
+                                                                                Heat Sinks:                    143                8   Jump Jet                   CT       1          .5
+Overview                                                                        Gyro:                        Internal  Armor
+      The experimental refit of the Stealth BattleMech produced by Blue         Cockpit:                    Structure  Value                Notes: *Chameleon Light Polarization System occupies 1
+                                                                                Armor Factor (Ferro):                     9           critical slot each in the LA, RA, LL, RL, LT, and CT locations.
+Shot Weapons of Loxley is clearly not a native-born design. The two chasses                                      3       20
+spotted to date appear instead to be battlefield salvage that has been                Head                      14        6
+extensively refit in order to serve as a test bed for hybrid technologies,            Center Torso                       17
+including a new composite-structure frame, Clan-spec weaponry, and a                  Center Torso (rear)       11        5
+functional copy of one of the most impressive stealth equipment of the                R/L Torso                          12
+first Star League: the Chameleon Light Polarization Shield.                           R/L Torso (rear)           7       20
+                                                                                      R/L Arm                   11
+      The prevailing theory holds that the Lyrans captured enough                     R/L Leg
+components of the light-bending Chameleon system from the wreckage
+of Blakist 'Mechs left behind on key worlds like Tharkad and Hesperus II,
+enabling their engineers to piece together working samples adapted for
+new machines. But while this technology proved devastatingly effective in
+the Star League era, the Null-Signature system that added electronic stealth
+to the unit was not duplicated here. Instead, a Clan-spec ECM suite was
+installed. The result amounts to providing the Stealth-5X with a large-scale
+version of the Word of Blake's mimetic battle armor system, backed up by
+a straightforward countermeasures suite to defeat advanced electronics.
+While not quite as effective as the lostech Null-Signature system or the
+Void-Signature system the CCAF has been experimenting with, this
+prototype nevertheless has a distinct ability to avoid enemy detection
+when properly deployed.
+
+      The remainder of the Stealth-5X's capabilities are made possible
+through the miracle of Clan technology (either procured from salvage or
+perhaps even reverse-engineered by Alliance engineers). Including a Clan
+Active Probe for spotting hidden units, and Clan-tech medium lasers and
+a Streak-6 for hard-hitting and ammunition-efficient firepower, the new
+extended-range flamers intended for anti-infantry work are almost an
+afterthought.
+
+      Still, given the non-proprietary make of this machine, coupled with
+the scarcity of Clan-spec equipment and the extreme sophistication of the
+Chameleon system, it remains wholly unlikely that a production-grade
+version of the Stealth-5X is in Blue Shot Weapons' future. In all probability,
+the two machines observed to date are merely test beds for these hard-to-
+acquire technologies, to gauge future marketability, and whether it is worth
+the company's efforts to replicate on their own designs.
+
+4
+
+
+   AXM-6X Axman
+
+Field Testing Summation: Prototype AXM Refit                                Furillo's engineers have developed eight distinct handheld      Type: Axman
+Producer/Site: Defiance Industries, Furillo                           weapon pods for their prototype Axmans, each tailored to a distinct   Technology Base: Inner Sphere - Mixed (Experimental)
+Supervising Technician: Dr. Hansel Zinser                             fighting style. The Light Autocannon weapon, for instance, packs a    Tonnage: 65
+Project Start Date: 3074                                              20-shot reduced-weight standard autocannon that can be loaded         Battle Value: 2,132
+Non-Production Equipment Analysis:                                    with a variety of specialty munitions. A Heavy Flamer weapon, built
+                                                                      for incendiary and anti-personnel work, is also offered that packs a  Equipment                  Endo Steel           Mass
+      Clan XL Engine                                                  trio of enhanced vehicle flamethrowers in the same 6.5-ton mount.     Internal Structure:        325 XL (C)            3.5
+      Supercharger                                                    There is even a Fluid Gun handheld weapon, which provides less        Engine:                                           12
+      Handheld Weapon                                                 conventional options for missions that can range from firefighting                                    5
+                                                                      to non-lethal crowd control.                                                Walking MP:             8 [10]              0
+Overview                                                                                                                                          Running MP:                                 4
+      While some consider the Axman a testament to the tragic               Although all six of the Axman-6X prototypes built to date             Jumping MP:               0                 3
+                                                                      employ the same equipment, many of their capabilities can be          Heat Sinks:                  10 [20]              12
+and failed experiment that was the Federated Commonwealth, the        attained with less expensive and more readily available Inner         Gyro:                                  Armor
+current Archon of the Lyran Alliance, Adam Steiner, is particularly   Sphere components. The engine architecture in the current             Cockpit:                       192     Value
+fond of the design. Perhaps it was with that in mind that our R&D     configuration demonstrated our ability to copy Clan tech, but the     Armor Factor:               Internal      9
+operations on Furillo opted to use the AXM-2N chassis as the basis    savings in bulk have proven fairly unnecessary in practice. Thus,                                 Structure    25
+for one of their latest experimental refits.                          we feel that a production-grade adaptation of this "pseudo-Omni"            Head                               10
+                                                                      Axman could be started in less than a year. Many of the weapon              Center Torso              3        20
+      Currently designated the AXM-6X variant, this prototype         pods can begin full-scale production immediately.                           Center Torso (rear)       21       10
+takes a similar approach to a number of experimental designs                                                                                      R/L Torso                          19
+that have been fielded across the Inner Sphere lately. Built with                                                                                 R/L Torso (rear)          15       25
+an eye toward handling self-contained "weapon pods", the 6X                                                                                       R/L Arm
+joins the ranks of the "poor man's OmniMechs" we have seen                                                                                        R/L Leg                   10
+elsewhere in the market--such as Earthwerks' recent redesign of                                                                                                             15
+the venerable Quickdraw. To facilitate this design philosophy, the
+Axman drops its trademark hatchet and receives a more powerful                                                                              Weapons and Ammo           Location  Critical   Tonnage
+and supercharged fusion engine (designed to Clan standards at                                                                               Thunderbolt-15                 RT       3           11
+tremendous expense) to maintain mobility and keep its hands free.                                                                           Ammo (Thunderbolt) 4           RT       1            1
+Even without its handheld weapons, the 6X boasts a solid payload                                                                            CASE                           RT       1           .5
+consisting of twin shoulder-mounted Thunderbolt 15 launchers.                                                                               Thunderbolt-15                 LT       3           11
+Though the magazines for each launcher are deliberately small--                                                                             Ammo (Thunderbolt) 4           LT       1            1
+the better to encourage fielding the Axman with some form of                                                                                CASE                           LT       1           .5
+disposable backup--CASE protects these bins to maximize the                                                                                 2 ER Medium Laser              RL       2            2
+design's survivability in the event of a breach. The leg mounted                                                                            2 ER Medium Laser              LL       2            2
+lasers, meanwhile, provide ammo-free backup firepower, so even                                                                              Supercharger                   CT       1          1.5
+if the 'Mech expends all of its Thunderbolts and drops its handheld,
+it can continue to deliver a medium-range punch.
+
+                                                                                                                                            Notes: Equipped with Full-Head Ejection System
+
+5
+
+
+   AXM-6X Axman
+
+                 Handheld Weapon Configurations          Fluid Gun Weapon (6.5 tons)
+
+                 Weapons and Ammo                    Mass 2 Fluid Guns                 4
+
+                 Light Autocannon Weapon (6.5 tons)      Ammo (Fluid Gun) 40           2
+
+                 Light AC/5                          5   Armor (8 points)              .5
+
+                 Ammo (LAC) 20                       1   Battle Value: 28
+
+                 Armor (8 points)                    .5
+
+                 Battle Value: 86                        LRM Weapon (6.5 tons)
+
+                                                         3 LRM-5s                      6
+
+                 Enhanced LRM Weapon (6.5 tons)          Ammo (LRM) 12                 .5
+
+                 NLRM-10                             6   Battle Value: 138
+
+                 Ammo (NLRM) 6                       .5
+
+                 Battle Value: 111                       MML Weapon (6.5 tons)
+
+                                                         MML-7                         4.5
+
+                 ER Medium Laser Weapon (6.5 tons)       Ammo (MML) 17/14              1
+
+                 ER Medium Laser                     1   Armor (16 points)             1
+
+                 Heat Sinks                          5   Battle Value: 107
+
+                 Armor (8 points)                    .5
+
+                 Battle Value: 78                        Streak SRM Weapon (6.5 tons)
+
+                                                         Streak SRM-6                  4.5
+
+                 Heavy Flamer Weapon (6.5 tons)          Ammo (Streak) 15              1
+
+                 3 Heavy Flamers                     4.5 Armor (16 points)             1
+
+                 Ammo (Flamer) 20                    1   Battle Value: 132
+
+                 Armor (16 points)                   1
+
+                 Battle Value: 81
+
+6
+
+
+   BGS-4X Barghest
+
+Field Testing Summation: Prototype BGS Refit                                      Type: Barghest                                               Weapons and Ammo          Location  Critical  Tonnage
+Producer/Site: TharHes Industries R&D Annex, Gibbs                                Technology Base: Inner Sphere (Experimental)                 Improved Heavy Gauss          RT       11         20
+Supervising Technician: Dr. Gloria Crater                                         Tonnage: 70                                                  CASE II                       RT       1           1
+Project Start Date: 3078                                                          Battle Value: 1,667                                          Ammo (Gauss) 8                CT       2           2
+Non-Production Equipment Analysis:                                                                                                             Light PPC                    LT*       2           3
+                                                                                  Equipment                  Endo Steel                  Mass  PPC Capacitor                LT*       1           1
+      Improved Heavy Gauss Rifle                                                  Internal Structure:            280                      3.5  Light PPC                    LT*       2           3
+      PPC Capacitors                                                              Engine:                         4                        16  PPC Capacitor                LT*       1           1
+      CASE II                                                                                                     6                            BattleMech Turret (Quad)      LT       1           1
+      BattleMech Turret (Quad)                                                          Walking MP:               0                        0   C3 Slave                      H        1           1
+                                                                                        Running MP:                                        3
+Overview                                                                                Jumping MP:            10 [20]                     2   Notes: *Mounted in BattleMech Turret (Quad)
+      Despite heavy damage to its BattleMech factories on Tharkad,                Heat Sinks:                                            12.5
+                                                                                  Gyro:                          200            Armor
+TharHes Industries continued an active refit and research operation on            Cockpit (Small):            Internal          Value
+nearby Gibbs, devoted to supporting the Lyran war effort against the Word         Armor Factor:               Structure            9
+of Blake, while also keeping an eye on their long-term development goals.                                                         28
+One of the fruits of these efforts is an experimental refit of their distinctive        Head                      3                9
+Barghest heavy BattleMech design.                                                       Center Torso              21              21
+                                                                                        Center Torso (rear)                        6
+      Initially intended as a simple test platform for an experimental heavy            R/L Torso                 15              25
+Gauss rifle design with improved stability and damage yield, TharHes'                   R/L Torso (rear)                          25
+Barghest-4X variant evolved to incorporate a unique dorsal turret design                R/L Front Legs            15
+to give its secondary weapon systems a full 360-degree field of fire.                   R/L Rear Legs             15
+Housing two light particle cannons in this mount--each augmented by
+experimental PPC capacitors--this turret can engage enemies no matter
+which direction they attempt to approach the Barghest from. An advanced,
+improved form of CASE further protects this 'Mech from catastrophe in
+the event of an armor-breaching hit to its heavy Gauss weapon, making it
+much more salvageable and--thanks to the standard-style fusion engine--
+durable in combat.
+
+      Internal space--always at a premium on quadruped designs like
+this--have forced TharHes' designers to economize on a variety of other
+components in order to give their prototype its capabilities. This includes
+the use of a cramped small-size cockpit. The saved tonnage from this design
+feature, however, enabled them to add a C3 Slave system to the design. This
+curious addition lends credence to the prevailing belief that, at some point,
+TharHes may be putting these machines into standard production. After all,
+the presence of a slave unit essentially requires a lancemate with the master
+computer in order to even test battlefield-coordinating technologies, and
+such equipment is rare in the Lyran armed forces, even today.
+
+      Should a final production version of this machine ever stride onto the
+battlefield, however, TharHes would need to resolve several shortcomings
+apparent in the prototype, most notably its lack of staying power. With
+only two tons allocated to the magazine for its improved Gauss rifle,
+the Barghest-4X can find itself down to its secondary weapons in short
+order during a pitched fight. Unfortunately, given the limited room for
+modifications left to the chassis, any production model that addresses this
+weakness will likely create another for potential enemies to exploit.
+
+7
+
+
+   BNC-11X Banshee
+
+Field Testing Summation: Prototype BNC Refit                          Type: Banshee
+Producer/Site: Defiance Manufacturing Annex, Kwangjong-ni             Technology Base: Inner Sphere - Mixed (Experimental)
+Supervising Technician: Kevin Johannsen                               Tonnage: 95
+Project Start Date: 3076                                              Battle Value: 2,030
+Non-Production Equipment Analysis:
+                                                                      Equipment                                           Mass
+      Armored Components (Cockpit, Shoulders, Hips)
+      Clan XL Engine                                                  Internal Structure:         Endo Steel                5
+      Modular Armor
+      Silver Bullet Gauss Rifle                                       Engine:                     380 XL (C)                20.5
+      Bombast Lasers
+                                                                             Walking MP:          3
+Overview
+      The fact that the Banshee exists at all in the modern age is           Running MP:          5
+
+perhaps as much a testament to the design's sheer luck as it is our          Jumping MP:          0
+own stubbornness in supporting this ancient assault 'Mech. As if to
+further demonstrate the latter, our engineers at the Kwangjong-ni     Heat Sinks:                 14 [28]                   4
+manufacturing annex decided to retrofit the venerable BNC with
+a new generation of enhanced technologies.                            Gyro:                                                 4
+
+      The three sample Banshees built so far (which we have           Cockpit (Armored):                                    4
+designated BNC-11X) are a"proof concept"focused on survivability
+over almost all other concerns. Where some of the latest variants     Armor Factor:               288                       18
+on the Banshee frame have been monuments of armor, the
+combination of a Clan-tech extralight engine, cockpit armor,                                      Internal    Armor
+reinforced hip and shoulder joints, and seven tons of additional
+modular armor applied across the entire design produce a final                                    Structure   Value
+result that is only slightly more vulnerable to enemy fire than the
+Word of Blake's Archangel OmniMech. Although all of this protection          Head                 3                    9
+slows the 11X to a crawl, it still manages the maneuverability of
+the Atlas, while simultaneously being able to weather even more              Center Torso         30          40*
+punishment than that king of the assault 'Mechs.
+                                                                             Center Torso (rear)              19
+      All of this protection still leaves room for the Banshee's
+payload, which consists of a "Silver Bullet" Gauss rifle prototype--         R/L Torso            20          30*
+capable of shredding vehicles and fighters alike with its hypersonic
+flechettes--backed up by a pair of bombast lasers that allow the             R/L Torso (rear)                 10
+MechWarrior to tailor his heat load and damage output for the
+situation. With these weapons mounted exclusively in the torso               R/L Arm              16          32*
+(and an extended-range small laser placed in the head for good
+measure), the Banshee-11X lacks the field of fire many other 'Mechs          R/L Leg              20          38*
+enjoy. Even so, enemy units that are able to get into the slow-
+moving 11X's flanks or aft arcs may find themselves hard-pressed      *Modular Armor provides an additional 10 points to these
+to bring this armored "zombie" down before it ponderously swings
+around to return fire.                                                locations, decreases Walk MP by 1, and applies a +1 Piloting Skill
+
+                                                                      target modifier
+
+                                                                      Weapons and Ammo            Location   Critical     Tonnage
+                                                                      Modular Armor                   RA        1              1
+                                                                      Modular Armor                   RL        1              1
+                                                                      2 Bombast Lasers                RT        6             14
+                                                                      Modular Armor                   RT        1              1
+                                                                      Modular Armor                   CT        1              1
+                                                                      Silver Bullet Gauss Rifle       LT        7             15
+                                                                      Ammo (Gauss) 8                  LT        1              1
+                                                                      Modular Armor                   LT        1              1
+                                                                      Modular Armor                   LL        1              1
+                                                                      Modular Armor                   LA        1              1
+                                                                      ER Small Laser                  H         1             .5
+                                                                      Armored Shoulders                         0              1
+                                                                      Armored Hips                 RA/LA        0              1
+                                                                                                    RL/LL
+
+8
+
+
+   SLG-X "Slagmaiden"
+
+Field Testing Summation: Experimental Hybrid Prototype                     Full-scale production of the Slagmaiden is rather doubtful
+Producer/Site: Arc-Royal MechWorks, Arc-Royal                        at the moment, simply because of its obvious niche as an arena
+Supervising Technician: Dr. Hope Stevens                             duelist and "showpiece" design. The use of the relatively fragile
+Project Start Date: 3076                                             composite structure, expensive XL engine, and reliance on Clan
+Non-Production Equipment Analysis:                                   technology for its main firepower are but a few of the factors that
+                                                                     could hinder future deployment as anything more than a curious
+      Composite Internal Structure                                   one-off.
+      Supercharger
+      Large Shield                                                   Type: Slagmaiden
+      Clan Heavy Large Laser                                         Technology Base: Inner Sphere - Mixed (Experimental)
+      Laser Insulator                                                Tonnage: 55
+      CASE II                                                        Battle Value: 1,780
+
+Overview                                                             Equipment                  Composite            Mass
+      One of the most unusual experimental designs to emerge         Internal Structure:          330 XL               3
+                                                                     Engine:                        6 (5)
+in Lyran space recently has got to be the medium-weight duelist                                    9 (10)            12.5
+that meshes Clan technology with a hodgepodge of prototype                 Walking MP:                0
+equipment and even a few lostech items for good measure. Only              Running MP:            14 [28]              4
+two of these hybrid machines exist as of this writing, and it seems        Jumping MP:                                 4
+unclear if Arc-Royal MechWorks will be producing any more,           Heat Sinks:                    168                2
+especially as the design appears far better suited to the modern     Gyro:                        Internal           10.5
+arena than it could ever be on the battlefield.                      Cockpit (Small):            Structure  Armor
+                                                                     Armor Factor:                          Value
+      Dubbed the "Slagmaiden" by its designers (who apparently                                        3        8
+considered the name "Shieldmaiden" at one point), the SLG-X                Head                      18       23
+features a distinctive chassis that vaguely evokes images of the           Center Torso                        9
+valkyries from Norse mythology. This emphasis on style--at a time          Center Torso (rear)       13       16
+when most of Arc-Royal's military production was working hard              R/L Torso                           8
+to re-arm LAAF, Exiled Wolf, and mercenary forces--has led us to           R/L Torso (rear)           9       16
+believe that the design was intended as much as a showpiece as it          R/L Arm                   13       24
+was a concept model for mixed and experimental components. Yet,            R/L Leg
+even if the goal of the Slagmaiden is primarily morale boosting and
+to serve as a flashy showpiece for Arc-Royal's small and informal    Weapons and Ammo           Location  Critical  Tonnage
+dueling circuit, the engineering team who put these prototypes       Heavy Large Laser (C)          RA       3           4
+together managed to balance form and function fairly well.           Laser Insulator*               RA       1          .5
+                                                                     2 ER Flamers                   RA       2           2
+      A composite internal structure and small cockpit allows the    Streak SRM 2                   RT       1         1.5
+Slagmaiden to cut a slimmer profile while still saving tonnage for   Supercharger                   RT       1         1.5
+other equipment, while an extralight engine--enhanced with           Streak SRM 2                   LT       1         1.5
+a supercharger--keeps it mobile. This is particularly useful, as     Ammo (Streak) 50               LT       1           1
+the bulky large-size battle shield has a noticeable effect on the    CASE II                        LT       1           1
+machine's overall mobility, yet provides good protection against     Large Shield**                 LA       7           6
+incoming fire, if used properly.
+                                                                     Notes: *Laser Insulator reduces heat for Heavy Large Laser (C) by
+      The Slagmaiden's firepower is what gives it its name.          1 point; **Large Shield decreases Walk MP by 1
+Combining a Clan-made heavy large laser--presumably
+appropriated from the Exiled Wolves' salvage inventory--a pair of
+twin-tube Streak SRM launchers, and two extended-range flamers,
+this 'Mech has a hard punch with incendiary potential. A lostech
+laser insulator lightens the heat load for the heavy laser, while
+cutting-edge CASE II ensures that any ammunition explosions will
+not render the Slagmaiden an expensive heap of rubble.
+
+9
+
+
+    Centipede Commando
+
+Field Testing Summation: Prototype Centipede Refit                               Type: Centipede Commando                            Equipment                  64     Mass
+Producer/Site: ScolTek Associates R&D, Inarcs                                    Technology Base: Inner Sphere (Experimental)        Turret:                  Armor      .5
+Supervising Technician: Dr. Duran Muldon                                         Movement Type: Hover                                Armor Factor (Glazed):    Value     4
+Project Start Date: 3074                                                         Tonnage: 20
+Non-Production Equipment Analysis:                                               Battle Value: 455                                         Front                14            Tonnage
+                                                                                                                                           R/L Side           14/14                1
+      Armored Motive System                                                      Equipment               95                    Mass        Rear                                    1
+      Laser Reflective Armor                                                     Internal Structure:  Fuel Cell                  2         Turret               14                1.5
+                                                                                 Engine:                                         4                               8                 3
+Overview                                                                                                  9                          Weapons and Ammo
+      Gienah Combat Vehicles' popular Centipede scout car nearly met                   Type:             14                      0   2 MagShot Gauss Rifles  Location
+                                                                                       Cruising MP:       1                      1   Ammo (MagShot) 50         Turret
+its end in the early years of the Jihad when Gienah Automotives' combat                Flank MP:                                 2   Guardian ECM Suite        Body
+vehicles division was flattened by Blakist-aligned mercenaries. And yet,         Heat Sinks:                                     0   Armored Motive System     Front
+six years later, ScolTech Associates R&D on Inarcs unveiled this promising       Control Equipment:                                                            Body
+development that actually stands a good chance of entering widespread            Lift Equipment:
+deployment. Clearly based on Gienah's Centipede, with the same base              Power Amplifier:
+construction and frame, the ScolTek variant takes advantage of recent
+innovations in combat vehicle design, many of which merely await a more
+comprehensive factory retooling effort to make standardization and mass
+production possible. Curiously, we have not heard much complaint from
+Gienah's legal department over this development, even though ScolTek's
+facilities have churned out no less than two full companies' worth of their
+so-called Centipede Commando hover-scout have rolled off the factory's
+lines since 3074. We can thus only surmise that Gienah has willingly
+granted ScolTek a license to produce one of their signature hovercraft,
+either for the good of the state, or under a partnership agreement.
+
+      One of the most important changes to the Centipede's design is
+the swapping of its classic VOX Type 75 internal combustion engine for
+a combat-grade Nissan Electric 95 fuel cell, which offers significantly
+more power for the same tonnage. This gives the Centipede Commando
+a top speed of 151 kilometers per hour--a sixteen percent increase over
+the original model. Reasoning that, at such speeds, the Centipede would
+most likely draw fire from energy-based weaponry, ScolTek's engineers
+opted to provide their refit with a skin of laser-reflective armor, rather than
+the standard ProtecTech 6 found on the Gienah model. Adding further
+resiliency, the motive system has been further armored in an effort to
+protect the fragile airskirts and fans that give hovertanks their life-saving
+speed.
+
+      For equipment, the Centipede Commando drops the scout car's
+fixed-mount medium laser and flamer for a pair of MagShots in a dorsal
+turret. Though this now renders the vehicle's firepower ammo-dependent,
+the choice of ballistic weaponry reduces the need for power amplifiers
+and heat sinks. Besides which, the Centipede Commando is not intended
+for line combat, but as a stealthy eyes-on recon unit and spotter. This is
+particularly apparent in the exchange of its Beagle Active Probe for a
+sensor-defeating Guardian ECM suite. This combination of equipment
+gives the Centipede Commando the ability to approach by stealth or lie in
+ambush, then make quick and survivable departures to report its findings
+to allied forces--all for a fairly low price tag.
+
+10
+
+
+    Rommel Howitzer
+
+Field Testing Summation: Prototype Rommel Refit                               Type: Rommel Howitzer                                       Equipment                       238           Mass
+Producer/Site: Defiance Manufacturing Annex, Kwangjong-ni                     Technology Base: Inner Sphere (Experimental)                Turret:                       Armor    2.5
+Supervising Technician: Dr. Oscar Logansburg                                  Movement Type: Tracked                                      Armor Factor (Heavy Ferro):    Value   12
+Project Start Date: 3077                                                      Tonnage: 65
+Non-Production Equipment Analysis:                                            Battle Value: 1,507                                               Front                     50          Tonnage
+                                                                                                                                                R/L Side                48/48             20
+      Long Tom Cannon                                                         Equipment            260 XL                          Mass         Rear                                       4
+                                                                              Internal Structure:  Fusion                            6.5        Turret                    45               3
+Overview                                                                      Engine:                                                                                     47               1
+      As part of a vehicular modernization project based on the lessons                               4                     10.5          Weapons and Ammo                                 2
+                                                                                    Type:             6                                   Long Tom Artillery Cannon    Location
+of the Jihad, Doctor Oscar Logansburg, one of our R&D managers in                   Cruising MP:     10                      0            Ammo (Cannon) 20               Turret
+Combat Vehicle Design, proposed a series of heavy vehicles built around             Flank MP:                               3.5           Thunderbolt 5                  Body
+the concept of short-range bombardment. Citing the rise in effective          Heat Sinks:                                    0            Ammo (Thunderbolt) 12          Turret
+anti-missile technologies and electronic countermeasures, Logansburg's        Control Equipment:                             0            2 ER Medium Lasers             Body
+concept revolves around "dead-fire" weapons such as artillery, heavy          Lift Equipment:                                                                            Front
+autocannons, and the like. Offensively, such units--with adequate             Power Amplifier:
+support--may be used to lay siege to fixed enemy positions such as
+trench works, fortifications, and grounded DropShips, with enough
+firepower to "share the love" across a wide swath, maximizing the sheer
+volume of potential damage. Defensively, these same units can break up
+massed enemy formations, especially those comprised of infantry intent
+on breaching similar fixed defenses.
+
+      The Rommel Howitzer is one proof concept of Logansburg's ideas as
+applied to main battle tanks. Based on the successful hull of our Rommel
+and Patton tanks, the "Howitzer" trades in the devastating, but short-
+ranged power of its Defiance 'Mech Hunter autocannon for a larger and
+more far-reaching Long Tom artillery cannon. Though this cannon lacks
+the kilometers-long effective range of the even larger artillery piece, it
+can be deployed on an active battlefield quickly and easily, allowing for a
+powerful area-effect weapon that can be directed much more efficiently
+against enemy targets both mobile and stationary. A Thunderbolt-5
+launcher likewise replaces the Rommel's five-tube LRM system, sacrificing
+range for a more concentrated punch. Together, these weapons make
+the Rommel Howitzer a potentially deadly support tank--all with no
+impact on the vehicle's mobility (thanks to the use of an extra-light fusion
+plant). In fact, the Rommel's armor protection even improves with this
+configuration, as the design shifts from standard to heavy ferro-fibrous
+armor, and thus gains in overall protection.
+
+      Designed to operate in lances, with additional support from other
+vehicles or BattleMechs, we have released few of these"Howitzer"Rommels
+to the battlefield. Even though their most sophisticated equipment are
+very nearly within the realm of standard production, there are some
+economical and logistical concerns that we would like to resolve before
+we can commit these vehicles to the assembly lines here. In the meantime,
+the six prototypes we have manufactured so far have been relegated to
+the factory defense reserve at the Kwnagjong-ni manufacturing annex.
+
+11
+
+
+    Demolisher II-X
+
+Field Testing Summation: Custom Demolisher II Hybrid Refit                     Type: Demolisher II-X                                 Equipment                       267    Mass
+Producer/Site: Defiance Manufacturing Annex, Kwangjong-ni                      Technology Base: Inner Sphere - Mixed (Experimental)  Armor Factor (Heavy Ferro):   Armor    13.5
+Supervising Technician: Dr. Oscar Logansburg                                   Movement Type: Tracked                                                               Value
+Project Start Date: 3077                                                       Tonnage: 100                                                Front                                   Tonnage
+Non-Production Equipment Analysis:                                             Battle Value: 1,927                                         R/L Side                  55                20
+                                                                                                                                           Rear                    53/53                4
+      Clan Ultra Autocannon/10s                                                Equipment            300 Light  Mass                        Turret                                      20
+      Improved Heavy Gauss Rifle                                               Internal Structure:   Fusion     10                                                   52                 3
+                                                                               Engine:                   3      22                   Weapons and Ammo                54                .5
+Overview                                                                                                 5                           Improved Heavy Gauss
+      Designed to fulfill the role of an assault-grade counterpart to the            Type:              10       0                   Ammo (Gauss) 16              Location
+                                                                                     Cruising MP:                5                   2 Ultra AC/10s (C)             Front
+Rommel Howitzer configuration, the Demolisher II-X is also the brainchild            Flank MP:                   0                   Ammo (Ultra) 30                Body
+of our own Doctor Logansburg. Once more focusing on massive, direct-           Heat Sinks:                       0                   CASE                           Turret
+fired power that cannot be confounded by anti-missile systems and              Control Equipment:                2                                                  Body
+electronics, this refit of the already devastating Demolisher II assault tank  Lift Equipment:                                                                      Body
+boosts the effective combat range of the base model by employing state of      Power Amplifier:
+the art weapons, including an improved form of the heavy Gauss rifle and       Turret:
+a pair of heavy Ultra autocannons manufactured to Clan specifications.
+
+      In execution, the Demolisher II-X shares many similarities with the
+Rommel Howitzer's design. Like Logansburg's Rommel refit, it employs
+an upgraded engine to maintain the base model's mobility while freeing
+tonnage for larger weapons. Also like the Rommel, it sports improved
+armor by installing heavy ferro-fibrous. The protection of CASE is retained,
+which is a definite advantage given the amount of ammunition and other
+explosive components the vehicle features.
+
+      For firepower, the Demolisher II-X takes a more focused damage profile
+than the Rommel Howitzer. Where the Rommel deals out massive "splash"
+damage from its Long Tom cannon, the Demolisher II-X delivers a much
+more surgical strike combination of Gauss slugs and autocannon shells.
+The use of Clan-spec Ultra autocannons in the turret allows the Demolisher
+II-X to obtain the most powerful damage potential possible for the vehicle's
+remaining tonnage. This can be used to either target enemy units who
+manage to evade the fixed-mount heavy Gauss, or help to enhance and
+focus damage delivered by the main gun of a partnered Rommel.
+
+      The reliance on Clan technology will make production of the
+Demolisher II-X somewhat less likely than the Rommel Howitzers Defiance
+is already looking into. To address this, our most likely tack would be
+to redesign this particular refit to accommodate more attainable (and
+maintainable) Inner Sphere components. Until then, the four samples
+we have manufactured as of this writing will remain the only ones in
+existence, and have--like the Rommels--been relegated to the defense
+of our Kwangjong-ni operations.
+
+12
+
+
+RPR-300X Rapier
+
+Field Testing Summation: Experimental RPR
+      Aeroframe Refit
+
+Producer/Site: Bauer Flight Range November, Tharkad
+Supervising Technician: Adept Karl Grayson
+Project Start Date: 3070
+Non-Production Equipment Analysis:
+
+      Hyper-Velocity AC/10s
+      Extended LRM 10
+
+Overview
+      Not all of the experimental refits we've been seeing in the Jihad were developed by Lyran engineers. Such
+
+is the case of the RPR-300X Rapier prototypes currently flying out of the still-recovering aerospace factories of
+Lockheed/CBM on Tharkad. Initiated by a Blakist engineering team during the Word of Blake's occupation of
+House Steiner's capitol world, the appearance of new Rapiers initially led many observers to surmise that the Word
+had somehow resurrected the destroyed Bauer Enterprises factories that produced the original fighters during
+the Star League era. In actuality, however, the Word of Blake had managed to capture Lockheed/CBM's production
+lines in the city of Cold Creek and--armed with a number of vintage Star League specifications--decided to
+resurrect the venerable heavy fighter for the modern age. Having destroyed the original factory during the
+occupation--it was either as an act of snide defiance to enemy spies, or as a sign of reverence to the original
+creators, that the Blakists dubbed the newest wing of Lockheed's Tharkan operations the Bauer Flight Range.
+
+      Recognizing the original Rapier's lack of staying power--a consequence of the limited ammunition devoted
+to its single LRM 10 and superheavy autocannon--the Blakists reduced the fighter's engine weight by installing
+an extra-light plant of equal rating, resulting in a craft that could maintain the same flight characteristics, but
+which had more room for payload. Trading in the old, short-ranged autocannon for a pair of prototype hyper-
+velocity heavy autocannons, and then swapping the conventional LRM for an experimental extended-range
+version, the Word's designers instantly vastly improved the fighter's offensive reach, while sacrificing almost none
+of the damage potential. Larger magazines even enabled this refit to stay in the fight longer, a fact further aided
+by the use of heavier ferro-aluminum armor, which increases the fighter's protection by almost forty percent.
+
+      Even with all these improvements, the Blakists made certain to retain the strafing capability of the Rapier's
+energy weapons. Dropping the twin nose-mounted particle cannons of the original design, the new Rapier-
+300X now sports wing-mounted extended-range medium lasers that can deliver the same damage at the same
+distances, for a fraction of the tonnage. To be sure, the new Rapier can hardly fire all of its weapons at once in a
+single strike, but wise use of this firepower can make the 300X a deadly contender, should Lockheed find a way to
+make their unexpected windfall from the Word of Blake into a bona fide production model.
+
+Type: Rapier                                                                                                          Weapons and Ammo Location Tonnage Heat SRV    MRV  LRV  ERV
+Technology Base: Inner Sphere (Experimental)                                                                                                                         10
+Tonnage: 85                                                                                                           Hyper-Velocity AC/10  Nose        14  7   10   10  10   --
+Battle Value: 2,007
+                                                                                                                                                                      6
+Equipment                                     Mass                                                                    Hyper-Velocity AC/10  Nose        14  7   10       10   --
+Engine:                                       13.5                                                                                                                   10
+                             340 XL                                                                                   Ammo (HVAC) 24        --          3            10
+      Safe Thrust:              6               5
+      Maximum Thrust:           9               3                                                                     Extended LRM 10       Nose        8   6   6        6    6
+Structural Integrity:           8             13.5
+Heat Sinks:                                                                                                           Ammo (ELRM) 18        --          2
+Fuel: 400                    15 [30]
+Cockpit:                        5                                                                                     2 ER Medium Lasers    Left Wing   2   10  10       --   --
+Armor Factor (Heavy Ferro):
+                              267                                                                                     2 ER Medium Lasers    Right Wing  2   10  10       --   --
+      Nose                   Armor
+      Wings                  Value
+      Aft
+                               80
+    13                       66/66
+
+                               65
+
+
+    Claymore Interceptor
+
+Field Testing Summation: Custom Claymore Hybrid Refit                        Skye's aerospace reserves are well versed in the advanced equipment the      Weapons:Capital Attack Values (Standard)
+Producer/Site: Shipil Refit Base, Skye                                       Interceptors are using. For this reason, most of the constructed ships have
+Supervising Technician: Owen Romanov                                         been assigned to protective details in the Skye solar system, where they     Arc (Heat) Type Heat Short Medium         Long    Extreme  Class
+Project Start Date: 3070                                                     can be close to Shipil and the engineers behind the refit's capabilities.                                                --        --
+Non-Production Equipment Analysis:                                           Nevertheless, if future vessels of this design are going to appear, Shipil   Nose (74 Heat)                                        --   Laser
+                                                                             may have to resort to using less sophisticated components to lighten their                                             2 (18)      --
+      Clan ER Large Lasers                                                   logistical and maintenance burdens.                                          3 Bombast Lasers 51 6 (57) 6 (57)           --             LB-X AC
+      Clan ER Medium Lasers
+      Clan Large Pulse Lasers                                                Claymore Interceptor-class DropShip                                          3 ER Medium Lasers (C)                                     Point
+      Silver Bullet Gauss Rifles                                                                                                                                                                                     Defense
+      Extended LRMs                                                          Type: Military Aerodyne                                                      2 Silver Bullet      2 2 (18) 2 (18)
+      Laser Anti-Missile Systems                                             Use: Assault Ship                                                                                                                       Laser
+                                                                             Tech: Inner Sphere - Mixed (Experimental)                                    Gauss Rifles (24 rounds)                                   LRM
+Overview                                                                     Introduced: 3075
+      Shipil Company's refit of their own Claymore-class assault DropShip    Mass: 1,400 tons                                                             3 Laser AMS          21   --      --                       Point
+                                                                             Battle Value: 6,975                                                                                                                     Defense
+is a fairly simple upgrade, when one gets down to it. Reportedly requested                                                                                LW/RW (40 Heat)
+by the office of Duke Robert Kelswa-Steiner himself, the design is a         Dimensions                                                                                                                              Pulse
+simple weapons-swap upgrade that leaves all other features of the vessel           Length: 87 meters                                                      2 ER Large Lasers (C) 24  2 (20)  2 (20)  2 (20)  2 (20)   Laser
+completely untouched. Little expense is spared, however, on what was               Width: 74 meters                                                                                 2 (18)  2 (18)  2 (18)  2 (18)
+changed in the payload, as the enhancements include some of the latest             Height: 25 meters                                                      2 ELRM 15s (24 rounds)16
+weapons tech to emerge from Inner Sphere labs, combined with several                                                                                                                  --      --      --      --
+examples of prime Clan technology.                                           Fuel: 80 tons (4,000)                                                        LW/RW Aft (14 Heat)
+                                                                             Tons/Burn-day: 1.84
+      Improving both the reach and the focus of the Claymore's eclectic      Safe Thrust: 6                                                               2 Laser AMS          14
+weapons mix seems to have been the driving goals of this refit. For          Maximum Thrust: 9
+example, while the original Claymore placed an example of virtually every    Heat Sinks: 110 (220)                                                        Aft (40 Heat)
+class of conventional weapon in its forward mounts--including lasers,        Structural Integrity: 12
+pulse lasers, particle cannons, long- and short-range missile launchers,                                                                                  2 Large Pulse Lasers (C)20 2 (20) 2 (20) 2 (20) --
+and even an LB-X autocannon--the Interceptor configuration (as Shipil's      Armor
+designers have dubbed her) combines a trio of experimental bombast                 Nose: 250                                                              4 ER Medium Lasers (C)20 3 (28) 3 (28) --         --
+lasers with an equal number of Clan-made medium lasers and a pair of               Left/Right Wings: 200
+"Silver Bullet" Gauss rifles. Together, these weapons have a slight edge           Aft: 150
+in damage--particularly at short and medium combat ranges--though
+this advantage tapers off at greater distances. As if to make up for this    Cargo
+shortcoming, however, paired extended-range LRMs and Clan-spec large               Bay 1: Cargo (263.5 tons) 2 Doors
+lasers comprise the forward wing weapons. In addition to inflicting more
+overall damage to enemy units, these weapons can acquire targets at          Life Boats: 2
+extreme ranges, giving the Claymore Interceptor the chance to deliver        Escape Pods: 0
+telling hits even before an incoming enemy can respond in kind. In the       Crew: 3 officers, 7 enlisted/non-rated, 5 gunners
+event that this DropShip is tailed, either by faster attack craft or while
+attempting to disengage from battle itself, a mix of Clan-made pulse and     Ammunition: 24 rounds Silver Bullet ammunition (4 tons), 48 rounds
+extended-range lasers helps to discourage loitering in the Claymore's        ELRM 15 ammunition (8 tons)
+aftward arc.
+                                                                             Notes: Equipped with 47 tons of standard armor.
+      In addition to these weapons, the Claymore Interceptor also packs
+a total of seven laser anti-missile systems. These batteries can not only
+help the ship weather or even defeat incoming missile fire, but even
+be employed to protect friendly ships this craft may be escorting. This
+last feature is of primary importance in a space battlefield that has--in
+recent years--become uncomfortably crowded with ship-killing nuclear
+ordnance.
+
+      Shipil Company has managed to refit at least five Claymore DropShips
+to the Interceptor's standard since the first of these vessels was deployed
+in 3075, but the cost and difficulties in acquiring the experimental and
+Clan-tech weapons are clearly taking their toll on further refits. Service
+issues have also been cited as a limiting factor, as few DropShip crews in
+
+14
+
+
+    Gray Death "Strike Suit"
+
+Field Testing Summation: Custom GDT Standard Hybrid Refit                    Massive damage to the GDT production lines in 3074,
+Producer/Site: Gray Death Technologies, Glengarry                      coupled with our efforts to move the entire operation to Furillo
+Supervising Technician: Brian Kinnison                                 now that the legalities have been cleared up, have left the future
+Project Start Date: 3073                                               of the GD Strike Suit up in the air, but should production resume at
+Non-Production Equipment Analysis:                                     some point in the future, one likely alteration is the exchange of the
+                                                                       Clan-spec SRMs for more easily adapted Inner Sphere launchers,
+      Clan Advanced SRM 3 Launcher                                     or--as remarked above--we could look into establishing a steady
+                                                                       source with the more Inner Sphere-friendly Clans.
+Overview
+      During the early days of the Jihad, Word of Blake forces sacked  Type: Gray Death "Strike Suit"
+                                                                       Manufacturer: Gray Death Technologies
+the Gray Death Technologies battle armor factory on Glengarry,
+causing widespread damage and wiping out the factories attached              Primary Factory: Glengarry
+defenders, Brewer's Legion. Curiously, while the attack effectively
+crushed the last embers of the famous Gray Death Legion                Tech Base: Mixed (Experimental)
+mercenary command (many of whom served in our detached                 Chassis Type: Humanoid
+security force to look after our Glengarry investments), it did not    Weight Class: Medium
+shut down all production at GDT. During the post-raid clean-up, the    Maximum Weight: 1,000 kg
+company managed to devote some of its resources to producing           Battle Value: 63
+more potent battle armor to fight the Word, one of which was a         Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+hybrid-tech variant on the standard Gray Death battlesuit.             Notes: The Advanced SRM must be jettisoned before the GD
+                                                                       Strike Suit can make anti-BattleMech Leg or Swarm Attacks
+      Dubbed the Gray Death Strike Suit, this new version of GDT's
+signature medium battle armor boasts the same mobility and             Equipment                                     Slots       Mass
+armor of the base model, but eschews the improved sensors and                                                                    175 kg
+modular weapon mount that made the standard a solid answer             Chassis:
+to the Clan Elemental. In place of this equipment, the GD Strike                                                                  80 kg
+Suit carries a hard-mounted light TAG system to spot for friendly      Motive System:                                             0 kg
+artillery and semi-guided weapons, backing up a three-tube
+improved SRM launcher of Clan design. (These weapons were              Ground MP:                       3                        15 kg
+produced in-house here at Defiance, based on captured Clan                                                                       15 kg
+technology, but given the time and costs involved, it would simply     Jump MP:                         0                        450 kg
+be more economical to request captured Clan technology from
+LAAF sources and/or purchase them direct from Kell's Wolves or         Manipulators:
+Diamond Shark sources. That is, if we opt to pursue a production
+series without changes.)                                               Right Arm:                       Battle Claw
+
+      With greater reach than standard SRMs, the GD Strike Suits       Left Arm:                        Battle Claw
+that debuted in 3073 were able to strike at incoming enemy forces
+earlier than expected, and with a three-flight magazine, the suits     Armor:                           Standard
+were even able to maintain sufficient firepower to scatter infantry
+and give pause to lighter 'Mechs. The surprise factor of these suits   Armor Value: 9 + 1 (Trooper)
+briefly threw off the assault by Precentor Berith's elite Opacus
+Venatori, and may have prompted his more diligent sweep of the         Weapons and Equipment            Location        Slots    Mass
+surrounding cities and countryside for further resistance. With        Light TAG (60 shots)                 RA       (Capacity)  35 kg
+room for a second battle claw, and retaining their anti-personnel      Anti-Personnel Weapon Mount          LA                    5 kg
+mounts, the GD Strike Suits could even manage better against           Detachable                                         1
+infantry forces in close quarters, and often inflicted significant                                        Body            1      220 kg
+casualties among the supporting troops that accompanied                   Advanced SRM-3 (C) (3 shots)
+Berith's 3074 attack.                                                                                                     4
+
+15
+
+
+    Fenrir "Longshot"
+
+Field Testing Summation: Custom Fenrir Standard Hybrid Refit                  Type: Fenrir "Longshot"                      Equipment                                  Slots       Mass
+Producer/Site: TharHes Industries, Tharkad                                    Manufacturer: TharHes Industries             Chassis:                                               550 kg
+Supervising Technician: Dr. Norman Mundayne                                                                                Motive System:                       4
+Project Start Date: 3076                                                            Primary Factory: Tharkad                                                    0                 320 kg
+Non-Production Equipment Analysis:                                                                                            Ground MP:                                           0 kg
+                                                                              Tech Base: Inner Sphere (Experimental)          Jump MP:                         N/A
+      Battle Armor C3 System                                                  Chassis Type: Quad                           Manipulators:                       N/A                 0 kg
+      Clan LRM 5 Launchers                                                    Weight Class: Assault                           Right Arm:                    Standard               0 kg
+                                                                              Maximum Weight: 2,000 kg                        Left Arm:                                           350 kg
+Overview                                                                      Battle Value: 120                            Armor:
+      TharHes Industries of Tharkad unveiled their experimental refit of the  Swarm/Leg Attack/Mechanized/AP: No/No/No/No     Armor Value: 7 + 1 (Trooper)
+                                                                              Notes: None
+Fenrir battlesuit in 3076, introducing the LAAF to a design that offered its
+operator a much greater attack range and even a forty percent increase                                                     Weapons and Equipment            Location     Slots    Mass
+in armor protection, plus the benefit of unprecedented lance-level                                                         2 LRM 5s (C) (2 shots each)        Body    (Capacity)  516 kg
+battlefield coordination.                                                                                                  Battle Armor C3 System             Body                250 kg
+                                                                                                                                                                           10
+      Based on specifications uncovered after the liberation of Tharkad                                                                                                    1
+from Blakist occupation forces, TharHes'resident battle armor technologies
+experts reverse engineered a working example of battle armor C3
+gear which was quickly adapted to the Fenrir's assault-size frame. This
+equipment, which makes it possible for a battlesuit squad so equipped
+to act as its own element in a C3 network, worked well in aiding friendly
+'Mech forces through numerous tactical simulations.
+
+      In addition, TharHes engineers removed the Fenrir's trademark
+configurable dorsal turret, and replaced it with a fixed mount for a pair
+of Clan-spec five-tube LRM launchers. These weapons enable the Fenrirs
+to engage targets at distances greater than most opponents expect from
+armored infantry, while also allowing the suits to deliver accurate fire at
+point-blank range. This last feature is what gives these Fenrir prototypes
+their "Longshot" designation, and makes a well-coordinated squad of
+these suits as dangerous as many fire support vehicles.
+
+      Not surprisingly, TharHes has been hard-pressed to manufacture
+even a full platoon of their prototype Fenrir Longshot suits, thanks to
+the technological sophistication of the Clan-spec launchers and the
+resource-expensive, distributed-node battlesuit C3 gear. Indeed, given the
+company's ongoing focus on post-occupation recovery, it may be some
+time before we see full scale production of anything approximating the
+Longshots' capabilities.
+
+16
+
+
+         OO     OO            O         OO    OO
+         OO                  OO               OO
+        OO                  OOO                OO
+       OO                   OOO
+      OO                                        OO
+      OO        O O OOOOO O O                    OO
+                                                 OO
+                OO                      OO
+
+                            O
+
+                         OO OO
+
+                OOO         O        OOO
+
+                OOO                  OOO
+
+                   O O OOOOO O O
+
+                  OO                    OO
+
+                OO                        OO
+              O                                 O
+
+                  O                         O
+            O                                     O
+          OO
+                                              OO
+         OO
+                                                OO
+
+      OO                    OO                OO
+
+                      O              O
+
+                OO O O O OO
+
+                            OO
+
+                         O
+         O O O OO O O O
+                O     OOO O
+                   O           O
+      O            O           O        O
+
+      O               O OO O               O
+      O O O O O O O
+      O O OO
+                      OOO
+      O            O           O           O
+
+                   O           O
+
+                O              O
+
+                O                 O
+
+                O                 O
+
+             O                    O
+
+             O                       O
+
+             O                       O
+
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+                                        O
+
+2011
+
+
+        OO     OO           O         OO      OO
+       OO      OO          OO         OO      OO
+      OO       O         OOO                   OO
+      OO       OO        OOO               O
+               OO       OOOOO         OO        OO
+                                      OO
+                        OOOOO
+
+      OO       OOOO     OOOOO      OOOO           OO
+      OO                                          OO
+               OOOO                OOOO
+
+                  O O OOOOO O O
+
+                 OO                   OO
+
+               OO                     OO
+
+            OO                        OO
+
+            OO                        OO
+
+            OO                           OO
+
+            OO                           OO
+
+          OO                                OO
+
+          OO                                  OO
+
+      OO                   OOO                OO
+
+                     O             O
+
+               OOO O               O OOO
+
+                           OOO
+
+                        O
+          O OO O O OO O
+                    O O OOO O O
+      O OOO                OOO O
+      O O OOO O O
+      O              OOOO                O
+                     OOO
+      O                                  O
+      O OO OO O
+                     OOO
+      O           O        O             O
+                  O        O
+                  O        O
+                 O         O
+               O                O
+               O                O
+               O                O
+              O                 O
+            O                      O
+            O                      O
+            O                      O
+
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+                                      O
+
+2011
+
+
+         OO      OO         O         OO     OO
+         OO      OO        OO         OO     OO
+         OO      OO      OOO          OO     OO
+        OO O     OO      OOO          OO      OO O
+       OO        OO     OOOOO         OO
+       OO        OOOOO  OOOOO      OOOOO       OO
+      OO         OOOOO  OOOOO      OOOOO       OO
+      OO                OOOOO                   OO
+      OO                OOOOO                   OO
+                                                OO
+                          OOO
+                   OO       O      OO
+                  OO                OO
+                 OO       OO         OO
+                OO          O
+              OO                      OO
+            O O O                      OO
+           OO                            O OO
+          OO
+         OO                               OO
+        OO                                 OO
+       OO                                   OO
+      OO
+                                             OO
+                                               OO
+                                                OO
+
+                 OOO O             O OOO
+
+                 OO O              O OO
+                 OOO                   OOO
+
+                           OOO
+
+                        O
+         O OOO O O OOO O
+      O          OO OOO OO             O
+                  OO              OO
+      O          O O OOO O O           O
+      O           O            O          O
+                  O OOO O
+      O               OOO                 O
+      O           O          O            O
+      O               O OOO O             O
+                  O OOO O
+      OO O OOO O O                        O
+
+      O           OO         OO           O
+
+                  OO           OO
+
+                 OO OO
+
+              OO                  OO
+
+              OO                  OO
+
+              OO                  OO
+
+              OO                   OO
+
+              O                    O
+
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+                                       O
+
+2011
+
+
+                                                            TM
+
+                                                                            HANDHELD
+                                                                             WEAPONS
+
+Light Autocannon Weapon (6.5 tons)
+
+Weapons & Equipment Inventory (hexes)             Armor:    Ammo:                     BV: 86
+                                                            Light AC/5 (20)
+Qty Type        Ht Dmg Min Sht Med Lng            8
+
+1 Light AC/5    1 5 [DB] -- 5 10 15 Standard
+
+Enhanced LRM Weapon (6.5 tons)
+
+Weapons & Equipment Inventory        (hexes)      Armor:    Ammo:                     BV: 111
+                                      Med Lng         0     NLRM 10 (6)
+Qty Type        Ht Dmg Min Sht         14 21
+
+1 NLRM 10       2 1/Msl. 3 7
+                       [M,C,S]
+
+ER Medium Laser Weapon (6.5 tons)
+
+Weapons & Equipment Inventory        (hexes)       Armor:   Ammo:                     BV: 78
+                                                       8    None
+Qty Type        Ht Dmg Min Sht Med Lng
+                                                  Standard
+1 ER Medium Laser 5 5 [DE] -- 4      8 12
+
+Heavy Flamer Weapon (6.5 tons)
+
+Weapons & Equipment Inventory        (hexes)       Armor:   Ammo:                     BV: 81
+                                      Med Lng         16    Heavy Flamer (20)
+Qty Type        Ht Dmg Min Sht          3 4
+                                                  Standard
+3 Heavy Flamer  5  4          -- 2
+
+                   [DE,H,AI]
+
+Fluid Gun Weapon (6.5 tons)
+
+Weapons & Equipment Inventory        (hexes)       Armor:   Ammo:                     BV: 28
+                                                       8    Fluid Gun (40)
+Qty Type        Ht Dmg Min        Sht Med Lng
+                                                  Standard
+2 Fluid Gun     0  *          --  1  2        3
+
+                   [DB,S]
+
+LRM Weapon (6.5 tons)
+
+Weapons & Equipment Inventory            (hexes)  Armor:    Ammo:                     BV: 138
+                                  Sht Med Lng         0     LRM 5 (12)
+Qty Type        Ht Dmg Min         7 14 21
+
+3 LRM 5         2 1/Msl. 6
+
+                   [M,C,S]
+
+MML Weapon (6.5 tons)
+
+Weapons & Equipment Inventory            (hexes)   Armor:   Ammo:                     BV: 107
+                                  Sht Med Lng         16    LRM (17)
+Qty Type        Ht Dmg Min
+                                                  Standard  SRM (14)
+1 MML 7         4 [M,C,S]
+
+LRM                1/Msl. 6       7 14 21
+
+SRM                2/Msl. --      3  6        9
+
+Streak SRM Weapon (6.5 tons)
+
+Weapons & Equipment Inventory        (hexes)       Armor:   Ammo:                     BV: 132
+                                                      16    Streak SRM 6 (15)
+Qty Type        Ht Dmg Min        Sht Med Lng
+                                                  Standard
+1 Streak SRM 6  4 2/Msl. --       3  6        9
+
+                   [M,C,S]
+
+                       Weapon (      tons)
+
+Weapons & Equipment Inventory        (hexes)      Armor:    Ammo:                     BV:
+
+Qty Type        Ht Dmg Min Sht Med Lng
+
+� 2011 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+            OOO                            OOO
+             OO                              OO
+            O O O OOOO
+             OO              OOO           OOO
+            OOO              OO              OO
+              OO
+            OOO        OOO                 OOO
+                       O OO                  OO
+             OOO         OOO
+                       OO                  OOO
+                       OOO                   OO
+
+                                           O
+
+         OO O OOOO O               O       OO
+         O          O OOO          O       O
+            O          OO O        O
+            O O OOO                 O         O
+         O          O               O         O
+                    O             O        O
+         OO O                     OO        OO
+      O    O OO                   OO          O
+                    O             OO        O
+      O          O                OO        O
+         OO                       O            O
+      OO            O               O        OO
+      O          OO                 O        O
+         O       O                O
+         O          O             OO            O
+      O             O               O           O
+      OO         O                OO          O
+         O       OO               OO          OO
+      O             O                            O
+      O          OO                           O
+      OO O O                                  O
+                                               OO
+
+                    OO           OO
+               OO O OO           O OO
+                                 O OO
+                    OO           OO
+                    O
+
+                          O
+
+            OOO         O     OOO
+               OOO   OO          OOO
+                    OOO
+            OOOO    O OO      OOOO
+            OOO     OO O      OOO
+                    OO O
+               OO   O OO         OO
+                    OOO
+                 O     OO    OOO O
+            O  O
+                 O      OO
+         O                              O
+           OO                OO
+           OO                OO
+         OO                  OO
+         O       O           O      O
+            O  O               O  O
+         O                          O
+               O O           OO
+         O                          O
+            OO                OO
+         O     O              O      O
+                 O           O
+         OO                       O  O
+                 O           O
+          OO                  OO
+         O                           O
+
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+                                    O
+
+2011
+
+
+         OOO  OOOOO             O   OOOOO           OO O
+         OOO                   OO                   OO O
+         OOO  OOOOO          OOO    OOOOO           OO O
+        OO O                 OOO                     OOO
+        OO    OOOOO         OOOOO   OOOOO            OO
+       O OO          OO     OOOOO   OO
+       O OO           OO    OOOOO  OO                OO O
+       O OO           OO    OOOOO  OO                 OO O
+      OOO              OO   OOOOO  OO                 OO O
+      OOO                   OOOOO  OOOO                OO O
+      OOO        OOOO       OOOOO  OOO                 OO O
+                 OOO        OOOOO
+                                                       OO O
+                              OOO
+                   OOO        OOO  OOO
+                  OOO               O OO
+                 OO O           O    O OO
+                OO O          OO
+              OO O                    O OO
+             OO                 O      O OO
+               O              OO        OO
+            OO
+              O                 O          O
+           OO                 OOO        OO
+          O OO                OOO
+         O OO                                O
+        O OO                              OO
+       OOO
+      OOO                                     O
+                                           OO
+                                             OO O
+
+                                              OOO
+                                               OOO
+                                                O OO
+
+              OOO O                O OOO
+
+              OO O                 O OO
+              OOO                      OOO
+
+          O       OOO         O    OOO       O
+        O         OOO        OO    OOO         O
+                  OOO       OOO    OOO
+          O       OOO       OOO    OOO       O
+        O                   OOO    O           O
+                       O    OOO    O
+         O             O    OOO   O          O
+       O                O   OOO   O            O
+                        O   OOO  O
+         O                  OOO  OOO          O
+       O                 O  OOO   OO            O
+                    OOO     OOO    OO
+         O          OO              OO        O
+       O           OO               O           O
+                   OO
+        O            O                 O      O
+      O           O                  OO         O
+                 OO                   OO
+        O       OO                     OO      O
+      O         OO                               O
+               OO                      OO
+        O     OO                        OO     O
+      O       OO                         OO      O
+
+                                             OO
+                                             OO
+                                             OO
+                                             OO
+                                             O
+                                             O
+                                             O
+                                             O
+                                             O
+                                             O
+
+2011
+
+
+      OOOO                       O
+      OOOO                      OO
+      OOOO                    OOO
+      OOOO                    OOO
+      OOOO                   OOOOO
+      OOOO                   OOO
+      O                        OO
+                             OOO
+        OO        OO           OO           OO    OO
+       OO         OO         OOO            OO    OO
+       OO         OO         OOOOO          OO     OO
+      OO          OO                        OO     OO
+      OO                       OOO
+                                                    OO
+
+      OO                                          OO
+
+      OO          OOOO                   OOOO     OO
+      OO          OOOO                   OOOO     OO
+
+                         OO              OO
+                        OO                OO
+                      OO                   OO
+                     OO
+                    OO                      OO
+                   OO                        OO
+                  OO                           OO
+                OO
+               OO                               OO
+              OO                                 OO
+             OO                                   OO
+            OO
+                                                   OO
+                                                     OO
+                                                      OO
+
+                  OOO O                  O OOO
+
+                          O     OO       O
+                  OOO           OOO          OOO
+
+                             O
+             O OO O O OO O
+                         OO OOO OO
+            O     OO             OO O
+            O     O O OOO O O               O
+            O        O           O          O
+                           OOO
+            O           O       O           O
+            O O OOO O O
+            O           O OOO O             O
+            O     O OOO O                   O
+      O              O           O          O
+                     O           O
+                     O             O
+                  O                O
+                  O                  O
+                  O                  O
+                  O                  O
+                  O                   O
+               O                      O
+               O                        O
+               O                        O
+               O                        O
+               O                         O
+
+                                            OO
+                                            OO
+                                            OO
+                                            OO
+                                            O
+                                            O
+                                            O
+                                            O
+                                            O
+                                            O
+
+2011
+
+
+         O         OO OO O O
+                      OO O
+         O            O            OO
+         O            O
+          O              O               O
+       O                    O            O
+                   O     O            OO
+        O
+      O            O               O
+
+          O                              O
+
+                                            O
+
+                                         O
+
+      O               O     OOO                 O
+             O        OOO       O        O
+             O                           O
+
+         O                                    O
+
+      OO OO OO O O OO
+                O     OO              O
+
+2011
+
+2011
+
+
+      O OOO O OO O O O
+      O O OO O OO O O O
+          O O O OO O OO O
+      O O OO O O O O
+      OOO      O OO O OO O
+                 OO O O O O
+          O O O OO O O O
+      O O O O OO O O O
+        O O O O OO O O O O
+         OO O             O OO
+      OOO                 OOO
+      OO                  OO
+      OO                  OO
+      OO                  OO
+      OOO                 OOO
+      O                    O
+      O                         O
+      OO                   OO
+      O                    O
+      O        OOOOOOO     O
+      O O OOO OOOOO O O
+      OO       OOOO OOOO  OO
+      OO       OOOOOO OO  OO
+               O OOOOOOO  OO
+      OO       OOOOOOOO   OOO
+      OOO
+      O OOOOOOOO OOOOOOO O
+         OOOOOOOO OOOOOOO
+         OOOOOOOO OOOOOOO
+
+2011
+
+2011
+
+
+         O O O O O O O O OOO O
+         O O OO OO O O O O
+            O O O O O O O OO O
+         O O O OO OO            O
+         O O O OO OO O O O
+         OO OO OO OO OO
+            O O O OO O O
+         O O O OO OO O O O
+         OO O O O OO O OO
+         O O OO             OO O O
+      OOO                   OOO
+      OO O                  O OO
+      OO                        OO
+         O                      O
+         OO                 OO
+      OO                    OO
+         OO                 OO
+         O                      O
+         O                      O
+      O                            O
+      O          OOO OO OO           O
+      OO O     OO OO OO O   O OO
+      OO     OO OO OO OO    OO
+                 OO OO OOO
+      OO     OO OO OO OO    OO
+      O OO     OO OOO OO    OO O
+             OO OO OO OO
+         OO    OO           OO
+
+      O  O                      O    O
+
+         OOO OO OOO OO OOO OO OOO
+            OO OOO OO OOO OO OOO OO
+            OOO OO OOO OO OOO OO OO
+
+2011
+
+2011
+
+
+      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+      OOOOOOOOOOOOOOOOOOOOOOOOO
+      OOOOOOOOOO O O O O O O O
+
+                                 OO  OOOOOOOOO  OO
+                               OO    OOOOOO     OO
+                               OO    OOOOOO
+                             OOO     OOOOOO       OO
+                       OOOO          OOOOOO       OOO
+                     OOOO            OOOOOO       OOO
+        OOOOOOO                      OOOOOO       OOOOO
+         OOOOOOO                     OOOOOO
+       OOOOOOO                       OOOOOO         OOOOOOO
+        OOOOOOO                      OOOOOO        OOOOOOO
+      OOOOOOO
+       OOOOOOO                              OO       OOOOOOO
+         OOOOOO                                      OOOOOOO
+                               O
+                                                      OOOOOOO
+                                                       OOOOOO
+                                                     OOOOOO
+
+                                                                       OO
+
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                OO
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+
+2011
+
+
+      OOOOOOOOOOOOOOOOOOOOOO
+      OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+        OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+          OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+             OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOOOOOOOOOOOOO         OO
+      OO      OOOOOOOOOOOO                    OO
+      OO                                      OO
+      OO                                      OO
+      OO                                      OO
+      OO                                      OO
+      OO                                      OO
+      OO                                      OO
+      OO                                      OO
+      OOOOO                            OOOOO
+      OOOOO                            OOOOO
+      OOOOO                            OOOOO
+      OOOOO                            OOOOO
+                                       OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO                           OOOO
+        OOOO
+
+2011
+
+
+      4 8 12  OOOOOOOOO
+      36 9    OOOOOOOOO
+              OOOOOOOOO
+              OOOOOOOOO
+
+      4 8 12  OOOOOOOOO
+      36 9    OOOOOOOOO
+              OOOOOOOOO
+              OOOOOOOOO
+
+      4 8 12  OOOOOOOOO
+      36 9    OOOOOOOOO
+              OOOOOOOOO
+              OOOOOOOOO
+
+      4 8 12  OOOOOOOOO
+      36 9    OOOOOOOOO
+              OOOOOOOOO
+              OOOOOOOOO
+
+      4 8 12  OOOOOOOOO
+      36 9    OOOOOOOOO
+              OOOOOOOOO
+              OOOOOOOOO
+
+2011
+
+
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+                                                             OOOOOOO
+
+2011

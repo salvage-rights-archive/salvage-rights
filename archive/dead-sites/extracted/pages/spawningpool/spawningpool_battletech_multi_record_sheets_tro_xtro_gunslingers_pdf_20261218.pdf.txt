@@ -1,0 +1,1469 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Gunslingers.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_gunslingers_pdf_20261218.pdf
+TITLE: XTRO Gunslingers.pdf
+
+INTRODUCTION
+
+                                                           TO: Paladin Janella Lakewood
+                                                           FROM: Ghost Knight XX
+                                                           Date: 1 January 3146
+
+                                                                              Open any technical digest printed in the last forty years and you'll see one recurring theme. Somewhere in the introductory text or the pr�cis descriptions
+                                                                       or combat performance reports you'll see the phrase "Star League-era technology" used to describe an advanced component or weapon system. The original
+                                                                       Star League was an unprecedented technological developer, with uncounted scientific breakthroughs in all aspects of society, but in the aftermath of the
+                                                                       Succession Wars the only real interest the Great Houses had was in military technology--and even in that specific focus, the Star League did not disappoint.
+
+                                                                              Advanced materials and weaponry were rediscovered shortly before the return of Kerensky's Clans and rushed into frantic production. Once the
+                                                                       invasion was halted and the Inner Sphere discovered that the Clans had progressed technologically beyond even the high water mark of the Star League their
+                                                                       scientists threw extraordinary efforts into designing and manufacturing evermore advanced and devastating weaponry. Some of these advances were honest
+                                                                       breakthrough of original thought, but the majority was distilled from the raw materials provided by the Star League centuries ago. Technicians and engineers
+                                                                       pored through the Helm memory core and any old references they could located, rebuilding long-forgotten prototypes and retesting failed experiments.
+
+                                                                              Much of that research has been gathered here, combined from the fragmentary records of all four remaining Successor States and those archives that
+                                                                       survived the Word of Blake's occupation of Terra. Stefan Amaris the Usurper captured Terra and its collaborationist population intact, and used the knowledge
+                                                                       and manufactories available there to try and create the ultimate weaponry to hold back General Kerensky's onslaught. Many prototypes were designed, far
+                                                                       more than ever reached initial production, as both sides jockeyed for an edge against the other. We have endeavored to draw a sampling of these systems both
+                                                                       as a tribute to the ingenuity of those engineers and scientists and as a tool to developing newer systems of our own. The Republic of the Sphere represents
+                                                                       the best of the Inner Sphere, but the Clans are still out there. The Capellan Confederation still covets its former worlds. Conflict, although greatly lessened, is
+                                                                       still present, and if the RAF is to protect the Republic worlds it must have the best weaponry available.
+
+                                                                              And so we offer this treatise, a digest of several of the prototypical and unique craft of the Star League, in the hopes that the information may lead to the
+                                                                       development of a new and more powerful tool to safeguard the Republic. None of these vehicles made it beyond prototype stage, although several of them saw
+                                                                       actual combat in the last minutes of Amaris'control of Terra. Several of them had large prototype groups--the long-range recon patrol variant of the Beagle, for
+                                                                       instance, ran to fifty-seven chasses before the SLDF decided to pass on the design. Most of them used equipment that never made it to standard production in
+                                                                       the SLDF, although all the technologies have survived to the present era. In one instance, the Rifleman III, its actual construction was only conjecture before the
+                                                                       reclamation of old ruins after the Word of Blake's defeat. Its wreckage was discovered beneath a collapsed skyscraper in Buenos Aires, and Republic technicians
+                                                                       and archeologists have been studying it and combing the archives for technical data.
+
+                                                                              Advancement in military technology, as with any other technology, has always been trial-and-error. We hope to assuage some of the errors to come, but
+                                                                       showcasing the errors of the past.
+
+                                                                              --Introduction to The Old School: Prototype Weaponry of the First Star League by Doctor Harrison Beech, Geneva Press, 3084.
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                              The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Gunslingers provide players with a sampling of the various custom
+                                                                       designs that have existed during the last days of the First Star League. The designs featured in this book reflect limited-run prototypes and "one-offs" that have
+                                                                       yet to reach full factory production--and most likely never will.
+
+                                                                              The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction can be found
+                                                                       in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical Operations. Thus, none
+                                                                       of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged. Furthermore, the extreme rarity of
+                                                                       these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the capture or destruction of any one of these
+                                                                       prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+1
+
+
+   INTRODUCTION
+
+   CREDITS                                                                                                                                     Factchecking/Playtesting: Joel Bancroft-Connors, Johannes
+                                                                                                                                         Heidler, Luke Robertson, Patrick Wynne.
+         Project Development
+                Herbert A. Beas II                                                                                                             Special Thanks: Special thanks for this project series go out
+                Development Assistance                                                                                                   to Randall Bills (for conceiving it), Jason Schmetzer (for having the
+                       Randall N. Bills                                                                                                  second book basically ready to go and being incredibly patient that it
+                       Jason Schmetzer                                                                                                   took us over two years to get this one out the door), Brent Evans (for
+                                                                                                                                         the art mods), and Ben Rome, Joel Bancroft-Connors, and Paul Sjardijn
+         BattleTech Line Developer                                                                                                       (for their varying degrees of support).
+                Herbert A. Beas II
+                Assistant Line Developer
+                        Ben H. Rome
+
+         Primary Writing
+                Jason Schmetzer
+                Writing Assistance
+                       Herbert A. Beas II
+
+         Production Staff
+                Cover Design and Layout
+                       Ray Arrastia
+                Original Illustrations
+                       Chris Daranouvong
+                       Matt Plog
+
+                                                                                         �2014 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Gunslingers, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks of
+                                                                                         The Topps Company, Inc., in the United States
+                                                                                         and/or other countries. Catalyst Game Labs and  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         the Catalyst Game Labs logo are trademarks of
+                                                                                         InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT013
+
+2
+
+
+   MON-66GX Mongoose Gunslinger
+
+Field Testing Summation: Customized MON-66 Concept                     Type: Mongoose Gunslinger
+Producer/Site: Diplan 'Mechyards/Ozawa                                 Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Georges Fordham                                Tonnage: 25 tons
+Project Start Date: 2 April 2766
+Non-Production Equipment Analysis:                                     Equipment                  Endo Steel                  Mass
+                                                                       Internal Structure:          200 XL                     1.5
+      Null-Signature System                                            Engine:                         8                       4.5
+      Chameleon Light Polarization Shield                                                              12
+                                                                             Walking MP:               0                        0
+Overview                                                                     Running MP:            10 [20]                     2
+      Although long prized among front line forces for its role as           Jumping MP:                                        3
+                                                                       Heat Sinks:                     89                       6
+a scout, the Mongoose was also a popular choice for light 'Mech-       Gyro:                       Internal          Armor
+graduates of the Star League's Gunslinger program on Mars. Fast,       Cockpit:                    Structure         Value
+well-armed, and familiar, the Mongoose remained preeminent until       Armor Factor:                                    9
+its near-extinction during the Succession Wars, with few variants                                      3               12
+made to its basic design. When researching the model for possible            Head                      8                4
+upgrades in the 3050s, ComStar discovered the technical specs for            Center Torso                              10
+a dueling prototype that Diplan 'Mechyards offered to the SLDF's             Center Torso (rear)       6                2
+elite Gunslingers.                                                           R/L Torso                                  8
+                                                                             R/L Torso (rear)          4               12
+      For a duelist the Mongoose was overburdened by its scouting            R/L Arm                   6
+equipment; the ronin never attacked from ambush, and their                   R/L Leg
+duels nearly always took place in well-regulated areas, with little
+opportunity for deceit. In order to make the Mongoose a more           Weapons and Ammo           Location  Critical  Tonnage
+deadly fighter, Diplan stripped out the electronics and increased      2 Medium Lasers                RA       2           2
+the weaponry. Four medium lasers--two in each arm--provided            SRM 6                          RT       2           3
+adequate fields of fire and a very respectable barrage capability      Ammo (SRM) 15                  RT       1           1
+against the other lightweight opponents Mongoose Gunslingers           2 Medium Lasers                LA       2           2
+could expect to face. For added power, a six-tube short-range
+missile battery was installed in the chest, providing an excellent     Notes: The Null Signature System occupies 1 slot in every location
+"surprise" against opponents who would not expect a scout 'Mech              except the HD; The Chameleon LPS occupies 1 slot in every
+to have such formidable armament.                                            location except the HD and CT; Features the following Design
+                                                                             Quirks: Easy to Pilot, Obsolete/2767
+      Increased armor protection helped provide for better
+resilience, but the real defensive power lay in what the Diplan
+engineers replaced the scout electronics with. Including the Null-
+Signature anti-infrared system and the visual-masking Chameleon
+Light Polarization Shield, the Mongoose Gunslinger would have
+been the only light 'Mech of its day to mimic the capabilities of
+the infamous Exterminator BattleMech. The intended tactic--
+especially against long-range 'Mechs--was to use this ability to foil
+enemy sensors long enough for the Mongoose to close in, where its
+superior short-range firepower and maneuverability would make
+it possible for the warrior to maintain contact until their opponent
+was defeated.
+
+      A single Mongoose Gunslinger was created as a demonstrator,
+but the SLDF command never approved the project, citing the
+'Mech's expense and concerns that MechWarriors trained on
+standard Mongooses would be inclined to use these machines
+"inappropriately."
+
+3
+
+
+WVN-5UX Wyvern City
+
+Field Testing Summation: Customized WVN-5N Refit                      Type: Wyvern City
+Producer/Site: Maltex Corporation/Errai                               Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Thacksin Satispavta                           Tonnage: 45 tons
+Project Start Date: 14 May 2685
+Non-Production Equipment Analysis:                                    Equipment             Endo Steel                     Mass
+                                                                      Internal Structure:       180                         2.5
+      Supercharger                                                    Engine:                    4                           7
+      Command Console                                                                          6 (8)
+      Vehicular Grenade Launchers                                           Walking MP:          4                           0
+                                                                            Running MP:                                      2
+Overview                                                                    Jumping MP:       10 [20]                        3
+      The Wyvern earned a valiant reputation as an urban combatant,   Heat Sinks:                                           9.5
+                                                                      Gyro:                     152
+but this combat style meant that many unit commanders were            Cockpit:
+forced deeper into battle when they should have been directing        Armor Factor:
+their troops. A number of Wyvern battalions were decapitated when
+the commander was accidentally killed in close-quarters action, and   Head                  Internal                Armor
+so in 2685 Maltex Corporation offered for trials a prototype Wyvern   Center Torso          Structure               Value
+City command BattleMech to be used in Wyvern battalions.              Center Torso (rear)
+                                                                      R/L Torso                 3                      9
+      The heart of the Wyvern City is the cockpit command             R/L Torso (rear)         14                     20
+console that allows the battalion commander to direct his troops      R/L Arm                                          7
+while a MechWarrior fights the machine. In trials the efficiency      R/L Leg                  11                     16
+of the battalion increased by more than thirty percent when                                                            6
+commanded by an officer in a Wyvern City. Attempts to place                                     7                     14
+company commanders in the same vehicle in simulators had the                                   11                     22
+opposite effect--leading some Star League Defense Force analysts
+to conclude that the more direct command style employed by            Weapons and Ammo      Location   Critical     Tonnage
+frontline officers requires them to be engaged in active combat.      ER Large Laser            RA        2              5
+                                                                      Command Console           H         1              3
+      The weaponry of the Wyvern City was modified as well, to        SRM 6                     RT        2              3
+supplement the likely outlier role of the command 'Mech. The          Ammo (SRM) 15             RT        1              1
+long-range missile launcher was replaced by a second six-tube         Veh Grenade Launcher      RT        1             .5
+short-range missile system for closer bombardment strength.           CASE                      RT        1             .5
+The large laser was upgraded to an extended-range model to            Supercharger              CT        1              1
+keep the command 'Mech dangerous at longer ranges, and two            SRM 6                     LT        2              3
+torso-mounted grenade launchers provide a defense against the         Ammo (SRM) 15             LT        1              1
+ambush-style swarming attacks that cost many Wyvern battalion         Veh Grenade Launcher      LT        1             .5
+commanders their lives in the Concordat.                              CASE                      LT        1             .5
+                                                                      Jump Jet                  RT        1             .5
+      To further protect the commander, Maltex increased the          Jump Jet                  LT        1             .5
+Wyvern's armor protection and added a high-powered supercharger       Jump Jet                  RL        1             .5
+to help the Wyvern City escape dangerous situations. During the       Jump Jet                  LL        1             .5
+trials, however, aggressive SLDF officers used the supercharger
+to keep pace with their troops and to reach crisis points more        Notes: Features the following Design Quirks: Command
+quickly. This aggressiveness was one of the factors that led the            BattleMech, Distracting, Obsolete/2687
+SLDF procurement officers to pass on the design.
+
+      The command vehicle was noticeably different in appearance,
+and when the SLDF added their own evaluation scenarios to
+Maltex's, this difference allowed the Wyvern City to be picked out
+from the surrounding Wyverns much more quickly. While it was
+true that the battalion's performance improved while the CO was
+active, once the Wyvern City was removed, this efficiency collapsed.
+The SLDF decided the answer was in better training for standard
+Wyvern officers and declined Maltex's upgrade. The initial four
+prototypes were scrapped in 2687.
+
+    4
+
+
+   SCR-1X-LAM Screamer LAM
+
+Field Testing Summation: Original Land-Air 'Mech Prototype Chassis    Type: Screamer LAM
+Producer/Site: Martinson Armaments                                    Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Hideki Fujiwara                               Tonnage: 55 tons
+Project Start Date: 12 January 2774
+Non-Production Equipment Analysis:                                    Equipment                                       Mass
+                                                                                                                       5.5
+      Land-Air 'Mech                                                  Internal Structure:                               6
+                                                                                                                      15.5
+Overview                                                              LAM Conversion Equipment:
+      During the years of Kerensky's campaign to liberate the
+                                                                      Engine:                    275
+Terran Hegemony, Amaris the Usurper used every means he
+could gather to resist General Kerensky's advance. The foundries      Walking MP:                5
+of the Hegemony poured equipment and resources into Amaris'
+war machines; its people were conscripted to provide labor for        Running MP:                8
+massive fortifications; and its scientists and engineers were bent
+to the task of designing super weapons to slaughter the SLDF when     Jumping MP:                4
+they landed on worlds Amaris considered his.
+                                                                      AirMech Cruise MP:         12
+      The Land-Air 'Mech was a Star League project with great
+potential but very poor application, and the most experienced         AirMech Flank MP:          18
+engineers were trapped in the Hegemony when Amaris and his
+collaborators took over. By the midpoint of Kerensky's assault        Heat Sinks:                 10 [20]                      0
+those engineers were coerced, threatened, and forced to begin         Gyro:                                                    3
+design work on a LAM for Amaris' forces, and although the project     Cockpit:                      144                        3
+never reached any further than a single prototype the design          Armor Factor:              Internal                      9
+specifications remain.                                                                           Structure          Armor
+                                                                            Head                                    Value
+      Built on the heaviest LAM chassis available the Screamer,             Center Torso             3                 9
+as it was designated, was intended as a quick-strike vehicle to             Center Torso (rear)     18                21
+harass advancing forces and keep them off-balance while line                R/L Torso                                  6
+forces moved to cut them off. Its main defense was speed--as an             R/L Torso (rear)        13                18
+AirMech or aerospace fighter--and cover, as a BattleMech. With              R/L Arm                                    5
+ground movement profiles similar to other BattleMechs of its                R/L Leg                  8                14
+weight class it would tend to blend in. A single extended-range                                     13                17
+PPC provided powerful and inexhaustible long-range firepower;
+two internal bomb bays were included for use as an aerospace          Weapons and Ammo           Location   Critical  Tonnage
+fighter, and when combined with the strafing power of the PPC         ER PPC                         RA        3           7
+gave the Screamer impressive teeth.                                   2 Bomb Bays                    RT        2           2
+                                                                      2 Bomb Bays                    LT        2           2
+      The design team created an entire presentation on the           Jump Jet                       RT        1          .5
+Screamer's intended use, and given their background in Star           Jump Jet                       LT        1          .5
+League strategy and tactics the presentation was quite useful, but    Jump Jet                       RL        1          .5
+Amaris' planners discarded their plans almost immediately and         Jump Jet                       LL        1          .5
+began simulations using the Screamer not as a harassment unit
+but as a line-of-battle combatant. In that role, the Screamer failed  Notes: Features the following Design Quirks: Prototype, Jettison-
+miserably, and Amaris procurement officers quickly sent the design          Capable Weapon/ER PPC, Obsolete/2778
+team back to the table. One team member did manage to escape
+the design facility and smuggle the plans to the SLDF, but the Star
+League Army lacked the production facilities to put the Screamer
+into production.
+
+      The sole prototype was destroyed in the initial attacks
+on Terra, when its pilot crashed during conversion resisting the
+invasion of Europe.
+
+5
+
+
+EXT-4DX Exterminator Caine
+
+Field Testing Summation: Customized EXT-4D Refit                              Type: Exterminator Caine
+Producer/Site: Briden BattleMechs Unlimited, Errai                            Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Jennifer Dartmouth                                    Tonnage: 65 tons
+Project Start Date: 12 October 2574
+Non-Production Equipment Analysis:                                            Equipment                   325 XL                     Mass
+                                                                              Internal Structure:            5                        6.5
+      Supercharger                                                            Engine:                                                  12
+      Laser Insulators                                                                                     8 (13)
+                                                                                    Walking MP:              5                         0
+Overview                                                                            Running MP:                                        4
+      Although history records the Gunslingers of the Star League                   Jumping MP:           10 [20]                      3
+                                                                              Heat Sinks:                                            13.5
+Defense Force as the elite warriors of the Star League facing the             Gyro:                         211             Armor
+ronin of the Draconis Combine in duels, not all duelists were                 Cockpit:                   Internal           Value
+graduates of the Gunslinger program. Lieutenant Caine Barclay                 Armor Factor:              Structure             9
+was the designated duelist for the short-lived Forty-First Assault                                                            32
+Battalion, a special attack unit that mixed several classes of                      Head                     3                10
+BattleMech in its companies. His Exterminator was a special test-                   Center Torso            21                24
+bed model refitted by Briden BattleMechs technicians for dueling.                   Center Torso (rear)                        6
+                                                                                    R/L Torso               15                20
+      Although the Exterminator was already a popular BattleMech                    R/L Torso (rear)                          30
+amongst the Gunslingers, both for the name and for its mixed of                     R/L Arm                 10
+speed and offense, Caine directed a number of changes. Because                      R/L Leg                 15
+most duels took place in known environments and with little cover,
+he had the engine replaced with a smaller model that dropped the              Weapons and Ammo           Location   Critical  Tonnage
+Exterminator's total speed. Instead of the usual speed and jump               3 Medium Pulse Lasers          RA        3           6
+jets Briden added both a supercharger and myomer acceleration                 3 Laser Insulators             RA        3         1.5
+signal circuitry, which gave Caine's 'Mech incredible burst speed.            Anti-Missile System            H         1          .5
+In ground tests the enhanced Exterminator, despite the smaller                Ammo (AMS) 12                  RT        1           1
+engine, outran a Locust.                                                      Supercharger                   CT        1         1.5
+                                                                              MASC                           LT        3           3
+      The standard Exterminator's medium lasers were replaced with            3 Medium Pulse Lasers          LA        3           6
+a battery of six medium pulse lasers, which offered greater damage            3 Laser Insulators             LA        3         1.5
+and accuracy at the expense of range. With the supercharger and               Jump Jets                      RT        2           2
+MASC, Caine wasn't greatly concerned with closing the range.                  Jump Jet                       CT        1           1
+An anti-missile system protects the Exterminator while it closes,             Jump Jets                      LT        2           2
+and experimental laser insulators help keep the medium pulse
+lasers' heat under control. By alternating the insulators' usage with         Notes: Features the following Design Quirks: Distracting, Extended
+cooling periods, Caine could actually maintain a higher rate of fire                Torso Twist, Obsolete/2577
+without losing efficiency.
+
+      In combat, Caine's Exterminator proved very effective. The
+ronin expected a faster Exterminator blinking in and out of focus
+beneath its Null-Signature System, with long-range missiles and
+regular medium lasers. Caine's leisurely approach (to their eyes),
+taunting them with his null-sig turned off, often prompted them
+to action--action Caine would viciously exploit with his burst
+of speed and accurate fire. The insulators often meant more
+sustained barrages than the ronin could handle. In a quick string of
+victories Caine gathered a record of ten wins and no losses. His CO
+recommended him for the Gunslinger program--Caine refused.
+
+      In his last duel, Caine's opponent was ready--and his
+Exterminator failed him. In the first exchange of fire in the duel, three of
+his insulators failed and exploded, and the ronin's short-range missile
+barrages quickly depleted his anti-missile system. Three minutes later,
+Caine Barclay was dead and his Exterminator destroyed.
+
+    6
+
+
+   THG-11ECX Thug Jose
+
+Field Testing Summation: Custom THG-11E Refit                            Type: Thug Jose
+Producer/Site: Maltex Corporation/Errai                                  Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Abner Delacroix                                  Tonnage: 80 tons
+Project Start Date: 29 December 2772
+Non-Production Equipment Analysis:                                       Equipment                   320 XL                     Mass
+                                                                         Internal Structure:            4                         8
+      Null-Signature System                                              Engine:                        6
+      Command Console                                                                                   4                       11.5
+                                                                               Walking MP:
+Overview                                                                       Running MP:           14 [28]                      4
+      Jose Magellan was a mercenary who served with Amaris'                    Jumping MP:                                        4
+                                                                         Heat Sinks:                   232                        3
+forces during General Kerensky's war against Amaris. He was a            Gyro:                      Internal                    14.5
+particularly sadistic man who enjoyed ambushes and attacking             Cockpit:                   Structure          Armor
+already-damaged opponents, and as the war against Kerensky               Armor Factor:                                 Value
+heated up his talents brought him higher and higher retainers from                                      3                 9
+Amaris' generals. In fact, one contract he served on Errai brought             Head                    25                35
+him a refit for his Thug that made it an even more deadly tool for his         Center Torso                              10
+chosen ministrations. In fact, his handlers were so impressed with             Center Torso (rear)     17                25
+the machine that they consulted on the modifications and signed                R/L Torso                                  8
+Magellan to a long-term contract.                                              R/L Torso (rear)        13                25
+                                                                               R/L Arm                 17                31
+      The signature PPCs were removed and replaced with                        R/L Leg
+extended-range large lasers, while an extralight fusion engine freed
+up enough mass to add three more short-range missile launchers.          Weapons and Ammo           Location   Critical  Tonnage
+Thus, his Thug could launch up to thirty SRMs at a time. Excellent       ER Large Laser                 RA        2           5
+armor protection and enough double heat sinks to fire most of            Command Console                H         1           3
+his weapons at once made the Thug Jose a potent ambusher, but            3 SRM 6                        RT        6           9
+Maltex was not finished.                                                 Ammo (SRM) 15                  RT        1           1
+                                                                         2 SRM 6                        LT        4           6
+      A captured null-signature system was installed to help make        Ammo (SRM) 30                  LT        2           2
+the hidden Thug stealthier. Carefully emplaced inside a building         ER Large Laser                 LA        2           5
+or forest, the Thug was all but undetectable to enemy sensors.           Jump Jet                       RT        1           1
+Because Magellan's sense of the most opportune time to launch            Jump Jet                       LT        1           1
+an ambush exceeded even the most successful Rim Worlds officer,          Jump Jet                       RL        1           1
+a command console was installed that allowed the officer riding          Jump Jet                       LL        1           1
+with Magellan to signal the general ambush at the precise moment
+Magellan launched his. To aid in Magellan's combat, four jump jets       Notes: The Null Signature System occupies 1 slot in every location
+were added to give the Thug greater mobility.                                  except the Head; Features the following Design Quirks: Bad
+                                                                               Reputation, Non-Standard Parts, Obsolete/2776
+      Jose Magellan's Thug was given a baptism of fire during the
+Star League assault on New Earth, where Magellan was placed
+with an Amaris battalion defending the city of Golf against an
+SLDF combat team. Magellan's Thug launched the initial defensive
+ambush from inside the hollowed-out shell of a hospital, crushing a
+pair of Wyverns in his initial rush. Once the battle was joined he used
+his jump jets and null-signature system to launch supplemental
+tactical ambushes again and again on unsuspecting SLDF units.
+The Amaris officer in the cockpit with him got increasingly off-
+balance as the Amaris forces were destroyed--examination after
+Magellan's Thug was finally brought down showed the man dead
+of a single pistol shot to the head. Magellan was later executed,
+and his Thug sold for scrap.
+
+7
+
+
+   RF2-A Rifleman III
+
+Field Testing Summation: Prototype RFL Assault Chassis                  Type: Rifleman III
+Producer/Site: Krupp Armaments                                          Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Unknown                                         Tonnage: 90 tons
+Project Start Date: 1 January 2776
+Non-Production Equipment Analysis:                                      Equipment                   180 XL                     Mass
+                                                                        Internal Structure:            2                         9
+      Null-Signature System                                             Engine:                        3                        3.5
+                                                                                                       0
+Overview                                                                      Walking MP:             10                         0
+      There have always been apocryphal stories about super-                  Running MP:                                        2
+                                                                              Jumping MP:             168                        3
+'Mechs since the day the first Mackie stepped on that tank. One         Heat Sinks:                Internal                    10.5
+of those stories was attributed to the fall of Terra when General       Gyro:                      Structure          Armor
+Kerensky defeated Stefan Amaris the Usurper, of a 'Mech-killing         Cockpit:                                      Value
+Rifleman that defeated nearly a whole company of Star League            Armor Factor:                  3                 9
+Defense Force 'Mechs in Geneva. This story has long been the                                          29                31
+staple of barroom talk across the Inner Sphere, but archeologists in          Head                                       8
+Geneva recently unearthed a former battle site and the entombed               Center Torso            19                20
+wreckage of a 'Mech fitting the description.                                  Center Torso (rear)                        6
+                                                                              R/L Torso               15                16
+      At ninety tons, the Rifleman III was the heaviest Rifleman-style        R/L Torso (rear)        19                18
+BattleMech on record, and it was clearly nothing else. The relic's            R/L Arm
+right arm was intact, with enough common parts to classic RFL                 R/L Leg
+molds making identification easy. Once the cockpit was opened
+and the ROMs recovered, scientists were able to recreate the            Weapons and Ammo           Location   Critical  Tonnage
+'Mech's history. It was designed at Krupp Armament Works as a           Gauss Rifle                    RA        7          15
+companion to Amaris' other "doomsday" 'Mechs like the Screamer.         Ammo (Gauss) 8                 RA        1           1
+Only the recovered prototype was finished in time for the invasion,     Gauss Rifle                    RT        7          15
+and--according to its ROMs--it did destroy more than nine SLDF          Gauss Rifle                    LT        7          15
+BattleMechs before succumbing to damage (thanks in part to at           Gauss Rifle                    LA        7          15
+least one supporting ammo support unit).                                Ammo (Gauss) 8                 LA        1           1
+
+      Designed to strike from ambush, the Rifleman III used a           Notes: The Null Signature System occupies 1 slot in every
+null-signature system to remain shielded inside cover, usually a              location except the head; Features the following Design
+building. It used an extralight engine but was just as slow as an             Quirks: Prototype, Fast Reload, Multi-Trac, Searchlight (CT),
+UrbanMech. It was a very unarmored machine, as are most all                   Obsolete/2778
+Rifleman-style machines. It used only the most basic of heat sinks,
+but it didn't need any more. The 'Mech wasn't designed to do more
+than carry its weapons into battle: four Gauss rifles.
+
+      Although the Rifleman III carried an insufficient supply of
+both armor and ammunition it was perfectly designed for its role--
+which was to burst from concealment and demolish the nearest
+enemies with incredible physical and psychological firepower.
+From the recovered ROMs it appears the pilot ambushed a patrol,
+decapitating the leader and then blasted the next 'Mechs to slag
+before succumbing to damage.
+
+      The archaeologists who recovered the wreckage have passed
+the ROMs on to Devlin Stone's bureaucracy, but no information has
+come forth about possible exploitation. None of the extant Star
+League records have mention of the Rifleman III, but Krupp has
+denied us access to their internal archives.
+
+8
+
+
+   Beagle LRRP
+
+Field Testing Summation: Experimental Beagle Variant                    Type: Beagle LRRP
+Producer/Site: Numall Armored Vehicles                                  Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Mahmoud ibn-Khabar                              Movement Type: Hover
+Project Start Date: 23 November 2723                                    Tonnage: 15 tons
+Non-Production Equipment Analysis:
+                                                                        Equipment                95                   Mass
+      Flotation Hull                                                    Internal Structure:    Fusion                  1.5
+      Mine Dispensers                                                   Engine:                                        4.5
+      Supercharger                                                                                9
+                                                                              Type:            11 (18)                  0
+Overview                                                                      Cruising MP:                              1
+      The Star League's Beagle scout tank was designed as little              Flank MP:          10                    1.5
+                                                                        Heat Sinks:                                    2.5
+more than a high-speed platform to carry the Beagle Active Probe        Control Equipment:       44
+into combat, and in this role the platoons of Beagle sent forward       Lift Equipment:        Armor
+excelled. Many SLDF commanders quickly became dependent on              Armor Factor (Ferro):  Value
+their Beagle crews, though, and began forcing them into more
+traditional recon roles that the tank was ill-suited for. After a crew        Front              14
+was lost in the Periphery trying to locate a bandit group in the              R/L Side         11/11
+wilds where orbital observation wasn't an option, Numall offered              Rear
+a prototype variant for consideration to the SLDF.                                                8
+
+      Designed to operate individually, the long-range                  Weapons and Ammo       Location               Tonnage
+reconnaissance patrol version of the Beagle retained the Beagle         Flamer                   Front                     1
+Active Probe but little else. The Numall design team rebuilt the        2 Mine Dispensers         Rear                     1
+vehicle so the hull was buoyant, so that long runs could be made        Beagle Active Probe      Body                    1.5
+over water without the worry of crew rest. The laser weaponry           Supercharger             Body                     .5
+originally built in was removed and a flamer placed in the nose as
+a strictly defensive weapon--a half-kilometer long firebreak is far     Notes: Uses Flotation Hull Chassis Modification; Features the
+more intimidating to an enemy than a medium laser. To discourage              following Design Quirks: Improved Communications,
+pursuit the Beagle LRRP carried two mine dispensers, allowing it to           Obsolete/2767
+lay its own minefield to discourage ground-bound pursuit. Once
+it has laid its defenses an integral supercharger allows it to escape
+very quickly.
+
+      The SLDF approved a trial group of twelve vehicles, and these
+twelve were broken into four groups and sent to the Periphery
+for operational testing. Only one group encountered any actual
+combat, against Taurian separatists in the Concordat. The four
+vehicles broke apart and scouted much of Brisbane's southern
+continent, using their flotation hulls to cross the straits between
+islands. One of the vehicles located the separatist base and used
+its mines to deny them access to their vehicle hangars. Although
+the separatists' airborne assets eventually coursed and sunk the
+Beagle while it was trying to escape, the SLDF detachment was
+able to capture the criminals and maintain the peace.
+
+      Despite this success the SLDF procurement team deemed
+the new Beagle unviable and passed on the contract, and the
+remaining eleven test vehicles were eventually destroyed during
+the defense of New Earth against Amaris' coup.
+
+9
+
+
+    Cyrano Fury
+
+Field Testing Summation: Advanced Cyrano Refit                            Type: Cyrano Fury
+Producer/Site: Paulina Weapons                                            Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Heather Gainsborough                              Movement Type: VTOL
+Project Start Date: 12 March 2754                                         Tonnage: 30 tons
+Non-Production Equipment Analysis:
+                                                                          Equipment               160                   Mass
+      VTOL Chin Turret                                                    Internal Structure:    Fusion                   3
+                                                                          Engine:                                         6
+Overview                                                                                           10
+      The Fury Teams of the SLDF special operations command                     Type:              15                     0
+                                                                                Cruising MP:       10                    4.5
+were the elite infantrymen of the Defense Force, capable of nearly              Flank MP:                                 3
+any mission with easily equal the reputation of today's DEST troops       Heat Sinks:              35                     .5
+or Rabid Foxes. They commanded the most secret missions and               Control Equipment:     Armor                    2
+used the most advanced technology possible, including the very            Lift Equipment:        Value
+first instances of powered combat armor, the Nighthawk suit. In           Turret Equipment:
+addition, they routinely customized equipment and vehicles to suit        Armor Factor (Ferro):    10
+their own uses, and we've uncovered one such instance.                                             5/5
+                                                                                Front               5
+      The Cyrano VTOL was a hardy craft during its heyday, but                  R/L Side            2
+the Fury Teams took six and rebuilt them to suit their needs for                Rear                7
+rapid battlefield insertion and special operations. The conversion              Rotor
+was such a success that Paulina considered offering the model for               Turret
+general sale, but the Amaris civil war erupted before those plans
+could be brought to fruition.                                             Weapons and Ammo       Location               Tonnage
+                                                                          3 Medium Lasers          Turret                    3
+      Instead of the single large laser, the Fury version carried three   Guardian ECM Suite       Body                    1.5
+medium lasers in a chin turret. Although shorter-ranged, this trio of     Anti-Missile System      Front                    .5
+lasers could actually deliver more overall damage, and the ability        Ammo (AMS) 12            Body                      1
+to fire to the sides or rear while still flying toward their target made  Machine Gun               Rear                    .5
+them invaluable. An anti-missile system mounted in the nose made          Ammo (MG) 100            Body                     .5
+it more likely the Cyrano Fury would be able to penetrate enemy           Infantry                 Body                      4
+defensive nets, and when stealth wasn't an option, a Guardian ECM
+suite provided electronic cover.                                          Notes: Features VTOL Chin Turret Modification; Features the
+                                                                                following Design Quirks: Easy to Pilot, Rumble Seat,
+      With four tons of reconfigurable infantry bay the Cyrano Fury             Obsolete/2787
+could deliver a standard platoon-size force of Fury infantrymen
+or four Nighthawk power armor troopers, all deployable from a
+rear ramp that mounted a machine gun for providing cover while
+unloading. Fury teams--whether three normal squads or a power
+armor squad--practiced exiting the Cyrano quickly and could
+often get off in less than six seconds. The Cyrano Fury would then
+lift and orbit the site, providing cover or distraction fire or moving
+to engage secondary targets.
+
+      All six Cyrano Furies were gathered for the assault on Terra,
+and all six were lost attacking a Reagan space defense system
+control facility in South America during the opening waves of the
+invasion. Because of nearby civilian sites the special-operations
+attempt was made first but when the active defenses destroyed
+the squads in the air a more conventional assault was begun,
+regardless of the casualties. We cannot speculate if any of the Fury
+Teams that departed with General Kerensky during the Exodus
+took the specifications for the Cyrano Fury with them, but none
+have appeared in Clan arsenals or records.
+
+10
+
+
+    Rhino Hagar
+
+Field Testing Summation: Custom Rhino Refit                           Type: Rhino Hagar
+Producer/Site: Leopard Armor/Terra                                    Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Henrietta Hagar                               Movement Type: Tracked
+Project Start Date: 23 July 2765                                      Tonnage: 80 tons
+Non-Production Equipment Analysis:
+                                                                      Equipment             240                     Mass
+      Dual Turret                                                     Internal Structure:  Fusion                     8
+                                                                      Engine:
+Overview                                                                                      3                     17.5
+      Star League Defense Force Sergeant Hagar Henrickson                   Type:             5
+                                                                            Cruising MP:     10                       0
+commanded the Rhino tank called Chuy on New Vandenburg,                     Flank MP:                                 4
+but his real calling was mechanics. He was an inveterate tinkerer     Heat Sinks:           320                       3
+and, after engineering an accident required Chuy's entrance to        Control Equipment:   Armor                     20
+the repair bays, somehow convinced his battalion commander to         Turret Equipment:    Value
+authorize a radical modification to Chuy's frame.                     Armor Factor:
+                                                                                             60
+      Henrickson added a second turret and moved one of the                 Front          50/50
+long-range missile launchers there. The additional mass required            R/L Side
+him to remove the lighter LRM racks entirely but meant that Chuy            Rear             40
+now had two independently-targetable LRM batteries. An anti-                Turret 1         60
+missile system offered frontward defense, and he made sure the              Turret 2         60
+second turret was just as well armored as the rest of the Rhino. For
+close-in defense he added a medium laser to each turret. While not    Weapons and Ammo     Location                 Tonnage
+a lot of firepower, the lasers provided enough cover that enemy       LRM 20               Turret 1                     10
+infantry would be unlikely to rush the tank with satchel charges.     Medium Laser         Turret 1                      1
+                                                                      LRM 20               Turret 2                     10
+      During the certification trials the battalion CO arranged to    Medium Laser         Turret 2                      1
+get his battalion back to strength, Henrickson's crew and Chuy        Anti-Missile System    Front                      .5
+put on quite a show of supporting fire for simulated allies. In one   Ammo (LRM) 24                                      4
+memorable instance, the tank was supporting troops in opposite        Ammo (AMS) 12          Body                        1
+directions at once and using its lasers to keep sappers at bay when                          Body
+Henrickson charged the Rhino forward toward an opposing force
+Zephyr. Although the tanks did not touch, the umpires ruled the       Notes: Features the following Design Quirks: Non-Standard Parts,
+Zephyr destroyed by damage while Chuy kept firing until her                 Trailer Hitch, Obsolete/2769
+ammunition bins were dry.
+
+      Sergeant Henrickson and his Chuy were quickly shuffled up
+the chain far enough to catch the eye of a procurement officer,
+but the rebellion of New Vandenburg and the quick-following
+fall of Terra and the Hegemony meant the project was quickly
+abandoned and Chuy sent back to the line. The tank served with
+distinction but was destroyed in the campaign to conquer the Rim
+Worlds Republic. Hagar Henrickson survived the tank's destruction
+but was injured. He was posted to the small R&D division moving
+with Kerensky's forces, where he continued to tinker.
+
+11
+
+
+    Burke II Superheavy Tank
+
+Field Testing Summation: Experimental Superheavy Prototype            Type: Burke II Superheavy Tank
+Producer/Site: Leopard Armor                                          Technology Base: Inner Sphere (Experimental)
+Supervising Technician: Mathias Gustasson                             Movement Type: Tracked
+Project Start Date: 12 August 2776                                    Tonnage: 140 tons
+Non-Production Equipment Analysis:
+                                                                      Equipment               280                   Mass
+      Super-Heavy Chassis                                             Internal Structure:    Fusion                  28
+                                                                      Engine:                                        24
+Overview                                                                                        2
+      The Burke Heavy Tank was a favorite of any armored formation          Type:               3                     0
+                                                                            Cruising MP:       10                     7
+that had access to them, and Amaris' forces occupying Terra were            Flank MP:                                 6
+no exception. The Rim Worlders became so enamored of them, in         Heat Sinks:             107                     6
+fact, that they directed Leopard Armor--at gunpoint, most likely--    Control Equipment:     Armor
+to design and prototype a super-heavy version that was even more      Turret Equipment:      Value
+fearsome in defense than the standard model.                          Armor Factor (Ferro):
+                                                                                               22
+      As the more conventional Schrek PPC Carrier would later               Front            14/14
+prove on the battlefields of the Succession Wars, three PPCs on             Front R/L Side   14/14
+a single turret are a power not to be ignored. The Burke often              Rear R/L Side
+suffered on the attack, as it lacked the speed to keep up with swift        Rear               11
+advances, but it was always an excellent choice for holding ground.         Turret             18
+Amaris' forces, like no others, had ground to hold: Terra.
+                                                                      Weapons and Ammo       Location               Tonnage
+      At 140 tons, the Burke II outmassed even the aptly-named        4 AC/20s                 Turret                   56
+Behemoth, but the Leopard engineers went to great pains to keep       Ammo (AC) 40             Body                      8
+to the successful aesthetic found in the original Burke. Instead      2 LRM 5                  Front                     4
+of a trio of particle projection cannons, the Burke II's incredible   Ammo (LRM) 24            Body                      1
+turret mounts four class-20 autocannons--double the firepower
+of even the fearsome Demolisher Heavy Tank. Like the original, a      Notes: Features the following Design Quirks: Distracting, Prototype,
+pair of front-mounted long-range missile launchers provide some             Trailer Hitch, Rumble Seat, Obsolete/2787
+deterrent ability, but the Burke II's crews always intended for the
+enemy to close, so they rarely fired the prototype's missiles in
+combat.
+
+      Like the similarly-designed Rifleman III, the Burke II lacked
+adequate armor protection for sustained combat, but its intense
+firepower would have meant sustained combat was unlikely.
+Only two frames had been constructed for trials when the SLDF
+returned to Terra, but both participated in the Amaris defense of
+Europe. According to records, the pair operated on the tarmac of
+a dilapidated airport near Munich, using the port's heavy walls to
+mask their movement and ambush SLDF armor as it came onto the
+tarmac. It wasn't until one of the Burke II's ran out of ammunition
+and an SLDF 'Mech lance arrived that the tanks were overrun.
+The molds and production lines were destroyed when the SLDF
+recaptured Leopard Armor, and no one has attempted to recreate
+the Burke II since then.
+
+12
+
+
+                  SWF-606CA Swift Aaron
+
+
+Field Testing Summation: Custom Swift Airframe Refit                         Type: Swift Aaron
+
+Producer/Site: Caletra Fighters/Terra                                        Technology Base: Inner Sphere (Experimental)
+
+Supervising Technician: Aaron Farragut                                       Tonnage: 25 tons
+
+Project Start Date: 2 May 2756
+
+Non-Production Equipment Analysis:                                           Equipment                                     Mass
+
+Laser Insulators                                                             Engine:             250 XL                    6.5
+
+                                                                               Safe Thrust:            12
+
+Overview                                                                       Maximum Thrust:         18
+
+Although we're inundated with stories of modern mercenaries, units Structural Integrity:               12
+
+like the Gray Death Legion and Wolf's Dragoons or Group W, many people Heat Sinks:                     10                  0
+
+seem to forget that there was a sizable mercenary trade even during the Fuel:                          320                 4
+
+Star League era. The decision to let exiting Star League soldiers purchase Cockpit:                                        3
+
+their equipment led to a proliferation of weaponry that was impossible to Armor Factor (Ferro):        71                  4
+
+stem, and many of those soldiers took their toys and turned a coin with                          Armor
+
+them.                                                                                            Value
+
+Aaron Haversham was a pilot with the Terran Hegemony Armed                     Nose                    22
+
+Forces who mustered out with his Swift in 2755. He took his retirement         Wings             17/17
+
+bonuses, combined with a nest egg he'd been building, and took his fighter     Aft                     15
+
+to Caletra Fighters of Terra for some modifications. Swapping engines freed
+
+enough mass to replace the standard weaponry with three medium pulse
+
+lasers, and black market connections earned him three laser insulators
+
+destined for Chippewas to outfit his craft. Taking the completed craft, he
+
+took ship for the Federated Suns and hung his shingle as a mercenary,
+
+eventually finding employment in the Crucis March with a militia dealing
+
+with bandit problems.
+
+Although three medium pulse lasers are not weaponry really
+
+threatening to massive DropShips, the Aaron's Swift was faster than most
+
+of the outdated fighters the bandits possessed--if they possessed any
+
+fighters at all. The laser insulators brought the pulse lasers' heat under
+
+control well enough that Aaron could keep up a continuous stream of fire
+
+far longer than most other fighters, and he used that to good effect in
+
+ground-support missions when the militia located the bandits' baseworld.
+
+It wasn't until the militia force was returning home that they encountered
+
+the main body of the pirate force doing the same. Aaron's Swift and the
+
+other few militia fighters quickly launched to try and deal what damage
+
+they could.                                                                  Weapons and Ammo Location Tonnage Heat SRV              MRV  LRV                               ERV
+                                                                                                                                      --
+In a ninety-minute engagement, Aaron and the other fighters 3 Med Pulse Lasers                   Nose       6              12    6    --  --                                --
+
+managed to cripple one of the pirate DropShips before being forced to 3 Laser Insulators         Nose       1.5            -3    --       --                                --
+
+withdraw. Aaron's Swift was damaged in the final exchange, holing his        Notes: Features the following Design Quirks: Easy to Pilot, Non-Standard Parts, Obsolete/2760
+cockpit and damaging his escape systems. Turning the Swift around, Aaron
+
+repeatedly strafed the DropShip until his air was nearly gone.
+
+Then he rammed it, destroying both vessels. The militia renamed one
+
+of their DropShips Aaron Haversham in his honor.
+
+13
+
+
+    HCT-213BC Hellcat II Herman
+
+
+Field Testing Summation: Custom Hellcat II Variant
+Producer/Site: Mitchell Vehicles/Graham IV
+Supervising Technician: Herman Boyle
+Project Start Date: 25 March 2774
+Non-Production Equipment Analysis:
+
+      Command Console
+
+Overview                                                                       Type: Hellcat II Herman
+      Major Herman Boyle was one of the officers involved in the defense       Technology Base: Inner Sphere (Advanced)
+                                                                               Tonnage: 50 tons
+of Graham IV from the returning Star League Defense Force, and he and
+his squadron did excellent work in making the approaches to Amaris-            Equipment              250 XL             Mass          Equipment                     80            Mass
+controlled Graham as dangerous to the Star League troops as possible.          Engine:                   7                6.5          Cockpit:                    Armor             3
+Using their modified Hellcat IIs, they cost the SLDF many fighters and                                  11                             Armor Factor (Ferro):       Value            4.5
+significant damage to several DropShips before the Kerensky forces even              Safe Thrust:        7                 0
+touched land.                                                                        Maximum Thrust:    10                11                 Nose                    15
+                                                                               Structural Integrity:                                         Wings                 20/20
+      By stripping the Hellcats nearly to the frame, Major Boyle's squadron    Heat Sinks:             880                                   Aft
+was able to mount a pair of massive space mine dispensers in the fighters'     Fuel:                                                                                 25
+tail. Because the fighters were no longer meant for frontline combat their
+armor was slashed and their weaponry reduced to a pair of nose-mounted
+medium lasers. In order to help them spread mines, the fuel payload for
+each fighter was increased to eleven tons--more than a fifth of the mass
+of the entire fighter.
+
+      In order to aid the squadron in mine operations the fighters were
+also refitted with cockpit command consoles for a navigator to keep more
+accurate track of where they'd already placed their minefields. In also added
+to the mission time for each flight--the navigator was a qualified pilot, so
+it wasn't uncommon for the squadron to go on long ballistic missions and
+switch off pilots, spreading mines far out of orbit along the likely approach
+corridors.
+
+      Boyle's squadron was still spreading mines when the SLDF flotilla
+arrived in-system to begin reducing the Rim Worlds defenses. By operating
+from a DropShip for resupply they were able to keep the SLDF aerospace
+planners from anticipating exactly where all the minefields were, and it
+wasn't long before losses inflicted by mines induced the SLDF to stop
+proceeding in-system and instead focused on destroying the minelayers.
+Despite reinforcements from Graham itself Boyle's squadron was destroyed
+and Boyle himself captured and taken aboard the SLDF flagship for
+interrogation. In an instance of bitter irony, a freak hit from a mine one of
+his fighters had laid breached the interrogation cell where he was being
+held and killed him.
+
+                                                                                                      Weapons and Ammo Location Tonnage Heat SRV              MRV         LRV  ERV
+                                                                                                                                                               --
+                                                                                                      2 Medium Laser     Nose      2   6   5                   --         --   --
+                                                                                                                                                               --
+                                                                                                      Command Console    Nose      3   --  --                             --   --
+
+                                                                                                      2 Space Mine Dispensers Aft  20  --  --                             --   --
+
+                                                                                                      Notes: Features the following Design Quirks: Easy to Maintain, Improved Communications, Obsolete/2776
+
+14
+
+
+    Kimagure Surprise
+
+Field Testing Summation: Modified Kimagure Hull Refit                         KIGAMURE SURPRISE
+Producer/Site: SLDF Naval R&D                                                 Tech: Inner Sphere (Experimental)
+Supervising Technician: Jasper Cochrane                                       Introduced: 2756
+Project Start Date: 2 February 2756                                           Mass: 780,000 tons
+Non-Production Equipment Analysis:                                            Length: 758 meters
+                                                                              Sail Diameter: 980 meters
+      Light Mass Driver                                                       Fuel: 5,100 tons (12,500 points)
+                                                                              Tons/Burn-day: 39.52
+Overview                                                                      Safe Thrust: 5
+      SLS Surprise was a Kimagure-class pursuit cruiser in the Star League    Maximum Thrust: 8
+                                                                              Sail Integrity: 5
+Navy, commissioned in 2756 by Captain Belinda Pace and assigned to the        KF Drive Integrity: 17
+Hegemony home fleet. Based on obscure research, Surprise was taken into       Heat Sinks: 2,500 (5,000)
+one of the orbital shipyards around Titan and blacked out for nine months.    Structural Integrity: 70
+When she emerged, observers noted a large new port forward and the lack
+of broadside armament. She quickly made sail for the Periphery near the       Armor
+Taurian Concordat for trials, with a small observer fleet following.                Fore: 180
+                                                                                    Fore-Sides: 150
+      Once reaching the test range three jumps from the Concordat Surprise          Aft-Sides: 139
+went to general quarters and maneuvered to face a target asteroid. With             Aft: 120
+observers in nearby DropShips and WarShips, Captain Pace ordered the
+main gun powered and fired, and the first mounted firing of a light mass      Cargo                             6 Doors
+driver on a Star League WarShip took place.                                         Bay 1: Fighters (36)        5 Doors
+                                                                                    Bay 2: Cargo (17,493 tons)
+      Similar in theory to the massive naval Gauss rifles popular in SLDF
+shipbuilding pens, the mass driver hurled an even larger mass with            DropShip Capacity: 2                                                       Weapons                Heat     Capital Attack Values (Standard)
+surprising velocity toward a target and destroyed it with pure kinetic        Grav Deck: 2 (65 and 85-meter diameter)                                    Arc (Heat) Type              Short Medium Long Extreme Class
+energy. The damage imparted was even greater than that of the largest         Life Boats: 20                                                             Nose (90 Heat)          48
+naval Gauss cannons and the admirals of the SLDF were greatly impressed.      Escape Pods: 20                                                                                    12   3 (32)  3 (32)  3 (32)  --  Laser
+Of course, aboard Surprise several conclusions had already been reached.      Crew: 50 officers, 155 enlisted/non-rated, 80 gunners, 30 marines, 72 bay   4 ER Large Laser       30   2 (18)    --      --
+                                                                                                                                                          6 Small Pulse Laser                  60      60     -- Point Defense
+      First, the weapon was a massive power drain, and several interior             personnel                                                             1 Light Mass Driver   270    60
+junction boxes has been overtaxed by the sudden draw and blown out.                                                                                                              12                           -- Capital AC
+Surprise's forward and broadside armament were inoperative for several                                                                                         (30 rounds)
+minutes after the mass driver fired. Also, the designers had improperly       Ammunition: 30 rounds of Light Mass Driver ammunition (900 tons), 360      FR/FL (294 Heat)        12     18      18      18    18 Capital PPC
+calculated the recoil generated by accelerating so large a mass so quickly--        rounds of LB 10-X AC ammunition (36 tons), 40 rounds of NAC/10                                    4 (36)  4 (36)    --    -- LB-X AC
+the firing had warped frames for twelve compartments aft of the gun mount           ammunition (8 tons)                                                   2 Medium NPPC         900
+and crewmen as far away as the stern had reported "a disturbing shudder."                                                                                 6 LB 10-X AC          540   2 (18)    --      --    -- Point Defense
+Petty officers quickly reported a number of seals burst and dispatched                                                                                                           12
+damage control teams. According to Surprise's logs, Captain Pace claimed      Notes: Equipped with 1,045 tons of Ferro-carbide armor and a lithium-            (90 rounds)             60      60      60     60 Capital PPC
+"...one more shot like that and we'll be rubble, too."                              fusion battery system                                                 6 Small Pulse Laser   450    18      18      18     18 Capital PPC
+                                                                                                                                                         RBS/LBS (1,456 Heat)    12   2 (18)    --      --    -- Point Defense
+      None of those flaws discouraged SLDF admirals, who immediately                                                                                      4 Heavy NPPC
+ordered a second redesign phase intended to reinforce Surprise's scantlings                                                                               4 Medium NPPC          12    30      30      30     30 Capital PPC
+and power distribution, but historical events quickly got out of hand. When                                                                               6 Small Pulse Laser         4(36)   4 (36)    --    -- LB-X AC
+the Amaris Civil War broke out Surprise was half-disassembled in the Titan                                                                               AR/AL (474 Heat)        60
+yards, and Captain Pace ordered her scuttled rather than surrendered to                                                                                   2 Heavy NPPC           72   2 (18)    --      --    -- Point Defense
+the Amaris navy.                                                                                                                                          6 LB 10-X AC           50
+                                                                                                                                                                                 10    20      20      20
+                                                                                                                                                               (90 rounds)            5 (48)  5 (48)  5 (48)  -- Capital AC
+                                                                                                                                                          6 Small Pulse Laser         5 (45)  5 (45)
+                                                                                                                                                         Aft (192 Heat)               2 (15)            --    --  Laser
+                                                                                                                                                          2 NAC/10 (40 rounds)                  --      --
+                                                                                                                                                          6 ER Large Lasers                                   --  Pulse
+                                                                                                                                                          5 Large Pulse Laser
+                                                                                                                                                          6 Small Pulse Laser                                 -- Point Defense
+
+15
+
+
+
+
+
+
+                                                                                                                      TM
+
+                                                                                                                                      ARMOR DIAGRAM
+
+                                                                                                                                      Left Torso       Head (9)  Right Torso
+                                                                                                                                              (18)               (18)
+
+             LAND-AIR BATTLEMECH RECORD SHEET
+
+  LAM DATA                                                                WARRIOR DATA
+
+Type: SCR-1X-LAM Screamer LAM                                             Name:
+
+Tonnage: 55            Tech Base: Inner Sphere                            BattleMech         Piloting Skill:
+                                       (Experimental)                     Gunnery Skill:     Piloting Skill:
+Movement Points:                                                          Aerospace
+                                                                          Gunnery Skill:
+BattleMech Mode        AirMech Mode             Fighter Mode
+                                                Safe Thrust: 5
+Walking:     5         Cruising: 12             Max Thrust: 8                   Hits Taken 1 2 3 4 5 6
+                                                                          Consciousness# 3 5 7 10 11 Dead
+Running:     8         Flank:               18
+
+Jumping:     4
+
+Weapons & Equipment Inventory (hexes)                                                                                     Left Arm                      Center                     Right Arm
+                                                                                                                              (14)                       Torso                         (14)
+Qty Type               Loc Ht Dmg Min Sht Med Lng Aero                                                                                                    (21)
+                                                                                                                          Left                                                            Right
+1 ER PPC                     RA 15 10 -- 7 14 23 10 (L)                                                                   Leg                           Center                             Leg
+                                          [DE]                                                                            (17)                           Torso                            (17)
+2 Bomb Bay                                                                                                                                             Rear (6)
+2 Bomb Bay                   RT -- [E] -- -- -- -- --
+                             LT -- [E] -- -- -- -- --
+
+Fuel: 80
+
+                                                                                                      A
+
+                                                                          Advanced F                          B
+
+                                                                          Movement
+                                                                          Compass
+BV: 1,144                                                                                                                      Left                                  Right
+                                                                                          E                   C           Torso Rear                             Torso Rear
+
+                                                                                                                               (5)                                    (5)
+
+CRITICAL HIT TABLE                                                                                    D                                                                            Heat
+                                                                                                                                                                                   Scale
+                                                 Head                                                                     INTERNAL STRUCTURE DIAGRAM
+                                                                                                                                                                                   Overflow
+      Left Arm                                  1. Life Support                 Right Arm                                                        Head
+                                                2. Sensors                                                                Left Torso (13)                        Right Torso (13)
+       1. Shoulder                              3. Cockpit                       1. Shoulder
+       2. Upper Arm Actuator                    4. Avionics                      2. Upper Arm Actuator                                                                             30*
+                                                5. Sensors                                                                                                                         29
+1-3 4. Hand Actuator 3. Lower Arm Actuator      6. Life Support           1-3 4. Hand Actuator 3. Lower Arm Actuator                                                               28*
+                                                                                                                                                                                   27
+       5. Roll Again                              Center Torso                   5. ER PPC                                                                                         26*
+       6. Roll Again                                                             6. ER PPC                                                                                         25*
+                                                   1. Fusion Engine                                                                                                                24*
+       1.  Roll Again                              2. Fusion Engine              1.       ER PPC                          Left                      Center            Right        23*
+       2.  Roll Again                                                            2.       Roll Again                      Arm                       Torso              Arm         22*
+           Roll Again                       1-3 4. Gyro 3. Fusion Engine                  Roll Again                       (9)                       (18)                          21
+4-6 4.3.   Roll Again                                                     4-6 4.3.        Roll Again                                                                     (9)       20*
+           Roll Again                              5. Gyro                                Roll Again                            Left                                               19*
+       5.  Roll Again                              6. Gyro                       5.       Roll Again                            Leg                              Right             18*
+       6.                                                                        6.                                             (13)                              Leg              17*
+                                                                                                                                                                 (13)              16
+      Left Torso                                   1.  Gyro                     Right Torso                                                                                        15*
+                                                   2.  Fusion Engine                                                                                                               14*
+       1. Landing Gear                                 Fusion Engine             1. Landing Gear                                                                                   13*
+       2. Avionics                          4-6 4.3.   Fusion Engine             2. Avionics                                                                                       12
+                                                       Landing Gear                                                                                                                11
+1-3 4. Bomb Bay 3. Jump Jet                        5.  Roll Again         1-3 4. Bomb Bay 3. Jump Jet                                                                              10*
+                                                   6.
+       5. Bomb Bay                                                               5. Bomb Bay                                                                                        9
+       6. Roll Again                                                             6. Roll Again                            HEAT DATA                                                 8 *
+                                                                                                                                                                                    7
+                                                      Avionics                                                            Heat                                   Heat Sinks:        6
+                                                  Engine Hits                                                             Level*      Effects                      10 (20)          5 *
+       1.  Roll Again                                                            1.       Roll Again                      30 Shutdown                               Double          4
+       2.  Roll Again                                Gyro Hits                   2.       Roll Again                      28 Ammo Exp. avoid on 8+                                  3
+           Roll Again                            Sensor Hits                              Roll Again                      26 Shutdown, avoid on 10+              (AirMech +3)       2
+4-6 4.3.   Roll Again                           Landing Gear              4-6 4.3.        Roll Again                      25 -5 Movement Points                                     1
+           Roll Again                            Life Support                             Roll Again                                  /Rand. Movement 10+                           0
+       5.  Roll Again                                                            5.       Roll Again                      24 +4 Modifier to Fire
+       6.                                       Structural Integrity             6.                                       23 Ammo Exp. avoid on 6+
+                                                                                                                          22 Shutdown, avoid on 8+
+                                                                                                                          20 -4 Movement Points
+                                                                                                                                      /Rand . Movement 8+
+                                                                                                                          19 Ammo Exp. avoid on 4+
+                                                                                                                          18 Shutdown, avoid on 6+
+ Left Leg                                                                  Right Leg                                      17 +3 Modifier to Fire
+                                                                                                                          15 -3 Movement Points
+1. Hip                                                                    1. Hip                                                      /Rand. Movement 7+
+2. Upper Leg Actuator                                                     2. Upper Leg Actuator                           14 Shutdown, avoid on 4+
+3. Lower Leg Actuator                                                     3. Lower Leg Actuator                           13 +2 Modifier to Fire
+4. Foot Actuator                                                          4. Foot Actuator                                10 -2 Movement Points
+5. Jump Jet                                                               5. Jump Jet                                                 /Rand. Movement 6+
+6. Roll Again                                                             6. Roll Again                                   8 +1 Modifier to Fire
+                                                Damage Transfer                                                           5 -1 Movement Points
+                                                     Diagram                                                                          /Rand. Movement 5+
+
+� 2014 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+
+
+
+
+
+
+TM
+
+       O OO            OO O O
+                   OO O
+             O     O      OO
+                   O
+                O OO O
+       OO O               OO
+
+       O                         O
+
+          O                   O
+
+          O                   O
+
+       O                         O
+
+    O                               O
+
+    O                               O
+
+          OO    O  OO  O  OO
+
+
+TM
+
+             OOOOO
+             OO
+
+              OOOOO
+             OOOOO
+
+       O                 O
+       OO              OO
+                     OOO
+         OO
+
+    O                       O
+
+             O
+             O
+             O
+             O
+             O
+
+
+TM
+
+       O OOO OOOOO OOOO O
+             OOOOO OOOOO O
+             OOO OOOOO OOOO
+             OOOOO OOOOO O
+              OOO
+       O      OOOO O
+       O              OO O
+          O           OOO O
+       O      OOOOOO         O
+          O OOOOOOOOOO O
+       O      OOOOOOOOOO     O
+       OOO OOOOOOOOOO OOO
+       OOO    OOOOOOOOOO    OOO
+         OOO              OOO
+     OO O                 O OO
+       OOO                  OOO
+     OOOO                 OOOO
+     OO                   OO
+     OO                     OO
+     OOO                  OOO
+     OOO                  OOO
+     OO                      OO
+     OO                      OO
+       O      OOOOOOOOOO     O
+     O O OOOOOOOOOO O O
+     OO       OOOOOOOOOO     OO
+          O OOOOOOOOOO O
+     OO       OOOOOOOOOO    OO
+    O  OO     OOOOOOOOOO  OO     O
+
+          OO OO O OO OO O
+          OO OO O OO OO O
+          OO OO OO O OO OO
+
+            O OO OO O OO O
+
+
+TM
+
+          O   O   O              O
+              O   O              O
+      OO     O    O              O
+      OO      O   O            O
+             O   O             O
+         O   O   O             O
+         O    O   O
+         O                          O
+         O     OO O
+         O            OO          OO
+    OO O                          O
+         OO    OOOOO              O
+      O      O OO OO              O
+    O OO     OO O                 O
+      OO                          O
+    O OO                OO   O OO
+      OO                  O    OO
+    O OO
+        OO              O           O
+       OO               O    OO O
+       O
+     O                            OO
+                             OO O
+
+                                  OO
+                             OO O
+
+                                  O
+                             O
+
+
+                                                                                                  TM
+
+                                                                                                                     EXTERNAL STORES/BOMBS
+
+                    AEROSPACE FIGHTER RECORD SHEET
+
+ FIGHTER DATA                                                    ARMOR DIAGRAM
+Type: Swift Aaron
+                                                                            Nose Damage
+Thrust:                        Tonnage: 25                           Threshold (Total Armor)
+
+Safe Thrust:           12      Tech Base: Inner Sphere                            3 (22)                                                          Key:-
+                                                                                                                                                  HE - High Explosive
+Maximum Thrust: 18                       Experimental                                                                                             LG - Laser Guided
+                                                                                                                                                  C - Cluster
+                               Era:      Star League                                                                                              RL - Rocket Launcher
+
+Weapons & Equipment Inventory                                                                                                   Right Wing
+                                                                                                                           Damage Threshold
+Standard Scale                 (1-6) (7-12) (13-20) (21-25)
+                                                                                                                              (Total Armor)
+Qty Type                   Loc Ht SRV MRV LRV ERV                                                                                   2 (17)
+
+3 Laser Insulater [E]      N0-- -- -- --
+
+3 Medium Pulse Laser [P] N 4 6 -- -- --
+
+                                                                                                  Structural
+                                                                                                  Integrity:
+
+                                                                                                       12
+
+                                                                       Left Wing
+                                                                 Damage Threshold
+
+                                                                    (Total Armor)
+                                                                          2 (17)
+
+Fuel: 320 Points
+   BV: 633
+
+                                                                                                                                          Heat
+                                                                                                                                          Scale
+
+                                                                                                                                           Overflow
+
+                                                                                                                                          30*
+
+                                                                                                                                          29
+
+                                                                                                                                          28*
+
+                                                                                                                                          27*
+
+                                                                                                  Aft Damage                              26*
+
+                                                                                                  Threshold                               25*
+
+                                                                                                  (Total Armor)                           24                                   *
+
+                                                                                                  2 (15)                                  23*
+
+CRITICAL DAMAGE                                                  PILOT DATA                       HEAT DATA                               22*
+                                                                                                                                          21*
+Avionics        +1 +2 +5 Engine          2       4  D        Name:                                Heat           Effects     Heat Sinks:  20*
+                                                                                                  Level*                           10     19*
+                                                                                                                                          18*
+                                                             Gunnery Skill:      Piloting Skill:  30 Shutdown                    Single   17*
+                                                                                                                                          16
+FCS             +2 +4 D Gear             +5                                                       28 Ammo Exp. avoid on 8+                15*
+                                                                                                                                          14*
+                                                                 Hits Taken 1 2 3 4 5 6           27 Pilot Damage,                        13*
+                                                             Consciousness # 3 5 7 10 11 Dead                                             12
+Sensors +1 +2 +5 Life Support +2                                                                              avoid on 9+                 11
+                                                                   Modifier +1 +2 +3 +4 +5                                                10*
+                                                                                                  26 Shutdown, avoid on 10+
+                                                                                                                                           9
+                                                                                                  25 Random Movement,                      8 *
+                                                                                                           avoid on 10+                    7
+                                                                                                                                           6
+                                                                                                  24 +4 Modifier to Fire                   5 *
+                                                                                                                                           4
+VELOCITY RECORD                                                                                   23 Ammo Exp. avoid on 6+                 3
+                                                                                                  22 Shutdown, avoid on 8+                 2
+Turn #                 1   2         3       4      5        6      7        8   9   10           21 Pilot Damage, avoid on 6+             1
+Thrust                                                                                            20 Random Movement,                      0
+Velocity
+Effective Velocity                                                                                         avoid on 8+
+Altitude                                                                                          19 Ammo, Exp. avoid on 4+
+
+                                                                                                  18 Shutdown, avoid on 6+
+
+Turn #                 11  12        13      14     15       16     17       18  19  20           17 +3 Modifier to Fire
+Thrust                                                                                            15 Random Movement,
+Velocity
+Effective Velocity                                                                                         avoid on 7+
+Altitude                                                                                          14 Shutdown, avoid on 4+
+
+                                                                                                  13 +2 Modifier to Fire
+                                                                                                  10 Random Movement,
+
+                                                                                                           avoid on 6+
+                                                                                                   8 +1 Modifier to Fire
+                                                                                                   5 Random Movement,
+
+                                                                                                           avoid on 5+
+
+� 2014 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                 TM
+
+                                                                                                                    EXTERNAL STORES/BOMBS
+
+                    AEROSPACE FIGHTER RECORD SHEET
+
+ FIGHTER DATA                                                   ARMOR DIAGRAM
+Type: TYPE
+                                                                           Nose Damage
+Thrust:                     Tonnage: 50                             Threshold (Total Armor)
+
+Safe Thrust:        7       Tech Base: Inner Sphere                              2 (15)                                                          Key:-
+                                                                                                                                                 HE - High Explosive
+Maximum Thrust: 11                    Advanced                                                                                                   LG - Laser Guided
+                                                                                                                                                 C - Cluster
+                            Era:      Star League                                                                                                RL - Rocket Launcher
+
+Weapons & Equipment Inventory                                                                                                  Right Wing
+                                                                                                                          Damage Threshold
+Standard Scale                (1-6) (7-12) (13-20) (21-25)
+                                                                                                                             (Total Armor)
+Qty Type                Loc Ht SRV MRV LRV ERV                                                                                     2 (20)
+
+2 Medium Lasers [DE] N 6 5 -- -- --
+
+1 Command Console [PE] N -- -- -- -- --
+
+2 Space Mine Dispensers A -- -- -- -- --
+
+     [PE]
+
+                                                                                                 Structural
+                                                                                                 Integrity:
+
+                                                                                                       7
+
+                                                                      Left Wing
+                                                                Damage Threshold
+
+                                                                   (Total Armor)
+                                                                         2 (20)
+
+Fuel: 880 Points
+   BV:
+
+                                                                                                                                         Heat
+                                                                                                                                         Scale
+
+                                                                                                                                          Overflow
+
+                                                                                                                                         30*
+
+                                                                                                                                         29
+
+                                                                                                                                         28*
+
+                                                                                                                                         27*
+
+                                                                                                 Aft Damage                              26*
+
+                                                                                                 Threshold                               25*
+
+                                                                                                 (Total Armor)                           24                                    *
+
+                                                                                                 3 (25)                                  23*
+
+CRITICAL DAMAGE                                                 PILOT DATA                       HEAT DATA                               22*
+                                                                                                                                         21*
+Avionics        +1 +2 +5 Engine       2       4  D          Name:                                Heat           Effects     Heat Sinks:  20*
+                                                                                                 Level*                           10     19*
+                                                                                                                                         18*
+                                                            Gunnery Skill:      Piloting Skill:  30 Shutdown                    Single   17*
+                                                                                                                                         16
+FCS             +2 +4 D Gear          +5                                                         28 Ammo Exp. avoid on 8+                15*
+                                                                                                                                         14*
+                                                                Hits Taken 1 2 3 4 5 6           27 Pilot Damage,                        13*
+                                                            Consciousness # 3 5 7 10 11 Dead                                             12
+Sensors +1 +2 +5 Life Support +2                                                                             avoid on 9+                 11
+                                                                  Modifier +1 +2 +3 +4 +5                                                10*
+                                                                                                 26 Shutdown, avoid on 10+
+                                                                                                                                          9
+                                                                                                 25 Random Movement,                      8 *
+                                                                                                          avoid on 10+                    7
+                                                                                                                                          6
+                                                                                                 24 +4 Modifier to Fire                   5 *
+                                                                                                                                          4
+VELOCITY RECORD                                                                                  23 Ammo Exp. avoid on 6+                 3
+                                                                                                 22 Shutdown, avoid on 8+                 2
+Turn #              1   2         3       4      5          6      7        8   9   10           21 Pilot Damage, avoid on 6+             1
+Thrust                                                                                           20 Random Movement,                      0
+Velocity
+Effective Velocity                                                                                        avoid on 8+
+Altitude                                                                                         19 Ammo, Exp. avoid on 4+
+
+                                                                                                 18 Shutdown, avoid on 6+
+
+Turn #              11  12        13      14     15         16     17       18  19  20           17 +3 Modifier to Fire
+Thrust                                                                                           15 Random Movement,
+Velocity
+Effective Velocity                                                                                        avoid on 7+
+Altitude                                                                                         14 Shutdown, avoid on 4+
+
+                                                                                                 13 +2 Modifier to Fire
+                                                                                                 10 Random Movement,
+
+                                                                                                          avoid on 6+
+                                                                                                  8 +1 Modifier to Fire
+                                                                                                  5 Random Movement,
+
+                                                                                                          avoid on 5+
+
+� 2014 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                           TM                            ARMOR DIAGRAM
+
+                                                                                                                  Nose Damage Threshold             Capital Scale
+                                                                                                                          (Total Armor)
+                                                                                                                             18 (180)
+
+                              WARSHIP RECORD SHEET
+
+WARSHIP DATA
+
+Type: Kimagure Surprise
+
+Name:                                 Tonnage: 780,000                        Fore-Left Damage                                              Fore-Right Damage
+                                      Tech Base:Inner Sphere              Threshold (Total Armor)                                        Threshold (Total Armor)
+Thrust:
+                                                      (Experimental)                15 (150)                                                       15 (150)
+
+Safe Thrust:          5               Launch Rate: 12
+
+Maximum Thrust: 8
+
+DropShip Capacity: 2
+
+Fighters/Small Craft: 36/ 0
+
+Weapons & Equipment Inventory
+
+Capital Scale                         (1-12) (13-24) (25-40) (41-50)
+
+Bay                           Loc Ht SRV MRV LRV ERV
+
+1 Light Mass Driver (30 rounds) N 30 60 60 60 --                                                               Structural
+                                                                                                                Integrity:
+2 Medium NPPC                 FR/FL 270 18 18 18 18
+                                                                                                                    70
+4 Heavy NPPC              RBS/LBS 900 60 60 60 60
+                                                                                                                K-F Drive
+4 Medium NPPC             RBS/LBS 540 18 18 18 18                                                               Integrity:
+
+2 Heavy NPPC                  AR/AL 450 30 30 30 30                                                                 17
+
+2 NAC/10 (40 rounds)          A 60 20 20 20 --                                                               Sail Integrity:
+                                                                                                                     5
+Standard Scale               Loc Ht    (1-6) (7-12) (13-20) (21-25)
+                               N 48                                                                        Docking Collars:
+Bay                            N 12   SRV MRV LRV ERV                                                                2
+4 ER Large Laser                      3 (32) 3 (32) 3 (32) --
+6 Small Pulse Laser         FR/FL 12  2 (18) -- -- --
+6 LB 10-X AC (90 rounds)    FR/FL 12  4 (36) 4 (36) -- --
+6 Small Pulse Laser       RBS/LBS 12  2 (18) -- -- --
+6 Small Pulse Laser        AR/AL 12   2 (18) -- -- --
+6 LB 10-X AC (90 rounds)   AR/AL 12   4(36) 4 (36) -- --
+6 Small Pulse Laser                   2 (18) -- -- --
+6 ER Large Lasers              A 72   5 (48) 5 (48) 5 (48) --
+5 Large Pulse Laser            A 50   5 (45) 5 (45) -- --
+6 Small Pulse Laser            A 10   2 (15) -- -- --
+
+Grav Decks:                                                                    Aft-Left Damage                                                     Aft-Right Damage
+Grav Deck #1: 65-meter                                                    Threshold (Total Armor)                                              Threshold (Total Armor)
+Grav Deck #2: 85-meter
+                                                                                    14 (139)                                                              14 (139)
+Cargo:
+Bay 1: Fighters (36) (6 doors)                                                                                                           Aft Damage Threshold
+Bay 2: Cargo (17,493 tons) (5 doors)                                                                                                           (Total Armor)
+                                                                                                                                                  12 (120)
+BV: 22,644
+
+                                                                          CREW DATA                        CRITICAL DAMAGE
+
+                                                                      Gunnery Skill:      Piloting Skill:  Avionics +1 +2 +5 Life                            +2
+                                                                                                                                                Support
+
+                                                                          Hits Taken 1 2 3 4 5 6           CIC                +2 +4 D
+
+                                                                          Modifier +1 +2 +3 +4 +5 Incp.    Sensors +1 +2 +5
+                                                                                                           Thrusters
+                                                                      Crew:        387    Marines:    0
+                                                                      Passengers:  0                           Left +1 +2 +3 D
+                                                                      Other:       0      Elementals: XX
+
+                                                                                          Battle Armor: 0
+
+                                                                          Life Boats/Escape Pods: 20/20
+
+VELOCITY RECORD                                                                                            Right +1 +2 +3 D
+
+Turn #                    1   2       3   4   5                       6   7           8            9  10   Engine -1 -2 -3 -4 -5 D
+Thrust
+Velocity                                                                                                   HEAT DATA
+Effective Velocity
+
+                                                                                                           Heat Sinks:        Heat Generation Per Arc
+                                                                                                              2,500
+Turn #                    11  12      13  14  15                      16  17          18  19          20     (5,000)          Nose:                      90
+Thrust
+Velocity                                                                                                                      Left/Right Fore:  294 / 294
+Effective Velocity
+                                                                                                                              Left/Right Broadside: 1,456 / 1,456
+
+                                                                                                                              Left/Right Aft:   474 / 474
+
+                                                                                                                              Aft:              192
+
+2014

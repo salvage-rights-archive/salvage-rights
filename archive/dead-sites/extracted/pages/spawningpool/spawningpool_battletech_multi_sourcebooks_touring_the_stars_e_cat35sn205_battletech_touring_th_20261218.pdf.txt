@@ -1,0 +1,853 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Touring%20the%20Stars/E-CAT35SN205%20Battletech%20-%20Touring%20The%20Stars%20-%20Brownsville%20%5BOEF%5D%5B2016%5D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_touring_the_stars_e_cat35sn205_battletech_touring_th_20261218.pdf
+TITLE: E-CAT35SN205 Battletech - Touring The Stars - Brownsville [OEF][2016].pdf
+
+TOURING THE STARS
+
+BROWNSVILLE
+
+                                                                                               A BATTLETECH SOURCEBOOKS COMPANION
+
+
+      BATTLETECHTM
+
+            TOURING THE STARS
+
+BROWNSVILLE TM
+
+Under License From                                                                                                                                                   E-CAT35SN205
+
+                                                                             �
+
+                                       �2016 The Topps Company Inc. All rights Reserved. Touring the Stars: Brownsville, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and details
+for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game or as part of
+a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                             STAR LEAGUE ERA CLAN INVASION ERA JIHAD ERA
+
+Project Development: Joshua C. Perian
+BattleTech Line Developer: Randall N. Bills
+
+   Assistant Line Developer: Ben H. Rome
+   Products Developer: Ray Arrastia
+Writing: Michael Miller
+Editing: Herbert A. Beas II
+
+Factchecking/Playtesting: Aaron Cahall, Geoff
+Swift, Chris Wheeler
+
+Production Staff
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber, Patrick Wynne
+
+                                                    SUCCESSION WARS ERA CIVIL WAR ERA  DARK AGE ERA
+
+                                                    3
+
+
+                                                         Atlas
+
+BROWNSVILLE
+
+Star Type (Recharge Time): K3V (194 hours)
+Position in System: 2 (of 5)
+Time to Jump Point: 4.62 days
+Number of Satellites: Rings, and several shepherd
+
+   moonlets
+Surface Gravity: 0.90
+Atm. Pressure: Standard (Breathable, before 2811);
+
+   Tainted, after 2811)
+Equatorial Temperature: 22�C (Arid, before 2811);
+
+   50�C (Arid, 3150)
+Surface Water: 75%
+Recharging Station: Zenith, Nadir (before 2850);
+
+   None (after 2850)
+HPG Class: A (before 2850); B (after 2850); None (3150)
+Highest Native Life: None
+Population: 573,000,000 (2780); 25,000,000 (2850);
+
+   None (after 2860)
+Socio-Industrial Levels: A-A-A-A-A (2780);
+
+   C-D-A-C-D (2850); N/A (3150)
+Landmasses (Capital City): Florida, Illinois, Indiana,
+
+   Iowa, Ohio, Texas (Dallas)
+
+                                                         BROWNSVILLE
+
+   Brownsville is a tragedy of the Star League Civil War and early            constitution, creating a republic with long terms for its aloof
+Succession Wars, and its death eventually helped seal the fate of many        elected officials and a very professional bureaucracy.
+of other worlds.
+                                                                                 Despite the vast oceans their new homeland had to offer, the
+   The planet was settled by the newborn Terran Hegemony, under a             majority of Brownsville's new settlers clustered inland, well away from
+policy aimed at breaking up Terra's entrenched ethnic and nationalist         the planet's many coastlines. The reason for this, put simply, was that
+groups who remained loyal to the obsolete member-states of the pre-           the beaches and coasts were astonishingly ugly. After establishing a
+colonial era. Brownsville, like New Dallas, was presented as a reward         breathable atmosphere and a thriving ecosystem, the Hegemony
+for such groups, to encourage their loyalty to the Hegemony. Though           officially ended its terraforming process early, because there were
+it was close to Terra, and possessed bountiful water supplies, this world     more worlds to rehabilitate and resources were finite. However,
+was ignored prior to 2315 because it was not quite habitable. In 2315,        Brownsville's pre-terraforming environment had been anoxic, so
+it became the subject of an intensive, Hegemony-backed terraforming           its oceans were filled with vast amounts of dissolved metals. Those
+campaign. Thanks to its abundant water and a nitrogenous atmosphere,          oceans--once an incredible, emerald green thanks to an abundance
+Brownsville proved much easier to transform than Terra's sister-planets       of nickel compounds--had turned to an ugly, red-brown as the new
+Mars and Venus (Terra IV and II), and it took only a few decades to fill      atmosphere began oxidizing iron, and the beaches where land and
+the atmosphere with oxygen and create stable, flourishing ecosystems.         ocean met tended to become unsightly slicks of blood-colored mud.
+
+   The first settlers, drawn from North America, found their                     Although the rusty waters were not particularly toxic, Brownsville's
+paradise in the continental interiors, where young forests and                metal-rich oceans posed another problem in the long term. Without
+verdant grasslands thrived in temperate climates with rains                   constant atmospheric processing, the seas would act as gigantic "air
+of good, clean water. Lakes were filled with game fish and the                sinks," their metals scrubbing oxygen levels in the atmosphere below
+artificial soil created through techniques developed for Venus was            habitable levels. During the heyday of the Terran Hegemony, this was
+perfect for the engineered crops the colonists brought with them.             seen as a minor matter, and the colonists eventually settled on a bare
+The dense, striated rings circling the planet produced spectacular            minimum of atmospheric processing because there was no rush to
+skies. Settlement was fast, as the armies of terraforming workers             oxidize more than they needed when simpler filtration technologies
+were joined by their families and millions of North Americans                 could meet their demands.
+throughout the 2350s. Most of these settlers preferred the
+temperate continents of Indiana and Iowa to the steamy equatorial                Brownsville was an unexciting member of the Terran Hegemony
+lands of California or the arid, fjord-pierced continent of Texas.            for its first centuries of life. During the Age of War, it was raided once
+They brought with them a conventional Hegemony planetary                      each by the Federated Suns and Capellan Confederation, but suffered
+                                                                              very little damage from either attack. In fact, fewer Brownsvillians
+
+                                                                           4
+
+
+                                                                                                                                                         Atlas
+
+were killed as a result of the Age of War conflicts than died during the                                                                                                           reached his majority and plunged the League into political and
+twenty-fifth century civil unrest locally known as the "Hooligan Years"                                                                                                            economic chaos. Brownsville's leadership and business community
+(when young residents favoring hockey or baseball took to the streets                                                                                                              thus proved quite receptive to Stefan Amaris'"suggestion" of a change
+to battle fans of the opposing sport).                                                                                                                                             in dynasties.
+
+   Financially, Brownsville was wealthier than most worlds in human                                                                                                                   With guidance from Rim Worlds Republic troops, themselves mostly
+space, but hardly stood out from its counterparts in the Hegemony.                                                                                                                 of Hegemony descent, Brownsville's militia worked swiftly to subdue
+It contributed no unusual foods, technologies, or arts to the great                                                                                                                the few SLDF troops on planet during Amaris' takeover. Compared
+tapestry woven by the Star League. Few people, even the locals,                                                                                                                    to bloodbaths elsewhere, Brownsville's role in the Amaris Coup was
+were aware that Brownsville had become an important center for                                                                                                                     largely a simple matter of changing locks and passwords. When the
+the manufacture of atmospheric processors and the Star League's                                                                                                                    Usurper made his move, many of the local SLDF troops had been
+inexpensive water filters. To the locals, these exports were merely an                                                                                                             enjoying an "Armed Forces Day" at the expense of the planetary
+extension of the terraforming infrastructure that kept Brownsville alive,                                                                                                          baseball league. Sozzled on beer and fried butter bites, most of these
+and held negligible importance to the planetary economy.                                                                                                                           soldiers had no idea what was going on across the Hegemony until
+                                                                                                                                                                                   well after they found their chartered buses and limousines diverted to
+   If Brownsville had a reputation abroad for anything during the Star                                                                                                             prison camps. In the first month of the Coup, only thirty Star League
+League era, it was notoriously poor sportsmanship. The planetary                                                                                                                   troops were killed on Brownsville, mostly while trying to break out of
+hockey and baseball teams were banned from Hegemony and Star                                                                                                                       the prisons.
+League sports leagues for a total of twenty-two years between 2371
+and 2765, with reasons including the widespread abuse of illegal                                                                                                                      A successful planet-wide media campaign rolled out, arguing in favor
+performance-enhancing medicines, illegal cybernetics, throwing                                                                                                                     of Amaris as Emperor. Brownsville embraced Amaris as Director-General,
+games for gambling, and excessive violence. (On at least two                                                                                                                       but within a year, the euphoria of incompetent Richard Cameron's
+occasions, in fact, Brownsville-based sport franchises were found guilty                                                                                                           deposal and Amaris' ascension gave way to unease and worry. By
+of hiring hitmen to cripple key opposing players.) Ironically, despite                                                                                                             2767, the Houses had still not recognized the Hegemony's "justly
+that reputation, Brownsville's own violent crime rate was below the                                                                                                                elected" Director-General as Emperor. Worse, Brownsvillians learned
+Hegemony's average.                                                                                                                                                                that Aleksandr Kerensky was in open rebellion against Amaris' "lawful
+                                                                                                                                                                                   superiors." Reports even claimed that some of the stern tactics Amaris
+   The economic recession of the mid-twenty eighth century hit                                                                                                                     favored against the Houses, such as financial sanctions, only appeared
+Brownsville relatively hard. Its banks were intertwined with with Star                                                                                                             to hurt the Hegemony's economy and irritate the fence-sitting Houses.
+League-wide industries such as tourism, when Richard Cameron
+
+                                                                 RATHWA                                                                        Y O K E H A N D L E Tallahassee
+                                                                       WA
+                            Evansville                                                                   Daytona                                                                           MOUNT
+                                                                                                                                                                                                AINS
+        INDIANA                                                                                                                                                                                MIAMI D A
+                                                                                                Dubuque                                        OKEERIE                                              I                                                           ALCATRAZ
+                                     Indianapolis
+                                                         IOWA                                                                                                                                    R                                                                     TIPPETAHOE
+                                                                                                         PENSACOLA                                                                           LO                                    SANTA AMELIA
+                                                      Mount Davenport                                        BAY                                                                           F Pensacola
+        WABASH        Primary Water                Des Moines                                                         West Palm
+        STRAITS      Filtration Center                                                                                                                                                             EVERGLADES
+
+                                                                                                                           Militia   Sarasota                                                                               Tampa
+                                                                                                                      Headquarters
+                     I S Rockford                                                                                                                                                                                                  SANTA FE STRAITS
+                 NO                                                                                                                                                                                                                                                 SANTA
+Peoria                                                                                                                                                                          Cleveland                                                                                B M A O Y N I C A
+
+        LI                                                                                                                                               Mount Columbus                                                                                                                               SAN PEBerkeleyMount Angeles
+                                                                                                                                                                                                                                                                                                            DRO
+I L Geneva                                                                                                                                                OHIO                                                                                                                                                 BAY
+                                                                 LADYBARBEE                                                                                                                                                        San Jose C A L I F O R N I A
+                                                                                                                                                                                Dayton
+
+                                                                                                                                                         Bucyrus                                                                                                                                                    Bakersfield   S A NP E L L A
+                                                                                                                                                                                                                                                                                                                                 CAM
+                                                                                                                                                         CHESTER
+                                                                                                                                          AY                    BAY
+                                                                                                                                     BAFFIN B
+                                                                                                         NUECES       Dallas
+                                                                                                                 BAY
+
+                                                                                                                      Mount Houston
+
+                                                                                                         San Antonio T E X A S                 Amarillo
+
+                                                                                                                                                                                                                                   TOHOSALTON
+
+                                                   RHODE ISLAND
+
+                                                                                                                                                                                5
+
+
+Atlas
+
+   With war on the horizon, Brownsville began to militarize. Amaris          simultaneously lost access to key suppliers (at the very least), and
+offered contracts to replace House suppliers who were now supporting         large-scale transport came to a halt.
+Kerensky, and these were excellent means of stimulating the local
+economy. When the SLDF finally left its ironic Rim Worlds bastion               The most immediate problem was food distribution. The Indiana
+to assault the Hegemony, Brownsville's militia found itself on the           continent's undamaged farms produced bumper crops while their
+frontlines among the Patriot regiments throughout the Hegemony.              giant agribots worked (spare parts were a medium-term issue), but the
+The planet's military factories                                              food could not reach other continents because ports and rail junctions
+were hardly the largest in the
+years-long conflict, but they                                                                                                were now cooling radioactive
+contributed their share.                                                                                                     craters. At the cost of the
+                                                                                                                             lives of thousands of political
+   Brownsville remained largely                                                                                              dissidents, Brownsville's
+unimportant to either side                                                                                                   government quickly established
+throughout much of the Star                                                                                                  temporary ports on the coasts.
+League Civil War. The SLDF                                                                                                   While the government efforts
+largely ignored it until 2775,                                                                                               verged on brutality, there
+at which point Amaris' forces                                                                                                was also heroism: hundreds
+made a nuclear scorched Earth                                                                                                of volunteers laid temporary
+retreat without contesting                                                                                                   railways and installed new
+Brownsville. Because the                                                                                                     cargo handling equipment
+nuclear charges were set by                                                                                                  in blast zones before the
+Brownsville volunteers among                                                                                                 radioactivity had faded. With
+Amaris' forces, the targeted                                                                                                 food supplies stabilized by
+complexes were evacuated                                                                                                     2776, Brownsville's leadership
+before the detonations. Amaris                                                                                               turned to the longer-term issues
+decreed that the SLDF would                                                                                                  of rebuilding industry to keep
+find nothing of use on Brownsville, and he was not wrong. The SLDF                                                           its population fed and housed,
+did use Brownsville as a staging point for its attack on New Home, but       and eventually to maintain a technological civilization. Perhaps because
+they found scant weapons to support their crusade.                           these emergency conditions proved so effective, Brownsville was one of
+                                                                             the few Hegemony worlds not to lynch its pro-Amaris officials or throw
+   In the aftermath of the war, Kerensky's army had few resources to         them from office, despite growing interstellar outcry and the urgings
+spare for Brownsville's recovery, and there were other war-ravaged           from the small SLDF garrison. In all probability, this likely contained the
+worlds in desperate need of aid. Left to its own devices, and with           world's death toll in the wake of the Civil War to just several hundred
+only a trickle of aid from the Houses, the planetary economy                 thousand, where others suffered the loss of millions.
+and infrastructure struggled along for two years. The planetary                 Caught up in its own troubles, Brownsville was blindsided by the
+government, grown autocratic under Amaris' rule to suppress                  SLDF Exodus. While its government blamed the crumbling state of the
+simmering discontent, proved adequate to the task, however. This             Terran Hegemony on "the coward Kerensky's flight," its scant reserves
+same government--which had suspended local elections to prolong              were tapped to procure military hardware. By equipping its out-
+the rule of its pro-Amaris leadership--was free to make hardnosed            sized militia, raised for the ongoing suppression of localized revolts,
+decisions to triage its postwar population. These efforts included           with SLDF equipment, the planetary leadership created an effective
+concentrating resources on saving the largest, most easily aided             defense force against interstellar predations. Brownsville's leadership
+groups, while abandoning other districts.                                    dismissed overtures from Confederation and Free Worlds diplomats in
+                                                                             2785, instead seeking to ally with its Hegemony neighbors. But these
+   Though much has been made of the pollution and fallout from               Terran neighbors rebuffed Brownsville in turn, considering its people
+Amaris' scorched earth retreat, popular histories have overstated            and government tainted by their enthusiastic support for Amaris, and
+these effects. The fallout from the surface detonations was only a           the retention of their Amaris-era leadership.
+threat for a few weeks because the modern, all-fusion weapons used              Brownsville thus stood alone when the first Capellan "peacekeepers"
+were themselves "clean", and the neutron-activated elements in the           arrived in 2786 in support of a minor rebel group. The Confederation
+ground had short half-lives. More damaging was the contamination             claimed that the rebels represented "the legitimate interests of
+to the thousands of square kilometers of productive river deltas             the oppressed Brownsvillians," and hoped to intercede "to effect a
+downstream from Brownsville's wrecked industrial facilities, where           peaceful transition of regimes." The inexperienced CCAF troops were
+industrial chemicals released by the explosions rendered vast tracts         unprepared for the hardened veterans of Brownsville's militia. After
+of agricultural land useless. Despite these effects, there were millions     brief clashes--and the delivery of the heads of their allied rebel leaders
+of square kilometers of undamaged agricultural land elsewhere.               in boxes of salt--the Capellans retreated.
+In fact, the largest problem for Brownsville was that its industrial            When the Capellans returned in 2789, they not only brought
+complexes were sensibly co-located with transportation hubs.                 considerably more force, but also considerably more diplomatic skill.
+When the complexes were destroyed, every industry on Brownsville
+
+                                                                          6
+
+
+Atlas
+
+This time, they offered Brownsville protection against the "rampant             Unlike Amaris' scorched earth action, the League forces wantonly
+imperialism" of the Federated Suns and Free Worlds League if it joined       targeted population centers with no chance for evacuation. Over
+the Confederation under generous terms. To make their point about            one hundred million people died outright, including the ruling junta,
+the planet's vulnerability to the Houses, Capellan Soyal-class cruisers      which left Brownsville paralyzed. Because of this, another 150 million
+destroyed several of the shepherd moonlets in Brownsville's rings with       people perished by 2813 from fallout, famine, disease, and exposure.
+their mass drivers--not coincidentally the moonlets which contained          Millions more lives would be lost over the next ten years before the
+Star League-era naval weapon batteries. The planetary government             nuclear winter passed.
+signed the unification treaty and even kept the original terms; in 2789,
+the Confederation could afford to be generous.                                  Reeling from multiple setbacks, the Confederation could scarcely
+                                                                             offer Brownsville sufficient aid to stem its losses. Birthrates plummeted
+   For close to twenty years after its capitulation to House Liao,           as planetary conditions worsened, leading to a continuous drop in
+Brownsville managed to escape the violence and brutality of the First        population through the 2850s. The destruction of now-irreplaceable
+Succession War. The Federated Suns and Free Worlds League both               atmospheric processors in the League bombardment was the real
+probed the planet's defenses, but found an impoverished world hardly         deathblow: by 2850, the global oxygen levels had fallen almost too low
+worth conquering. This gave the people of Brownsville time to rebuild,       to support animal life. Humans could survive with respirators, but the
+and the government kept its public distracted from politics with a           ecosystem itself had been profoundly compromised by then. Carbon
+series of successful four-year reconstruction plans.                         dioxide and methane levels climbed, creating warming that further
+                                                                             disrupted the already destabilized weather systems. Though many
+   To meet domestic needs and pressing demands from the                      Brownsvillians did attempt to flee their doomed world, JumpShips had
+Confederation, Brownsville's industries even managed to resume               become desperately scarce by the middle of the twenty-ninth century.
+the production of advanced water filtration systems. Unfortunately,
+as the First Succession War neared its end, water filter factories had          ComStar formally abandoned Brownsville in 2862, making a
+become strategic targets in the "total war" mindset that dominated           dramatic show of evacuating the several thousand refugees living near
+the House Lords. It was for this reason that the Free Worlds ultimately      its dismantled HPG compound. The world was stricken from interstellar
+decided to invade the planet in 2811. Although the Confederation was         navigation maps and declared "dead", but some contemporary
+heavily engaged against the Federated Suns at the time, Brownsville's        estimates placed a few million survivors on-world at the time, scattered
+planetary militia managed to beat back the Marik attackers. As was the       in small enclaves around the planet. Today, Brownsville has once again
+tactic of the time, the defeated FWLM retreated behind a barrage of          reverted to its lifeless, pre-colonial state. Its atmosphere has returned
+nuclear weapons meant to cripple the planetary infrastructure, and           to its fully anoxic composition, and surface temperatures now average
+destroy the objectives they sought for themselves.                           fifty degrees Celsius.
+
+                                                                          7
+
+
+                a Time of War Adventure Seeds
+
+I'M NOT DEAD YET
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military, Dissidents, Security/Spy
+Recommended Skill Levels: Green-Veteran (Key Skill levels of 1-6)
+
+   In 2785, the Houses began courting the valuable Hegemony worlds in what would become an ever more blatant and desperate effort to gobble up
+the remains of House Cameron's legacy. In some cases, diplomacy and historical ties proved sufficient; worlds that had been jointly administered by
+Terran and House regimes alike often accepted House suzerainty without a fight. But some worlds--including Brownsville--were not ready to accept
+the Hegemony's failure. Brownsville was unique, however, in that its pro-Amaris leadership made it a pariah to the interstellar community, rebuffed by
+even its neighbors.
+
+   Brownsville thus stood alone against the Capellan Confederation's first, ham-handed attempt to seize the isolated world. House Liao reckoned the
+key was Brownsville's anti-government rebels, who were protesting decades of their own leader's autocratic repression of the people. By defeating key
+loyalist military forces, the Confederation hoped to spark a general uprising and install handpicked, pro-Capellan leaders into the planetary government.
+Complications: A few obstacles for players to tackle.
+You Want Us to Do What?: Maskirovka agents attempting to build a unified rebel front had the first inkling of trouble. Most of Brownsville's "rebel groups"
+
+   spoke vigorously against the government on planetary computer networks, but rarely protested in person because that led to bad encounters with
+   riot police and prison camps. As Liao's agents painfully learned, the groups that were taking action in the streets were often undercover security stings
+   aimed at culling such dangerous would-be rebels. Meanwhile, other power groups--the business community and security services--were happy with
+   the status quo.
+First Kerenskyites, Now You Punks: The Brownsville militia was filled with veterans of the long Civil War, and after 2784, the planetary government wasn't
+   picky about which side they fought for. They were also well-equipped with Civil War surplus that Brownsville was buying rapidly; other Hegemony
+   worlds might not treat with Brownsville, but they would trade for its hard currency. The Capellan regiments that hoped to quickly destroy the planetary
+   militia (and clear the way for a carefully stage-managed rebellion) faced troops that were much more skilled, had a significant technological advantage,
+   and were more numerous.
+   Tips: This is an easy opportunity to play "the bad guys" in a secret rebellion under A Time of War rules, since both sides in this conflict are "morally
+challenged." A Total Warfare or Alpha Strike battle between the CCAF and Brownsville militia, meanwhile, is an opportunity to try out the late Star League
+Civil War equipment found in the Liberation of Terra publications. The CCAF position is untenable, but it can be the start of a "fighting retreat" campaign.
+
+                                                 8
+
+
+a Time of War Adventure Seeds
+
+                             YOU CAN'T FIGHT IF YOU'RE THIRSTY
+
+                                         Recommended Group Size: 2-8 player characters
+                                         Recommended Group Type: Military
+                                         Recommended Skill Levels: Regular-Veteran (Key Skill levels of 2-6)
+
+                                             Despite being located at ground zero of the bloodiest war in human history,
+                                         Brownsville escaped damage for most of the First Succession War. Its militia brushed
+                                         aside three of the four attacks that followed the Star League Civil War with little damage
+                                         to the planet. Even the Capellan conquest in 2789 had largely been negotiated: after
+                                         the Confederation destroyed key battle stations, the planetary government acceded
+                                         before losing most of its militia or suffering more damage to its cities, industry, and
+                                         population.
+
+                                             Of course, Brownsville had little to recommend it; Amaris had destroyed the valuable,
+                                         advanced Hegemony industries in 2775. The probes by the FWLM and AFFS early in
+                                         the First War were desultory because Brownsville was not nearly as valuable as its
+                                         hotly contested neighbors. But by 2811, Brownsville had spent decades rebuilding in
+                                         relative peace. Its new industrial base was not the pinnacle of Star League technology
+                                         anymore, but it was comparable to the best of the Inner Sphere, and had even resumed
+                                         producing the Star League's miraculous water filters. This proved ironically unfortunate.
+
+                                             The First Succession War had started as a conventional land grab but escalated
+                                         quickly when the Houses invoked strategies aimed purely at destroying their foes'ability
+                                         to wage interstellar war. This entailed attacking everything from BattleMech factories
+                                         and shipyards to JumpShips of every type. It also meant targeting vulnerabilities like
+                                         terraforming systems, which would cripple many worlds in a hostile House.
+
+                                             This strategy left the Free Worlds League in need of water filters after the Capellans
+                                         and Lyrans destroyed the League's factories, and in 2811, Brownsville had a functional
+                                         filter factory. If the League couldn't secure that factory, they would destroy it.
+                                         Complications: A few obstacles for players to tackle.
+                                         Maskirovka as a Strategy: It's not just an intelligence agency. The Confederation
+
+                                             was supposedly removing Brownsville's sizable militia for years to shore up its
+                                             faltering operations in the Chesterton region, but this has been mostly a shuffling of
+                                             forces on paper. In fact, it was new recruits from Brownsville being assigned to old
+                                             militia regiments and sent to support the CCAF. The veterans from the old militia
+                                             regiments were consolidated into fewer, larger formations that the Free Worlds'
+                                             incompetent intelligence service, SAFE, mistook for simply fewer defenders. There's
+                                             an opportunity for an A Time of War campaign to reveal or protect this deception,
+                                             and a reason to field uneven forces in Total Warfare and Alpha Strike scenarios.
+                                         Nuke it from Orbit: Intelligence oversights may cut both ways. By 2811, it was almost
+                                             standard practice for invasion forces to include "boomers": DropShips fitted with
+                                             capital missile launchers and large magazines that could douse a planet in nuclear
+                                             weapons. It was likewise standard practice to hunt boomers. Historically, Capellans
+                                             didn't identify, let alone intercept, the converted freighter that the Free Worlds used
+                                             to bombard Brownsville. But can the PCs be more on their toes than the rest of the
+                                             Maskirovka or Brownsville aerospace defense?
+                                             Tips: Hunting for nuclear weapons may involve A Time of War scenarios ranging
+                                         from infiltration of FWLM field camps on Brownsville, to zero-gravity boarding and
+                                         inspection operations of suspicious DropShips. It could also include Total Warfare
+                                         aerospace interceptions.
+
+                              9
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                             BROWNSVILLE TERRAIN
+gamemasters with guidelines and reference tables for using Objectives                          Brownsville has a diverse range of terrain like any planet.
+to create games and/or campaign based on the target systems,
+factories, or cities described herein. The following rules primarily rely                   Its ugly oceans are simply ugly, neither truly toxic nor
+on the players' understanding of the core game rules found in Total                         made up of 'Mech-dissolving acids. Its Indiana continent is
+Warfare (TW) and Tactical Operations (TO), but additional references                        unusually flat and covered with fertile soils that have made
+may be made to Strategic Operations (SO).                                                   it an ideal center for agriculture, but the other landmasses
+                                                                                            possess every shade of geography and ecosystem found
+   Players and gamemasters alike should realize that these rules are                        on Terra.
+substantially less rigid than core rules. Players creating tracks and
+scenarios using the material in this annex are encouraged to accept,                           The random terrain tables found on p. 263 of Total
+modify, or even completely ignore these guidelines if they prove                            Warfare will cover most of the planet's varied landscape,
+too cumbersome.                                                                             but for scenarios set on the Indiana continent, players may
+                                                                                            use the Indiana Mapsheet Table provided here.
+USING PLANETARY DATA
+   The planet in this supplement is presented with a block of basic                                     MAPSHEETS TABLES
+
+planetary data. This data provides key details that players can use to                      2d6 Result                                           Map
+further tailor their game play, reflecting the unique features of the
+world. The following information identifies the core rules that apply,                      2           Heavy Forest #2 (MS4, MSC1)
+based on the indicated world data.
+                                                                                            3           Scattered Woods (MS2, MSC1)
+STAR TYPE, POSITION IN SYSTEM,
+TIME TO JUMP POINT                                                                 INDIANA  4           Lake Area (MS2, MSC1)
+
+   These lines are most pertinent to the advanced aerospace aspects                         5           River Delta/Drainage Basin #1 (MS4, MSC1)*
+of gameplay defined in Strategic Operations, and will generally have no
+impact on games that focus entirely on ground combat.                                       6           Open Terrain #1 (MSC5, MSC1)
+
+   Star Type identifies the color, size, and stability of the world's primary               7           Open Terrain #2 (BT, MS5, MSC1)*
+star, as well as how long an arriving JumpShip requires to charge its K-F
+drive while in system (using only its jump sail). Particularly large and/                   8           Open Terrain #1 (MSC5, MSC1)*
+or unstable stars can be prone to odd lighting effects that can affect
+combat, such as glares and solar flares. Rules for Glare and Solar Flare                    9           Large Lakes #1 (MS4, MSC1)
+effects may be found in Tactical Operations (see p. 58, TO).
+                                                                                            10          River Delta/Drainage Basin #1 (MS4, MSC1)
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other                       11          Woodland (MS6, MSC2)
+planets or asteroid belts.
+                                                                                            12          Rolling Hills #2 (MS3, MSC1)
+   The Time to Jump Point indicates how many days' worth of travel
+DropShips accelerating (at 1 G, the same acceleration produced by                  *Treat open terrain hexes as Planted Fields (see p. 38, TO).
+gravity on Terra) would take to travel from the system's standard zenith
+or nadir jump points to the world. This transit time includes a mid-point
+turnover and 1-G deceleration rate as well, which are standard transit
+rates to and from most worlds. Longer distances between the world
+and its local jump point mean longer transit times for incoming vessels
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.
+
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world
+
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces
+between the planet and its moon or moons cancel each other out),
+and some of these same points (specifically, places near the L-1 points)
+are occasionally used as "pirate points" by daring raiders who wish
+to radically cut down transit times and local defense preparations.
+In night combat situations, worlds with one or more moons or rings
+may produce lighting effects caused by solar reflections off the lunar
+surfaces (depending, of course, on lunar phases), while worlds without
+any moons at all may present equally distracting effects. To reflect
+these possible effects as applicable, see the Full Moon Night, Moonless
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+                                                                               10
+
+
+Rules Annex
+
+SURFACE GRAVITY                                                                     HPG Class defines the presence of a local hyperpulse generator on
+   Surface Gravity has a distinct affect on the performance of virtually         the planet, indicating its ability to transmit signals to other systems
+                                                                                 nearby. Such stations are always located on the planetary surface,
+all combat units in game play. Values higher than 1.00 reflect worlds            and are largely considered inviolate by all but the most serious attack
+where units are significantly heavier than they are under normal Terran          forces. (Attacking an HPG is still considered a crime against humanity
+gravity, while values lower than 1.00 reflect worlds where units are             by most civilized realms.) Class A stations reflect major interstellar
+significantly lighter. The full effects of gravity on combat may be found        communications hubs, while Class B stations usually send transmissions
+on p. 55 of Tactical Operations.                                                 in massive bundles less frequently. Although any HPG can send an
+                                                                                 emergency signal to a nearby system within hours of an attacking
+ATMOSPHERIC PRESSURE                                                             force's discovery, many raiders target worlds with Class B stations (or
+   This detail describes the relative density and breathability of the           no stations at all), in the hopes that their arrival will raise the alarm
+                                                                                 among nearby systems more slowly. Assault forces, meanwhile, may
+local atmosphere, and can have a profound impact on game play if the             target Class A worlds in an effect to secure a realm's communications
+atmosphere is anything but "Standard (Breathable)." Thinner or Thicker           hub and disrupt responses to a border-wide campaign.
+atmospheres can affect the use of several unit types in gameplay
+and may even have an impact on weather conditions. Likewise,                        Native Life describes (in very basic terms) the highest level of native-
+atmospheres classified as Tainted or Toxic can affect how various                born life forms the world has. More life-barren worlds in the Inner
+combat units' function and suffer damage in game play. For rules                 Sphere may be host only to microbes or plants, while more evolved
+covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations              planets often host their own species of animal life up to and including
+for pressure variations, and p. 56 of Tactical Operations for Tainted and        mammals. Though this rarely impacts a planetary campaign, it cannot
+Toxic Atmosphere effects.                                                        be ignored that many local creatures can pose a threat--or a boon--
+                                                                                 to raiders and invaders in some circumstances, ranging from being a
+EQUATORIAL TEMPERATURE AND SURFACE WATER                                         source for local food in the event of supply shortage, or a hazard to
+   A world's Equatorial Temperature helps define whether the world can           establishing secure perimeters while operating outside of vehicular
+                                                                                 protection. This detail, however, does not cover introduced species the
+be broadly classified as hot, warm, or cold by indicating the temperate          human population may have imported to the world, so while a target
+(in degrees Celsius) it averages at the equator--typically the warmest           world may be host only to native-born trees, horses originally raised on
+region on the planet's surface. Temperatures at the north and south              Terra may yet make an appearance.
+pole of most worlds may average as much as 30 degrees colder than
+at the world's equator, but it is always important to know that local               Population defines the number of humans estimated to be
+conditions such as weather and terrain can vary these averages                   living on world. Worlds with particularly high populations--those
+somewhat. Nevertheless, the equatorial temperature helps players                 numbering in the billions--are often highly developed, with many
+gauge whether much of the world will likely be arctic, tropical, desert,         major cities. Sparsely populated worlds--with populations in the
+and so forth. If gameplay falls in regions where temperatures are                millions or less--are less likely to have major cities than they are
+extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature             small towns or even tiny outposts and domed arcologies. As a more
+rules (see p. 62, TO), will apply.                                               densely populated world often raises the threat of local armed
+                                                                                 resistance or merely more eyes to spot incoming invaders and more
+   Surface Water reflects the percentage of the world's surface that is          voices to raise an alarm, raiders tend to target lower populace worlds,
+covered in water, and essentially defines whether the world might be             while invaders often attempt to secure the greater manpower and
+covered in vast, lifeless wastelands, lush forests, or miniscule, rocky          infrastructure reflected in high population worlds.
+islands. Worlds with low Surface Water values (50 percent or less)
+will rarely see much rainfall or snowfall weather effects, and water or          SOCIO-INDUSTRIAL LEVELS
+woods features on terrain maps may instead be considered sinkholes,                 The world's Socio-Industrial Level is a five-letter code used to
+craters, and rough terrain instead to reflect the lack of significant water
+sources and vegetation. Worlds with higher Surface Water values,                 broadly define the world's level of wealth and development using a
+meanwhile, will much more likely have active, precipitation-heavy                series of classic A-F letter grades. The more "A"s and "B"s that appear
+weather patterns, and support more water and woods terrain features.             in this code versus "D"s and "F"s will generally denote a world that is
+                                                                                 more self-sufficient, technological sophisticated, and resource wealthy
+RECHARGING STATION, HPG CLASS,                                                   than the average. As many of these factors can be used to enhance
+NATIVE LIFE, AND POPULATIONS                                                     role-playing aspects of game play, an in-depth explanation of this code
+                                                                                 structure may be found on pp. 366-373 of A Time of War.
+   These details describe other noteworthy features of a target system
+that could affect campaigns to greater or lesser degree.                         LANDMASSES AND CAPITAL CITIES
+                                                                                    The major landmasses (continents, regions, and/or island chains)
+   Recharging Stations describes whether a system has any space
+station capable of recharging a JumpShip's KF drive (and, if so, at which        identified on each world are then listed, with the planetary capital city
+of the two standard Jump Points they are located). Recharging stations           listed (in parentheses) beside the name of the landmass where it is
+are often small and fairly unarmed, but also act as spaceborne hubs of           located. Traveling between landmasses often requires the use of high-
+trade and communication to the local world. Raiders often avoid these            speed rails (overland), aerospace transit (via DropShips, airships, and
+stations by taking non-standard jump points, so their arrival cannot             other aerospace craft), or seagoing vessels.
+be blown to the locals, but more significant invasions often begin by
+seizing the local recharge stations instead, to secure effective strategic
+control over the jump point.
+
+                                                                             11
+
+
+                                   Optional Rules
+
+   The following additional special rules are intended to provide further
+flavor to games set on the world featured in this supplement. For the
+most part, these rules may be considered advanced and optional, as
+they primarily reflect conditions and/or features unique to this one
+planet or planetary system.
+
+IRONFIN TUNA
+   One of many slightly engineered species in Brownsville's oceans,
+
+the "ironfin tuna" gets its name from the red iron oxide deposited in
+its scales, which is one of its several mechanisms for coping with the
+high metal content of the water. In conjunction with the proteins of
+its scales, the ironfin tuna had a lacquered appearance with colors
+ranging from ochre to crimson. Because of this filtration, the fish was
+mostly safe to eat. Fishers needed to be careful to remove scales,
+kidneys, and gills, which is where metals concentrated. The ironfin was
+an important commercial fish and popular sport fish during the Star
+League era. Mature ironfins could reach 500 kilograms.
+
+Mass: 300-500 kg (adult)
+
+STR BOD DEX RFL INT WIL EDG
+12 12  2                  5  5  5  2
+
+Size Class (Modifier): Large (+1)
+BAR (M/B/E/X): Scaly hide 1/0/0/0
+Damage (AP/BD): 1M/1
+Move (W/R/S): 50/105 (Swimming)
+Traits: Thick-Skinned
+Skills: AniMelee (+2), Perception (+4), Tracking (+2)
+
+                                                                           12
+
+
+                                                                                                                                                                                                                                                                       13
+
+                                                                                                                                               BROWNSVILLE
+
+                                                                 RATHWA                                                                        Y O K E H A N D L E Tallahassee
+                                                                       WA
+                            Evansville                                                                   Daytona                                                                           MOUNT
+                                                                                                                                                                                                AINS
+        INDIANA                                                                                                                                                                                MIAMI D A
+                                                                                                Dubuque                                        OKEERIE                                              I                                                           ALCATRAZ
+                                     Indianapolis
+                                                         IOWA                                                                                                                                    R                                                                     TIPPETAHOE
+                                                                                                         PENSACOLA                                                                           LO                                    SANTA AMELIA
+                                                      Mount Davenport                                        BAY                                                                           F Pensacola
+        WABASH        Primary Water                Des Moines                                                         West Palm
+        STRAITS      Filtration Center                                                                                                                                                             EVERGLADES
+
+                                                                                                                           Militia   Sarasota                                                                               Tampa
+                                                                                                                      Headquarters
+                     I S Rockford                                                                                                                                                                                                  SANTA FE STRAITS
+                 NO                                                                                                                                                                                                                                                 SANTA
+Peoria                                                                                                                                                                          Cleveland                                                                                B M A O Y N I C A
+
+        LI                                                                                                                                               Mount Columbus                                                            Berkeley                                                           SAN PEMount Angeles
+                                                                                                                                                                                                                                                                                                            DRO
+I L Geneva                                                                                                                                                OHIO                                                                                                                                                 BAY
+                                                                 LADYBARBEE                                                                                                                                                        San Jose C A L I F O R N I A
+                                                                                                                                                                                Dayton
+
+                                                                                                                                                         Bucyrus                                                                                                                                                    Bakersfield   S A NP E L L A
+                                                                                                                                                                                                                                                                                                                                 CAM
+                                                                                                                                                         CHESTER
+                                                                                                                                          AY                    BAY
+                                                                                                                                     BAFFIN B
+                                                                                                         NUECES       Dallas
+                                                                                                                 BAY
+
+                                                                                                                      Mount Houston
+
+                                                                                                         San Antonio T E X A S                 Amarillo
+
+                                                                                                                                                                                                                                   TOHOSALTON
+
+                                                   RHODE ISLAND
+
+
+                                                                  A01
+
+              1                                              B01  B06                                            3
+
+                                                    C01                C03  C06                                                                     C06
+
+                                            D01              D03                 D04  D06                                                 D06  RATH
+
+                          E01                       E02                      EvansvilleE04 E05    E06                           E06                 E07
+
+                                                         INDIANA
+
+                                                                                      Indianapolis
+
+                     F01                            WABASH                   Primary Water                                       IOW
+                                                    STRAITS                 Filtration Center
+                                            F02              F03                 F04                   F05            F06     Mount DavenportF07
+                                                                                                                           Des Moines
+                                                                  NO        I S Rockford                    G05
+                          G01                       G02                G03                 G04                                    LADYG06           G07
+                                            Peoria
+
+                                                         LI
+                                            H02  I L Geneva  H03                 H04                   H05            H06                 H07
+
+                                                    I02                I03                 I04              I05                 I06                 I07
+
+                                                             J03                 J04                   J05            J06                 J07
+
+              N                                                        K03                 K04              K05                 K06                 K07
+
+KEY KEY 2                                                                        L03                   L05            L06                 L07  L08
+
+PLAINS                    WATER                                                            M03              M05                 M06  M08
+                          DESERT
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                                  N03     RHODE ISLANDN06N08
+
+ITEM OF                                                                                                        P01
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                             O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                 OKEERIE                                                                                                                                                  N18
+                                                                       FL
+                                                                              F16                                 H16                                   J16                                                     L16       N16
+
+     7                                                                                                                                                                                                                                       O18  P01
+
+                                                                                                       G15                                         I15                                   K15                         M15                     O13
+
+                                                                              F15                      Cleveland  H15                                   J15                                                     L15       N13
+                                                                                                                  Mount Columbus  Dayton
+                                                              E16
+                                                                                                                    OHIO
+                                                              E14                                      G14                                         I14                                   K14                         M13
+
+          HWAWA                                 D16
+
+                                                                                                                             CHESY O K E H A N D L E TallahasseeD14F14H14BucyrusJ14                             L13
+                                                                                                                          TER
+                                                                                                                      BAYC16
+
+          C13                                                 E13                                      G13                                         I13                                   K13
+
+A01  B16                                                                                                                                                                                 Amarillo
+
+     B11                                        D13                           F13                                 H13                                   J13                                     6
+
+          C11                                                 E12                                      G12                                         I12                                   K12
+
+                                                                                                                                                                                                                L13
+
+                                                D11                           F12                                 H12                                   J12                                                     L12
+
+                                                              E11                     Sarasota         G11                                         I11 F F I N B AY K11                                              M13
+                                                                                 F11                                      H11                                   BA                                                   M11
+                                                                                                                                                                                         San Antonio T E X A S
+                                                                                                                                                        J11                                                     L11                     N13
+                                                                                                                                                                                                                                        N11
+
+     5                                                                                Militia                                                           Dallas            Mount Houston                                                      O13  P01
+                                                                                         Headquarters
+                                                                                                       G10                                         I10                                   K10                         M10                     O08
+
+                                                                   West Palm  F10                                 H10                                   J10                                                     L10       N08
+
+                                                     Daytona  E11
+
+                                                              E09      BAY                             G09                                         I09  N U E B AY C E S                 K09                         M08
+                                                                   PENSACOLA
+                                                D11                                                                              YBARBEE
+
+                                                D09                           F09                                 H09                                   J09                                                     L08
+
+          C11                                                    Dubuque
+
+          C08                                                 E08   A                                  G08                                         I08                                   K08
+
+A01  B11                                                                                                                                                                                                        4
+
+     B06                                        D08                           F08                                 H08                                   J08
+
+
+                                      E01                                                                       Bakersfield
+
+0110                                  E24  ALCATRAZ           G24                                                                             I24       K24                 M23
+
+                     D01                       TIPPETAHOE
+
+                     D24                                 F24                      H24                                                              J24                 L23
+
+                C01
+
+                C23                   E23                     G23                                                                             I23       K23
+
+      A01  B01                                                                                                  C San Jose A L I F O R N I A                           10
+
+           B21       D23                                 F23                      H23                                                              J23
+
+                C21                   E22                     G22                                                                             I22       K22
+
+                                                                                                SANTA FE STRAITS                                                       L23
+
+                     D21                                 F22          SANTA       H22                                                              J22                 L22
+                                                              B M A O Y N I C A
+                                                                                                                                                           TOHOSALTON       M23
+                                                                                  SAN
+                                      E21                     G21             PED                                                             I21       K21                 M21
+                                                                       RO BAY
+                                                                   Mount Angeles                                                                                                 N23
+
+                                                         F21                      H21                                                              J21                 L21       N21
+
+           9                                                                                                                                                                          O23  P01
+
+                                                              G20                                                                             I20       K20                 M20       O18
+
+                                                         F20                      H20                                                              J20                 L20       N18
+
+                                      E21  SANTA AMELIA            Berkeley
+
+                                      E19                     G19                                                                             I19       K19                 M18
+
+                     D21
+
+                     D19                                 F19                      H19                                                              J19                 L18
+
+                C21
+
+                C18                   E18                     G18                                                                             I18       K18
+
+      A01  B21                                                                                                                                                         8
+
+           B16       D18                                 F18                      H18                                                              J18
+
+                C16                     ORIE17                G17                                                                             I17       K17
+                                    MIAMI D A
+                                 MOU                                                                                                                                   L18
+                          NTAINS                                        Pensacola
+                     D16                                 F17                      H17                                                              J17                 L17
+                                                                       EVERGLADES
+                                                                                                                                                                            M18
+                                                                                                                          Tampa
+                                      E16                     G16                                                                             I16       K16                 M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901      1001                1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902      1002                1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903     P1003+6 +6           1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904      1004                1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905      1005              +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                       P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                                  1507
+  0108  0208  0308  0408     0508  P                                                              P
+  0109  0209  0309                                                                                                                                                            O03
+                                               P                                P                                                                                             O23
+
++0                                                                                                                                                                      P01 +0
+                                                                                                                                                                       N
+                                                                           H02  S A EN L L A                   J03CAMP K03                     M03
+                                                                           H01                                 J02     K02                     M01
+                                         F01                                                I02
+                                         F25            G01                                 I01                                           L03                     N03
+                                                        G25                                                                               L02                     N01
+                                                                                                               J01
+                                                                           H25                                         K01                     M25
+                                                                                            I25
+                                                                                                                                          L01                     N23
+                                                                                                               J25
+                                                                                                                       K25
+
+                                                                                                                                          L25

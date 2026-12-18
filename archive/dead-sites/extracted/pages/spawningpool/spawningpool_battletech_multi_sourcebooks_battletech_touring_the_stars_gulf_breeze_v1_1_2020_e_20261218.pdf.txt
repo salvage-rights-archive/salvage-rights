@@ -1,0 +1,762 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Touring%20the%20Stars%20-%20Gulf%20Breeze%20%28v1.1%29%20%5B2020%5D%20%7BE-CAT35SN230%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_touring_the_stars_gulf_breeze_v1_1_2020_e_20261218.pdf
+TITLE: BattleTech - Touring the Stars - Gulf Breeze (v1.1) [2020] {E-CAT35SN230}.pdf
+
+TOURING THE STARS
+
+GULF BREEZE
+
+                                                                                          A BATTLETECH SOURCEBOOKS COMPANION
+
+
+          TOURING THE STARS
+
+GULF BREEZETM
+
+Under License From                                                                                                                                                   E-CAT35SN230
+
+                                                                             �
+
+                                       �2020 The Topps Company Inc. All rights Reserved. Touring the Stars: Gulf Breeze, Classic BattleTech, BattleTech, BattleMech
+                                           and 'Mech are registered trademarks and/or trademarks of The Topps Company, Inc. in the United States and/or other
+                                               countries. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+
+Introduction
+
+    We began on Terra, a lonely, blue-green speck in the vastness of the void. It has been more than a millennium since
+mankind ventured to the stars beyond home, and while it has been a tumultuous history--at the very least--we have
+discovered, explored, and conquered worlds that our ancestors could only dream about. Humanity now occupies more
+than two thousand worlds stretched across a vast range of interstellar space known as the Inner Sphere.
+
+    For humanity as a whole, Terra, at the heart of it all, will forever be known as "Home." But for the far greater majority
+of us, "home" is a very different speck amidst the infinite black. Our homes are many, varied, beautiful, and filled with
+rich histories--each unique to itself.
+
+    In the grand scale of interstellar history, it often becomes so easy to forget this, to see planets and solar systems as
+dots on an abstracted map. But, at the core of the matter, each of those dots is a place where men, women, and children
+live, work, love, and survive. Join us on a special tour of the Sphere, as we explore the richness of these worlds like
+never before!
+
+    --Professor Bertram Habeas, Touring the Stars: One World at a Time, Free Republic Press
+
+Welcome to Touring the Stars, a campaign supplement designed to offer players the opportunity to learn about the worlds of
+       the Inner Sphere, Periphery, and beyond.
+    The background information contained in the Atlas section gives players a world's geography, history, notable events, and other
+tools needed to create an unlimited number of BattleTech games for play, while the A Time of War section offers plot seeds and
+details for the planet's more notable events. These plot seeds can be used as stand-alone games, woven into an existing game, or as
+part of a larger on-going campaign.
+
+    The Rules Annex section explains planetary Atlas information for use in gameplay, as well as optional terrain tables, weather, and
+flora/fauna rules. Terrain tables can be used as a random chart to determine gameplay maps, or simply as a guide to provide ideas
+on the types of terrain found on the world. This section also contains a list of other rules that can be used to enhance your game
+experience. All players should agree whether or not to use any or all of these features before play.
+
+    Note: The last four pages of this PDF are sized for 11" x 17" paper. Please keep this in mind when printing out the document.
+
+CREDITS                                              STAR LEAGUE CLAN INVASION         JIHAD
+
+Project Development: Joshua C. Perian             SUCCESSION WARS CIVIL WAR  DARK AGE         ILCLAN
+BattleTech Line Developer: Ray Arrastia
+Writing: Michael Miller
+BattleTech Line Editor: Aaron Cahall
+Production Staff
+
+   Cover Design and Layout: David Kerber
+   Maps: Ray Arrastia, David Kerber
+Fact Checking/Playtesting: "Geoff Doc" Swift
+Special Thanks: Zenith Station by KuhnIndustries
+
+                                                  3
+
+
+                                                  Atlas
+
+GULF BREEZE
+
+Star Type (Recharge Time): A6V (167 hours)
+Position in System: 5th (of 14)
+Time to Jump Point: 32.76 days
+Number of Satellites: None (planetary ring)
+Surface Gravity: 1.89
+Atm. Pressure: Low (Toxic)
+Equatorial Temperature: 193�C (Tide-locked)
+Surface Water: 19 percent
+Recharging Station: Zenith, Nadir
+HPG Class: B
+Highest Native Life: None
+Population: 33,000,000 (2,000,000 orbital)
+Socio-Industrial Levels: B-A-A-B-B
+Landmasses (Capital City): "The Surface" of Gulf
+
+  Breeze VI (Gulf Breeze Station)
+
+                                                  GULF BREEZE
+
+   Gulf Breeze, formerly Commonwealth Mining Operation 26 (CMO               the system, though on several occasions the Free Worlds League
+26), is an uninhabitable but mineral-rich world in the heart of Lyran        and Draconis Combine conducted anti-shipping raids on its packed
+space. Due to a monstrous proto-planetary impact near its birth,             jump points. The Succession Wars' annihilation of JumpShips made
+Gulf Breeze VI consists of little more than a giant nickel-iron core,        personnel rotation difficult, but the intense conflicts also gave the
+a thin mantle, and a continuous metal-rich crust simply called the           backwater system appeal. Simply put, Gulf Breeze was a low-priority
+"The Surface." The exposed riches made the world worth settling in           target. Mines were too easy to replace compared to BattleMech
+2556 despite its numerous drawbacks, which included 1.89 G surface           factories and shipyards, so the Houses often focused on the latter.
+gravity on the planet, a thin, unbreathable nitrogen atmosphere,             Gulf Breeze's original owner, the Commonwealth Mining Corporation
+high seismicity due to a thin crust and hot core, and improbable tidal-      (CMC), collapsed during the Second Succession War, causing a period
+locking to its distant primary. The permanent dayside temperatures           of economic uncertainty. Still, Gulf Breeze's slow population growth
+are so high that the planetary equatorial average is 193�C despite a         continued; indeed, the loss of CMC transport for contract workers
+near-cryogenic night side.                                                   meant out-system hires were encouraged to settle permanently.
+                                                                             CMO 26's population thus grew with a steady influx of new surface
+   Local naming conventions can confuse visitors because the term            workers and declining emigration.
+"Gulf Breeze" is applied to the system, star, inhabited planet, and
+capital station. Residents and veteran contract workers may add a               However, another issue led to most of the system's population living
+suffix for clarity. In order, they are Gulf Breeze System, Gulf Breeze       on the surface: the robotic and teleoperated mining facilities on-planet
+Actual (or Prime), Gulf Breeze Five, and Gulf Breeze Station. Confusing      were built by factories across the Commonwealth, and those advanced
+visitors by withholding the suffix is a source of entertainment for          industrial operations were rapidly destroyed by the Succession Wars.
+bored locals.                                                                So, prior to its demise, CMC turned to an unlikely source of new workers:
+                                                                             the Free Worlds League. The planet Promised Land and its 1.7 G native
+   Since its initial settlement, Gulf Breeze has seen little excitement.     gravity--one of the highest of any known habitable world--was home
+For centuries, the closest thing to conflict it knew was when an SLDF        to residents with slight genetic adjustments to help them survive.
+logistics fleet mustered at CMO 26 to support the invasion of the Rim        Despite possessing only minor edits to their joints and cardiovascular
+Worlds Republic during the Reunification War. During the Star League         systems, the "Landers" were hated by the rest of the League. Like most
+era, the fantastically mineral-rich system made the transportation of        of humanity, the Lyrans were leery of these biological changes as well,
+hundreds of thousands of workers and their families for one- to five-        but were also happy to exploit internal divisions of the League. In
+year contracts well worth the cost.                                          the lull between the First and Second Succession Wars, CMC and the
+                                                                             Lyran Intelligence Corps' Loki division reached out to Promised Land
+   Unlike many other uninhabitable systems, Gulf Breeze's population
+grew during the Succession Wars. The Great Houses mostly ignored
+
+                                                                          4
+
+
+Atlas
+
+to recruit colonists for CMO 26. Some two million Landers immigrated         meddling parent groups who wanted new educational standards and
+to CMO 26/Gulf Breeze over the next two centuries, drawn by reports          tax cuts with associated teachers' pay cuts. The ruling parliamentary
+of Lyran tolerance.                                                          coalition's support for the parents triggered a two-month general
+                                                                             strike when industrial unions struck in solidarity for the teachers; the
+   Following CMC's collapse, the system renamed itself "Gulf Breeze"         furor led the prime minister to resign and resulted in a snap election.
+after the major space station that became its capital and developed a
+parliamentary government typical of the Commonwealth. The former                Then, in 3072, local biologists investigating "terrestrial fungal and
+corporate owners were replaced with an Archon-appointed landgrave            bacterial surface proliferation" found that a small tellurium mine was
+in 2869, who today hails from the Johansen family. The system                not occupied by a Nashan subcontractor with numerous WorkMechs,
+has a local, unicameral parliament, the "House of Ombudsmen,"                but rather by Manei Domini with advanced BattleMechs. After the
+numbering one ombudsman per million subjects and elected                     Word repulsed one militia attack, Gulf Breeze eliminated the invaders
+to six-year terms. The House elects the system's prime minister,             by simply dropping a dilapidated cargo DropShip full of several
+who chairs the Cabinet. The Cabinet consists of thirteen members             thousand tons of fertilizer-diesel slurry explosive on them. Loki has
+including the prime minister, the eight executive departments'               denied that any activity occurred on Gulf Breeze Five at that time, but
+ministers, the planetary landgrave,
+the system's popularly elected                                                                                          contemporary local news agencies
+Estates General representative, a                                                                                       reported violent gunfights
+representative of the Lyran Civil                                                                                       involving "cyborgs" elsewhere on
+Service, and a representative of                                                                                        the planet.
+Nashan Diversified. The Cabinet
+is a de facto second house of                                                                                              Of the 35 million residents in the
+the legislature, because it can                                                                                         system, 33 million are descended
+review and rewrite House bills.                                                                                         from Landers and live on Gulf
+There are also two forms of                                                                                             Breeze. Including temporary
+local governments, the semi-                                                                                            workers, two million more people
+autonomous "city" governments                                                                                           live in space stations around Gulf
+and the smaller "township"                                                                                              Breeze Five and a few other sites
+governments used by habitat                                                                                             in the system. Contrary to racist
+stations and large mining camps,                                                                                        propaganda disseminated by
+respectively.                                                                                                           sources in the Free Worlds League,
+                                                                                                                        the Lander-descended Gulf Breeze
+   Another outcome of CMC's                                                                                             inhabitants do not stand out in a
+collapse was the formation of                                                                                           crowd; they tend to run short and
+the Gulf Breeze Mining Union.                                                                                           slim like gymnasts or equestrian
+The newly renamed "Gulf Breeze"                                                                                         jockeys. It is non-Lander planetary
+government nationalized the                                                                                             residents who stand out, often
+CMC assets faster than creditors could liquidate them and continued                                                     being thick with muscle and prone
+mining activities. Interstellar shipping transport shifted to the large      to early heart failure. Periodic labor struggles have taken place,
+Gulf Breeze station, where the new government was born. The                  though the latest to require government intervention was 3031's
+Mining Union thrived after discovery of the Helm Memory Core and             "Great Food Fight," when contract laborers held industry-paralyzing
+the early years of the Steiner-Davion union, attempting to diversify         sit-in strikes for greater food variety. Police eventually intervened
+into lostech production. But the same technological advances that            when miners took their managers hostage and began dunking
+enabled such diversification also depressed commodity prices by              them in algal food synthesis vats. Crime is generally low and is
+reducing mining costs around the Inner Sphere. Several consecutive           concentrated in the stations housing contract workers; seven casino-
+failed lostech ventures became a deathblow for the Mining Union.             brothels generate two-thirds of the violent crime in the system.
+The company's wreckage was bought by Nashan Diversified in 3053                 Unlike Gulf Breeze's earliest years, only a small part of the planetary
+and survives as Nashan Mining of Gulf Breeze.                                population currently finds work with Nashan. Most residents
+                                                                             are simply developing the world as a colony, and the skilled,
+   The quiet system saw a spate of violence in the thirty-first century.     technologically adept population is able to produce replacement
+In 3060, a daring "pirate" raid of well-informed, well-equipped raiders      parts, food, and mining equipment less expensively than by
+attempted to board Gulf Breeze Station and seize rare alloys and             importing what they need. Further, the colony is able to process ores
+components meant for XL engines and ER PPCs. The surviving raiders           into finished goods, enhancing their value and avoiding the waste of
+were taken into custody by the Lyran Intelligence Corps and remain           scarce JumpShip and DropShip capacity to haul unprocessed ores.
+officially unidentified--though some "pirates" were mercenaries              Such industrial development on the planet has led to numerous
+personally known as the Basilisk Assault Squadron, which had been            industrial space stations and shipyards being mothballed, but
+defending the system.                                                        Nashan appreciates the savings. To date, the relationship between
+                                                                             the colony and Nashan is amicable. However, there is a persistent
+   Gulf Breeze's greatest period of political unrest in generations came     worry on the corporate board that the colony, which is a member
+in 3064, amid the FedCom Civil War, between harried teachers and
+
+                                                                          5
+
+
+Atlas
+
+of the Commonwealth with Estates representation, might use its                Insulating clothes and an oxygen supply are adequate for exterior
+eminent domain to nationalize corporate-owned real estate.                    operations. Most facilities are slightly over-pressurized to guarantee
+                                                                              leaks seep outward, preventing suffocating conditions from
+   Given the scorching heat of the world's day side, all planetary            developing inside. Abundant geothermal sources supply heat and
+residents live in sealed buildings on the night side, clustered in a          electricity for homes, businesses, and farms, though industry favors
+string of cities around the night side ice cap that covers almost a fifth     small fusion plants. There is no native life, but also no shortage of
+of the planet's surface. (This is the only significant source of water        freshwater ice and life-critical elements such as carbon, oxygen,
+on the planet, and is almost pure freshwater that is able to meet             and nitrogen.
+local needs.) The star system also has one of the highest spaceborne
+populations outside the Terran system as hundreds of thousands of                Gulf Breeze's quakes led the planet's twenty-two cities to favor
+contract workers cycle between the surface and 1 G orbital habitats           decentralized "suburban" construction, usually on well-planned
+on multi-week work shifts. The planet is not the only resource-rich           wheel-and-spoke road patterns. City domes are less common than
+part of the system; mining operations on moons and asteroids turn a           street-level interbuilding "tents," similar to those found on planets with
+profit and account for a small portion of the spaceborne population.          tainted atmospheres like Euclid and Wynn's Roost, because of a dome's
+                                                                              vulnerability to catastrophic failure in a quake or storm. The common
+   The 200 Wheeler-class habitat stations circling Gulf Breeze just           architecture of the planet is mildly unusual: buildings are smooth-
+beyond its rings occupy a common orbit 165,000 kilometers in radius,          sided cylinders, spheres, or round-cornered blocks reflecting excessive
+and represent one of the greatest concentrations of stations in human         concern for pressurization loads and heat-shedding surface area.
+space. At one time, dozens of industrial stations interspersed the            Currently, vibrant, even fluorescent colors are in vogue to exploit street
+Wheelers, but as noted above, these have been mostly mothballed               lighting and ringlight. (Gulf Breeze's rings are far brighter than most
+and shifted to graveyard orbits. One surviving shipyard, known as             moons.) The cities are concentrated in a crescent around the north,
+Spider for its numerous giant zero-gravity crane-arms, is a specialized       east, and south of the icecap, but inhabitants avoid its western side.
+semi-automated facility designed to build Wheeler-class stations. It          The tidally locked planet's scorching westerlies cause fogs, rainstorms,
+produces one or two such stations per year, staying ahead of older            and glacial outburst floods as they reach the western side of the icecap.
+station attrition and population growth. Despite some suggestions
+to diversify, Gulf Breeze has never developed a noteworthy aerospace             The recovered technology of the Helm Memory Core greatly aided
+industry--the population and industrial base are ill-equipped to              the system, but the Core's impact only started to manifest by 3067.
+build DropShips or JumpShips.                                                 Since then, infrastructure, industry, and homes have all improved,
+                                                                              mostly due to survival becoming less expensive in numerous ways.
+   For those able to tolerate the punishing gravity, it is considerably       The most dramatic change (in residents' opinions) is food production,
+cheaper and technologically easier to live on the planet. The                 both in the planetary farms and the Wheeler stations' aquaculture
+atmosphere is thin (0.5-bar) and the night side is frigid, but the            systems. Diets have diversified and expanded to support the slowly
+nitrogen atmosphere is only unbreathable, not actively poisonous.             growing population. For centuries, residents joked that the national
+                                                                              food was "Textured Algal Protein Slab, Flavor 11," but Gulf Breeze
+                                                                              now has food and drinks of which it is proud, including curried cuy al
+                                                                              horno, garlic grilled goatfish, Station 111's fruit-and-cream desserts,
+                                                                              and the heavily hopped Station 59 Ale. Currently, the only deficiency
+                                                                              in Gulf Breeze's diet is meat and milk from large animals like cows
+                                                                              and pigs, who neither fit well in station farms nor adapt to planetary
+                                                                              gravity. Hand-knit sweaters sourced from the planetary "Chthonian
+                                                                              sheep" breed are a minor luxury export.
+
+                                                                                 Transport on-planet favors road trains and cars for several
+                                                                              reasons. Roads, which are usually gravel outside of metropolitan
+                                                                              areas, handle Gulf Breeze Five's quakes better than rail lines. There
+                                                                              are no navigable bodies of water. Winged aircraft are hindered by
+                                                                              the thin air and high gravity. After ground vehicles, airships are the
+                                                                              other major form of planetary transport. These do struggle in the
+                                                                              thin atmosphere, but are favored for long-distance travel because
+                                                                              they can cut across the tortuous icecap much faster than ground
+                                                                              vehicles can circle it. The star system has a prodigious civilian
+                                                                              DropShip fleet by Inner Sphere standards, both to lift cargo and
+                                                                              passengers from the planet and to service mines elsewhere in the
+                                                                              system, but these barely dent transport needs on Gulf Breeze Five.
+                                                                              The Wheeler stations' common orbital band uses numerous small
+                                                                              craft and "de-rated" DropShips--old ships no longer fit to access the
+                                                                              planet--for inter-habitat flights.
+
+                                                                           6
+
+
+                a Time of War Adventure Seeds
+
+WE BE HERE FOR YOUR OSMIUM DOUBLOONS
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military, Mercenary, Black Ops, Security/Police
+Recommended Skill Levels: Green-Elite (Key Skill levels of 1-8)
+
+   An unidentified pirate group with heavy aerospace assets has lit up space around Gulf Breeze Station, engaging militia forces and their mercenary
+hires. It has even daringly deployed BattleMechs on the inner curve of the wheel-shaped station, releasing them from inside the structure. This all speaks
+to a level of planning and preparation beyond a typical pirate raid.
+Complications: A few obstacles for players to tackle.
+Undocking Permission Now?!: A civilian DropShip is insistent on leaving at the height of the aerospace battle, and the panicked-sounding captain
+
+   threatens to use his engines to burn his way out of the hub dock's doors. Can the PCs board the vessel and get control? Can they deal with the
+   unexpected group of hostile mercenaries guarding the DropShip's bridge and its pirated payload of XL engine and ER PPC components?
+Food Fight: While dealing with pirate 'Mechs on the station's hull and panicking (?) civilian DropShips, the PCs are alerted to heavily armed, unidentified
+   soldiers leaving one of the wheel-section warehouses by way of an aquaponics farm.
+Those are Big Rats in the Attic: While the PCs are dealing with security problems inside the giant station, the cargo elevators on the spokes to the
+   station's hub disgorge pirate BattleMechs to the exterior hull. The interior curve of the wheel gives them a 1.5-square kilometer environment of nearly
+   1 G from which they can fire at station defenses and militia aerospace fighters, all the while whirling in a circle about once every seven turns. If the
+   pirates' situation turns grim, they can always threaten to shoot at their feet and puncture the habitat.
+   Tips: This adventure seed gives players an opportunity to battle in the unusual environment of a rotating space station, with conditions including
+zero gravity (see p. 237, A Time of War) and vacuum (see p. 238, AToW). A BattleMech clash on the inner curve of the kilometer-diameter wheel may be
+conducted as if on eight clear terrain maps with uniform "pavement" terrain (see p. 32, Total Warfare) that effectively join at the narrow ends and "wrap
+around" in an uninterrupted line of maps. Units that walk off the farthest narrow end reappear on the nearest narrow end. "Overhead shots" are ignored
+owing to the obstruction of the station hub. Fighters on neighboring space hexes are engaged (see p. 120, Strategic Operations), while 'Mechs that
+deliberately leave the station map begin space movement (see p. 24 and p. 120, SO). Reboarding the moving surface from open space is not possible.
+
+                                                 7
+
+
+                a Time of War Adventure Seeds
+
+WHY DO MINERS NEED ASSAULT 'MECHS?
+
+Recommended Group Size: 2-4 player characters
+Recommended Group Type: Military, Mercenary, Intelligence, Explorers
+Recommended Skill Levels: Veteran (Key Skill levels of 4-6)
+
+   In 3072, local university researchers reported seeing battle armor and BattleMechs at a tellurium mine on Gulf Breeze Five's surface, near the ice cap.
+The scientists were investigating unusual strains of E. coli bacteria consistent with Terran gut flora when they were menaced by a C-GRG-O Grigori. The first
+militia probe found the Grigori was backed by Preta and Archangel companions. The militia and planetary LCAF detachment were simply overmatched
+in raw firepower, but not resourcefulness--special forces militia and Loki infiltrated the complacent Word base to learn about their foes. If the militia had
+better luck in its first attack, then dropping a Mule filled with 8,000 tons of mining explosive slurry on the Word might have been unnecessary.
+Complications: A few obstacles for players to tackle.
+Slow Dressers: Infiltrators entering the pressurized, underground mining facility find that the crushing gravity made the Manei Domini slow to suit up
+
+   in their battle armor. Instead of engaging the militia troops outside, they're just leaving the squad bays as the infiltrators enter.
+You Can't Handle The Truth: The encrypted and locked computers of the Word base are military-grade, harsh-environment cabinets too heavy and
+
+   armored for PCs to spirit away or destroy in a timely fashion (depending on their chosen side in this fight). Creativity is required to evacuate the
+   valuable data.
+Final Countdown: The"chemically enhanced lithobraking excavation maneuver"was proposed for the first militia push on the Word base, but conflicting
+   intelligence estimates of Word troop strength caused the local brass to shelve the option in the ambitious hope of capturing Manei Domini personnel
+   for questioning. However, the decision to hold off on the Mule drop was close and could create an ultimate deadline for the end of combat and PC
+   evacuation of the site. Attempts by ground fire to halt the unmanned DropShip would be fruitless; its vertical plummet will only leave it in range of
+   ground fire on the final turn of combat. At best, destroying the ship will simply scatter the numerous multi-ton containers of explosive slurry over a
+   slightly larger area.
+   Tips: This adventure seed offers the mismatched, innovative militia units adapted to the exotic environment of Gulf Breeze a chance of success versus
+the overconfident Manei Domini. Extreme temperatures (see p. 237, AToW), extreme gravity (see p. 237, AToW), and deadly taints (see p. 238, see AToW)
+are applicable combat conditions.
+
+                                                 8
+
+
+Rules Annex
+
+   The following section is designed to assist both players and                   SURFACE GRAVITY
+gamemasters with guidelines and reference tables for using Objectives                Surface Gravity has a distinct affect on the performance of virtually
+to create games and/or campaign based on the target systems,
+factories, or cities described herein. The following rules primarily rely         all combat units in game play. Values higher than 1.00 reflect worlds
+on the players' understanding of the core game rules found in Total               where units are significantly heavier than they are under normal Terran
+Warfare (TW) and Tactical Operations (TO), but additional references              gravity, while values lower than 1.00 reflect worlds where units are
+may be made to Strategic Operations (SO).                                         significantly lighter. The full effects of gravity on combat may be found
+                                                                                  on p. 55 of Tactical Operations.
+   Players and gamemasters alike should realize that these rules are
+substantially less rigid than core rules. Players creating tracks and             ATMOSPHERIC PRESSURE
+scenarios using the material in this annex are encouraged to accept,                 This detail describes the relative density and breathability of the
+modify, or even completely ignore these guidelines if they prove
+too cumbersome.                                                                   local atmosphere, and can have a profound impact on game play if the
+                                                                                  atmosphere is anything but "Standard (Breathable)." Thinner or Thicker
+USING PLANETARY DATA                                                              atmospheres can affect the use of several unit types in gameplay
+   The planet in this supplement is presented with a block of basic               and may even have an impact on weather conditions. Likewise,
+                                                                                  atmospheres classified as Tainted or Toxic can affect how various
+planetary data. This data provides key details that players can use to            combat units' function and suffer damage in game play. For rules
+further tailor their game play, reflecting the unique features of the             covering Atmospheric Pressure, see pp. 54-55 of Tactical Operations
+world. The following information identifies the core rules that apply,            for pressure variations, and p. 56 of Tactical Operations for Tainted and
+based on the indicated world data.                                                Toxic Atmosphere effects.
+
+STAR TYPE, POSITION IN SYSTEM,                                                    EQUATORIAL TEMPERATURE AND SURFACE WATER
+TIME TO JUMP POINT                                                                   A world's Equatorial Temperature helps define whether the world can
+
+   These lines are most pertinent to the advanced aerospace aspects               be broadly classified as hot, warm, or cold by indicating the temperate
+of gameplay defined in Strategic Operations, and will generally have no           (in degrees Celsius) it averages at the equator--typically the warmest
+impact on games that focus entirely on ground combat.                             region on the planet's surface. Temperatures at the north and south
+                                                                                  pole of most worlds may average as much as 30 degrees colder than
+   Star Type identifies the color, size, and stability of the world's primary     at the world's equator, but it is always important to know that local
+star, as well as how long an arriving JumpShip requires to charge its K-F         conditions such as weather and terrain can vary these averages
+drive while in system (using only its jump sail). Particularly large and/         somewhat. Nevertheless, the equatorial temperature helps players
+or unstable stars can be prone to odd lighting effects that can affect            gauge whether much of the world will likely be arctic, tropical, desert,
+combat, such as glares and solar flares. Rules for Glare and Solar Flare          and so forth. If gameplay falls in regions where temperatures are
+effects may be found in Tactical Operations (see p. 58, TO).                      extreme (below -30 Celsius or above 50 Celsius), Extreme Temperature
+                                                                                  rules (see p. 62, TO), will apply.
+   Position in System indicates how many orbital positions away from
+the star the world orbits; an "orbital position" may be held by other                Surface Water reflects the percentage of the world's surface that is
+planets or asteroid belts.                                                        covered in water, and essentially defines whether the world might be
+                                                                                  covered in vast, lifeless wastelands, lush forests, or miniscule, rocky
+   The Time to Jump Point indicates how many days' worth of travel                islands. Worlds with low Surface Water values (50 percent or less)
+DropShips accelerating (at 1 G, the same acceleration produced by                 will rarely see much rainfall or snowfall weather effects, and water or
+gravity on Terra) would take to travel from the system's standard zenith          woods features on terrain maps may instead be considered sinkholes,
+or nadir jump points to the world. This transit time includes a mid-point         craters, and rough terrain instead to reflect the lack of significant water
+turnover and 1-G deceleration rate as well, which are standard transit            sources and vegetation. Worlds with higher Surface Water values,
+rates to and from most worlds. Longer distances between the world                 meanwhile, will much more likely have active, precipitation-heavy
+and its local jump point mean longer transit times for incoming vessels           weather patterns, and support more water and woods terrain features.
+and thus more time for local defenders to arrange defenses once they
+realize there are inbound attackers.                                              RECHARGING STATION, HPG CLASS,
+                                                                                  NATIVE LIFE, AND POPULATIONS
+NUMBER OF SATELLITES
+   This line indicates how many natural satellites (moons) the world                 These details describe other noteworthy features of a target system
+                                                                                  that could affect campaigns to greater or lesser degree.
+has (and their names, if applicable). Many orbital facilities may be
+found in the LaGrange Points (regions where the gravitational forces                 Recharging Stations describes whether a system has any space
+between the planet and its moon or moons cancel each other out),                  station capable of recharging a JumpShip's KF drive (and, if so, at which
+and some of these same points (specifically, places near the L-1 points)          of the two standard Jump Points they are located). Recharging stations
+are occasionally used as "pirate points" by daring raiders who wish               are often small and fairly unarmed, but also act as spaceborne hubs of
+to radically cut down transit times and local defense preparations.               trade and communication to the local world. Raiders often avoid these
+In night combat situations, worlds with one or more moons or rings                stations by taking non-standard jump points, so their arrival cannot
+may produce lighting effects caused by solar reflections off the lunar            be blown to the locals, but more significant invasions often begin by
+surfaces (depending, of course, on lunar phases), while worlds without            seizing the local recharge stations instead, to secure effective strategic
+any moons at all may present equally distracting effects. To reflect              control over the jump point.
+these possible effects as applicable, see the Full Moon Night, Moonless
+Night, or Pitch Black rules, on p. 58 of Tactical Operations.
+
+                                                                               9
+
+
+Rules Annex
+
+   HPG Class defines the presence of a local hyperpulse generator on         numbering in the billions--are often highly developed, with many
+the planet, indicating its ability to transmit signals to other systems      major cities. Sparsely populated worlds--with populations in the
+nearby. Such stations are always located on the planetary surface,           millions or less--are less likely to have major cities than they are
+and are largely considered inviolate by all but the most serious attack      small towns or even tiny outposts and domed arcologies. As a more
+forces. (Attacking an HPG is still considered a crime against humanity       densely populated world often raises the threat of local armed
+by most civilized realms.) Class A stations reflect major interstellar       resistance or merely more eyes to spot incoming invaders and more
+communications hubs, while Class B stations usually send transmissions       voices to raise an alarm, raiders tend to target lower populace worlds,
+in massive bundles less frequently. Although any HPG can send an             while invaders often attempt to secure the greater manpower and
+emergency signal to a nearby system within hours of an attacking             infrastructure reflected in high population worlds.
+force's discovery, many raiders target worlds with Class B stations (or
+no stations at all), in the hopes that their arrival will raise the alarm    SOCIO-INDUSTRIAL LEVELS
+among nearby systems more slowly. Assault forces, meanwhile, may                The world's Socio-Industrial Level is a five-letter code used to
+target Class A worlds in an effect to secure a realm's communications
+hub and disrupt responses to a border-wide campaign.                         broadly define the world's level of wealth and development using a
+                                                                             series of classic A-F letter grades. The more "A"s and "B"s that appear
+   Native Life describes (in very basic terms) the highest level of native-  in this code versus "D"s and "F"s will generally denote a world that is
+born life forms the world has. More life-barren worlds in the Inner          more self-sufficient, technological sophisticated, and resource wealthy
+Sphere may be host only to microbes or plants, while more evolved            than the average. As many of these factors can be used to enhance
+planets often host their own species of animal life up to and including      role-playing aspects of game play, an in-depth explanation of this code
+mammals. Though this rarely impacts a planetary campaign, it cannot          structure may be found on pp. 366-373 of A Time of War.
+be ignored that many local creatures can pose a threat--or a boon--
+to raiders and invaders in some circumstances, ranging from being a          LANDMASSES AND CAPITAL CITIES
+source for local food in the event of supply shortage, or a hazard to           The major landmasses (continents, regions, and/or island chains)
+establishing secure perimeters while operating outside of vehicular
+protection. This detail, however, does not cover introduced species the      identified on each world are then listed, with the planetary capital city
+human population may have imported to the world, so while a target           listed (in parentheses) beside the name of the landmass where it is
+world may be host only to native-born trees, horses originally raised on     located. Traveling between landmasses often requires the use of high-
+Terra may yet make an appearance.                                            speed rails (overland), aerospace transit (via DropShips, airships, and
+                                                                             other aerospace craft), or seagoing vessels.
+   Population defines the number of humans estimated to be
+living on world. Worlds with particularly high populations--those
+
+                                                                             10
+
+
+Optional Rules
+
+   Gulf Breeze features a unique civilian space station. The planetary         workers. The standard Wheeler hull subdivides the torus with six major
+terrain and environment is also unusual and detailed with a random             bulkheads to form damage-tolerant sectors, and it is up to the new
+map table.                                                                     owner to contract aftermarket architects to fit out the interior. Typical
+                                                                               Wheelers have spacious single- and multi-resident apartments for the
+WHEELER-CLASS STATION                                                          average station population of 10,000, plus one or two recreational and
+                                                                               business districts. These typically include multi-floor atria and "streets"
+   Part of the massive investment required to begin mining CMO 26              to give a sense of living in open spaces.
+were the Wheeler-class stations. Given the unhealthy gravity of the
+planet and the resource-rich asteroids in the system, workers needed              Life on most Wheelers is pleasant, though the dozen stations that
+a terrestrial environment in which to recover during their weeks-long          host contract workers and the associated recreational facilities can
+downtime. CMC established a specialized shipyard, Spider, in Gulf              be rowdy and seedy. In the near-windowless stations, solar-spectrum
+Breeze Five's orbit that produced simple, standardized habitat stations.       lamps provide public lighting and day-night cycles. The 1.2 rpm used
+                                                                               by the 1,250-meter torus to create 1 G bothers some sensitive visitors,
+   Originally named "Stanford-class habitats" due to some obscure bit          but long-time residents orient themselves with the Coriolis effects.
+of aerospace historical trivia, the first contract workers in the system       The over-sized life support systems guarantee stable temperatures,
+immediately dubbed them "Wheel stations" and then "Wheelers."                  bountiful air, and plentiful water. Sound damping is also important to
+                                                                               avoid turning the metallic stations into ear-shattering echo chambers:
+   Wheelers could be described as "flying gravdecks." These 200,000-           discrete shrubs, acoustic tiles, and sound traps keep public spaces
+ton stations are shaped like a 1,250-meter diameter wagon wheel. The           habitable, while advanced passive acoustic engineering makes air
+flattened outer rim is 25 meters thick and 100 meters wide. A 200-meter        vents and intakes almost silent. The robust life support systems handle
+diameter, 200-meter long cylindrical hub holds the limited pressurized         smoke well (a feature critical in pubs catering to contract workers)
+docking facilities of the station and connects to the rim by a half-dozen      and have such large oxygen margins that combustion is often used
+spokes, each of which is filled with several elevators--cargo shafts big       for cooking and small vehicles. Puttering rickshaws inexplicably called
+enough for WorkMechs and multiple personnel elevators. Part of the             "golfers" leave sweet or yeasty trails of pollution as they zip through
+hub is de-spun and mounts four docking collars, as the pressurized             crowded public halls, the scent of burned alcohol or propane often
+bay is barely able to hold a single Mule-class DropShip. The stations          identifying the culprit behind outraged pedestrians' toes and shins.
+are technically armed, but their lasers are intended to deal with dust
+and debris from the nearby Gulf Breeze Five's rings, not hostile forces.          During the Succession Wars, the stations' aquaponic farms produced a
+The few Wheelers elsewhere in the Gulf Breeze system often eliminate           narrow range of algae, shrimp, fish, and vegetables that were processed
+weaponry for lack of need outside of Gulf Breeze Five's rings. Wheelers        into a limited selection of synthetic foods; the farms are one of several
+began up-armoring in 2802 as the Succession Wars showed no sign of             redundant life support systems on the stations. Recovery of Star
+abatement; the few surviving older models have a tenth of the listed           League-era closed ecological life support management techniques have
+armor tonnage.                                                                 vastly diversified food choices from Wheeler farms. In the past couple
+                                                                               of generations, most stations have specialized their farm output in
+   The exact interior configuration of a station varies based on               response to market needs (e.g., Station 59's hops and cereal crops).
+specifications of the buyer, who is typically either a new township
+looking for room to grow or Nashan looking to accommodate more
+
+                                                                           11
+
+
+Optional Rules
+
+   While the Wheelers are often described as "marvels of technology"        Type: Space Station
+and Gulf Breeze system's artificial ring of stations described as "one of   Tech: Inner Sphere
+the greatest engineering achievements in human space," the actual           Introduced: 2556 (2802 uprated armor)
+technology behind the stations is unexceptional. The hulls are built        Mass: 200,000 tons
+out of widely available alloys. The greatest materials refinement in a
+Wheeler is merely the finicky attention to internal corrosion and mold      Dimensions
+mitigation, problems that often plague long-lived space stations.                Length: 1,250 meters
+Most critical systems requiring some electronic intelligence use a few           Width: 1,250 meters
+standardized systems-on-a-chip built with Terran Alliance-era turnkey
+colonial microchip fabricators. The station-keeping drives, which are       Fuel: 600 tons (3,000 points)
+rarely utilized since most Wheelers are in stable orbits, are specialized   Tons/Burn-day: 3.952
+derivatives of the Mule-class DropShip engine. The life support systems     Heat Sinks: 114
+are not advanced, just oversized, and they require large maintenance        Structural Integrity: 1
+crews; the reversible zeolite scrubbers and supercritical water oxidizers
+that back up the farms are early spaceflight technology with eleven         Armor
+centuries of knowhow behind them.                                                Nose: 50
+                                                                                 Fore-Sides: 50
+   With good maintenance, a Wheeler is expected to last 200 years                Aft-Sides: 50
+before refurbishment becomes uneconomical, though Gulf Breeze has                Aft: 50
+several that date to the Star League. They have not been good exports;
+Spider can only build a peak of two frames per year. The large habitats     Cargo                               4 Doors
+cannot be jumped intact and the simplified monocoque hull is not in              Bay 1: Small Craft (12)        1 Door
+any sense modular.                                                               Bay 2: Pressurized Repair Bay
+                                                                                         (12,000 ton capacity)  1 Door
+   The 200-kiloton mass of a Wheeler is dominated by its 10,000                  Bay 3: Cargo (59,430 tons)
+quarters. The nominal "cargo tonnage" that accounts for the balance
+of the design mass includes little "true" cargo beyond consumables.         DropShip Capacity: 4
+Rather, this is furnishing mass for quarters and public spaces. A large     Grav Decks: 1 (1,250-meter diameter)
+public pool can add thousands of tons, as can a sector-sized public         Life Boats: 2,000
+park with real soil and ponds. Businesses often favor "authentic"           Escape Pods: 0
+storefronts, so brick and stonework may greatly increase the mass of        Crew: 15 officers, 70 enlisted/non-rated, 4 gunners, 9,911 First-
+public-area buildings.
+                                                                                 class passengers. All crew quarters assigned as First-class
+   A distant derivative of the Wheeler station is the elderly Gulf Breeze        (10 tons per crewman).
+Station, the capital of the system and home to 50,000 residents. The
+930,000-ton Gulf Breeze Station is the largest habitat station in the       Notes: Equipped with 500 tons of standard armor.
+Inner Sphere outside of the Terran system. (Various larger stations
+exist in many locations, but these are not purely habitat stations.) The    Weapons:                      Capital Attack Values (Standard)  Class
+station was largely assembled with resources available in the system,       Arc (Heat) Type  Heat Short Medium Long Extreme
+such as five Wheeler stations attached hub-to-hub, but required             Nose (18 Heat)
+custom engineering for systems such as its station-keeping drive.           2 Large Lasers   16 2 (16) 2 (16) --         --                 Laser
+One end of the kilometer-long hub is anchored to the north pole of          2 Small Lasers
+a lumpy 5-kilometer shepherd moon that polices Gulf Breeze Five's           FR/FL (18 Heat)  2 6 (1)       --   --       -- Point Defense
+outer ring edge. While the multi-gigaton moon is often addressed            2 Large Lasers
+as part of the station, residents sometimes call it by its formal name      2 Small Lasers   16 2 (16) 2 (16) --         --                 Laser
+of "Potato" if they want to differentiate between the works of human        AR/AL (18 Heat)
+engineering and gravitational accretion. ComStar's HPG is buried in         2 Large Lasers   2 6 (1)       --   --       -- Point Defense
+Potato's heart to prevent hyperpulses from disturbing the station's         2 Small Lasers
+electronics, as are some data facilities used by Interstellar Expeditions,  Aft (18 Heat)    16 2 (16) 2 (16) --         --                 Laser
+which has its HQ in the main station. Because of Potato's mass, Gulf        2 Large Lasers
+Breeze Station cannot maneuver with its station-keeping drive until         2 Small Lasers   2 6 (1)       --   --       -- Point Defense
+it is laboriously cut from its foundations, a weeks-long effort at best.
+The station was retrofitted in 3071 with 480 tons of ferro-carbide                           16 2 (16) 2 (16) --         --                 Laser
+armor to somewhat improve protection, but even decades later the
+public considers the expensive armor a boondoggle.                                           2 6 (1)       --   --       -- Point Defense
+
+                                                                            12
+
+
+Optional Rules
+
+GULF BREEZE TERRAIN                                                                                         MAPSHEETS TABLE
+
+   In the following random map results, replace woods hexes with                     2d6 ResultGULF BREEZE                     Map
+clear hexes and replace water hexes with ice hexes (see p. 50, TO).                         2                   Streams (Map Pack: Grasslands)
+An exception are the urban maps identified below, which may have                            3               Rolling Hills #1 (Map Pack: Grasslands)
+parkland inside their controlled environments. All maps have thin                           4                City Street Grid/Park #1 (MS4, MSC1)
+atmospheric density (see p. 54, TO), while non-urban maps have toxic/                       5
+poisonous atmospheres (see p. 56, TO) reflecting the quick suffocation                      6                      CityTech Map* (MS2, MSC1)
+risk of the anoxic nitrogen atmosphere. The blistering dayside of the                       7                        Desert #1 (Beginner Box)
+planet is uninhabited, so most combat will occur on the frigid, ring-lit                    8
+nightside. Outside of city maps, this imposes the lighting condition of                     9                      Moonscape #1 (MS5, MSC2)
+Full Moon Night (see p. 58, TO) and extreme temperatures of -50�C to                       10               Open Terrain #3 (Map Pack: Grasslands)
+-100�C (-40�C - [10x1d6]�C); see p. 62, TO.                                                11                River Delta/Drainage #2 (MS4, MSC1)
+                                                                                           12
+                                                                                                                    DropPort #2* (MS7, MSC2)
+                                                                              *Urban map                       Rolling Hills #2 (Clan Invasion Box)
+                                                                                                                Desert Sinkhole #2 (MS3, MSC1)
+
+                                                                          13
+
+
+                                                           A01
+
+              1                                       B01  B06                                          3
+
+                                                 C01            C03  C06                                                                   C06
+
+                                            D01       D03                 D04  D06                                               D06
+
+                          E01                    E02            E04                 E05  E06                           E06                 E07
+
+                     F01                    F02       F03                 F04                 F05            F06                 F07
+
+                          G01                    G02            G03                 G04            G05                 G06                 G07
+
+                                            H02       H03                 H04                 H05            H06                 H07
+
+                                                 I02            I03                 I04            I05                 I06                 I07
+
+                                                      J03                 J04                 J05            J06                 J07
+
+              N                                                 K03                 K04            K05                 K06                 K07
+
+KEY KEY 2                                                                 L03                 L05            L06                 L07  L08
+
+PLAINS                    WATER                                                     M03            M05                 M06  M08
+                          DESERT
+  Plains
+
+FOREST
+
+MOUWNTAoINoSds ARCTIC                                                                         N03            N06  N08
+
+ITEM OF
+
+INTEMREoSTuntainDRsOPPORT
+
+MOUNTAIN                  RUINS                                                                    O03  O08
+PEAK                      CITY
+
+CITYWater
+
+EPICENTER OF              POPULATION OF
+
+Desert METROPOLITAN       SURROUNDING                                                              P01
+                          AREA < 1,000,000
+COMPLEX; POPULATION
+OF SURROUNDING
+AREA > 50,000,000
+
+
+                                                                         N18
+
+                         F16       H16       J16               L16       N16
+
+     7                                                                        O18  P01
+
+                              G15       I15               K15       M15       O13
+
+                         F15       H15       J15               L15       N13
+
+                    E16
+
+                    E14       G14       I14               K14       M13
+
+               D16                           GULF BREEZE
+                                                STATION
+               D14       F14       H14       J14               L13
+
+          C16
+
+          C13       E13       G13       I13               K13
+
+A01  B16                                                       6
+
+     B11       D13       F13       H13       J13
+
+          C11       E12       G12       I12               K12
+
+                                                               L13
+
+               D11       F12       H12       J12               L12
+
+                                                                    M13
+
+                    E11       G11       I11               K11       M11
+
+                                                                         N13
+
+                         F11       H11       J11               L11       N11
+
+     5                                                                        O13  P01
+
+                              G10       I10               K10       M10       O08
+
+                         F10       H10       J10               L10       N08
+
+                    E11
+
+                    E09       G09       I09               K09       M08
+
+               D11
+
+               D09       F09       H09       J09               L08
+
+          C11
+
+          C08       E08       G08       I08               K08
+
+A01  B11                                                       4
+
+     B06       D08       F08       H08       J08
+
+
+                          E01
+
+0110                      E24       G24       I24       K24       M23
+
+                     D01
+
+                     D24       F24       H24       J24       L23
+
+                C01
+
+                C23       E23       G23       I23       K23
+
+      A01  B01                                               10
+
+           B21       D23       F23       H23       J23
+
+                C21       E22       G22       I22       K22
+
+                                                             L23
+
+                     D21       F22       H22       J22       L22
+
+                                                                  M23
+
+                          E21       G21       I21       K21       M21
+
+                                                                       N23
+
+                               F21       H21       J21       L21       N21
+
+           9                                                                O23  P01
+
+                                    G20       I20       K20       M20       O18
+
+                               F20       H20       J20       L20       N18
+
+                          E21
+
+                          E19       G19       I19       K19       M18
+
+                     D21
+
+                     D19       F19       H19       J19       L18
+
+                C21
+
+                C18       E18       G18       I18       K18
+
+      A01  B21                                               8
+
+           B16       D18       F18       H18       J18
+
+                C16       E17       G17       I17       K17
+
+                                                             L18
+
+                     D16       F17       H17       J17       L17
+
+                                                                  M18
+
+                          E16       G16       I16       K16       M16
+
+
+  0101  0201  0301  0401     0501        0601  P+6 +6 +60701  0801              P+6 +6 +60901   1001                1101  1201              1301  1401                     1501
+  0102  0202  0302  0402     0502        0602           0702  0802                       0902   1002                1102  1202              1302  1402                     1502
+  0103  0203  0303  0403     0503  P+6 +60603           0703  0803                       0903  P1003+6 +6           1103  1203              1303  1403                     1503
+  0104  0204  0304  0404     0504        0604           0704  0804                       0904   1004                1104  1204              1304  1404                     1504
+  0105  0205  0305  0405   +60505        0605  P        0705  0805              P        0905   1005              +61105  1205              1305  1405                     1505
+  0106  0206  0306  0406  P  0506        0606           0706  0806                       0906                    P                          1306  1406                     1506
+  0107  0207  0307  0407     0507        0607           0707                                                                                                               1507
+  0108  0208  0308  0408     0508  P                                                           P
+  0109  0209  0309                                                                                                                                                         O03
+                                               P                                P                                                                                          O23
+
++0                                                                                                                                                                   P01 +0
+                                                                                                                                                                    N
+                                                                           H02                              J03     K03                     M03
+                                         F01                               H01                              J02     K02                     M01
+                                         F25                                             I02
+                                                        G01                              I01                                           L03                     N03
+                                                        G25                                                                            L02                     N01
+                                                                                                            J01
+                                                                           H25                                      K01                     M25
+                                                                                         I25
+                                                                                                                                       L01                     N23
+                                                                                                            J25
+                                                                                                                    K25
+
+                                                                                                                                       L25

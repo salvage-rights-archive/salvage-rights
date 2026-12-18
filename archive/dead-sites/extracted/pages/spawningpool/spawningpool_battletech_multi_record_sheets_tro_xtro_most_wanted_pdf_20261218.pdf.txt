@@ -1,0 +1,1067 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Most%20Wanted.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_most_wanted_pdf_20261218.pdf
+TITLE: XTRO Most Wanted.pdf
+
+INTRODUCTION
+
+                                                                              THE FOLLOWING MATERIALS WERE GIVEN TO US BY A RELIABLE SOURCE IN THE REPUBLIC ARMED FORCES, WHOSE NAME WILL BE KEPT
+                                                                       SECRET TO PROTECT THEM FROM REPRISALS.
+
+                                                                              WHILE THE REPUBLIC CLAIMS TO MAKE THINGS BETTER THAN PREVIOUS GOVERNMENTS, AND WANTS TO BE A SHINING BEACON OF
+                                                                       DEMOCRACY AND HUMAN RIGHTS, THERE ARE CLEAR ORDERS TO EXECUTE CITIZENS WITHOUT TRIAL ISSUED WITHIN THESE PAGES. WE WILL
+                                                                       NOT STAND FOR THIS AND URGE ALL "REPUBLIC CITIZENS" TO RISE AGAINST THIS TYRANNICAL REGIME.
+
+                                                                              DO WE RISK EXECUTION OURSELVES, BECAUSE WE DO NOT WANT THE PUBLIC KEPT IN THE DARK ABOUT THE CRIMINAL BEHAVIOR OF THE
+                                                                       OH-SO-HOLY REPUBLIC OF THE SPHERE? POSSIBLY, BUT WE WILL NOT BE SILENCED! THE REPUBLIC'S CRIMES MUST BE KNOWN BY ALL.
+
+                                                                              FOR THE CHANCELLOR,
+                                                                              "PRO CAPELLA"
+                                                                              17 DECEMBER 3084
+
+                                                                              Since the birth of our Republic, we have struggled with difficulties few considered at its inception. While the lawlessness that erupted soon after the
+                                                                       Word's fall came as little surprise, the rate of crimes committed using military-grade equipment has skyrocketed. Though some of this is undoubtedly the work
+                                                                       of former Blakist terror cells, armed and organized cartels are also testing the limits of our new government, and even some otherwise everyday thugs have
+                                                                       taken advantages in areas where local police strength is still recovering from wartime damage.
+
+                                                                              Meanwhile, resident militia and military forces have been hard-pressed to deal with local crime due to a lack of formalized, national-scale law. As the idea of
+                                                                       enforcing laws established by the Word of Blake has been rejected, we have been urging planetary governments to revive whatever local legislation they possessed
+                                                                       prior to their Blakist occupation. This stopgap measure at least gives on-hand security forces the authority to act, pending the institution of federal regulation.
+
+                                                                              To better organize our defenses against the most heavily armed criminal elements, we have collected data about the most wanted outlaws or outlaw
+                                                                       groups currently active within or near the Republic. The following subjects have been classified as extremely dangerous--either because of their use of violence
+                                                                       or their exceptional skill--and RAF agencies are authorized to use lethal force when encountering these threats.
+
+                                                                              The content of this document is confidential, and any disclosure of it will be considered treason and court-martialed under military law.
+
+                                                                              --Jim Swift
+                                                                              RAF Central Command
+                                                                              28 November 3084
+
+                                                     HOW TO USE THIS BOOK
+
+                                                                              The 'Mechs, combat vehicles, and other units described in Experimental Technical Readout: Most Wanted provide players with a sampling of the various
+                                                                       custom designs that have been sighted in use by several terrorists and criminals operating in the Republic of the Sphere. The designs featured in this book
+                                                                       reflect customized prototypes and "one-offs" that have not been slated for full factory production--and most likely never will.
+
+                                                                              The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction can be found
+                                                                       in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical Operations. Thus, none
+                                                                       of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+
+                                                                              Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the
+                                                                       capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures. The rules for
+                                                                       the Design Quirks can be found in Strategic Operations.
+
+1
+
+
+   INTRODUCTION
+
+   CREDITS                                                                                     Factchecking/Playtesting: Brent Ezell, William Gauthier, Keith Hann, Johannes Heidler, Mike
+                                                                                         Timbers, Chris Wheeler, Matthew Wilsbacher
+         Project Development
+                Herbert A. Beas II                                                             SpecialThanks:To Herb Beas who gave me this chance for my first solo project.To Luke Robertson
+                Development Assistance                                                   and Michael Miller who helped me get around my total ignorance of aerospace construction rules
+                       Joel Bancroft-Connors                                             (by designing the M�w�ng for me, following my whacky ideas). To Joel Bancroft-Connors who has
+                       Johannes Heidler                                                  brought me into the fold. And to Johannes Heidler who helped me fix a few mistakes and find ways
+                                                                                         to work around them without losing my ideas.
+         BattleTech Line Developer
+                Randall Bills
+                Assistant Line Developer
+                        Ben H. Rome
+
+         Primary Writing
+                Daniel Isberner
+                Editing:
+                       Keith Hann
+                       Herbert Beas
+
+         Art Direction
+                Brent Evans
+                Assistant Art Director
+                        Ray Arrastia
+
+         Production Staff
+                Cover Design and Layout
+                       Ray Arrastia
+                Original Illustrations
+                       Matt Plog
+                Record Sheets
+                       Johannes Heidler
+                       Craig Gulledge
+
+                                                                                         �2015 The Topps Company, Inc. All Rights        STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Reserved. Experimental Technical Readout:
+   Under License From                                                                    Most Wanted, Classic BattleTech, BattleTech,
+                                                                                         BattleMech, 'Mech and the Topps logo are
+                                                                                      �  registered trademarks and/or trademarks of
+                                                                                         The Topps Company, Inc., in the United States
+                                                                                         and/or other countries. Catalyst Game Labs and  SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         the Catalyst Game Labs logo are trademarks of
+                                                                                         InMediaRes Productions, LLC.
+
+                                                                                                CAT35XT019
+
+2
+
+
+   ALM-XF Fireball
+
+
+Field Testing Summation: Custom ALM-7D Refit                            it only adequate protection at best. Unlike his piloting skills,
+Producer/Site: Solaris Arms                                             Vincetto's proficiency in ranged combat was sorely lacking during
+Supervising Technician: Brant Perry                                     his time on Solaris, and it appears that he has not improved all that
+Project Start Date: 3077                                                much since then. This means that anyone attempting to capture
+Non-Production Equipment Analysis:                                      Vincetto can expect him to use his speed to dodge or outrun such
+                                                                        opposition, rather than fight.
+      XXL Engine
+      Supercharger                                                            Any security forces that encounter Vincetto are requested
+                                                                        to try and take him alive, and hold him for questioning by a duly
+Overview                                                                appointed paladin of the Republic. Vincetto is to be denied any
+      Though he is only twenty-three years of age, Eduardo Vincetto     legal representation, but the use of deadly force on him while in
+                                                                        custody is expressly forbidden.
+may possibly be the most skilled 'Mech pilot alive. He began his
+piloting career in the Solaris VII 'Mech races, which surged to               Note: An image of Vincetto, from 3081, can be found in the
+popularity in the immediate wake of the Word's expulsion from           central criminal database, along with a list of known racing locations.
+that world. His constant victories there enabled him to commission
+upgrades for his 'Mech so sophisticated that he boasted it could        Type: Fireball ALM-XF
+defeat any competitor "even with a drugged monkey at the helm".         Technology Base: Inner Sphere (Experimental)
+Then in 3079, citing a lack of "worthy competition", he withdrew        Tonnage: 20
+from the racing circuit and left Solaris.
+                                                                        Equipment                  Endo Steel                  Mass
+      Since then, he has been competing in illegal races throughout     Internal Structure:         320 XXL                      1
+what is now Republic space. These reckless competitions--               Engine:                         16                      7.5
+invariably conducted in urban locales, using live weaponry to                                      24 (32/40)
+"keep it interesting"--have caused massive property damage and                Walking MP:               0                        0
+untold casualties.                                                            Running MP:            10 [20]                     2
+                                                                              Jumping MP:                                        3
+      But what truly places Vincetto on our Most Wanted list is what    Heat Sinks:                     62                      3.5
+happens while he races, rather than the racing itself. During nine of   Gyro (XL):                  Internal          Armor
+his last ten such competitions, highly organized heists have taken      Cockpit:                    Structure         Value
+place in the local area. With bank robberies and looting among the      Armor Factor (Ferro):                            9
+most common occurrences, most public media has written these                                            3                9
+crimes off as the work of opportunistic locals. But in more classified        Head                      6                2
+reports, we have learned that Vincetto's races also coincide with             Center Torso                               7
+break-ins into local military and government research facilities as           Center Torso (rear)       5                2
+well. As these latter details have not been made public, any official         R/L Torso                                  5
+acknowledgement of these will result in disciplinary action against           R/L Torso (rear)          3                7
+the offending officers.                                                       R/L Arm                   4
+                                                                              R/L Leg
+      Fortunately, technical data concerning Vincetto's modified
+Fireball 'Mech is widely available, as he considers it "sporting" for   Weapons and Ammo           Location  Critical  Mass
+his competitors to know just what they're up against. All told, it      Supercharger                   RT       1        1
+makes for impressive reading:                                           2 ER Small Lasers              LT       2        1
+                                                                        MASC                           LT       1        1
+      Powering this machine is a Pitban 320 XXL engine, with an
+extralight gyroscope used to free up even more weight. On its own,      Notes: Features the following Design Quirks: Narrow Profile, Hard
+this engine can push the ALM-XF (the XF stands for "eXtra Fast",              to Pilot, Non-Standard Parts.
+according to Vincetto) to an impressive 259 kilometers per hour. But
+for added speed bursts, the engine has been further modified with
+a powerful supercharger and myomer accelerator signal circuitry.
+With these enhancements, the XF can achieve open-land speeds
+of 432 kph--over one third of the speed of sound. This makes the
+Fireball-XF officially the fastest BattleMech ever produced.
+
+      With so much mass devoted to speed, this variant carries an
+unimpressive weapon payload of only two extended range small
+lasers, while three and a half tons of ferro-fibrous armor grants
+
+3
+
+
+   HUR-WO-RX4 Huron Warrior
+
+
+Field Testing Summation: Custom HUR-WO-R4L Refit                             Type: HUR-WO-R4X Huron Warrior                               Notes: Features the following Design Quirks: Improved Cooling
+Producer/Site: Hollis Incorporated/Corey                                     Technology Base: Inner Sphere (Experimental)                       Jacket (Large X-Pulse), Command BattleMech, Hard to Pilot.
+Supervising Technician: Fred Anderson                                        Tonnage: 50
+Project Start Date: 3076
+Non-Production Equipment Analysis:                                           Equipment                  Endo Steel                  Mass
+                                                                             Internal Structure:          250 XL                     2.5
+      Silver Bullet Gauss Rifle                                              Engine:                         5                       6.5
+      Large X-Pulse Laser                                                                                  8 (10)
+      Reactive Armor                                                               Walking MP:               0                        0
+      Supercharger                                                                 Running MP:            10 [20]                     3
+                                                                                   Jumping MP:                                        3
+Overview                                                                     Heat Sinks:                    160                       10
+      Until recently, Bobby Winchester was a minor criminal,                 Gyro:                       Internal          Armor
+                                                                             Cockpit:                    Structure         Value
+unworthy of mention here. Three months ago, however, he                      Armor Factor (Reactive):                         9
+bypassed an extremely high-end security apparatus and murdered                                               3               22
+Legate Dean Singer of Saffel in his home, making off with the                      Head                      16               9
+legate's personalized Huron Warrior BattleMech.                                    Center Torso                              17
+                                                                                   Center Torso (rear)       12               7
+      Winchester is extremely unpredictable. Prior to this attack, his             R/L Torso                                 16
+crimes consisted of small-time robbery and drug trafficking as well                R/L Torso (rear)          8               20
+as drug use. Though many of his crimes involved weapons, he had                    R/L Arm                   12
+never actually resorted to lethal force until his murder of Legate                 R/L Leg
+Singer, who evidently surprised Winchester during what was
+actually a burglary attempt. This theory is problematic, however,            Weapons and Ammo           Location  Critical  Mass
+since nothing other than the legate's 'Mech was reported missing             Silver Bullet Gauss Rifle      RA       7       15
+after the incident. The investigation is ongoing.                            Ammo (SB Gauss) 16             RT       2        2
+                                                                             Supercharger                   CT       1        1
+      Winchester's skills as a MechWarrior are unknown, but the fact         Large X-Pulse Laser            LA       2        7
+that he managed to escape with a modified BattleMech under its own
+power suggests at least piloting competence. In addition, the technical
+data concerning the late Legate Singer's Huron Warrior underscores
+extensive modifications that make it a dangerous opponent even in
+the hands of an average warrior. Its primary armament is a Silver Bullet-
+style Gauss rifle, backed up by a large X-Pulse laser. Ten tons of reactive
+armor provides ample protection, while a supercharger enables it to
+achieve speed bursts nearing 110 kph.
+
+      According to records at the legate's home, the 'Mech was
+fully loaded and recently serviced at the time of its theft, but
+we believe that Winchester lacks the skills or resources to repair
+or even maintain this machine. As such, even if a security force
+encountering him cannot defeat such a 'Mech outright, every
+bit of damage inflicted will aid in eventually wearing him down.
+Furthermore, if Winchester can be forced to overtax the 'Mech's
+supercharger, any fight against him might be cut short. Thus, we
+strongly advise any pursuing security units to try and force him
+to flee with as few shots fired as possible, to minimize potential
+civilian casualties. Republic security also requests that all efforts
+are made to capture Winchester alive for questioning by Republic
+authorities. We are extremely interested in discovering how and
+why he entered the legate's home and who may have assisted him,
+as it is unlikely that he acted alone.
+
+      Note: A current image of Bobby Winchester is available in the
+central criminal database, along with his complete record.
+
+4
+
+
+   BL-X-KNT Black Knight "Red Reaper"
+
+Field Testing Summation: Custom BL-9-KNT Refit                             VanJaster's attack pattern is extremely erratic, and we believe  Weapons and Ammo         Location  Critical  Mass
+Producer/Site: Vining Engineering and Salvage Team                   he is traveling between worlds only as he can find adequate "no        Large Shield                 RA       7        6
+Supervising Technician: Robert Greyfield                             questions asked" ships to carry him. Thus, we remain unable to         5 Medium X-Pulse Lasers      RT       5       10
+Project Start Date: 3069                                             determine when and where he may strike next. Any security              Heavy PPC + Capacitor        LT       5       12
+Non-Production Equipment Analysis:                                   forces encountering this renegade should not try to attack at          Large Vibroblade             LA       4        7
+                                                                     close quarters, where his firepower and physical weapons are
+      Medium X-Pulse Laser                                           most potent. Instead, try to engage from afar, preferably away from    Notes: Features the following Design Quirks: Distracting, Unbalanced.
+      PPC Capacitor                                                  populated areas, using artillery if available.
+      Large Vibroblade
+      Large Shield                                                         Note: An image of VanJaster from 3069 can be found in the
+                                                                     central criminal database. No more current images of this warrior
+Overview                                                             are available, but it is believed that, in addition to natural aging,
+      Reginald VanJaster was once a relatively mediocre Solaris      his distressed mental state may also manifest in poor personal care
+                                                                     and grooming. For this reason, he may look considerably more
+VII fighter. During the Word of Blake's occupation of Solaris VII,   disheveled and unkempt today than his file image.
+he fought alongside the resistance and gained enough combat
+experience to make him one of the most skilled MechWarriors the      Type: BL-X-KNT Black Knight "Red Reaper"
+resistance had to offer. Four days before the Word's withdrawal      Technology Base: Inner Sphere (Experimental)
+from Solaris, VanJaster learned of the murder of his wife, Melissa,  Tonnage: 75
+at their hands. At this point, he apparently suffered some sort of
+mental breakdown, embarking on a rampage against the Word of         Equipment                     300 XL                   Mass
+Blake--and everything else in his way. Other Solaris VII veterans    Internal Structure:            4 (3)                    7.5
+and his resistance comrades tried to stop him, only to end up dead.  Engine:                        6 (5)                    9.5
+
+      At the end of the occupation, VanJaster has continued to             Walking MP:                0                       5
+terrorize the newly established government, proclaiming them               Running MP:             15 [30]                    3
+all "Blakist patsies". Soon afterward, he managed to leave the             Jumping MP:                                        3
+planet, possibly determined to take his personal crusade deeper      Heat Sinks:                     220                      13
+into the crumbling Blake Protectorate. He resurfaced soon after      Gyro:                        Internal         Armor
+the announcement of the Republic's creation, attacking military      Cockpit:                     Structure        Value
+and civilian targets in a dozen incidents through what are now       Armor Factor (Light Ferro):                      9
+Prefectures VIII and IX. At the same time, he has sent messages to                                    3              35
+the local and interstellar media, denouncing the Republic of the           Head                      23              10
+Sphere as "a fake government", and proclaiming that Devlin Stone           Center Torso                              24
+is "a Word of Blake plant".                                                Center Torso (rear)       16               8
+                                                                           R/L Torso                                 24
+      VanJaster's most recent attack was against a humanitarian aid        R/L Torso (rear)          12              27
+convoy bringing medicine and medical personnel to Hegendorf,               R/L Arm                   16
+on Pike IV. The unarmed and unescorted convoy was completely               R/L Leg
+wiped out by the time a small militia force arrived to save them.
+VanJaster, still in the area, promptly attacked and destroyed these
+militia forces as well, once more leaving no survivors.
+
+      Recovered BattleROM evidence from these attacks have
+revealed that VanJaster's 'Mech, the "Red Reaper" is a heavily
+modified Black Knight that remains armed as it was during his
+time on Solaris VII. A large vibroblade and shield make the 'Mech
+resemble a medieval knight, while a capacitor-charged heavy PPC
+gives it a devastating long-range punch. A quintet of medium
+x-pulse lasers provide for devastating short-range damage output,
+and he is known to favor these lasers when dealing with lighter
+'Mechs, vehicles and infantry targets, as using both the lasers and
+the PPC together will overtax the machine's heat sinks.
+
+5
+
+
+   MAL-4X Mauler "Todesbote"
+
+Field Testing Summation: Custom MAL-3R Refit                                    So far, Dudsen has not crossed into Republic space, but our         Weapons and Ammo      Location  Critical  Mass
+Producer/Site: Unknown                                                    profilers believe that it is only a matter of time until he does. Should  Hyper-Velocity AC/10      RA       6       14
+Supervising Technician: Unknown                                           he appear on any of our holdings, all security forces are advised not     Ammo (HVAC) 16            RA       2        2
+Project Start Date: 3070?                                                 to engage this renegade unless they can deliver an overwhelming           CASE II                   RA       1        1
+Non-Production Equipment Analysis:                                        power to bring him down; in the past, failed attacks against him have     MML 7                     RT       4       4.5
+                                                                          prompted Dusden to inflict massive civilian causalities in retribution.   Ammo (MML) 17/14          CT       1        1
+      Hyper-Velocity AC/10                                                                                                                          CASE II                   CT       1        1
+      CASE II                                                                   Note: An image from 3072 can be found in the central                MML 7                     LT       4       4.5
+      Hardened Armor                                                      criminal database. Be aware that we have no current description           Hyper-Velocity AC/10      LA       6       14
+                                                                          available, and he has likely altered his appearance.                      Ammo (HVAC) 16            LA       2        2
+Overview                                                                                                                                            CASE II                   LA       1        1
+      G�nther Dudsen is one of the most notorious criminals in            Type: MAL-4X Mauler "Todesbote"
+                                                                          Technology Base: Inner Sphere (Experimental)                              Notes: Features the following Design Quirks: Hyper-Extending Actuators, No Torso Twist.
+the Inner Sphere. A former member of the Lyran Guards, he was             Tonnage: 90
+convicted for committing multiple homicides in 3065. He faced
+multiple life sentences, and was likely to rot in an undisclosed          Equipment                  Endo Steel                  Mass
+maximum-security prison cell for the rest of his days--that is,           Internal Structure:          270 XL                     4.5
+until he broke out in 3068. It remains unclear how he managed             Engine:                         3                       7.5
+his escape; evidence suggests inside help, but the confusion of                                           4
+the Jihad left Lyran security forces hard-pressed to investigate the            Walking MP:               0                        0
+matter, and local authorities came up empty. For two years, Dudsen              Running MP:            10 [20]                     3
+effectively vanished; the few sightings and tips reported in this               Jumping MP:                                        3
+period went unsubstantiated.                                              Heat Sinks:                    216                       27
+                                                                          Gyro:                       Internal          Armor
+      By the time he resurfaced in 3070, the Jihad was well               Cockpit:                    Structure         Value
+underway, and with fanatics striking across the Sphere, an                Armor Factor (Hardened):                         9
+escaped serial killer was a trivial concern for a state virtually bereft                                  3               30
+of leadership. His subsequent actions, however, ensured that he                 Head                      29              11
+likely won't be forgotten again anytime soon.                                   Center Torso                              25
+                                                                                Center Torso (rear)       19              10
+      As the Free Worlds League disintegrated, Dudsen turned to                 R/L Torso                                 23
+piracy, and began conducting one-man raids on former League                     R/L Torso (rear)          15              25
+planets, sporadically straying into Lyran territory as well--taking             R/L Arm                   19
+advantage of the chaotic fighting to slip onto and off worlds                   R/L Leg
+already ravaged by the Jihad. To date, there has been no clear
+pattern to his attacks; the worlds he has been confirmed on have
+no clear connections, and his targets have ranged from military
+convoys to civilian traffic or installations. Dudsen does not take
+hostages, nor does he seem to secure much in the way of loot; in
+each encounter he has solely focused on inflicting massive damage
+and casualties. Following every attack he tends to disappear for
+months, before reappearing worlds away.
+
+      Dudsen's 'Mech, a captured Mauler of unknown origin, has
+been heavily modified at an unknown location. Designated MAL-
+4X, and nicknamed"Todesbote"("Death Dealer") by the Lyrans, this
+variant replaces the standard arm-mounted autocannons with
+hyper-velocity versions, while the LRM racks have been traded in
+for seven-tube multi-missile launchers, both of which appear to
+be fed from a single one-ton ammunition bin in the center torso.
+After-action reports indicate that Dudsen favors Inferno munitions
+for these launchers, most likely to inflict maximum terror and
+casualties with each volley. The jump jets and C3 computer are
+gone, as is the ferro-fibrous armor, replaced by nearly thirty tons of
+hardened armor. This makes the 'Mech extremely durable.
+
+6
+
+
+   GM-FL Pompier FireMech
+
+
+Field Testing Summation: Custom GM-3A Refit                                   GM's engineers also decided to test jettison-capable weapon      Weapons and Ammo     Location  Critical  Mass
+Producer/Site: General Motors/El Dorado                                 concepts on this frame, installing twin machine guns on an             Flamer                   RA       1        1
+Supervising Technician: John Kim                                        ejectable mount in the FireMech's left hand. The weight of this        Fluid Gun                RT       2        2
+Project Start Date: 3076                                                added weaponry left the machine's defenses reduced to a half-          Ammo (Fluid Gun) 20      RT       1        1
+Non-Production Equipment Analysis:                                      ton of commercial armor, barely enough to protect against small        Supercharger             CT       1        .5
+                                                                        arms fire and minor collisions.                                        2 Machine Guns           LA       2        1
+      Supercharger                                                                                                                             Ammo (MG) 100            LA       1        .5
+                                                                              The rising price tag of this "stress test" led General Motors'
+Overview                                                                management to shut it down just after the prototype was                      Notes: Features Advanced Fire Control and the following
+      Jill Jade is one of the most notorious"professional kidnappers"   completed, and everyone involved was terminated for "misuse of         Design Quirks: Jettison Capable Weapon (Machine Guns), Non-
+                                                                        company resources". The 'Mech was placed in storage, pending a         Standard Parts.
+currently active. At least a dozen abductions taking place in the last  final decision as regards its disposal--before it was stolen in 3080.
+two years have been confirmed as her handiwork, while almost as         How Ms. Jade got her hands on it is unknown.
+many more are suspected but unconfirmed. Almost exclusively,
+her targets are males who are employed as high-profile lawyers.               Note: An image of Jade from 3082 can be found in the central
+Criminal psychologists have theorized from this that she was            criminal database. Be advised that her skills as a MechWarrior
+sexually abused or otherwise betrayed by a lawyer who used his          indicate competency, but we believe she may have been informally
+connections to escape prosecution, but there is little hard evidence    trained, rather than the product of any academy or military service.
+to back this up.
+                                                                        Type: Pompier FireMech GM-FL
+      Jade's modus operandi appears to be as follows: She spends        Technology Base: Inner Sphere (Experimental)
+approximately one week observing her target, casing his residence,      Tonnage: 15
+and learning his travel habits, before hiring local muscle to kidnap
+him from his home. Once her victim is secured, she notifies his         Equipment                  IndustrialMech              Mass
+family (or law firm, if no family exists), always demanding a ransom    Internal Structure:           60 Fusion                  3
+high enough to ruin the family. If they do not agree to the ransom,     Engine:                            4                    1.5
+Jade remorselessly kills her hostage--along with all of her hired                                        6 (8)
+help. If the ransom is agreed to, she will arrange a meeting, which           Walking MP:                  0                     0
+is conducted under the guard of her modified Pompier FireMech.                Running MP:                 10                     1
+Once the money has been exchanged for the victim, Jade opens                  Jumping MP:                                        3
+fire on the courier and original victim both.                           Heat Sinks:                       12                     .5
+                                                                        Gyro:                          Internal       Armor
+      In short, ransom or no, anyone who Jade abducts faces             Cockpit (Industrial):         Structure       Value
+certain death at her hands.                                             Armor Factor (BAR 5):                            1
+                                                                                                           3             2
+      The origin of her high-tech GM-FL remained a mystery                    Head                         5             1
+until a few weeks ago, when internal documents were acquired                  Center Torso                               1
+from its manufacturer, General Motors. In 3076, a GM team was                 Center Torso (rear)          4             1
+conducting a stress-test on their IndustrialMech chassis, utilizing           R/L Torso                                  1
+Pompier frames to determine the maximum power plant types such                R/L Torso (rear)             2             1
+ultralight 'Mechs could handle. Excess energy output from XL and              R/L Arm                      3
+XXL engines proved too costly, with most ripping industrial-grade             R/L Leg
+structure to pieces under even limited trials. Thus, GM engineers
+scaled down their tests to a smaller-rated GM 60S standard
+fusion engine. In an effort to maintain mobility, they then added
+a supercharger. Though primarily intended for vehicular usage,
+this plant type has not turned up in any other vehicle to date, so
+we believe General Motors maintains them almost exclusively for
+experimentation.
+
+      The Pompier`s right salvage arm was replaced with a flamer,
+while its sprayer and liquid cargo bay were swapped out for a
+heavier fluid gun with a single ton of ammunition was installed in
+their place. (Jade usually loads this weapon with "oil slick" fluids,
+which she commonly sprays on the ground and sets alight to either
+cover her escape or destroy evidence.)
+
+7
+
+
+   Harasser Missile Platform (Fuel Cell)
+
+Field Testing Summation: Custom Harasser Missile Platform Refit                         The real problems began in 3080, when their actions became public           resistance to energy weapon fire, and is largely credited with saving them
+Producer/Site: Kim's Repair Shop/Castor                                           knowledge (prior to this, their father, Thomas Traviss IV, had managed to         during their multiple engagements with bounty hunters and police who
+Supervising Technician: Hiro Kim                                                  bribe enough people to keep their names out of the press). As Traviss Hotels'     have used such weapons in an effort to counter the vehicle's high speed.
+Project Start Date: 3081                                                          stock values started to plummet from the bad publicity, the elder Traviss
+Non-Production Equipment Analysis:                                                put out a bounty to bring the sisters in alive--before local authorities                We were able to determine where these upgrades took place and have
+                                                                                  could capture them (or, worse, be forced to kill them). Unfortunately,            taken the people responsible into custody for aiding and abetting these
+      Reflective Armor                                                            the first takers were novice hunters whose amateur efforts proved to be           fugitives, but to date we have been unable to determine where the Traviss
+                                                                                  more destructive than the twins themselves. In December 3080, a bounty            sisters manage to obtain repairs now that they are moving throughout the
+Overview                                                                          hunter destroyed much of a small town while attempting to cripple the             interstellar region. A substantial reward has been issued for this or any other
+      The Traviss sisters (identical twins July and Janine) are the heirs to one  now-infamous Harasser. The bounty hunter was caught and tried, but the            information regarding the sisters, and we advise all police and militia forces
+                                                                                  sisters escaped once more, and somehow managed to flee Castor entirely.           to inform their confidential informants about this fact.
+of the largest hotel chains in the Inner Sphere. When they turned sixteen in
+3077, they apparently grew bored with their life of luxury, and purchased a             Since then, similar scenarios have taken place all over Prefecture VII            Note: Current images of the Traviss sisters are available in the central
+Harasser missile platform that they used to race around in and shoot at local     and VIII, and over a thousand fatalities have been attributed to these women      criminal database. Several commercial media outlets have also managed
+wildlife. In 3078, these jaded young women decided that using military-           and their pursuers combined. Arrest warrants for the Traviss sisters are live in  to post more recent holo-vids as well, as it seems the Travisses still enjoy
+grade tech against local critters presented no challenge, and switched to         Prefectures VII and VIII, with the women classified as armed and extremely        flaunting their celebrity status.
+racing their vehicle through crowded streets of Castor's capital city--while      dangerous. Officially, the two are to be taken alive, but if their deaths cannot
+firing on police cruisers.                                                        be avoided, they will be deemed accidental and no punishment will accrue.         Type: Harasser Missile Platform (Fuel Cell)
+                                                                                  Further civilian casualties are to be avoided at all costs.                       Technology Base: Inner Sphere (Experimental)
+      Taken into custody the day after their first attack, the sisters somehow                                                                                      Movement Type: Hover
+managed to escape before their trial could take place. A year later, they               More to the point, between their disappearance in 3078 and their            Tonnage: 25
+reappeared with a fresh batch of random attacks at the planetary capital          reappearance in 3079, the sisters had their vehicle modified. Investigations
+and its surrounding townships. Fortunately, fatalities from this rampage          have yielded that the internal combustion engine was replaced with a fuel         Equipment                                     Mass
+were surprisingly low, due to the sisters' lack of weapons training, but they     cell plant of the same rating, freeing up enough weight to replace the            Internal Structure:                            2.5
+were able to evade capture and vanish into Castor's hinterlands for a time.       two short-range missile racks with three multi-missile launchers. This not        Engine:                                         5
+                                                                                  only increased the number of tubes from twelve to fifteen, but also grants
+                                                                                  the hovercraft the ability to launch attacks at all ranges. Furthermore, its            Type:                   120               0
+                                                                                  armor was upgraded with reflective plate, which has provided additional                 Cruise MP:            Fuel Cell          1.5
+                                                                                                                                                                          Flank MP:                                2.5
+                                                                                                                                                                    Heat Sinks:                    10               0
+                                                                                                                                                                    Control Equipment:             15               1
+                                                                                                                                                                    Lift Equipment:                 1              1.5
+                                                                                                                                                                    Power Amplifier:
+                                                                                                                                                                    Turret:                        24
+                                                                                                                                                                    Armor Factor (Reflective):   Armor
+                                                                                                                                                                                                 Value
+                                                                                                                                                                          Front
+                                                                                                                                                                          R/L Side                  5
+                                                                                                                                                                          Rear                     5/5
+                                                                                                                                                                          Turret                    4
+                                                                                                                                                                                                    5
+
+                                                                                                                                                                    Weapons and Ammo            Location          Mass
+                                                                                                                                                                    3 MML 5                       Turret            9
+                                                                                                                                                                    Ammo (MML) 48/40              Body              2
+
+                                                                                                                                                                    Notes: Features the following Design Quirks: Poor Workmanship.
+
+8
+
+
+   Hawk Moth Gunship " Verwandlung"
+
+Field Testing Summation: Custom Hawk Moth Gunship Refit                           Type: Hawk Moth Gunship "Verwandlung"               Equipment                      39         Mass
+Producer/Site: Unknown                                                            Technology Base: Inner Sphere (Experimental)        Armor Factor (Heavy Ferro):  Armor          2
+Supervising Technician: Unknown                                                   Movement Type: VTOL                                                              Value
+Project Start Date: 3081?                                                         Tonnage: 25                                               Front
+Non-Production Equipment Analysis:                                                                                                          R/L Side                 11
+                                                                                  Equipment               60                    Mass        Rear                    6/6
+      VTOL Chin Turret                                                            Internal Structure:  Fuel Cell                 2.5        Rotor                     3
+                                                                                  Engine:                                         2         Chin Turret               2
+Overview                                                                                                   8                                                         11
+      "Kafka"--as he calls himself--is one of the most wanted assassins                 Type:             12                      0
+                                                                                        Cruise MP:         1                     1.5  Weapons and Ammo              Location    Mass
+in the entire Inner Sphere. Connected to dozens of high-profile murders,                Flank MP:                                2.5  Rotary AC/5                  Chin Turret   10
+reaching back more than thirty years, his real name is unknown, and it is         Heat Sinks:                                     0   Ammo (RAC) 40                               2
+not even certain that the operative using it in the 3050s is the same man         Control Equipment:                             1.5  Machine Gun                     Body        .5
+who is active today. Indeed, it is not even certain that "Kafka" actually is a    Lift Equipment:                                     Ammo (MG) 100                Chin Turret    .5
+man; that the use of this pseudonym--often taken as male--may, in fact,           Power Amplifier:
+be enabling a female assassin to operate with impunity while her pursuers         Chin Turret:                                                                        Body
+chase a male ghost.
+                                                                                                                                      Notes: Features the following Design Quirks: VTOL Rotor Arrangement
+      Recent intelligence suggests that "Kafka" has received a new target                                                                   (Co-Axial Rotors).
+in Prefecture IV. While we do not know who this target is, nor do we know
+precisely where and when the target is traveling, our sources are certain
+that he is traveling into Prefecture IV. While this may not seem like much,
+it is the first time any information has become available on one of "Kafka's"
+hits before the actual assassination took place. For this reason, spaceport
+and jump point station security across Prefecture IV has been increased
+in the effort to identify and stop this killer before he (or she) strikes again.
+Vacations for resident security personnel throughout the prefecture have
+been canceled, and those personnel already on leave have been recalled
+to duty.
+
+      To avoid panic, this information must be kept highly confidential.
+      "Kafka"uses a variety of equipment, most of which are anti-personnel
+weapons, but the assassin also has been known to employ a few military-
+grade vehicles. A customized Hawk Moth gunship appears to be the newest
+addition to the killer's arsenal.
+      The Hawk Moth gunship "Verwandlung" (the name is an obvious
+play on the works of the historical writer) is powered by a fuel cell engine.
+Lighter than the stock model's internal combustion engine, it provides this
+variant with the same speed. The weight savings allowed for a complete
+reworking of the weapon systems, swapping the light Gauss rifle for a rotary
+autocannon and machine gun in a chin turret that provides a 360-degree
+firing arc. This combination also makes the gunship effective against both
+armored targets and unarmored infantry alike--although"Kafka"has rarely
+engaged massed groups in such a fashion.
+      To make up for its reduced weapon range, the Hawk Moth's lackluster
+armor has been upgraded to two tons of heavy ferro-fibrous, granting fifty
+percent more protection than the base model.
+      Note: Unsurprisingly, there is no image available for "Kafka". The
+central criminal database contains a compilation of all information known
+about this assassin, ranging from the reasonably certain to total speculation.
+
+9
+
+
+    Karnov UR Transport (Heavy Stealth)
+
+Field Testing Summation: Custom Karnov UR Refit                               "traitors to the Master" to give to those that they deem have stayed "true                 Should any Republic security forces encounter these "Master's
+Producer/Site: Unknown                                                        to the vision". Though it seems rather dubious that a Blakist terror group           Chosen" in their jurisdiction, your first priority should be information
+Supervising Technician: Unknown                                               would stoop to what amounts to overgunned petty larceny as a means of                gathering, either through capturing its operatives for questioning, or by
+Project Start Date: Before 3082                                               maintaining their resistance, stranger things have happened.                         recovering intact data from their vehicles. It is important to remember
+Non-Production Equipment Analysis:                                                                                                                                 that these operations may have a greater support base than their obvious
+                                                                                    While we have not been able to positively identify those behind this           activities are letting on. Any suspicious transport activities between
+      Super Heavy VTOL                                                        group, security forces were able to shoot down one of their Karnovs during           December 3083 and February 3084 should also be reported to central
+      Jet Booster                                                             their most recent attack on Epsilon Indi on 3 December 3083. There have              command immediately.
+      Vehicular Stealth Armor                                                 been no further attacks by these "Master's Chosen" since, but the group
+      Angel ECM Suite                                                         remains on our most wanted list nevertheless, as we suspect they may                       Notes: There are no images available for any living members of this
+      Sponson Turrets                                                         simply be relocating their base of operations since the loss of their aircraft.      group at this time. Post-mortem images and autopsy reports from the
+                                                                              Our techs remain certain that we will be able to recover at least some of            Epsilon Indi incident are attached in Appendix 3-3.
+Overview                                                                      the data from the raider VTOL's computers, but the memory wipe that
+      This "heavy stealth" version of the Karnov UR transport was first       initiated during or immediately after the crash has proven to be extremely           Type: Karnov UR Transport (Heavy Stealth)
+                                                                              thorough. More concerning is that there were no serial numbers on any of             Technology Base: Inner Sphere (Experimental)
+spotted in 3082, after the liberation of Terra from the Word of Blake. Since  the Karnov's salvaged parts, making it difficult to tell who built the craft         Movement Type: VTOL
+then, at least four of these heavily modified VTOLs, operating as a bandit    and where. As none of the crew survived, the computer memory is likely               Tonnage: 45
+fleet, have been seen in action all over the Republic, working in concert
+with smaller combat VTOLs when any sort of resistance is expected.                                    our only avenue for investigation.                           Equipment                    85               Mass
+                                                                                                            Still, the downed VTOL has provided us with            Internal Structure:      XL Fusion              9
+      So far this force has followed a simple, but highly effective MO. The                                                                                        Engine:                                        2.5
+squadron moves into their target area slowly and at a very low altitude to                          extensive technical data on its variant. As we have long                                     6
+avoid detection--the Karnovs'stealth armor cladding proving most helpful                           suspected, this version of the Karnov is larger than its              Type:                9 (12)               0
+in this phase. Once they have reached their target                                                standard model. To maintain its top speed of nearly 130                Cruise MP:                               2.5
+area, the sponson-mounted machine guns clear                                                                                                                             Flank MP:              10                4.5
+the landing zone of any hostiles, enabling the                                                                     kph, it is powered by an extralight fusion      Heat Sinks:                                     0
+troops on board to deploy without resistance. The                                                                                  engine, with VTOL jet boosters  Control Equipment:           64                 .5
+raiders then ransack whatever lies in their immediate                                                                                   for extra thrust.          Lift Equipment:            Armor                4
+vicinity--typically the commercial and residential areas                                                                                                           Power Amplifier:           Value
+of small cities, where they seize any easily movable goods                                                                                                         Sponson Turrets:
+and valuables they can find. A group calling itself "The                                                                                                           Armor Factor (Stealth):      20
+Master's Chosen" has claimed to be behind these                                                                                                                                               15/15
+attacks, and claim that they are stealing from                                                                                                                           Front
+                                                                                                                                                                         R/L Side               12
+                                                                                                                                                                         Rear                    2
+                                                                                                                                                                         Rotor
+
+                                                                                                                                                                   Weapons and Ammo            Location          Mass
+                                                                                                                                                                   Machine Gun              Right Sponson          .5
+                                                                                                                                                                   Machine Gun              Left Sponson           .5
+                                                                                                                                                                   Ammo (MG) 100                                   .5
+                                                                                                                                                                   Angel ECM Suite                Body             2
+                                                                                                                                                                   Cargo Bay                      Body            14
+                                                                                                                                                                   Infantry Compartment           Body             4
+                                                                                                                                                                   VTOL Jet Booster               Body             .5
+                                                                                                                                                                                                  Body
+
+                                                                                                                                                                   Notes: Features the following Design Quirks: VTOL Rotor Arrangement
+                                                                                                                                                                         (Dual Rotors), Non-Standard Parts.
+
+10
+
+
+Von Luckner VNL-X71 (Yakuza)
+
+Field Testing Summation: Custom VNL-K70 Refit                                           Notes: Additional information on the yakuza families active in     Weapons and Ammo    Location  Mass
+Producer/Site: Unknown                                                            Republic space, and their known operations, can be found in the central  LB 20-X AC            Turret   14
+Supervising Technician: Unknown                                                   criminal database.                                                       Ammo (LB-X) 15        Body      3
+Project Start Date: 3076?                                                                                                                                  SRM 4                 Turret    2
+Non-Production Equipment Analysis:                                                Type: Von Luckner Heavy Tank VNL-X71 (Yakuza)                            Artemis IV FCS        Turret    1
+                                                                                  Technology Base: Inner Sphere (Experimental)                             Ammo (SRM) 25         Body      1
+      Hardened Armor                                                              Movement Type: Tracked                                                   Medium Pulse Laser    Turret    2
+                                                                                  Tonnage: 75                                                              CASE                  Body      .5
+Overview
+      It comes as no surprise that not everyone was pleased with the              Equipment                                      Mass                      Notes: Features the following Design Quirks: Improved Communications,
+                                                                                  Internal Structure:                             7.5                            Difficult to Maintain.
+formation of the Republic, especially given its de facto annexation of            Engine:                                         7.5
+worlds that had been claimed by her neighbors prior to the Jihad. On                                           225
+many former Combine worlds, a hefty amount of this dissatisfaction comes                Type:               XL Fusion              0
+from the various yakuza crime syndicates. Having received a degree of                   Cruise MP:                                 4
+freedom--even protection--under the reign of Coordinator Theodore                       Flank MP:                3                 0
+Kurita, these syndicates now find themselves targeted by Republic security        Heat Sinks:                    5                 2
+services, leading to firefights in and around some major cities throughout        Control Equipment:            10               30.5
+Prefectures I through III. While overall yakuza resistance is wearing down,       Power Amplifier:
+their criminal activity is far from over--and possibly never will be. After all,  Turret:                      244
+even more than a quarter century of Clan rule in the Ghost Bear Dominion          Armor Factor (Hardened):    Armor
+has failed to destroy their operations in those regions, and our Republic                                     Value
+isn't nearly so ruthless as Clan overlords.                                             Front
+                                                                                        R/L Side                67
+      Thanks to their support of the Combine's Ghost regiments, many                    Rear                  40/40
+yakuza syndicates have proven themselves to be well armed, with a                       Turret
+surprising number of 'Mechs in their rosters. Since the crackdown on                                            30
+privately owned 'Mechs, however, the active groups in Republic space have                                       67
+leaned toward conventional vehicles, which are easier to hide and maintain.
+This has also led to a rise in advanced variants, likely made possible by
+yakuza connections to military suppliers and technical support.
+
+      On Altais, a variant of the Von Luckner heavy tank has emerged as one
+such example. There, two such tanks smashed a militia 'Mech lance that
+was scouting the outskirts of Gaines for yakuza warehouses. Since then,
+several similar engagements have taken place on other worlds in the area,
+prompting our conclusion that the yakuza was (or still is) producing this
+variant at a hidden factory somewhere. We presume as much because the
+Von Luckner has historically been a rather limited hull type, making refits
+more expensive than simply ground-up rebuilds--yet no legitimate factory
+is presently offering the capabilities seen in the yakuza variants. The reports
+that the yakuza also deployed these vehicles against the Blakists as well, and
+yet still have enough to defend against Republic security now, supports this
+theory. It is also possible that the Combine itself is clandestinely providing
+these tanks or helping the Republic-based yakuza produce them, but with
+no similar models in DCMS service, that is mere speculation.
+
+      This variant's speed appears to match the standard model at 54 kph,
+with armament typical of most Von Luckners--a large-bore autocannon
+and laser for close-in work, backed up by missiles. The yakuza version
+uses an LB-X assault autocannon and medium pulse laser to soften
+heavier opposition, backing it up with Artemis-enhanced SRMs. But the
+real surprise is its defenses--an estimated thirty tons of hardened armor
+provides damage resistance that even assault tanks would find hard to
+overcome--and a modified communications system that defies most
+electronic countermeasures.
+
+    11
+
+
+Fensalir Combat WiGE (XXL)
+
+Field Testing Summation: Custom Fensalir Refit                                   pulse laser further protect the Fensalir and its crews from infantry-level     Equipment                     228           Mass
+Producer/Site: Unknown                                                           forces during raiding operations, allowing M�ller's separatists to maintain    Turret (Sponson):            Armor            .5
+Supervising Technician: Unknown                                                  suppressive fire while looting our facilities.                                 Armor Factor (Heavy Ferro):  Value
+Project Start Date: Unknown                                                                                                                                                                                 11.5
+Non-Production Equipment Analysis:                                                     In an effort to identify his sources and backers, M�ller is to be taken        Front                    60
+                                                                                 alive and brought in for questioning, if possible, and all salvaged vehicles         R/L Side               60/60
+      Sponson Turrets                                                            must be turned over to Republic intelligence for further analysis.                   Rear
+      XXL Engine                                                                                                                                                                               48
+      Improved Heavy Gauss Rifle                                                       Notes: A recent image of Fritz M�ller is available in the central
+                                                                                 criminal database.
+
+Overview                                                                         Type: Fensalir Combat WiGE (XXL)                                               Weapons and Ammo                Location    Mass
+      The appearance of this experimental variant of the Fensalir combat         Technology Base: Inner Sphere (Experimental)                                   Improved Heavy Gauss Rifle        Front      20
+                                                                                 Movement Type: WiGE                                                            Ammo (iHeavy Gauss) 12             Body       3
+wing-in-ground effect vehicle is a mystery. These days, WiGE vehicles are        Tonnage: 80                                                                    SRM 6                             Front       3
+rare enough, but the Fensalir has only recently entered full production in                                                                                      Ammo (SRM) 15                      Body       1
+Lyran space, so an expensive, high-tech variant such as this one should not      Equipment                260                  Mass                             2 Machine Guns                                1
+exist--especially not in the hands of criminals operating within Prefecture      Internal Structure:  XXL Fusion                 8                              2 Machine Guns               Right Sponson    1
+IX. And yet, the evidence is undeniable.                                         Engine:                                         7                              Ammo (MG) 200                Left Sponson     1
+                                                                                                            5                                                   Cargo Bay                                    10
+      The leader these outlaws is a man named Fritz M�ller. While that might           Type:                8                    0                              Small Pulse Laser                  Body       1
+be one of the most common names that could be held by someone hailing                  Cruise MP:          10                    4                                                                 Body
+from the Lyran Commonwealth, the man himself is anything but common.                   Flank MP:                                 8                                                                 Rear
+Having managed to get his hands on a full lance of these experimental            Heat Sinks:                                     0
+WiGEs, he has been using them to harass our major production facilities          Control Equipment:                                                             Notes: Features the following Design Quirks: Accurate Weapon (Improved
+throughout the former Skye Province worlds, while spreading propaganda           Lift Equipment:                                                                      Heavy Gauss Rifle), Difficult to Maintain, Poor Performance.
+in the name of pro-Lyran separatists.                                            Power Amplifier:
+
+      Fortunately, M�ller's message seems to be having little effect, as
+even those who still consider themselves Lyran citizens in the region
+have been reluctant to join his crusade. Nevertheless, his raids have
+become a frustrating disruption to local efforts to replace production and
+infrastructure damaged during the Jihad.
+
+      The Lyran Commonwealth denies any involvement with M�ller,
+and Republic intelligence has no evidence to suggest otherwise. On the
+contrary, our information indicates that the Lyrans are as baffled by M�ller
+and his Fensalirs as we are. The current theory is that someone at Nashan
+Diversified provided a batch of these Fensalirs to M�ller, but with no clear
+evidence as to when and how they were so heavily modified, we have been
+unable to confirm this supposition to date.
+
+      Security forces at Cyclops, Inc. on Skye were recently able to bring
+one of the renegade WiGEs down, and our research teams are currently
+investigating the salvage. To date, this has provided us with a full technical
+workup on the vehicle's refit, but little data on where the vehicles came from.
+
+      This variant Fensalir is powered by an experimental 260-rated XXL
+engine. The power plant seems to have some performance issues, though,
+as these vehicles have been witnessed accelerating more slowly than
+expected after raiding our facilities. While a lot of armor tonnage has been
+removed, the use of heavy ferro-fibrous armor has provided the same
+degree of protection as the standard version.
+
+      The weight savings from the engine and armor upgrades has enabled
+the vehicle's engineers to trade in its normal weapon load for a larger and
+more flexible payload, while more than doubling its cargo capacity--
+all without sacrificing top speed. The armament is centered around an
+improved heavy Gauss rifle, backed up by a six-tube SRM launcher for
+close-in work. Sponson-mounted machine guns and a rear-mounted small
+
+    12
+
+
+    M�w�ng (Clandestine)
+
+Field Testing Summation: Custom M�w�ng Refit                                         Type: Civilian Aerodyne                      Armor                                  1 Door
+Producer/Site: Unknown                                                               Use: Clandestine Insertion                         Nose: 16
+Supervising Technician: Unknown                                                      Tech: Inner Sphere (Experimental)                  Sides: 16
+Project Start Date: 3073                                                             Introduced: 3073                                   Aft: 16
+Non-Production Equipment Analysis:                                                   Mass: 100 tons
+                                                                                                                                  Crew: 1 officer, 2 enlisted/non-rated
+      Angel ECM Suite                                                                Dimensions
+                                                                                           Length: 22 meters                      Cargo:
+Overview                                                                                   Width: 18 meters                             Bay 1: WoB Battle Armor Cubicle
+      The M�w�ng has been around for almost 250 years, but was almost                                                                            (2 Squads [12 troops])
+                                                                                     Fuel: 21 tons (1,680 points)                                Cargo (11.5 tons)
+exclusively used for civilian duties until Kali Liao provided a few of these         Tons/Burn-day: 1.84
+to the Word of Blake in 3073. Predictably, the Word modified these small             Safe Thrust: 3
+craft to serve as clandestine troop transports. According to information             Maximum Thrust: 5
+uncovered on Terra, all but one of these modified M�w�ngs has been                   Heat Sinks: 0
+destroyed. The remaining spacecraft is under the command of Captain                  Structural Integrity: 6
+Miles Simpson. Since the fall of the Word of Blake, Simpson has been using
+this surviving M�w�ng as a transport for a group of battle armor troopers            Weapons and Ammo Location Tonnage Heat SRV   MRV  LRV  ERV
+now terrorizing Prefecture X.                                                                                                      --
+                                                                                     Angel ECM Suite  Nose              2  0  --       --   --
+      The clandestine variant of the M�w�ng is nearly indistinguishable
+from its civilian version, at least from the outside. The inside is very different.  Notes: All crew quarters assigned as Steerage-class (5 tons per crewman). Equipped with 2.5 tons of standard armor. Features the following Design
+A smaller engine was installed, to increase the room available, but the                    Quirks: Internal Bomb Bay.
+thrust nozzles were left unchanged to disguise this change. The passenger
+quarters have been removed, making room for two Level Is of battle armor
+and enabling them to be combat-dropped in short order. In addition, an
+experimental Angel ECM suite was added to counteract sensors and enemy
+communications.
+
+      The real terror is how Captain Simpson is utilizing his spacecraft. He
+will enter a system on a civilian JumpShip or inside a DropShip, taking pains
+to mimic common civilian couriers while approaching the target planet.
+Shortly before landing, Simpson breaks cover and begins his attack runs
+by activating the Angel ECM to jam communications and impair tracking.
+He will then fly toward the target site--invariably a civilian facility such as
+a spaceport, factory, or some other valuable, high-population area--with
+bombs before deploying his battle armor. While these ground troops finish
+at the target, Simpson will either wait on standby to bomb first responders,
+or use the chaos to go into hiding until his force requests an extraction.
+Following the pickup, the raiders head to a pirate point, where a former
+Word of Blake JumpShip is waiting to take them out of the system. The
+JumpShip, a Tramp-class often running under complete silence, is believed
+to be fitted with a lithium-fusion battery, which makes it difficult to identify
+where these terrorists are operating from, and where they may strike next.
+
+      In an effort to catch this terror cell in the future, new orders have
+been issued specifically regarding M�w�ng-class shuttles in Republic
+space. Effective immediately, no M�w�ng is permitted to enter a planetary
+atmosphere before it has been inspected by local customs and/or military
+personnel. Any craft that attempts to ignore this ordnance is to be
+considered hostile, and subject to lethal force.
+
+      Note: An image of Simpson, extracted from the Word of Blake records
+on Terra, can be found in the central criminal database.
+
+13
+
+
+    Groundhog "Master Thief"
+
+Field Testing Summation: Custom Groundhog Refit                                       Mr. Otega's heavily modified Groundhog exoskeleton first appeared             Note: An image of Otega--current as of 3076--can be found in the
+Producer/Site: Unknown                                                          in 3072. While it can reach the same speed as the standard Groundhog, it      central criminal database, courtesy of the Federated Suns' police forces.
+Supervising Technician: Unknown                                                 relies on an experimental myomer booster system to do so. As the added
+Project Start Date: 3072?                                                       speed boost seems virtually unnecessary, given how most of his opponents      Type: Groundhog "Master Thief"
+Non-Production Equipment Analysis:                                              are mere footmen, we believe he also uses this expensive equipment for its    Technology Base: Inner Sphere (Experimental)
+                                                                                additional strength boost, which enables him to actually rip safe doors off   Chassis Type: Humanoid
+      Battle Armor Myomer Booster                                               their hinges. The suit's twenty-kilogram storage space is a lot smaller than  Weight Class: Exoskeleton
+                                                                                is found on the standard Groundhog, but given his preference for cash and     Maximum Weight: 400 kg
+Overview                                                                        diamonds, this is more than enough for a king's ransom.                       Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+      Frank Otega is one of the few real master thieves of our time. His                                                                                      Notes: None.
+                                                                                      Otega's suit is unarmed, but caution is advised when confronting
+"career" began in the former Free Worlds League at the age of fourteen.         him due to its immense strength. Otega himself is not a violent man,          Equipment                                      Slots  Mass
+Though he has been captured (and has escaped) several times over the            however; if he is surrounded and unable to escape, a polite request for       Chassis:                                              80 kg
+years, he has stubbornly refused to answer any questions beyond the             him to power down his exoskeleton may be enough to persuade him to            Motive System:                                   3
+amount of money and jewels he's stolen, and the fact that he prefers tea        surrender peacefully.                                                                                                          0    0 kg
+over coffee. Coupled with his extremely polite behavior--he always leaves                                                                                           Ground MP:                                      0 kg
+letters of apology for any damage caused during his thefts, a habit that                                                                                            Jump MP:             Armored Glove
+makes him easy to track--he has become known in many circles as "the                                                                                          Manipulators:              Armored Glove              0 kg
+Gentleman Thief".                                                                                                                                                   Right Arm:                                      0 kg
+                                                                                                                                                                    Left Arm:               Standard 0              50 kg
+      The last time Otega was captured occurred in the Federated                                                                                              Armor:                     1 + 1 (Trooper)
+Suns in 3076. When asked about the amount of goods                                                                                                            Armor Value:
+he had stolen to date, his reply at the time was
+3.2 billion C-bills, and thirty tons of diamonds. If                                                                                                                                           Slots
+true, this would make him one of the richest men
+in the Inner Sphere. Though Otega managed to                                                                                                                  Weapons and Equipment      Location (Capacity)        Mass
+once again escape custody, managing even                                                                                                                      Myomer Booster                                        250 kg
+to reclaim his impounded gear, it is from that                                                                                                                Mission Equipment Storage  RA/LA/Body 3               20 kg
+encounter that authorities gained technical
+data of his exoskeleton.                                                                                                                                                                 Body  1
+
+      Otega is currently active in the Ghost Bear                                                                                                             Notes: Features the following Design Quirk: Easy to Maintain.
+Dominion, but there is some indication that once
+he is finished there he will most likely to relocate
+to the Republic of the Sphere. This realm-hopping
+behavior is another of his odd signature patterns,
+a preference for striking three times in a single
+realm before moving on to the next. Moreover,
+he prefers to focus his heists on "nearly impossible"
+targets, such as when he struck the same bank on Terra three times in a
+row in 3073. Reports from the Terran security forces who investigated the
+robberies reluctantly describe the third strike as "a piece of genius", as the
+Word of Blake had stationed two Level Is of battle-armored troops in the
+bank by that point. During the day, Otega--or possibly a confederate--
+somehow spiked the troops' water supply and returned at night, with the
+defenders fast asleep. It has been possible to reconstruct how the robbery
+took place, as Otega's customary letter of apology went so far as to tell
+them how he managed to drug them and offering tips on how to avoid
+something similar in the future.
+
+14
+
+
+    Djinn Battle Armor (Reflective) "Terrorizer"
+
+Field Testing Summation: Djinn Battle Armor Refit                                       Note: We have no images or other personal data on the troopers in      Weapons and Equipment                   Slots
+Producer/Site: Unknown                                                            this terror cell. Aside from a single Word of Blake insignia, there are no   MG                     Location (Capacity) Mass
+Supervising Technician: Unknown                                                   distinctive markings on these suits. We have as of yet been unable to        Machine Gun (50)
+Project Start Date: 3079                                                          locate any supply and shipping data for this armor within captured Blakist                          RA  1  100 kg
+Non-Production Equipment Analysis:                                                databases, and suspect such information might have been erased. Because
+                                                                                  of this, a substantial reward is offered for any trooper taken alive. Relay  Flamer                 RA  1  160 kg
+      Reflective Armor                                                            this information--and all applicable information on these suits--to any      Flamer (30)
+                                                                                  mercenary forces active on your planet. The hiring of bounty hunters is
+Overview                                                                          authorized, but only under extreme discretion.                               Laser                  RA  1  200 kg
+      In the months following the capture of Terra from Word of Blake, a                                                                                       Small Laser (30)
+                                                                                        [Ed: For more information about the M�w�ng used by these terrorists,
+terrorist cell equipped with experimental Djinn battlesuit prototypes has         see the related dossier, elsewhere in this document.]                        Notes: Features the following Design Quirks: Modular Weapons, Difficult
+been plaguing its nearby systems. The actual number of these terrorists is                                                                                           to Maintain.
+unknown, but to date this group has struck at several worlds--including           Type: Djinn (Reflective) "Terrorizer"
+Sirius, New Earth, Liberty and Altair. So far, their attacks appear to be         Technology Base: Inner Sphere (Experimental)
+random, but our intelligence analysts suspect a pattern is involved that          Chassis Type: Humanoid
+remains to be uncovered.                                                          Weight Class: Light
+                                                                                  Maximum Weight: 750 kg
+      The insurgents typically use regular merchant or civilian JumpShips to      Swarm/Leg Attack/Mechanized/AP: Yes/Yes/Yes/Yes
+arrive in each system, displaying no signs of aggression that would give them     Notes: May not attempt Anti-Mech Swarm and Leg Attacks in the same
+away. It is only as their modified M�w�ng-class small craft enters planetary      turn as it uses Jump MP; Equipped with Reflective Armor (all damage from
+atmosphere, on a seemingly normal approach vector to local spaceports, that       energy weapons halved).
+they release up to two Level Is of these Djinns via combat drop. The troopers
+then run rampant through the nearest cities, towns, or spaceport, with no         Equipment                            Slots  Mass
+clear goal beyond destruction and civilian casualties.                            Chassis:                                    100 kg
+                                                                                  Motive System:                          1
+      These terrorists have proven highly capable at taking out                                                           3    0 kg
+SecurityMechs and even three BattleMechs, sent to aid the local authorities,            Ground MP:                            75 kg
+have fallen victim to swarm attacks. So far, however, local police and militia          Jump MP:     Battle Claw
+have successfully destroyed a dozen of these "Terrorizer" suits (a name           Manipulators:      Battle Claw              15 kg
+originating from a media outlet on Devil's Rock, where the first recorded               Right Arm:    Reflective 7            15 kg
+attacks began). Unfortunately, this limited success has not appreciably                 Left Arm:   6+ 1 (Trooper)            330 kg
+reduced the number of battle armor suits this cell has deployed in its            Armor:
+subsequent attacks, suggesting either a significant stockpile or a well-          Armor Value:
+organized support apparatus.
+
+      These "Terrorizer" suits are modular--typically armed with a single
+machine gun, small laser, or flamer--and have a jump range of ninety
+meters. The original prototypes were only armed with small lasers, but
+intel believes some were modified specifically to inflict more damage to
+civilians and unarmored troops. The partial wing system that enabled
+standard Djinns to jump 120 meters, and the TAG systems used for artillery
+spotting, have been removed from these suits, replaced by an experimental
+reflective armor that enables each one to withstand even a direct hit from a
+PPC. As a result, these Djinns are exceptionally hard to destroy in the field.
+
+      With Word of Blake facilities throughout the prefecture either
+destroyed or captured, we believe that these terrorists will soon have
+trouble maintaining these suits for much longer without a fresh influx of
+supplies. As such, raids against former Word of Blake facilities by either
+these Terrorizers or their supporters are anticipated. It is strongly advised to
+any forces encountering these insurgents to exercise caution and engage
+with ballistic and missile weaponry wherever possible. Former Word of
+Blake facilities listed in Appendix I are ordered to strengthen their defenses
+appropriately and report any unusual activity to central command.
+
+15
+
+
+
+
+
+
+
+
+
+
+
+
+O OO        O               O
+                 O
+   O                     O
+     O        O        O
+
+   O                   O
+
+         O  OO O
+
+O              O
+
+         O
+
+   O        O       O
+
+      O
+
+
+        OOOOO
+        OOOOOO
+
+         OOOOO
+        OOOOOO
+
+   O                O
+   OO             OO
+   OOO          OOO
+
+O                      O
+
+        O
+        O
+        O
+
+
+             OOOOO
+            OOOOOOO
+            OOOOOOO
+         O  O        O
+
+         OO         OO
+         OOO     OOO
+         OOO     OOO
+         OOO     OOO
+         OOO     OOO
+
+      O                 O
+
+RSPO
+LSPO
+
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+              O
+
+
+   O OOO OO OOO O OO O
+      O O OOO O O OOOO
+   O OO OO OO OOO O
+      O OOO OOOO O O
+   O     OOOO OOO       O
+   O O OOO OOOO O O
+      O O OOOO O O
+OO       OOO OO        OO
+   O O OOO OO O O
+   OOO              OOO
+O OO                OO O
+   OO                  OO
+O                             O
+   O                       O
+OO                      OO
+      O                 O
+O                          O
+O                          O
+O                           O
+   O                       O
+O                          O
+         OOOOOO OO
+
+OO       OOOO OOOOO    OO
+O        OOOO OOOOOO       O
+         O OOOOOO OO
+           OOOOO OOOO
+OO       OOOOOO OOOO    OO
+OO       OO OOOOOO O   OO
+   O     OOO               O
+
+OO                      OO
+
+   OO O OO O OO O O
+   OO O OO O OO O O
+   OO O OO O OO O O
+
+
+              OOO
+              OO
+              OO OO
+              OO OO
+              OO OO
+            OO OO OO
+             OO OO OO
+            OOO OO OO
+            OO OO OO
+        OO OO OO O
+        O OO OO O
+        OO O OO OO OO
+        O              O
+       O OO          O OO
+       OO OO         OO OO
+      OO O             OO O
+O OO                   O OO
+OO OO                  OO OO
+OO O                      OO O
+O OO                   O OO
+OO OO                  OO OO
+O OO                      O OO
+OO O                      OO O
+O OO O                    O OO O
+O OO O                    O OO O
+O OO                       O OO
+OO OO                      OO OO
+OO O                         OO O
+O OO                       O OO
+OO O OO O O OO O O O OOOO O
+      O O O OO O O O OO O
+       O O OO O O OO O O
+        O OO O O O OO O
+        O O OO O O O
+
+
+                            O           OO
+                              O                O
+                                   O
+                                     O     O
+                              OO               O
+
+                         O
+                     OO
+
+                       OO
+                                     O
+
+                         O
+
+O
+    O
+
+O                                       O
+       O                                       O
+
+O OO                        OO            O
+       O                    O                    O
+
+              O      OO         O         O
+         OO          O      OO                   OO
+OO                          OO
+                         O              OO
+           O         OO                            O
+                  O                                       O
+
+  O                                       O
+         OO                                      OO

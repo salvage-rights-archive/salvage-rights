@@ -1,0 +1,2052 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Record%20Sheets%20%26%20TRO/XTRO%20Boondocks.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_record_sheets_tro_xtro_boondocks_pdf_20261218.pdf
+TITLE: XTRO Boondocks.pdf
+
+INTRODUCTION
+
+                                                        Are you ready for the adventure of a lifetime?
+
+                                                                      Dear Friend,
+                                                                            Sixteen years ago, I was in a lackluster vacation rut. I thought I'd tried it all. I'd gone on safari and bagged a New Kyoto ki-rian. I'd been sub-
+
+                                                                      orbital skydiving on Bolan. I'd skied the Schreirutsche at MittenWald on Tharkad. I'd even raced Skimmer hovercraft. After all that, I was still craving
+                                                                      something more. Months of searching finally led me to a MechWarrior for a Day (MWFAD) experience. I remember thinking I'd finally found my true
+                                                                      north. I couldn't have been more wrong.
+
+                                                                            Instead of the promised newer 'Mechs, I had my choice between a dilapidated Jenner or a careworn Blackjack. Both had been modified with
+                                                                      cockpit command consoles so that my"instructor"could help when I struggled. Apparently my"instructor"thought I was struggling with everything.
+                                                                      I barely got to steer and took less than a dozen shots. That was a huge disappointment. I anticipated unleashing a torrent of staggering firepower but
+                                                                      instead I got low-power weapons and cheap pyrotechnic effects when my shots connected--which wasn't often. I ended the day sitting in a room
+                                                                      with the common rabble waiting for battle ROM footage of a fight I hardly participated in. I'd paid to be a MechWarior, not a passenger, but I learned
+                                                                      from my mistake and promised myself I'd do it better.
+
+                                                                            Six years later, I took my dream of running MWFAD the right way, married it to my unique venture capital concept, and started FrontierTech.
+                                                                      Your adventure will be the most amazing experience of your life or I'll personally pick up the tab. In the last ten years, FrontierTech has grown into the
+                                                                      largest adventure travel company in the Inner Sphere. We have exclusive contracts with more than thirty cutting-edge defense developers providing
+                                                                      an unparalleled opportunity to put you at the controls of experimental and advanced prototypes. How is all this possible? Simply put, FrontierTech
+                                                                      is a reciprocal matchmaking, outsourcing, and insurance company. Our adventure travelers need 'Mechs to pilot. Our defense contractors need test
+                                                                      pilots for their prototype 'Mechs. Both parties need insurance solutions and facilitators. We bring all this together in a win-win scenario.
+
+                                                                            Your adventure begins with this copy of FrontierTech Magazine. Future copies will be tailored for you and, as your skills improve, you'll become
+                                                                      eligible for additional offers. Inside you'll find technical details on all of the 'Mechs available next quarter. Adventures are booked three months in
+                                                                      advance on a first-come, first-served basis and opportunities are limited. Book early so you don't miss out! Not interested in 'Mechs? No problem. We
+                                                                      offer adventures in virtually every type of battlefield unit; from battle armor to DropShips. All-inclusive packages start as low as 150,000 C-bills and
+                                                                      come with FrontierTech's 100% worry-free guarantee. Your personal adventure consultant will work with you to develop a customized itinerary that
+                                                                      matches your ambitions, personality, schedule, experience level, and budget; all with your safety as the utmost concern.
+
+                                                                            You'll embark on a FrontierTech luxury-refit Gazelle-class DropShip. After a full breakfast, you'll spend the day training with your private
+                                                                      instructor in the most advanced simulators currently available on the civilian market. Your training develops and evaluates your skill level to provide
+                                                                      appropriately matched opponents. In the evening, enjoy gourmet formal dining then relax in the posh accommodations of your luxury cabin, test
+                                                                      your luck in our high-stakes casino, or mingle with other guests in one of five theme lounges. All FrontierTech adventures are income-qualified
+                                                                      outings so you'll always spend your valuable time with the right demographic.
+
+                                                                            When you arrive at your destination, your private instructor will complete your check out on the unit(s) you've selected and then the fun begins.
+
+                                                                            At FrontierTech, we put you in command!TM
+
+                                                                            --Cornelius MacGilicutty
+                                                                            CEO, FrontierTech, Inc.
+                                                                            13 September 3077
+
+1
+
+
+   INTRODUCTION
+
+   HOW TO USE THIS BOOK
+
+         The 'Mechs, combat vehicles, and fighters described in Experimental Technical Readout: Boondocks provide players with a sampling of the
+   various custom designs that have appeared along the militarized borders of the Successor States. The designs featured in this book reflect limited-
+   run prototypes and "one-offs" that have yet to reach full factory production--and most likely never will.
+
+         The rules for using 'Mechs, vehicles and fighters in BattleTech game play can be found in Total Warfare, while the rules for their construction
+   can be found in TechManual. However, the experimental nature of these designs also draws upon the Experimental-level rules presented in Tactical
+   Operations. Thus, none of the units featured in this volume are considered tournament legal, and their use in introductory games is discouraged.
+   Furthermore, the extreme rarity of these machines is such that none of them should occur in a BattleTech campaign as a chance encounter, but the
+   capture or destruction of any one of these prototypes could be potential objective for BattleTech scenarios, tracks and role-playing adventures.
+
+   Project Development: Herbert A. Beas II                                                                                                Factchecking/Playtesting: Joel Bancroft-Connors, Roland M.
+         Development Assistance: Randall N. Bills and Jason Schmetzer                                                                  Boshnack, Johannes Heidler, Daniel Isberner, Luke Robertson, Peter
+                                                                                                                                       Smith and Patrick Wynne.
+   BattleTech Line Developer: Herbert A. Beas II
+   Primary Writing: Joel Steverson                                                                                                        Special Thanks: To Herb Beas (for the opportunity), Joel Bancroft-
+                                                                                                                                       Connors, the factchecking, playtesting, art and development teams (for
+         Writing Assistance: Herbert A. Beas II                                                                                        their tireless effort, breathtaking art, and wonderful record sheets), the
+   Art Direction: Brent Evans                                                                                                          previous XTR authors (for opening up this fabulous series), Esther, Jim
+                                                                                                                                       and Lara (for their continual support and encouragement), my friends
+         Production Staff                                                                                                              (for understanding when BattleTech comes first), and finally, the fans. I
+         Cover Design and Layout: Matt Heerdt                                                                                          hope you enjoy Boondocks.
+         Original Illustrations:
+
+                Doug Chaffee
+                Brent Evans
+                Chris Lewis
+                Jim Nelson
+         Record Sheets: David L. McCulloch
+
+                                                                                         �2010 The Topps Company, Inc. All             STAR LEAGUE ERA  CLAN INVASION ERA  JIHAD ERA
+                                                                                         Rights Reserved. Experimental Technical
+   Under License From                                                                    Readout: Boondocks, Classic BattleTech,       SUCCESSION WARS ERA  CIVIL WAR ERA             DARK AGE ERA
+                                                                                         BattleTech, BattleMech, 'Mech and the
+                                                                                      �  Topps logo are registered trademarks and/
+                                                                                         or trademarks of The Topps Company, Inc.,
+                                                                                         in the United States and/or other countries.
+                                                                                         Catalyst Game Labs and the Catalyst Game
+                                                                                         Labs logo are trademarks of InMediaRes
+                                                                                         Productions, LLC.
+
+                                                                                                 CAT35644
+
+2
+
+
+   WTH-5S WHITWORTH
+
+Field Testing Summation: Prototype WTH-2 Chassis Refit                     has a medium X-pulse laser weapon mated with the stability of an
+Producer/Site: Spillman Provincial Refit Facility, Acrux                   actuator enhancement system. This combination is highly accurate
+Supervising Technician: Eric Spillman                                      to 270 meters, rivaling the more recently developed variable-speed
+Project Start Date: 3074                                                   pulse lasers seen elsewhere.
+Non-Production Equipment Analysis:
+                                                                                 Ten freezers give the WTH-5S a manageable heat curve,
+      Composite Internal Structure                                         though care must still be exercised when continually jumping and
+      Engine Supercharger                                                  alpha striking.
+      Actuator Enhancement Systems
+      Medium X-Pulse Lasers                                                      FrontierTech Skill Requirement: 'Mech: B80
+      CASE II
+                                                                           Type: WTH-5S Whitworth
+Overview                                                                   Technology Base: Inner Sphere (Experimental)
+      The Whitworth has never been a popular chassis, and the              Tonnage: 40
+                                                                           Battle Value: 1,320
+replacement of several systems on the WTH-2 with multiple
+experimental components has done little to assuage disenchanted            Equipment                  Composite                   Mass
+MechWarriors. This presents difficulties for those assigned the            Internal Structure:          160 XL                       2
+design, and their commanders, but it gives FrontierTech significant        Engine:                          4                        3
+bargaining power when contracting for use of the 'Mech. It is                                             6 (8)
+the second-most available 'Mech in this quarter's offerings. Wait                Walking MP:                4                        0
+times for an adventure seldom exceed two weeks and extended                      Running MP:            10 [20]                      2
+adventures are usually available at a reduced rate. Produced on                  Jumping MP:                                         3
+Acrux, the WTH-5S is an extensive refit-yard modification currently        Heat Sinks:                    128                        8
+deployed in the Kaumberg Archonette for trials. Prospective                Gyro:                        Internal         Armor
+adventurers for this machine should adequately prepare for action          Cockpit:                    Structure         Value
+in forested environments.                                                  Armor Factor:                                    9
+                                                                                                            3              16
+      The 5S has solid firepower for its weight class but is slow                Head                      12               7
+by any measure of medium BattleMech performance. Spillman's                      Center Torso                            12/12
+redesign successfully addresses many of the WTH-2's shortcomings                 Center Torso (rear)       10             6/6
+with a radical refit, but how he's acquired the parts for a traditionally        R/L Torso                               12/12
+Kuritan chassis--or the more experimental tech used in their                     R/L Torso (rear)           6            18/18
+upgrades--remains a mystery.                                                     R/L Arm                   10
+                                                                                 R/L Leg
+      As of this writing, the Spillman facility on Acrux has reportedly
+modified a lance of WTH-2s to this 5S configuration. This glacial          Weapons and Ammo Location      Critical       Mass
+pace of roughly one refit every ten months is largely due to the                                              1            2
+need to break the 'Mech down to its skeleton and rebuild it almost         Medium X-Pulse Laser       RA      2           1.5
+from scratch to install the composite bones it uses. The resulting                                            1            2
+frame is half the weight, but twice as brittle as standard structure       Actuator Enhancement Sys. RA       2           1.5
+in combat. The engine compartment--reframed to accommodate                                                   2            4.5
+the installation of an LTV 160 XL fusion engine--also features a           Medium X-Pulse Laser       LA     2            4.5
+supercharger that allows for short bursts of speed approaching                                               1             1
+ninety kph.                                                                Actuator Enhancement Sys. LA      1             1
+                                                                                                             1             .5
+      The Whitworth's armament upgrades are ideal for urban or             Streak SRM-6               LT     2            1.5
+woodland combat. A pair of Streak SRM-6s replaces the original                                               2             1
+LRM-10s, with only a single ton of ammunition for both launchers           Streak SRM-6               RT     2             1
+residing in the right torso. (Given the enhanced accuracy of Streak
+technology, Spillman's team considers this a sufficient magazine.)         Ammo (Streak) 15           RT
+A remarkable CASE II system protects this torso in the event of an
+ammo explosion far better than standard CASE, a modification               CASE II                    RT
+that could keep the Whitworth functional even under catastrophic
+conditions--and explains why Spillman's team disables the                  Supercharger               RT
+'Mech's auto-eject system as a design default. A matched set of
+experimental upgrades has also been installed in the arms: each            Guardian ECM Suite         CT
+
+                                                                           Jump Jets                  RL
+
+                                                                           Jump Jets                  LL
+
+3
+
+
+   MLN-SX MERLIN
+
+Field Testing Summation: Customized MLN-1A Prototype Refit                and the nearby Filtvelt Coalition. As a controlled environment
+Producer/Site: Sabanillas Mining Company, Sabanillas                      is not available, any prospective adventurers must complete
+Supervising Technician: Major Caleb Gruber (Ret)                          the platinum package waiver and life insurance paperwork. The
+Project Start Date: 3075                                                  Merlin is not available to first-time MechWarriors.
+Non-Production Equipment Analysis:
+                                                                                FrontierTech Skill Requirement: 'Mech: C110
+      Endo-Composite Internal Structure
+      Armored Engine                                                      Type: MLN-SX Merlin
+      Laser Insulators                                                    Technology Base: Inner Sphere (Experimental)
+      Bombast Laser                                                       Tonnage: 60
+                                                                          Battle Value: 1,181
+Overview
+      First produced in 3010, the MLN-1A didn't feature any               Equipment                  Endo-Composite              Mass
+                                                                          Internal Structure:            240 Light                4.5
+advanced technology in its debut, but it was still a technological        Engine:                             4                    9
+breakthrough as the first new 'Mech design to be introduced                                                   6
+in the Inner Sphere after a decades-long production drought                     Walking MP:                   4                    4
+during the latter Succession Wars. Updated versions of this                     Running MP:                14 [28]                 3
+machine appeared in the 3050s and 3060s, and now in the `70s,                   Jumping MP:                                        3
+yet another new Merlin is trundling around the FedSuns fringes,           Heat Sinks:                        176                   11
+thanks to retired AFFS major, Caleb Gruber.                               Gyro:                           Internal      Armor
+                                                                          Cockpit:                        Structure     Value
+      The MLN-SX is technically a "garage-level" field refit, but         Armor Factor:                                    9
+its experimental Endo-Composite internal structure demanded                                                   3           31
+extensive use of the company's MiningMech repair and re-                        Head                          20           8
+assembly facilities to implement. While technically possible to                 Center Torso                            22/22
+perform these upgrades in the field, the time and effort involved               Center Torso (rear)           14         6/6
+are prohibitive because the upgrade involves the replacement of                 R/L Torso                               18/18
+the Merlin's entire skeleton with experimental Endo-Composite                   R/L Torso (rear)              10        18/18
+structure, offering half the weight savings of Endo-Steel for half              R/L Arm                       14
+of the bulk. Furthermore, where the MLN-1A featured an eleven-                  R/L Leg
+point-five-ton standard fusion engine, the SX replaces it with
+a nine-ton light fusion engine, but then strengthens it with an           Weapons and Ammo           Location  Critical  Mass
+additional five tons of armored shielding. The resulting engine           Bombast Laser                  RT       3        7
+is heavier and bulkier, but can take far greater punishment               Laser Insulator                RT       1        .5
+in battle--up to and including the destruction of a side torso            Medium VSP Laser               RA       2        4
+section.                                                                  Laser Insulator                RA       1        .5
+                                                                          Medium VSP Laser               LA       2        4
+      MechWarriors who have previously qualified on the                   Laser Insulator                LA       1        .5
+Merlin's weaponry must re-qualify for the MLN-SX configuration.           Armored Component                       --       5
+The new Merlin's long-range firepower now comes from a                                               LT/CT/RT
+single Magna bombast laser. Similar to a standard large laser                (Armored Engine)                     2        2
+in range and damage profiles on its standard-power setting,               Jump Jets                      RL       2        2
+the bombast can be "overcharged" by almost seventy percent                Jump Jets                      LL
+for significantly more damage. The added complexity is a
+distraction for most MechWarriors and often results in reduced
+accuracy, though those who master this erratic weapon swear
+by its effectiveness.
+
+      The SX's secondary weaponry consists of a pair of medium
+variable-speed pulse lasers. All three of the Merlin's lasers are paired
+with "RetroTech" laser insulators. The insulators require precise
+handling to manage. Altering the cooling parameters can cause
+a dangerous build up of waste heat and damage the weapons.
+Proper operation of the insulators reduces heat build-up, giving the
+already cool Merlin an even more favorable heat curve.
+
+      Three MLN-SXs have been deployed on Sabanillas for field
+trials against vagabond pirates that frequently target that world
+
+4
+
+
+   SDT-1 SPINDRIFT AQUATIC SECURITYMECH
+
+Field Testing Summation: Prototype HVR-101 Hybrid Refit
+Producer/Site: Bowie Industries, Carlisle
+Supervising Technician: Donald Pickett II
+Project Start Date: 3069
+Non-Production Equipment Analysis:
+
+      Patchwork Heavy Industrial/Laser Reflective/Reactive Armor
+      Underwater Maneuvering Units
+      BattleMech HarJel System
+
+Overview                                                                                                                  Equipment                                                Mass
+      By far the most available 'Mech in this quarter's offerings (with roughly two lances at large in the Lyran
+                                                                                                                          Cockpit (Industrial):                                    3
+fringes), the Spindrift is also one of the more unusual WorkMechs ever to roll off the prototype fabrication
+lines at Carlisle. Adventure seekers looking for a unique opportunity should put it near the top of their list. The       Armor Factor (Patchwork):         64                     4.5
+Spindrift--a heavily modified Iroquois "Harvester" AgroMech chassis--is a sub-aquatic marvel thanks to its four
+underwater maneuvering units (UMUs). Once submerged, it glides with a graceful fluidity at 43.2 kph where most                                             Internal   Armor
+of its brethren struggle though deep water at a ponderous 21.6 kph or slower. UMUs are difficult to operate and
+require significant attention. Consequently, most MechWarriors notice a correlation between UMU operation                                               Structure     Value
+and decreased marksmanship. Supervising technician Donald Pickett insists the added maneuverability is an
+acceptable trade, but he's also quick to point out that the UMUs may be disengaged. When the system is put in             Head                                  3               5
+standby, the Spindrift can move along the bottom of a body of water however--at a "robust" 10.8 kph.
+                                                                                                                          Center Torso                      10        10
+      Purpose-built for extensive underwater operations, the SDT-1 struggles on dry land. A GM fusion engine,
+combined with an environmentally sealed chassis, facilitates the same deployment options as a BattleMech. With a          Center Torso (rear)                                   3
+top speed of 64.8 kph, it's frightfully slow for its weight class. Lack of jump jets further exacerbates maneuverability
+issues. Conventional wisdom states that when maneuverability suffers, armament and armor must compensate.                 R/L Torso*                            7     6/6
+Pickett's weapon selection focuses on underwater combat with a Sea Harvester SRT 6-Rack (of Neptune submarine
+fame) as its primary weapon. The 'Mech's only other weapon is an extended-range small laser. Paired with the SRT-         R/L Torso (rear)*                           2/2
+6, this gives the Spindrift acceptable firepower for submersible operations, but out of the water, it's barely enough
+to discourage close assault by conventional infantry. MechWarriors are explicitly cautioned to avoid anti-'Mech           R/L Arm*                              5     8/8
+battle armor as they would have little trouble executing a swarm attack.
+                                                                                                                          R/L Leg                               7     7/7
+      The Spindrift's curious mixture of armor protection starts with four tons of patchwork armor. As lasers and
+torpedoes are the most commonly used underwater weapons, one ton of laser reflective armor has been divided               *Both arms mount reactive armor; Both side torsos mount laser-reflective armor; All remaining locations mount Heavy
+between the left and right torsos. Since the Spindrift has no arm-mounted weapons, its arms have been configured
+to test the efficacy of reactive armor underwater. As with the side torsos, a single ton of armor is shared between
+each arm. Two and a half tons of heavy industrial armor protect the 'Mech's head, center torso, and legs. Finally, a
+center torso-mounted HarJel unit eliminates the risk of losing the 'Mech's engine due to a hull breach.
+
+      FrontierTech Skill Requirement: 'Mech: A40
+
+                                                                                                                          Industrial (Standard) armor.
+
+Type: SDT-1 Spindrift Aquatic SecurityMech                                                                                Weapons and Ammo Location                   Critical     Mass
+Technology Base: Inner Sphere (Experimental)                                                                                                                             8           3
+Tonnage: 30                                                                                                               Environmental Sealing         *
+Battle Value: 425                                                                                                                                                        1           .5
+                                                                                                                          (Locations: H, LA, LT, CT, RT, RA, LL, RL)     2           3
+                                                                                                                                                                         1           1
+                                                                                                                          ER Small Laser                LT               1           .5
+                                                                                                                                                                         1           .5
+Equipment                                     Mass                                                                        SR Torpedo-6                  RT               1           .5
+Internal Structure:                             6                                                                                                                        1           .5
+Engine:              Industrial                 4                                                                         Ammo (SRT) 15                 LT               1           1
+                     120 Fusion
+      Walking MP:                               0                                                                         Underwater Maneuvering Unit RL
+      Running MP:          4                    2
+      Jumping MP:          6                                                                                              Underwater Maneuvering Unit LL
+      UMP MP:              0
+Heat Sinks:                4                                                                                              Underwater Maneuvering Unit RT
+Gyro:                     10
+                                                                                                                          Underwater Maneuvering Unit LT
+
+                                                                                                                          BattleMech HarJel System CT
+
+                                                                                                                          Note: Features Advanced Fire Control
+
+5
+
+
+   TMC-NB TEMAX CAT NINJABOLT
+
+Field Testing Summation: Custom Hybrid Chassis                                  FrontierTech adventures with the Temax are limited to bronze
+Producer/Site: Blackstar Stables, Solaris VII                             and silver packages and incur a ten percent surcharge due to the
+Supervising Technician: Larry Allen Barttelbort                           increased training time required to pilot this machine. This includes
+Project Start Date: 3065                                                  personal instruction from MechWarrior Barttelbort himself.
+Non-Production Equipment Analysis:
+                                                                                FrontierTech Skill Requirement: 'Mech: D660
+      Hybrid Chassis (Standard/Endo-Steel)
+      Hyper-Velocity Autocannon/10                                        Type: TMC-NB Temax Cat Ninjabolt
+      Enhanced LRM-15                                                     Technology Base: Inner Sphere (Experimental - FrankenMech)
+                                                                          Tonnage: 65
+Overview                                                                  Battle Value: 1,475
+      Larry Allen Barttelbort has spent the last twelve years
+                                                                          Equipment                                              Mass
+creating and maintaining his "Temax" with the same sort of loving                                                                  6
+devotion often found in vintage cars aficionados. It began when           Internal Structure: Standard/Endo Steel Hybrid           7
+Barttelbort's AXM-1N Axman had its right leg blown off during a
+3065 match in the Jungle arena on Solaris VII. His opponent used it       Engine:                        260 XL                    0
+as a club, killing Barttelbort's partner in a string of physical attacks                                                          1.5
+while Barttelbort watched in horror. Barttelbort was unable to                  Walking MP:              4                         3
+obtain repair parts due to the FedCom Civil War, but eventually                                                                   12
+scavenged the right leg from a TMP-3M Tempest.                                  Running MP:              6
+
+      During a grudge match in '66, the Axman's entire right arm                Jumping MP:              4
+was destroyed. Forced into another improvised repair, Barttelbort
+attached an HCT-3F Hatchetman's right arm. The arm's first swing          Heat Sinks:                    10 [20]
+in combat buried the blade deep into the right shoulder of his
+opponent's Quickdraw. When the Quickdraw's answering kick                 Gyro (XL):
+knocked the Axman down, Barttelbort's makeshift repair failed and
+the arm ripped free from the shoulder.                                    Cockpit:
+
+      After the FedCom Civil War came to an end in 3067,                  Armor Factor:                  185
+Barttelbort returned home to the FedSuns Outback and hired on as
+a pirate hunter. Although he now had access to Axman spare parts,                                    Internal       Armor
+Barttelbort continued his practice of using jury-rigged repairs. In
+`68, a salvaged CPLT-C1 Catapult provided replacements for a left                                    Structure      Value
+torso and arm that had become too badly damaged to repair.
+Barttelbort installed an experimental HVAC/10 and Enhanced LRM-                 Head                     3                    9
+15 during these repairs (though their origins are murky).
+                                                                                Center Torso             21         28
+      Having lost his Axman's right arm a total of eight times since
+his 3066 bout, Barttelbort acquired arm number nine in 3073 when                Center Torso (rear)                           6
+he traded six tons of Artemis IV LRM ammo for the right arm of a
+scrapped NJT-2 Ninja-To. In the last four years of frequent combat,             R/L Torso                15         21/19
+the arm has performed flawlessly (unlike half of his previous grafts)
+and Barttelbort considers it a permanent fixture.                               R/L Torso (rear)                    6/8
+
+      Today, with only the head, center torso, and right torso of his           R/L Arm                  10         18/13
+original Axman remaining, it is clear that Barttelbort considers the
+grafting of salvaged parts a badge of honor. His Temax received                 R/L Leg                  15         28/29
+its latest limb replacement during a Word of Blake raid in '75, after
+Barttelbort squared off against a Blakist TDR-9M Thunderbolt. The         Weapons and Ammo Location                 Critical     Mass
+Blakist's salvo shattered ninety percent of the Temax's left leg,                                                      2           5
+destroying both the hip and upper leg actuator. Barttelbort's return      ER Large Laser             RA                6           9
+shots breached the Thunderbolt's LRM magazine and triggered the                                                        6          14
+'Mech's auto-eject system. Rather than repair the Temax's original        Enhanced LRM-15            LA                1           1
+Axman left leg, Barttelbort appropriated his fallen opponent's leg                                                     1           1
+instead.                                                                  HVAC/10                    RT                1           1
+                                                                                                                       1           .5
+                                                                          Ammo (HVAC) 10             LT                2           2
+                                                                                                                       1           1
+                                                                          Ammo (NLRM) 8              LT                1           1
+
+                                                                          Medium Laser               LT
+
+                                                                          CASE                       LT
+
+                                                                          Jump Jets                  LT
+
+                                                                          Jump Jet                   RL
+
+                                                                          Jump Jet                   LL
+
+                                                                          Note: Features Full-Head Ejection System
+
+6
+
+
+   LEXAN SURVEILLANCE HELO
+
+Field Testing Summation: Prototype Lexan Oceanic                               Type: Lexan Surveillance Helo                        Weapons and Ammo  Location  Mass
+      Series II Personal VTOL Refit                                            Technology Base: Inner Sphere (Experimental)         Angel ECM           Body      2
+                                                                               Movement Type: VTOL (Medium)                         Recon Camera        Front     .5
+Producer/Site: Lockheed/CBM Corporation, Furillo                               Equipment Rating: F/X-X-F/E                          2 Small Lasers      Front     1
+Supervising Technician: Rebecca Cardinali                                      Mass: 15 tons
+Project Start Date: 3075                                                       Battle Value: 232                                    Crew: 4
+Non-Production Equipment Analysis:                                                                                                  Cargo: None
+
+      Angel ECM                                                                Equipment                Fusion               Mass         Notes: Features Armored Chassis and Controls Modification. The
+                                                                               Chassis/Controls:          15                    4   Lexan has no fire control system.
+Overview                                                                       Engine/Transmission:       23                  4.5
+      After the Cloud Nine airship debacle in 3065, the latest dream of                                    2
+                                                                                     Cruise MP:            0                    2
+airship-based fighter carriers faded into comfortable memory. For nine               Flank MP:            19
+long years, no one mentioned the disaster. No tri-vid films documented         Heat Sinks:                                      1
+the unique concept. No tabloids published outlandish tales of "what really     Fuel:                   Internal              Armor
+happened." Then Rebecca Cardinali, engineering director for Lockheed/          Armor Factor (BAR 10):  Structure             Value
+CBM's personal VTOL division, met Joseph Akron, cousin to Count Douglas
+Fassei of Cal-Boeing, at the fifty-seventh annual EECEIECE (Electrical               Front                 2                    7
+Engineer, Computer Engineer, Industrial Engineer, Conference Event). The             R/L Side              2                  4/4
+day progressed and Cardinali and Akron attended seminar after seminar,               Rear                  2                    2
+ultimately arriving at the Terrors of Technology symposium. The panel                Rotor                 2                    2
+focused on technological blunders and failures over the past fifty years,
+culminating in a top ten list--upon which the Cloud Nine placed third.
+
+      What happened next can best be described as love-stories-of-the-
+socially-awkward-meets-accidental-technology-breakthroughs-by-the-
+open-bar. After sharing several bottles of wine, Cardinali and Akron found
+themselves in a heated debate over whether or not the Cloud Nine could
+have been a viable carrier ship. The debate lasted into the early morning
+hours as point and counterpoint was played out until both participants
+were either sold on the idea--or too drunk to care.
+
+      Two months after the 57th EECEIECE, in September of '74, Cardinali
+presented the Lockheed/CBM regional board of directors with her plans for
+a militarized version of the Lexan Oceanic Series II. After her presentation,
+the board informed Cardinali that she could begin development
+immediately with an expanded staff and budget, with the caveat that she
+had to deliver sixteen functional prototypes by October of '75.
+
+      Lockheed/CBM envisioned a different military role for the newly
+named Lexan Surveillance Helo. Cardinali would have to sacrifice her
+planned stealth armor and ER small laser for a prototype Angel ECM and
+a pair of standard small lasers. Additional requirements included a recon
+camera, which ruled out any sort of enhanced fire control. When she asked
+about the delivery date for these test models, she learned that Joseph
+Akron had convinced his uncle to build another airship prototype based
+upon the events at EECEIECE.
+
+      Six prototype Lexans entered field trials with the Cloud Ten airship in
+January of 3076. They are making a circuit of several remote worlds in the
+Lyran Alliance to test information gathering and surveillance capabilities.
+As of this writing, they will be on Buena until 29 June 3078. The full story
+is available in From Lampoon to Laurel: The Story of Getting Past Cloud Nine
+(Skye Press).
+
+      FrontierTech Skill Requirement: VTOL Vehicle: B70
+
+7
+
+
+   "SEA HUNTER" MARITIME TANK
+
+Field Testing Summation:                                                      Type: "Sea Hunter" Maritime Tank                    Equipment                       79     Mass
+      Prototype Hunter Light Support Tank Refit                               Technology Base: Inner Sphere (Experimental)        Armor Factor (Heavy Ferro):   Armor      4
+                                                                              Movement Type: Tracked (Fully Amphibious)                                          Value
+Producer/Site: Andrea County Armor Yards, Herzberg                            Tonnage: 35                                               Front                                     Mass
+Supervising Technician: Esther Miller                                         Battle Value: 570                                         R/L Side                  30                 4
+Project Start Date: 3068                                                                                                                Rear                    18/18                1
+Non-Production Equipment Analysis:                                            Equipment              140 XL                 Mass                                                     6
+                                                                              Internal Structure:    Fusion                  3.5  Weapons and Ammo                13                 1
+      Combat Vehicle Escape Pod                                               Engine:                                         4   CV Escape Pod                                      5
+      Enhanced LRM-10 Pack                                                                              4                         2 Mine Dispensers            Location              1
+                                                                                    Type:               6                     0   Enhanced LRM-10                 Rear               0
+Overview                                                                            Cruising MP:       10                     2   Ammo (NLRM) 12                  Rear
+      If you only book one adventure with a combat vehicle, make sure it's          Flank MP:                                3.5  LR Torpedo 10                  Front
+                                                                              Heat Sinks:                                     0   Ammo (LRT) 12                  Body
+aboard the fully amphibious Sea Hunter. A rarely seen concept in ground       Control Equipment:                              0   Cosmetic                       Front
+combat vehicles, the Sea Hunter is based on an upgraded 3054-vintage          Amphibious Equipment:                                                              Body
+Hunter tank chassis, but was designed to resemble its Succession Wars         Lift Equipment:                                        (False Weapon: Flamer)       Rear
+progenitor. Ester Miller of the Andrea County Armor Yards (a minor local      Power Amplifier:
+refit and repair base) and her team did an excellent engineering job in
+obtaining this classic appearance--going so far as to mimic the Hunter's
+rearward Zippo flamer with a non-functioning cosmetic.
+
+      Under Miller's direction, four tons of heavy ferro-fibrous armor was
+installed, limiting the structural space available to the Sea Hunter, but
+providing eighty-two percent of the early model's protection at two-thirds
+of the weight. In addition, the vehicle's interior has been reconstructed to
+incorporate an experimental combat vehicle escape pod (CVEP) system.
+Similar to the life pods found aboard DropShips and other space-faring
+vessels, this system provides a self-contained, sealed environment capable
+of protecting an ejected crew until Search and Rescue (SAR) units can
+retrieve them. Once the tank commander gives the order, an experienced
+crew can board and eject the pod within ten seconds. The CVEP has a
+120-meter launch range with limited directional controls, and--once
+grounded--can serve as a shelter against hostile environments. It's also
+equipped with a flotation device, which has made it a popular addition
+particularly in the case of this vehicle.
+
+      Additional modifications to this prototype include extra sealing
+around hatches and the installation of recessed, multi-directional water
+jets for amphibious propulsion. An increased overall hull size compared
+to the original (the new model is roughly a meter and a half longer, and
+almost two meters wider than its progenitor) enhances buoyancy, and
+decreases the chances of capsizing. Although the "Sea Hunter" is not
+intended for deployment in rough water (but is at home in the large rivers
+and lakes that cover Herzberg's two most populated landmasses), it is
+these modifications that give this vehicle its market name.
+
+      Twenty front-mounted launch tubes give the impression of the
+original LRM-20 system found on the early-model Hunter, but in fact
+these are actually two separate systems. The lower ten tubes belong to a
+standard long-range torpedo launcher. An enhanced LRM-10 is mounted
+towards the back of the hull in what is often mistaken for a turret. Though
+heavier and bulkier than a standard LRM rack, this prototype launcher
+has an improved targeting and tracking system and a reduced minimum
+range. Finally, the Sea Hunter has two rear-mounted mine dispensers
+routinely stocked with sea mines.
+
+      FrontierTech Skill Requirement: Ground Vehicle: C120
+
+8
+
+
+   JAGDPANZER II (HETZER REFIT)
+
+Field Testing Summation: Custom Hetzer Refit                                    Type: Jagdpanzer II (Hetzer Refit)                  Weapons and Ammo       Location    Mass
+Producer/Site: Withheld by Request                                              Technology Base: Inner Sphere (Experimental)        Ultra AC/20              Front      15
+Supervising Technician: Withheld by Request                                     Movement Type: Wheeled                              Ammo (Ultra AC) 20        Body       4
+Project Start Date: Withheld by Request                                         Tonnage: 40                                         Machine Gun                          .5
+Non-Production Equipment Analysis:                                              Battle Value: 1,009                                 Machine Gun         Right Sponson    .5
+                                                                                                                                    Ammo (MG) 100       Left Sponson     .5
+      Vehicular Stealth Armor                                                   Equipment                                     Mass  Guardian ECM                        1.5
+      Sponson Turrets                                                           Internal Structure:                             4                             Body
+                                                                                Engine:                                        5.5                            Body
+Overview
+      FrontierTech is happy to announce that any adventure package                    Type:                      180 XL         0
+                                                                                      Cruising MP:               Fusion         2
+featuring this special Hetzer custom job will receive a fifteen percent               Flank MP:                                 0
+discount on the entire package price, and an additional ten percent             Heat Sinks:                         5           0
+discount on autocannon ammo used during your adventure.                         Control Equipment:                  8           .5
+                                                                                Lift Equipment:                    10           6
+      Additional security measures are required when scheduling this            Power Amplifier:
+vehicle. Interested parties must submit to a series of personal scans to        Sponson Turret:                    96
+ensure the absence of any espionage devices. Transit is handled as usual--      Armor Factor (Vehicle Stealth):  Armor
+in first class accommodations aboard one of our Gazelle-class refits, but                                        Value
+final destination information will not be provided. Your adventure will take          Front
+place on a habitable world in the Lyran Alliance. In addition to the standard         R/L Side                     30
+non-disclosure agreement, non-competitive contract, and trade-secret                  Rear                       22/22
+guarantee documents, additional legal instruments will be executed prior
+to embarking on an adventure package.                                                                              22
+
+      The original Hetzer Wheeled Assault Gun had two significant flaws.
+The first was a lack of closing speed. The second--short battlefield
+endurance--correlated to the first. Caught in the open, Hetzers are quickly
+picked apart before they can bring their deadly Crusher SH Cannon to bear.
+As a result, tactical doctrine has been to deploy the Hetzer as a first strike
+unit. While attacking from a hidden position is good for Hetzer crews, it
+hampers strategic use of the vehicle.
+
+      The"Jagdpanzer II"(JPII) is a simple, yet highly effective, enhancement
+to the existing Hetzer chassis that solves all of these problems and more.
+JPII carries a front-mounted Defiance Thunder ultra autocannon. The
+Thunder has thirty meters more effective range over the Crusher and
+double the firing rate. It can chew through two and half tons of armor
+per volley, giving pause to all but the most heavily armored units. Both
+the Hetzer and the JPII carry six tons of armor, but the JPII uses recently
+developed (and thus still experimental) vehicular stealth armor. Based on
+the 'Mech stealth armor developed by the Capellan Confederation, this
+makes targeting the JPII significantly more difficult than usual, and when
+combined with a top speed of 86.4 kph (that's twenty kph better than the
+Hetzer) the JPII can be successfully deployed in the open field. Almost as
+an afterthought, left and right sponson-mounts have been added which
+carry Sperry-Browning machine guns that further protect the JPII from
+capture by conventional infantry units.
+
+      FrontierTech Skill Requirement: Ground Vehicle: B80
+
+9
+
+
+    Goblin-X
+
+Field Testing Summation: Prototype Goblin Refit                               Type: Goblin-X                                      Equipment                        188       Mass
+Producer/Site: Jalastar Aerospace, Panpour                                    Technology Base: Inner Sphere (Experimental)        Armor Factor (Heavy Ferro):     Armor       9.5
+Supervising Technician: Steve Colligan                                        Movement Type: Tracked                                                              Value
+Project Start Date: 3073                                                      Tonnage: 45                                               Front                                         Mass
+Non-Production Equipment Analysis:                                            Battle Value: 886                                         R/L Side                    40                   4
+                                                                                                                                        Rear                      32/32                  6
+      XXL Engine                                                              Equipment            180 XXL                  Mass        Front Turret                                     3
+      PPC Capacitor                                                           Internal Structure:  Fusion                    4.5        Rear Turret                 24                   1
+      Dual Turrets                                                            Engine:                                         4                                     30                   1
+                                                                                                       4                          Weapons and Ammo                  30                   8
+Overview                                                                            Type:              6                      0   Light PPC + Capacitor
+      In the early 3070s, Jalastar decided to add a ground-based infantry           Cruising MP:      10                     2.5  MML-9                         Location
+                                                                                    Flank MP:                                 0   Ammo (MML) 39/33             Rear Turret
+transport to their catalog. After failing to obtain acceptable terms from     Heat Sinks:                                     0   2 MagShot Gauss Rifles       Rear Turret
+Vandenburg Mechanized Industries (on New Vandenburg) and Ceres                Control Equipment:                             1.5  Ammo (MagShot) 50
+Metals Industries (on Warlock) they made a deal with Johnston Industries      Lift Equipment:                                     Infantry Compartment             Body
+of New Syrtis to license the Goblin infantry tank chassis. In an unusual      Power Amplifier:                                                                 Front Turret
+move, the agreement covered the hull, infantry bay, armor, and motive         Turrets:
+system while specifically prohibiting Jalastar from using any existing                                                                                             Body
+Goblin armament configuration. Further Jalastar was responsible for all                                                                                            Body
+research and development costs arising from the engine, targeting and
+tracking system, and communications system.
+
+      Johnston would receive four of Jalastar's prototype Goblins for
+evaluation along with the right of first refusal for the initial production
+run. Johnston also retained the right to build the new Goblin variant, but
+only if they reimbursed Jalastar for half of the so-called Goblin-X's R&D
+costs. It seemed obvious that Johnston was effectively outsourcing the
+Goblin's R&D through Jalastar. However, as of press time, they still have
+not exercised their option to produce the vehicle, which is set to expire
+next year.
+
+      The Goblin-X's senior designer, Steve Colligan, joined Jalastar in
+January of 3071 after leaving Vandenburg Mechanized Industries, where
+he had been instrumental in developing the heavy hover APC that
+debuted a year before. Colligan was given virtually full design control over
+the Goblin-X project, answerable only to functional specifications, delivery
+date, and Jalastar's executive staff.
+
+      Colligan's approach for the Goblin-X starts with a straightforward
+upgrade of its venerable progenitor by more than doubling the size of
+its infantry bay, but his more radical changes included a switch to a dual-
+turret configuration. The main (rearward) turret features a light particle
+cannon augmented by a capacitor, providing solid firepower as long as
+the gunner can keep the capacitors charged. An MML-9 keeps the PPC
+company in the rear turret, giving crews the flexibility of firing both
+LRM and SRM munitions. Twin MagShot Gauss rifles replace the original
+Goblin's forward machine guns, but are mounted in their own forward
+turret for a wider arc of fire. This change offers significantly more range
+than the machine guns, and inflicts approximately the same amount of
+damage to armor--but the MagShots' lower burst rate means they are less
+effective against conventional infantry in close combat.
+
+      FrontierTech Skill Requirement: Ground Vehicle: C160
+
+10
+
+
+    HEAVY LRM CARRIER (EN VARIANT)
+
+Field Testing Summation: Prototype Heavy LRM Carrier Refit                      Type: Heavy LRM Carrier (EN Variant)                Weapons and Ammo   Location  Mass
+Producer/Site: Johnston Industries Mobile                                       Technology Base: Inner Sphere (Experimental)        2 Enhanced LRM 15    Turret   18
+                                                                                Movement Type: Tracked                              Ammo (NLRM) 24       Body      3
+      Fabrication Facility A, Lackland                                          Tonnage: 80                                         2 Extended LRM-15    Turret   24
+Supervising Technician: Denise Fishlock                                         Battle Value: 1,058                                 Ammo (ELRM) 24       Body      4
+Project Start Date: 3073
+Non-Production Equipment Analysis:                                              Equipment                 160 XL              Mass
+                                                                                Internal Structure:       Fusion                8
+      Enhanced LRM-15                                                           Engine:                                        4.5
+      Extended LRM-15                                                                                        2
+      Hardened Armor                                                                  Type:                  3                  0
+                                                                                      Cruising MP:          10                  4
+Overview                                                                              Flank MP:                                 0
+      To say the last year has been difficult for Johnston would do them        Heat Sinks:                 80                  0
+                                                                                Control Equipment:        Armor                4.5
+an injustice. Before the Taurians brought orbital bombardment to New            Lift Equipment:           Value                10
+Syrtis, Johnston was well positioned in the market and steadily growing         Power Amplifier:
+their business. After the attack, their facilities were so contaminated         Turret:                     17
+that it might yet take them longer to clean up than it will for their           Armor Factor (Hardened):  16/16
+competition to build new plants. If Johnston was competitive before,
+they're fanatical now.                                                                Front                 14
+                                                                                      R/L Side              17
+      Faced with a desperate need for operating capital, and a lengthy                Rear
+and costly clean up on New Syrtis, Johnston has shown considerable                    Turret
+resourcefulness in getting their ambitious mobile facilities up and running
+in six months. The Lackland "Facility A" vessel--essentially a heavily
+modified Fomalhaut-class blue water superfreighter--is reportedly
+geared more for assembly and refits than from-scratch construction, but
+it does the trick. The length of time from her official announcement to the
+facilities' opening suggests that Johnston was likely working on Lackland
+for some time, possibly inspired by the reports of Luthien Armor Works'
+spaceborne mobile facilities.
+
+      The partially completed Heavy LRM Carrier prototype being
+developed on the Lackland is one of the facility's most inspired products.
+Using Heavy LRM Carrier vehicle chasses originally produced in the
+Magistracy of Canopus, these experimental vehicles trade out their
+standard LRM launchers for prototype enhanced and extended-range
+LRM racks, but have an unpredictable production rate due to "Facility A's"
+semi-completed state and the parts supply chains we can only charitably
+describe as "dubious". Still, as of this writing, just under two lances of the
+completed product have been shipped off New Syrtis to the Pleiades
+worlds for extensive "field testing".
+
+      Test deployments vary greatly, and FrontierTech is exceptionally
+careful when selecting adventure locations due to the abundance
+of combat activity in the FedSuns-Concordat border area. Multiple
+opportunities exist to test the vehicle in combat, but due to its slow
+speed and relatively light armor (for its size), FrontierTech tours to these
+combat zones will include additional waivers and hazardous conditions
+certifications. Still, "testing" this vehicle generally involves pointing the
+missile tubes at a target and then watching lots and lots of explosions.
+With an A10 skill rating, virtually anyone can try out this missile carrier.
+
+      FrontierTech Skill Requirement: Ground Vehicle: A10
+
+11
+
+
+    NISHIKIGOI (KOI VARIANT)
+
+Field Testing Summation: Custom Koi Refit                                       Type: Nishikigoi                                     Weapons and Ammo          Location      Mass
+Producer/Site: Unknown                                                          Technology Base: Inner Sphere (Experimental)         Advanced Fire Control        Body         4
+Supervising Technician: Pelezinho Azul                                          Movement Type: WiGE (Large)                          4 Thunderbolt 10s           Turret       28
+Project Start Date: 3071                                                        Mass: 240 tons                                       Ammo (Thunderbolt) 60        Body        10
+Non-Production Equipment Analysis:                                              Equipment Ratings: E/X-X-F/E                         2 Chaff Pods                              2
+                                                                                Battle Value: 1,524                                  2 Chaff Pods           Rear-Right Side    2
+      Supercharger                                                                                                                   Engine Supercharger    Rear-Left Side    3.5
+      Chaff Pod                                                                 Equipment                                     Mass   Comms. Equipment                          8
+                                                                                Chassis/Controls:                               61                                Body
+Overview                                                                        Engine/Transmission:                           31.5                               Body
+      A product of clearly Kuritan manufacture, the mysterious Nishikigoi
+                                                                                      Cruising MP:      Fusion                   0   Crew: 28                  1 door (Front)
+wing-in-ground effect vehicle started making transport runs in the fall               Flank MP:            5                     0   Cargo:
+of '74 on Kaumberg (in the Alarion Province of the Lyran Alliance). This        Heat Sinks:                                      3
+apparent one-of-a-kind unit features a number of upgrades that exceed           Fuel:                    8 (10)                5.5         81.5 tons standard
+the local technological capabilities. There are many plausible explanations     Turret:                    0                  Armor
+for this, but it all makes a Kuritan WiGE tooling about a Lyran Alliance        Armor Factor (BAR 8):                         Value  Notes: Features Amphibious Chassis and Controls Modification.
+planet with eight tons of communications gear just a bit stranger.                                        122                   18
+                                                                                      Front            Internal               18/18
+      The Kaumberg planetary banner has been emblazoned on the                        Front R/L Side   Structure              18/18
+vehicle and it features appropriate commercial registration markings, but             Rear R/L Side                             16
+when FrontierTech contacted the registered owner, we learned that a shell             Rear                24                    18
+corporation owns this intriguing craft. Whoever is behind the Nishikigoi              Turret              24
+has gone to great lengths to keep secrets. After tracing funds through a                                  24
+score of shell companies and nearly two thousand monetary transactions,                                   24
+we stopped looking--and, about a month later, we were contacted by                                        24
+a local attorney. We reached an agreement with little difficulty and our
+mysterious developer has executed the standard adventure provider
+agreements. One clause upon which they insisted: Any FrontierTech client
+having an adventure that includes the Nishikigoi must execute additional
+non-disclosure documentation and submit to psychological screening.
+
+      At 240 tons, the Nishikigoi is built on the largest available WiGE
+support chassis. Its fusion engine gives it a functionally unlimited transport
+distance for its eighty-plus tons of cargo. It features four Thunderbolt-10
+launchers mounted on a dorsal turret. A handful of chaff pods adorn the
+rear sides.
+
+      [Editor's Note: A reminder for new customers: When booking a
+FrontierTech adventure that includes a large unit such as the Nishikigoi, the
+standard practice is to put you in command of the vehicle. During war games
+and other exercises your adventure is based upon you leading a team of
+soldiers into battle: At FrontierTech, we put you in Command!TM.
+
+      However, we know that some of our customers prefer to get their feet wet
+and/or find that firing weapons and directly interacting with your opponent
+can provide more of a thrill. To those people we say, "Why choose?" It is your
+adventure after all. When you speak to your travel consultant make sure to ask
+about all the large unit options for your adventure.]
+
+      FrontierTech Skill Requirement: WiGE Vehicle: A15
+
+12
+
+
+    SANGIHE SHRIKE-THRUSH "NANOOK"
+
+Field Testing Summation: Custom TR-7 Hybrid Refit                                 Type: Sangihe Shrike-Thrush "Nanook"                                    Weapons and Ammo     Location  Mass  Heat  SRV MRV LRV ERV
+Producer/Site: VEST, Solaris VII                                                  Technology Base: Mixed (Experimental)                                   Med Pulse Laser (C)    Nose      2     4     7 7 ----
+Supervising Technician: Unknown                                                   Tonnage: 25                                                             Med Pulse Laser (C)    Nose      2     4     7 7 ----
+Project Start Date: Circa 3052-3068                                               Battle Value: 1,592                                                     ER Medium Laser (C)     RW       1     5     7 7 ----
+Non-Production Equipment Analysis:                                                                                                                        ER Medium Laser (C)     LW       1     5     7 7 ----
+                                                                                  Equipment                              Mass                             Small Laser             Aft      .5    1     3 -- ----
+      XXL Engine
+      Patchwork Armor (Laser Reflective/Reactive)                                 Engine:                    250 XXL     4.5
+      Clan Medium Pulse Lasers
+      Clan ER Medium Lasers                                                              Safe Thrust:        12
+
+Overview                                                                                 Maximum Thrust:     18
+      Little is known about the aerojock "Nanook." He came to Solaris VII
+                                                                                  Structural Integrity:      12
+sometime after Tukayyid (3052) and left before the Jihad turned Solaris
+VII into rubble (3068). It is believed that he worked for or with Vining          Heat Sinks:                10 [20]     0
+Engineering and Salvage Team (VEST) as they have taken credit for the
+Thrush variant he now flies, but records currently available do not mention       Fuel:                      400         5
+any warriors using the "Nanook" nickname during the sixteen-year
+window. What we do know is that Nanook participated in the Wings over             Cockpit:                               3
+Donegal air show in 3072. Since then he's been appearing at smaller air
+shows and other aerospace-related events for the past five years.                 Armor Factor (Patchwork):  80          6
+
+      While the man remains elusive, his Thrush variant is well-documented.                                  Armor
+The most substantial change is the installation of a Magna 250 XXL engine.
+While a standard fusion engine of this rating would consume half of the
+fighter's mass, this extremely expensive piece of technology weighs only
+four and a half tons, and can deliver 6 Gs of standard acceleration (9 Gs
+at max burn). FrontierTech's agreement with "Nanook" limits the use of
+the Thrush's reactor to 5 Gs, though he has hinted that a higher limit may
+be granted for appropriate considerations. With such a significant thrust
+it's strange to see the Thrush carry only a "standard" fuel load of five tons,
+however; tactical maneuvering at maximum thrust would consume the
+craft's fuel supply in slightly more than twenty minutes.
+
+      The fighter is protected by a combination of reflec and blazer armor.
+Mounting the more aerodynamic reflec armor on the wings gives the
+fighter a slightly smoother flight in the atmosphere, as well as the ability
+to stop up to three direct hits from Clan ER PPCs without losing all of its
+protective value. The blazer armor on the nose and aft are more effective
+against explosives and ballistics, but can still stop a pair of Clan large pulse
+laser hits if need be.
+
+      Going on the offensive, the Thrush has an easily managed heat curve
+under standard thrust. Clan-made energy weaponry offers a superior
+punch with good medium range strike and strafe ability that's ideal for a
+fighter so light.
+
+      FrontierTech Skill Requirement: Aerospace Fighter: E580
+
+                                                                                                             Value
+
+                                                                                         Nose                26*
+
+                                                                                         Wings               20/20*
+
+                                                                                         Aft                 14*
+
+                                                                                  *Wings carry Laser Reflective Armor; Nose and Aft carry Reactive Armor
+
+13
+
+
+    DRAKE MEDIUM STRIKE FIGHTER
+
+Field Testing Summation: Prototype MSF Refit                                      Type: Drake Medium Strike Fighter                                                 Weapons and Ammo    Location Mass Heat SRV MRV LRV ERV
+Producer/Site:                                                                    Technology Base: Inner Sphere (Experimental)                                      MML-3
+                                                                                  Tonnage: 35                                                                       MML-3               Nose 1.5 -- 2/4 2 2 --
+      Basantapur Fine Metals Aerospace Range, Colorado                            Battle Value: 452                                                                 Ammo (MML) 80/66
+Supervising Technician: Minnie Tadlock                                                                                                                              ER Small Laser      Nose 1.5 -- 2/4 2 2 --
+Project Start Date: 3073                                                                                                                                            Modular Armor
+Non-Production Equipment Analysis:                                                                                                                                  Modular Armor       Nose  2   --  -- ---- --
+                                                                                                                                                                    Modular Armor
+      Vehicular Stealth Armor                                                                                                                                       Guardian ECM Suite  Nose  .5  2   3  ---- --
+      Modular Armor                                                                                                                                                 Modular Armor
+                                                                                  Equipment                                           Mass                                              Nose  1   --  -- ---- --
+Overview
+      This thirty-five ton experimental design is an interesting conventional     Engine:                                     210     13.5                                              RW    1   --  -- ---- --
+
+fighter refit that has emerged from an aerospace testing range owned by                  Type:                                Fusion                                                    LW    1   --  -- ---- --
+Basantapur Fine Metals (BFM) on Colorado. It has good maneuverability
+for its weight class, but sacrifices some of it for a surprise package in                Safe Thrust:                         6 (5)*                                                    Aft   1.5 -- -- -- -- --
+the form of armor protection far above what's usually supportable on a
+conventional airframe. Although initially dubbed the"Defender II"because                 Maximum Thrust:                      9 (8)*                                                    Aft   1   --  -- ---- --
+it uses the same basic airframe as Amity-based Imstar Aerospace's popular
+medium strike fighter design, the experimental modular armor reinforcing          Structural Integrity:                       6
+all of the fighter's facings give it a thick,"scaled"appearance, and increased
+its total mass significantly.                                                     Heat Sinks:                                 12      2
+
+      Apparently hoping to branch into conventional aircraft sales with           Fuel:                                       480     3
+this new design, BFM's "Defender II" marketing campaign proved rather
+predictable and unimaginative. Particularly harsh critics likened their           Cockpit:                                            3
+fighter refit to a flying gray brick--denigrating its lines, its colors, and its
+added mass in one slug line. Potential interest fell flat, and rumors began       Armor Factor (Vehicular Stealth): 32                2
+circulating that the fighter would be scrapped if interest didn't pick up.
+                                                                                                                              Armor
+      Then Minnie Tadlock, the fighter's chief developer, re-branded her
+invention after arranging demonstrations at the annual Matarn air show.                                                       Value
+(Tadlock, like many aerospace engineers, continually absorbs, collates,
+and seeks out new information--but unlike her colleagues, she also seems                 Nose                                 10*
+to have a gift for marketing and sales that may make her more valuable
+to BFM in that role than she ever would have been as a simple aircraft                   Wings                                8/8*
+design specialist.) Cladding the company's two showpiece fighters in a
+green paint scheme with added accents, she sold the company's CEO on a
+new name for the fighter as it wowed crowds during the show. Although
+the "Drake" would still likely collect mothballs when sold on the Draconis
+March border worlds, many FedSuns fringe worlders--for whom the
+conventional fighter market offers a cheap air defense option--see little
+offense in dragon imagery.
+
+      The Drake is perhaps the most unconventional conventional
+fighter ever flown. Underneath its modular armor, the design also sports
+one and a half tons of vehicular stealth armor that makes it hard to lock
+onto. With a brace of MML-3 launchers and an Exostar ER small laser, the
+craft isn't a powerful dogfighter like the standard MSF, but if BFM can
+put it into mass production, this hard-to-kill aircraft could well be more
+popular within a decade.
+
+      FrontierTech Skill Requirement: Aerospace Fighter: C190
+
+                                                                                         Aft                                  6*
+
+                                                                                  *Modular Armor provides an additional 10 points per location and decreases total
+
+                                                                                  Thrust by 1 until all armor is eliminated.
+
+14
+
+
+CLOUD TEN CARRIER AIRSHIP
+
+Field Testing Summation: Custom AASV Hybrid Refit                                                                                         Weapons and Ammo Location Mass Heat SRV MRV LRV ERV
+Producer/Site: Fort Chirikof Repair Facilities, Chirikof
+Supervising Technician: Joseph Akron                                                                                                      Thumper                Nose  15 NA  *                      * *  *
+Project Start Date: 3074
+Non-Production Equipment Analysis:                                                                                                        Ammo (Thumper) 100 Nose      10 --  -- ---- --
+
+      Angel ECM                                                                                                                           Silver Bullet Gauss    Nose  15 NA  9                      9 9 --
+      Silver Bullet Gauss Rifle
+      Extended LRM-5                                                                                                                      Ammo (SB Gauss) 24 Nose      3  --  -- ---- --
+      Satellite Imager Equipment
+                                                                                                                                          Hi-Res Imager          Nose 2.5 -- -- -- -- --
+Overview
+      From its inception at the 57th EECEIECE (see our Lexan Surveillance                                                                 Hyperspectral Imager   Nose 7.5 -- -- -- -- --
+
+Helo article on p. 7), the Cloud Ten was designed to succeed in every place                                                               Infrared Imager        Nose  5  --  -- ---- --
+the Cloud Nine failed. Officially the pet project of Joseph Akron, more than
+thirty engineers contributed to this airship's design, and the first prototype is                                                         Lookdown Radar         Nose  5  --  -- ---- --
+currently in field trials making a circuit of the Federated Suns outback worlds.
+                                                                                                                                          Silver Bullet Gauss    RW    15 NA  9                      9 9 --
+      The Cloud Ten carries the maximum armor available for its class and
+weight, which--from that perspective--makes it analogous to a light                                                                       Ammo (SB Gauss) 16     RW    2  --  -- ---- --
+aerospace fighter. As a strategic unit, the airship isn't meant for direct combat,
+but it can defend itself if necessary. Each facing features an experimental                                                               Extended LRM-5         RW    6  NA  3                      3 3  3
+Silver Bullet Gauss rifle with ample munitions--an ideal choice given these
+weapons' range and flak capabilities against airborne targets. A pair of wing-                                                            Ammo (ELRM) 36         RW    2  --  -- ---- --
+mounted Extended LRM-5 launchers provides additional discouragement,
+particularly against light scouts at extreme ranges. Finally, a Thumper                                                                   Silver Bullet Gauss    LW    15 NA  9                      9 9 --
+artillery piece enables this vessel to provide limited artillery support in
+addition to its primary role as an airmobile command post (although                                                                       Ammo (SB Gauss) 16     LW    2  --  -- ---- --
+using the weapon requires the massive craft to land). The Cloud Ten has a
+significant maneuverability advantage over ground-based artillery units--                                                                 Extended LRM-5         LW    6  NA  3                      3 3  3
+but when hunter/killer units come looking to eliminate hostile artillery, the
+Cloud Ten does a terrible job of hiding.                                                                                                  Ammo (ELRM) 36         LW    2  --  -- ---- --
+
+      Manufactured as part of a limited partnership with Lockheed/CBM,                                                                    Angel ECM Suite        Aft   2  --  -- ---- --
+the Cloud Ten is intended to carry a total of sixteen Lockheed/CBM Lexan
+Surveillance Helos. In standard operations, four of these units would act as                                                              Silver Bullet Gauss    Aft   15 NA  9                      9 9 --
+"ready-five"aircraft, housed at all times in airship's light vehicle bays. A central
+hangar bay, similar to--albeit smaller than--that of the Cloud Nine's, resides                                                            Ammo (SB Gauss) 24     Aft   3  --  -- ---- --
+in the center of the chassis, but with a VTOL complement, no arresting gear
+is necessary for retrieval and launch. This internal arrangement allows the                                                               Remote Sensor Dispenser Aft  .5 -- -- -- -- --
+airship to carry up to twelve Lexans in its main hanger, and transfer up to
+four at a time to the vehicle bays for launch in roughly fifteen minutes. This                                                            Ammo (Sensors) 60      Aft   0  --  -- ---- --
+means that the Cloud Ten's full complement of helicopters could deploy in
+an hour, though standard practice would likely keep two lances worth in                                                                   *The Thumper can only be used to deliver artillery attacks when the Cloud Ten is landed.
+the air at all times. A dedicated staff operates an extensive array of sensors
+and communications equipment to coordinate the helicopters' surveillance                                                                  Crew: 74 (13 officers, 31 enlisted/non-rated, 30 gunners)
+efforts, which yields the added bonus that a Cloud Ten can be used as a de
+facto command ship in a major campaign.                                               Type: Cloud Ten Carrier Airship                     Cargo:
+                                                                                      Technology Base: Inner Sphere (Experimental)
+      Unlike many larger craft, the majority of the quarters on the Cloud             Mass: 1,000 tons                                    Light Vehicle Bay (4)           4 Doors (2 left/2 right)
+Ten are actually made up of bunkrooms commonly reserved for infantry                  Equipment Rating: E/X-X-F/F
+platoons. The airship does not keep marines or a dedicated security force             Battle Value: 1,042                                 180 tons (hangar bay)           2 Doors (Left/Right)
+on board, and so the infantry bays are used as dorms for both the vessel's
+crew and the pilots of its VTOLs. A typical complement of sixty personnel                                                                 42.5 tons (standard cargo)      2 Doors (Left/Right)
+here make use of space set aside for almost twice their number. Due to its
+extended travel periods, the Cloud Ten also has two first-class quarters that         Equipment              Fusion                 Mass        Notes: Features advanced fire control (9 tons), communications
+have been converted to recreation rooms.                                              Chassis/Controls:         2                    255  equipment (13 tons), 2 first-class quarters (20 tons), 4 foot infantry bays (20
+                                                                                      Engine/Transmission:      3                    71   tons [accommodates up to 112]), 4 mounted searchlights (2 tons, [Nose/
+      FrontierTech Skill Requirement: Air Ship: B80                                                            20                         LW/RW/Aft]), 1 field kitchen (3 tons), 1 MASH unit (3.5 tons), 1 mobile field
+                                                                                            Safe Thrust:        0                     0   base (20 tons), 20 atmospheric lifeboats (20 tons)
+ 15                                                                                         Maximum Thrust:     0                    6.5
+                                                                                      Structural Integrity:
+                                                                                      Heat Sinks:             139
+                                                                                      Fuel:                  Armor
+                                                                                      Armor Factor (BAR 8):  Value
+
+                                                                                            Nose               40
+                                                                                            Wings            35/35
+                                                                                            Aft
+                                                                                                               29
+
+
+                                                                                                                            TM
+
+                                                                                                                                              ARMOR DIAGRAM
+
+                                                                                                                                              Left Torso       Head (9)  Right Torso
+                                                                                                                                                      (12)               (12)
+
+                                               'MECH RECORD SHEET
+
+'MECH DATA                                                                     WARRIOR DATA
+
+Type: WTH-5S WHITWORTH                                                        Name:
+
+Movement Points:                             Tonnage: 40                      Gunnery Skill:  Piloting Skill:
+
+ Walking: 4                                  Tech Base: Inner Sphere                 Hits Taken 1 2 3 4 5 6
+ Running: 6 (8)                                               (Experimental)  Consciousness# 3 5 7 10 11 Dead
+ Jumping: 4                                                   Jihad
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type                Loc Ht                  Dmg     Min Sht Med Lng
+                                                6 [P]    --3 6 9
+1 Med. X-Pulse Laser RA 6                                ------ --                                                                Left Arm                      Center                     Right Arm
+                                                  [E]                                                                                 (12)                       Torso                         (12)
+1 Actuator              RA --                            --3 6 9                                                                                                  (16)
+                                                6 [P]    ------ --                                                                Left                                                            Right
+Enhancment System                                 [E]                                                                             Leg                           Center                             Leg
+                                                         --3 6 9                                                                  (18)                           Torso                            (18)
+1 Med. X-Pulse Laser LA 6                      2/Msl.                                                                                                          Rear (7)
+                                                [M,C]    --3 6 9
+1 Actuator              LA --                  2/Msl.
+                                               [M,C,S]   ------ --
+Enhancment System                                        ------ 4
+                                                  [E]
+1 Streak SRM 6 RT 4                               [E]
+
+1 Streak SRM 6 LT 4
+
+1 Supercharger          RT --
+1 Guardain ECM          CT --
+
+      Suite
+
+Notes: Composite Internal Structure
+
+BV: 1,320                                                                                                                              Left                                           Right
+                                                                                                                                  Torso Rear                                      Torso Rear
+
+                                                                                                                                       (6)                                             (6)
+
+CRITICAL HIT TABLE                                                                                                                INTERNAL STRUCTURE DIAGRAM                               Heat
+                                                                                                                                                                                           Scale
+       Left Arm                                          Head                         Right Arm                                                          Head
+                                                                                                                                  Left Torso (10)                                          Overflow
+        1. Shoulder                                     1. Life Support                1. Shoulder
+        2. Upper Arm Actuator                           2. Sensors                     2. Upper Arm Actuator                                                             Right Torso (10)
+                                                        3. Cockpit
+1-3 4. Double Heat Sink 3. Lower Arm Actuator           4. Roll Again          1-3 4. Medium X-Pulse Laser 3. Lower Arm Actuator                                                           30*
+                                                        5. Sensors                                                                                                                         29
+        5. Double Heat Sink                             6. Life Support                5. Actuator Enhancment Sys.                                                                         28*
+        6. Double Heat Sink                                                            6. Actuator Enhancment Sys.                                                                         27
+                                                         Center Torso                                                                                                                      26*
+        1.  Medium X-Pulse Laser                                                       1.     Roll Again                          Left                                        Right        25*
+        2.                                              1. XL Fusion Engine            2.     Roll Again                          Arm                                          Arm         24*
+            Actuator Enhancment Sys.                    2. XL Fusion Engine                   Roll Again                           (6)                                                     23*
+4-6 4. 3.                                               3. XL Fusion Engine    4-6 4. 3.      Roll Again                                                                         (6)       22*
+            Actuator Enhancment Sys.                    4. Gyro                               Roll Again                                Left                                               21
+        5.                                              5. Gyro                        5.     Roll Again                                Leg                              Right             20*
+        6.  Roll Again                         1-3      6. Gyro                        6.                                               (10)                Center        Leg              19*
+            Roll Again                                                                                                                                      Torso        (10)              18*
+                                                                                                                                                             (12)                          17*
+            Roll Again                                                                                                                                                                     16
+                                                                                                                                                                                           15*
+       Left Torso                                      1.  Gyro                       Right Torso                                                                                          14*
+                                                       2.  XL Fusion Engine                                                                                                                13*
+        1. XL Fusion Engine                                XL Fusion Engine            1. XL Fusion Engine                                                                                 12
+        2. XL Fusion Engine                    4-6 4. 3.   XL Fusion Engine            2. XL Fusion Engine                                                                                 11
+                                                           Guardian ECM Suite                                                                                                              10*
+1-3 4. Double Heat Sink 3. XL Fusion Engine            5.  Guardian ECM Suite  1-3 4. Double Heat Sink 3. XL Fusion Engine
+                                                       6.                                                                                                                                   9
+        5. Double Heat Sink                                                            5. Double Heat Sink                                                                                  8 *
+        6. Double Heat Sink                              Engine Hits                   6. Double Heat Sink                        HEAT DATA                                                 7
+                                                            Gyro Hits                                                                                                                       6
+                                                                                                                                  Heat                                   Heat Sinks:        5 *
+                                                        Sensor Hits                                                               Level*                                                    4
+        1.  Double Heat Sink                            Life Support                   1.     Streak SRM 6                                    Effects                    10 (20)            3
+        2.  Double Heat Sink                                                           2.     Streak SRM 6                          30                                                      2
+            Double Heat Sink                                                                  Ammo (Streak) 15                      28        Shutdown                   Double             1
+4-6 4. 3.   Streak SRM 6                                                       4-6 4. 3.      CASE II                               26                                                      0
+            Streak SRM 6                                                                      Supercharger                          25        Ammo Exp. avoid on 8+
+        5.  Roll Again                                                                 5.     Roll Again                            24
+        6.                                                                             6.                                           23        Shutdown, avoid on 10+
+                                                                                                                                    22
+                                                                                                                                    20        -5 Movement Points
+                                                                                                                                    19
+                                                                                                                                    18        +4 Modifier to Fire
+                                                                                                                                    17
+                                                                                                                                    15        Ammo Exp. avoid on 6+
+                                                                                                                                    14
+                                                                                                                                    13        Shutdown, avoid on 8+
+                                                                                                                                    10
+                                                                                                                                     8        -4 Movement Points
+                                                                                                                                     5
+ Left Leg                                                                             Right Leg                                               Ammo Exp. avoid on 4+
+
+1. Hip                                                                               1. Hip                                                   Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                3. Lower Leg Actuator                                    +3 Modifier to Fire
+4. Foot Actuator                                                                     4. Foot Actuator
+5. Jump Jet                                                                          5. Jump Jet                                              -3 Movement Points
+6. Jump Jet                                                                          6. Jump Jet
+                                                                                                                                              Shutdown, avoid on 4+
+
+                                                                                                                                              +2 Modifier to Fire
+
+                                                                                                                                              -2 Movement Points
+
+                                                           Damage Transfer                                                                    +1 Modifier to Fire
+                                                                 Diagram
+                                                                                                                                              -1 Movement Points
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                        TM
+
+                                                                                                                                                        ARMOR DIAGRAM
+
+                                                                                                                                                        Left Torso       Head (9)  Right Torso
+                                                                                                                                                                (22)               (22)
+
+                                             'MECH RECORD SHEET
+
+'MECH DATA                                                                                 WARRIOR DATA
+
+Type: MLN-SX MERLIN                                                                        Name:
+
+Movement Points:                             Tonnage: 60                                   Gunnery Skill:  Piloting Skill:
+
+ Walking: 4                                  Tech Base: Inner Sphere                              Hits Taken 1 2 3 4 5 6
+ Running: 6                                                   (Experemental)               Consciousness# 3 5 7 10 11 Dead
+ Jumping: 4                                                   Jihad
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type                          Loc Ht Dmg Min Sht Med Lng
+
+1 Bombast Laser                   RT * * [DE,V] -- 5 10 15                                                                                  Left Arm                      Center                     Right Arm
+                                                                                                                                                (18)                       Torso                         (18)
+1 Laser Insulator                 RT -1      [E]         ------ --                                                                                                          (31)
+                                                                                                                                            Left                                                            Right
+1 Medium VSP                      RA 7 9/7/5 -- 2 5 9                                                                                       Leg                           Center                             Leg
+                                                                                                                                            (18)                           Torso                            (18)
+                                             [P,V,Ai]                                                                                                                    Rear (8)
+
+1 Laser Insulator                 RA -1      [E]         ------ --
+
+1 Medium VSP                      LA 7 9/7/5 -- 2 5 9
+
+                                             [P,V,AI]
+
+1 Laser Insulator                 LA -1      [E]         ------ --
+* The Bombast Laser may select the level of damage it inflicts, from 7 to 12 points,
+but suffers an additional to-hit modifier equal to half of the desired damage value minus
+7 (rounded up), reflecting the fire-holding factor. The Bombast Laser's heat is equal to
+the points of damage selected that turn. Bombast Lasers may not be fired on
+secondary targets. In all other respects, Bombast Lasers function per standard
+direct-fire energy weapon rules.
+
+ In game play, Variable Pulse Lasers function as pulse lasers (and are compatible
+with targeting computers in the same fashion) in every way, except that the to-hit
+modifier and damage value changes depending upon the range bracket. At short
+range, VSP Lasers receive a -3 to-hit modifier and their maximum damage value,
+while at medium range, they receive a -2 to-hit modifier and reduced damage. At
+long range, a VSP Laser has a -1 to-hit modifier and delivers its lowest potential
+damage to the target.
+Against conventional infantry, VSP Lasers are treated as direct-fire energy weapons,
+but add 1 point for attacking infantry at long range, 2 points for medium range and
+3 points for short.
+
+Armored Components: Light Fusion Engine
+
+BV: 1,181                                                                                                                                        Left                                           Right
+                                                                                                                                            Torso Rear                                      Torso Rear
+
+                                                                                                                                                 (6)                                             (6)
+
+CRITICAL HIT TABLE                                                                                                                          INTERNAL STRUCTURE DIAGRAM                               Heat
+                                                                                                                                                                                                     Scale
+       Left Arm                                     Head                                          Right Arm                                                        Head
+                                                                                                                                            Left Torso (14)                                          Overflow
+        1. Shoulder                                  1. Life Support                               1. Shoulder
+        2. Upper Arm Actuator                        2. Sensors                                    2. Upper Arm Actuator                                                           Right Torso (14)
+                                                     3. Cockpit
+1-3 4. Medium VSP 3. Lower Arm Actuator              4. Roll Again                         1-3 4. Medium VSP 3. Lower Arm Actuator                                                                   30*
+                                                     5. Sensors                                                                                                                                      29
+        5. Medium VSP                                6. Life Support                               5. Medium VSP                                                                                     28*
+        6. Laser Insulator                                                                         6. Laser Insulator                                                                                27
+                                                    Center Torso                                                                                                                                     26*
+        1.  Endo-Composite                                                                         1.      Endo-Composite                   Left                      Center            Right        25*
+        2.  Endo-Composite                           1. Light Fusion Engine                        2.      Endo-Composite                   Arm                       Torso              Arm         24*
+            Endo-Composite                           2. Light Fusion Engine                                Endo-Composite                   (10)                       (20)               (10)       23*
+4-6 4. 3.   Roll Again                                                                     4-6 4. 3.       Roll Again                                                                                22*
+            Roll Again                       1-3 4. Gyro 3. Light Fusion Engine                            Roll Again                             Left                             Right             21
+        5.  Roll Again                                                                             5.      Roll Again                             Leg                               Leg              20*
+        6.                                           5. Gyro                                       6.                                             (14)                             (14)              19*
+                                                     6. Gyro                                                                                                                                         18*
+                                                                                                                                                                                                     17*
+       Left Torso                                    1.  Gyro                                     Right Torso                                                                                        16
+                                                     2.  Light Fusion Engine                                                                                                                         15*
+        1. Light Fusion Engine                           Light Fusion Engine                       1. Light Fusion Engine                                                                            14*
+        2. Light Fusion Engine               4-6 4. 3.   Light Fusion Engine                       2. Light Fusion Engine                                                                            13*
+                                                         Roll Again                                                                                                                                  12
+1-3 4. Double Heat Sink 3. Double Heat Sink          5.  Roll Again                        1-3 4. Double Heat Sink 3. Double Heat Sink                                                               11
+                                                     6.                                                                                                                                              10*
+        5. Double Heat Sink                                                                        5. Double Heat Sink
+        6. Double Heat Sink                             Engine Hits                                6. Double Heat Sink                      HEAT DATA                                                 9
+                                                           Gyro Hits                                                                                                                                  8 *
+                                                                                                                                            Heat                                   Heat Sinks:        7
+                                                       Sensor Hits                                                                          Level*                                                    6
+        1.  Double Heat Sink                           Life Support                                1.      Double Heat Sink                             Effects                    14 (28)            5 *
+        2.  Double Heat Sink                                                                       2.      Double Heat Sink                   30                                                      4
+            Endo-Composite                                                                                 Bombast Laser                      28        Shutdown                   Double             3
+4-6 4. 3.   Roll Again                                                                     4-6 4. 3.       Bombast Laser                      26                                                      2
+            Roll Again                                                                                     Bombast Laser                      25        Ammo Exp. avoid on 8+                         1
+        5.  Roll Again                                                                             5.      Laser Insulator                    24                                                      0
+        6.                                                                                         6.                                         23        Shutdown, avoid on 10+
+                                                                                                                                              22
+                                                                                                                                              20        -5 Movement Points
+                                                                                                                                              19
+                                                                                                                                              18        +4 Modifier to Fire
+                                                                                                                                              17
+                                                                                                                                              15        Ammo Exp. avoid on 6+
+                                                                                                                                              14
+                                                                                                                                              13        Shutdown, avoid on 8+
+                                                                                                                                              10
+                                                                                                                                               8        -4 Movement Points
+                                                                                                                                               5
+ Left Leg                                                                                          Right Leg                                            Ammo Exp. avoid on 4+
+
+1. Hip                                                                                            1. Hip                                                Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                             2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                             3. Lower Leg Actuator                                 +3 Modifier to Fire
+4. Foot Actuator                                                                                  4. Foot Actuator
+5. Jump Jet                                                                                       5. Jump Jet                                           -3 Movement Points
+6. Jump Jet                                                                                       6. Jump Jet
+                                                                                                                                                        Shutdown, avoid on 4+
+
+                                                                                                                                                        +2 Modifier to Fire
+
+                                                                                                                                                        -2 Movement Points
+
+                                                         Damage Transfer                                                                                +1 Modifier to Fire
+                                                               Diagram
+                                                                                                                                                        -1 Movement Points
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                         TM
+
+                                                                                                                                         ARMOR DIAGRAM
+
+                                                                                                                                         Left Torso     Head (5)  Right Torso
+                                                                                                                                                   (6)            (6)
+
+                                            'MECH RECORD SHEET
+
+'MECH DATA                                                                   WARRIOR DATA
+
+Type: SDT-1 SPINDRIFT AQUATIC SECURITYMECH                            Name:
+
+Movement Points:                    Tonnage: 30                       Gunnery Skill:     Piloting Skill:
+
+Walking: 4                          Tech Base: Inner Sphere                  Hits Taken 1 2 3 4 5 6
+                                                     (Expirimental)   Consciousness# 3 5 7 10 11 Dead
+Running: 6                                           Jihad
+
+Jumping: 0
+
+UMU:        4
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht                    Dmg      Min Sht Med Lng                                                         Left Arm                    Center                    Right Arm
+1 ER Small Laser  LT 5                      5 [DE]    --2 4 5                                                                    (8)                      Torso                         (8)
+                                                                                                                                                           (10)
+1 SR Torpedo-6    RT 4 2/Torp. -- 3 6 9                                                                                      Left                                                         Right
+                                                                                                                             Leg                         Center                            Leg
+                                            [M,C,S]                                                                          (7)                          Torso                            (7)
+                                                                                                                                                        Rear (3)
+Notes: Advanced Fire Control, Environmental Sealing, Reactive
+Armor RA, LA, Reflective Armor RT, LT.
+BattleMech HarJel System.
+
+BV: 425                                                                                                                           Left                                        Right
+                                                                                                                             Torso Rear                                   Torso Rear
+
+                                                                                                                                  (2)                                          (2)
+
+CRITICAL HIT TABLE                                                                                                           INTERNAL STRUCTURE DIAGRAM                            Heat
+                                                                                                                                                                                   Scale
+       Left Arm                                    Head                             Right Arm                                                     Head
+                                                                                                                             Left Torso (7)                                        Overflow
+        1. Shoulder                                 1. Life Support                  1. Shoulder
+        2. Upper Arm Actuator                       2. Sensors                       2. Upper Arm Actuator                                                        Right Torso (7)
+                                                    3. Cockpit
+1-3 4. Hand Actuator 3. Lower Arm Actuator          4. Enironmental Sealing  1-3 4. Hand Actuator 3. Lower Arm Actuator                                                            30*
+                                                    5. Sensors                                                                                                                     29
+        5. Enironmental Sealing                     6. Life Support                  5. Enironmental Sealing                                                                       28*
+        6. Reactive Armor                                                            6. Reactive Armor                                                                             27
+                                                   Center Torso                                                                                                                    26*
+        1.  Reactive Armor                                                           1.  Reactive Armor                      Left                       Center         Right       25*
+        2.  Roll Again                              1. Fusion Engine                 2.  Roll Again                          Arm                        Torso           Arm        24*
+            Roll Again                              2. Fusion Engine                     Roll Again                           (5)                        (10)                      23*
+4-6 4. 3.   Roll Again                                                       4-6 4. 3.   Roll Again                                                                       (5)      22*
+            Roll Again                      1-3 4. Gyro 3. Fusion Engine                 Roll Again                                Left                                            21
+        5.  Roll Again                                                               5.  Roll Again                                Leg                            Right            20*
+        6.                                          5. Gyro                          6.                                             (7)                            Leg             19*
+                                                    6. Gyro                                                                                                        (7)             18*
+                                                                                                                                                                                   17*
+       Left Torso                           4-6      1. Gyro                       Right Torso                                                                                     16
+                                                     2. Fusion Engine                                                                                                              15*
+        1. Heat Sink                                 3. Fusion Engine             1. Heat Sink                               HEAT DATA                                             14*
+        2. Heat Sink                                 4. Fusion Engine             2. Heat Sink                                                                                     13*
+                                                     5. BattleMech HarJel System  3. Heat Sink                                                                                     12
+1-3 4. ER Small Laser 3. Heat Sink                                                4. SR Torpedo-6                                                                                  11
+                                                     6. Enironmental Sealing 1-3  5. SR Torpedo-6                                                                                  10*
+        5. UMU                                                                    6. Ammo (SRT) 15
+        6. Enironmental Sealing                      Engine Hits                                                             Heat                                 Heat Sinks:       9
+                                                                                  1. UMU                                     Level*                                                 8 *
+        1.  Reflective Armor                         Gyro Hits                    2. Enironmental Sealing                                Effects                  10                7
+        2.  Reflective Armor                                                      3. Reflective Armor                          30                                                   6
+            Roll Again                               Sensor Hits                  4. Reflective Armor                          28        Shutdown                 Single            5 *
+4-6 4. 3.   Roll Again                                                            5. Roll Again                                26                                                   4
+            Roll Again                               Life Support                 6. Roll Again                                25        Ammo Exp. avoid on 8+                      3
+        5.  Roll Again                                                                                                         24                                                   2
+        6.                                                                   4-6                                               23        Shutdown, avoid on 10+                     1
+                                                                                                                               22                                                   0
+                                                                                                                               20        -5 Movement Points
+                                                                                                                               19
+                                                                                                                               18        +4 Modifier to Fire
+                                                                                                                               17
+                                                                                                                               15        Ammo Exp. avoid on 6+
+                                                                                                                               14
+                                                                                                                               13        Shutdown, avoid on 8+
+                                                                                                                               10
+                                                                                                                                8        -4 Movement Points
+                                                                                                                                5
+ Left Leg                                                                          Right Leg                                             Ammo Exp. avoid on 4+
+
+1. Hip                                                                            1. Hip                                                 Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                             2. Upper Leg Actuator
+3. Lower Leg Actuator                                                             3. Lower Leg Actuator                                  +3 Modifier to Fire
+4. Foot Actuator                                                                  4. Foot Actuator
+5. UMU                                                                            5. UMU                                                 -3 Movement Points
+6. Enironmental Sealing                                                           6. Enironmental Sealing
+                                                                                                                                         Shutdown, avoid on 4+
+
+                                                                                                                                         +2 Modifier to Fire
+
+                                                                                                                                         -2 Movement Points
+
+                                                     Damage Transfer                                                                     +1 Modifier to Fire
+                                                           Diagram
+                                                                                                                                         -1 Movement Points
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                            TM
+
+                                                                                                                                            ARMOR DIAGRAM
+
+                                                                                                                                            Left Torso       Head (9)  Right Torso
+                                                                                                                                                    (19)               (21)
+
+                                           'MECH RECORD SHEET
+
+'MECH DATA                                                                     WARRIOR DATA
+
+Type: TMC-NB TEMAX CAT NINJABOLT                                               Name:
+
+Movement Points:                     Tonnage: 65                               Gunnery Skill:  Piloting Skill:
+
+ Walking: 4                          Tech Base: Inner Sphere                          Hits Taken 1 2 3 4 5 6
+ Running: 6                                           (Experimental)           Consciousness# 3 5 7 10 11 Dead
+ Jumping: 4                                           Jihad
+
+Weapons & Equipment Inventory (hexes)
+
+Qty Type          Loc Ht                   Dmg       Min Sht Med Lng                                                            Left Arm                      Center                     Right Arm
+1 ER Large Laser  RA 12                    8 [DE]     -- 7 14 19                                                                    (13)                       Torso                         (18)
+                                                                                                                                                                (28)
+1 Enhanced LRM 15 LA 5 1/Msl. 3 7 14 21                                                                                         Left                                                            Right
+                                                                                                                                Leg                           Center                             Leg
+                                           [M,C,S]                                                                              (29)                           Torso                            (28)
+                                                                                                                                                             Rear (6)
+1 HVAC/10         RT 7 10                            -- 6 12 20
+
+                                           [DB,S,X]
+
+1 Medium Laser LT 3 5 [DE] -- 3 6 9
+
+Notes: Full Head Ejection System, FrankenMech
+
+BV: 1,475                                                                                                                            Left                                           Right
+                                                                                                                                Torso Rear                                      Torso Rear
+
+                                                                                                                                     (8)                                             (6)
+
+CRITICAL HIT TABLE                                                                                                              INTERNAL STRUCTURE DIAGRAM                               Heat
+                                                                                                                                                                                         Scale
+       Left Arm                                   Head                                Right Arm                                                        Head
+                                                                                                                                Left Torso (15)                                          Overflow
+        1. Shoulder                                1. Life Support                     1. Shoulder
+        2. Upper Arm Actuator                      2. Sensors                          2. Upper Arm Actuator                                                           Right Torso (15)
+                                                   3. Cockpit
+1-3 4. Enhanced LRM 15 3. Enhanced LRM 15          4. Roll Again               1-3 4. ER Large Laser 3. Lower Arm Actuator                                                               30*
+                                                   5. Sensors                                                                                                                            29
+        5. Enhanced LRM 15                         6. Life Support                     5. ER Large Laser                                                                                 28*
+        6. Enhanced LRM 15                                                             6. Endo Steel                                                                                     27
+                                                  Center Torso                                                                                                                           26*
+        1.  Enhanced LRM 15                                                            1.      Endo Steel                       Left                      Center            Right        25*
+        2.  Enhanced LRM 15                        1. XL Fusion Engine                 2.      Roll Again                       Arm                       Torso              Arm         24*
+            Roll Again                             2. XL Fusion Engine                         Roll Again                       (10)                       (21)               (10)       23*
+4-6 4. 3.   Roll Again                                                         4-6 4. 3.       Roll Again                                                                                22*
+            Roll Again                     1-3 4. XL Gyro 3. XL Fusion Engine                  Roll Again                             Left                             Right             21
+        5.  Roll Again                                                                 5.      Roll Again                             Leg                               Leg              20*
+        6.                                         5. XL Gyro                          6.                                             (15)                             (15)              19*
+                                                   6. XL Gyro                                                                                                                            18*
+                                                                                                                                                                                         17*
+       Left Torso                                  1.  XL Gyro                        Right Torso                                                                                        16
+                                                   2.  XL Gyro                                                                                                                           15*
+        1. XL Fusion Engine                            XL Gyro                         1. XL Fusion Engine                                                                               14*
+        2. XL Fusion Engine                4-6 4. 3.   XL Fusion Engine                2. XL Fusion Engine                                                                               13*
+                                                       XL Fusion Engine                                                                                                                  12
+1-3 4. Jump Jet 3. XL Fusion Engine                5.  XL Fusion Engine        1-3 4. HVAC/10 3. XL Fusion Engine                                                                        11
+                                                   6.                                                                                                                                    10*
+        5. Jump Jet                                                                    5. HVAC/10
+        6. Medium Laser                               Engine Hits                      6. HVAC/10                               HEAT DATA                                                 9
+                                                         Gyro Hits                                                                                                                        8 *
+                                                                                                                                Heat                                   Heat Sinks:        7
+                                                     Sensor Hits                                                                Level*                                                    6
+        1.  Ammo (ELRM 15) 8                         Life Support                      1.      HVAC/10                                      Effects                    10 (20)            5 *
+        2.  Ammo (HVAC 10) 8                                                           2.      HVAC/10                            30                                                      4
+            CASE                                                                               HVAC/10                            28        Shutdown                   Double             3
+4-6 4. 3.   Roll Again                                                         4-6 4. 3.       Roll Again                         26                                                      2
+            Roll Again                                                                         Roll Again                         25        Ammo Exp. avoid on 8+                         1
+        5.  Roll Again                                                                 5.      Roll Again                         24                                                      0
+        6.                                                                             6.                                         23        Shutdown, avoid on 10+
+                                                                                                                                  22
+                                                                                                                                  20        -5 Movement Points
+                                                                                                                                  19
+                                                                                                                                  18        +4 Modifier to Fire
+                                                                                                                                  17
+                                                                                                                                  15        Ammo Exp. avoid on 6+
+                                                                                                                                  14
+                                                                                                                                  13        Shutdown, avoid on 8+
+                                                                                                                                  10
+                                                                                                                                   8        -4 Movement Points
+                                                                                                                                   5
+ Left Leg                                                                              Right Leg                                            Ammo Exp. avoid on 4+
+
+1. Hip                                                                                1. Hip                                                Shutdown, avoid on 6+
+2. Upper Leg Actuator                                                                 2. Upper Leg Actuator
+3. Lower Leg Actuator                                                                 3. Lower Leg Actuator                                 +3 Modifier to Fire
+4. Foot Actuator                                                                      4. Foot Actuator
+5. Jump Jet                                                                           5. Jump Jet                                           -3 Movement Points
+6. Endo Steel                                                                         6. Endo Steel
+                                                                                                                                            Shutdown, avoid on 4+
+
+                                                                                                                                            +2 Modifier to Fire
+
+                                                                                                                                            -2 Movement Points
+
+                                                       Damage Transfer                                                                      +1 Modifier to Fire
+                                                             Diagram
+                                                                                                                                            -1 Movement Points
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                     TM
+
+                                                                                                                                       ARMOR DIAGRAM
+
+                                                                                                                     BAR: 10                                    Front Armor
+                                                                                                                                                                      (7)
+
+                     V.T.O.L. VEHICLE RECORD SHEET
+
+ VEHICLE DATA                                              CREW DATA                                                                                                         Rotor
+                                                                                                                                                                             Armor
+Type: LEXAN SURVEILLANCE HELO                              Crew: 4
+                                                                                                                                                                               (2)
+Movement Points:           Tonnage: 15                     Gunnery Skill:                   Driving Skill:
+  Cruising: 15
+  Flank: 23                Tech Base: Inner Sphere         Co-Pilot Hit                 +1  Pilot Hit            +2
+                                           (Experimental)
+Movement Type: VTOL                        Jihad           Modifier to all Skill rolls      Modifier to Driving
+Engine Type: Fusion
+                                                                                            Skill rolls
+
+Weapons & Equipment Inventory (hexes)                      CRITICAL DAMAGE                                                                 Left Side Armor (4)               Right Side Armor (4)
+
+Qty Type             Loc Dmg Min Sht Med Lng               Flight Stabilizer* +3 Engine Hit
+
+2 Small Laser        F 3 [DE] -- 1 2 3                     Sensor Hits                      +1 +2 +3 D
+
+1 Angel ECM Suite B        [E]      ------ 6               Stabilizers
+
+1 Recon Camera       F     [E]      -- -- -- --            Front         Left Right                      Rear
+
+                                                           *Move at Cruising speed only
+
+Notes: Armored Chassis and Control Systems. No Fire
+Control.
+
+                                                                                                                                                                             Rear Armor
+                                                                                                                                                                                   (2)
+
+                                                           VTOL ELEVATION TRACK
+
+                                                           Turn          1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+
+BV: 232                                                    Elevation
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                                                                                                                                                                                                                  TM
+
+                                                                                                                             ARMOR DIAGRAM
+
+                                                                                                                                                                Front Armor
+                                                                                                                                                                     (30)
+
+                  TRACKED VEHICLE RECORD SHEET
+
+ VEHICLE DATA                                              CREW DATA
+
+Type: "SEA HUNTER" MARITIME TANK                           Crew: 3
+
+Movement Points:           Tonnage: 35                     Gunnery Skill:                   Driving Skill:
+
+Cruising: 4                Tech Base: Inner Sphere         Commander Hit +1                 Driver Hit           +2
+
+Flank: 6                            (Experimental)         Modifier to all Skill rolls      Modifier to Driving
+
+Movement Type: Tracked (Fully Amphibious) Jihad                                             Skill rolls
+
+Engine Type: Fusion                                                                                                  Left Side Armor (18)                                                          Right Side Armor (18)
+
+Weapons & Equipment Inventory (hexes)                      CRITICAL DAMAGE
+
+Qty Type             Loc Dmg Min Sht Med Lng                                                Engine Hit
+                                                                                                  +1 +2 +3 D
+1 Enhanced LRM 10 F        1/Msl.   3 7 14 21              Sensor Hits
+                           [M,C,S]
+                                                           Motive System Hits               +1 +2 +3
+1 LR Torpedo 10      F 1/Torp. 6 7 14 21                                                        Right
+                            [M,C,S]                                      Stabilizers
+
+2 Mine Dispenser     R     [PE]     -- -- -- --            Front           Left
+
+1 Cosmetic Weapon R        [E]      -- -- -- --            Rear
+
+(Flamer)
+
+1 CV Escape Pod      R [PE,OS] -- -- -- --
+
+Ammo: (ELRM) 12, (LRT) 12                                                                                                                                       Rear Armor
+   BV: 570                                                                                                                                                           (13)
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                     TM
+
+                                                                                                                                               ARMOR DIAGRAM
+
+                                                                                                                                                       Front Armor
+                                                                                                                                                             (30)
+
+                 WHEELED VEHICLE RECORD SHEET
+
+ VEHICLE DATA                                                  CREW DATA
+
+Type: JAGDPANZER II                                            Crew: 3
+
+  Movement Points:             Tonnage: 40                     Gunnery Skill:               Driving Skill:
+    Cruising: 5
+    Flank: 8                   Tech Base: Inner Sphere         Commander Hit +1             Driver Hit           +2
+                                               (Experimental)
+  Movement Type: Wheeled                       Jihad           Modifier to all Skill rolls  Modifier to Driving
+  Engine Type: Fusion
+                                                                                            Skill rolls
+
+Weapons & Equipment Inventory (hexes)                          CRITICAL DAMAGE                                           Left Side Armor (22)                       Right Side Armor (22)
+
+Qty Type          Loc Dmg Min Sht Med Lng                                                   Engine Hit
+                                                                                                  +1 +2 +3 D
+1 Ultra AC/20             F 20/Sht. -- 3 7 10                  Sensor Hits
+                                [DB,R/C]
+                                                               Motive System Hits           +1 +2 +3
+1 Machine Gun     RS* 2 [DB,AI] -- 1 2 3                                                        Right
+                                                                            Stabilizers
+1 Machine Gun     LS* 2 [DB,AI] -- 1 2 3
+                                                               Front           Left
+1 Guardian ECM Suite B         [E]      ------ 4
+                                                               Rear
+
+*Spontoon Mounts
+
+Ammo: (Ultra AC) 20, (MG) 100                                                                                                                  Rear Armor
+   BV:1,009                                                                                                                                         (22)
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                                                                                                                                                                                                                  TM
+
+                                                                                                                             ARMOR DIAGRAM
+
+                                                                                                                                                                  Front Armor
+                                                                                                                                                                        (40)
+
+                  TRACKED VEHICLE RECORD SHEET                                                                                                 Front
+                                                                                                                                               Turret
+ VEHICLE DATA                                                  CREW DATA                                                                       (30)
+
+Type: GOBLIN-X                                                 Crew: 3                                                                                Rear Turret
+                                                                                                                                                      (30)
+  Movement Points:             Tonnage: 45                     Gunnery Skill:               Driving Skill:
+    Cruising: 4
+    Flank: 6                   Tech Base: Inner Sphere         Commander Hit +1             Driver Hit           +2
+                                               (Experimental)
+  Movement Type: Tracked                       Jihad           Modifier to all Skill rolls  Modifier to Driving
+  Engine Type: Fusion
+                                                                                            Skill rolls
+
+Weapons & Equipment Inventory (hexes)                          CRITICAL DAMAGE                                           Left Side Armor (32)                       Right Side Armor (32)
+
+Qty Type          Loc Dmg Min Sht Med Lng                      Front Turret Locked Engine Hit
+
+2 Magshot Gauss Rifle FT*         2     --3 6 9                Rear Turret Locked
+                               [DB,X]                          Sensor Hits
+                                                                                            +1 +2 +3 D
+1 Light PPC       RT* 5 [DE] 3 6 12 18
+                                                               Motive System Hits           +1 +2 +3
+1 PPC Capacitor   RT*          +5 [DE]  -- -- -- --
+                               [M,C,S]  6 7 14 21                           Stabilizers
+1 MML 9           RT*          1/Msl.
+                                                               Front    Left                Right
+LRM (13 salvos/ton)
+
+SRM (11 salvos/ton)            2/Msl. -- 3 6 9                 Rear     Ft. Turret Rr. Turret
+
+*FT - Front Turret, RT - Rear Turet
+
+Infantry Compartment (8 tons)
+
+Ammo: (MML) 39/33, (Magshot) 50                                                                                                                Rear Armor
+   BV:886                                                                                                                                           (24)
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                    TM
+
+                  TRACKED VEHICLE RECORD SHEET                                                                                                                                ARMOR DIAGRAM
+
+ VEHICLE DATA                                                 CREW DATA                                                                                                               Front Armor
+                                                                                                                                                                                            (17)
+Type: HEAVY LRM CARRIER (EN VARIANT)                          Crew: 6
+                                                                                                                                                                                     Turret Armor
+Movement Points:              Tonnage: 80                     Gunnery Skill:               Driving Skill:                                                                            (17)
+  Cruising: 2
+  Flank: 3                    Tech Base: Inner Sphere         Commander Hit +1             Driver Hit           +2
+                                              (Experimental)
+Movement Type: Tracked                        Jihad           Modifier to all Skill rolls  Modifier to Driving
+Engine Type: Fusion
+                                                                                           Skill rolls
+
+Weapons & Equipment Inventory (hexes)                         CRITICAL DAMAGE                                           Left Side Armor (16)                                                       Right Side Armor (16)
+
+Qty Type             Loc Dmg Min Sht Med Lng                  Turret Locked                Engine Hit
+                                                              Sensor Hits                        +1 +2 +3 D
+2 Enhanced LRM 15 T           1/Msl.   3 7 14 21
+                              [M,C,S]
+                                                              Motive System Hits           +1 +2 +3
+2 Extended LRM 15 T 1/Msl. 10 12 22 38                                                         Right
+                                                                       Stabilizers
+                              [M,C,S]
+                                                              Front           Left
+
+Notes: Hardened Armor                                         Rear            Turret
+
+Ammo: (Enhanced LRM 15) 24, [Extended LRM 15) 24                                                                                                                              Rear Armor
+   BV:1,058                                                                                                                                                                        (14)
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                                                                    TM                                                        ARMOR DIAGRAM
+
+                                                                                                                          BAR: 8                                                    Front Armor
+                                                                                                                                                                                         (18)
+
+              LARGE WiGE VEHICLE RECORD SHEET                                                                           Rear Left Side Armor (16) Front Left Side Armor (18)                       Front Right Side Armor (18) Rear Right Side Armor (16)
+
+ VEHICLE DATA                                                 CREW DATA
+
+Type: NISHIKIGOI (KOI VARIANT)                                Crew:28
+
+Movement Points:              Tonnage: 240                    Gunnery Skill:               Driving Skill:
+
+Cruising: 5                   Tech Base: Inner Sphere         Commander Hit +1             Driver Hit           +2
+
+Flank: 8 (10)                          (Experimental)         Modifier to all Skill rolls  Modifier to Driving
+
+Movement Type: WiGE (Amphibious)       Jihad                                               Skill rolls
+
+Engine Type: Fusion
+
+Weapons & Equipment Inventory (hexes)                         CRITICAL DAMAGE                                                                                                 Turret Armor
+                                                                                                                                                                                    (18)
+Qty Type             Loc Dmg Min Sht Med Lng                  Turret Locked                Engine Hit
+                                                              Sensor Hits                        +1 +2 +3 D
+4 Thunderbolt 10        T 10 [M] 5 6 12 18
+
+2 Chaff Pods           RR     [E]      -- -- -- --            Motive System Hits           +1 +2 +3
+                                                                                               Right
+2 Chaff Pods           LR     [E]      -- -- -- --                     Stabilizers
+
+1 Supercharger          B     [E]      -- -- -- --            Front           Left
+
+1 Comms Equipment B           [E]      -- -- -- --            Rear            Turret
+
+(8 tons)
+
+Notes: Advanced Fire Control
+
+Cargo (81.5 tons standard)         1 door (Front)
+
+Ammo: (Thunderbolt 10) 60                                                                                                                                                     Rear Armor
+   Cost: 1,524                                                                                                                                                                     (16)
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                 TM
+
+                                                                                                                    EXTERNAL STORES/BOMBS
+
+                    AEROSPACE FIGHTER RECORD SHEET
+
+ FIGHTER DATA                                                   ARMOR DIAGRAM
+Type: SANGIHE SHRIKE-THRUSH "NANOOK"
+                                                                           Nose Damage
+Thrust:                     Tonnage: 25                             Threshold (Total Armor)
+
+Safe Thrust:        12      Tech Base:     Mixed Tech (IS)                       3 (26)                                                          Key:-
+                                           (Experimental)                                                                                        HE - High Explosive
+Maximum Thrust: 18                         Jihad                                                                                                 LG - Laser Guided
+                                                                                                                                                 C - Cluster
+Weapons & Equipment Inventory                                                                                                                    RL - Rocket Launcher
+
+Standard Scale                (1-6) (7-12) (13-20) (21-25)                                                                     Right Wing
+                                                                                                                          Damage Threshold
+Qty Type                Loc Ht SRV MRV LRV ERV
+                                                                                                                             (Total Armor)
+2 Med. Pusle Laser (C) [P] N 4 7 7 -- --                                                                                           2 (20)
+
+1 ER Med. Laser (C) [DE] R/LW 5 7 7 -- --
+
+1 Small Laser [DE]      A1 3 -- -- --
+
+Notes: Reflective Armor on wings, Reactive Armor on nose
+and aft.
+
+                                                                                                 Structural
+                                                                                                 Integrity:
+
+                                                                                                      12
+
+                                                                      Left Wing
+                                                                Damage Threshold
+
+                                                                   (Total Armor)
+                                                                         2 (20)
+
+Fuel: 400 Points
+     BV: 1,592
+
+                                                                                                                                         Heat
+                                                                                                                                         Scale
+
+                                                                                                                                          Overflow
+
+                                                                                                                                         30*
+
+                                                                                                                                         29
+
+                                                                                                                                         28*
+
+                                                                                                                                         27*
+
+                                                                                                 Aft Damage                              26*
+
+                                                                                                 Threshold                               25*
+
+                                                                                                 (Total Armor)                           24                                    *
+
+                                                                                                 2 (14)                                  23*
+
+CRITICAL DAMAGE                                                 PILOT DATA                       HEAT DATA                               22*
+                                                                                                                                         21*
+Avionics        +1 +2 +5 Engine         2      4  D         Name:                                Heat           Effects     Heat Sinks:  20*
+                                                                                                 Level*                       10 (20)    19*
+                                                                                                                               Double    18*
+                                                            Gunnery Skill:      Piloting Skill:  30 Shutdown                             17*
+                                                                                                                                         16
+FCS             +2 +4 D Gear         +5                                                          28 Ammo Exp. avoid on 8+                15*
+                                                                                                                                         14*
+                                                                Hits Taken 1 2 3 4 5 6           27 Pilot Damage,                        13*
+                                                            Consciousness # 3 5 7 10 11 Dead                                             12
+Sensors +1 +2 +5 Life Support +2                                                                             avoid on 9+                 11
+                                                                  Modifier +1 +2 +3 +4 +5                                                10*
+                                                                                                 26 Shutdown, avoid on 10+
+                                                                                                                                          9
+                                                                                                 25 Random Movement,                      8 *
+                                                                                                          avoid on 10+                    7
+                                                                                                                                          6
+                                                                                                 24 +4 Modifier to Fire                   5 *
+                                                                                                                                          4
+VELOCITY RECORD                                                                                  23 Ammo Exp. avoid on 6+                 3
+                                                                                                 22 Shutdown, avoid on 8+                 2
+Turn #              1   2        3         4      5         6      7        8   9   10           21 Pilot Damage, avoid on 6+             1
+Thrust                                                                                           20 Random Movement,                      0
+Velocity
+Effective Velocity                                                                                        avoid on 8+
+Altitude                                                                                         19 Ammo, Exp. avoid on 4+
+
+                                                                                                 18 Shutdown, avoid on 6+
+
+Turn #              11  12       13        14     15        16     17       18  19  20           17 +3 Modifier to Fire
+Thrust                                                                                           15 Random Movement,
+Velocity
+Effective Velocity                                                                                        avoid on 7+
+Altitude                                                                                         14 Shutdown, avoid on 4+
+
+                                                                                                 13 +2 Modifier to Fire
+                                                                                                 10 Random Movement,
+
+                                                                                                          avoid on 6+
+                                                                                                  8 +1 Modifier to Fire
+                                                                                                  5 Random Movement,
+
+                                                                                                          avoid on 5+
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                     TM
+
+                                                                                                                        EXTERNAL STORES/BOMBS
+
+                CONVENTIONAL FIGHTER RECORD SHEET
+
+ FIGHTER DATA                                                       ARMOR DIAGRAM
+Type: DRAKE MEDIUM STRIKE FIGHTER
+                                                                               Nose Damage
+Thrust:                         Tonnage: 35                             Threshold (Total Armor)
+
+Safe Thrust:        6 (5)*      Tech Base:     Inner Sphere                          2 (20)                                                   Key:-
+                                               (Experimental)                                                                                 HE - High Explosive
+Maximum Thrust:9 (8)*                          Jihad                                                                                          LG - Laser Guided
+                                                                                                                                              C - Cluster
+Weapons & Equipment Inventory                                                                                                                 RL - Rocket Launcher
+
+Standard Scale                    (1-6) (7-12) (13-20) (21-25)                                                              Right Wing
+                                                                                                                       Damage Threshold
+Qty Type                    Loc Ht SRV MRV LRV ERV
+                                                                                                                          (Total Armor)
+2 MML 3 [M,C,S]             N --                                                                                                2(18)
+
+     LRM (40 salvos/ton)          2 2 2--
+
+     SRM (33 salvos/ton)          3 ------
+
+     Ammo (MML) 80/66
+
+1 ER Small Laser [DE] N 2 3 -- -- --
+
+1 Guardian ECM Suite [E] A -- -- -- -- --
+
+Notes: Vehicular Stealth Armor. 10 points of Modular                                                 Structural
+Armor on nose, aft, and wings . Decreases Thrust by 1                                                Integrity:
+until all modular armor is destroyed.
+                                                                                                           6
+
+12 Heat Sinks.                                                            Left Wing
+                                                                    Damage Threshold
+
+                                                                       (Total Armor)
+                                                                             2(18)
+
+Fuel: 480 Points
+
+BV: 452
+
+                                                                                                      Aft Damage
+                                                                                                        Threshold
+
+                                                                                                     (Total Armor)
+                                                                                                          2(16)
+
+CRITICAL DAMAGE                                                     PILOT DATA                       GROUND MAP STRAIGHT MOVEMENT
+
+                                                                Name:                                            MINIMUM STRAIGHT MOVEMENT
+
+Avionics        +1 +2 +5 Engine             2      4  D                                                             (IN HEXES)
+
+                                                                Gunnery Skill:      Piloting Skill:                     SMALL CRAFT AND FIXED
+
+FCS             +2 +4 D Gear          +5                                                             VELOCITY FIGHTER WING SUPPORT VEHICLES
+
+                                                                    Hits Taken 1 2 3 4 5 6           1              8           8
+                                                                Consciousness # 3 5 7 10 11 Dead
+                                                                                                     2              12          14
+                                                                      Modifier +1 +2 +3 +4 +5
+Sensors +1 +2 +5 Life Support +2                                                                     3              16          20
+
+                                                                                                     4              20          26
+
+                                                                                                     5              24          32
+
+                                                                                                     6              28          38
+
+                                                                                                     7              32          44
+
+VELOCITY RECORD                                                                                      8              36          50
+
+                                                                                                     9              40          56
+
+Turn #                                                                                               10             44          62
+Thrust
+Velocity            1       2     3            4      5         6      7        8   9   10           11             48          68
+Effective Velocity
+Altitude                                                                                             12             52          74
+
+                                                                                                     Velocity above 12 is not possible on ground maps.
+
+                                                                                                                 FIGHTER RETURN TABLE
+
+Turn #              11      12    13           14     15        16     17       18  19  20
+Thrust
+Velocity                                                                                             SAFE THRUST        TURNS BEFORE RETURN
+Effective Velocity                                                                                           1-4                         3
+Altitude                                                                                                     5-8                         2
+                                                                                                            9-12                         1
+                                                                                                             13+                         0
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                         TM
+
+                                                                                                                                         ARMOR DIAGRAM
+
+                                                                                                                                                         BAR: 8
+
+                           AIRSHIP RECORD SHEET
+
+AIRSHIP DATA                                                                                                                                             Nose Damage
+                                                                                                                                                             Threshold
+Type: CLOUD TEN CARRIER AIRSHIP
+                                                                                                                                                          (Total Armor)
+Name:                             Tonnage: 1,000                                                                                                                4 (40)
+
+Thrust:                           Template: E                                                         Structural Integrity: 20
+
+Safe Thrust:           2          Tech Base:  Inner Sphere                                                                                                                                 Right Wing
+                                              (Experimental)                                                                                                                         Damage Threshold
+Maximum Thrust: 3                             Jihad
+                                                                                                                                                                                         (Total Armor)
+Weapons & Equipment Inventory                                                                                                                                                                 4 (35)
+
+Standard Scale                    (1-6)  (7-12) (13-20) (21-25)                                                 Aft Damage Threshold
+                                                                                                                       (Total Armor)
+Qty Type                   Loc Ht SRV    MRV LRV ERV                                                                        3 (29)
+                                           * * *
+1 Thumper [AE]*            N-- *           9 9--
+Ammo (Thumper) 100                         9 9--
+1 Silver Bullet Gauss Rifle N -- 9         9 9--
+[DB,C,F,X]
+1 Silver Bullet Gauss Rifle L/RW -- 9      3 3 3
+[DB,C,F,X]                                 -- -- --
+1 Silver Bullet Gauss Rifle A -- 9         -- -- --
+[DB,C,F,X]                                 -- -- --
+Ammo (SB Gauss) 80                         -- -- --
+1 Extended LRM 5           L/RW -- 3       -- -- --
+Ammo (ELRM) 72                             -- -- --
+1 Advanced Fire Control B -- --            -- ----
+1 Angel ECM [E]            B -- --
+1 Hi-Rez Imager [E]        N-- --          -- -- --
+1 Hyperspectral Imager [E] N -- --         -- -- --
+1 Infrared Imager [E]      N-- --          -- -- --
+1 Lookdown Radar [E] N -- --               -- -- --
+1 Remote Sensor            A -- --         -- -- --
+Dispenser [E]                              -- -- --
+Ammo (Senrors) 60                                                          Left Wing
+1 Mounted Searchlight [E] N -- --                                    Damage Threshold
+1 Mounted Searchlight [E] L/RW -- --
+1 Mounted Searchlight [E] N -- --                                       (Total Armor)
+                                                                              4 (35)
+
+1 Field Kitchen [E]        B -- --
+1 MASH (1 Theater) [E] B -- --
+1 Mobile Field Base [E] B -- --
+
+Cargo:                            4 Doors (2 left/2 right)
+      Light Vehicle Bay (4)       2 Doors (1 left/1 right)
+      Hanger Bay (180 tons)       2 Doors (1 left/1 right)
+      Standard Cargo (42.5 tons)
+      Infantry Bay (20 tons)
+
+*The Thumper can only be used to deliver artillery attacks
+when the Cloud Ten is landed.
+
+Fuel: N/A
+
+BV: 1,042
+
+                                                                     CREW DATA                           CRITICAL DAMAGE
+
+                                                                 Gunnery Skill:         Piloting Skill:  Avionics   +1 +2 +5    Gear                     +5
+                                                                                                         FCS        +2 +4 D
+                                                                     Hits Taken 1 2 3 4 5 6              Sensors    +1 +2 +5    Life +2
+                                                                                                                                Support
+
+                                                                     Modifier +1 +2 +3 +4 +5 Incp.
+
+                                                                 Crew:             74   Marines:  0      Thrusters
+                                                                 Passengers:     112
+                                                                 Other:                 Elementals: 0    Left       +1 +2 +3 D
+                                                                                     0
+                                                                                        Battle Armor: 0  Right      +1 +2 +3 D
+
+                                                                     Life Boats/Escape Pods: 20 / 0
+
+VELOCITY RECORD                                                                                          Engine     -1 -2 -3 -4 -5 D
+
+Turn #                 1   2      3           4   5              6   7           8      9         10     AIRSHIP VELOCITY TABLE
+Thrust
+Velocity                                                                                                               Thrust Points per Cycle Turn
+Effective Velocity
+Altitude                                                                                                 Current    1  2        3                    4
+                                                                                                         Velocity
+Turn #                                                                                                              1  --       --                   --
+Thrust                                                                                                     0.25
+Velocity                                                                                                    0.5     1  --       1                    --
+Effective Velocity                                                                                         0.75
+Altitude                                                                                                            1  --       1                    1
+                                                                                                             1
+                       11  12     13          14  15             16  17          18     19        20       1.25     1  1        1                    1
+                                                                                                            1.5
+                                                                                                           1.75     2  1        1                    1
+
+                                                                                                             2      2  1        2                    1
+                                                                                                           2.25
+                                                                                                            2.5     2  1        2                    2
+                                                                                                           2.75
+                                                                                                                    2  2        2                    2
+                                                                                                             3
+                                                                                                                    3  2        2                    2
+
+                                                                                                                    3  2        3                    2
+
+                                                                                                                    3  2        3                    3
+
+                                                                                                                    3  3        3                    3
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

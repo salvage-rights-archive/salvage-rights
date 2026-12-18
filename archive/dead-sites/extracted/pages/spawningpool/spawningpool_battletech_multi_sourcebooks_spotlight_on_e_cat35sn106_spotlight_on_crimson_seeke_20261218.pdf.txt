@@ -1,0 +1,551 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/Spotlight%20On/E-CAT35SN106_Spotlight_On_Crimson__Seeker_Star.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_spotlight_on_e_cat35sn106_spotlight_on_crimson_seeke_20261218.pdf
+TITLE: E-CAT35SN106_Spotlight_On_Crimson__Seeker_Star.pdf
+
+Spotlight On:
+
+        CRIMSON
+    SEEKER STAR
+
+
+Crimson Seeker Star
+
+Introduction                                                                                                                 Credits
+
+   For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as                                   Development
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of                               Joshua C. Perian � Ray Arrastia
+enough. Sure, the glory hounds who make the evening tri-vid news are movers and shakers, and
+can change national borders whenever they want, but they're not the only ones. For every Eridani                                        Writing
+Light Horse, there is a house, mercenary or Clan crew with a storied battlefield history just as                                  Elliotte C. Want III
+spectacular. These are the unit commands that have gone largely unnoticed in the long, bloody
+history of the Inner Sphere, their stories untold or nearly forgotten. Take a closer look at the battles                                Editing
+and events that have shaped the human sphere, and you'll find even two-bit troops like Wilson's                                      Philip A. Lee
+Hussars have made a difference.
+                                                                                                                           BattleTech Line Developer
+   --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                                  Brent Evans
+
+How to Use This Book                                                                                                        Assistant Line Developer,
+                                                                                                                            Graphic Design & Layout
+   Welcome to Spotlight On, a campaign supplement designed to offer players the opportunity
+to learn about the universe's unique and battle-tested forces from the Inner Sphere, Periphery,                                       Ray Arrastia
+and beyond.
+                                                                                                                                 AS/SBF/ACS Data
+   The background information contained in the Unit History and Description section gives players                                     Chris Marti
+the unit's history, notable events, tactics, traditions, organization, unique goals, and traits to create
+an unlimited number of BattleTech games, while the Personalities section details some of the unit's                         Factchecking/Playtesting
+more famous, interesting, or notorious members. Each character entry includes additional gameplay                     David Kerber, Joshua C. Perian, Geoff
+and scenario-building material, as well as special abilities that set these warriors apart from the                    Swift, Chris Wheeler, Patrick Wynne.
+rank and file. The Personnel Roster offers a complete vehicle listing for the outfit at particular points
+in BattleTech history. The Personnel Roster can be used to create stand-alone games, to weave into                                 Special Thanks
+an existing game, or as part of a larger ongoing campaign.                                                                Thanks to all of those that have
+                                                                                                                       given me the opportunities to write
+   The Mission Tracks section presents key battles that occurred in the unit's history, though they are                 for BattleTech. Particularly, to Josh,
+not the only ones. Players wishing to incorporate these tracks into their Chaos Campaign campaigns                    who put up with my wacky schedule
+should use the Warchest Points (WP) listed in brackets. Each track contains gameplay information,                     that kept tossing delays into the mix.
+such as terrain suggestions, weather, and special conditions rules. Each track also contains a list                   Thank you to the Turkish Prison Crew
+of optional features that can be used to enhance your game experience. For the best results, all                      who got me involved in playing more
+players should agree whether to use these bonus features before play.                                                  than just the video games at home.
+                                                                                                                        Most importantly, thank you to my
+   Rules may reference the following books: Total Warfare (TW), Tactical Operations (TO),                             wife and beautiful daughters who put
+Alpha Strike Companion (ASC), Campaign Operations (CO), and A Time of War (AToW).                                     up with my late nights writing and the
+                                                                                                                      days of daddy spending all day away
+   Lastly, Special Command Abilities (p. 83, CO or p. 44, ASC) and Formation Abilities (p. 60, CO or                    from home playing with the guys.
+p. 147, ASC) for the unit is listed, along with corresponding Alpha Strike cards and unique record
+sheets (if applicable). Special Command Abilities, Special Pilot Abilities, and Formations can be
+used both in Total Warfare and Alpha Strike play.
+
+STAR LEAGUE ERA SUCCESSION WARS ERA CLAN INVASION ERA     CIVIL WAR ERA                                    JIHAD ERA     DARK AGE ERA
+
+ Under License From                                                                                                   E-CAT35SN106
+
+�  �2019 The Topps Company Inc. All rights Reserved. Spotlight On: Crimson Seeker Star,
+
+   Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+   of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+   Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                                       1
+
+
+Crimson Seeker Star
+
+Unit History                                                                organization of an ideal Clan Cluster. Among the isorla claimed in
+and Description                                                             the same battle was a Royal Fury tank that had seen constant service
+                                                                            since 2758. The scope and variety of quests that the Crimson Seeker
+  The typical Seeker force, from two solitary warriors up to even           Star completed during this time rivaled anything accomplished
+Trinary in size, is only organized for a specific quest. Much like Clan     under Ren Posavatz's leadership and would help define the
+commanders bidding down forces for a combat trial, a Seeker would           Scorpions in decades to follow.
+re-form their force to complete the quest with the fewest resources
+necessary. Each force was re-formed anew, but many Seekers would              In the aftermath of the Operation REVIVAL trials, chaos embroiled
+repeatedly include specific warriors in their quests. The most famous       the homeworlds as the Clans reorganized to prepare for the
+Seeker in Goliath Scorpion history, Ren Posavatz, won his Bloodname         invasion. As the remaining Clans fought bitterly over the trial results,
+as a Star Commander at age twenty-six, and his combat prowess and           the Scorpion Seekers took advantage of the unrest to win access
+frequent successful quests won him supporters among Seekers and             to sites that had previously been too well defended. Led by the
+non-Seekers alike. Less than a year after winning his Bloodname, he         Crimson Seeker Star, this surge of Seeker activity netted many long-
+rocketed up the ranks to saKhan, a position he would hold for an            sought relics. In 3049, mere weeks after the invading Clans departed,
+unprecedented fifty years.                                                  saKhan Posavatz and the Crimson Seeker Star won possession of a
+                                                                            Rim Worlds Republic ceremonial dagger captured by Simas Osis,
+  Posavatz's personal Seeker force, named the Crimson Seeker Star,          Franklin Osis's father. This was the same dagger used by Franklin Osis
+became the most prominent assignment for a Seeker. Many Seekers,            to butcher the smoke jaguar that killed his brother, and its capture
+even notable ones who had found many significant relics, would              earned the Scorpions the enmity of the Smoke Jaguars.
+attempt to draw the saKhan's eye in hopes of being selected for
+the Crimson Seeker Star. Using the saKhan's prerogative, Posavatz             One of Ren Posavatz's last known visions showed him a wave
+targeted relics that other Seekers had searched for but failed to           of warriors surging over the worlds of the Inner Sphere. As it
+locate or acquire. His visions often led him to a more narrow area          progressed, that wave smashed against a rock and receded. As a
+to search than previous Seekers seeking the same relic. Using               second wave washed forward, Posavatz saw five scorpions riding
+his cunning mind, the skills of the warriors in his Star, and little        that wave into the Inner Sphere. On each planet the wave hit,
+bending of the Clan rules of combat, Posavatz was able to locate            the surface was churned up, like freshly tilled soil, leaving behind
+relics through honorable combat or other ingenious methods.                 shining, sparkling jewels in its wake. As the five scorpions gathered
+Posavatz's unique strategies resulted in more relics recovered than         up the jewels, they grew bigger and stronger. Soon the scorpions
+other warriors, bringing honor and glory to the Crimson Seeker Star.        grew larger and stronger, joined by many other scorpions, and they
+While some of his warriors would be lost in battle, depart on their         turned the tide, spreading themselves across the Inner Sphere.
+own quests, or earn command positions elsewhere, the Crimson                When the Clan invasion was halted after the death of ilKhan Leo
+Seeker Star would remain the longest-serving organized Seeker               Showers, saKhan Posavatz knew what his vision meant.
+force in Goliath Scorpion history.
+                                                                              When ilKhan Ulric Kerensky announced he was activating the
+  The Crimson Seeker Star was named for the symbolic color of the           reserve Clans, Posavatz challenged the Steel Vipers for the right to
+Seekers. Crimson was long used in the paint scheme and uniform              allow the Crimson Seeker Star to accompany the Vipers when the
+of Gamma Galaxy, the guardians of the Temple of the Nine Muses,             invasion resumed. While they were restricted from attempting to
+home of the Seeker's recovered relics. SaKhan Posavatz wanted               claim possession of any territory, the Scorpions were free to travel
+his Star to be noticeable as Seekers but still separate from Gamma          with the Vipers. Unfortunately, saKhan Posavatz and the Crimson
+Galaxy, where many of the warriors for the Star were drawn from.            Seeker Star went missing during the battle for Tukayyid in the Devil's
+Keeping crimson as the main uniform color, the saKhan chose silver          Bath, and their fate is unknown. The loss of such a prestigious unit and
+as a highlight color, instead of Gamma Galaxy's gold. Harbinger             the Goliath Scorpion's longest-serving saKhan badly damaged morale
+charges typically paint the warrior's 'Mech to resemble the warrior         throughout the Seeker movement and the Scorpions as a whole.
+in their uniform, to identify members of the Crimson Seeker Star on
+the battlefield and highlight the Harbinger's skills.                         Months later, at the ceremony celebrating Star Commander
+                                                                            Rebecca winning Ren Posavatz's Bloodname, Loremaster Kyrie
+  In 3015 on Strana Mechty, the Star won access to Clan Burrock             Ben-Shimon announced the re-formation of the Crimson Seeker
+territory and recovered a set of holo-recordings of the qualifying          Star. Instead of being led by the saKhan or Loremaster, the Crimson
+trials for the original 800 Clan warriors. In 3023 a quest to a Clan        Seeker Star would be commanded by the most skilled, successful
+Snow Raven enclave on Circe discovered in a mislabeled lower-caste          Seeker. The re-formed Crimson Seekers, led by Star Colonel Jean-
+library annotated hardcopies of Star League Gunslinger Program              Girard LeClair, would follow the precedent set by saKhan Posavatz
+training manuals that had once belonged to the Great Father,                and recruit only skilled Seekers and to claim relics that other Seekers
+Aleksandr Kerensky. Against the Blood Spirits in 3037, the Crimson          had failed to win. Eager to honor their lost saKhan and win honor
+Seeker Star defeated a Binary of vehicles for possession of holo-           for themselves, many more warriors joined the ranks of the Seekers
+recordings of Nicholas Kerensky describing the composition and              in hopes of winning a place in the Crimson Seeker Star. The Star's
+                                                                            first quest led to a Clan Star Adder enclave to win possession over
+                                                                            the remains of Felicity LeClair's Hoplite, the 'Mech she piloted during
+                                                                            Operation KLONDIKE.
+
+                                                                         2
+
+
+Crimson Seeker Star
+
+  The Refusal War, the Absorption of the Burrocks, the Annihilation of         By the end of 3073, the Goliath Scorpions had been hit hard by
+the Smoke Jaguars, the Abjuration of the Nova Cats, and the departure        the Wars of Reaving, but this dark time for the Clans would begin
+of the Ghost Bears from the homeworlds all created upheaval and              to cement the importance and prominence of the Crimson Seeker
+new opportunities the Seekers thrived on. The Crimson Seeker Star            Star in the Goliath Scorpion touman. Many enclaves were lost,
+successfully negotiated each new challenge. When Goliath Scorpion            others abandoned, and Loremaster Kyrie Ben-Shimon was killed
+forces fought to win possession of the Abysmal continent and the             in combat. A one-time leader of the Crimson Seeker Star, Galaxy
+large manufacturing complex on Huntress, the Crimson Seeker Star             Commander Colin Yeh was chosen as her replacement. In 3074, a
+played a key role in the victory. The warriors of the Star singled out       force led by newly chosen saKhan Connor Rood, consisting of the
+and defeated many elite warriors to ensure possession of a forgotten         Crimson Seeker Star and other Scorpion forces, hit worlds across
+Brian Cache of Star League 'Mechs located near the factory complex.          Nueva Castile. Using Star League 'Mechs and tanks recovered over
+On Babylon, Star Captain Morrigan Madsen led the Crimson Seeker              the years by Seekers, the Scorpion forces conducted stealth raids to
+Star and a larger force from the Eighth Scorpion Dragoons in winning         assess the situation in the Castile worlds to preparation for invasion.
+possession of Moreau's Dagger from the Ice Hellions. In early 3067,
+the Star found a Brian Cache on Huntress containing a company of               Six years later when the Scorpions finally invaded Nueva Castile,
+Star League tanks, including "Arrow," a Zephyr originally assigned to        this reconnaissance information would prove invaluable in helping
+the Amaris Dragoons, and one of the few Zephyrs known to have                the Scorpions quickly establish control. Knowing how each of
+survived the Liberation of Terra.                                            the Invading Clans had approached ruling their new realm, the
+                                                                             Scorpions followed the Ghost Bears' approach. Khan Colin Yeh and
+  During the Exodus preparations, the SLDF collected and brought             saKhan Connor Rood chose to work in cooperation with their new
+design schematics and other documents used in the design and                 worlds, even calling the new realm Escorpi�n Imperio. In this new
+construction of every type of WarShip in service. These documents            realm, the role of the Seekers and particularly the Crimson Seeker
+included detailed descriptions of why specific design choices were           Star has shifted. Seekers still venture on quests, but the limited
+made, how those WarShips would fit in battle plans, and many other           resources of the Imperio require that each Seeker quest be limited
+insights into SLDF Navy tactics and doctrine. Since the founding of          to areas where the Seeker can also scout for more resources.
+the Seeker movement, Seekers had sought out these plans, but they
+Clan Snow Raven jealously guarded them in its Lum Naval Shipyards.             With its long record of successful quests, the Crimson Seeker Star is
+In late 3068, naval commander and member of the Crimson Seeker               afforded much more latitude in where its quests venture. This has only
+Star Archibald Ben-Shimon convinced the Scorpion Loremaster and              increased the Star's stature as one of the few units still conducting
+Khans to declare a Trial of Possession for the shipyards.                    missions that could result in combat worthy of a warrior. Warriors
+                                                                             eager to join the Crimson Seeker Star are frequently found honing
+  Using detailed ship and crew profiles gathered over years of               their combat skills and historical knowledge, as the competition for
+questing in Snow Raven territory, Archibald assisted the fleet               slots in the Crimson Seeker Star is as fierce as a Trial of Bloodright.
+commander in battle. The Goliath Scorpions trialed for and won
+possession of the shipyards, claiming the relics and as many of the            Members of the Crimson Seeker Star are encouraged to "think
+key components as could be stripped, and returned to Roche. In               outside the box"to complete a quest. Whenever the Star engages in a
+what the Ravens claimed was collusion, the Scorpions had arrived             trial to find a relic, there is at least one scout in the Star with advanced
+right after the Snow Ravens had successfully defended the yards              sensors. This scout is usually searching for the relic or its most likely
+from a Star Adder trial but before they could fortify their defenses.        location, not scouting for enemies. The goal of all members of the Star.
+                                                                             is to use their expert marksmanship to purposefully cripple or slow
+  As the Clans descended into the Wars of Reaving, the Crimson               an enemy unit while the scout locates the relic; then once the relic is
+Seeker Star followed its successful patterns of old. The Star targeted       found, the Star uses their marksmanship to quickly finish the battle.
+relics and sites that had once been well defended but were now               If the relic cannot be located, the Crimson Seeker Star will request
+sparsely defended. In some circumstances the Crimson Seeker                  hegira, attempting to end the battle without wasting further time
+Star was attached to a larger force targeting a military objective           or resources. Warriors usually forfeit a high rank to join the Crimson
+near a desired relic, similar to the capture of the Lum Shipyards.           Seeker Star and likewise give up the rights to familiars and charges
+In early 3071, while the Star led two Clusters in a quest searching          that they held as a solitary Seeker. The Loremasters chooses many
+for forgotten Rim Worlds outposts, a Hellion invasion fleet was              familiars and charges for the Star based on an individual's own merits,
+discovered. Trading this information to the Jade Falcons netted              but each aspiring member of the Crimson Seeker Star must choose
+a Star League-era JumpShip, a Star of warriors, and a Trinary of             to put the Clan before self.
+newly built Jupiters. Later in 3071, the Star joined Mu Galaxy in the
+conquest of Grant's Station, defeating the Steel Vipers and Wolves to          Contact with the Imperio has virtually dried up since shortly after
+acquire a Star of Orion IICs. On Grant's Station at the end of 3071, the     its formation in 3079. There are rumors that Seeker quests of that
+Crimson Seeker Star joined the Fourteenth Scorpion Grenadiers and            time ran into patrols from the Green Ghosts and even clashed with
+elements of the Fire Mandrill's Kindraa Matilla-Carrol in taking Clan        Clan Diamond Shark forces. These run-ins are the most likely cause
+Coyote's enclave. Splitting the spoils of war gained the Scorpions           of the communication blackout. At last report, the Crimson Seeker
+new weapon prototypes and design notes from the development                  Star had been conducting quests away from the Inner Sphere, likely
+of the Coyotl and Lupus.                                                     searching for lost Star League or Explorer Corps expeditions and
+                                                                             other resources to help them survive in their new home.
+
+                                                                          3
+
+
+Crimson Seeker Star
+
+Personalities                                                             NERRAN
+                                                                          Title/Rank: Star Commander
+REN POSAVATZ                                                              Born: 3037
+Title/Rank: saKhan
+Born: 2973                                                                  Early in his time as a Seeker, Nerran had searched through many
+                                                                          old Brian Caches, finding plenty of old 'Mechs but nothing of any
+  The longest-serving saKhan in Clan Goliath Scorpion's history, Ren      historical significance. Growing disillusioned, Nerran took a massive
+Posavatz, passed his Trial of Position with a single kill. Despite an     dose of necrosia in hopes of receiving a clearer vision to guide
+inauspicious start, he quickly rose up the ranks, making the most of      him. His plan worked, but cost him six months to recover from the
+every situation. This included joining the Seeker movement where          neurological side effects caused by such a large dose. On Dagda, he
+he excelled using limited Trials of Possession to acquire relics that     discovered an Emperor with the serial number E6A-0001, the first 6A
+were previously too well defended. When Ren was twenty-seven              Emperor built for the Royal SLDF divisions.
+saKhan Mariam Posavatz died from wounds received in combat
+against the Smoke Jaguars. Star Colonel Ren not only won the Trial          With its significance lost over time, the damaged Emperor had
+of Bloodright for Mariam Posavatz's Bloodname, but he was also            become relegated to a hangar queen used for spare parts prior to
+elected to her former position.                                           the Second Exodus. Using parts from other damaged 'Mechs in the
+                                                                          Brian Cache, Nerran and his tinkerers rebuilt the 'Mech, albeit in a
+  For over half a century, Ren Posavatz was a steady hand helping         new configuration. Upon presenting his recovered relic, Nerran was
+to guide the Clan and the Seekers toward mutual goals. Winning            offered the opportunity to challenge for the rank of Star Commander.
+the right to train Wolf's Dragoons and making use of Seeker-won           In handily defeating his opponent's Summoner, Nerran knew this
+relics gained honor for the Clan, allowing a few Seekers to join the      Emperor would be his 'Mech. Despite his frequent refusal to accept
+Dragoons. Despite being lost on Tukayyid, by accompanying the             an OmniMech, Nerran's combat performance has continued to excel,
+Steel Vipers to the Inner Sphere, Posavatz and the Crimson Seeker         which resulted in his assignment to the Crimson Seeker Star.
+Star cataloged many potential relics that would inspire Seekers for
+generations to come. The formation of the first Crimson Seeker Star         Special Abilities: Star Commander Nerran possesses the Human
+and its continuation would have a lasting impact on the survival of       TRO Special Pilot Ability (see p. 54, ASC).
+the Clan.
+                                                                          TYLA MYERS
+  Special Abilities: SaKhan Posavatz possesses the Sniper Special         Title/Rank: Point Commander
+Pilot Ability (see p. 56, ASC).                                           Born: 3046
+
+ARCHIBALD BEN-SHIMON                                                        Tyla Myers rose to the rank of Star Captain and won her
+Title/Rank: Star Captain                                                  Bloodname as a MechWarrior. In the final battle of her Trial of
+Born: 3041                                                                Bloodright, she faced off unaugmented in a knife duel against
+                                                                          a larger, stronger MechWarrior. Near the end of the battle, Tyla
+  A highly skilled and successful aerospace fighter pilot, Archibald      knocked her opponent's knife outside the Circle of Equals while
+Ben-Shimon eventually rose to command a Striker Trinary in the            blocking a blow. In response he charged and wrapped her in bear
+Fourteenth Scorpion Hussars at age twenty-six. As the Cluster's           hug, which broke her spine and threatened to crush her. Tyla was
+dogfighting expert and a committed Seeker, Archibald frequently           able to break an arm free to carve out his guts and puncture a lung
+dueled aerospace pilots from other Clans, most often the Snow             before he could finish her off.
+Ravens. He joined the Crimson Seeker Star in early 3068 and used
+his detailed fighting experience and knowledge of the Snow Raven            During her recovery, a vision showed her scavenging the deserts
+ships and tactics to lead the successful capture of the shipyards         of Twycross. Eager to pursue her vision and not waste time on spinal
+over Lum.                                                                 surgery and rehabilitation, Tyla opted to be retrained in vehicle
+                                                                          combat. In recognition of her contributions to the Clan, she was
+  Unlike some Seekers who become interested primarily in the              permitted to modify the weapons of her Mithras Light Tank while
+personal glory of relics recovered and an impressive living heraldry,     the technicians were adding hand controls for her. The resulting
+Archibald follows the true way of the Seeker: he follows necrosia         design worked so well it entered regular production as a variant. Her
+visions and seeks out Star League-era relics that will build the          perseverance, combat skills, sensor skills, and the recovered relics from
+prestige and strength of the Clan. He has also long sought to bring a     Twycross brought Tyla to the attention of newly elected Loremaster
+living remnant of the Star League--the Eridani Light Horse forces on      Colin Yeh, who offered her a spot in the Crimson Seeker Star.
+Huntress--into the Clan. Just before contact with the Inner Sphere
+was lost, Archibald had convinced Khan Suvorov to begin talks with          Tyla amassed quite the collection swords, knives, and bladed
+Light Horse Colonel Barclay, which led to the absorption of the Light     weapons. Among her prized possessions is a pocketknife that
+Horse remnant.                                                            belonged to Aaron DeChevalier and a handmade replica of the
+                                                                          dagger saKhan Posavatz captured from the Smoke Jaguars.
+
+                                                                            Special Abilities: Point Commander Tyla Myers possesses the
+                                                                          Eagle's Eyes Special Pilot Ability (see p. 52, ASC).
+
+                                                                       4
+
+
+Crimson Seeker Star
+
+JEAN-GIRARD LECLAIR                                                          ELIZABETH BEN-SHIMON
+Title/Rank: Star Colonel                                                     Title/Rank: Point Commander
+Born: 3014                                                                   Born: 3058
+
+  When Jean-Girard LeClair was selected to command the re-formed               Elizabeth is one of the few Bloodnamed ProtoMech pilots in the
+Crimson Seeker Star, he became the first Scorpion to be selected to          Clan. Commanding a mixed Trinary with a Star each of Elementals,
+the Crimson Seeker Star twice. LeClair's second assignment only              armor, and ProtoMechs, she was tasked with sweeping a section
+lasted a few months due to a chilling vision. In the vision, LeClair saw     of the Scorpions' Dagda enclave for any Society cells left behind.
+a volcano erupting death and destruction across the entire Inner             Elizabeth received a vision locating a forgotten Society cell while the
+Sphere, the Clan worlds, and the Periphery--all of human-settled             DropShip was landing. Discovering a Trey of ProtoMechs guarding a
+space. With Loremaster Kyrie Ben-Shimon's blessing he departed               Society base, she led her command Point against the Society force.
+to the coreward Periphery in search of this arsenal. In late 3053 he         Piloting her Triton 3 she personally reaved four of the enemy from
+found the hidden base on a moon in the Heidelburg system. It took            existence while the rest of her Point finished the job.
+six years to locate the hidden base and bore through the volcano
+hiding it.                                                                     Among the remains of the Society base were notes from the
+                                                                             cell leader, relics that had been passed down from the scientists
+  Mere weeks after LeClair accessed the former Rim Worlds                    of the Great Exodus, and a Minotaur Z with spare parts. Claiming
+Republic base, a Word of Blake JumpShip arrived in system while              the Minotaur as isorla, the find was key in bringing Elizabeth to the
+he was still cataloging the contents. The Blakists destroyed LeClair's       attention of the Loremaster and securing her a place in the Crimson
+undefended JumpShip and landed a Level II of 'Mechs. LeClair, his            Seeker Star. Elizabeth has built up a personal collection of uniforms
+two MechWarrior charges, and their DropShip were able to defeat              that belonged to members of the Crimson Seeker Star that died
+the Blakists. LeClair and his crippled DropShip were the only                in combat. Each relic is maintained in their final state, and has a
+survivors. The DropShip was loaded with some nuclear warheads                chip containing the wearer's full Codex sewn into a portion of the
+from the cache, and it departed and destroyed the Word of Blake              uniform as a reliquary for the fallen warrior.
+JumpShip. LeClair survived another six years with only his Goliath
+Scorpion familiars. By the time Morrigan Madsen found a defeated             KYLE DINOUR
+him in battle, he had gone insane, believing Madsen wanted to use            Title/Rank: MechWarrior
+the WMDs to fulfill his vision's deadly prediction.                          Born: 3026
+
+MORRIGAN MADSEN                                                                Kyle was a young Seeker in a garrison force with no rank or
+Title/Rank: Star Captain                                                     Bloodname and few quests to his name when he received a vision
+Born: 3031                                                                   that would change his future. The vision showed him a door in the
+                                                                             side of a hill, which opened up to reveal a museum of many rooms
+  As a dedicated student of history, Morrigan Madsen unsurprisingly          filled with priceless artifacts, each one guarded by a soldier in a Star
+joined the Seeker ranks. The vision that led her first quest would           League uniform. With meditation the vision led to a small cache
+eventually lead her to the same moon Star Colonel Jean-Girard                on Strana Mechty, located in Blood Spirit territory. In 3048 during
+LeClair found six years before. Loremaster Ben-Shimon had denied             a fierce Trial of Possession for the contents of the cache, Kyle faced
+Morrigan a Trial of Possession within the Clan for the resources             off in his Incubus against a veteran Bloodnamed Star Captain in a
+she would need. Instead Madsen challenged the ComStar forces                 Stooping Hawk C. Using a series of streaking passes, Kyle was able
+stationed at the Star League Embassy on Huntress.                            to disable the other 'Mech's gyro and claim it as isorla.
+
+  Upon locating the former Rim Worlds Republic base, a spy                     The contents of the cache included a map of Star League bases
+transmitted their location to Word of Blake forces. While exploring          and outposts on worlds throughout the Lyran Commonwealth's
+the base, Morrigan discovered Star Colonel LeClair in his Timber Wolf.       border with the Draconis Combine. Shortly after, a minor
+LeClair believed Morrigan wanted to use the remaining WMDs to                Bloodheritage opened for the Dinour line. Citing the value of his
+make herself First Lord of a new Star League. After Morrigan stopped         recent find and the first Goliath Scorpion capture of a Stooping
+the deranged Star Colonel a JumpShip arrived in system with a trio           Hawk, Kyle was nominated for and won the Trial of Bloodright. His
+of DropShips carrying a Level III of Word of Blake troops. Unwilling         quick rise in prominence brought him to the attention of saKhan
+to allow the WMDs and numerous 'Mechs to fall into Blakist hands,            Posavatz who reassigned him to the Crimson Seeker Star shortly
+Morrigan used the remaining nuclear warheads to open a fault                 before the Invading Clans departed for Operation REVIVAL.
+line, flooding the DropShips in lava. While she only returned with
+an armor plate from one of the Rim Worlds 'Mechs, her performance
+and subsequent successful quests led her to command of the
+Crimson Seeker Star.
+
+                                                                          5
+
+
+
+
+               Crimson Seeker Star
+
+Personnel Roster                                                 Republic Era (3090)
+
+Clan Invasion Era                                                CRIMSON SEEKER STAR (3090)
+                                                                      Star Captain Fiona Henriquez, Elite, Summoner D
+CRIMSON SEEKER STAR                                                   MechWarrior Robert Scott, Veteran, Phantom C
+     saKhan Ren Posavatz, Elite, Gargoyle D                           Point Commander Edmund Baba, Elite, Elemental (Laser)
+     MechWarrior Kyle Dinour, Elite, Stooping Hawk C                  Warrior Anne, Elite, Elemental (Laser)
+     MechWarrior Lynne Wagner, Veteran, Cauldron-Born B               Warrior Rodrigo Elam, Veteran, Elemental (Laser)
+     MechWarrior Edwin Kirov, Veteran, Warhawk C                      Warrior Tung Linghui, Veteran, Elemental (Laser)
+     MechWarrior Caroline Arbuthnot, Veteran, Timber Wolf A           Warrior Grigor, Veteran, Elemental (Laser)
+                                                                      Point Commander Elizabeth Ben-Shimon, Elite, Minotaur Z
+                                                                      Warrior Jose Suvorov, Veteran, Triton
+                                                                      Warrior Duncan, Elite, Triton 3
+                                                                      Warrior Raj, Elite, Roc
+                                                                      Warrior Nicole, Veteran, Satyr
+                                                                      Point Commander Tyla Myers, Elite, Mithras Light Tank (ERLL)
+                                                                      Warrior Armando, Veteran, Svantovit Infantry Fighting Vehicle
+
+               HAH                                                         MH P
+               H MA MH
+                                                                                                            MVO
+                   MM
+                                                                           MH P
+
+                                                                                                          MVO
+
+Land-Air-Mech  Light Aerospace Medium Aerospace Heavy Aerospace  Infantry  Motorized  Jump Infantry Airborne/Paratroops
+                                                                            Infantry
+                                                   7
+
+
+Crimson Seeker Star
+
+The Blade of a Khan                                                                               "I, Ren Posavatz, saKhan of Clan
+                                                                                               Goliath Scorpion, have come for the
+GAME SETUP                                                                                     ceremonial dagger located in your
+                                                                                               headquarters. This dagger, forged for
+  Recommended minimum size is 3 by 3 map sheets. The Attacker chooses the mapsheets; the       the Rim Worlds Republic, was carried
+Defender chooses how they are arranged. The Defender chooses a home edge, and the Attacker's   by the forces of the Usurper throughout
+home edge is the opposite edge. Both forces deploy within 5 hexes of their home edge.          his reign of terror. It was taken by the
+                                                                                               liberators serving under the Great
+Attacker                                                                                       Father, and carried on the Great
+  Recommended Forces: Goliath Scorpion Crimson Seeker Star                                     Exodus. It belongs in the Temple of the
+  saKhan Ren Posavatz, Elite, Gargoyle D                                                       Nine Muses, where it can be studied
+  MechWarrior Kyle Dinour, Elite, Stooping Hawk C                                              and learned from, not hidden in some
+  MechWarrior Lynne Wagner, Veteran, Cauldron-Born B                                           command shack. My Crimson Seeker
+  MechWarrior Edwin Kirov, Veteran, Warhawk C                                                  Star declares a Trial of Possession for
+  MechWarrior Caroline Arbuthnot, Veteran, Timber Wolf A                                       this dagger. With what forces will you
+                                                                                               defend?
+Defender
+  Recommended Forces: Smoke Jaguar Alpha Command Star                                              --saKhan Ren Posavatz, Clan
+  SStar Captain Kelly Showers, Elite, Shadow Cat Prime                                         Goliath Scorpion
+  MechWarrior Silvija, Elite, Mad Dog Prime
+  MechWarrior Pradeep, Elite, Cauldron-Born Prime                                                 "You freebirth scum! That dagger
+  MechWarrior Eser, Elite, Warhawk Prime                                                       belonged to Franklin Osis, surat! It
+  MechWarrior Arthur, Elite, Dire Wolf Prime                                                   belongs to Clan Smoke Jaguar, and I
+                                                                                               will die before letting you touch it!"
+WARCHEST
+                                                                                                  --Star Colonel Greggor Osis, Clan
+  Track Cost: 300                                                                              Smoke Jaguar
+
+Optional Bonuses                                                                               SITUATION
+  +200 Below the Cutdown: The player removes one unit from the Recommended Forces.
+  -100 Last Bid: Add one more unit to the force, skill level Veteran, chosen from appropriate  Canis Hills
+                                                                                               Huntress
+RAT.                                                                                           15 September 3049
+
+OBJECTIVES                                                                                        With Clan Smoke Jaguar's best
+                                                                                               warriors in the Inner Sphere, lesser
+  Trial of Possession: Victory! Cripple or destroy more of the enemy forces than you lose.     warriors of the Clan's second-line
+[500]                                                                                          and garrison forces were left behind
+                                                                                               to guard their territory. SaKhan
+  Take Bondsmen. Each enemy unit crippled or whose pilot is unconscious. [100 per unit]        Ren Posavatz took advantage of
+  Dishonorable Surat!: Do not violate zellbrigen. [-200]                                       the opportunity this presented by
+                                                                                               leading his Crimson Seeker Star
+SPECIAL RULES                                                                                  against the weaker forces in an
+                                                                                               attempt to win possession of a
+Forced Withdrawal                                                                              ceremonial dagger. Many Seekers in
+  Neither side is fighting under Forced Withdrawal rules for this track.                       years past had attempted to claim
+                                                                                               this dagger, but since the Smoke
+Clan Honor                                                                                     Jaguars' founder used it to slaughter
+  Both sides begin the battle under zellbrigen at Honor Level 3 (see pp. 274-275, TW).         the smoke jaguar that killed his
+                                                                                               brother, the Jaguar warriors always
+AFTERMATH                                                                                      defended it as if their life depended
+                                                                                               on it.
+  The brutal fighting almost cost Clan Goliath Scorpion its most notable saKhan when a large
+laser breached the armor of his Gargoyle's head, but in the end the Crimson Seeker Star was
+victorious. Star Captain Kelly Showers, the lone Jaguar warrior alive and conscious, vowed
+to reclaim the dagger of her Clan's founder, but events never allowed her the opportunity.
+
+8
+
+
+Crimson Seeker Star
+
+Hell's Armory                                                                                      I have seen the reports about this
+                                                                                                Word of Blake. Violent thugs claiming
+GAME SETUP                                                                                      the heritage of the glorious Star
+                                                                                                League. Somehow they must have
+   Minimum play area is 2 mapsheets by 2 mapsheets, recommended is 3 by 3. Recommended          found out about this cache of weapons
+terrain choose randomly from the Badlands table (see p. 263, TW).                               of mass destruction. They must want
+                                                                                                to use them to establish their twisted
+   The Defender chooses one edge as their home edge. All Defender units may be placed anywhere  version of the Star League. I cannot
+on any mapsheet along the Defender's home edge. On their first turn, the Attacker moves onto    allow them to take these weapons. I
+the map edge opposite the Defender.                                                             will NOT allow them to unleash the
+                                                                                                horror these weapons are capable of.
+Attacker
+   Recommended Forces: Word of Blake Crisis Combat Level II-Alpha                                  --Personal log, Star Colonel Jean-
+   Adept Epsilon-IV Sofia Danchev, Regular, OTL-5M Ostsol                                       Girard LeClair
+   Adept Epsilon-VII �d�n Franji, Veteran, BCN-3R Buccaneer
+   Adept Epsilon-VI Daniel Ronzon, Veteran, RJN101-A Raijin                                     SITUATION
+   Adept Epsilon-IV Bertram Morin, Veteran, SNT-04 Sentry
+   Adept Epsilon-III Alma Vela, Regular, HER-4S Hermes                                          Volcanic Mountain Wastes
+   Adept Epsilon-III Yasin Palomo, Regular, NXS1-A Nexus                                        Heidelburg Moon, Former Rim
+                                                                                                Worlds Republic
+Defender                                                                                        19 April 3059
+   Recommended Forces: Clan Goliath Scorpion Seekers
+   Star Colonel Jean-Girard LeClair's, Elite, Timber Wolf A                                        Seeker Star Colonel Jean-Girard
+   Yeoman Francis, Elite, Phantom C                                                             LeClair and his charges have
+   Yeoman Amandine, Elite, Rifleman IIC                                                         discovered a long-forgotten Rim
+                                                                                                Worlds Republic depot. Hidden under
+WARCHEST                                                                                        what was thought to be a dormant
+                                                                                                volcano is a massive base filled with
+   Track Cost: 300                                                                              'Mechs, supplies, chemical weapons,
+                                                                                                and tactical nukes. While surveying
+Optional Bonuses                                                                                the base with the help of his
+   +300 Air Support: The opposing side may call one attack from their DropShip (Union for the   charges, a Word of Blake JumpShip
+                                                                                                arrived in system. After destroying
+Word of Blake, Broadsword for the Seekers).                                                     the unprotected Goliath Scorpion
+   +400 Rough Ground: All Rubble, Rough, and Level 2+ hexes are considered to be Rough (Ultra)  JumpShip, the Word of Blake
+                                                                                                DropShip headed for the Heidelburg
+hexes (see p. 39, TO).                                                                          moon with a Level II of 'Mechs to find
+                                                                                                out what the Scorpions are doing so
+OBJECTIVES                                                                                      far from Clan space...
+
+   Secure/Defend the Weapons Cache. Cripple or destroy all of the enemy forces. [300]
+   No Survivors. Destroy every enemy unit via center torso destruction or pilot death. [300]
+
+SPECIAL RULES
+
+Treacherous Footing
+   Treat all non-Clear hexes as Rubble hexes.
+
+Forced Withdrawal
+   The Word of Blake forces are operating under Forced Withdrawal rules (see p. 258 TW). Star Colonel LeClair's forces will not fall back.
+
+AFTERMATH
+
+   A charred pile of metal signaled where Yeoman Francis died when the Blakist in the crippled Hermes charged into the damaged Phantom. The
+collision and resulting fusion-engine explosion destroyed both 'Mechs, leaving Star Colonel LeClair as the only survivor of the ground battle. In
+the sky above, the Seekers' Broadsword shot down the Blakist Union but suffered severe damage. Without proper repair facilities in Clan space
+and no JumpShip left to return to, the Broadsword only had a single flight left in her. Star Colonel LeClair loaded it up with some of the nuclear
+warheads from the weapons cache. The crew of the Broadsword flew to the Word of Blake JumpShip and detonated the warheads, destroying
+both ships.
+
+   Star Colonel LeClair was left alone on the moon where he kept vigil to prevent the Rim Worlds' weapons of mass destruction from being found
+and used.
+
+9
+
+
+
+
+                            Crimson Seeker Star
+
+                            TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                              Tactical Specialist--Attacker, Tactical Specialist--Scenario: Reconnaissance (3049); Off Map Movement(3090)
+
+Formation                                   STRATEGIC BATTLEFORCE FORMATION
+
+Crimson Seeker Star (3049)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                       BM  3  5   1   5   2      3  5        2  321 OMNI5, PRB, TAG
+
+Crimson Seeker Star (3049)  Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Formation                   BM  3  5   1   5   2      21 10 10 7  2  321 OMNI5, PRB, TAG
+
+Crimson Seeker Star (3090)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                       MX  2  3h  1   7h  1 (3)  5  5        2  350 OMNI2, LPRB, IF1
+
+Crimson Seeker Star (3090)  Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Combat Team                 MX  2  3h  1   7h  1 (3) 12 7 6 2 2      350 OMNI2, LPRB, IF1
+
+Crimson Seeker Star (3049)             ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+Crimson Seeker Star (3090)
+                            Type Size Move T. Move TMM Arm S M L Skill PV Combat Team Specials
+
+                            BM  3  5   5   3   7332 2             107 OMNI5, PRB, TAG
+
+                            MX  2  3h  7h  2 (4) 4 2 2 1 2        117 OMNI2, LPRB, IF1
+
+                                               11
+
+
+              crimson seeker star
+           clan invasion era (3049)
+
+Special Command Abilities: Tactical Specialist--Attacker, Tactical Specialist--Scenario: Reconnaissance (CO, p. 87; ASC, p. 48)
+Formation: Assault Star (CO, p. 63; ASC, p. 151)
+Ren Posavatz (Gargoyle D) Special Pilot Abilities: Sniper (CO, p. 80; ASC, p. 56).
+BV: 13,321 (Not adjusted for Skill Ratings)
+PV: 321 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crimson Seeker Star.
+Formation Bonus Abilities apply to this star only.
+
+
+              crimson seeker star
+               republic era (3090)
+
+Special Command Abilities: Off Map Movement (CO, p. 85; ASC, p. 45)
+Formation: Command Star (CO, p. 63; ASC, p. 153)
+Tyla Myers (Mithras Light Tank ERLL) Special Pilot Abilities: Eagle's Eyes (CO, p. 74; ASC, p. 52)
+BV: 8,667 (Not adjusted for Skill Ratings)
+PV: 350 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Crimson Seeker Star.
+Formation Bonus Abilities apply to this star only.

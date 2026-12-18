@@ -1,0 +1,2746 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2005.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_05_pdf_20261218.pdf
+TITLE: Terra Post 05.pdf
+
+Ausgabe 5
+                                                                                    Verkaufspreis DM 5,00
+
+TerraPost
+                                          Vereinszeitung der MechForce Germany
+
+Ausgabe 5  Interna 1
+
+
+                               Vorwort
+
+   Und wieder ist eine Terra Post fertig. Wie ihr hoffentlich seht, hat sich beim Layout so einiges getan. Ich
+dachte, es wurde einfach mal Zeit f�r ein paar kleinere �nderungen. Daraus ergibt sich auch eine weitere
+Frage an alle Mitglieder: Es w�rde mir die Arbeit an der TP wesentlich erleichtern, wenn die bisherigen
+Kapiteleinteilungen abgeschafft werden w�rden. Es gibt einfach immer Artikel, die nicht eindeutig
+zuzuordnen sind oder Kategorien, die beim besten Willen einfach nicht in jeder Ausgabe vorhanden sind.
+Au�erdem kenne ich pers�nlich kein Mitglied, das die Terra Post nach Kapiteln getrennt abheftet. Soll
+hei�en: Wenn bis zur n�chsten Ausgabe kein eindeutiger Widerspruch der Mehrheit der MFG - Mitglieder
+bei mir ankommt, werde ich die Kapiteleinteilung in der bisherigen Form aufgeben. Abstimmen k�nnt ihr
+entweder per Postkarte an die Redaktionsadresse (Kapitel Ja / Kapitel nein gen�gt) oder �ber das Formular
+auf der MFG - Homepage. So, genug organisatorisches...
+
+   In dieser Ausgabe gibt es nun endlich die Details zum neuen Akademiesystem der MechForce, das das
+alte Positionstest - System ersetzen wird. Ich hoffe, da� durch diese neue M�glichkeit noch mehr Spielspa�
+aufkommt und die Kommunikation unter den Mitgliedern noch etwas mehr in Gang kommt.
+
+   Ansonsten findet ihr in dieser Ausgabe ein kleines B�cher - Special, das, so denke ich, sowohl f�r die
+BattleTech - Einsteiger als auch f�r die alten Hasen interessant sein k�nnte: Eine chronologische Auflistung
+aller bisher erschienenen B�cher plus Inhaltsangaben und Hauptpersonen. So gelingt es vielleicht dem einen
+oder anderen, der noch nicht alle Romane sein eigen nennt (und vielleicht auch garnicht alles lesen will), die
+B�cher mit den f�r ihn interessanten Informationen zu finden und einige Wissensl�cken zu schlie�en.
+Au�erdem wird den Einsteiger so eine Orientierung in der scheinbar unendlichen B�cherflut des BattleTech
+- Universums m�glich: Welche B�cher mu� ich lesen, um einigerma�en einen �berblick zu bekommen?
+
+   Als historischen R�ckblick gibt es diesmal etwas zum Krieg von '39 zwischen dem Vereinigten
+Commonwealth und dem Draconis Kombinat.
+
+   Rein spieltechnisch kann man noch vermelden, da� es jetzt in der MechForce offiziell m�glich ist, sich
+mit den Chaptern des Sternenbundes, eines anderen BattleTech - Vereins, zu messen. Die Gefechte werden
+in beiden Vereinen in die Wertung genommen. Die ausf�hrliche Chapterliste habe ich nicht abgedruckt, da es
+dann zus�tzlich zu den MFG - Chaptern doch vielleicht etwas viele Daten werden. Informationen bekommt
+ihr entweder �ber die Homepage des Sternenbundes unter www.sternenbund.de oder auch durch Marco
+Sommermann, unseren Mitgliedsbetreuer. Fragt einfach mal nach.
+
+   So, nun w�nsche ich noch viel Spa� beim Durchst�bern dieser Ausgabe und weiterhin viel Gl�ck beim
+W�rfeln.
+
+   Christian Waidner
+   (Chefredakteur)
+
+                        Die aktuellsten News findet ihr unter  Ausgabe 5
+                                    www.mechforce.de
+
+2 Interna
+
+
+                              Inhaltsverzeichnis
+
+Interna                                          Timewarp
+
+Vorwort                       2                  S�ldnervertrag              1
+
+Impressum                     3                  Das letzte Gefecht          2
+
+Mitgliedsantrag               4                  Der Krieg von 3039          4
+
+                                                 B�chertimeline              7
+
+News & Reviews                                   Chronologische B�cherliste  9
+
+Review: Field Manual ComStar  1                  Kein guter Tag              14
+
+Review: MechWarrior 3 RPG     2
+
+Review Hardware Handbuch 3060 4                  MechBattle
+
+Decipher kauft FASA ?         5                  Chapterfightips             1
+
+BattleTech News Ticker        6                  Warrior Cup Informationen   3
+
+                                                 Hamburg Husaren vs. Davion  6
+
+HPG                                              Contermine                  9
+
+Vereinsadressen               1
+
+Adressen der Akademien        2                  Record Sheets
+
+Spielcenter der MechForce     3                  Raptor                      1
+
+Chapterliste                  3                  Mosquito                    2
+
+                                                 Wolverine                   3
+
+Regeln
+
+Akademieprogramm              1
+
+                                        Impressum
+
+Verleger:                                        Alle Artikel au�er den hier aufgef�hrten wurden
+MechForce Germany e.V.                           von Christian Waidner verfa�t bzw. �bersetzt. Im
+                                                 einzelnen sind dies:
+Adresse der Redaktion (Chefredakteur):           Kein guter Tag - Andre F�ssel
+Christian Waidner                                Hamburg Husaren vs. Davion Heavy Guards -
+Kastanienstr. 10                                 Markus Kerlin
+65795 Hattersheim                                Das letzte Gefecht - Alois Berzl
+Tel.: 06190/4452                                 B�cherliste, B�chertimeline - Susanne
+email: cwaidner@mechforce.de                     Neubecker
+                                                 Warrior Cup - Marco Sommermann
+Layout:
+Susanne Neubecker                                Redaktionsschlu� dieser Ausgabe: 31.10.99
+                                                 Redaktionsschlu� der n�chsten Ausgabe: 20.12.99
+Vervielf�ltigung:
+Marco Sommermann                                 � MechForce Germany 1999
+
+Die Zeitschrift Terra Post dient dem MechForce
+Germany e.V. als Informationsorgan. Sie wird an
+die ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag gedeckt.
+Nichtmitglieder k�nnen die Ausgaben der
+Vereinszeitschrift k�uflich erwerben. Der
+St�ckpreis dieser Ausgabe betr�gt 5 DM.
+
+Ausgabe 5                                                                    Interna 3
+
+
+                        Mitgliedsantrag
+
+Ja, ich m�chte offizieller Mechkrieger werden...               F�r deinen Beitrag erh�ltst du
+                                                                einen Mitgliedsausweis
+Als offizieller Mechkrieger bekommst du auf drei Zeitschienen   ein Hauszertifikat
+jeweils einen pers�nlichen Mech per Zufall zugeteilt. Mit       den MechForce Ordner
+deinen drei Mechs kannst du Chapterfights, Rankingk�mpfe        viertelj�hrlich die Vereinszeitschrift
+oder �hnliches austragen. Besch�digte Mechs werden repariert    Regelerl�uterungen
+und zerst�rte Mechs werden wieder ersetzt. Neu eingef�hrt ist   Spielhilfen und News
+der Wunschmech, den man je nach Verf�gbarkeit zugeteilt         die M�glichkeit an Bloodname-
+bekommt.
+                                                                  Turnieren mitzuspielen
+                                                                verbilligten Eintritt auf MFG-Cons
+                                                                10% Preisnachla� auf nicht
+
+                                                                  preisgebundene BT-Artikel
+
+Ja, ich will Mitglied in der MechForce Germany werden.
+
+Vorname:                Name:
+
+Stra�e:                 PLZ, Ort:
+
+Telefon:                email:
+
+Unterschrift:
+
+(Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten):
+
+Zeitschiene 3028        Zeitschiene 3058                       Zeitschiene Clan   MechForce Germany e.V. - Rellinghauser Str. 104 - 45128 Essen
+ Davion                  Davion                                 Wolf                 Deutsche Bank Duisburg - Kto.: 4957676 - BLZ.: 35070030
+ Kurita                  Kurita                                 Jade Falcon
+ Steiner                 Steiner                                Ghost Bear
+ Marik                   Marik                                  Smoke Jaguar
+ Liao                    Liao                                   Steel Viper
+ St. Yves Compact        St. Yves Compact                       Diamond Shark
+ ComStar                 Rasalhague                             Nova Cats
+ Wolf's Dragoons         ComStar                                Snow Raven
+ Kell Hounds             Word Of Blake                          Fire Mandrill
+ Gray Death Legion       Wolf's Dragoons                        Goliath Scorpion
+ andere S�ldnereinheit   Kell Hounds                            Hell Horses
+ Banditen                Gray Death Legion                      Coyote
+ Peripherie              andere S�ldnereinheit                  Cloud Cobra
+                         Peripherie                             Star Adder
+                                                                Ice Hellion
+                                                                Blood Spirit
+                                                                Burrock
+
+ Mein Wunschmech ist:    Hauptzeitschiene:
+_____________________   ________________
+
+          Den Jahresmitgliedsbeitrag in H�he von 48,- DM zzgl. einer
+
+          einmaligen Aufnahmegeb�hr von 12,- DM bezahle ich
+           bar
+           per Scheck
+           per �berweisung
+           per Einzugserm�chtigung
+
+               BLZ, Bank:
+
+               Kontonummer:
+
+4 Interna                                                                         Ausgabe 5
+
+
+           Review: Field Manual ComStar
+
+   Von vielen lange erwartet, gibt es nun endlich     sinnvoll erweist sich hier eine Tabelle, die die
+das Field Manual: ComStar. Pr�sentiert wird es
+diesmal als Report des neuen Pr�zentor Martial        unterschiedlichen R�nge der Nachfolgestaaten
+Victor Steiner-Davion an den Ersten Lord des
+Sternenbundes Theodore Kurita. Victor beschreibt      auflistet und vergleicht), danach kommen
+in diesem Report den augenblicklichen Stand der
+Armeen des Sternenbundes und von Word of Blake.       ausgew�hlte wichtige Einheiten zum Zuge. Den
+Da die Kopie des Textes auch diverse Word of Blake
+HPG-Stationen passiert hat, sind in den Text immer    Anfang machen hierbei die Eridani Light Horse, ein
+wieder kurze Kommentare Blakes eingef�gt
+worden, die den "Heiden"                              S�ldnerregiment mit einer langen Bindung zu den
+als Mahnung dienen sollen.
+                                                      Traditionen des Sternenbundes. Wer die Einheit im
+   Die ersten 60 Seiten
+konzentrieren sich zuerst auf                         Field Manual: Mercenaries vermi�t hat, kann hier
+ComStar und danach auf
+Wo r d o f B l a k e . D i e                          die fehlenden Informationen nachlesen.
+Gemeinsamkeiten und
+Unterschiede beider                                   Als n�chstes wird die Royal Black Watch, die
+Organisationen werden
+vorgestellt und ausf�hrlich                           Leibwache des Ersten Lords
+inklusive der �blichen
+Regiments�bersicht                                    des Sternenbundes unter die
+pr�sentiert. Interessant finde
+ich vor allem die Seiten �ber                         Lupe genommen und ihre
+Word of Blake, da man
+bisher au�er den �blichen                             Hintergr�nde                            und
+Ger�chten wie Hardcore-
+ComStar oder Fanatiker                                Motivation beschrieben.
+eigentlich kaum etwas �ber
+den genauen Aufbau wu�te.                             Die letzte beschriebene
+F�r ComStar wie WoB
+werden auch die diversen                              Einheit ist Clan Nova Cat.
+Akademien kurz beleuchtet,
+wie z.B die Sandhurst Royal Academy oder das          Auf gut 20 Seiten wird ein
+neue Focht War College auf Tukayyid.
+                                                      detailiertes Bild des Clans
+   Nach gut einem Drittel ist Ende mit ComStar. Es
+folgt die Freie Republik Rasalhaag, der 15 Seiten     gezeichnet, der von den
+gewidmet sind. Eigentlich eine gute Entscheidung,
+die Daten hier unterzubringen, steht sie doch         anderen Clans ge�chtet
+sowieso fast schon als ComStars Protektorat dar. Ein
+eigenes Manual lohnt sich halt nicht. Die             wird, da er dem Sternenbund
+Informationen sind trotz der K�rze recht brauchbar,
+vor allem, da es bisher auch recht wenig an           kampflos beigetreten ist. Im
+Hintergrundmaterial �ber das nordische Volk gab.
+                                                      gleichen Stil wie in den
+   Als letztes in Sachen Hintergrund kommt nun die
+neue Armee des Sternenbundes dran. Zuerst wird        beiden Clan Field Manuals
+die milit�rische Organisation beschrieben (als sehr
+                                                      erf�hrt man vieles �ber die
+
+                                                      Hintergr�nde des Beitritts.
+
+                                                      Auch der n�chste Konflikt
+
+                                                      bahnt sich schon an:
+
+                                                      Theodore Kurita hat dem
+
+                                                      Clan eine eigene Pr�fektur
+
+                                                      in seinem Reich gegeben;
+
+                                                      nun sehen ihn viele
+
+                                                      Draconier als Verr�ter am eigenen Volk, und
+
+                                                      beginnen offen gegen eine "Okkupation" ihrer
+
+                                                      Welten durch Clanner zu rebellieren. Ich bin ja mal
+
+                                                      gespannt, wie viele Romane wir noch abwarten
+
+                                                      m�ssen, bis es wieder losgeht...
+
+                                                      Der Rest des Field Manuals jedenfalls ist mit
+
+                                                      dem �blichen Inhalt gef�llt: W�rfeltabellen f�r die
+
+                                                      verschiedenen Fraktionen sowie Sonderregeln f�r
+
+                                                      die einzelnen Regimenter. Regeln f�r den Selbstbau
+
+                                                      von Szenarien gibt es diesmal nicht, daf�r ein
+
+                                                      bi�chen neues Equipment:
+
+                                                      Purifier Battle Armor von Word of Blake - Eine
+
+                                                      recht nette Erfindung, die urspr�nglich von ComStar
+
+                                                      begonnen wurde doch nun von WoB eingesetzt wird.
+
+Ausgabe 5                                                                       News & Reviews 1
+
+
+Eine Kampfr�stung, deren Oberfl�che sich in einer      gegnerischen Mechs mit TAG kleben bleiben.
+Art Cham�leon-Effekt der Umgebung anpa�t. Je              Um die neuen Systeme auch einsetzen zu
+langsamer sich das Teil bewegt, desto schwerer ist
+es zu treffen.                                         k�nnen, gibt es am Ende des Buches noch einige
+                                                       Varianten bekannter ComStar-Maschinen.
+   Improved C3 - ComStar setzt ein neues C3-
+System ein, bei dem alle sechs Maschinen eines            Im gro�en und ganzen halte ich das Field Manual
+Level II miteinander verbunden sind. Es gibt keine     f�r einen lohnenden Kauf. Alleine die
+Master/Slave-Unterscheidung mehr.                      Hintergrundinformationen �ber WoB und die
+                                                       diversen Sternenbundeinheiten sind doch neu und
+   Improved Narc - Ebenfalls eine Erfindung            nicht die x-te Wiederholung wie in anderen
+ComStars. Die Reichweite steigt, au�erdem gibt's       Sourcebooks. Wer die �blichen Einheiten-
+einige nette neue Munitionsarten, wie z.B. Homing      Aufstellungen verwendet, kann sowieso nichts
+Narcs, die zus�tzlich zum Bonus auf die Anzahl         verkehrt machen.
+Raketen, noch eine VerringeECM-Pods, wenn sie an
+
+Review: MechWarrior 3 - The RPG
+
+   Zeitlich mit dem Computerspiel abgestimmt,          weiter im Guten oder Schlechten beeinflussen
+erschien jetzt auch die dritte Auflage des             k�nnen. Beispielsweise k�nnte man als Kind in der
+Rollenspiels im BattleTech - Universum. Komplett       Peripherie geboren worden sein und die Eltern auf
+neu bearbeitet, teilweise mit kr�ftigen �nderungen     einem abgelegenen Planeten gelebt haben. Sp�ter
+am Regelsystem will FASA jetzt auch im                 arbeitete man auf einer Farm und trat dann der
+Rollenspielmarkt mit BattleTech fester Fu� fassen.     Armee bei. Dem Milit�r diente man im Medic
+Die bisherigen Versuche, ein Rollenspiel in der        Corps, verplichtete sich dreimal erneut und machte
+Inneren Sph�re anzusiedeln, scheiterten mehr oder
+weniger. Doch mit der dritten Auflage soll nun alles
+anders werden.
+
+   Das knapp 220 Seiten starke Werk beginnt, wie
+man es schon von anderen FASA-Spielen gewohnt
+ist, mit einer Kurzgeschichte, die dem Spieler das
+Geschehen im Spiel n�herbringen soll. Dann geht's
+los mit den Konzepten des Spiels und der
+Charaktererstellung. Letztere stellt sich als ein Mix
+aus Shadowrun und GURPS dar. Zuerst sucht man
+sich die Geburtsst�tte des Charakters aus (z.B.
+Draconis Kombinat oder Freigeborener Clan Wolf
+Krieger), die die Grundvoraussetzungen wie
+Sprache oder erlernte F�higkeiten beeinflu�t. Der
+weitere Werdegang des zuk�nftigen Charakters wird
+durch den sogenannten Lebensweg bestimmt. F�r
+fr�he und sp�te Kindheit, Erziehung und "Real
+Life" w�hlt man sich nun passende Umgebungen
+aus. In jedem dieser Abschnitte, die man teilweise
+auch mehrmals durchlaufen kann, bilden sich
+Fertigkeiten, Eigenschaften und Macken des
+Charakters aus. Weiterhin gibt es f�r jeden Teil eine
+Tabelle mit Zufallsereignissen, die das Leben noch
+
+2 News & Reviews                                       Ausgabe 5
+
+
+zwischendurch einen ausgedehnten Urlaub in der IS.        Meiner Ansicht nach ist das neueste FASA-Werk
+Diese grob ausgew�rfelte Geschichte mu� man nun        in Sachen Rollenspiel ein diesmal sehr gelungener
+nat�rlich noch zu einer richtigen                      Ansatz, um ein Rollenspiel mit Thema BattleTech zu
+Hintergrundgeschichte ausarbeiten, sie kann            etablieren. Die Charaktererschaffung ist leicht
+allerdings besonders f�r Anf�nger sehr gut als         genug, um auch als Anf�nger schon Charaktere mit
+Orientierung dienen. Dieser Lebensweg stattet einen    sehr gro�er Storytiefe zu erstellen und bietet
+Charakter wie gesagt mit einigen grundlegenden         andererseits auch reichlich M�glichkeiten f�r
+F�higkeiten aus, die �brigen Punkte k�nnen dann        erfahrenere Spieler, um aus den Zw�ngen des
+danach frei verteilt werden. Garnieren kann man        Lebensweges auszubrechen. Endlich wird auch
+seinen Charakter nun noch mit den aus den Vor- und     mehr Wert auf das Leben au�erhalb eines
+Nachteilen, die schon aus Steve Jacksons GURPS         BattleMechs gelegt, was einer der gro�en
+bekannt sind.                                          Kritikpunkte an �lteren Ausgaben von MechWarrior
+                                                       war.
+   Im Regelwerk folgen dann nat�rlich die �blichen
+regeltechnischen Feinheiten sowie ein im Gegensatz        Das Regelsystem sieht sehr durchdacht und
+zu �lteren Ausgaben sehr ausf�hrlicher und             einfach aus, wobei wie bei BattleTech selbst mehr
+brauchbarer Abschnitt mit Ausr�stung aller Art. Um     Wert auf schnelle Spielbarkeit als auf Realismus
+auch Einsteigern aus dem Computerspiel oder ganz       gelegt wird. Das Kapitel �ber Kampf ist, wie nicht
+im allgemeinen nicht-BattleTech-Spielern die           anders zu erwarten, etwas l�nger ausgefallen.
+M�glichkeit zu bieten, das Buch zu nutzen, folgt       Allerdings sind auch hierbei ein Gro�teil der Regeln
+von Seite 160 an eine kurze, aber sehr gut             optional und somit nicht unbedingt notwendig zum
+geschriebene Geschichte der Inneren Sph�re und der     Spiel.
+Clans. Es gibt Abschnitte �ber Kultur und
+Regierungen, Beschreibungen einzelner Planeten            Alles zusammengenommen gef�llt mir
+und St�dte sowie den technischen Stand 3062.           pers�nlich MechWarrior 3 sehr gut. Geeignet ist das
+                                                       System sowohl f�r Anf�nger als auch f�r
+   Zuletzt findet sich noch ein kleiner Abschnitt mit  Fortgeschrittene, egal ob Neuling in BattleTech oder
+dem Titel "Wie mastere ich ein Rollenspiel", der       schon seit 10 Jahren dabei. Ich freue mich auf jeden
+ebenfalls knapp gehalten, aber gut gemacht ist.        Fall auf die dazu angek�ndigten Erweiterungen wie
+Aufgelockert wird das Teil mit gr��tenteils sehr gut   das Solaris-Set (das �brigens auch die kompletten
+gezeichneten schwarz-wei�-Bildern sowie einigen        Duellregeln f�r Mechs enthalten soll). Der Preis von
+Farbtafeln (Trotzdem trauere ich noch hin und          25$ ist auch nicht unbedingt �berteuert, die neueste
+wieder meinem Lieblingszeichner Jeff Laubenstein       Shadowrun-Auflage kostet z.B. auch rund 65 DM.
+hinterher).
+
+Ausgabe 5                                              News & Reviews 3
+
+
+Review: Hardware Handbuch 3060
+
+   Endlich schafft auch Deutschland den Zeitsprung   lustig gestaltet, weil sie keiner mag, oder mag sie
+ins Jahr 3060. Seit kurzem ist die �bersetzung des   keiner, weil sie so abartig aussehen?
+Technical Readout 3060 in den L�den erh�ltlich.
+Das Werk beginnt, wie �blich, mit einem kurzen          Nun ja, ab Seite 72 geht's dann mit den Mechs
+Vorwort, das die Lage in der Inneren Sph�re zum      weiter. Die innere Sph�re legt hier einen gewaltigen
+Zeitpunkt des Erscheinens beschreibt. Nach diesen    Technologieaussto� vor. Alle H�user mit
+zwei Seiten geht es dann los mit den aktuellen       Ausnahmen von Davion warten mit OmniMechs
+konventionellen Fahrzeugen der Inneren Sph�re.       auf, die meisten der Designs sehen sogar zus�tzlich
+Beschrieben wird wieder die ganze Palette von        zu ihrer Effektivit�t noch ansprechend aus. Hier geht
+Kampfpanzern �ber Hubschrauber bis hin zu            ein klares Lob an die FASA-Designer.
+einfachen Transportern, jeweils komplett mit
+Historie und Varianten. Auffallend ist die starke       Bei den folgenden ClanOmnis zeichnet sich f�r
+Aufr�stung der Peripheriestaaten mit Conventionals,  mich ein gemischtes Bild ab. Einerseits gibt es die
+so z.B. die schwere LSR-Selbstfahrlafette (4 x LSR   mit viel Liebe zum Detail entworfenen und
+20!) oder der Luftkissenpanzer Gladius der Marian    konstruierten Totem-Mechs wie den Mandrill f�r
+Hegemony. Insgesamt 13 Fahrzeuge finden sich hier.   den gleichnamigen Clan, andererseits gibt es Mechs
+                                                     wie den Matador, den jedes Kleinkind aus seinen
+   Erstmals werden dann die Fahrzeuge der Clans      Baukl�tzchen zusammengebaut haben k�nnte. Auch
+beschrieben. Besondere Ausstattungsmerkmale          werden f�r meinen Geschmack wieder zu viele
+finden sich eigentlich nicht, wenn man von den       recyclete Mechs der Inneren Sph�re pr�sentiert.
+Clanwaffen mal absieht. Als einziges Omni-Vehikel    UrbanMech IIC, neuer Wyvern, neuer Orion, usw.
+wird der Epona, ein Schwebepanzer ,vorgestellt.      Das mu� eigentlich 3060 nicht mehr sein.
+Kein Clan mit Ausnahme der H�llenr�sser scheint
+Energien in die Herstellung solcher Fahrzeuge zu        Am Ende des Bandes findet sich dann endlich die
+stecken. F�r mich wirft sich allerdings bei          neue Wunderwaffe der Clans: der ProtoMech.
+Clanfahrzeugen noch die Frage auf, sind die so       Dieser ist eine Mischung aus Elementar und Mech
+                                                     und wiegt zwischen 2 und 9 Tonnen. Gesteuert wird
+                                                     er von einem Piloten, der in Embryostellung im
+
+4 News & Reviews                                     Ausgabe 5
+
+
+oberen Torsobereich kauert und �ber ein EI-System  nicht so meinen pers�nlichen Geschmack. �ber die
+mit der Maschine kommuniziert. Zuerst eingesetzt   Gestaltung der Clan-Fahrzeuge kann man sich
+wurden die ProtoMechs von Clan Smoke Jaguar bei    streiten, in der amerikanischen Newsgroup
+der vergeblichen Verteidigung von Huntress.        (rec.games.mecha) l�uft im Augenblick ein
+Inzwischen geht man davon aus, da� jeder Clan      Wettbewerb �ber passendere Namen wie Traktor
+Zugang zu dieser Technologie hat.                  oder Schubkarre. Einzig die ProtoMechs kann man
+                                                   sich eigentlich schenken. Die Dinger sind einfach zu
+   Acht dieser Maschinen mit ihrer kurzen          schlecht bewaffnet und gepanzert, um einem Mech
+Einsatzgeschichte befinden sich im HH 3060. �ber   Schaden zu machen und gr��tenteils zu langsam,
+die Konstruktionsregeln hat der Spieler die        um diesen Nachteil auszugleichen. Da stelle ich
+M�glichkeit, weitere Designs zu erschaffen. Durch  doch f�r den gleichen Preis oder BattleValue doch
+die geringe Tonnage der Protos mu�ten die von      lieber einen Trupp Elementare aufs Schlachtfeld.
+BattleMechs bekannten Konstruktionsregeln etwas
+abgewandelt werden. So gibt es nun z.B. auch LSR-     F�r 45 DM erh�lt der Spieler schlicht und
+3 Lafetten und die Munition wird in Kilogramm      einfach ein 207 Seiten starkes Hardware Handbuch.
+eingekauft.                                        Nicht mehr, nicht weniger.
+
+   Im gro�en und ganzen ist FanPro bzw. FASA
+wieder eine Steigerung in Sachen Graphik und
+Aufmachung gelungen. Die letzten beiden
+Exemplare der Gattung Hardware Handbuch trafen
+
+                  FASA von Decipher gekauft?
+
+   Im Internet kursierten diesen Sommer diverse Ger�chte �ber einen geplanten Verkauf von FASA an den
+amerikanischen Hersteller von Trading Card Games, Decipher. Nachdem dann schlie�lich auch auf den
+beiden Firmenseiten im Internet Artikel dazu auftauchten, war die Sache eigentlich f�r viele klar.
+
+   Auch ich habe diese Artikel gelesen und bin wie viele andere Deutsche auch auf eine bestimmte
+Formulierung hereingefallen. Es wurde ein unterschriebener "Letter of intent" erw�hnt und gleich danach
+auf die m�glichen Auswirkungen dieses Kaufs auf die BattleTech - Produktlinie eingegangen. Da nach
+dieser Presseerkl�rung nichts weiter aus Richtung FASA bzw. Decipher zu vernehmen war, wartete ich bis
+zur Spiel 99 in Essen, wo ich mit Jill Lucas pers�nlich sprach. Diese kl�rte mich dann endlich auf:
+
+   FASA ist nicht gekauft worden. Das ganze war einfach ein gro�es Mi�verst�ndnis. Lediglich dieser sog.
+"Letter of intent" wurde unterzeichnet, wobei es sich ausschlie�lich um eine Erkl�rung handelt, da� man
+miteinander in Verhandlungen steht und in dieser Zeit keine Gespr�che mit anderen Firmen f�hrt. Die
+Presseerkl�rung war einfach derma�en ungl�cklich formuliert, so da� der Anschein eines schon
+abgesclossenen Gesch�ftes aufkam. Mir wurde versichert, da� FASA weiterhin eigenst�ndig ist und wohl
+auch auf absehbare Zeit bleiben wird.
+
+Ausgabe 5                                          News & Reviews 5
+
+
+                     BattleTech News Ticker
+FASA
+
+AeroTech 2 - BattleSpace und AeroTech werden mit diesem Werk zusammengefa�t zu einem v�llig neuen
+   Spielerlebnis - Januar 2000
+
+MechWarrior's Guide to Solaris VII - Material f�r das Rollenspiel MechWarrior. Enth�lt au�erdem die
+   kompletten Solaris VII Regeln f�r BattleTech - Dezember 1999
+
+Field Manual: Capellan Confederation - Februar 2000
+Field Manual: Federated Suns - Nein, der Titel ist kein Druckfehler. Auch das Titelbild wird nur vom
+
+   Wappen der Vereinigten Sonnen eingenommen. Wahrscheinlich entwickelt sich der in der "Capellan
+   Solution" angesprochene Konflikt auf Solaris doch etwas weiter - April 2000
+Field Manual: Lyran Alliance - Gleicher Kommentar wie oben. Mal sehen, was wird - Juni 2000
+Dagger Point (Roman) - Der neue Roman von Thomas Gressman. Er spielt wohl fast zeitgleich mit "Killing
+   Fields" - Februar 2000
+Lostech Equipment Guide - Eine komplette Ausr�stungs�bersicht der Inneren Sph�re und der Clans. Als
+   Bonus gibt es Konstruktionsregeln f�r Battle Armor - 2. H�lfte 2000
+
+FanPro
+
+Sternenbrand - Arbeitstitel f�r die �bersetzung von "Shattered Sphere"
+
+Heyne
+
+Schatten der Vernichtung - Januar 2000
+Die Natur des Krieges - Januar 2000
+Die Spitze des Dolches - M�rz 2000
+
+Ral Partha
+
+Blitzkrieg BTZ-3F
+Yeoman YMN-6Y
+Chevalier Light Tank
+Arctic Wolf
+
+Microprose
+
+MechWarrior 3 Pirate's Moon - endlich gibt es die
+   Erweiterung zu MechWarrior 3. Die Grafikengine
+   wurde nochmals verbessert, es gibt einen neuen
+   Turniermodus und nat�rlich neue Missionen. Diesmal
+   geht es, wie der Titel schon sagt, gegen Piraten.
+
+Armorcast
+
+Vulture Omnimech - Armorcast bringt nun nach der Mad
+   Cat auch ein Modell der Vulture heraus. Die Details sind mal wieder �berw�ltigend, der Preis leider auch.
+
+6 News & Reviews  Ausgabe 5
+
+
+                           Anschrift des Vereins
+
+                                 MechForce Germany e.V.
+                                   Rellinghauserstra�e 104
+                                           45128 Essen
+
+                                  email: info@mechforce.de
+                               homepage: www.mechforce.de
+
+           Adressen der Vereinsf�hrung
+
+Vorsitzender der MFG:            Finanzen:
+
+Trach Cuong Loi                  Chear Taing
+Dellstr. 12                      Kammerstr. 206
+47051 Duisburg                   47057 Duisburg
+Tel.: 0203/362811                Tel.: 0203/354126
+email: tcloi@mechforce.de        email: ctaing@mechforce.de
+
+Mitgliederbetreuer:              Projektleiter:
+
+Marco Sommermann                 Michael Beck
+Preisstr. 18                     Maxstr. 1
+45355 Esen                       52070 Aachen
+Handy: 0177/5020689              Tel.: 0241/536459
+email: msommermann@mechforce.de  D2: 0172/2158733
+                                 email: mbeck@mechforce.de
+Chefredakteur:
+
+Christian Waidner
+Kastanienstr. 10
+65795 Hattersheim
+Tel.: 06190/4452
+email: cwaidner@mechforce.de
+
+Ausgabe 5                                                    HPG 1
+
+
+                Adressen der Akademien
+
+Wolfs Dragoner                       S�ldnerakademie
+
+Christian Waidner                    Andreas H�vermann
+Kastanienstr. 10                     Am Pfingstanger 4
+65795 Hattersheim                    37412 Herzberg
+Tel.: 06190/4452                     Tel.: 05521/5169
+email: cwaidner@gmx.net              email: ahoevermann@lh-computertechnik.de
+                                     homepage: http://www.01019freenet.de/stalker
+Haus Steiner
+                                     Clan Ghost Bear
+Michael Rieck
+Hinterfeld 57                        Bj�rn Drewes
+41564 Kaarst                         Steilhooper Str. 101
+Tel.: 02131/64180                    22305 Hamburg
+Fax.: 02131/603106                   Tel.: 040/69794036
+                                     email: drewes@bigfoot.de
+Haus Kurita
+                                     Clan Wolf
+Marco Sommermann
+Preisstr. 18                         Franek Kruber
+45355 Essen                          Berlinerstr. 16
+Tel.: 0177/5020689                   45966 Gladbeck
+email: msommermann@mechforce.de      Tel.: 02043/43971
+
+ComStar                              Johannes Lazar
+                                     Horsterstr. 94
+Marco Fichtner                       45968 Gladbeck
+Weissgasse 14                        Tel.: 02043/30996
+90562 Kalchreuth                     email: madcat_lazar@yahoo.com
+Handy: 0172/8119756
+email: marco.fichtner@fen.baynet.de  Coyote
+
+Gray Death Legion                    Sascha Scherhak
+                                     Ingerweg 1
+Markus Kerlin                        40670 Meerbusch
+Cesar-Klein-Ring 22                  Tel.: 02159/910070 (Firma)
+22309 Hamburg                        Fax.: 02159/910073
+Tel.: 040/6323350                    email: webmaster@scherhak.de
+email: graydeath-legion@kerlin.de
+homepage: www.kerlin.de              Pierre Drynda
+                                     Graf-Bernadotte-Str. 15
+                                     47228 Duisburg
+                                     Tel.: 02065/89475
+                                     email: wolfskrieger@yahoo.de
+
+2 HPG                                                               Ausgabe 5
+
+
+             Spielcenter der MechForce Germany
+
+   Die MechForce Germany arbeitet aktiv an der bundesweiten Einrichtung von sogenannten BattleTech -
+Spielcentern. Diese Orte sollen BattleTech - Spielern (auch Nichtmitgliedern) die M�glichkeit bieten, einmal
+au�erhalb des sonstigen privaten Rahmens BattleTech zu spielen oder einfach nur in aller Ruhe Neuigkeiten
+auszutauschen. Alle hier gelisteten Treffs finden regelm��ig statt, kosten keinen Eintritt o.�. und haben alles
+ben�tigte Spielmaterial vorr�tig. Oft finden auch Turniere statt oder es werden Einf�hrungsrunden
+veranstaltet. Schaut einfach mal vorbei, es lohnt sich bestimmt.
+
+   Das Drachenei
+   L�becker Strasse 127
+   22087 Hamburg
+   Tel: 040 - 227 86 28
+   Termin: jeder letzter Freitag im Monat
+
+   Gemeindezentrum Okriftel
+   Am Kirchplatz 1
+   65795 Hattersheim
+   Termin: jeder 1., 3. und 5. Mittwoch im Monat ab 19 Uhr
+   Kontakt:
+   Christian Waidner
+   Tel.: 06190/4452
+   email: cwaidner@mechforce.de
+
+Weitere Spielkontakte k�nnen euch auch die Akademieleiter oder unser Mitgliedsbetrauer vermitteln. Fragt'
+einfach mal nach. Falls ihr selbst einen regelm��igen BT-Treff veranstaltet und ihn hier gelistet sehen wollt,
+setzt euch einfach mit der Dragoner-Akademie in Kontakt. Gleiches gilt f�r die Gr�ndung von Akademien.
+
+           Chapter der MechForce Germany
+
+            Innere Sph�re 3028  Marik
+
+Davion                          Duncal Guards,
+                                "Enlightened Valor"
+Davion Heavy Guards RKG         Kai Lange
+"St�rke der Davions"            He�lerstr. 105
+Peter Dierking                  45329 Essen
+von Graffen Str. 12             Tel.: 0201/333989
+20537 Hamburg
+Tel.: 040/2205331
+
+Ausgabe 5                                            HPG 3
+
+
+Liao                                 Steiner
+
+2nd Ariana Fusiliers                 32te Lyranische Garde
+Detlef Howe                          "Killing Shadows"
+Quellenstr. 65                       Michael Rieck
+45481 M�lheim                        Hinterfeld 57
+Tel.: 0208/4669761                   41564 Kaarst
+Fax.: 0208/4669761                   Tel.: 02131/64180
+email: detlef.howe@home.ins.de
+                                     15. Lyranische Garde
+Kurita                               Frank J�ger
+                                     Karlsruher Str. 77a
+8th Sword of Light, The Jade Dragon  45478 M�lheim a.d. Ruhr
+1st Batallion, 1st Company           Tel.: 0208/592504
+"Silent Caracals"                    email: frank.jaeger@cityweb.de
+Thomas Neumann
+H�gelstr. 64                         andere S�ldner
+45968 Gladbeck
+Tel.: 02043/73770                    "Hamburg Husaren"
+email: t.neumann@ob.kamp.net         Markus Kerlin
+                                     Cesar-Klein-Ring 22
+2nd Sword of Light,                  22309 Hamburg
+1st Battalion                        Tel.: 040/6323350
+Marco Sommermann                     email: hamburg-husaren@kerlin.de
+Preisstr. 18
+45355 Essen                          "Infernal Warriors"
+Tel.: 0177/5020689                   Eridani Light Horse
+email: msommermann@mechforce.de      Yvonne Breitfeld
+                                     Teichacker 12
+22nd Dieron Regulars                 46562 Voerde
+"Vengeance of Dieron"                Handy: 0177/3510434
+Christian Schmitt                    email: eridani@gmx.de
+Steckengasse 36
+55276 Oppenheim                      Northwind Highlanders
+Tel.: 06133/925918                   Sterling Fusiliers
+                                     1st Batallion, 1st Company
+2nd Sword of Light,                  Marco Fichtner
+2nd Battalion                        Weissgasse 14
+Stefan Bortscher                     90562 Kalchreuth
+Deutz-Kalkerstr. 66                  Tel.: 0172/8119756
+50679 K�ln                           email: marco.fichtner@fen.baynet.de
+Tel.: 0221/817512
+                                     Thor's Hammer
+4 HPG                                Deborah H�vermann
+                                     Am Pfingstanger 4
+                                     37412 Herzberg
+                                     Tel.: 05521/5169
+                                     email: ahoevermann@lh-computertechnik.de
+
+                                                                                  Ausgabe 5
+
+
+            Innere Sph�re 3058   Ritter der Inneren Sph�re
+                                 1st Batallion, 1st Company
+Comstar                          Marco Fichtner
+                                 Weissgasse 14
+"Der Erste Kreis"                90562 Kalchreuth
+Chapter des Vorstands            Tel.: 0172/8119756
+Trach Cuong Loi                  email: marco.fichtner@fen.baynet.de
+Dellstr. 12
+47051 Duisburg                   Wolfs Dragoner
+Tel.: 0203/362811
+email: tcloi@uni-duisburg.de     Alpha Regiment,
+                                 Able Battalion
+Davion                           "Killing Shadows"
+                                 Michael Rieck
+Davion Heavy Guards RKG          Hinterfeld 57
+"St�rke der Davions"             41564 Kaarst
+Peter Dierking                   Tel.: 02131/64180
+von Graffen Str. 12
+20537 Hamburg                    Gray Death Legion
+Tel.: 040/2205331
+                                 "Death Bringer"
+Kurita                           2nd BattleMech Battalion
+                                 Markus Kerlin
+22nd Dieron Regulars             Cesar-Klein-Ring 22
+"Vengeance of Dieron"            22309 Hamburg
+Christian Schmitt                Tel.: 040/6323350
+Steckengasse 36                  email: graydeath-legion@kerlin.de
+55276 Oppenheim
+Tel.: 06133/925918               1st Batallion, 1st Company
+                                 Holger Matschuk
+First Genyosha                   Bergstr. 179
+"Legacy of Yorinaga"             46119 Oberhausen
+Marco Sommermann                 Handy: 0172/9565897
+Preisstr. 18
+45355 Essen                      andere S�ldner
+Tel.: 0177/5020689
+email: msommermann@mechforce.de  Legion of doom
+                                 Frank J�ger
+Marik                            Karlsruher Str. 77a
+                                 45478 M�lheim a.d. Ruhr
+Duncal Guards,                   Tel.: 0208/592504
+"Enlightened Valor"              email: frank.jaeger@cityweb.de
+Kai Lange
+He�lerstr. 105
+45329 Essen
+Tel.: 0201/333989
+
+Ausgabe 5                                                             HPG 5
+
+
+                  Clan 3058          1. Grauw�lfe
+                                     Frank J�ger
+Ghost Bear                           Karlsruher Str. 77a
+                                     45478 M�lheim a.d. Ruhr
+"Natural Born Killers"               Tel.: 0208/592504
+2nd Line Provisional Cluster         email: frank.jaeger@cityweb.de
+Marco Sommermann
+Preisstr. 18                         279th Battle Cluster, Trinary First,
+45355 Essen                          Alpha First Star, "Hot Iron"
+Tel.: 0177/5020689                   Franek Kruber
+email: msommermann@mechforce.de      Berlinerstr. 13
+                                     45968 Gladbeck
+"The Steel Bears"                    Tel.: 02043/47319
+304th Assault Cluster,
+Beta Galaxy                          1st Wolf Assault Cluster
+Sebastian Schommer                   "The Inquisitors"
+Jupiterstr. 18                       Stephan "Vickers" Bortscher
+41564 Kaarst                         Deutz-Kalkerstr. 66
+Tel.: 02131/605494                   50679 K�ln
+Handy: 0172/2520543                  Tel.: 0221/817512
+email: schomms@fh-niederrhein.de
+                                     Nova Cat
+Gamma Galaxy
+Marco Fichtner                       489th Assault Cluster
+Weissgasse 14                        "The Third Eye"
+90562 Kalchreuth                     Peter Dierking
+Tel.: 0172/8119756                   von Graffen Str. 12
+email: marco.fichtner@fen.baynet.de  20537 Hamburg
+                                     Tel.: 040/2205331
+Wolf
+                                     Jade Falcon
+"Red Death"
+Delta Galaxy,                        Turkina Keshik, Trinary Alpha,
+4th Striker Cluster                  Alpha Talon 3, "Turkina Assaulders"
+Norbert Schmetz                      Christian Schmitt
+Bahrenfelder Steindamm 53            Steckengasse 36
+22761 Hamburg                        55276 Oppenheim
+Tel.: 040/8509180                    Tel.: 06133/925918
+
+13. Wolfsgarde
+Kai Lange
+He�lerstr. 105
+45329 Essen
+Tel.: 0201/333989
+
+6 HPG                                Ausgabe 5
+
+
+Das Akademieprogramm der MechForce Germany
+
+   In der Terra Post 3 wurde das Akademiepro-         Rang. Au�erdem wird ihm auf Wunsch ein neuer
+gramm zum ersten Mal vorgestellt. Urspr�nglich        Mech ausgew�rfelt, wobei es hier sowohl f�r die
+war das Konzept nur als Erg�nzung zur                 Innere Sph�re als auch f�r die Clans einen Bonus
+Gro�kampagne Vierter Nachfolgekrieg /                 auf den W�rfelwurf gibt.
+Claninvasion gedacht. Doch so wie es aussieht, st��t
+diese auf nicht allzu gro�e Resonanz. Da wir das         Wir denken, damit die MechForce noch ein
+Konzept der Akademien aber nicht ebenfalls zu den     St�ck interessanter zu gestalten und vor allem dazu
+Akten legen wollen, haben wir �ber folgendes          beizutragen, da� f�hige Spieler auch die verdiente
+nachgedacht:                                          Belohnung erhalten. Da die Akademietests
+                                                      aufwendiger als Positionstests sind, f�llt auch der
+   Derzeitig ist es jedem Clanspieler m�glich, alle   Gl�ckfaktor wesentlich weniger ins Gewicht. Da
+zwei Monate einen Positions- oder Best�tigungstest    auch ein theoretischer Teil dazugeh�rt, wird die
+abzulegen und damit einen h�heren Rang sowie eine     Verbreitung des Quellenwissens �ber BattleTech in
+andere Maschine zu erreichen. F�r die Innere          Deutschland etwas vorangetrieben.
+Sph�re gibt es nichts vergleichbares. Diese
+Ungerechtigkeit soll nun ausger�umt werden. Mit          Ich hoffe, ihr habt Spa� am neuen Konzept und
+Erscheinen dieser Ausgabe werden die Positions-       nehmt es zahlreich in Anspruch. Die bisherigen
+und Best�tigungstests abgeschafft. Die damit          Teilnehmer waren jedenfalls begeistert:
+verbundenen Rangprivilegien gelten nur noch bis
+zum 31.12.99, danach werden alle durch                   Erfolgreich waren bisher:
+Positionstests erreichten R�nge wieder auf               Franek Kruber
+Mechkrieger heruntergesetzt.                             Holger Matschuk
+                                                         Benjamin Hohne
+                                                         Andi St�hler
+                                                         Bj�rn Drewes
+                                                         Michael Rieck
+
+                                                         An einer Akademiepr�fung kann jedes Mitglied
+                                                      der MechForce Germany teilnehmen. Man meldet
+                                                      sich f�r die Pr�fung an, macht einen Termin aus und
+                                                      spielt den Test durch. Ist man erfolgreich, erh�lt man
+                                                      die oben angegebenen Privilegien, f�llt man durch,
+                                                      kann man den Test nach 2 Monaten wiederholen.
+
+   Stattdessen �bernehmen nun die Akademien die       Anmeldung:
+Funktion der Tests, und zwar sowohl f�r die Clans        Da f�r jede der drei Zeitschienen unabh�ngig
+als auch f�r die Innere Sph�re. Jedes Mitglied der
+MechForce kann jederzeit bei einer Akademie           voneinander Pr�fungen abgelegt werden k�nnen,
+antreten und versuchen, seinen Rang zu verbessern;    mu� man sich nat�rlich zuerst eine ausw�hlen.
+die genauen Regeln hierf�r findet ihr untenstehend.   Beispielsweise 3058 Haus Liao. Dann sieht man in
+Wer aus den Positionstests schon einen h�heren        der Akademieliste nach, ob eine passende Akademie
+Rang als Mechkrieger hat, erh�lt auf die erste        existiert und wie weit es bis dahin ist. Im
+Pr�fung, die er bis Ende diesen Jahres ablegt, einen  einfachsten Fall ist die passende Akademie gleich
+Punktebonus.                                          um die Ecke und man setzt sich mit dem Leiter
+                                                      direkt in Verbindung.
+   Was habe ich nun von einem erfolgreichen
+Besuch einer Akademie? - Jeder erfolgreiche              Ein kleineres Hindernis bietet sich, wenn die
+Teilnehmer erh�lt eine Urkunde f�r den erreichten     gesuchte Akademie hunderte von Kilometern
+                                                      entfernt ist, und man nicht unbedingt durch die
+                                                      halbe Republik fahren will, oder die Akademie noch
+                                                      gar nicht existiert. Ausweg: die n�chste Clan oder
+
+Ausgabe 5                                             Regeln 1
+
+
+IS-Akademie kontaktieren. Beispielsweise stellt         Prozedere in zwei Monaten wiederholt werden. Bei
+man fest, da� die Liao-Akademie zu weit entfernt        Erfolg kann sich der Kandidat daraufhin einen
+ist, man aber eine Clan Diamond Shark und eine          neuen pers�nlichen Mech ausw�rfeln lassen.
+Haus Marik Akademie in der N�he hat. Um die
+Pr�fung abzulegen, kontaktiert man den Marik-           Verlust des Ranges:
+Chef, da keine �berschneidung IS/Clan bei den              Der einmal durch eine Akademiepr�fung
+Tests erlaubt ist. Also: Clan ersetzt Clan, IS ersetzt
+IS. Die Formalit�ten werden dann von der Ersatz-        erreichte Rang gilt solange, wie der entsprechende
+Akademie gekl�rt und der Test findet standardm��ig      Pilot lebt. Ein Pilot stirbt, wenn in einem Kampf
+statt.
+                                                        a) alle internen Punkte des Kopfes zerst�rt werden,
+Der Test:                                                  oder
+   Die Pr�fung besteht aus drei Teilen. Es gibt einen
+                                                        b) bei einem kritischen Treffer auf den Kopf eine 12
+theoretischen Test, der das Hintergrundwissen des          f�llt, oder
+Kandidaten testet. Teilweise sind die allgemeine
+Hintergrundfragen, teils speziell auf das Haus / den    c) das Cockpit zerst�rt wird, oder
+Clan zugeschnittene. Die Schwierigkeit variiert von     d) alle internen Strukturpunkte des Center Torso
+extrem einfach bis zu ziemlich schwer.
+                                                           zerst�rt werden, oder
+   F�r die Clans folgt nun ein Positionstest, die       e) eine Munitionsexplosion den Mech zerst�rt (auch
+Innere Sph�re sieht sich dem ersten Szenario
+gegen�ber. Der dritte Teil ist nochmals ein Szenario.      linker / rechter Torso bei XL Engines) und das
+                                                           Auto-Eject-System abgeschaltet ist, oder
+   Bonuspunkte gibt es �brigens auf p�nktliches         f) der Reaktor nach einem W�rfelwurf mit 2W6 wie
+Erscheinen bzw. das Mitbringen der passenden               in den Chapterfightregeln erkl�rt explodiert, oder
+Figuren. Zuverl�ssigkeit soll ruhig belohnt werden.     g) der Pilot selbst Schaden bis zum Tode einsteckt.
+
+Der Abschlu�:                                              Der Spieler mu� in diesem Fall das
+   Am Ende wird Bilanz gezogen. Hat der Kandidat        Akademieprogramm erneut von Anfang an
+                                                        durchlaufen. Der Tod eines Piloten mu� also von
+mehr als die H�lfte der ben�tigten Punkte erreicht,     nun an zus�tzlich zum Reparaturlevel auf dem
+ist die Pr�fung geschafft, ansonsten kann das ganze     Chapterfightbogen vermerkt werden.
+
+2 Regeln                                                Ausgabe 5
+
+
+                          S�ldnervertrag
+
+Diese �bereinkunft zwischen _________ (nachstehend als Auftraggeber bezeichnet) und
+__________ (nachstehend als Einheit bezeichnet) stellt die milit�rischen und
+Unterst�tzungskr�fte in Dienste des Auftraggebers. Diese �bereinkunft definiert sich
+durch die untenstehenden Bedingungen.
+
+I. Mission: Die Einheit ist f�r die Ausf�hrung einer vom Auftraggeber geplanten und
+zugewiesenen Mission, die als __________ Mission unter Verwendung der �blichen
+milit�rischen Bezeichnungen gekennzeichnet ist, angeheuert worden. Besagte Einheit wird
+alle Aufgaben, die mit der Mission zu tun haben gewissenhaft erf�llen, sowie generell im
+Interesse des Auftraggebers handeln.
+
+II. Einheiten: Die Einheit verpflichtet sich, Kampf- und Unterst�tzungstruppen bis
+maximal __________ Infantriez�ge, _____ Lanzen, _____ Kompanien, _____ Battalione und
+_____ Regimenter mit Beginn dieses Vertrages zur Verf�gung zu stellen. Der Auftraggeber
+beh�lt sich das Recht vor, den Vertrag f�r nichtig zu erkl�ren, wenn weniger als 75 %
+der vereinbarten Truppen eingesetzt werden k�nnen, oder die Vereinbarung um mehr als 10
+% �berschritten wird. Werden die zus�tzlichen Truppen ohne eine Erh�hung der im Vertrag
+vereinbarten Summe eingesetzt, gilt dies nicht.
+
+III. Laufzeit: Dieser Vertrag gilt f�r _____ Monate, beginnend am __________ und endend
+am __________. Die Einheit wird mit Vertragsbeginn auf __________ stationiert. Bei
+versp�tetem Eintreffen werden 5% der Vertragssumme einbehalten. Nach Erl�schen des
+Vertrages wird die Einheit von allen Diensten und Verantwortlichkeiten entbunden, au�er
+der Vertrag wird verl�ngert.
+
+IV. Bezahlung: Der Auftraggeber verpflichtet sich __________ C-Noten pro Monat zu zahlen.
+Diese Summe wird der Mercenary Review and Bonding Commision �bergeben und wird nach den
+Standardtarifen behandelt. Die Auszahlung erfolgt folgenderma�en:
+
+    Nicht mehr als 30 % als Vorschu� f�r Ausgaben im direktem Missionszusammenhang.
+    Der Restbetrag wird nicht sp�ter als 72 Stunden nach Vertragsende �berwiesen.
+
+V. Kommando: Die Einheit handelt f�r die Dauer des Vertrages unter dem milit�rischen
+Oberkommando des Auftraggebers. Dieser wird der Einheit ____________________ zuweisen,
+um seine Rechte durchzusetzen. Der Einheit wird garantiert, da� ihre interne
+Kommandostruktur nicht durchbrochen wird.
+
+VI. Transport: Der Auftraggeber erkl�rt sich einverstanden, interstellaren und / oder
+interplanetaren Transport f�r die Einheit zur Verf�gung zu stellen. _____ % der Einheit
+beanspruchen interstellaren und _____ % der Einheit beanspruchen interplanetaren
+Transport. Der Auftraggeber zahlt _____ C-Noten, falls die Einheit selbst f�r den
+Transport sorgen kann.
+
+VII. Nachschub: Der Auftraggeber verpflichtet sich, __________ f�r den logistischen
+Support der Einheit bereitzustellen. Der Auftraggeber entsch�digt die Einheit bis zu
+einer H�he von _____ C-Noten, falls diese selbt daf�r sorgen kann. Nachschub f�r
+Munition und andere Kampfverluste nach jeder gr��eren Kampagne bestehen aus
+__________________________________________________ zus�tzlich zu den oben genannten
+Werten.
+
+VIII. Bergungsrechte: Alle Ausr�stungsgegenst�nde, Fahrzeuge, Mechs und andere
+Kriegsmaterialien, die von der Einheit aus Lagern, Garnisonen industriellen und / oder
+milit�rischen Zentren, Gefangenen oder anderen Quellen sichergestellt wurden sollen
+folgenderma�en zwischen Auftraggeber und Einheit aufgeteilt werden:
+_____________________________________________________________________________________
+_____________________________________________________________________________________
+
+XI. Weitere �bereink�nfte: Zus�tzliche Vereinbarungen, �ber die eine Einigung erzielt
+wurde, werden unterschrieben und beglaubigt als Anlagen zu diesem Dokument hinzugef�gt.
+
+Unterzeichnet von ____________________ am __.__.____ f�r ____________________ (Einheit)
+Unterzeichnet von ____________________ am __.__.____ f�r ____________________
+(Auftraggeber)
+
+Bezeugt von ____________________
+                     ____________________
+                     ____________________
+
+Ausgabe 5  Timewarp 1
+
+
+            Das letzte Gefecht
+
+In der N�he von Meggido, Israel, Terra, 16. Juli      H�chstgeschwindigkeit vor und werden uns etwa
+3058, 14.24 Uhr                                       f�nf Minuten vor den S�ldnern erreichen. Au�erdem
+                                                      sind es in der Hauptsache leichte und mittelschwere
+   "Ein guter Ort f�r ein letztes Gefecht, oder?"     Maschinen, nur eine Lanze hat schwere Mechs!"
+sagte Akolyth Alois Berzl, als er sich die Gegend
+betrachtete.                                             "Also gut! Hanson, Jonesy und Boyd, ihr drei
+                                                      zieht euch in dieses Tal zur�ck und legt euch dort
+   "Was meinst du damit?" fragte Demi-Precentor       auf die Lauer, bis die schweren Mechs der Blakies
+Stephen Boyd, der nur mit einem Ohr hinh�rte. "Ich    vorbei sind und mit uns im Gefecht stehen. Dann
+meine hier ist ein guter Ort f�r das letzte Gefecht,  seht ihr zu, da� ihr das Weite sucht!"
+wenn man bedenkt, wo wir hier sind!"
+                                                         "Aber Precentor...!"
+   "Was hat das damit zu tun, wo wir hier sind,          "Kein aber Mr. Boyd! Wir sind zu langsam um
+wenn uns die Blakisten gleich in St�cke rei�en        ihnen zu entkommen, aber wir k�nnen sie lange
+werden?" kam die Antwort des Demi-Precentors.         genug besch�ftigen, damit ihr wegk�nnt. Vor allem
+Nach �ber zwei Wochen auf der Flucht vor den          mu� noch jemand da sein, der von uns berichten
+Blakisten war er nur sehr wenig an philosophischen    kann, wenn wir befreit werden."
+�berlegungen interessiert.                               "Precentor, ich habe die Mechs auf meinem
+                                                      Schirm!" kam die Stimme Berzls �ber Funk. "Sie
+   "Du wei�t es nicht? Sieh doch mal dort dr�ben, "   sollten in etwa drei Minuten hiersein!"
+der Arm des Black Knight zeigte auf einen H�gel,         "Alles klar dann! Ihr wi�t alle, was ihr zu tun
+auf dem einige Ruinen zu sehen waren, "dort ist       habt! Berzl, Mitchell mir nach!"
+Meggido, oder auch Armageddon, der Ort des
+letzten Kampfes zwischen Gut und B�se aus der
+Bibel, der Apokalypse!"
+
+   "Du sollst keine solchen B�cher lesen, das
+schl�gt zu sehr auf den Kampfgeist, und..."
+
+   "La�t das Geschnatter!" fuhr die Stimme von
+Precentor Lisa Powell dazwischen, "Hanson meldet
+eine Kompanie der Blakisten aus dem Norden; mit
+dem Bataillon der Lanciers sitzen wir hier in der
+Falle, und ich bezweifle, da� wir uns diesmal den
+Weg mit unseren restlichen Mechs freik�mpfen
+k�nnen!"
+
+   Wahrscheinlich hatte sie Recht damit, denn der
+Rest ihrer Kompanie bestand nur noch aus ihrem
+Marauder II, Berzls Black Knight, Boyds Hussar,
+Jonesys Crab, Mitchells Griffin und Hansons
+Mercury. Alle waren mehr oder weniger
+angeschlagen, und keiner hatte mehr Munition. In
+den zwei Wochen ihrer Flucht waren sie ihren
+Verfolgern immer einen Schritt voraus geblieben,
+aber die H�lfte der Kompanie war dabei verloren
+gegangen. Was schlimmer war als der Verlust der
+Maschinen, war die Tatsache, da� die Blakisten
+keine Gefangenen machen, auch wenn der
+Mechkrieger sich ergab.
+
+   "Precentor, ich glaube ich habe eine Idee", sagte
+Hanson. "Die Blakisten scheinen sehr scharf darauf
+zu sein uns fertig zu machen, sie r�cken mit
+
+2 Timewarp                                            Ausgabe 5
+
+
+   Der Angriff der drei ComStar-Mechs schien die         wurde dann von den restlichen Mechs der
+Blakisten im ersten Moment v�llig zu �berraschen.        Kommandolanze, einem Battlemaster, einem
+Als die Scoutlanze um den Ruinenh�gel st�rmte,           Awesome und einem Marauder-M in St�cke
+wurde sie auf k�rzeste Entfernung f�rmlich in            geschossen. Der rechte Arm mit der PPC wurde
+St�cke gerissen. Precentor Powells Marauder II           abgetrennt und die rechte Flanke aufgerissen.
+spie�te eine Valkyrie mit seinen PPCs auf und warf       Dennoch hielt er sich aufrecht und griff mit
+sie mit zerschmettertem Torso zu Boden., Mitchells       erhobenem Schwert den Awesome an und grub das
+Griffin st�rzte sich auf eine Stinger und griff sie mit  Schwert tief in die linke Schulter des Mechs, knapp
+seinem schweren Impulslaser und seinen F�usten an.       unterhalb des Cockpits. Die beiden anderen Mechs
+Berzls Black Knight k�pfte mit seinem riesigen           feuerten nicht, sondern stellten sich in Position um
+Schwert einen verdutzt aussehenden Phoenix Hawk.         ihm den Todessto� zu versetzen. Als sie ihre Waffen
+Danach st�rmte die schwere Kommandolanze los.            hoben, erstarrte der Black Knight pl�tzlich, und sein
+                                                         Torso bl�hte sich unf�rmig auf. Dann explodierte in
+   "Verdammt, was macht er da!" knirschte Powell,        einem blendenden Feuerschein der Reaktor und ri�
+als sie sah, da� er das Feuer der mittelschweren         die umstehenden Mechs in einen Strudel der
+Lanze ignorierte und weiter auf die schweren Mechs       Vernichtung.
+loslief. Allerdings hatte sie keine Zeit mehr, sich
+weiter umzuschauen, denn die zweite Lanze und der           "Er mu� etwas geahnt haben," sagte Boyd sp�ter
+�berlebende Locust der Scoutlanze griffen jetzt sie      zu Precentor Powell, "vor dem Gefecht erz�hlte er
+und Mitchell mit vereinten Kr�ften an. Schlie�lich       mir etwas �ber die Bibel"
+waren sie gezwungen, sich R�cken an R�cken
+gegen die feindlichen Mechs zu verteidigen, als             "Du meinst �ber Armageddon und den letzten
+pl�tzlich der Shadowhawk, der auf den R�cken von         Kampf zwischen Gut und B�se?"
+Mitchells Griffin feuern wollte, nach vorne taumelte
+und kopf�ber zu Boden krachte.                              "Ja, Precentor, woher...?"
+                                                            "Ich hatte selbst �hnliche Gedanken, aber ich
+   "Was zum..." dachte Powell, als sie den               wollte euch damit nicht kopfscheu machen."
+Shadowhawk fallen sah. Pl�tzlich sah sie ihre drei          "Nun ich denke", sagte Hanson, "er mu� gewu�t
+leichten Mechs auf die letzten Mechs der Blakisten,      haben, da� heute sein pers�nlicher Kampf zwischen
+einen Crusader und einen Scorpion zust�rmen.             Gut und B�se stattfindet."
+                                                            "Das glaube ich auch, ich hoffe nur, er hat
+   "Was soll das, ihr hattet Befehl euch                 gesiegt!" mit diesen Worten wandte sich Powell um
+zur�ckzuziehen!" rief sie �ber Funk an.                  und ging zur�ck zum Lager.
+
+   "Sorry, Precentor. Unsere Funkger�te hatten              Anm.: Drei Tage nach dem Gefecht bei Meggido
+wohl eine St�rung, wir haben nicht alles verstanden.     gelang es Precentor Powell, sich einer Raumf�hre zu
+Kommen sie jetzt, der Weg nach Norden ist frei!"         bem�chtigen und damit unerkannt ein Sprungschiff
+                                                         der Blakisten zu kapern und damit nach Dieron in
+   "Was ist mit Berzl?"                                  den Kurita-Raum zu springen. Von dort aus
+   "Dem hilft keiner mehr." Als sie sich umsah,          sprangen sie weiter nach Tukayyid und schlossen
+entdeckte sie nur mehr die rauchenden �berreste          sich dort den ComStar-Einheiten an.
+eines Goliath, aber von den restlichen Mechs der
+Kommandolanze und Berzls Black Knight keine                 Precentor Powell und die �berlebenden ihrer
+Spur.                                                    Einheit dienen z.Zt. in der Invader-Galaxy
+                                                         ComStars.
+   Nachdem sie einen sicheren Lagerplatz gefunden
+hatten, berichtete Adept Hanson was vorgefallen
+war. Bei seinem Sturmlauf hatte der Black Knight
+zuerst den Goliath mit einer vollen Breitseite seiner
+Frontalwaffen und seines Schwertes eingedeckt.
+Dabei wurde wahrscheinlich eine der
+Munitionskammern des Goliath getroffen, den die
+rechte Seite des Mechs l�ste sich buchst�blich auf.
+Der Black Knight, der auf Infrarot wei� aufgl�hte,
+
+Ausgabe 5                                                Timewarp 3
+
+
+            Der Krieg von 3039
+
+   [vorbereitet von Major Deena Trandel, WolfNet-      in Stellung und der Angriffsbefehl wurde gegeben.
+Commander, Abteilung Milit�rische Aufkl�rung,
+Siebtes Kommando]
+
+   Im April 3039 begann das Vereinigte                    Erste Welle
+Commonwealth eine massive Invasion des Draconis
+Kombinats mit dem Ziel, einen Feind zu vernichten         Die F-C Invasion des Draconis Kombinats
+und Welten, die man im Vierten Nachfolgekrieg          sollte in zwei Angriffswellen stattfinden. In
+verloren hatte, zur�ckzugewinnen. Entlang von vier     der ersten Welle sollten die Angreifer die
+Achsen, drei aus den Vereinigten Sonnen und eine       meisten Grenzplaneten umgehen und direkt die
+aus dem Commonwealth, planten die Steiner-             dahinterliegenden Welten mit logistischer oder
+Davion Kommandeure so schnell und mit solch            kommunikationstechnischer Wichtigkeit
+�berw�ltigender Wucht zuzuschlagen, da� das            angreifen. W�hrenddessen sollten S�ldner und
+Kombinat wie ein Kartenhaus zusammenfallen             Davion-unterst�tzte Unruheherde die
+w�rde.                                                 Grenzeinheiten besch�ftigen.
+
+   Die Invasion sollte eigentlich schon viel fr�her       Feldmarschall Nondi Steiner befehligte den
+stattfinden, um gr��eren Nutzen aus der milit�rischn   Vorsto� Richtung Kessel, Konstance, Vega,
+Schw�che Haus Kuritas zu ziehen, doch andere           Ainasi und Altais. Feldmarschall Vanessa
+Ereignisse in der Inneren Sph�re verschoben Hanse      Bisla kommandierte den Dieron-Vorsto� mit
+Davions Zeitplan. Die Davion-Steiner Allianz war       Athenry, Pike IV, Telos IV, Nashira, Biham,
+noch frisch, und der Prinz wollte seine Position       Halstead Station, Ancha und Sadachbia. Die
+st�rken, bevor er einen solchen Zug machte.            B e f h l s g e w a l t � b e r d e n Vo r s t o � i n d e n
+                                                       Benjamin Distrikt hatte Herzog James
+   Direkt nach dem Vierten Nachfolgekrieg              Sandoval, der auf Fellanin II, Sadalbari, Matar,
+schwappte eine Welle des Sezessionismus durch die      New Mendham und Marduk zuschlug.
+Innere Sph�re. Den Anfang machte 3030 das              Feldmarschall Ardan Sortek befehligte den
+Herzogtum Andurien. Danach folgte 3034 die Freie       Galedon Vorsto� in Richtung Elidere IV,
+Republik Rasalhague, was einen �hnlichen Versuch       Thestria, Huan, An Ting, Capra und Delacruz.
+der Skye Separatistenbewegung ausl�ste, die sich       Auf Grenzwelten und mehreren Welten hinter
+von Steiner lossagen wollten. Ein                      den Linien kaperten die Davion-Truppen
+unabh�ngigesSkye w�rde die Vereinigten Sonnen          Nachschub und Kommunikationseinrich-
+und die Lyranische Allianz voneinander trennen und
+die Lyraner eines Gro�teils ihrer Industrie berauben.
+Bevor er sich dem Angriff auf das Draconis
+Kombinat widmen konnte, mu�te Hanse Davion
+diesen internen Unruheherd ruhigstellen.
+
+   3039 war die Innere Sph�re wieder ein Ort
+relativer Ruhe. Die Skye Krise hatte sich gelegt,
+nachdem Herzog Ryan Steiner die Vermittlung
+�bernommen hatte. Thomas Marik hatte gleichzeitig
+die Regierung der zerr�tteten Liga Freier Welten an
+sich genommen und regierte nun mit starker Hand.
+Zu diesem Zeitpunkt war die Integration von AFFS
+und LCAF nahezu komplett.
+
+   Die Skye-Krise als Vorwand nutzend, hatte
+Hanse Davion mir der Umpostierung seiner Truppen
+begonnen. Er r�stete in Skye auf und verlegte
+Eliteregimenter. Im April 3039 waren alle Truppen
+
+4 Timewarp                                             Ausgabe 5
+
+
+tungen, um die Kurita-Truppen zu                                Versammlung des Steiner-Oberkommandos auf
+verunsichern und zu isolieren.                                  Ve g a . N e b e n v i e l e n To t e n t r u g a u c h
+                                                                Feldmarschall Steiner ernsthafte Verletzungen
+   Da die Steiner-Davion Einheiten am Anfang                    davon.
+nur auf leichten Widerstand stie�en, glaubten
+sie den Drachen schlafend erwischt zu haben.                    Gegenoffensive
+Im Juni lief die erste Welle nach Plan, nur
+leicht hinter dem Zeitplan, da das Kombinat                     Im Gegensatz zum Glauben der FC-
+nun etwas mehr Gegenwehr lieferte. Die
+Kuritisten waren immer noch ausschlie�lich in                   Kommandeure wurde das Draconis Kombinat
+der Defensive, doch das sollte sich bald
+�ndern.                                                         nicht vom Blitzkrieg �berrascht. Kanrei
+
+   Das Ziel der zweiten Welle f�r die Davion                    Theodore Kurita mu�te den Angriff seit Jahren
+und Steiner Angreifer war der
+Zusammenschlu� ihrer Linien, um Dieron zu                       erwartet haben, da er besser als Hanse Davion
+isolieren. Die Benjamin und Galtor Vorst��e
+sollten sich treffen um Galtor zu umkreisen.                    vorbereitet gewesen war. In den letzten 10
+Zu diesem Zeitpunkt sollten Davion-
+inszenierte Rebellionen auf Galtor III,                         Jahren war die Umstellung und
+McComb, Royal, Lima, Harrow's Sun,
+Bergman's Planet und New Aberdeen sich                          Umstrukturierung der DCMS die Nummer eins
+ebenfalls dazugesellen. S�ldner sollten diese
+Revolten unterst�tzen.                                          auf Theodores Priorit�tenliste. Er hatte
+
+   Am 12. Juli 3039, am selben Tag, an dem                      zus�tzlich einige Geheimvertr�ge mit ComStar
+Feldmarschall Nondi Steiner den Befehl
+e r h i e l t , d i e z w e i t e We l l e z u s t a r t e n ,  abgeschlossen, die ihm Zugriff auf Personal,
+attackierten DEST Kommandos eine
+                                                                Material und Geheimdienstressourcen gab.
+
+                                                                Ebenso wichtig f�r seine Strategie im Krieg
+
+                                                                von 3039 war seine Allianz mit der Yakuza,
+
+                                                                einer Verbrecherorganisation mit einigen
+
+                                                                legalen Ablegern.
+
+                                                                W � h r e n d d i e D E S T- K o m m a n d o s Ve g a
+
+                                                                angriffen,         attackierten  andere
+
+                                                                Kombinatstruppen Klathandu IV, Breed, Xhosa
+
+                                                                VII, Exeter, Doneval II, Dobson, Le Blanc und
+
+                                                                Rochester. Um diese Angriffe gegen FedCom-
+
+                                                                Welten und ehemalige Kurita-Planeten zu
+
+                                                                erm�glichen, hatten die Kuritisten eine ad hoc
+
+                                                                Kommandokette zusammengestellt, die ihren
+
+                                                                Truppen erlaubte, ins Herz der Draconis March
+
+                                                                vorzusto�en. Die Schiffe, die in den vielen
+
+                                                                unkolonisierten Systemen zwischen den
+
+                                                                Vereinigten Sonnen und dem Kurita Raum
+
+                                                                operierten, bestanden zu einem weit gr��eren
+
+                                                                Teil aus Yakuza Handelsschiffen denn aus
+
+                                                                milit�rischen Schiffen.
+
+                                                                Es war ein bet�ubender Schlag. Mitten in
+
+                                                                einer Gro�invasion der FedCom-Truppen
+
+                                                                begannen die Kurita-Truppen mit einer
+
+                                                                eigenen Offensive. Die Einheiten auf Davion-
+
+                                                                besetzten Welten wie Fellanin II, Sadalbari
+
+                                                                und Matar fielen dem Gegenschlag ziemlich
+
+                                                                schnell zum Opfer.. Viele von ihnen wurden
+
+                                                                mitten in den Vorbereitungen f�r die zweite
+
+                                                                Angriffswelle erwischt.
+
+                                                                Von da an gewannen die K�mpfe einiges an
+
+                                                                H�rte, als die Kuritisten noch einige
+
+Ausgabe 5                                                                                Timewarp 5
+
+
+�berraschungen mehr pr�sentierten. Sie                            Bedrohung des Vereinigten Commonwealth
+besa�en nicht nur mehr Equipment als                              nicht riskieren und entschied sich f�r den
+erwartet, sondern f�hrten auch viele Mechs ins                    R�ckzug. H�tte Davion jedoch den Bluff
+Feld, die mit Technologie ausger�stet waren,                      Theodore Kuritas durchschaut, w�re diese
+die man seit den Zeiten des Sternenbundes                         Gegenoffensive wohl schnell in sich
+nicht mehr gesehen hatte. Mit dem                                 zusammengefallen.
+Kampfwillen und der �berlegenen Technik
+vertrieben die DCMS die First Guards unter                           Als sich der Staub gelegt hatte, lag der
+dem Kommando von Ardan Sortek im August                           Gewinn f�r Davion aus dem 3039er Krieg in
+3039 von An Ting. Ohne dieses                                     den Welten Royal, Lima, McComb, Murchison,
+Schl�sselsystem, konnte der FC-Vorsto�                            Skat, Cylene und Markab. An der Steiner-
+Richtung Galedon nicht standhalten.                               Front ergaben sich keine Ver�nderungen. Haus
+                                                                  Kurita hatte sich erfolgreich selbst verteidigt
+   D i e m � c h t i g e A r m e e d e s Ve r e i n i g t e n     und gewann Saffel, Formalhaut und Quentin.
+Commonwealth fand sich auf einmal in der
+Defensive wieder. Kurita-Truppen griffen eine
+Welt nach der anderen an. Sie setzten vorher
+unbekannte Truppen ein und schienen �berall
+auf einmal zu sein. Zwischenzeitlich hatte der
+Vorsto� auf Vega die Lyraner derma�en in
+P a n i k v e r s e t z t , d a � s i e a l l e Vo r s t � � e
+einstellten.
+
+   Im Oktober, gerade sechs Monate nach
+Beginn der FedCom Blitzinvasion, f�hrte
+Theodore Kurita pers�nlich den Angriff auf
+Exeter, der ihn in Schlagdistanz auf Robinson,
+die Hauptwelt der Draconis March bringen
+sollte. Um dieser Bedrohung zu begegnen,
+blies Hanse Davion die zweite Welle ab und
+begann mit der Umstrukturierung seiner
+Tr u p p e n , u m v e r l o r e n e We l t e n
+zur�ckzuerobern bzw. gef�hrdete zu sch�tzen.
+Mitte Dezember, nur acht Monate nach Beginn
+der Attacken, hatten sich die FedCom-Truppen
+v o n d e n m e i s t e n K u r i t a - We l t e n
+zur�ckgezogen. Grenzscharm�tzel und
+gelegentliche �berf�lle waren alles, was von
+dieser massiven Operation �brig blieb.
+
+   Theodore Kurita hatte ein gewagtes Spiel
+gespielt. Zur Zeit des Angriffes auf Exeter
+waren seine Truppen gef�hrlich d�nn
+gestreckt. Seine Armee k�mpfte gut, sogar
+extrem gut, aber es war Theodore Kuritas
+einzigartiges taktisches Geschick, das sein
+Reich rettete. Die Kampfkraft seiner Truppen,
+d a s A u f t a u c h e n b i s h e r d e m Ve r e i n i g t e n
+Commonwealth unbekannter Truppen und die
+Hit-and-Run-Taktiken seiner Truppen gaukelte
+eine weit gr��ere Zahl an Einheiten vor, als er
+wirklich besa�. Hanse Davion wollte die
+
+6 Timewarp                                                        Ausgabe 5
+
+
+        Takashi Kurita      B�cher-Zeitschiene 3004-3048
+Wolfs Dragoner tauchen
+                              3005
+    in Innere Sph�re auf
+
+        Katrina Steiner
+
+                            3010
+
+     Hanse Davion
+Marik B�rgerkrieg
+
+                            3015
+
+                            3020       Ein Erbe f�r den Drachen                       Entscheidung
+                                                                                        am Thunder Rift
+    Fed. Com. Vertrag,
+Ende 3.Nachfolgekrieg
+
+Operation Doppelg�nger      3025                                 W�lfe an der Grenze                     Der             Das Schwert und der Dolch
+                                                                                                           S�ldnerstern           Riposte
+                                                                                                                                       Coup� En Garde
+Hochzeit Steiner-Davion                                                                                  Der Preis
+Beginn 4.Nachfolgekrieg                                                                                    des Ruhms
+
+                            3030
+
+Freie Republik Rasalhaag    3035
+          Romano Liao,      3040
+            St. Ives Pakt,
+          Thomas Marik
+             Krieg von 39,
+
+ Melissa Steiner-Davion,
+  Ende 4. Nachfolgekrieg
+
+                                 3045  Draconis Kombinat
+                                                  Wolfs Dragoner
+                                 3048                          Gray Death Legion
+                                                                             Hauptserie
+Ausgabe 5                                                                                Hauptserie
+
+                                                                                                                                                       Timewarp 7
+
+
+8 Timewarp                                                         Whitting Konferenz  Clan Wolf-in-Exile  WoB nimmt Terra ein        Chaos March  Lyranische Allianz  Katrina gr�ndet 3057  Victor Steiner-Davion                          Theodore Kurita           Tukayyid                                 Outbound Light
+                                                               Task Force Serpent                                                                                                                                                                                  Word of Blake                          Beginn Claninvasion
+                                                           Operation Bulldog                                                                                                                                                                                    Sun-Tzu Liao
+                                                                                                                                                                                                                                                             Phelan wird saKhan
+                                                      Sieg f�r Sternenbund
+                                                   Katrina �bernimmt
+                                                FedCom
+
+                                             Victor Precentor Martial
+
+                                         Krieg Capellanische
+                                     Konf�deration -
+                                 St. Ives Pakt
+
+                           Sun-Tzu nimmt
+                        St. Ives ein
+
+                  3063                                         3059                                                             3058                                                                                3056             3054                               3052        3051  3050                B�cher-Zeitschiene 3049-3063
+                                                   3060                                                                                                                                                                   3055                               3053
+                                       3061                                                                                                                                                                                                                                                               3049
+                            3062
+
+            Hauptserie               Der Kriegerprinz  Heimatwelten                                                                                                                                           Nat�rliche Auslese                                       Blutiges           T�dliches Erbe
+                                                                                                                                                                                                                                                                       Verm�chtnis
+                                                                                       Abgefeimte Die                                                                                        Kalkuliertes                                                    Dunkles
+                                                                                       Pl�ne                                                                                                 Risiko                                                          Schicksal
+                                                                                                                                Kriegerkaste
+                                                                                                                                                                                                             Exodus
+            Hauptserie                                 Die J�ger
+
+                                     Der Schatten Feuer und
+                                     d. Vernichtung Schwert
+
+            Jadefalken               Falke im Aufwind        Freigeburt                                                                                                                                                                                      Falken- Blut- Clan-
+                                                                                                                                                                                                                                                             wacht recht krieger
+
+                                                                                                                                Ich bin
+                                                                                                                                Jadefalke
+
+            Wolfs                                                                                                                                                                                                                           Wolfsrudel
+            Dragoner
+            Black                                                                                                                     Black Thorne                                                                        Stahlgladiatoren
+            Thorns                                                                                                                    Blues
+            Ritter der
+            Inneren Sph�re                                                                                                                                                                                                Anlitz des
+            Camachos                                                                                                                                                                                                      Krieges
+            Caballeros
+            Gray Death                                                                                                          Ritter ohne
+            Legion                                                                                                              Furcht und Tadel
+            Elitetruppe
+            des Kombinats                                                                                  Im Herzen des
+            Northwind                                                                                      Chaos
+            Highlanders
+                                                                                       Der Schwarze                                                                    Auge
+                                                                                       Drache                                                                          um Auge
+
+                                                                                                                                Operation Pflicht�bung
+                                                                                                                                Excalibur
+
+                                                                                                                                                                                             Die Stunde
+                                                                                                                                                                                             der Helden
+
+                                                                                                                                                   ?                   Fernes
+                                                                                                                                                                       Land
+
+Ausgabe 5   Liao                     Gef�hrlicher                   Der Vater Highlander
+                                     Ehrgeiz                        der Dinge Gambit
+                                                       Blindpartie
+                        Die Natur
+                        des Krieges                                   Loyal zu
+                                                                      Liao
+
+
+              Chronologische B�cherliste
+
+Autor:        Robert Charette                        Minobu   Autor:        Michael A. Stackpole
+Serie:        keine (Wolfs Dragoner)                          Serie:        Die Warrior-Trilogie (Hauptserie)
+dt. Titel:    W�lfe an der Grenze                   Dragoner  dt. Titel:    En Garde
+engl. Titel:  Wolves on the Border                  des 4.    engl. Titel:  En Garde
+Jahr:         1988                                            Jahr:         1988
+Wo?           Draconis Kombinat                               Wo?           Innere Sph�re
+Wer?          Wolfs Dragoner, Takashi Kurita,                 Wer?          Justin Allard, Melissa Steiner, Hanse Davion,
+              Tetsuhara                                                     Kell Hounds, Wolfs Dragoner, Yorinaga Kurita,
+Was?          Haus Kurita versucht erfolglos Wolfs            Was?          Genyosha, Morgan Kell
+              zu absorbieren. Ein Teil                                      Justin Allard wird nach Solaris VII verbannt.
+Wann?         Nachfolgekrieges wird gezeigt.                  Wann?         Melissa Steiner soll Hanse Davion heiraten und
+              14.09.3021 - 17.08.3028                                       wird beinahe entf�hrt.
+Autor:                                                                      27.11.3026 - 10.06.3027
+Serie:
+dt. Titel:    Ardath Mayhar                                   Autor:        Michael A. Stackpole
+engl. Titel:  keine (Hauptserie)                              Serie:        Die Warrior-Trilogie (Hauptserie)
+Jahr:         Das Schwert und der Dolch                       dt. Titel:    Riposte
+Wo?           The Sword and the Dagger                        engl. Titel:  Riposte
+Wer?          1987                                            Jahr:         1988
+Was?          Vereinigte Sonnen                               Wo?           Innere Sph�re
+              Hanse Davion, Arden Sortek                      Wer?          Justin Allard, Melissa Steiner, Hanse Davion,
+Wann?         Maximilian Liao will Hanse Davion durch                       Kell Hounds, Wolfs Dragoner, Yorinaga Kurita,
+              einen Doppelg�nger ersetzten und l�st dadurch   Was?          Genyosha, Morgan Kell
+Autor:        den 4. Nachfolgekrieg aus.                                    W�hrend des 4. Nachfolgekrieges: Justin
+Serie:        3025 - 3026                                     Wann?         Allard arbeitet f�r Maximilian Liao, Morgan
+dt. Titel:                                                                  Kell und Yorinaga Kurita duellieren sich,
+engl. Titel:  William H. Keith Jr.                                          Melissa Steiner und Hanse Davion heiraten.
+Jahr:         Die Gray Death-Trilogie (Gray Death Legion)                   15.07.3027 - 14.02.3029
+Wo?           Entscheidung am Thunder Rift
+Wer?          Decision at Thunder Rift                        Autor:        Michael A. Stackpole
+              1986                                            Serie:        Die Warrior-Trilogie (Hauptserie)
+Was?          Trellwan, Galatea, Verthandi                    dt. Titel:    Coup�
+              Gray Death Legion, Grayson Death Carlyle,       engl. Titel:  Coup�
+Wann?         Lori Kalmar                                     Jahr:         1989
+              Die Entstehung der Gray Death Legion auf        Wo?           Innere Sph�re
+Autor:        Trellwan w�hrend des 3. Nachfolgekrieges.       Wer?          Justin Allard, Melissa Steiner, Hanse Davion,
+Serie:        ca. 3024                                                      Kell Hounds, Wolfs Dragoner, Yorinaga Kurita,
+dt. Titel:                                                    Was?          Genyosha, Morgan Kell
+engl. Titel:  William H. Keith Jr.                                          Der 4. Nachfolgekrieg geht zu Ende,
+Jahr:         Die Gray Death-Trilogie (Gray Death Legion)     Wann?         Maximilian Liao stirbt, Justin Allard kehrt
+Wo?           Der S�ldnerstern                                              zur�ck.
+Wer?          Mercenary's Star                                              27.02.3029 -15.12.3029
+              1987
+Was?          Verthandi                                       Autor:        Robert Charette
+              Gray Death Legion, Grayson Death Carlyle,       Serie:        keine (Draconis Kombinat)
+Wann?         Lori Kalmar                                     dt. Titel:    Ein Erbe f�r den Drachen
+              Die erste Mission der Gray Death Legion als     engl.Titel:   Heir to the Dragon
+Autor:        Trainingskader f�r Rebellen auf Verthandi.      Jahr:         1989
+Serie:        ca. 3024                                        Wo?:          Draconis Kombinat
+dt. Titel:                                                    Wer?:         Theodore Kurita, Takashi Kurita, die Yakuza,
+engl. Titel:  William H. Keith Jr.                                          ComStar
+Jahr:         Die Gray Death-Trilogie (Gray Death Legion)     Was?          Theodore Kuritas Aufstieg zur Macht vom
+Wo?           Der Preis des Ruhms                                           jungen Mechkrieger zum Milit�rlord. Der Krieg
+Wer?          The Price of Glory                              Wann?         von 3039.
+              1987                                                          03.02..3004 - 18.07..3040
+Was?          Helm
+              Gray Death Legion, Grayson Death Carlyle,
+Wann?         Lori Kalmar
+              Gray Death Legion wird verraten und findet
+              einen Sternenbund Speicherkern.
+              ca. 3028
+
+Ausgabe 5                                                                   Timewarp 9
+
+
+Autor:        Michael A. Stackpole                            Autor:        Robert Thurston
+Serie:        Das Blut der Kerensky (Hauptserie)              Serie:        Die Ph�nix-Jade Trilogie (Jadefalken)
+dt. Titel:    T�dliches Erbe                                  dt. Titel:    Falkenwacht
+engl. Titel:  Lethal Heritage                                 engl.Titel:   Falcon Guard
+Jahr:         1989                                            Jahr:         1991
+Wo?           Innere Sph�re, Clan Wolf                        Wo?           Clan Jadefalken
+Wer?          Phelan Kell, Kai Allard-Liao, Victor Steiner-   Wer?          Aiden Pryde, Joanna, Horse, Clan Jadefalken
+              Davion, ComStar, Kell Hounds, Clan Wolf,        Was?          Aiden erlangt einen Blutnamen und nimmt an
+Was?          Natascha Kerensky, Wolfs Dragoner                             der Invasion der Inneren Sph�re teil. Er stirbt
+              Die Clans fallen in die Innere Sph�re ein.      Wann?         dabei.
+Wann?         Phelan Kell wird von Clan Wolf gefangen                       3053
+              genommen.
+              19.05.3049 - 12.01.3051
+
+Autor:        Michael A. Stackpole
+Serie:        Das Blut der Kerensky (Hauptserie)
+dt. Titel:    Blutiges Verm�chtnis
+engl. Titel:  Blood Legacy
+Jahr:         1990
+Wo?           Innere Sph�re
+Wer?          Phelan Kell, Kai Allard-Liao, Victor Steiner-
+              Davion, ComStar, Kell Hounds, Clan Wolf,
+Was?          Natascha Kerensky, Wolfs Dragoner
+              Die Herrscherh�user schlie�en sich auf der
+Wann?         Konferenz von Outreach zusammen, um sich
+              gegen die Clans zu verteidigen. Die Schlacht
+              von Luthien findet statt.
+              31.01.3051 - 17.03.3052
+
+Autor:        Michael A. Stackpole
+Serie:        Das Blut der Kerensky (Hauptserie)
+dt. Titel:    Dunkles Schicksal
+engl. Titel:  Lost Destiny
+Jahr:         1991
+Wo?           Innere Sph�re
+Wer?          Phelan Kell, Kai Allard-Liao, Victor Steiner-
+              Davion, ComStar, Kell Hounds, Clan Wolf,
+Was?          Natascha Kerensky, Wolfs Dragoner
+              Victor Steiner befreit Hohiro Kurita. Die Clan
+Wann?         Invasion wird zur�ckgeschlagen. Schlacht von
+              Tukayyid findet statt. Comstar Schisma.
+              05.01.3052 - 17.06.3052
+
+Autor:        Robert Thurston                                 Autor:        Robert Charette
+Serie:        Die Ph�nix-Jade Trilogie (Jadefalken)           Serie:        keine (Wolfs Dragoner)
+dt. Titel:    Clankrieger                                     dt. Titel:    Wolfsrudel
+engl. Titel:  Way of the Clans                                engl. Titel:  Wolfpack
+Jahr:         1991                                            Jahr:         1992
+Wo?           Clan Jadefalken                                 Wo?           Wolfs Dragoner
+Wer?          Aiden Pryde, Joanna, Horse, Clan Jadefalken     Wer?          Jaime Wolf, Wolfs Dragoner, Elson Novacat
+Was?          Aiden Pryde versucht in die Kriegerkaste        Was?          Jaime Wolf mu� gegen eine Rebellion in den
+              aufgenommen zu werden. Darstellung des                        eigenen Reihen k�mpfen.
+Wann?         Trainingssystems der Clans.                     Wann?         Feb. 3053 - Sep 3054
+              3052
+
+Autor:        Robert Thurston                                 Autor:        Michael A. Stackpole
+Serie:        Die Ph�nix-Jade Trilogie (Jadefalken)           Serie:        keine (Hauptserie)
+dt. Titel:    Blutrecht                                       dt. Titel:    Nat�rliche Auslese
+engl. Titel   Blood Name                                      engl. Titel:  Natural Selection
+Jahr:         1991                                            Jahr:         1992
+Wo?           Clan Jadefalken                                 Wo?           Vereinigtes Commonwealth
+Wer?          Aiden Pryde, Joanna, Horse, Clan Jadefalken     Wer?          Victor Steiner-Davion, Phelan Ward, Kell
+Was?          Aiden versagt beim Blutsnamentest, er tarnt                   Hounds, Nelson Geist, Rote Korsarin
+              sich als Freigeburt, um eine zweite Chance zu   Was?          Eine Clan-Renegatin bedroht den
+Wann?         haben.                                                        Waffenstillstand, Melissa Steiner wird ermordet
+              3052                                            Wann?         15.02.3054 - 13.11.3055
+
+10 Timewarp                                                                 Ausgabe 5
+
+
+Autor:        James Long                                        Wer?          Cassie Suthorn, Camacho's Caballeros
+Serie:        keine (Black Thorns)                              Was?          Die Caballeros m�ssen Chandrasekhar Kurita
+dt. Titel:    Stahlgladiatoren                                                vor einem Attentat sch�tzen.
+engl. Titel:  Main Event                                        Wann?         30.06.3056 - 02.11.3056
+Jahr:         1993
+Wo?           Solaris VII                                       Autor:        Peter Rice
+Wer?          Jeremiah Rose, Black Thorns                       Serie:        keine (Draconis Kombinat)
+Was?          Der ComGuardist Jeremiah Rose gr�ndet auf         dt. Titel:    Fernes Land
+              Solaris die S�ldnereinheit Black Thorns.          engl. Titel:  The Far Country
+Wann?         23.04.3054 - 19.07.3055                           Jahr:         1993
+                                                                Wo?           Draconis Kombinat
+Autor:        Chris Kubasik                                     Wer?          Yubari Takuda, Elite Kommando des
+Serie:        keine (Ritter der Inneren Sph�re)                               Kombinats
+dt. Titel:    Das Anlitz des Krieges                            Was?          Eine S�ldnertruppe landet nach falschem
+engl. Titel:  Ideal War                                                       Hyperraumsprung auf einer fremder Welt, wo
+Jahr:         1993                                              Wann?         sie eine au�erirdische Rasse finden.
+Wo?           Liga Freier Welten                                              11.07.3056 - ???
+Wer?          Paul Masters, Thomas Marik, Rebellen
+Was?          Ritter Paul Masters wird von Thomas      Marik
+              ausgeschickt eine Rebellion zu beenden.
+Wann?         19.05.3054 - 03.03.3055                           Autor:        James Long
+                                                                Serie:        keine (Black Thorns)
+Autor:        Michael A. Stackpole                              dt. Titel:    Black Thorn Blues
+Serie:        keine (Hauptserie)                                engl. Titel:  D.R.T.
+dt. Titel:    Kalkuliertes Risiko                               Jahr:         1994
+engl. Titel:  Assumption of Risk                                Wo?           Draconis Kombinat
+Jahr:         1993                                              Wer?          Jeremiah Rose, Black Thorns
+Wo?           Vereinigtes Commonwealth, Solaris                 Was?          Die Black Thorns gehen nach Wolcott um von
+Wer?          Kai Allard-Liao, Victor Steiner-Davion,                         dort Angriffe gegen die Nebelparder zu starten.
+              Tormano Liao, Katherine Steiner-Davion, Ryan      Wann?         01.10.3056 - 06.11.3057
+Was?          Steiner, Deirdre Lear
+              Kai Allard-Liao versteckt sich auf Solaris, sein  Autor:        Victor Milan
+Wann?         Onkel Tormano Liao erpresst ihn, Ryan Steiner     Serie:        keine (Camacho's Caballeros)
+              wird ermordet, Katherine beginnt ihren            dt. Titel:    Im Herzen des Chaos
+              Aufstieg zur Macht.                               engl. Titel:  Hearts of Chaos
+              19.12.3055 - 29.04.3056                           Jahr:         1996
+                                                                Wo?           Draconis Kombinat
+Autor:        Andrew Keith                                      Wer?          Cassie Suthorn, Camacho's Caballeros
+Serie:        keine (Gray Death Legion)                         Was?          Die Caballeros sollen Towne vor einer Invasion
+dt. Titel:    Die Stunde der Helden                                           der Black Dragon sch�tzen und werden selber
+engl. Titel:  Blood of Heroes                                   Wann?         f�r die Invasoren gehalten.
+Jahr:         1993                                                            24.12.3056 - 23.04.3058
+Wo?           Vereinigtes Commonwealth, Glengarry
+Wer?          Gray Death Legion                                 Autor?        Donald Phillips
+Was?          Gray Death Carlyle wird von Victor Steiner        Serie:        keine (Ritter der Inneren Sph�re)
+              zum Baron ernannt. Skye-Mark-Rebellen             dt. Titel:    Ritter ohne Furcht und Tadel
+Wann?         greifen Glengarry an.                             engl. Titel:  Starlord
+              31.03.3056 - 13.04.3056                           Jahr:         1996
+                                                                Wo?           Liga Freier Welten
+Autor:        William H Keith Jr.                               Wer?          Ritter der Inneren Sph�re, Thomas Marik
+Serie:        keine (Gray Death Legion)                         Was?          Ein Nachfahre von Stefan Amaris will die
+dt. Titel:    Pflicht�bung                                                    Herrschaft �ber die Innere Sph�re. Eine
+engl. Titel:  Tactics of Duty                                   Wann?         zusammengew�rfelte Truppe versucht ihn zu
+Jahr:         1995                                                            stoppen.
+Wo?           Vereinigtes Commonwealth                                        01.04.3057 - 30.08.3057
+Wer?          Gray Death Legion
+Was?          Rebellion auf Caledonia: man versucht die         Autor:        William H Keith Jr.
+              Gray Death Legion zu zerst�ren und ihren          Serie:        keine (Gray Death Legion)
+Wann?         Planeten zu �bernehmen.                           dt. Titel:    Operation Excalibur
+              17.04.3056, 10.03.3057 - 21.04.3057               engl. Titel:  Operation Excalibur
+                                                                Jahr:         1996
+Autor:        Victor Milan                                      Wo?           Vereinigtes Commonwealth
+Serie:        keine (Camacho's Caballeros)                      Wer?          Gray Death Legion
+dt. Titel:    Auge um Auge                                      Was?          Ein weiterer Versuch Glengarry, den
+engl Titel:   Close Quarters                                                  Heimatplaneten der Legion, zu �bernehmen.
+Jahr:         1994                                              Wann?         26.04.3057 - 03.01.3058
+Wo?           Draconis Kombinat
+
+Ausgabe 5                                                                     Timewarp 11
+
+
+Autor:        Michael A. Stackpole                            Wann?         ziehen, scheitert jedoch an der Loyalit�t von
+Serie:        keine (Hauptserie)                                            Aris Sung.
+dt. Titel:    Die Kriegerkaste                                              21.02.3058 - 09.08.3058
+engl. Titel:  Bred for War
+Jahr:         1995                                            Autor:        Loren Coleman
+Wo?           Vereinigtes Commonwealth,                       Serie:        keine (Liao)
+Wer?          Clan Wolf, Victor Steiner-Davion, Katherine     dt. Titel:    Blindpartie
+              Steiner, Clan Wolf, Thomas Marik, Clan          engl. Titel:  Double Blind
+Was?          Jadefalken, Attent�ter                          Jahr:         1997
+              Thomas Marik entdeckt den Tod seines Sohnes     Wo?           Peripherie
+Wann?         und beginnt einen Krieg. Clan Wolf verliert     Wer?          Avanti's Angels, Demona Aziz, Word of Blake,
+              seinen Widerspruchstest. Katherine Steiner                    Sun-Tzu Liao
+              �bernimmt die Lyranische Allianz.               Was?          Demona Aziz versucht die Peripheriestaaten zu
+              20.05.3057 - 01.01.3058                                       einem neuen Machtfaktor zu machen, Avanti's
+                                                              Wann?         Angels verteidigen die Magistry of Canopus.
+Autor:        Robert Thurston                                               17.03.3058 - 27.08.305
+Serie:        keine (Jadefalken)
+dt. Titel:    Ich bin Jadefalke
+engl. Titel:  I am Jade Falcon
+Jahr:         1995
+Wo?           Clan Jadefalken, Clan Wolf
+Wer?          Joanna, Natascha Kerensky, Clan Jadefalken,
+              Clan Wolf
+Was?          Joanna soll eine Verschw�rung bei den
+              Jadefalken und den W�lfen aufdecken.
+Wann?         Widerspruchstest der W�lfe. Joanna t�tet
+              Natasha Kerensky.
+              01.07.3057 - 31.12.3057
+
+Autor:        Blaine Pardoe
+Serie:        keine (Northwind Highlanders)
+dt. Titel:    Highlander Gambit
+engl. Titel:  Highlander Gambit
+Jahr:         1995
+Wo?           Capellanische Konf�deration
+Wer?          Loren Jaffray, Victor Davion, Sun-Tzu Liao,
+              Northwind Highlanders
+Was?          Loren Jaffray soll die S�ldnereinheit
+              Northwind Highlanders im Auftrag von Sun-
+Wann?         Tzu Liao zerst�ren, doch sein Gro�vater war
+              einst ein ber�hmter Highlander.
+              08.08.3057 - 06.12.3057, 01.01.3058
+
+Autor:        Michael A. Stackpole                            Autor:        Blaine Pardoe
+Serie:        keine (Hauptserie)                              Serie:        keine (Northwind Highlanders)
+dt. Titel:    Abgefeimte Pl�ne                                dt. Titel:    Der Vater der Dinge
+engl. Titel:  Malicious Intent                                engl. Titel:  Impetus of War
+jahr:         1996                                            Jahr:         1996
+Wo?           Vereinigtes Commonwealth, Clanraum              Wo?           Draconis Kombinat
+Wer?          Vlad Ward, Clan Wolf, Clan Jadefalken,          Wer?          Stirling's Fusiliers, Northwind Highlanders,
+              Katherine Steiner-Davion, Victor Steiner-                     Loren Jaffray
+Was?          Davion                                          Was?          Die Fusiliers sollen einen Depotplaneten der
+              Vlad Ward will die W�lfe wieder auferstehen                   Clans zur�ckerobern.
+Wann?         lassen. Die Jadefalken bedrohen die Lyranische  Wann?         30.04.3058 - 09.09.3058
+              Allianz, Katrina Steiner-Davion will ihren
+              Bruder entmachten.
+              11.12.3057 - 17.06.3058
+
+Autor:        Loren Coleman                                   Autor:        James Long
+Serie:        keine (Liao)                                    Serie:        keine (Camacho's Caballeros)
+dt. Titel:    Loyal zu Liao                                   dt. Titel:    Der Schwarze Drache
+engl. Titel:  Binding Force                                   engl. Titel:  Black Dragon
+Jahr:         1997                                            Jahr:         1997
+Wo?           Capellanische Konf�deration                     Wo?           Draconis Kombinat
+Wer?          Kali Liao, Sun-Tzu Liao, Aris Sung, Haus        Wer?          Cassie Suthorn, Camacho's Caballeros
+              Hiritsu                                         Was?          Die Caballeros sch�tzen Theodore Kurita vor
+Was?          Kali Liao versucht die Elitetruppen der                       einem Attentat der Black Dragon.
+              capellanischen Kriegerh�user auf ihre Seite zu  Wann?         10.06.3058 - 01.07.3058
+
+12 Timewarp                                                                 Ausgabe 5
+
+
+Autor:        Blaine Pardoe                                   Serie:        Twilight of the Clans (Hauptserie)   Smoke
+Serie:        Twilight of the Clans (Hauptserie)              dt. Titel:    Schatten der Vernichtung             Smoke
+dt. Titel:    Exodus                                          engl. Titel:  Shadow of War
+engl. Titel:  Exodus Road                                     Jahr:         1998
+Jahr:         1997                                            Wo?           Huntress
+Wo?           Clan Nebelparder                                Wer?          Ariana Winston, Task Force Serpent,
+Wer?          Trent, Judith, Nebelparderclan                                Jaguars
+Was?          Sterncaptain Trent zweifelt an seinem Clan, er  Was?          Task Force Serpent gelingt es Clan
+              verl��t ihn zusammen mit der gefangenen                       Jaguar auszul�schen.
+Wann?         Com-Guardistin Judith und zeichnet dabei die    Wann?         13.03.3060 - 09.04.3060
+              Exodus Road der Clans auf.
+              03.10.3037, 02.05.3052 - 15.11.3058
+
+Autor:        Michael A. Stackpole                            Autor:        Michael A. Stackpole
+Serie:        Twilight of the Clans (Hauptserie)              Serie:        Twilight of the Clans (Hauptserie)
+dt. Titel:    Heimatwelten                                    dt. Titel:    Der Kriegerprinz
+engl. Titel:  Grave Covenant                                  engl. Titel:  Prince of Havoc
+Jahr:         1997                                            Jahr:         1998
+Wo?           Sternenbund, Draconis Kombinat                  Wo?           Huntress, Strana Mechty, Innere Sph�re
+Wer?          Victor Davion, Katrina Steiner, Vlad Ward,      Wer?          Victor Steiner-Davion, Katrina Steiner,
+              Phelan Kell, Herrscherh�user, Clans                           Sternenbundarmee
+Was?          Die Herrscherh�user gr�nden auf der Whitting    Was?          Task Force Serpent hat Clan Smoke Jaguar
+              Konferenz eine neue Sternenbundarmee und                      zerst�rt. Mit dem Rest der Truppen der Inneren
+Wann?         beschlie�en Clan Smoke Jaguar zu vernichten     Wann?         Sph�re dringen sie nach Strana Mechty vor. Sie
+              und einen Angriff auf die Clan-Heimatwelten                   siegen und kehren zur�ck in eine Innere Sph�re
+              zu starten.                                                   im Chaos.
+              30.09.3058 - 01.09.3059                                       09.04.3060 - 15.12.3061
+
+Autor:        Thomas S. Gressman                              Autor:        Robert Thurston
+Serie:        Twilight of the Clans (Hauptserie)              Serie:        Twilight of the Clans (Hauptserie)
+dt. Titel:    Die J�ger                                       dt. Titel:    Falke im Aufwind
+engl. Titel:  The Hunters                                     engl. Titel:  Falcon Rising
+Jahr:         1997                                            Jahr:         1999
+Wo?           Sternenbund, Exodus Road, Clanraum              Wo?           Clanraum
+Wer?          Sternenbundarmee, Morgan Hasek-Davion,          Wer?          Marthe Pryde, Diana, Horse
+              Michael Ryan, Ariana Winston                    Was?          Clan Jadefalken f�llt seine Kriegerreihen mit
+Was?          Task Force Serpent schlie�t sich zusammen und                 Freigeburten auf. Freigeburt Diana mu� sich
+              folgt der Exodus Road um einen Angriff auf      Wann?         beweisen.
+Wann?         Huntress zu starten.                                          31.12.3059 - 18.04.3062
+              12.08.3058 - 03.01.3060
+                                                              Autor:        Loren Coleman
+Autor:        Robert Thurston                                 Serie:        The Capellan Solution (Liao)
+Serie:        Twilight of the Clans (Hauptserie)              dt. Titel:    Gef�hrlicher Ehrgeiz
+dt. Titel:    Freigeburt                                      engl. Titel:  Threads of Ambition
+engl. Titel:  Freebirth                                       Jahr:         1999
+Jahr:         1998                                            Wo?           Capellanische Konf�deration, St. Ives Pakt
+Wo?           Huntress                                        Wer?          Sun-Tzu Liao, Aris Sung, House Hiritsu,
+Wer?          Jade Falken, Smoke Jaguars, Horse, Russou                     Candace Liao Cassandra Allard-Liao
+              Howell                                          Was?          Sun-Tzu Liao greift den St Ives Pakt an.
+Was?          Jadefalke Horse geht nach Huntress, dort wird   Wann?         03.03.3060 - 01.07.3061
+              er von den Smoke Jaguars gefangen genommen
+Wann?         und mu� sich befreien.                          Autor:        Loren Coleman
+              18.06.3058 - 09.05.3059                         Serie:        The Capellan Solution (Liao)
+                                                              dt. Titel:    Die Natur des Krieges
+Autor:        Thomas S. Gressman                              engl. Titel:  The Killing Fields
+Serie:        Twilight of the Clans (Hauptserie)              Jahr:         1999
+dt. Titel:    Feuer und Schwert                               Wo?           Capellanische Konf�deration, St. Ives Pakt
+engl. Titel:  Sword and Fire                                  Wer?          Sun-Tzu Liao, Aris Sung, House Hiritsu,
+Jahr:         1998                                                          Candace und Cassandra Liao, Kali Liao
+Wo?           Huntress                                        Was?          Sun-Tzu nimmt St. Ives Pakt ein.
+Wer?          Ariana Winston, Task Force Serpent,             Wann?         21.02.3062 - 02.10.3062
+              Jaguars
+Was?          Task Force Serpent will Clan Smoke   Smoke
+              ausl�schen.                          Jaguar
+Wann?         03.01.3060 - 13.03.3060
+
+Autor:        Thomas S. Gressman
+
+Ausgabe 5                                                                   Timewarp 13
+
+
+             Kein guter Tag
+
+   Als neuer Starcommander habe ich die Aufgabe       da� es auch nicht einfacher ist aus einem
+bekommen, eine Ladung Erzkristalle, welche zur        springenden Mech zu feuern.. Das Dauerfeuer
+Herstellung von schweren Impulslaser ben�tigt         meiner Maschine macht sich langsam bemerkbar
+werden, in einem Besitztest gegen die Geisterb�ren    und es wird w�rmer im Cockpit. Langsam kommt
+zu verteidigen                                        mir der Henker ziemlich nahe und ich kreuze seinen
+                                                      Weg um wieder Abstand zwischen uns zu bringen.
+   Nachdem der Batchall beendet war, standen sich     Durch seine Sprungd�sen gelingt mir das aber leider
+auf jeder Seite noch ein Bin�rstern gegen�ber.        nicht so richtig. Beim n�chsten Schu�wechsel gehen
+                                                      wieder beide PPKs und zwei Impulslaser daneben
+   Als rangh�chster Offizier und Pilot der            (der dritte macht ne Pause um abzuk�hlen), aber
+schwersten Maschine unserer Seite, mit meinen         auch der Henker zielt wieder zu hoch. Langsam
+Waldwolf-A stand ich dem schwersten                   werde ich das Gef�hl nicht los, da� er es auf meinen
+gegnerischen OmniMech gegen�ber, einen Henker-        Kopf abgesehen hat.
+B, der meinen Waldwolf um gut 2m �berragt und
+20t mehr Gewicht hat. Es wird mir eine Ehre sein         R�ckw�rts gehend behalte ich den Henker im
+diesen Gegner auseinanderzunehmen, obwohl ich         Frontalschu�feld meiner Waffen, lasse ihn aber auch
+mit zwei Problemen zu k�mpfen haben werde: zu         Entfernung gutmachen. Die Distanz zwischen
+einem darf ich ihn nicht auf Effektivreichweite       unseren Maschinen betr�gt nur noch 270m und der
+seiner schweren Ultra-Autokanone rankommen            Henker kommt langsam in U/AK-Reichweite.
+lassen, au�erdem funktioniert mein Raketen-           Obwohl der Henker genau im Fadenkreuz war,
+zielerfassungscomputer nicht richtig. Dies wird eine  verfehlen einmal mehr beide PPKs und beide
+gro�e Herausforderung.                                Impulslaser und die Raketen haben immer noch
+                                                      nicht aufgeschaltet.
+   Genug der vielen Worte, die Geisterb�ren
+betreten gerade das Schlachtfeld und ich                 Auf einmal fliegt ein blauer Lichtblitz genau auf
+beschleunige auf maximale Laufgeschwindigkeit         meinen Kopf zu. Reaktionsschnell bleibe ich stehen
+um eine Sicht- und damit auch Schu�linie zu           und gehe in die Hocke un kurz darauf die Myomer-
+bekommen.                                             Muskel voll anzuspannen. Durch diesen
+                                                      unglaublichen Kraftakt hebt sich mein Wolf etwa
+   Die ersten Augenblicke vergehen damit, da�         2m vom Boden ab und der PPK-Blitz geht unter
+beide Seiten aufeinander zulaufen. Nach etwa einer    meinem Cockpit vorbei. Wie knapp das war kann
+halben Minute Dauerlauf kann ich endlich seine        man an einer verkohlten Spur unter meiner Kanzel
+Silhouette ausmachen. Gleich darauf zucken zwei       sehen. Nicht das der Boden nach dieser Aktion
+blaue Lichtblitze von meinen Armen auf das Ziel,      schon genug zittert, nein, auf einmal f�ngt er an zu
+schlagen aber in den H�gel ein, hinter dem sich der   beben als der Henker auf seine unglaubliche
+Henker versteckt. Fast im selben Augenblick zuckt     H�chstgeschwindigkeit von fast 90km/h
+ein dritter Lichtblitz nur knapp �ber meinem          beschleunigt ! Von diesem Anblick beeindruckt
+Cockpit hinweg. Nun wei� er also wo ich bin und es    verziehe ich das Fadenkreuz und beide PPKs sowie
+kann losgehen. Ich beschleunige wieder, um eine       alle drei Impulslaser verfehlen dieses Unget�m.
+h�here Position einzunehmen und der Computer          (Das die Raketen noch nicht aufgeschaltet haben
+zeigt mir eine Distanz von 325m bis zum Henker an.    brauche ich wohl nicht zu erw�hnen.)
+
+   W�hrend die PPKs noch aufladen, ziehe ich mit         Da die Distanz zwischen uns nur noch 210m
+den Impulslaser �ber die breiten Schultern des        betr�gt, spricht auch die schwere Autokanone zum
+Henker, der den Lasern aber durch einen pl�tzlichen   erstenmal, das Gescho� geht aber nur knapp �ber
+Sprung entgeht. Die Zielerfassung meiner Raketen      meinem Kopf (!) vorbei und die PPK verfehlt mich
+war nicht in der Lage, auf dieses pl�tzliche          um L�ngen. Ich gehe weiter r�ckw�rts und der
+Verschwinden zu reagieren und versucht weiter         Henker springt hinter mir her in einen kleinen Wald.
+aufzuschalten. Auch die wiederaufgeladenen PPKs       Mein Waffenfeuer verfehlt den springenden Kolo�
+verfehlen ihr Ziel weit, doch der Henker hat auch     und f�r die Raketen ist der Henker immer noch zu
+nicht viel mehr Gl�ck, sein PPK-Blitz schl�gt
+wirkungslos neben mir in den Boden und best�tigt,
+
+14 Timewarp                                           Ausgabe 5
+
+
+schnell. Im Gegenzug verfehlt mich die PPK, die       R�cken zu mir ! Ich stoppe sofort und drehe meinen
+der Henker hoch aus der Luft abfeuert.                Waldwolf, um mich auf meine Beute zu st�rzen. Mit
+                                                      meinen Gegner direkt vor mir feuere ich alle Waffen
+   Pl�tzlich in die Ecke gedr�ngt haben ich keine     ab. Auf diese Entfernung haben sogar die Raketen
+andere Wahl als voll zu beschleunigen und am          aufgeschaltet. Eine PKK verfehlt aber der Rest trifft.
+Henker vorbeizulaufen, um einen kleinen See           Die zweite PPK schmilzt sich durch die rechte H�fte
+zwischen uns zu bringen, an dessen S�dufer wir uns    w�hred ein Impulslaser eine Schwei�naht �ber den
+gerade befinden. Durch dieses pl�tzliche              linken Arm zieht. Die anderen beiden Impulslaser
+nachvornest�rmen sichtlich �berrascht, verfehlen      brennen sich tief in die rechte Torsopanzerung und
+mich sowohl die PPK als auch die AK. Doch im          der leichte Laser trifft genau den R�cken. Zu guter
+Gegenzug kann auch ich keinen Treffer erziehlen.      letzt rei�en noch die Raketen sechs weitere L�cher
+Es ist wie verhext, noch hat keiner von uns beiden    in die Panzerung. Da der Henker genau wie ich �ber
+getroffen ! Was ist blo� los heute ?                  keine Unterarmaktivatoren verf�gt, flippt er seine
+                                                      Arme nach hinten und feuert. Das AK-Gescho�
+   Mittlerweile sind etwa eineinhalb Minuten          bohrt sich zwischen meinen Beinen in die Erde aber
+verstrichen und wir haben erste Verluste auf unserer
+Seite zu vermelden.                                   die PPK trifft meinen linken Torso, der aber noch
+                                                      genug gesch�tzt ist, um diesen Treffer
+   Der Henker versucht schwerf�llig mich zu           wegzustecken. Da durch mein Dauerfeuer der
+verfolgen, aber ich laufe mit H�chstgeschwindigkeit   letzten Sekunden die W�rmetauscher �berlastet sind,
+am Westufer des Sees entlang, um wieder etwas         schlage ich auf den rot aufblinkenden Veto-Schalter
+Abstand zwischen uns zu bringen. Aus dieser           um eine Reaktorstilllegung zu verhindern. Diese
+Position hat nur meine rechte Arm-PPK den             zweite Breitseite hat den Henker weitere 3t
+ben�tigten Winkel. Sie verfehlt, meine Maschine ist   Panzerung gekostet und obwohl er fast
+aber wieder vollst�ndig abgek�hlt. Da der Henker      vorn�berkippt schafft der Pilot es doch, den Kolo�
+durch seine Drehung genug Zeit zum Zielen hatte       auf den Beinen zu halten. Was f�r eine Leistung.
+trifft mich sein Laser am rechten Bein und
+besch�digt das Kniegelenk.                               Durch die �berhitzung auf fast halbe
+                                                      Geschwindigkeit reduziert schleppe ich meinen
+   Ich bleibe weiter auf maximaler Geschwindigkeit    gl�henden Waldwolf in den n�chste Wald um etwas
+und erreiche das Nordufer des Sees w�hrend der        abzuk�hlen. Der Pilot des Henkers braucht nicht
+Henker am Ostufer hinter mir herl�uft. Die            lange um die Maschine wieder unter Kontrolle zu
+Entfernung vetr�gt wieder 210m und der Henker ist     bekommen und folgt mir.
+auf freier Fl�che. Ich ziehe das Fadenkreuz direkt
+�ber den Kolo� und best�tige alle Abz�ge. Bis auf        Dies ist jetzt die N�he, in die ich den Henker
+die Raketen treffen alle Waffen ins Ziel ! Die PPKs
+schlagen in beide Arme ein und die Impulslaser
+brennen sich quer �ber die rechte Torsoseite bis in
+den Arm. Durch diesen Verlust von 3t Panzerung
+kommt der Henker ziemlich ins Wanken und der
+Laser und die AK verfehlen mich nur knapp. Nur
+die PPK schmilzt mir einen guten Teil meiner
+rechten Armpanzerung weg. Jetzt wirds langsam
+ernst.
+
+   Der Erdanziehungskraft trotzend hebt sich der
+Henker auf zwei riesigen Feuers�ulen in die Luft
+und dreht sich dabei in meine Richtung. Das war
+sein Fehler. In Sekundenbruchteilen �bermannt
+mich ein gef�hrlicher Plan und ich beschleunige auf
+Maximum. Die n�chsten Sekunden erscheinen mir
+wie Stunden und auf einmal bebt die Erde. Ein
+Blickt auf die Rundumsicht zeigt mir, da� der
+Henker etwa 5m hinter mir gelandet ist ! Mit dem
+
+Ausgabe 5                                             Timewarp 15
+
+
+nicht kommen lassen wollte: ich stehe in einem        sich �ber den rechten Torso in den rechten Arm und
+lichten Wald etwa 90 m vor ihm und kann mich          schmolzen dort die restliche Panzerung, nur um
+kaum bewegen. Das dies ein fataler Fehler war         keinen Internen Schaden anzurichten. Der leichte
+bewie� er mir jetzt! Sein Laser bohrt sich in mein    Laser hat das linke Bein getroffen und von den
+linkes Bein und hat anscheinend auch da das           Raketen wurden drei vom Raketenabwehrsystem
+Kniegelenk besch�digt und meine Beine verharren       zerst�rt. Diese dritte und letzte Breitseite hat den
+f�r ein paar Sekunden bewegungslos! Auf einmal        Henker fast weiter 3.5t Panzerung gekostet.
+fliegen zwei riesige Geschosse auf mich zu. Die
+gef�rchtete schwere Autokanone im Doppelmodus !          Ich wollte gerade auf den Veto-Schalter schlagen,
+Das erste Gescho� trifft genau den Center Torso und   doch dazu w�rde ich nicht mehr kommen. Von
+mein Waldwolf wird durch die Wucht des Aufpralls      meinem Feuer unbeeindruckt richtet der Henker alle
+und die blockierten Kniegelenke zu Boden              Waffen auf mich und feuert. Das Ergebnis war
+geworfen, was mich weitere Panzerplatten kostet,      katastrophal: die schwere Autokanone trifft 2(!) mal
+aber auch vor dem zweiten Gescho� rettet, welches     in den Center Torso und verursacht einen Treffer am
+knapp �ber mich r�berfliegt. Bevor ich am Boden       Gyro und zerst�rt fast v�llig die
+aufkam, konnte ich noch zwei Impulslaser und den      Reaktorabschirmung. Die PPK l��t den letzten Rest
+leichten Laser in der linken Seite des Henkers        meiner rechten Armpanzerung schmelzen und der
+versenken, w�hrend die PPK wegen der Wucht des        Laser trifft mein nun offengelegtes Herz und zerst�rt
+AK-Treffers weit verfehlte.                           den letzten Zusammenhalt meiner Maschine, welche
+                                                      in einem ph�nomenalem Feuerwerk
+   Mit dem Aufstehen und der Hitze k�mpfend,          auseinanderbricht.
+beobachtete ich den Henker genau. Er wartete
+darauf, was ich machen w�rde. Ich z�gerte nicht          F�r mich war das Gefecht vorbei und wenig
+lange, stand auf und bewegte mich r�ckw�rts vom       sp�ter wurde uns Hegira angeboten, welches wir
+Henker weg.                                           annahmen.
+
+   Ich riskierte die v�llige �berhitzung und feuerte
+alle Waffen ab, die ich an Bord hatte. Alles(!) hat
+sein Ziel gefunden. Die PPKs trafen ins linke Bein
+und in den linken Arm. Die Impulslaser brannten
+
+16 Timewarp                                           Ausgabe 5
+
+
+        Kleine Chapterfightcheckliste f�r Anf�nger
+
+Ich dachte mir, vielleicht ist es ganz n�tzlich, den Neueinsteigern etwas Hilfestellung bei der Aushandlung
+und der Vorbereitung zu Chaptergefechten zu geben. Vielen Anf�ngern fehlt einfach die Regelkenntnis oder
+die Routine, um Profispielern Paroli bieten zu k�nnen. Deswegen gibt es hier ein paar Tips, um die n�chsten
+K�mpfe besser zu �berleben. Die Liste erhebt keinen Anspruch auf Vollst�ndigkeit. Solltet ihr irgendetwas
+vermissen, schreibt mir einfach.
+
+1) Oberste Regel bei der Aushandlung von
+   Gefechten: Ihr m��t keine Herausforderung
+   annehmen. Schlagt K�mpfe aus, bei denen
+   euch die Bedingungen nicht gefallen. Wenn
+   der Gegner darauf besteht, da� ihr auf einige
+   eurer M�glichkeiten verzichtet, versucht im
+   Gegenzug etwas f�r euch herauszuholen.
+
+2) Schaut euch eure und die Maschinen des
+   Gegners vor dem Spiel genau an und
+   versucht, die Schw�chen und St�rken zu
+   erkennen. Stellt sicher, da� jedes
+   Chaptermitglied diese kennt.
+
+3) BattleTech ist nicht 3028 stehengeblieben.
+   Munition ist nicht gleich Munition. Soll
+   hei�en: Nutzt alle technischen
+   M�glichkeiten der Munitionierung aus, der
+   Gegner wird es auch tun. Schreibt zu Beginn
+   zu jeder Tonne Munition den Typ dazu. LB-
+   X Autokanonen k�nnen Cluster-Munition
+   verwenden, bei Raketenwaffen sollten mit
+   NARC oder Artemis ausger�stete Sprengk�pfe auf dem Sheet markiert werden. F�r LSRs gibt es
+   reichlich Auswahl wie z.B. Swarm-Raketen, Thunder-Sprengk�pfe oder �hnliches.
+
+4) Denkt daran, da� ihr euch zus�tzliche Maschinen vom Mitgliedsbetreuer ausw�rfeln la�t, wenn ihr einen
+   geringeren BattleValue als der Gegner bieten k�nnt.
+
+5) Auto-eject auf jedem Sheet deutlich als enabled oder disabled markieren. Mechs, die mit CASE gesch�tzt
+   sind, k�nnen eine Munitionsexplosion durchaus �berleben.
+
+6) Waffentreffer in intelligenter Weise auf Mechs verteilen: Erst die dicken Waffen wie PPK oder Gauss
+   plazieren, LB-X Cluster und Raketenwaffen zuletzt eintragen lassen. So erh�ht man die Chance auf
+   kritische Treffer.
+
+7) Waffenfeuer wenn m�glich konzentrieren (nat�rlich nur bei IS). Es bringt �berhaupt nichts, wenn der
+   Gegner lauter leicht besch�digte Maschinen auf dem Feld hat.
+
+8) La�t euch keine Regeln aus dem Kopf zitieren. Wof�r gibt es das BattleTech-Regelwerk mit einem
+   erstklassigen Inhaltsverzeichnis.
+
+Um die Aushandlung von Gefechten schriftlich festzuhalten, k�nnt ihr auch die folgende Checkliste
+benutzen. Sie enth�lt die h�ufigsten Streitpunkte mit den �blichen Ans�tzen zur L�sung.
+
+Ausgabe 5  MechBattle 1
+
+
+                      Karten
+
+                                                                beteiligte Einheiten:
+                                                          Angreifer:
+
+                      Regelwerk                           Verteidiger:
+
+Regelwerk                      3rd C.  Master R.
+
+Beutemechs                     ja  nein
+
+Infanterie                     ja  nein
+
+Artillerie                     ja  nein
+
+Geb�ude mit Keller             ja  nein
+
+Roden                          ja  nein
+
+in Brand setzen
+
+- absichtlich                  ja  nein
+
+- unabsichtlich                ja  nein
+
+"Einstellen der Munition"      ja  nein
+
+Schleudersitz                  ja  nein
+
+Varianten                      ja  nein
+
+Eigenbauten                    ja  nein
+
+Flammer                        Hitze  Schaden
+
+Flipping Arms                  ja  nein
+
+Vierbeiner-Sonderregeln        ja  nein
+
+Versteckte Einheiten           ja  nein
+
+Infernos                       ja  nein
+
+indirektes LSR-Feuer           ja  nein
+
+Minenfelder                    ja  nein
+
+Leere Ammo Slots               eject  roll again
+
+Zeitschiene       2750  3025            3050  3055         3058
+Aufstellung       3 Felder vom Rand     direkt am Rand     reinziehen
+halbe Felder      nicht benutzen        durchbewegen       stehenbleiben
+"Doppel-Eins"     Chance auf critical   normaler Treffer   "Floating Crit."
+
+   Unterschrift Angreifer                                 Unterschrift Verteidiger
+2 MechBattle                                                                  Ausgabe 5
+
+
+       1. Warrior-Cup des MechForce Germany e.V.
+
+"Anl��lich der Eroberung von Huntress und der weiter steigenden Bedrohung des falschen
+"Sternenbundes", den die Barbaren der Inneren Sph�re gegr�ndet haben um uns, die Clans, zu irritieren,
+findet demn�chst ein Test statt. Dieser Test soll die F�higkeiten der Krieger jedes einzelnen Clans testen.
+Hiermit werden alle Mechkrieger aller Clans aufgerufen, sich auf dem Feld der Ehre die Stirn zu bieten. Nur
+die besten werden siegreich sein...."
+
+         Star Captain Shiro bei der Verk�ndung der "Warrior-Trials"
+
+Nun haben alle Clankrieger die M�glichkeit, sich in einem Turnier zu messen!
+
+   Die Vorausscheidungen f�r dieses Turnier beginnen am 1.1.2000 p�nktlich zum Jahreswechsel. Der
+                                            Anmeldeschlu� ist der 19.12.1999.
+
+     Auf der R�ckseite findet Ihr den Anmeldebogen! Und wie meldet Ihr Euch an? Ganz einfach!
+                                           Schickt Eure Anmeldung einfach an:
+                                                     Marco Sommermann
+                                                    Stichwort: Warrior Cup
+                                                           Preisstr. 18
+                                                          45355 Essen
+
+Die Teilnahmegeb�hr betr�gt 10,- DM , bzw. 8,- f�r alle Mechforce Germany e.V., sowie Sternenbund
+                                                        e.V. Mitglieder!
+
+Bei entstehenden Fragen, k�nnt Ihr Euch unter 0177/5020689 zus�tzliche Informationen holen!
+Nachdem Ihr Eure Anmeldungsbest�tigung erhalten habt, �berweist Ihr das Geld dann auf die beigelegte
+Kontonummer & los geht's!
+
+Doch nun einiges zum Spielablauf:
+1. Nachdem Ihr Euch angemeldet habt bekommt Ihr in der Zeit vom 15.12.1999 bis zum 30.12.1999 Eure
+
+       Gruppeneinteilung zugewiesen! Hier werden auch noch einige Regeln f�r den Spielablauf beigef�gt
+       sein.
+2. Ihr spielt in der vorgegebenen Zeit f�r die Vorausscheidungen Eure Gruppenspiele aus, jeder gegen
+       jeden (die Gruppen werden durchschnittlich 4 Spieler umfassen, diese Zahl kann jedoch variieren und
+       h�ngt von der Zahl der Anmeldungen ab!). Das hei�t, Ihr spielt einmal gegen jeden Gegner in Eurer
+       Gruppe.
+3. Anhand der Spielergebnisse wird eine Rangfolge innerhalb der Gruppen erstellt.
+4. Nach der Vorausscheidungsphase werden den Spielern die Ergebnisse zugesandt.
+5. Der erste und der zweite aus jeder Gruppe spielt dann in den Finalrunden am 3./4.03.2000 im
+       Gro�raum Essen, im K.O. System um den ersten Platz!
+
+Ausgabe 5  MechBattle 3
+
+
+Regeln:
+
+1. Jeder Spieler w�hlt 5 Mechs mit einem Maximalgewicht von 260 Tonnen. Es darf jeder Clan
+       Omnimech genommen werden, der in den Record Sheets 3050, 3055, 3058, 3060, sowie
+       den beiden Hintergrundb�chern Crusader Clans und Warden Clans ver�ffentlicht wurde.
+       Second Liner sind komplett ausgeschlossen! Desweiteren darf von jedem Omnimech nur je
+       ein Typ pro Spieler angemeldet werden; unterschiedliche Versionen des Mechs z�hlen
+       trotzdem als gleicher Mechtyp (ein Mad Cat (a), sowie ein Mad Cat (primary) w�ren somit
+       eine ung�ltige Zusammensetzung, da es trotz unterschiedlicher Versionen 2 Mechs des
+       Typs Mad Cat sind)!
+
+2. Folgende Mechversionen sind zus�tzlich ausgeschlossen: Masakari (c), Turkina (b)
+3. Diese Mechs sind unwiderruflich gew�hlt, nachdem sie auf der Anmeldung eingetragen und
+
+       eingereicht wurden! Ein sp�terer Wechsel der Mechs ist nicht m�glich! Die gew�hlten
+       Maschinen m�ssen bis zum Ende des Turniers eingesetzt werden (es sollte also gut �berlegt
+       werden, welcher Mech eingesetzt wird).
+4. Gespielt wird nach den Regeln des Regelwerks "Master Rules".
+5. Vor jedem Spiel sucht sich jeder der beiden Kontrahenten zwei Karten aus, auf welchen
+       gespielt wird. Jeder Kampf findet also auf insgesamt vier Karten statt. Danach wird mit
+       2W6 gew�rfelt. Der Spieler mit dem h�heren Ergebnis sucht sich seine Seite des Spielfelds
+       aus, auf welcher er anf�ngt. Der Gegner beginnt auf der gegen�berliegenden Seite. Die
+       Mechs werden hineingezogen!
+6. Gespielt wird nach den Ehrenregeln Level 1! (Erkl�rungen gibt�s bei der Anmelde-
+       best�tigung)
+7. Sondermunition f�r LSR�s, sowie Arrow IV und KSR�s darf nicht angewandt werden, da
+       diese generell auch Auswirkungen auf gegnerische Mechs haben kann.
+8. Jeder Mechpilot hat den Bordsch�tzenwert 3 und den Mechpilotenwert 4.
+9. Weitere Zusatz- und Erg�nzungsregeln bekommt Ihr mit der Anmeldungsbest�tigung.
+
+Allgemeine Informationen:
+
+1. Das Turnier findet unter der Schirmherrschaft des Mechforce Germany e.V., sowie mit der
+       zus�tzlichen Unterst�tzung des Sternenbund e.V. statt.
+
+2. Der "Warrior Cup" ist relevant f�r die "Deutsche BattleTech� Meisterschaft".
+3. Die Teilnahme am Turnier erfolgt auf eigene Verantwortung!
+
+4 MechBattle  Ausgabe 5
+
+
+          1. Warrior Cup des MechForce Germany e.v.
+
+                                           Anmeldung
+
+Name, Vorname:
+
+Adresse:
+
+Telefonnummer:
+
+Bist Du mobil?: Ja  Nein  Teilweise 
+
+Mechforce Germany   Sternenbund       Kein Vereinsmitglied 
+         Mitglied       Mitglied
+          I.D.Nr.:      I.D.Nr.:
+
+Mechaufstellung:
+Mech1:
+Mech2:
+Mech3:
+Mech4:
+Mech5:
+
+Hiermit best�tige ich die Richtigkeit meiner Angaben (Unterschrift): ________________
+
+Die hier gemachten Angaben d�rfen nur zum Zweck der Turnierausf�hrung weitergeleitet
+werden. Jegliche gesch�ftliche Nutzung oder Weitergabe ist untersagt.
+
+Ausgabe 5                             MechBattle 5
+
+
+"Hamburg Husaren" verm�beln die "Davion Heavy Guards"
+
+   Dieser f�r uns sehr ungew�hnlich harter Titel        sich fluchtartig zur�ck. Sofort setzen die schnellen
+zeigt schon das Ergebnis des f�r die Umst�nde sehr      Mechs der "Heavy Guards" den Husaren nach,
+sonderbares Kampfes an. Trotzdem m�chte ich             wobei die Hauptstreikr�fte aufgrund ihrer
+darauf Hinweisen, da� dieser Kampf tats�chlich eine     geringeren Beweglichkeit nicht schnell genug
+sch�ne und lehrreiche Lektion f�r unsere                nachkommen konnten. Dadurch entstand die
+vielger�hmten (und das nicht ohne Grund) als stark      Bef�rchtung, da� die in erster Linie nur leichten
+bezeichneten Davion-Einheiten war. Das diese            Mechs vielleicht in eine Falle laufen k�nnten. Diese
+Lektion f�r uns eigentlich noch glimpflich              �berlegungen sorgten daf�r, das zwei
+ausgelaufen ist, liegt eher an der strategischen        Landungsschiffe der Leopard-Klasse mit schweren
+Fehlplanung der Capellaner als an den Leistungen        Mechs als Verst�rkung beschleunigt nachgef�hrt
+unserer milit�rischen Einheiten.                        werden.
+
+   Aber nun zum eigentlichen dieses Berichtes, dem         Mittlerweile habe ich die Position der feindlichen
+Kampf zweier Einheiten unter ungew�hnlichen             Landungsschiffe erfahren und konnte selbst
+Bedingungen. Der Kampf selbst fand auf dem              feststellen, da� die Husaren 2000m vor ihren
+Planeten Redfield statt, welcher bekannt ist f�r seine  Landungsschiffen mit ihren schweren Mechs eine
+schlechten Verteidigungsm�glichkeiten gegen             Abfangstellung aufgebaut haben. Gerade als ich dort
+�berf�lle. Aus diesem Grund wird der Planet des         angekommen bin siehe ich die feindlichen leichten
+h�ufigeren durch �berf�lle aus dem capellanischem       Mechs zur�ckkommen, zuerst einen Commando und
+Sektor angegriffen. Deshalb hat der Planet auch         danach einen Thorn. Abzuschlie�en scheint diesen
+keine richtige wirtschaftliche, wie auch aufs           sieben Mechs umfassenden leichten Verband einer
+Bev�lkerungswachstum bezogene Entwicklung               der seltenen Husaren. Kurz darauf tauchen auch die
+machen k�nnen. Diese Gr�nde sorgen f�r ein              ersten "Heavy Guards" auf (fast alles nur leichte
+Ideales Trainingsgel�nde f�r Einheiten des Hauses       Mechs) und entdecken die Stellung der "Hamburg
+Davion, die sich vorrangig auf die Abwehr von           Husaren". Sie zogen sich auf ca. 3000m zur�ck und
+Invasionen vorbereiten und daraufhin trainieren         warteten bis die zwei eigenen Landungsschiffe
+wollen.                                                 angekommen sind. Die "Heavy Guards" haben nicht
+                                                        viel Zeit zum warten, den die "Hamburg Husaren"
+   Aus diesem Grund befand sich zu diesem               sind schon beim verstauen ihrers Materials in die
+Zeitpunkt das dritte Bataillon der Eliteeinheit         Landungsschiffe. Es war ca 11:30 Standardzeit als
+"Davion Heavy Guards" auf Redfield und aus              die Davions angriffen!
+diesem Grund war ich ebenfalls dort und bekam die
+M�glichkeit diesen Artikel zu schreiben. Der               Hier nun eine kurze geografische Beschreibung
+eigentliche Auftrag war, einen Artikel �ber das         des Kampfgel�nde:
+Training der "Heavy Guards" zu verfassen. Aber am
+03.07. wurde ich durch einen Informanten fr�h              Die "Heavy Guards" mu�ten ein ca. 1000m
+morgens geweckt, der mir etwas von feindlichen          breites und ca. 1300m langes Tal von Norden nach
+Landungsschiffen erz�hlt. Sofort mache ich mich         S�den durchqueren. Sie hatten die Wahl �ber einem
+auf dem Weg und h�re gleichzeitig den Milit�r Funk      umfangreichen Flu�delta und einem dichte Wald
+ab. Dabei erfahre ich das eine kleine S�ldnereinheit,   anzugreifen. Sie entschieden beides zu tun. Dazu
+die den Namen "Hamburg Husaren" tr�gt und erst          bildeten Sie zwei Sto�keile. Der Sto�keil 1,
+seit kurzem ihren ersten Kontrakt hat, einen Angriff    bestehend aus einem Awesome; einem Battlemaster;
+in Namen des Hauses Liaos durchf�hrt. So wie es         zweier Crusader ; einem J�germech; einem
+scheint, wollten Sie mit den schnellen Mechs das        Thunderbolt; einem Rifleman und einem Ostsol;
+Miliz-Hauptquartier zerst�ren (Ich vermute das          sollten als Hauptangriff �ber das Flu�delta die
+ganze war eigentlich nur ein Test f�r die "Hamburg      Hauptverteidigungsstellung der "Hamburg Husaren"
+Husaren"). Auf jedenfall waren Sie �berrascht und       angreifen. Der Sto�keil 2, bestehend aus einer
+gerieten leicht in Panik, als Sie den ersten Kontakt    Cicade; einem Locust; einer Spider; einem
+mit den "Davion Heavy Guards" hatten. Sie zogen         Commando und einer Javelin, soll �ber den
+                                                        schweren Wald angreifen, damit der Feind schwere
+
+6 MechBattle                                            Ausgabe 5
+
+
+Einheiten zur Unterst�tzung seiner schw�cheren     der Verteidigungsstellung befindet. Gleichzeitig
+leichten Einheiten senden mu� und somit die        sorgen Sie mit Hilfe eines taktischen Tricks daf�r,
+Hauptverteidigung geschw�cht wird.                 da� der gegnerische Ostsol die n�chsten wichtigen
+                                                   1,5 Minuten eigentlich nicht ins Gefecht kommt.
+   Nun zu mir selbst: Ich hatte vollen �berblick   Zuerst l�uft der Ostroc der Husaren in die Mitte um
+�ber das ganze jetzt folgende Geschehen, denn ich  im n�chsten Augenblick zur rechten Flanke sich zu
+befand mich auf einen ca. 60m hohen H�gel knapp    bewegen. Damit ger�t der Sto�keil 2 der Davions
+300m vom Schlachtfeld entfernt.                    zahlenm��ig ins Hintertreffen, denn bisher standen
+                                                   Sie nur dem Husar (scheinbar der Kommandeur der
+   Die Gesamtsituation f�r diesen Kampf war        "Hamburg Husaren"), einer Mongoose und einem
+folgende:                                          Commando gegen�ber. Auf einmal ist dort ein
+                                                   Ostroc aufgetaucht und sofort mu�te der eigene
+   Die Husaren mu�ten die Speerspitze aufhalten,   Ostsol zur Verst�rkung hinbeordert werden. Weil er
+damit die Landungsschiffe inklusiv der Mechs       sich durch dichten Wald bewegen mu�, kommt er
+sicher starten k�nnen.                             erstmal nicht ins Gefecht und der Sto�keil 1 wird
+                                                   dadurch geschw�cht.
+   Das Vorauskommando der "Heavy Guards"
+hatte den Befehl die Verteidgungsstellung zu          Dem Sto�keil 1 der Davions steht der Kern der
+durchbrechen und zu den feindlichen                Husaren in Form eines Crusaders; eines Archers;
+Landungsschiffen zu sto�en um diese am Start zu    einem Cyclops(!); einem Thorn und einem Catapult
+hindern.                                           gegen�ber. Nicht zu vergessen befindet sich dort ein
+                                                   UrbanMech indem scheinbar (wirklich!!) der
+   Wie ich schon erw�hnte, begann der Kampf ca.    stellvertretender Kommandeur sitzt. Die einzigen
+11:30 Standardzeit mit dem Angriff durch die       beiden Mechs die gegen beide Sto�keile der
+"Heavy Guards", indem Sie sich der gegnerischen    Davions aus ihrer Stellung heraus angreifen k�nnen
+Stellung bis auf ca. 1400m n�hern. Indem Moment    sind die Mechs in der Mitte (Warhammer und Crab).
+beziehen die "Hamburg Husaren" ihre Positionen     Nach ca. 30 sek. befand sich der Sto�keil 2 im
+von wo Sie sich aus verteidigen wollen. Schon in   Gefecht mit der Mongoose, indem die n�chsten 40
+den ersten 20 sek. des Kampfes erringen die        sek. sehr viel passiert Nachdem dort zuerst nur
+Husaren kampflos die, wie es sich erweisen wird,   Panzerung zerst�rt wird, gelingt es der Cicade durch
+wichtigste Position des Gel�ndes mit Hilfe eines   einen Treffer mit dem Laser und einem Tritt ein
+Warhammers und einer Crab, die sich in der Mitte   Bein des Husars zu zerst�ren. Kurz danach wird der
+                                                   Husar durch eine Javelin der Davions mit Hilfe
+                                                   mehrfacher Reaktortreffer zerst�rt (damit war der
+                                                   Kommandeur der Husaren au�er Gefecht). Kurze
+                                                   Zeit sp�ter h�re ich ihn �ber Funk Befehle an seine
+                                                   Husaren zu geben und wie er �ber die misserablen
+                                                   Schu�leistungen seine Soldaten flucht (scheinbar hat
+                                                   er sich ein Funkger�t besorgt). Man kann ja nicht
+                                                   sagen ,da� die Husaren nicht treffen aber Sie
+                                                   schaffen es nicht die Davions auf der rechten Seite
+                                                   in Bedr�ngnis zu bringen. Auf jedenfall verloren Sie
+                                                   kurz nach dem Husar ihren Commando durch eine
+                                                   selbstverschuldete Munitionexplosion. Bis zu
+                                                   diesem Zeitpunkt sah es f�r die Davions sehr gut
+                                                   aus.
+
+                                                      Beim Sto�keil 1 w�hrendessen gelingt es den
+                                                   Husaren ein wenig Panzerung bei den schweren
+                                                   Mechs zu zerst�ren, w�hrend die Davions beim
+                                                   Vormasch nur den Warhammer etwas ankrazen.
+
+Ausgabe 5                                          MechBattle 7
+
+
+Nach ca. 1,5 Minuten seit Beginn des Gefechts              In diesem Moment dreht der letzte Crusader Pilot
+konnte die Husaren ihren ersten Erfolg verzeichnen,     der Davions v�llig durch und will endlich den
+als die Crab den Davion Commando durch eine             Ostroc zerst�ren der ganz am Anfang schon einen
+Muitionsexplosion zerst�rte. W�hrenddessen              Gyrotreffer erhielt. Dies gelingt ihm nicht und die
+verlieren die Cicade und der Locust durch               ber�chtigte Crab der Husaren nimmt ganz genau
+Nahkampfattacken und Sch�ssen jeweils ein Bein          Ma� und zerst�rt den Crusader durch was?
+und beide Arme. Danach geht es Schlag auf Schlag.       Nat�rlich mit einen Treffer in die Munition!
+Noch als der Pilot der Crab seinen Erfolg �ber Funk     Nachdem die Davions innerhalb 60 sek. fast 40%
+meldet, zerst�rt das Catapult der Husaren den           ihrer Kampfkraft verloren haben, ohne den Gegner
+Crusader der Davions mit einem Treffer in einen         entscheidend zu Schw�chen zu k�nnen, verlassen
+Munitionsbunker im Torso. Gleichzeitig wird durch       Sie fluchtartig das Gel�nde in Richtung Norden.
+den Ostroc ebenfalls mit ein Munitionstreffer die
+vor ihm stehende Javelin zerst�rt. Den Kommandeur          Man mu� anerkennen: Die "Hamburg Husaren"
+der Husaren h�rt man jubeln und weiter                  bleiben als Sieger zur�ck!
+schwachsinnige Befehle geben. Scheinbar war es
+dem Stellvertreter zuviel und er sprang mit seinem         Das Ergebnis war:
+UrbanMech vor einem gegnerischem Thunderbolt               "Hamburg Husaren": vier leichte Mechs verloren
+und einem Crusader und verliert durch diese Tat mit        "Davion Heavy Guards": zwei leichte und drei
+einem PPK-Treffer den Kopf (dumm gelaufen!).            schwere Mechs verloren, sowie ein leichten Mech
+                                                        und zwei schwere Mechs an die Husaren als Beute
+   In diesem Augenblick des Gefechts macht der          verloren
+Davion-Kommandeur einen entscheidenden Fehler.             Nach dem Kampf zogen die siegreichen Husaren
+Aufgrund der Tatsache, da� der Sto�keil 2 fast          sich schnell zu ihre Landungsschiffen zur�ck, wo
+zerst�rt wurde und die Crab wie der Warhammer           Sie ihre Beute verstauen und schnell vom Planeten
+noch immer in ihrer guten Position sind, schickt er     abheben, um in einen capellanischen Raumsektor zu
+zwei weitere Mechs vom Sto�keil 1in Form von            springen.
+dem Rifleman und und des zweiten Crusaders gegen           Was war eigentlich die entscheidende Lektion
+diese hin um Sie dort zu vertreiben. Dies zersplittert  des Gefechts. "Immer einen einmal gefa�ten Plan so
+die Angriffskraft des Sto�keils 1 entscheidend.         gut wie m�glich durchf�hren und das zersplittern
+                                                        des Angriffskeils vermeiden!!" Am Beispiel der
+   Durch ihre hervorragende Beweglichkeit der           "Hamburg Husaren" kann man sehr erfolgreich
+Spider gelingt es ihr den Spotter der Husaren (der      sehen, wie diese Strategie funktioniert als Sie sich
+Thorn) zu zerst�ren. Mittlerweile bedr�ngen die         durch ihr anf�ngliches Unverm�gen nicht von ihrem
+Davions den Warhammer so sehr, das er sich von der      Plan abweichen lie�en und somit den Grundstein
+aktuellen Position zur�ckziehen mu�. Dabei zieht er     ihres Erfolges damit legten.
+fast das ganze Feuer der Davions auf sich und verlor
+dabei viel Panzerung. Um endlich die Stellung in
+der Mitte (mittlerweile durch einen Ostroc verst�rkt)
+aufzubrechen greifen der Ostsol; Rifleman und der
+Crusader CRD-3L die Stellung an. Dabei wird der
+Riflemann durch eine Explosion im
+Munitionsbunker, ausgel�st durch einen Treffer der
+Crab (der Pilot wird langsam ein Spezialist daf�r),
+beim Ansturm zerst�rt. Die LSR-Tr�ger der Husaren
+konzentrieren ihr Feuer auf den Thunderbolt der
+dadurch fast seine gesamte Au�enpanzerung
+verliert. Nachdem der Rifleman zerst�rt war,
+konzentrierten der Warhammer, der Ostroc und die
+Crab ihr Feuer auf den Ostsol der mit einem
+Gyrotreffer sowie einem Bein- und Armverlust
+au�er Gefecht gesetzt wurde.
+
+8 MechBattle                                            Ausgabe 5
+
+
+           Contermine
+
+Datum:                                                      Datum:
+   19. - 21.11.99                                              20. - 21.11.99
+
+Convention:                                                 Convention:
+   14. Karlsruher Spieletage                                   13. Osnabr�cker Rollenspieltreffen
+
+Ort:                                                        Ort:
+   NCO-Club                                                    Haus der Jugend
+   Delawarestr. 21                                             Grosse Gildewart 6
+   Karlsruhe                                                   49074 Osnabr�ck
+
+Was geht - Freitag 18 Uhr bis Sonntag 18 Uhr 48             Was geht - Rollenspielrunden f�r Anf�nger und
+   Stunden Spiele nonstop. Wie jedes Jahr                      Fortgeschrittene, LARP Einf�hrung Spielrunden:
+   veranstaltet der Brett- und Rollenspielverein               AD&D, DSA, Shadowrun, Cyberpunk, Cthulu,
+   Thoule die Karlsruher Spieletage. Wir erwarten              Vampire. Eintritt: 1 Tag 3DM, 2 Tage 5 DM.
+   wieder mehr als 1000 Brett-, Rollen-, Tabletop-             Vorangemeldete Spielleiter frei.
+   und Tradingcardspieler aus ganz Deutschland.
+   F � r ' s l e i b l i c h e Wo h l i s t g e s o rg t ,  Kontakt:
+   �bernachtungsm�glichkeiten(mit Schlafsack und               Lars Stremmler
+   Isomatte) stehen zur Verf�gung. Der Eintritt                Tel.: 0541/2026845 oder
+   kostet 5 DM f�r einen oder 10 DM komplett.                  Spiel(t)raum 0541/21152
+                                                               email: hasheider@cip.biologie.uni-osnabr�ck.de
+Kontakt:
+   email: thouleev@thoule.de                                Datum:
+   homepage: www.thoule.de                                     27.11.99
+
+Datum:                                                      Convention:
+   20.11.99                                                    Asgard Con 3
+
+Convention:                                                 Ort:
+   Troisdorf Con                                               Ernst-Ludwig-Schule
+                                                               Bad Nauheim
+Ort:
+   Gemeindehaus St. Gerhard                                 Was geht - Rollenspiele aller Art von SciFi bis
+   Gerhardstr.                                                 Fantasy. Vampire Live Runde, Worldbatte
+   Troisdorf                                                   BattleTech-Turnier, Joschi RPGA Turnier,
+                                                               Tradingcards und Tabletops, gigantische
+Was geht - Gespielt wird DSA, Warhammer 40.000,                Tombola. Der einzige Con mit eigener Pizza! Ab
+   Hero Games, Talislanta, BattleTech und vieles               9 Uhr, Eintritt 5 DM, vorangemeldetete
+   mehr. 10-22 Uhr, Kosten 5 DM.                               Spielleiter frei.
+
+Kontakt:                                                    Kontakt:
+   Lutz Priebe                                                 Till Kuske
+   Am Strandbad 14                                             Luisenstra�e 1
+   53840 Troisdorf                                             Bad Nauheim
+   email: lutzpriebe@mailcity.com                              Tel/Fax.: 06032/35825
+                                                               email: asgard_rsv@hotmail.com
+                                                               homepage: www.spoilie.de/asgard
+
+Ausgabe 5                                                   MechBattle 9
+
+
+Datum:
+   4. - 5.12.99
+
+Convention:
+   MART 24
+
+Ort:
+   Forum der Jugend
+   Neckarpromenade, Mannheim
+
+Was geht - Thema: Kraft der Elemente. Brett-,
+   Rollen- und Computerspiele, Tabletops, Trading-
+   Cards, Turniere. Sa. 11-24 Uhr, So. 10-19 Uhr,
+   Eintritt frei.
+
+Kontakt:
+   Fantasy Unlimited
+   homepage: members.tripod.de/MART
+
+Datum:
+   18.12.99
+
+Convention:
+   Weihnachtscon 2
+
+Ort:
+   Jugendzentrum Bonn-Ippendorf
+   R�ttgener-Str. 71
+
+Was geht - GFR-Con, Gro�er Brettspielverleih,
+   Warzone, Bloodrace, Doomtrooper, ... Eintritt
+   5DM, ab 10 Uhr
+
+Kontakt:
+   Winfried Heep
+   Alfterstr. 43
+   50389 Wesseling
+   Tel.: 02236/46843
+   email: skotnik@aol.com
+
+10 MechBattle                                       Ausgabe 5
+
+
+                   Raptor (Leichter Kreuzer)
+
+Tech: Clan (Cloud Cobra)
+Introduced: 3055
+Mass: 725.000 tons
+Length: 854 meters
+Sail Diameter: 1.095 meters
+Fuel: 2.000 tons (1000)
+Tons / Burn-day: 39,52
+Safe Thrust: 6
+Maximum Thrust: 9
+Sail Integrity: 4
+KF-Drive Integrity: 15
+Heat Sinks: 2.212 (4.424)
+Structural Integrity: 60
+Armor:
+
+      Fore: 81
+      Fore-Sides: 78
+      Aft-Sides: 75
+      Aft: 75
+Cargo: 36.000 tons
+      Bay 1: Fighters 1 Star (10) 5 Doors
+      Bay 2: Small Craft (5) 5 Doors
+      Bay 3: Cargo 5 Doors
+      Marines: 1 Star (125 Points)
+DropShip Capacity: 2
+Gravdeck: 1 (125 m)
+Escape Pods: 10
+Life Boats: 10
+Crew: 200
+Passengers: 50
+Armament:
+      20 Medium Naval PPC
+      16 Barracuda Missile Tubes
+      64 ER-PPC
+      64 ER-Large-Lasers
+      64 ER-Med-Lasers
+      64 Large-Pulse-Lasers
+      64 Med-Pulse-Lasers
+      64 Anti-Missile-Systems
+      320 Barracuda Missiles
+      640 tons AMS ammunition
+      Targeting Computer for Anti-Fighter-Weapons
+Notes: Equipped with Lithium Fusion Battery and Hull Sealing Unit
+
+Ausgabe 5                                                          Record Sheets 1
+
+
+Weapon           Range Values
+
+Type    Heat     S M L Extreme FTR
+
+NPPC    270      18 18 18      18  -
+
+Barracuda 20     4 44          4   Y
+
+PPC     120      12 12 12      -   Y
+
+Pulse   112      14 14 8       -   Y
+
+Laser   136      14 14 8       8   Y
+
+Point   8        4 --          -   Y
+
+Der leichte Kreuzer der Raptor-Klasse stellt die Antwort der Cloud Cobras auf ein Problem dar, dem schon
+viele Kampfschiffe zum Opfer gefallen sind: Schw�rme von Luft/Raumj�gern. Seine Bewaffnung ist vor
+allem zur J�gerabwehr entworfen, w�hrend seine schweren Waffen eher in der Lage sind, sich gegen
+Landungsschiffe durchzusetzen als gegen andere Kampfschiffe. Seine hohe Geschwindigkeit sollte ihm aber
+helfen, diesen Gegnern aus dem Weg zu gehen und gleichzeitig seine Hauptziele, Luft/Raumj�ger, zu
+verfolgen. Dennoch sind seine schweren Waffen nicht zu verachten, unter anderem auch deshalb, weil sie
+keine Munition ben�tigen und auch gen�gend W�rmetauscher vorhanden sind um einen l�ngeren Einsatz
+zuzulassen.
+Einzig sein geringes eigenes J�gerkontingent k�nnte ein Problem darstellen. Es ist aber geplant diese Schiffe
+mit J�gertr�gern zu kombinieren. Ein Leichter Kreuzer und ein J�gertr�ger der Titan-Klasse, vor allem eine
+Clan-Titan, k�nnen insgesamt 40 J�ger ins Gefecht schicken. Ganz zu schweigen von der kombinierten
+Bewaffnung der beiden Tr�gerschiffe.
+
+Typ: MOS-1Q Mosquito
+Technologie: Innere Sph�re (Level 2)
+Masse: 25t
+Rumpf: MSX-4 Endo
+Reaktor: GM 175 XL
+Reisegeschwindigkeit: 74.2 km/h
+H�chstgeschwindigkeit: 116.6 km/h
+Sprungd�sen: Weightlifter 25
+Panzerung: Protectas 98
+Bewaffnung: 5 Starlighter ER Medium Laser
+
+                    1 Starlighter ER Small Laser
+Hersteller: Miller Light MechWorks
+Funksystem: Miller ComTech 3
+Ortung/Zielerfassung: WatchOut (12)
+
+Geschichte:
+Der Mosquito ist die erste Eigenentwicklung von Miller Light MechWorks, einer Tochterfirma von General
+Motors. Bisher beschr�nkte man sich auf Umbauten bekannter Designs. Mit dem MOS-1Q gelang jetzt
+allerdings der Durchbruch in der leichten Gewichtsklasse. Hohe Geschindigkeit kombiniert mit einer
+au�ergew�hnlich guten Bewaffnung machen dieses Model zu einem Anw�rter auf den Spitzenplatz in der
+Kategorie "klein aber gemein".
+
+2 Record Sheets                       Ausgabe 5
+
+
+Typ: WVR-9S Wolverine
+Technologie: Innere Sph�re (Level 2)
+Masse: 55t
+Rumpf: Crucis-A
+Reaktor: Nissan 275 XL (MASC)
+Reisegeschwindigkeit: 54 km/h
+H�chstgeschwindigkeit: 86.4 km/h
+Sprungd�sen: Northrup 12000
+Panzerung: Kallon Unity Weave Ferro-Fibrid mit CASE
+Bewaffnung: 2 Diverse Optics Medium Pulse Laser
+
+                    1 Shigunga Streak SRM 6 Rack
+Hersteller: Kallon Industries (customized)
+Funksystem: Garret T11-b
+Ortung/Zielerfassungssystem: Sync Tracker (39-42071)
+
+Geschichte:
+Der Wolverine 9S ist eine reine Solaris-VII-Variante, die
+alleine zum Kampf in der Arena konfiguriert wurde. Daher
+ist es auch im strengen Sinne kein offizielles Design von
+Kallon Industries, sondern eine Feldmodifikation, die von
+einigen St�llen gerne durchgef�hrt wird. Die beiden
+mittelschweren Pulse Laser ersetzen die Autokanone, deren
+Mindestreichweite in der Arena nur hinderlich ist. Der
+neuentwickelte Streak-6er-Werfer von Shigunga ersetzt das
+alte Modell und erh�ht die Munitionseffizienz betr�chtlich.
+Einer der ersten Piloten, die dieses Design in die Arena
+f�hrten war Hai-Tzung aus dem Stall Dragon's Fire.
+
+Ausgabe 5                                                    Record Sheets 3
+
+
+Intel has received information of undetermined Clan activity in
+the New Belt area. A group of highly organized and ruthless
+Pirates have taken the world Veil. Comprised of some of the
+most skilled MechWarriors to ever pilot a BattleMech, these
+pirates have proven to be a significant strategic risk to vital
+Inner Sphere supply lines. YOUR ORDERS - DESTROY THE NEW BELT
+PIRATES!
+
+                     LISTEN UP MECHWARRIOR
+
+Locked and loaded:                                 Battle-Ready:
+- 20 brandneue Missionen und eine komplett         - 6 neue Mechs erwarten dich, unter ihnen auch
+
+   neue Kampagne                                      der Atlas
+- 6 neue BattleMech Typen                          - Zoombare Grafik mit oder ohne 3D-
+- 5 neue Waffentypen
+- verbesserte k�nstliche Intelligenz erlaubt neue     Beschleunigung lassen dich den Kampf
+                                                      hautnah sp�ren
+   Kampfman�ver                                    - Feel the Force, MW3 unterst�tzt Force -
+- neue Umgebungen inklusive Nachtmissionen            Feedback - Joysticks
+- zwei neue Multiplayer-Modi                       - Durch das neue Multiplayer - Turnier kannst du
+- Tag- und Nachtk�mpfe                                Kampagnen erschaffen
+- Aufregende neue Effekte wie Nebel und            - Spiel' �ber LAN, Internet oder die MSN Gaming
+                                                      Zone mit hunderten anderer Mechkrieger
+   "ambient lighting"
+
+4 Record Sheets                                    MechWarrior 3 Pirate's Moon Expansion Pack
+                                                                                             Ausgabe 5
+
+
+                              BattleTech Record Sheet - The Drawing Board - v1.1.8                                              MOS-1Q Mosquito
+                                                    Blackstone Interactive
+                                                                                                                                Tech Base: Inner Sphere - Level 2
+          Left Torso  Head    Right Torso                                                                                       Mech Type: Biped
+                                                                                                                                Tonnage: 25
+                                           Left Torso Rear                                 Right Torso Rear
+
+                                                                                                                                Movement:
+                                                                                                                                  Walking: 7
+                                                                                                                                  Running: 11
+                                                                                                                                  Jumping: 7
+
+                                                                                                                                Weapons and Equipment
+
+                                                                                    Left Torso Head Right Torso                 # Type                               Loc
+
+                                                                                                                                5 ER Medium Laser                    LT
+
+                                                                                                                                1 ER Small Laser                     CT
+
+                                                      Center Torso Rear
+
+                      Center
+                      Torso
+
+Left Arm                                   Right Arm                                                                            Max weapon heat: 27
+                                                                                                                                Max heat dissipation: 20
+                                                                                              Center                            Heat sink type: Double
+                                                                                              Torso
+                                                                                                                                    OOOOOOOOOO
+
+                                                                                 Left Arm                      Right Arm
+
+                                                                                                                                Pilot Name:       Piloting:
+                                                                                                                                Gunnery:
+
+          Left Leg            Right Leg               Damage Transfer Diagram              Left Leg Right Leg                   Hits Taken:        4th 5th 6th
+                                                                                                                                1st 2nd 3rd        (10) (11) (Dead)
+                                                         Structure: EndoSteel                                                   (3) (5) (7)
+                                                         Armor: Standard
+
+                                           Weapon Range Data
+
+Weapon                                                      Heat Dam Min                      Short            Med        Long
+ER Medium Laser                                                                               4                8          12
+ER Small Laser                                              5                    5         -  2                4          5
+
+                                                            2                    3         -
+
+Left Arm                                                     Critical Hit Table               Right Arm                         Heat Scale
+  1. Shoulder                                                                                   1. Shoulder
+  2. Upper Arm Actuator                    Head                                                 2. Upper Arm Actuator           _ [30]  Shutdown
+  3. Lower Arm Actuator                      1. Life Support                                    3. Lower Arm Actuator           _ [29]
+  4. Hand Actuator                           2. Sensors                                         4. Hand Actuator                _ [28]  Ammo Explosion, avoid on 8+
+  5. EndoSteel                               3. Cockpit                                         5. EndoSteel                    _ [27]
+  6. EndoSteel                               4. Roll Again                                      6. EndoSteel                    _ [26]  Shutdown, avoid on 10+
+                                             5. Sensors                                                                         _ [25]  -5 Movement points
+  1. EndoSteel                               6. Life Support                                    1. EndoSteel                    _ [24]  +4 Modifier to fire
+  2. EndoSteel                                                                                  2. EndoSteel                    _ [23]  Ammo explosion, avoid on 6+
+  3. EndoSteel                             Center Torso                                         3. EndoSteel                    _ [22]  Shutdown, avoid on 8+
+  4. EndoSteel                               1. XL Engine                                       4. EndoSteel                    _ [21]
+  5. EndoSteel                               2. XL Engine                                       5. EndoSteel                    _ [20]  -4 Movement points
+  6. Roll Again                              3. XL Engine                                       6. Roll Again                   _ [19]  Ammo explosion, avoid on 4+
+                                             4. Gyro                                                                            _ [18]  Shutdown, avoid on 6+
+Left Torso                                   5. Gyro                                          Right Torso                       _ [17]  +3 Modifier to fire
+  1. XL Engine                               6. Gyro                                            1. XL Engine                    _ [16]
+  2. XL Engine                                                                                  2. XL Engine                    _ [15]  -3 Movement points
+  3. XL Engine                               1. Gyro                                            3. XL Engine                    _ [14]  Shutdown, avoid on 4+
+  4. Double Heat Sink                        2. XL Engine                                       4. Double Heat Sink             _ [13]  +2 Modifier to fire
+  5. Double Heat Sink                        3. XL Engine                                       5. Double Heat Sink             _ [12]
+  6. Double Heat Sink                        4. XL Engine                                       6. Double Heat Sink             _ [11]  -2 Movement points
+                                             5. Jump Jet                                                                        _ [10]
+  1. Jump Jet                                6. ER Small Laser                                  1. Double Heat Sink             _ [09]  +1 Modifier to fire
+  2. ER Medium Laser                                                                            2. Double Heat Sink             _ [08]
+  3. ER Medium Laser                         Engine hits: OOO                                   3. Double Heat Sink             _ [07]  -1 Movement points
+  4. ER Medium Laser                         Gyro hits: OO                                      4. Jump Jet                     _ [06]
+  5. ER Medium Laser                         Sensor hits: OO                                    5. Roll Again                   _ [05]
+  6. ER Medium Laser                         Life Support hits: O                               6. Roll Again                   _ [04]
+                                                                                                                                _ [03]
+Left Leg                                   Battle Value: 938                                  Right Leg                         _ [02]
+  1. Hip                                   Cost: 3.702.396                                      1. Hip                          _ [01]
+  2. Upper Leg Actuator                                                                         2. Upper Leg Actuator           _ [00]
+  3. Lower Leg Actuator                                                                         3. Lower Leg Actuator
+  4. Foot Actuator                                                                              4. Foot Actuator
+  5. Jump Jet                                                                                   5. Jump Jet
+  6. Jump Jet                                                                                   6. Jump Jet
+
+
+                              BattleTech Record Sheet - The Drawing Board - v1.1.8                                              WVR-9S Wolverine
+                                                    Blackstone Interactive
+                                                                                                                                Tech Base: Inner Sphere - Level 2
+          Left Torso  Head    Right Torso                                                                                       Mech Type: Biped
+                                                                                                                                Tonnage: 55
+                                           Left Torso Rear                                 Right Torso Rear
+
+                                                                                                                                Movement:
+                                                                                                                                  Walking: 5 [10]
+                                                                                                                                  Running: 8
+                                                                                                                                  Jumping: 5
+
+                                                                                                                                Weapons and Equipment
+
+                                                                                    Left Torso Head Right Torso                 # Type                                  Loc
+
+                                                                                                                                1 Streak SRM 6                          LT
+
+                                                                                                                                1 Medium Pulse Laser                    RA
+
+                                                      Center Torso Rear                                                         1 Medium Pulse Laser                    H
+
+                      Center
+                      Torso
+
+Left Arm                                   Right Arm                                                                            Ammo
+
+                                                                                                                                    Streak SRM 6 Ammo (15)
+
+                                                                                              Center                            Max weapon heat: 12
+                                                                                              Torso                             Max heat dissipation: 26
+                                                                                                                                Heat sink type: Double
+                                                                                 Left Arm                      Right Arm
+                                                                                                                                    OOOOOOOOOO
+                                                                                                                                    OOO
+
+          Left Leg            Right Leg               Damage Transfer Diagram              Left Leg Right Leg                   Pilot Name:        Piloting:
+                                                                                                                                Gunnery:
+                                                         Structure: Standard
+                                                         Armor: Ferro-Fibrous
+
+                                           Weapon Range Data                                                                    Hits Taken:           4th 5th 6th
+                                                                                                                                1st 2nd 3rd           (10) (11) (Dead)
+Weapon                                                      Heat Dam Min                      Short            Med        Long  (3) (5) (7)
+Medium Pulse Laser                                                                            2                4          6
+Streak SRM 6                                                4                    6         -  3                6          9
+
+                                                            4                    2         -
+
+Left Arm                                                     Critical Hit Table               Right Arm                         Heat Scale
+  1. Shoulder                                                                                   1. Shoulder
+  2. Upper Arm Actuator                    Head                                                 2. Upper Arm Actuator           _ [30]  Shutdown
+  3. Lower Arm Actuator                      1. Life Support                                    3. Lower Arm Actuator           _ [29]
+  4. Hand Actuator                           2. Sensors                                         4. Hand Actuator                _ [28]  Ammo Explosion, avoid on 8+
+  5. Roll Again                              3. Cockpit                                         5. Medium Pulse Laser           _ [27]
+  6. Roll Again                              4. Medium Pulse Laser                              6. Ferro-Fibrous Armor          _ [26]  Shutdown, avoid on 10+
+                                             5. Sensors                                                                         _ [25]  -5 Movement points
+  1. Roll Again                              6. Life Support                                    1. Roll Again                   _ [24]  +4 Modifier to fire
+  2. Roll Again                                                                                 2. Roll Again                   _ [23]  Ammo explosion, avoid on 6+
+  3. Roll Again                            Center Torso                                         3. Roll Again                   _ [22]  Shutdown, avoid on 8+
+  4. Roll Again                              1. Engine                                          4. Roll Again                   _ [21]
+  5. Roll Again                              2. Engine                                          5. Roll Again                   _ [20]  -4 Movement points
+  6. Roll Again                              3. Engine                                          6. Roll Again                   _ [19]  Ammo explosion, avoid on 4+
+                                             4. Gyro                                                                            _ [18]  Shutdown, avoid on 6+
+Left Torso                                   5. Gyro                                          Right Torso                       _ [17]  +3 Modifier to fire
+  1. Double Heat Sink                        6. Gyro                                            1. MASC                         _ [16]
+  2. Double Heat Sink                                                                           2. MASC                         _ [15]  -3 Movement points
+  3. Double Heat Sink                        1. Gyro                                            3. MASC                         _ [14]  Shutdown, avoid on 4+
+  4. Double Heat Sink                        2. Engine                                          4. Ferro-Fibrous Armor          _ [13]  +2 Modifier to fire
+  5. Double Heat Sink                        3. Engine                                          5. Ferro-Fibrous Armor          _ [12]
+  6. Double Heat Sink                        4. Engine                                          6. Ferro-Fibrous Armor          _ [11]  -2 Movement points
+                                             5. Jump Jet                                                                        _ [10]
+  1. Streak SRM 6                            6. Ferro-Fibrous Armor                             1. Ferro-Fibrous Armor          _ [09]  +1 Modifier to fire
+  2. Streak SRM 6                                                                               2. Ferro-Fibrous Armor          _ [08]
+  3. @Streak SRM 6 (15)                      Engine hits: OOO                                   3. Ferro-Fibrous Armor          _ [07]  -1 Movement points
+  4. Ferro-Fibrous Armor                     Gyro hits: OO                                      4. Ferro-Fibrous Armor          _ [06]
+  5. Ferro-Fibrous Armor                     Sensor hits: OO                                    5. Ferro-Fibrous Armor          _ [05]
+  6. Ferro-Fibrous Armor                     Life Support hits: O                               6. Ferro-Fibrous Armor          _ [04]
+                                                                                                                                _ [03]
+Left Leg                                   Battle Value: 1167                                 Right Leg                         _ [02]
+  1. Hip                                   Cost: 6.411.006                                      1. Hip                          _ [01]
+  2. Upper Leg Actuator                                                                         2. Upper Leg Actuator           _ [00]
+  3. Lower Leg Actuator                                                                         3. Lower Leg Actuator
+  4. Foot Actuator                                                                              4. Foot Actuator
+  5. Jump Jet                                                                                   5. Jump Jet
+  6. Jump Jet                                                                                   6. Jump Jet

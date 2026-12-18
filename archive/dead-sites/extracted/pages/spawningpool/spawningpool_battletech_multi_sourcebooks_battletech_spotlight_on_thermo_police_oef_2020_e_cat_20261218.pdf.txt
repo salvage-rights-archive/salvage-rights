@@ -1,0 +1,907 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Sourcebooks/BattleTech%20-%20Spotlight%20On%20Thermo%20Police%20%5BOEF%5D%5B2020%5D%20%7BE-CAT35SN109%7D.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_sourcebooks_battletech_spotlight_on_thermo_police_oef_2020_e_cat_20261218.pdf
+TITLE: BattleTech - Spotlight On Thermo Police [OEF][2020] {E-CAT35SN109}.pdf
+
+Spotlight On:
+
+  THERMO POLICE
+
+
+                       Thermo Police                                                                                               Credits
+
+Introduction                                                                                                                          Development
+                                                                                                                                     Joshua C. Perian
+  For every Kell Hounds or Wolf's Dragoons, there are a hundred similar outfits that are just as
+talented--and just as deadly--that you have never heard of. Or worse, you have not heard of                                               Writing
+enough. Sure, the glory hounds who make the evening tri-vid news are movers and shakers,                                            David Allen Kerber
+and can change national borders whenever they want, but they're not the only ones. For
+every Eridani Light Horse, there is a mercenary crew with a storied battlefield history just as                               BattleTech Line Developer
+spectacular. These are the units that have gone largely unnoticed in the long, bloody history of                                        Ray Arrastia
+the Inner Sphere, their stories untold or nearly forgotten. Take a closer look at the battles and
+events that have shaped the human sphere, and you'll find even two-bit troops like Wilson's                                      BattleTech Line Editor
+Hussars have made a difference.                                                                                                        Aaron Cahall
+
+  --Professor Harry Alexander, Spotlight On: The Almost Famous, Free Republic Press                                            Graphic Design & Layout
+                                                                                                                           Ray Arrastia � David Allen Kerber
+How to Use This Book
+                                                                                                                                       New Artwork
+  Welcome to Spotlight On, a campaign supplement offering players the opportunity to learn                                 Mark Hayden � David Allen Kerber
+about unique and battle-tested forces from the Inner Sphere, the Periphery, and beyond.
+                                                                                                                                    AS/SBF/ACS Data
+  The background information contained in the Unit History and Description section gives                                             & Record Sheets
+players the unit's history, notable events, tactics, traditions, organization, unique goals, and                              Chris Marti � Joshua Franklin
+traits to create an unlimited number of BattleTech games, while the Characters section details                                  Dave Nawton � Carl Spain
+some of the unit's more famous, interesting, or notorious members. Each character entry
+includes additional gameplay and scenario-building material, as well as special abilities that                                Factchecking/Playtesting
+set these warriors apart from the rank and file. The Personnel Roster offers a complete vehicle                              Matt Frederiksen, Mike Miller,
+listing for the outfit at particular points in BattleTech history. These snapshots can be used
+to create stand-alone games, be weaved into an existing game, or become part of a larger                                             Joshua C. Perian
+ongoing campaign.
+                                                                                                                                     Special Thanks
+  The Mission Tracks section presents a few of the key battles that occurred across the unit's
+history. Players wishing to incorporate these tracks into their Chaos Campaign sessions should                              Lance Scarinci for the encouragement,
+use the Warchest Points (WP) listed in brackets. Each Mission Track contains information for use                              Matt Frederiksen for the assistance,
+in gameplay such as terrain suggestions, weather, and special rules. Each track also contains                                     Ray Arrastia for the support,
+a list of optional features that can be used to enhance your game experience. For the best                                      and Chris Hussey who may have
+results, all players should agree whether or not to use these bonus features before play.                                         invented the Thermo Police.
+
+  Rules may reference the following books: Total Warfare (TW), Tactical Operations: Advanced
+Rules (TO:AR), Tactical Operations: Advanced Units & Equipment (TO:AUE), Alpha Strike:
+Commander's Edition (AS:CE), Campaign Operations (CO), and A Time of War (AToW).
+
+  Lastly, Special Command Abilities (see p. 83, CO or p. 102, AS:CE) and Formation Abilities
+(see p. 60, CO or p. 117, AS:CE) for the unit are listed, along with corresponding Alpha Strike
+cards and any unique record sheets (if applicable).
+
+STAR LEAGUE SUCCESSION WARS CLAN INVASION  CIVIL WAR  JIHAD                                            DARK AGE            ILCLAN
+
+Under License From                                                                                                         E-CAT35SN109
+
+                    �  �2020 The Topps Company Inc. All rights Reserved. Spotlight On: Thermo Police,
+
+                       Classic BattleTech, BattleTech, BattleMech and 'Mech are registered trademarks and/or trademarks
+
+                       of The Topps Company, Inc. in the United States and/or other countries. Catalyst Game Labs and the
+
+                       Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC.
+
+                                           1
+
+
+Thermo Police
+
+Unit History                                                              A prime target was Coyle's population itself, a healthy workforce
+and Description                                                           that Flynn could exploit. Several Thermokarston Police BattleMechs
+                                                                          responded quickly and guided the panicking population into the
+  The Thermo Police formed on the Outworlds Alliance planet               highly defensible and self-sustaining cavern system. Led by Major
+of Coyle. A vibrant period of expansion and colonization into             Mercer Leftwich, the Police struck back and shattered the Flynn
+the spinward Periphery found Coyle was rich in water--and not             raiders. Few survived to retreat, and those attempting to escape
+just any water, but large quantities of easily purified, mineral-         in dilapidated DropShips were gunned down as they launched.
+enhanced water locked in high-altitude glaciers and collected into        Nonetheless, the damage to Coyle's last city was crippling. The
+mountainous lakes. The rapacious eyes of Star League entrepreneurs        world's survivors, guarded by the Thermokarston Police, left their
+saw an easily obtained and high-demand resource literally laid out        world behind and resettled on icy Tellman IV near the Draconis
+for the taking.                                                           Combine border.
+
+  Water harvesting sites were constructed by the Star League's              The Thermokarston Police were left without a city to serve but
+Department of Mega-Engineering, which carved enormous                     swelled with pride in their accomplishment, and recognized that
+drainage pipes, canals, and cavernous pump stations into the              similar acts of heroism could benefit the decaying civilizations
+mountainsides. Stilt-supported domed cities (necessitated by the          scattered across the Outworlds Wastes. Leftwich and his executive
+altitude) were placed to support the operations, while extensive          officer, Lieutenant Ethel Burdette, rallied the unit, resupplied, and
+hydroponic gardens provided ample food. The planetary capital,            began the new mission of the re-christened Thermo Police: to
+Thermokarston, was named for the glacial thermokarst topography           protect and serve the survivors that the Star League and House Lords
+on which it was built. Numerous water exporting companies sprang          disregarded, and strengthen the Outworlds Alliance that remained.
+up to capitalize on the abundant resource. One such company, Coyle        Having watched their realm fall into decay, the Executive Parliament
+Potables Corporation, was founded in 2779 by Eric Saxon, a retired        voted--unanimously--to support the Police in their mission. One
+Star League MechWarrior.                                                  of the Police's first objectives was to convince Wastes worlds to
+                                                                          abandon their growing reliance on mercenary combatants.
+  Saxon quickly used company revenue generated from distributing
+the planet's water to its nearby neighbors to purchase BattleMechs          In the decades that followed, the Thermo Police patrolled the
+for the Thermokarston Police. The world's expansive caverns were          Wastes like the police forces of old Terra. In many cases, they had
+too rugged for IndustrialMechs at times, and Saxon argued that            no idea what condition any given world would be in when they
+fusion engines were cleaner for the environment. Saxon skirted            visited. Some, like Coyle, made attempts to carry on as best they
+interstellar laws governing the weight of a police force's military       could. Others, like Flynn, fell into barbarism and misery. The Police
+hardware due to Coyle's remoteness and existing corporate                 would often attempt to disarm outlaws, instruct populations on
+allowances. Some believe he may have anticipated the breakdown            how to defend themselves against banditry, and in some cases
+of civilization that was to occur.                                        even exterminate dangerous fauna. One memorable excursion
+                                                                          even discovered a natural disaster in progress; the Thermo Police
+  When the Star League dissolved following the Liberation of Terra        responded to an earthquake-induced tsunami racing toward a
+and Kerensky's Exodus, the Great Houses focused their attention           stable but scattered settlement. Police 'Mechs shattered incoming
+toward Terra and each other, and away from the distant planets            debris with their weaponry while the denizens clambered onto their
+of the Outworlds Alliance. For Coyle, that attention had provided         arms and shoulders.
+parts and technical support for the mega-engineered equipment
+that kept the planet's water collection industry functional. As             By the late 2900s, the unit had rotated through several
+the state of civilization in the Inner Sphere further degenerated,        generations of veterans and recruits and was encountering far
+Coyle's population migrated to the capital--first as a precaution,        fewer survivors in the Wastes. Many had been evacuated, others
+and soon after as a necessity. Interstellar communication continued       were dying out or scattering into the wilderness if their planets were
+to diminish until contact with Coyle was completely severed.              hospitable enough, and a few, such as the industrious Wynn's Roost,
+The people of Coyle, led by the Thermokarston Police, defiantly           had reached a point of comfortable self-sustainability. The Thermo
+maintained their composure, ensuring that the capital would enjoy         Police began to receive more and more missions from the Alliance
+a prosperous level of safety and stability.                               Military Corps, including crowd control, security cordons, quelling
+                                                                          separatists, and search and destroy operations against persistent
+  The neighboring world of Flynn was not so lucky. The loss of            pirates. The Police had honed their use of less-lethal force to an art
+Star League support gutted that planet's economy and led to mass          form and developed methods that the strongly pacifistic Alliance
+rioting, starvation, and the strong exploiting the weak for whatever      worlds, who generally shunned the use of BattleMech forces, could
+scraps of value they possessed. After decades of degeneration,            rally behind.
+and with little else to gain on their planet, the remnants of Flynn's
+population turned their rage to the nearest world: Coyle.                   The Thermo Police encountered one of their most unusual foes
+                                                                          in the early years of the thirty-first century. The commanding officer
+  In 2852, Thermokarston's dome was suddenly cracked open and             at the time, Captain Royce Graves, resolved to patrol the Wastes
+IndustrialMechs and bandits poured in, looking for anything of value.     just as the unit had done during the previous century. Arriving on
+                                                                          the world of Tresspass, the unit discovered what at first appeared
+
+                                                                       2
+
+
+Thermo Police
+
+to be a cult dedicated to the Thermo Police themselves. Villagers          weren't entirely pure; the Clan's support for Cable's Thermo Police
+were dressed in clothing based on the drab navy-blue jumpsuits and         offered an excellent opportunity to scout the Wastes for anything
+tactical black padding and vests that the Police wore. The populace        of value.
+had constructed vaguely 'Mech-shaped wooden "guardians"
+crudely painted in the black & white striped scheme the unit                 With the Police still below full strength, Cable's methods required
+still used. Joyously welcomed and led to the town square by the            more subterfuge than force. He tracked down a pirate force preying
+villagers, the Police were introduced to the local governor, "King"        on Alliance worlds and inserted himself into their band undercover
+Murray Frankel. Royce and his BattleMech lance stood transfixed            as a captive. He was horrified to learn that instead of operating
+as Frankel delivered a speech that began with spurious praise but          out of the Deep Periphery, these pirates launched their raids from
+abruptly mutated into a cry to his people to strike down the false         the Omniss homeworld of Dante. The Word of Blake had covertly
+gods. The villagers detonated buried charges in an attempt to drop         gained a foothold there and supported numerous pirate and bandit
+the command lance into a shallow pit, and weapons fire erupted             groups until the world was entirely subverted. Cable was quietly
+from the wooden golems. Frankel had established himself as an              extracted by his fellow Police, reported the incident to the Alliance
+undisputed tyrant, and feared the day that the Thermo Police would         military, and watched in horror as Clan Snow Raven erased the
+return and remove him from power. Once again, the Police's skill at        planet from Inner Sphere maps. Uncounted innocents perished
+less-lethal confrontations came to the fore.                               alongside the guilty.
+
+  After the Fourth Succession War, Captain Seymore Hares                     Shortly after, Cable was wounded while quelling a riot on
+commanded the Thermo Police. The Alliance Ground Defense                   Baliggora and retired from active operations. Later, he joined the
+Arm assigned the Police to a nearly continuous string of missions,         Columbia Academy and instructed both AMC and Snow Raven
+and Hares operated the unit much closer to a typical mercenary             forces in the use of less-lethal force.
+force. Notable conflicts during Hares' command included the
+apprehension of an arms dealer, Yamamura Tazu, who manipulated               Captain Jack Durrell led the Police for the remainder of the thirty-
+and profited from tensions between Federated Suns miners active            first century. With the unit reduced to little more than a reinforced
+in Alliance space and Draconis Combine engineers operating newly           lance, Durrell did what he could to honor their traditional objectives.
+established aerospace facilities. Yamamura kidnapped the families of       However, an attempt to recruit new members resulted in a pair of
+several aerospace engineers and framed the Suns mining company             vindictive Word of Blake ROM agents infiltrating the Police. The pair
+for the act. The mission ended with the apprehension of Yamamura           viciously executed several arrested Raldamaxian insurgents and took
+from his heavily armed bunker on the abandoned planet Ki Zoban.            an envoy from the Mica Majority hostage. Durrell uncovered the
+The operation further endeared the Thermo Police to the citizens           treachery through ballistic analysis, determining that Police-issue
+of the Alliance for removing such a distastefully violent individual       weapons were responsible for the executions. A tense showdown
+within their borders.                                                      within the Police's own headquarters on Tellman IV ended the
+                                                                           Blakist threat.
+  An equally disturbing incident took place on Dneiper, where the
+Thermo Police partnered with a militia training camp on anti-pirate          The Raven Alliance finally resurrected and supported a full
+tactics. Cultists claiming to be part of Omniss, an Outworlds Alliance     company of Thermo Police in the early 3100s. The Raven touman
+faction dedicated to an existence nearly free from technology, took        had little interest in pirate hunting, relief distribution, and the day-
+hostages from a local university athletics rally and threatened to         to-day drudgery of keeping captured Combine worlds pacified. The
+execute them if the planet wasn't cleared of military hardware. The        Clan, still essentially separate from the Alliance, did not have the
+"cultists" were in fact Antallos-based bandits disguised as Omniss         forces to spare on these dezgra activities. But the support of a small
+seeking to rob nearby armories of weaponry and munitions.                  Alliance unit to oversee these responsibilities was of interest to the
+Captain Hares began negotiations with the ersatz hostage takers,           Clan--or, more specifically, of interest to the Clan's Watch.
+until then-Lieutenant Thomas Cable discovered the ruse and foiled
+the bandit caper.                                                            Snow Raven Loremaster Acton Howe sought reliable intel on
+                                                                           the long-abandoned planets of the Outworlds Wastes; Star League
+  In the mid-3050s, President Mitchell Avellar wished to adopt the         technology remained scattered across the region, and mining
+popular Thermo Police into his Long Road program, a reformation of         settlements lost to star charts stood idle. Beyond the Wastes lay
+the Alliance military and economy. Captain Hares accepted and the          shadows and even greater mysteries. Howe assigned Star Captain
+majority of the unit followed him into the Alliance Ground Defense         Karl Kanter to the mission of learning as much as he could about this
+Arm, where their experience and equipment were of great use.               compelling region while ostensibly performing the classic duties
+Thomas Cable was promoted to Captain and retained command                  of the Thermo Police. A handful of solahma warriors joined him,
+of a much smaller unit.                                                    and the rest of the reformed Police's ranks were filled out with AMC
+                                                                           militia recruits.
+  Clan Snow Raven appeared in Alliance space in early 3064.
+Their presence would, at first, have little impact on Thermo Police          The Raven Alliance is still far from a homogeneous culture, and
+operations. But once the Ravens offered promises of medical and            equally far from a vibrant and prosperous nation. The Outworlds
+agricultural aid, Cable made requests for the Clan to send relief to       Wastes felt little impact from Gray Monday or the current Dark Age,
+the Wastes. The Ravens granted Cable's requests, but their motives         and military conflicts within the Alliance have been quite low in
+                                                                           intensity. The Thermo Police are free to continue the mission they
+                                                                           began before the Succession Wars. The potential to re-expand
+
+                                                                        3
+
+
+Thermo Police
+
+the Alliance into the Wastes exists if exploitable resources can be         personnel. When assigned to large security operations on Alliance
+located, but the challenge of reclaiming this long-lost section of          worlds, the Police often draft temporary "deputies" from the
+space is extreme. While brigands and reavers may perpetually                local populations. Volunteers recruited from support and rescue
+agitate the Periphery, they have little hope of overcoming the              operations in the Wastes are also common. One example is Hilda
+training, equipment, and dedication of the Thermo Police.                   Sherry, who currently runs the cafeteria onboard Precinct One, the
+                                                                            Thermo Police's Buccaneer DropShip.
+Traditions
+and Tactics                                                                   A second DropShip, the Lion-class Headquarters, is carried by the
+                                                                            aging but expertly maintained Merchant-class JumpShip Ardor of
+  Through every incarnation of the unit, the Thermo Police have             Coyle. The Ardor was one of the JumpShips that evacuated the Coyle
+focused much of their extensive training on less-lethal force.              survivors to Tellman IV in 2852 and often carries various civilian
+The members are familiar with crowd dispersal or containment                experts of use to the Police such as psychologists trained in trauma-
+techniques, surveillance, and alternate munition options such as            informed care, historians, and media reporters. Exoskeletons and
+smoke, tear gas, and laser inhibitors. Due to the remoteness of             conventional vehicles are also available, such as armored cars and
+the worlds they often visit, survival training is also a high priority.     a pair of Peacekeeper VTOLs.
+Individually, members also study various specialties such as first
+aid, interrogation, and special tactics. All carry ruggedly reliable          Thermo Police communication is highly codified--an affectation
+sidearms and stunsticks.                                                    derived from historic Terran police units. For example, codenames
+                                                                            for various 'Mechs are based on the unit's type. BattleMechs are
+  Aside from the 'Mech company, the Thermo Police include a                 Adam, IndustrialMechs Union, and zero-gravity units Zebra. The
+full support staff mostly augmented with Alliance Service Arm               company's three lances are simply coded one through three, and
+                                                                            each pilot is coded one through four (usually based on rank). For
+                                                                            example, a Security Lance IndustrialMech pilot who is second in
+                                                                            command of that lance would be coded 3-Union-2.
+
+                                                                         4
+
+
+Thermo Police
+
+Personalities                                                             Thermo Police's authority. Hares' administrative skills grew quite
+                                                                          reliable and the unit remained as well-trained as ever.
+MERCER LEFTWICH
+Title/Rank: Major                                                           When President Mitchell Avellar instituted his Long Road reforms
+Born: 2802                                                                in the Alliance, he requested that Hares merge the prestigious
+                                                                          Thermo Police into the Alliance Ground Defense Arm. Numerous
+  Mercer's father, Langdon, was a member of the Star League LXVIII        Police members accepted the offer and Hares himself continued his
+Corps' 231st Striker regiment. Just before the SLDF's final push on       excellent management in the First Long Road Legion.
+Terra in 2777, Langdon followed his retiring commanding officer, Eric
+Saxon, to the Outworlds Alliance world of Coyle on an enterprising        THOMAS CABLE
+industrial venture.                                                       Title/Rank: Sergeant
+                                                                          Born: 3014
+  Growing up on Coyle amid its man-made underground cavern                Special Abilities: Lucky, Marksman
+systems, Leftwich was surrounded by mega-engineered technology
+that was left practically unattended as investments and support             If anyone was ever committed to the Thermo Police with all of
+faded sharply in the wake of the First Succession War.                    their body and mind, it was Thomas Cable. Cable's father was a
+                                                                          retired Police lieutenant and raised his son to value the humanitarian
+  By the mid-2800s, the nearby world of Flynn no longer possessed         mission to which the unit aspired. In 3049, Thomas was demoted for
+the means to support itself, and its populace began violent raids         disobeying a stand-down order from Captain Hares and rescuing
+on Coyle to obtain water and supplies. Now a major in the Coyle           three young civilians under dire threat from bandits. Hares believed
+police force, Leftwich led a defensive operation with his unit to         further interference from the Police would cause the bandits to
+protect the city's population and eradicate the raiders. His Royal        execute their hostages, but Cable lured them away from the civilians
+Warhammer, inherited from Langdon, was instrumental in the                and used his rare WHM-6Rk Warhammer to collapse a section of a
+battle, as was Leftwich's expert command of the extremely well-           decayed building onto the bandits. The Police have witnessed other
+trained Thermo Police.                                                    incidents of Cable's "golden touch," and he trained his marksmanship
+                                                                          to extreme levels. In fact, Cable used his time for little else.
+ETHEL BURDETTE
+Title/Rank: Lieutenant                                                      When Captain Hares merged the Police into the Outworlds Alliance
+Born: 2818                                                                military, Cable elected to take a handful of remaining members and
+                                                                          continue their mission. By the time he was forced into retirement
+  Ethel Burdette was on patrol the day the Flynn raiders cracked          from age, attrition, and a perceived betrayal, Clan Snow Raven had
+the Thermokarston dome. She managed a fighting retreat into               begun to groom the Police for a slightly modified mission.
+the city's cavern system, shielding and guiding numerous civilians
+along the way. The loss of Ethel's own family in that attack, and         IMOGENE DOCKSTADER
+her passion for the surviving population afterward, were deciding         Title/Rank: Officer
+factors in the Thermo Police continuing their mission after the           Born: 3031
+abandonment of the planet. Despite her strong emotions, Ethel             Special Abilities: Human TRO
+employed fair and just means to prevent the misery so common
+across the Outworlds Wastes.                                                Dockstader's schoolteacher parents emigrated from the Federated
+                                                                          Suns in hopes of improving the education of the Outworlds Alliance's
+  Burdette's Ostwar was one of Thermokarston's few BattleMech             population. Despite their own pacifistic leanings, their daughter
+units, and despite its primitive construction stood as a freakish         turned out to be a natural medic and soldier. These contrasting
+terror against the jury-rigged IndustrialMechs and under-equipped         skills, and some resulting estrangement from her parents, tended
+infantry that the original Thermo Police encountered in many of           to manifest itself as a lack of confidence. Regardless, Dockstader's
+their operations. The Ostwar's missile-based loadout gave Burdette        skills were crucial when a young Curse-bearing New Delphian
+the option of using less-lethal rounds when civilian casualties           woman reached the world of Maripa deep in the Wastes. Dockstader
+needed to be avoided.                                                     recommended the best route the Police's young quarry would take
+                                                                          through the world's scattered settlements in her desperate search
+SEYMORE HARES                                                             for a mythic Omniss cult cure to the plague from which she suffered.
+Title/Rank: Captain                                                       Once apprehended, Dockstader was of equal use in containing the
+Born: 3012                                                                virulent strain and reducing infections among the villagers.
+
+  Upon assuming command of the Thermo Police in the late
+3040s, Hares shifted his personal traits from on-the-field heroics to
+behind-the-desk pragmatics. Much of Hares' youthful daring was
+dulled by juggling the laws and customs of dozens of autonomous
+communities scattered across the Outworlds Wastes. He felt
+responsible for keeping the various military (and often paramilitary)
+officials he worked alongside content and free of conflict with the
+
+                                                                       5
+
+
+Thermo Police
+
+ALEC OAK                                                                     HAVELOCK VANG
+Title/Rank: Officer                                                          Title/Rank: Officer
+Born: 3036                                                                   Born: 3029
+Special Abilities: Iron Will
+                                                                               Vang was born on New Oslo, but half a decade later his parents
+  Oak was young and inexperienced when he was recruited by the               evacuated the nascent Free Rasalhague Republic for the relative
+Police in the late 3050s. With that inexperience came an extreme             safety of Kaznejoy near the Draconis Combine's spinward edge. He
+dose of eagerness and anticipation for what his future with the              attended the Sun Tzu School of Combat, studying not just 'Mech
+Thermo Police would hold. His assignment to the Command Lance                warfare but conventional sniper and counter-sniper operations.
+kept with a unit tradition to groom a promising young recruit for            A heavy bout of Kaznejoy sunburn, earned after an evening's
+leadership by exposing them to the often-complex laws and cultural           celebration, caused Vang to miss his graduation. Perceived as an
+traditions of Wastes worlds.                                                 undisciplined recruit by the schoolmaster, he was assigned to the
+                                                                             Seventh Pesht Regulars to learn from that unit's many veterans. His
+  Oak was wounded in battle soon after by a deranged survivalist             first ill-fated deployment was under a keen and ambitious sho-sa--
+targeting Sergeant Cable's 'Mech with a concealed Man-Pack                   Vance Rezak. Unwilling to join Rezak's Band of the Damned pirates
+Particle Cannon. The young warrior was undeterred by that injury,            when they deserted from the DCMS, Vang escaped under fire and
+the expectations of the command staff, or the potential dangers              was rescued on Helland by the Thermo Police. Earning a place with
+surrounding his missions. Oak also had an unusual penchant for               the Police, he refused to pilot a standard BattleMech, claiming that
+"dancing" in his 'Mech, which amused crowds of cheering children             such an honor was long lost to him.
+(and adults) on more than one world--exactly the sort of impression
+the Thermo Police liked to make.                                               Many decades later, Vang allowed his background to be published
+                                                                             by a Tellman IV media outlet. That past seemed to catch up to him
+  Oak's Dervish, 1-Adam-4, became a staple of the Command                    when soon after he was targeted by agents rumored to be J�rnF�lk
+Lance. The lightly armored chassis was sufficient defense for most           sk�ret. Vang managed to neutralize two of the assassins at long
+of the Police's opposition, although likely contributed to Oak's early       range before falling to the third's pistol. That pistol is on display at
+injuries. Fortunately, the 'Mech's mobility gave Oak the advantage           the Thermo Police Museum on Tellman IV.
+once he gained more experience in combat.
+                                                                             KOTORI NOSTRA
+HERSCHELLA "BUS DRIVER" QUISENBERRY                                          Title/Rank: None
+Title/Rank: Officer                                                          Born: 3010
+Born: 3011
+Special Abilities: Natural Grace, Stand Aside                                  Never an official member of the Thermo Police, the charismatic
+                                                                             Nostra instead operated as a scout and ambassador when the unit
+  A gifted pilot, Quisenberry's ATAE-70 Uni CargoMech 3-Union-2              encountered new settlements and communities. The Police relied
+rarely even carried weapons, though she hauled primitive gun                 on his intelligence gathering skills during operations in potentially
+trailers in her bays at times. Of limited use in firefights, Quisenberry     hostile surroundings.
+utterly devoted her attention to walking her 'Mech from point A to
+point B. Streaking artillery, gaping craters, and whizzing tracer fire         Nostra is a descendant of Clan Nova Cat. His freeborn parents
+were of no concern, and Quisenberry's blithe tenacity earned her             did not arrive with the Clan Invasion, however--they arrived in
+the nickname "Bus Driver." Her 'Mech was often tasked with carrying          the spinward Periphery as members of the late thirtieth-century
+food, water, and medical supplies into remote communities. The               Clan reconnaissance mission Intelser. After witnessing the dearth
+storage capabilities of the Uni were also used to contain rebellious         of civilization in the region, and incorrectly assuming the rest of
+crowds, hazardous waste, and even captured beasts in cages.                  the Inner Sphere would be the same, they chose to adopt a small
+                                                                             community and ready the residents for an unspoken calamity that
+  In November 3071, a sect of Omniss terrorists detonated a                  was inevitably approaching. Nostra was indoctrinated with this
+thermonuclear warhead in the Alpheratz capital of Famindas.                  survivalist mindset and has extremely well-honed wilderness skills.
+The Thermo Police were close by and responded to assist with                 Many outlying settlements benefited from Nostra's guidance on
+the wounded. Quisenberry exposed herself to lethal radiation                 food gathering, water purification, and shelter construction. He has
+making excessive trips into the contaminated zone to deliver                 equally benefited from the security the Thermo Police have provided
+medical supplies.                                                            on many occasions.
+
+                                                                          6
+
+
+Thermo Police
+
+KARL KANTER                                                                JIERGO LAURENCIO
+Title/Rank: Star Captain                                                   Title/Rank: Protector
+Born: 3098                                                                 Born: 3116
+
+  Kanter began his career as a Snow Raven reclamation team                   The Snow Raven-controlled iteration of the Thermo Police
+warrior. His placement testing showed high degrees of intelligence         includes a zero-gravity probe lance, with which the Ravens hope
+and command skill but meager martial abilities. Early in his career, a     to locate, investigate, and salvage long-abandoned Star League-
+rival jealous of his performance arranged to have Kanter transferred       era space habitats and asteroid mining stations scattered across
+to the Clan Watch, where he reviewed the comms recorded from               the Wastes. Pirates and scavengers often lack the expertise or
+Snow Raven naval vessels loaned to other Clans. Kanter showed              specialized equipment necessary to make use of such facilities,
+promise in the administrative skills required for this task and in         but on occasion the Police have needed to be aggressive in their
+commanding his unit of Watch technicians. His superiors realized           acquisitions. Laurencio's Bombardier, fitted with Arrow IV artillery
+those skills presented an opportunity to acquire the intelligence          missiles, opens these operations with a hull-breaching volley.
+they desired on the Outworlds Waste settlements and uncover                Laurencio is reckless at times, perhaps a side effect of the imprecise
+potentially lost resources in that region and beyond. Assigned a           nature of his weaponry. This tendency can be tempered during
+small team of solahma warriors and merged into the re-constituted          more sensitive operations by outfitting 2-Zebra-4 with illumination
+Thermo Police, Kanter found the role for which he is best-suited:          warheads and laser-inhibiting gas rounds. These LI munitions were
+low-intensity combat and high-intensity intrigue. He recently              instrumental on Ddraig when the Police disarmed a home-grown
+acquired the Kanter Bloodname in a contested Trial of Bloodright.          militia who were extorting the small population but armed almost
+Loremaster Acton Howe intervened, settling the dispute in Karl's           entirely with an unearthed cache of laser rifles.
+favor. Detractors suggested that Karl's interactions with Outworlds
+Waste communities required that he possess a surname; indeed,
+he found few willing to trust him--or, by extension, the Thermo
+Police--without one.
+
+                                                                        7
+
+
+Thermo Police
+
+Personnel Roster                                                        dark age era
+
+early succession wars era                                               THERMO POLICE (3140)
+                                                                          Command Lance (Heavy Lance)
+THERMOKARSTON POLICE (2852)                                                  Star Captain Karl Kanter, Regular, Warhammer IIC 4
+  Command Lance (Heavy Lance)                                                Section Leader Leland Knox, Veteran, GLT-7-0 Gallant
+     Major Mercer Leftwich, Elite, WHM-6Rb Warhammer                         Guardian Brita Bernickeon, Regular, HRC-LS-9000 Hercules
+     Lieutenant Ethel Burdette, Veteran, OWR-2M Ostwar                       Defender Eugene Tyburn, Green, MHL-3MC Marshal
+     Sergeant Allie Sackett, Regular, DV-1S Dervish
+     Officer Zam Turgo, Regular, BKX-1X BattleAxe                         Pursuit (Probe) Lance (Medium Lance)
+                                                                             Supervisor Meryl Stonecipher, Regular, BHKU-OU Black Hawk-KU
+  Striker Lance (Light Lance)                                                Guardian Ueno Masakado, Regular, Shadow Hawk IIC 7
+     Sergeant Xeno Cornelius, Veteran, WVR-6R Wolverine                      Guardian Adelaide, Regular, Dark Crow 3
+     Officer Lizzie Carskaddon, Regular, TR-A-6 Toro                         Protector Jiergo Laurencio, Elite, BMB-05A Bombardier
+     Officer Orlin Del Bosque, Green, TR-A-6 Toro
+     Officer Daeshawn Blahyi, Green, COM-1D Commando                      Light Battle Lance (Light Lance)
+                                                                             Supervisor Bella, Regular, Icestorm Standard
+  Security Lance (Medium Lance)                                              Preceptor Weymouth, Veteran, Piranha 4
+     Sergeant Lincoln Anellus, Regular, SDR-5K Spider                        Protector Jaeon, Regular, Morrigan 3
+     Officer Donzel Basurto, Veteran, BC XV-M HaulerMech Buster MOD          Protector Carla Manelli, Regular, HVC-P6 Havoc
+     Officer Verona Welch, Green, QUA-51T Quasit
+     Officer Aija Maes, Green, QUA-51T Quasit                                   M                          H
+
+clan invasion era                                                       Thermokarston Police (2852)  Thermo Police (3058)
+
+THERMO POLICE (3058)                                                       H                            H
+  Command Lance (Heavy Lance)
+     Captain Seymore Hares, Veteran, TDR-5S Thunderbolt
+     Sergeant Thomas Cable, Heroic, WHM-6Rk Warhammer
+     Officer Imogene Dockstader, Veteran, HRC-LS-9000 Hercules
+     Officer Alec Oak, Green, DV-6M Dervish
+
+M Ranger Lance (Medium Lance)                                           H                            M
+  Sergeant Jack Durrell, Veteran, MLN-1A Merlin
+                       Thermokarston Police (2852)                   L Thermo Police (3058)  M       M Thermo Police (3140)                M
+  Officer Arlen Falco, Regular, OWR-2Mb Ostwar
+  Officer Abanu Alamieyeseigha, Green, VL-5T Vulcan
+  Officer Mia Kinsella, Green, CLN-7W Chameleon
+
+Security Lance (Medium Lance)                                               H                            H
+
+ H Sergeant Teodor Wester-Swain, Veteran, SDR-5K Spider                          H                            M
+                                                                        M Thermo PMolice (3058)      M Thermo PLolice (3140)
+  Officer Herschella"Bus Driver"Quisenberry, Veteran, ATAE-70 Uni
+  Officer Havelock Vang, Regular, ATAE-70M Uni
+
+ M Officer Grady Marshall, Green, PK-6 Peacekeeper
+                                    Thermokarston Police (2852)
+
+L M Local Liason
+
+  Kotori Nostra, Veteran, CTL-3R2 CattleMaster (Hunter)
+
+H                                                                          H                            H
+
+LM                                                                      MM                           ML
+
+                                                                     8
+
+
+Thermo Police
+
+Descent into Helland                                                                                   "Regrets? I regret that I can't
+                                                                                                     curse them any more than they
+GAME SETUP                                                                                           already are. The worst part is,
+                                                                                                     they know they're damned. Hell,
+  Recommended Terrain: Badlands, Hills                                                               they even put it in their name."
+  The Attacker designates a home edge; the Defender then chooses a home edge adjacent to
+the Attacker's.                                                                                        --Officer Havelock Vang
+  All Defender units deploy in the middle third of the play area, with every unit at least 30 hexes
+(AS: 60") from their home edge.                                                                      SITUATION
+
+Attacker                                                                                             Dante's Scalp
+  Recommended Forces: Thermo Police (Clan Invasion Era)                                              Helland
+  The Attacker's forces consist entirely of 'Mechs; however, no more than two-thirds can be          Outworlds Wastes
+                                                                                                     5 December 3048
+BattleMechs. The Attacker enters from their home edge on Turn 1.
+                                                                                                       The Thermo Police tracked
+Defender                                                                                             the perpetrators of a series of
+  Recommended Forces: Band of the Damned                                                             raids against outlying Alliance
+  The Defender is a portion of Vance Rezak's recently reorganized Band of the Damned, of             settlements to Helland, a waste
+                                                                                                     of a system with little to offer
+equal value to the Attacker's forces. No more than one-third of the Defender's forces can consist    anyone except firm ground on
+of BattleMechs; all are piloted by Elite MechWarriors. Half of the Defender's 'Mechs should be       which to rendezvous. There
+selected from the Draconis Combine and Free Rasalhague Republic column of the Random                 they discovered elements
+Assignment Table: Inner Sphere (3048-3052) (see p. 152, Era Report: 3052); the other half should     of the Band of the Damned,
+be selected from the Periphery and Mercenary column of the table (see p. 153, ER:3052). Only         newly reorganized under the
+units available in 3039 may be used.                                                                 command of former Sho-sa
+                                                                                                     Vance Rezak. Upon making
+  The remaining two-thirds of the Defender's force consists of light and medium combat               planetfall, the Police realized
+vehicles with Regular crews. In addition, four Pit Bull Medium Trucks serve as transports for the    the pirates were in the midst
+pirates' captives. All vehicle selections should come from the Inner Sphere Vehicles Random          of transferring captives from
+Assignment Table (p. 154, ER:3052).                                                                  a holding area to waiting
+                                                                                                     DropShips, and quickly moved
+WARCHEST                                                                                             to intercept the transfer.
+
+  Track Cost: 450
+
+Optional Bonuses
+  +200 Batten Down the Hatches: Apply the Blowing Sand rules (see p. 60, Tactical Operations:
+
+Advanced Rules).
+
+OBJECTIVES
+
+  Book 'Em (Attacker Only): Cripple or destroy as many enemy units as possible. [50 per unit]
+  Hostage Situation (Defender Only): Exit as many of the Pit Bull Trucks or their occupants (see below) off the Defender's home edge as
+possible. [100 WP per truckload]
+
+SPECIAL RULES
+
+  The following rules are in effect for this track:
+
+  Shielding Movement: All of the Attacker's units may use the Shielding Movement Mode (see p. 17, TO:AR).
+  Smoke Rounds: All of the Attacker's units may equip their missile weaponry with smoke missiles (see p. 183, Tactical Operations: Advanced
+Units & Equipment)
+  Prisoner Transport: The Pit Bull Medium Trucks are unarmed, and begin the game under the control of the Defender. Control of each
+truck can be seized or reclaimed throughout the game by each side. To seize control of a truck, a unit must end its turn in a hex adjacent
+to the truck (AS: within 2") with no enemy units also adjacent. At the start of the next turn, the truck can be controlled by the side which
+claimed control of it.
+
+9
+
+
+Thermo Police
+
+  If either side chooses to fire at a truck, on a result of a cargo hit      winds, the confusion caused by the poor visibility gave the well-
+or engine explosion, the captives are killed. If a truck is rendered         trained Police the edge against the Band's unprepared vehicle crews.
+immobile, the crew and their captives will exit the vehicle and
+should be treated as a 20-man infantry squad, but unarmed. The                 MechWarrior Havelock Vang drove one of the captive-carrying
+same control rules apply.                                                    trucks, and took the opportunity to defect from the Band of the
+                                                                             Damned. Vang was a recent Combine recruit caught up in Rezak's
+AFTERMATH                                                                    desertion and jumped at the first chance to escape a dishonorable
+                                                                             life of piracy. His safe delivery of a truckload of civilians earned him
+  The Thermo Police succeeded in rescuing the pirate captives.               the admiration of the Thermo Police and he was recruited for the
+Several of their 'Mechs carried smoke rounds and, despite the heavy          unit soon after.
+
+                                                                         10
+
+
+Thermo Police
+
+Death Finds a Way                                                                      "405 now in progress in grid 12-32. Unit
+                                                                                    2-Zebra-4 confirms all 22s are RFS. HQ Actual
+GAME SETUP                                                                          standing by to relay new orders. Go ahead HQ."
+
+  Recommended Terrain: Heavy Forest #1 and Heavy Forest #2                             "2-Zebras enter the 12-32 target. RFS all further
+  Set up two mapsheets with their long edges touching. Randomly determine one       resistance. Authorization K One."
+short map edge to be the Attacker's home edge.
+                                                                                       "Copy HQ."
+Attacker                                                                               "Copy HQ."
+  Recommended Forces: Thermo Police Probe Lance (Dark Age Era)                         "Cop--"
+  The Attacker's small force consists entirely of BattleMechs. The Attacker enters     "Sir, remove all resistance from service? Please
+                                                                                    restate, I had secondary explosions."
+from their home edge on Turn 1.                                                        "Zebra 4, that is confirmed. RFS all."
+                                                                                       "Copy HQ. Zebra 4 acknowledges. KMG 3-6-5."
+Defender                                                                               "Target 12-32 inner airlock operational. No
+  The defender is composed of irregular units who have made the orbital             need to breach. Whoa! Look at that! It...it's like
+                                                                                    a garden in here...for...giants?"
+Greenhouse complex their home. The Defender places three static gun                    "But who are the gardeners?"
+emplacements (see Special Rules below) per mapsheet a minimum of 6 hexes (AS:          "Supervisor! I have smoke trails inbound! We
+12") from any map edge.                                                             are UHA!"
+                                                                                       "Return fire 2-Zebras, no need to check targets
+  Sixteen Beast-Mounted Infantry units with Gunnery Skill 2 (AS: Skill 2) comprise  here. Authorization is K One!"
+the remainder of the Defender's force. The Defender may place these units anywhere     "More smoke trails! Sir! I have movement in the
+on the mapsheets, but they must begin the game a minimum of 6 hexes (AS: 12")       trees!"
+from any map edge and a minimum of 2 hexes (AS: 4") from each other.                   "Return fire, return fire!"
+
+WARCHEST                                                                            SITUATION
+
+  Track Cost: 300                                                                   Habitat G-95t "Greenhouse"
+                                                                                    Thazi Orbital Space
+Optional Bonuses                                                                    Outworlds Wastes
+  +200 Looks Clear: Deploy up to two-thirds of the Defender's Force as Hidden       20 May 3140
+
+Units (see p. 259, TW) anywhere on the battlefield.                                    The Raven Alliance Watch deployed the
+  -100 We Should Not Have Eaten Our Guests: The Defender's decaying gun             Thermo Police to the far edge of the Outworlds
+                                                                                    Wastes after uncovering files detailing a
+emplacements possess only half their normal CF and AF (see Special Rules below).    large, barely operational orbital facility in
+                                                                                    the Thazi system. Star Captain Kanter's Star
+OBJECTIVES                                                                          League records research implied the station
+                                                                                    could be an experimental mass driver launch
+  1. Clean House (Attacker Only): Destroy all of the Defender's static gun          facility. Once in system, Kanter released his
+emplacements and units [400]                                                        zero-gravity Probe Lance to clear away some
+                                                                                    scant resistance in the form of barely operable
+  2. Death to the Invaders (Defender Only): Destroy the Attacker's units. [100      satellite turrets. The Probe Lance breached the
+per unit]                                                                           station's hull and proceeded to explore within.
+                                                                                    In the centuries of seclusion that had passed,
+SPECIAL RULES                                                                       the original inhabitants subsisted on a vast
+                                                                                    chemically overgrown solar garden. They and
+The following rules are in effect for this track:                                   their gigantic warbeasts were exceedingly
+                                                                                    hostile. Kanter issued orders to clear the
+  Gun Emplacements: Scattered across the habitat's heavy forests are defensive      facility of inhabitants and uncover the mystery
+gun emplacements. These emplacements are considered single-hex, Level 1             of the "Greenhouse."
+Medium Buildings with a CF of 40 and an Armor Factor of 40 (p. 128, TO:AR). They
+are armed with one roof-located 'Mech Mortar 2 (p. 136, TO:AUE) per emplacement
+with 2 tons of Armor Piercing ammunition (24 shots). The gunnery crews have a
+Gunnery Skill 3 (AS: Skill 3). (See Gun Emplacements, p. 115, TO:AR).
+
+  Kreighund: The Defenders also make use of Beast-Mounted Infantry riding
+Monstrous-sized, gaunt, fur-covered canines called Kreighund. These beasts
+weigh 20 tons, have 3 MP, deal 3 Vehicular damage at point-blank range (from
+their crushing weight and slashing claws), yield a damage divisor of 2, and carry
+
+11
+
+
+                                    Thermo Police
+
+4 troopers armed with 2 Medium Recoilless Rifles with 1 ton of               AFTERMATH
+ammunition each (20 shots). They may not make Anti-'Mech Leg or
+Swarm Attacks and receive a -2 To-Hit Modifier for attacks directed            Continuous mortar barrages fell on the Probe Lance as they
+at them due to their size. Kreighund ignore movement penalties for           scattered into the gigantic and heavily overgrown garden.
+passing through Light and Heavy Woods hexes. (See Beast-Mounted              Protector Laurencio's rocket blasts tore down the hostile
+Infantry, pp. 107-108, TO:AUE).                                              emplacements and Supervisor Stonecipher's hatchet was barely
+                                                                             adequate against the Kreighund. Once the mortars were silenced,
+  Electromagnetic Interference: Ancient station systems                      the inhabitants surrendered and Star Captain Kanter cancelled
+continue to generate a surprising amount of background                       his extermination order. An exhaustive survey of the station
+electromagnetic interference that does not seem to affect the                provided no evidence of a mass driver and the Greenhouse turned
+locals. The Attacker's units suffer the effects of Electromagnetic           out to be just that--an attempt by Star League Department of
+Interference (see p. 53, TO:AR). In addition, the station has a lower        Mega-Engineering scientists to create an artificial breadbasket
+rotational gravity of .75 G that the natives have spent generations          that could orbit planets lacking their own sufficient food
+growing accustomed to, but the Attacker's units have not.                    resources. Decades earlier, a pirate band had constructed crude
+Attacking units should follow the High/Low Gravity rules for .75             weapons manufacturing facilities onboard before falling prey
+G (see p. 53, TO:AR).                                                        to the xenophobic natives. Regrettably, the solar radiation and
+                                                                             automated fertilization chemicals involved in the rampant floral
+  Ceiling: The Greenhouse ceiling is immune to weapons fire but              growth were apparently unique to the Thazi system.
+does not allow movement beyond Level 3 in height.
+
+                                 TOTAL WARFARE / ALPHA STRIKE SPECIAL COMMAND ABILITIES
+
+                             Regional Specialization--Outworlds Alliance, Shielding (2852); Regional Specialization--Outworlds Wastes, Shielding (3058);
+                                                     Regional Specialization--Outworlds Wastes, Tactical Adjustments (3140)
+
+Formation                                    STRATEGIC BATTLEFORCE FORMATION
+
+Thermokarston Police (2852)  Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Units                        BM  2  5l      1     --                   2     5  7      4  100 --
+
+Command Lance                Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+Striker Lance
+Security Lance               BM  3  4I      0     --                   1     15 4 5 2  3 43  IF1
+
+Formation                    BM  1  5l      1     --                   2     9 2 3 2 4 31    IF1
+
+Thermo Police (3058)         BM  2  5l      1     --                   2     10 2 2 1  4 26  IF1
+
+Units                        Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+
+Command Lance                BM  3  5l      1     --                   2     4  6      3  112 CT1
+Ranger Lance
+Security Lance               Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+Formation                    BM  3  5l      1     --                   2     14 4 4 2  2 48  IF1
+
+Thermo Police (3140)         BM  3  5l      2     --                   2     13 4 4 2  4 41  RCN
+
+Units                        BM  2  4l      1     --                   1     12 2 2 0  3 23  CT1
+
+Command Lance                Type Size Move JUMP T. Move TMM Tactics Morale Skill PV Formation Specials
+Battle Lance
+Light Pursuit Lance          BM  2  6l      2     --                   2     4  7      4  138 --
+
+                             Type Size Move JUMP T. Move TMM Arm S M L Skill PV Unit Specials
+
+                             BM  3  4l      1     --                   1     16 6 5 3  4 52  --
+
+                             BM  3  5l      3     --                   2     12 4 4 1  3 46  ARTAIS-1(1)
+
+                             BM  1  9l      1     --                   3     7 4 4 0 4 40    RCN, TAG
+
+Combat Team                         ABSTRACT COMBAT SYSTEM COMBAT TEAMS
+
+Thermokarston Police (2852)                 Type Size Move TMM T. Move Arm S M L Skill PV Combat Team Specials
+Thermo Police (3058)
+Thermo Police (3140)                    BM     2      5                   2     -- 11 3 3 3 4      33 --
+
+                                        BM     3      5                   2     -- 13 3 3 1 3      37 CT1
+
+                                        BM     2      6                   3     -- 12 5 4 1 4      46 --
+
+                                                                       12
+
+
+       Thermokarston Police (2852)
+                   command lance
+
+Special Command Abilities: Regional Specialization--Outworlds Alliance (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Command Lance (CO, p. 63; AS:CE p. 120)
+BV: 4,579 (Not adjusted for Skill Ratings)
+PV: 151 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermokarston Police (2852).
+Formation Bonus Abilities apply to this lance only.
+
+
+       Thermokarston Police (2852)
+                    striker lance
+
+Special Command Abilities: Regional Specialization--Outworlds Alliance (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Striker Lance (CO, p. 66; AS:CE p. 118)
+BV: 3,387 (Not adjusted for Skill Ratings)
+PV: 95 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermokarston Police (2852).
+Formation Bonus Abilities apply to this lance only.
+
+
+       Thermokarston Police (2852)
+                   security lance
+
+Special Command Abilities: Regional Specialization--Outworlds Alliance (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Security Lance (CO, p. 65; Combat Manual: Mercenaries (CM:M), p. 94)
+BV: 2,200 (Not adjusted for Skill Ratings)
+PV: 78 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermokarston Police (2852).
+Formation Bonus Abilities apply to this lance only.
+
+
+              Thermo Police (3058)
+                   command lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Command Lance (CO, p. 63; AS:CE p. 120)
+Thomas Cable (Warhammer) Special Pilot Abilities: Lucky (4) (CO, p. 77; AS:CE, p. 97), Marksman (CO, p. 77; AS:CE, p. 97).
+Imogene Dockstader (Hercules) Special Pilot Abilities: Human TRO (CO, p. 76; AS:CE, p. 97)
+Alec Oak (Dervish) Special Pilot Abilities: Iron Will (CO, p. 76; AS:CE, p. 97)
+BV: 5,663 (Not adjusted for Skill Ratings)
+PV: 181 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermo Police (3058).
+Formation Bonus Abilities apply to this lance only.
+
+
+              Thermo Police (3058)
+                    ranger lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Ranger Lance (CO, p. 67; AS *see below)
+BV: 5,042 (Not adjusted for Skill Ratings)
+PV: 125 (Adjusted for Skill Ratings)
+*Alpha Strike Ranger Lance Bonus Ability: At the beginning of play, 75 percent of the units in this Formation receive one Terrain Master
+
+     SPA (AS:CE, pp 100-101). The same Terrain Master variation must be assigned to these units.
+
+Special Command Abilities apply to entire Thermo Police (3058).
+Formation Bonus Abilities apply to this lance only.
+
+
+              Thermo Police (3058)
+                   security lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Shielding (AS:CE, p. 107)
+Formation: Security Lance (CO, p. 65; CM:M, p. 94)
+Herschella Quisenberry (Uni ATAE-70) Special Pilot Abilities: Natural Grace (CO, p. 79; AS:CE, p. 98), Stand Aside (CO, p. 81; AS:CE, p. 99)
+BV: 2,439 (Not adjusted for Skill Ratings)
+PV: 75 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermo Police (3058).
+Formation Bonus Abilities apply to this lance only.
+
+
+               Thermo Police (3140)
+                   command lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Tactical Adjustments (CO, p. 87; AS:CE, p. 108)
+Formation: Command Lance (CO, p. 63; AS:CE p. 120)
+BV: 7,097 (Not adjusted for Skill Ratings)
+PV: 160 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermo Police (3140).
+Formation Bonus Abilities apply to this lance only.
+
+
+               Thermo Police (3140)
+                     probe lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Tactical Adjustments (CO, p. 87; AS:CE, p. 108)
+Formation: Pursuit/Probe Lance (CO, p. 65; AS:CE p. 120)
+BV: 6,807 (Not adjusted for Skill Ratings)
+PV: 155 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermo Police (3140).
+Formation Bonus Abilities apply to this lance only.
+
+
+               Thermo Police (3140)
+                light battle lance
+
+Special Command Abilities: Regional Specialization--Outworlds Wastes (AS:CE, p. 107), Tactical Adjustments (CO, p. 87; AS:CE, p. 108)
+Formation: Light Battle Lance (CO, p. 63; AS:CE p. 118)
+BV: 4,436 (Not adjusted for Skill Ratings)
+PV: 126 (Adjusted for Skill Ratings)
+
+Special Command Abilities apply to entire Thermo Police (3140).
+Formation Bonus Abilities apply to this lance only.
+
+
+                                                                                                                                     ARMOR DIAGRAM
+
+                                                                                                                                            Head ( 9 )
+
+                                                                                                                              Left Torso                 Right Torso
+                                                                                                                                    ( 22 )              ( 22 )
+
+                               BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: Warhammer WHM-6Rk                                                  Name:
+                                                                         Gunnery Skill:
+Movement Points:               Tonnage: 70                                                       Piloting Skill:
+
+Walking: 5                     Tech Base: Inner Sphere
+
+Running: 8                     Rules Level: Advanced                            Hits Taken 1 2 3 4 5 6
+                                                                         Consciousness # 3 5 7 10 11 Dead
+Jumping: 0                     Role:             Skirmisher
+
+Weapons & Equipment Inventory                    (hexes)
+
+Qty Type                       Loc Ht Dmg        Min Sht Med Lng
+
+1 PPC                          LA 10 10 [DE]     3 6 12 18
+
+1 PPC                          RA 10 10 [DE]     3 6 12 18                                                                                  Center
+                                                                                                                                             Torso
+1 Medium Laser                 LT 3 5 [DE]       --369                                                              Left Arm                 ( 33 )                   Right Arm
+                                                                                                                      ( 20 )                                             ( 20 )
+1 Small Laser                  LT 1 3 [DE]       --123                                                                                      Center
+                                                                                                                  Left                      Torso                           Right
+1 Machine Gun                  LT -- 2 [DB,AI]   --123                                                            Leg                        ( 10 )                          Leg
+                                                                                                                  ( 28 )                                                    ( 28 )
+1 SRM 6                        RT 4 2/Msl [M,C,S] -- 3 6 9
+
+1 Medium Laser                 RT 3 5 [DE]       --369
+
+1 Small Laser                  RT 1 3 [DE]       --123
+
+1 Machine Gun                  RT -- 2 [DB,AI]   --123
+
+                                                                                                                  Left Right
+
+Ammo: (Machine Gun) 200, (SRM 6) 15                                                                               Torso Rear                            Torso Rear
+
+ BV: 1,621                                                                                                        ( 8 )                                                     ( 8 )
+
+CRITICAL TABLE                                                                                                          INTERNAL STRUCTURE DIAGRAM                                 Heat
+                                                                                                                                                                                   Scale
+                                                                                                                                     Head
+                                                                                                                                                                                   Overflow
+                                              Head                                                                Left Torso ( 15 )                     Right Torso ( 15 )
+
+       Left Arm                             1. Life Support                       Right Arm                                                                                        30*
+                                            2. Sensors
+1-3  1. Shoulder                            3. Cockpit                           1. Shoulder                                                                                       29
+     2. Upper Arm Actuator                  4. Roll Again                        2. Upper Arm Actuator
+     3. Lower Arm Actuator                  5. Sensors                           3. Lower Arm Actuator                                                                             28*
+     4. PPC                                 6. Life Support
+     5. PPC                                                              1-3 4. PPC
+     6. PPC                                                                                                       Left                                  Right                      27
+                                                                                 5. PPC                           Arm                                   Arm                        26*
+                                                                                 6. PPC                           ( 11 )                                 ( 11 )                    25*
+
+         1.  Roll Again                       Center Torso                       1.  Roll Again                                             Center                                 24*
+         2.  Roll Again                                                          2.  Roll Again                                             Torso
+         3.  Roll Again              1-3    1. XL Fusion Engine                  3.  Roll Again                                               ( 22 )                               23*
+             Roll Again                     2. XL Fusion Engine                      Roll Again
+4-6 4.       Roll Again                     3. XL Fusion Engine          4-6 4.      Roll Again                         Left                            Right                      22*
+             Roll Again                     4. Gyro                                  Roll Again                         Leg                              Leg                       21
+         5.                                 5. Gyro                              5.                                      ( 15 )                          ( 15 )                    20*
+         6.                                 6. Gyro                              6.                                                                                                19*
+
+       Left Torso                            1.  Gyro                             Right Torso                                                                                      18*
+                                             2.  XL Fusion Engine
+     1. XL Fusion Engine                     3.  XL Fusion Engine                1. XL Fusion Engine                                                                               17*
+     2. XL Fusion Engine                         XL Fusion Engine                2. XL Fusion Engine
+1-3  3. XL Fusion Engine             4-6 4.      Ammo (Machine Gun) 200          3. XL Fusion Engine              HEAT DATA                 Double Heat Sinks:                     16
+     4. Medium Laser                             Roll Again
+     5. Small Laser                          5.                          1-3 4. SRM 6                                                                                              15*
+     6. Machine Gun                          6.
+                                                                                 5. SRM 6
+                                                                                 6. Medium Laser                  Heat                                  15 (30) 14*
+
+                                                  Engine Hits                                                     Level*         Effects
+                                                    Gyro Hits
+         1.  Double Heat Sink                                                    1.  Small Laser                  30 Shutdown                                                      13*
+         2.  Double Heat Sink                    Sensor Hits                     2.  Machine Gun
+         3.  Double Heat Sink                    Life Support                    3.  Ammo (SRM 6) 15              28 Ammo Exp, avoid on 8+                                         12
+             Roll Again                                                              Roll Again
+4-6 4.       Roll Again                                                  4-6 4.      Roll Again                   26 Shutdown, avoid on 10+
+             Roll Again                                                              Roll Again
+         5.                                                                      5.                               25 -5 Movement Points                                            11
+         6.                                                                      6.
+                                                                                                                  24 +4 Modifier to Fire                                           10*
+
+                                                                                                                  23 Ammo Exp, avoid on 6+ 9
+                                                                                                                  22 Shutdown, avoid on 8+
+                                                                                                                                                                                   8*
+                                                                                                                  20 -4 Movement Points
+
+                                                                                                                  19 Ammo Exp, avoid on 4+                                         7
+
+       Left Leg                                                            Right Leg                              18 Shutdown, avoid on 6+                                         6
+
+     1. Hip                                                              1. Hip                                   17 +3 Modifier to Fire 5*
+     2. Upper Leg Actuator                                               2. Upper Leg Actuator                    15 -3 Movement Points
+     3. Lower Leg Actuator                                               3. Lower Leg Actuator                                                                                     4
+     4. Foot Actuator                                                    4. Foot Actuator                         14 Shutdown, avoid on 4+
+     5. Roll Again                                                       5. Roll Again
+     6. Roll Again                                                       6. Roll Again                            13 +2 Modifier to Fire                                           3
+
+                                                 Damage Transfer                                                  10 -2 Movement Points                                            2
+                                                      Diagram
+                                                                                                                  8 +1 Modifier to Fire 1
+                                                                                                                  5 -1 Movement Points
+
+                                                                                                                                                                                            0
+
+� 2020 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

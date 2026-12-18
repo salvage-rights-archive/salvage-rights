@@ -1,0 +1,2329 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/LANG/%5BDE%5D/Terra%20Post/Terra%20Post%2025.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_lang_de_terra_post_terra_post_25_pdf_20261218.pdf
+TITLE: Terra Post 25.pdf
+
+Ausgabe 25
+                                                                               Verkaufspreis 2,50 EUR
+
+Terra Post
+
+                                                         Vereinszeitung der MechForce Germany
+
+
+
+
+                                Vorwort
+
+Hallo MechForce Mitglieder,
+Hier nun schon die letzte Terra Post f�r das Beitragsjahr 2004. Noch ein wenig gr��er, noch
+mehr Inhalt als die vorige.
+Dies ist zugleich meine letzte TP als Chefredakteur. Diesen Posten gebe ich an unseren
+Vorsitzenden Jens Mohrmann ab, der sicher die TP weiterhin gut pflegen und f�hren wird,
+damit sie immer noch ein wesentlicher Bestandteil unseres Vereines bleibt.
+Was gibt es zu erwarten von dieser TP?
+Neben dem �blichen wie News, aktuelle Rankings, Kontaktanschriften, unseren Shop und
+manch anderem was in jede Ausgabe geh�rt, kommen wieder eine Zahl an Aritkel die sich
+mit unserem Hobby besch�ftigt. Die Reihe der Timelines wird erg�nzt durch Haus Marik.
+Chapterfightberichte, eine Kurzgeschichte von Peter Heid, ein Interview mit Natascha
+Kerensky und weiteres bietet jede Menge Stoff zum Lesen.
+Was bleibt sonst noch?
+Zur Deutschen Meisterschaft gibt es leider keine neuen Infos. Ab 1.2. gibt es wieder den
+Versuch eines Kurzgeschichtenprojekts, mehr Infos hierzu auf battletech.info.
+Und im Laufe dieses Jahres soll es sogar mit Classic BattleTech ein Rekordversuch f�r das
+Guinessbuch im Bereich gr��tes Brettspiel geben.
+Also lassen wir uns mal �berraschen was 2005 alles unser BattleTech Fangemeinde bieten
+wird.
+
+Viel Spa� mit der Terra Post 25 und tsch��,
+
+Markus Kerlin
+
+                            www.mechforce.de
+
+                        News - Forum - Downloads - Links - und mehr...
+
+                                                           Terra Post 25
+                                                                 - 1 -
+
+
+                                 Inhaltsverzeichnis
+
+Interna                                 Kurzgeschichten
+
+         Vorwort                 1                  Adrenalin            16
+
+         Impressum               2
+
+         Kontaktadressen         3      Szenarien
+                                                 Wenn sich Zwei streiten.. 32
+         Vereinsnews             4
+
+         Die Arena               26
+
+         Chapterranking 04 / 05  26     Chapterfightberichte
+
+         Akademien               31                 Hell's Lancers       10
+
+         MW-Konzept Ranking      33                 Sturmfalken          14
+
+         Chapterliste            33
+
+         Spielcenter             35     Timeline
+
+         MechForce Shop          36                 Haus Marik           24
+
+         Mitgliedsantrag         40
+
+                                        Fluff:
+
+News & Reviews                                      Natascha Kerensky    27
+
+         Newsticker              4
+
+                                        Spa�iges
+
+Veranstaltungen                                     Funnig Pic           31
+
+         Cons und Turniere       6
+
+         JHV 2005 Einladung      8      Sonstiges
+
+         Blutnamen / Meister     9                  BattleMech Zeichnen  12
+
+                                 Impressum
+
+Verleger: MechForce Germany e.V.        Ausgaben der Vereinszeitschrift k�uflich
+                                        erwerben. Der St�ckpreis dieser Ausgabe
+Adresse der Redaktion (Chefredakteur):  betr�gt 2,50.
+Markus Kerlin
+Cesar-Klein-Ring 22                     Alle Artikel au�er den hier aufgef�hrten
+22309 Hamburg                           wurden von Markus Kerlin verfasst. Ein
+                                        gro�es Dankesch�n an alle weiteren
+Layout:                                 Mitarbeiter. Im einzelnen sind dies:
+Susanne Neubecker                       CoverArt - I. C. Kessler
+                                        JHV Einladung - Jens Mohrmann
+Versand:                                Chapterfightbericht 3025 - Thorsten Elfers
+Markus Kerlin                           BM Zeichnen - Erhard "Ed" Grund
+                                        CF Sturmfalken - Alexander Eppler
+Die Zeitschrift Terra Post dient der    Adrenalin - Peter Heid
+MechForce Germany e.V. als              Wenn sich zwei streiten - Sven Bossman
+Informationsorgan. Sie wird an          Natascha Kerensky - Fanpro
+ordentlichen Mitglieder des Vereins
+ausgegeben und �ber den Vereinsbeitrag  � MechForce Germany 2005
+gedeckt. Nichtmitgliedern k�nnen die
+
+                                     Terra Post 25
+                                           - 2 -
+
+
+Kontaktadressen
+
+   MechForce Germany e.V.
+         Litzowstrasse 17
+          22041 Hamburg
+
+   email: info@mechforce.de
+homepage: www.mechforce.de
+
+                Vorstand                                                  Arbeitskreise
+
+Vorsitzender:                                                Arbeitskreise sind Strukturen innerhalb der MechForce, die
+Der Vorsitzender ist Repr�sentant der Vereins nach           konzentriert ein bestimmtes Thema behandeln und dieses
+au�en, vor allem gegen�ber den offiziellen                   versuchen f�r den Verein zu erschlie�en. MechForce
+Rechteinhabern wie Wizkids oder FanPro.                      Mitglieder k�nnen jederzeit in einen Arbeitskreis ein- und
+Jens Mohrmann                                                austreten. Eine Mitarbeit w�re z.B. wenn man h�ufiger auf
+Tannenweg 3                                                  Cons Szenarien und Turniere anbietet, wodurch man
+27232 Sulingen                                               automatisch ein Mitglied des Arbeitskreises Cons und
+Tel.: 04271/952623                                           Turniere wird, oder man arbeitet an der Terra Post mit in
+email: jmohrmann@mechforce.de                                dem man Beitr�ge einsendet, wodurch man automatisch
+                                                             Mitglied f�r den Arbeitskreis Zeitschrift wird. Arbeitskreise
+Mitgliederbetreuer:                                          k�nnen nur auf der Jahreshauptversammlung er�ffnet
+Der Mitgliederbetreuer ist f�r Kontakte zu den Mitgliedern   bzw. geschlossen werden. Die Arbeitskreisleiter werden
+innerhalb des Vereins zust�ndig. Dazu geh�rt die F�hrung     durch den zust�ndigen Vorstand bestimmt.
+der Mitgliederdatenbank und auch z.B. das Zuteilen neuer
+Mechs. Wenn ihr Fragen zur Mitgliedschaft habt, wendet       AK Homepage - Hier k�mmert man sich, wie unschwer zu
+Euch zuerst einmal an ihn.                                   erraten ist, um die Vereinshomepage.
+Ingolf Tews                                                  Leiter: Christian Waidner, Mainz-Kastel, Tel.:
+Litzowstr. 17                                                06134/188703, email: cwaidner@mechforce.de
+22041 Hamburg
+Tel.: 040/2278628                                            AK Zeitschrift - Der AK ist zust�ndig f�r alle Arbeiten im
+email: itews@mechforce.de                                    Zusammenhang mit der Vereinszeitschrift.
+                                                             Leiter: Jens Mohrmann, Sulingen, Tel.: 04271/952623,
+Gesch�ftsf�hrer:                                             email: jmohrmann@mechforce.de
+Der Gesch�ftsf�hrer ist f�r alle Geldfl�sse innerhalb des
+Vereins zust�ndig. Beispielsweise kontrolliert er den        AK Chapter & Ranking - Zust�ndig f�r die Chapter der
+Eingang der Mitgliedsbeitr�ge, den Versand der Ausweise      MechForce und die Ranglisten des Ranking-Systems.
+oder die Ausgaben der Projekte.                              Leiter: Ingolf Tews, Hamburg, Tel.: 040/2278628, email:
+Volker Simon                                                 itews@mechforce.de
+Friedrich-Ebert-Str. 37
+22459 Hamburg                                                AK Cons & Turniere - Zust�ndig f�r Cons und Turniere.
+Tel.: 040/584075                                             Projekt MW-Konzept Szenarien, unter der Leitung von
+email: vsimon@mechforce.de                                   Sven Bossmann, ist dem AK untergeordnet
+                                                             Leiter: Henning Schramm, 22083 Hamburg, Tel.:
+Projektleiter:                                               040/20006112, email: hschramm@mechforce.de
+Der Projektleiter ist f�r den Spielbetrieb in der MechForce
+zust�ndig. Er kann beispielsweise neue Spielkonzepte         AK Akademien & Spielcenter - Verantwortlich f�r die
+erarbeiten und den Mitgliedern pr�sentieren.                 Errichtung von Spielzentren, sowie Organisation der
+Unbesetzt                                                    Akademien.
+                                                             Leiter: Marco Nikolay, Schleswig, Tel.: 0160/99640938,
+�ffentlichkeitsarbeit                                        email: mnikolay@mechforce.de
+Der Vorstandsposten f�r �ffentlichkeitsarbeit umfasst alle
+Au�enkontakte, die nicht vom Vorsitzenden abgedeckt          AK Technik & Design - Wer selbst gerne Mechs bastelt
+werden. Dazu geh�ren beispielsweise Kontakte zu              oder wilde Fahrzeuge kreiert ist hier richtig.
+Spielefirmen oder potenziellen Werbepartnern. Er ist auch    Leiter: unbesetzt
+f�r die Erstellung von Werbematerialien wie Poster und
+Aufkleber zust�ndig.                                         AK Computer - Der AK ist zust�ndig f�r Computerspiele
+Henning Schramm                                              jeglicher Art mit Bezug zu BattleTech.
+Adolf-Sch�nfelder-Str. 63                                    Leiter: unbesetzt
+22083 Hamburg
+Tel.: 040/20006112                                           AK MechWarrior: Dark Age - Dieser Arbeitskreis
+email: hschramm@mechforce.de                                 k�mmert sich um MW: Dark Age.
+                                                             Leiter: Roger Witte, Hamburg, Tel.: 040/53780006, email:
+                                                             novacats@t-online.de
+
+Terra Post 25
+      - 2 -
+
+
+                                    Vereinsnews
+
+Markus Kerlin tritt zur�ck
+
+Markus Kerlin tritt von allen �mter der Dringend Gesucht                   MechForce Termine
+
+MechForce Germany mit sofortiger Wirkung              Arbeitskreisleiter         05.03.2005
+                                                     f�r den Arbeitskreis  JHV 2005, Hamburg
+zur�ck. Dies betrifft in erster Linie den
+                                                          Computer.             28.-29.05.05
+Vorstandsposten  des                Projektleiters,
+
+Akademieleiter Gray Death Legion und
+
+Arbeitskreisleiter AK Zeitschrift.                   Helfer f�r            NordCon, Hamburg
+
+Die Position des Projektleiter bleibt vorl�ufig      Conventions
+
+unbesetzt. Ob sie bis zur JHV noch                                         kommissarisch
+
+besetzt wird bleibt offen.
+
+In allen Fragen zu Projekten und zur Terra Post bitte ab sofort an Jens Mohrmann wenden.
+
+In Sachen GDL Akademie nat�rlich an Marco, dem AK Leiter Akademien und Spielcenter.
+
+Der R�cktritt erfolgte auf freundschaftlicher Basis und ist eine Folge pers�nlicher Umst�nde.
+
+Versp�tete Rechnungen
+Aus gesundheitlichen Gr�nden hat sich die Erstellung und Versand der Rechnungen durch
+den Verantwortlichen f�r das Beitrittsjahr 2005 verz�gert. Dieses bitten wir zu entschuldigen
+und versuchen es so schnell wie m�glich nachzuholen.
+
+Einladung zur Jahreshauptversammlung
+In dieser Terra Post findet ihr die Einladung zur Jahreshauptversammlung 2005 der
+MechForce Germany in Hamburg von unserem Vorsitzenden Jens Mohrmann.
+
+                       BattleTech Newsticker
+
+Classic BattleTech
+    Neue bzw. neu aufgelegte Figuren f�r CBT und Aerotech: 195 Mjolnir Battlecruiser
+    (3067), 308 Morningstar City Command Vehicle (3067), 309 Blizzard Hover Transport
+    (3058) (2), 798 Hammer Mech (3055), 829 Hetzer Wheeled Assault Vehicle (2), 328
+    Legionnaire LGN-2D / LGN-K Variants, 329 Sasquatch (3055 Upgrade), 330 Burke Tank
+    (1) (2750), 826 Pike Support Tanks (2) (3026), 324 Tundra Wolf, 325 Morpheus Mech
+    (3055 Upgrade), 326 Loki Omnimech (3050), 327 Phantom Mech (3055)
+    F�r Classic BattleTech scheinen nach einem Posting im Lordprotector-Form zu urteilen
+    neue BattleArmors zu erscheinen. Die Werte und Information zu den Grenadier Assault
+    Battle Armor und Void Battle Armor findet ihr unter folgendem Link:
+    http://3067.lordprotector.de/forum/thread.php?threadid=677&sid=
+    Und die n�chste BattleArmor aus dem Combat Equipment wird im Batchall-Forum in
+    Form des Golem des Clan Ghost Bear gezeigt.
+    http://www.batchall.de/forum/thread.php?sid=&postid=12779
+    Auf classicbattletech.com kann man in einem Preview vom Mappack Solaris einen Blick
+    auf die Karten werfen, die teilweise �berarbeitet und auch mit neuen Regeln versehen
+    wurden (Br�cke in der Fabrik z.B.)
+
+MechWarrior: Dark Age
+    Bei Wizkids ist in der 6. Vorschau zu AoD ist einiges zu sehen.
+    Diesmal mit Towed Gauss, Star Captain, Dust Storm, Pulse,
+    Dragpn's Fury und der Allianz Liao-Republic. Interessant ist vor
+    allem das Nova Cat Wappen auf dem Star Captain. Kommt hier
+    vielleicht noch eine �berraschung?
+    Das gew�hnlich extrem gut informierte Comstar Board hat die komplette Einheitenliste
+    f�r die erste Expansion f�r Age of Destruction ver�ffentlicht. Keine Einheiten f�r Steel
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 4 -
+
+
+    Wolves, Spirit Cats und Liao. Daf�r eine Einheit namens Centaur, die ein Protomech sein
+    k�nnte.
+    http://rom.proboards18.com/index.cgi?board=warzog&action=display&num=1100794634
+    Age of Destruction ist noch nicht einmal erschienen und es gibt schon weitere Infos zu
+    Firepower. 5 Einheiten k�nnt ihr bei Wizkids bewundern, u.a. die Nova Cat.
+    http://www.wizkidsgames.com/
+
+Computer
+    Auf IGN gibt es ein paar fette Videos zu MechAssault 2. Hier sieht man beispielsweise
+    einmal, wie man aus einer BattleArmor aussteigen und in einen Mech einsteigen kann.
+    http://media.xbox.ign.com
+
+Romane / Kurzgeschichten
+    Mit ,,Heretic's Faith" ist der n�chste englische Dark Age Roman f�r August 2005
+    angek�ndigt. Doch auch in deutsch geht es weiter: ,,Festung der L�gen" ist die n�chste
+    Dark Age �bersetzung und ,,Die Albatross Akte" scheint wohl ein neuer Classic-Roman
+    zu sein.
+
+Sonstiges
+    Am 11.01.05 fand auf BattleCorps.com ein Chat mit Randall Bills und Herb Baes statt.
+    Auf die Frage nach dem Status des BT Films gab Randall folgende Antwort:
+    "The latest news I have is that WizKids is working with a company to do a direct to DVD
+    movie. Obviously, in my opinion, the hope would be that if it does well, it will lead to
+    further DVD movies and perhaps eventually to a full-blown summer blockbuster."
+    D.h. momentan ist ein Film auf DVD geplant. Wenn der sich gut verkauft, gibt es
+    eventuell einen Kinofilm.
+    Auf battletech-movie.com sind gerade zwei neue
+    FanFilme in Planung gegangen. W�hrend der
+    eine Film ein umfangreicheres Ziel hat, wird sich
+    der andere Film um einen Kampf in einer Solaris
+    Arena handeln.
+    Pawel ist zur�ck! Dem einen oder anderen sicher
+    bekannt durch seine exzellente 3D
+    MechModelle, z.B. zierte die Blood Asp von ihm
+    eine �ltere Ausgabe der Terra Post. Nach eine
+    Reihe von pers�nlichen Probleme meldete er
+    sich nach Monaten der Abwesenheit mit einer
+    neuen Arbeit an mit dem rechts dargestellten
+    Torso einer Flea zur�ck.
+    Die Flea ist im MW4 Re-Design gehalten, also
+    nicht wundern. 
+
+                 Kommende Neuerscheinungen
+
+Historicals: War of 3039 - Ein Hintergrundband �ber den Krieg von 3039 - November 2004
+Map Pack Solaris VII - Eine Sammlung aller Solaris Karten - Dezember 2004
+Classic BattleTech Map Set Compilation 2 - 22 verschiedene Karten aus alten Sets und
+Boxen - Dezember 2004
+Combat Equipment - Noch mehr Ausr�stung f�r das RPG - Januar 2005
+Technical Readout 3055 Upgrade - Neuauflage des TR 3055 - Januar 2005
+Interstellar Players - Wer gibt wirklich den Ton an in der Inneren Sph�re - 1. Quartal 2005
+Mercenaries Supplemental II - Der zweite Teil der S�ldnererweiterung - 1. Quartal 2005
+Clangr�nder: Traum - 2. Teil der Clangr�nder-Saga von Randall Bills - 1. Quartal 2005
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 5 -
+
+
+                         Cons und Turniere
+
+Habt ihr Fragen zu diesen Cons und Turnieren bzw. ben�tigt ihr Hilfen und Material f�r
+Veranstaltungen, wendet Euch einfach an Henning. (hschramm@mechforce.de).
+
+      Es werden immer Leute zur Ausrichtung von Veranstaltungen gesucht!
+
+Deutsche Classic BattleTech Meisterschaft 2005:
+Auf battletech.info gibt es noch keine neuen Informationen zur kommenden Meisterschaft.
+
+Wichtige Veranstaltungshinweise:
+
+Datum: 11.2.2005 bis 13.2.2005
+Convention: Adventure Convention
+Ort: Eidelstedter B�rgerhaus, Alte Elbgaustrasse 5, Hamburg
+Kontakt: http://www.sdnv.de
+Eintritt: 3 bis 5 Euro
+Info: Pen & Paper, Table Top, Trading Cards und live Angebot. Das Spielen ist nonstop nur
+der Einlass zu bestimmten Zeiten.
+
+Datum: 11.2.2005 bis 13.2.2005
+Convention: Galatea VIII
+Ort: Jugendzentrum, Papestra�e 1, Essen
+Kontakt: www.galatea.kell-hounds.de
+Info: Fr. 10 Uhr non-stop
+
+Datum: 18.-20.M�rz 2005
+Convention: Con Leonis
+Ort: Jugendzentrum M�hle, An der Neustadtm�hle 3, 38100 Braunschweig
+Kontakt: www.conventusleonis.de
+Info: Fr. 19 Uhr bis So. 17 Uhr
+
+Datum: 18.-20.M�rz 2005
+Convention: Outreach 2005
+Ort: Jugendzentrum, Papestra�e 1, Essen
+Kontakt: http://www.outreach-con.de/
+Info: �bernachtung vor Ort m�glich, Wochenendkarte 6,00 Euro, Tageskarte 4,00 Euro
+
+Datum: 2.- 3. April 2005
+Convention: Hannover spielt!
+Ort: Haus der Jugend, Maschstr. 22/24, 30169 Hannover
+Kontakt: www.hspielt.de
+Info: Sa. 10 Uhr bis So. 18 Uhr
+
+Datum: 2.- 3. April 2005
+Convention: Gardeman�ver der Hofgarde
+Ort: 'B�rgerhaus MAHNDORF", Bremen
+Kontakt: http://www.erste-hofgarde.de/aufbau.html
+Info: Sa. 10 Uhr bis So. 18 Uhr
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 6 -
+
+
+Datum: 28. und 29.05.2005
+Convention: NordCon
+Ort: Hamburg-Haus, Hamburg
+Kontakt: www.nordcon.de
+Eintritt: noch nicht bekannt
+Info: Gr��ter unabh�ngiger Con
+Europaweit. Seit 1999 mit Beteiligung der
+MechForce. Diesmal voraussichtlich
+wieder mit Turnieren f�r CBT.
+
+Datum: 11.6.2005 bis 11.6.2005 durchgehend ge�ffnet
+Convention: Play Day
+Ort: Fritz-Hen�ler-Haus/Haus der Jugend, Geschwister-Scholl-Str 33-37, Dortmund
+Kontakt: http://playday.info
+Eintritt: Besucher 2,-, Spieler FREI, Spielgruppe Mitglieder FREI
+Info: - Warhammer / 40K- Confrontation- Bloodbowl- Mechwarrior Darkage- Battetech-
+Armalion- Fearless- Starship Troopers- Klassische Brettspiele (Sieder von Catan,
+Civilization, Axis & Allies, Shogun usw...) Biete dein Lieblingsspiel an! Werde Spielleiter und
+erhalte kostenlosen Eintritt!!!
+
+Datum: 9.7.2005 bis 10.7.2005
+
+Convention: FeenCon 2005
+
+Ort: Stadthalle Bad Godesberg, Koblenzer Stra�e 80,
+
+53177 Bonn, Bad Godesberg
+
+Kontakt: http://www.feencon.de
+
+Eintritt: Ein Tag: 5 Euro Beide Tage: 9 Euro
+
+Info: Diesmal mit: Rollenspielen, gro�es Vampire LARP,
+
+TableTops, KoSins und TCG aller Art, Zahlreichen
+
+Workshops,  Vortr�ge,                             Lesungen,
+
+Gewandungswettbewerb, Durchgehend ge�ffneter K�che,
+
+mit Rollenspiel- & Ambientezelte in gro�en Au�engel�nde,
+
+Mittelaltermusik, Tombola, Bring & Buy, Filmnacht, Gro�e
+
+Versteigerung, Brettspielen, Turnieren, St�nden vieler
+
+Vereine, Verlage und H�ndler, K�nstlern, Autoren,
+
+�bernachtungsm�glichkeit im Untergeschoss der Halle
+
+Gastgeschenk an Besucher (solange Vorrat reicht) Biete
+
+dein Lieblingsspiel oder ein Workshop an! Werde
+
+Spielleiter und erhalte kostenlosen Eintritt !!!
+
+Datum: 19.11.2005 bis 20.11.2005
+Convention: 15 DreieichCon
+Ort: B�rgerhaus Dreieich-Sprendlingen, Dreieich-Sprendlingen, Baden-W�rtemberg
+Kontakt: http://dreieichcon.de/
+Info: Rollenspieler, Trading Card Gamer, Table Toper und allen anderen Fans von Fantasy
+und Science Fiction. �ber 1000 Besucher j�hrlich haben das Dreieicher Rollenspieltreffen
+zum gr��ten Genretreff Deutschlands s�dlich der Mainlinie gemacht.
+
+Datum: November 2005
+Convention: RatCon
+Ort: Fritz-Hen�ler-Haus, Geschwister-Scholl-Str. 33-37, Dortmund-Mitte
+Kontakt: www.ratcon.de
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 7 -
+
+
+       Einladung zur Jahreshauptversammlung 2005
+
+Am 05.03.2005 findet in diesem Jahr die ordentliche Mitgliederversammlung /
+Jahreshauptversammlung der MechForce Germany e.V. statt.
+
+Jedes ordentliche Mitglied des Vereins ist hierzu herzlich eingeladen und finde sich bitte im
+Haus des
+
+                               WTB von 1861 (Wandsbecker Turner Bund)
+                                                     Kneesestr. 7
+
+                                                   22041 Hamburg
+
+ein.
+
+Die Mitgliederversammlung beginnt um 12.00 Uhr um allen eine ruhige Anreise und Abreise
+zu erm�glichen. Um P�nktlichkeit wird gebeten. Sollte ihr Fragen zur Anreise haben, so
+wendet euch doch per Mail an Volker Simon.
+Zur Teilnahme an Abstimmungen ist die Vorlage des Mitgliedsausweises 2005 n�tig.
+Nichtteilnehmende Mitglieder haben die M�glichkeit, ihr Stimmrecht schriftlich einem
+anderen Mitglied zu �bertragen, Bitte macht von diesem Recht Gebrauch, wenn ihr nicht
+pers�nlich erscheinen k�nnt.
+In diesem Jahr werden Essen und Trinken nicht wie im letzten Jahr gesponsort.
+
+Tagesordnung:
+
+    � Begr��ung
+    � T�tigkeitsbericht des Vorstandes
+    � Finanzbericht des Gesch�ftsf�hrers
+    � Bericht der Kassenpr�fer
+    � Abstimmung �ber die Entlastung des Vorstandes
+    � Neuwahl eines Kassenpr�fers
+    � Ernennung neuer Arbeitskreismitglieder sowie Gr�ndung und Aufl�sung von
+
+         Arbeitskreisen
+    � �nderung der Turnierregeln (Vorschl�ge bitte wenn m�glich zur vorherigen Pr�fung
+
+         an den Vorstand)
+    � Vereinsprogramm
+    � Sonstiges
+
+Nach der im letzten Jahr erfolgten Satzungs�nderung und der nun endlich erfolgreichen
+�nderung des Vereinsregisters ist der Vorstand in diesem Jahr erstmals vollst�ndig
+handlungsf�hig. Deshalb k�nnen und sollen mehr Ideen schneller und besser umgesetzt
+werden. Hierf�r brauchen wir wie immer euren Input.
+
+Wir freuen uns auf eine rege Teilnahme und anregende Gespr�che.
+
+Jens Mohrmann
+Vorstandsvorsitzender
+Mechforce Germany e.V.
+Email: jmohrmann@mechforce.de
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 8 -
+
+
+Deutsche Meister und deutsche Blutnamentr�ger
+
+Lang, lang ist her als wir zuletzt diese Liste ver�ffentlicht haben. Also wurde es mal wieder
+Zeit eine �berarbeitete Fassung zu pr�sentieren.
+
+Hier nun die aktuelle Liste der deutschen Meister f�r CBT, sowie der deutschen
+Blutnamenstr�ger.
+
+                    Deutsche Blutnamentr�ger
+
+Dirk Scharfenstein  Blutnamen: Hartford
+
+Ausrichter: European GenCon 1992 / MechForce UK
+
+J�rgen Hofman       Blutnamen: Running Elk / Jade Falcon
+
+Ausrichter: European GenCon 1993 / MechForce UK
+
+Boris Pieper        Blutnamen: Elias
+
+Ausrichter: European GenCon 1994 / MechForce UK
+
+Patrik Heymann      Blutnamen: Raful / Smoke Jaguar
+
+Ausrichter: Game Show Essen 1994; Essen / MechForce Germany
+
+Holger Tolkmit      Blutnamen: Hawker / Diamond Shark
+
+Ausrichter: FeenCon 1995; Bonn / MechForce Germany
+
+Thorsten Weber      Blutnamen: Tseng / Ghost Bear
+
+Ausrichter: FeenCon 1996; Bonn / MechForce Germany
+
+Stephan Bortscher   Blutnamen: Vickers / Clan Wolf
+
+Ausrichter: FeenCon 1997; Bonn / MechForce Germany
+
+Joachim Kleimann    Blutnamen: Sennet / Diamond Shark
+
+Ausrichter: Lightning Convention, Gladbeck 21.03.1998, FASA-Turnier, Freigabe duch  Brian  Nystul
+
+Holger Blumensaat   Blutnamen: nicht bekannt
+
+Ausrichter: Jahreshauptversammlung der MFG e.V. 1999, MechForce Germany
+
+Stefan Murillo      Blutnamen: Yeh / Clan Goliath Scorpion
+
+Ausrichter: MechForce Con 2004, Hamburg 06.11.2004, MechForce Germany
+
+                                                        Deutsche Meister
+                                                        2000: Oliver Krebs
+                                                      2001: Holger Tolkmit,
+                                                      2002: Julian Gudjons
+                                                    2003: Dirk Schafenstein
+                                                     2004: Thorsten H�rter
+
+                                     �sterreichische BattleTech Meisterschaften
+                                                     2001: Matthias Winkler
+
+                                         MechForce Germany Meisterschaften
+
+2001: XXXX
+Veranstaltung: Norddeutsche BattleTech-Meisterschaft der MechForce Germany e.V. 2001; Offenes
+Turnier, Convention 2001 Hamburg
+2004: Sven Bossmann
+Veranstaltung: MechForce Con 2004, Hamburg, MechForce Germany Meisterschaft 2004
+
+                                  Deutsche MechWarrior Dark Age Meisterschaft
+                                                2003: Stefan "Arkadia" Kraska
+                                                       2004: nicht bekannt
+
+XXXXX = Wollte nicht genannt werden
+_________________________________________________________________________________
+
+                                                           Terra Post 24
+                                                                 - 9 -
+
+
+   HELL's LANCERS vs BLACK SHEEPS
+
+                               (3025 / Classic Battletech)
+
+Terra / Flintbek bei Kiel am Sonntag, den 12.09.04 - 14.00 bis 17.00 Uhr
+
+HELL's LANCERS (200to)        BLACK SHEEPS (210to)
+
+Archer       ARC-2R     70to  Stalker                             STK-4N  85to
+Withworth    WTH-1
+Firestarter  FS9-H      40to  Thunderbolt TDR-5S                          65to
+Firestarter  FS9-H
+Locust       LCT-1V     35to  Spider                              SDR-5V  30to
+
+                        35to  Hermes HER-1A                               30to
+
+                        20to
+
+Wir sollten eigentlich nur die Gegend erkunden und hatten
+dazu als R�ckendeckung zwei Fernk�mpfer in unserer
+Einheit. Dann jedoch trafen wir auf die BLACK SHEEPS. Das
+Verh�ltnis der Kr�fte sah zwar nicht gut aus, aber das
+kannten wir ja schon von vorhergehenden Eins�tzen.
+Immerhin rechneten wir uns eine Chance aus, wenn es
+gelingen w�rde, den Pirscher an seiner schwachen Stelle,
+der R�ckenpanzerung, zu packen und dessen Munition hoch
+zu jagen.
+
+Unser Locust st�rmte vor, griff den Pirscher an und erzielte
+auch einen ersten bedeutungslosen Treffer. Die BLACK
+SHEEPS erkannten nat�rlich die Gefahr und versuchten den
+Locust umgehend auszuschalten. Der Hermes verfolgte den
+Locust und konnte ihn nacheinander das rechte und linke
+Bein durch Tritte stark besch�digen. Nebenbei schoss er dem
+Locust mit einem Medium Laser in den linken Arm und
+erzielte drei kritische Treffer.
+
+W�hrenddessen versuchte der Spider, uns zu umgehen und
+in den R�cken unseres Archers zu gelangen. Dies konnten
+wir aber vermeiden, da unser Whitworth den Archer
+erfolgreich absicherte. Allerdings waren unsere beiden
+Fernk�mpfer ansonsten nahezu wirkungslos, da die Black
+Sheeps geschickt hinter H�geln und W�ldern Deckung
+nahmen.
+
+Trotz seiner starken Besch�digungen gelang es unserem
+Locust, den Pirscher von hinten anzugreifen. Tats�chlich
+erzielte er einen kritischen Treffer im rechten Torso, zerst�rte
+aber leider nur einen W�rmetauscher. Der Thunderbolt, der
+den R�cken des Pirschers absicherte, besiegelte
+anschlie�end das Schicksal unseres Locust und brachte
+dessen Fusionsreaktor zur Explosion. Immerhin waren
+unsere beiden Firestarter in der Lage gewesen, in den
+R�cken des Thunderbolts zu gelangen. Aber beide versagten
+kl�glich und erzielten nur wenige unwesentliche Treffer.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 10 -
+
+
+Nun ging es schnell zu Ende. Der Pilot des einen Firestarters musste wegen �berhitzung auf
+Vier einen Shutdown vermeiden und scheiterte! Der andere Firestarter bekam vom
+Thunderbolt einen Treffer in die R�ckenmitte. Nat�rlich wurde dabei ein kritischer Treffer
+erzielt, der das Gyro traf und den Firestarter st�rzen lie�. Hierbei erlitt er einen kritischen
+Treffer in der vorderen Torsomitte und zerst�rte dabei nun auch noch selbst sein Gyro
+komplett. Unglaublich!
+
+Der abgeschaltete Firestarter war mittlerweile vom Thunderbolt, dem Hermes und der
+Spinne zusammengeschossen worden. Ein Tritt des Spiders gegen den Kopf des
+Firestarters erforderte den zweiten Bewusstseinswurf des Piloten, der die erforderliche F�nf
+selbstverst�ndlich nicht schaffte.
+
+Schlie�lich r�ckten alle BLACK SHEEPS dann auf den Archer und den Whitworth vor, die bis
+dahin mit dem Pirscher einen nicht nennenswerten Schlagabtausch gef�hrt hatten.
+
+Bei dem folgenden R�ckzugsgefecht gelang es nur dem Archer, zu entkommen. Unser
+Erkundungsgang endete somit in einem Desaster. Die BLACK SHEEPS zerst�rten unseren
+Locust und erbeuteten unsere beiden Firestarter und den Whitworth.
+
+Fazit: Wir waren mal wieder von Anfang an chancenlos! Ein wahrlich demotivierendes
+Spielchen und viel Pech dazu.
+
+Kleine Statistik:
+
+BLACK SHEEPS                     Flamer, MG: 3
+4 Mechs BV:3255 Wert: 18Mio.
+Large L, LSR: 5 Med L + KSR: 14
+
+HELL's LANCERS
+5 Mechs BV:3244 Wert: 17Mio.
+LSR: 4 Med L + KSR: 10 Flamer, MG: 12
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 11 -
+
+
+                       BattleMech Zeichnen
+
+Tips und Tricks von Erhard "Ed" Grund
+
+Erhard hat vor einiger Zeit im MechForce Forum mit seinen MechZeichnungen f�r schickere
+ReDesigns als aus dem Phoenix Projekt f�r Wirbel gesorgt. Im folgenden Text beschreibt er
+wie er diese Bilder gemacht hat.
+
+Im Grunde genommen beginne ich mit einer Bleistiftskizze. Dabei versuche ich erst mal mit
+ganz einfachen Formen die gew�nschte Pose darzustellen.
+
+Ist die passende Pose gefunden zeichne ich die Grundz�ge des Mechs - meist funktioniert
+das nach Versuch und Irrtum. ,,Pa�t dieses Teil dahin?" und ,,Wie w�rde es aus einer
+anderen Perspektive aussehen?" sind die Grundfragen die ich mir dabei stelle.
+Bei Redesigns ist das ganz sch�n schwierig wie ich finde - man will ja den urspr�nglichen
+Spirit des Designs r�ber bringen aber eben doch etwas anderes zeichnen.
+
+Man muss sich eben von der Form leiten lassen und von den Ideen die man umsetzten will.
+Es hilft wenn man vorher festlegt welche markanten Merkmale der entstehende Mech haben
+soll. Im Prinzip sucht man sich passende Adjektive: kantig, breitschultrig, vogelbeinig, flach,
+schlank etc.
+oder auch Wortgruppen: dreifingrige H�nde, lange gesch�tzrohrartige Arme, weit nach
+hinten versetztes Cockpit - so in der Art. Das ist eine gute Orientierung.
+
+Zus�tzlich finden sich im Netz haufenweise Mechbilder aus den TROs, von Miniaturen, Fan-
+Art oder gar auch aus anderen Sci-Fi Linien. Merkmale die einem an einem Mech gefallen
+kann man ja am eigenen Design ausprobieren.
+
+Orientiert man sich an vorhandenem Material, dann liegt es in der Natur der Sache, da� es
+mitunter gro�e �hnlichkeiten zum bestehenden Mech gibt. Nicht davon abschrecken lassen!
+Bei der Menge Mech-Material wird selbst eine vollst�ndige Eigenkreation �hnlichkeit mit
+irgendeinem TRO-Mech haben.
+Davon mal abgesehen glaub ich kaum da� die Ingenieure im 31 Jahrhundert bei jedem
+Mech v�llig neue Wege gehen, sondern bestehendes in Neuentwicklungen einflie�t.
+
+Das wichtigste dabei ist jedoch - zwingt euch nichts auf! Zum Beispiel wenn ihr ein altes
+Design neu gestalten wollt - lehnt euch ruhig ein wenig weiter aus dem Fenster als geplant -
+Hauptsache das Resultat gef�llt euch. Am Ende ist es egal ob am alte Mech keine
+Schulterplatten hatte oder er einen Eckigen Torso hatte - am Redesigns sehen die Platten
+und ein etwas runderer gestalteter Torso eventuell besser aus.
+
+Das ganze soll Spa� machen und nicht in ein zwanghaftes Spiel namens "wie soll ich die
+Vorgabe umsetzen" ausufern.
+Bei Eigenkreationen spielt das nat�rlich nicht so eine gro�e Rolle. Aber versucht dort auch
+mal was radikales - kann doch klappen.
+
+Auch beim Zeichenstil solltet ihr euch nicht unter Druck setzen - zeichnet so wies euch liegt -
+ich mag den comicartigen Stil des Project Phoenix TRO ganz gern - auch manche DarkAge
+Zeichnungen, sofern sie nicht zu arg �bertrieben sind, schauen genial aus. Andere
+bevorzugen es eher wenn es konstruiert und haargenau aussieht. Ist Geschmackssache.
+
+Da sollte auch jeder seinen eigenen Weg finden. Verabschiedet euch auch bitte ganz schnell
+davon zu sehr dar�ber nachzudenken, was andere von eurem Mech halten k�nnten. Denn
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 12 -
+
+
+allen Recht machen kann man es eh nicht - der Versuch endet meist frustrierend -
+Geschm�cker sind eben verschieden und das ist gut so.
+Nunja - zur�ck zur Bleistiftzeichnung: Wenn ich die Zeichnung fertig habe zeichne ich den
+Mech mit ruhiger Hand und stink normalem Kugelschreiber nach. Danach Scanne ich das
+Bild ein, wandle es in Graustufen um und spiele ein wenig mit dem Kontrast und der
+Helligkeit.
+Kleine Fehler kann man am Computer und einem funktionellen Photoprogramm leicht
+ausb�geln. Die Methoden unterscheiden sich aber.
+Der Eine zeichnet einfach mit der Maus weiter, der andere radiert teile aus, druckt das Bild,
+zeichnet das fehlende korrekt ein und scannt das Bild wieder ein.
+Probiert was euch am n�chsten liegt. Ich zeichne lieber per Hand als am PC. Am Ende steht
+eigentlich nur noch das Ausdrucken und fertig.
+So jedenfalls mache ich meine Mechzeichnungen. Hoffe das euch diese kleine Tutorial
+helfen kann eure eigenen Mechs zu verwirklichen.
+Gru�,
+Erhard "Ed" Grund
+
+Hier mal ein Ergebnis dieser Methode:
+
+ Links eine fr�here Version, rechts eine �berarbeitete Version des Warhammer ReDesigns.
+    Soll die alte Kurita Variante darstellen mit den jeweils zwei Medium und Small Lasern.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 13 -
+
+
+ Sturmfalken vs. Pride of the Chancellor (Marik vs Liao)
+
+                             Chapterbericht 21.11.2004; 12 Uhr bis ca. 19 Uhr
+
+Aufstellung der Sturmfalken:
+Warhammer 6R - schwere Panzerungsverluste
+Trebuchet 5N - schwerst Besch�digt; kurz vor ausgeschaltet
+Battlemaster 1D - schwer Besch�digt
+Phoenix-Hawk 1 - unbesch�digt
+Catapult C1 - schwere Panzerungsverluste
+Orion 1K - schwerst Besch�digt; kurz vor ausgeschaltet
+Wolfshound 1 - schwer Beschd�digt
+
+Aufstellung der Pride of the Chancellor:
+Marauder R - zerst�rt
+Marauder R - zerst�rt
+Marauder R - schwer besch�digt
+Marauder - schwer besch�digt
+Vindicator A - zerst�rt
+Stinger R - zerst�rt
+Flea 15 - Beute f�r Marik
+Griffin N - leicht besch�digt
+
+Kurzer Bericht des Kampfes:
+
+Beide Chapter r�ckten organisiert auf das Schlachtfeld. Die Capelaner konnten fr�h eine
+erh�hte Stellung im PC einnehmen und wollten die Marik-Verb�nde beim Vorr�cken in
+schweres PPC-Feuer nehmen und schalteten auch die wenigen W�lder aus, die f�r einen
+Vormarsch Deckung geben konnten.
+
+Die Marik-Verb�nde gingen auf diese Strategie nicht ein, und bauten hinter einen Berg auf
+weiter Entfernung zu den Capelanern aus und nahmen den ersten Marauder der ins Ziel
+gelaufen ist �ber indirektes Feuer ins Ziel und schafften einen gl�cklichen Gyro-Hit. Dieser
+brachte den Marauder zwar zu Fall, er erreicht jedoch seine Stellung.
+
+Die folgenden Minuten waren f�r beide Seiten von taktischen Spielchen in den Stellungen
+genutzt.
+
+Die Iron Guard der Sturmfalken nutze wieder eine neue Innovative Taktik und lie�en eine
+Trebuchet auf nahe Entfernung zu den gegnerischen Verb�nden laufen und in Deckung
+hinlegen.
+Der Battlemaster und Orion deckten den R�cken dieser Einheit. So konnten die Marik eine
+LRM-Salve nach der anderen auf den bereits besch�digten Marauder oder andere Mechs
+losschicken und von den Gegner folgte nur gelegentliches Gegenfeuer.
+
+Diese Taktik wurde jedoch schnell vernichtet indem die Liao geschickt auf die andere Seite
+des Berges hinter dem der Orion; Battlemaster und die Trebuchet sowie der Wolfshound
+stand und so weiteren konzentrierten Feuer entgingen.
+
+  Gl�cklich konnte der Warhammer aus dem Hinterland mit den LRM-Salven als
+Unterst�tzung den feindlichen Marauder in die Knie zwingen (Bein ab und Gyro-Hit) bevor
+die Liao die neue Stellung ausgebaut hatten.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 14 -
+
+
+Da der Marauder hinter PC am Boden lag, war er keine Bedrohung mehr und somit effektiv
+nicht mehr vorhanden.
+
+Nun versuchten die Liao mit einen Schwenk den linken Fl�gel der Protektor Guard
+aufzurei�en und mit dem Vindicator �ber den Berg zu kommen. Der Vindicator bereute sein
+Versuch schnell, und verlor ein Bein durch konzentrierten Beschuss vom Wolfshound. Im
+Gegenzug mu�ten wir bei unserer Trebuchet schwerste Verluste hinnehmen und so war
+diese praktisch entpanzert und hatte auch nur noch einen Medium-Laser einsatzbereit, da
+ihre LRM-Ammo auch verbraucht war.
+
+Die Trebuchet k�mmerte sich dann nur noch um den Vindicator und schaffte es auch diesen
+CT zu zerst�ren, und danach sp�ter bei dem Versuch des Gegenvorsto�es den die Marik
+aufgebaut hatten zu unterst�tzen.
+
+Leider war der Vorsto� der Marik beim Gegner �bel ins stehen gekommen und der
+Battlemaster lag praktisch unbesch�digt mit einen zerst�rten Bein (interen Sch�den an der
+H�fte) am Boden und feuerte nur noch aus dem liegen. Der Orion hatte den Linken Arm
+bereits verloren und auch sein Rechter ging in den folgenden Sekunden verloren. Ebenso
+war seine Torso und Center-Panzerung bereits vernichtet und der Wolfshound hatte seinen
+rechten Torso verloren.
+
+Im Gegenzug war jedoch ein weiterer Marauder gesprengt worden und die beiden anderen
+hatten auch schon einige Panzerungsverluste hinnehmen m�ssen. Die feindliche Stinger war
+zu diesem Zeitpunkt noch unbesch�digt und versuchte �berall erfolgreich zu st�ren und der
+feindliche Griffin dr�ckte eine PPC nach der anderen aus dem Hinterland der Marik in den
+Warhammer erfolgreich rein.
+
+Das Catapult hatte kaum noch effektive Panzerung und auch keine LRM-Ammo mehr und
+versuchte den Griffin mit den Medium-Lasern zu besch�ftigen. Der P-Hawk der Guard war
+im Hinterland der Liao und setzte einen Marauder immer zu der R�ckendeckung gab.
+
+Nun versuchten die Guard einen letzten Kraftakt und schafften es gl�cklich mit vereinten
+Feuer den zweiten Marauder durch Ammo-Explosion zu sprengen und den vierten Marauder
+mit 2 Aktivatoren und schwersten Panzerungsverlusten in eine aussichtslose Situation zu
+bringen.
+
+Zwischendurch konnte der Flea soweit ausgeschaltet werden, indem ihm beide Arme und ein
+Bein abgeschossen worden sind und der Pilot sich entschied zu ejecten. Der Orion der Marik
+war nun jedoch nur noch ein Skelett seiner selbst. Er hatte Linken Arm und Rechten Arm
+verloren. Alle Torsos waren entpanzert und schwer intern. Ein Reaktortreffer. Die LRM war
+zerst�rt und die Autokanone ebenfalls.
+
+Sein Linkes Bein hatte keine Panzerung mehr und sein Rechtes war kurz davor entpanzert
+zu sein. Nun versuchte die Stinger noch einen Angriff auf unseren Orion um diesen den Rest
+zu geben, indem sie die Munition erwischen konnte. Gl�cklicherweise war der Orion gut
+abgedeckt und die Stinger mu�te selber ejecten.
+
+In diesem Moment nahm der Kommandant von Liao Kontakt zum Kommandanten der Marik-
+Einheit auf und bat darum mit allen noch abzugf�higen Einheiten die Kampfzone zu
+verlassen und den Marauder der am Boden lag mit abzuschleppen.
+
+Da der Griffin noch schwere Verluste unteren den Marik-Veb�nden h�tte zuf�gen k�nnen,
+wurde angenommen und der Flea blieb als Beute zur�ck, sowie eine Menge Arbeit f�r die
+Tech.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 15 -
+
+
+                               Adrenalin
+
+Sitzung Eins: Springergambit
+Tharkad City, Tharkad
+Mark Donegal, Vereinigtes Commonwealth
+15.5.3054
+
+Einer der Gr�nde, wieso die lyranische Zentralwelt eigentlich nur einer besseren Eistruhe
+alle Ehre machen w�rde war ihre Entfernung zur Sonne des Systems. John wusste, dass
+diese Bahn etwas �ber einer astronomischen Einheit lag, also in Etwa zwischen der
+Entfernung Terras und des Mars.
+Wieso in der Astronomie �berhaupt noch am Sol-System gemessen wurde, war ihm nie ganz
+klar gewesen. Sicher, Sol war die Heimat der Menschheit, aber man musste ja schlie�lich
+mit der Zeit gehen... Andererseits... Wenn nicht Sol, was dann? Luthien?? Dann doch lieber
+das gute alte Sol-System, Brutst�tte und Heimat des Heuschreckenschwarmes namens
+,Menschheit', der sich trotz deutlich selbstzerst�render Tendenzen wie eine Seuche in den
+Sternensystemen der Inneren Sph�re ausgebreitet hatte...
+Jedenfalls war da die hohe Entfernung von der Sonne. Normalerweise h�tten auf Tharkad
+keine Temperaturen �ber 220� Kelvin m�glich sein d�rfen, allerdings besa� der Planet eine
+sehr niedrige
+Ekliptikschiefe, die zulie�, dass die Strahlen von Tharkads Sonne in einem hohen Winkel auf
+den Planeten trafen und so besser zu W�rme umgewandelt werden konnten als
+beispielsweise auf Terra.
+Trotzdem war Tharkad arschkalt.
+John sa� alleine in seinem Zimmer, seiner Studentenbude, w�hrend drau�en der
+Schneesturm immer noch tobte. Der Erstsemestler hatte sich sagen lassen, dass solche
+Schneemassen f�r Mai ziemlich untypisch waren, in einer Woche begann ja schlie�lich auch
+der Fr�hling, aber es war leider durchaus m�glich. Vor allem wenn ein station�res
+Tiefdruckgebiet �ber dem Kontinent hing und kein Hoch in Sicht war... John hatte sich
+Tharkad anders vorgestellt... Kalt, aber nicht verschneit.
+Er tippte nebenbei einige Worte in seine Tastatur und klickte dann auf das Button ,Senden'...
+und sah sich zum x-ten Mal in seinem Zimmer um: Bett, drei Schr�nke, Nachtk�stchen mit
+Wecker und Visiophon, vernetzter PC, Arbeitstisch - und der kleine gr�ne Kaktus auf dem
+Fensterbrett. Der Schrank war immer noch v�llig leer und die Wand langweilig wei�... Der
+Kaktus war die einzige Dekoration in dem Raum. Er hatte vor, zumindest einige Poster an
+die Wand zu h�ngen, obwohl er sich noch nicht sicher war, welche Poster es denn sein
+sollten... Poster von Mechs und von ber�hmten K�mpfen - die Art von Postern, die vor zehn
+Jahren auch schon in seinem Zimmer gehangen waren, die er aber noch ganz nett fand...
+Oder vielleicht doch Biermarken- und Bikinim�dchen-Poster? Den B�cherschrank wollte er
+auch f�llen. Nat�rlich nur mit Geschichtsb�chern, wie es sich auch f�r jemanden geh�rte, der
+Milit�rgeschichte studierte. Aber bis dahin war der Kaktus seine einzige Dekoration.
+Und seine Stimmung war... komisch. All seine Energie schien in dem Moment erloschen zu
+sein, als er mit dem Monarch auf dem Raumhafen von Tharkad City angekommen war. Und
+er hatte Energie gehabt... Sicher, man hatte ihm geholfen, hatte ihm ein Stipendium f�r eine
+Wahluniversit�t seiner Heimatwelt zukommen lassen, aber er hatte mehr gewollt. Seine
+Eltern war zwar zuerst etwas geschockt gewesen, als John ihnen erkl�rt hatte, dass er nicht
+an einer der drei Unis von Cameron studieren wollte. Donegal war da die n�chste Adresse
+gewesen, aber das war John auch zu klein gewesen. Und so hatte er sich auf Tharkad
+beworben.
+Man hatte ihn dort nicht mit Handkuss genommen, wie man es vielleicht auf Cameron
+gemacht h�tte, aber schlussendlich war er doch die Universit�t der lyranischen Zentralwelt
+gekommen.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 16 -
+
+
+Auf seinem Bildschirm erschien pl�tzlich ein kleines Fenster mit einem blinkenden
+Postfach... Er klickte darauf und las: ,Klar komm ich morgen zu Wellerbein. Sam und July
+sehen auch vorbei.'
+Der Absender war ein gewisser Pedro de Vargas, Sam hie� mit vollem Namen Samantha
+Phillips und July trug den Nachnamen ,Wallace'. Das Semester auf Tharkad hatte zwar
+offiziell erst vor drei Tagen begonnen, aber man war ganz gut beraten, wenn man hier zwei
+oder drei Wochen fr�her da war. Ziemlich viele Studenten waren von anderen Planeten oder
+waren Estsemstler und wurden in eine fremde Welt geworfen. Da war es schon im Voraus
+ganz gut, wenn man jemand kennen lernte und auf die ,Starter-Partys' ging. Ganz
+abgesehen davon, dass man noch die Wohnung einrichten musste oder sich m�glicherweise
+erst an das Klima des fremden Planeten gew�hnen musste. Folglich hatte John so gehandelt
+und sich inzwischen auch ein pers�nliches kleines ,soziales Netz' geschaffen. Pedro de
+Vargas, ebenfalls ein Erstsemestler, genauso wie Sam und July, geh�rte dazu.
+Vor zwei Tagen, kurz nach ihrem ersten Pflichtkurs in dem Teilfach ,Neuere
+Milit�rgeschichte' hatten sie beschlossen, die Vorlesung ,Bodenkampftaktiken der Inneren
+Sph�re (an ausgew�hlten Beispielen)' zu besuchen. Keine Pflichtveranstaltung, aber man
+hatte ihnen erz�hlt, dass der Dozent dieser Vorlesung, ein Mensch namens Wellerbein - ein
+wirklich bl�dsinniger Name wie John fand - ganz nett erz�hlen konnte. Und so eine
+Vorlesung zum Abschalten konnte jeder mal brauchen...
+Er tippte wieder W�rter. Und sandte sie ab... John war ein Nachtmensch und es �berraschte
+ihn, dass um diese Uhrzeit noch so viele seiner Kommilitonen wach waren. Nun, hier war er
+eben doch unter Gleichgesinnten, nicht wie auf Cameron. Vielleicht sollte er auch damit
+beginnen, m�de zu werden... Dachte er kurz. Aber dann sah er wieder aus seinem Fenster,
+sah den wirbelnden Schneesturm und wie die Schneeflocken v�llig entfesselt in dieser Nacht
+tanzten... Nein, es war einfach zu sch�n... N�chte waren nicht zum Schlafen gedacht.
+Gr�ber waren zum Schlafen gedacht. Und drei Stockwerke �ber seinem lief eine
+Geburtstagsparty... Eigentlich gab es jeden Tag mindestens auf einem Stockwerk des
+Studentenheims Partys... Das hatte er schon feststellen d�rfen...
+Pl�tzlich kam eine Antwort. ,Oh hallo John! Wei� nich, ob ich morgen bei Wellerbein
+vorbeiseh. War schon die letzten beiden Semester bei dem. Au�erdem erz�hlt er in seinen
+Kursen nie was wichtiges. K�sschen, Ellen!'
+Er grinste kurz. Ellen Patrikson kam jetzt ins dritte und hatte den vier ziemlich geholfen in
+diesen ersten beiden Wochen. Au�erdem war sie herrlich unkompliziert und gefiel John ganz
+gut. Leider wohnte sie in einer eigenen kleinen Wohnung, in einer der Vorst�dte von Tharkad
+City. Sonst h�tte er sie wohl pers�nlich gefragt...
+
+Die Nacht war noch hart gewesen. Die Dimensionen von Studentenpartys waren f�r John,
+der bis dahin noch beh�tet worden war, ziemlich neu. Und an einiges von dem, das man dort
+getrunken und geraucht hatte, musste man sich erst noch gew�hnen...
+Aber das war nun egal. Freitag morgen um Acht stand John mit Kater und verschlafenen
+Augen vor dem H�rsaal und g�hnte gen�sslich. Ob er sich wach halten konnte, wusste er
+nicht wirklich... Zwei Stunden Schlaf war auf Dauer nicht besonders empfehlenswert.
+"Na hi du!" ert�nte pl�tzlich hinter ihm eine sympathische Stimme. John drehte sich langsam
+um und blinzelte Ellen an. Die l�chelte kurz:
+"Siehst ja heavy aus... Trink nich soviel!"
+Bevor er etwas einwerfen konnte, verschwand Ellen mit einem s��en L�cheln im H�rsaal.
+Die anderen drei befanden sich ebenfalls schon drin und warteten auf Wellerbein -
+zusammen mit den anderen vierhundert Studenten, die diese Vorlesung besuchten. John
+genoss noch etwas die frischere Luft im Gang, begab sich aber, als der Dozent in Sichtweite
+kam. Er setzte sich neben seine vier Bekannte, die sich in den hinteren Reihen ein paar
+Pl�tzchen ergattert hatten. Der Raum war f�r wesentlich mehr H�rer konzipiert, f�r vielleicht
+eintausend. Die Sitze waren halbkreisf�rmig um das Rednerpodest angeordnet und die
+Reihen stiegen nach hinten immer um drei Stufen. Etwa im selben Stil wie ein antikes
+griechisches Theater... Direkt neben ihnen setzten sich zwei weitere Studenten hin. Einer
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 17 -
+
+
+davon l�chelte Ellen lustig an: "Auch mal wieder da? Du h�rst dir anscheinend auch alles an,
+was Wellerbein abtextet."
+"Klar, Ni. Wie du." L�chelte sie zur�ck. Dann f�gte sie hinzu: "Willst du dich setzten, Ni?"
+"Sicher Ellen. Das hatte ich gerade auch vor, aber danke, dass du's mir anbietest."
+John blickte Ni kurz an... Ni sah nicht unbedingt wie ein Draconier aus, aber man konnte an
+seinen asiatischen Gesichtsz�gen einfach zu leicht einen Kuritaner vermuten. Ni sah den
+skeptischen Blick und - stellte sich ihm.
+"Ja? Was is?"
+"Verzeih mir, aber es ist ungew�hnt f�r mich..."
+Weiter kam er nicht. Ni lachte leise auf und unterbrach ihn: "Um die Frage zu beantworten,
+die aus H�flichkeit nicht stellst... Ja, ich habe draconische Wurzeln, sogar einen
+draconischen Namen. Ni ist die Abk�rzung f�r Nihongi. Mein Vater war Soldat der VSDK,
+wurde dann im Kampf gefangen genommen und kam in ein lyranisches
+Kriegsgefangenlager. Dann lernte er eine h�bsche Lyranerin kennen und so nahm das
+Ganze seinen Lauf..."
+Er blickte in verdutze Gesichter. Au�er nat�rlich das von Ellen, die Nihongi ja schon kannte...
+M�glicherweise war es die Tatsache, dass sie alle asiatische Gesichtsz�ge nicht gewohnt.
+Alle hier bis auf eine farbige Frau waren wei�. Mehr oder weniger. Aber diese Art zu denken
+w�rde sich bald legen. Wenn es einen Ort in diesem Universum gab, an dem Intoleranz fehl
+am Platz war, dann war das wohl ein Universit�tsgeb�ude... Aber die vier sahen neu hier
+aus... Erstsemestler... Nihongi w�rde ihnen wohl etwas Zeit geben m�ssen. Neben ihm
+setzte sich ein Mann, den John ebenfalls nicht kannte. Als pl�tzlich Wellerbein den Raum
+betrat, an das Rednerpult trat und fast wie auf Kommando Stille eintrat.
+Wellerbein grinste kurz und r�usperte sich kurz:
+"Sch�n, dass Sie mir das Wort so schnell �berlassen... Trotzdem bin ich etwas �berrascht,
+dass so wenige hier sind. Ich hatte mit doppelt so vielen H�rern gerechnet... Offenbar hat die
+Erinnerung an meinen Kollegen vom letzten Semester einige Ihrer Kommilitonen etwas
+abgeschreckt... Aber keine Angst, ich werde Sie hier in dieser Vorlesung nicht mit unn�tigen
+Zahlen oder Fakten �rgern - die Sie sich ja sowieso nicht merken..."
+Vereinzeltes Lachen. Die lockere Art von Wellerbein gefiel John.
+"Wenn ich mir die Reihen so ansehe, dann kann ich feststellen , dass hier einige Neue dabei
+sind. Ich m�chte mich also zuerst kurz vorstellen: Ich hei�e Arnulf Wellerbein und lese hier
+pro Semester zwei Vorlesung im Bereich ,Taktiken der Inneren Sph�re' und bin auch ein
+festes Mitglied in der Forschungsgruppe der Fakult�t. Wobei ich anders als viele hier direkt
+von der ,Substanz' komme, wenn man das so sagen kann. Ich war selbst MechKrieger, ein
+einfacher Leutnant, sp�ter Oberleutnant und Hauptmann, der im vierten Nachfolgekrieg voll
+mitten dabei war. Mitte der Drei�iger habe ich den Job an der Frontlinie dann mit einem
+B�rojob getauscht und wurde ein Jahr vor dem Auftauchen der Clans ehrenhaft aus der VCS
+entlassen. Seitdem lese ich hier."
+John starrte ihn faszinierte ihn an... Abgesehen davon, dass der Mann wirklich einen bl�den
+Namen hatte, faszinierte er ihn. Wellerbein war offenbar eines jener namenlosen
+Schlachtr�sser gewesen, die das R�ckrat einer jeden Armee darstellten.
+Wellerbein redete weiter: "Ich habe zwar keinerlei akademischen Titel und bin gerade einmal
+ein einfacher Privatdozent, allerdings habe ich etwas, das viele an dieser Fakult�t niemals
+hatten: Kampferfahrung... So nun ein paar Anmerkungen zu dieser Vorlesung
+,Bodenkampftaktiken der Inneren Sph�re (an ausgew�hlten Beispielen)'. Es g�be ziemlich
+viel, was ich Ihnen erz�hlen k�nnte, aber Sie wissen ja, das Semester ist kurz. Ich werde
+mich vorwiegend auf BattleMechs st�rzen und die restlichen Waffengattungen etwas
+vernachl�ssigen. Au�erdem werde ich mich auf die Zeit vor dieser unseligen Claninvasion
+beschr�nken... Weiterhin m�chte ich noch anf�gen, dass diese Vorlesung nur einen Zusatz
+darstellt. Wenn Sie sich weiter mit der Thematik besch�ftigen wollen, dann lesen Sie was
+dazu. Ich beschr�nke mich hierbei n�mlich nur darauf, Ihnen ein paar nette Geschichtchen
+zu erz�hlen... Aber kommen wir zur Gliederung dieser Vorlesung: Wir fangen heute mit dem
+Punkt ,Massengefechte' an, kommen dann zu den Taktiken, die kombinierte Einheiten
+ergreifen sollten, dann zur Flugabwehr... Weitere Punkte werden Fernkampf, Nahkampf,
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 18 -
+
+
+Einzelaktionen, Duellsituationen, Hit-and-Run, Hinterhaltsituationen, sowie Verhalten bei
+extremen Temperaturen sein. Sofern wir noch dazu kommen, erz�hle ich auch noch was
+�ber den Faktor ,Gel�nde'."
+Er setzte kurz ab... Die vierhundert Zuh�rer wirkten interessiert...
+"Aber kommen wir jetzt zum ersten Punkt... Massengefechte... Ich m�chte an dieser Stelle
+mit einem Zitat beginnen aus einem der Standardwerke der Inneren Sph�re: ,Das
+Gleichgewicht des Schreckens: Eine Geschichte der Nachfolgekriege' von Nicolai
+Aristobulus... Ich zitiere:
+,Zehntausend Jahre organisierter Kriegsf�hrung haben in jenem Monstrum aus Waffen und
+Panzerung, Beweglichkeit und Schlagkraft ihren H�hepunkt gefunden, das wir unter dem
+Namen BattleMech kennen. Der typische Mech ist eine zehn bis zw�lf Meter hohe Gestalt
+von mehr oder weniger humanoider Form, ein zum Leben erwachter Panzerriese aus dem
+Reich der Mythen und Legenden. Sein Gewicht liegt minimal bei 20 Tonnen, kann aber bei
+schwereren Bautypen bis �ber 75 Tonnen ansteigen, und selbst die kleinste dieser
+Maschinen starrt geradezu vor Lasern Partikelkanonen, Raketenlafetten, Autokanonen oder
+Maschinengewehren. Ein Mech ist der wandelnde, donnernde Tod f�r jede ungepanzerte
+Armee, die wahnsinnig genug ist, diesem Monstrum entgegenzutreten, und selbst f�r
+schwergepanzerte konventionelle Einheiten stellt er einen formidablen Gegner dar. Nach
+traditioneller Milit�rdoktrin bek�mpft man einen Mech am besten durch einen zweiten Mech,
+und zwar m�glichst einen gr��eren, st�rkeren und schwerer gepanzerten. Bei einem Duell
+zwischen gleichstarken Gegnern k�nnen diese Maschinenmonster einander stundenlang mit
+tausendfachem Tod �bersch�tten, w�hrend ihre Piloten auf die eine kleine Unachtsamkeit
+ihres Gegners warten, die den Kampf beendet. Beide Seiten halten Ausschau nach dem
+unvermeintlichen, entscheidenden Versagen von Mensch und Maschine, den
+Sekundenbruchteilen der Unbedachtheit, der einen t�dlichen Treffer m�glich macht.'
+Und so weiter und so fort... Sie kennen diesen vielzitierten Absatz sicher alle. Die Ideen und
+Schlussfolgerungen von Aristobulus sind gut, wurden aber vielfach falsch verstanden. Viele
+MechKrieger und Strategen der letzten hundertf�nfzig Jahre folgerten, dass K�mpfe immer
+so ablaufen m�ssen - in einer langsamen und zerm�rbenden Duellsituation. Glauben Sie
+mir, es gibt gen�gend Faktoren, die diese Aussage nichtig machen. Und seit der
+Claninvasion wissen wir sowieso, dass Aristobulus nicht w�rtlich zu nehmen ist."
+Er setzte wieder ab, nahm ein Schluck aus seinem Kaffeebecher und redete dann weiter:
+"Der erste modifizierende Faktor, den ich hier behandeln will, ist das Massengefecht.
+Aristobulus redet nur von Duellsituationen, aber sogar schon dann, wenn zwei Lanzen
+gegeneinander antreten, kann diese alte Milit�rdoktrin zu Staub zerfallen. Vorausgesetzt,
+eine der beiden Seiten erarbeitet sich irgendwie ein �bergewicht oder wendet eine
+unkonventionelle Taktik an... Ein wirklich gelungenes Beispiel daf�r ist die erfolgreiche
+Invasion von Phalan aus dem Jahr 2952. Angreifer waren die LCS, Verteidiger die VSDK."
+Wellerbein nahm wieder einen Schluck aus seinem Becher und fing dann an...
+
+Marco Steiners Tage waren gez�hlt. Das war eine Tatsache, ein offenes Geheimnis des
+Jahres 2951 und dieses Jahr w�rde das Kapitel des Archon sicher beendet sein. Aber das
+interessierte Hauptmann Erna Steelton nicht sonderlich. Sie war mit ihrer Kompanie voll im
+Kampfgeschehen... An der vordersten Frontlinie der siebzehn Regimenter, wovon drei St�ck
+MechRegimenter waren... Die Invasion von Phalan hatte wie ein wilder Hurrikan begonnen,
+dann aber nachgelassen und war nun, nach zwei Monaten z�hen K�mpfen mit den
+Schlangen fast v�llig zum Erliegen gekommen. Inzwischen waren beide Seiten so ineinander
+verkeilt, dass der jeweilige Gel�ndegewinn in Metern gemessen werden konnte.
+Ausbruchsversuche hatte es nat�rlich immer wieder gegeben, waren aber im Keim erstickt
+worden. Sowohl was Quantit�t als auch Qualit�t betraf, neutralisierten sich beide Seiten
+ziemlich...
+Bis Erna Steelton an diesem nebeligen Herbsttag in den ,Sirenwoods', einem Waldareal von
+betr�chtlichem Ausma�, das Signal von zw�lf draconischen Mechs ausmachen konnte.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 19 -
+
+
+Nun, eigentlich hatte ja ihr Scout, ein junger Leutnant namens Angie Brook in ihrem
+Feuerfalken, die Dracs entdeckt... Aber das war egal. Gefunden waren sie und nun mussten
+sie zur�ck geschlagen werden. Die Kompanie begann ihren Marsch an den Ausl�ufern der
+Woods in einer Standardaufstellung: Die Scoutlanze, ein Feuerfalke, zwei Greife und ein
+Kommando, liefen einige hundert Meter voraus, allerdings immer auf F�hlung mit dem Rest
+der Kompanie bedacht, w�hrend
+die Kampflanze, bestehend aus einem Derwisch, zwei Dunkelfalken und einem Steppenwolf
+und die Befehlslanze aus einem Kampfsch�tzen, einem Kriegshammer, einem Marodeur und
+einem Pirscher langsam nachtrotteten. Steelton war sich dar�ber im Klaren, dass ihre
+Kompanie den Dracs an Feuerkraft weit �berlegen war. Aber gerade hier, in einem engen
+Gel�nde, war Feuerkraft meistens nicht der wichtigste Punkt. Die Struktur der draconischen
+Kompanie war bisher noch nicht klar, aber
+Steelton nahm an, dass es sich um eine typische draconische Angriffseinheit handelte.
+Pfeilschnell, kampfstark, nicht ganz so schwer wie ihr lyranisches Gegenst�ck...
+Sie drangen langsam in den Wald ein und marschierten schwerf�llig auf ihr Ziel zu. Steelton
+hatte ihre
+Aufstellung jetzt ge�ndert. Links marschierten, etwas vorgelagert die ScoutMechs, zentral
+die Befehlslanze und rechts die Maschinen der Kampflanze. Die zw�lf Mechs waren nun auf
+einer Linie von etwa einem Kilometer auseinandergezogen und steuerten so nun weiter
+vorw�rts...
+
+Angie Brooks trat in ihrem Feuerfalken aus den Woods und hatte pl�tzlich eine offene Fl�che
+vor sich. Irgendwann vor einigen Jahrzehnten, so wurde erz�hlt, hatte mal jemand dort zu
+siedeln angefangen, H�user gebaut, die Woods in einem Umkreis von f�nf Kilometer gerodet
+und �cker angelegt. Niemand war mehr hier, die H�user waren schon l�ngst Ruinen und die
+Felder brach. Das Gel�nde war leicht h�gelig und bestand gr��tenteils aus
+Sekund�rvegetation, einigen Str�uchern, kleinen B�umen oder Gestr�pp... Brooks war am
+�u�ersten linken Ende der Truppe und als sie einen Blick auf das Gel�nde vor ihr warf,
+stockte ihr der Atem... Alle zw�lf draconische Mechs bewegten sich dort langsam auf sie zu.
+Drei Jenner, eine Speerschleuder, zwei Feuerfalken, ein Quasimodo, drei Dunkelfalken und
+zwei Katapulte. Angie drehte ihren Mech sofort und lief zur�ck... Sie konnte noch feststellen,
+dass zwei Jenner und ein Feuerfalke ausscherten und ihr folgten, w�hrend die restlichen
+Draconier ihr langsam aber kontinuierlich folgten. Angie brach durch den Wald und sandte
+Hilferufe auf der Frequenz ihrer Einheit durch das TakKom. Als jemand antwortete... Eine
+verrauchte, weibliche
+Stimme, Erna Steelton, mit dem Befehl: "Beweg dich weiter auf meine Position zu... Werd'
+dabei langsamer. Steelton Ende."
+Brooks starrte auf ihre taktische Karte, die ihr die momentane Position der anderen elf
+lyranischen Mechs anzeigte. Der Pirscher des Hauptmanns bewegte sich dabei langsam und
+schwerf�llig gerade auf ihre Position zu, w�hrend die restliche Scoutlanze und der Mech der
+Befehlslanze, der dem Ganzen am n�chsten war, der Kriegshammer, nach unten - von
+Brooks aus gesehen - abschwenkten, um dort abrupt stehen zu bleiben. Brooks sah die
+Falle, die Steelton den Draconiern stellte und fragte sich, wieso diese sie nicht sahen... Auch
+egal... Der Leutnant drosselte ihre Geschwindigkeit noch weiter.
+Ein Laserstrahl, der sich neben dem Falken in einen Baum bohrte, deutete an, dass die drei
+Dracs n�her waren als gedacht... Viel n�her. Bei dem Gedanken, dass sie ihren Gegner den
+leichtgepanzerten R�cken zugewandt hatte, wurde ihr etwas �bel. Nicht lange. Es war ein
+Routineblick auf die taktische Karte, der ihr zeigte, dass die vier Lyraner sich inzwischen
+wieder in Bewegung gesetzt hatten und nun ihrerseits irgendwo hinter den drei VSDK sein
+mussten. Auch sehr nahe...
+Zwei azurblaue Strahlen beendeten jegliche Spekulationen �ber die N�he der versteckten
+Lyraner. Die beiden PPKs waren von dem Kriegshammer abgefeuert worden, der eine
+gerade noch akzeptable Entfernung zum Ziel hatte... Das Ziel, einer der beiden Jenner
+wurde von einer PPK in der rechten Schultersektion getroffen, der zweite Schuss donnerte in
+einen riesengro�en Baumstamm... Angie wendete ihren Mech jetzt... Und wurde Zeuge einer
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 20 -
+
+
+Aktion, wie sie sich jeder Kommandeur irgendwann ertr�umt. Der lyranische Feuerfalke
+setzte sofort nach und feuerte seinen schweren Laser ab - und traf den bereits besch�digten
+Jenner im rechten Bein. Der VSDK kippte vor und blieb liegen.
+Die beiden Greife und der Kommando griffen im selben Augenblick den zweiten Jenner an
+und �bersch�tteten ihn mit einem m�rderischen LSR und KSR-Bombardement. Nicht alles
+traf... Auch dieser Jenner schwankte... Angie richtete ihre beiden mittelschweren Laser aus,
+zielte... auf das fast regungslosen Gegner... und feuerte. Beide Laser trafen voll im zentralen
+Torsobereich. Diese Besch�digung alleine konnte den Jenner zwar nicht besiegen, aber die
+massiven Besch�digungen an so ziemlich jeden Teil des Mechs mussten zur v�lligen
+Lahmlegung des Mechs - bestenfalls zur Bewusstlosigkeit des Piloten f�hren. Jedenfalls
+verschwand der Jenner unter einer dicken Rauchwolke. Der draconische Feuerfalke war
+noch da... Etwas blitzte auf. Ein schwerer Schlag sch�ttelte Angies Mech durch und etliche
+Warnkn�pfe piepsten wild auf und f�rbten das Cockpit rot.
+Der schwere Laser des Draconiers hatte eine gef�hrliche Scharte in den Torsobereich. Die
+Antwort kam vom Kriegshammer, dessen Kurzstreckenraketen in einem Sekundenbruchteil
+aufheulten und den
+VSDK durchsch�ttelten. Angie sah in ihren Augenwinkeln, wie der Pilot des Jenners, der am
+Boden lag, aus seinem Cockpit krabbelte und irgendwo im Dickicht verschwand. Zwei der
+sechs Raketen trafen, die anderen explodierten in B�umen rings um den draconischen
+Mech. Der Kommando trat vor... feuerte. Ein Greif feuerte eine PPK ab... Angie senkte das
+Fadenkreuz �ber das Ziel... und feuerte ihren S-Laser und den M-Laser ab. Der Pilot des
+draconischen Mechs bet�tigte seinen Schleudersitz... Und irgendwo �ber ihnen wurde der
+Flug des VSDK von einem Ast im dichten Bl�tterdach beendet. Angie wurde kurz �bel. Sie
+f�hlte Mitleid aufsteigen. Vermutlich hatte den Draconier die Panik gepackt - und er hatte
+sich retten wollen. Die Rauchwolke �ber dem zweiten Jenner verschwand und Angie
+erschauderte jetzt erst recht. Dieser Mech besa� kaum noch Panzerung.
+Die Cockpitluke war ge�ffnet und die H�ngeleiter baumelte bis zum Boden herab. Offenbar
+hatte sich dieser Pilot richtig gerettet...
+
+Erna Steelton erreichte den Kampfplatz eine Minute nachdem Leutnant Brooks ihr gemeldet
+hatte, dass die Draconier geschlagen worden waren. Was sie sah, veranlasste sie zu einem
+breiten Grinsen.
+
+Drei draconische Mechs waren in Schutt und Asche, w�hrend auf lyranischer Seite nur der
+Feuerfalke angekratzt war. Der Hauptmann aktivierte ihr TakKom: "Befehlslanze und
+Kampflanze - langsamer Vormarsch auf die Lichtung, auf der die Dracs gesichtet wurden.
+Scoutlanze - weichen Sie in hoher Geschwindigkeit nach Westen aus und versuchen Sie, in
+den R�cken des Gegners zu kommen. Oder zumindest in seine Flanke. Warten Sie mit
+Ihrem Angriff, bis wir sie schon in K�mpfe verwickelt haben. Steelton Ende."
+"Verstanden. Brooks Ende." War die einzige Antwort, dann verschwanden die vier
+ScoutMechs. Steelton setzte ihren Pirscher in Bewegung und marschierte vorw�rts...
+Ohne ein weiteres Achselzucken, nahm Steelton mit ihrem HQ Verbindung auf...
+
+Die neun Mechs standen noch auf der Lichtung. Ganz friedlich zwischen den Bl�mchen und
+Str�uchchen... Irgendwas stinkt da... Aber ganz gewaltig. Das ist alles zu einfach... War
+Steeltons einziger Gedanke, als sie zwischen den B�umen stand und weiter langsam
+vormarschierte. Einer der
+
+Draconier wendete pl�tzlich seinen Torso in die Richtung, in der die Lyraner waren. Steelton
+aktivierte pl�tzlich ihr TakKom und sagte leise und beinahe schon eint�nig: "Angriff!"
+Kaum eine Sekunde sp�ter donnerten bereits die ersten lyranischen Mechs aus dem Wald
+und griffen mit voller Geschwindigkeit an. Die Draconier ... stellten sich...
+Wenige Augenblicke, bevor Steelton den R�ckzugsbefehl in ihr Kom schreien konnte,
+meldete sich Brooks auf dem TakKom.
+"Steelton hier. Was ist?"
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 21 -
+
+
+Brooks br�llte panisch: "Da ist eine zweite Kompanie, Boss! Die haben uns gestellt und
+greifen an..."
+Steeltons Gedanken f�llten sich einen kurzen Moment mit Leere, dann fl�sterte sie ernst in
+das Kom:
+"Position halten und zweiten Drac-Verband binden, Leutnant."
+Stille im Kom. Dann antwortete Brooks: "Ja. Wir halten sie solange auf wie wir k�nnen.
+Brooks Ende."
+
+Sie wei� es... Dass sie das nicht �berleben wird... Verzeih mir, ich wollte dich nicht in den
+Tod schicken... Die Draconier waren auf PPK-Reichweite heran. Der Kriegshammer und der
+Marodeur richteten ihre Waffen aus... warteten... Steelton hatte �ber das TakKom
+mitbekommen, dass die beiden sich abgesprochen hatten... Zwei PPKs, die jeweils linke der
+beiden Mechs, feuerten und entluden sich mit m�rderischer Pr�zision auf einem der
+draconischen Katapulte. Wenige Sekundenbruchteile warten... Noch eine Sekunde... Ein
+Salve aus Ak-Granaten und Langstreckenraketen ging auf dem lyranischen Derwisch
+nieder... Steelton feuerte... Einer der drei VSDK-Dunkelfalken verschwand in einer Wolke
+aus Tod und Vernichtung, nachdem der Hauptmann s�mtliche Langstreckenwaffen, zwei
+LSR10er und zwei schwere Laser, auf ihren Gegner abgefeuert hatte... Es musste schnell
+gehen, keine Zeit, um auf die W�rmeskala zu sehen... Keine Zeit... Brooks und ihre Lanze
+konnten die drohende Vernichtung maximal eine halbe Minute lang hinaus z�gern... Die
+beiden rechten PPKs von Marodeur und Kriegshammer sprachen... Der draconische
+Quasimodo stie� vor... Und der lyranische Steppenwolf erzitterte im Regen seiner AK-
+Salven, die zielgenau trafen - dann starb der Steppenwolf.
+
+Das draconische Katapult bekam von der PPK des Kriegshammers eine weitere offene
+Wunde zugef�gt. Diesmal an der rechten Seite. Der Marodeur hatte daneben geschossen,
+aber Fortuna schien heute Lyranerin zu sein. Die PPK des Marodeurs traf die
+Speerschleuder, direkt neben dem Katapult und trennte deren rechtes Bein sauber von der
+H�fte. Der Pirscher wartete nicht, bis der Rauch �ber dem Dunkelfalken sich gelegt hatte,
+sondern sandte sofort zwei Salven KSR hinterher... Steelton sah nicht, was davon traf, aber
+eine markersch�tternde Explosion war die Folge... Der Dunkelfalke war dann wohl
+gewesen... Als pl�tzlich alles in dem Pirscher hochzugehen schien... Das zweite Katapult
+feuerte wie wildgeworden eine Salve LSR nach der anderen auf den �berschweren
+Angreifer. Wie Steelton frustriert feststellen musste, traf der Draconier viel zu gut... Neben
+dem Pirscher droschen gerade die beiden Dunkelfalken mit ihren F�usten auf den letzten
+Jenner ein... Auch das w�rde nicht mehr lange dauern... Der Marodeur sandte dem
+Quasimodo eine t�dliche Kombination aus beiden PPKs und der AK entgegen...
+
+Keine Zeit... Sie durften nicht auf ihre W�rmeskala achten... Und dennoch wollte Steelton um
+nichts auf der Welt jetzt in dem Marodeur sitzen. Der Kampfsch�tze sandte einen letzten
+Gru� an die bereits besiegte, aber noch intakte Speerschleuder... Beendete deren Kapitel...
+Zu den beiden Dunkelfalken, die den lyranischen Derwisch immer weiter zur�ckdr�ngten,
+gesellte sich jetzt der letzte Feuerfalke.
+
+Steelton feuerte zur�ck, als das Katapult sich eine kurze Ruhepause g�nnte, um die W�rme
+abzubauen. Sie verzog schmerzhaft ihr Gesicht, als ein S-Laser das Ziel verfehlte und sich
+daf�r in das Bein des eigenen Marodeurs brannte. Daf�r trafen die beiden KSR6er und
+lie�en den feindlichen Mech kurz taumeln... Der letzte Jenner ging zu Boden - mit
+eingeschlagenem und eingetretenem Kopf... Die Dunkelfalken drehten seitlich ab und griffen
+ihre draconischen Gegenst�cke an, um dem Derwisch zu helfen... Zwei schwere Laser
+brannten sich mit m�rderischer Pr�zision in die Flanke des Katapultes, das gerade vom
+Pirscher bearbeitet wurde... Der lyranische Kampfsch�tze trat ins Kampfgeschehen. Steelton
+z�gerte nicht eine Sekunde und setzte mit ihrer kompletten Strahlenbewaffnung nach - und
+sah zu, wie der Pilot des Katapultes sich in den freien Himmel katapultierte.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 22 -
+
+
+Erst jetzt schienen die VSDK zu begreifen - und ergriffen z�gerlich den R�ckzug. Erna
+Steelton wartete keine Sekunde, bis ihr Mech sich abgek�hlt hatte, sondern deckte den
+Quasimodo sofort mit ihren Langstreckenraketen ein... Das erste Katapult wurde immer
+weiter vom Kriegshammer und vom Kampfsch�tzen zusammengeschossen und die drei
+draconischen Maschinen, der Feuerfalke und der Dunkelfalke zogen sich schnell zum
+Waldrand zur�ck...
+Als pl�tzlich ein lyranischer Greif aus dem Geb�sch brach - und rauchend zusammenbrach...
+Weitere
+elf draconische Mechs traten aus dem Wald, vorwiegend mittelschwere und schwere Mechs
+und auf das Kampfgeschehen zust�rmten...
+
+Wellerbein stoppte in seiner Erz�hlung und schaltete seine Holokarte aus, auf der er die
+Bewegungen der einzelnen Mechs veranschaulicht hatte. Dann schl�rfte er gen�sslich aus
+seiner - nunmehr dritten Kaffeetasse und grinste etwas d�mmlich in den Raum: "Na, was
+denken Sie? Was ist passiert?"
+Schweigen.
+
+Der Dozent fuhr fort: "Hauptmann Steelton zog ihre Kompanie sofort weiter in das Zentrum
+dieser offenen Fl�che zur�ck und lieferte sich f�r etwa eine Minute ein
+Fernkampfscharm�tzel, in dessen Verlauf der Marodeur auf lyranischer Seite und ein
+Panther auf draconischer Seite fielen. Nach dieser Minuten brachen zw�lf weitere Mechs -
+dieses Mal lyranische Mechs - aus dem Wald und st�rzten sich auf die VSDK. Wie Sie sich
+vielleicht erinnern, hatte Steelton ihr HQ angefunkt und dort um Verst�rkung gebeten. Auf
+Schleichwegen hatte das lyranische Kommando daraufhin eine volle Kompanie Mechs in die
+Kampfzone geschleust, die nach einem unglaublichen Eilmarsch gerade noch rechtzeitig
+kamen. Als die Draconier nun von zwei Seiten angegriffen wurden, war es v�llig aus. Von
+den zwei draconischen Kompanien kam nicht ein einziger Mech heim. Die LCS verloren
+hingegen nur neun Mechs, wenn von Steeltons Truppe auch die n�chste Woche kein
+einziger Mech ann�hernd kampff�hig war. Die zahlenm��ige �berlegenheit von einer vollen
+MechKompanie nutzten die Lyraner eiskalt aus und konnten neben einem Gel�ndegewinn
+nach einem Vormarsch am n�chsten Tag ein draconisches Nachschubdepot einnehmen...
+Der Anfang vom Ende f�r die VSDK auf Phalan."
+
+Der Mann neben Nihongi reckte seinen Finger in den Raum. Wellerbein sah ihn etwas
+erstaunt an:
+"Ja?"
+"Entschuldigen Sie, aber das alles hat doch nichts mehr mit Taktik, sondern nur noch mit
+Gl�ck zu tun..."
+Wellerbein l�chelte: "Sie haben die Lektion verstanden! Steelton hatte eine Idee, die den
+Draconiern um einen Zug voraus war, das Gel�nde sprach f�r die Lyraner und der
+verantwortliche Tai-i hatte entscheidende Fehler in seiner Planung - aber im Endeffekt hat
+das Gl�ck entschieden. Das ist bei Massengefechten fast immer der Fall. Und glauben Sie
+mir, wenn sich zwei Verb�nde von Bataillonsgr��e oder noch gr��er gegen�berstehen, dann
+wird das noch extremer."
+
+Er setzte kurz ab, sah auf seine Uhr und erkl�rte: "Gut... Das w�r's dann f�r heute. N�chste
+Woche sehen wir uns dann wieder mit dem Thema ,Kombinierte Truppen'... Ach, bevor ich's
+vergesse: Angie Brooks konnte noch am gleichen Tag schwerverletzt aus ihrem v�llig
+zerschossenen Mech geborgen werden und wurde zum Oberleutnant bef�rdert. Erna
+Steelton war eine treibende Kraft in der Invasion Phalans und wurde sp�ter zur
+Kommandantin bef�rdert... Aber nun genug f�r heute, ich bedanke mich f�r Ihre
+Aufmerksamkeit!"
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 23 -
+
+
+                        Haus Marik Timeline
+
+2271: Wurde die Freie Vereinigung souver�ner Staaten gegr�ndet. Ein paar Jahre sp�ter
+wurde sie in Liga Freier Welten (LFW) umbenannt.
+
+2293: Juliano Marik wurde zum ersten Generalhauptmann, F�hrer des Milit�rs der LFW,
+ernannt. Er annektierte im selben Jahr die Stewart Gemeinde, die ihn daraufhin den Krieg
+erkl�rte, es kam Stewart Krieg.
+
+2396: Wurde Peter Marik als neuer Generalhauptmann eingesetzt. Er f�hrte die Truppen der
+LFW zu einigen Siegen �ber die angreifenden Streitkr�fte der Konf�deration Capella und
+brachte drang tief ins capellanische Territorium ein. F�r die n�chsten zwei Jahrzehnte
+herrschte Krieg.
+
+2413: Das Parlament setzt eine Kommission ein, die die Entscheidungen des
+Generalhauptmanns �berwachen soll.
+
+2416: Das Lyrannische Commonwealth versucht den Planeten Dieudonne einzunehmen, im
+Gegenzug erobert Peter Marik mehrere lyrannische Welten, bevor das Parlament ihm befahl
+einen Waffenstillstand zu akzeptieren. Der Generalhauptmann widersetzte sich dem Befehl
+und setzte seinen Feldzug fort.
+
+2418: Nachdem er die leicht verteidigte Welt Rochelle eroberte stoppte Peter Marik seine
+Kampfhandlungen.
+
+2420: Wiederaufnahme des Krieges mit dem Lyrannischen Commonwealth.
+
+2427: Peter Marik' s Sohn Terrence wird F�hrer der LFW Streitkr�fte, nachdem dass
+Parlament beschloss, dass der Generalhauptmann nur noch politisch Aktiv sein darf.
+
+2540: Albert Marik wird neuer Generalhauptmann.
+
+2571: Ian Cameron gr�nder des Sternenbundes beschlie�t, dass nur ein Marik in der
+Ratsversammlung des Sternenbundes sitzen darf. Albert Marik bekam, damit als
+Generalhauptmann, wieder die Macht das Parlament und das Milit�r zu f�hren.
+
+2729-2734: B�rgerkrieg in der LFW, er endet mit einer Einigung des Parlaments und dem
+Generalhauptmann. Die Einigung sieht vor, dass das Parlament das Recht erh�lt, den
+Generalhauptmann, im Falle einer nicht genehmigten Aktion seiner Macht zu entheben.
+
+2836: Beginn des ComStar Krieges. Ausgel�st wurde dieser Krieg durch den Angriff Charles
+Marik auf ein ComStar Hyperpulsgenerator. ComStar stellte dass Haus Marik unter ein
+Kommunikationsinterdikt, welches es Charles Marik unm�glich machte seine Streitkr�fte zu
+koordinieren. Die LFW verlor daraufhin mehrere Welten an die H�user Liao und Steiner.
+
+2838: Wurde dass Interdikt aufgehoben. Die LFW konnte nun rechtzeitig auf Angriffe
+reagieren.
+
+2842: Lyrannische Truppen werden auf dem Planeten Irian gestoppt, danach schafft es die
+LFW die Offensiven der H�user Liao und Steiner zur�ckzuschlagen und zu beenden.
+
+2950: trat das Heimatverteidigungsgesetz in Kraft, welches den einzelnen Mitgliedstaaten
+der LFW erlaubt 75% ihrer Truppen zur Verteidigung ihrer Planeten einzusetzen.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 24 -
+
+
+2996: Janos Marik wird neuer Generalhauptmann der LFW.
+
+3002: Beging Janos einen Fehler den er noch lange sp�ren sollte, denn er �berlie� seinen
+Bruder Anton Marik die einflu�reiche Position des Duke von Procyon.
+
+3014: Im Mai dieses Jahres proklamierte Anton die Welten seines Bruders von dessen
+Tyrannei zu befreien. Zusammen mit Wolf' s Dragoner und seinen rebellen Truppen besetzte
+er ein paar ,,unabh�ngige" Welten. Ein Viertel der LFW Provinzen schlossen sich seiner
+Revolution an. Doch die einflu�reichen Provinzen, wie dass Prinzentum Regulus, beteiligten
+sich nicht an Anton' s Revolution. Innerhalb eines Jahres endete die Revolution. Denn Anton
+Marik nahm die Angeh�rigen der S�ldnereinheit Wolf' s Dragoner als Geiseln, damit die
+Einheit seine Befehle ausf�hrten. Doch Wolf' s Dragoner lie�en sich nicht erpressen und
+wendeten sich gegen die Truppen Antons. Anton Marik wurde im Thronsaal von Procyon
+hingerichtet.
+
+3028: Angriffe der Streitkr�fte des Vereinigten Commonwealth im Zuge des vierten
+Nachfolgekrieg. Die LFW verlor mehrere Welten rund um Terra. Nach der Offensive des
+Vereinigten Commonwealth gegen die Konf�deration Capella gelang es der LFW Planeten
+an der capellanischen Grenze zu erobern.
+
+3030: Das Herzogtum Andurien spaltet sich von der LFW ab und bildet eine Allianz mit dem
+Magistrat Canopus, einem Peripheriestaat. Beide Staaten beginnen einen Krieg mit der
+Konf�deration Capella.
+
+3035: Die Konf�deration Capella zerschl�gt die Truppen der Andurien-Canopus Allianz, f�nf
+Jahre sp�ter gliedert sich das Herzogtum Andurien wieder in die LFW ein. Im gleichen Jahr
+berief Janos Marik eine Konferenz ein. Zu dieser Konferenz erschienen sein Cousin Duncan
+und seine zwei S�hne Duggan und Thomas. Nach dem Duncan Marik den Konferenzraum
+f�r ein paar Minuten verlie� explodierte eine Bombe, die alle au�er ihm selbst t�tete. Duncan
+wurde neuer Generalhauptmann.
+
+3036: Der totgeglaubte Thomas Marik erscheint im Parlament und fordert Duncan auf ihm
+als rechtm��igen Generalhauptmann das Amt zu �bergeben. Duncan weigert sich und
+beginnt mit den Truppen der LFW einen Angriff auf das Herzogtum Andurien.
+
+3037: Duncan stirbt bei einen Angriff auf Xanthe III. Das Parlament w�hlt Thomas Marik als
+neuen Generalhauptmann, nachdem sie seine Identit�t pr�ften und sie keinen Zweifel finden
+konnten.
+
+3046: Das Milit�rreorganisationgesetz tritt in Kraft, es sieht vor die Regimenter der LFW zu
+gleichen Anteilen mit Veteranen, normalen Soldaten und Rekruten zu formieren.
+
+3055: Thomas Marik gr�ndet eine Einheit, die im Gegensatz zum Krieg ,,ritterlich" k�mpfen
+soll. Er nennt die neue Einheit ,,Ritter der Inneren Sph�re", die Einheit wird von Sir Paul
+Masters angef�hrt und bezieht ihre Befehle direkt vom Generalhauptmann.
+
+3057: Agenten der LFW finden heraus, dass Joshua Marik, der Sohn Thomas Mariks, im
+Vereinigten Commonwealth starb und durch ein Doppelg�nger ersetzt wurde. Joshua Marik
+sollte im Vereinigten Commonwealth von seiner Leuk�mie geheilt werden, im Gegenzug
+erhielt das Vereinigte Commonwealth Nachr�stsets mit denen sie ihre Mechs mit neuer
+Technologie ausstatten konnten. Thomas Marik sieht keinen anderen Ausweg als das
+Vereinigten Commonwealth anzugreifen. Seine Truppen erobern einige Welten bevor es zu
+einem Waffenstillstand kommt.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 25 -
+
+
+3063: Wird Sir Paul Masters, Kommandeur der Ritter der Inneren Sph�re und Freund
+Thomas Marik's, von Victor Steiner-Davion, Befehlshaber der Sternbund
+Verteidigungsstreitkr�fte, zum Verwalter Dianas ernannt, nachdem die Einsatzgruppen
+Schlange und Bulldogge die Nepelparder auf Diana vernichteten.
+
+                                      Die Arena
+
+Die Arena ist das Online Einzelranking der MechForce am laufen. Im entsprechenden Arena-
+Bereich innerhalb der Mitgliederbereiches auf der Vereinshomepage k�nnt ihr direkt online
+die Ergebnisse eurer Mechforce-K�mpfe auswerten und im Ranking die Ergebnisse sehen.
+
+Hier das aktuelle Ranking:
+
+        Vorname             Nachname     Siege   Unentschieden        Niederlagen  Spiele
+                                            3              0                 0        3
+Michael          Rieck                      3              0                 2        5
+                                            2              1                 2        5
+Markus           Kerlin                     2              0                 1        3
+                                            2              0                 2        4
+Alexander        Eppler                     1              0                 0        1
+                                            0              1                 0        1
+Sven             Bo�mann
+                                            0              0                 1        1
+Michael          Brockhaus                  0              0                 1        1
+                                            0              0                 1        1
+Marco            Nikolay                    0              0                 1        1
+                                            0              0                 2        2
+Martin           Hartmud
+
+Bj�rn            Drewes
+Ingolf           Tews
+Henning          Schramm
+Michael Andr�    Arnemann
+Ren�             Wenzel
+
+                 Chapterranking (Saison 04/05)
+
+Rank                                       Innere Sph�re 3031         Spiele       Punkte
+  1.                                                                     2            20
+                                                Chaptername              2            20
+  2.    CCCXII Einsatzregiment; "Die Pr�torianer"                        1            10
+  3.    151.Light Horses; "Doompatrons"                                  2             5
+  4.    214. Divison Comstar / 3. Armee / "Black Sheeps"                 1            -5
+        Eiserne Wache; Zweites Batallion; "Sturmfalken von Heide"        1            -5
+  8.    20th Arcturan Guards / 2nd Battalion; Hannover Regulars          1            -5
+        2. Deathcommandos; 1Reg.; 2.Batt; "Pride of the Cancellor"       2           -10
+        5th Brigade "Oriente Fussiliers
+        21st Century Lancers; Reg. Com. Lance; The Hells Lancers
+
+Rank                                     Innere Sph�re Aktuell        Spiele       Punkte
+  1.                                                                     2            20
+  2.                                            Chaptername              1            10
+  3.    17.Aufkl�rungsregiment; "Desperados"                             2             5
+  4.    Bravehearts, 1st Agyll Lanciers Fed Com                          1            -5
+  5.    1st Marik Legionaires; "Eagle of Atreus"                         2           -10
+        The Prince�s Men 244. Division 7.Armee Com Star
+        Startroopers
+
+                                      Clan
+
+Rank                        Chaptername                               Spiele       Punkte
+                                                                         2            20
+1. Rho Galaxy; 5th Scorpion Cuirassiers; "The Scorpion's Deathsting"
+
+2. 2nd Wolf Legion; 352nd Assault Cluster; "Lone Wolves"              1            10
+
+3. JadeFalcon Command Cluster; "Turkina Keshik"                       1            -5
+
+4. "Dorsai's Peacemakers"                                             2            -10
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 26 -
+
+
+                         Natascha Kerensky
+
+Der folgende Text stamt im Original aus dem englischen Shrapnell und ist in der deutschen
+Version nicht ver�ffentlicht worden. Es stellt ein Interview mit Natascha Kerenksy aus dem
+Jahr 3023 dar.
+
+Misha Auburn, die Autorin diese Berichts, ist die aelteste Tochter des lyranischen
+Hofhistorikers Thelos Auburn und eine enge Freundin des designierten Archon Melissa
+Steiner. Der folgende Bericht, der uns durch die unermuedliche Arbeit unserer Mitarbeiter
+Tara Gallagher und James Lanigan zugaenglich gemacht wurde, stammt aus dem Jahre
+3023, wenige Wochen, bevor Wolfs Dragoner und mit ihnen auch die Schwarze Witwe in die
+Dienste des Draconis-Kombinats traten.
+
+Misha Auburn
+Archivbericht ueber Natascha Kerensky, auch bekannt als die Schwarze Witwe.
+
+Sicherheitsstufe: Nur zur persoenlichen Einsicht
+Nummer 2 von 3 Exemplaren
+
+Thema:
+Natascha Kerensky gehoert zu den bekanntesten und erfolgreichsten zur Zeit lebenden
+MechKriegerkommandeuren. In den vergangenen 15 Jahren war Kerensky fuer vier der
+fuenf Nachfolgerstaaten taetig. Ein Einblick in ihre Motivation, Methoden und Ziele kann sich
+als nuetzlich erweisen, wenn es darum geht, sie in unseren Diensten zu halten oder sie zu
+neutralisieren, falls sie sich entscheidet, einen anderen Arbeitgeber zu suchen.
+
+Darueber hinaus ist Kerenskys Herkunft unbekannt. Insbesondere mit Hinblick auf ihren
+Namen ist es wichtig, so viel wie moeglich ueber potentielle Probleme, Konflikte oder
+geheime Ziele in Erfahrung zu bringen.
+
+Quellen:
+- Persoenliches Gespraech, 7/4/3023
+- Medizinischer Bericht, Chukchi III, 3020
+- Persoenliche Unterlagen Natasch Kerenskys
+- "Natascha Kerensky: Die Frau, der Mythos, die MechKriegerin", Reader's Digest, Mai 3021
+- Fotografien und Holografien aus Archiven des Lyranschen Commonwealths und ComStars
+- Verschiedene Materialien ohne genaue Quellenangaben
+
+Medizinisch - Biologischer Bericht
+
+Photo/Holographische Indizien
+In unseren Archiven gibt es erstaunlich wenig Fotos und Holografien Kerenskys. Nach
+Geheimdienstinformationen sind andere Haeuser diesbezueglich auch nicht besser dran.
+Dieser Zustand passt zu den minimalen Daten, die ueber Kerensky existieren, deutet jedoch
+ganz besonders auf ein Taeuschungsmanoever oder zumindest eine verschleierungstaktik
+hin.
+Eine Computeranalyse der existierenden Bilder zeigt eine gleichbleibende Schaedelform bei
+Unterschieden in Fett- und Muskelbildung. Die Bilder deuten darauf hin, dass ein und
+dieselbe Frau abgebildet ist, die jedoch in regelmaessigen Abstaenden plastichirurgisch
+behandelt wurde.
+
+Die positiv datierten Bilder lassen Gesichtsschirurgie zu folgenden Zeitpunkten vermuten:
+3007* kleiner, 3015 kleiner, 3017 umfangreich, 3019 kleiner, 3020 kleiner, 3022 kleiner, 3024
+umfangreich, 3026 kleiner.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 27 -
+
+
+* Datum oder Identifikation unsicher
+
+Medizinischer Bericht
+Die medizinische Untersuchung durch einen Amtsarzt des Lyranischen Commonwealth, ist
+unvollstaendig. Auf dem Fragebogen zu ihrer medizinischen Vergangenheit fuehrt Kerensky
+Geburtsort und -datum, Namen der Eltern und Datum der ersten Regelblutung als
+"unbekannt" auf und gibt als erbliche Gesundheitsprobleme "keine" an. Dr. Bona, der
+zustaendige Arzt, war nicht in der Lage, mehr als "Zeit und Temperatur" zu messen, soll
+heissen Puls, Blutdruck und Koerpertemperatur. Eine Blutprobe erbrachte keinen Befund
+und verschwand kurz darauf aus dem Labor.
+
+Dr. Bona bemerkte Ungleichheiten im Erscheinungsbild der Haut, die stark an plastische
+Chirurgie und Narbengewebe erinnern. Diese Annahme wurde insbesondere durch
+bestimmte Merkmale von Mund und Ohren bekraeftigt. Ausserdem fanden sich Hinweise auf
+moegliche Brandwunden und Hauttransplantationen an Kerenskys Arm, die allerdings so
+nachbehandelt waren, dass sie schon aus kurzer Entfernung nicht mehr sichtbar waren. Eine
+Dentalanalyse liegt leider nicht vor, aber Dr. Bonas Bericht schliesst die Moeglichkeit
+mehrerer kuenstlicher Zaehne nicht aus.
+
+Kerensky hat wahrscheinlich mindestens eine schwere Verletzung ueberstanden, in deren
+Verlauf ihr Aeusseres von einem aeusserst geschickten Chirurgen rekonstruiert wurde. Aus
+den vorliegenden Unterlagen ist nicht zu entnehmen, ob Kerensky weitere Operationen aus
+rein kosmetischen Gruenden durchfuehren liess.
+
+Interview mit Natascha K., 7. April 3023
+
+MA: Danke fuer dieses Gespraech.
+NK: Ich habe Geschichte immer als eine bedeutende
+Wissenschaft betrachtet. Es ist meine Pflicht, meine
+Erfahrungen zu teilen.
+MA: Angesichts Ihrer Laufbahn - Sie haben fuer vier
+Regierungen auf Dutzenden von Welten Dienst getan - weiss
+ich kaum, wo ich anfangen soll.
+NK: Fangen Sie doch einfach mit dem Anfang an.
+MA: (Gelaechter) Gut gegeben. Woher kommen Sie?
+NK: Ich hoffe doch aus dem von Menschen besiedelten
+Raum.
+MA: Koennen Sie mir vielleicht sagen, welches der erste
+Planet war, an den Sie sich bewusst erinnern?
+NK: Vater war staendig auf Reisen. Ich kann wirklich nicht
+mehr sagen, wo wir ueberall waren.
+MA: Ah ja. Was hat Ihr Vater getan?
+NK: Er war natuerlich Mechfahrer. Meine Mutter war
+Ingenieurin. Ich glaube Bio-irgendwas. Nehme ich jedenfalls
+an.
+MA: Genetikerin?
+NK: Genau, das war meine Mutter.
+MA: In welchen Regiment diente Ihr Vater?
+NK: Das weiss ich wirklich nicht. Ich war noch jung. und
+politisch nicht besonders interessiert.
+MA: Ich nehme an, Sie haben den Mech Ihres Vaters geerbt?
+NK: O nein. Nein.
+MA: Warum nicht?
+NK: Misha, Schaetzchen, darueber moechte ich nicht reden.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 28 -
+
+
+Es ist lange her.
+MA: Wie lange?
+NK: Es kommt mir vor wie gestern, so lebendig sehe ich es noch vor mir. Ich kann... ich kann
+wirklich nichts darueber sagen.
+MA: Okay, woher haben sie Ihren heutigen Mech?
+NK: Aus den Ueberresten Dutzender Schlachten. Der linke Arm wurde zum groessen Teil
+auf New Wessex erbeutet. Beide Fuesse, oder vielleicht ist es auch nur einer, stammen von
+New Delos. Man kann die Teile nicht mehr auseinanderhalten, weil wir sie alle schwarz
+anmalen.
+MA: Warum schwarz?
+NK: Weil ich um mein Leben trauere.
+MA: Wie furchtbar. Was ist los?
+NK: Meine Guete, Misha, das war ein Witz.
+MA: Chekhov?
+NK: Chekhov.
+MA: Warum haben Sie sich den Wolfs Dragonern angeschlossen?
+NK: Ich war jung. Es war Fruehling. Wir waren MechKrieger.
+MA: Ich dachte, Sie haetten erklaert, dass Sie mir helfen wollen. Wollen Sie als frivole,
+aufgeblasene Ziege in die Geschichte eingehen?
+NK: Ist mir egal. Ich habe in... na... hundert Schlachten gekaempft, tausend? Vielleicht waren
+es eine Million, was weiss ich. Ich habe fuer jeden gekaempft, der mir einen anstaendigen
+Kontrakt geboten hat, und fuer ein paar, die es nicht taten. Und nach all dem hat sich das
+Universum kaum veraendert. Ich koennte nocheinmal hundert Jahre weiterkaempfen, und
+alles wuerde genauso aussehen wie jetzt.
+MA: Warum tun Sie's dann?
+NK: Ist das nicht offensichtlich? Es gefaellt mir. Ich mag die Bezahlung. Ich mag die Leute,
+mit denen ich arbeite. Ich mag das Soeldnerleben. Es ist interessant. Es haelt mich jung.
+Aber vor allem mag ich das Schlachtfeld. Wenn du meinst, du hast schon alles gesehen,
+findet jemand eine neue hinterlistige Taktik, und du bist wieder am selben Punkt, an dem du
+vor 20 Jahren warst. Das haelt mich jung. Ausserdem kann ich nichts anderes. Vielleicht
+wuerden Sie ja gerne Ihren Lebensunterhalt mit der Orchideenzucht bestreiten, aber Ihre
+Ausbildung liegt nun mal auf dem Feld der Geschichte. Also muessen Sie an dem Gefallen
+finden, was Sie tun koennen. Moechten Sie sonst noch etwas wissen? Vielleicht ein paar
+Kosmetiktips fuer meine Fans?
+MA: Wie der Zufall so will, wuerde ich wirklich gerne ueber Ihr Aussehen mit Ihnen reden.
+NK: Versuchen Sie jetzt nicht, mich oberflaechlich und eitel erscheinen zu lassen, Misha. Sie
+wissen schon: Kerensky lachte und warf ihre rabenschwarzen Locken ueber die Schulter. In
+der Art.
+MA: Sie sind blond.
+NK: Was immer.
+MA: Er laesst sich nicht bestreiten, dass Sie eine wunderschoene Frau sind das ist ein
+wichtiger Teil der Faszination, die mit dem Namen Natascha Kerensky verbunden ist.
+NK: Ah ja. La belle dame sans merci. Das suesse junge Ding, das dir die Eier wegpustet.
+Das Kaetzchen mit der Peitsche. Diese Sorte Faszination?
+MA: Na, da waeren zum Beispiel diese Bilder, auf denen Sie in reichlich unwahrscheinlicher
+Aufmachung ueber das Schlachtfeld spazieren.
+NK: Nun, Sie wissen sicher, dass MechKrieger sich nur leicht bekleiden, weil es im Inneren
+eines Mechs heis und eng ist.
+MA: Und eine ganze Reihe gutaussehender MechKriegerinnen haben das schon zu ihrem
+Vorteil ausgenutzt, wenn sie in Gefangenschaft gerieten. Aber das ist nicht die Kleidung, von
+der ich rede.
+NK: Sie meinen hautenge Lederhosen.
+MA: Ein gutes Beispiel.
+NK: Die Bilder, auf die Sie anspielen, sind Publicity Shots fuer die ich auf dem Schlachtfeld
+posiert habe, nachdem die Truemmer etwas abgekuehlt waren. Ein paar davon sind im
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 29 -
+
+
+Studioentstanden und dann mit verschiedenen Hintergrundaufnahmen kombiniert worden.
+(lacht) Ich hoffe, Sie sind ueber dieses Taeuschungsmanoever nicht schockiert.
+MA: Nein. Es gehoert zu meiner Arbeit, gestellte Bilder von Actionaufnahmen unterscheiden
+zu koennen. Das Problem ist, von Ihrer Einheit gibt es kaum Aktionfotos. Sie haben keinen
+offiziellen Fotografen oder Kameras in Ihren Mechs?
+NK: Nein. Ich halte das fuer einen Witz. Wenn wir einen brillianten Schachzug oder einen
+unverzeihbaren Fehler machen, vergessen wir das nicht. Wir sitzen nicht hinterher herum
+und streiten darueber, wer nun den Maoduer abgeschossen hat. Wir haben keine Zeit fuer
+derartige Eitelkeit.
+MA: Es gibt kaum Gefechtsaufnahmen der Schwarzen Witwen. Es scheint, dass jeder,
+gegen den Sie kaempfen, mit zerstoerten Mech-Kameras vom Feld geht.
+NK: Nun ja, wir reden hier vom Krieg. Ein Schlachtfeld ist kein Holovidstudio. Wollen Sie
+irgend etwas bestimmtes ueber uns wisen?
+MA: Wie kommt es, dass sie auf keinen zwei Bildern gleich aussehen?
+NK: Andere Frisur, anderes MakeUp, andere Kleider.
+MA: Anderes Gesicht?
+NK: Das ist weitgehend eine Illusion, hervorgerufen durch Licht, MakeUP und Frisur. Hoeren
+Sie, wenn jeder genau weiss, wie ich aussehe, wo bleibt denn die Faszination des
+Raetselhaften? Und was viel wichtiger ist, wenn ich abseits des Kampfgeschehens leicht
+auszumachen bin, macht mich das zu einem leichten Ziel. Und ich hasse es, von meinen
+Fans ueberrannt zu werden.
+MA: Es ist schon erstaunlich. Es ist beinahe, als gaebe es mehrere Natascha Kerenskys.
+NK: Vielleicht haben Sie recht. Vielleicht gehoere ich gar nicht dazu. Oooooooooooooh,
+gespenstisch! Sonst noch was, das wir der Nachwelt ueberliefern wollen?
+MA: Aeh... was tragen Sie im Kampf?
+NK: Etwas Huebsches. ich zieh mich zum Essen gern um. Achzig Prozent aller MechKrieger
+sind Maenner, und Sie wissen ja, wie die sind. Sehr leicht abzulenken.
+MA: Sie ziehen sich zum Essen um?
+NK: Das ist so Sitte in den feineren Kreisen...
+MA: Ich weiss. Ich dachte nur, dass es sich dabei um Ihre persoenliche Umschreibung der
+Schlacht handelt.
+NK: Wer weiss. Man nennt mich nicht die schwarze Witwe, weil ich acht Beine habe.
+
+Anmerkung der Interviewerin
+Aus diesem Gespraech wird schmerzhaft deutlich, dass Kerensky nicht ueber ihre
+Vergangenheit reden will, und dass sie sehr geschickt ist, wenn es darum geht, diese zu
+verschleiern. Sie zeigt eine gewisse Besorgnis, was Jugend und Alter angeht, denn dieses
+Thema komt haeufig zur Sprache als irgendein anderes. Wie bei ihrem "Gefuehlsausbruch"
+ist es auch hier schwer zu sagen, ob es sich um ein schlechtes Gefuehl handelt oder um die
+geschickte Manipulation durch eine Meisterin dieser Kunst.
+
+Kerensky zoegerte nur dann, wenn es um ihr Aussehen ging. Moeglicherweise liegt dies
+daran, dass nur wenige den Mut zeigen, sie darauf anzusprechen.
+
+Anmerkung des Tutors
+Das Schulmaedchen als Historikerin ist eine ausgezeichnete Rolle, die du solange die
+Moeglichkeit noch besteht, weiter spielen solltest, Misha. Ungluecklicherweise war Kerensky
+ein wirklich harter Brocken fuer den Anfang. Ein Interview mit ihr zu bekommen, war eine
+Leistung, aber sie ist dir ueber.
+
+Hier haben wir nur erfahren: dass Kerensky eine Frau ist, die sich der plastischen Chirurgie
+bedient, um ihr jugendliches Aussehen zu bewahren.
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 30 -
+
+
+Akademien
+
+Ihr habt als MechForce Mitglieder die    Terra  aus einem schriftlichen Test
+M�glichkeit durch Pr�fungen an den              (Hintergrundwissen) und einer praktische
+Akademien einen h�heren Rang zu                 Pr�fung (Spielfertigkeiten) besteht.
+erhalten und damit, als zus�tzlicher            Sollte eine Akademie zu weit fern sein
+Ansporn, eine schwerere Maschine oder           oder noch gar nicht existieren, nimm
+mehr Konfigurationen f�r den OmniMech           einfach Kontakt mit dem Arbeitskreisleiter
+sich zu verdienen.                              f�r Akademien und Spielcenter Marco
+Einfach dazu Kontakt mit dem jeweiligen         Nikolay, auf. Der findet sicher eine
+Akademieleiter aufnehmen und einen              L�sung.
+Termin f�r eine Pr�fung abmachen, die
+Keine neue Absolventen seit der letzten         Post
+
+Adressen:
+Haus Steiner: Michael Rieck, Kaarst, email: Michael.Gerhard.Ulrich.Rieck@t-online.de
+Haus Davion: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Haus Marik: Roger Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Haus Kurita: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+Haus Liao: Marcel Evers, Hamburg, Tel.: 040/41451221, email: mordian@gmx.de
+ComStar: Dustin Bracker, Norderstedt, Tel.: 040/5229211, email: padre-gerom@gmx.de
+Rasalhague: Michael Rehfeldt, Flintbeck, Tel.: 04347/909944, emali: krell@gmx.net
+St. Ives Compact: Alexander Eppler, Hamburg, Tel.: 0162/5727501, email: talamar@gmx.net
+Wolfs Dragoner: Christian Waidner, Mainz-Kastel, Tel.: 06134/188703, email:
+cwaidner@mechforce.de
+S�ldnerakademie: Andre F�ssel, L�neburg, Tel.: 04131/247785, email: hunchiic@hivesnest.de
+Gray Death Legion: Markus Kerlin, Hamburg, Tel.: 040/6323350, email: webmaster@kerlin.de
+Kell Hounds: Daniel Albrecht, Kiel, Tel.: 0431/8866620, email: kelsor@kelsor.de
+Peripherie: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Taurian Concordat: Marco Nikolay, Schleswig, Tel.: 04621/949635, email: jarlaxle_baenre@web.de
+
+Clan Ghost Bear: Bj�rn Drewes, Hamburg, email: drewes@bigfoot.de
+Clan Nova Cat: Robert Witte, Hamburg, Tel.: 040/53780006, email: novacats@t-online.de
+Clan Blood Spirit: Olaf Heins, Reinbek, Tel.: 040/7229722, email: akademie@bloodspirit.de
+Clan Snow Raven: Andreas Dommen, Ganderkesee, Tel.: 04222/400821, email: webmaster@clan-
+snow-raven.de
+Clan Diamond Shark: Jens Brouwer, Norderstedt, Tel.: 040/5217392, email:
+theodorekurita@hotmail.com
+Clan FireMandrill: Carsten Fegel, Hamburg, email: cfegel@freenet.de / carsten.fegel@ecs-ag.de
+Clan Ice Hellion: Michael Rehfeldt, Flintbek, Tel.: 04347/909944, email: krell@gmx.net
+
+                                           Clan Hell's Horses: Falk Kalamorz, G�ttingen, Tel.: 05524/2886,
+                                           email: fk.desaster@gmx.net
+                                           Clan Smoke Jaguar: Michael Rieck, Kaarst, email:
+                                           Michael.Gerhard.Ulrich.Rieck@t-online.de
+                                           Clan Steel Viper: Marco Nikolay, Schleswig, Tel.: 04621/949635,
+                                           email: jarlaxle_baenre@web.de
+                                           Clan Goliath Scorpion: Michael Rieck, Kaarst, email:
+                                           Michael.Gerhard.Ulrich.Rieck@t-online.de
+                                           Clan Coyote: Julian Siech, Spreeallee 248, 24111 Kiel
+
+                                                Funnig Pic
+
+                                                    'Battletech Babe'
+                                                von Lee Wright Madison
+
+                                         Quelle: http://elfwood.lysator.liu.se/.
+
+                                                                            �. All rights reserved!
+
+_________________________________________________________________________________
+                                                           Terra Post 24
+                                                                 - 31 -
+
+
+                         Wenn Zwei sich streiten...
+
+Situation:
+
+Auf dem Planeten Landmark soll ein wichtiges Sternenbundartefakt geborgen worden sein,
+so lauten jedenfalls �bereinstimmend die Berichte der Geheimdienste sowohl der
+Vereinigten Sonnen als auch der Liga Freier Welten.
+
+Beide setzten daraufhin eine kleine, aber schlagkr�ftige Kommandoeinheit darauf an, dieses
+Artefakt zu bergen.
+
+Es soll sich in einem kleinen Dorf befinden namens Kleinbonum. Der genaue Ort ist
+allerdings unbekannt, es soll nur das Dorf gesichert werden. Anschlie�end sollen
+Spezialisten das Artefakt bergen.
+
+Den Taurianern ist dies alles unbekannt. Zwar gibt es eine arch�ologische Expedition, die
+hier ihr Basislager aufgeschlagen hat, deren Besch�ftigung ist aber, so hat es den Anschein,
+harmlos.
+
+Als sowohl die Davions als auch die Mariks beinahe gleichzeitig gelandet sind und zielstrebig
+auf Kleinbonum zu marschiert sind, wurde ein zuf�llig anwesendes H�ndlerlandungsschiff
+kurzerhand requiert und die planetare Garnision (ein gemischte Kompanie) nahm kurz vor
+deren Eintreffen Stellung dort.
+
+Spezialregeln:
+
+Da weder die Gr��e, noch die Art des Artefaktes bekannt ist, ist es den Davions und Mariks
+streng verboten, die H�user anzugreifen und anderweitig zu besch�digen.
+
+Die Taurianer wollen nat�rlich auch nicht ihre Heimat zerst�ren, schlie�lich kommen einige
+der Verteidiger aus diesem Dorf. Das hei�t: auch ihnen ist es streng verboten, irgendwelche
+Geb�ude zu besch�digen. Allerdings d�rfen sie, wie die anderen auch, innerhalb des Dorfes
+k�mpfen.
+
+Aufstellung:
+
+Marik:        Orion      ON1-K    Davion:  Warhammer  WHM-6D
+              Marodeur   MAD-3M            Rifleman   RFL-3N
+              Hermes II  HER-2M            Enforcer   ENF-4R
+              Wolverine  WVR-6M            Crusader   CRD-3D
+
+Taurianer:    ShadowHawk SHD-2H   Vendette            2x FootInf/Rifle
+                                  Galleon GAL-200     1x FootInf/MG
+              Urbanmech UM-R60L   Striker             1x FootInf/KSR
+                                  Pegasus
+              Wyvern     WVE-6N
+
+              Javelin    JVN-10N
+
+Karten:       (Norden) Open Terrain 2 - CityTech Grundkarte - Open Terrain 1 (S�den)
+
+Die Davions kommen vom Norden auf die Karte gelaufen, die Mariks vom S�den auf die
+Karte gelaufen.
+
+Die Taurianer d�rfen irgendwo auf den drei Karten aufstellen, jedoch nur die Infantrie
+verstecken
+
+_________________________________________________________________________________
+                                                           Terra Post 25
+                                                                 - 32 -
+
+
+            MechWarrior Konzept Ranking
+
+Im MechWarrior Konzept spielt ihr statt eines BattleMech einen Krieger.
+Dessen Werte k�nnt ihr bei MW-Konzept Szenarien verbessern und es
+besteht die M�glichkeiten erweiterte F�higkeiten zu erlernen. Regeln und
+Formulare des Systems findet ihr auf der Homepage.
+Verantwortlich f�r das MW-Konzept ist Sven Bossmann, Osterfeld 7, 31749
+Auetal/Borstel, svenbossi@web.de. Wenn Ihr also Fragen habt oder selbst
+ein Konzept Szenario veranstalten wollt, ist er euer Ansprechpartner.
+
+Ma�stab f�r das Ranking ist die Summe der gesammelten Erfahrungspunkte
+(EP�s).
+KIA = Killed in action (-> schon verstorbener Charakter)
+
+                                                Ranking (Stand 11. 11. 2004)
+
+Rang  EP�s  IS / Clan                           Charaktername                                  Spielername             KIA
+  1.   77       IS                                  Herr Mess
+  2.   66       IS                                  Zeronimus                                  Henning Schramm         -
+  3.   50       IS                                    Rainbow
+  4.   44       IS                                                                             Sven Bo�mann            -
+  5.   35       IS                              Takeo Yamamoto
+  6.   34       IS                              Endre Mosorske                                 Thomas Bredau           -
+  7.   32       IS
+  8.   30       IS                                  Headhunter                                 Jens Mohrmann           -
+       30       IS                                  Jason Vale
+ 10.   28       IS                                                                             Markus Kerlin           -
+                                                       Mr. Ice
+                                                        Tros                                   Andreas Baumann         -
+
+                                                 Nathan Amaris                                 Michael Andre Arnemann  -
+
+                                                                                               Thomas B�sener          -
+
+                                                                                               Gerd R�ling             KIA
+
+                                                                                               Michael Brockhaus       -
+
+            Chapter der MechForce Germany
+
+          Innere Sph�re 3031                    Markus Klein, Viersen, Tel.:                   Northwind Highlanders,
+                                                02162/560925, email:                           McCormacks Fussiliers, 1st
+                                    Comstar     biokleinhazard@aol.com                         Battalion
+Die Pr�torianer CCCXII                                                                         Roger Witte, Hamburg, Tel.:
+Einsatzregiment,                                2. Deathcommandos; 1.Reg.;                     040/53780006, email: novacats@t-
+Jens Brouwer, Norderstedt, Tel.:                2.Batt, "Pride of the Chancellor"              online.de
+040/5217392, email:                             Marcel Evers, Hamburg, Tel.:
+theodorekurita@hotmail.com                      040/41451221, email:                           "Doompatrons", Leichte Eridani
+                                                mordian@gmx.de                                 Reiterei, 151th Light Horses
+Return to Serenity, 6th Army V-                                                                Oliver Senkel, Kiel, Tel.:
+Kappa, 102nd Division, IV, III-Nu                                                       Marik  04321/939080, email:
+Martin Peters, Hannover, Tel.:                  1. Sturmfalken von Heide, Eiserne              ilka.ulshofer@gmx.de:
+0174/1612156, email:                            Wache; Zweites Batallion                       http://www.kelsor.de/Thor/TESMen
+inccubus_mp@yahoo.de                            Alexander Eppler, Heide, Tel.:                 ue.html
+                                                0162/5727501, email:
+3. Armee 214. Division Com Star,                talamar@gmx.net, website:                      McCarron�s Armored Cavalry,
+"Black Sheeps"                                  http://www.brockhaus.sddb.de/chap              Barton�s Regiment, 3. Battalion, 3.
+Rehfeldt Michael, Flintbek, Tel.:               ter/index.html                                 Kompanie "Das dreckige Dutzend"
+04347/908445, email:                                                                           Thomas Bredau, Stolzenau, Tel.:
+krell@gmx.net                                   5th Brigade F�silliers of Oriente;             05761/865, email:
+                                                2nd Bataillon, "Kerensky's                     thomas.bredau@gmx.net
+                                          Liao  Gatecrushers"
+3. Konf�derations Reserve                       Ralf Belling, Aschendorf, Tel.:                MechWarrior Gewerkschaft
+Kavallerie, 2. Battalion 3.                     049626553                                      Olaf Heins, Reinbek, Tel.:
+Kompanie, "Die schwarzen Schafe"                                                               040/7229722, email: ohc@gmx.de
+                                                                                     S�ldner
+
+_________________________________________________________________________________
+                                                           Terra Post 25
+                                                                 - 33 -
+
+
+Hell's Lancers,Reg.Com.Lance,                                                          Marik  "Black Claws"
+21st Century Lancers                           1st Marik Legionnaires, "The                   Michael Brockhaus, Hannover, Tel.:
+Jens Koopmann, Hamburg, Tel.:                  Eagles of Atreus"                              0511/792083, email:
+040/6772949, email:                            Henning Schramm, Hamburg, Tel.:                blackclaws@battletech-
+koopmann.jens@freenet.de                       040/20006112, email:                           hannover.de, website:
+                                               HenningSchramm@web.de                          http://www.battletech-
+                                      Steiner                                                 hannover/chapter/
+32te Lyranische Garde, "Killing                                                    S�ldner
+Shadows"                                       "Desperados", 4th Company, 17th                                      Goliath Scorpions
+Bj�rn Drewes, Hamburg, Tel.:                   Recognition RKG, "Camacho�s                    ,,The Scorpions Death Sting", Rho-
+040/69794036, email:                           Caballeros"                                    Galaxy 5th Scorpian K�rassiers
+drewes@bigfoot.de                              Oliver Senkel, Kiel, Tel.:                     Marcel Evers, Hamburg, Tel.:
+                                               04321/939080, email:                           040/41451221, email:
+Hanover Regulars                               ilka.ulshoefer@gmx.de, website:                mordian@gmx.de
+Michael Brockhaus, Hannover, Tel.:             http://www.kelsor.de/Thor/TESMen
+0511/792083, email:                            ue.html                                                                      Jade Falcon
+hanoverregulars@battletech-                                                                   Bloodclaw, 5th BattleCluster
+hannover.de, website:                          Startroopers                                   Oliver Senkel, Kiel, Tel.:
+http://www.battletech-                         Jens Koopmann, Hamburg, Tel.:                  04321/939080, email:
+hannover.de/chapter/                           040/6772949, email:                            ilka.ulshoefer@gmx.de, website:
+                                               koopmann.jens@freenet.de                       http://www.kelsor.de/Thor/TESMen
+Innere Sph�re Aktuell                                                                         ue.html
+                                                                                 Perpherie
+                                    Comstar    1st Taurian Lancers, "Battlefield                                                 Nova Cat
+"Der Erste Kreis"                              Brethren"                                      XI Provisional Galaxy; 1st Garrison
+Jens Mohrmann, Sulingen, Tel.:                 Marco Nikolay, Schleswig, Tel.:                Cluster, "Mystic Light"
+04271/952623, email:                           04621/949635, email:                           Roger Witte, Hamburg, Tel.:
+jmohrmann@mechforce.de                         Jarlaxle_Baenre@web.de                         040/53780006, email: novacats@t-
+                                                                                              online.de
+Shark Bait IV-phi, 2nd Army V-Mu,                                      Wolfs Dragoon�s
+301st Division, Focht Gladiators               "Killing Shadows", Able Battalion;                       Smoke Jaguar Renegades
+Martin Peters, Dorotheenstra�e 5A              Alpha Regiment                                 1st Renegade Cluster, Alpha
+- 381, 30419 Hannover, Tel.:                   Bj�rn Drewes, Hamburg, Tel.:                   Galaxy, "The Scourge of Edo"
+0174/1612156, email:                           040/69794036, email:                           Markus Klein, Viersen, Tel.:
+sharkbait@battletech-hannover.de,              drewes@bigfoot.de                              02162/560925, email:
+website: http://www.battletech-                                                               biokleinhazard@aol.com
+hannover.de/chapter/                                                       Word of Blake
+                                               9th Division III-Gamma; III-Delta,             Dorsai's Peacemaker
+7. Armee, 244. Division, "Des                  "Enforcers of the True Vision"                 Jens Koopmann, Hamburg, Tel.:
+Prinzen Mannen"                                Ralf Belling, Aschendorf, Tel.:                040/6772949, email:
+Thorsten Christiansen, Kiel, Tel.:             049626553                                      koopmann.jens@freenet.de
+0431/2478070, email:
+teewuher@gmx.de                                                    Clan                                                       Steel Viper
+                                                                                              Gamma Galaxy "Striking Serpent
+                                      Davion                                  Blood Spirit    Galaxy", 57th Striker Cluster "The
+"The Steel Beasts", Davion Assault             Beta Galaxy, 79th Blood Hussars                Fangs of Death"
+Guards RCT, 2nd Bat.                           Olaf Heins, Reinbek, Tel.:                     Marco Nikolay, Schleswig, Tel.:
+Falk Kalamorz Bad Lauterberg,                  040/7229722, email:                            04621/949635, email:
+Tel.: 05524/2886, email:                       chapter@bloodspirit.de, website:               Jarlaxle_Baenre@web.de
+fk.desaster@gmx.net                            http://www.bloodspirit.de
+                                                                                                                                       Wolf
+The Sword, 2nd New Ivaarsen                                                          Coyote   Smiling Rats, Alpha Galaxy; 1st
+Chasseurs                                      Delta Galaxy; 34th Striker Cluster,            Wolf Assault Cluster
+Dustin Bracker, Norderstedt, Tel.:             "Rabid Coyotes"                                Martin �hler, Ludwigshafen, Tel.:
+040/5229211, email: padre-                     Christian Blau, Papenburg, Tel.:               0621/622121, email:
+gerom@gmx.de                                   049612202                                      martin.oehler@gmx.net
+
+                              Liao                                       Diamond Shark                                      Wolf in exile
+                                               Flashing Ivory, 27th Cluster, Alpha            Beta Galaxy, "The Wolf
+Kriegerhaus Ma-Tsu Kai                         Galaxy                                         Marauders", 16th Wolf Guard Battle
+Markus Klein, Viersen, Tel.:                   Rene Thomschke, Norderstedt,                   Cluster, "The Golden Marauders",
+02162/560925, email:                           Tel.: 040/53530438, email:                     4th Trinary
+biokleinhazard@aol.com                         Arcast01@gmx.de                                Martin Peters, Hannover, Tel.:
+                                                                                              0174/1612156, email:
+2nd Confederation Reserve                                                    Ghost Bears      inccubus_mp@yahoo.de
+Cavalry; 1.Reg.; 3.Batt., "Second              "The Black Bears", 50th Striker
+Sight"                                         Cluster, Alpha Galaxy
+Marcel Evers, Hamburg, Tel.:                   Bj�rn Drewes, Hamburg, Tel.:
+040/41451221, email:                           040/69794036, email:
+mordian@gmx.de                                 drewes@bigfoot.de
+
+_________________________________________________________________________________
+                                                           Terra Post 25
+                                                                 - 34 -
+
+
+                                      Spielcenter
+
+Spielcenter sind Orte an denen ihr BattleTech spielen, Neuigkeiten austauschen und neue Leute
+kennenlernen k�nnt. Der Zugang hierzu ist grunds�tzlich kostenlos und ben�tigt nur im Einzelfall
+zeitliche Absprachen.
+
+Das Drachenei                         Kontakt: Andr� Bronswijk vom          Haus der Jugend
+L�becker Strasse 127, 22087           Auenland                              Nordstr. 15, 58452 Witten
+Hamburg, Tel: 040 - 227 86 28,                                              Programm: Ab November findet im
+Homepage: www.drachenei.de            Battletech Treff Braunschweig         Haus der Jugend jeden ersten
+Programm: Regelm��ig finden           Jugendzentrum M�hle, an der           Sonntag im Monat ein
+hier Turniere, Kampagnen und          Neustadtm�hle 3, im Gruppenraum       Battletechspieler-Treff statt, in der
+Szenarien statt. Bitte Aushang        2, in 38100 Braunschweig              Zeit von 15.00 bis 20.00 Uhr.
+beachten oder einen der               Programm: 1x die Woche wird           Ausreichend Kartenmaterial und
+Ladenmitarbeiter ansprechen.          Battletech gespielt. Abwechseld       Platz ist vorhanden, alles andere
+Kontakt: www.drachenei.de             Mo.& Di. ab 18.30 Uhr                 mu� mitgebracht werden. Der Treff
+                                      Kontakt: Jan F. Rehse, email:         findet im Rahmen des Wittener
+                                      jan_f_rehse@yahoo.de                  Spielecaf�s statt. Turniere mit
+                                                                            Preisen gibt es auch regelm��ig.
+Atlantis                              Jukuz Aschaffenburg                   Kontakt: Holger Schmidt, email:
+Litzowstra�e 17, 22041 Hamburg        Kirchhofweg 2, Gruppenraum 1,         HolgerSchmidt@knuut.de
+Programm: Spielfl�chen und            63741 Aschaffenburg
+Spielm�glichkeiten zu MW:DA und       Programm: Hier findet jeden           Mystery Land
+Classic Battletech. Einfach           Donnerstag ab 18 Uhr bis 24 Uhr+      Leibnizstr.17, 10625 Berlin-
+Mitarbeiter ansprechen bzw.           i.d.R. eine 3062er Kampagne statt     Charlottenburg (Direkt Ecke
+Aushang beachten.                     Kontakt: Michael Kullmann,            Schillerstra�e), (030) 31800-235
+Kontakt: Ingolf Tews, email:          Kinzigstr. 16, 63741 Aschaffenburg,   Programm: Hallo Alle zusammen.
+info@atlantis-hamburg.de              Tel.: 06021/920561, email:            Wir bieten als Rollenspiel-
+                                      cpt.ultra@gmx.net                     Internetladen auch die M�glichkeit
+Fantasy-Reich Magictreff                                                    BT bei uns zu Spielen. Es besteht
+Europaplatz (Ostseehalle)             WTB von 1861                          eine kleine Gruppe die alle 4
+Termin: Wir treffen uns jeden 2.                                            Wochen BT spielt. Jeder der gerne
+Samstag im Monat ab 12:00 Uhr. 1.     Kneesestr.7, 22041 Hamburg, Tel.:     BT spielt ist willkommen und
+Termin 8.5.2004                                                             eingeladen mal reinzuschauen. Wir
+Kontakt: Michael Wandrei, email:      Mo 19:00 bis 21:00 040 - 68 54 82     haben eine selbstgebaute Karte
+tankster22@gmx.de                                                           (styropor) die mit Hexagonfelder
+                                      Programm: Regelm��ig wird hier        ausgestattet ist.
+                                                                            Kontakt: Tox, email: tox@mystery-
+                                      BattleTech       und  andere          island.de oder tox@snafu.de,
+                                                                            homepage: www.mystery-island.de
+                                      Strategiespiele       veranstaltet.
+
+BT-Treff Hannover                     Gespielt wird fast jeden Montag ab
+
+Studentenwohnheim                     19:15 bis open end (vorher anrufen
+
+Dorotheenstra�e             "Silo",   ob jemand da ist , Volker Simon
+
+Dorotheenstra�e 5-7, 30419            oder Jens Koopmann).
+
+Hannover,        (im        flachen   Anmerkung : Der WTB ist ein
+
+Verwaltungsgeb�ude, 1. Stock,         Verein und erfordert eine
+
+ausgeschildert ab Eingang)            Mitgliedschaft bei regelm��iger       BattleTechTreff in Bremen
+
+Termin: Einmal im Monat, jeweils      Nutzung der R�umlichkeiten. Aber      B�rgerhaus Mahndorf
+
+3. Sonntag im Monat, treffen sich     man mu� nicht sofort Mitglied         Wann: alle 14 Tage Sonntags ab
+
+hier Battletechspieler, um ein wenig  werden , erstmal ist jeder neuer      15.00. Rythmus bitte unten in der
+
+zu zocken. Unter Anderem haben        Spieler Gast und kann durch           Kontaktadresse erfragen, u.U kann
+
+wir ein Einzelrankingsystem, zu       pers�nlichen Kontakt sp�ter sich      man auch bei jemandem von uns
+
+dem Gefechte auch au�erhalb des       entscheiden, ob er die Leistungen     mitfahren
+
+Treffs statt finden k�nnen, und       des Vereins weiter in Anspruch        Programm: Auch wir geben
+
+spielen eine gr��ere Kampagne.        nehmen m�chte.                        Einf�hrungsrunden,         spielen
+
+Jeder BT-Spieler, und jeder, der es   Kontakt: Volker Simon oder Jens       Mechwarrior und quasi jede
+
+werden will, kann vorbeigucken.       Koopmann, Telefon: siehe oben,        Zeitschiene ist bei uns vertreten.
+
+Material ist in ausreichender Menge   email: battletech@vsimon.de           Kontakt: Markus Hohmann, email:
+
+vorhanden.                                                                  Info@erste-Hofgarde
+
+Kontakt: Michael Brockhaus,           Ladenlokal neben dem Games-In
+                                      (wird immer ausgeschildert)
+Quantelholz 33, 30419 Hannover,       Karlsstrasse 43 (Innenhof), 80333     Cafe Untouchables
+                                      M�nchen                               Schulgasse 7, A-1180 Wien
+email:      sc_michael@battletech-    Programm: Wir sind eine               Zu erreichen mit U6 Station
+                                      Spielerkreis von ca. 30 Personen      W�hringerstrasse/Volksoper
+hannover.de,          Homepage:       (darunter auch Frauen!). Unser        Programm: Jeden Sonntag von
+                                      Treffen findet jeden 2. Samstag       17:00 bis ? Hier findet ihr
+www.battletech-hannover.de            eines Monats statt (Beginn 10.00      Spielm�glichkeiten zu Classic
+                                      Uhr, bis ca. 19.00 Uhr). Es gibt ein  BattleTech.
+Auenland                              Liga-System (2 Ligen) und eine        Kontakt: Johann Haderer, email:
+Gutenbergstr. 38, 44139 Dortmund,     Kampagne. Der Eintritt kostet 11,-    jhaderer@hotmail.com
+Tel.: 0231-529855, FAX: 0231-         DM, darin enthalten sind 6,-DM
+529859, email: mail@auenland.de       Verzehrguthaben. Figuren und          Spieleland Hamburg
+Programm: Hier findet regelm��ig      Datenbl�tter werden gestellt, falls   Dammtorstr.12, 20354 Hamburg,
+ein w�chentlicher Donnerstags-        jemand keine eigenen Figuren hat.     Wann: Jeden dritten Do. im Monat
+Treff statt. Jeden Donnerstag ca.     Kontakt: Holger Rogozinski, email:    findet ein CBT Treffen von 16:00 -
+ab 15 Uhr finden sich nach und        H-Rogo@t-online.de                    22:00 Uhr statt. Kontakt: Marcel
+nach immer mehr BT-Spieler ein                                              Evers, email: Mordian@gmx.de
+und w�rfeln bis wir um 20 Uhr den
+Laden schlie�en. Also schaut mal
+vorbei...
+
+                                      Terra Post 24
+                                           - 35 -
+
+
+                                      MechForce Shop
+
+In folgenden L�den erh�lt man gegen unaufgeforderte Vorlage des MechForce Ausweises einen Rabatt von 10%
+gegen alle nicht preisgebundenen BattleTech Artikeln (sprich so ziemlich alles was nicht deutsches Schriftwerk
+ist).
+
+Fantasy En'Counter Essen                              L�becker Stra�e 127, 22087 Hamburg, Tel.: 040
+Rellinghauser Str. 104, 45128 Essen, Tel.: 0201       2278628, email: webmaster@drachenei.de,
+786877, email: fanen@fanen.com, Homepage:             Homepage: www.drachenei.de
+www.fanen.com
+                                                      Spieleland Hamburg
+Atlantis
+Litzowstra�e 17, 22041 Hamburg, Tel.: 040             Dammtorstr.12, 20354 Hamburg, Tel.: 040
+60081286, email: info@atlantis-hamburg.de ,
+Homepage: www.atlantis-hamburg.de                     35713997,    Homepage:   www.spieleland-
+
+Das Drachenei                                         hamburg.org
+
+                                                      MechKontor.de (reiner Onlineh�ndler)
+                                                      Michael Kunze, email: webmaster@mechkontor.de,
+                                                      Homepage: www.mechkontor.de
+
+Generell kann man immer versuchen mit fast jeden H�ndler dar�ber zu sprechen ob man als MechForce Mitglied
+10% Rabatt erh�lt. Wenn er diesem zustimmt wird sowohl in der Terra Post wie auch auf der Homepage auf ihn
+verwiesen.
+In so einem Fall bitte die Information an den AK Leiter Zeitschrift weiterleiten.
+
+Folgende Produkte von der MechForce Germany e.V. sind erh�ltlich:
+
+Record Sheets der MechForce Germany e.V.
+
+Folgende RS k�nnen bei Bj�rn Drewes ( bjoern.drewes@web.de ) bestellt werden:
+
+1101: BattleSpace Record Sheet Band 1: Warships 3057               EUR 6,50
+
+1301: BattleMech Record Sheet Band 1: Member Mechs                 EUR 7,00
+
+1302: BattleMech Record Sheet Band 2: Nachschub                    EUR 7,00
+
+Porto und Verpackung (B�chersendung)                               EUR 0,80
+
+MechForce Mitglieder Zahlen f�r 1101 1,50 und 1301, sowie 1302 je 2,00 Euro weniger. Band 1101 nur solange
+
+der Vorrat reicht.
+
+MechForce Merchandising
+Seit August 2004 findet ihr im Online-Shop auf der Homepage Merchandising Fanartikel. Die Artikel sind
+bedruckt mit unserem Vereinsloge bzw. Schriftzug.
+Aktuelle Auswahl: T-Shirt, Sweetshirt, Aufkleber, Schl�sselband, Baseballcap und Kaffeetasse.
+
+MechForce Mech
+Erh�ltlich ist der BattleMech im Fantasyladen Atlantis (Litzowstra�e 17, 22041 Hamburg) bzw. per Versand von
+Volker Simon (siehe unter Vorstand).
+Preis:
+
+      Direktabholung (im Atlantis) = 2,50 Euro
+      Versand (bei Volker) = 4,00 Euro (inklusive Porto und Verpackung)
+Wichtig: Jedes MechForce Mitglied erh�lt maximal eine Figur, solange der Vorrat reicht.
+
+MechForce Logo Illustration
+Das ist ein hochwertiger Digitaldruck des Vereinslogo direkt ab Datei auf einem etwas schwereren, rein wei�em
+DIN A4 Papier. Hinzu kommt das es vom Designer Franz Vohwinkel signiert und auf 50 Exemplare numeriert
+(und somit limitiert) ist.
+Preis 7 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+MechForce MechKrieger Handbuch
+44seitiges DIN A6 Heft, speziell f�r MechForce Mitglieder. Hier habt ihr alle relevanten Daten in einem Heft
+zusammen gefa�t und somit immer parat.
+Preis 2 Euro zzgl. Versand- und Portokosten. Kontakt Jens Mohrmann (jmohrmann@mechforce.de)
+
+                                          Terra Post 25
+                                               - 36 -
+
+
+
+
+                                                            Mitgliedsantrag
+
+                                   Ja, ich will Mitglied in der MechForce Germany werden.
+
+                                   Vorname: _____________________  Name: _____________________
+                                   Stra�e: _____________________   PLZ, Ort: _____________________
+                                   Telefon: _____________________  email: _____________________
+
+Ja, ich m�chte offizieller         Der Jahresmitgliedsbeitrag betr�gt 24  zzgl. einer einmaligen Aufnahmegeb�hr in
+                                   H�he von 6 . Die Mitgliedschaft verl�ngert sich 3 Monate vor Ende eines Jahres
+                                   automatisch um ein weiteres Jahr, wenn keine schriftliche K�ndigung bei uns
+                                   eintrifft. Der Antrag wird erst bearbeitet, wenn der vollst�ndige Mitgliedsbeitrag
+                                   bei uns eingegangen ist.
+                                   Ich bezahle den Beitrag nach Erhalt der Rechnung
+                                   � bar
+                                   � per Scheck
+                                   � per �berweisung: Deutsche Bank 24 Neuss
+
+                                                            Kontonummer: 9036286
+                                                            BLZ: 30070024
+
+Mechkrieger werden...
+
+Als offizieller Mechkrieger
+
+bekommst du auf drei
+
+Zeitschienen jeweils einen         Unter welchem Banner willst du k�mpfen?
+
+pers�nlichen Mech nach             W�hle f�r jede Zeitschiene ein Haus / einen Clan aus.
+
+Hausverf�gbarkeit zugeteilt.       Zeitschiene IS 3031      Aktuelle Zeitschiene IS              Zeitschiene Clan
+                                   � Davion                 � Davion                             � Wolf
+Schlie�e dich mit Freunden zu      � Kurita                 � Kurita                             � Wolf-in-exile
+                                   � Steiner                � Steiner                            � Jade Falcon
+einer Einheit zusammen und         � Marik                  � Marik                              � Ghost Bear
+                                   � Liao                   � Liao                               � Smoke Jaguar
+trage Gefechte gegen andere        � St. Yves Compact       � St. Yves Commonality
+                                   � ComStar                � ComStar                               Renegades
+Chapter aus, oder versuche in den  � Wolf`s Dragoons        � Wolf`s Dragoons                    � Diamond Shark
+                                   � Kell Hounds            � Kell Hounds                        � Nova Cats
+Arenen von Solaris VII alleine     � Gray Death Legion      � Gray Death Legion
+                                   � andere S�ldnereinheit  � andere S�ldnereinheit                 ( Star League )
+dein Gl�ck.                        � Banditen               � Rasalhague                         � Snow Raven
+                                   � Peripherie             � Banditen                           � Fire Mandrill
+Weiterhin kannst du Akademien                               � Peripherie                         � Goliath Scorpion
+                                                            � Word Of Blake                      � Hell Horses
+besuchen, um dein Wissen und                                                                     � Coyote
+                                                                                                 � Cloud Cobra
+deine        Fertigkeiten  zu                                                                    � Star Adder
+                                                                                                 � Ice Hellion
+verbessern.                                                                                      � Blood Spirit
+                                                                                                 � Steel Viper
+Egal f�r was du dich entscheidest
+
+- MechForce wants you!
+
+Die Mitgliedschaft enth�lt:        Meine Hauptzeitschiene: __________________________________________
+�Mitgliedsausweis
+�Hauszertifikat                    Unterschrift:
+�MechForce-Mappe
+�viertelj�hrlich die Vereinszeit-  (Bei Minderj�hrigen Unterschrift des Erziehungsberechtigten)
+
+  schrift                          MechForce Germany e. V. - Litzowstr. 17 - 22041 Hamburg
+�Regelerl�uterungen                 Website: www.mechforce.de - email: info@mechforce.de
+�Spielhilfen & News
+�die M�glichkeit, an Blood-            Deutsche Bank 24 - Kto.: 9036286 - BLZ: 30070024
+
+  name-Turnieren teilzunehmen
+�verbilligten Eintritt auf MFG-
+
+  Cons
+�10% Preisnachla� auf nicht
+
+  preisgebundene BT-Artikel

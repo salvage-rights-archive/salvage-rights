@@ -1,0 +1,330 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech%20%5Bmulti%5D/Adventures/BattleTech%20-%20Dossiers%20-%20Salazar%20Tsakalotos.pdf
+LIVE FETCH: 20261218015900 UTC
+FILE: pages/spawningpool/spawningpool_battletech_multi_adventures_battletech_dossiers_salazar_tsakalotos_pdf_20261218.pdf
+TITLE: BattleTech - Dossiers - Salazar Tsakalotos.pdf
+
+Jihad Plot Supplement
+
+
+         Dossiers Salazar Tsakalotos
+
+                Person of Interest Report 42a-1942101
+
+Subject Name: Salazar Tsakalotos
+Latest Update: 03-APR-3085
+Classification: Confidential 3+
+Subject Affiliation: Unknown, presumed hostile
+
+  The attached report indicates a Person of Interest (POI) with facts relevant to
+Confidential 3 level and above personnel. All facts are to be considered reliable,
+verified, and actionable unless otherwise qualified. It includes standing orders
+concerning the treatment of the individual, if encountered.
+
+  Please note that all POI designated as Confidential 3 and above are deemed to
+have a direct influence on the security of the Republic Of The Sphere, as opposed
+to an indirect or potential influence.
+
+  Please note that all POI designated as "presumed hostile" may, in fact, not
+be hostile or detrimental to the interests and security of the Republic Of The
+Sphere, but all acquired indications as of this report make a hostile influence
+probable and likely. React decisively, but with caution. Do a proper threat evalu-
+ation, and ensure adequate resources are brought to bear. Remember that the POI's
+hostile status may be confirmed or amended post-acquisition; confirming it is not
+a prerequisite of a response to the POI.
+
+Credits
+
+Project Development: Herbert A. Beas II  Factchecking/Playtesting: Joel Bancroft-Connors, Randall N. Bills, Camospecs Online, David L.
+
+BattleTech Line Developer: Herbert A. Beas II McCulloch, Ben H. Rome, Patrick Wynne.
+
+Writing: Paul Sjardijn                   Special Thanks: Paul Sjardijn would like to thank his wife, Aly, for putting up with him and
+                                         generally improving his sanity. He would like to thank his regular game group, Angela, Dave,
+Product Editing: Herbert A. Beas II      Duncan, Jeff, Mark and Rob for mercilessly decreasing his sanity. He would like to thank the TPC
+                                         for being horrible degenerates. He would like to thank Herb for not firing him. Yet.
+Production Staff
+Art Direction: Brent Evans                   �2010 The Topps Company Inc. All Rights Reserved. BattleTech Dossiers:Salazar Tsakalotos,
+Cover Design and Layout: Ray Arrastia    Classic BattleTech, BattleTech, BattleMech, and 'Mech are registered trademarks and/or trademarks
+Original Illustrations: Brent Evans
+Miniatures Painting & Photography:         of The Topps Company Inc. in the United States and/or other countries. Catalyst Game Labs and
+                                                      the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.
+   Todd Farnholtz
+Unit design and Record Sheets:
+
+   Joel Bancroft-Connors, Chris Smith
+
+STAR LEAGUE ERA CLAN INVASION ERA        JIHAD ERA
+
+                                                                                                                                            �
+
+SUCCESSION WARS ERA CIVIL WAR ERA        DARK AGE ERA
+
+                                                       1
+
+
+Dossiers     Subject Profile
+
+Salazar   Tsakalotos
+
+                       Rank/Position: None
+                       Born: 3041 (44 in 3085)
+                       Affiliation: Unknown [Freelance Mercenary]
+                       Home Planet: Chesterton
+                       'Mech: TDR-10M Thunderbolt Salazar
+
+                       MechWarrior Profile
+                          Salazar Tsakalotos is the eldest child of Bertrand Tsakalo-
+
+                       tos, a high-profile mining industrialist on Chesterton. Various
+                       celebrity-focused publications of the time remark about Ber-
+                       trand's frequent absences, his many romantic conquests--real
+                       and alleged--and the number of motherless children he ac-
+                       cumulated over the years as a billionaire bachelor. Yet despite
+                       substantial competition for the spot of Bertrand's favored
+                       successor, Salazar held his position as the eldest scion until he
+                       suddenly left at age fifteen to pursue a career as a mercenary.
+                       Bertrand's autobiography hints at a very dysfunctional rela-
+                       tionship with Salazar but blames the influence of "Sal's idiot
+                       friends" in general, and a "pimp-MechWarrior" in particular.
+                       This may refer to one Jonas Eccles, a small-time mercenary
+                       commander who befriended Salazar, presumably because of
+                       his family fortune. This scheme clearly has backfired; Bertrand
+                       immediately disowned the first fruit of his loins.
+
+                          Much of Salazar's early career as a mercenary is unknown,
+                       but he is thought to have drifted from several minor com-
+                       mands with little distinction. That was, until the Lobridad
+                       Times remarked on his participation in a raid on a Steel Viper
+                       world by an outfit known as the Bad Tenants, specifically refer-
+                       ring to his youth, family ties, and his ability to be one of the
+                       few of the unit to return alive.
+
+                          The majority of Salazar's subsequent efforts focused large-
+                       ly in the Chaos March throughout the 3060s. When the Word
+                       of Blake began expanding its operations and control over the
+                       region, Tsakalotos was among the first batch of mercenaries
+           retained by the Blakists to support their efforts there. We have been
+           able to confirm his participation in operations on Bryant, Ingress and
+           Keid, as well as numerous bandit-hunting missions in uninhabited sys-
+           tems, or remote areas of inhabited systems. During this time, he com-
+           manded several small lance-sized mercenary forces, disbanding them
+           as they were smashed, and reforming new ones with survivors from
+           other small outfits. It is presumed he remained on the Word's payroll
+           throughout the Jihad, operating on many Protectorate worlds as a mi-
+           nor enforcer. While a series of reports, sightings and BattleROM infor-
+           mation provides a strong indication, insufficient evidence exists to give
+           a reliable account of his whereabouts and activities during the entire
+           conflict.
+
+          2
+
+
+         Dossiers                                                                 Subject Profile
+
+                               Throughout his career, Tsakalotos has operated
+                           as a true mercenary, fighting for coin over poli-
+                         tics. There are records of him serving the Federated
+                       Commonwealth on Arboris, and he even logged a
+                   stint with the AMC as a subcontractor. While our analysts
+            note that his past and line of work have given him a predilec-
+tion for psychopathic or sociopathic behavior, we have found no men-
+tion that might confirm such suspicions beyond a ruthlessness in com-
+bat that is often exhibited--and prized--by many in his profession.
+   This suggests that there may be room to negotiate with Tsakalotos.
+That said, his employment history does place him in the group of indi-
+viduals who are difficult to redeem. His past Blakist association would
+make him predisposed to presume a shoot-on-sight behavior on our
+part. Regardless, it is wise to remember his designation as presumed hos-
+tile when dealing with Tsakalotos.
+   He currently operates as a solitary contractor.
+
+TDR-10M Thunderbolt Salazar
+   Tsakalotos'Thunderbolt appears to have been acquired from some past
+
+employer in lieu of payment, and has been significantly modified. The
+Fusigon Strongtooth has been replaced with a Capellan Plasma Rifle of
+indeterminate origin. Battlefield performance strongly suggests that his
+Thunderbolt is equipped with stealth armor, and the presence of an ECM
+suite has been confirmed. The Diverse Optics laser has been replaced
+with a pulse laser, and a flamer has been added. Finally, a variable speed
+pulse laser (most likely of Blakist origins) has been mounted to the rear
+of the head. The new weapons arrangement significantly improves the
+Thunderbolt's ability to engage infantry and vehicular formations. It also
+indicates a predilection by Tsakalotos to operate his 'Mech with minimal
+support from other units, despite its reliance on ammunition.
+
+   In order to mount the added equipment, the Chilton 466 system was
+re-arranged to a rare asymmetrical configuration that also reduces its
+jump range. The engine and gyro have likely been replaced with XL
+equivalents as well. This would force a retirement from battle once sig-
+nificant amounts of armor have been shed, which matches Tsakalotos
+conservative combat style.
+
+Game Notes:
+   Salazar's Thunderbolt has the following Vehicle Quirks: Protected Ac-
+
+tuators, (see p. 195, SO) and Searchlight (see p. 196, SO)
+
+                                                                               3
+
+
+                                             TM
+
+                                                                      Salazar
+                                                                   Tsakalotos
+
+ PERSONAL DATA               Weight: 76 kg          Player:
+Name: Salazar Tsakalotos     Eyes: Brown            Affiliation: Freelance Mercenary
+Height: 182 cm                                      Extra:
+Hair: Black
+
+ ATTRIBUTES  Score        Link  XP            COMBAT DATA
+                                             Condition Monitor
+Attribute       4         0                  Standard Damage:
+                6
+STR             7         0                  Fatigue Damage:
+BOD             7
+RFL             5         +1
+DEX             5
+INT             5         +1                 Stun:                       Unconscious:
+WIL             4
+CHA                       0                  Movement (Meters per Turn)
+EDG
+                          0                  Walk:        11             Climb:                8
+
+                          0
+
+                          0                  Run/Evade: 21               Crawl:                3
+
+                                             Sprint:      41             Swim:                 11
+
+ TRAITS (PERSONAL)                           Personal Armor (Loc)    Armor Type BAR (M/B/E/X)
+Trait                                                     ( Torso ): MechWarrior Combat Suit ( 2 / 5 / 1 / 3 )
+Combat Sense              TP Page Ref. XP    Main
+Natural Aptitude/Gunnery  4 p.110
+Dependent                 5 p.121            Main         ( Arms, Legs): MechWarrior Combat Suit ( 1 / 4 / 0 / 2 )
+                          -2 p.113
+                                             Helmet       ( Head ): Neurohelmet, Combat ( 2 / 3 / 2 / 1 )
+                                             Boots        ( Feet ): Plasteel Boots (4 /6 / 4 / 4 )
+
+                                             Weapon Skill AP/BD Range Ammo Notes
+                                             Martial Arts +4 0 / 1 ( Melee ) N/A
+
+                                             Laser Rifle  +5 4E / 4 ( 60 /205/465/1100) 5 PPS
+
+                                             Auto-Pistol (M&G) +5 3B / 4 ( 5 /20/40/85) 8
+
+                                             Knife        +2 1M/ 1 ( /Me/lee/ ) N/A
+
+ SKILLS                   Lvl Links TN/C XP  Skill                       Lvl Links TN/C XP
+                                             MedTech
+Skill                     +2 INT 8 /CB       Melee Weapon                +3 INT 7 / SB
+Appraisal                 +4 INT 7 / SB      Navigation/Ground           +2 DEX 7 / SB
+Career/Mercenary          +2 DEX 7 / SB      Perception                  +5 INT 7 / SB
+Climbing                  +3 INT 7 / SB      Piloting/'Mech              +4 INT 7 / SB
+Comms/Conventional EM     +2 INT 8 /CB       Protocol/Mercenary          +6 RFL+DEX 8 / SA
+Computers                 +1 INT+WIL 9 /CA   Security Systems/Mech.      +2 WIL+CHA 9 / CA
+Cryptography              +3 DEX+INT 9 /CA   Sensor Operations           +1 DEX+INT 9 / CA
+Demolitions               +1 CHA 7 / SB      Small Arms                  +3 INT+WIL 8 / SA
+Disguise                  +2 RFL+DEX 8 / SA  Stealth                     +5 DEX 7 / SB
+Driving/Ground Vehicle    +1 DEX+INT 8 / SA  Survival/Desert             +1 RFL+INT 8 / SA
+Forgery                   +5 RFL+DEX 8 / SA  Tactics/Infantry            +3 BOD+INT 9 / CA
+Gunnery/'Mech             +4 WIL+CHA 9 /CA   Tactics/'Mech               +2 INT+WIL 9 / CA
+Interrogation             +2 INT+WIL 9 /CA   Training                    +5 INT+WIL 9 / CA
+Investigation             +4 CHA 8 / SA      Thrown Weapons              +4 INT+WIL 9 / CA
+Language/English          +3 CHA 8 / SA      Tracking/Urban              +2 DEX 7 / SB
+Language/French           +2 WIL+CHA 8 / SA                              +1 INT+WIL 8 / SA
+Leadership                +4 RFL+DEX 8 / SA
+Martial Arts                                                                                   /
+
+� 2010 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the
+                                                Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                   O
+                                   OO
+            OO  OO O         OOO                             OO
+        OOO     OOO          OOO                O OO O
+        O OO    OOO                    OOO                  OO
+       OO O                  OO O      OOO                     O
+                  OO         OOOOO              OO           OO
+          O     OO O                            O OO         OOO
+                             OOOOO O O
+      OO O            O      O O OO
+      OOO                O     OO O O                        OO O
+                             O O OO
+        OO             O     O O OO                            OO O
+                       OO      OO OO                           OO
+                             OOOO
+                          O       O
+                     OO
+
+                        O
+
+                 OO          O O OO              O
+                    O
+                                                OO
+                OO                              O
+               O                                 OO
+              OO                                 O
+              O                                   OO
+             OO                                    O
+            O                                      O
+           O                                       OO    OO
+          OO                                     O OO
+      O                                          OO     O
+      OO OO                                              OO
+            O                                            O
+        OO                                                 OO
+       OO
+       O
+      OO
+
+      OO                     OO O O
+
+                  OO O       O OO O
+                  OO         O         O OO
+                OO               O     OO
+                             OO
+
+                                   O
+                                   O
+
+           O       OOO          O    OOO        O
+         O         OO         OO     OO           O
+         O                                        O
+                     OO      OOO        OO
+       O           OO        OO      OO            O
+          O                          O           O
+                        O      OO    O
+         O              O    OO                   O
+         O                          O             O
+      O                  O     OO  O
+      O                   O  OO                     O
+      O              OO              OO              O
+                      O        OO      O             O
+                        O    OO
+                      O              O
+                    O          OO      O
+                      O       O          O
+                   OO         O        O
+                     O                 OO
+                 OO                     O
+                   O                    OO
+                OO                        O
+                O                         OO
+                O                            O
+                                             O
+
+                                                OO
+                                                OO
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+                                                O
+
+2010
