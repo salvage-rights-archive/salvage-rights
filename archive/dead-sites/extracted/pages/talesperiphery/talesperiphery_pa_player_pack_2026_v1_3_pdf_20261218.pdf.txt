@@ -1,0 +1,325 @@
+SOURCE: https://www.dropbox.com/scl/fi/cnlph41anyyrtlmsf9j38/PA-Player-Pack-2026-v1.3.pdf?rlkey=251268ni0r661wxtw8iqkz3ss&dl=0
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/talesperiphery/talesperiphery_pa_player_pack_2026_v1_3_pdf_20261218.pdf
+TITLE: Periphery Assault Player Pack 2026 v1.3 (Tales From The Periphery)
+
+The George Alcock Centre
+Whittlesey Rd,
+Stanground,
+Peterborough PE2 8QS
+https://www.talesfromtheperiphery.org.uk/event/periphery-assault-2026/
+Entry fee �15 (payment gateway linked from above)
+
+Rules pack v1.3: 22 Oct 2026
+
+These rules are based (with modi cations) on last year's rules, the Alpha Strike Matched Play beta
+rules and the Southern Assault 2025 and 2026 player packs - my thanks to everyone involved
+with these. They are potentially subject to (hopefully only minor) change up until 1st November:
+we will notify all registered players of any changes (and post on Tales From The Periphery).
+If you have any questions please ping FleetfootMike on Discord or email
+assault@talesfromtheperipery.org.uk.
+
+fi
+
+
+The Tournament
+
+ The overall aim is to have fun, and play Alpha Strike in a friendly but competitive environment.
+ This is not a "win at all costs" event, and some of the awards at the end will re ect that. Our
+ request of you as players is to be the kind of opponent you'd like to face.
+
+Pairings
+
+Round 1 pairings will be selected at random (while trying to avoid pairing people who regularly
+play together), after which we will use a Swiss pairs system to pair players with similar records
+(and avoid repeat matchups).
+
+Scoring
+
+There will be a max of 100 points awarded for each of the four rounds, divided as follows (except
+for Kill Or Be Killed):
+
+  � A max of 40 pts for damage in icted: (AS:CE page 127). Add up the total PV killed and
+       crippled before determining points.
+
+  � A max of 60 pts for scenario objectives achieved - these will be on a per-scenario basis.
+
+Submission
+
+Lists must be submitted by email (as a PDF or URL from one of the list builder apps) to
+assault@talesfromtheperiphery.org.uk by Tuesday 3rd November 2026. Please also note which
+faction list you have built your force from, which unit is your commander, which if any is a
+salvage unit, and any lore or other info you think we should know. Ideally, please submit as a
+MechBay URL, plus any lore you want to attach to your list.
+
+If you fail to submit in time, you will be penalised on your tournament score.
+
+Force Building
+
+Points limit
+
+350 PV. You will be using the same list for all four games.
+
+Composition
+
+In terms of availability, your force must be a legal Civil War era list from:.
+� Lyran Alliance
+� Federated Suns
+� Mercenary
+� Kell Hounds
+� Wolf Dragoons
+� Clan Wolf
+� Clan Wolf-in-Exile
+� Clan Nova Cat
+� Clan Ghost Bear
+� Clan Jade Falcon
+� Free Rasalhague Republic
+� Capellan Confederation
+
+fl fl
+
+
+� Free Worlds League
+� Draconis Combine
+� Word Of Blake
+� ComStar
+
+Force Commander
+
+You must designate a commander for your force when you submit it, and inform your opponent
+which unit it is before each scenario.
+
+Salvage
+
+You may take one out-of-faction unit from any other permitted faction as salvage. Please make
+sure you indicate which this unit is and what faction it comes from when submitting your force.
+
+Restrictions
+
+� The force must be at least 50% (by number) `Mechs.
+� A maximum of two units with artillery, none with greater than 2" blast radius e ect
+� No unit that is Experimental Tech Level
+� No Special Ammunition
+� No unit with an Unknown or Unique designation, or named after a character
+� Allowed unit types: Battle Armor (BA), BattleMechs (BM), Combat Vehicles (CV), Conventional
+
+   Infantry (CI)
+
+� BM & CV - you may not take more than two of any chassis type: you may for example take two
+
+   ARC-2Rs, or an ARC-2R and a -5M, but not two ARC-2Rs and a -5M. IIC variants are distinct
+
+   chassis (really, you think a Phoenix Hawk IIC is the same chassis as a normal one?), as are (for
+
+   example) the Marauder and Marauder II.
+
+� CI & BA are limited to two of the same speci c unit, rather than the same chassis. A force can
+
+   have two Elemental points with amers, and two Elemental points with machine guns, but
+
+   can't have three Elemental points with amers.
+
+Experience Rating
+
+You must select an experience rating for your force (Elite: 2, Veteran: 3, Regular: 4, Green: 5), and
+all units must have a skill level within 1 of the force's experience rating. For example, a Veteran
+force can have Skills of 2, 3 or 4, but cannot have any units with Skill 1 or Skill 5.
+
+Experience Rating Table
+
+Green (5)             6, 5, 4
+
+Regular (4)           5, 4, 3
+
+Veteran (3)           4, 3, 2
+
+Elite (2)             3, 2, 1
+
+BSPs
+
+You may take 5 points worth of BSPs (AS:CE p54) in addition to your force list.
+
+             fl fl fi ff
+
+
+SPAs, SCAs
+
+You may not take any SPAs or SCAs other than those provided by Formation Bonuses.
+
+Formations
+
+You may use Formation bonuses as per AS:CE page 116, as well as the faction-speci c ones in
+Force Manual: Davion, Force Manual: Kurita and Force Manual: Mercenaries provided you keep
+to the above selection rules.
+
+You must organise your units into formations using the organisation of your faction.
+
+Organisation  Name      Max # Min to claim bonus
+Inner Sphere  Lance
+Clan          Star      4                         3
+ComStar       Level II
+                        5                         3
+
+                        6                         4
+
+`Mechs must be placed in `Mech formations and all other unit types must be placed in
+detachment formations. Each `Mech formation must be lled before another `Mech formation is
+created, and each detachment formation must be lled before another detachment formation is
+created. Detachment formations may contain a mix of unit types, i.e. Infantry and combat
+vehicles.
+
+You may claim a formation bonus for a partially- lled formation provided it has over 50% of the
+maximum units (see above).
+
+Non-`Mech Formation Sizes
+
+Forces ignore other organisation requirements such as Clan Stars containing ten vehicles.
+
+ComStar Combined Arms
+
+ComStar must use the Level II organisation of 6 units per formation but may freely mix unit types
+in formations. They do not use detachments. They must ll each Level II before creating another
+Level II.
+
+Rules
+
+This event will use the 7.02 version of Alpha Strike: Commanders Edition. Errata information can
+be found at https://battletech.com/alpha-strike-commanders-edition-7-02-errata/ - please be
+sure to familiarise yourself with the changes, as a lot of UK folks only have the v5 book or older.
+
+Optional Rules
+
+We will be playing the following optional rules only:
+  � Multiple attack rolls (AS:CE page 175)
+  � Engine explosions (AS:CE page 161)
+  � Front-loaded initiative
+  � Flak (FLK) ability, additional rule below (from Aces: Scouring Sands campaign book p 19)
+  � ECM/ECCM (AS:CE page 161)
+
+                        fi fi f f i i fi
+
+
+          Multiple attack rolls
+
+            All games will be played using the Multiple Attack Rolls Option Rule (AS:CE page 175). Players
+            will need a di erent pair of dice for every possible point of damage their unit may produce in
+            one round of combat. If one or more pairs of dice come up double 6, that is one (no matter how
+            many double 6's) through-armour critical - you do not designate a pair of `critical dice'.
+
+            Physical and Artillery attacks do not use the Multiple Attack Roll option rule.
+
+          Flak
+
+            If a Strike or Bombing Battle eld Support card is played on a target in line of sight of a unit with
+            the FLK ability, this unit may use its Flak ability to increase the target number on the Battle eld
+            Support card by its FLK rating. Only one Flak unit may a ect any one Battle eld Support card,
+            and each Flak unit may a ect only one card per turn.
+
+          Damage modifying effects
+
+            E ects which would incrementally increase the damage output of a unit, or the damage taken
+            by a unit, such as rear attacks or NARC, will roll an additional single pair of dice to hit. E ects
+            which incrementally decrease damage taken by a unit, such as AMS, are applied to the rst point
+            of damage taken from an attack.
+
+          Initiative
+
+            We will be using front-loaded initiative. If the players have an unequal number of units, then the
+            player with the more units will move 2 units on their turn, and continue doing so until the
+            number of units on both sides is equal. (In the unlikely event one player has more than twice as
+            many units as the other, they will move 3, etc). Mounted infantry with their vehicle or `Mech
+            count as one unit for these purposes if the infantry started the turn mounted.
+
+         Clari cations
+
+          Sprinting
+
+            A sprinting unit cannot do anything but move. Therefore, it is unable to take actions or ful l any
+            Scenario Objectives that involve more than simply moving. A sprinting unit can contest a space
+            or objective.
+
+            Sprinting units cannot pick up passengers or deposit them. They cannot dismount Battle Armor
+            or Infantry, nor attack or perform physical attacks.
+
+          Line of Sight
+
+            We will use True Line of Sight. This means that players use the line of sight from their unit to their
+            target to determine if they can see their target. AS:CE page 40.
+
+          Multiple Attack Rolls
+
+            This rule (AS:CE page 174) is not in force except for REAR attacks (AS:CE page 79).
+
+          "Grounded"
+
+            In the mission pack, "grounded" means "on the ground", not "airborne" (as per the de nition at
+            AS:CE page 25), at elevation 0 above the terrain.
+
+ff ff ff fi ff fi f fi
+fi fi f fi fi
+
+
+              Note that when the "airborne" de nition says "units that are hovering [...] are not considered
+              airborne", it's not referring to VTOLs, but to vehicles with hover movement.
+
+          Scenarios
+
+              The scenarios will be released before the force submission deadline.
+
+            Scenery
+
+              Each table may have a note with it covering terrain allowances (such as building strength, water
+              depth etc).
+
+            Resul ts
+
+              There will be one copy of the results submission form for each table. Please ll it in clearly and
+              legibly, including both your names, and hand it to the tournament admins as soon as you have
+
+               nished a game.
+
+            Rules discussions
+
+              If you can agree on a rules issue between yourselves, please do. If not, please ask one of the
+              designated tournament admins (Mike, in the rst instance). Their ruling will be nal.
+
+            Timing
+
+              Each game will be for a set number of turns, and a 90 min time limit. We will give 30, 15 and 5
+              minute warnings.
+
+          Painting
+
+                 � We do not enforce a requirement for forces to be painted. That said, we would appreciate
+                      the e ort to shoot for a basic minimum of colours plus basing, and there will be an award
+                      for best painted force.
+
+                 � Please mark the front edge of your units in some easy-to-read manner.
+
+          What You Will Need?
+
+                 � Your force
+                 � Enough copies of your force list to allow for one for each of the four games (or one
+
+                      laminated/wipe-clean one) plus a copy to give to your opponent for reference (which you
+                      can ask for back :D). These should be printouts from one of the force creation tools.
+                 � Dice (enough pairs of di erently coloured dice to roll the max damage on your highest
+                      attack unit plus overheat plus any other potential bonuses!)
+                 � Tokens to indicate movement type + TMM (either the tokens out of the AS set,
+                      multicoloured dice, or other tokens).
+                 � A tape measure
+                 � You may want to bring a rulebook (plus errata to bring it up to the latest version) and a
+                      QRS.
+
+fi ff ff fi fi fi fi
+
+
+Timetable
+
+09:00-09:45  Sign in/Breakfast
+09:45-11:15  Game 1
+11:30-13:00  Game 2
+13:00-14:00  Lunch
+14:00-15:30  Game 3
+15:45-17:15  Game 4
+17:15-17:30  Awards

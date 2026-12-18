@@ -1,0 +1,890 @@
+SOURCE: https://solaris7.pl/download/aerotech-cz-1/
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/solaris7_pl/solaris7_pl_aerotech_cz_1_pdf_20261218.pdf
+TITLE: AeroTech cz.1 (Polish fan translation)
+
+Podrcznik Oficera Taktycznego cz. 3 - AeroTech cz.1
+
+Minlo duo czasu od ostatniego Podrcznika, ale myl e poniszy material zrekompensuje
+nieco czas oczekiwania. Tym razem na warsztat postanowilem wzi reguly dotyczce
+jednostek latajcych. Ci kt�rzy pamitaj polsk edycj AeroTecha, wiedz i byla jedynie
+kiepsko zrobionym przeloeniem zasad Mech�w dla myliwc�w kosmicznych. Same zasady
+ulegly wielu zmianom na przestrzeni lat. Dodano m.in nowe klasy jednostek, uzbrojenia no
+i oczywicie okrty wojenne. Zasady ewoluowaly w podrcznikach Battlespace, AeroTech 2,
+aby w kocu zosta umieszczone w Total Warfare. I wlanie objanienie zasad umieszczonych
+w tym podrczniku bdzie celem niniejszego artykulu.
+
+Zaznaczam jednake, i ogrom materialu sprawia i nie jestem w stanie upchn wszystkiego
+w jednej czci. Std konieczny bdzie pewnego rodzaju podzial informacji. Zatem
+w pierwszej czci otrzymacie informacje na temat podstawowych zasad ruchu, walki oraz
+ciepla z naciskiem na dzialania w przestrzeni kosmicznej. Dzialania w atmosferze bd
+poruszane w kolejnych czciach. W kolejnych zajmiemy si jeszcze WarShipami.
+
+Tyle wstpu. Zapraszam do lektury.
+
+Na pocztek nieco terminologii i wyjanie. W tekcie znajdziecie wiele poj typu jednostki
+aeroorbitalne, jednostki lotnicze, jednostki kosmiczne itp. Jeli nie precyzuj e chodzi
+o myliwce czy DropShipy to odnosz si do caloci tego latajcego talatajstwa. Uywalem
+r�nych termin�w dla urozmaicenia i niechci do stosowania powt�rze.
+
+I jeszcze kilka og�lnych termin�w:
+
+Due Statki
+
+Termin ten odnosi si do kadej jednostki lotniczej, kt�ra way ponad dwiecie ton (np.
+DropShip lub WarShip).
+
+Male statki
+
+To og�lna kategoria dowolnej zdolnej do poruszania si w przestrzeni kosmicznej jednostki
+w przedziale wagowym od 100 do 200 ton. Male statki stanowi niezliczone jednostki
+wszelkiego typu i wielkoci, nie podlegajce kategorii myliwc�w lub DropShip�w.
+Przykladami s promy suborbitalne i desantowe oraz lodzie ratunkowe.
+
+Integralno Strukturalna (SI)
+
+Integralno Strukturalna (SI) jednostki okrela jej og�ln odporno, wskazujc, jak dobrze
+dziala przy manewrach na duych przecieniach i gdy jest uszkodzona. SI jednostki
+wskazane jest w odpowiednich Technical Readoutach i na kartach danych.
+
+Prdko
+
+Prdko jednostki r�wna si liczbie heks�w, kt�re musi pokona w Fazie Ruchu (Lotniczej)
+w turze, o ile gracz kt�ry j kontroluje nie wyda Punkt�w Cigu na pocztku ruchu aby j
+wyhamowa.
+
+
+RUCH
+
+W przeciwiestwie do jednostek naziemnych, jednostki kosmiczne nie wydaj Punkt�w
+Ruchu (PR), aby wej na kolejny heks. Zamiast tego, jednostki kosmiczne posiadaj
+wsp�lczynnik Prdkoci, kt�ra wskazuje liczb heks�w, o kt�re musz si poruszy.
+W pozbawionej tarcia pr�ni, jednostka porusza si w linii prostej ze stal Prdkoci, i tylko
+zastosowanie zewntrznej sily moe zmieni jej Prdko lub Kierunek ruchu. Moe by to
+sila naturalna, taka jak grawitacja, lub wygenerowana np. cig z silnik�w.
+
+Jednostka aeroorbitalna moe si poruszy tylko do przodu na heks wobec kt�rego jest
+skierowana. Nie moe porusza si do tylu lub na jakikolwiek inny heks, chyba e najpierw
+zmieni si jej Kierunek.
+
+W ramach Fazy Ruchu, kady typ jednostki przemieszcza si w obrbie wlasnej Subfazy.
+Wszystkie jednostki jednego typu (AeroMyliwce, DropShipy i tak dalej), niezalenie od
+kontrolujcego Gracza(y), poruszaj si tylko w ich wlasnej Subfazie, uwzgldniajc zasad
+nier�wnej iloci jednostek na stron. Ponisza lista pokazuje Subfazy ruchu w kolejnoci ich
+wykonania. Pomijamy oczywicie jednostki nie wystpujce na planszy.
+
+    1. Stacje kosmiczne
+    2. Jednostki naziemne
+    3. JumpShipy
+    4. WarShipy
+    5. Kapsuly ratunkowe/Lodzie ratunkowe
+    6. DropShipy
+    7. Male Statki
+    8. Myliwce
+
+Kada jednostka zdolna do ruchu ma dwie wartoci cigu. Bezpieczny Cig jest liczb
+Punkt�w Cigu jak jednostka moe wyda w jednej turze bez negatywnych efekt�w.
+Maksymalny Cig jest calkowit liczb Punkt�w Cigu jak jednostka moe wyda w jednej
+turze i jest r�wna do 1,5 wartoci Bezpiecznego Cigu (zaokrglajc w g�r). Wydanie
+Punkt�w Cigu powyej wartoci Bezpiecznego Cigu utrudnia obslug jednostki,
+utrudniajc pilotowanie i atakowanie wroga.
+
+W przestrzeni, kada jednostka porusza si ze stal Prdkoci i Kierunkiem chyba e
+uyjemy cigu z silnik�w lub jednostka dostanie si pod wplyw grawitacji. Na pocztku lub
+na kocu ruchu jednostki mona wyda Punkty Cigu aby zmieni jej Prdko lub Kierunek.
+Dla uproszczenia, wydawanie Punkt�w Cigu nie zuywa jednostek paliwa.
+
+Kady wydany Punkt Cigu zwiksza lub zmniejsza Prdko jednostki o 1. Jednostki
+aeroorbitalne nie maj maksymalnej Prdkoci, cho wielko obszaru gry stwarza praktyczne
+granice. Prdko jednostki nie moe by zmniejszona poniej zera, poniewa jednostka nie
+moe porusza si do tylu.
+
+Zmiany Prdkoci dokonane przed ruchem wplywaj na ruch w tej samej tej samej turze.
+Zmiany Prdkoci wykonane na kocu ruchu bd obowizywa w nastpnej turze.
+Jednostka, kt�ra zmienila Prdko na koniec jednej tury nie moe zmieni Prdkoci
+ponownie na pocztku kolejnej tury.
+
+
+KIERUNEK
+
+Podobnie jak w przypadku jednostek naziemnych na mapach naziemnych, jednostki
+kosmiczne na mapie heksagonalnej musz by ukierunkowane na jedn z szeciu krawdzi
+heksu, na kt�rym s umieszczone. Kierunek jednostki to krawd heksu w kt�r skierowany
+jest jej dzi�b - okrela, gdzie moe strzela i gdzie ataki trafiaj w jednostk.
+
+Punkty Cigu slu do zmiany Kierunku jednostki podczas ruchu o 60 stopni (jedna krawd
+heksu). Koszt Punkt�w Cigi potrzebny do zmiany kierunku zaley od jego aktualnej
+prdkoci, tak jak wskazano Tabeli Koszt�w Zmiany Kierunku. Krytyczne uszkodzenia
+jednostki moe zwikszy ten koszt. Kady punkt Prdkoci powyej 10 zwiksza koszty
+zmiany kierunku o jednen Punkt Cigu.
+
+Tabela Koszt�w Zmiany Kierunku
+
+Aktualna Prdko  Koszt w Punktach Cigu
+0-2             1
+3-5             2
+6-7             3
+8-9             4
+10              5
+11              6
+12+             +1 za punkt
+
+Jeeli jednostka nie ma wystarczajcej wartoci Cigu aby zmieni Kierunek przy jego
+aktualnej Prdkoci, nie moe zmieni Kierunku. Myliwce aeroorbitalne i inne jednostki
+z prdkoci od 0 mog si obr�ci o tyle krawdzi jednego heksu, na ile pozwala ich
+aktualna warto Cigu. Podczas ruchu, DropShipy i Male Statki mog zmieni kierunek
+maksymalnie o 120 stopni (dwie krawdzie) zanim bd musialy si poruszy do przodu o co
+najmniej jeden heks.
+
+Ruch do przodu: Kada jednostka musi poruszy si o ilo heks�w r�wn jego Prdkoci.
+Jednostka lotnicza musi i do przodu przynajmniej jeden heks zanim dokona jakichkolwiek
+zmian Kierunku, chyba e ma Prdko 0.
+
+
+SPECJALNE MANEWRY
+
+Manewry unikowe
+
+Kada jednostka wskazana w Tabeli Manewr�w Unikowych moe wyda 2 Punkty Cigu aby
+podj manewry unikowe, utrudniajc przeciwnikowi ostrzal. Naley w�wczas zwikszy
+trudno atak�w na dowoln jednostk wykonujc uniki wedlug tabeli poniej. Myliwce
+i Male Statki w turze w kt�rej wykonuj manewry unikowe uywa broni (nie liczc
+system�w defensywnych). Due Statki (DropShipy, WarShipy), mog atakowa, ale
+z modyfikatorem +2.
+
+Tabela Manewr�w Unikowych
+
+Jednostka unikajca  Modyfikator celu  Modyfikator do ataku
+Myliwce             +3                ND
+Male statki         +2                ND
+Dropshipy           +2                +2
+
+Beczka
+
+Kada jednostka lotnicza moe wyda jeden Punkt Cigu aby wykona beczk (gwoli
+cisloci p�lbeczk, ale ju nie komplikujmy), manewr kt�ry odwraca jednostk i zamienia jej
+lew i praw stron. Jednostka moe wykona ten manewr na pocztku lub na kocu Fazy
+Ruchu. Tylko jedna beczka moe by bezpiecznie wykonana w kadej Fazie Ruchu. Druga
+beczka w tej samej fazie zmusza gracza do Testu Kontroli (o tym p�niej). Jednostka nie
+moe wykonywa tego manewru w innej fazie tej samej tury.
+
+Manewr beczki jest z grubsza odpowiednikiem skrtu tulowia/obrotu wiey jednostek
+naziemnych zwikszajcym elastyczno jednostki szczeg�lnie, kiedy zostanie uszkodzona.
+W walce, oznacza to bro zamontowana w lewym Kcie Ostrzalu moe strzela do cel�w
+prawym Kcie, i vice versa. Trafienia w lewy bok stosowane s do pancerza po prawej
+stronie. Podobnie, wszelkie krytyczne trafienia ograniczajce skrcanie w jednym kierunku
+dzialaj na drug stron po wykonaniu tego manewru.
+
+PRZECIENIE
+
+Jednostki lotnicze oraz ich piloci moe wytrzyma tylko pewn warto przecienia zanim
+dojdzie do zwizanych z tym efekt�w ubocznych. Jeli pojedynczy wydatek Punkt�w Cigu
+(na jednym heksie), aby skrci lub zmieni Prdko przekracza aktualn Integralno
+Strukturaln (SI) jednostki manewr moe spowodowa jej uszkodzenie.
+
+Jeli Punkty Cigu przeznaczone na jeden manewr przekrocz dwukrotno liczby
+niezakrelonych kratek pilota/zalogi , manewr moe spowodowa obraenia pilota/zalogi.
+Jeli wydany cig przekracza obie wartoci, to gracz musi sprawdzi, czy zar�wno jednostka
+jak i pilot/zaloga odniosla szkody.
+
+Jeli wydatek cigu przekracza Integralno Struktury, kontrolujcy gracz musi wykona Test
+Kontroli, dodajc ilo Punkt�w Cigu wydanych ponad SI jednostki do podstawy rzutu. Jeli
+rzut si powiedzie, manewr koczy si normalnie. Jeli rzut si nie powiedzie, manewr take
+zostaje wykonany, ale jednostka otrzymuje 1 punkt obrae SI.
+
+
+Jeli wydatek cigu przekracza dwukrotno liczby niezakrelonych kratek pilota/zalogi,
+kontrolujcy gracz musi wykona rzut 2k6 przeciwko docelowej trudnoci 2 + (2 x liczba
+zakrelonych kratek pilota/zalogi) + nadmiar Punkt�w Cigu. Sukces oznacza, e pilot/zaloga
+zakoczyla manewr bez szwanku. Poraka zadaje 1 kratk obrae pilota/zalogi. Dodatkowo
+pilot myliwca musi wykona test przytomnoci.
+
+
+TESTY KONTROLI
+
+Niekt�re sytuacje czy typy uszkodze mog spowodowa rozbicie si jednostki lotniczej lub
+utrudniaj pilotowi kontrol nad maszyn. Jednostki lotnicze wykorzystuj Testy
+Kontroli (podobnie jak Testy Pilotau dla jednostek naziemnych) w celu oddania pr�b
+utrzymania kontroli przez pilota nad jednostk w trudnych sytuacjach.
+
+Aby wykona test kontroli, gracz rzuca 2k6 przeciwko docelowej trudnoci opartej
+o umiejtno Pilotau i dodatkowe czynniki tj. uszkodzenia i warunki rodowiskowe,
+zgodnie z Tabel Test�w Kontroli. Jeli wynik jest r�wny lub wikszy od trudnoci
+docelowej, jednostka pozostaje pod kontrol. W przeciwnym razie jednostka jest uwaana za
+Niekontrolowan. Testy Kontroli wykonywane s w Fazie Kocowej tury w kt�rej wystpily
+warunki potencjalnej utraty kontroli, chyba e zachodzi wyjtek przy kt�rym Test Kontroli
+musi by wykonany natychmiast.
+
+Niekt�re elementy gry uywaj test�w kontroli do sprawdzenia sukcesu lub niepowodzenia
+danej akcji, zamiast okrelenia, czy jednostka jest nadal sterowana lub poza kontrol. Akcje
+kt�re mog spowodowa utrat kontroli nad jednostk s wskazane w kolumnie Sytuacje
+w Tabeli Test�w Kontroli. Jednostki z wylczonym reaktorem s automatycznie
+niekontrolowane.
+
+Tabela Test�w Kontroli
+
+Podstawowa trudno: Wsp�lczynnik Pilotau
+Sytuacja
+Ruch
+Zawieszenie w miejscu (hovering) - sferoidalne
+Przekroczenie pulapu operacyjnego - atmosferyczne
+Wejcie w atmosfer
+Druga beczka w turze
+Wydanie wicej Punkt�w Cigu ni aktualna SI
+Prdko ponad 2x Bezpieczny Cig w atmosferze
+Przepadnicie
+Zejcie 3+ Wysokoci w turze
+Uszkodzenia
+Krytyczne uszkodzenia awioniki
+Krytyczne uszkodzenia sterowania
+Otrzymanie uszkodze w atmosferze
+
+Modyfikatory                             +1 za zakrelon kratk
+Obraenia pilota/zalogi                   +1 za zakrelon kratk
+Uszkodzenia awioniki                     +1 za zakrelon kratk
+Uszkodzenia systemu podtrzymywania ycia  +2
+Dzialanie w atmosferze                   +1
+Przekroczony Bezpieczny Cig              +1 za punkt Prdkoci ponad 2x Bezpieczny
+Przekroczony 2x Bezpieczny Cig           Cig
+
+Cz sytuacji z tabeli zostanie opisana w kolejnych czciach.
+
+
+EFEKTY UTRATY KONTROLI
+
+Jednostka niekontrolowana nie moe wydawa Punkt�w Cigu. Nie moe zmieni Prdkoci
+lub Kierunku i musi porusza si na swoim obecnym kursie, przesuwajc odpowiedni ilo
+heks�w w prostej linii wedlug swojej Prdkoci.
+
+Jednostki niekontrolowane mog take zderzy si z innymi jednostkami. Jeli
+niekontrolowana jednostka wkroczy na ten heks zajmowany przez inn jednostki, przyjazn
+lub wrog, naley wykona rzut 2k6. Tylko jeden test jest wykonywany, niezalenie od iloci
+jednostek znajduje si na heksie. Przy wyniku 11+ (10+ jeli jedna lub obie jednostki to Due
+Statki) niekontrolowana jednostka moe zderzy si z t jednostk. Jeli kilka jednostek
+znajduje si na heksie, naley skorzysta z listy Subfaz Ruchu, aby okreli, kt�ra jednostka
+ulegnie kolizji, tj. DropShip zawsze bdzie bdzie brany pod uwag przed Malymi Statkami,
+kt�re bd zawsze przed Myliwcami. Jeli jednostki na heksie s tego samego typu (lub s
+dwie lub wicej tego samego typu), naley losowo ustali kt�ra z nich bdzie celem kolizji.
+
+Po okreleniu celu, jeli ta jednostka nie poruszala si jeszcze w trakcie tury i ma
+przynajmniej 1 Punkt Cigu, kontrolujcy j gracz moe pr�bowa unikn kolizji. Aby to
+zrobi, Gracz musi wykona standardowy Test Kontroli. Jeli si powiedzie, jednostka unika
+kolizji, ale wydatkuje wszystkie dostpne Punkty Cigu schodzc z drogi. Wydanie tych
+Punkt�w nie wplywa na prdko lub kierunek jednostki. Jednostka niekontrolowana porusza
+si nadal. Jeli Test Kontroli si nie powiedzie nastpuje kolizja, koczc ruch
+niekontrolowanej jednostki.
+
+O efektach kolizji bdzie za moment.
+
+Ruch losowy
+
+Jeli wynik Testu Kontroli nie powiedzie si o 5 lub wicej punkt�w, lub gdy wystpi
+odpowiednie trafienia krytyczne lub efekty ciepla, jednostka moe ulec losowemu ruchowi
+w nastpnej Fazie Ruchu. Za kady punkt Prdkoci, miast poruszy jednostk do przodu
+naley rzuci 1k6 i por�wna wynik z Tabel Ruchu Losowego i wykona ruch wedlug
+wynik�w. Taki ruch wystpuje niezalenie od jakiego rodzaju jednostka jest poza kontrol,
+lub czy dziala na mapie kosmicznej, duych wysokoci czy niskiej wysokoci. Przy
+korzystaniu z jednostek lotniczych na mapach ldowych, naley pomnoy wynik z tabeli o 8
+heks�w i rzuca dwa razy za punkt Prdkoci. Proces naley powtarza dop�ki wszystkie
+punkty Prdkoci zostan wykorzystane.
+
+Kontrolujcy gracz musi zwr�ci uwag na liczb Punkt�w Cigu kt�r musialby normalnie
+wyda aby przeprowadzi kady manewr przy biecej prdkoci jednostki (efektywne
+Punkty Cigu) oraz zastosowa odpowiednie skutki dla manewr�w przecieniowych.
+Losowy ruch pozwala jednostkom wykona manewry zwykle uwaane za niemoliwe dla ich
+klasy lub Prdkoci. W takich przypadkach, naley podwoi efektywny koszt Punkt�w Cigu
+przy obliczaniu skutk�w dla manewr�w przecieniowych. Na przyklad, dla jednostki kt�ra
+podejmuje "niemoliwy" manewr przewyszajcy jej SI o 3, przy Tecie Kontroli mialby
+zastosowanie modyfikator +6, a nie zwykly +3, co czyni uniknicie obrae przez jednostk
+lub zalog malo prawdopodobnym. Jednostka dowiadczajca ruchu losowego moe
+przekroczy maksymaln warto Cigu dla cel�w obliczenia tych skutk�w.
+
+
+Tabela Ruchu Losowego
+
+Wynik rzutu 1k6  Efekt
+1                Naprz�d 1 heks, skrt w lewo o 2 krawdzie
+2                Naprz�d 1 heks, skrt w lewo o 1 krawd
+3-4              Naprz�d 1 heks
+5                Naprz�d 1 heks, skrt w prawo o 1 krawd
+6                Naprz�d 1 heks, skrt w prawo o 2 krawdzie
+
+
+WALKA
+
+Mechanika walki jednostek kosmicznych dziala na takich samych zasadach jak przy
+jednostkach naziemnych z pewnymi wyjtkami, kt�re przedstawiam poniej:
+
+* Bronie jednostek aeroorbitalnych maj dodatkowo zasig Ekstremalny
+* Obraenia broni s stale
+* Zasigi i obraenia broni s stale i odnosz si do wszystkich broni
+* Kt z kt�rego nadchodzi atak moe powodowa powstanie dodatkowych modyfikator�w do
+trafienia
+* Due Statki grupuj swoje uzbrojenie w baterie i wykonuj jeden rzut na trafienie i lokacj
+trafienia
+* Obraenia pilot�w powoduj powstanie modyfikator�w do trafienia
+* Kade trafienie przy rzucie 12 na 2k6 moe spowodowa trafienie krytyczne
+* Wielokrotno 20 obrae (40,60 itp) kumuluje modyfikatory przy Testach Kontroli.
+
+BATERIE UZBROJENIA DUYCH STATK�W
+
+Wiele Duych Statk�w przenosi dziesitki broni, a wic jest niepraktyczne, aby wykonywa
+testy trafienia dla kadego lasera, dziala automatycznego, PPC czy wyrzutni rakiet. Zamiast
+tego Due Statki stosuj system kt�ry umieszcza podobnego rodzaju bro w grupie, dla kt�rej
+gracz wykonuje tylko jeden test trafienia i lokalizacji trafienia. System ten przyspiesza gr
+z udzialem uzbrojonych Duych Statk�w. Takie grupy broni nazywane s Bateriami
+uzbrojenia, gdzie kada Bateria zawiera szereg broni tej samej klasy. Na przyklad, r�ne typy
+laser�w s w tej samej baterii.
+
+W opisie Duego Statku (na karcie danych lub w Technical Readoucie), kady wiersz w tabeli
+broni stanowi Bateri jednej lub wicej broni z tej samej klasy. Ostrzal z Baterii uzbrojenia
+jest traktowany jakby to byla jedna bro, wytwarzajca ciepla i powodujca uszkodzenia
+w zwykly spos�b, cho moe faktycznie sklada si z wielu pojedynczych broni.
+
+LINIA WIDOCZNOCI
+
+Linia widocznoci (LW) jest latwa do okrelenia w przestrzeni. Inne jednostki jej nie blokuj
+a przestrze kosmiczna nie ma element�w terenu (niewiele przeszk�d istnieje w kosmosie, dla
+tej skali). Tylko chmury generowane przez wyrzutnie pask�w folii mog zablokowa LW.
+Aby sprawdzi LW naley wyznaczy prost lini od centrum heksu zajmowanego przez
+atakujc jednostk do centrum heksu docelowego w celu ustalenia, czy LW przechodzi przez
+te przeszkody.
+
+KTY OSTRZALU
+
+Jednostki aerodynamiczne maj cztery ograniczone kty ostrzalu - prz�d, tyl, lewe skrzydlo,
+prawe skrzydlo. ednostki sferoidalne maj ich wicej i s mniej ograniczone. Patrz schematy
+poniej.
+
+
+Diagram kt�w ostrzalu jednostek sferoidalnych
+Diagram kt�w ostrzalu jednostek aerodynamicznych
+
+
+ZASIG
+
+Jednostki aeroorbitalne uywaj zmodyfikowanej wersji zasad do okrelenia zasigu do celu
+i wynikajcych z tego modyfikator�w. W przeciwiestwie do jednostek naziemnych, gdzie
+kada bro posiada wlasne kr�tki, redni lub daleki zasig, jednostki kosmiczne stosuj stale
+zasigi kt�re maj zastosowanie do wszystkich broni. Cztery widelki zasigu do wszystkich
+broni w przestrzeni kosmicznej to zasig Kr�tki, redni, Dlugi i Ekstremalny, tak jak
+pokazano na w Tabeli Zasigu Broni Kosmicznych.
+
+Tabela Zasigu Broni Kosmicznych
+
+Widelki zasigu  Zasig (Standard)          Zasig (Okrty)
+Kr�tki          0-6                       0-12
+redni           7-12                      13-24
+Daleki          13-20                     25-40
+Ekstremalny     21-25                     41-50
+
+Okrtami zajmiemy si w kolejnych czciach.
+
+Czyli, kada bro w skali standardowej, kt�ra ma maksymalnie zasig redni moe trafi
+w cel w odlegloci do 12 heks�w, ale nie moe strzela do celu znajdujcego si o 13 lub
+wicej heks�w. Zasig broni dziala inaczej w zalenoci od tego, czy bro jest w skali
+standardowej czy okrtowej. W powyszym przykladzie, adna standardowa bro
+z maksymalnym zasigiem rednim nie moe do celu oddalonego o 13 lub wicej heks�w.
+Bro okrtowa o maksymalnym zasigu rednim nie moe strzela do cel oddalonego o 24
+heksy od strzelajcego.
+
+Tabele Broni i Sprztu Jednostek Lotniczych wskazuj maksymalny zakres dla kadej broni.
+Na kartach jednostek i w technicznych opisach, zasigi broni s wskazane poprzez
+umieszczenie przy broni jej Wartoci Ataku przy danym zasigu. Na przyklad, bro
+o maksymalnym zasigu rednim i Wartoci Ataku 5 na karcie bdzie miala wpisane 5
+w kolumnie Short Range Value (SRV) i 5 w kolumnie Medium Range Value (MRV).
+
+Tabela Modyfikator�w Atak�w Aeroorbitalnych wskazuje jakie modyfikatory naley
+zastosowa przy danym zasigu. Strzal z Kr�tkiego zasigu nie powoduje adnych
+modyfikator�w, z redniego zasigu strzal ma modyfikator +2 do trafienia, strzal z Dalekiego
+zasigu ma modyfikator +4 do trafienia, za strzal z zasigu Ekstremalnego ma modyfikator
++6 do trafienia.
+
+KT ATAKU
+
+Kierunek ruchu celu w stosunku do atakujcego - kt ataku, moe mie znaczcy wplyw na
+dokladno strzalu. Strzelanie do rufy celu jest najlatwiejsze, podczas gdy strzelanie w bok
+celu kiedy przed nami przelatuje powoduje najwiksz trudno. Aby okreli kt ataku
+naley wyznaczy kierunek z kt�rego nadchodzi atak i uy odpowiedniego modyfikatora
+z Tabeli Modyfikator�w Atak�w Aeroorbitalnych.
+
+Walka na tym samym heksie: Jeeli dwie jednostki na tym samym heksie chc si
+nawzajem zaatakowa, gracze musz najpierw ustali, jakie typy jednostek bd toczy
+
+
+walk. Jednostki z wysz Inicjatyw (wg. Subfaz Ruchu) traktowane s jakby znajdowaly si
+jeden heks wczeniej wzdlu jej kierunku lotu.
+
+Zgodnie z zasad Subfaz Ruchu, dla ustalenia kt�w ataku myliwce maj wysz inicjatyw
+ni male statki, kt�re maj wysz inicjatyw ni DropShipy. Jeeli dwie jednostki w tym
+samym heksie s tej samej klasy (dwa DropShipy, dwa myliwce lub dwa male statki) to
+jednostka z wysz aktualn prdkoci traktowana jest jakby znajdowala si jeden heks
+wczeniej wzdlu jej kierunku lotu. Jeeli dwie jednostki tego samego typu, r�wnie maj
+tak sam prdko, naley wykona rzut 2k6. Jednostka z wyszym wynikiem traktowana
+jest jakby znajdowala si jeden heks wczeniej wzdlu jej kierunku lotu. Remisy naley
+przerzuci.
+
+
+Tabela Modyfikator�w Atak�w Aeroorbitalnych
+
+Sytuacja                                         Modyfikator
+Zasig
+Kr�tki                                           +0
+redni                                            +2
+Daleki                                           +4
+Ekstremalny                                      +6
+
+Cel/Warunki utrudniajce                          +0
+Kt ataku                                         +1
+Atak na ogon                                     +2
+Atak na dzi�b                                    -2
+Atak na bok
+Cel ma prdko 0                                   +5*
+Bro okrtowa                                      +2 za heks
+przeciw celom poniej 500 ton                     +2
+Strzelanie przez heks atmosfery**                r�nie
+Strzelanie przez z lub do heksu z paskami folii
+Cel stosuje uniki
+
+Warunki atakujcego                               +2
+Atakujcy przekroczyl Bezpieczny Cig w tej turze  +2
+Atakujcy jest niekontrolowany                    +1 za zakrelon kratk
+Atakujcy ma obraenia pilota/zalogi               +2 za zakrelon kratk
+Atakujcy ma uszkodzenia SKO/Centrum Bojowego     +1 za zakrelon kratk
+Atakujcy ma uszkodzenia sensor�w
+
+Atakujcy stosuje uniki                           +5 jeli zniszczone sensory
+                                                 r�nie
+
+Specjalna bro i wyposaenie                       -2***
+Rakiety Barracuda (bez naprowadzania)
+
+*Modyfikatora nie stosuje si do pocisk�w okrtowych, kt�re s zaprojektowane do ledzenia
+malych cel�w.
+
+**Dotyczy to heks�w atmosferycznych na mapie duych wysokoci, nie heks�w na mapach
+niskiej wysokoci, lub podczas korzystania z jednostek lotniczych na zasadach map ldowych.
+
+*** Modyfikator nie ma zastosowania, jeeli pociski Barracuda s odpalane wraz z innymi
+pociskami okrtowymi.
+
+Ponownie, kwestie dziala w atmosferze i okrt�w zostan poruszone w kolejnych czciach.
+
+
+Zasady specjalne broni i ekwipunku
+Bronie klastrowe: Jednostki kosmiczne uywaj broni klastrowej inaczej ni jednostki
+naziemne. Zamiast zmiennej wartoci uszkodze sprawdzanej w Tabeli Trafie Klastrowych
+jednostki kosmiczne korzystaj z redniej Wartoci Obrae broni kt�ra dociera do celu przy
+okrelonej Wartoci Ataku.
+ECM i aktywne czujniki: rodki walki elektronicznej nie maj wplywu na walk midzy
+jednostkami kosmicznymi ale nadal mog mie wplyw na inne rodzaje jednostek.
+NARC i TAG: Ani TAG ani NARC nie odgrywaj adnej roli w walce lotniczej, i nie daj
+korzyci podczas celowania w swoich przeciwnik�w. Jednostki kosmiczne mog uywa
+takiego sprztu wobec jednostek naziemnych.
+Bro szybkostrzelna: Bro szybkostrzelna zawsze strzela z maksymaln szybkoci, a wic
+naley za kadym razem sprawdza ewentualne zacicie broni.
+Specjalna amunicja: Jednostki lotnicze nie uywaj specjalnej amunicji.
+Kierunek ataku
+Diagram przedstawia Kierunki Ataku Dzi�b, Boki i Ogon dla wszystkich jednostek
+lotniczych.
+
+Okrelanie lokalizacji trafienia
+Jednostki kosmiczne mog otrzyma trafienia tylko w cztery lokalizacje Dzi�b, Prawy Bok,
+Lewy Bok i Ogon. Kiedy jednostka otrzymuje trafienie naley wykona rzut 2k6
+i skonsultowa z odpowiedni sekcj Tabeli Lokalizacji Trafie Jednostek Aeroorbitalnych,
+aby okreli lokalizacj, kt�ra otrzymala obraenia, wybierajc odpowiedni kolumn na
+podstawie Kierunku ataku. Kada pozycja w tabeli ma dwie czci. Pierwsza wskazuje
+lokacj pancerza, z kt�rego obraenia s odejmowane. Druga jest uywana do okrelania
+krytycznych trafie.
+
+
+Tabela Lokalizacji Trafie Jednostek Aeroorbitalnych
+
+MYLIWCE
+
+Rzut  Dzi�b                      Ogon             Bok                Powyej/Poniej
+
+2k6                              Ogon/Bro         Dzi�b/Bro          Dzi�b/Bro
+                                 Ogon/Chlodnica   Skrzydlo/Podwozie  Skrzydlo/Podwozie
+2     Dzi�b/Bro                  Prawe            Dzi�b/Sensory      Dzi�b/Sensory
+                                 skrzydlo/Paliwo
+3     Dzi�b/Sensory              Prawe            Dzi�b/Pilot        Dzi�b/Pilot
+                                 skrzydlo/Bro     Skrzydlo/Bro       Skrzydlo/Bro
+4 Prawe                          Ogon/Silnik      Skrzydlo/Awionika  Dzi�b/Awionika
+             skrzydlo/Chlodnica  Ogon/Sterowanie  Skrzydlo/Bomba     Skrzydlo/Bro
+                                 Ogon/Silnik      Ogon/Sterowanie    Ogon/Sterowanie
+5 Prawe                          Lewe
+             skrzydlo/Bro        skrzydlo/Bro     Ogon/Silnik        Ogon/Silnik
+                                 Lewe             Skrzydlo/Podwozie  Skrzydlo/Podwozie
+6     Dzi�b/Awionika             skrzydlo/Paliwo  Ogon/Bro           Ogon/Bro
+                                 Ogon/Chlodnica
+7     Dzi�b/Sterowanie           Ogon/Bro
+
+8     Dzi�b/SKO
+
+9 Lewe
+             skrzydlo/Bro
+
+10 Lewe
+             skrzydlo/Chlodnica
+
+11    Dzi�b/Podwozie
+
+12    Dzi�b/Bro
+
+DROPSHIPY/MALE STATKI
+
+Rzut  Dzi�b                      Ogon             Bok                Powyej/Poniej
+
+2k6                                               Dzi�b/Bro          Dzi�b/Bro
+
+                                 Ogon/S.          Dzi�b/SKO          Dzi�b/SKO
+                                                  Dzi�b/Sensory      Dzi�b/Sensory
+2     Dzi�b/Zaloga               podtrzymywania   Bok/Silnik         Bok/Silnik
+                                                  manewrowy          manewrowy
+                                 ycia             Bok/Ladunek        Bok/Ladunek
+                                                  Bok/Bro            Bok/Bro
+3     Dzi�b/Awionika Ogon/Sterowanie
+                                                  Bok/Drzwi          Bok/Drzwi
+4     Prawy bok/Bro Prawy bok/Bro
+                                                  Bok/Silnik         Bok/Silnik
+5 Prawy bok/Silnik Prawy                          manewrowy          manewrowy
+      manewrowy                  bok/Drzwi        Ogon/Awionika      Ogon/Awionika
+                                                  Ogon/Silnik        Ogon/Silnik
+6     Dzi�b/SKO                  Ogon/Silnik      Ogon/Bro           Ogon/Bro
+
+7     Dzi�b/Bro                  Ogon/Bro
+
+8 Dzi�b/Sterowanie Ogon/Kolnierz
+                                        dokujcy
+
+9 Lewy bok/Silnik Lewy bok/Drzwi
+             manewrowy
+
+10    Lewy bok/Bro Lewy bok/Bro
+
+11    Dzi�b/Sensory              Ogon/Podwozie
+
+12    Dzi�b/Bom K-F Ogon/Paliwo
+
+Powyej/poniej: Kolumna powyej/poniej jest uywana tylko w sytuacjach walk
+w atmosferze. Przy ustalaniu Boku lub Skrzydla w przypadku korzystania z tej kolumny
+naley wykona rzut 1k6. Przy wyniku 1-3, uwzgldniamy Praw stron, przy 4-6 Lew.
+
+Bro klastrowa: Okrelanie lokalizacji trafie z broni klastrowej dziala inaczej dla jednostek
+lotniczych ni w przypadku innych typ�w jednostek. Warto Ataku wszystkich broni
+klastrowych dzieli si na 5-punktowe grupy Wartoci Ataku. Pozostala Warto ma swoj
+
+
+wlasn grup. Atakujcy nastpnie sprawdza oddzieln lokalizacj trafienia dla kadej grupy
+Wartoci Ataku.
+
+OBRAENIA
+
+Jednostki lotnicze stosuj te same zasady rozpatrywania uszkodze co inne jednostki
+z nastpujcymi rozszerzeniami i wyjtkami.
+
+Uszkodzenia Integralnoci Strukturalnej (SI)
+
+Jeli caly pancerz w danej lokalizacji zostanie zniszczony, naley odj polow pozostalych
+uszkodze (zaokrglon w d�l) od wartoci SI danej jednostki.
+
+Trafienia krytyczne
+
+Jednostki lotnicze mog otrzyma uszkodzenia krytyczne w czterech opisanych poniej
+przypadkach. Jeli zachodzi wicej ni jeden z warunk�w, atakujcy wykonuje test dla
+kadego warunku. Na przyklad, jeli jeden ostrzal przekracza Pr�g Uszkodze, powoduje
+uszkodzenia SI i jest naturaln 12 na 2k6 gracz musi trzykrotnie sprawdzi czy wystpily
+trafienia krytyczne.
+
+Aby ustali, czy jednostka otrzyma trafienie krytyczne, wykonuje sie rzut 2k6. Przy wyniku 8
+lub wyszym wystpuje odpowiednie trafienie krytyczne dla tej lokalizacji, wedlug Tabeli
+Lokalizacji Trafie Jednostek Aeroorbitalnych.
+
+Progi Uszkodze: Kada lokacja pancerza posiada Pr�g Uszkodze r�wny 10% pelnej
+wartoci pancerza w lokacji zaokrglone w g�r. Jeeli uszkodzenia z jednego ataku
+przekrocz ten Pr�g, mog spowodowa obraenia krytyczne. Progi Uszkodze s
+wartociami stalymi, nie zmieniaj si bez wzgldu na to, jak wiele uszkodze pancerz
+w lokacji otrzyma w trakcie gry.
+
+Uszkodzenia SI: Jeli trafienie lokalizacji zada 1 lub wicej punkt�w uszkodze w SI, moe
+to spowodowa uszkodzenia krytyczne.
+
+Fartowny strzal: Kady udany test trafienia, kt�ry jest naturaln 12 r�wnie moe
+spowodowa uszkodzenia krytyczne. Jeli atak uszkadza wiele lokalizacji, np. atak broni
+klastrow, tylko pierwsza grupa Wartoci Ataku przypisana do lokacji moe spowodowa
+obraenia krytyczne przy fartownym strzale.
+
+Rakiety okrtowe: Kwestie te zostan poruszone w dalszych czciach
+
+
+Efekty trafie krytycznych
+
+Awionika: Komputer kontroli lotu zostaje uszkodzony. Pierwsze dwa trafienia powoduj
+modyfikator +1 do wszystkich test�w Kontroli. Trzecie trafienie krytyczne awioniki niszczy
+system i powoduje modyfikator +5 do wszystkich test�w Kontroli. Kade trafienie awioniki
+take zmusza jednostk do wykonania testu Kontroli.
+
+Bomba: Jedna bomba staje si bezuyteczna, nie wybucha, ani nie powoduje uszkodze. Jeli
+jednostka nie przenosi bomb, trafienie krytyczne nie wystpuje. Kontrolujcy gracz okrela
+losowo, kt�ra bomba podlega trafieniu krytycznemu.
+
+Bom K-F: Bom K-F DropShipa zostaje uszkodzony. Jednostka nie moe by przenoszona
+przez nadprzestrze.
+
+Bro: Jedna bro zamontowana w lokacji zostaje uszkodzona i przestaje funkcjonowa.
+Atakujcy rzuca 1k6. Przy wyniku 1-3 gracz sterujcy jednostk wybiera bro w tej lokacji
+kt�ra przestaje dziala. Na 4-6, atakujcy wybiera bro kt�ra przestaje dziala. Jeli
+lokalizacja nie ma broni, trafienie krytyczne nie ma efektu. Jednostka nie moe uywa tej
+broni do koca gry. Jeli zniszczona bro moe wybuchn (np. dzialo Gaussa), traktuje si to
+jako eksplozj amunicji w lokacji w kt�rej bro jest zamontowana.
+
+Chlodnica: trafienie krytyczne niszczy chlodnic zmniejszajc ilo ciepla jak jednostka
+moe rozproszy o 1 lub 2 w przypadku korzystania z podw�jnych chlodnic.
+
+Drzwi: Losowo okrelone Drzwi ladunkowe/pojazdowe zostaj uszkodzone i nie mog by
+uywane do koca scenariusza.
+
+Kolnierz dokujcy: Trafienie krytyczne uszkadza kolnierz dokujcy tak, e statek nie moe
+zacumowa do JumpShipa lub WarShipa.
+
+Ladunek: Cz ladunku jednostki doznaje uszkodze. Losowo okrela si czy uszkodzenia
+dotycz og�lnej ladowni i kom�r jednostek. Do okrelenia procentu zniszczonego ladunku
+naley podzieli warto uszkodze kt�re spowodowaly trafienie krytyczne o dwukrotno SI
+celu. Nastpnie pomnoy t liczb przez 100, ulamki zaokrglajc w g�r. W przypadku
+trafienia w ladunek naley rzuci 1k6. Przy wyniku 1-3, uszkodzenia odnosi og�lna ladownia
+(jeli wystpuje). Przy wyniku 4-6, uszkodzone zostaj komory jednostek (jeli wystpuj).
+Wszelkie ulamki zaokrglane s w g�r.
+
+Paliwo: Za kadym razem, gdy wystpi trafienie krytyczne w zbiornik paliwa naley rzuci
+2k6. Przy wyniku 10 lub wicej, zbiornik paliwa wybucha niszczc jednostk.
+
+Podwozie: Podwozie zostaje uszkodzone. Naley uwzgldni modyfikator +5 do wszystkich
+test�w Kontroli podczas pr�b ldowania. Kolejne trafienia krytyczne w podwozie nie maj
+adnych dodatkowych skutk�w.
+
+Sensory: Sensory jednostki zostaj uszkodzone. Naley uwzgldni modyfikator +1 do
+strzelania za kade skrelone pole sensor�w. Sensory mog otrzyma dwa trafienia i nadal
+funkcjonowa. Trzecie trafienie niszczy system. Jednostki ze zniszczonymi sensorami nadal
+mog wykonywa ataki, ale musz stosowa modyfikator +5 do strzelania.
+
+
+Silnik: W przypadku myliwc�w, kade trafienie silnik zmniejsza warto Bezpiecznego
+Cigu jednostki o 2 (co powoduje take konieczno okrelenia nowej wartoci Cigu
+Maksymalnego). Kade trafienie silnik generuje r�wnie 2 dodatkowe punkty ciepla. Jeli
+warto Bezpiecznego Cigu zostanie zredukowana do 0, jednostka nie moe uywa Cigu
+a efekt dodatkowe ciepla pozostaje. Trzy krytyczne trafienia w silnik niszcz silnik myliwca,
+wylczajc jednostk.
+
+W stosunku do innych rodzaj�w jednostek aeroorbitalnych, kady trafienie krytyczne w silnik
+zmniejsza warto Bezpiecznego Cigu o 1 (co powoduje take konieczno okrelenia nowej
+wartoci Cigu Maksymalnego). Jeeli jednostka otrzyma sze trafie krytycznych w silniki,
+zostaj one zniszczone.
+
+Silniki manewrowe: Silniki manewrowe na wskazanym Boku zostaj uszkodzone,
+zwikszajc o 1 koszt skrtu, w kierunku przeciwnym do lokacji. Czyli trafienie silniki
+manewrowe na lewym boku zwikszaj koszt skrtu w prawo. Jednostki mog otrzyma trzy
+trafienia silniki manewrowe na kadym boku. Czwarte trafienie niszczy silniki manewrowe
+na danym boku i uniemoliwia zmian kierunku w przeciwn stron.
+
+SKO: System kierowania ogniem zostaje uszkodzony. Naley doda modyfikator +2 do
+wszystkich atak�w za kade krytycznego trafienie w SKO. Trzeci trafienie krytyczne w SKO
+niszczy system i uniemoliwia dokonywanie jakichkolwiek atak�w.
+
+Sterowanie: Zaloga musi wykona Test Kontroli. Jeli test si nie powiedzie jednostka staje
+si niekontrolowana.
+
+System podtrzymywana ycia: System podtrzymywania ycia zostaje uszkodzony. Naley
+uwzgldnia modyfikator +2 do wszystkich test�w Kontroli. Kolejne trafienia krytyczne
+w system nie maj adnych dodatkowych skutk�w.
+
+Zaloga: Jeli lokacja zalogi otrzymuje trafienie krytyczne, naley skreli jedn kratk
+pilota/zalogi. Kada jednostka moe wytrzyma pi trafie pilota/zalogi. Sz�ste trafienie
+zabija pilota lub wylcza zalog z walki.
+
+
+KOLIZJE I TARANOWANIE
+
+Ponisze zasady opisuj sposoby przeprowadzania atak�w taranem i rozwizywania
+przypadkowych kolizji, kt�re wystpuj kiedy jednostki stan si niekontrolowane. Efekty
+przypadkowych kolizji nastpuj natychmiast, niezalenie od fazy, w jakiej wystpuj.
+
+Taranowanie
+
+Aby wykona taranowanie, jednostka musi zakoczy sw�j ruch w tym samym heksie co cel
+i zadeklarowa atak taranem. Tak jak w przypadku taranowania jednostek naziemnych cel
+musi by ju po swoim ruchu (lub by niezdolny do manewrowania), a jednostka wykonujca
+atak sama nie moe celem taranowania w tej turze. Jednostka taranujca nie moe strzela
+w turze w kt�rej taranuje, chocia sama moe by celem ostrzalu.
+
+Nastpnie pilot musi przekona siebie samego, e atak taranem jest jedyn opcj. Naley
+wykona rzut 2k6. Jeli wynik to 11 lub 12, wojownik przygotowal si do tego zadania,
+i jednostka moe staranowa sw�j cel. Cel moe jeszcze pr�bowa unikn taranujcej
+jednostki wykonujc ruchy w ramach heksu, stosujc uniki. Celowe tarany s rozpatrywane
+na kocu Fazy Ataku. W celu pomylnego wykonania taranu, atakujcy musi rzuci 2k6
+i por�wna wynik z Tabel Ataku Taranem zamieszczonej poniej. Naley wyliczy
+podstawow trudno trafienia, a nastpnie zastosowa odpowiednie modyfikatory z Tabeli
+do uzyskania ostatecznej trudnoci. Jeli jednostka taranujca zostanie zniszczona, atak jest
+automatycznie nieudany.
+
+Tabela Ataku Taranem
+
+Podstawowa trudno trafienia 6+(Pilota celu-Pilota atakujcego)
+
+Modyfikatory
+
+Aktualne uszkodzenia atakujcego
+
+Uszkodzenia sensor�w             +1
+
+Uszkodzenia awioniki             +1 za kratk
+
+Cel jest:
+
+Myliwcem lub Malym Statkiem      +4
+
+DropShipem                       +2
+
+Nie moe wydawa Punkt�w Cigu -2
+
+Atakujcy jest:
+
+Myliwcem lub Malym Statkiem      -2
+
+DropShipem                       -1
+
+Uszkodzenia od kolizji
+
+Aby okreli uszkodzenia od kolizji lub ataku taranem, naley wykona rzut 1k6. Przy
+wyniku 1-5, obie zderzajce si jednostki odnosz pelne uszkodzenia, jak wskazano poniej.
+Wynik 6 oznacza rykoszet powodujcy polow normalnych uszkodze.
+
+Taranujca lub zderzajca si jednostka odnosi uszkodzenia w lokacji Dzi�b. Cel otrzymuje
+uszkodzenia w lokacji skierowanej odpowiedniej krawdzi heksu z kt�rego napastnik wszedl
+
+
+na jego heks. Kada jednostka zadaje drugiej uszkodzenia r�wna wlasnej masie podzielonej
+przez 10, pomnoonej przez wypadkow prdkoci zderzenia.
+
+Wypadkowa prdkoci zderzenia to aktualna prdko atakujcego zmodyfikowana przez
+kierunek i ruch celu. Jeli cel porusza si bezporednio w stron jednostki taranujcej naley
+doda jego prdko. Jeli cel porusza si po przektnej do atakujcego, naley doda polow
+jego prdkoci, zaokrglon w d�l. Jeli porusza si bezporednio od taranujcej jednostki,
+naley odj jego prdko. Jeli porusza si po przektnej od jednostki taranujcej naley
+odj polow jego prdkoci, zaokrglon w d�l. Jeli wypadkowa prdkoci jest mniejsza ni
+1, traktuje si j jako 1.
+
+Uszkodzenia odnotowujemy w jednej lokacji zar�wno dla atakujcego jak i celu, okrelonej
+przez rzut 2k6 na wlaciwej Tabeli Lokalizacji Trafie. Jeli uszkodzenia s dwukrotnie
+wiksze ni pelna warto pancerza we wskazanej lokacji, jednostka jest automatycznie
+zniszczona. W przeciwnym razie normalnie zaznacza si uszkodzenia i ustala ewentualne
+trafienia krytyczne.
+
+
+CIEPLO
+
+Mechanika gry dla wytwarzania i rozpraszania ciepla dla w malych statk�w i myliwc�w
+kosmicznych jest oparta na tych samy zasadach co, dla Mech�w, z nastpujcymi wyjtkami.
+Due Okrty uywaj bardziej abstrakcyjnych zasad dot. ciepla.
+
+Myliwce i male statki generuj punkty ciepla tylko przez strzelanie z broni, uszkodzenia od
+broni powodujcych wzrost ciepla lub przez krytyczne uszkodzenia silnika, jak wskazano
+w Tabeli Punkt�w Ciepla. Nie generuj natomiast adnego ciepla poprzez ruch.
+
+Tabela Punkt�w Ciepla
+
+Czynno                 Punkty Ciepla
+Ostrzal                Zgodnie z Tabel Broni i Wyposaenia (TW s.303)
+Bro powodujca cieplo   Zgodnie z Tabel Broni i Wyposaenia (TW s.303)
+                       -1 za kad aktywn chlodnic
+Chodnice
+                       -2 za kad aktywn podw�jn chlodnic
+Uszkodzenia silnika    +2 za uszkodzenie
+
+EFEKTY CIEPLA
+
+Myliwce i male statki korzystaj z tych samych podstawowych zasad co Mechy, dla wplywu
+ciepla na ataki, awaryjne wylczenie reaktora, amunicji i pilot�w, z wykorzystaniem tych
+samych poziom�w trudnoci test�w uniknicia efektu. Poziomy trudnoci wskazane s na
+skalach ciepla na kartach myliwc�w i Malych Statk�w. Maj r�wnie zastosowanie
+nastpujce efekty i rozwinicia istniejcych przepis�w.
+
+Ruch losowy
+
+Przy 5, 10, 15, 20 i 25 punktach ciepla, systemy nawigacji i pilotau jednostki mog zacz
+dziala wadliwie. Usterka oznacza e myliwiec lub maly statek nie moe w nastpnej turze
+dowolnie wydawa Punkt�w Cigu. Jednostka jest traktowana jako niekontrolowana i musi
+wykona ruch losowy. Pilot moe unikn tego efektu, jeeli moe on utrzyma aktywne
+systemy nawigacji i pilotau, wedlug trudnoci uniknicia wskazanej na karcie jednostki.
+
+Jeli wartoci ciepla jednostki wynosi 5 lub wicej, gracz rzuca 2k6 raz podczas Fazy Ciepla.
+Jeeli wynik testu jest r�wny lub wikszy od najwyszej trudnoci uniknicia odpowiedniej
+do poziomu ciepla, pilot unika losowego ruchu w kolejnej turze. Jeli poziom ciepla osignie
+dwa lub wicej prog�w w jednej turze, rzut 2k6 wykonuje si tylko raz, przy najwikszej
+trudnoci uniknicia.
+
+Jeeli test si nie powiedzie, jednostka musi wykona ruch losowy w kolejnej turze. Aby
+przywr�ci kontrol nad jednostk, gracz musi wykona udany Test Kontroli podczas Fazy
+Kocowej nastpnej tury. Efekt utrzymuje si i gracz musi wykona test uniknicia w kadej
+kolejnej Fazy Kocowej a wykona udany Test Kontroli lub cieplo spadnie poniej
+najniszego poziomu efektu (5 punkt�w ciepla).
+
+
+Awaryjne wylczenie
+
+Jeli jednostka wylczy si w przestrzeni, dryfuje z aktualn Prdkoci i Kierunkiem, dop�ki
+pilot nie uruchomi reaktora poprzez udany test uniknicia w kolejnej turze. Reaktor
+automatycznie uruchamia si ponownie, gdy cieplo spadnie do 13 lub mniej punkt�w.
+Jednostka traktowana jest jako niekontrolowana dla cel�w okrelania kolizji, ale nie podlega
+losowemu ruchowi.
+
+Eksplozja amunicji
+
+Wysokie poziomy ciepla mog spowodowa eksplozje amunicji, zadajc powane
+uszkodzenia jednostce. Testy uniknicia s wymagane przy 19, 23 i 28 poziomie ciepla. Jeli
+test uniknicia si nie powiedzie, amunicja z najbardziej destrukcyjnymi uszkodzeniami per
+strzal wybucha pierwszy. Karabiny maszynowe zadaj 2 punkty obrae, SRM 2 zadaj 4
+punkty, AC/10 zadaje 10, i tak dalej. Oznacza to, e myliwiec z amunicj do karabin�w
+maszynowych i AC/10 bdzie podlegal eksplozji amunicji do AC/10. Amunicja do dzial
+Gaussa, jak r�wnie same dziala Gaussa, nie podlegaj eksplozjom spowodowanym przez
+cieplo.
+
+Jeeli nastpi wybuch amunicji naley pomnoy uszkodzenia powodowane przez jeden
+strzal z broni przez liczb pozostalych salw, a wynik podzieli przez 10 (zaokrglajc w d�l,
+do minimum 1). Uszkodzenia naley odpisa od SI jednostki. Jeli myliwiec wyposaony
+jest w CASE, calkowite uszkodzenia naley podzieli przez 20 (zaokrglajc w d�l, do
+minimum 1). Reszta amunicji do tej broni jest zniszczona, ale nie zadaje dodatkowych
+uszkodze. Wybuchy amunicji automatycznie rani pilota jednostki, zadajc mu 1 punkt
+obrae i powodujc konieczno wykonania Testu Przytomnoci.
+
+Obraenia pilota
+
+Wysokie poziomy ciepla mog spowodowa rany Pilota. Test�w uniknicia naley dokona
+przy 21 i 27 poziomie ciepla. Jeli test bdzie nieudany, pilot otrzymuje 1 punkt obrae
+i musi wykona Test Przytomnoci.
+
+Due Statki
+
+Due Statki dzialaj na zasadzie zerowej wypadkowej ciepla, co uniemoliwia im
+wygenerowanie ciepla przekraczajcego ich zdolno do jego rozpraszania. Upraszcza to
+zarzdzanie cieplem dla jednostek, kt�re mog mie dziesitki broni i tysice chlodnic a take
+odzwierciedla fakt, e "cieplo" dla tych jednostek oznacza co wicej ni tylko nadmiern
+temperatur. Obejmuje on take rodki niezbdne do zasilania broni i system�w kierowania
+oraz struktur wsparcia zalogi obslugujcej te systemy.
+
+Duy Statek generuje punkty ciepla za Kt Ostrzalu, nie za bro lub Bateri uzbrojenia.
+Gracze powinni podliczy calkowite cieplo za wszystkie bronie w kadym Kcie Ostrzalu
+i zapisa te informacje na odpowiedniej Karcie danych. Ostrzal z wszystkich lub niekt�rych
+z broni w tym Kcie generuje peln warto ciepla z wszystkich broni w danym Kcie.
+
+Duy Statek, kt�ry nie ma wystarczajcej iloci chlodnic aby przeprowadzi ostrzal z danego
+Kta nadal moe go wykona. Jest to jednak tylko jedyny ostrzal jaki jednostka moe
+wykona w tej turze, a gracz musi dokona natychmiastowego Testu Kontroli, stosujc
+
+
+modyfikator +1 za kade nadmiarowe 100 ciepla (lub jego cz). Jednostka nie moe
+w�wczas strzela z broni z innych Kt�w.
+
+Na razie to tyle. Tym kt�rzy dotarli do koca tego tekstu bez zasypiania z nud�w, serdecznie
+gratuluj. Jeli kto wykorzysta te zasady w praktyce i spr�buje postrzela si myliwcami
+w kosmosie, niech zda jaki raport z test�w. Wszelki feedback mile widziany.

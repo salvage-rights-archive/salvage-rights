@@ -118,8 +118,8 @@ SITES = [
     ('battletech_ru', 'Official Russian BattleTech Site', 'http://www.battletech.ru/main.php', 'dead (no response)', 'archived 2007-07-17 and 2007-12-23 (Wayback copy)', 'Old official Russian BattleTech site; dead; Wayback copies saved.'),
     ('fnoor_bos', 'BattleTech Online Sourcebook', 'http://members.aol.com/fnoor/bos.html', 'dead (old AOL page gone; HTTP 200 generic page)', 'archived 2007-12-18; 78 fan stat files from 1998-2000 (Wayback copies)', 'Old BattleTech Online Sourcebook; dead; archived pages plus 78 fan-made custom design/template text files and the Av1-O Mechstat zip saved from Wayback.'),
     ('mercenarys_star', "Mercenary's Star", 'http://mercs.web.fc2.com/', 'live, active (news 2026-12-13)', 'not archived in this pass', 'Old Japanese BattleTech site; news updated on 2026-12-13, so it is active.'),
-    ('mechforce_germany', 'MechForce Germany', 'https://mechforce.de/', 'live, active (news 2026-12-16)', 'not archived in this pass', 'German BattleTech association; current news from 2026-12-16; active.'),
-    ('solaris7_pl', 'Solaris VII Poland', 'https://solaris7.pl/', 'live, active (posts 2025)', 'not archived in this pass', 'Polish BattleTech portal; recent posts from 2025; active.'),
+    ('mechforce_germany', 'MechForce Germany', 'https://mechforce.de/', 'live, active (news 2026-12-16)', 'archived 2026-12-18 (live copies)', 'German BattleTech association; active in 2026; home page, Downloads page and 15 PDFs saved (club magazine Terra Post issues 45-47/2023/2025, three MechForce fan Mechs, rulebooks and MechWarrior character sheets); MechForceMech_Boomslang.pdf returns an HTML 404 page at the source.'),
+    ('solaris7_pl', 'Solaris VII Poland', 'https://solaris7.pl/', 'live, active (posts 2025)', 'selected downloads archived 2026-12-18 (live copies)', 'Polish BattleTech portal; active; Downloads category page and five Polish fan items saved (AeroTech rules translation, AeroTech 2 tables, BattleTech CCG rules document, a fan scenario pack and the MechWarrior Destiny character sheet); official beta and card-set scans skipped.'),
     ('gunheds', 'Gunheds-Siebengebirge', 'http://gunheds-siebengebirge.npage.de/', 'dead (HTTP 404)', 'no Wayback capture found', 'Old German BattleDroids model site; dead; no Wayback capture found in this pass.'),
     ('mechwarrior_org', 'MechWarrior in Russia', 'http://mechwarrior.org/', 'domain repurposed (HTTP 200)', 'not archived in this pass', 'Old Russian MechWarrior site; domain now serves unrelated casino spam; not archived in this pass.'),
     ('dropshipcommand', 'DropshipCommand', 'http://www.dropshipcommand.com/', 'domain repurposed (HTTP 200)', 'not archived in this pass', 'Old BattleTech site; domain now serves a dropshipping blog; not archived in this pass.'),
@@ -196,6 +196,13 @@ SITES = [
          ('lostastronaut', 'Lost Astronaut Studios - BattleTech maps', 'https://lostastronaut.com/bt/', 'live, page updated; old maps folder 404', 'all linked Creative Commons fan map PDFs and PNG images archived 2026-12-18 (live copies)', 'Lost Astronaut Studios BattleTech page saved with all three linked Creative Commons map PDFs (Deep Space Battle Platform, Mars: Proctor Crater Dunes and Mars: Danielson Crater) and all three PNG map images. The old maps folder returns 404 and no other old maps were found in Wayback. Raw PDFs and PNG images are kept in ignored folders for now.'),
     ('smallrealities', 'Small Realities BattleTech maps', 'https://smallrealities.com/index.php/battletech/23-battletech-maps', 'live, map gallery', 'archived 2026-12-18 (live copies)', 'Gallery of eight free print-and-play BattleTech map PDFs created in HeavyMetal Map by Jim Williamson (coastal hills, beach head, canyon, Desert Edge and River Valley maps); page and all eight PDFs saved.'),
     ('sarna', 'Sarna.net Downloads (BattleTech file archive)', 'https://www.sarna.net/files/', 'live, active', '7,911 of 7,943 listed files and 408 directory index pages archived 2026-12-18 (live copies)', 'Download section of Sarna.net (BattleTechWiki): 7,943 listed files in five main folders (media 5,629 files, programs 1,008, docs 697, data 174, designs 435) covering fan sourcebooks, Technical Readouts, record sheets, guides, newsletters, stories, old magazines, cardstock, audio, video, images, unit designs, data files and old programs. 7,911 files and 408 directory index pages saved on 2026-12-18; 32 listed files return a 404 page at the source and have no Wayback capture (30 MechCommander solo mission and savegame zips, mechman.zip and is_&_clan_refits.zip). Some files have odd content at the source: 16 .mp3 files are WAV audio, 2 .pdf files are MacBinary, 1 .avi is ASF/WMV, 3 images do not match their extension, 4 images are 0 bytes and several files needed the direct file path because the download link failed; they are archived as-is with notes. Raw files are kept in ignored folders for now; extracts, index pages and manifest rows are tracked.'),
+    ('pryderock', 'Pryde Rock Industries', 'http://pryderockindustries.com/', 'dead (HTTP 404; Wayback copy)', 'archived 2003-2022 captures (Wayback copies)', 'Classic BattleTech fan software and game aids site by Pryde Rock Industries, including HeavyMetal add-ons, game aids, blank record sheet and force card zips, product scans and The Human Sphere fan universe. Dead; Wayback lists 2,349 items (623 download files and 1,635 HTML pages). Selected subset archived from Wayback on 2026-12-18: 61 download files (HeavyMetal add-ons, skins, map boards and DOS tools, 42 MB) and 166 HTML pages (main site, The Human Sphere, DokuWiki stories and The Gateway).'),
+    ('archiveorg', 'Internet Archive BattleTech items', 'https://archive.org/', 'live, active', 'downloaded 2026-12-18 (live copies)', 'Independent and fan-made BattleTech items preserved on the Internet Archive: Technical Readout: Syberia fan sourcebook (2011, first and 2nd print), BattleTech TCG card scans and rule documents (1996-1998 card sets and rulebooks), Computer BattleTech Milestone 8 prototype CD (1998) and Hacker Public Radio episode 2608 (2018). Item pages and files archived 2026-12-18 (25 items).'),
+    ('battletech_pl', 'BattleTech.pl (Polish portal)', 'https://battletech.pl/', 'live, active', 'archived 2026-12-18 (live copies)', 'Polish BattleTech portal; home page, Download page and the fan-made Polish Mech Postrach Bielsko-Bialej (Scamboar) package saved (STL, MegaMek MTF, PDF record sheets, zip pack and images).'),
+    ('talesperiphery', 'Tales From The Periphery', 'https://www.talesfromtheperiphery.org.uk/', 'live, active', 'archived 2026-12-18 (live copies)', 'UK BattleTech community and podcast site; home page, post and the Periphery Assault Player Pack and Scenario Pack 2026 v1.3 PDFs downloaded from the linked Dropbox on 2026-12-18.'),
+    ('wolfsdragoons', "Wolf's Dragoons", 'https://wolfsdragoons.com/', 'live, active', 'archived 2026-12-18 (live copies)', "Alpha Strike 350 fan group site; home page, 350 Resources page, Cryodex tournament software, Alpha Strike Core Tournament Rules PDF and a sample force list."),
+    ('hpgnet', 'HPGnet BattleTech directory', 'https://www.hpgnet.org/', 'live, active', 'archived 2026-12-18 (live copies)', 'Independent directory of BattleTech pages: maps, map sheets, tools, games, mods, community, reading and retrotech links; 16 directory pages saved.'),
+    ('unmech3', 'UnMech3', 'https://unmech3.org/', 'live, active', 'archived 2026-12-18 (live copies)', 'Fan update and preservation project for MechWarrior 3; home page and UnMech3 Stable Windows release zip (60 MB) saved.'),
 ]
 
 PAGES = [
@@ -1313,7 +1320,7 @@ CHECKS = [
     ('successorstates.com', 'http://successorstates.com/', '200', 'live, static', 'Static page last modified 2018; archived 2026-12-16.'),
     ('battletechmercenaries.jcink.net', 'https://battletechmercenaries.jcink.net/', '429', 'live, read-only archive', 'Read-only old forum behind human verification; last posts 2023; archived via Wayback.'),
     ('battletech-mercenaries.com', 'http://battletech-mercenaries.com/', '200', 'live portal', 'Dynamic login/portal; no dated inactivity found; not archived in static-inactive pass.'),
-    ('pryderockindustries.com', 'http://pryderockindustries.com/', '404', 'dead', 'Already covered in docs/archive-org-archaeology-dig.md.'),
+    ('pryderockindustries.com', 'http://pryderockindustries.com/', '404', 'dead', 'Wayback copy saved 2026-12-18: selected subset of 61 download files and 166 HTML pages of 2,349 items (Wayback slow and rate-limited).'),
     ('ci-n.com/~jcampbel/rpgs/battletech/', 'http://ci-n.com/~jcampbel/rpgs/battletech/', '200', 'live mirror', 'Already covered in docs/archive-org-archaeology-dig.md.'),
     ('mechwarrior3.org', 'http://mechwarrior3.org/', '000', 'no response / unrelated spam', 'No response on 2026-12-16; 2024 Wayback root is unrelated WordPress spam; not archived as BattleTech.'),
     ('ajfroggie.com/battletech/', 'http://www.ajfroggie.com/battletech/', '200', 'live, static', 'Last updated 2007/2010; archived 2026-12-16.'),
@@ -1351,8 +1358,8 @@ CHECKS = [
     ('battletech.ru/main.php', 'http://www.battletech.ru/main.php', '000', 'no response', 'Wayback copies saved.'),
     ('members.aol.com/fnoor/bos.html', 'http://members.aol.com/fnoor/bos.html', '200', 'old page gone (generic AOL page)', 'Wayback copy saved.'),
     ('mercs.web.fc2.com', 'http://mercs.web.fc2.com/', '200', 'live, active', 'News updated 2026-12-13; not archived.'),
-    ('mechforce.de', 'https://mechforce.de/', '200', 'live, active', 'News updated 2026-12-16; not archived.'),
-    ('solaris7.pl', 'https://solaris7.pl/', '200', 'live, active', 'Recent posts from 2025; not archived.'),
+    ('mechforce.de', 'https://mechforce.de/', '200', 'live, active', 'News updated 2026-12-16; Downloads page and 15 PDFs archived 2026-12-18 (MechForceMech_Boomslang.pdf returns an HTML 404 page at the source).'),
+    ('solaris7.pl', 'https://solaris7.pl/', '200', 'live, active', 'Recent posts from 2025; Polish Downloads category page and five fan files archived 2026-12-18.'),
     ('gunheds-siebengebirge.npage.de', 'http://gunheds-siebengebirge.npage.de/', '404', 'dead', 'No Wayback capture found.'),
     ('mechwarrior.org', 'http://mechwarrior.org/', '200', 'domain repurposed', 'Unrelated casino spam; old content not archived in this pass.'),
     ('dropshipcommand.com', 'http://www.dropshipcommand.com/', '200', 'domain repurposed', 'Dropshipping blog; old content not archived in this pass.'),
@@ -1439,6 +1446,12 @@ CHECKS = [
     ('sarna.net TRO 2866 mirror', 'https://www.sarna.net/files/download/docs/fan/technical-readout-2866.pdf', '200', 'live, fan file mirror', 'Downloaded 2026-12-17 (50.6 MB) for the TRO 2866 fan PDF; raw PDF kept locally in an ignored folder for now.'),
     ('www.sarna.net Downloads', 'https://www.sarna.net/files/', '200', 'live, active', 'Sarna.net Downloads file archive with 7,943 files (16.1 GB) in 408 directories archived 2026-12-18.'),
     ('docs.google.com TaupeLeader force builder', 'https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing', '200', 'live, fan spreadsheet', 'Fan-made XLSX and CSV force builder exported 2026-12-17.'),
+    ('archive.org BattleTech items', 'https://archive.org/', '200', 'live, active', 'TRO: Syberia, BattleTech TCG scans, Computer BattleTech Milestone 8 and HPR episode 2608 archived 2026-12-18.'),
+    ('battletech.pl', 'https://battletech.pl/', '200', 'live, active', 'Download page and Postrach Bielsko-Bialej Mech package archived 2026-12-18.'),
+    ('talesfromtheperiphery.org.uk', 'https://www.talesfromtheperiphery.org.uk/', '200', 'live, active', 'Periphery Assault Player and Scenario Packs 2026 v1.3 archived 2026-12-18.'),
+    ('wolfsdragoons.com', 'https://wolfsdragoons.com/', '200', 'live, active', '350 Resources page and files archived 2026-12-18.'),
+    ('hpgnet.org', 'https://www.hpgnet.org/', '200', 'live, active', 'Independent BattleTech directory; 16 pages archived 2026-12-18.'),
+    ('unmech3.org', 'https://unmech3.org/', '200', 'live, active', 'Home page and stable Windows release archived 2026-12-18.'),
 ]
 
 
@@ -1867,6 +1880,9 @@ BINARY_PAGE_KINDS = {
     '.otf': ('font', 'OpenType font'),
     '.ttf': ('font', 'TrueType font'),
     '.dmg': ('dmg', 'Mac disk image'),
+    '.cue': ('cue', 'CD image cue sheet'),
+    '.stl': ('stl', 'STL 3D model'),
+    '.mtf': ('mtf', 'MegaMek Mech file'),
     '.mwo': ('mwo', 'MechWarrior Online data file'),
     '.mwx': ('mwx', 'MechWarrior data file'),
 }

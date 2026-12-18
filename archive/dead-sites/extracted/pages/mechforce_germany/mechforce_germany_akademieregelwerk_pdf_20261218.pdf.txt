@@ -1,0 +1,935 @@
+SOURCE: https://mechforce.de/pic/downloads/Akademieregelwerk.pdf
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/mechforce_germany/mechforce_germany_akademieregelwerk_pdf_20261218.pdf
+TITLE: MechForce Germany file: Akademieregelwerk.pdf
+
+MechForce Germany
+
+ Akademie
+Regelwerk
+
+               2.5.1
+
+                   Stand: April 2026
+
+                   Neuauflage 2.0 und Upgrade 2022
+                             by KaiNer & Milambar
+
+                     Erste �berarbeitung 2017 by Elfe
+                       Idee und Erstausgabe 2014 by
+                                  J. Verdriis & Elfe
+
+
+
+
+                                                              Vorwort
+
+Der MechForce Germany e.V. ist stets daran interessiert Spielinhalte zu generieren,
+um den BattleTech-Spielspa� zu erh�hen.
+Das vorliegende Akademie-Regelwerk ist ein Ergebnis dieser Bem�hungen.
+
+Die Akademie soll als m�gliche Erg�nzung des Chapter-Regelwerk dienen,
+hebt dessen Grundlagen aber nicht auf!
+
+Ein erfolgreicher Abschluss von Akademiepr�fungen h�lt f�r den Absolventen Erfolge/
+Achievements (auch Skills genannt) bereit, um sein Chapter zu erg�nzen oder zumindest
+besser auf seine Vorlieben anpassen zu k�nnen.
+
+Das Akademieregelwerk wird sich kontinuierlich weiterentwickeln. Konstruktive Kritik und neue
+Ideen sind erw�nscht. �nderungen werden durch eine neue Fassung des Regelwerk bekannt gegeben.
+
+     ,,Spieler bedenke: BattleTech ist ein Spiel, es soll Spa� bringen - es h�ngt sehr viel davon ab, wie Fortuna die
+           W�rfel fallen l�sst... nicht jeder Sieg ist im K�nnen, nicht jede Niederlage im Unverm�gen begr�ndet!"
+                                                                                                                  gez. Elfe 2014
+
+                                                            Allgemeines
+
+Akademiepr�fungen sind f�r jede Zeitschiene einzeln                      Sollte die Pr�fung im ersten Anlauf nicht erfolgreich
+abzulegen. Aktuell ist es m�glich, in den im Chapter-                    sein, kann man zum n�chstm�glichen Termin den
+Regelwerk definierten Zeitschienen Succession Wars                       n�chsten Versuch starten.
+(SW), Civil War IS/Clan (CW-IS/C), und JIHAD                             Der zweite und ggf. folgende Versuche fallen nicht
+Akademier�nge zu erspielen. Sofern neue                                  unter die vorgenannte Monatsregelung.
+Zeitschienen er�ffnet werden, erweitert sich das
+Akademieregelwerk auch auf diese.                                        Wenn man beispielsweise den ganzen Januar �ber
+                                                                         versucht, die Akademiestufe 6 der Zeitschiene SW
+Vorbedingungen                                                           zu bestehen, dies aber nicht schafft, kann man es
+Um zu einer Akademiepr�fung zugelassen zu                                z.B. auch noch im Februar neu versuchen. Im
+werden, muss der Spieler Mitglied des MechForce                          Februar ist es dar�ber hinaus trotzdem m�glich, zu
+Germany e.V. sein und seine Mitgliedsbeitr�ge f�r                        versuchen, eine Stufe in einer anderen Zeitschiene
+das laufende Jahr entrichtet haben. Der Spieler muss                     zu absolvieren. So kann (rechnerisch) nur alle zwei
+im laufenden Jahr mit seinem Chapter grunds�tzlich                       Monate eine Stufe in einer Zeitschiene absolviert
+mindestens 2 ChapterFights absolviert haben oder                         werden. Ab der Pr�fung Stufe 10 gilt ein Intervall
+mindestens ein volles Jahr Mitglied des MechForce                        von 4 Monaten.
+Germany e.V. sein. Die beiden letztgenannten
+Voraussetzungen entfallen, wenn die Pr�fung auf                          Die Ausnahmeregelung erm�glicht es beispielsweise
+einer Convention oder einer �hnlichen Veranstaltung                      im Januar die Zeitschienen A & C zu absolvieren - im
+absolviert wird.                                                         Februar dann B & D. Im M�rz k�nnte dann erneut
+                                                                         A & C gespielt werden - usw.
+Jeder Akademieabsolvent muss pro Jahr mindestens
+zwei ChapterFights austragen. Sollte ein Absolvent                       Wichtig:
+diese nicht ausgetragen haben, werden seine                              au�er in Form eines R�ckspiels oder der Ausnahme-
+Errungenschaften f�r das folgende Jahr eingefroren                       regelung ist es nicht m�glich mehr als eine Pr�fung
+(d.h. er kann sie nicht nutzen), bis er zwei Chapter-                    pro Monat als Spieler abzulegen!
+Fights binnen eines Jahres ausgetragen hat.
+                                                                         Aufgaben des Vereins
+Pr�fungsfrequenz                                                         Der Vorstand oder andere benannte Verantwortliche
+Regul�r kann ein Spieler maximal eine Pr�fung pro                        des Vereins erstellen und versenden ab dem
+Monat erfolgreich abschlie�en - zus�tzlich besteht                       Erreichen bestimmter Stufen entsprechende
+zwischen den erfolgreichen Pr�fungen einer Chapter-                      Urkunden an erfolgreiche Absolventen und
+Zeitschiene ein Intervall von zwei Monaten.                              ver�ffentlichen Nachrichten �ber erfolgreiche
+                                                                         Akademiepr�fungen in der Hall of Fame des Vereins.
+Ausnahmeregelung�f�r�die�ersten�4�Stufen�je�
+Zeitschiene:                                                             Die Akademieleitung und/oder Delegierte erarbeiten
+Innerhalb�der�Ranggruppe�1�(Dienstgrade�1-4)�darf�                       die theoretischen Pr�fungsunterlagen. Die Fragen
+man�in�zwei�unterschiedlichen�Zeitschienen�jeweils�                      sollen die Bereiche Regeln, Mech-Spezifikationen
+eine�Pr�fung�pro�Monat�machen.�Der�Pr�fungsinter-                        und Hintergrund des BT-Universums abdecken.
+vall�je�Zeitschiene�von�2�Monaten�(siehe�oben)�bleibt�
+bestehen!
+
+                           ab der 10+ Stufe alle 4 Monate.
+
+
+              Die Akademiepr�fung
+
+                                          "Vor�dem�Erfolg�haben�die�G�tter�den�Schwei��gesetzt"
+
+                                          So muss der Pr�fling nat�rlich erst einmal unter Beweis stellen, dass er die n�tigen
+                                          Kenntnisse und F�higkeiten besitzt. Bevor der Spieler also die f�llige Belohnung in
+                                          Anspruch nehmen kann, muss er die Akademiepr�fung bestehen.
+
+                                                                            Gliederung
+
+Die Pr�fungen beinhalten einen theoretischen und einen praktischen Pr�fungsteil. Die erreichbaren Dienstgrade sind
+in f�nf Rangstufen aufgeteilt und mit der H�he der Rangstufe steigen auch die Anforderungen an den Absolventen.
+Die Pr�fungen sind in der Reihenfolge der Dienstgrade, beginnend mit dem ersten, zu absolvieren.
+
+                              Rangstufen
+
+Ranggruppe 1  Dienstgrade: 1 bis 4
+
+Die�Dienstgrade�1-4�stellen�die�unteren�Offiziersr�nge�dar.�
+Die�Pr�fungen�sind�leicht�zu�bestehen�und�nehmen�nicht�viel�Zeit�in�Anspruch.
+
+Ranggruppe 2  Dienstgrade: 5 bis 7
+
+In�den�Dienstgraden�5-7�finden�sich�die�mittleren�Offiziersr�nge�wieder.�
+Die�Pr�fungen�weisen�einen�erh�hten�Schwierigkeitsgrad�auf.
+
+Ranggruppe 3  Dienstgrade: 8 bis 10
+
+Die�Dienstgrade�8-10�stellen�die�oberen�Offiziersr�nge�dar.�
+Die�Pr�fungen�zeichnen�sich�durch�einen�hohen�Schwierigkeitsgrad�aus.
+
+Ranggruppe 4  Dienstgrade: 11 bis 15
+
+Ab�den�Dienstgraden�Stufe�11�und�h�her�befindet�sich�der�Spieler�im�Kommandorang.�
+Wer�hier�besteht,�geh�rt�zur�Elite;�die�Pr�fungsanforderungen�sind�sehr�hoch.
+
+Ranggruppe 5  Dienstgrad: 16
+
+Der�h�chste�milit�rische�Rang,�den�die�MechForce�Germany�in�den�jeweiligen�Fraktion�zu�vergeben�hat.�
+Wer�zu�dieser�Pr�fung�m�chte,�muss�hier�alles�geben�-�Diese�Pr�fung�kann�nur�auf�einer�Con�gespielt�werden.
+Die�Anwesenheit�der�Akademieleitung�oder�einem�Vorstandsmitglied�ist�verpflichtend!
+
+                                                 Theoretischer Pr�fungsteil
+
+Im theoretischen Teil muss der Pr�fling seine Kenntnisse in den verschiedenen Bereichen der BattleTech-Geschichte,
+des offiziellen Regelwerk, des MechForce-Chapter-Regelwerk und in allgemeinen Fragen unter Beweis stellen.
+
+                                       Die Abnahme der theoretischen Pr�fung wird durch die Akademieleitung oder eine durch
+                                       sie beauftragte Person erfolgen. Dazu werden monatlich ein bis zwei Termine im Forum
+                                       oder der derzeit g�ltigen Kommunikationsplattform bekannt gegeben.
+                                       Die Abnahme der theoretischen Pr�fung erfolgt in der Regel �ber Discord.
+
+                                       Der�theoretische�Pr�fungsteil�befindet�sich�derzeit�im�Umbau�und�entf�llt�aktuell.
+                                   ����W�hrend�der�Umbauphase�d�rfen�die�Pr�flinge�15�Punkte�auch�ohne�Abnahme�notieren.
+
+                                       Zus�tzlich gibt es noch die Option (statt des theoretischen Pr�fungsteils) einen der unten
+                                       aufgef�hrten Titel durch praktische Unterst�tzung innerhalb des MechForce Germany e.V.
+                                       verliehen zu bekommen. Dieser 'befreit' das Mitglied vor der Pflichtbeantwortung des
+                                       Fragebogens f�r den Pr�fungserfolg (es werden daf�r 15 Punkte ersatzweise
+                                       gutgeschrieben).
+
+Die Akademieleitung und/oder der Vorstand beh�lt sich das Recht vor, vergebene Titel auch wieder abzuerkennen,
+wenn die weitere Erf�llung der aktiven Umsetzung nicht mehr gegeben ist.
+Beispiel:
+Wer nur einmalig einen Con organisiert, dem kann der Titel des MFG-Agent in den Folgejahren wieder entzogen werden.
+
+Durch die Selbsterschwernis im praktischen Pr�fungsteil gibt es eine weitere M�glichkeit, die Theorie zu umgehen.
+
+
+Aufgaben und Titel in der MechForce Germany e.V.
+
+Instandhaltung                                                 Nachrichtendienst
+
+Um die Anforderungen der Instandhaltung zu erf�llen,           Um die Anforderungen des Nachrichtendienstes zu
+muss man sich aktiv im Bereich des Internetauftritts           erf�llen, muss man sich regelm��ig mit Wortbeitr�gen
+(Verwaltung von Homepage, Forum, Social Media-                 an der Terra Post beteiligen.
+Kan�len, Discord etc.) des MechForce Germany e.V.              Mitarbeiter des Nachrichtendienst d�rfen den
+beteiligen.                                                    Titel "Chronist" f�hren.
+Instandhalter d�rfen den Titel "Techniker (Tech)" f�hren.
+
+Logistik
+
+Um die Anforderungen der Logistik zu erf�llen, muss
+man sich mit freiwilliger Arbeit in der Vereinsverwaltung
+verdient machen. In diese Kategorie fallen die Mitglieder-
+und Chapter-Verwaltung, Erstellung von und Mitarbeit an
+Vereinsregelwerken und -Publikationen sowie
+organisatorische T�tigkeiten zu internen Vereins-
+Veranstaltungen.
+Logistiker d�rfen den Titel "Magistrat" f�hren.
+
+Strategische Planung                                           Pressekorps
+
+Die Pr�fung der strategischen Planung besteht aus einer        Das Pressekorps ist f�r die �ffentlichkeitsarbeit
+deutlichen Erschwernis des praktischen Pr�fungsteils.          zust�ndig. Um in diesem aufgenommen zu werden,
+Der Absolvent erh�lt 15% weniger BV2 als sein Gegner.          muss man sich aktiv in der �ffentlichkeitsarbeit und/oder
+Daf�r entf�llt die Notwendigkeit einer theoretischen           Mitgliederwerbung/-betreuung verdient gemacht haben.
+Pr�fung. Diese wird automatisch mit 15 Punkten gewertet,       Standardm��ig ist dieses durch Mitarbeit auf Cons und
+sobald der Pr�fling den BV2-Malus in Kauf nimmt. Wird          Spielertreffen m�glich.
+die Pr�fung erfolgreich absolviert, darf der Titel "Stratege"  Mitglieder des Pressekorps d�rfen den Titel "MFG-Agent"
+getragen werden, allerdings nur innerhalb der Rang-            f�hren.
+gruppe. M�chte der Spieler die n�chste Ranggruppe
+erreichen, verf�llt der Titel und die strategische Planung
+muss erneut abgelegt werden.
+
+                                                   Praktischer Pr�fungsteil
+
+Der praktische Pr�fungsteil kann als ChapterFight oder zum Teil als ToP durchgef�hrt werden. Dieser muss protokolliert
+werden und ist nur g�ltig, wenn er der Akademieleitung �bermittelt wurde. Es ist auch m�glich ein Szenario als Akademietest
+zu nutzen - hierzu muss vorher mit der Akademieleitung/Vorstand das Szenario besprochen und als Pr�fung genehmigt
+werden! Mit Ausnahme von Pr�fungen die mit "Strategische Planung" und oder Ranggruppe 4/5 kombiniert werden, sind in
+allen Fights vom BV2 her gleichstarke Einheiten einzusetzen. Die Toleranz betr�gt hierbei +/- 2% des verabredeten BV2.
+
+die Protokolle sind an:                                    chapterfightwertung@mechforce.de
+   sowie zus�tzlich an:                                    akademie@mechforce.de zu versenden.
+
+Eine bebilderte Dokumentation der Pr�fungs-Fights / Szenario / ToP w�re w�nschenswert.
+
+
+                                          Chapterfight
+
+Bei einem Pr�fungs-ChapterFight sollte der Pr�fling je  Bei der praktischen Pr�fung im Chapterfight ist darauf zu
+nach zu erreichender Ranggruppe mit einer Mindestzahl   achten, dass maximal ein Teilnehmer seine Akademie-
+von Mechs antreten, um den Schweregrad der Pr�fung      pr�fung absolvieren darf. Er muss seine Einheiten eigen-
+darzustellen;                                           verantwortlich und ohne Hilfe von au�en f�hren, es ist
+                                                        aber gestattet, das ein zweiter oder dritter Spieler den
+Ranggruppe 1  mindestens 3 Mechs                        Pr�fling unterst�tzen. Der Hauptteil (2/3) der Mechs
+                                                        muss aber vom Pr�fling gestellt werden. In den unteren
+Ranggruppe 2  mindestens 5 Mechs                        Offiziersr�ngen (Dienstgrade 1-4) kann man bei einer
+                                                        Niederlage im Pr�fungskampf einen zweiten ChapterFight
+Ranggruppe 3  mindestens 8 Mechs                        austragen und die gesammelten Punkte (s.u.) addieren.
+                                                        Ab den mittleren Offiziersr�ngen (ab Dienstgrad 5) ist ein
+Ranggruppe 4  mindestens 10 Mechs                       Sieg im ChapterFight zum Bestehen der Pr�fung
+              + BV Malus von 10%                        zwingend erforderlich.
+
+Ranggruppe 5  Au�ergew�hnliches Ereignis
+              mindestens 12 Mechs
+              + BV Malus von 20%
+
+In einer Chapterfight- Akademiepr�fung sind nur BattleMechs aus dem eigenen Chapter zul�ssig!
+               Es ist zus�tzlich gestattet Supporteinheiten (z.B. BA�s/Tanks) einzusetzen.
+
+         Diese ersetzen aber nicht die Mindestanzahl der f�r die Pr�fung ben�tigten Mechs.
+
+                                                              Szenario
+
+Der praktische Pr�fungsteil kann in allen Offiziersr�ngen
+auch mittels eines Szenarios absolviert werden.
+Szenarios, welche zeitgleich als Akademiepr�fung gelten
+sollen, sind zwingend vorher mit der Akademieleitung
+oder dem Vorstand abzusprechen und genehmigen zu
+lassen!.
+Eine nachtr�gliche (nach dem Spiel) eingehende Anfrage
+wird nicht freigegeben.
+
+                                                      Positionstest (ToP)
+
+                                                        Bei Clanpr�fungen kann in den Dienstgraden 1 bis inkl. 7
+                                                        die praktische Pr�fung auch durch einen Positionstest
+                                                        absolviert werden.
+                                                        Der Pr�fling tritt mit einem Mech seiner Wahl (seiner
+                                                        Fraktion - maximal Heavy) gegen 3 Gegner an.
+
+                                                        Der Pr�fling muss mindestens einen Abschuss t�tigen,
+                                                        ohne seinen Mech selbst zu verlieren, um die Pr�fung zu
+                                                        bestehen. Erreicht der Pr�fling 2 Absch�sse, ohne selbst
+                                                        zerst�rt zu werden, entf�llt die theoretische Pr�fung.
+                                                        Bei 3 Absch�ssen, ohne selbst zerst�rt zu werden, wird
+                                                        der Clan diese Leistung w�rdigen.
+                                                        Erreicht man bei dem Test keinen Abschuss oder der
+                                                        eigene Mech wird im laufe des Fights zerst�rt, muss der
+                                                        komplette ToP wiederholt werden.
+
+Pr�fling tritt in Gewichtsklasse Light an:              Gegner:            Light, Light, Medium
+Pr�fling tritt in Gewichtsklasse Medium an:             Gegner:            Light, Medium, Heavy
+Pr�fling tritt in Gewichtsklasse Heavy an:              Gegner:            Medium, Heavy, Assault
+
+Bei einem ToP kann keine Beute oder Verluste f�r das eigene Chapter gemacht werden .
+
+Fordert ein Clanpilot einen Positionstest, so kann er sich aus der MUL-Liste der im Clan zur Verf�gung stehenden Mechs
+seinen Pr�fungs-Mech aussuchen und teilt dem Clan nur seine Gewichtsklasse (nicht die genaue Mechbezeichnung) mit.
+Der Clan stellt im Gegenzug nach der Wahl entsprechend der oben genannten Aufstellung drei Gegner auf.
+
+Blutnamenstr�ger sind zu Ehrenregeln im Duell verpflichtet und m�ssen auf Nahkampfangriffe verzichten um diesen Kodax
+nicht zu verletzen - Nicht-Blutnamenstr�ger haben vor dem Kampf die freie Wahl, ob sie den Nahkampf freigeben oder nicht.
+
+
+Aufstellung/Kampfablauf eines ToP:
+(Achtung�gilt�ebenfalls�bei�MegaMek�oder��hnlichen�Online-Systemen)�Die�Aufstellung�erfolgt�auf�einer�Karte�nach�Wahl�
+des�Pr�flings.�Es�wird�nicht�verdeckt�gespielt�(MegaMek�z.B.�Double�Blind�etc.�deaktivieren)
+
+Vor dem ersten Zug entscheidet der Pr�fling, gegen welchen der drei gegnerischen Mechs er antreten will.
+Nur die beiden Duellanten d�rfen sich dann bewegen - die nicht geforderten Einheiten verbleiben auf ihrer Startposition.
+Sofern der Pr�fling nicht das Zellbrigen verletzt - wird es ein reiner Zweikampf.
+Verletzt der Pr�fling das Duell - so steht er f�r jede noch aktive Einheit auf dem Feld zum Abschuss frei.
+
+Hat der Krieger einen Gegner besiegt - hat er die Entscheidung ob er einen weiteren Gegner fordert oder den Test beendet.
+Fordert er einen weiteren Gegner, so wird das Duell solange gef�hrt, bis einer der beiden Mechs besiegt ist.
+Der ToP kann w�hrend eines laufenden Duells nicht beendet werden!
+
+Wird der Mech des Pr�flings im Duell kampfunf�hig nach Definition Chapter-Regelwerk - so gilt der Test ungeachtet der
+vorherigen Absch�sse als verloren. Ausnahme; beide Mechs werden Zeitglich kampfunf�hig, dann gilt es als Sieg.
+
+Mechs die w�hrend des Duells eine Reaktorabschaltung erleiden - m�ssen in der Folgerunde wieder aktiv werden oder
+gelten als Kampfunf�hig.
+
+Piloten die w�hrend des Duells das Bewusstsein verlieren - bekommen 2 Runden Zeit um wieder kampff�hig zu sein oder
+sie gelten als Kampfunf�hig.
+
+                                                         Pr�fungserfolg
+
+            Zum Bestehen einer Akademiepr�fung im Chapterfight muss der Pr�fling mindestens 50 Punkte erreichen.
+
+                                                                    Die Punktebewertung besteht aus:
+                                                                    P�nktlich erschienen = 4 Punkte
+
+                                                                    Passende Miniaturen = bis zu 4 Punkte
+
+                                                                    Bemalte Miniaturen = bis zu 4 Punkte
+
+                                                                    Theoretischer Teil = bis max. 20 Punkte
+
+                                                                    Fight gewonnen = 30 Punkte
+
+                                                                    Fight verloren = 15 Punkte
+
+         In Pr�fungen der oberen Offiziersr�nge sowie des Kommandoranges (Dienstgrade ab Stufe 8) ist eine einheitlich
+         erkennbare Bemalung Voraussetzung f�r den Erhalt der 4 Punkte f�r bemalte Miniaturen.
+
+                                          Belohnungen f�r den Pr�fungserfolg
+
+Die verschiedenen Dienstgrade bieten verschiedene Erfolge/Achievements (auch Skills genannt) zur Auswahl an.
+Pro erfolgreicher Pr�fung erh�lt man einen Skillpunkt zum Ausw�hlen neuen Erfolge und kann diese seinem Chapter
+hinzuf�gen. Die Erfolge/Achievements sind in unterschiedliche 'Skill-Pfade' unterteilt.
+Hier kann der Spieler den 'Pfad' einschlagen, welcher seiner Meinung nach f�r sein Chapter der passende Weg ist.
+
+Der Erfolg/das Achievement Trial of Possession (Besitztest) und Feldreparatur haben direkte Auswirkungen auf das
+Spiel am Tisch und sind vor dem Spielbeginn mit dem Gegen�ber abzustimmen. Erfolge/Achievements mit spezifischen
+Festlegungen (z.B. Gewichtsklassen/Fraktionen) sollten bitte zeitnah nach dem Erwerb der Fertigkeit festgelegt werden.
+
+                                                                              Wichtig:
+      Manche Erfolge/Achievements (siehe oben) ben�tigen vorherige F�higkeiten oder sind nur f�r spezifische Gruppen
+      verf�gbar. F�higkeiten mit direktem Einfluss auf das Spiel/Gegnerische Chapter sind vor Spielbeginn abzusprechen!
+
+
+                               regul�re Erfolge/Achievements
+
+                                Kosten�jeweils�1�Skill-Punkt�pro�Erfolg
+
+Mechlizenz 1                   X1
+
+Als SpielerMech (SpM), darf zuk�nftig auch ein Mech der Gewichtsklasse 'Heavy' zugeteilt werden.
+Es wird also zuf�llig ermittelt ob der neue SpM Light, Medium oder Heavy ist.
+
+Mechlizenz 2                   X2
+
+Als SpielerMech (SpM), darf zuk�nftig auch ein Mech der Gewichtsklasse 'Assault� zugeteilt werden.
+Es wird also zuf�llig ermittelt ob der neue SpM Light, Medium, Heavy oder Assault ist.
+
+Gewichtsklassenverschiebung 1  A1
+
+Der Spieler darf bis zu f�nf Gewichtsklassenslots in seinem Chapter-Pool anderen Gewichtsklassen zuordnen.
+Er kann beispielsweise f�nf Pl�tze f�r Light Mechs streichen und daf�r f�nf Pl�tze in den anderen Gewichtsklassen
+zuf�gen (z.B. zwei Medium, zwei Heavy und einen Assault Slot mehr oder auch f�nf Assault Slots mehr).
+Dieser Skill ist auch bei Support-Einheiten nutzbar. Die Neuzuweisung ist permanent und sollte bei Erwerb des
+Erfolges direkt festgelegt werden.
+
+Gewichtsklassenverschiebung 2  A2
+
+Der Spieler darf bis zu f�nf weitere Gewichtsklassenslots in seinem
+Chapter-Pool anderen Gewichtsklassen zuordnen. Dieser Skill ist auch
+bei Support-Einheiten nutzbar. Die Neuzuweisung ist permanent und
+sollte bei Erwerb des Erfolges direkt festgelegt werden.
+
+Gewichtsklassenverschiebung 3  A3
+
+Der Spieler darf bis zu f�nf weitere Gewichtsklassenslots in seinem
+Chapter-Pool anderen Gewichtsklassen zuordnen. Dieser Skill ist auch
+bei Support-Einheiten nutzbar. Die Neuzuweisung ist permanent und
+sollte bei Erwerb des Erfolges direkt festgelegt werden.
+
+Zus�tzlich erh�lt der Spieler die Errungenschaft: Mechqualifikation 1 (B1) ohne Einsatz von Skillpunkten geschenkt.
+
+Es ist m�glich Slots in allen Waffengattungen zu verschieben, aber man kann die maximale Anzahl an
+Fraktions-Slots je Pool (36-Mech-Pool, 36-CV-Pool, 8-BA-Pool) nicht ver�ndern.
+
+Mechqualifikation 1            B1
+
+Der Spieler darf eine Gewichtsklasse aus der eigenen Fraktionsliste festlegen, aus der nach Verlust seines
+
+SpielerMech (SpM) zuf�llig ein Mech als Ersatz ausgew�rfelt wird. Die Neuzuteilung wird dann auch aus der
+
+festgelegten Gewichtsklasse erfolgen. Die Entscheidung ist permanent und sollte bei Erwerb der Errungenschaft
+
+direkt festgelegt werden.      (Erfordert ggf. Mechlizenz 1 und/oder 2)
+
+Mechqualifikation 2            B2
+
+Der Spieler darf eine Gewichtsklasse aus der eigenen Fraktionsliste festlegen, aus der er nach Verlust seines
+
+SpielerMech (SpM) einen Mech als Ersatz selbst ausw�hlen kann. Es darf nicht der BattleMech (Chassis) gew�hlt
+
+werden, der zuletzt verloren wurde. Die Entscheidung ist permanent und sollte bei Erwerb der Errungenschaft
+
+direkt festgelegt werden.      (Erfordert ggf. Mechlizenz 1 und/oder 2)
+
+
+Mechqualifikation 3    B3
+
+Der Spieler darf aus den Gewichtsklassen Light + Medium aus der eigenen Fraktionsliste nach Verlust seines
+SpielerMech (SpM) einen Mech als Ersatz selbst ausw�hlen. Die Gewichtsklassenbeschr�nkung wird durch Mech-
+lizenz 1 auf Light + Medium + Heavy und durch Mechlizenz 2 auf Light + Medium + Heavy + Assault ge�ndert.
+Er darf nicht den BattleMech (Chassis) ausw�hlen, der zuletzt verloren wurde.
+(Erfordert auf jeden Fall Mechlizenz 1 und 2)
+
+Zus�tzlich erh�lt der Spieler die Errungenschaft: Reservetruppen 1 (G1) ohne Einsatz von Skillpunkten geschenkt.
+
+Schwarzmarktkontakt 1  D1
+
+Der Spieler erh�lt nach Verlust seines SpielerMech (SpM) einen zuf�llig gew�rfelten Ersatz aus einer zuf�llig ermittel
+ten anderen Fraktion sowie zuf�llig ermittelten Gewichtsklasse. Die Zuteilungsliste der eigenen Fraktion wird nicht
+beachtet.
+(Heavy oder Assault k�nnen nur zugeteilt werden wenn Mechlizenz 1 und/oder 2 vorhanden ist)
+
+Schwarzmarktkontakt 2  D2
+
+Der Spieler erh�lt nach Verlust seines SpielerMech (SpM) einen
+zuf�llig gew�rfelten Ersatz aus einer spezifischen Gewichtsklasse von
+einer zuf�llig ermittelten anderen Fraktion. Die Spezifikation ist perma
+nent und sollte bei Erwerb der Errungenschaft direkt festgelegt wer
+den. Die Zuteilungsliste der eigenen Fraktion wird nicht beachtet.
+(Heavy oder Assault k�nnen nur zugeteilt werden wenn Mechlizenz 1
+und/oder 2 vorhanden ist)
+
+Schwarzmarktkontakt 3  D3
+
+Der Spieler erh�lt nach Verlust seines SpielerMech (SpM) einen zuf�llig gew�rfelten Ersatz aus einer spezifischen
+Gewichtsklasse von einer spezifischen anderen Fraktion. Die Spezifikation ist permanent und sollte bei Erwerb der
+Errungenschaft direkt festgelegt werden. Die Zuteilungsliste der eigenen Fraktion wird nicht beachtet.
+(Heavy oder Assault k�nnen nur zugeteilt werden wenn ggf. Mechlizenz 1 und/oder 2 vorhanden ist)
+
+Schwarzmarktkontakt 4 (mehrfach w�hlbar) D4
+
+         Der Spieler darf sich nach Verlust seines SpielerMech (SpM) seinen Ersatz aus einer spezifischen Gewichtsklasse
+         von einer spezifischen anderen Fraktion selbst w�hlen. Die Spezifikation ist permanent und sollte bei Erwerb der
+         Errungenschaft direkt festgelegt werden. Die Zuteilungsliste der eigenen Fraktion wird nicht beachtet.
+         (Heavy oder Assault k�nnen nur gew�hlt werden wenn ggf. Mechlizenz 1 und/oder 2 vorhanden ist)
+
+                           Einschr�nkungen der Errungenschaft ,,Schwarzmarktkontakt":
+
+                               Es darf nicht der BattleMech (Chassis) gew�hlt werden,
+                                                  der zuletzt verloren wurde.
+
+
+Bergungstrupp 1  C1
+
+Nach dem Chapterfight k�nnen die eigenen Techniker auf 9+ versuchen eine zerst�rte Einheit vom Spielfeld zu
+bergen. Dieser Bergungsversuch wird separat zur regul�ren Beuteregelung gesehen und kann nur durchgef�hrt
+werden, wenn der Chapterfight gewonnen wurde. Die Einheit, welche geborgen werden soll, muss vor dem Wurf
+angesagt werden. Mechs mit Reaktor- /Munitionsexplosion (beginnend im CT ggf. durch weitere Crit.) k�nnen nicht
+geborgen werden. Bei 4 oder mehr Reaktortreffer in einer Runde muss gew�rfelt werden
+(Regelung: Reaktorexplosion 10+), ob die F�higkeit Bergungstrupp �berhaupt eingesetzt werden kann.
+
+Ein SpielerMech (SpM) der nach der Zerst�rung vom Besitzer �ber Bergungstrupp wieder hergestellt wird, geht
+zur�ck in den SpM-Slot und nicht in den Pool!
+Bergungstruppen k�nnen ebenfalls versuchen zerst�rte Supports zu bergen.
+
+Bergungstrupp 2  C2
+
+Nach dem Chapterfight k�nnen die eigenen Techniker auf 8+ versuchen eine zerst�rte Einheit vom Spielfeld zu
+bergen. Dieser Bergungsversuch wird separat zur regul�ren Beuteregelung gesehen und kann nur durchgef�hrt
+werden, wenn der Chapterfight gewonnen wurde. Die Einheit, welche geborgen werden soll, muss vor dem Wurf
+angesagt werden. Mechs mit Reaktor- /Munitionsexplosion (beginnend im CT ggf. durch weitere Crit.) k�nnen nicht
+geborgen werden. Bei 4 oder mehr Reaktortreffer in einer Runde muss gew�rfelt werden
+(Regelung: Reaktorexplosion 10+), ob die F�higkeit Bergungstrupp �berhaupt eingesetzt werden kann.
+
+Ein SpielerMech (SpM) der nach der Zerst�rung vom Besitzer �ber Bergungstrupp wieder hergestellt wird, geht
+zur�ck in den SpM-Slot und nicht in den Pool!
+Bergungstruppen k�nnen ebenfalls versuchen zerst�rte Supports zu bergen.
+
+Bergungstrupp 3  C3
+
+Nach dem Chapterfight k�nnen die eigenen Techniker auf 7+ versuchen eine zerst�rten Einheit vom Spielfeld zu
+bergen. Dieser Bergungsversuch wird separat zur regul�ren Beuteregelung gesehen und kann bei einem Sieg oder
+Remis (W�rfel entscheiden ggf. wer den ersten Versuch hat) durchgef�hrt werden. Die Einheit, welche geborgen
+werden soll, muss vor dem Wurf angesagt werden. Mechs mit Reaktor- /Munitionsexplosion (beginnend im CT ggf.
+durch weitere Crit.) k�nnen nicht geborgen werden. Bei 4 oder mehr Reaktortreffer in einer Runde muss gew�rfelt
+werden (Regelung: Reaktorexplosion 10+), ob die F�higkeit Bergungstrupp �berhaupt eingesetzt werden kann.
+
+Ein SpielerMech (SpM) der nach der Zerst�rung vom Besitzer �ber Bergungstrupp wieder hergestellt wird, geht
+zur�ck in den SpM-Slot und nicht in den Pool!
+Bergungstruppen k�nnen ebenfalls versuchen zerst�rte Supports zu bergen.
+
+Bergungstrupp 4  C4
+
+Nach dem Chapterfight k�nnen die eigenen Techniker auf 7+ versuchen einen zerst�rte Einheit vom Spielfeld zu
+bergen. Dieser Bergungsversuch wird separat zur regul�ren Beuteregelung gesehen und kann bei einem Sieg,
+Remis oder Niederlage durchgef�hrt werden (Sieger hat erstes Bergerecht wenn vorhanden/beim Remis entscheidet
+der W�rfel �ber den ersten Versuch). Die Einheit, welche geborgen werden soll, muss vor dem Wurf angesagt
+werden. Mechs mit Reaktor- /Munitionsexplosion (beginnend im CT ggf. durch weitere Crit.) k�nnen nicht geborgen
+werden. Bei 4 oder mehr Reaktortreffer in einer Runde muss gew�rfelt werden (Regelung: Reaktorexplosion 10+),
+ob die F�higkeit Bergungstrupp �berhaupt eingesetzt werden kann.
+
+Ein SpielerMech (SpM) der nach der Zerst�rung vom Besitzer �ber Bergungstrupp wieder hergestellt wird, geht
+zur�ck in den SpM-Slot und nicht in den Pool!
+Bergungstruppen k�nnen ebenfalls versuchen zerst�rte Supports zu bergen.
+
+Beispiele f�r den Einsatz des Bergungstrupps:
+
+                     4 Reaktortreffer oder mehr in einer Runde -> Bei 10+ kann der
+                     Bergungstrupp f�r diesen Mech nicht eingesetzt werden.
+
+                     100 Schuss MG-Munition explodieren im LT, fressen sich inkl. CT durch,
+                     bringen im CT aber keine weitere Munition oder den Reaktor zur Explo-
+                     sion = Bergungsf�hig f�r Bergungstrupp
+
+                     100 Schuss MG-Munition explodieren im CT = nicht Bergungsf�hig
+
+                     4 Ultra-AC 20 bringen CT auf (theoretisch) minus 60 Punkte,
+                     es gibt aber im CT keine kritischen Treffer = Bergungsf�hig f�r
+                     Bergungstrupp
+
+                     3 Reaktortreffer und/oder CT intern auf null oder weniger Punkte
+                     ohne das eine Munitionszeile im CT detoniert = Bergungsf�hig
+                     f�r Bergungstrupp.
+
+
+Austauschlizenz 1  E1
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu zwei selbst gew�hlte Pool-Einheiten inklusive
+Supports durch eine Variante aus der eigenen Fraktionsliste austauschen. Es k�nnen nur Varianten gew�hlt werden,
+die auch f�r die jeweilige Fraktion zur Verf�gung stehen. Ein Austausch der Chassis ist nicht gestattet.
+
+Austauschlizenz 2  E2
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu zwei weitere selbst gew�hlte Pool-Einheiten
+inklusive Supports (gesamt maximal vier) durch eine Variante aus der eigenen Fraktionsliste austauschen. Es k�nnen
+nur Varianten gew�hlt werden, die auch f�r die jeweilige Fraktion zur Verf�gung stehen. Ein Austausch der Chassis
+ist nicht gestattet.
+
+Austauschlizenz 3  E3
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu zwei weitere selbst gew�hlte Pool-Einheiten
+inklusive Supports (gesamt maximal sechs) durch eine Variante aus der eigenen Fraktionsliste austauschen. Es
+k�nnen nur Varianten gew�hlt werden, die auch f�r die jeweilige Fraktion zur Verf�gung stehen. Ein Austausch
+der Chassis ist nicht gestattet.
+
+Austauschlizenz 4  E4
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu gesamt sechs selbst gew�hlte Pool-Einheiten
+inklusive Supports durch eine beliebige zugelassene Variante (alle Fraktionen) in der Zeitschiene austauschen.
+Ein Austausch der Chassis ist nicht gestattet.
+
+Der Spieler w�hlt selbst die alternative Variante der Einheit aus seiner Liste. (Ausnahme Lizenz 4 = es stehen alle
+Varianten der MFG zur Verf�gung). Es darf nur die Variante ver�ndert werden - nicht die Chassis!
+
+Der Spieler kann bei der Auswahl einer Austauschlizenz selbstst�ndig die zur Verf�gung stehenden Varianten
+seiner Fraktion in der MUL einsehen oder bittet um eine �bersicht. Die MechForce Germany beh�lt sich das
+Recht vor, Einheiten die das Gleichgewicht im Spiel zu gef�hrden, nicht auszugeben.
+
+Zus�tzlich erm�glicht die Austauschlizenz bei jeder Zuteilung des SpielerMech (SpM) ggf. den Austausch der
+zugeteilten, in eine andere in der eigenen Fraktionsliste vorhandene Variante (wenn vorhanden).
+
+
+S�ldner / Isorla beanspruchen - 1               F1
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu zwei selbst gew�hlte Pool-Einheiten inklusive
+
+Supports durch eine zuf�llige Einheit (gleiche Gewichtsklasse) aus einer zuf�lligen Fraktionsliste (au�er der eigenen)
+
+austauschen lassen. Es kann dabei nicht genau der gleiche Einheit (Chassis/Variante), welche ausgetauscht
+
+wird, gew�rfelt werden (Wurf wird wiederholt).
+
+S�ldner / Isorla beanspruchen - 2               F2
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu zwei weitere (gesamt vier) selbst gew�hlte
+
+Pool-Einheiten inklusive Supports durch eine zuf�llige Einheit (gleiche Gewichtsklasse) aus einer zuf�lligen
+
+Fraktionslisten (au�er der eigenen) austauschen lassen. Es kann dabei nicht genau die gleiche Einheit (Chassis/
+
+Variante), welche ausgetauscht wird, gew�rfelt werden (Wurf wird wiederholt). Stehen von der neu zugeteilten
+
+Einheit mehrere Varianten zur Verf�gung - darf der Spieler entscheiden, welche Variante er haben m�chte.
+
+S�ldner / Isorla beanspruchen - 3               F3
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu gesamt sechs selbst gew�hlte Pool-Einheiten
+inklusive Supports durch eine zuf�llige Einheit (gleiche Gewichtsklasse) aus einer selbst gew�hlten Fraktionslisten
+(au�er der eigenen) austauschen lassen. Es kann dabei nicht genau die gleiche Einheit (Chassis/Variante), welche
+ausgetauscht wird, gew�rfelt werden (Wurf wird wiederholt). Stehen von der neu zugeteilten Einheit mehrere
+Varianten zur Verf�gung - darf der Spieler entscheiden, welche Variante er haben m�chte.
+
+S�ldner / Isorla beanspruchen - 4               F4
+
+Nach der Chapter-Auff�llung (oder Neuanlage) darf der Spieler bis zu gesamt sechs selbst gew�hlte Pool-Einheiten
+durch eine zuf�llige Einheit (gleiche Gewichtsklasse) aus bis zu zwei selbst gew�hlten Fraktionslisten (au�er der
+eigenen) austauschen lassen. Es kann dabei nicht genau die gleiche Einheit (Chassis/Variante), welche
+ausgetauscht wird, gew�rfelt werden (Wurf wird wiederholt). Stehen von der neu zugeteilten Einheit mehrere
+Varianten zur Verf�gung - darf der Spieler entscheiden, welche Variante er haben m�chte.
+
+Der Spieler bekommt beim Austausch die Information, aus welcher Liste die neue Einheit ermittelt wurde und kann
+dann selbstst�ndig die zur Verf�gung stehenden Varianten der ermittelten Fraktion in der MUL einsehen oder bittet
+um eine �bersicht. Die MechForce Germany beh�lt sich das Recht vor, Einheiten die das Gleichgewicht im Spiel
+gef�hrden, nicht auszugeben.
+
+Zus�tzlich erm�glicht die Austauschlizenz bei jeder Zuteilung des SpielerMech (SpM) ggf. den Austausch der
+zugeteilten, in eine andere in der eigenen Fraktionsliste vorhandene Variante (wenn vorhanden).
+
+Reservetruppen 1                   G1           keine Piraten/Periphery
+
+Die Mindestanzahl der Pool-Mechs im Chapter wird von 12 auf 14 erh�ht.
+
+Reservetruppen 2                   G2           keine Piraten/Periphery
+
+Die Mindestanzahl der Pool-Mechs im Chapter wird von 12 auf 16 erh�ht.
+
+Reservetruppen 3                   G3           keine Piraten/Periphery
+
+Die Mindestanzahl der Pool-Mechs im Chapter wird von 12 auf 18 erh�ht.
+
+Reservetruppen 4                   G4           keine Piraten/Periphery
+
+Die Mindestanzahl der Pool-Mechs im Chapter wird von 12 auf 20 erh�ht.
+Die Komplettauff�llung des Chapter (auf Antrag) kann zuk�nftig zweimal im
+Kalenderjahr erfolgen.
+
+
+Trial of Possession 1  H1                                      nur f�r Clan Einheiten
+
+Der Spieler mit diesem Skill kann einen Trial of Possession
+(Besitztest) auf einen Mech oder Support aussprechen. Wird
+dieser von der Gegenseite akzeptiert, wird im Anschluss der
+Chapterfight durchgef�hrt. Der Sieger des Fights (egal welche
+Seite gewonnen hat) darf dann per W�rfelwurf eine Einheit der
+Gewichtsklasse Light oder Medium aus dem gegnerischen
+Einheiten-Pool erbeuten und dem seinen zuf�gen (zus�tzlich
+zum Beuteanspruch). Die Inanspruchnahme dieser F�higkeit
+muss auf dem ChF-Protokoll vermerkt werden.
+
+Trial of Possession 2  H2                                      nur f�r Clan Einheiten
+
+Der Spieler mit diesem Skill kann einen Trial of Possession (Besitztest) auf einen Mech oder Support aussprechen.
+Wird dieser von der Gegenseite akzeptiert, wird im Anschluss der Chapterfight durchgef�hrt. Der Sieger des Fights
+(egal welche Seite gewonnen hat) darf dann per W�rfelwurf eine Einheit der Gewichtsklasse Light, Medium oder
+Heavy aus dem gegnerischen Einheiten-Pool erbeuten und dem seinen zuf�gen (zus�tzlich zum Beuteanspruch).
+Die Inanspruchnahme dieser F�higkeit muss auf dem ChF-Protokoll vermerkt werden.
+
+Trial of Possession 3  H3                                      nur f�r Clan Einheiten
+
+Der Spieler mit diesem Skill kann einen Trial of Possession (Besitztest) auf einen Mech oder Support aussprechen.
+Wird dieser von der Gegenseite akzeptiert, wird im Anschluss der Chapterfight durchgef�hrt. Der Sieger des Fights
+(egal welche Seite gewonnen hat) darf dann per W�rfelwurf eine Einheit der Gewichtsklasse Light, Medium, Heavy
+oder Assault aus dem gegnerischen Einheiten-Pool erbeuten und dem seinen zuf�gen (zus�tzlich zum
+Beuteanspruch). Die Inanspruchnahme dieser F�higkeit muss auf dem ChF-Protokoll vermerkt werden.
+
+Trial of Possession 4  H4                                      nur f�r Clan Einheiten
+
+Der Spieler mit diesem Skill kann einen Trial of Possession (Besitztest) auf einen Mech oder Support aussprechen.
+Wird dieser von der Gegenseite akzeptiert, deklarieren beide Fraktionen die jeweilige Beute (diese Einheit darf im
+Fight nicht benutzt werden) und f�hren im Anschluss den Chapterfight durch. Der Sieger des Fights (egal welche
+Seite gewonnen hat) darf dann diese Einheit seinen Pool zuf�gen (zus�tzlich zum Beuteanspruch).
+Die Inanspruchnahme dieser F�higkeit muss auf dem ChF-Protokoll vermerkt werden.
+
+Meisterdieb 1              J1                                  nur f�r Piraten/Banditen/Periphery
+
+Wenn der Spieler dieses Skills mit seinem Chapter den Fight gewinnt, hat er die M�glichkeit mit einem Wurf auf 10+
+zus�tzlich zum Beuteanspruch eine zuf�llig ermittelte Einheit aus der W�rfel-/Fraktionsliste des Gegners zu erhalten
+(nicht aus dem Pool des Gegners).
+
+Meisterdieb 2              J2                                  nur f�r Piraten/Banditen/Periphery
+
+Wenn der Spieler dieses Skills mit seinem Chapter den Fight gewinnt, hat er die M�glichkeit mit einem Wurf auf 9+
+zus�tzlich zum Beuteanspruch eine zuf�llig ermittelte Einheit aus der W�rfel-/Fraktionsliste des Gegners zu erhalten
+(nicht aus dem Pool des Gegners).
+
+                       Meisterdieb 3                           J3 nur f�r Piraten/Banditen/Periphery
+
+                       Wenn der Spieler dieses Skills mit seinem Chapter den Fight gewinnt, hat
+                       er die M�glichkeit mit einem Wurf auf 8+ zus�tzlich zum Beuteanspruch
+                       eine zuf�llig ermittelte Einheit aus der W�rfel-/Fraktionsliste des Gegners
+                       zu erhalten (nicht aus dem Pool des Gegners).
+
+                       Meisterdieb 4                           J4 nur f�r Piraten/Banditen/Periphery
+
+                       Wenn der Spieler dieses Skills mit seinem Chapter den Fight gewinnt oder
+                       unentschieden spielt, hat er die M�glichkeit mit einem Wurf auf 8+
+                       zus�tzlich zum Beuteanspruch eine zuf�llig ermittelte Einheit aus
+                       der W�rfel-/Fraktionsliste des Gegners zu erhalten (nicht aus dem Pool des
+                       Gegners).
+
+                       Die Gewichtsklasse sowie Art der Einheit (Mech oder Support) f�r die zu
+                       ermittelten Einheit wird vom Spieler festgelegt.
+
+
+                 Optionale Erfolge/Achievements der Abschlussstufen 11 bis 16
+
+                                                   Skill-Kosten�pro�Erfolg�variabel
+                     (Es�k�nnen�maximal�2�der�unten�aufgef�hrten�Skill-Pfade�erworben�werden!)
+
+Verbesserte Mech-Bay 1     N1                                       Kosten f�r den Erwerb: 2 Skill-Punkte
+
+Beim SpielerMech d�rfen vom Spieler im Rahmen der Konstruktionsregeln die Bereiche Panzerung, Art sowie
+Anzahl an Heat sinks, und Anzahl der Sprungd�sen ver�ndert werden. F�r die Ver�nderung ist zwingend ein
+Konstruktions-Programm (z.B. MegaMek) zu benutzen. Der Umbau muss zwingend vor der Benutzung vom
+Chapter-Verwalter oder Vorstand abgenommen werden. Ein Verantwortlicher darf sich selbst keinen Umbau
+genehmigen.
+
+Verbesserte Mech-Bay 2     N2                                       Kosten f�r den Erwerb: 1 Skill-Punkt
+
+Beim SpielerMech d�rfen vom Spieler im Rahmen der Konstruktionsregeln die Bereiche Panzerung, Art sowie
+Anzahl an Heat sinks, Anzahl der Sprungd�sen, Munitionstonnage und maximal eine Waffe ver�ndert werden.
+F�r die Ver�nderung ist zwingend ein Konstruktionsprogramm (z.B. MegaMek) zu benutzen. Der Umbau muss
+zwingend vor der Benutzung vom Chapter-Verwalter oder Vorstand abgenommen werden. Ein Verantwortlicher
+darf sich selbst keinen Umbau genehmigen.
+
+Pers�nliche Mech-Variante  O                                        Kosten f�r den Erwerb: 3 Skill-Punkte
+
+Der Spieler darf einmalig eine eigene Variante einer bestehenden Mech-Chassis seiner Fraktion f�r sein Chapter
+erstellen. Dieser Mech ist, sofern es die Spielregeln zulassen, beutef�hig. Sollte der Spieler diesen Mech verlieren,
+wird er bei der n�chsten Chapter-Auff�llung dem Pool wieder zugef�gt. F�r die Konstruktion ist zwingend ein
+Programm (z.B. MegaMek) zu benutzen. Die Konstruktion muss zwingend vor der Benutzung von einem
+Verantwortlichen abgenommen werden. Ein Verantwortlicher darf sich selbst keine Konstruktion genehmigen.
+
+Feldreparatur 1            P1                                       Kosten f�r den Erwerb: 1 Skill-Punkt
+
+Pro ChF darf der Spieler an einer Einheit auf dem Feld auf einen Wurf von 7+ eine einmalige Notreparatur eines
+kritischen Zeilentreffers durchf�hren, um den Effekt zu negieren. Misslingt dieser Wurf erh�lt die betreffende Zone
+einen weiteren kritischen Treffer (die kritische Zeile wird sofort ermittelt). Die Einheit darf sich f�r diese Reparatur in
+der Runde nicht bewegen, angreifen oder getroffen werden. Erfolgt doch ein Treffer gilt der Versuch ebenfalls als
+Misslungen und es wird eine weitere kritische Zeile besch�digt. Der Reparaturversuch muss am Ende der
+Bewegungsphase angesagt werden.
+
+Feldreparatur 2            P2                                       Kosten f�r den Erwerb: 1 Skill-Punkt
+
+Pro ChF darf der Spieler an zwei verschiedenen Einheiten auf dem
+Feld auf einen Wurf von 7+ eine einmalige Notreparatur eines
+kritischen Zeilentreffers durchf�hren, um den Effekt zu negieren.
+Misslingt dieser Wurf erh�lt die betreffende Zone einen weiteren
+kritischen Treffer (die kritische Zeile wird sofort ermittelt).
+Die Einheit darf sich f�r diese Reparatur in der Runde nicht
+bewegen, angreifen oder getroffen werden. Erfolgt doch ein Treffer
+gilt der Versuch ebenfalls als Misslungen und es wird eine weitere
+kritische Zeile besch�digt. Der Reparaturversuch muss am Ende
+der Bewegungsphase angesagt werden.
+
+
+Reserve-Mech          Q1  Kosten f�r den Erwerb:                       3 Skill-Punkte
+
+Das Chapter erh�lt einen zweiten Slot f�r einen SpielerMech (SpM)
+zugeteilt. Es kann pro ChF aber nur ein SpM eingesetzt werden
+(ggf. X1/X2 beachten).
+Es ist nicht gestattet, zwei identische SpM zu besitzen. Verliert der
+Chapter-F�hrer einen der beiden SpM, so ist bis zur Auff�llung der
+noch aktive Mech zu benutzen, es wird kein tempor�rer SpM genutzt.
+Alternativ kann nat�rlich dem Chapter-Regelwerk entsprechend der
+jetzt freie Slot dauerhaft mit einem Pool-Mech besetzt werden .
+
+Sammler               R1  Kosten f�r den Erwerb: 1 Skill-Punkt
+
+Bei der Chapter-Auff�llung d�rfen drei beliebige Pool-Einheiten gegen eine andere in der Zeitschiene (oder �ltere)
+verf�gbare Variante (gleiche Chassis) ausgetauscht werden. Es sind alle offiziellen Varianten au�er 'Uniques' oder
+von der MechForce gesperrte Einheiten nutzbar. Die Einheiten sind dem Regelwerk entsprechend beutef�hig.
+
+B�ndnisstreitkr�fte   T1  Kosten f�r den Erwerb: 5 Skill-Punkte
+
+Der Spieler erh�lt einmalig ein modifiziertes zweites Chapter in der gleichen Zeitschiene ohne SpielerMech (SpM),
+
+also nur Pool-Einheiten. Bei einem ChF darf der Chapter-F�hrer Einheiten aus dem zweiten Pool f�r die eigene
+
+Aufstellung nutzten.  F�r das zweite Chapter k�nnen keine Akademie-Erfolge erspielt werden.
+
+              Der erfolgreiche Abschluss der 16. Stufe ist ein �berragendes Ereignis,
+                         welches neben der Ehre, dem Titel, sowie der Urkunde
+                                      zus�tzlich besonders Honoriert wird!
+
+
+
+
+
+
+            regul�re Erfolge/Achievements f�r die MechForce Germany - Akademie
+
+                                                                                                        Inner Sphere /  Nur f�r Clans         Nur f�r
+                                                                                                             Clans                           Piraten /
+                                                                                                                                           Banditen /
+                                                                                                        (ohne Piraten)                      Periphery
+
+    (X1)            (A1)           (B1)              (D1)          (C1)         (E1)           (F1)            (G1)           (H1)              (J1)
+Mechlizenz  Gewichtsklassen       Mech-       Schwarzmarkt-  Bergungstrupp  Austausch-  S�ldner/Isorla  Reservetruppen      Trial of       Meisterdieb
+            -verschiebung 1  qualifikation 1                                            beansprcuch. 1                  Possession 1
+      1                                          kontakt 1            1       lizenz 1                           1                               1
+                      I              I                                                           I                              I
+       I                                               I              I            I                              I                               I
+                    (A2)           (B2)                                                        (F2)                           (H2)
+    (X2)    Gewichtsklassen       Mech-              (D2)          (C2)         (E2)    S�ldner/Isorla         (G2)         Trial of            (J2)
+Mechlizenz   verschiebung 2  qualifikation 2  Schwarzmarkt-  Bergungstrupp  Austausch-  beansprcuch. 2  Reservetruppen  Possession 2       Meisterdieb
+
+      2               I              I           kontakt 2            2       lizenz 2           I               2              I                2
+
+                    (A3)           (B3)                I              I            I           (F3)               I           (H3)                I
+            Gewichtsklassen       Mech-                                                 S�ldner/Isorla                      Trial of
+            -verschiebung 3  qualifikation 3         (D3)          (C3)         (E3)    beansprcuch. 3         (G3)     Possession 3            (J3)
+                                              Schwarzmarkt-  Bergungstrupp  Austausch-                  Reservetruppen                     Meisterdieb
+                                                                                                 I                              I
+                                                 kontakt 3            3       lizenz 3                           3                               3
+                                                                                               (F4)                           (H4)
+                                                       I              I            I    S�ldner/Isorla            I         Trial of              I
+                                                                                        beansprcuch. 4                  Possession 4
+                                                     (D4)          (C4)         (E4)                           (G4)                             (J4)
+                                              Schwarzmarkt-  Bergungstrupp  Austausch-                  Reservetruppen                     Meisterdieb
+
+                                                 kontakt 4            4       lizenz 4                           4                               4
+
+                                                                                                     INFO ZUM SKILLBAUM
+
+                                                                            Je erfolgreich abgeschlossener Stufe kann ein Akademieerfolg
+                                                                            in einer der vorhandenen Skill-Spalten gew�hlt werden.
+
+                                                                            Es wird immer von Stufe 1 zur n�chsten h�heren Stufe im Skill
+                                                                            gestiegen; um also z.B. Mechqualifikation 3 (B3) zu erringen,
+                                                                            muss zwingend vorher Mechqualifikation 2 (B2) und davor
+                                                                            Mechqualifikation 1 (B1) erworben werden.
+
+
+Mechlizenz 1           X1 Freischaltung Heavy f�r SpM bei zuf�lliger Zuteilung durch Chapter-Verwaltung
+Mechlizenz 2           X2 Freischaltung Assault f�r SpM bei zuf�lliger Zuteilung durch Chapter-Verwaltung
+
+Gewichtsverschiebung 1 A1 Bis zu 5 Gewichtsklassenslots verschieben. (2)
+Gewichtsverschiebung 2 A2 Erneut bis zu 5 weitere Gewichtsklassenslots verschieben. (2)
+Gewichtsverschiebung 3 A3 Erneut bis zu 5 weitere Gewichtsklassenslots verschieben. Bonus B1 wird freigeschaltet (2)
+
+Mechqualifikation 1    B1 Bei zuf�llig gew�rfelten SPM-Ersatz wird 'eine' Gewichtsklasse der eigenen Fraktion favorisiert (1)(2)
+Mechqualifikation 2    B2 Bei SpM-Ersatz, freie Wahl eines Mechs aus 'einer' Gewichtsklasse der eigenen Fraktion (1)(2)
+Mechqualifikation 3    B3 Bei SpM-Ersatz, freie Wahl eines Mechs aus 'allen erworbenen' Gewichtsklassen der eigenen Fraktion
+
+                            (1) +Bonus
+
+Schwarzmarktkontakt 1  D1 Zuf�lliger SPM-Ersatz, 'zuf�llige' Gewichtsklasse aus 'zuf�lliger' anderer Fraktion (1)(2)
+Schwarzmarktkontakt 2  D2 Zuf�lliger SPM-Ersatz, 'eine' Gewichtsklasse aus 'zuf�lliger' anderer Fraktion (1)(2)(3)
+Schwarzmarktkontakt 3  D3 Zuf�lliger SPM-Ersatz, 'eine' Gewichtsklasse aus 'einer spezifischen' anderer Fraktion (1)(2)(3)
+Schwarzmarktkontakt 4  D4 SpM-Ersatz, freie Wahl des Mechs aus 'einer' Gewichtsklasse von 'einer spezifischen' anderen Fraktion (1)(2)(3)(mehrfach w�hlbar)
+
+Bergungstrupp 1        C1 Eine zerst�rte Einheit kann auf 9+ in den Pool aufgenommen werden
+Bergungstrupp 2        C2 Eine zerst�rte Einheit kann auf 8+ in den Pool aufgenommen werden
+Bergungstrupp 3        C3 Eine zerst�rte Einheit kann auf 7+ in den Pool aufgenommen werden
+Bergungstrupp 4        C4 Eine zerst�rte Einheit kann auf 7+ in den Pool aufgenommen werden
+
+Austauschlizenz 1      E1 Austausch von 2 selbst gew�hlten Pool-Einheiten durch Varianten aus der eigenen Fraktionsliste
+Austauschlizenz 2      E2 E1 plus 2 weiteren selbst gew�hlten Pool-Einheiten durch Varianten aus der eigenen Fraktionsliste
+Austauschlizenz 3      E3 E2 plus 2 weiteren selbst gew�hlten Pool-Einheiten durch Varianten aus der eigenen Fraktionsliste
+Austauschlizenz 4      E4 Der Austausch ist auch durch Varianten aus beliebigen Fraktionslisten m�glich
+
+S�ldner anheuern 1     F1 Austausch von 2 selbst gew�hlte Pool-Einheiten durch Ersatz aus zuf�lliger Fraktionsliste
+S�ldner anheuern 2     F2 Austausch von 2 weiteren selbst gew�hlten Pool-Einheiten durch Ersatz aus zuf�lliger Fraktionsliste
+S�ldner anheuern 3     F3 Austausch von maximal 6 selbst gew�hlten Pool-Einheiten durch Ersatz aus selbst gew�hlter Fraktionsliste
+S�ldner anheuern 4     F4 Der Ersatz der oben genannten Pool-Einheiten darf aus zwei selbst gew�hlten Fraktionslisten erfolgen
+
+Reservetruppen 1       G1 Die Mindestanzahl an Pool-Mechs im Chapter wird auf 14 erh�ht
+Reservetruppen 2       G2 Die Mindestanzahl an Pool-Mechs im Chapter wird auf 16 erh�ht
+Reservetruppen 3       G3 Die Mindestanzahl an Pool-Mechs im Chapter wird auf 18 erh�ht
+Reservetruppen 4       G4 Die Mindestanzahl an Pool-Mechs im Chapter wird auf 20 erh�ht Bonus: Auff�llung zweimal im Kalenderjahr m�glich
+
+Trial of Possession 1  H1 Sieger darf eine zuf�llige Light/Medium Einheit aus dem Pool des Gegners erbeuten
+Trial of Possession 2  H2 Sieger darf eine zuf�llige Light/Medium/Heavy Einheit aus dem Pool des Gegners erbeuten
+Trial of Possession 3  H3 Sieger darf eine zuf�llige Light/Medium/Heavy/Assault Einheit aus dem Pool Gegners erbeuten
+Trial of Possession 4  H4 Sieger darf eine festgelegte Light/Medium/Heavy/Assault Einheit aus dem Pool des Gegners erbeuten
+
+Meisterdieb 1          J1 Bei Sieg auf 10+ eine zuf�llige Einheit aus der gegnerischen W�rfel-Liste als Beute
+Meisterdieb 2          J2 Bei Sieg auf 9+ eine zuf�llige Einheit aus der gegnerischen W�rfel-Liste als Beute
+Meisterdieb 3          J3 Bei Sieg auf 8+ eine zuf�llige Einheit aus der gegnerischen W�rfel-Liste als Beute
+Meisterdieb 4          J4 Bei Sieg/Unentschieden auf 8+ eine zuf�llige Einheit aus der gegnerischen W�rfel-Liste als Beute
+
+
+Erfolge/Achievements f�r die MechForce Germany - Akademie
+                         Abschluss-Stufen 11 bis 16
+
+     (N1)                             (O1)               (P1)            (Q1)       (R1)           (T1)
+Verbesserte                      Pers�nliche      Feldreparatur 1  Reserve Mech  Sammler  B�ndnisstreitkr�fte
+Mech-Bay 1                      Mech-Variante
+                                                         (P2)
+     (N2)                                         Feldreparatur 2  Es d�rfen von den hier genannten Fertigkeiten
+Verbesserte                                                           maximal 2 Skill-Pfade eerworben werden!
+Mech-Bay 2
+
+N1 Verbesserte Mech-Bay 1       Kosten: 2 Punkte  Beim SpM d�rfen Panzerung, Art-Anzahl Heat sinks, Sprungd�sen ver�ndert werden (1)
+N2 Verbesserte Mech-Bay 2       Kosten: 1 Punkt   Beim SpM d�rfen Panzerung, Art-Anzahl Heat sinks, Sprungd�sen, Munitionstonnage
+                                                  und eine Waffe ver�ndert werden (1)
+O1 pers�nliche Mech-Variante 1  Kosten: 3 Punkte
+P1 Feldreparatur 1              Kosten: 1 Punkt   Der Spieler darf einmalig eine eigene Mech-Variante f�r seinen Mech-Pool erstellen (1)
+P2 Feldreparatur 2              Kosten: 1 Punkt
+                                                  Pro ChF einmalige Feldreparatur an einer Einheit auf 7+
+Q1 Reserve-Mech (SpM)           Kosten: 3 Punkte  Die Einheit darf sich in der Runde nicht bewegen, angreifen oder getroffen werden
+R1 Sammler                      Kosten: 1 Punkt   Pro ChF einmalige Feldreparatur an zwei verschiedenen Einheiten auf 7+
+                                                  Die Einheit darf sich in der Runde nicht bewegen, angreifen oder getroffen werden
+T1 B�ndnisstreitkr�fte          Kosten: 5 Punkte
+                                                  Das Chapter erh�lt einen zweiten Spieler-Mech (SpM) (2)
+
+                                                  Bei der Chapter-Auff�llung d�rfen drei beliebige Pool-Einheiten gegen eine andere in der Zeitschiene
+                                                  (oder��lter) verf�gbare Variante (au�er�Uniques/gesperrte) ausgetauscht werden (3)
+
+                                                  Es wird ein modifiziertes zweites Chapter in der gleichen Zeitschiene angelegt (3)
+
+(1) Es�ist�zwingend�ein�Programm��(z.B.�MM/SKW)�f�r�die�Konstruktion�zu�benutzen.�Der�Mech�ist�von�einem�Verantwortlichen�abzunehmen.
+(2) Es�gelten�modifiziert�die�Spieler-Mech�Chapter-�/Akademieregeln�f�r�die�Vergabe.
+(3) Der�Austausch�ist�zeitnah��ber�Email�zu�melden.
+
+
+AKADEMIE - Chapterblatt
+
+Chapter - ID:                                                          Datum:
+
+Haus/Fraktion/Clan:                                                                 Gewichtsklasse
+                                                                                  LMH A
+MechForceGermany e. V. Titel:
+
+Vergabe�Erfolgt�durch�Vorstand�oder�Akademieleitung�
+
+                 Datum       gew�hlter Erfolg/Achievement   Bemerkung
+
+Stufe 1                 Nr.                           Name
+Stufe 2
+Stufe 3
+Stufe 4
+Stufe 5
+Stufe 6
+Stufe 7
+Stufe 8
+Stufe 9
+Stufe 10
+Stufe 11
+Stufe 12
+Stufe 13
+Stufe 14
+Stufe 15
+Stufe 16
+ Bonus
+ Bonus
+
+Notizen:
+
+
+Mech FORCE Germany

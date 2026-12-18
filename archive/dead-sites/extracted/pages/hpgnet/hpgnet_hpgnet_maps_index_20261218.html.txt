@@ -1,0 +1,73 @@
+SOURCE: https://www.hpgnet.org/maps/
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/hpgnet/hpgnet_hpgnet_maps_index_20261218.html
+TITLE: HPGnet directory: Maps page
+
+> HPGnet
+Directory
+Latest posts
+Chatterweb
+Fiction
+From the archives
+Maps (9) , 9 projects Categories
+HPGnet › Maps Categories
+All
+Getting started
+Maps
+MapSheets
+Games
+Mods
+Tools
+Models
+Papercraft
+Painting
+Info
+Events
+Reading
+Fiction
+YouTube
+Community
+Retrotech
+BattleTech maps: star maps of the Inner Sphere
+Fans have mapped the Inner Sphere in great detail. These star maps show who held which world in which year, let you search systems and their factories, plot jump routes or step through the borders era by era, from the Star League to the Dark Age. Most run in the browser. Printable hex maps for the table are on MapSheets .
+BattleTech Map
+An interactive star map of the Inner Sphere showing who held which world from 2100 to 3152, with a timeline and animated borders. Planet data from Sarna.
+Maps
+BattleTech Star Systems
+An interactive star chart of the Inner Sphere with its borders at many moments between 2271 and 3152, and a search for systems.
+Maps
+btplanets
+archived No longer updated. Listed for its history.
+Open-source planet data and maps of the Inner Sphere in 3025, built on Sarna's planet records. No longer maintained, but the data is still there.
+Maps
+ComStar Spheremap
+An explorable 3D map of the Inner Sphere and the Periphery across the eras from 2271 to 3152, with the factions of each era and a system search.
+Maps
+Inner Sphere Atlas
+A searchable catalogue of the planets and systems of the Inner Sphere, with the factories found on them. Handy when you need to look up a world quickly.
+Maps
+Info
+ISCS Map Archive
+archived No longer updated. Listed for its history.
+The Inner Sphere Cartography Society's star maps for eight eras from 2575 to 3062, as JPEG and PDF, with borders, the previous era's borders and JumpShip routes. Free to download; last updated in 2003, but the maps are still there.
+Maps
+Retrotech
+Our BattleTech Era Maps
+Fan-made era maps of the Inner Sphere from 2571 to 3130, with maps of wars and offensives, free to download.
+Maps
+Info
+Sarna Maps
+The generator behind the SVG maps of the BattleTech universe on Sarna. It runs with Node on your own machine, with options to customise the maps.
+Maps
+Tools
+The Inner Sphere 3025
+An interactive map of the Inner Sphere in 3025 with a jump route planner, filters for borders and systems, and your own notes per system.
+Maps
+×
+HPGnet Chatterweb: what the Inner Sphere is posting
+Want your project on this list? Write to info@hpgnet.org and we'll add it.
+HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
+BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
+Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+(opens in a new tab)

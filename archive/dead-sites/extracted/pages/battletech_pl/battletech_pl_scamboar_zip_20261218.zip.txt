@@ -1,0 +1,46 @@
+SOURCE: https://battletech.pl/wp-content/uploads/2025/12/scamboar.zip
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/battletech_pl/battletech_pl_scamboar_zip_20261218.zip
+TITLE: BattleTech.pl file: scamboar.zip
+
+ZIP archive with 25 entries:
+  alphastrike_scamboar.pdf (4868411 bytes)
+  alphastrike_scamboar_bw.pdf (149930 bytes)
+  alphastrike_scamboar_noskill.pdf (4868637 bytes)
+  other/ (0 bytes)
+  other/drawings/ (0 bytes)
+  other/drawings/BOAR MECH Lineart.jpg (3041187 bytes)
+  other/megamek_icon/ (0 bytes)
+  other/megamek_icon/ScamboarPixel.png (1737 bytes)
+  other/photos/ (0 bytes)
+  other/photos/scamboar_back_1920.jpg (628769 bytes)
+  other/photos/scamboar_front_1920.jpg (615478 bytes)
+  other/photos/scamboar_top_1920.jpg (773463 bytes)
+  other/renders/ (0 bytes)
+  other/renders/renders.bip.9264.png (1758104 bytes)
+  other/renders/renders.bip.9265.png (1483145 bytes)
+  other/renders/renders.bip.9266.png (1927740 bytes)
+  other/renders/renders.bip.9267.png (2049981 bytes)
+  Postrach Bielsko-Bialej DZ1-KN_standing.stl (35355484 bytes)
+  README.txt (446 bytes)
+  recordsheet_scamboar.pdf (716698 bytes)
+  scamboar_image.jpg (620164 bytes)
+  scamboar_lineart.jpg (3041187 bytes)
+  scamboar_megamek.mtf (974173 bytes)
+  scamboar_paintingschemes.png (4650303 bytes)
+  scamboar_photo.jpg (615478 bytes)
+
+--- Preview: README.txt ---
+Model pobrany z battletech.pl
+
+Powstał dzięki współpracy wielu osób:
+
+Record Sheet: Zakarin z mentalną pomocą: Billiskner AKA Misiek, Hohenheimo, Balzuran
+Model 3D: Hernan H. Godoy
+Rysunki i ikona: Víctor Yáñez
+Zdjęcia, karty alphastrike, prototyp 3D i zebranie tego wszystkiego do kupy(dzika): BigFootPL
+
+Nie dziękujemy dzikowi za okazję do zrobienia tego modelu...
+
+---
+This model has been downloaded from battletech.pl

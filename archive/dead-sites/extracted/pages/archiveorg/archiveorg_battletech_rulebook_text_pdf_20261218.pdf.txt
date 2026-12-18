@@ -1,0 +1,1138 @@
+SOURCE: https://archive.org/download/battletech-tcg-card-scans-and-documentation/BattleTech%20Rulebook_text.pdf
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/archiveorg/archiveorg_battletech_rulebook_text_pdf_20261218.pdf
+TITLE: BattleTech Rulebook_text.pdf (Internet Archive: BattleTech TCG card scans and documentation)
+
+ReadytoconquertheInnerSphere?Ordoyouhavesomequestionsfirst?For.
+
+98057-0707 USA
+
+CustomerServiceGroup:1-206-624-0933
+FAX:1-206-204-5818
+MerchantRelations:1-800-821-8028
+                                           Tek+3241443040
+questionswizardcom(foRruleqsuestios) FU +3214 443080
+ander dnndcom(foorlolthercustomer CustomerService
+servicesll,indodngdamagedproducconcerns) Tek+3214 443044
+sm@wizo[froordlMlser.chocntoRelmations FAX:+3214 443088
+
+WaooftrheCdoostUKLid
+     Service
+
+PO. Boxe1562
+Glasgow 62 BBWled
+
+Customer Service                           Tek +33-1-43-53-68-90
+Teh0345-12599 (witUhKionnly)
+
+++44-141-226-5205 (fromRepublicofIrelond)
+
+Office Tel:+44-141-226-5666
+
+FAX: +44-141-226-5333                      FAX: +33-1-43-96-52-53
+
+                                           Customer Service
+                                           Tek +33-1-43-96-35-65
+`uk@wizords.com (ollcustomer service)jdeEENY | * --                Rulebook
+
+
+E                                   ene
+
+SLiesCompact
+
+              Forword                                       i
+
+              Introduction                                  Y
+
+              Object of the Game                            ]
+
+              New Terms                                     ]
+
+              Set Up                                        1
+
+              What Do Your Cords Do?                        2
+
+              Playing Area                                  2
+              Play                                          4
+
+              Turn Sequence                                 4
+              Card Types                                    6
+
+              Resources ond Paying for Cards                8
+
+                      Special Powers Provided by Assets     10
+
+              Deploy Phase                                  11
+
+Missions Phase                                              14
+
+Battle                                                      18
+
+                      Attack Value of `Mechs                19
+                      (How Much Damage Do They Deal?)
+
+                      Deoling Domage                        20
+
+                      Dealing Damage when There Are
+
+                      More than Two Attackers or Defenders  22
+
+                      Table: Effects of Damage              24
+
+                      Mech Options                          24
+
+                      Domage Declaration: Initiative        26
+
+
+   Mission Cards                   BattleTech iisn'tsn'tjuasgtame; iit'ssa vastuniverse oofiinfinitecomplexi`itty,
+
+D ir/Reload Phase                  populated byintriguing characters andtheir monstrous machines of
+  Improving Your `Mechs and Sites
+                                   war.TheBattleTech board gamegives youalookatthisuniverse
+                                   fromthepointofviewoftheindividual MechWarrior, battling theene-
+
+                                   mies ofyourHouseorClanotthecontrolsofa massive BattleMech.
+                                   Eachplayercontrolsa smallunitof`Mechs, clashingina deadlydance
+
+                                   ofalternating fireandmaneuvering acrossvarious  ~
+
+                                   In thistradingcardgame, youseetheuniverse froma different view:
+
+                                   thatof a high-ranking general orHouse leader. Youengage your
+
+                                   opponent ina fast-paced battle of nerves,usingBattleMechs, sub-
+                                   mE                          poe:
+
+                                        very unique nature of  card games,calls for
+                                   certain kindsof           monywh oe dif-
+                                   ferent fromthe hex-bosed
+
+                                   Througthhoedutesandidevgelonpment of this game, everyoneat
+                                   lte                       tbeoral ie d amb a e
+
+                                   BattleTech univasewelrlasstheesp,ecificBattleMechs, weapons,
+
+                                   ond famous characters, survived thetransition from board game to
+
+                                   ard game.Hopefully, yourfavorite `Mech madeitthroughokay.
+
+                                   Enjoy!
+
+
+Georges Clemenceau oncesaid Moristooimportant a matter tobe            Introduction
+lef thegenerals"Tha'whereyoucomeintheBattleTechuni-
+verseisvastandinviting, andwe'vetriedtodevelopa tradingcord            Inthe31stcentury, vastempires battleforcontrolofhumankind.
+                                                                       You command BattleMechs, themostpowerful machines onthebattle-
+     basedonitthatdoesmorethonputyouincommand ofabat-                  field,fightingtotakea plane--or loseanempire.
+e. in command of a war.Deciding howtocommityour
+defensiveresources, choosing therighttimetoattack,garneringpolit       Foralmost a thousand years, humans journeyed intotheforreaches
+icalsupportversusdeploying Mechs versus performing nefarious sub-      ofspace, colonizing thousands ofworlds andforming star-spanning
+terfuge--atrhedeecsiseions of morethanjusto general. They're the       alliances. Fromthese grewthefivevaststarempires thatmakeup
+decoifasBaittleoTecnh pslayer.
+                                                                       the Inner Sphere.
+MAL The mechanics ofthe BattleTech board game and the BattleTech
+                                                                       ButtheInnerSphere wasdivided.Itsrulingdynasties warred con-
+trading card game are, forobvious reasons, very different. |believe,   stontly over worlds withvaluable resources. Thesetitanicstrug-
+however, that hardcore BattleTech players, longtime trading card       glesledtothedeveloopfBmatetlenMetchs: gigantic, humanoid battle
+  ame players, and players who are experiencing both worlds for the    machines bristling with lethal  From the25th centu
+ fiitime will all find something exciting in the BattleTech TCG. This  onwardthesweakingrk ldfebattlefields. --
+ game isa testimony to Wizards ofthe Coast ond FASAS mutualbelief      theirskilledpilotschanged combat forever.
+ that there are always new ways to seethe universe: ifthere is a Clan
+way,thereisnodoubtan InnerSphere wayoswell.                            As the price of conflict grew, the Inner Sphere tired of war. In 2571,
+                                                                       the five ruling Houses joined together in the Stor League, a federa-
+ Richard Garfiekl /                                                    tion led by a First Lord and served by its own army. For nearly two
+
+ BattleTech TCG Game Designer                                          hundred years, the Star League brought the Inner Sphere peace
+
+ Wizards of the Coast                                                  `and prosperity.
+
+                                                                       In 2751, the sudden death of the First Lord left the Star League in
+                                                                       the hands of a child and a council of regents. Young Richard
+                                                                       Cameron ruled in name, but the real power lay with the five Council
+                                                                       Lords. Ambitious and distrustful, they plotted against each other,
+                                                                       while an evil genius named Stefan Amaris wormed his way into
+                                                                       Richard's trusting heart. in2766, Amaris assassiRniachtareddand
+
+                                                                                          Low. sd
+
+
+tookcontroloftheStarLeagueino bloodycoupd'etat.                             While theInner sankintobarbarism, Kerensky's followersbuilt
+The Star League Defense Forces, commanded by the brilliant                  a newsocietiy ntheharshenviberyoondnksnownspace.Theydevel-
+General Aleksandr Kerensky, refused to accept Amorissrule. For
+thirteen years, they fought him in o bitter civilwarK.erensky's             F
+forces won but at a terrible price. The Council Lords, each deter-          Fornearlythreehundred years,theseparate castesof Kerensky's
+mined to rule the Stor League, launched a devastating war that
+ripped the League asunder. With the army disbonded by the lords'            2
+orders, former Star League troops sold their services os mercenaries
+to different Houses.                                                        4     return `and conquer theInner e.
+ Unoble to holt the conflict, Kerensky appealed to his soldiers to join     eee   ee
+ him in leaving the Inner Sphere. Nearly 80 percent of the Star             intheirownimage.In 3048,thewarlordsoftheClansdecided the
+ League army heeded Kerensky's callfobuild a new Star League,               timehodcometolaunchtheirinvasion. Withtheirpowerful`Mechs
+ somewhere far beyond the explored universe. In 2784, Kerensky              2 Warriors;,theydrovestraight towardTerra,thebirthworld
+ and his followers abandoned their homes ond headed into uncharted          ol .
+ space, presumably never to return.
+                                                                            Faced witha common enemy, thestatesoftheInner Sphere have
+                                                                            united agaitnhesthrteat, Buttheirtrustisfragile, their fledgling
+
+                                                                            alliancesfraught withrisk.TheClansalsoviewitheachotherforthe
+
+                                                                            honor offirstreachingTerra.Buttheseinternal dashes arenothing
+                                                                            compared totheall-outwarthatragesbetween theClansondthe
+
+War followed war in the woke of Kerensky's dramatic departure. For          House against House, ClanagainstClan, orHouse against Clan, war is
+almost threecenturies theHousesoftheInnerSphere fougihnvtain                everywAhsecormmean.der ofa BattleMech force, you deploy your
+fortherighttoruletheunivTheeserSuccsesseion.Wars new
+alliances ond cost the Inner Sphere precious, irreplaceable              .  soldiers, guardyourresources whileattacking youropponent's, ond
+                                                             that           fighttoconqueryourenemy.Your`Mechs arereadytotakethe
+Constantly maneuvering for position, the House Lords                        fielyodure-- adyatolreadethem?
+the greatest enemy they would everfacewos each other.
+
+They were wrong.
+
+
+Object of the Game
+The object of BattleTech is to run your opponent completely out of
+cards. You do this by outmaneuvering and outlasting your oppo-
+nent, by making him or her use up supplies, and by destroying
+your opponent's war equipment before the same thing happens to
+you. There ore a number of ways to do this, but the most basic is to
+use your `Mechs to attack your opponent's draw pile, or
+Stockpile. You win the game when your opponent is required to
+
+draw a cord from his or her Stockpile and has no cards left in his or
+her Stockpile to draw, or when you damage your opponent's
+Stockpile and your opponent cannot scrap enough cards to equal
+the damage from your attack.
+
+New Terms
+Throughout theBattleTech rulebook, youwillfindsometerms in
+bold.Theseterms havespecial meaningsintheBottle lechTCG, ond
+theyappear in theglossary atthebackof thebook.
+
+Set Up
+
+BattleTech is designed for two or more players, and each player
+needs a deck of no more than 60 cards. Each player shuffles, cuts his
+or her opponent's deck, ond then draws five cards to begin the game.
+Randomly determine who goes first. Each player will also need coun-
+ters available for marking cards--these counters can be rivets, pen-
+nies, or any other convenient markers. Each player will also need a
+standard six-sided die (provided in your starter set).
+
+
+What Do Your Cards Do?                                                    l   TheScaphepwor                                        A
+
+There are three different kinds of cards in BattleTech and each of      -- |  or discarded, goes ee eee                      ee
+them does different things: `Mechs (which are the combatants of the           player's hand, or from a player's Stockpile.           >
+[enand what you'llipto at your O�LL cards                                     5
+                                                                                                                                                il
+    fich ore meant to aid your `Mechs or hinder of your oppo-                   me cards in playare considered sites:
+                                                                                                                            ayepd
+nent), ond Command cards (which represent both the resources                  and each 22 cord in the pe
+                                                                                                                                         1
+you usetobuild, or construct, your `Mechs and the other projects that            Field Commander Report: What's
+                                                                                                                            the significance
+will assyiousintyourbattles against your opponent).                               of something being a site? Well,
+Playing Area                                                                                                                you can attack a
+The playing area is divided into the following regions:                             site!
+
+The Stockpile is your face-down draw pile.
+
+The Under Construction region iswhere `Mechs and Command
+cards are placed when they are being constructed; when they're fully
+constructed, you can reveal `Mechs (which activates them). Ifyou
+do this, move them from here to the Patrol region at end of turn.
+When they're fully constructed, you can reveal Command cards (which
+activates them). If you do this, move them from here to the
+Command Post immediately.
+
+The Command Post is where Command cards that are fully constucted
+" placed to indicate that they ore in play ond that you can use their
+
+abilities.
+
+The Patrol region is where your `Mechs (the giant tank-like machines
+that will fight your battles) ore placed when you have activated them.
+
+
+                                                                          tumallofyourcardsupright,untapping themandreadying them
+
+                                                                          foruseagain.
+
+                                                                   2) Draw: Draw a cardfromyourStockpile. Dothistwotimes during
+                                                                      your Draw phase. (Note that on the first player's first turn, that
+                                                                      player takes only one card.)
+
+e players draw cards from their Stockpiles--these cords might      3) Repair/Reload: All repairing and reloading of `Mechs occurs
+be "Mechs, Mission cards (which ore meant to aid your `Mechs or       during this phose. Depleted `Mechs (see Alpha Strike, below) are
+hinder those ofyour opponent), ond Command cards (which repre-        reloaded, turned face up again, but remain tapped.
+sent the resources you usetobuild, or construct, your `Mechs, as
+wealsolther prothjatweilclasstistsyouinyour battles againstyour    4) Deploy: This phase is the only eps can poy for and play
+opponent). Each turn,  `add fo their resources, construct `Mechs,     `Mechs and Command cards. During hisor her Deploy phase, a
+repair damaged `Mechs, reload those `Mechs that have used up.            rer may make two desert {take a card from his or her
+their ammunition, activate `Mechs and Command cards, and send             and putitintheUnderConstruction regOinotnh)ef.irst
+`Mechs on missions against their opponent.
+                                                                    yesfisTturh,atplayenr yehonedeployment
+
+Tum                                                                5)     Missions: You may send your `Mechs on missions during this
+e. intosixspecific phatshaetcosmein                                       phase (see Missions Phase, below). You may send as many `Mechs
+order: Untap, Draw, Repair/Reload, Deploy, Missions, ond End of           as you like on as mony different missions as you like, declaring
+Turn. These individual phases are           below.                        ond resolving each mission in turn. The Missions phase, whether
+                                                                          your opponents or your own, is the only time that Mission cards
+1) Untap: Topping o card meantosturnitsideways. This indicates            conbeplayedondonlyif`Mechsare ona mission.
+that a card hos been used and istemporarily out of commission--
+so, in most cases, a card canonbleyusedonce perturn.Cardtsop       6)     End of Turn: Tell your opponent you've ended your turn. There is
+                                                                          no hondsize limit, so you do not need to discard. At the end of
+for a variety of reasons: `Mechsusually topto attack and to               your turn, activated `Mechs move from the Under Construction
+block, somecardstaptoprovide resources, othercardstop to                  region to the Patrol region.
+deal damaogrteouse special abilTihetsymiboel sS.ona
+card showsthiatctanbe During theUntap phase, you
+
+                       Te                                          -- --
+
+
+Card Types                                                                Cord Nome
+Asstated earlier,there arethreetypesofcards.These cardsare             Construction Cost
+
+brieflydescribed andlabeledbelow;heirspecificbiisvilbe                 Card Type/Keywords
+
+detailed later on.                                                     Asset Provided (if ony)
+� "Mechs: These cords ore the combatants of the game; some
+                                                                       Attock Value (it ony)
+    "Mechs are more powerful than others, some ore more difficult to
+   destroy than others, and some are faster than others (os indicated                                                 cCaormdman
+
+   by the speed symbol on the card; see sample `Mech below).           * Mission cards: JustosCommand cards represent strategic deci-
+   `Mechs are either slow, moderate, or fast speed.
+                                                                       sions, Missioncords represent tactical moves. You willuseMission
+                                        Mcaercdh
+                                                                       Pau ghetMedsteakaja tepa orisean
+ � Command cards: These cards represent strategic decisions,           Missions                                       a
+    implements of warfare, key personnel, ond means-to-the-ends of     hasannouamnisscione. Udnless otherwise nottheeefdfec,t ofo
+    battle. The most common Command cards are ones that provide        Mission cordonlylastsuntiltheendoftheMission.
+   resouthreccardessyo,uwillusetoconstyrouur`cMetchs.
+    Resources are indicated by the symbols >: G.
+
+
+Resourceasnd Payi fornCgards                                             cardthatindicates oneormoreassets inifscost,youneedtopaythe
+In BattleTech, allCommand cardsand`Mech cards havea cost--               asset costofthatcardoneoftwoways:either
+before youcon actually useyourcards'abilities,youhavetopaythis
+ost,whichisrepresbeynatneumdberintheupper-lefthand corner.               o) have the assets in play corresponding to those letters (and pay no
+Thotcostconevenbezero.Thatnumber tellsyouhow many                           extra resources); or
+resources (orG]you willneedto useto bringthatparticular card
+intoplay(thatis,toactivate it). Command cords and `Mech cards can        b) pay additional resources equal to the number in the asset cost.
+onlybeputintoplayduringyourDeployphase.
+                                                                         Assets on resource cords and ore represented byaletter or
+There are some Command cards called resources, Command cards             series of letters centered at the bottom of the card. So, a card that has
+that, when activated, you put intotheCommand Post in froonftyou.         a cost of @, followed by an asset cost ofSO, means that you need
+Resources will indicate how many & a Command-Resource card pro-          to have the ability to pay � resources (using your resources that say
+vides when tapped (as in S: G J,and topping a Command-                   ": G J ondyouneed to have a Command card in play that hasa
+Resource cardwillgiveyousomeoftheresources youwillneedto                 O centered at the bottom of the card. Ifyou don't have the asset
+pay the costs of your cards. You con only top these cards for resources  O. you need to pay an additional 2 resources.
+during your Repair/Reload and Deploy phases, unless the card notes
+otherwise.                                                               For example, the numbers below appear in the upper-lefthand corner
+                                                                         of a cord you want to play:
+    Field Commander Report: Snap Inspection! Don't
+    forget:  means a card can tap for some effect
+    and d :� means that a card can tap for a
+    resource.
+
+ Besides Command cards,theothercardsyouwillwantto putintoplay
+sometimes haveoneormorelinesofnumbers andletters onthem;
+these linesare directly belowthecostintheupper-lefthand comet
+Thesesymbols represent assets; thenumbers andletterstogether
+ repretsheenastset cost.Assetsprovide cheaper meansforyouto
+useorputintoplaycordsthatbenefitfromthoseassets.To playa
+
+
+There are five basic assets in BattleTech; they are provided by hav-    e A--ssembly: Assembly represents state-of-the-art technology
+ing o card in play with an asset symbol on it centered o! the bottom      forconstruction andrepairof `Mechs andothermilitarymachinery.
+of the card. No assets with the same ability work cumulatively. Hence,     Assembly provides you the ability to repair 1 structure damage
+ifyou have a card in play with the Munitions symbol�, ,centered at         dealt to one `Mech for G (for spending one resource) during your
+the bottom of o card, then you have Munitions. Ifyou have mor�e s          Repair/Reload phase (see Repair/Reload Phase, below).
+in play, you don't have more Munition; --you either have it or you
+don't. Assets give you a special power when you get them, as listed     � � P_olitics: Politics represents the machinations required to
+below. Thesespecialpowers are noted on the card os o reminder.             cut through the redtape of government to improve the art of war,
+                                                                           Politics makes certain cards notably less expensive, but itprovides
+Special Powers Provided by Assets                                          no special ability itself.
+� � M--unitions: Munitions represents the technical knowledge
+                                                                           Field Commander Report: So you manage to play
+   and equipment necessary to produce ammunition, missiles, ond            two different resources that both provide you
+   engines of destruction. Munifions allows your missiles to do 3          with TacticsIY J. Good for you! You now add +2
+   damage each ifyou roll a 3 when using missiles (see `Mech               to your initiative, right? Wrong! Remember that
+    Options: Missiles, below).                                             assets are not cumulative. Once you have made
+                                                                           the breakthrough that allowed you to have
+� O --Tactics: Tactics represents skilled personnel using the              Tactics, you can't get it again (just how many
+   most advanced military philosophies to achieve ultimate victory.        times do you think you get ta make this break-
+   Ifyou have Tactics in ploy, you get +1 initiative; initiative is a      through, soldier?]. So even if you have nine
+    number that determines whether you or your opponent gets to            resources in play, all of which have the asset T
+   play effects and assign damage first (see Damage Declaration:           you still only add +1 to your initiative.
+    Initiative, below).
+                                                                        Deploy Phase
+O -- Logistics: Logistics represents using the most up-to-date          Putting new `Mechs, resources, and other Command cards into play is
+    methods d ciun, transportation, and moving equip-                   called deploying cards. The Deploy phase is the only time you con
+    ment, the basics of any military campaign. Logistics allows you to  put these new cards into play. You may only deploy two cards per turn
+   restock (put at the bottom of your Stockpile) o card from your       during your Deploy phase; each of these opportunities to deploy is
+    hand at the end of your turn.
+
+
+called, of course, a deployment. However, on the first player's first    (thisnumber canbezero), andleavethecordunderconstruction
+turn, that player only gets one deployment.                              through future turns.
+
+   Field Commander Report: That's all the special                                   Example: Brian has inhishand a "Mech thet
+   rules about the first player's first turn. You
+   should remember from earlier that on the first                                        requires 12 resources to activate. To begin
+   player's first turn, that player only draws one
+   card instead of the normal two. Same deal here--                                  constt hisr"Meu ch,cBritan i mign ht cghoose
+   on the first player's first turn, that player only                              topay 4 resources forIteach tum forthree
+   gets one deployment. After that, both players                            turns; onthethird turn, hecould choose toreveal
+   draw two cards and make two deployments per                              the card, activating It,and move ItintohisPatrol
+   turn, unless something happens to imprave or
+    hinder that routine.                                                     region at the end of his tum.
+
+To deploy a `Mech or Command card, place it face down in the Under       Unless the card says otherwise, you can only reveal Command cards
+Construction region. Itis now under construction. To activate that       during your Deploy phaseY.oumay keep a card under construction,
+cord, you must ultimately pay its cost in resources (in the upper-left-  adding more construction counters to it,as long as itisnot revealed.
+hand corner) and all additional asset costs--once you do so, you can
+choose to reveal the cord. Ifyou do this, move the card to either the    Ofcourse, youropponcaensneeteachcouthnatytoupelacreona
+Patrol region at the end of your turn (`Mechs) or to the Command         cord under construction, so you may wish to maintain secrecy and
+Post immediately (Command cards).                                        intimidation by continuing to add construction counters to a card
+                                                                         under construction long after you've put enough counters on it to acti-
+To begin constructing a cord in the Under Construction region, tap a     vote it. These additional counters are referred to as "construction
+resource and mark the card with one construction counter for each        counters above the cost" of the card.
+
+resource spent. You can tap ond spendas many resources fo construct      When you reveal a card that has too many resources spent on it in
+                                                                         this way, you lose the excess construction counters--a card might
+thatcard asyou wish. Whatifyou wishfoactivatea card,butyoudo             reward you for these construction counters above the cost of the card,
+nothaveenough resources toactivatethatcardthisturn?In thiscase,          but otherwise they serve no purpose beyond the alleged threat they
+youmayplaceitfacedownintheUnderConstruction region,markit                imposed. When you activate a card under construction, remove all
+withonecounter foreachresource thatyouhavespenton itsofar                construction counters (including these excess ones).
+
+
+         Example: OnBrian's tum during his Deploy                   youplantoattackwith,announce thisandtapthose`MechIsfm.ore
+                                                                    Tn ineechao ogeewiherstheseeee
+            phase, heuses both ofhisdeploymentsT.he                 a group, attacoksiantegam. One or moreofyouropponen`tM'eschs
+                                                                    can block your `Mech or `Mechs, preventing them from reaching their
+             first one, a O-cost resource, goes from his hand       intended target. Ifone `Mechin a group is blocked, all the `Mechsin
+                                                                    the group are blocked. After the mission is resolved, you may choose
+              to the Under Constrruegc iont, iwho ern e he          to send other `Mechs on other missions, andsoforth. As long as you
+                                                                    have untapped `Meconhpastrol, youcan choosetosendthemon
+reveals Itimmediately (because hehaspaidItsfullcost--               missions, Ifa Mech manages fo be untapped due to a card effect dur-
+U--and wants tousetheresource now). Theresource Is                  ing or affer o mission, you can choose to send iton another mission.
+then moved totheCommand Post, ready foruse. Next,
+                                                                    Your missions can be to attack:
+Brian uses his second deployment to put a `Mech with a              * any of your opponent's sites (Stockpile, Scrapheap, or cards in the.
+
+conscotstr of(u9)fc acetdowin Io nhin sUnder                           Command Post--except enhancements)
+
+Construction region. He uses 6 resources (Including the O-          * cordsunderconstruction
+cost resource thet he just activated) to pay for some of Its
+                                                                    e ony of your opponent's `Mechs (provided all of your attacking
+cost, andhemarks the"Mech byplacing sixconstruction                    `Mechs are faster than the target `Mech; compare the speed lines
+                                                                       on the cards--fast `Mechs can attack moderate or slow `Mechs,
+counters on It. He also uses Z additional resources and fin-          and moderate `Mechs can attack slow `Mechs)
+Ishes construction of a "Mech that costs 11 resources to
+construct and that's been under construction the last few           * your opponent's depleted `Mechs, regardless of the depleted
+                                                                       Mechsspeed.
+tums. Hereveals that card (toshow It'sbeenpaidfor);this
+                                                                    You cannot attack pilots or enhancements, but everything elseis fair
+activates It. At the end of his tum, the `Mech moves into           game. Ifit's slower than your attacking "Mechs,itcan be o target.
+
+Brian's Patrol region.
+
+On his next turn, Brian uses 3 more resources, finishing
+
+construction oftheremaining 'Mech under construction.
+At theendofhisturn, hemoves thet "Mech intohisPatrol
+region.
+
+Missions Phase
+During the Missions phase, you may chooseone or more `Mechs to go
+`ona mission--to scoutoutenemy andattaandcdesktroy
+factories, soldiers, or headquarters. When you decide which `Mechs
+
+
+Whenever you declare an attack, your opponent con elect to block               Example: Brian attacks Melissa's Radar
+with one or more untapped `Mechs. A patrolling "Mech that blocks                Instwaithlal modaeratte i"Meochnand a
+must be at least as fast as the slowest `Mech in the attacking group.          fast "Mech. Melissa can block with any
+Blocking `Mechs are tapped when your opponent declares them as
+blockers.                                                                     "Mechs onpatrol that areatleast moderate
+                                                                       speed (tomatch the slowest oftheattacking
+So which `Mechs can block? Well, those `Mechs on patrol, those `Mechs  "Mechsi). Ifshehad a "Mech guarding the Radar
+guarding the specific target you're attacking, or a combination of     Installation inparticular, shecould block with that,
+`Mechs guarding and on patrol. During your Missions phase, you can     too, even Ifhers was a slow `Mech.
+move any untapped `Mech to guard your Stockpile, Scrapheap, a
+card under construction, or a card in the Command Post. Let your               Example: Brian attacks Melissa's Radar
+opponent know which `Mechs are on guard duty and where. `Mechs                  Installation with a fast "Mech. Melissa has
+on guard duty cannot block any attacks against any target other than           two moderate "Mechs onpatrol and no`Mech
+the one they guard, but they can block an attack against that target          guardthienRagdar Installation. Because
+regardless of the speed of the attacking `Mech. So it doesn't matter   Melissa's `Mechs can't match the speed ofBrian's
+how fast a guarding `Mech is--it can block anything that attacks the   slowest attaandscincke seher has no"Mech guard-
+target it guards. Ifyou attack with a guarding `Mech, it is no longer  ing the Radar Installation. Brian's attack succeeds.
+considered to be guarding.
+                                                                       Field Commander Report: Multiple missions can
+   Field Commander Report: So what guards what?                        be to your advantage. Remember that a `Mech
+   Let's say you have three slow `Mechs all guarding                   that you send on a mission is tapped and can't
+   your Stockpile and your opponent decides to                         be sent on another mission unless you somehow
+   attack one of those `Mechs with a fast `Mech. Can                   manage to untap it. But when your opponent
+   the other two slow `Mechs help out and block the                    announces which `Mechs are blocking your first
+   attacking fast Mech? No. The reason? Because                        mission, those blockers are also tapped--and a
+   the slow `Mechs are guarding the Stockpile, not                     tapped blocker can't block if you send Mechs on
+                                                                       a second mission.
+     each other. A Mech can't guard another `Mech.
+
+      Now if that fast "Mech had been attacking the
+
+      Stockpile, all three slow `Mechs could've blocked!
+
+
+Battle                                                                with a stow "Mech ister during her Missions phase,
+Ifa missionisblocked, battleoccurs. Thisbattletakes ploce between
+attocking and blocking `Mechs. Durianbatgtle, cardsonboth sides      Brian willstill beable toblock with hisown siow
+mighdtealdamtoathegotheerside,ondthismayhavea variety of             "Mech (provided thet Itsurvived this first battle).
+results. It's important to notethatthedefending placyaneincrlude
+thetargetofa mission in thebattleevenifthemission wasblocked.      Attack Value of `Mechs
+                                                                   (How Much Damage Do They Deal?)
+          Example: Melissa attacks Brian's Marik Arms              Of course, Mechs are king of thehill when itcomes to meting out
+           Trade (aCommand-Rescoarud)rwciteh a
+           maderate "Mech. Brian blocks with a fast                punishment to the enemy: they inflict damage based on the number,
+         "Mech onpatrol but decides toInclude Marik                colled on attack value (a `Mech's base attack), in the card's lower-
+   Arms Trade inthebattle because Itisa card capable.              righthand corner. Ifthe number @ appears in the lower-righthand
+   ofdealing damage toMelissa's attacker.                          corner of a `Mech's card, for example, that `Mech is able to deal 4
+                                                                   damage when it engages in battle. `Mechs con deal additional dam-
+When anopposing `Mech blocksa "Mechona mission, thedefending       age in other ways (see `Mech Options, below).
+`Meisctahpped. However,ifa `Mech goesona mission thatspecifically
+attacaknsuntapped `Mech, thedefending `Mechisnottapped asa
+resuolfthebattlebutcanstilljointhebattle. If anyother`Mechs
+blocked thattargeted `Mech,thoseblockers wouldbetopped asnormal.
+
+           Example: Melissa attacks Brian's untapped
+            stow "Mech with three fast "Mechs. She taps.
+            her attacking "Mechs. Brien blocks with one
+          fast "Mech (and taps It]and decides toinclude.
+   the siow "Mech being attacked inthe battle. Atthis
+   point inthe battle, Melissa has three tapped fast
+
+    "Mechs (all three attackers} and Brian has one tapped
+
+   fast "Mech [the blocker] and one untapped siow "Mech
+   (the target ofMelissa's attack]. IfMelissa attacks
+
+
+Dealing Damage                                                            att`aMecchdkealistonablgocker, thatblocker's structure suf-
+So5 5-- that damage go and what does itdo to the
+`Mechs? Well, if un attacking Mech is unblocked, it deals damage        8 itsstrucittiusrscreap,ped (sent to thediscardpile). Each1 1 damage. Oncea `Mech hastaken damage equal toor
+equal to its attack value to the target being attacked. This dam-
+`ge can be modified by other effects (see "Mech Options, below).        damage dealttoa `Mech's structure is marked on the `Mech cord
+For every | damage a `Mech deals to an opponent's Stockpile,            wiatcouhnter. That `Mech canberepaired, butonly bycertain
+one cord is scrapped (see Effects of Damage, below, for more            other cardsthatspecifysuch.Thus,aMech witha structuroef8
+                                                                        that hastwocounters on itwill be scrapped ifitsstructure takes6
+results of `Mech damage).                                               ormore additional damage.
+
+But ifan attacking `Mech isblocked byanother `Mech, the `Mechs          Damage dealtto armor isabsorbed every mission andthusgoes
+dealtheirdamage toeachother,andtheattacker doesdnea'ldtam-              away; damage dealtto structure hastoberepaired to beremoved.
+age to the original torget. In the lower-lefthand corner of each `Mech  Damage dealtto armor byCommand Cards, atanytimeotherthan
+are two numbers, represented by*/*, where * is a numberT.hefirst        during theMissions phase,istreated thesameway.Soa `Mechthat
+number is called the armor--this ishowmuchdamage the `Mech              manages to engage intwobattlesinthesame turn(remember that
+can take without suffering any long-term damage. The second num-        2 orblocking tapsa `Mech; youwouldhaveto
+beriscalled thestructiustrheenu--mbetr thhaitkeseps a`Mech
+from being scrapped.                                                            getthat`Mech untapped again duringyourturntosendit
+                                                                        ono second mission) couldengage ina battle,suffer armor
+When two`Mechs dealdamage to eachother,the damaigsfeirst                andthengoonilsnextmission--its armor would absorb damage
+applied tothearmor. Wastheamountofdamage dealtlessthanor                justaswellduring thesecond missionositdidduringthefirst.
+equalto thearmor ofthe`MeIcfsho,?thenthe `Mech isessentially
+unharmed. Thus, ifan attacking `Mech hasanattock value of 3 (the                     Exemple: Brian attacks Melissa's Stockpile
+amount ofdamaigtdeeals), and a `Mechblockingithasanarmorof
+3 or higher, theattacker's damisaabsorgbedebytheblocker's armor                    with a moderate "Mech with a 2/7ermor/struc-
+ond no permanent damage is detaotlhe`tMech.                                        ture andanattack of4.Hetaps his"Mech.
+                                                                                  Melissa blocks with a fast "Mech that was on
+Butiftheattac`kMeichnhgosa bigger attack valuethantheblock-               petrol; ithasarmor/sotfVr3uancdatnuatrtacek of
+ing 'Mearcmorh, th'atbslocker willtake somereal damage--toits             3.Shetaps her"Mech. Thetwobattle. Brian's "Mech
+structure value. Forevery1damage beyond thearmor valuethat                denis 4 damage (Itsattack value) toMelissa's "Mech:
+                                                                          Melissa's "Mech deals 3 damage [Itsattack value) to
+
+                                                                            Brian's "Mech.
+
+
+   Brian's "Mech has anarmor value of2,andittakes 3         bythreedefending `Mechs,the "Mechcanchootsodeeal
+   damage from Melissa's "Mech. The first 2 damage are      damage tooner, or pecan fr deni
+   absorbed byhis"Mech's armor; the last1 damage
+   amies avertohis structure, dealing 1 damage toIt.        Ade "Mech bleo dedat lect3 dao, T'oeoh
+   He marks his"Mech witha counter tokeep track of          blocker). Thedefender divides any damdoane bgybe locking cards
+   this damage. Now his"Mech canonlytake 5 more             hee,  ea where opplicable) among theattacking
+   damage toItsstructure before ItIsscrapped.               --F`LMEeIEcfahnatsta.cking `Mech isblockaneddthedefending player
+                                                            chooses notfoincludethetargetin thebattlet, heattacking `Mech
+    Melissa's "Mech has an armor of 1, and Ittakes 4
+                                                            deals nodamage tothetarget.
+   damage from Brian's "Mech. Thefirst 1 damage is
+   absorbed by her "Mech's armor; the next 3 damage                Example: Melissa attacks Brian's unguarded
+   thus affect her structure, which isalso 3.Her                    `Stockpile with three moderate "Mechs. She
+                                                                    taps them toshow that they areattacking.
+    "Mech's structure takes the remaining 3 damage,                Brian hastwo fest"Mechs onpatrol, sohe
+                                                            telis Melissa that bothofthem areblocking her
+   which isalittcan take. Her"Mech is scrapped.
+                                                            attackers. (Remember thet even though Melissa has.
+  Brian then manages to untenhis"Mech and send It
+  on another mission. itsarmor returns to normal (2),       three attackers and Brien only has two defenders,
+  butittook damage toitsstructure during the battle
+  inthelast mission, soitsstructure cannow only             Melissa's attackers were ona mission together,
+  take 6 more damage. IfItlater takes 6 more struc-         attacking as a group--if Brian blocks one ofthem, he
+  ture damage (B more total toItsarmor, 6 toIts             blocks allofthem.) Melissa's three "Mechs allhave
+   struIctwtilulbrescerap]ped.                              attacks of2;Brian's two"Mechs each have attacks
+                                                            of4.Melissa candecide todealthe damage from
+Dealing Damage when There Are More                          each of her "Mechs any way she chooses between
+than Two Attackers or Defenders                             Brian's "Mechs, and Brian can do the same with the
+                                                            damage his"Mechs aredealing toMelissa's attack-
+Damagedeolthytheattacking`Mechscanbedividedastheattacker    ers. And because Brian blocked Melissa's attack
+                                                            against hisStockpile, no damage Isdealt tohis
+sefeitasmong theblockeifarnastta--ckitng hMecuhissb,locked  Stockpile.
+
+                               22
+
+
+      EffeofcDtamsage                              l� --               toiittselffto L doYextra . (Thids aidam-
+koch  dealttotheStockpile resultsinone
+      E                                            `agemaybeabsorbed bythe `Mech's armor butitmayalsodo
+
+                                                   structure damage.)
+
+� koch 1 damage dealttoa Mechs structure orto      * Alpha Strike: +Y attack--A `Mech con declare Alpha Strike
+  thestructureofa cardintheCommand Post               (i.e., opefniriewinthgeveryavailable weapon, undaunted
+  (except pilotsandenhancermeseultnsitnsad)om-       overheating), whichwilldoY extra damage anddepleteit(tapit
+  `agecounter beingputonit.Ifanycardhosthe           andturnitfacedown). Ifyour`Mech hasAlphaStrikeand
+  same number ofdamage counters asithosstruc-        Overheat options andyouwishtousetheAlphaStrikeoption, you
+  ture, itisscrapped.                                must firstusethe Overheat option.
+
+. 22 damagedealtto0acordunxderconstrucT tion       * Missile Y--Some `Mechs con fire missiles, which is represented
+                                                     by thedesignation "Missile Y." Foreach missile volley (you haveY
+thotifthis isdeolt byan  1                           missile volleys), assignwherethatmissilevolleywillgo.When
+decus reed                                           damage isresolved, rolla dieforeachmissilevolley.Ifyourolla
+underconstruction hasnoconstruction counters onit    1ora 2,thatmissilevolleydealsthatmuchmissile damagetoits
+                                                     torget. Ifyou rolla 3 andyouhaveMunitions in play, thatmissile
+andthentakes atleast1 damage, itisscrapped.           volley deals3 damage toitstarget;ifyou don't have Munitions in
+                                                     play,nothing happens whenyourolla 3. If youroll4,5, or6,
+� Unlessa cordspecifies otherwise, nothingoccurs
+  when youattack youropponent's Scrapheap.            nothing happens. Ifthe`Mech withMissiilsepsartofan attacking
+                                                     mission, themissilevolleyscan beassigned totheintended target,
+                                                     eveniftheattacking `Mech wosblocked.
+
+                                                                     ample: Brian attacks Melissa's Stockpile
+
+                                                                 with a moderate "Mech that has attack value
+                                                                 of3 and"Missile 2."Melissa blocks witha
+                                                                moderate "Mech onpatrol that has attack
+
+                                                   � value of4,"Overhest 2:+1attack," and"Alpha
+
+
+  Strike: 43 attack." Melissa decides touseAlpha                     eles tontone as                            initiative goesup
+  Strike, but this means she must aiso use her                       byli Se  uis ber agaamnes ndn
+  "Mech's Overheat option. Thiswillresult ima totalof                therincreased byothercardsinplay.)If bothplayers havethesame
+  B damage to Brian's "Mech when damage resolves                     initthiedaefetndeir pvlaeyse,ffectsfirst.
+  [her "Mech's attack 4,1 from Overheat, and3 from
+  Alpha Strike}. Brian assigns his 'Mech's damage to                       Example: Melissa declares that sheisusing
+  Melissa's "Mech andhis"Mech's twomissiles toher                           two "Mechs toattack Brian's Stockpile. If
+  `Stockpile. Now damage and missiles resolve--Brian's                       Melissa hasTactics (@ ) inployanda Pilot
+  "Mech takes 7 damage, Melissa's `Mech takes 5                            (see Improving Your "Mechs and Sites, below)
+  damage (2from her ownOverheat). and Brian                          with 42initiative ononeofher`Mechs inthe current
+  makes two missiles rolis against Melissa's                         battle, then shehas 3 Initiative. Sheisattacking
+  Stockpile. Thefirst rollisa G--nothing happens. The                Brian, whoonly has2 Initiative. Thehigher number
+  second rollisa 2, so thesecond missile deals 2                     goes last,soMelissa willgettoseewhat Brian does
+  damage toMelissa's Stockpile, scrapping twocards.
+                                                                     first before she has to play any effects. Then, after
+Damage Declaration: Initiative
+All damage in battle is resolved simultaneously at the end of the    Brian isfinished, Melissa plays alihereffects, all
+battle. But when damage and missiles are being dealt, cards are      with theadvantage ofhaving seen Brian plex first.
+played, effects of cards in play are used, and `Mech options are
+used (doing any of these things is considered playing an effect) is  Remember that ifan attacking `Mech is blocked and the defender
+determined by initiative. The player with the higher initiative in   chooses not to include the target in the battle, the attacking `Mech
+battle gets to see everything his or her opponent is doing before    deals no damage to the target. So a `Mech attacking an opponent's
+deciding which cards to play, which `Mech options to use, where his  Stockpile that suddenly finds itself blocked by another `Mech deals
+or her own damage and missiles will be assigned, and which           no damage to the Stockpile. There are some exceptions to this rule:
+effects of cards in play to use. Initiative is a number used to      some `Mechs have missiles and others have long-range damage-
+determine who has this advantage in a bottle. Some cards indicate    dealing ability. Additionally, the defender might elect to include the
+that they do something "during "Initiative decides when              torget in the battle first, before you need to do missile or long-
+these things happen.                                                 ronge damage. Under any of these circumstances, being blocked
+                                                                     won't necessarily prevent the attacker from dealing damage to the
+
+                                                                     intended target.
+
+
+               Example: Melissa is attacking Brian's siow                 Field Commander Report: You and your opponent
+                                                                           have already assigned all damage and now
+                 "Mech with her moderate "Mech (remember                   you're actually dealing that damage. You have in
+                                                                           your hand Evasive Maneuvers, a card that pre-
+         that youcan targetanopposing "Mech only                           vents damage, and you want to play it now. Can
+                                                                           you? No! Remember: all of your Mission cards
+                Ifitis slower than all the `Mechs attacking It).           and other options have to be played at the same
+                                                                           time--when damage was assigned. This is why
+    Brian chooses to block this attack with his patrolling                 you want a better initiative than your opponent:
+                                                                           because damage prevention works better when
+   fest "Mech. Brian can choose to keep the original                       you know exactly where the damage is being
+                                                                           dealt. Otherwise, you just have to guess and
+    slow "Mech out of the combat or have It fire upon                      hope you played your damage prevention cards
+                                                                           in the right places!
+    Melissa's attacking "Mech. If he chooses the latter,
+                                                                        Mission Cards
+    then Melissa can also fire on the slow "Mech even                   Mission cards are played when you are assigning
+                                                                        your damage. Damage from Mission cards does
+    though her "Mech was blocked.                                       not take effect until all effects have been played,
+                                                                        unless otherwise noted.
+Sometimes a battle will occur where one player's initiative increases
+during the bottle. As soon as the card is played that changes the ini-  There are three important restrictions to remember
+tiative, whoever has the lower initiative must start declaring his or   when playing Mission cards:
+her effects.                                                            � Mission cards can only affect attacking or blocking `Mechs unless
+
+                 Example: Melissa and Brian both have Tactics              otherwise indicated.
+                                                                           You cannot use more than one of a specific Mission card in the
+            LO )in ploy for+1 initiative. Brian attacks                    same battle.
+          Melissa with one"Mech and Melissa blocks                      * You can only play a number of Mission cards equal to or less than
+          wiante"hMech. Melwililhasves todaeclare
+                                                                           your current initiative.
+    her effects first (since they both still have the same
+
+   Initiative atthistime, and insuch a case, the
+  defending player declares first), soshe plays
+
+    "Deploy ReinforTchie s cm ardebrningts isn.ano"ther
+
+   "Mech todefend forher, and fthappens tohave �
+  Pilot (anenhan carc d]te hatmhase+2nInittiative.
+  This means that herinitiative isnow higher than
+  Brians, soBrien now hastoplay hiseffects before
+  Melissa finishes hers.
+
+
+Ifyouplaya cardthatincreases the readeadltbyyyour                       i "Mech hosu.sedonAlpha Strikeability,itisconsidered depleted,
+oppyoouanssiegninttotata,rgetfo which heorsheassigned damage.
+                                                                            turfnaceeddown, andmustbereloaded beforeitcanreturn
+       Example: Brien and Melissa's "Mechs are
+        engaged Inbattle. Melissa's initiative was                          toplay.Depleted `Mechs canbeattacked butdealnodamage in
+        higher, soBrian had toassign hisdamage                               return. `Methactarheresloaded are turnedfaceupand placed in the
+       first. Heassigned 3 damage toeach of                                 Patrolregion topped.
+Melissa's two "Mechs. Now Melissa plays her Mission
+cards, and oneofthem adds +2todamage dealt by                           U             Your "Mecanhd Ssites
+all"Mechs. SinceBrian hasalready assigned his dam-                      e             ee e,  e
+age, Melissa chooses where toassign the new dam-                        in bottle, whileothercardsareplayed on your sites to make them
+age--ond she assigns theextra 4 damage toether                          moreuseful. Thesecardsareeither enhancements orpilots; pilotscan
+orboth ofher Mechs towhich Brianassigned his                            onlybeplayedonactivated `Mechs. Neither pilotsnor enhancements
+
+damage.                                                                 conbeattacked separately, astheyareconsidered to be"partof"the.
+
+                                                                        `Mechorsitetheypilotorenhance. Apilotisplayed on a `Mechto
+                                                                        "drive" that Mech andto giveitsomespecial ability. Ifthe "Mech is
+                                                                        destroyed, thepilotisscrapped.Yourpilotsconswitch fromone`Mech
+                                                                        oe            etm                   tn
+Repair/Reload Phase
+
+Sometimes your opponent will get lucky and actually deal damage to         ata fime.
+
+one ofyour `Mechs' structure. Not to worry--this damage can be          Some cords modify your 'Mech's base attack--that is, your 'Mech's
+repaired during your Repoir/Relood phase.To repair damage, you          attack value before you have played any effects to change it. A
+                                                                        ech sbase attack con never be reduced below zero.
+neetodhave theassetAssembly ( � )inplay:thisallows youto
+
+repair | structure damage (remove a damage counter) each turn if
+
+you spend one resource. Remember that assets are not cumulative, so
+
+ifyou have multiple Assembly assets in play, you can still only repair             Example: Melissa has a "Mech with the num-
+
+1 structure damage each turn. Remember, too, that you don't need to                ber (2)inthe lower-rigchotmehra. nThdus,
+
+use the resource with the Assembly asset. Any old resource will do                     Its current attack is 2 and Its base attack is
+you just have to have the  `asset in play.                                           2. If Melissa decides to use the option on this
+                                                                           "Mech "Overheat 2: +2 attack." then the Mech's cur-
+Alsoduring theRepoir/phRasee,lreolooaddyourdepleted `Mechs.                rent attack would be 4 but Its base attack would still
+Thisoccursautomaattthiisctiamelealchyturn.Remembtheatrifa.
+
+                     rD
+
+
+    be 2. Now If Melissa plays an enhancementhtat                        N
+    gives the "Mech Missile 3 but -2 attack, Its base                    wreswhohavechanged thedirection ofhistory forever.To reflectthe
+                                                                         exciting alliances ondpersonalities thatmakeBattleTech sounique,
+   attack would now bed.SoMelissa cannot use any                         you maywishtousetheUniverse DeckConstruction rulestomore
+   further options orplay any other effects onthis                       accurately reflectthecultural differences between ClansandHouses.
+   "Mech that would reduce Itsattack any further
+                                                                         Many cardsin theBattleTech Trading CardGamebeara keyword
+   (since It's alreaadty0).                                              indicating thecard'sInnerSphere orClanaffiliation; underthe
+                                                                         UniDveckeConsrtrucstionerules,allcardsin yourdeckthatbearun
+Keywords                                                                 InnerSphere orClankeyword mustsharea common keyword.
+
+Some cardsaffectothercardsbasedonthoseothercards'keywords.               `Additionally, someInner SphereandClancardsbeara keyword indi-
+                                                                         catingtheirspecificHouseorClanloyalty. UndertheUniverDseeck
+Keywords ore words that appear either above the rules text on a card     Consrtulersanuduscingtthieseokeynwords, youcannpuottmore
+orasboldtextin therulestextandindicate special powers, abilities,        thanonespecific HouseorClanin yourdeck.Forexample, ifyou
+orfunctions of thecord. Forexample, some `Mechs conttahiekney-           decide to builda deckforClonWolf,youcannot usecardsthatbear
+word "Jump," which reduces a `Mech's attack value while increasing       theCon SmokeJaguarkeyword, you could stillusecardtshat
+initiative, and some cards affect only those `Mechs containing the key-  havenospecificClankeyword (butdohavethemoregeneraClan
+word Jump. Keyword rules and effects appear on the individual cards.     keyword) orthathave nokeywords atall.
+
+Umique Cards                                                             Additionally, different House or Clan keywords cannot appear in the
+Ifa card contains the keyword "unique," you may only have one            same deckunless eachcardhasnokeyword onit,thecommon key-
+copy ofthatcardin yourdeck.If anopponent already hasthatcord             word and no specific House or Clan keyword, the common keyword
+inhisorherCommand PostorPatrolregionandyou complete con-                 and o specificHouse orClankeyword, orthecommon keyword anda
+struction of your unique card and it is revealed, you cannot move it
+to your Command Post or Patrol region. Ifyou do so, scrap it. For
+example, Theodore Kurita contains the keyword "unique," which
+means thatif youhaveit in play, youropponent maynotplayhisor
+her own Theodore Kurita.
+
+Univ Dece k Cr onss true ction
+The BattleTech universe ismorethanjust`Mechs battling forsuperi-
+orityonthefieldofcombat--it hasa richhistory andsetof charac-
+
+                     --
+
+
+specific House or Clan keyword when that keyword is one of many.      Glossaryof Terms
+For example, ifyou wanted to build o House Davion deck, your deck
+could include:                                                        Activate: Whenyouhavepaidtheconstruction costofa cardthathas
+
+� cords with no keyword on them                                       beendeployedandyouhaverevealed thatcad,ithasbeenactivated.
+
+� cards with the keyword Inner Sphere and no specific House key-      Alpha Strike: +Y attack: A MechwithAlphaStrikeconemptyits
+word on them                                                          guns, whichwilldoY extradamage (whereY isthe`Mech's AlphaStrike
+LI----        InnerSphere andtheDavion keyword on                     number) andthat`Mechisdepleted,tapped(ifitsurvivesanycounterat-
+                                                                      tack).Ifyour`MechhasAlphaStrikeandOverheat optionsandyouwish
+or                                                                    tousetheAlphaStrikeoption, youmustfirstusetheOverheat option.
+
+� cards with the keyword Inner Sphere and the Davion keyword on       Armor: A 'Mech' ability to absorb a certain amount of damage with-
+  thembrthe Davion keyword is one of numerous specific House
+   keywords.                                                          out suffering any permanent damage is based on its armor. Armor is
+                                                                      represented by the first number in thepair of numbers in the lower-
+Of course, some cards have no keywords on them at all, and these      lefthand corner on a `Mech card.
+
+cards can be played in any deck. But ifyour deck contains a Clan      As �  ison assetthat provi the ability to
+Jade Falcon card, it cannot also contain a House Steiner card. After  prc ngnif dealt to e O (for spending
+all, these two groups are enemies--why should they cooperate in       one resource) during your Repair/Reload phase.
+your deck? In other words, House and Clon cords never mix in the
+
+same constructed deck.
+
+                                                                      Asset cost: Sometimes cards have one or more lines with numbers
+                                                                      ond symbols directly below the numerical cost in the upper-lefthand
+                                                                      corner. These letters represent assets; the numbers and letters togeth-
+                                                                      er represent the asset cost.
+
+                                                                      Assets: Assets represent oll those battlefield necessities of waging
+                                                                      wor: supply lines, influence, and information. There ore five basic
+                                                                      assets in BattleTech; they are provided by having o card in play with
+                                                                      `on asset letter on it in the lower-middle of the card. Having assets in
+
+                                                                            EE
+
+
+play that correspond to asset requirements on a card you wish to put     Block,blocked:Whenonattacking`Mechis fromattack-
+into play keep you from having to pay additional tosts on thot cord.     ingitsforge!byanopposing`Mech,itis blocked.
+
+SeeMunitions,Tactics,Logistics,Assembly, andPolitics                     Clan: Nicholas Kerensky divided the remnants of the Stor League
+                                                                         army into twenty units, which he named the Clans. The four strongest,
+Assign damage: After playing all effects, each player calculates the     most aggressive Clans--Wolf, Jade Falcon, Ghost Bear, and Smoke
+`amount ofdamage he or she isdealing and assigns itto opposing           Jaguar--invaded the Inner Sphere in an attempt to reestablish the
+`Mechs and/or the target (ifpossible). When both players have            lost glory of the Star League.
+played olleffects and assigned all damage, damage isactually dealt.
+                                                                         Clan/House (keywords): See House/Clan (keywords).
+Attack: A player declareosnattack against an opponents slower `Mechs,
+cards under construction, Stockpile, Scrapheap, or depleted `Mechs.      Command cards: These cordsreprmoenyosftehebnatttlefield
+                                                                         necessities: strategic decisions youwill makeascommander ofa
+Attack (value): All `Mechs have an attack value--this is the             `Mech force, the tools of yourtrade, andthepersontnheatwlillaid
+amount of damage that `Mech dealswhen itengages in battle against        youincombat. Themostcommon Command cardsareonesthatpro-
+another `Mech or when it attacks a site. The unmodified attack value     videresources, thecardsyouwillusetoconstruct your`Mechs.
+is located in the lower-righthand corner of the `Mech card. Attack val-
+ues are, in essence, a numerical representation of just how much fire-   Command Post: All Command cards that stay in play once activated
+power a `Mech is packing.                                                go to the Command Post. Each cord in the Command Post is a site and
+                                                                         con be attacked.
+Base attack: A `Mech's base attack isits attack value before playing
+an effects or using any options to change that number. The base          Depleted: `Mechs that use Alpha Strike are depleted and are tapped
+attack volue is located in the lower-righthand corner of the `Mech       until they ore reloaded and returned to play. Depleted `Mechs can be
+card. A `Mech's base attack may never be reduced below zero.             attacked.
+
+Battle: Battles may toke place between `Mechs or between `Mechs          Deploy: To put a card from your hand to the Under Construction
+ond o site. During a battle, cards on both sides might deal damage to    region is to deploy that card.
+
+theotherside,andthismayhavea variety of results.It'simportantto ]
+notethatthedefending player caninclude thetarget of a missionin l
+
+the battle even ifthe mission was blocked.
+
+
+                                                                        EN
+
+                                                                       |
+
+                                                                                                        |  Fast speeSedeS:peed.
+
+Deployphase:Thisphaseitsheonlyfimeyoucan deployMechs nd                                                    Guard, guarding `Mech: During your Missions phase, you can
+                                                                                                           assign any untapped `Mech to guard any of the following on your own
+Command cards from your hand to the Under Construction region and
+add construction counters to cards in the Under Construction region.
+
+Deployment: During your Deploy phase, you have two deploy-                                                 side-- your Stockpile, your Scrapheap, a card under construction, or a
+ments--the opportunity to put o `Mech, resource, or other Command                                          card in the Command Post. `Mechs on guard duty cannot block any
+card into play from your hand. (Note that on the first player's first                                      attacks against any target other thon the one theyguard, but they can
+turn, that player only gets one deployment.)                                                               block an attack against that target regardless of thespeed of the
+
+                                                                                                           attacking `Mech.
+
+Draw phase: During this phase, each player draws two cards from                                            House: The Inner Sphere consists of five vast star empires known as.
+his or bru (Note.e.the first player's first turn, that                                                     the Successor States--the Lyran Commonwealth, the Federated Suns,
+player takes only one card.)                                                                               the Draconis Combine, the Free Worlds League, and the Capellan
+                                                                                                           Confederation--each ruled by a family whose House has guided the
+Effect, playing an: Playing a Mission card, using o 'Mech's option,                                        destiny of its nation for centuries.
+assigning damage or missiles, and using the effects of a card in play
+ore each considered playing an effect.                                                                     House/Clan (keywords): Under the Universe Rules, all cards in
+                                                                                                           your deck that bear a specific House or Clan must share a common
+Engaged: Blocking and attacking `Mechs are referred to collectively                                        keyword; some cards may have additional keyword, but the common
+as engaged `Mechs.                                                                                         per must appear on all cards that bear a specific House or Clan
+
+End of Turn: Tell your opponent you've ended your turn. There is no                                         eyword.
+handsize limit, so you do not el discard. At the end of your turn,
+you can move `Mechs that are constructed from the Under                                                    Initiative: Initiative is a number used to determine who has the
+Construction region fo the Patrol region.                                                                  advantage in a bottle. All players begin with a base initiative of 0,
+                                                                                                           but various cords can increase a player's initiative. The player with
+Enhancement: Additions to a `Mech (like lasers, additional armor,                                          the highest initiative goes last (thus, getting to see everything his or
+heat sinks, bel computers) that make the `Mech more effective                                              her opponent does before having to decide which cards to play or
+in combat are calledenhancements. Other enhancements are played                                            where to assign damage). Ifboth you and your opponent have the
+                                                                                                           someinitiative, thedefending player hastoplayallofhisor her
+only on sites and provide different kinds of benefits.
+
+--
+
+
+                                                                         --
+
+cards and assign his or her damage first, Remember that the number           The number ofMission cardsa player usesmustbeequaltoorless
+of Mission cords a player uses must be equal to or less than that            thanthatplayer'sinitiative. Damage fromMission cardsdoesnottake
+player's initiative.                                                         effect untilall damage assignments have been made,unless otherwise
+                                                                             noted. Mission cards can only be played during theMissions phase.
+Keyword: Keywords appear on `Mechs ond Command cards and are
+affected bycertain other cords. For example, some `Mechs have the            Missions: You may send your untapped `Mechs on missions during
+Keyword "Jump." Some Mission cards only affect `Mechs with Jump.             the Missions phase. You may send os many `Mechs as you like on as
+                                                                             many different missions as you like, declaring and resolving each
+Logistics: Logistics allowsyou to restock (put at the bottom ofyour          mission in turn.
+Stockpile) a card from your hand at the end of your turn.
+                                                                             Moderate speed: See Speed.
+"Mechs: The powerful war machines known as BattleMechs are huge,
+voguely humanoid vehicles that are faster, more maneuverable, bet-           Munitions: When Munitions are in play and you roll a missile roll of
+ter armored, and more heavily armed than any other combat unit               3, that missile volley deals 3 damage.
+ever built. All `Mechs, whether under construction, on patrol, guard-
+                                                                             Opposing `Mech: Any`Mech thatyour`Mech(s) engages in battle.
+ing, or depleted, can be attacked.
+                                                                             Overheat X: +Y attack: A Mech can take X overheat damage vol-
+Missile Y: For each missile volley (you have Y missiles), Hee                untarily to itself to do Y extra damage. (This damage may be negated
+                                                                             by the 'Mech's armor but it may also do structure damage.)
+where that missile volley will go. When damage is resolved, roll a die
+foreachmissilevolley.If yourolla1 ora 2, that missile volleydeals            Patrol, patrolling Mech: At the end ofthe turn in which itis fin-
+that much missile damage to its target, Ifyou roll a 3 and you have          ished being constructed, a `Mech moves from the Under Construction
+Munitions in play, that missile volley deals 3 damage to its target; if      region into the Patrol region. Your `Mech on patrol can attempt to
+                                                                             block an attacking `Mech (ifyour `Mech on patrol is fast enough;
+you don't have Munitions in play,  happens when you roll a 3.
+Ifyou roll 4, 5, or 6, nothing happens. Ifthe `Mech with Missiles is         see Speed), can attack, or can be moved to guard one of your sites.
+port of an attacking mission, the missile volley can be assigned to the
+                                                                             Phases: See Untap, Draw, Deploy, Repair/Reload, Missions, and
+intended target, even ifthe attacking `Mech was blocked.                     End of Turn.
+
+Mission card: Mission cords are played when you are assigning your
+damage only during Missions phases, either yours or your opponent's.
+
+                            +2
+
+
+Pilot: Pilots are played only on `Mechs to "drive" that `Mech and give  Restock: Somecardsinstructyoutorestockthem--this meansto
+itsome special ability. Ifthe `Mech isdestroyed, the pilot isscrapped.  placethemonthebottom ofyourStockpile.
+Your pilots can switch from one `Mech to another during your Deploy
+phase, but a `Mech can have only one pilot at a time.                   Reveal: During your Deploy phase, you may turn over a card that is
+                                                                              construction, showing all players that its construction cost is paid
+Politics: Politics makes certain cards notably less expensive, but it
+provides nospecial ability in and of itself.                            Forsothat you can use itin the future. Some cords will specifically
+                                                                        indicate when they are to be revealed and whattheeffect ofreveal-
+Region: An area of the playing field.                                   ingthem is. Ifyouropponent attacks anyofyourcardsundercon-
+                                                                        struction and isnot blocked, then that card isrevealed (even ifyou
+Reload: A `Mech that has used an Alpha Strike ability is considered     don't want itto bel).
+depleted and must be reloaded before i con return to play. Reloading
+your `Mechs only occurs during your Repair/Reload phase. `Mechs to      Scrapheap: Your face-up discard pile. A card that is scrapped, or
+be reloaded ore tapped, turned face down, and can be attacked.          removed from play, goes here.
+`Mechs that are reloaded are turned face up and placed in the Patrol
+region tapped.                                                          Scrapped: Putinto theScrapheaCpa.rdscanbe                          l
+
+Repair: Some cards allow you to repair damage done to the structure     Palys ener iam ura mele
+ofyour damaged `Mech(s). These effects can only be used during
+your Repair/Reload phase.                                                    Site: A site indudes any card in the Command Post (except enhance-
+
+Repair/Reload phase: During your Repoir/Reload phase, you con           | ments), your Stockpile, and your Scrapheap.
+repair 1structure damage to one of your damaged `Mechs and/or                Slow speed: See Speed.
+reload your depleted `Mechs.
+                                                                             Speed: All `Mechs have a speed (indicated on the card), These are
+Resources: Resources are Command cords that provide you with the             used to determine whether or not one `Mech can attack or block
+abilitytoconst`Mrecuhscotruseothereffects.Cardswiththeability                another `Mech. A faster `Mech can attack or block a slower `Mech and
+foprovide resources indicatesowiththesymbol G. Somecardspro-                 `Mechs of the same speed can block each other, but a slower `Mech
+vide more than one G when used.                                              cannot block a faster Mech. (Exception: A slower `Mech can block a
+                                                                              faster "Mech ifthe slower `Mech is guarding a site that the faster
+                       +2
+
+
+`Mechisattacking.) Therearethreespeedsof`Mechs: Slow, Moderate,    Target:Theoriginalcordbeingattacked.
+ond Fast. If`Mechsattack osa group, theymoveatthespeed ofthe
+                                                                   Under construction: A cardunder construction isbeing"built" to
+slowest `Mech inthegroupandconbeblockedbya `Mechwitha              enter playondusually hasconstruction countersonitto indicate how
+                                                                   many resources havebeenspentonitsconstruction sofor.A card
+`comparable speed.                                                 under constrcuancbteaittoacnked. Forevery 2 damage dealttoa
+                                                                   cordunderconstruction, oneconstrcouuntcertisireomonved. Andifa
+vette  psp                                  S                      cordunderconstruction hosnoconstruction countersonitandtakes
+succeatstasckfaguainlst aplayer's Stockpile scrapsonecardforeach   otleast1 damage, itisscrapped. Notethatifdamage toa cardunder
+                                                                   construiscdteailtobnyanunblocked source, the card under construc-
+        dealttoit.Youwin thegame whenyouropponentis                tionisreveled.
+-- todrawa cardfromhis orherSede ondbasnat
+
+leftin his orherStockpfioldreaw,orwhen youattackyouroppo-
+
+nent'sStockpile andyouropponent cannotscrap enough cardsto
+
+equal the damage fromyourattack..                                  Under Construrcegtioin:oCnordsgofrom yourhandto theUnder
+
+Structure: All`Mechs andsomeCommand cardshavetwonumbers in         Construction region when deployed,  ore in the Under
+thelower-lefthcaonrnder.Thefirstnumberrepresents armor;thesecond   Construction region, youcanaddconstruction counters tothem(by
+
+represents structure. Structure is howmuch"real" damage a cardcon  spending resources).
+MESS Forevery1 damage o cordtakesbeyond its
+armor number, thatcardsuffers1structure damage(whichismarked       Unique: Ifa cord contains the keyword "unique," you may only have
+                                                                   one copy of that cardin your deck. Ifan opponent has that cardin his
+witha counter).Structuredamage mustbfeepaired--otherwise, the
+55     ----                        Whena ard hasadini              or her Command Post or Patrol region, you cannot move your con-
+                                                                   structed unique card into your Command Post or Patrol Region.
+itsmaximum structure damage, itisscrapped.
+
+Tactics: Tacticsisanassetthatgivesa player +1 toyourinitiative,    Untap : During the Untap phase, you turn all of your cards
+the number thatdetermines whether youoryouropponent getsto         except those in the depleted area upright again, untapping them and
+                                                                   readying them for use again.
+play effectsandassign damagefirst.
+
+Tap, tapping: Tappinga cord meanstoturnitsideways. Thisindi-
+catesthata cordhosbeenusedandistemporarily outof commission.
+
+
+     ck Reference                                                                                Honden se benstn Mee M ee ns
+UNTAP PHASE                                                                                              topthem.
+
+Untop oll `Mechs (except those that are depleted) ond any other tapped cards                   �let includethteorgeot fhemissioninthbeatle.
+(like resources).
+                                                                                               Ifyour  has decided toblock:Battleoccurs.
+                                                                                               * Ead gre iae hnene �. Sonceards,
+at? wo romyourStockpiStlockepil.e. Onntheefirrssttplplaayer'syersffiirstturn,thtahattpl play-
+er only draws one card. i           n                                    id                            damaognedmissilesfirst.If bothplayershavethesome
+                                                                                               the                     effects            i
+REPAIR,                PHASE                                                                   Fefini aach                                or
+"Mechs thathavesuffered structure damage can be repaired now. `Mechs that                      paonyercearid pleermion.rIednfeiteocmcahavngsesmaort oe at
+have used Alpha Strike (which depletes and taps them) are automatically
+reloaded now. `MecthhastarFe ai `ore turned face up and placed in the
+Patrol region tapped.                                                                          playerwiththenewlowestinitiativeplayseffectsandassigns damage first.
+
+DEPLOY PHASE                                                                                   damagEe u ddis p attheeeenndoftheccuurrrree!ntmissiioon;nss,teruhctrureeddaommagoen
+                                                                                                          repaired, andis by o counteron
++* kmouk upptetototwov.deoployments ils(ke 0 aardfroommyyoouruhrohanndand itpitaface.
+                                                                                               `� `Mechs orsitesthattakedamage equalto  thontheirstructure
+  down in the Under Condos region). On the m playersWr,                                        EUER LIS Sepiadaeg rurge
+
+   that player only makes one deployment.
+
+� top resources to pay for `Mechs and Command cards that are under con-                        to theamount of damaigttoekes.
+   struction and mark those cards with construction counters. Having certain
+   assets in play can make some cards less expensive to construct,                             If your opponent has decided not to block: Determine initiative as above.
+
+MISSIONS PHASE                                                                                 Play effects as above.
+
+You can:                                                                                       Deal damage os above.
+`� move any of your `Mechs on patrol toguard any of your sites.
+
+* send one or a group of your `Mechs on o mission to attack an opponent's                      After the first mission:
+   cord {anycard in playexcept =                 or same speed or                              � Remember: you con send m remaining 3 N55"Mechs a second, third,
+   faster `MeTchihstsap)sa.ttading
+                                                                                                  fourth, or more missions. Ifyou do this, repeat the mission process above,
+� play Mission caridfsyouhave `Meocnahmisssion.
+                                                                                               END OF TURN
+M        t                                                                                     � Move revealed `Mechs that are fully constructed from the Under
+F
+                                                                                                  Construction region into the Patrol region.
+* block your "Mech(s). Blockers canbea) `Mechsonpatrolthat
+  verethesome speedasorfasterthantheslowest attacking `Mech;and/or
+
+
+Index                             Dealing, generally, 20        MISSION CARDS, 29          Defined,5
+                                                                   Defined, 7            RESOURCES,8
+ACTIVATE                          Dedarining, g, 26                                      REVEALING CARDS, 13, 24
+    Defined, 12                                                 MISSIONS, 14
+                                  Effects of,24                    Multiple, 17.         5
+ALPHA STRIKE OPTION, 24                                                                  SCRAPHEAP 3
+                                   `Mech options ond, 24        OVERHEAT OPTION, 24      SITES, DEFINED, 3
+  Fivebasic, defined, 10
+                                   Mission cards and, 29        P                        SPEED, DEFINED, 6
+ATTACK VALUE, 19                   Revealing cards as a result  PATROL REGION, 2         STOCKPILE, 3
+                                                                PHASES, GENERAL, 3
+B                                  of, 24                       PILOTS, 31                 Damage deat to, 24
+                                DECK CONSTRUCTION               POLITIG, 11
+BASE ATTACK, 19, 31                                                                      STOCKPILE REGION, 2
+BATTLE, 18                         Deck size, minimum, 1        R                        `STRUCTURE, 20
+BLOCKING, 16                       Universe rules, 32           REGIONS OF PLAY, 2
+                                DEPLOY PHASE, 11                REPAIR/RELOAD PHASE, 30     Damage counters and, 21, 24
+    Assigning blockers, 15, 16     Defined, 5                                               Repairs, 30.
+   "Mech on a mission, 18       DISCARD PILE. See SCRAPHEAP
+                                DRAW PHASE, 5                                            T
+0                               DRAW PILE. See STOCKPILE                                 TACTICS, 10, 26
+COMMAND CARDS, 6                                                                         TARGET, 15
+COMMAND POST REGION, 2          E                                                        TURN SEQUENCE, 4
+CONSTRUCTION COUNTER, 12        END-OF-TURN PHASE, 5
+COSTS, 8                        ENHANCEMENTS, 31                                         U
+                                                                                         UNDER CONSTRUCTION, 12
+                                H
+                                HOUSE AND CLAN, 33                                          Damage, 24
+                                                                                             Region, 2
+                                !                                                        UNIQUE CARDS, 32
+                                INITIATIVE, 26                                           UNTAP PHASE, 4
+
+                                   Changing, 28                                          U
+                                                                                         WINNING, 1
+
+
+Credits                                                                        Jennifer Clarke Wilkes, Warren Wyman; Rich McGatha, Ron.
+Game Design: Richard Garfield
+                                                                            Richardson, Wolfgang Baur, Brian Campbell, Shawn Corns,
+Additional Game Design and Development: Charlie Curita,
+          Glenn Elliott, William Jockusch                                     Adam Conus, Mike Elliott, Don Felice, Garon Galloway, Poul
+                                                                               Peterson, Bill Rose, Teeuwynn Woodruff
+BattleTech Created by: Jordan K. Weisman, L. Ross Babcock III        Cover Illustration: Dermot Power
+FASA BattleTech Line Developer: Bryan Nystul                         Rulebook Illustrations: Thomas Milliorn, Doug Chaffee, Mark Poole
+Editor: Michael G. Ryan                                              Special thanks to: Lily Garfield, Garon Galloway, Jennifer Clorke
+Flavor Text: Michael A. Stackpole, Sharon Turner Mulvihill, Randall  Wilkes, Chris Wilkes, Mike Selinker, Rich McGatho, Charlie Catino ("for
+                                                                     saving me from a nervous breakdown despite the walking pneumo-
+          N. Bills, Bryan Nystul, George Lowe, Warren Wyman,         nia"), Karen Hewitt, Adam Smith, Alden David Richardson, Linda
+          Diane Piron-Gelman, John Bridegroom, Tara Gallagher,       Richardson Yaw, Melody Alder, Irma Ryan, Dan Cervelli, Brian
+          Rob Cruz                                                   (Lowman) Lewis, Jeff Christianson, Marc (Sparky) Schmalz, Mark
+                                                                     Sundlie, Chaz Elliot, Sue-Lane Wood, Peter Dutton, James Ernest,
+Flavor Text Contest Winners: Paul Barrett, Glen Martin,              Jonathan Tweet, Matt Burke, Paul Timm, Kelsea, Mr. Bob McSwain
+          David Trotti                                               Very special thanks to:Ourcustomers, forwhomthisisolilntended.
+
+Project Manager: Ron Richardson.                                     � 1996 Wizards of the Coast, Inc.
+General Manager: Rich Fukutaki
+Art Director and Graphic Design: br Dale Cood                        BattleTech, MechWarrior, `Mech, ond BottleMech are registered
+                                                                     trademarks of FASA Corporation. � 1996 FASA Corporation. All rights
+FASA Art Review: Jim Nelson, Joel Biske                              reserved. The BattleTech universe isowned by FASA Corporation and
+                                                                     used under license. WIZARDS or THE Coast and the tap symbol(x are
+FASA Flavor Text ms Sharon Turner es                                 registered trademarks of Wizards of the Coast, Inc. The resource sym-
+                                                                     bol (@) is a trademark of Wizards of the Coast, Inc.
+Production, Typesetting, andLayout: Dave Hill, Corey
+          Macourek, Courtney Colodner, Karol Fuentes, Tom
+
+           Wanerstrand, Jefferson M, Shelley, Douglas Ketler
+
+Marketing Coordinator: Casey Brebberman
+Print Purchasing: Scot Yonan, Kathy Watkins
+Business Coordinator: Leeds Chamberlain
+Customer Service Expert: J. D. Wiker
+Indexing: Bob Kruger
+Playtesters (FASA): Bryan Nystul, Jordan K. Weisman,
+
+           LouisJ.Prosperi, Randall N. Bills, Tara Gallagher
+
+Playtesters (Wizards oftheCoast): George Lowe,Paul Rondles,

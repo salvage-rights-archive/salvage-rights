@@ -24,7 +24,7 @@ cbt-italia.50webs.com,http://cbt-italia.50webs.com/,200,"live, static",Static si
 successorstates.com,http://successorstates.com/,200,"live, static",Static page last modified 2018; archived 2026-12-16.
 battletechmercenaries.jcink.net,https://battletechmercenaries.jcink.net/,429,"live, read-only archive",Read-only old forum behind human verification; last posts 2023; archived via Wayback.
 battletech-mercenaries.com,http://battletech-mercenaries.com/,200,live portal,Dynamic login/portal; no dated inactivity found; not archived in static-inactive pass.
-pryderockindustries.com,http://pryderockindustries.com/,404,dead,Already covered in docs/archive-org-archaeology-dig.md.
+pryderockindustries.com,http://pryderockindustries.com/,404,dead,"Wayback copy saved 2026-12-18: selected subset of 61 download files and 166 HTML pages of 2,349 items (Wayback slow and rate-limited)."
 ci-n.com/~jcampbel/rpgs/battletech/,http://ci-n.com/~jcampbel/rpgs/battletech/,200,live mirror,Already covered in docs/archive-org-archaeology-dig.md.
 mechwarrior3.org,http://mechwarrior3.org/,000,no response / unrelated spam,No response on 2026-12-16; 2024 Wayback root is unrelated WordPress spam; not archived as BattleTech.
 ajfroggie.com/battletech/,http://www.ajfroggie.com/battletech/,200,"live, static",Last updated 2007/2010; archived 2026-12-16.
@@ -62,8 +62,8 @@ battletech.info,http://www.battletech.info/,000,no response,Wayback copies saved
 battletech.ru/main.php,http://www.battletech.ru/main.php,000,no response,Wayback copies saved.
 members.aol.com/fnoor/bos.html,http://members.aol.com/fnoor/bos.html,200,old page gone (generic AOL page),Wayback copy saved.
 mercs.web.fc2.com,http://mercs.web.fc2.com/,200,"live, active",News updated 2026-12-13; not archived.
-mechforce.de,https://mechforce.de/,200,"live, active",News updated 2026-12-16; not archived.
-solaris7.pl,https://solaris7.pl/,200,"live, active",Recent posts from 2025; not archived.
+mechforce.de,https://mechforce.de/,200,"live, active",News updated 2026-12-16; Downloads page and 15 PDFs archived 2026-12-18 (MechForceMech_Boomslang.pdf returns an HTML 404 page at the source).
+solaris7.pl,https://solaris7.pl/,200,"live, active",Recent posts from 2025; Polish Downloads category page and five fan files archived 2026-12-18.
 gunheds-siebengebirge.npage.de,http://gunheds-siebengebirge.npage.de/,404,dead,No Wayback capture found.
 mechwarrior.org,http://mechwarrior.org/,200,domain repurposed,Unrelated casino spam; old content not archived in this pass.
 dropshipcommand.com,http://www.dropshipcommand.com/,200,domain repurposed,Dropshipping blog; old content not archived in this pass.
@@ -150,3 +150,9 @@ pdfcoffee.com TRO 2866,https://pdfcoffee.com/technical-readout-tro-2866-rise-of-
 sarna.net TRO 2866 mirror,https://www.sarna.net/files/download/docs/fan/technical-readout-2866.pdf,200,"live, fan file mirror",Downloaded 2026-12-17 (50.6 MB) for the TRO 2866 fan PDF; raw PDF kept locally in an ignored folder for now.
 www.sarna.net Downloads,https://www.sarna.net/files/,200,"live, active","Sarna.net Downloads file archive with 7,943 files (16.1 GB) in 408 directories archived 2026-12-18."
 docs.google.com TaupeLeader force builder,https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing,200,"live, fan spreadsheet",Fan-made XLSX and CSV force builder exported 2026-12-17.
+archive.org BattleTech items,https://archive.org/,200,"live, active","TRO: Syberia, BattleTech TCG scans, Computer BattleTech Milestone 8 and HPR episode 2608 archived 2026-12-18."
+battletech.pl,https://battletech.pl/,200,"live, active",Download page and Postrach Bielsko-Bialej Mech package archived 2026-12-18.
+talesfromtheperiphery.org.uk,https://www.talesfromtheperiphery.org.uk/,200,"live, active",Periphery Assault Player and Scenario Packs 2026 v1.3 archived 2026-12-18.
+wolfsdragoons.com,https://wolfsdragoons.com/,200,"live, active",350 Resources page and files archived 2026-12-18.
+hpgnet.org,https://www.hpgnet.org/,200,"live, active",Independent BattleTech directory; 16 pages archived 2026-12-18.
+unmech3.org,https://unmech3.org/,200,"live, active",Home page and stable Windows release archived 2026-12-18.

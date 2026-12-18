@@ -49,3 +49,18 @@ pages/comstar_home_blog/*.pdf
 pages/lostastronaut/*.pdf
 pages/lostastronaut/*.png
 pages/smallrealities/*.pdf
+# Pass 9 independent sources (2026-12-18): raw binaries stay local; HTML pages tracked.
+pages/archiveorg/*
+!pages/archiveorg/*.html
+pages/pryderock/*
+!pages/pryderock/*.html
+pages/mechforce_germany/*.pdf
+pages/battletech_pl/*
+!pages/battletech_pl/*.html
+pages/talesperiphery/*.pdf
+pages/wolfsdragoons/*
+!pages/wolfsdragoons/*.html
+pages/solaris7_pl/*.pdf
+pages/solaris7_pl/*.docx
+pages/solaris7_pl/*.zip
+pages/unmech3/*.zip

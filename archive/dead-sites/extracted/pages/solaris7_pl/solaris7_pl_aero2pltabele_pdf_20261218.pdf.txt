@@ -1,0 +1,217 @@
+SOURCE: https://solaris7.pl/download/aerotech2-tabele/
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/solaris7_pl/solaris7_pl_aero2pltabele_pdf_20261218.pdf
+TITLE: Aerotech2 - tabele (Polish tables)
+
+Tabela Koszt�w Zmiany Kierunku
+
+  Aktualna Prdko        Koszt w Punktach Cigu
+  0-2                   1
+  3-5                   2
+  6-7                   3
+  8-9                   4
+. 10                    5
+  11                    6
+  12+                   +1 za punkt
+
+Tabela Manewr�w Unikowych
+
+Jednostka unikajca      Modyfikator celu           Modyfikator do ataku
+Myliwce                 +3                         ND
+Male statki             +2                         ND
+Dropshipy               +2                         +2
+
+Tabela Test�w Kontroli
+
+Podstawowa trudno: Wsp�lczynnik Pilotau
+Sytuacja
+Ruch
+Zawieszenie w miejscu (hovering) - sferoidalne
+Przekroczenie pulapu operacyjnego - atmosferyczne
+Wejcie w atmosfer
+Druga beczka w turze
+Wydanie wicej Punkt�w Cigu ni aktualna SI
+Prdko ponad 2x Bezpieczny Cig w atmosferze
+Przepadnicie
+Zejcie 3+ Wysokoci w turze
+Uszkodzenia
+Krytyczne uszkodzenia awioniki
+Krytyczne uszkodzenia sterowania
+Otrzymanie uszkodze w atmosferze
+
+Modyfikatory                             +1 za zakrelon kratk
+Obraenia pilota/zalogi                   +1 za zakrelon kratk
+Uszkodzenia awioniki                     +1 za zakrelon kratk
+Uszkodzenia systemu podtrzymywania ycia  +2
+Dzialanie w atmosferze                   +1
+Przekroczony Bezpieczny Cig              +1 za punkt Prdkoci ponad 2x Bezpieczny
+Przekroczony 2x Bezpieczny Cig           Cig
+
+
+Tabela Ruchu Losowego
+
+Wynik rzutu 1k6       Efekt
+1                     Naprz�d 1 heks, skrt w lewo o 2 krawdzie
+2                     Naprz�d 1 heks, skrt w lewo o 1 krawd
+3-4                   Naprz�d 1 heks
+5                     Naprz�d 1 heks, skrt w prawo o 1 krawd
+6                     Naprz�d 1 heks, skrt w prawo o 2 krawdzie
+
+Tabela Zasigu Broni Kosmicznych
+
+Widelki zasigu        Zasig (Standard)  Zasig (Okrty)
+Kr�tki                0-6               0-12
+redni                 7-12              13-24
+Daleki                13-20             25-40
+Ekstremalny           21-25             41-50
+
+Tabela Ataku Taranem
+
+Podstawowa trudno trafienia 6+(Pilota celu-Pilota atakujcego)
+
+Modyfikatory
+
+Aktualne uszkodzenia atakujcego
+
+Uszkodzenia sensor�w             +1
+
+Uszkodzenia awioniki             +1 za kratk
+
+Cel jest:
+
+Myliwcem lub Malym Statkiem      +4
+
+DropShipem                       +2
+
+Nie moe wydawa Punkt�w Cigu -2
+
+Atakujcy jest:
+
+Myliwcem lub Malym Statkiem      -2
+
+DropShipem                       -1
+
+Tabela Punkt�w Ciepla  Punkty Ciepla
+                       Zgodnie z Tabel Broni i Wyposaenia (TW s.303)
+Czynno                 Zgodnie z Tabel Broni i Wyposaenia (TW s.303)
+Ostrzal                -1 za kad aktywn chlodnic
+Bro powodujca cieplo
+                       -2 za kad aktywn podw�jn chlodnic
+Chodnice               +2 za uszkodzenie
+
+Uszkodzenia silnika
+
+
+Tabela Modyfikator�w Atak�w Aeroorbitalnych
+
+Sytuacja                                         Modyfikator
+Zasig
+Kr�tki                                           +0
+redni                                            +2
+Daleki                                           +4
+Ekstremalny                                      +6
+
+Cel/Warunki utrudniajce                          +0
+Kt ataku                                         +1
+Atak na ogon                                     +2
+Atak na dzi�b                                    -2
+Atak na bok
+Cel ma prdko 0                                   +5*
+Bro okrtowa                                      +2 za heks
+przeciw celom poniej 500 ton                     +2
+Strzelanie przez heks atmosfery**                r�nie
+Strzelanie przez z lub do heksu z paskami folii
+Cel stosuje uniki
+
+Warunki atakujcego                               +2
+Atakujcy przekroczyl Bezpieczny Cig w tej turze  +2
+Atakujcy jest niekontrolowany                    +1 za zakrelon kratk
+Atakujcy ma obraenia pilota/zalogi               +2 za zakrelon kratk
+Atakujcy ma uszkodzenia SKO/Centrum Bojowego     +1 za zakrelon kratk
+Atakujcy ma uszkodzenia sensor�w
+
+Atakujcy stosuje uniki                           +5 jeli zniszczone sensory
+                                                 r�nie
+
+Specjalna bro i wyposaenie                       -2***
+Rakiety Barracuda (bez naprowadzania)
+
+*Modyfikatora nie stosuje si do pocisk�w okrtowych, kt�re s zaprojektowane do ledzenia
+malych cel�w.
+
+**Dotyczy to heks�w atmosferycznych na mapie duych wysokoci, nie heks�w na mapach
+niskiej wysokoci, lub podczas korzystania z jednostek lotniczych na zasadach map ldowych.
+
+*** Modyfikator nie ma zastosowania, jeeli pociski Barracuda s odpalane wraz z innymi
+pociskami okrtowymi.
+
+
+Diagram kt�w ostrzalu jednostek sferoidalnych
+Diagram kt�w ostrzalu jednostek aerodynamicznych
+
+
+Tabela Lokalizacji Trafie Jednostek Aeroorbitalnych
+
+MYLIWCE
+
+Rzut  Dzi�b                   Ogon             Bok                Powyej/Poniej
+
+2k6                           Ogon/Bro         Dzi�b/Bro          Dzi�b/Bro
+                              Ogon/Chlodnica   Skrzydlo/Podwozie  Skrzydlo/Podwozie
+2     Dzi�b/Bro               Prawe            Dzi�b/Sensory      Dzi�b/Sensory
+                              skrzydlo/Paliwo
+3     Dzi�b/Sensory           Prawe            Dzi�b/Pilot        Dzi�b/Pilot
+                              skrzydlo/Bro     Skrzydlo/Bro       Skrzydlo/Bro
+4 Prawe skrzydlo/Chlodnica    Ogon/Silnik      Skrzydlo/Awionika  Dzi�b/Awionika
+                              Ogon/Sterowanie  Skrzydlo/Bomba     Skrzydlo/Bro
+5 Prawe skrzydlo/Bro          Ogon/Silnik      Ogon/Sterowanie    Ogon/Sterowanie
+                              Lewe
+6     Dzi�b/Awionika          skrzydlo/Bro     Ogon/Silnik        Ogon/Silnik
+                              Lewe             Skrzydlo/Podwozie  Skrzydlo/Podwozie
+7     Dzi�b/Sterowanie        skrzydlo/Paliwo  Ogon/Bro           Ogon/Bro
+                              Ogon/Chlodnica
+8     Dzi�b/SKO               Ogon/Bro
+
+9 Lewe skrzydlo/Bro
+
+10 Lewe skrzydlo/Chlodnica
+
+11    Dzi�b/Podwozie
+
+12    Dzi�b/Bro
+
+DROPSHIPY/MALE STATKI
+
+Rzut  Dzi�b                   Ogon             Bok                Powyej/Poniej
+
+2k6                           Ogon/S.          Dzi�b/Bro          Dzi�b/Bro
+                              podtrzymywania
+2     Dzi�b/Zaloga            ycia             Dzi�b/SKO          Dzi�b/SKO
+                              Ogon/Sterowanie  Dzi�b/Sensory      Dzi�b/Sensory
+3     Dzi�b/Awionika          Prawy bok/Bro    Bok/Silnik         Bok/Silnik
+                              Prawy            manewrowy          manewrowy
+4     Prawy bok/Bro           bok/Drzwi        Bok/Ladunek        Bok/Ladunek
+                              Ogon/Silnik      Bok/Bro            Bok/Bro
+5 Prawy bok/Silnik manewrowy  Ogon/Bro
+                              Ogon/Kolnierz    Bok/Drzwi          Bok/Drzwi
+6     Dzi�b/SKO               dokujcy
+                                               Bok/Silnik         Bok/Silnik
+7     Dzi�b/Bro               Lewy bok/Drzwi   manewrowy          manewrowy
+                                               Ogon/Awionika      Ogon/Awionika
+8     Dzi�b/Sterowanie        Lewy bok/Bro     Ogon/Silnik        Ogon/Silnik
+                              Ogon/Podwozie    Ogon/Bro           Ogon/Bro
+9 Lewy bok/Silnik manewrowy   Ogon/Paliwo
+
+10    Lewy bok/Bro
+
+11    Dzi�b/Sensory
+
+12    Dzi�b/Bom K-F
+
+Powyej/poniej: Kolumna powyej/poniej jest uywana tylko w sytuacjach walk
+w atmosferze. Przy ustalaniu Boku lub Skrzydla w przypadku korzystania z tej kolumny
+naley wykona rzut 1k6. Przy wyniku 1-3, uwzgldniamy Praw stron, przy 4-6 Lew.
+
+Bro klastrowa: Okrelanie lokalizacji trafie z broni klastrowej dziala inaczej dla jednostek
+lotniczych ni w przypadku innych typ�w jednostek. Warto Ataku wszystkich broni
+klastrowych dzieli si na 5-punktowe grupy Wartoci Ataku. Pozostala Warto ma swoj

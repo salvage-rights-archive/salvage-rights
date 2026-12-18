@@ -1,0 +1,122 @@
+SOURCE: https://www.hpgnet.org/tools/
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/hpgnet/hpgnet_hpgnet_tools_index_20261218.html
+TITLE: HPGnet directory: Tools page
+
+> HPGnet
+Directory
+Latest posts
+Chatterweb
+Fiction
+From the archives
+Tools (21) , 21 projects Categories
+HPGnet › Tools Categories
+All
+Getting started
+Maps
+MapSheets
+Games
+Mods
+Tools
+Models
+Papercraft
+Painting
+Info
+Events
+Reading
+Fiction
+YouTube
+Community
+Retrotech
+BattleTech tools for players
+Free tools for the tabletop game: unit designers that follow the construction rules, force builders, also called list builders, for Classic BattleTech and Alpha Strike, record sheets with damage tracking, campaign managers and colour scheme collections for painters. Apart from the official Master Unit List, everything here is made by fans.
+BattleReplay
+new Added recently
+Plays a MegaMek game back on its hex map, round by round, from the action log and savegame MegaMek writes. Share the battle as a link or keep it as a video.
+Tools
+Getting started
+BattleTech Campaign Engine
+A free campaign manager for groups that play every week: contracts, chained missions, live record sheets on every player's phone, repairs and the warchest. Open source.
+Tools
+BattleTech Engineer
+A long-running blog about software for the tabletop game, home of an Alpha Strike card generator. Posts are rare but thorough.
+Tools
+Info
+Battletech Modders' Collective
+The home of ModTek and the Community Asset Bundle, the groundwork most mods for the BattleTech video game are built on.
+Mods
+Tools
+Flechs Sheets
+Record sheets in the browser, printable or digital, with damage tracking and attack resolution. Players can link up over the network.
+Tools
+Hex Map Builder
+A free browser editor for hex boards: paint the terrain, then export the map as PNG or PDF to print. Made for several games, BattleTech among them; no account needed.
+MapSheets
+Tools
+Jeff's BattleTech Tools IIC
+A free web app for Classic BattleTech and Alpha Strike with a 'Mech creator, rosters and a match generator, carried on by the community.
+Tools
+LanceBay
+A collection manager for your miniatures: what you own, what you have painted and what you want to bring to the table, with forces built from your collection. Made by a player for players, free, in English, Dutch and German.
+Tools
+Models
+Master Unit List
+official Made or licensed by the rights holders. Listed because newcomers look for it.
+The official free database of every BattleTech unit, with a force builder, Alpha Strike cards and record sheets. No account needed.
+Tools
+Info
+Getting started
+MegaMekLab
+A unit designer for MegaMek that builds every unit type from support vehicles to WarShips and prints record sheets.
+Tools
+MekBay
+A force builder and list builder for Classic BattleTech and Alpha Strike that balances forces by BV or PV, with interactive and printable record sheets.
+Tools
+MekHQ
+A campaign manager for running a mercenary command: personnel, finances, repairs and contracts. The battles are fought in MegaMek.
+Tools
+Games
+Mordel.net
+A database of canon and fan-made designs, 'Mechs, vehicles and ProtoMechs, each with record sheet, Alpha Strike card, MegaMek file and readout. Running since 1995.
+Retrotech
+Tools
+Pepakura Designer
+The program many paper 'Mech files are made for: it unfolds 3D models into printable sheets and opens the .pdo files fans share. The free version opens and prints them; saving and exporting need a paid licence. Not a fan project, listed as the key to the files.
+Papercraft
+Tools
+Pryde Rock Industries
+archived No longer updated. Listed for its history.
+An old repository of programs, files and record sheets for the tabletop game. No longer updated, still worth a dig.
+Info
+Tools
+MapSheets
+Retrotech
+Sarna Maps
+The generator behind the SVG maps of the BattleTech universe on Sarna. It runs with Node on your own machine, with options to customise the maps.
+Maps
+Tools
+Sian University Data Sciences Institute
+archived No longer updated. Listed for its history.
+Data sets and graphs that compare BattleTech weapons and 'Mechs: expected damage per heat and per ton, weight and speed efficiency. The site is gone; this is the copy in the Wayback Machine.
+Tools
+Solaris Skunk Werks
+A free desktop designer for BattleMechs and other units, following the tabletop construction rules.
+Tools
+The Tactical Screen
+A free Alpha Strike list builder with a unit database, a digital hangar and print-ready cards. No sign-in needed.
+Tools
+Unit Color Compendium
+A searchable collection of unit colour schemes and palettes, for painters and artists.
+Tools
+Painting
+Victory Point Productions
+Free homebrew for Classic BattleTech by one player: Instant Action for quick pick-up games where agendas decide the scenario, Hextech Empires for campaigns without a game master, mercenary contracts and battle reports.
+Tools
+×
+HPGnet Chatterweb: what the Inner Sphere is posting
+Want your project on this list? Write to info@hpgnet.org and we'll add it.
+HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
+BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
+Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+(opens in a new tab)

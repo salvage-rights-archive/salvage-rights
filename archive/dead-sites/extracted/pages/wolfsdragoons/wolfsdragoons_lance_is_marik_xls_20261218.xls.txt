@@ -1,0 +1,59 @@
+SOURCE: https://wolfsdragoons.com/wp-content/uploads/2021/05/Lance-IS-Marik.xls
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/wolfsdragoons/wolfsdragoons_lance_is_marik_xls_20261218.xls
+TITLE: Wolf's Dragoons file: Lance-IS-Marik.xls
+
+[Sheet: Sheet1] rows=58 cols=18
+Name | PV | Short | Med | Long | OV | A | S | Speed | Jump | MV | Specials | Skill | PV |  |  |  | 
+Awesome 9M | 41.0 | 4.0 | 4.0 | 3.0 | 1.0 | 8.0 | 4.0 | 8.0 |  | 1.0 |  | 4.0 | 41.0 |  |  |  | 
+Shadow Hawk 5D | 39.0 | 4.0 | 4.0 |  |  | 6.0 | 5.0 | 10.0 | 10.0 | 2.0 | CASE | 3.0 | 47.0 |  |  |  | 
+Wolverine 7K | 37.0 | 4.0 | 4.0 |  |  | 6.0 | 3.0 | 10.0 | 10.0 | 2.0 | SRM 2/2 | 4.0 | 37.0 |  |  |  | 
+Locust 6M | 31.0 | 2.0 | 2.0 |  |  | 2.0 | 1.0 | 36.0 |  | 5.0 | ENE | 4.0 | 31.0 |  |  |  | 
+Harasser Missile Platforms | 22.0 | 2.0 | 2.0 |  |  | 1.0 | 2.0 | 20.0 |  | 4.0 | TUR (2/2 SRM 2/2) | 4.0 | 22.0 |  |  |  | 
+Harasser Missile Platforms | 22.0 | 2.0 | 2.0 |  |  | 1.0 | 2.0 | 20.0 |  | 4.0 | TUR (2/2 SRM 2/2) | 4.0 | 22.0 |  |  |  | 
+Phalanx Battle Armor D | 12.0 | 4.0 | 2.0 |  |  | 1.0 | 2.0 | 4.0 |  | 2.0 | CAR4 MEC STL | 4.0 | 12.0 |  |  |  | 
+Phalanx Battle Armor D | 12.0 | 4.0 | 2.0 |  |  | 1.0 | 2.0 | 4.0 |  | 2.0 | CAR4 MEC STL | 4.0 | 12.0 |  |  |  | 
+Maxim Heavy Hover Transport (Clan) | 38.0 | 3.0 | 3.0 | 1.0 |  | 4.0 | 3.0 | 16.0 |  | 3.0 | CASE ECM IT6 TUR (2/2) IF1 | 4.0 | 38.0 |  |  |  | 
+Maxim Heavy Hover Transport (Clan) | 38.0 | 3.0 | 3.0 | 1.0 |  | 4.0 | 3.0 | 16.0 |  | 3.0 | CASE ECM IT6 TUR (2/2) IF1 | 4.0 | 38.0 |  |  |  | 
+Heavy Hover APC | 11.0 | 0.0 |  |  |  | 2.0 | 1.0 | 16.0 |  | 3.0 | IT6 | 6.0 | 9.0 |  |  |  | 
+Heavy Hover APC | 11.0 | 0.0 |  |  |  | 2.0 | 1.0 | 16.0 |  | 3.0 | IT6 | 6.0 | 9.0 |  |  |  | 
+Heavy Infantry Heavy Urban Response Platoon, 608th Lyran MTR, 3rd Lyran Guards |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Heavy Infantry | 14.0 | 2.0 | 2.0 |  |  | 4.0 | 1.0 | 4.0 |  | 1.0 | AM CAR6 HT2/2 | 4.0 | 14.0 |  |  |  | 
+Heavy Infantry | 14.0 | 2.0 | 2.0 |  |  | 4.0 | 1.0 | 4.0 |  | 1.0 | AM CAR6 HT2/2 | 4.0 | 14.0 |  |  |  | 
+Recon Infantry Recon Battalion, 201st Pesht Assault Team, 3rd Proserpina Hussars |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Recon Infantry | 5.0 | 0.0 |  |  |  | 1.0 | 1.0 | 10.0 |  | 3.0 | CAR11 | 7.0 | 2.0 |  |  |  | 
+Totals | 347.0 | 36.0 | 32.0 | 5.0 | 1.0 | 47.0 | 32.0 | 194.0 | 20.0 | 39.0 |  |  | 348.0 |  |  |  | 
+Catalyst Products Needed |  |  |  |  |  |  |  |  |  |  |  |  |  | Catalyst |  |  | 
+BattleTech: A Game of Armored Combat |  |  |  |  |  |  |  |  |  |  |  |  |  | CAT 3500D | 59.99 |  | 
+Total |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 59.99 |  | 
+IWM Mechs Optional if you don't have the boxed sets |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Awesome 8Q |  |  |  |  |  |  |  |  |  |  |  |  |  | BT-279 | 16.5 |  | 
+Shadow Hawk 2H |  |  |  |  |  |  |  |  |  |  |  |  |  | 20-5141 | 14.95 |  | 
+Wolverine 1R/3R |  |  |  |  |  |  |  |  |  |  |  |  |  | BT-419 | 15.0 |  | 
+Locust 1V/1E/1Vb |  |  |  |  |  |  |  |  |  |  |  |  |  | 20-5183 | 12.5 |  | 
+Totals |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 58.95 |  | 
+IWM Products Needed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 3058 Sculpts | 
+Harasser Missile Platforms * 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 20-285 | 14.5 |  | 14.5
+Phalanx Battle Armor * 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | BT-006 | 2.5 |  | 2.5
+Maxim Heavy Hover Transport * 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 20-819 | 15.5 | BT-276 | 19.0
+Heavy Hover APC * 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | AR20-278 | 11.95 |  | 11.95
+Heavy Infantry * 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | BT-245 | 2.0 |  | 2.0
+Recon Infantry |  |  |  |  |  |  |  |  |  |  |  |  |  | BT-237 | 1.25 |  | 1.25
+Totals |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 47.7 |  | 51.2
+Awesome 9M |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Shadow Hawk 5D |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Wolverine 7K |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Locust 6M |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Harasser Missile Platforms |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Harasser Missile Platforms |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Phalanx Battle Armor D |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Phalanx Battle Armor D |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Maxim Heavy Hover Transport (Clan) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Maxim Heavy Hover Transport (Clan) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Heavy Hover APC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Heavy Hover APC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Heavy Infantry Heavy Urban Response Platoon, 608th Lyran MTR, 3rd Lyran Guards |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Heavy Infantry Heavy Urban Response Platoon, 608th Lyran MTR, 3rd Lyran Guards |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Recon Infantry Recon Battalion, 201st Pesht Assault Team, 3rd Proserpina Hussars |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+[Sheet: Sheet2] rows=0 cols=0
+[Sheet: Sheet3] rows=0 cols=0

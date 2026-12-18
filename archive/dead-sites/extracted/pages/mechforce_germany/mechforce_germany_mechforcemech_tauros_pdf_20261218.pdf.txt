@@ -1,0 +1,220 @@
+SOURCE: https://mechforce.de/pic/downloads/MechForceMech_Tauros.pdf
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/mechforce_germany/mechforce_germany_mechforcemech_tauros_pdf_20261218.pdf
+TITLE: MechForce Germany file: MechForceMech_Tauros.pdf
+
+MechForce Mech: Tauros TRS-1 (2007)
+
+Anl�sslich des zehnj�hrigen Jubil�um der MechForce Germany e.V. wurde der
+Mechkonstruktionswettbewerb von 2002 in 2007 wiederholt.
+
+Vier Einsendungen wurden 2007 eingereicht und bis Ende Oktober abgestimmt.
+Sieger wurde Michael Arnemann mit dem Tauros TRS-1.
+
+Auf dem damaligen Ph�nixCon wurde das Ergebnis bekannt gegeben und Michael
+geehrt.
+
+Kurz darauf erschien in einer kleinen dreistelligen Auflage eine Zinnfigur.
+
+Technical Readout
+
+�bersicht:
+Das Design des Tauros �hnelt dem Goliath hat aber nicht die Nahkampfschw�chen des �berschweren
+Mechs. Die grundlegenden Design�berlegungen der Konstrukteure des
+Tauros als Vierbeiner kamen relativ leicht, da sich die Geschichte des
+Taurus Konkordats sich auf seine guten Panzereins�tze erinnerte.
+
+Ein vierbeiniger Mech ist in seiner Bewegung flexibler als ein Panzer,
+daf�r wurde das Schussfeld nun eingegrenzt. Der Tauros wurde als
+mobiler Waffenturm angedacht, der durch gute altbekannte
+Langreichweitenwaffen seine Hauptaufgabe als Verteidigungseinheit
+klar beweist. Die Nahkampfbewaffnung ist gegen schnelle Einheiten
+gedacht, die diese Plattformen schnell unterlaufen wollen.
+
+Durch seinen einfachen Standartreaktor ist der Mech auch schwer
+auszuschalten und leichter zu warten. Als Hilfe gegen die modernen
+Zielerfassungsger�te wurde eine ECM Anlage eingebaut.
+
+Varianten:
+Als Variante ist in der �berlegung die PPKs gegen ER-PPKs auszutauschen, wobei zus�tzliche
+Doppelw�rmetauscher eingebaut werden m�ssten und eine XL-Reaktor, welche die Endostruktur nicht mehr
+praktikabel machen w�rde.
+
+Dieses wird aber zu einigen umbauten an den Beinen kommen, da die mittleren Pulslaser in die vorderen
+Beine verlagert werden m�ssten, dieses ist bei den Konstrukteuren nicht favorisiert. Zum einen da die ER-
+PPKs sehr teuer in der Anschaffung und im Unterhalt sind, zum anderen besteht dabei die Gefahr, dass das
+Stierdesign durch die Umbauten verloren gehen k�nne. Es wurden auch �berlegungen ge�u�ert ein MASC
+System einzubauen, um flexibler zu sein oder auch Sprungd�sen, aber diese �berlegungen waren sehr
+theoretischer Natur da gro�e Umbauma�nahmen am Grunddesign n�tig w�ren.
+
+Einsatz:
+Dieser Mech wurde ausschlie�lich f�r das Taurus Konkordat entworfen und wird auch nur in diesem gebaut
+und ausgeliefert.
+
+Typ:                    Tauros TRS-1             Steel
+Tech:                   Innere Sph�re / 3050
+Konfiguration:          Quad BattleMech
+Regeln:                 Level 2, Standarddesign
+Masse:                  70 Tonnen
+Rumpf:                  Titan Super TZ-7EA Endo
+Reaktor:                280 VOX Fusion
+Reisegeschwindigkeit:   43,2 km/h
+H�chstgeschwindigkeit:  64,8 km/h
+Sprungd�sen:            Keine
+Sprungreichweite:       0 m
+Panzerung:              Leviathon Plus Standard
+
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+                                        Vereinsregister VR 3709 - Amtsgericht Duisburg
+                                                            www.mechforce.de
+                                                                        1
+
+
+Bewaffnung:
+
+                       2 Donal PPKs
+
+                       2 Starflash Medium Pulse Lasers
+
+                       1 Guardian Interface Model 2B Guardian ECM
+
+                       1 Deadeye-10 LSR 10
+
+Hersteller:            Taurus Territorial Industries
+
+Hauptherstellungsort:  Taurus / TC (TTI)
+
+Funksystem:            O/P 3000 COMSET
+
+Ortungs-/Zielerfassungssystem: O/P 1560 IMTS
+
+Zinnfigur
+
+Der Tauros wurde kurz nach dem Wettbewerb als Zinnfigur erstellt und in kleiner Auflage in Hamburg
+produziert.
+
+Verantwortlicher f�r den Umbau: Markus Kerlin
+Produktion: Jens Koopmann und Casten Fegel
+
+                                          Figur und Fotos von Markus Kerlin
+
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+                                        Vereinsregister VR 3709 - Amtsgericht Duisburg
+                                                            www.mechforce.de
+                                                                        2
+
+
+{|}~ �                                                                                                               ����� ����
+
+���� ���������� ������ �����                                                                             Type: Tauros TRS-1
+                                                                                                         Mass: 70 tons
+
+Status: VALIDATED                                                                                        Movement Points: Tech, Config. & Level:
+
+����� ������� Head                                                                                       Walking: 4       Inner Sphere
+
+                                                                                                         Running: 6       Quad 'Mech
+
+                   Left           (9)          Right                                                     Jumping: 0       Level 2 / 3050
+
+                   Torso    ����� Torso                                                                  Weapons Inventory:        (hexes)
+
+� (22)                      ���� (22) �                                                                  Qty Type         Loc Ht Dmg Min Sht Med Lng
+
+     �          �����       ������ �����                         �                                       1 PPC            RT 10 10 3 6 12 18
+�� �                        ������ ������ �                   � ��
+�� � ������
+�� �� ������ �����          ������ ������                          ��                                    1 Medium Pulse Laser RT 4 6 - 2 4 6
+
+�� ��                       ������                          �� ��                   Total Armor
+                            ������ �����                   ��                        Pts = 233
+                            ���                            �� ��                                         1 PPC            LT 10 10 3 6 12 18
+         ��                                                    ��                 �� ���� ��
+�� �� Left Rear                                                ��                  �� ��
+�� �� Leg                   Center Right Rear ��                                                         1 Medium Pulse Laser LT 4 6 - 2 4 6
+                                               Leg ��
+��              �� �� (30)  Torso              (30) �� ��      ��
+��                           (33)                                                                        1 Guardian ECM   LT 0 - - - - 6
+                                                  �� ��
+                ��                                ��� � ����
+���� � ���                                     �� ��                                                     1 LRM 10         CT 4 1/hit 6 7 14 21
+                �� ��
+������ ������                                  ������ ������
+
+Left Front Leg     Left                Right          Right Front   Leg                                  Ammo Type:       Rounds:  BV:
+
+   (30)            Torso    Head       Torso                  (30)                         Damage           LRM 10
+                                                                                          Transfer
+��                 (15)                (15)                ��                             Diagram                         36       37
+
+                            ���                                                                          Total Heat Sinks: 12 Double (24)
+
+� � � �����                 � � � � � ����� � � �
+�                          � � � � � � �����                �
+            �����
+                           � � � � � � �����
+� � �����                   �����                     �     �               REAR ARMOR                   ���������� ��
+
+��                          Center                    ��            Left Torso          Right Torso      Auto Eject:            Weapon Heat:
+��                                                    ��                                                                  Disabled (32)
+         �                                        �                    (8)                (8)                Operational
+           �    Left Rear   Torso Right Rear � �
+�           �               (22)                  �
+
+�           � Leg                      Leg �               �        ����          ���   ����
+   ��                                             ��                ����          ���   ����
+                � (15)                 (15) �                                     ���
+                �                              �                                                                     ������� ����
+   �            �                              �         �                          ��
+
+��              ����                   ����           ��
+
+Left Front Leg     Internal Structure Diagram     Right Front Leg           Center Torso
+     (15)                    (115 Pts)                  (15)                      (11)
+
+                                       �������� ��� �����                                                Name: _____________________________________
+                                                                                                         Gunnery Skill: ________ Piloting Skill: ________
+       Left Front Leg                   Head                                 Right Front Leg
+                                                                                                                  Hits Taken 1 2 3 4 5 6
+      1, Hip                           1, Life Support                      1, Hip                       Consciousness # 3 5 7 10 11 Dead
+      2, Upper Leg Actuator            2, Sensors                           2, Upper Leg Actuator
+      3, Lower Leg Actuator            3, Cockpit                           3, Lower Leg Actuator                    ���� �����
+      4, Foot Actuator                 4, Endo Steel                        4, Foot Actuator
+      5, Endo Steel                    5, Sensors                           5, Endo Steel                       30 Shutdown
+      6, Endo Steel                    6, Life Support                      6, Endo Steel                       29
+                                                                                                                28 Ammo Explosion, avoid on 8+
+       Left Torso                       Center Torso                        Right Torso                         27
+                                                                                                                26 Shutdown, avoid on 10+
+      1, PPC                           1, Fusion Engine                       1, PPC                            25 -5 Movement Points
+                                       2, Fusion Engine                       2, PPC                            24 +4 Modifier to Fire
+                                                                                                                23 Ammo Explosion, avoid on 6+
+       2,       PPC PPC 1-3 4,3,               Fusion Engine           1-3 4, Medium Pulse Laser 3, PPC         22 Shutdown, avoid on 8+
+                                               Gyro                                                             21
+1-3 4,3,        Medium Pulse Laser     5,      Gyro                           5, Double Heat Sink               20 -4 Movement Points
+                                                                              6, Double Heat Sink               19 Ammo Explosion, avoid on 4+
+      5, Guardian ECM                  6, Gyro                                                                  18 Shutdown, avoid on 6+
+                                                                                                                17 +3 Modifier to Fire
+      6, Guardian ECM                  1, Gyro                                                                  16
+                                                                                                                15 -3 Movement Points
+       1,       Ammo (LRM 10) 12           2,  Fusion Engine                  1,  Double Heat Sink              14 Shutdown, avoid on 4+
+       2,       Ammo (LRM 10) 12               Fusion Engine                  2,  Ammo (LRM 10) 12              13 +2 Modifier to Fire
+                Endo Steel          4-6 4,3,   Fusion Engine                      Endo Steel                    12
+4-6 4,3,        Endo Steel                     LRM 10                  4-6 4,3,   Endo Steel                    11
+                Endo Steel                 5,  LRM 10                             Roll Again                    10 -2 Movement Points
+       5,                                  6,                                 5,  Roll Again                    9
+                                                                              6,                                8 +1 Modifier to Fire
+      6, Roll Again                                                                                             7
+                                                                                                                6
+                                       Engine Hits � � �                                                        5 -1 Movement Points
+                                                                                                                4
+       Left Rear Leg                       Gyro Hits          ��             Right Rear Leg                     3
+                                       Sensor Hits            ��
+      1, Hip                           Life Support           �             1, Hip                              12 �
+      2, Upper Leg Actuator                                                 2, Upper Leg Actuator
+      3, Lower Leg Actuator              Battle Value: 1.337                3, Lower Leg Actuator               0
+      4, Foot Actuator                 Weapon Value: 1.915 / 1.915          4, Foot Actuator
+      5, Endo Steel                                                         5, Endo Steel
+      6, Endo Steel                      Cost, C-Bills: 6.905.174           6, Endo Steel
+
+                Printed by ���������� ���. Copyright 2002 WizKids, LLC. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, LLC.
+                                                                          Permission to photocopy for personal use.

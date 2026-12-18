@@ -1,0 +1,17 @@
+SOURCE: https://unmech3.org/
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/unmech3/unmech3_home_index_20261218.html
+TITLE: UnMech3 home page
+
+UnMech 3
+Non-vibecoded reimplementation of Mechwarrior 3 on the Unity Engine. Achieved via traditional reverse engineering and artistic execution. Click Here for more info on how we did it.
+Mission objectives:
+> Bring Mechwarrior 3 into a modern and cross-platform game engine.
+> Include new 'Mechs, Weapons and Equipment from the Battletech lore.
+> Fix multiplayer.
+Setup:
+> Download latest version for Windows , Mac or Linux .
+> Extract to any desired location and run UnMech3.
+> > DO NOT run the above from within the zip file.
+> On first run, UnMech3 needs to either setup the original game from a CD or disk image and auto-patch to 1.2, or have you point at an existing setup location.
+Portal terminal | Mech3.org

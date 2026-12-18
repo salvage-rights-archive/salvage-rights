@@ -1,0 +1,521 @@
+SOURCE: https://mechforce.de/pic/downloads/Chapterregelwerk.pdf
+LIVE FETCH: 20261218052004 UTC
+FILE: pages/mechforce_germany/mechforce_germany_chapterregelwerk_pdf_20261218.pdf
+TITLE: MechForce Germany file: Chapterregelwerk.pdf
+
+MechForce Germany
+
+Chapter-Regelwerk
+                     Ab
+
+         Februar 2024
+                      1.1
+
+
+           Inhaltsverzeichnis
+
+1. Allgemeines
+
+1.1 Definition Chapter                         3
+
+1.2 Was ist ein ChapterFight?                  3
+
+1.3 Vorbedingungen                             3
+
+1.4 Zeitschienen                               3
+
+1.4.1 Succession Wars                          3
+
+1.4.2 Civil War Inner Sphere                   3
+
+1.4.3 Civil War Clans                          3
+
+1.4.4 Jihad                                    4
+
+1.4.5 Republic                                 4
+
+1.4.6 ilClan                                   4
+
+1.5 Chaptererstellung                          4
+
+1.6 Fraktionswechsel                           4
+
+2. Aufbau eines MechForce Chapters
+
+2.1 Zusammensetzung der Aufstellung            4
+
+2.1.1 SpielerMech                              4
+
+2.1.2 Mech Pool                                5
+
+2.1.3 Combat-Vehicle Pool                      5
+
+2.1.4 Battle-Armor Pool                        5
+
+2.1.5 Omni-Konfigurationen                     5
+
+3. ChapterFight
+
+3.1 Allgemeine Vorgaben                        5
+
+3.2 Freie Chapter                              5
+
+3.3 Zeitschienen�bergreifende Fights           5
+
+3.4 ChapterFights mit mehreren Teilnehmern     6
+
+3.5 Einsatz von Supporteinheiten               6
+
+3.6 Alpha Strike als ChapterFight              6
+
+3.7 ChapterFight-Vereinbarungen                6
+
+3.8 ChapterFight-Protokoll                     6
+
+4. Verluste, Ersatz und Beute
+
+4.1 Schadensdefinition laut MechForce Germany  6
+
+4.1.1 Mech zerst�rt                            6
+
+4.1.2 Mech kampfunf�hig                        6
+
+4.1.3 Combat-Vehicle zerst�rt / kampfunf�hig   7
+
+4.1.4 Battle-Armor zerst�rt / kampfunf�hig     7
+
+4.1.5 Sondervereinbarungen Schadensdefinition  7
+
+4.2 Ersatzzuteilungen
+
+4.2.1 Verlust des SpielerMech                  7
+
+4.2.2 Mindestgr��e des Chapters                7
+
+4.2.3 Jahresauff�llung                         7
+
+4.3 Beute
+
+4.3.1 Allgemeines                              7
+
+4.3.2 Sonderregelung f�r Civil War Clans       8
+
+4.3.3 Beute bei Alpha Strike                   8
+
+5. Wertung, Rangliste und Belohnungen
+
+5.1 Wertungen ChapterFights Online vs. Table   8
+
+5.2 Jahreswertung / Rangliste                  8
+
+5.3 Belohnungen der Bestplatzierten in der Jahreswertung 8
+
+                                   2
+
+
+             [1]                                           Zus�tzliche Informationen zu den Zeitschienen
+Allgemeines
+
+               1.1 Definition Chapter                      1.4.1 Succession Wars
+
+Das Chapter ist der gew�hlte Einheitsname und              Die Aufstellungen k�nnen Einheiten mit LosTech
+Callname (Optional) den der Spieler beim Eintritt in       beinhalten. Die Anzahl der Einheiten im Mech-Pool
+den Verein gew�hlt hat.                                    mit LosTech ist nicht begrenzt. Spieler-Mechs d�rfen
+Die Chapter-Aufstellung beinhaltet Truppenteile von        keine LosTech-Einheiten sein.
+verschiedenen Waffengattungen und wird vom                 Die von der MechForce Germany ausgeteilten Chap-
+Verein, bzw. deren verantwortlichen Verwaltern auf         ter beinhalten bei Ausgabe maximal 3 Los-Tech-
+Antrag zugeteilt.                                          Mechs. Diese k�nnen generell in ChapterFights ein-
+                                                           gesetzt werden.
+
+          1.2 Was ist ein ChapterFight?                    1.4.2 Civil War IS
+
+Ein ChapterFight (ChF) liegt vor, wenn mindestens          Durch die Kriege gegen die
+zwei Spieler sich dazu verabreden, mit Einheiten aus
+ihren zugeteilten Aufstellungen gegeneinander              Clans, der Aufnahme der No-  va
+anzutreten.
+Spieler, die keine Aufstellung der MechForce               Cats in die Star League und
+Germany besitzen, k�nnen mit einem sogenannten
+,,freien Chapter" selbstverst�ndlich auch an dem Spiel     weiterer
+teilnehmen.
+                                                           M�glichkeiten befindet sich auch immer mehr
+
+                                                           Clantechnologie in der Hand der Inner Sphere.
+
+                                                           Trotz vieler Beutest�cke ist die IS nicht in der Lage,
+
+                                                           Clan Omni-Einheiten selbstst�ndig neu zu
+
+                 1.3 Vorbedingungen                        konfigurieren. Es kann also nur die jeweilige
+
+Um ein durch den Verein zugeteiltes MechForce              Clan-Konfiguration eingesetzt werden, die das
+Chapter zu erhalten, ben�tigt man eine aktive
+Mitgliedschaft in der MechForce Germany e.V.               Chapter (gem�� Chapter-Datenblatt) im Bestand hat.
+
+Um am ChapterFight-Wertungs-System                         Die MFG-Zeitschienenverwalter achten aber darauf,
+teilzunehmen, muss das teilnehmende MFG Chapter            dass jedes Chapter nur begrenzten Nachschub an
+den Mitgliedsbeitrag f�r das laufende Kalenderjahr in      Clantechnologie erh�lt. Befinden sich in einer
+voller H�he entrichtet haben.                              Aufstellung schon 3 Mechs (oder mehr) mit
+                                                           Clantechnologie, so wird kein weiterer Mech mit
+Sollte im Nachgang festgestellt werden, dass ein           dieser Technik zugewiesen.
+Chapter mit einem f�lligen Beitragsr�ckstand               Gleiches gilt auch f�r Support Einheiten.
+teilgenommen hat, so wird dieser Kampf zugunsten
+des gegnerischen Chapters gewertet und hat f�r den         Clantechnologie kann regul�r in ChapterFights
+s�umigen Spieler weitere Konsequenzen.                     eingesetzt werden. ChapterFights CW-IS vs. CW-C
+                                                           sind generell gestattet.
+
+1.4 Zeitschienen                                           1.4.3 Civil War Clan
+
+Aktuell werden im MechForce Germany e.V. folgende          Durch die Kriege gegen die   IS
+Zeitschienen angeboten:
+                                                           befinden sich auch vereinzelte Einheiten der Inner
+
+Succession Wars (SW)   2781 bis inklusive 3049             Sphere im Clan
+Civil War IS (CW-IS)   3050 bis inklusive 3067
+Civil War Clan (CW-C)  3050 bis inklusive 3067             Touman. Trotz der Beutest�cke sind die
+Jihad (Jihad)          3068 bis inklusive 3080
+Republic (Rep)         3081 bis inklusive 3130             Clantechniker nicht in der Lage, IS Omni-Einheiten
+ilClan (ilC)           ab 3131
+                                                           selbstst�ndig neu zu konfigurieren. Es kann also nur
+
+                                                           die jeweilige IS-Konfiguration eingesetzt werden, die
+
+                                                           das Chapter (gem�� Chapter-Datenblatt) im Bestand
+
+                                                           hat.
+
+                                                           Die MFG-Zeitschienenverwalter achten aber darauf,
+                                                           dass jedes Chapter nur begrenzten Nachschub an
+                                                           IS-Technologie erh�lt. Befinden sich in einer
+                                                           Aufstellung schon 3 Mechs (oder mehr) mit
+                                                           IS-Technologie, so wird kein weiterer Mech mit dieser
+                                                           Technik zugewiesen. Gleiches gilt auch f�r Support
+                                                           Einheiten. ChapterFights CW-C vs. CW-IS sind
+                                                           generell gestattet.
+
+                                                        3
+
+
+1.4.4 Jihad                                                                         [2]
+                                                                      Aufbau eines
+Durch die Kriege gegen die unterschiedlichsten              MechForce Chapters
+Fraktionen, befindet sich h�ufig auch Clantechnologie
+im Besitz der IS und umgekehrt. Trotz der vielen                         2.1 Zusammensetzung der
+Beutest�cke sind weder die IS noch die Clans in der                     Aufstellung in einem Chapter
+Lage Omni-Einheiten des Gegen�bers selbstst�ndig
+neu zu konfigurieren. Es kann also nur die jeweilige        Eine Chapter-Aufstellung besteht aus Mech-Einheiten,
+fremde Omni-Einheit eingesetzt werden, die auch im          sowie Combat-Vehicle (CV) und Battle-Armor (BA).
+Bestand ist.                                                Mechs die schwerer als 100 Tonnen sind, werden im
+                                                            Bereich Assault eingef�gt, gleiches respektive unter
+Clantechnologie kann regul�r in ChapterFights auf           20 Tonnen bei Lights.
+Seiten der IS eingesetzt werden.
+                                                            Mit der zus�tzlichen optionalen MechForce Germany
+1.4.5 Republic                                              Akademie, sind Ver�nderungen in der Anzahl der
+                                                            Gewichtsklassen-Slots erzielbar.
+Der technologische Handel beherrscht immer mehr
+die Schlachtfelder. Jeder setzt jede Technologie ein,       Best�tigte Blutnamenstr�ger eines Clan-Chapters
+Einheiten der anderen Seite sind inzwischen ein             d�rfen einmal im Kalenderjahr entscheiden, ob sie
+gewohnter Anblick.                                          statt einer Gemischten lieber eine reine Front- /
+                                                            Secondline Mech-Einheit f�hren m�chten.
+Auch hat das technologische Wissen zugenommen,
+bekannte bzw. fremde Omni-Einheiten selbstst�ndig           Dieses Privileg kann auch Spielern gew�hrt werden,
+zu konfigurieren.                                           welche sich au�erordentlich im Verein durch
+                                                            unterst�tzende T�tigkeiten hervortun.
+1.4.6 ilClan
+                                                                   2.1.1 Kommando/SpielerMech (SpM)
+Gleiches technologisches Wissen bez�glich Omni wie
+in Republic, keine weiteren Anmerkungen derzeit.            Jeder Spieler erh�lt bei Gr�ndung eines Chapters
+                                                            einen SpielerMech (SpM), der ihm gem�� der
+              1.5 Chapter-Anmeldung                         gew�hlten Fraktion ausgew�rfelt wird.
+                                                            Die Gewichtsklasse des ersten SpM wird zuf�llig aus
+Als vollwertiges Mitglied der MechForce Germany             der Kategorie Light oder Medium ermittelt.
+kann jeder Spieler jeweils ein Chapter pro Zeitschiene
+per Mailanfrage beantragen. Das Chapter wird dann           Der Spieler muss seinen SpM in jedem ChapterFight
+erstellt und der Spieler bekommt seine zugeteilte           zwingend einsetzten.
+Aufstellung zugesendet.
+
+Seit Februar 2024 sind die zur Verf�gung stehenden
+Einheiten der MasterUnitList (MUL) angeglichen. Sie
+enthalten 36 plus 1 Mechs, sowie Support-Einheiten.
+
+Trotz des Angleichens an die MUL, beh�lt der
+MechForce Germany e.V. das bestehende System
+mit den Verf�gbarkeiten der einzelnen
+Kampfeinheiten bei. Die MUL dienst also nur zur
+�bersicht, welche Kampfeinheiten regul�r in der
+jeweiligen Fraktion existieren.
+
+                1.6 Fraktionswechsel
+
+Fraktionswechsel sind je Kalenderjahr einmalig auf
+Antrag per Mail m�glich. In dem Kalenderjahr, in dem
+ein Chapter in der Zeitschiene erstmalig erstellt wird,
+ist kein erneuter Fraktionswechsel m�glich.
+
+Bei einem Wechsel der Fraktion erh�lt der Spieler ein
+komplett neues Chapter inklusive Aufstellung.
+
+                                                         4
+
+
+                     2.1.2 Mech Pool                                                [3]
+                                                                      ChapterFight
+Jedes Chapter enth�lt 36 Mech-Einheiten verteilt auf
+4 Gewichtsklassen mit jeweils 9 Slots.                                                      (ChF)
+
+Ausnahme: der Spieler besitzt f�r sein Chapter                            3.1 Allgemeine Vorgaben
+entsprechende Akademief�higkeiten um in seinem
+Mech-Pool eine Gewichtsklassenverschiebungen                 S�mtliche Piloten, egal welcher Herkunft und
+durchzuf�hren.                                               Zeitschiene werden ab sofort folgende
+                                                             Basis-Grundwerte haben: Gunner 4 / Pilot 5
+Bei der Erstellung des Mech-Pool wird darauf
+geachtet, das kein Mech �fters als zweimal vorkommt.         Dieses kann aber bei der ChapterFight-Vereinbarung
+Ausnahme das oben genannte Frontline-Chapter                 zus�tzlich verhandelt werden. Bei vereinzelt besseren
+eines Blutnamenstr�ger.                                      Piloten ist aber zwingend darauf zu achten, dass der
+                                                             BV-Wert der jeweiligen Einheit neu berechnet werden
+                      2.1.3 Combat-                          muss!
+                    Vehicle (CV) Pool
+                                                             Ein ChapterFight (ChF) bedeutet, dass mindestens
+Im Supportbereich sind gesamt 14 Slots f�r CV                der SpM plus zwei weitere Einheiten, also mindestens
+vorhanden, die MFG-Zeitschienenverwalter                     drei Einheiten gesamt pro Spieler gegeneinander
+bearbeiten nur die ersten 12 Slots (je Gewichtsklasse        antreten.
+3 Einheiten). Die letzten zwei Slots k�nnen selbst mit
+erhaltener Beute ungeachtet der Gewichtsklasse               Die Aufstellung an Einheiten muss in einem regul�ren
+aufgef�llt werden.                                           ChapterFight (zur Wertung) komplett aus dem
+                                                             eigenen Bestand erfolgen. Werden Einheiten
+Ausnahme: der Spieler besitzt f�r sein Chapter               aufgestellt, die nicht aus dem eigenen Chapter sind,
+extra Akademief�higkeiten um in den ersten 12 Slots          so wird der ChF f�r das betreffende Chapter nicht
+eine Gewichtsklassenverschiebung durchzuf�hren.              gewertet und als Freies Chapter (FrCh) betrachtet.
+
+Bei der Erstellung des CV-Pool wird darauf geachtet,         Alternativ kann ein ChapterFight entgegen der oben
+                 das kein CV �fters als einmal vorkommt.     genannten Regelung von mindestens 3 Einheiten
+                                                             auch wie folgt bestritten werden:
+            2.1.4 Battle-Armor (BA) Pool
+                                                             o Drei Spiele (best-of-three) mit dem SpM plus einer
+F�r die BA stehen gesamt 10 Slots zur Verf�gung,               weiteren Einheit (z.B. das klassische 120to-Spiel)
+wovon das Nachschubkommando nur 8 Slots auff�llt.
+Die letzten zwei Slots k�nnen ebenfalls mit eigener          o Akademiespiel ToP
+Beute aufgef�llt werden. Hier gibt es keine Vorgaben
+was die Anzahl der Gewichtsklassenslots betrifft.            o CrossChapter-Fight mit mehreren Teilnehmern
+
+BA werden Waffenspezifisch zugeteilt, es ist also                          3.2 Freie Chapter (FrCh)
+nicht m�glich die Waffengattung selbst zu ver�ndern.
+Ein Slot BA in der Chapter-Aufstellung bedeutet ein          Es ist m�glich ChF gegen FrCh zu spielen. Der freie
+Point (4/5/6 Trooper).                                       Spieler muss sich mit seinen aufgestellten Einheiten
+                                                             an die Vorgaben der MechForce Germany halten,
+             2.1.5 Omni-Konfigurationen                      sofern nichts anderes in den ChF-Vereinbarungen
+                                                             abgesprochen wurde (z.B. Eigenbauten).
+In einigen Zeitschienen k�nnen die Aufstellungen
+Einheiten als Omni-Konfiguration beinhalten.                 Einheiten welche nach dem Chapter-Regelwerk
+Das hei�t; der Chapterf�hrer kann bei diesem vor             Bergungs-/Beutef�hig sind, k�nnen in die
+dem ChF eine in der Liste seiner Fraktion verf�gbare         Chapter-Aufstellung des siegreichen Spielers
+Omni-Variante w�hlen, muss dabei aber nat�rlich das          aufgenommen werden, sofern sie die regul�ren
+BV der entsprechenden Konfiguration einkalkulieren.          Kriterien erf�llen.
+
+Chaptern der IS ist es (sofern nicht in der Zeitschiene      Freie Spieler Chapter werden nicht in die MechForce
+explizit anders beschrieben) nicht m�glich, erbeutete        Germany Wertung aufgenommen.
+Clan-Omnis neu zu konfigurieren, man kann diese
+also ausschlie�lich in der erbeuteten Konfiguration              3.3 Zeitschienen�bergreifende Fights
+nutzen.
+Gleiches gilt ebenfalls (sofern nicht in der Zeitschiene     Grunds�tzlich sind lediglich ChF zwischen Chaptern
+explizit anders beschrieben) f�r die Seite der Clans.        der gleichen Zeitschiene gestattet. Nur Fights im Civil
+                                                             War Bereich sind zwischen IS und Clan Chaptern
+Wichtig: eine OR-Konfiguration bei IS Mechs kann nur         erlaubt, da diese offiziell sich in einer Zeitschiene
+genutzt werden, wenn diese zugewiesen wurde!                 befinden und nur Verwaltungstechnisch separat
+                                                             aufgef�hrt werden.
+
+                                                          5
+
+
+                3.4 ChapterFights mit                            Evtl. Verluste, Beuteanspr�che, Fight-Infos und SpM
+                mehreren Teilnehmern                             Ersatzanforderungen sind auf diesem zu vermerken.
+
+ChF k�nnen in jeglicher Konstellation auch als                   Protokolle zur Wertung sind mit maximal 14 Tagen
+Cross-ChapterFight (CrChF) mit unterschiedlicher                 Verz�gerung (sofern kein triftiger Grund f�r eine
+Spieleranzahl je Seite gespielt werden.                          l�ngere Verz�gerung vorliegt) abzugeben oder die
+                                                                 Spiele werden nicht gewertet. �nderungen in den
+Bei CrChF darf die Anzahl der eingesetzten Einheiten             Aufstellungen dieses Fights werden dann r�ckwirkend
+auf SpM plus variabler weiterer Einheiten gesenkt                als nichtig erkl�rt.
+werden, sofern mindestens je Seite die oben
+genannten drei Einheiten auf dem Feld stehen.                                           [4]
+                                                                              Verluste,
+In CrChF m�ssen sich die Sieger ggf. untereinander                  Ersatz und Beute
+�ber Beute (s.u.) einig werden.
+                                                                             4.1 Schadensdefinition laut
+       3.5 Einsatz von Supporteinheiten                                    MechForce Germany Regelwerk
+
+                                      Der Einsatz von Combat-                       4.1.1 Mech zerst�rt
+                                      Vehicle (CV) und Battle-
+                                      Armor (BA) steht jedem     Ein Mech gilt als zerst�rt, wenn die interne Struktur
+                                      Chapterf�hrer generell     seiner Torso Mitte auf null oder weniger reduziert
+                                      frei, sofern er ben�tigte  wurde oder er mehr als drei Reaktortreffer erlitten hat.
+                                      Einheiten in seinem        Erh�lt ein Mech sogar in einer Runde mehr als drei
+                                      Chapter hat.               Reaktortreffer muss mit 2W6 gew�rfelt werden.
+
+Es bedarf keiner extra Vereinbarung �ber Art und                 Bei 10+ gilt der Mech als zerst�rt, bei einem Ergebnis
+Anzahl des eingesetzten Supports au�er, dass sie                 von 9 oder weniger ist die Einheit noch Bergungs-/
+im eigenen Bestand sein m�ssen.                                  Beutef�hig.
+
+Die H�flichkeit, bzw. der Anstand an Fairness                    Zerst�rte Mechs sind regul�r au�er mit F�higkeiten
+empfiehlt es, den Gegner bei den Vereinbarungen                  aus der Akademie nicht Bergungs-/ Beutef�hig.
+�ber den geplanten grunds�tzlichen Einsatz dieser
+Einheiten zu informieren.
+
+Anmerkung: Im Rahmen der Akademiepr�fungen
+kann der Einsatz von CV und BA weiteren Regularien
+unterliegen.
+
+      3.6 Alpha Strike als ChapterFight
+
+Es ist generell m�glich, ChapterFights in Alpha Strike
+durchzuf�hren. Siehe f�r weitere Erkl�rungen den
+Absatz 4.3.3
+
+       3.7 ChapterFight-Vereinbarungen                                        4.1.2 Mech kampfunf�hig vom Feld
+
+Es wird ausdr�cklich empfohlen, sich vor dem Fight                     Ein Mech gilt als kampfunf�hig ausgeschaltet wenn;
+�ber ggf. vom Chapter-Regelwerk oder weiteren                          o er maximal drei Reaktortreffer erlitten hat
+Regularien abweichende Bedingungen zu                                  o die interne Struktur des Kopfes auf null reduziert
+Verst�ndigen und diese wenn n�tig festzuhalten.                        o der Kopf abgetrennt,
+                                                                       o der Pilot gefallen
+            3.8 ChapterFight-Protokoll                                 o der Mech der M�glichkeit beraubt wurde, das
+
+Um einen ChF werten zu lassen ist es n�tig, das                          Spielfeld aus eigenem Antrieb zu verlassen (z.B.
+aktuelle ChapterFight-Protokoll (zu finden im                            Reaktor zerst�rt, Gyroskop komplett zerst�rt, der
+Downloadbereich der Homepage und ebenfalls in                            Mech nur noch einen Arm als Gliedma�en besitzt).
+der digitalen Mitgliedermappe) auszuf�llen und an
+chapterfightwertung@mechforce.de zu senden.                            Ebenfalls darf der Mech geborgen werden, wenn die
+                                                                       im ,,Mech zerst�rt" angewandte Reaktor-Regelung
+In Testphase ist ebenfalls eine direkte Online-                        greift und der Rettungswurf 9 oder weniger war.
+Wertungseingabe. Diese ist auf der Homepage zu
+finden.                                                                Kampfunf�hige (nicht zerst�rte) Mechs sind regul�r
+                                                                       Bergungs-/ Beutef�hig.
+
+                                                                 6
+
+
+              4.1.3 Combat Vehicle (CV)                                         Die Bereiche Combat-Vehicle (CV), als auch Battle
+                                                                                Armors (BA) besitzen keine Mindestanzahl an
+(Zerst�rt/ Bergungs-/ Beutef�hig)                                               Einheiten. Sind die Slots leer, besteht nur die
+Um den Spielspa� in Form von leeren Slots nicht                                 M�glichkeit der aktiven Ausf�llung durch Beute oder
+unn�tig zu behindern, wird bei CVs nach Definition                              die j�hrliche Komplettauff�llung.
+MechForce Germany bei dessen Zerst�rung
+entgegen der Logik ein Rettungs-Wurf von 2W6                                         4.2.3 Komplettauff�llung des Chapters
+durchgef�hrt. Bei 10 und h�her ist die Einheit
+tats�chlich zerst�rt, liegt der Wurf darunter ist das                                                  (Jahresauff�llung)
+Fahrzeug Bergungs-/ Beutef�hig.
+                                                                                Jeder Spieler kann einmal im Kalenderjahr eine
+                4.1.4 Battle-Armor (BA)                                         komplette Auff�llung seiner Chapter schriftlich �ber
+                                                                                Mail an chapter@mechforce.de unter der Nennung
+(Zerst�rt/ Bergungs-/ Beutef�hig)                                               seiner Chapter-ID/IDs beantragen.
+Um den Spielspa� in Form von leeren Slots nicht
+unn�tig zu behindern, wird bei BAs nach Definition                              Der Zeitpunkt der Beantragung unterliegt der freien
+MechForce Germany bei dessen Zerst�rung                                         Entscheidung des Spielers.
+entgegen der Logik ein Rettungs-Wurf von 2W6
+durchgef�hrt. Bei 10 und h�her ist die Einheit                                  Wenn ein Spieler auf mehreren Zeitschienen �ber
+tats�chlich zerst�rt, liegt der Wurf darunter ist die                           Chapter verf�gt, m�ssen diese nicht zeitgleich
+BA Bergungs-/ Beutef�hig.                                                       aufgef�llt werden.
+
+            4.1.5 Sondervereinbarungen                                                                  4.3 Beute
+
+Es ist m�glich und gew�nscht, dass sich die Spieler                                                 4.3.1 Allgemeines
+vor Beginn des ChF insbesondere den Status der
+Einheit nach dem (auch unfreiwilligen) Verlassen des                            Sollten Einheiten nach dem Ende eines gewerteten
+Spielfeldes regeln.                                                             ChF Bergungs-/Beutef�hig sein (siehe 4.1), kann sich
+                                                                                der Sieger des Kampfes entscheiden, ob er diese als
+                4.2 Ersatzzuteilungen                                           Beute beanspruchen m�chte.
+
+      4.2.1 Verlust des SpielerMech (SpM)                                       Spieler bedenke die Fairness gegen�ber dem
+                                                                                besiegten. War der Einsatz zu hoch gepokert, muss
+Wird ein SpM in einem ChF zerst�rt so hat der Spieler                           man mit harten Verlusten rechnen. Hatte aber Fortuna
+folgende M�glichkeiten f�r dessen Ersatz:                                       ihre H�nde im Spiel so w�hle deine Beute weise.
+o Er kann seinen SpM durch einen seiner Pool
+                                                                                                                                     Milambar 2024
+  Mechs bis maximal 75 Tonnen selbst ersetzten
+  (Der entsprechende Mech wird aus dem Pool                                     Wenn der Sieger eine Einheit als Beute beansprucht,
+  gestrichen und stattdessen als SpM gelistet).                                 kann er diese in seinen Pool aufnehmen, sofern er
+o Alternativ kann er sich einen neuen SpM (zuf�llig                             selbst einen den Regularien der Gewichtsklassen
+  Light/Medium) von seiner Fraktion zuweisen lassen.                            entsprechenden freien Slot besitzt. Alternativ muss er
+o Zuteilung eines neuen SpM mit der Nutzung seiner                              selbst erst einen freien Slot in seinem Chapter
+  Akademief�higkeiten.                                                          schaffen und die dortige Einheit ins Depot seiner
+o Selbstwahl eines SpM unter Einsatz von                                        Fraktion zur�ckgeben.
+  Akademief�higkeiten.
+                                                                                Bei Supporteinheiten existieren jeweils zwei Slots,
+Der Spieler des zerst�rten SpM entscheidet, welche                              welche keiner Gewichtsbeschr�nkung unterliegen.
+von den genannten Optionen er beansprucht.
+                                                                                Sollte der Sieger eine Bergungs-/ Beutef�hige Einheit
+Bei einer Neuzuteilung kann tempor�r ein Mech aus                               nicht beanspruchen, so kann der urspr�ngliche
+dem Pool als SpM deklariert werden.                                             Besitzer diesen auf Wunsch selbst wieder mitnehmen,
+                                                                                sofern in zus�tzlichen Chapter-Vereinbarungen keine
+                                                                                andere Regelung getroffen wurde.
+
+         4.2.2 Mindestgr��e des Chapters
+
+Sollte der Mech-Pool eines Chapters zu irgendeinem
+Zeitpunkt unter zw�lf Mechs sinken, so wird der
+zust�ndige Verwalter selbstst�ndig das Defizit bis zur
+Mindestanzahl auff�llen.
+
+Die Auff�llung erfolgt per Zufall sowohl in der
+
+                                                                             7
+
+
+   4.3.2 Sonderregelung f�r Civil War Clans                                     Der MechForce Germany Vorstand 2024 begr��t vor
+        bei der Beanspruchung von Beute                                         allem das Online die M�glichkeit existiert, Spiele die
+                                                                                Regionen und selbst L�nder-/Staaten�bergreifend
+Clans die gegen IS-Chapter k�mpfen und ihre Beute                               sind stattfinden zu lassen.
+nicht aktiv in ihre Chapter-Aufstellung intrigieren
+m�chten, k�nnen wenn gew�nscht die als Beute                                              5.2 Jahreswertung / Rangliste
+genommene IS-Einheit ihrem Clan zur Verwertung
+�berlassen und erhalten daf�r im Gegenzug eine                                  Korrekt eingereichte ChapterFights werden je nach
+Clan-Einheit im Tausch.                                                         Ausgang des Fights nach Sieg, Niederlage, Remis
+Diese wird dann zuf�llig aus der n�chst kleineren                               bewertet. Hierbei ist es unerheblich, ob es sich um
+Gewichtsklasse ermittelt (Light bleibt Light). Es                               einen direkten Zweikampf, ein Cross-ChapterFight
+muss also ein entsprechender Slot frei sein oder                                oder ein Fight mit Teilnahme von Freien Chaptern
+bei der Anforderung gleich frei gemacht werden.                                 handelt.
+
+             4.3.3 Beute bei Alpha Strike                                       Zur Jahreswertung zugelassen sind die ausschlie�lich
+                                                                                von den MFG-Zeitschienenverwaltern erstellt und
+Eine Einheit, dessen Bewegungsweite auf Null                                    ausgegebenen Haupt-Chapter. Sie erhalten
+reduziert wurde, gilt als kampfunf�hig, da sie das                              entsprechend des Ausgangs Wertungspunkte .
+Spielfeld nicht mehr aus eigenem Antrieb verlassen
+kann. Diese gilt als Bergungs-/ Beutef�hig.                                     Diese werden gesammelt und in einer Rangliste
+Bei Einheiten welche Regeltechnisch ,zerst�rt`                                  sichtbar gemacht.
+wurden, wird im Anschluss ein Rettungswurf von
+2W6 f�llig. Bei 10+ ist die Einheit wirklich zerst�rt,                                             5.3 Belohnungen
+bei 9 oder tiefer ist die Einheit Bergungs-/ Beutef�hig.
+Einheiten, die eine Munitionsexplosion erleiden, aber                           Am Jahresende werden die jeweils pro Zeitschiene
+�ber CASE, CASE II oder ENE verf�gen gelten als                                 drei Bestplatzierten damit ausgezeichnet, das sie sich
+bergungsf�hig kampfunf�hig ausgeschaltet.                                       aus ihrer Fraktionsliste Einheiten selbst aussuchen
+                                                                                d�rfen und diese ihrem Chapter zugef�gt werden (es
+                                                                                m�ssen Slots frei sein oder freigemacht werden).
+
+                                                                                o Der dritte Platz darf sich eine Einheit aus seiner
+                                                                                  Fraktionsliste aussuchen.
+
+                                                                                o Der zweite Platz darf sich 2 Einheiten aus seiner
+                                                                                  Fraktionsliste aussuchen.
+
+                                                                                o Der erste Platz darf sich 3 Einheiten aus seiner
+                                                                                  Fraktionsliste aussuchen.
+
+                                                                                Weiterhin werden die Platzierten in der ,,Hall of Fame"
+                                                                                des MechForce Germany e.V. gew�rdigt.
+
+                       [5]                                                      Dieses Regelwerk wurde im Januar 2024 im
+              Wertung,                                                          Zuge des Angleichungsprozesses der in der
+        Rangliste und                                                           MechForce Germany genutzten W�rfellisten
+         Belohnungen
+                                                                                   an die MasterUnitList generell aktualisiert
+                5.1 Wertungen Online                                                 und f�r die hinzugekommenen Bereiche
+                vs. Table ChapterFight                                                             entsprechend neu aufgestellt.
+
+Es wird in der Wertung kein Unterschied zwischen                                     Grundlage des 2024er Regelwerk ist die
+Online oder am Tisch gespielten Chapter-Fights                                   Vorlage der MFG-Chapterregeln 2018 V1.9
+gemacht. Beide werden wenn sie Wertungsberechtigt
+sind als gleichm��ig angesehen.                                                                                   vom Februar 2018
+
+                                                                             8
+
+
+9

@@ -1,0 +1,92 @@
+SOURCE: http://www.pryderockindustries.com/dl_boards.php
+WAYBACK CAPTURE: 20031012144826
+FILE: pages/pryderock/pryderock_http_www_pryderockindustries_com_dl_boards_php_index_20261218.html
+TITLE: Pryde Rock Industries page: http://www.pryderockindustries.com/dl_boards.php
+
+|
+|
+"The Best in BattleTech Programs" |
+PRI Pages
+|
+|
+Simulated Boards
+Battletech Map Editor
+CyberBoard Webpage
+DOS Map Designer 1.5
+Electronic Cardboard
+Maps
+Strategic Map Simulator Webpage
+Web RPG
+BattleTech Map Editor V 0.11.5 min OS unknown
+Have you ever wanted to make your own maps for BattleTech? Or make the
+official BTech maps you own on the computer so you can play with friends? Well
+boys and girls, here is the program to do it with. This version was released
+to all of us helpless buggers on May 28, 2000.
+BME Homepage
+Tileset Downloads:
+Extra Counters
+Desert
+Dustball
+Iceworld
+Low Resolution
+Lunar
+Magma
+Tilesets you can use in place of the Terran Standard tileset given to use with
+BME.
+- Webpage
+This is a nice freeware PBEM game software. I have seen games that recreate
+everything from "Britannia" by Avalon Hill to "Renegage Legion" by FASA for use
+with this program.
+BattleTech Gameboard - A basic BattleTech Gameboard designed for use with Cyberboard. I've never used it so can not say what it is like. Thank you Chris for pointing me to it.
+DOS Map Designer 1.5
+- DOS
+This is a simple map designer for use in a DOS environment
+Electronic Cardboard - Webpage inactive and I can't find it.
+Webpage on Delphi - This is not the primary EC homepage which I still can't find, but it should allow you to dl the program. Thank you Tory for the link.
+A program designed to allow you to play a board game on your computer. It will
+allow you to place and move units on a "board" that is a simple bitmap background
+file. I have many sets that allow full use of this program for playing our
+favorit game Battletech. A very nice program for PBEM players.
+Electronic Cardboard icons
+These icons are for use with Electronic Cardboard . They include some BattleSpace,
+BattleForce 2, many Inner Sphere Mechs, some Clan Mechs, some vehicles, buildings,
+and some incidentle counters like fire and smoke. A very nice and very large
+collection of icons. Thank you T-Bolt.
+Battletech Maps
+MS 2
+|
+MS 3
+|
+MS 4
+|
+MS 5
+|
+Standard
+|
+Solaris
+|
+Custom
+|
+All maps from the Map Sets 2 through 4, all but one map from Map Set 5,
+and the standard maps that came with the box sets, three Solaris 7 maps,
+the Fourth Succession Battlepack map, and several custom maps including the
+Elemental Hockey League. These are all in Bitmap format, so can be used in
+Electronic Cardboard with no problem. I have also been informed that they should work with Cyberboard. I have heard no information either way on whether or not the work with Strategic Map Simulator but would be surprised if they did not. If you wish to print them, simply blow them up to 200% of original size and they will be the right size to use BTech minis on.
+Strategic Map Simulator - Webpage
+This program appears to be a better version of the Electronic Cardboard program.
+I have not used it, but the features section says it actually handles dice rolling
+and everything. Also excellent for use in PBEM players if their information is
+correct.
+BattleTech Tile Set Thank you U.G Wilson for giving me the file.
+WebRPG - Webpage
+I have yet to use this software (I can't figure it out), but I have been told that
+it is very good for playing board games over the internet. You can perform dice
+rolls with software, as well as show images (icons) moving over the table top.
+WebRPG BTech files
+For playing BTech over the WebRPG. I have yet to figure out WebRPG, so don't
+yet know how good these are. But I do know that people play with them.
+|
+Counter Disabled
+Since Sunday August 10, 2003
+Battletech, MechWarrior, BattleMech and 'Mech are registered trademarks and MechCommander is a Trademark of Wizkids Corporation. Any use of Wizkids' copyrighted material or trademarks in this file should not be viewed as a challenge to those copyrights or trademarks.
+Copyright (c) 2003 P.R.I.. All rights reserved. Reproduction in whole or in part in any form or in any medium without express written permission from PRI is prohibited. The P.R.I. name and P.R.I. logo are trademarks of P.R.I.. All other trademarks and trade names are the properties of their respective owners.
