@@ -1,0 +1,267 @@
+# English translation (machine translation)
+Source file: pages/classicbattletech_freeforums/classicbattletech_freeforums_ye_tenemos_el_juego_de_rol_bueno_la_beta_20261218.html
+Title: ClassicBattletech.es » View topic - Ye tenemos el juego de rol (bueno, la Beta)
+Source URL: http://classicbattletech.freeforums.org:80/ye-tenemos-el-juego-de-rol-bueno-la-beta-t249.html?hilit=Time%20of%20war
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (16087 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://classicbattletech.freeforums.org:80/ye-tenemos-el-juego-de-rol-bueno-la-beta-t249.html?hilit=Time%20of%20war
+WAYBACK CAPTURE: 20091219192319
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_ye_tenemos_el_juego_de_rol_bueno_la_beta_20261218.html
+TITLE: ClassicBattletech.es » View topic - Ye tenemos el juego de rol (bueno, la Beta)
+
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+Last visit was: Sat Dec 19, 2009 7:23 pm
+It is currently Sat Dec 19, 2009 7:23 pm
+mechispania blog ‹ classicbattletech.es
+Board index » ClassicBattletech » General Discussion
+Contact Us | All times are UTC
+Ye we have the role-playing game (well, the Beta)
+Page 1 of 2
+[ 27 posts ]
+Go to page 1, 2 Next
+Previous topic | Next topic
+Author
+Message
+God and Davion
+Post subject: Ye we have the role-playing game (well, the Beta)
+Posted: Sat Sep 26, 2009 10:55 am
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+Well, that's it, A Time Of War is out today for download. It's down to $10 for a limited time.
+In addition, we can participate in the editing and errata until October 15th. Finally, on pages 347 and 348 of the book there is a space for players to put ideas for the campaigns.
+I really liked how they're developing the pdf theme with beta, it reminds me a lot of what Paizo did with Pathfinder.
+Here's the link to buy:
+http://www.battlecorps.com/catalog/prod ... ts_id=2328
+Here's the original writing:
+We’ve got two announcements which we think are over the top cool (and that’s from our over the top coolness already!).
+Catalyst Game Labs Publishes “Beta Release PDF” of A Time of War
+Catalyst Game Labs is pleased to announce the Beta release of the fifth core BattleTech rulebook: A Time of War: The BattleTech RPG.
+BattleTech has an amazing community, said Randall N. Bills, Managing Developer.Their attention to detail is phenomenal, enabling us to publish better books at every step.That dedication to helping create the highest quality books deserves attention.
+With that in mind we're formalizing the process, releasing A Time of War: The BattleTech RPG in a Beta Release PDF (players will notice theres no index yet, for example). Weve started a thread on the www.classicbattletech.com forums at http://www.classbattlettech. com/forums... 066.0.html. Until the 15th of October [end of day, PST] well be watching the thread to see what problems the community discovers. At that point wewill address those issues that need work and the book will ship to the printers. Keep in mind, though, that thereis a difference between er/broken rules and t it like that when it comes to the latter; what is well being addressed, not the prior, though.
+To help thank players for all they’ve done over the years–and for the help in ensuring the highest quality RPG for BattleTech–we’d like to invite all players to submit adventure seeds for potential publication. Once you’ve bought and downloaded the PDF, take a look at pages 347-348. You’ll notice two adventure seeds there and then most of a blank page waiting to be filled with a few more dynamic adventure seeds. Anyone interested in getting an adventure seed published should generate a seed using the two in the PDF as a format guide and posting them to the thread we’ve started on the www.classicbattletech.com forums at http://www.classicbattletech.com/forums... 067.0.html (when you post your seeds, please include your name as you wish it to potentially appear in the book if yours is accepted). Catalyst will review those adventure seeds they find most unique and fitting and will publish two or three in the book (tweaking and editing as appropriate to fit our publication style).
+In order to ensure maximum exposure, Catalyst Game Labs is releasing the PDF at $10 for a limited time. Once a street date for the book is determined (i.e. it’s in our warehouse), Catalyst Game Labs will release the final version of the PDF, with the price returning to the standard price of $25. Anyone that previously purchased the PDF at $10 will automatically receive a free upgrade to the final PDF.
+Purchase the PDF:
+_________________
+Battletech Agent 346.
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Sep 28, 2009 8:10 am
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+What's the background like? Does he reveal something new about 77? Does it use Paths for character creation like in the third?
+I see that they have made the RPG compatible with the board game again. the equivalent tables in the 3rd edition was a mistake. actually in euros the pdf comes out about 6.80€ and if you can update it seems profitable. does it bring information that is worth it?
+I also noticed there's only one Gunnery skill, they've reassembled Gunnerie/Laser/Balistic/Missile into one.
+What I don't like a lot is the system for calculating the modifiers. the difficulty of the skill on the other hand the linked attribute modifier + additional modifiers... for role I see it very slow. i think it was more direct the system of the 1st and 2nd edition, in that it was very similar to the board, although as role regulations they were quite loose.
+Would you recommend him?
+_________________
+Top
+God and Davion
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Sep 28, 2009 7:38 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+Uff... the book is pretty dense and it's making it hard for me to digest (you notice I'm more of a vampire). In parts. The drawing system is 2d6 and there's a difficulty depending on the type of skill to use. There are the simple and complex and the basic and advanced (which combine). So we have simple and basic actions, simple and advanced, basic complex and advanced complex.
+Well, actually that rating sets the difficulty for all the shots that are made with that skill (you can add modifiers depending on the characteristics and the environment) so all the threads are (in principle) similar.
+Characteristic-based strings have two difficulties. If it is a characteristic string it is 2d6+valued characteristic with difficulty 14. If it are two characteristics you add the two and 2d 6 to difficulty 21.
+There's a margin of success and a margin for failure, so things are pretty decent. There are critics (and tricks). If you take a 2 out of the 2d6 fails. If you draw a 12 strips 1d6 and, if you get another 6, you throw again, I think until you take 30.
+The chips are based on PX. The character has PX to spend. You spend it on different packages, one for the child, with abilities, youth, school. You can customize a character quite a bit. I think there's a faster system for making chips, so we save ourselves the endless processing of MW3 chips.
+Well, that's very dense, but very complex and very well presented. And that'll be a beta run. But run. It's 402 pages of nothing.
+_________________
+Battletech Agent 346.
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Sep 28, 2009 9:06 pm
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+I'm sorry I forced you to read things like this all of a sudden, but I've been curious... by the way, so to the naked eye, does it bring you an example adventure?
+Thank you, this is the last thing I ask.
+_________________
+Top
+Payasu
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Tue Sep 29, 2009 9:22 pm
+FIS
+Joined: Mon Nov 10, 2008 6:09 pm
+Posts: 33
+Reputation: 0
+By when is your sale to the public?
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Fri Oct 23, 2009 10:34 am
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+And when I saw that nobody was responding to me, and it was only 6.80€, I decided to buy it. I have to say it's very good. With 400 pages in all colors and lots of tables. It recovers the best part of the third one that was character creation and BT compatibility from the first two. It's more playable than the first one at first glance, but it loses humor from the critics.
+It's very poor in the background. It'll be read between the lines on the character creation tables and the affiliation tables. But what it brings is more about the houses and the key planets in them.
+He's also a little adventurous, bringing you two sketchy ideas.
+The design and illustrations are in line with the latest manuals.
+I'm already translating the character sheet, so I'll hang it up soon.
+_________________
+Top
+Payasu
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Fri Oct 23, 2009 7:11 pm
+FIS
+Joined: Mon Nov 10, 2008 6:09 pm
+Posts: 33
+Reputation: 0
+So why don't the PJs just go out with transfers?
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Sun Oct 25, 2009 6:59 pm
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+It's basically like the 3rd, only you don't throw in the paths you're choosing, you buy them with PX.
+For character creation you have 4,500 XP if you're from the sphere and 5,000 if you are a clanner.
+With those XPs you buy a basic 850 package that gives you a point on all attributes plus language perception and basic things.
+Then you buy modules at different stages of life, the first one up to 10 years and so on until the last one. You can repeat this as many times as you want while you have XP. Then you can complete the character by buying skills, upgrading attributes or putting some traits that you have or you have left XP.
+The creation is fine and not so random (although to me the tiradite was the thing I liked most about the 3rd)
+The system uses two D6s (in some 3D6s and you pick the two best or the two worst depending) and the values are 0 to 10.
+So to calculate how much you have in Battlemech and shoot you just have to subtract what you have to 7.
+The rest of the system at first glance is not rocket launch, but it's simple. These games have never been worth anything except board games. But playing from a pilot's perspective is more exciting than playing a stage simply without continuity.
+I'm having my first game on December 6th with the new system.
+_________________
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Sun Oct 25, 2009 10:08 pm
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+I'm hanging here in high quality the translated character sheet from the Fourth Edition for those of you who have the game and for the curiosity of those who don't.
+_________________
+Top
+Darkawa
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Sun Oct 25, 2009 11:06 pm
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+You're very busy. Can you tell me how you did it or is it a professional secret?
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Oct 26, 2009 2:18 pm
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+I do everything in Photoshop.
+_________________
+Top
+God and Davion
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Oct 26, 2009 4:43 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+Hey, it looks great, congratulations, don't forget to hang it on the agents forum.
+_________________
+Battletech Agent 346.
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Oct 26, 2009 7:12 pm
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+I just did, but as always that forum works bad for me. I hang up the message and I can't see it, it redirects me to the index. And all my posts there have zero views, so I guess that's going to happen to all the users who try to see my posts.
+_________________
+Top
+Darkawa
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Mon Oct 26, 2009 8:31 pm
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+If you don't mind, I'll use your Photoshop image as a guide to make a PDF that weighs less.
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+Col. Cranston Snord
+Post subject: Re: Ye we have the role-playing game (well, the Beta)
+Posted: Tue Oct 27, 2009 11:19 am
+Elite
+Joined: Mon Aug 31, 2009 12:44 pm
+Posts: 203
+Reputation: 0
+Location: La Laguna
+I hung it on a high-quality JPG so that it would be fine printed, but the quality can be reduced. I didn't do it to get any credit but to spread this sheet format that I like more than the previous ones (except the first one, which is my weakness).
+You can use this translation freely as you want (even if you're rancid and all).
+_________________
+Top
+Page 1 of 2
+[ 27 posts ]
+Go to page 1, 2 Next
+Board index » ClassicBattletech » General Discussion
+Contact Us | All times are UTC
+Who is online
+Users browsing this forum: No registered users and 0 guests
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+General Discussion
+News
+Introductions
+BattleTech World
+Rules
+Translations
+Officers' Lounge
+Help Desk
+Workshop
+Miniatures
+Arsenal
+Software
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+mechispania blog ‹ classicbattletech.es
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum

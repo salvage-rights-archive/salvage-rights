@@ -1,0 +1,357 @@
+# English translation (machine translation)
+Source file: pages/classicbattletech_freeforums/classicbattletech_freeforums_glosario_armas_ver_0_20261218.html
+Title: ClassicBattletech.es » View topic - Glosario Armas ver.0
+Source URL: http://classicbattletech.freeforums.org:80/viewtopic.php?f=21&t=328
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (13075 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://classicbattletech.freeforums.org:80/viewtopic.php?f=21&t=328
+WAYBACK CAPTURE: 20091220204156
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_glosario_armas_ver_0_20261218.html
+TITLE: ClassicBattletech.es » View topic - Glosario Armas ver.0
+
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+Last visit was: Sun Dec 20, 2009 8:41 pm
+It is currently Sun Dec 20, 2009 8:41 pm
+mechispania blog ‹ classicbattletech.es
+Board index » ClassicBattletech » Rules » Translations
+Contact Us | All times are UTC
+Glossary of arms see.0
+Page 1 of 4
+[ 48 posts ]
+Go to page 1, 2, 3, 4 Next
+Previous topic | Next topic
+Author
+Message
+xanton
+Post subject: Glossary of arms see.0
+Posted: Mon Nov 23, 2009 1:57 pm
+Loki
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+We start with the guns, and as we get clearer, I'm gonna update this post.
+Ballistics
+Code:
+The first is the "Autocannon"/2
+LB 2-X AC CA/2 LBX
+Light AC/2 CA/2 Ligero
+Protomech AC/2 CA/2 Protomech
+Rotary AC/2 CA/2 Rotatorio Giratorio
+Ultra AC/2 CA/2 Ultra
+Hyper-Velocity Autocannon/2 CA/2 Alta Velocidad
+AP Gauss Rifle Rifle Gauss AP
+Light Rifle Gauss Rifle Gauss Ligero
+Heavy Rifle Gaus Rifle Gauss Pesado
+Magshot Rifle Gaus Rifle Gauss Magshot
+Light Rifle Rifle Ligero
+Medium Rifle Rifle Medio
+Heavy Rifle Rifle Pesado
+Hyper Assault Gauss 20 Gauss Hiper Asalto 20
+Light Machine Gun Ametralladora Ligera
+Machine Gun Ametralladora
+Silver Bullet Gauss Gauss Bala Plateada
+Long Tom Artillery Cannon Long Tom artillery cannon
+Sniper Artillery Cannon Gunnery gunnery sniper
+Thumper Artillery Cannon Thumber artillery cannon
+Energy
+Code:
+Other materials of heading 810
+Small Laser Lightweight Laser
+The following is the list of the categories of products used in the manufacture of the product:
+Large Laser Laser Heavy
+Light PPC CPP Ligero
+Snub-Nose PPC CPP Cannon short cut
+PPC CPP
+Heavy PPC CPP Pesado
+Plasma Rifle Rifle Plasma
+Plasma cannon Plasma canyon
+Flamer Lanzallamas
+Vehicle Flamer Lanzallamas Vehiculo
+Heavy Flamer Lanzallamas Pesado
+TAG EAB White Purchasing team
+BattleMech Taser Taser BattleMech
+Binary Laser Cannon Laser Canyon Binary
+Bombast laser bombast laser
+Fluid Gun Fluid gun
+Missiles
+Code:
+LRM AMLA
+SRM AMCA
+Narc Missile Beacon Afuste Narc
+iNarc Launcher Afuste iNarc
+ATM-3 AMTA-3 Weighing up advanced tactical missiles
+The following is the list of the aircraft types used in the production of the new aircraft:
+MRM-10 AMMA-10 Affecting Middle Range Missiles
+Rocket Launcher 10 rocket launchers?
+Mech Mortar 1 Mortar Mech 1
+Thunderbolt-5 Thunderbolt-5
+LRT-5 ATLA-5 Afuste Torpedos Largo Alcance
+SRT-2 ATCA-2 Afuste Torpedos Corto Alcance
+Arrow IV Missile Misil Arrow IV
+Suffixes
+Code:
+Streak Focal
+Enhanced Mejorado
+Extended Ampliado
+One-Shot (OS) Monodisparo
+ER AE
+Variable Speed Velocidad Variable
+Chemical Chemical
+Pulse Impulsos
+I hope it's less messy now.
+Last edited by xanton on Sun Dec 06, 2009 12:40 pm, edited 10 times in total.
+Top
+Leonard Longshoot
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 4:22 pm
+Veteran
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+How do we propose translations?
+_________________
+Top
+khan sevi
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 5:28 pm
+Regular
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+I think the best course of action would be to underline the ones we already consider good, and pass or propose the most conflicting ones.
+Top
+xanton
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 6:35 pm
+Loki
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+I thought when you had a correction, it would look like this.
+Code:
+Long Tom Artillery Cannon Cannon Artilry Long Tom
+I'll go by and update the initial post, so we always have the latest version of the glossary accessible.
+If this were a wiki, it could be edited by everyone.
+Top
+Leonard Longshoot
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 6:39 pm
+Veteran
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+Newbie's attention in the tests.
+Code:
+AP Gauss Rifle Rifle Gauss AP
+Well, it works.
+_________________
+Top
+Darkawa
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 10:02 pm
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+Rocket Launcher 10 Rocket Launcher 10 Lanzacohetes
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+God and Davion
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 10:53 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+The Compendium has AMLA, AMCA, AMC Focal and AMCA Inferno, that's what the cards say.
+LRM=Long range missile range.AMLA
+SRM=Short range missile range.
+Streak SRM is short range target missile.
+I know that the translation of the focales is not the best, but it's been almost 15 years between us, so it can't be touched.
+New teams, what I propose.
+The first is the advanced tactical missile.
+MRM = Medium range missiles.
+MML=Multiple Missile Launcher=Multitude Missile Fuse=AMM
+MRMs and MMLs look alike, but that's what they are.
+RL Rocket Launcher, rocket launcher is LC.
+_________________
+Battletech Agent 346.
+Top
+Leonard Longshoot
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 11:05 pm
+Veteran
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+I'm with God and Davion, less on the Rocket Launcher, that's where I've got Darkawa, rocket launchers, but the LC abbreviation is just as good for me, and since I'll be, but it seems obvious but I'd say it... all the missile layouts with the One-Shot extension could be switched to Single Shot.
+_________________
+Last edited by Leonard Longshoot on Mon Nov 23, 2009 11:08 pm, edited 1 time in total.
+Top
+Darkawa
+Post subject: Re: Glossary see.0
+Posted: Mon Nov 23, 2009 11:07 pm
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+God and Davion wrote:
+RL Rocket Launcher, rocket launcher is LC.
+Lanzacohetes is also valid and shorter. http://es.wikipedia.org/wiki/Lanzacoletes_m%C3%BAltiple
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+khan sevi
+Post subject: Re: Glossary see.0
+Posted: Tue Nov 24, 2009 7:19 am
+Regular
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+I'm with Agustin, I think that taint should not disappear, even though fifteen years between us... that's your rookie, with me he's already at least 25 hahaha.
+I think the ones Augustine proposes should be taken for granted, since we all like them and they sound good.......
+Top
+Leonard Longshoot
+Post subject: Re: Glossary see.0
+Posted: Tue Nov 24, 2009 8:40 am
+Veteran
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+Another proposal
+Code:
+Magshot Rifle Gaus Rifle Gauss Magshot
+I guess it's a model of the Gauss Rifle, so Magshot should be at the end of the sentence...
+_________________
+Top
+Darkawa
+Post subject: Re: Glossary see.0
+Posted: Tue Nov 24, 2009 8:43 am
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+khan sevi wrote:
+I'm with Agustin, I think that taint should not disappear, even though fifteen years between us... that's your rookie, with me has been at least 25 years
+Well, didn't you play this game for 30 years?
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+xanton
+Post subject: Re: Glossary see.0
+Posted: Tue Nov 24, 2009 11:09 am
+Loki
+Joined: Wed Oct 24, 2007 7:45 am
+Posts: 287
+Reputation: 0
+Location: Tharkard
+Highscores: 3
+God and Davion wrote:
+The Compendium has AMLA, AMCA, AMC Focal and AMCA Inferno, that's what the cards say.
+The first is the advanced tactical missile.
+MRM = Medium range missiles.
+MML=Multiple Missile Launcher=Multitude Missile Fuse=AMM
+MRMs and MMLs look alike, but that's what they are.
+RL Rocket Launcher, rocket launcher is LC.
+I think, for the new teams, if we accept the existing translation with the prefix Afuste even if it does not appear in the English name, I understand that we must maintain that criterion of translation
+LRM= Long Range Missile >> Afuste Misiles Largo alcance = AMLA
+ATM=Advanced Tactical Missile >> Weighing Advanced Tactics Missiles=A MTA.
+MRM=Medium Range Missile >> Afuste Medium Range missiles = AMMA
+MML=Multiple Missile Launcher >> Multiple Missiles Launch
+RL. Rocket Launcher >> Afuse Rocket launcher = ALC
+MML is weird, it's already in English about Launcher and not Missile.
+PD. I'm separating the weapons we have clearer than the ones we don't.
+Top
+khan sevi
+Post subject: Re: Glossary see.0
+Posted: Tue Nov 24, 2009 11:57 am
+Regular
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+Darkawa wrote:
+khan sevi wrote:
+I'm with Agustin, I think that taint should not disappear, even though fifteen years between us... that's your rookie, with me has been at least 25 years
+Well, didn't you play this game for 30 years?
+That's your old man. I'm old but not so much, you little shit.
+Top
+khan sevi
+Post subject: Re: Glossary of arms see.0
+Posted: Tue Nov 24, 2009 12:05 pm
+Regular
+Joined: Wed Nov 18, 2009 11:45 am
+Posts: 46
+Reputation: 0
+Location: Sevilla
+Quote:
+LRM= Long Range Missile >> Afuste Misiles Largo alcance = AMLA
+ATM=Advanced Tactical Missile >> Weighing Advanced Tactics Missiles=AMTA.
+MRM=Medium Range Missile >> Afuste Medium Range missiles = AMMA
+MML=Multiple Missile Launcher >> Multiple Missiles Launch
+RL. Rocket Launcher >> Afuse Rocket launcher = ALC
+I, except for the Rocket, which I don't like the way it sounds, the others seem perfect.
+Top
+Page 1 of 4
+[ 48 posts ]
+Go to page 1, 2, 3, 4 Next
+Board index » ClassicBattletech » Rules » Translations
+Contact Us | All times are UTC
+Who is online
+Users browsing this forum: Alexa [Bot] and 0 guests
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+General Discussion
+News
+Introductions
+BattleTech World
+Rules
+Translations
+Officers' Lounge
+Help Desk
+Workshop
+Miniatures
+Arsenal
+Software
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+mechispania blog ‹ classicbattletech.es
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum

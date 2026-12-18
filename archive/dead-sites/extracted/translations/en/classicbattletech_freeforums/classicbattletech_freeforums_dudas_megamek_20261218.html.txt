@@ -1,0 +1,146 @@
+# English translation (machine translation)
+Source file: pages/classicbattletech_freeforums/classicbattletech_freeforums_dudas_megamek_20261218.html
+Title: ClassicBattletech.es » Ver Tema - Dudas Megamek
+Source URL: http://classicbattletech.freeforums.org/post11068.html
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (4826 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://classicbattletech.freeforums.org/post11068.html
+WAYBACK CAPTURE: 20170205121148
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_dudas_megamek_20261218.html
+TITLE: ClassicBattletech.es » Ver Tema - Dudas Megamek
+
+Portal
+Log in
+Register
+Arcade
+Calendar
+Chat
+FAQ
+Search
+It is currently Sun Feb 05, 2017 2:11 pm
+View unanswered posts | View active topics
+Board index » Workshop » Software
+Contact Us | All times are UTC + 1 hour [ DST ]
+Welcome
+Welcome to ClassicBattletech.es
+You're entering as a guest with limited access to many of the forum's features, registering in our community, you can write on the forum and send private messages with other members, answer surveys, upload content and other special features.
+Dudas Megamek
+Page 1 of 1
+[ 4 mensajes ]
+Print view
+Previous topic | Next topic
+Author
+Message
+Divad Zechsan
+Post subject: Dudas Megamek
+Posted: Fri Sep 12, 2014 11:12 pm
+Ministry of Intelligence Tauriano
+Joined: Fri Oct 19, 2007 10:23 pm
+Posts: 179
+Has thanked: 0 time
+Have thanks: 0 time
+Hello to everyone,
+I have some doubts about the megamek, but I have no idea how it's made.
+I've been playing a few games against the bot lately to start getting up to speed with the moves, the kicks and the like.
+The thing is, I want to use indirect fire but there's no way, even if I put an observer on whenever I want a wave of AMLAS to fire, it tells me that the line of sight is blocked.
+If something like this happens to me with the tag, I don't know how it's used.
+I'd appreciate a little help.
+Top
+God and Davion
+Post subject: Re: Dudas Megamek
+Posted: Sat Sep 13, 2014 5:02 pm
+MIIO
+Joined: Thu Nov 15, 2007 10:19 pm
+Posts: 2482
+Has thanked: 1 time
+Have thanks: 17 time
+Divad Zechsan wrote:
+Hello to everyone,
+I have some doubts about the megamek, but I have no idea how it's made.
+I've been playing a few games against the bot lately to start getting up to speed with the moves, the kicks and the like.
+The thing is, I want to use indirect fire but there's no way, even if I put an observer on whenever I want a wave of AMLAS to fire, it tells me that the line of sight is blocked.
+If something like this happens to me with the tag, I don't know how it's used.
+I'd appreciate a little help.
+I think we should select the LRM in the mech and put it in indirect fire mode, if I remember correctly.
+_________________
+Unapologetic Davion imperialist.
+Top
+Divad Zechsan
+Post subject: Re: Dudas Megamek
+Posted: Sun Sep 14, 2014 5:19 pm
+Ministry of Intelligence Tauriano
+Joined: Fri Oct 19, 2007 10:23 pm
+Posts: 179
+Has thanked: 0 time
+Have thanks: 0 time
+The truth is, if it's that simple, I'll have no choice but to admit that the problem was how little I've messed up Megamek's options on my own.
+Top
+Divad Zechsan
+Post subject: Re: Dudas Megamek
+Posted: Sat Sep 20, 2014 1:54 am
+Ministry of Intelligence Tauriano
+Joined: Fri Oct 19, 2007 10:23 pm
+Posts: 179
+Has thanked: 0 time
+Have thanks: 0 time
+Well, I have to admit, the problem was mine, I'm sorry, as easy as changing the option on the tabs of the game menu.
+Top
+Display posts from previous: All posts 1 day 7 days 2 weeks 1 month 3 months 6 months 1 year Sort by Author Date of publication Subject Ascending Descending
+Page 1 of 1
+[ 4 mensajes ]
+Board index » Workshop » Software
+Contact Us | All times are UTC + 1 hour [ DST ]
+Who is online
+Users browsing this Forum: No registered users visiting the Forum and 0 guests
+You can't open up new topics in this forum.
+You can't answer questions on this forum.
+You can't edit your messages on this forum.
+You can't delete your messages on this forum.
+You can't send attachments to this forum.
+Search for:
+Jump to:
+Select a forum
+------------------
+ClassicBattletech
+News
+General Discussion
+Introductions
+Games, Meetups and Tournaments
+BattleTech World
+Rules
+Officers' Lounge
+Help Desk
+Workshop
+Painting Workshop
+Arsenal
+Software
+TRO 2011
+Inner Sphere Vehicles
+Inner Sphere Mechs
+Clan Vehicles
+Clan Mechs
+Other Units
+TRO 2012
+Roleplaying and Games
+Where to Play
+Suggestions
+Drums of War
+NBT League
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+Switch to mobile style
+Hosted by © 2017 FreeForums.org | Create a free forum | Powered by phpBB
+A Member of the Crowdgather Forum Community
+About FreeForums
+Legal
+Advertise Here
+Investors
+Contact FreeForums.org
+Report Violation
+suspicion-preferred

@@ -1,0 +1,226 @@
+# English translation (machine translation)
+Source file: pages/classicbattletech_freeforums/classicbattletech_freeforums_para_cuando_tienes_unos_molestos_blakistas_en_tu_planeta_20261218.html
+Title: ClassicBattletech.es » View topic - Para cuando tienes unos molestos Blakistas en tu planeta...
+Source URL: http://classicbattletech.freeforums.org:80/viewtopic.php?f=26&t=367
+Source language: Spanish (es)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (9467 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://classicbattletech.freeforums.org:80/viewtopic.php?f=26&t=367
+WAYBACK CAPTURE: 20091220201439
+FILE: pages/classicbattletech_freeforums/classicbattletech_freeforums_para_cuando_tienes_unos_molestos_blakistas_en_tu_planeta_20261218.html
+TITLE: ClassicBattletech.es » View topic - Para cuando tienes unos molestos Blakistas en tu planeta...
+
+Portal
+Arcade
+Calendar
+Chat
+FAQ
+Last visit was: Sun Dec 20, 2009 8:14 pm
+It is currently Sun Dec 20, 2009 8:14 pm
+mechispania blog ‹ classicbattletech.es
+Board index » Workshop » Arsenal
+Contact Us | All times are UTC
+By the time you have some annoying Blackies on your planet...
+Page 1 of 1
+[ 8 posts ]
+Previous topic | Next topic
+Author
+Message
+Mekorig
+Post subject: By the time you have some annoying Blackies on your planet...
+Posted: Fri Dec 11, 2009 12:58 am
+Regular
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+Unmech that has the three "B"s, Well, Cheap and Beautiful, a simple reconversion of the Banshee to 3075.
+Quote:
+Banshee BNC-3R
+Rules Level: Tournament Legal
+Tech Base: Inner Sphere
+It was: Clan Invasion
+The following is the list of the countries of the European Union:
+Chassis Config: Biped
+Production Year: 3075
+Mass: 95 tons
+Cost: 13.683.377 C-Bills
+Battle Value: 2.030
+Chassis: Unknown
+Power Plant: Unknown 380 Fusion Engine
+Walking Speed: 43.0 km/h (53.75 km/h)
+Maximum Speed: 64.5 km/h (86.0 km/h)
+Jump Jets: None
+Armor: Unknown Standard
+Armament:
+2 Snub-Nose PPCs
+1 Small Laser
+1 Guardian ECM Suite
+1 C3 Computer (Slave)
+1 TAG
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: 145 points 9,50
+Engine: Fusion Engine 380 41,00
+Walking MP: 4 (5)
+Running MP: 6 (8)
+Jumping MP: 0
+Heat Sinks: Single 13 3,00
+Gyro: Standard Gyro 4,00
+Cockpit: Standard 3,00
+The following is the list of the active substances in the feed additive:
+TSM Locations: 2 RT, 2 LL, 2 RL
+Armor: Standard AV - 293 18,50
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 30 45
+Center Torso (rear) 15
+L/R Torso 20 30
+L/R Torso (rear) 10
+L/R Arm 16 32
+L/R Leg 20 40
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+Snub-Nose PPC RT 10 2 6,00
+TAG RT 0 1 1,00
+Snub-Nose PPC LT 10 2 6,00
+C3 Computer (Slave) LT 0 1 1,00
+Guardian ECM Suite CT 0 2 1,50
+Small Laser HD 1 1 0,50
+_________________
+CBT in Argentina - The Battletechero Blog of Argentina
+Top
+Leonard Longshoot
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Fri Dec 11, 2009 8:54 am
+Veteran
+Joined: Mon Oct 26, 2009 7:25 pm
+Posts: 115
+Reputation: 5
+Location: Sta Coloma Gramanet
+Highscores: 2
+The truth is, it improves the original design, but of course with 3075 technology, something comes to mind like you have an old computer and you buy new components to improve it.
+_________________
+Top
+Mekorig
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Fri Dec 11, 2009 3:06 pm
+Regular
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+And...if you think about it, in canon I think the typical thing when you had a Banshee-3E was to change it to -3S when you could, of course this one, after the liranos developed the -3S variant. But the TROs say that the Banshee were mass-produced by Earth Hegemony because I can't remember how many hundreds of years, so there must be several, and this conversion gives them a new life as Assault units against blacks.
+_________________
+CBT in Argentina - The Battletechero Blog of Argentina
+Top
+Dobleseis
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Fri Dec 11, 2009 6:29 pm
+Regular
+Joined: Wed Nov 18, 2009 4:59 pm
+Posts: 56
+Reputation: 0
+Location: En mi casa
+I think I'm gonna mess up, but well, isn't the C3 disabled with the ECM suite?
+_________________
+Dave Ortega Mechwarrior #5446
+Top
+Darkawa
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Fri Dec 11, 2009 6:59 pm
+Site Admin
+Joined: Fri Aug 31, 2007 9:37 pm
+Posts: 617
+Reputation: 0
+Location: Sant Boi de Llobregat
+Highscores: 1
+Dobleseis wrote:
+I think I'm gonna mess up, but well, isn't the C3 disabled with the ECM suite?
+The ECM only disables the electronic devices of enemy units. This mech is designed to make spoter while distributing stopa based on kicks and punches, short CPPs serve to distribute stopa while the time of the cakes arrives or while waiting for the arrival of the Arrows.
+In short, this unit is designed to approach the enemy and serve as an observer through its EAB and its C3 network while disabling the C3i network of Blake's unit.
+_________________
+For her, the origin and solution of all man's problems. Who hasn't wanted to have a Duff at Moe's bar?
+Top
+God and Davion
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Fri Dec 11, 2009 7:52 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+So what they said on the TRO 3025 was 800 left. Not all of them were in Steiner's hands, there are a few that are different versions of the original like one of Marik with an AC20 and another (I think Kurita) with 2 PPC. So they can be about 600-700 left in Steiners' hands in 3025.
+The conversion is good. It's missing something, it's converting radiators to double. I think you can do it without having to remove any of the inside, it is just the engine. Anyway, it was a very plate mech, a normal movement, short range weapons and dangerous physical attacks. Okay. And the best thing is that you can make it with some ease.
+_________________
+Battletech Agent 346.
+Top
+Mekorig
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Sat Dec 12, 2009 10:52 pm
+Regular
+Joined: Sun Nov 15, 2009 11:02 pm
+Posts: 58
+Reputation: 0
+Location: La Periferia...osea, Argentina, Buenos Aires
+God and Davion wrote:
+So what they said on the TRO 3025 was 800 left. Not all of them were in Steiner's hands, there are a few that are different versions of the original like one of Marik with an AC20 and another (I think Kurita) with 2 PPC. So they can be about 600-700 left in Steiners' hands in 3025.
+The conversion is good. It's missing something, it's converting radiators to double. I think you can do it without having to remove any of the inside, it is just the engine. Anyway, it was a very plate mech, a normal movement, short range weapons and dangerous physical attacks. Okay. And the best thing is that you can make it with some ease.
+The radiators are simple so that you can activate the Triple Force Miomer (TSM). 2 SNPPC (20) + Runner (2) - 13: 9 MAGIC NUMBER. If you walk you can always fire the Small Laser into the air to generate heat.
+_________________
+CBT in Argentina - The Battletechero Blog of Argentina
+Top
+God and Davion
+Post subject: Re: By the time you have some annoying Blacistas on your planet...
+Posted: Sat Dec 12, 2009 11:41 pm
+MIIO
+Joined: Thu Nov 15, 2007 8:19 pm
+Posts: 644
+Reputation: 5
+God, I hadn't noticed the TSM, so things change and much for the worse, and whoever faces this won't win out of displeasure.
+There's a Banshee with TSM and it's brown beast, this one goes the same way and it is much cheaper, a 5/8 mech with a kick of 38 damage points.
+_________________
+Battletech Agent 346.
+Top
+Page 1 of 1
+[ 8 posts ]
+Board index » Workshop » Arsenal
+Contact Us | All times are UTC
+Who is online
+Users browsing this forum: Alexa [Bot] and 0 guests
+You cannot post new topics in this forum
+You cannot reply to topics in this forum
+You cannot edit your posts in this forum
+You cannot delete your posts in this forum
+You cannot post attachments in this forum
+Jump to:
+Select a forum
+------------------ ClassicBattletech
+General Discussion
+News
+Introductions
+BattleTech World
+Rules
+Translations
+Officers' Lounge
+Help Desk
+Workshop
+Miniatures
+Arsenal
+Software
+Off Topic
+Games
+Moe's Bar
+Videos
+The Persian Bazaar
+mechispania blog ‹ classicbattletech.es
+Powered by phpBB © 2000, 2002, 2005, 2007 phpBB Group
+Hosted by FreeForums.org | Create a free forum
